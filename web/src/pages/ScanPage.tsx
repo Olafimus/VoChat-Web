@@ -35,9 +35,8 @@ interface Analysis {
  */
 export function ScanPage() {
   const { collections, user } = useSession();
-  const [activeLang] = useActiveLang();
+  const [lang] = useActiveLang(); // Fokussprache
   const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
-  const [lang, setLang] = useState<LangCode>(activeLang ?? user.learnLangs[0]?.lang ?? "en");
   const [preview, setPreview] = useState<string | null>(null);
   const [progress, setProgress] = useState<{ status: string; value: number } | null>(null);
   const [text, setText] = useState("");
@@ -46,7 +45,6 @@ export function ScanPage() {
   const [selected, setSelected] = useState<Set<string>>(new Set());
   const [msg, setMsg] = useState<string | null>(null);
   const [title, setTitle] = useState("");
-  const langs = user.learnLangs.length ? user.learnLangs.map((l) => l.lang as LangCode) : (Object.keys(LANGUAGES) as LangCode[]);
 
   const onFile = async (file: File | undefined) => {
     if (!file) return;
@@ -145,16 +143,7 @@ export function ScanPage() {
           Fotografiere eine Buchseite, ein Schild oder eine Speisekarte. Die Texterkennung läuft auf deinem Gerät; Foto und Text
           werden nicht gespeichert.
         </p>
-        <div className="row">
-          <label className="inline">
-            Sprache des Textes
-            <select value={lang} onChange={(e) => setLang(e.target.value as LangCode)}>
-              {langs.map((l) => (
-                <option key={l} value={l}>{LANGUAGES[l].name}</option>
-              ))}
-            </select>
-          </label>
-        </div>
+        <div className="muted small">Sprache des Textes: <b>{LANGUAGES[lang].name}</b></div>
         <div className="row">
           <label className="button primary file-button" tabIndex={0}>
             Foto aufnehmen

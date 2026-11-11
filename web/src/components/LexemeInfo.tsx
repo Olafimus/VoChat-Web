@@ -72,7 +72,7 @@ export function LexemeInfo({ lexemeId, lang }: { lexemeId: number; lang: LangCod
           ))}
         </div>
       )}
-      <CefrBadge level={detail.cefr} />
+      <CefrBadge level={detail.cefr} lang={lang} />
     </div>
   );
 }

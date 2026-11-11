@@ -6,6 +6,8 @@ FreeDict-Download-Server und GitHub-Release-Assets waren **nicht erreichbar**. A
 Status „geprüft“ wurde tatsächlich geladen und importiert; „nicht erreichbar“ heißt, dass die
 Quelle hier nicht lag – sie ist aber lokal mit Internetzugang nutzbar.
 
+Schritt-für-Schritt für neue Rechner: [SETUP_DICTIONARY_DATA.md](SETUP_DICTIONARY_DATA.md).
+
 ## Übersicht
 
 | Sprache | Quelle | Inhalt | Status | Lizenz (zu prüfen) |
@@ -21,6 +23,26 @@ Quelle hier nicht lag – sie ist aber lokal mit Internetzugang nutzbar.
 | de | GerVLPro (CEFR-Liste produktiven Wortschatzes, 4.015 Einträge) | CEFR-Niveaus | Veröffentlicht (LREC 2026), **kein Download gefunden** | prüfen |
 | es | ELELex / CEFRLex Spanisch (14.290 Einträge, A1–C1) | CEFR-Niveaus, rezeptiv | Download bei UCLouvain CENTAL – **nicht erreichbar** | CC BY-NC? prüfen |
 | fa | CEFR-Listen | – | **nichts gefunden** | – |
+
+## Japanisch (Wörterbuch)
+
+| Quelle | Inhalt | Status | Lizenz |
+|---|---|---|---|
+| [jmdict-simplified](https://github.com/scriptin/jmdict-simplified) Release 3.6.2 (JMdict, Stand 2026-10-26) | `jmdict-eng` (218.963 Einträge), `jmdict-ger` (129.105), `jmdict-examples-eng` (Tatoeba-Sätze) | **geprüft, importiert** | JMdict © EDRDG, CC BY-SA 4.0; Tatoeba CC BY 2.0 FR |
+| FreeDict `jpn-eng` (JMdict-Stand 2016-02-26) | dieselben Daten, veraltet, ohne Deutsch und Beispiele | **bewusst nicht verwendet** | CC BY-SA 3.0 |
+
+Lemma ist das häufigste Kanji (bei „meist in Kana geschrieben“ das Kana); die Lesung steht in `romanization`,
+alle anderen Schreibweisen sind als Wortformen suchbar (`たべる` findet `食べる`).
+
+```bash
+# Dateien aus dem Release laden (*.json.tgz), entpacken nach backend/data/cache/
+npm run import:dictionary -- jmdict --file data/cache/jmdict-eng-3.6.2.json
+npm run import:dictionary -- jmdict --file data/cache/jmdict-ger-3.6.2.json
+npm run import:dictionary -- jmdict-examples --file data/cache/jmdict-examples-eng-3.6.2.json
+```
+
+Die importierte Version (`dictDate`) steht in `import_runs`. Eine gleiche oder ältere Datei wird übersprungen,
+`--force` importiert trotzdem; eine neuere ersetzt die alten JMdict-Einträge.
 
 ## Zeichen (Kana und Kanji)
 
@@ -86,3 +108,29 @@ keine Dubletten wie `haus` neben `Haus`.
 - Persische Schreibvarianten: Die Suche probiert ی/ي und ک/ك. Die Häufigkeitsliste nutzt teils arabische Zeichen.
 - Wortformen (Flexion, z. B. „ist“ → „sein“) werden noch nicht ausgewertet; wordhoard liefert sie in der Spalte `forms`.
 - Legacy-Phrasen (`hints`) werden als Beispielsätze mit deutscher Übersetzung gespeichert, nicht als eigene Lexeme.
+
+## Niveau-Listen („Lernstand prüfen“) und kuratierte Inhalte
+
+Referenzlisten liegen in `backend/reference/levels/<sprache>.json` (bewusst nicht unter `data/`, das im Container ein Volume ist).
+Format: `{ source, levels: [{ id, label, words: ["Lemma|Lesung|Bedeutung"] }] }`. IDs `jlpt-n5` … bzw. `cefr-a1` … werden auf das
+interne Niveau abgebildet (JLPT N5≈A1, N4≈A2, N3≈B1, N2≈B2, N1≈C1). Gibt es eine Datei, entfallen die geschätzten Wörterbuch-Niveaus.
+
+| Sprache | Quelle | Stufen | Lizenz |
+|---|---|---|---|
+| Japanisch | [OpenJLPT](https://github.com/evanclan/OpenJLPT) 0.1.0, Stufen nach [Jonathan Waller](https://www.tanos.co.uk/jlpt/), Lesungen/Bedeutungen aus JMdict | N5–N1 (8.334 Wörter) | CC BY-SA 4.0 (Waller: CC BY); Hinweise in `ja.NOTICE.md`. Inoffiziell – die JLPT-Organisation veröffentlicht keine Wortlisten |
+| Englisch | [CEFR-J Vocabulary Profile 1.5](https://github.com/openlanguageprofiles/olp-en-cefrj) (Tono Laboratory, TUFS) | A1–B2 | frei für Forschung und kommerzielle Nutzung mit Quellenangabe (`en.NOTICE.md`) |
+| Englisch | Octanove Vocabulary Profile 1.0 (Open Language Profiles) | C1–C2 | CC BY-SA 4.0 |
+| Spanisch | [iRead4Skills – Basic Lexicons per Complexity Level](https://zenodo.org/records/10889986) | „sehr leicht/leicht/einfach“ ≈ A1/A2/B1 | CC BY 4.0 |
+| Persisch | Häufigkeit aus [Leipzig Corpora](https://wortschatz.uni-leipzig.de/) (Wikipedia, CC BY 4.0) und FrequencyWords (Untertitel, CC BY-SA 4.0), Formen über kaikki.org (CC BY-SA 4.0) auf Grundformen | A1–B2 **geschätzt** (Ränge 1–500, –1.200, –2.500, –4.000) | CC BY-SA 4.0 |
+| Deutsch | [DAFlex](https://cental.uclouvain.be/cefrlex/daflex/) (CEFRLex) – `de.nc.json` | A1–C2 | **CC BY-NC-SA 4.0 – nur nicht-kommerziell** |
+| Spanisch | [ELELex](https://cental.uclouvain.be/cefrlex/elelex/) (CEFRLex) – `es.nc.json`, ergänzt B2/C1 | B2–C1 | **CC BY-NC-SA 4.0 – nur nicht-kommerziell** |
+
+Dateien `<sprache>.nc.json` sind nur nicht-kommerziell lizenziert. Für einen kommerziellen Betrieb: `LEVELS_NONCOMMERCIAL=off` setzen
+(oder die Dateien löschen). Neu erzeugen: `node scripts/build-level-lists.mjs` mit `LEVEL_SOURCES=<Ordner mit den Rohdateien>`.
+Alle Quellen stehen auch in der App unter **Profil → Quellen & Lizenzen** (`web/src/pages/AboutPage.tsx`) – neue Quellen dort mit eintragen.
+
+Kuratierte Inhalte:
+- **Einstiegsschritte** (`backend/src/starter-paths.ts`, Japanisch/Persisch) und **Lernpfad-Stationen** (`ROADMAPS`): eigene Auswahl, von Muttersprachlern gegenzuprüfen.
+- **Themen-Sammlungen** (`backend/data/seeds/public-themes-<sprache>.json`, Anlage mit `npm run seed:songs`): Japanisch gegen JMdict geprüft;
+  Wochentage/Monate gegen [Unicode CLDR](https://github.com/unicode-org/cldr-json) (Unicode License v3); Persisch gegen `legacy-fa-de.json`
+  (eigene Daten) und en.wiktionary (CC BY-SA 4.0).

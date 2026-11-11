@@ -14,7 +14,7 @@ import {
   type LangCode,
 } from "@vochat/shared";
 import { consumePasswordReset, createPasswordReset, RESET_TTL_MS, createSession, deleteSession, hashPassword, requireAuth, optionalAuth, maybeUserId, verifyPassword, currentUserId } from "./auth.js";
-import { builtinPathDetail, builtinPaths, getPublicCollection, listPublicCollections, myRating, upsertRating } from "./catalog.js";
+import { builtinPathDetail, builtinPaths, getPublicCollection, levelChecks, listPublicCollections, myRating, roadmap, upsertRating } from "./catalog.js";
 import type { Db } from "./db/index.js";
 import { browseLexemes, extractWords, languageStats, lexemeDetail, lexemesByIds, resolveWords, searchLexemes } from "./dictionary.js";
 import { bodyLimit } from "hono/body-limit";
@@ -22,6 +22,8 @@ import { rateLimit } from "./ratelimit.js";
 import { normalizeTtsText, Tts } from "./tts.js";
 import { notifications } from "./notifications.js";
 import { logAudit } from "./audit.js";
+import { z } from "zod";
+import { getSeedJob, seedOverview, SeedJobError, startSeedJob } from "./seeds/jobs.js";
 import { streamSSE } from "hono/streaming";
 import {
   chatMediaByFile,
@@ -64,7 +66,7 @@ import { decideSchema, grantSchema, submitSchema, voteSchema, type ContributionS
 import { feed, follow, followState, friendState, listFollowers, listFollowing, listFriends, listRequests, removeFriend, requestFriend, respondFollowRequest, respondFriendRequest, searchUsers, publicUser, unfollow } from "./social.js";
 import { MAX_AVATAR_BYTES, sniffImage, type MediaStore } from "./media.js";
 import { auditHistory } from "./audit.js";
-import { expertAction, reviewQueue, reviewStats, type ExpertAction, type QueueFilter } from "./expert.js";
+import { expertAction, reviewLexemes, reviewQueue, reviewStats, reviewSummary, type ExpertAction, type QueueFilter } from "./expert.js";
 import { addComment, COMMENT_TARGETS, deleteComment, editComment, listComments, voteComment, type CommentTarget } from "./comments.js";
 import { reputation } from "./reputation.js";
 import { challengeDetail, createChallenge, joinWeekly, leaveChallenge, listChallenges, respondChallenge, weeklyChallenge } from "./challenges.js";
@@ -95,6 +97,7 @@ export interface AppOptions {
 
 const LOGIN_WINDOW_MS = 15 * 60 * 1000;
 const LOGIN_MAX_ATTEMPTS = 10;
+const IPA_BATCH_MAX = 100;
 
 export function createApp({
   db,
@@ -104,7 +107,7 @@ export function createApp({
   community = DEFAULT_COMMUNITY,
   media = null,
   trustProxy = false,
-  publicRateLimit = 120,
+  publicRateLimit = 300,
   tts = new Tts(),
   chatHub = new ChatHub(),
   mail = new MailService(null),
@@ -675,6 +678,18 @@ export function createApp({
     return c.json({ ipa: await tts.ipa(lang, text), generated: true });
   });
 
+  /** Lautschrift für viele Wörter auf einmal (Wortlisten), statt einer Anfrage je Wort. */
+  app.post("/audio/ipa/batch", publicLimit, jsonLimit(64 * 1024), async (c) => {
+    const body = (await c.req.json().catch(() => null)) as { lang?: unknown; texts?: unknown } | null;
+    const lang = typeof body?.lang === "string" ? body.lang : "";
+    const texts = Array.isArray(body?.texts) ? body.texts.filter((t): t is string => typeof t === "string" && t.trim() !== "") : [];
+    if (!isLangCode(lang) || texts.length === 0 || texts.length > IPA_BATCH_MAX) return c.json({ error: "lang and 1-100 texts required" }, 400);
+    if (!tts) return c.json({ error: "speech synthesis disabled" }, 503);
+    const ipa: Record<string, string | null> = {};
+    for (const t of new Set(texts.map((t) => t.slice(0, 100)))) ipa[t] = await tts.ipa(lang, t);
+    return c.json({ ipa, generated: true });
+  });
+
   app.get("/dictionary/lexemes/:id", async (c) => {
     const id = Number(c.req.param("id"));
     if (!Number.isInteger(id) || id <= 0) return c.json({ error: "invalid id" }, 400);
@@ -768,6 +783,42 @@ export function createApp({
       stats: await reviewStats(db, lang as LangCode),
       entries: await reviewQueue(db, { lang: lang as LangCode, filter, limit, offset }),
     });
+  });
+
+  const reviewListSchema = z.object({
+    lang: z.string(),
+    glossLang: z.string().optional(),
+    q: z.string().max(100).optional(),
+    status: z.enum(["all", "unreviewed", "approved", "needs_fix"]).default("all"),
+    gloss: z.enum(["any", "missing", "present"]).default("any"),
+    level: z.enum(CEFR_LEVELS).optional(),
+    sort: z.enum(["rank", "alpha"]).default("rank"),
+    limit: z.coerce.number().int().min(1).max(100).default(50),
+    offset: z.coerce.number().int().min(0).default(0),
+  });
+  /** Prüfsprache der Übersetzungen: Parameter, sonst die Muttersprache des Nutzers. */
+  const reviewGlossLang = async (c: Context, raw: string | undefined): Promise<LangCode | null> => {
+    if (raw !== undefined && raw !== "") return isLangCode(raw) ? raw : null;
+    const u = await db.get<{ native_lang: string }>("SELECT native_lang FROM users WHERE id = ?", [currentUserId(c)]);
+    return u && isLangCode(u.native_lang) ? u.native_lang : null;
+  };
+
+  app.get("/review/lexemes", auth, async (c) => {
+    const parsed = reviewListSchema.safeParse(c.req.query());
+    if (!parsed.success) return c.json({ error: "invalid input" }, 400);
+    const { lang, glossLang: rawGloss, ...rest } = parsed.data;
+    if (!(await requireReviewer(c, lang))) return c.json({ error: "forbidden" }, 403);
+    const glossLang = await reviewGlossLang(c, rawGloss);
+    if (!glossLang) return c.json({ error: "invalid input" }, 400);
+    return c.json(await reviewLexemes(db, { ...rest, lang: lang as LangCode, glossLang }));
+  });
+
+  app.get("/review/summary", auth, async (c) => {
+    const lang = c.req.query("lang") ?? "";
+    if (!(await requireReviewer(c, lang))) return c.json({ error: "forbidden" }, 403);
+    const glossLang = await reviewGlossLang(c, c.req.query("glossLang"));
+    if (!glossLang) return c.json({ error: "invalid input" }, 400);
+    return c.json(await reviewSummary(db, lang as LangCode, glossLang));
   });
 
   app.post("/review/lexemes/:id", auth, jsonLimit(16 * 1024), async (c) => {
@@ -999,11 +1050,49 @@ export function createApp({
     return sent.ok ? c.json({ ok: true }) : c.json({ error: "mail failed", detail: sent.error }, 502);
   });
 
+  // ---- Admin: Wörterbuch-Importe und Seeds (laufen im Hintergrund, immer nur einer) ----
+  app.get("/admin/seeds", async (c) => c.json(await seedOverview(db)));
+
+  app.get("/admin/seeds/jobs/:id", (c) => {
+    const job = getSeedJob(c.req.param("id"));
+    return job ? c.json(job) : c.json({ error: "not found" }, 404);
+  });
+
+  app.post("/admin/seeds/:taskId/run", async (c) => {
+    const parsed = z.object({ force: z.boolean().optional() }).safeParse((await c.req.json().catch(() => ({}))) ?? {});
+    if (!parsed.success) return c.json({ error: "invalid input" }, 400);
+    const taskId = c.req.param("taskId");
+    try {
+      const job = startSeedJob(db, taskId, { force: parsed.data.force }, currentUserId(c));
+      await logAudit(db, { actorId: currentUserId(c), action: "admin.seed_run", itemType: "seed", itemId: taskId, details: { jobId: job.id, force: !!parsed.data.force } }, now());
+      return c.json(job, 202);
+    } catch (err) {
+      if (!(err instanceof SeedJobError)) throw err;
+      if (err.code === "unknown") return c.json({ error: "not found" }, 404);
+      if (err.code === "busy") return c.json({ error: "a seed job is already running" }, 409);
+      return c.json({ error: "task unavailable", missing: err.missing }, 400);
+    }
+  });
+
   // ---- Katalog: Lernpfade & Medien-Sammlungen (öffentlich lesbar) ------
   app.get("/catalog/paths", async (c) => {
     const lang = c.req.query("lang") ?? "";
     if (!isLangCode(lang)) return c.json({ error: "invalid input" }, 400);
     return c.json(await builtinPaths(db, lang));
+  });
+
+  app.get("/catalog/roadmap", async (c) => {
+    const lang = c.req.query("lang") ?? "";
+    if (!isLangCode(lang)) return c.json({ error: "invalid input" }, 400);
+    return c.json(await roadmap(db, lang));
+  });
+
+  /** Referenzlisten für „Lernstand prüfen“ – der Abgleich mit den eigenen Karten passiert im Client. */
+  app.get("/catalog/levels", publicLimit, async (c) => {
+    const lang = c.req.query("lang") ?? "";
+    if (!isLangCode(lang)) return c.json({ error: "invalid input" }, 400);
+    c.header("cache-control", "public, max-age=3600");
+    return c.json(await levelChecks(db, lang, nativeParam(c.req.query("native"))));
   });
 
   app.get("/catalog/paths/:id", publicLimit, async (c) => {

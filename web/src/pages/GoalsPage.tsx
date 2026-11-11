@@ -7,7 +7,6 @@ import {
   GOAL_TEMPLATES,
   knownWords,
   LANGUAGES,
-  LANG_CODES,
   wordsPerDayHint,
   type GoalDifficulty,
   type GoalKind,
@@ -170,7 +169,7 @@ export function GoalCard({ view, compact = false }: { view: GoalView; compact?: 
         </>
       )}
       {goal.kind === "collection" && !compact && goal.collectionId && (
-        <Link to={`/paths?open=${encodeURIComponent(goal.collectionId)}`} className="small">Fehlende Wörter ansehen</Link>
+        <Link to={`/collections?open=${encodeURIComponent(goal.collectionId)}`} className="small">Fehlende Wörter ansehen</Link>
       )}
       {!compact && <GoalActions view={view} />}
     </article>
@@ -232,12 +231,11 @@ function GoalActions({ view }: { view: GoalView }) {
 function NewGoal({ onDone }: { onDone: () => void }) {
   const { collections } = useSession();
   const { cards, own } = useGoals();
-  const [activeLang, , learning] = useActiveLang();
+  const [activeLang] = useActiveLang();
   const [difficulty, setDifficulty] = useState<GoalDifficulty>("leicht");
   const [draft, setDraft] = useState<GoalDraft | null>(null);
-  const langs = (learning.length ? learning : LANG_CODES) as LangCode[];
 
-  if (draft) return <GoalForm initial={draft} langs={langs} own={own} cards={cards} onCancel={() => setDraft(null)} onSave={(d) => { createGoal(collections, cards, d); onDone(); }} />;
+  if (draft) return <GoalForm initial={draft} focus={activeLang} own={own} cards={cards} onCancel={() => setDraft(null)} onSave={(d) => { createGoal(collections, cards, d); onDone(); }} />;
 
   const blank: GoalDraft = { title: "", kind: "words_new", target: 100, lang: activeLang, collectionId: null, deadline: startOfToday() + 60 * DAY + DAY - 1, items: [], template: null, difficulty: null };
   return (
@@ -273,14 +271,14 @@ function NewGoal({ onDone }: { onDone: () => void }) {
 
 function GoalForm({
   initial,
-  langs,
+  focus,
   own,
   cards,
   onCancel,
   onSave,
 }: {
   initial: GoalDraft;
-  langs: LangCode[];
+  focus: LangCode;
   own: ReturnType<typeof useGoals>["own"];
   cards: ReturnType<typeof useGoals>["cards"];
   onCancel: () => void;
@@ -335,7 +333,7 @@ function GoalForm({
               <option value="">– wählen –</option>
               {collectionsOfLang.map((c) => <option key={c.id} value={c.id}>{c.title} ({c.items.length} Wörter)</option>)}
             </select>
-            {collectionsOfLang.length === 0 && <span className="muted small">Noch keine eigene Sammlung. <Link to="/paths">Unter Lernpfade → Meine anlegen</Link>.</span>}
+            {collectionsOfLang.length === 0 && <span className="muted small">Noch keine eigene Sammlung. <Link to="/collections">Unter Sammlungen → Meine anlegen</Link>.</span>}
           </label>
         )}
         <div className="row">
@@ -346,13 +344,13 @@ function GoalForm({
             </label>
           )}
           {wordGoal && (
-            <label style={{ flex: 1 }}>
-              Sprache
-              <select value={d.lang ?? ""} onChange={(e) => set({ lang: e.target.value || null })}>
-                <option value="">Alle Sprachen</option>
-                {langs.map((l) => <option key={l} value={l}>{LANGUAGES[l].name}</option>)}
-              </select>
-            </label>
+            <div className="field" style={{ flex: 1 }}>
+              <label>Sprache</label>
+              <div className="segmented" role="group" aria-label="Sprache des Ziels" style={{ gridTemplateColumns: "repeat(2, minmax(0, 1fr))" }}>
+                <button type="button" className={d.lang === focus ? "on" : ""} aria-pressed={d.lang === focus} onClick={() => set({ lang: focus })}>{LANGUAGES[focus].name}</button>
+                <button type="button" className={d.lang === null ? "on" : ""} aria-pressed={d.lang === null} onClick={() => set({ lang: null })}>Alle Sprachen</button>
+              </div>
+            </div>
           )}
           <label style={{ flex: 1 }}>
             Frist (optional)

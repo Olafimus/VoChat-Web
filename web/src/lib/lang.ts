@@ -1,22 +1,27 @@
-import { useState } from "react";
+import { useSyncExternalStore } from "react";
 import { isLangCode, type LangCode } from "@vochat/shared";
 import { useSession } from "../session";
 import { prefs } from "./prefs";
 
 const KEY = "vochat.activeLang";
+const listeners = new Set<() => void>();
+const subscribe = (fn: () => void) => {
+  listeners.add(fn);
+  return () => listeners.delete(fn);
+};
+const read = () => prefs.get(KEY);
 
-/** Aktive Lernsprache (geräteweit gemerkt). Fällt auf die erste Lernsprache zurück. */
+/** Setzt die aktive Lernsprache für alle Komponenten (z. B. vor einem Link auf /paths). */
+export function setActiveLang(lang: LangCode): void {
+  prefs.set(KEY, lang);
+  listeners.forEach((fn) => fn());
+}
+
+/** Aktive Lernsprache (geräteweit gemerkt, in allen Komponenten synchron). Fällt auf die erste Lernsprache zurück. */
 export function useActiveLang(): [LangCode, (lang: LangCode) => void, LangCode[]] {
   const { user } = useSession();
   const learning = user.learnLangs.map((l) => l.lang);
-  const stored = prefs.get(KEY);
-  const [lang, setLangState] = useState<LangCode>(() => {
-    if (stored && isLangCode(stored) && learning.includes(stored)) return stored;
-    return learning[0] ?? "es";
-  });
-  const setLang = (next: LangCode) => {
-    prefs.set(KEY, next);
-    setLangState(next);
-  };
-  return [lang, setLang, learning];
+  const stored = useSyncExternalStore(subscribe, read, read);
+  const lang = stored && isLangCode(stored) && learning.includes(stored) ? stored : (learning[0] ?? "es");
+  return [lang, setActiveLang, learning];
 }

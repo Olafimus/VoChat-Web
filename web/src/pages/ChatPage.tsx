@@ -22,7 +22,7 @@ interface LookupPayload {
 export function ChatPage() {
   const { token, collections, user } = useSession();
   const status = useSyncStatus();
-  const [lang, setLang, learning] = useActiveLang();
+  const [lang, , learning] = useActiveLang();
   const messages = (useLiveQuery((q) => collections.messages).data ?? []) as MessageRow[];
   const cards = (useLiveQuery((q) => collections.cards).data ?? []) as CardRow[];
   const [text, setText] = useState("");
@@ -145,14 +145,7 @@ export function ChatPage() {
         <Link to="/chat" className="conv-back" aria-label="Zurück zu den Chats"><IconBack size={20} /></Link>
         <b className="icon-line"><IconDictionary size={18} aria-hidden /> Assistent</b>
         <span className="spacer" />
-        <label className="inline">
-          Lernsprache
-          <select value={lang} onChange={(e) => setLang(e.target.value as LangCode)}>
-            {learning.map((l) => (
-              <option key={l} value={l}>{LANGUAGES[l].name}</option>
-            ))}
-          </select>
-        </label>
+        <span className="badge">{LANGUAGES[lang].name}</span>
         <span className="muted small">Muttersprache: {user.nativeLang.toUpperCase()}</span>
       </div>
 

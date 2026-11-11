@@ -135,6 +135,30 @@ export interface CatalogCollection {
   itemCount: number;
   rating: { average: number | null; count: number };
   items?: CatalogItem[];
+  /** Einstiegspfade: Beispielsätze, die sich mit den Wörtern dieses Schritts bilden lassen. */
+  sentences?: { text: string; de: string }[];
+  /** Position in einer Reihe aufeinander aufbauender Schritte (1 = Anfang). */
+  step?: number;
+}
+
+/** Station im empfohlenen Lernpfad: Schrift lernen, ein Wort-Schritt oder eine Sammlung (Lied, Thema). */
+export type RoadmapStation =
+  | { kind: "glyphs"; script: "hiragana" | "katakana" | "kanji" }
+  | { kind: "words"; path: CatalogCollection }
+  | { kind: "collection"; collection: CatalogCollection; note: string };
+
+/** Lernstand gegen eine Referenzliste (z. B. JLPT N5 oder CEFR A1). */
+export interface LevelCheck {
+  id: string;
+  label: string;
+  /** Prüfstufe, leichteste zuerst. */
+  order: number;
+  description: string;
+  /** Stufen nur geschätzt (z. B. nach Häufigkeit). */
+  estimated?: boolean;
+  /** Quelle nur für nicht-kommerzielle Nutzung lizenziert. */
+  nonCommercial?: boolean;
+  items: CatalogItem[];
 }
 
 export interface SyncChange {
@@ -161,4 +185,77 @@ export interface ExtractResult {
   unknown: string[];
   /** Gebeugte Formen aus dem Text je Lexem-ID (z. B. 12 → ["aß"] für „essen“). */
   forms?: Record<number, string[]>;
+}
+
+// ---- Admin: Daten-Importe und Seeds ---------------------------------------
+export interface SeedTaskInfo {
+  id: string;
+  title: string;
+  description: string;
+  group: "dictionary" | "content";
+  /** Aufgaben, die vorher gelaufen sein sollten (nur Hinweis). */
+  needs: string[];
+  sources: { label: string; path?: string; url?: string }[];
+  available: boolean;
+  /** Fehlende lokale Dateien, wenn nicht verfügbar. */
+  missing: string[];
+}
+
+export interface SeedJob {
+  id: string;
+  taskId: string;
+  status: "running" | "done" | "failed";
+  startedAt: number;
+  finishedAt: number | null;
+  /** Die letzten (höchstens 500) Protokollzeilen. */
+  log: string[];
+  error: string | null;
+  startedBy: string;
+}
+
+export interface ImportRun {
+  source: string;
+  lang: string | null;
+  file: string;
+  rows: number;
+  importedAt: number;
+}
+
+/** Eintrag der Expertenübersicht „Alle Vokabeln“ (GET /review/lexemes). */
+export interface ReviewLexeme {
+  id: number;
+  lang: LangCode;
+  lemma: string;
+  pos: string | null;
+  romanization: string | null;
+  cefr: string | null;
+  frequencyRank: number | null;
+  status: "unreviewed" | "approved" | "needs_fix";
+  note: string | null;
+  reviewedAt: number | null;
+  /** Sichtbare Bedeutungen in der Prüfsprache; nur wenn es keine gibt, die englischen (zum Übersetzen). */
+  senses: { id: number; position: number; glossLang: string; gloss: string; source: string }[];
+  /** Sichtbare Übersetzungen in die Prüfsprache. */
+  translations: { id: number; targetLang: string; targetLemma: string; source: string }[];
+}
+
+export interface ReviewLexemeList {
+  total: number;
+  items: ReviewLexeme[];
+}
+
+export interface ReviewSummary {
+  total: number;
+  approved: number;
+  needsFix: number;
+  unreviewed: number;
+  /** Einträge ohne sichtbare Bedeutung in der Prüfsprache. */
+  missingGloss: number;
+}
+
+export interface SeedOverview {
+  tasks: SeedTaskInfo[];
+  runs: ImportRun[];
+  languages: { lang: string; lexemes: number; withCefr: number; withFrequency: number }[];
+  jobs: SeedJob[];
 }

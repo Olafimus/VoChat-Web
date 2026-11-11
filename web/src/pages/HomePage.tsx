@@ -27,7 +27,8 @@ const ago = (t: number) => {
 /** Startseite: heutige Lernblöcke, offene Challenges und Neuigkeiten auf einen Blick. */
 export function HomePage() {
   const { collections, user, token } = useSession();
-  const [, setLang, learning] = useActiveLang();
+  const [focus, setLang, learning] = useActiveLang();
+  const multi = learning.length > 1;
   const settings = useLearningSettings();
   const navigate = useNavigate();
   const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
@@ -99,17 +100,19 @@ export function HomePage() {
             const nothing = reviewsDue + plan.newAllowed === 0;
             const done = stats.today.reviews;
             const goal = done + reviewsDue + plan.newAllowed;
+            const isFocus = lang === focus;
             return (
-              <div key={lang} className="card block-card">
+              <div key={lang} className={`card block-card ${multi && isFocus ? "focus" : ""}`}>
                 <ProgressRing value={goal ? done / goal : 1} label={nothing ? "fertig" : `${Math.round((goal ? done / goal : 1) * 100)} %`} />
                 <div className="stack block-body">
                   <div className="row">
                     <b className="block-lang">{LANGUAGES[lang].name}</b>
+                    {multi && isFocus && <span className="badge">Fokus</span>}
                     <span className="spacer" />
                     <span className="muted small">{total} Wörter</span>
                   </div>
                   {total === 0 ? (
-                    <p className="muted small">Noch keine Wörter. <Link to="/paths">Lernpfad wählen</Link> oder <Link to="/scan">Text scannen</Link>.</p>
+                    <p className="muted small">Noch keine Wörter. <Link to="/paths" onClick={() => setLang(lang)}>Lernpfad wählen</Link> oder <Link to="/scan" onClick={() => setLang(lang)}>Text scannen</Link>.</p>
                   ) : nothing ? (
                     <p className="small icon-line"><IconDone size={16} aria-hidden /> Alles erledigt. Morgen fällig: {plan.forecast[1] ?? 0}.</p>
                   ) : (
@@ -120,10 +123,17 @@ export function HomePage() {
                         <span className="icon-line"><IconTimer size={14} aria-hidden /> <b>{plan.minutes}</b> Min.</span>
                       </div>
                       {plan.notes[0] && <p className="muted small">{plan.notes[0]}</p>}
-                      <button className="primary" onClick={() => start(lang)}>
-                        <IconPlay size={16} fill="currentColor" aria-hidden /> Lernblock starten · {Math.min(settings.blockSize, plan.items.length)}
-                      </button>
+                      <div className="block-actions">
+                        <button className="primary" onClick={() => start(lang)}>
+                          <IconPlay size={16} fill="currentColor" aria-hidden /> Lernblock starten · {Math.min(settings.blockSize, plan.items.length)}
+                        </button>
+                        {multi && !isFocus && <button className="small-btn" onClick={() => setLang(lang)}>Fokus setzen</button>}
+                      </div>
                     </>
+                  )}
+                  {/* Auch ohne Lernblock (leer oder erledigt) lässt sich der Fokus setzen. */}
+                  {multi && !isFocus && (total === 0 || nothing) && (
+                    <div className="block-actions"><button className="small-btn" onClick={() => setLang(lang)}>Fokus setzen</button></div>
                   )}
                 </div>
               </div>

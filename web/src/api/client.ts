@@ -2,11 +2,17 @@ import type { ChallengeDetail, ChallengeItem, ChallengeSummary } from "@vochat/s
 import type {
   AuthResponse,
   CatalogCollection,
+  LevelCheck,
+  RoadmapStation,
   LangCode,
   LexemeDetail,
   LexemeSummary,
   PullResponse,
   PushResponse,
+  ReviewLexemeList,
+  ReviewSummary,
+  SeedJob,
+  SeedOverview,
   UserProfile,
 } from "@vochat/shared";
 
@@ -72,6 +78,8 @@ export const api = {
   lexeme: (id: number, native: LangCode) => request<LexemeDetail>(`/dictionary/lexemes/${id}?native=${native}`),
 
   paths: (lang: LangCode) => request<CatalogCollection[]>(`/catalog/paths?lang=${lang}`),
+  roadmap: (lang: LangCode) => request<RoadmapStation[]>(`/catalog/roadmap?lang=${lang}`),
+  levels: (lang: LangCode, native: LangCode) => request<LevelCheck[]>(`/catalog/levels?lang=${lang}&native=${native}`),
   pathDetail: (id: string, native: LangCode) =>
     request<CatalogCollection>(`/catalog/paths/${encodeURIComponent(id)}?native=${native}`),
   publicCollections: (params: { kind?: string; mediaType?: string; q?: string; sort?: string; owner?: string; lang?: string }, token?: string | null) => {
@@ -250,6 +258,13 @@ export const review = {
   act: (token: string, lexemeId: number, body: Record<string, unknown>) =>
     request<{ ok: boolean; suspicious: number }>(`/review/lexemes/${lexemeId}`, { method: "POST", body, token }),
   history: (lexemeId: number) => request<HistoryEntry[]>(`/history/lexemes/${lexemeId}`),
+  lexemes: (token: string, params: Record<string, string | number | undefined>) => {
+    const qs = new URLSearchParams();
+    for (const [k, v] of Object.entries(params)) if (v !== undefined && v !== "") qs.set(k, String(v));
+    return request<ReviewLexemeList>(`/review/lexemes?${qs}`, { token });
+  },
+  summary: (token: string, lang: string, glossLang: string) =>
+    request<ReviewSummary>(`/review/summary?lang=${lang}&glossLang=${glossLang}`, { token }),
 };
 
 export interface CommentView {
@@ -417,6 +432,8 @@ export interface AdminStats {
   mail: MailStatus;
 }
 
+export type { SeedJob, SeedOverview, SeedTaskInfo, ImportRun } from "@vochat/shared";
+
 export type AdminFilter = "" | "admin" | "expert" | "disabled";
 
 export const admin = {
@@ -441,4 +458,8 @@ export const admin = {
   mail: (token: string) => request<MailStatus & { publicUrl: string }>("/admin/mail", { token }),
   verifyMail: (token: string) => request<{ ok: boolean; error?: string }>("/admin/mail/verify", { method: "POST", body: {}, token }),
   testMail: (token: string, to: string) => request<{ ok: boolean }>("/admin/mail/test", { method: "POST", body: { to }, token }),
+  seeds: (token: string) => request<SeedOverview>("/admin/seeds", { token }),
+  runSeed: (token: string, taskId: string, body: { force?: boolean } = {}) =>
+    request<SeedJob>(`/admin/seeds/${encodeURIComponent(taskId)}/run`, { method: "POST", body, token }),
+  seedJob: (token: string, id: string) => request<SeedJob>(`/admin/seeds/jobs/${encodeURIComponent(id)}`, { token }),
 };

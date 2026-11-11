@@ -1,0 +1,1062 @@
+{
+  "id": "public-songs-fa",
+  "note": "Wortlisten persischer Lieder (urheberrechtlich geschützt). Es sind nur Einzelwörter mit Aussprache und Bedeutung hinterlegt, keine Liedtexte. Bedeutungen bitte von Muttersprachlern gegenprüfen.",
+  "collections": [
+    {
+      "id": "seed-fa-behet-qol-midam",
+      "title": "بهت قول میدم – Behet Ghol Midam (Mohsen Yeganeh)",
+      "mediaType": "song",
+      "description": "Wortschatz aus dem Lied von Mohsen Yeganeh (2016): nur die vorkommenden Wörter in Grundform (Verben im Infinitiv, Präsensstamm in der Bedeutung), ohne Liedtext.",
+      "level": "A2",
+      "items": [
+        {
+          "lemma": "آدم",
+          "gloss": "Mensch, Mann",
+          "pronunciation": "ādam"
+        },
+        {
+          "lemma": "آماده",
+          "gloss": "bereit, fertig",
+          "pronunciation": "āmāde"
+        },
+        {
+          "lemma": "آمدن",
+          "gloss": "kommen (Präsens: ā-)",
+          "pronunciation": "āmadan"
+        },
+        {
+          "lemma": "احساس",
+          "gloss": "Gefühl, Empfindung",
+          "pronunciation": "ehsās"
+        },
+        {
+          "lemma": "اصلاً",
+          "gloss": "überhaupt, gar nicht",
+          "pronunciation": "aslan"
+        },
+        {
+          "lemma": "او",
+          "gloss": "er, sie, es (umgangssprachlich: un)",
+          "pronunciation": "u"
+        },
+        {
+          "lemma": "بازی",
+          "gloss": "Spiel",
+          "pronunciation": "bāzi"
+        },
+        {
+          "lemma": "باقی",
+          "gloss": "übrig, Rest",
+          "pronunciation": "bāqi"
+        },
+        {
+          "lemma": "بغض",
+          "gloss": "Kloß im Hals (unterdrückte Tränen)",
+          "pronunciation": "boqz"
+        },
+        {
+          "lemma": "بودن",
+          "gloss": "sein (Präsens: bāš-)",
+          "pronunciation": "budan"
+        },
+        {
+          "lemma": "بی",
+          "gloss": "ohne",
+          "pronunciation": "bi"
+        },
+        {
+          "lemma": "پر",
+          "gloss": "voll",
+          "pronunciation": "por"
+        },
+        {
+          "lemma": "ترس",
+          "gloss": "Angst, Furcht",
+          "pronunciation": "tars"
+        },
+        {
+          "lemma": "ترسیدن",
+          "gloss": "sich fürchten, Angst haben (Präsens: tars-)",
+          "pronunciation": "tarsidan"
+        },
+        {
+          "lemma": "تظاهر",
+          "gloss": "Vortäuschung, Schein",
+          "pronunciation": "tazāhor"
+        },
+        {
+          "lemma": "تو",
+          "gloss": "du",
+          "pronunciation": "to"
+        },
+        {
+          "lemma": "جا",
+          "gloss": "Platz, Stelle, Ort",
+          "pronunciation": "jā"
+        },
+        {
+          "lemma": "جدا",
+          "gloss": "getrennt, verschieden",
+          "pronunciation": "jodā"
+        },
+        {
+          "lemma": "چیز",
+          "gloss": "Ding, etwas",
+          "pronunciation": "čiz"
+        },
+        {
+          "lemma": "حواس",
+          "gloss": "Aufmerksamkeit",
+          "pronunciation": "havās"
+        },
+        {
+          "lemma": "خاطره",
+          "gloss": "Erinnerung",
+          "pronunciation": "xātere"
+        },
+        {
+          "lemma": "خبر",
+          "gloss": "Nachricht, Kenntnis",
+          "pronunciation": "xabar"
+        },
+        {
+          "lemma": "خدا",
+          "gloss": "Gott",
+          "pronunciation": "xodā"
+        },
+        {
+          "lemma": "خواستن",
+          "gloss": "wollen, möchten (Präsens: xāh-)",
+          "pronunciation": "xāstan"
+        },
+        {
+          "lemma": "خود",
+          "gloss": "selbst",
+          "pronunciation": "xod"
+        },
+        {
+          "lemma": "دادن",
+          "gloss": "geben (Präsens: deh-)",
+          "pronunciation": "dādan"
+        },
+        {
+          "lemma": "داشتن",
+          "gloss": "haben, besitzen (Präsens: dār-)",
+          "pronunciation": "dāštan"
+        },
+        {
+          "lemma": "دل",
+          "gloss": "Herz",
+          "pronunciation": "del"
+        },
+        {
+          "lemma": "دلشوره",
+          "gloss": "Beklommenheit, innere Unruhe",
+          "pronunciation": "delšure"
+        },
+        {
+          "lemma": "دنیا",
+          "gloss": "Welt",
+          "pronunciation": "donyā"
+        },
+        {
+          "lemma": "دو",
+          "gloss": "zwei",
+          "pronunciation": "do"
+        },
+        {
+          "lemma": "دور",
+          "gloss": "weit, fern, weit weg",
+          "pronunciation": "dur"
+        },
+        {
+          "lemma": "راحت",
+          "gloss": "bequem, entspannt, leicht",
+          "pronunciation": "rāhat"
+        },
+        {
+          "lemma": "رفتن",
+          "gloss": "gehen (Präsens: row-)",
+          "pronunciation": "raftan"
+        },
+        {
+          "lemma": "روز",
+          "gloss": "Tag",
+          "pronunciation": "ruz"
+        },
+        {
+          "lemma": "سخت",
+          "gloss": "schwer, hart, schwierig",
+          "pronunciation": "saxt"
+        },
+        {
+          "lemma": "سوختن",
+          "gloss": "brennen, schmerzen (Präsens: suz-)",
+          "pronunciation": "suxtan"
+        },
+        {
+          "lemma": "شناختن",
+          "gloss": "kennen (Präsens: šenās-)",
+          "pronunciation": "šenāxtan"
+        },
+        {
+          "lemma": "عاشق",
+          "gloss": "verliebt, Liebender",
+          "pronunciation": "āšeq"
+        },
+        {
+          "lemma": "عشق",
+          "gloss": "Liebe",
+          "pronunciation": "ešq"
+        },
+        {
+          "lemma": "غم",
+          "gloss": "Trauer, Kummer",
+          "pronunciation": "qam"
+        },
+        {
+          "lemma": "فردا",
+          "gloss": "morgen, Zukunft",
+          "pronunciation": "fardā"
+        },
+        {
+          "lemma": "فکر",
+          "gloss": "Gedanke, Denken",
+          "pronunciation": "fekr"
+        },
+        {
+          "lemma": "قول",
+          "gloss": "Versprechen",
+          "pronunciation": "qowl"
+        },
+        {
+          "lemma": "کردن",
+          "gloss": "machen, tun (Präsens: kon-)",
+          "pronunciation": "kardan"
+        },
+        {
+          "lemma": "کس",
+          "gloss": "Person, jemand",
+          "pronunciation": "kas"
+        },
+        {
+          "lemma": "گذاشتن",
+          "gloss": "lassen, legen (Präsens: gozār-)",
+          "pronunciation": "gozāštan"
+        },
+        {
+          "lemma": "گذشتن",
+          "gloss": "vergehen, vorbeigehen (Präsens: gozar-)",
+          "pronunciation": "gozaštan"
+        },
+        {
+          "lemma": "گرفتن",
+          "gloss": "nehmen, ergreifen, fangen (Präsens: gir-)",
+          "pronunciation": "gereftan"
+        },
+        {
+          "lemma": "لااقل",
+          "gloss": "wenigstens, mindestens",
+          "pronunciation": "lā-aqal"
+        },
+        {
+          "lemma": "ما",
+          "gloss": "wir",
+          "pronunciation": "mā"
+        },
+        {
+          "lemma": "ماندن",
+          "gloss": "bleiben (Präsens: mān-)",
+          "pronunciation": "māndan"
+        },
+        {
+          "lemma": "مسیر",
+          "gloss": "Weg, Route",
+          "pronunciation": "masir"
+        },
+        {
+          "lemma": "مقصد",
+          "gloss": "Ziel, Bestimmungsort",
+          "pronunciation": "maqsad"
+        },
+        {
+          "lemma": "من",
+          "gloss": "ich",
+          "pronunciation": "man"
+        },
+        {
+          "lemma": "وجود",
+          "gloss": "Dasein, Existenz",
+          "pronunciation": "vojud"
+        },
+        {
+          "lemma": "هر",
+          "gloss": "jeder",
+          "pronunciation": "har"
+        },
+        {
+          "lemma": "هم",
+          "gloss": "auch, zusammen",
+          "pronunciation": "ham"
+        },
+        {
+          "lemma": "همه",
+          "gloss": "alle, alles",
+          "pronunciation": "hame"
+        },
+        {
+          "lemma": "هیچ",
+          "gloss": "kein, nichts",
+          "pronunciation": "hič"
+        },
+        {
+          "lemma": "هیشکی",
+          "gloss": "niemand (umgangssprachlich)",
+          "pronunciation": "hiški"
+        },
+        {
+          "lemma": "یاد",
+          "gloss": "Erinnerung, Gedächtnis",
+          "pronunciation": "yād"
+        },
+        {
+          "lemma": "یکی",
+          "gloss": "einer, eins",
+          "pronunciation": "yeki"
+        }
+      ]
+    },
+    {
+      "id": "seed-fa-sobhet-bekheyr-azizam",
+      "title": "صبحت بخیر عزیزم – Sobhet Bekheyr Azizam (Moein)",
+      "mediaType": "song",
+      "description": "Wortschatz aus dem Lied von Moein (1989): nur die vorkommenden Wörter in Grundform (Verben im Infinitiv, Präsensstamm in der Bedeutung), ohne Liedtext.",
+      "level": "B1",
+      "items": [
+        {
+          "lemma": "استوار",
+          "gloss": "standhaft, fest",
+          "pronunciation": "ostovār"
+        },
+        {
+          "lemma": "اسیر",
+          "gloss": "Gefangener, gefangen",
+          "pronunciation": "asir"
+        },
+        {
+          "lemma": "بار",
+          "gloss": "Mal, Last",
+          "pronunciation": "bār"
+        },
+        {
+          "lemma": "باید",
+          "gloss": "müssen, man muss",
+          "pronunciation": "bāyad"
+        },
+        {
+          "lemma": "برداشتن",
+          "gloss": "wegnehmen, aufheben (Präsens: bar-dār)",
+          "pronunciation": "bar dāštan"
+        },
+        {
+          "lemma": "بستن",
+          "gloss": "schließen, binden, schwören (Präsens: band)",
+          "pronunciation": "bastan"
+        },
+        {
+          "lemma": "بسیار",
+          "gloss": "sehr, viel",
+          "pronunciation": "besyār"
+        },
+        {
+          "lemma": "بودن",
+          "gloss": "sein (Präsens: bāš-)",
+          "pronunciation": "budan"
+        },
+        {
+          "lemma": "پا",
+          "gloss": "Fuß, Bein",
+          "pronunciation": "pā"
+        },
+        {
+          "lemma": "پر",
+          "gloss": "Feder, Flügel",
+          "pronunciation": "par"
+        },
+        {
+          "lemma": "تکرار",
+          "gloss": "Wiederholung",
+          "pronunciation": "tekrār"
+        },
+        {
+          "lemma": "تمام",
+          "gloss": "ganz, vollständig",
+          "pronunciation": "tamām"
+        },
+        {
+          "lemma": "تو",
+          "gloss": "du",
+          "pronunciation": "to"
+        },
+        {
+          "lemma": "جان",
+          "gloss": "Seele, Leben",
+          "pronunciation": "jān"
+        },
+        {
+          "lemma": "جدا",
+          "gloss": "getrennt",
+          "pronunciation": "jodā"
+        },
+        {
+          "lemma": "چشم",
+          "gloss": "Auge",
+          "pronunciation": "čašm"
+        },
+        {
+          "lemma": "حدیث",
+          "gloss": "Erzählung, Bericht",
+          "pronunciation": "hadis"
+        },
+        {
+          "lemma": "حرف",
+          "gloss": "Wort, Rede",
+          "pronunciation": "harf"
+        },
+        {
+          "lemma": "خدا",
+          "gloss": "Gott",
+          "pronunciation": "xodā"
+        },
+        {
+          "lemma": "خستگی",
+          "gloss": "Müdigkeit",
+          "pronunciation": "xastegi"
+        },
+        {
+          "lemma": "خسته",
+          "gloss": "müde",
+          "pronunciation": "xaste"
+        },
+        {
+          "lemma": "خو",
+          "gloss": "Gewohnheit",
+          "pronunciation": "xu"
+        },
+        {
+          "lemma": "خواندن",
+          "gloss": "lesen, singen, rufen (Präsens: xān-)",
+          "pronunciation": "xāndan"
+        },
+        {
+          "lemma": "خیر",
+          "gloss": "Gutes, Wohl",
+          "pronunciation": "xeyr"
+        },
+        {
+          "lemma": "دست",
+          "gloss": "Hand",
+          "pronunciation": "dast"
+        },
+        {
+          "lemma": "دم",
+          "gloss": "Atem, Augenblick",
+          "pronunciation": "dam"
+        },
+        {
+          "lemma": "دو",
+          "gloss": "zwei",
+          "pronunciation": "do"
+        },
+        {
+          "lemma": "دوش",
+          "gloss": "Schulter",
+          "pronunciation": "duš"
+        },
+        {
+          "lemma": "دیشب",
+          "gloss": "gestern Nacht, gestern Abend",
+          "pronunciation": "dišab"
+        },
+        {
+          "lemma": "رها",
+          "gloss": "frei, losgelöst",
+          "pronunciation": "rahā"
+        },
+        {
+          "lemma": "سرد",
+          "gloss": "kalt",
+          "pronunciation": "sard"
+        },
+        {
+          "lemma": "شدن",
+          "gloss": "werden (Präsens: šow-)",
+          "pronunciation": "šodan"
+        },
+        {
+          "lemma": "شکستن",
+          "gloss": "brechen (Präsens: šekan-)",
+          "pronunciation": "šekastan"
+        },
+        {
+          "lemma": "شوق",
+          "gloss": "Sehnsucht, Verlangen",
+          "pronunciation": "šoq"
+        },
+        {
+          "lemma": "صبح",
+          "gloss": "Morgen",
+          "pronunciation": "sobh"
+        },
+        {
+          "lemma": "عاشق",
+          "gloss": "Liebender, verliebt",
+          "pronunciation": "āšeq"
+        },
+        {
+          "lemma": "عزیز",
+          "gloss": "lieb, teuer, Liebling",
+          "pronunciation": "aziz"
+        },
+        {
+          "lemma": "عشق",
+          "gloss": "Liebe",
+          "pronunciation": "ešq"
+        },
+        {
+          "lemma": "عهد",
+          "gloss": "Schwur, Gelöbnis, Versprechen",
+          "pronunciation": "ahd"
+        },
+        {
+          "lemma": "غصه",
+          "gloss": "Kummer, Sorge",
+          "pronunciation": "qosse"
+        },
+        {
+          "lemma": "قفس",
+          "gloss": "Käfig",
+          "pronunciation": "qafas"
+        },
+        {
+          "lemma": "قلب",
+          "gloss": "Herz",
+          "pronunciation": "qalb"
+        },
+        {
+          "lemma": "کردن",
+          "gloss": "tun, machen (Präsens: kon-)",
+          "pronunciation": "kardan"
+        },
+        {
+          "lemma": "کوه",
+          "gloss": "Berg",
+          "pronunciation": "kuh"
+        },
+        {
+          "lemma": "گسستن",
+          "gloss": "zerreißen, sich lösen (Präsens: gosal-)",
+          "pronunciation": "gosastan"
+        },
+        {
+          "lemma": "گفتن",
+          "gloss": "sagen (Präsens: gu-)",
+          "pronunciation": "goftan"
+        },
+        {
+          "lemma": "لحظه",
+          "gloss": "Augenblick, Moment",
+          "pronunciation": "lahze"
+        },
+        {
+          "lemma": "مردن",
+          "gloss": "sterben (Präsens: mir-)",
+          "pronunciation": "mordan"
+        },
+        {
+          "lemma": "مرگ",
+          "gloss": "Tod",
+          "pronunciation": "marg"
+        },
+        {
+          "lemma": "من",
+          "gloss": "ich",
+          "pronunciation": "man"
+        },
+        {
+          "lemma": "میل",
+          "gloss": "Lust, Neigung",
+          "pronunciation": "meyl"
+        },
+        {
+          "lemma": "نگاه",
+          "gloss": "Blick",
+          "pronunciation": "negāh"
+        },
+        {
+          "lemma": "نگه داشتن",
+          "gloss": "bewahren, behüten, halten (Präsens: negah-dār)",
+          "pronunciation": "negah dāštan"
+        },
+        {
+          "lemma": "هرگز",
+          "gloss": "niemals, nie",
+          "pronunciation": "hargez"
+        }
+      ]
+    },
+    {
+      "id": "seed-fa-koochooloo",
+      "title": "کوچولو – Koochooloo (Aref)",
+      "mediaType": "song",
+      "description": "Wortschatz aus dem Lied von Aref: nur die vorkommenden Wörter in Grundform (Verben im Infinitiv, Präsensstamm in der Bedeutung), ohne Liedtext.",
+      "level": "B1",
+      "items": [
+        {
+          "lemma": "آتش",
+          "gloss": "Feuer",
+          "pronunciation": "ātaš"
+        },
+        {
+          "lemma": "آهو",
+          "gloss": "Gazelle, Reh",
+          "pronunciation": "āhu"
+        },
+        {
+          "lemma": "ابرو",
+          "gloss": "Augenbraue",
+          "pronunciation": "abru"
+        },
+        {
+          "lemma": "باران",
+          "gloss": "Regen",
+          "pronunciation": "bārān"
+        },
+        {
+          "lemma": "بازی",
+          "gloss": "Spiel",
+          "pronunciation": "bāzi"
+        },
+        {
+          "lemma": "بس",
+          "gloss": "genug",
+          "pronunciation": "bas"
+        },
+        {
+          "lemma": "بستن",
+          "gloss": "schließen, binden, schwören (Präsens: band)",
+          "pronunciation": "bastan"
+        },
+        {
+          "lemma": "پریشان",
+          "gloss": "verwirrt, zerzaust, aufgewühlt",
+          "pronunciation": "parišān"
+        },
+        {
+          "lemma": "پشت",
+          "gloss": "Rücken, hinter",
+          "pronunciation": "pošt"
+        },
+        {
+          "lemma": "تو",
+          "gloss": "du",
+          "pronunciation": "to"
+        },
+        {
+          "lemma": "چشم",
+          "gloss": "Auge",
+          "pronunciation": "čašm"
+        },
+        {
+          "lemma": "دست",
+          "gloss": "Hand",
+          "pronunciation": "dast"
+        },
+        {
+          "lemma": "دل",
+          "gloss": "Herz",
+          "pronunciation": "del"
+        },
+        {
+          "lemma": "دو",
+          "gloss": "zwei",
+          "pronunciation": "do"
+        },
+        {
+          "lemma": "دورویی",
+          "gloss": "Heuchelei, Doppelzüngigkeit",
+          "pronunciation": "do-ruyi"
+        },
+        {
+          "lemma": "دیگر",
+          "gloss": "weiter, noch, mehr",
+          "pronunciation": "digar"
+        },
+        {
+          "lemma": "سو",
+          "gloss": "Seite, Richtung",
+          "pronunciation": "su"
+        },
+        {
+          "lemma": "سوزاندن",
+          "gloss": "verbrennen, quälen (Präsens: suzān-)",
+          "pronunciation": "suzāndan"
+        },
+        {
+          "lemma": "شکستن",
+          "gloss": "brechen (Präsens: šekan-)",
+          "pronunciation": "šekastan"
+        },
+        {
+          "lemma": "شیشه",
+          "gloss": "Glas, Fensterscheibe",
+          "pronunciation": "šiše"
+        },
+        {
+          "lemma": "عهد",
+          "gloss": "Schwur, Gelöbnis, Versprechen",
+          "pronunciation": "ahd"
+        },
+        {
+          "lemma": "کردن",
+          "gloss": "machen, tun (Präsens: kon-)",
+          "pronunciation": "kardan"
+        },
+        {
+          "lemma": "کوچولو",
+          "gloss": "klein, Kleiner, Kleine (Kosewort)",
+          "pronunciation": "kučulu"
+        },
+        {
+          "lemma": "گرفتن",
+          "gloss": "nehmen, ergreifen, fangen (Präsens: gir-)",
+          "pronunciation": "gereftan"
+        },
+        {
+          "lemma": "گریختن",
+          "gloss": "fliehen, entkommen (Präsens: goriz-)",
+          "pronunciation": "gorixtan"
+        },
+        {
+          "lemma": "گفتن",
+          "gloss": "sagen (Präsens: gu-)",
+          "pronunciation": "goftan"
+        },
+        {
+          "lemma": "گیسو",
+          "gloss": "Haarlocke, langes Haar",
+          "pronunciation": "gisu"
+        },
+        {
+          "lemma": "مثال",
+          "gloss": "Beispiel, Gleichnis, wie",
+          "pronunciation": "mesāl"
+        },
+        {
+          "lemma": "مردم",
+          "gloss": "Leute, Menschen",
+          "pronunciation": "mardom"
+        },
+        {
+          "lemma": "مگر",
+          "gloss": "etwa, denn (Fragepartikel)",
+          "pronunciation": "magar"
+        },
+        {
+          "lemma": "من",
+          "gloss": "ich",
+          "pronunciation": "man"
+        },
+        {
+          "lemma": "میان",
+          "gloss": "zwischen, inmitten",
+          "pronunciation": "miyān"
+        },
+        {
+          "lemma": "نشاندن",
+          "gloss": "setzen, hinsetzen (Präsens: nešān-)",
+          "pronunciation": "nešāndan"
+        },
+        {
+          "lemma": "نگاه",
+          "gloss": "Blick, Schauen",
+          "pronunciation": "negāh"
+        },
+        {
+          "lemma": "همیشه",
+          "gloss": "immer",
+          "pronunciation": "hamiše"
+        },
+        {
+          "lemma": "یک",
+          "gloss": "eins, ein",
+          "pronunciation": "yek"
+        }
+      ]
+    },
+    {
+      "id": "seed-fa-gole-yakh",
+      "title": "گل یخ – Gole Yakh (Kourosh Yaghmaei)",
+      "mediaType": "song",
+      "description": "Wortschatz aus dem Lied von Kourosh Yaghmaei: nur die vorkommenden Wörter in Grundform (Verben im Infinitiv, Präsensstamm in der Bedeutung), ohne Liedtext.",
+      "level": "B2",
+      "items": [
+        {
+          "lemma": "آبادی",
+          "gloss": "Siedlung, Dorf, bewohnter Ort",
+          "pronunciation": "ābādi"
+        },
+        {
+          "lemma": "آتش",
+          "gloss": "Feuer",
+          "pronunciation": "ātaš"
+        },
+        {
+          "lemma": "آمدن",
+          "gloss": "kommen (Präsens: ā-)",
+          "pronunciation": "āmadan"
+        },
+        {
+          "lemma": "اتاق",
+          "gloss": "Zimmer",
+          "pronunciation": "otāq"
+        },
+        {
+          "lemma": "ای",
+          "gloss": "oh, o (Anrede)",
+          "pronunciation": "ey"
+        },
+        {
+          "lemma": "باد",
+          "gloss": "Wind",
+          "pronunciation": "bād"
+        },
+        {
+          "lemma": "باران",
+          "gloss": "Regen",
+          "pronunciation": "bārān"
+        },
+        {
+          "lemma": "بردن",
+          "gloss": "tragen, wegbringen (Präsens: bar-)",
+          "pronunciation": "bordan"
+        },
+        {
+          "lemma": "بغض",
+          "gloss": "Kloß im Hals (unterdrückte Tränen)",
+          "pronunciation": "boqz"
+        },
+        {
+          "lemma": "بودن",
+          "gloss": "sein (Präsens: bāš-)",
+          "pronunciation": "budan"
+        },
+        {
+          "lemma": "بهار",
+          "gloss": "Frühling",
+          "pronunciation": "bahār"
+        },
+        {
+          "lemma": "پایین",
+          "gloss": "unten, herunter",
+          "pronunciation": "pāyin"
+        },
+        {
+          "lemma": "پر",
+          "gloss": "Feder, Flügel",
+          "pronunciation": "par"
+        },
+        {
+          "lemma": "تنهایی",
+          "gloss": "Einsamkeit",
+          "pronunciation": "tanhāyi"
+        },
+        {
+          "lemma": "تو",
+          "gloss": "du",
+          "pronunciation": "to"
+        },
+        {
+          "lemma": "جوانه",
+          "gloss": "Spross, Knospe",
+          "pronunciation": "javāne"
+        },
+        {
+          "lemma": "جوانی",
+          "gloss": "Jugend",
+          "pronunciation": "javāni"
+        },
+        {
+          "lemma": "چشم",
+          "gloss": "Auge",
+          "pronunciation": "čašm"
+        },
+        {
+          "lemma": "چه",
+          "gloss": "was",
+          "pronunciation": "če"
+        },
+        {
+          "lemma": "خانه",
+          "gloss": "Haus",
+          "pronunciation": "xāne"
+        },
+        {
+          "lemma": "خواندن",
+          "gloss": "singen, lesen, rufen (Präsens: xān-)",
+          "pronunciation": "xāndan"
+        },
+        {
+          "lemma": "داشتن",
+          "gloss": "haben, besitzen (Präsens: dār-)",
+          "pronunciation": "dāštan"
+        },
+        {
+          "lemma": "دست",
+          "gloss": "Hand",
+          "pronunciation": "dast"
+        },
+        {
+          "lemma": "دل",
+          "gloss": "Herz",
+          "pronunciation": "del"
+        },
+        {
+          "lemma": "دو",
+          "gloss": "zwei",
+          "pronunciation": "do"
+        },
+        {
+          "lemma": "دیگر",
+          "gloss": "noch, mehr, weiter",
+          "pronunciation": "digar"
+        },
+        {
+          "lemma": "رفتن",
+          "gloss": "gehen, weggehen (Präsens: row-)",
+          "pronunciation": "raftan"
+        },
+        {
+          "lemma": "زمانه",
+          "gloss": "Zeit, Zeitalter",
+          "pronunciation": "zamāne"
+        },
+        {
+          "lemma": "سیاه",
+          "gloss": "schwarz",
+          "pronunciation": "siyāh"
+        },
+        {
+          "lemma": "سیاهی",
+          "gloss": "Schwärze, Dunkelheit",
+          "pronunciation": "siyāhi"
+        },
+        {
+          "lemma": "سیل",
+          "gloss": "Flut, Überschwemmung",
+          "pronunciation": "sayl"
+        },
+        {
+          "lemma": "شب",
+          "gloss": "Nacht",
+          "pronunciation": "šab"
+        },
+        {
+          "lemma": "شبانه",
+          "gloss": "nächtlich",
+          "pronunciation": "šabāne"
+        },
+        {
+          "lemma": "شدن",
+          "gloss": "werden (Präsens: šow-)",
+          "pronunciation": "šodan"
+        },
+        {
+          "lemma": "شکوفه",
+          "gloss": "Blüte",
+          "pronunciation": "šokufe"
+        },
+        {
+          "lemma": "صدا",
+          "gloss": "Stimme, Klang",
+          "pronunciation": "sedā"
+        },
+        {
+          "lemma": "غم",
+          "gloss": "Kummer, Trauer",
+          "pronunciation": "qam"
+        },
+        {
+          "lemma": "قشنگ",
+          "gloss": "schön, hübsch",
+          "pronunciation": "qašang"
+        },
+        {
+          "lemma": "کردن",
+          "gloss": "machen, tun (Präsens: kon-)",
+          "pronunciation": "kardan"
+        },
+        {
+          "lemma": "گرفتن",
+          "gloss": "nehmen, ergreifen, fangen (Präsens: gir-)",
+          "pronunciation": "gereftan"
+        },
+        {
+          "lemma": "گل",
+          "gloss": "Blume",
+          "pronunciation": "gol"
+        },
+        {
+          "lemma": "لانه",
+          "gloss": "Nest",
+          "pronunciation": "lāne"
+        },
+        {
+          "lemma": "ماندن",
+          "gloss": "bleiben (Präsens: mān-)",
+          "pronunciation": "māndan"
+        },
+        {
+          "lemma": "مثل",
+          "gloss": "wie, gleich",
+          "pronunciation": "mesl"
+        },
+        {
+          "lemma": "مژه",
+          "gloss": "Wimper",
+          "pronunciation": "može"
+        },
+        {
+          "lemma": "من",
+          "gloss": "ich",
+          "pronunciation": "man"
+        },
+        {
+          "lemma": "مو",
+          "gloss": "Haar",
+          "pronunciation": "mu"
+        },
+        {
+          "lemma": "میان",
+          "gloss": "zwischen, inmitten",
+          "pronunciation": "miyān"
+        },
+        {
+          "lemma": "وقتی",
+          "gloss": "wenn, als",
+          "pronunciation": "vaqti"
+        },
+        {
+          "lemma": "ویران",
+          "gloss": "zerstört, verwüstet",
+          "pronunciation": "virān"
+        },
+        {
+          "lemma": "یخ",
+          "gloss": "Eis",
+          "pronunciation": "yax"
+        }
+      ]
+    }
+  ]
+}

@@ -5,6 +5,7 @@ export * from "./api.js";
 export * from "./typing.js";
 export * from "./review.js";
 export * from "./memory.js";
+export * from "./direction.js";
 export * from "./planner.js";
 export * from "./stats.js";
 export * from "./coverage.js";

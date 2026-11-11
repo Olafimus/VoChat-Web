@@ -1,0 +1,772 @@
+{
+  "id": "public-themes-ja",
+  "note": "Thematische Sammlungen. Lemma und Lesung gegen JMdict (EDRDG, CC BY-SA 4.0) geprüft; Wochentage/Monate zusätzlich gegen Unicode CLDR (Unicode License v3). Bedeutungen bitte von Muttersprachlern gegenprüfen.",
+  "collections": [
+    {
+      "id": "theme-ja-colors",
+      "title": "Farben",
+      "mediaType": "topic",
+      "description": "Farben als Nomen und Adjektive.",
+      "level": "A1",
+      "items": [
+        {
+          "lemma": "色",
+          "gloss": "Farbe",
+          "pronunciation": "いろ"
+        },
+        {
+          "lemma": "赤",
+          "gloss": "Rot",
+          "pronunciation": "あか"
+        },
+        {
+          "lemma": "青",
+          "gloss": "Blau",
+          "pronunciation": "あお"
+        },
+        {
+          "lemma": "黄色",
+          "gloss": "Gelb",
+          "pronunciation": "きいろ"
+        },
+        {
+          "lemma": "緑",
+          "gloss": "Grün",
+          "pronunciation": "みどり"
+        },
+        {
+          "lemma": "白",
+          "gloss": "Weiß",
+          "pronunciation": "しろ"
+        },
+        {
+          "lemma": "黒",
+          "gloss": "Schwarz",
+          "pronunciation": "くろ"
+        },
+        {
+          "lemma": "茶色",
+          "gloss": "Braun",
+          "pronunciation": "ちゃいろ"
+        },
+        {
+          "lemma": "灰色",
+          "gloss": "Grau",
+          "pronunciation": "はいいろ"
+        },
+        {
+          "lemma": "紫",
+          "gloss": "Violett, Lila",
+          "pronunciation": "むらさき"
+        },
+        {
+          "lemma": "ピンク",
+          "gloss": "Rosa, Pink"
+        },
+        {
+          "lemma": "オレンジ",
+          "gloss": "Orange"
+        },
+        {
+          "lemma": "金色",
+          "gloss": "Gold, golden",
+          "pronunciation": "きんいろ"
+        },
+        {
+          "lemma": "銀色",
+          "gloss": "Silber, silbern",
+          "pronunciation": "ぎんいろ"
+        },
+        {
+          "lemma": "水色",
+          "gloss": "Hellblau",
+          "pronunciation": "みずいろ"
+        },
+        {
+          "lemma": "紺色",
+          "gloss": "Dunkelblau, Marineblau",
+          "pronunciation": "こんいろ"
+        },
+        {
+          "lemma": "赤い",
+          "gloss": "rot (Adjektiv)",
+          "pronunciation": "あかい"
+        },
+        {
+          "lemma": "青い",
+          "gloss": "blau (Adjektiv)",
+          "pronunciation": "あおい"
+        },
+        {
+          "lemma": "白い",
+          "gloss": "weiß (Adjektiv)",
+          "pronunciation": "しろい"
+        },
+        {
+          "lemma": "黒い",
+          "gloss": "schwarz (Adjektiv)",
+          "pronunciation": "くろい"
+        },
+        {
+          "lemma": "黄色い",
+          "gloss": "gelb (Adjektiv)",
+          "pronunciation": "きいろい"
+        },
+        {
+          "lemma": "茶色い",
+          "gloss": "braun (Adjektiv)",
+          "pronunciation": "ちゃいろい"
+        }
+      ]
+    },
+    {
+      "id": "theme-ja-animals",
+      "title": "Tiere",
+      "mediaType": "topic",
+      "description": "Haus- und Wildtiere für den Anfang.",
+      "level": "A1",
+      "items": [
+        {
+          "lemma": "動物",
+          "gloss": "Tier",
+          "pronunciation": "どうぶつ"
+        },
+        {
+          "lemma": "犬",
+          "gloss": "Hund",
+          "pronunciation": "いぬ"
+        },
+        {
+          "lemma": "猫",
+          "gloss": "Katze",
+          "pronunciation": "ねこ"
+        },
+        {
+          "lemma": "鳥",
+          "gloss": "Vogel",
+          "pronunciation": "とり"
+        },
+        {
+          "lemma": "魚",
+          "gloss": "Fisch",
+          "pronunciation": "さかな"
+        },
+        {
+          "lemma": "馬",
+          "gloss": "Pferd",
+          "pronunciation": "うま"
+        },
+        {
+          "lemma": "牛",
+          "gloss": "Rind, Kuh",
+          "pronunciation": "うし"
+        },
+        {
+          "lemma": "豚",
+          "gloss": "Schwein",
+          "pronunciation": "ぶた"
+        },
+        {
+          "lemma": "羊",
+          "gloss": "Schaf",
+          "pronunciation": "ひつじ"
+        },
+        {
+          "lemma": "山羊",
+          "gloss": "Ziege (meist in Kana)",
+          "pronunciation": "やぎ"
+        },
+        {
+          "lemma": "鶏",
+          "gloss": "Huhn",
+          "pronunciation": "にわとり"
+        },
+        {
+          "lemma": "鼠",
+          "gloss": "Maus, Ratte (meist in Kana)",
+          "pronunciation": "ねずみ"
+        },
+        {
+          "lemma": "兎",
+          "gloss": "Hase, Kaninchen (meist in Kana)",
+          "pronunciation": "うさぎ"
+        },
+        {
+          "lemma": "猿",
+          "gloss": "Affe (oft in Kana)",
+          "pronunciation": "さる"
+        },
+        {
+          "lemma": "熊",
+          "gloss": "Bär",
+          "pronunciation": "くま"
+        },
+        {
+          "lemma": "象",
+          "gloss": "Elefant",
+          "pronunciation": "ぞう"
+        },
+        {
+          "lemma": "虎",
+          "gloss": "Tiger",
+          "pronunciation": "とら"
+        },
+        {
+          "lemma": "ライオン",
+          "gloss": "Löwe"
+        },
+        {
+          "lemma": "狐",
+          "gloss": "Fuchs (oft in Kana)",
+          "pronunciation": "きつね"
+        },
+        {
+          "lemma": "鹿",
+          "gloss": "Hirsch, Reh",
+          "pronunciation": "しか"
+        },
+        {
+          "lemma": "蛇",
+          "gloss": "Schlange",
+          "pronunciation": "へび"
+        },
+        {
+          "lemma": "亀",
+          "gloss": "Schildkröte",
+          "pronunciation": "かめ"
+        },
+        {
+          "lemma": "蛙",
+          "gloss": "Frosch (oft in Kana)",
+          "pronunciation": "かえる"
+        },
+        {
+          "lemma": "虫",
+          "gloss": "Insekt, Käfer",
+          "pronunciation": "むし"
+        },
+        {
+          "lemma": "蝶",
+          "gloss": "Schmetterling",
+          "pronunciation": "ちょう"
+        }
+      ]
+    },
+    {
+      "id": "theme-ja-weekdays",
+      "title": "Wochentage & Monate",
+      "mediaType": "topic",
+      "description": "Wochentage und Monate – Grundlage für Termine.",
+      "level": "A1",
+      "items": [
+        {
+          "lemma": "曜日",
+          "gloss": "Wochentag",
+          "pronunciation": "ようび"
+        },
+        {
+          "lemma": "月曜日",
+          "gloss": "Montag",
+          "pronunciation": "げつようび"
+        },
+        {
+          "lemma": "火曜日",
+          "gloss": "Dienstag",
+          "pronunciation": "かようび"
+        },
+        {
+          "lemma": "水曜日",
+          "gloss": "Mittwoch",
+          "pronunciation": "すいようび"
+        },
+        {
+          "lemma": "木曜日",
+          "gloss": "Donnerstag",
+          "pronunciation": "もくようび"
+        },
+        {
+          "lemma": "金曜日",
+          "gloss": "Freitag",
+          "pronunciation": "きんようび"
+        },
+        {
+          "lemma": "土曜日",
+          "gloss": "Samstag",
+          "pronunciation": "どようび"
+        },
+        {
+          "lemma": "日曜日",
+          "gloss": "Sonntag",
+          "pronunciation": "にちようび"
+        },
+        {
+          "lemma": "一月",
+          "gloss": "Januar",
+          "pronunciation": "いちがつ"
+        },
+        {
+          "lemma": "二月",
+          "gloss": "Februar",
+          "pronunciation": "にがつ"
+        },
+        {
+          "lemma": "三月",
+          "gloss": "März",
+          "pronunciation": "さんがつ"
+        },
+        {
+          "lemma": "四月",
+          "gloss": "April",
+          "pronunciation": "しがつ"
+        },
+        {
+          "lemma": "五月",
+          "gloss": "Mai",
+          "pronunciation": "ごがつ"
+        },
+        {
+          "lemma": "六月",
+          "gloss": "Juni",
+          "pronunciation": "ろくがつ"
+        },
+        {
+          "lemma": "七月",
+          "gloss": "Juli",
+          "pronunciation": "しちがつ"
+        },
+        {
+          "lemma": "八月",
+          "gloss": "August",
+          "pronunciation": "はちがつ"
+        },
+        {
+          "lemma": "九月",
+          "gloss": "September",
+          "pronunciation": "くがつ"
+        },
+        {
+          "lemma": "十月",
+          "gloss": "Oktober",
+          "pronunciation": "じゅうがつ"
+        },
+        {
+          "lemma": "十一月",
+          "gloss": "November",
+          "pronunciation": "じゅういちがつ"
+        },
+        {
+          "lemma": "十二月",
+          "gloss": "Dezember",
+          "pronunciation": "じゅうにがつ"
+        },
+        {
+          "lemma": "週",
+          "gloss": "Woche",
+          "pronunciation": "しゅう"
+        },
+        {
+          "lemma": "週末",
+          "gloss": "Wochenende",
+          "pronunciation": "しゅうまつ"
+        },
+        {
+          "lemma": "月",
+          "gloss": "Mond, Monat",
+          "pronunciation": "つき"
+        },
+        {
+          "lemma": "年",
+          "gloss": "Jahr",
+          "pronunciation": "とし"
+        }
+      ]
+    },
+    {
+      "id": "theme-ja-weather",
+      "title": "Jahreszeiten & Wetter",
+      "mediaType": "topic",
+      "description": "Jahreszeiten und Wetter – Smalltalk-Klassiker.",
+      "level": "A1",
+      "items": [
+        {
+          "lemma": "季節",
+          "gloss": "Jahreszeit",
+          "pronunciation": "きせつ"
+        },
+        {
+          "lemma": "春",
+          "gloss": "Frühling",
+          "pronunciation": "はる"
+        },
+        {
+          "lemma": "夏",
+          "gloss": "Sommer",
+          "pronunciation": "なつ"
+        },
+        {
+          "lemma": "秋",
+          "gloss": "Herbst",
+          "pronunciation": "あき"
+        },
+        {
+          "lemma": "冬",
+          "gloss": "Winter",
+          "pronunciation": "ふゆ"
+        },
+        {
+          "lemma": "天気",
+          "gloss": "Wetter",
+          "pronunciation": "てんき"
+        },
+        {
+          "lemma": "天気予報",
+          "gloss": "Wettervorhersage, Wetterbericht",
+          "pronunciation": "てんきよほう"
+        },
+        {
+          "lemma": "晴れ",
+          "gloss": "Sonnenschein, schönes Wetter",
+          "pronunciation": "はれ"
+        },
+        {
+          "lemma": "曇り",
+          "gloss": "Bewölkung, bewölktes Wetter",
+          "pronunciation": "くもり"
+        },
+        {
+          "lemma": "雨",
+          "gloss": "Regen",
+          "pronunciation": "あめ"
+        },
+        {
+          "lemma": "雪",
+          "gloss": "Schnee",
+          "pronunciation": "ゆき"
+        },
+        {
+          "lemma": "風",
+          "gloss": "Wind",
+          "pronunciation": "かぜ"
+        },
+        {
+          "lemma": "雲",
+          "gloss": "Wolke",
+          "pronunciation": "くも"
+        },
+        {
+          "lemma": "雷",
+          "gloss": "Donner, Blitz, Gewitter",
+          "pronunciation": "かみなり"
+        },
+        {
+          "lemma": "嵐",
+          "gloss": "Sturm",
+          "pronunciation": "あらし"
+        },
+        {
+          "lemma": "台風",
+          "gloss": "Taifun",
+          "pronunciation": "たいふう"
+        },
+        {
+          "lemma": "霧",
+          "gloss": "Nebel",
+          "pronunciation": "きり"
+        },
+        {
+          "lemma": "虹",
+          "gloss": "Regenbogen",
+          "pronunciation": "にじ"
+        },
+        {
+          "lemma": "太陽",
+          "gloss": "Sonne",
+          "pronunciation": "たいよう"
+        },
+        {
+          "lemma": "気温",
+          "gloss": "Temperatur, Lufttemperatur",
+          "pronunciation": "きおん"
+        },
+        {
+          "lemma": "梅雨",
+          "gloss": "Regenzeit (Frühsommer)",
+          "pronunciation": "つゆ"
+        },
+        {
+          "lemma": "暑い",
+          "gloss": "heiß (Wetter)",
+          "pronunciation": "あつい"
+        },
+        {
+          "lemma": "寒い",
+          "gloss": "kalt (Wetter)",
+          "pronunciation": "さむい"
+        },
+        {
+          "lemma": "暖かい",
+          "gloss": "warm, mild",
+          "pronunciation": "あたたかい"
+        },
+        {
+          "lemma": "涼しい",
+          "gloss": "kühl, angenehm frisch",
+          "pronunciation": "すずしい"
+        }
+      ]
+    },
+    {
+      "id": "theme-ja-clothes",
+      "title": "Kleidung",
+      "mediaType": "topic",
+      "description": "Kleidung zum Einkaufen und Beschreiben.",
+      "level": "A2",
+      "items": [
+        {
+          "lemma": "服",
+          "gloss": "Kleidung, Kleidungsstück",
+          "pronunciation": "ふく"
+        },
+        {
+          "lemma": "洋服",
+          "gloss": "westliche Kleidung, Kleidung",
+          "pronunciation": "ようふく"
+        },
+        {
+          "lemma": "シャツ",
+          "gloss": "Hemd, Shirt"
+        },
+        {
+          "lemma": "Tシャツ",
+          "gloss": "T-Shirt",
+          "pronunciation": "ティーシャツ"
+        },
+        {
+          "lemma": "ズボン",
+          "gloss": "Hose"
+        },
+        {
+          "lemma": "スカート",
+          "gloss": "Rock"
+        },
+        {
+          "lemma": "ワンピース",
+          "gloss": "Kleid"
+        },
+        {
+          "lemma": "上着",
+          "gloss": "Jacke, Oberbekleidung",
+          "pronunciation": "うわぎ"
+        },
+        {
+          "lemma": "コート",
+          "gloss": "Mantel"
+        },
+        {
+          "lemma": "セーター",
+          "gloss": "Pullover"
+        },
+        {
+          "lemma": "下着",
+          "gloss": "Unterwäsche",
+          "pronunciation": "したぎ"
+        },
+        {
+          "lemma": "靴",
+          "gloss": "Schuh(e)",
+          "pronunciation": "くつ"
+        },
+        {
+          "lemma": "靴下",
+          "gloss": "Socke(n)",
+          "pronunciation": "くつした"
+        },
+        {
+          "lemma": "帽子",
+          "gloss": "Hut, Mütze",
+          "pronunciation": "ぼうし"
+        },
+        {
+          "lemma": "手袋",
+          "gloss": "Handschuh(e)",
+          "pronunciation": "てぶくろ"
+        },
+        {
+          "lemma": "マフラー",
+          "gloss": "Schal"
+        },
+        {
+          "lemma": "ネクタイ",
+          "gloss": "Krawatte"
+        },
+        {
+          "lemma": "ベルト",
+          "gloss": "Gürtel"
+        },
+        {
+          "lemma": "眼鏡",
+          "gloss": "Brille (oft in Kana)",
+          "pronunciation": "めがね"
+        },
+        {
+          "lemma": "着物",
+          "gloss": "Kimono",
+          "pronunciation": "きもの"
+        },
+        {
+          "lemma": "浴衣",
+          "gloss": "Yukata, Sommerkimono",
+          "pronunciation": "ゆかた"
+        },
+        {
+          "lemma": "着る",
+          "gloss": "anziehen, tragen (Oberkörper)",
+          "pronunciation": "きる"
+        },
+        {
+          "lemma": "履く",
+          "gloss": "anziehen, tragen (Unterkörper)",
+          "pronunciation": "はく"
+        }
+      ]
+    },
+    {
+      "id": "theme-ja-jobs",
+      "title": "Berufe",
+      "mediaType": "topic",
+      "description": "Berufe – sagen, was du und andere machen.",
+      "level": "A2",
+      "items": [
+        {
+          "lemma": "仕事",
+          "gloss": "Arbeit, Job",
+          "pronunciation": "しごと"
+        },
+        {
+          "lemma": "職業",
+          "gloss": "Beruf",
+          "pronunciation": "しょくぎょう"
+        },
+        {
+          "lemma": "先生",
+          "gloss": "Lehrer(in)",
+          "pronunciation": "せんせい"
+        },
+        {
+          "lemma": "教師",
+          "gloss": "Lehrer(in) (Berufsbezeichnung)",
+          "pronunciation": "きょうし"
+        },
+        {
+          "lemma": "医者",
+          "gloss": "Arzt, Ärztin",
+          "pronunciation": "いしゃ"
+        },
+        {
+          "lemma": "歯医者",
+          "gloss": "Zahnarzt, Zahnärztin",
+          "pronunciation": "はいしゃ"
+        },
+        {
+          "lemma": "看護師",
+          "gloss": "Krankenpfleger(in), Krankenschwester",
+          "pronunciation": "かんごし"
+        },
+        {
+          "lemma": "警察官",
+          "gloss": "Polizist(in)",
+          "pronunciation": "けいさつかん"
+        },
+        {
+          "lemma": "消防士",
+          "gloss": "Feuerwehrmann, Feuerwehrfrau",
+          "pronunciation": "しょうぼうし"
+        },
+        {
+          "lemma": "会社員",
+          "gloss": "Firmenangestellte(r), Angestellte(r)",
+          "pronunciation": "かいしゃいん"
+        },
+        {
+          "lemma": "銀行員",
+          "gloss": "Bankangestellte(r)",
+          "pronunciation": "ぎんこういん"
+        },
+        {
+          "lemma": "公務員",
+          "gloss": "Beamter, Beamtin",
+          "pronunciation": "こうむいん"
+        },
+        {
+          "lemma": "店員",
+          "gloss": "Verkäufer(in), Ladenangestellte(r)",
+          "pronunciation": "てんいん"
+        },
+        {
+          "lemma": "学生",
+          "gloss": "Student(in)",
+          "pronunciation": "がくせい"
+        },
+        {
+          "lemma": "弁護士",
+          "gloss": "Rechtsanwalt, Rechtsanwältin, Anwalt",
+          "pronunciation": "べんごし"
+        },
+        {
+          "lemma": "エンジニア",
+          "gloss": "Ingenieur(in)"
+        },
+        {
+          "lemma": "料理人",
+          "gloss": "Koch, Köchin",
+          "pronunciation": "りょうりにん"
+        },
+        {
+          "lemma": "運転手",
+          "gloss": "Fahrer(in)",
+          "pronunciation": "うんてんしゅ"
+        },
+        {
+          "lemma": "農家",
+          "gloss": "Landwirt(in), Bauernhof",
+          "pronunciation": "のうか"
+        },
+        {
+          "lemma": "大工",
+          "gloss": "Zimmermann, Schreiner",
+          "pronunciation": "だいく"
+        },
+        {
+          "lemma": "美容師",
+          "gloss": "Friseur(in)",
+          "pronunciation": "びようし"
+        },
+        {
+          "lemma": "歌手",
+          "gloss": "Sänger(in)",
+          "pronunciation": "かしゅ"
+        },
+        {
+          "lemma": "俳優",
+          "gloss": "Schauspieler(in)",
+          "pronunciation": "はいゆう"
+        },
+        {
+          "lemma": "作家",
+          "gloss": "Schriftsteller(in), Autor(in)",
+          "pronunciation": "さっか"
+        },
+        {
+          "lemma": "記者",
+          "gloss": "Journalist(in), Reporter(in)",
+          "pronunciation": "きしゃ"
+        },
+        {
+          "lemma": "主婦",
+          "gloss": "Hausfrau",
+          "pronunciation": "しゅふ"
+        }
+      ]
+    }
+  ]
+}

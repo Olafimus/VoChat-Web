@@ -1,9 +1,14 @@
 import { useEffect, useState } from "react";
 import {
   DEFAULT_PLANNER,
+  directionOf,
   gradeOf,
   scheduleFromHistory,
+  type Direction,
+  type DirectionPref,
   type Grade,
+  type Mode,
+  type ReviewInput,
   type PlannerCard,
   type PlannerSettings,
   type StatsCard,
@@ -18,6 +23,10 @@ export interface LearningSettings {
   newPerDay: number;
   maxReviewsPerDay: number;
   blockSize: number;
+  /** Abfragerichtung: Auto (je Karte) oder fest Fremdwort → Bedeutung bzw. Bedeutung → Fremdwort. */
+  direction: DirectionPref;
+  /** Antwort eintippen statt aufdecken und selbst bewerten. */
+  typing: boolean;
 }
 
 export const DEFAULT_LEARNING: LearningSettings = {
@@ -25,6 +34,8 @@ export const DEFAULT_LEARNING: LearningSettings = {
   newPerDay: DEFAULT_PLANNER.newPerDay,
   maxReviewsPerDay: DEFAULT_PLANNER.maxReviewsPerDay,
   blockSize: 20,
+  direction: "auto",
+  typing: false,
 };
 
 const KEY = "vochat.learning";
@@ -63,16 +74,16 @@ export const startOfToday = (now = Date.now()): number => {
 };
 
 /** Antworten einer Karte, die für das Modell zählen (nach einem Zurücksetzen nur die neueren). */
-export function historyOf(card: Pick<CardRow, "id" | "resetAt">, reviews: ReviewRow[]): { at: number; grade: Grade }[] {
+export function historyOf(card: Pick<CardRow, "id" | "resetAt">, reviews: ReviewRow[]): { at: number; grade: Grade; mode: Mode; direction: Direction | null }[] {
   return reviews
     .filter((r) => !r.deleted && r.cardId === card.id && (!card.resetAt || r.at >= card.resetAt))
-    .map((r) => ({ at: r.at, grade: gradeOf(r) }));
+    .map((r) => ({ at: r.at, grade: gradeOf(r), mode: r.mode as Mode, direction: directionOf(r.mode) }));
 }
 
 /** Zeitplan einer Karte aus ihrer Historie (optional mit einer hypothetischen weiteren Antwort). */
-export function scheduleFor(card: CardRow, reviews: ReviewRow[], settings: LearningSettings, extra?: { at: number; grade: Grade }) {
-  const history = historyOf(card, reviews);
-  if (extra) history.push(extra);
+export function scheduleFor(card: CardRow, reviews: ReviewRow[], settings: LearningSettings, extra?: { at: number; grade: Grade; mode?: Mode }) {
+  const history: ReviewInput[] = historyOf(card, reviews);
+  if (extra) history.push({ at: extra.at, grade: extra.grade, direction: directionOf(extra.mode) });
   return scheduleFromHistory(history, { retention: card.retention ?? settings.retention, seed: card.id, createdAt: card.createdAt });
 }
 
@@ -107,6 +118,7 @@ export const toStatsReview = (r: ReviewRow): StatsReview => ({
   grade: gradeOf(r),
   manual: r.mode === "manual",
   responseMs: r.responseMs ?? null,
+  direction: directionOf(r.mode),
 });
 
 export function plannerSettings(s: LearningSettings, extra: Partial<PlannerSettings> = {}): PlannerSettings {

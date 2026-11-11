@@ -97,7 +97,7 @@ export const reviewSchema = z.object({
   /** Antwortzeit in ms (vom Anzeigen bis zur Antwort), sofern gemessen. */
   responseMs: z.number().int().min(0).max(3_600_000).nullable().default(null),
   /** "manual": vom Nutzer als bekannt markiert (keine echte Abfrage). */
-  mode: z.enum(["flip", "reverse", "type", "manual"]),
+  mode: z.enum(["flip", "reverse", "type", "type_meaning", "manual"]),
   typed: z.string().max(200).nullable(),
   at: timestamp,
   updatedAt: timestamp,
@@ -105,7 +105,7 @@ export const reviewSchema = z.object({
 });
 export type Review = z.infer<typeof reviewSchema>;
 
-export const MEDIA_TYPES = ["book", "song", "film", "series", "other"] as const;
+export const MEDIA_TYPES = ["topic", "book", "song", "film", "series", "other"] as const;
 
 /** Lernpfad oder Medien-Wortschatz (Buch, Lied, Film …). Kann öffentlich geteilt werden. */
 export const collectionSchema = z.object({

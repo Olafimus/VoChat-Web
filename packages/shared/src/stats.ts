@@ -19,6 +19,7 @@ export interface StatsReview {
   grade: Grade;
   manual?: boolean;
   responseMs?: number | null;
+  direction?: "recognize" | "produce" | null;
 }
 
 export interface CalibrationBin {
@@ -90,7 +91,7 @@ export function computeStats(cards: StatsCard[], reviews: StatsReview[], now: nu
     const history = (byCard.get(c.id) ?? []).filter((r) => !c.resetAt || r.at >= c.resetAt);
     const real = history.filter((r) => !r.manual);
     // Vorhersage vor jeder echten Antwort mit dem Zustand aus allen vorherigen Antworten
-    const steps = replay(history.map((r) => ({ at: r.at, grade: r.grade }))).steps;
+    const steps = replay(history.map((r) => ({ at: r.at, grade: r.grade, direction: r.direction }))).steps;
     for (const step of steps) {
       if (step.recall === null || step.elapsedDays === null) continue;
       const src = real.find((r) => r.at === step.at);

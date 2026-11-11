@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
-import { LANGUAGES, LANG_CODES, lemmaKey, wordRefKey, type LangCode, type NoteLinkType } from "@vochat/shared";
+import { LANGUAGES, lemmaKey, wordRefKey, type LangCode, type NoteLinkType } from "@vochat/shared";
 import { useSession } from "../session";
+import { useActiveLang } from "../lib/lang";
 import type { CardRow, MediaCollectionRow, NoteRow } from "../local/collections";
 import { useConversations } from "../lib/useChats";
 import { newId } from "../lib/ids";
@@ -18,7 +19,7 @@ const TYPE_LABEL: Record<NoteLinkType, string> = { card: "Wort", collection: "Sa
 /** Ziel eines Querverweises in der App. */
 export const linkTarget = (l: NoteLink): string =>
   l.type === "card" ? `/vocab?card=${encodeURIComponent(l.id)}${l.key ? `&key=${encodeURIComponent(l.key)}` : ""}`
-  : l.type === "collection" ? `/paths?open=${encodeURIComponent(l.id)}`
+  : l.type === "collection" ? `/collections?open=${encodeURIComponent(l.id)}`
   : l.type === "chat" ? `/chat/${encodeURIComponent(l.id)}`
   : `/notes/${encodeURIComponent(l.id)}`;
 
@@ -39,14 +40,16 @@ function useNotes(): NoteRow[] {
 function NoteList() {
   const notes = useNotes();
   const [q, setQ] = useState("");
-  const [lang, setLang] = useState<LangCode | "all">("all");
+  const [lang] = useActiveLang();
+  const [allLangs, setAllLangs] = useState(false);
   const visible = useMemo(() => {
     const key = lemmaKey(q);
     return notes
-      .filter((n) => lang === "all" || n.lang === lang)
+      // Fokussprache plus Notizen ohne Sprache; „Alle Sprachen“ zeigt alles.
+      .filter((n) => allLangs || !n.lang || n.lang === lang)
       .filter((n) => !key || lemmaKey(n.title).includes(key) || lemmaKey(n.body).includes(key) || n.links.some((l) => lemmaKey(l.label).includes(key)))
       .sort((a, b) => Number(b.pinned) - Number(a.pinned) || b.updatedAt - a.updatedAt);
-  }, [notes, q, lang]);
+  }, [notes, q, lang, allLangs]);
 
   return (
     <div className="stack">
@@ -59,10 +62,10 @@ function NoteList() {
       />
       <div className="toolbar">
         <input type="search" placeholder="Notizen durchsuchen …" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Notizen durchsuchen" />
-        <select value={lang} onChange={(e) => setLang(e.target.value as LangCode | "all")} aria-label="Sprache">
-          <option value="all">Alle Sprachen</option>
-          {LANG_CODES.map((l) => <option key={l} value={l}>{LANGUAGES[l].name}</option>)}
-        </select>
+        <label className="row small" style={{ gap: 6, whiteSpace: "nowrap" }}>
+          <input type="checkbox" checked={allLangs} onChange={(e) => setAllLangs(e.target.checked)} style={{ width: "auto" }} />
+          Alle Sprachen
+        </label>
       </div>
       {visible.length === 0 && <Empty>{notes.length ? "Keine Notiz gefunden." : "Noch keine Notizen. Halte Grammatik, Eselsbrücken oder Gesprächsideen fest und verlinke sie mit Wörtern und Chats."}</Empty>}
       <ul className="list">
@@ -102,7 +105,9 @@ function NoteEditor({ id }: { id: string }) {
 
   const [title, setTitle] = useState(existing?.title ?? "");
   const [body, setBody] = useState(existing?.body ?? "");
-  const [lang, setLang] = useState<LangCode | "">((existing?.lang as LangCode | null) ?? "");
+  // Neue Notizen erhalten die Fokussprache; bestehende behalten ihre Sprache.
+  const [focusLang] = useActiveLang();
+  const lang = (isNew ? focusLang : ((existing?.lang as LangCode | null) ?? "")) as LangCode | "";
   const [pinned, setPinned] = useState(existing?.pinned ?? false);
   const [links, setLinks] = useState<NoteLink[]>(existing?.links ?? []);
 
@@ -188,13 +193,9 @@ function NoteEditor({ id }: { id: string }) {
           <textarea className="note note-body" value={body} maxLength={20000} onChange={(e) => setBody(e.target.value)} placeholder="Grammatik, Eselsbrücken, Gesprächsideen …" />
         </label>
         <div className="row">
-          <label style={{ flex: 1 }}>
-            Sprache (optional)
-            <select value={lang} onChange={(e) => setLang(e.target.value as LangCode | "")}>
-              <option value="">–</option>
-              {LANG_CODES.map((l) => <option key={l} value={l}>{LANGUAGES[l].name}</option>)}
-            </select>
-          </label>
+          <div style={{ flex: 1 }} className="muted small">
+            {lang ? `Sprache: ${LANGUAGES[lang].name}` : "Ohne Sprache"}
+          </div>
           <button type="button" className={`small-btn ${pinned ? "on" : ""}`} aria-pressed={pinned} onClick={() => setPinned(!pinned)}>
             <IconPin size={15} aria-hidden /> {pinned ? "Angeheftet" : "Anheften"}
           </button>

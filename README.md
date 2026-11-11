@@ -16,7 +16,7 @@ Voraussetzung: Node.js ≥ 22.13 (eingebautes SQLite).
 
 ```bash
 npm install
-npm run import:dictionary -w backend -- starter   # Wörterbuchdaten laden (ca. 15 s, braucht Internet)
+npm run import:dictionary -w backend -- starter   # Wörterbuchdaten laden (ca. 15 s, braucht Internet) – oder später als Admin unter Verwaltung → Daten
 npm run dev:backend                               # API auf http://localhost:8787
 npm run dev:web                                   # App auf http://localhost:5173
 ```
@@ -209,11 +209,15 @@ Wörterbuch einmalig importieren (lädt Frequenzlisten aus dem Internet):
 docker compose run --rm backend npm run import:dictionary -w backend -- starter
 ```
 
-Optional Beispiel-Songs einspielen:
+Optional Lieder und Themen-Sammlungen einspielen (nach Grundausstattung und JMdict):
 
 ```bash
 docker compose run --rm backend npm run seed:songs -w backend
 ```
+
+Alle Importe und Seeds lassen sich auch ohne Konsole starten: als Admin unter **Verwaltung → Daten**
+(Reihenfolge: Grundausstattung, Japanisch, Lieder und Themen; Details in
+[docs/SETUP_DICTIONARY_DATA.md](docs/SETUP_DICTIONARY_DATA.md)).
 
 **Daten:** Die Datenbank liegt im Volume `pgdata`, hochgeladene Medien (Avatare) im Volume `media`
 (`/app/backend/data/media`). `docker compose down` behält beide, `docker compose down -v` löscht sie.

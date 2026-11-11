@@ -346,6 +346,34 @@ describe("built-in paths", () => {
     const res = await (await app.request("/catalog/paths/builtin:es:top500?native=de")).json();
     expect(res.items.map((i: { lemma: string }) => i.lemma)).toEqual(["acuerdo", "casa"]);
   });
+
+  it("starts Japanese with small curated steps and links only matching words", async () => {
+    await addLexeme(db, { id: 811, lang: "ja", lemma: "私", pos: "pronoun", rank: 10 });
+    const list = await (await app.request("/catalog/paths?lang=ja")).json();
+    expect(list[0]).toMatchObject({ id: "builtin:ja:start1", step: 1 });
+    expect(list.some((p: { id: string }) => p.id === "builtin:ja:top500")).toBe(false); // ohne Häufigkeitsdaten
+    const step = await (await app.request("/catalog/paths/builtin:ja:start1?native=de")).json();
+    expect(step.items.length).toBeLessThanOrEqual(110);
+    expect(step.sentences.length).toBeGreaterThan(0);
+    const watashi = step.items.find((i: { lemma: string }) => i.lemma === "私");
+    expect(watashi).toMatchObject({ lexemeId: 811, gloss: "ich", pronunciation: "わたし" });
+  });
+
+  it("recommends a Japanese roadmap starting with Hiragana and skips missing collections", async () => {
+    const stations = await (await app.request("/catalog/roadmap?lang=ja")).json();
+    expect(stations[0]).toEqual({ kind: "glyphs", script: "hiragana" });
+    expect(stations[1]).toMatchObject({ kind: "words", path: { id: "builtin:ja:start1" } });
+    expect(stations.some((s: { kind: string }) => s.kind === "collection")).toBe(false); // in der Test-DB nicht angelegt
+  });
+
+  it("checks the level against JLPT lists mapped to internal levels", async () => {
+    await addLexeme(db, { id: 821, lang: "ja", lemma: "あさって", pos: "noun", rank: 900 });
+    const checks = await (await app.request("/catalog/levels?lang=ja&native=de")).json();
+    const n5 = checks.find((c: { id: string }) => c.id === "file:0:jlpt-n5");
+    expect(n5.label).toBe("JLPT N5");
+    expect(n5.items.length).toBeGreaterThan(500);
+    expect(n5.items.find((i: { lemma: string }) => i.lemma === "あさって")).toMatchObject({ lexemeId: 821, cefr: "A1" });
+  });
 });
 
 describe("extraction and Japanese", () => {

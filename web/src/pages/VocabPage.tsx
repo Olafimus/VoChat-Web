@@ -38,7 +38,7 @@ export function VocabPage() {
   const cards = (useLiveQuery((q) => collections.cards).data ?? []) as CardRow[];
   const own = (useLiveQuery((q) => collections.collections).data ?? []) as MediaCollectionRow[];
   const [query, setQuery] = useState("");
-  const [lang, setLang] = useState<LangCode | "all">("all");
+  const [lang] = useActiveLang(); // Fokussprache
   const [status_, setStatus] = useState<CardRow["status"] | "all">("all");
   const [link, setLink] = useState<"all" | "linked" | "unlinked">("all");
   const [editing, setEditing] = useState<string | null>(null);
@@ -58,14 +58,15 @@ export function VocabPage() {
     return cards
       .filter((c) => !c.deleted)
       .filter((c) => !only || c.id === only)
-      .filter((c) => lang === "all" || c.lang === lang)
+      .filter((c) => !!only || c.lang === lang)
       .filter((c) => status_ === "all" || c.status === status_)
       .filter((c) => link === "all" || (link === "linked" ? !!c.lexemeId : !c.lexemeId))
       .filter((c) => !q || cardSearchKey(c).includes(q))
       .sort((a, b) => a.lemma.localeCompare(b.lemma));
   }, [cards, query, lang, status_, link, only]);
 
-  const unlinkedCount = cards.filter((c) => !c.deleted && !c.lexemeId).length;
+  const langCount = cards.filter((c) => !c.deleted && c.lang === lang).length;
+  const unlinkedCount = cards.filter((c) => !c.deleted && c.lang === lang && !c.lexemeId).length;
 
   const linkNow = async () => {
     setSyncMsg("Gleiche mit dem Wörterbuch ab …");
@@ -79,19 +80,13 @@ export function VocabPage() {
 
   return (
     <div className="stack">
-      <PageHeader icon={<IconVocab size={22} />} title="Wortschatz" subtitle={`${cards.filter((c) => !c.deleted).length} Wörter in deiner Sammlung`}
+      <PageHeader icon={<IconVocab size={22} />} title="Wortschatz" subtitle={`${langCount} Wörter in ${LANGUAGES[lang].name}`}
         actions={<Link to="/notes" className="button small-btn"><IconNotes size={16} aria-hidden /> Notizen</Link>}
       />
       {only && <div className="row"><button className="small-btn" onClick={() => setParams({})}>Alle Wörter anzeigen</button></div>}
       <CardUpdates cards={cards} />
       <div className="toolbar">
         <input type="search" placeholder="Wort, Übersetzung, Beispiel, Notiz …" value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Wortliste durchsuchen" />
-        <select value={lang} onChange={(e) => setLang(e.target.value as LangCode | "all")} aria-label="Sprache">
-          <option value="all">Alle Sprachen</option>
-          {Object.values(LANGUAGES).map((l) => (
-            <option key={l.code} value={l.code}>{l.name}</option>
-          ))}
-        </select>
         <select value={status_} onChange={(e) => setStatus(e.target.value as CardRow["status"] | "all")} aria-label="Status">
           <option value="all">Alle Status</option>
           {Object.entries(STATUS_LABEL).map(([k, v]) => (
@@ -322,8 +317,7 @@ function CardEditor({ card, onDone }: { card: CardRow; onDone: () => void }) {
 /** Eigenes Wort anlegen – auch wenn es (noch) nicht im Wörterbuch steht. */
 function OwnWordForm({ onDone }: { onDone: () => void }) {
   const { collections } = useSession();
-  const [activeLang, , learning] = useActiveLang();
-  const [lang, setLang] = useState<LangCode>(activeLang);
+  const [lang] = useActiveLang();
   const [form, setForm] = useState({ lemma: "", gloss: "", pronunciation: "" });
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -334,16 +328,8 @@ function OwnWordForm({ onDone }: { onDone: () => void }) {
   return (
     <form className="card stack" onSubmit={submit}>
       <div className="row">
-        <label style={{ flex: 1 }}>
-          Sprache
-          <select value={lang} onChange={(e) => setLang(e.target.value as LangCode)}>
-            {(learning.length ? learning : (Object.keys(LANGUAGES) as LangCode[])).map((l) => (
-              <option key={l} value={l}>{LANGUAGES[l].name}</option>
-            ))}
-          </select>
-        </label>
         <label style={{ flex: 2 }}>
-          Wort
+          Wort ({LANGUAGES[lang].name})
           <input required value={form.lemma} onChange={(e) => setForm({ ...form, lemma: e.target.value })} dir={lang === "fa" ? "rtl" : "ltr"} />
         </label>
       </div>

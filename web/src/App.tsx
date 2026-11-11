@@ -4,6 +4,8 @@ import { ChatPage } from "./pages/ChatPage";
 import { VocabPage } from "./pages/VocabPage";
 import { LearnPage } from "./pages/LearnPage";
 import { PathsPage } from "./pages/PathsPage";
+import { CollectionsPage } from "./pages/CollectionsPage";
+import { AboutPage } from "./pages/AboutPage";
 import { CommunityHub } from "./pages/CommunityHub";
 import { UserPage } from "./pages/UserPage";
 import { ProfilePage } from "./pages/ProfilePage";
@@ -13,6 +15,7 @@ import { HomePage } from "./pages/HomePage";
 import { ChatsPage } from "./pages/ChatsPage";
 import { ConversationPage } from "./pages/ConversationPage";
 import { AdminPage } from "./pages/AdminPage";
+import { ReviewPage } from "./pages/ReviewPage";
 import { NotesPage } from "./pages/NotesPage";
 import { GoalsPage } from "./pages/GoalsPage";
 import { GlyphsPage } from "./pages/GlyphsPage";
@@ -31,6 +34,8 @@ export function App() {
           <Route path="learn" element={<LearnPage />} />
           <Route path="glyphs" element={<GlyphsPage />} />
           <Route path="paths" element={<PathsPage />} />
+          <Route path="collections" element={<CollectionsPage />} />
+          <Route path="about" element={<AboutPage />} />
           <Route path="community" element={<CommunityHub />} />
           <Route path="users/:id" element={<UserPage />} />
           <Route path="profile" element={<ProfilePage />} />
@@ -39,6 +44,7 @@ export function App() {
           <Route path="goals" element={<GoalsPage />} />
           <Route path="notes" element={<NotesPage />} />
           <Route path="notes/:id" element={<NotesPage />} />
+          <Route path="review" element={<ReviewPage />} />
           <Route path="admin" element={<AdminPage />} />
           <Route path="reset-password" element={<ResetPasswordPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />

@@ -28,7 +28,7 @@ const DAY = new Intl.DateTimeFormat("de-DE", { day: "numeric", month: "numeric" 
 /** Statistik und Lern-Einstellungen – macht sichtbar, wie der Planer entscheidet. */
 export function StatsPage() {
   const { collections, user } = useSession();
-  const [lang, setLang, learning] = useActiveLang();
+  const [lang, , learning] = useActiveLang();
   const settings = useLearningSettings();
   const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
   const reviews = (useLiveQuery(() => collections.reviews).data ?? []) as ReviewRow[];
@@ -59,15 +59,7 @@ export function StatsPage() {
   return (
     <div className="stack">
       <div className="row">
-        <h1 style={{ margin: 0 }}>Statistik</h1>
-        <span className="spacer" />
-        {learning.length > 1 && (
-          <select value={lang} onChange={(e) => setLang(e.target.value as LangCode)} aria-label="Lernsprache">
-            {learning.map((l) => (
-              <option key={l} value={l}>{LANGUAGES[l as LangCode].name}</option>
-            ))}
-          </select>
-        )}
+        <h1 style={{ margin: 0 }}>Statistik{learning.length > 1 ? ` · ${LANGUAGES[lang].name}` : ""}</h1>
       </div>
 
       <div className="tiles">
@@ -248,6 +240,27 @@ export function StatsPage() {
             Wiederholungen
           </label>
         </div>
+        <div className="row wrap">
+          <label className="inline">
+            Richtung
+            <select value={settings.direction} onChange={(e) => update({ direction: e.target.value as LearningSettings["direction"] })}>
+              <option value="auto">Auto (empfohlen)</option>
+              <option value="recognize">{LANGUAGES[lang].name} → {LANGUAGES[user.nativeLang as LangCode]?.name ?? "Deutsch"}</option>
+              <option value="produce">{LANGUAGES[user.nativeLang as LangCode]?.name ?? "Deutsch"} → {LANGUAGES[lang].name}</option>
+            </select>
+          </label>
+          <label className="inline">
+            Antwort
+            <select value={settings.typing ? "type" : "card"} onChange={(e) => update({ typing: e.target.value === "type" })}>
+              <option value="card">Karteikarte (aufdecken)</option>
+              <option value="type">Tippen</option>
+            </select>
+          </label>
+        </div>
+        <span className="muted small">
+          Auto: Neue Wörter fragt die App erst vom Fremdwort zur Bedeutung ab, bei Wiederholungen auch andersherum – vor allem in der Richtung,
+          die bei dem Wort schwächer ist. Auf der Lernseite kannst du das für die laufende Runde umstellen.
+        </span>
         <button className="small-btn" onClick={() => writeLearning(DEFAULT_LEARNING)}>Standard wiederherstellen</button>
       </section>
 
@@ -265,6 +278,11 @@ export function StatsPage() {
           <li>
             <b>Wiederholen:</b> Ein Wort ist fällig, wenn seine Erinnerung unter deine Zielquote fällt. Was am ehesten vergessen ist, kommt zuerst;
             falsch Beantwortetes kommt nach ein paar Minuten noch einmal.
+          </li>
+          <li>
+            <b>Richtung zählt:</b> Ein Wort zu erkennen ist leichter, als es selbst abzurufen. Richtige Antworten vom Fremdwort zur Bedeutung
+            lassen die Stabilität deshalb weniger wachsen. Für jedes Wort wird getrennt gezählt, wie oft du es in welcher Richtung richtig
+            oder falsch hattest – „Auto“ übt dann die schwächere Richtung.
           </li>
           <li>
             <b>Neue Wörter:</b> nach Wichtigkeit – häufige Wörter, passendes Niveau, Wörter aus laufenden Challenges und selbst gefundene zuerst.

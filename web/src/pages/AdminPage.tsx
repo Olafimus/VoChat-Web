@@ -1,7 +1,7 @@
-import { useCallback, useEffect, useState, type FormEvent } from "react";
+import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import { Link } from "react-router-dom";
 import { LANGUAGES, LANG_CODES, type LangCode } from "@vochat/shared";
-import { admin, ApiError, type AdminFilter, type AdminStats, type AdminUser, type MailStatus } from "../api/client";
+import { admin, ApiError, type AdminFilter, type AdminStats, type AdminUser, type ImportRun, type MailStatus, type SeedJob, type SeedOverview, type SeedTaskInfo } from "../api/client";
 import { PageHeader } from "../components/PageHeader";
 import { Empty } from "../components/ui";
 import { IconClose, IconPlus, IconSearch, IconShield } from "../components/icons";
@@ -22,6 +22,8 @@ const ERRORS: Record<string, string> = {
   "mail failed": "Die Mail konnte nicht verschickt werden – siehe Server-Log.",
   "account disabled": "Das Konto ist gesperrt.",
   "expert needs a language": "Für Experten bitte eine Sprache wählen.",
+  "a seed job is already running": "Es läuft schon ein Import – bitte warten, bis er fertig ist.",
+  "task unavailable": "Die nötigen Dateien fehlen auf dem Server.",
 };
 const errorText = (err: unknown) =>
   err instanceof ApiError ? (err.status === 0 ? "Keine Verbindung zum Server." : (ERRORS[err.message] ?? `Fehler: ${err.message}`)) : "Das hat nicht geklappt.";
@@ -30,7 +32,7 @@ const errorText = (err: unknown) =>
 export function AdminPage() {
   const { token, user } = useSession();
   const isAdmin = user.roles?.some((r) => r.role === "admin") ?? false;
-  const [tab, setTab] = useState<"users" | "mail">("users");
+  const [tab, setTab] = useState<"users" | "mail" | "data">("users");
   const [stats, setStats] = useState<AdminStats | null>(null);
 
   const reloadStats = useCallback(() => {
@@ -55,7 +57,7 @@ export function AdminPage() {
   const expertCount = stats ? Object.values(stats.experts).reduce((a, b) => a + b, 0) : null;
   return (
     <div className="stack">
-      <PageHeader icon={<IconShield size={22} />} title="Verwaltung" subtitle="Nutzer, Rollen und E-Mail-Versand" />
+      <PageHeader icon={<IconShield size={22} />} title="Verwaltung" subtitle="Nutzer, Rollen, E-Mail-Versand und Daten" />
       <div className="tiles">
         <Tile label="Nutzer" value={stats?.users} hint={stats ? `${stats.newLast7Days} neu in 7 Tagen` : undefined} accent />
         <Tile label="Admins" value={stats?.admins} />
@@ -70,11 +72,14 @@ export function AdminPage() {
       <div className="segmented" role="tablist">
         <button type="button" role="tab" aria-selected={tab === "users"} className={tab === "users" ? "on" : ""} onClick={() => setTab("users")}>Nutzer & Rollen</button>
         <button type="button" role="tab" aria-selected={tab === "mail"} className={tab === "mail" ? "on" : ""} onClick={() => setTab("mail")}>E-Mail</button>
+        <button type="button" role="tab" aria-selected={tab === "data"} className={tab === "data" ? "on" : ""} onClick={() => setTab("data")}>Daten</button>
       </div>
       {tab === "users" ? (
         <Users token={token} selfId={user.id} mailEnabled={stats?.mail.enabled ?? false} onChange={reloadStats} />
-      ) : (
+      ) : tab === "mail" ? (
         <Mail token={token} defaultTo={user.email} />
+      ) : (
+        <Data token={token} />
       )}
     </div>
   );
@@ -385,6 +390,192 @@ function Mail({ token, defaultTo }: { token: string; defaultTo: string }) {
         </form>
       )}
       {msg && <div className={msg.error ? "error" : "muted"} role="status">{msg.text}</div>}
+    </div>
+  );
+}
+
+const time = (ms: number) => new Date(ms).toLocaleString("de-DE", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
+
+/** Zuletzt gelaufen: erst ein Job dieser Serversitzung, sonst ein passender Eintrag aus import_runs (nach Quelle). */
+function lastRun(task: SeedTaskInfo, runs: ImportRun[], jobs: SeedJob[]): string | null {
+  const job = jobs.find((j) => j.taskId === task.id && j.status !== "running");
+  const matches: Record<string, (r: ImportRun) => boolean> = {
+    starter: (r) => ["wordhoard", "freedict", "legacy-fa-de", "frequency"].includes(r.source),
+    jmdict: (r) => r.source.startsWith("jmdict"),
+  };
+  const run = runs.find(matches[task.id] ?? (() => false));
+  const at = Math.max(job?.finishedAt ?? 0, run?.importedAt ?? 0);
+  if (!at) return null;
+  return time(at) + (job?.status === "failed" && (job.finishedAt ?? 0) >= (run?.importedAt ?? 0) ? " (fehlgeschlagen)" : "");
+}
+
+/** Wörterbuch-Importe und Seeds: starten, Fortschritt verfolgen, Verlauf ansehen. */
+function Data({ token }: { token: string }) {
+  const [overview, setOverview] = useState<SeedOverview | null>(null);
+  const [job, setJob] = useState<SeedJob | null>(null);
+  const [force, setForce] = useState(false);
+  const [starting, setStarting] = useState(false);
+  const [serverBusy, setServerBusy] = useState(false);
+  const [msg, setMsg] = useState<{ text: string; error?: boolean } | null>(null);
+  const jobId = job?.status === "running" ? job.id : null;
+  const adopted = useRef(false);
+
+  const load = useCallback(async () => {
+    try {
+      const o = await admin.seeds(token);
+      setOverview(o);
+      // Nach einem Neuladen der Seite einen noch laufenden Job wieder aufgreifen.
+      if (!adopted.current) {
+        adopted.current = true;
+        const running = o.jobs.find((j) => j.status === "running");
+        if (running) setJob(running);
+      }
+    } catch (err) {
+      setMsg({ text: errorText(err), error: true });
+    }
+  }, [token]);
+  useEffect(() => {
+    void load();
+  }, [load]);
+
+  // Laufenden Job alle 2 s abfragen. Bei SQLite kann der Server während eines langen Imports blockiert sein – dann weiter versuchen.
+  useEffect(() => {
+    if (!jobId) return;
+    let alive = true;
+    const timer = setInterval(async () => {
+      try {
+        const next = await admin.seedJob(token, jobId);
+        if (!alive) return;
+        setServerBusy(false);
+        setJob(next);
+        if (next.status !== "running") {
+          setMsg(next.status === "done" ? { text: "Fertig." } : { text: `Fehlgeschlagen: ${next.error ?? "unbekannter Fehler"}`, error: true });
+          void load();
+        }
+      } catch {
+        if (alive) setServerBusy(true);
+      }
+    }, 2000);
+    return () => {
+      alive = false;
+      clearInterval(timer);
+    };
+  }, [token, jobId, load]);
+
+  const start = async (task: SeedTaskInfo) => {
+    if (!window.confirm(`„${task.title}“ starten? Das kann einige Minuten dauern und den Server währenddessen ausbremsen.`)) return;
+    setStarting(true);
+    setMsg(null);
+    setServerBusy(false);
+    try {
+      setJob(await admin.runSeed(token, task.id, task.id === "jmdict" ? { force } : {}));
+    } catch (err) {
+      setMsg({ text: errorText(err), error: true });
+    } finally {
+      setStarting(false);
+    }
+  };
+
+  if (!overview) return <div className="muted">{msg?.text ?? "Lade …"}</div>;
+  const running = job?.status === "running";
+  const titleOf = (id: string) => overview.tasks.find((t) => t.id === id)?.title ?? id;
+  return (
+    <div className="stack">
+      <div className="tiles">
+        {overview.languages.length === 0 && <Tile label="Wörterbuch" value="leer" hint="noch nichts importiert" />}
+        {overview.languages.map((l) => (
+          <Tile key={l.lang} label={LANGUAGES[l.lang as LangCode]?.name ?? l.lang} value={l.lexemes.toLocaleString("de-DE")} hint="Einträge" />
+        ))}
+      </div>
+      <div className="muted small">
+        Empfohlene Reihenfolge: Grundausstattung, Japanisch (JMdict), Lieder und Themen. Die Dateien liegen auf dem Server, siehe <code>docs/SETUP_DICTIONARY_DATA.md</code>.
+      </div>
+      {overview.tasks.map((task) => {
+        const last = lastRun(task, overview.runs, overview.jobs);
+        return (
+          <section key={task.id} className="card stack">
+            <h2>{task.title}</h2>
+            <div className="muted">{task.description}</div>
+            <ul className="muted small" style={{ margin: 0, paddingInlineStart: "1.1rem" }}>
+              {task.sources.map((s) => (
+                <li key={s.label}>
+                  {s.label}: <code>{s.path ?? s.url}</code>
+                </li>
+              ))}
+            </ul>
+            {task.needs.length > 0 && <div className="small">benötigt: {task.needs.map(titleOf).join(", ")}</div>}
+            {task.available ? (
+              <div className="small"><span className="badge linked">verfügbar</span> {last ? `Zuletzt: ${last}` : "Noch nicht ausgeführt."}</div>
+            ) : (
+              <div className="small error">
+                Dateien fehlen auf dem Server:
+                <ul style={{ margin: "0.2rem 0", paddingInlineStart: "1.1rem" }}>
+                  {task.missing.map((m) => <li key={m}><code>{m}</code></li>)}
+                </ul>
+                Siehe docs/SETUP_DICTIONARY_DATA.md.
+              </div>
+            )}
+            {task.id === "jmdict" && (
+              <label className="row small">
+                <input type="checkbox" checked={force} onChange={(e) => setForce(e.target.checked)} />
+                Erneut importieren, auch wenn die Version schon vorhanden ist
+              </label>
+            )}
+            <div className="row">
+              <button type="button" className="primary" disabled={!task.available || running || starting} onClick={() => void start(task)}>
+                {job?.taskId === task.id && running ? "Läuft …" : "Ausführen"}
+              </button>
+            </div>
+          </section>
+        );
+      })}
+      {msg && <div className={msg.error ? "error" : "muted"} role="status">{msg.text}</div>}
+      {job && (
+        <section className="card stack">
+          <h2>{titleOf(job.taskId)}</h2>
+          <div className="small">
+            {job.status === "running" ? (
+              <span className="badge subtle">läuft seit {time(job.startedAt)}</span>
+            ) : job.status === "done" ? (
+              <span className="badge linked">fertig</span>
+            ) : (
+              <span className="badge danger-badge">fehlgeschlagen</span>
+            )}
+            {serverBusy && <span className="muted"> Server ist beschäftigt …</span>}
+          </div>
+          <pre
+            aria-label="Protokoll"
+            style={{ margin: 0, padding: "0.6rem", maxHeight: "16rem", overflow: "auto", fontFamily: "ui-monospace, monospace", fontSize: "0.78rem", whiteSpace: "pre-wrap", wordBreak: "break-word", border: "1px solid var(--border, rgba(127,127,127,0.3))", borderRadius: 8 }}
+          >
+            {job.log.slice(-40).join("\n") || "…"}
+          </pre>
+        </section>
+      )}
+      <section className="card stack">
+        <h2>Letzte Importe</h2>
+        {overview.runs.length === 0 ? (
+          <div className="muted small">Noch keine Importe protokolliert.</div>
+        ) : (
+          <div className="table-scroll">
+            <table className="history-table">
+              <thead>
+                <tr><th>Quelle</th><th>Sprache</th><th>Datei</th><th>Zeilen</th><th>Zeitpunkt</th></tr>
+              </thead>
+              <tbody>
+                {overview.runs.map((r, i) => (
+                  <tr key={i}>
+                    <td>{r.source}</td>
+                    <td>{r.lang ? (LANGUAGES[r.lang as LangCode]?.name ?? r.lang) : "–"}</td>
+                    <td>{r.file.split(/[\\/]/).pop()}</td>
+                    <td>{r.rows.toLocaleString("de-DE")}</td>
+                    <td>{time(r.importedAt)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </section>
     </div>
   );
 }

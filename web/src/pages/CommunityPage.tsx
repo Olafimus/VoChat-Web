@@ -2,6 +2,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import { LANGUAGES, LANG_CODES, type LangCode, type LexemeSummary } from "@vochat/shared";
 import { api, ApiError, community, type CommunityRow } from "../api/client";
 import { useSession } from "../session";
+import { useActiveLang } from "../lib/lang";
 import { CefrBadge, Empty, Lemma } from "../components/ui";
 import { IconCheck } from "../components/icons";
 
@@ -55,7 +56,9 @@ export function CommunityPage() {
 
 function ReviewQueue({ token }: { token: string }) {
   const [rows, setRows] = useState<CommunityRow[] | null>(null);
-  const [lang, setLang] = useState<string>("");
+  const [focusLang, , learning] = useActiveLang();
+  // Filter startet mit der Fokussprache (leer = alle), bleibt aber änderbar.
+  const [lang, setLang] = useState<string>(learning.length ? focusLang : "");
   const [error, setError] = useState<string | null>(null);
 
   const load = () =>
@@ -125,7 +128,7 @@ function ContributionBody({ row }: { row: CommunityRow }) {
     case "pronunciation":
       return <div>Aussprache für Lexem #{String(p.lexemeId)}: <b>[{String(p.romanization)}]</b></div>;
     case "lexeme":
-      return <div><Lemma lang={lang}>{String(p.lemma)}</Lemma> <span className="gloss">= {String(p.gloss)}</span> {p.cefr && <CefrBadge level={String(p.cefr)} />}</div>;
+      return <div><Lemma lang={lang}>{String(p.lemma)}</Lemma> <span className="gloss">= {String(p.gloss)}</span> {p.cefr && <CefrBadge level={String(p.cefr)} lang={lang} />}</div>;
     case "sense":
       return <div>Bedeutung zu Lexem #{String(p.lexemeId)}: <b>{String(p.gloss)}</b></div>;
     case "example":

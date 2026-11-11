@@ -1,6 +1,25 @@
-import { CEFR_LEVELS, LANG_CODES, lemmaKey, type CatalogCollection, type CatalogItem, type LangCode } from "@vochat/shared";
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { join } from "node:path";
+import {
+  CEFR_LEVELS,
+  CEFR_OF_JLPT,
+  LANG_CODES,
+  lemmaKey,
+  type CatalogCollection,
+  type CatalogItem,
+  type Cefr,
+  type LangCode,
+  type LevelCheck,
+  type LexemeSummary,
+  type RoadmapStation,
+} from "@vochat/shared";
 import type { Db, Param } from "./db/index.js";
-import { browseLexemes } from "./dictionary.js";
+import { browseLexemes, resolveWords } from "./dictionary.js";
+import { parseStarterWord, ROADMAPS, STARTER_PATHS } from "./starter-paths.js";
+
+/** Niveau-Listen (z. B. JLPT), eine Datei je Sprache: `<lang>.json`. */
+const LEVELS_DIR = process.env.LEVELS_DIR ?? fileURLToPath(new URL("../reference/levels/", import.meta.url));
 
 interface PublicRow {
   id: string;
@@ -115,6 +134,21 @@ export async function myRating(db: Db, collectionId: string, userId: string): Pr
  * mit Daten, dazu „Top 500“ nach Häufigkeit. Berechnet, nicht gespeichert.
  */
 export async function builtinPaths(db: Db, lang: LangCode): Promise<CatalogCollection[]> {
+  // Kuratierte Einstiegsschritte zuerst – kleine Portionen statt gleich 300–500 Wörter.
+  const starter: CatalogCollection[] = (STARTER_PATHS[lang] ?? []).map((s, i) => ({
+    id: `builtin:${lang}:start${i + 1}`,
+    kind: "path",
+    mediaType: null,
+    title: `Schritt ${i + 1}: ${s.title}`,
+    description: s.description,
+    lang,
+    level: s.level,
+    ownerName: "VoChat",
+    itemCount: s.words.length,
+    rating: { average: null, count: 0 },
+    step: i + 1,
+  }));
+  const ranked = await db.get<{ n: number }>("SELECT COUNT(*) AS n FROM lexemes WHERE lang = ? AND hidden = 0 AND frequency_rank IS NOT NULL", [lang]);
   const levels = await db.all<{ cefr: string; n: number }>(
     "SELECT cefr, COUNT(*) AS n FROM lexemes WHERE lang = ? AND hidden = 0 AND cefr IS NOT NULL GROUP BY cefr ORDER BY cefr",
     [lang],
@@ -131,27 +165,177 @@ export async function builtinPaths(db: Db, lang: LangCode): Promise<CatalogColle
     itemCount: Math.min(300, Number(l.n)),
     rating: { average: null, count: 0 },
   }));
-  paths.push({
-    id: `builtin:${lang}:top500`,
-    kind: "path",
-    mediaType: null,
-    title: `${lang.toUpperCase()}: Top 500 Wörter`,
-    description: "Die 500 häufigsten Wörter nach Korpus-Frequenz.",
-    lang,
-    level: null,
-    ownerName: "VoChat",
-    itemCount: 500,
-    rating: { average: null, count: 0 },
-  });
-  return paths;
+  // Ohne Häufigkeitsdaten wäre „Top 500“ nur alphabetisch – dann weglassen.
+  if (Number(ranked?.n ?? 0) >= 100) paths.push(top500(lang));
+  return [...starter, ...paths];
+}
+
+const top500 = (lang: LangCode): CatalogCollection => ({
+  id: `builtin:${lang}:top500`,
+  kind: "path",
+  mediaType: null,
+  title: `${lang.toUpperCase()}: Top 500 Wörter`,
+  description: "Die 500 häufigsten Wörter nach Korpus-Frequenz – eher zum Nachschlagen als für den Einstieg.",
+  lang,
+  level: null,
+  ownerName: "VoChat",
+  itemCount: 500,
+  rating: { average: null, count: 0 },
+});
+
+/** Empfohlener Lernpfad einer Sprache; Sammlungen, die es (noch) nicht gibt, werden übersprungen. */
+export async function roadmap(db: Db, lang: LangCode): Promise<RoadmapStation[]> {
+  const spec = ROADMAPS[lang];
+  const paths = await builtinPaths(db, lang);
+  if (!spec) return paths.filter((p) => p.step).map((path) => ({ kind: "words", path }));
+  const out: RoadmapStation[] = [];
+  for (const s of spec) {
+    if ("glyphs" in s) out.push({ kind: "glyphs", script: s.glyphs });
+    else if ("words" in s) {
+      const path = paths.find((p) => p.step === s.words);
+      if (path) out.push({ kind: "words", path });
+    } else {
+      const c = await getPublicCollection(db, s.collection);
+      if (c) out.push({ kind: "collection", collection: { ...c, items: undefined }, note: s.note });
+    }
+  }
+  return out;
+}
+
+/**
+ * Referenzlisten für „Lernstand prüfen“: CEFR-Niveaus aus dem Wörterbuch, eine optionale
+ * Niveau-Datei (z. B. JLPT N5–N1, `reference/levels/<lang>.json`) und die Einstiegsschritte.
+ */
+export async function levelChecks(db: Db, lang: LangCode, nativeLang: LangCode): Promise<LevelCheck[]> {
+  const out: LevelCheck[] = [];
+  const files = loadLevelFiles(lang);
+  for (const [fileIndex, file] of files.entries()) {
+    for (const [i, level] of file.levels.entries()) {
+      const words = level.words.map(parseStarterWord);
+      // Stufe → internes Niveau (JLPT N5 → A1 …), damit übernommene Wörter zum Ziel-Niveau passen.
+      const jlpt = /^jlpt-(n\d)$/i.exec(level.id)?.[1]?.toUpperCase();
+      const named = /^cefr-([abc][12])$/i.exec(level.id)?.[1]?.toUpperCase() as Cefr | undefined;
+      const cefr = jlpt ? (CEFR_OF_JLPT[jlpt] ?? null) : (named ?? null);
+      const resolved = await resolveWordsChunked(db, lang, words.map((w) => w.lemma), nativeLang);
+      out.push({
+        id: `file:${fileIndex}:${level.id}`,
+        label: level.label,
+        order: (cefr ? CEFR_LEVELS.indexOf(cefr) : 50) * 10 + i,
+        description: file.source,
+        estimated: !!file.estimated,
+        nonCommercial: !!file.nonCommercial,
+        items: words.map((w) => {
+          const hit = matchHit(resolved.get(lemmaKey(w.lemma)) ?? null, w, lang);
+          return {
+            lemma: w.lemma,
+            lang,
+            lexemeId: hit?.id ?? null,
+            gloss: hit?.gloss || w.de || null, // Datei-Bedeutung (meist Englisch) nur als Rückfall
+            pronunciation: w.reading ?? hit?.romanization ?? null,
+            cefr: cefr ?? hit?.cefr ?? null,
+          };
+        }),
+      });
+    }
+  }
+  // Geschätzte Wörterbuch-Niveaus nur, wenn es keine echte Referenzliste gibt.
+  const levels = files.length
+    ? []
+    : await db.all<{ cefr: string }>("SELECT DISTINCT cefr FROM lexemes WHERE lang = ? AND hidden = 0 AND cefr IS NOT NULL ORDER BY cefr", [lang]);
+  for (const { cefr } of levels) {
+    const rows = await browseLexemes(db, { lang, nativeLang, cefr: cefr as (typeof CEFR_LEVELS)[number], limit: 5000, offset: 0 });
+    const seen = new Set<string>();
+    const items = rows.filter((r) => !seen.has(lemmaKey(r.lemma)) && seen.add(lemmaKey(r.lemma)));
+    out.push({
+      id: `cefr:${cefr}`,
+      label: `Niveau ${cefr}`,
+      order: 100 + CEFR_LEVELS.indexOf(cefr as (typeof CEFR_LEVELS)[number]),
+      description: "Wörter dieses Niveaus laut Wörterbuch (geschätzt)",
+      items: items.map((r) => ({ lemma: r.lemma, lang, lexemeId: r.id, gloss: r.gloss, pronunciation: r.romanization, cefr: r.cefr, rank: r.frequencyRank })),
+    });
+  }
+  for (const p of (await builtinPaths(db, lang)).filter((p) => p.step)) {
+    const d = await starterDetail(db, p, nativeLang);
+    if (d?.items) out.push({ id: `start:${p.step}`, label: `Einstieg ${p.step}`, order: 200 + p.step!, description: p.title, items: d.items });
+  }
+  return out.sort((a, b) => a.order - b.order);
+}
+
+async function resolveWordsChunked(db: Db, lang: LangCode, words: string[], nativeLang: LangCode) {
+  const out = new Map<string, LexemeSummary>();
+  for (let i = 0; i < words.length; i += 500) for (const [k, v] of await resolveWords(db, lang, words.slice(i, i + 500), nativeLang)) out.set(k, v);
+  return out;
+}
+
+/** Nur verknüpfen, wenn es wirklich dasselbe Wort ist (nicht über eine gebeugte Form oder ein gleich
+ *  geschriebenes Wort mit anderer Lesung) – sonst kämen später falsche Korrekturen an Karten. */
+function matchHit(hit: LexemeSummary | null, w: { lemma: string; reading: string | null }, lang: LangCode): LexemeSummary | null {
+  if (!hit || lemmaKey(hit.lemma) !== lemmaKey(w.lemma)) return null;
+  if (lang === "ja" && w.reading && hit.romanization && hit.romanization !== w.reading) return null;
+  return hit;
+}
+
+interface LevelFile {
+  source: string;
+  /** Stufen nur geschätzt (z. B. nach Häufigkeit). */
+  estimated?: boolean;
+  /** Lizenz erlaubt nur nicht-kommerzielle Nutzung (Datei `<lang>.nc.json`). */
+  nonCommercial?: boolean;
+  levels: { id: string; label: string; words: string[] }[];
+}
+const levelFiles = new Map<string, LevelFile[]>();
+/** `<lang>.json` (offen) und `<lang>.nc.json` (nur nicht-kommerziell; abschaltbar mit LEVELS_NONCOMMERCIAL=off). */
+function loadLevelFiles(lang: LangCode): LevelFile[] {
+  if (!levelFiles.has(lang)) {
+    const names = [`${lang}.json`, ...(process.env.LEVELS_NONCOMMERCIAL === "off" ? [] : [`${lang}.nc.json`])];
+    const files: LevelFile[] = [];
+    for (const name of names) {
+      try {
+        files.push(JSON.parse(readFileSync(join(LEVELS_DIR, name), "utf8")) as LevelFile);
+      } catch {
+        // Datei fehlt – dann eben nicht
+      }
+    }
+    levelFiles.set(lang, files);
+  }
+  return levelFiles.get(lang)!;
+}
+
+/** Einstiegsschritt mit Wörterbuch-Verknüpfung (nur bei eindeutiger Zuordnung). */
+async function starterDetail(db: Db, base: CatalogCollection, nativeLang: LangCode): Promise<CatalogCollection | null> {
+  const step = STARTER_PATHS[base.lang]?.[(base.step ?? 0) - 1];
+  if (!step) return null;
+  const words = step.words.map(parseStarterWord);
+  const resolved = await resolveWords(db, base.lang, words.map((w) => w.lemma), nativeLang);
+  return {
+    ...base,
+    sentences: step.sentences.map(([text, de]) => ({ text, de })),
+    items: words.map((w) => {
+      const hit = matchHit(resolved.get(lemmaKey(w.lemma)) ?? null, w, base.lang);
+      return {
+        lemma: w.lemma,
+        lang: base.lang,
+        lexemeId: hit?.id ?? null,
+        gloss: nativeLang === "de" || !hit?.gloss ? w.de : hit.gloss,
+        pronunciation: w.reading ?? hit?.romanization ?? null,
+        cefr: step.level,
+        rank: hit?.frequencyRank ?? null,
+      };
+    }),
+  };
 }
 
 export async function builtinPathDetail(db: Db, id: string, nativeLang: LangCode): Promise<CatalogCollection | null> {
   const [prefix, lang, level] = id.split(":");
   if (prefix !== "builtin" || !LANG_CODES.includes(lang as LangCode)) return null;
+  if (/^start\d+$/.test(level ?? "")) {
+    const base = (await builtinPaths(db, lang as LangCode)).find((p) => p.id === id);
+    return base ? starterDetail(db, base, nativeLang) : null;
+  }
   const isTop = level === "top500";
   if (!isTop && !(CEFR_LEVELS as readonly string[]).includes(level)) return null;
-  const base = (await builtinPaths(db, lang as LangCode)).find((p) => p.id === id);
+  // Direkte Links auf „Top 500“ funktionieren auch, wenn der Pfad mangels Häufigkeitsdaten nicht gelistet ist.
+  const base = isTop ? top500(lang as LangCode) : (await builtinPaths(db, lang as LangCode)).find((p) => p.id === id);
   if (!base) return null;
   const want = isTop ? 500 : 300;
   const fetched = await browseLexemes(db, {

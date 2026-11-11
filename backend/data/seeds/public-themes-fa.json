@@ -1,0 +1,880 @@
+{
+  "id": "public-themes-fa",
+  "note": "Thematische Sammlungen (Iran-Persisch). Monate gegen Unicode CLDR (Unicode License v3) geprüft, übrige Einträge gegen das Projekt-Wörterbuch und en.wiktionary (CC BY-SA 4.0). Bedeutungen bitte von Muttersprachlern gegenprüfen.",
+  "collections": [
+    {
+      "id": "theme-fa-colors",
+      "title": "Farben",
+      "mediaType": "topic",
+      "description": "Farben als Nomen und Adjektive.",
+      "level": "A1",
+      "items": [
+        {
+          "lemma": "رنگ",
+          "gloss": "Farbe",
+          "pronunciation": "rang"
+        },
+        {
+          "lemma": "قرمز",
+          "gloss": "Rot, rot",
+          "pronunciation": "qermez"
+        },
+        {
+          "lemma": "سرخ",
+          "gloss": "Rot, rot (gehoben)",
+          "pronunciation": "sorx"
+        },
+        {
+          "lemma": "آبی",
+          "gloss": "Blau, blau",
+          "pronunciation": "ābi"
+        },
+        {
+          "lemma": "زرد",
+          "gloss": "Gelb, gelb",
+          "pronunciation": "zard"
+        },
+        {
+          "lemma": "سبز",
+          "gloss": "Grün, grün",
+          "pronunciation": "sabz"
+        },
+        {
+          "lemma": "سفید",
+          "gloss": "Weiß, weiß",
+          "pronunciation": "sefid"
+        },
+        {
+          "lemma": "سیاه",
+          "gloss": "Schwarz, schwarz",
+          "pronunciation": "siyāh"
+        },
+        {
+          "lemma": "مشکی",
+          "gloss": "schwarz (Haare, Kleidung)",
+          "pronunciation": "meški"
+        },
+        {
+          "lemma": "قهوه‌ای",
+          "gloss": "Braun, braun",
+          "pronunciation": "qahve'i"
+        },
+        {
+          "lemma": "خاکستری",
+          "gloss": "Grau, grau",
+          "pronunciation": "xākestari"
+        },
+        {
+          "lemma": "بنفش",
+          "gloss": "Violett, Lila",
+          "pronunciation": "banafš"
+        },
+        {
+          "lemma": "صورتی",
+          "gloss": "Rosa",
+          "pronunciation": "surati"
+        },
+        {
+          "lemma": "نارنجی",
+          "gloss": "Orange (Farbe)",
+          "pronunciation": "nārenji"
+        },
+        {
+          "lemma": "طلایی",
+          "gloss": "golden, goldfarben",
+          "pronunciation": "talāyi"
+        },
+        {
+          "lemma": "نقره‌ای",
+          "gloss": "silbern, silberfarben",
+          "pronunciation": "noqre'i"
+        },
+        {
+          "lemma": "سرمه‌ای",
+          "gloss": "Dunkelblau, Marineblau",
+          "pronunciation": "sorme'i"
+        },
+        {
+          "lemma": "پررنگ",
+          "gloss": "kräftig, dunkel (Farbton)",
+          "pronunciation": "porrang"
+        },
+        {
+          "lemma": "کم‌رنگ",
+          "gloss": "blass, hell (Farbton)",
+          "pronunciation": "kamrang"
+        }
+      ]
+    },
+    {
+      "id": "theme-fa-animals",
+      "title": "Tiere",
+      "mediaType": "topic",
+      "description": "Haus- und Wildtiere für den Anfang.",
+      "level": "A1",
+      "items": [
+        {
+          "lemma": "حیوان",
+          "gloss": "Tier",
+          "pronunciation": "heyvān"
+        },
+        {
+          "lemma": "سگ",
+          "gloss": "Hund",
+          "pronunciation": "sag"
+        },
+        {
+          "lemma": "گربه",
+          "gloss": "Katze",
+          "pronunciation": "gorbe"
+        },
+        {
+          "lemma": "پرنده",
+          "gloss": "Vogel",
+          "pronunciation": "parande"
+        },
+        {
+          "lemma": "ماهی",
+          "gloss": "Fisch",
+          "pronunciation": "māhi"
+        },
+        {
+          "lemma": "اسب",
+          "gloss": "Pferd",
+          "pronunciation": "asb"
+        },
+        {
+          "lemma": "گاو",
+          "gloss": "Kuh, Rind",
+          "pronunciation": "gāv"
+        },
+        {
+          "lemma": "گوسفند",
+          "gloss": "Schaf",
+          "pronunciation": "gusfand"
+        },
+        {
+          "lemma": "بز",
+          "gloss": "Ziege",
+          "pronunciation": "boz"
+        },
+        {
+          "lemma": "مرغ",
+          "gloss": "Huhn, Henne",
+          "pronunciation": "morq"
+        },
+        {
+          "lemma": "خروس",
+          "gloss": "Hahn",
+          "pronunciation": "xorus"
+        },
+        {
+          "lemma": "اردک",
+          "gloss": "Ente",
+          "pronunciation": "ordak"
+        },
+        {
+          "lemma": "خوک",
+          "gloss": "Schwein",
+          "pronunciation": "xuk"
+        },
+        {
+          "lemma": "موش",
+          "gloss": "Maus",
+          "pronunciation": "muš"
+        },
+        {
+          "lemma": "خرگوش",
+          "gloss": "Hase, Kaninchen",
+          "pronunciation": "xarguš"
+        },
+        {
+          "lemma": "الاغ",
+          "gloss": "Esel",
+          "pronunciation": "olāq"
+        },
+        {
+          "lemma": "شتر",
+          "gloss": "Kamel",
+          "pronunciation": "šotor"
+        },
+        {
+          "lemma": "میمون",
+          "gloss": "Affe",
+          "pronunciation": "meymun"
+        },
+        {
+          "lemma": "خرس",
+          "gloss": "Bär",
+          "pronunciation": "xers"
+        },
+        {
+          "lemma": "فیل",
+          "gloss": "Elefant",
+          "pronunciation": "fil"
+        },
+        {
+          "lemma": "ببر",
+          "gloss": "Tiger",
+          "pronunciation": "babr"
+        },
+        {
+          "lemma": "شیر",
+          "gloss": "Löwe (auch: Milch, Wasserhahn)",
+          "pronunciation": "šir"
+        },
+        {
+          "lemma": "گرگ",
+          "gloss": "Wolf",
+          "pronunciation": "gorg"
+        },
+        {
+          "lemma": "روباه",
+          "gloss": "Fuchs",
+          "pronunciation": "rubāh"
+        },
+        {
+          "lemma": "آهو",
+          "gloss": "Gazelle, Reh",
+          "pronunciation": "āhu"
+        },
+        {
+          "lemma": "مار",
+          "gloss": "Schlange",
+          "pronunciation": "mār"
+        },
+        {
+          "lemma": "لاک‌پشت",
+          "gloss": "Schildkröte",
+          "pronunciation": "lākpošt"
+        },
+        {
+          "lemma": "قورباغه",
+          "gloss": "Frosch",
+          "pronunciation": "qurbāqe"
+        },
+        {
+          "lemma": "پروانه",
+          "gloss": "Schmetterling",
+          "pronunciation": "parvāne"
+        },
+        {
+          "lemma": "حشره",
+          "gloss": "Insekt",
+          "pronunciation": "hašare"
+        }
+      ]
+    },
+    {
+      "id": "theme-fa-weekdays",
+      "title": "Wochentage & Monate",
+      "mediaType": "topic",
+      "description": "Wochentage und Monate – Grundlage für Termine.",
+      "level": "A1",
+      "items": [
+        {
+          "lemma": "روز",
+          "gloss": "Tag",
+          "pronunciation": "ruz"
+        },
+        {
+          "lemma": "هفته",
+          "gloss": "Woche",
+          "pronunciation": "hafte"
+        },
+        {
+          "lemma": "ماه",
+          "gloss": "Monat; Mond",
+          "pronunciation": "māh"
+        },
+        {
+          "lemma": "سال",
+          "gloss": "Jahr",
+          "pronunciation": "sāl"
+        },
+        {
+          "lemma": "شنبه",
+          "gloss": "Samstag",
+          "pronunciation": "šanbe"
+        },
+        {
+          "lemma": "یکشنبه",
+          "gloss": "Sonntag",
+          "pronunciation": "yekšanbe"
+        },
+        {
+          "lemma": "دوشنبه",
+          "gloss": "Montag",
+          "pronunciation": "došanbe"
+        },
+        {
+          "lemma": "سه‌شنبه",
+          "gloss": "Dienstag",
+          "pronunciation": "sešanbe"
+        },
+        {
+          "lemma": "چهارشنبه",
+          "gloss": "Mittwoch",
+          "pronunciation": "čahāršanbe"
+        },
+        {
+          "lemma": "پنجشنبه",
+          "gloss": "Donnerstag",
+          "pronunciation": "panjšanbe"
+        },
+        {
+          "lemma": "جمعه",
+          "gloss": "Freitag",
+          "pronunciation": "jom'e"
+        },
+        {
+          "lemma": "آخر هفته",
+          "gloss": "Wochenende",
+          "pronunciation": "āxer-e hafte"
+        },
+        {
+          "lemma": "ژانویه",
+          "gloss": "Januar",
+          "pronunciation": "žānviye"
+        },
+        {
+          "lemma": "فوریه",
+          "gloss": "Februar",
+          "pronunciation": "fevriye"
+        },
+        {
+          "lemma": "مارس",
+          "gloss": "März",
+          "pronunciation": "mārs"
+        },
+        {
+          "lemma": "آوریل",
+          "gloss": "April",
+          "pronunciation": "āvril"
+        },
+        {
+          "lemma": "مه",
+          "gloss": "Mai (auch: Nebel)",
+          "pronunciation": "me"
+        },
+        {
+          "lemma": "ژوئن",
+          "gloss": "Juni",
+          "pronunciation": "žu'an"
+        },
+        {
+          "lemma": "ژوئیه",
+          "gloss": "Juli",
+          "pronunciation": "žu'iye"
+        },
+        {
+          "lemma": "اوت",
+          "gloss": "August",
+          "pronunciation": "ut"
+        },
+        {
+          "lemma": "سپتامبر",
+          "gloss": "September",
+          "pronunciation": "septāmbr"
+        },
+        {
+          "lemma": "اکتبر",
+          "gloss": "Oktober",
+          "pronunciation": "oktobr"
+        },
+        {
+          "lemma": "نوامبر",
+          "gloss": "November",
+          "pronunciation": "novāmbr"
+        },
+        {
+          "lemma": "دسامبر",
+          "gloss": "Dezember",
+          "pronunciation": "desāmbr"
+        },
+        {
+          "lemma": "فروردین",
+          "gloss": "Farwardin, Farvardin (1. Monat)",
+          "pronunciation": "farvardin"
+        },
+        {
+          "lemma": "اردیبهشت",
+          "gloss": "Ordibehescht, Ordibehesht (2. Monat)",
+          "pronunciation": "ordibehešt"
+        },
+        {
+          "lemma": "خرداد",
+          "gloss": "Chordād, Chordad, Khordad (3. Monat)",
+          "pronunciation": "xordād"
+        },
+        {
+          "lemma": "تیر",
+          "gloss": "Tir (4. Monat)",
+          "pronunciation": "tir"
+        },
+        {
+          "lemma": "مرداد",
+          "gloss": "Mordād, Mordad (5. Monat)",
+          "pronunciation": "mordād"
+        },
+        {
+          "lemma": "شهریور",
+          "gloss": "Schahriwar, Shahrivar (6. Monat)",
+          "pronunciation": "šahrivar"
+        },
+        {
+          "lemma": "مهر",
+          "gloss": "Mehr (7. Monat)",
+          "pronunciation": "mehr"
+        },
+        {
+          "lemma": "آبان",
+          "gloss": "Ābān, Aban (8. Monat)",
+          "pronunciation": "ābān"
+        },
+        {
+          "lemma": "آذر",
+          "gloss": "Āsar, Azar (9. Monat)",
+          "pronunciation": "āzar"
+        },
+        {
+          "lemma": "دی",
+          "gloss": "Dei, Dey (10. Monat)",
+          "pronunciation": "dey"
+        },
+        {
+          "lemma": "بهمن",
+          "gloss": "Bahman (11. Monat)",
+          "pronunciation": "bahman"
+        },
+        {
+          "lemma": "اسفند",
+          "gloss": "Esfand (12. Monat)",
+          "pronunciation": "esfand"
+        }
+      ]
+    },
+    {
+      "id": "theme-fa-weather",
+      "title": "Jahreszeiten & Wetter",
+      "mediaType": "topic",
+      "description": "Jahreszeiten und Wetter – Smalltalk-Klassiker.",
+      "level": "A1",
+      "items": [
+        {
+          "lemma": "فصل",
+          "gloss": "Jahreszeit",
+          "pronunciation": "fasl"
+        },
+        {
+          "lemma": "بهار",
+          "gloss": "Frühling",
+          "pronunciation": "bahār"
+        },
+        {
+          "lemma": "تابستان",
+          "gloss": "Sommer",
+          "pronunciation": "tābestān"
+        },
+        {
+          "lemma": "پاییز",
+          "gloss": "Herbst",
+          "pronunciation": "pāyiz"
+        },
+        {
+          "lemma": "زمستان",
+          "gloss": "Winter",
+          "pronunciation": "zemestān"
+        },
+        {
+          "lemma": "هوا",
+          "gloss": "Wetter, Luft",
+          "pronunciation": "havā"
+        },
+        {
+          "lemma": "آب و هوا",
+          "gloss": "Klima, Wetter",
+          "pronunciation": "āb-o havā"
+        },
+        {
+          "lemma": "پیش‌بینی هوا",
+          "gloss": "Wettervorhersage",
+          "pronunciation": "pišbini-ye havā"
+        },
+        {
+          "lemma": "آفتاب",
+          "gloss": "Sonnenschein, Sonne",
+          "pronunciation": "āftāb"
+        },
+        {
+          "lemma": "خورشید",
+          "gloss": "Sonne",
+          "pronunciation": "xoršid"
+        },
+        {
+          "lemma": "آفتابی",
+          "gloss": "sonnig",
+          "pronunciation": "āftābi"
+        },
+        {
+          "lemma": "ابر",
+          "gloss": "Wolke",
+          "pronunciation": "abr"
+        },
+        {
+          "lemma": "ابری",
+          "gloss": "bewölkt",
+          "pronunciation": "abri"
+        },
+        {
+          "lemma": "باران",
+          "gloss": "Regen",
+          "pronunciation": "bārān"
+        },
+        {
+          "lemma": "بارانی",
+          "gloss": "regnerisch",
+          "pronunciation": "bārāni"
+        },
+        {
+          "lemma": "برف",
+          "gloss": "Schnee",
+          "pronunciation": "barf"
+        },
+        {
+          "lemma": "باد",
+          "gloss": "Wind",
+          "pronunciation": "bād"
+        },
+        {
+          "lemma": "طوفان",
+          "gloss": "Sturm",
+          "pronunciation": "tufān"
+        },
+        {
+          "lemma": "رعد و برق",
+          "gloss": "Gewitter, Donner und Blitz",
+          "pronunciation": "ra'd-o barq"
+        },
+        {
+          "lemma": "مه",
+          "gloss": "Nebel",
+          "pronunciation": "meh"
+        },
+        {
+          "lemma": "رنگین‌کمان",
+          "gloss": "Regenbogen",
+          "pronunciation": "ranginkamān"
+        },
+        {
+          "lemma": "یخ",
+          "gloss": "Eis",
+          "pronunciation": "yax"
+        },
+        {
+          "lemma": "دما",
+          "gloss": "Temperatur",
+          "pronunciation": "damā"
+        },
+        {
+          "lemma": "گرم",
+          "gloss": "warm, heiß",
+          "pronunciation": "garm"
+        },
+        {
+          "lemma": "داغ",
+          "gloss": "heiß, sehr heiß",
+          "pronunciation": "dāq"
+        },
+        {
+          "lemma": "سرد",
+          "gloss": "kalt",
+          "pronunciation": "sard"
+        },
+        {
+          "lemma": "خنک",
+          "gloss": "kühl",
+          "pronunciation": "xonak"
+        }
+      ]
+    },
+    {
+      "id": "theme-fa-clothes",
+      "title": "Kleidung",
+      "mediaType": "topic",
+      "description": "Kleidung zum Einkaufen und Beschreiben.",
+      "level": "A2",
+      "items": [
+        {
+          "lemma": "لباس",
+          "gloss": "Kleidung, Kleidungsstück",
+          "pronunciation": "lebās"
+        },
+        {
+          "lemma": "پیراهن",
+          "gloss": "Hemd, Kleid",
+          "pronunciation": "pirāhan"
+        },
+        {
+          "lemma": "تی‌شرت",
+          "gloss": "T-Shirt",
+          "pronunciation": "tišert"
+        },
+        {
+          "lemma": "شلوار",
+          "gloss": "Hose",
+          "pronunciation": "šalvār"
+        },
+        {
+          "lemma": "دامن",
+          "gloss": "Rock",
+          "pronunciation": "dāman"
+        },
+        {
+          "lemma": "کت",
+          "gloss": "Jackett, Sakko",
+          "pronunciation": "kot"
+        },
+        {
+          "lemma": "کاپشن",
+          "gloss": "(Winter-)Jacke, Anorak",
+          "pronunciation": "kāpšen"
+        },
+        {
+          "lemma": "پالتو",
+          "gloss": "Mantel",
+          "pronunciation": "pālto"
+        },
+        {
+          "lemma": "ژاکت",
+          "gloss": "Strickjacke, Pullover",
+          "pronunciation": "žāket"
+        },
+        {
+          "lemma": "بلوز",
+          "gloss": "Bluse, Oberteil",
+          "pronunciation": "boluz"
+        },
+        {
+          "lemma": "لباس زیر",
+          "gloss": "Unterwäsche",
+          "pronunciation": "lebās-e zir"
+        },
+        {
+          "lemma": "کفش",
+          "gloss": "Schuh(e)",
+          "pronunciation": "kafš"
+        },
+        {
+          "lemma": "چکمه",
+          "gloss": "Stiefel",
+          "pronunciation": "čakme"
+        },
+        {
+          "lemma": "جوراب",
+          "gloss": "Socke(n), Strumpf",
+          "pronunciation": "jurāb"
+        },
+        {
+          "lemma": "کلاه",
+          "gloss": "Hut, Mütze",
+          "pronunciation": "kolāh"
+        },
+        {
+          "lemma": "دستکش",
+          "gloss": "Handschuh(e)",
+          "pronunciation": "dastkeš"
+        },
+        {
+          "lemma": "شال‌گردن",
+          "gloss": "Schal",
+          "pronunciation": "šālgardan"
+        },
+        {
+          "lemma": "کراوات",
+          "gloss": "Krawatte",
+          "pronunciation": "kerāvāt"
+        },
+        {
+          "lemma": "کمربند",
+          "gloss": "Gürtel",
+          "pronunciation": "kamarband"
+        },
+        {
+          "lemma": "عینک",
+          "gloss": "Brille",
+          "pronunciation": "eynak"
+        },
+        {
+          "lemma": "روسری",
+          "gloss": "Kopftuch",
+          "pronunciation": "rusari"
+        },
+        {
+          "lemma": "مانتو",
+          "gloss": "Manto (Überkleid), Mantel",
+          "pronunciation": "mānto"
+        },
+        {
+          "lemma": "چادر",
+          "gloss": "Tschador",
+          "pronunciation": "čādor"
+        },
+        {
+          "lemma": "پوشیدن",
+          "gloss": "anziehen, tragen",
+          "pronunciation": "pušidan"
+        }
+      ]
+    },
+    {
+      "id": "theme-fa-jobs",
+      "title": "Berufe",
+      "mediaType": "topic",
+      "description": "Berufe – sagen, was du und andere machen.",
+      "level": "A2",
+      "items": [
+        {
+          "lemma": "شغل",
+          "gloss": "Beruf, Job",
+          "pronunciation": "šoql"
+        },
+        {
+          "lemma": "کار",
+          "gloss": "Arbeit",
+          "pronunciation": "kār"
+        },
+        {
+          "lemma": "معلم",
+          "gloss": "Lehrer(in)",
+          "pronunciation": "mo'allem"
+        },
+        {
+          "lemma": "پزشک",
+          "gloss": "Arzt, Ärztin",
+          "pronunciation": "pezešk"
+        },
+        {
+          "lemma": "دکتر",
+          "gloss": "Arzt, Ärztin, Doktor",
+          "pronunciation": "doktor"
+        },
+        {
+          "lemma": "دندان‌پزشک",
+          "gloss": "Zahnarzt, Zahnärztin",
+          "pronunciation": "dandānpezešk"
+        },
+        {
+          "lemma": "پرستار",
+          "gloss": "Krankenpfleger(in)",
+          "pronunciation": "parastār"
+        },
+        {
+          "lemma": "پلیس",
+          "gloss": "Polizist(in), Polizei",
+          "pronunciation": "polis"
+        },
+        {
+          "lemma": "آتش‌نشان",
+          "gloss": "Feuerwehrmann, Feuerwehrfrau",
+          "pronunciation": "ātašnešān"
+        },
+        {
+          "lemma": "مهندس",
+          "gloss": "Ingenieur(in)",
+          "pronunciation": "mohandes"
+        },
+        {
+          "lemma": "وکیل",
+          "gloss": "Rechtsanwalt, Rechtsanwältin",
+          "pronunciation": "vakil"
+        },
+        {
+          "lemma": "کارمند",
+          "gloss": "Angestellte(r)",
+          "pronunciation": "kārmand"
+        },
+        {
+          "lemma": "کارگر",
+          "gloss": "Arbeiter(in)",
+          "pronunciation": "kārgar"
+        },
+        {
+          "lemma": "فروشنده",
+          "gloss": "Verkäufer(in)",
+          "pronunciation": "forušande"
+        },
+        {
+          "lemma": "آشپز",
+          "gloss": "Koch, Köchin",
+          "pronunciation": "āšpaz"
+        },
+        {
+          "lemma": "راننده",
+          "gloss": "Fahrer(in)",
+          "pronunciation": "rānande"
+        },
+        {
+          "lemma": "کشاورز",
+          "gloss": "Landwirt(in)",
+          "pronunciation": "kešāvarz"
+        },
+        {
+          "lemma": "نانوا",
+          "gloss": "Bäcker(in)",
+          "pronunciation": "nānvā"
+        },
+        {
+          "lemma": "نجار",
+          "gloss": "Tischler(in), Schreiner(in)",
+          "pronunciation": "najjār"
+        },
+        {
+          "lemma": "خیاط",
+          "gloss": "Schneider(in)",
+          "pronunciation": "xayyāt"
+        },
+        {
+          "lemma": "آرایشگر",
+          "gloss": "Friseur(in)",
+          "pronunciation": "ārāyešgar"
+        },
+        {
+          "lemma": "خواننده",
+          "gloss": "Sänger(in)",
+          "pronunciation": "xānande"
+        },
+        {
+          "lemma": "بازیگر",
+          "gloss": "Schauspieler(in)",
+          "pronunciation": "bāzigar"
+        },
+        {
+          "lemma": "نویسنده",
+          "gloss": "Schriftsteller(in)",
+          "pronunciation": "nevisande"
+        },
+        {
+          "lemma": "خبرنگار",
+          "gloss": "Journalist(in)",
+          "pronunciation": "xabarnegār"
+        },
+        {
+          "lemma": "دانشجو",
+          "gloss": "Student(in)",
+          "pronunciation": "dānešju"
+        },
+        {
+          "lemma": "دانش‌آموز",
+          "gloss": "Schüler(in)",
+          "pronunciation": "dānešāmuz"
+        },
+        {
+          "lemma": "خانه‌دار",
+          "gloss": "Hausfrau, Hausmann",
+          "pronunciation": "xānedār"
+        }
+      ]
+    }
+  ]
+}

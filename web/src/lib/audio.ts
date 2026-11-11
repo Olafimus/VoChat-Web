@@ -82,19 +82,47 @@ export async function playPronunciation(opts: {
 if (typeof speechSynthesis !== "undefined") speechSynthesis.getVoices();
 
 const ipaCache = new Map<string, Promise<string | null>>();
+const IPA_BATCH_MAX = 100;
+/** Wartende Anfragen je Sprache; werden kurz gesammelt und gebündelt geschickt (Wortlisten). */
+const ipaPending = new Map<LangCode, Map<string, (ipa: string | null) => void>>();
+let ipaTimer: ReturnType<typeof setTimeout> | null = null;
+
+function flushIpa() {
+  ipaTimer = null;
+  const pending = [...ipaPending];
+  ipaPending.clear();
+  for (const [lang, waiting] of pending) {
+    const texts = [...waiting.keys()];
+    for (let i = 0; i < texts.length; i += IPA_BATCH_MAX) {
+      const chunk = texts.slice(i, i + IPA_BATCH_MAX);
+      fetch(apiUrl("/audio/ipa/batch"), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ lang, texts: chunk }) })
+        .then((r) => (r.ok ? (r.json() as Promise<{ ipa: Record<string, string | null> }>) : null))
+        .then((r) => {
+          if (!r) chunk.forEach((t) => ipaCache.delete(`${lang}:${t}`)); // z. B. 429: später erneut versuchen
+          chunk.forEach((t) => waiting.get(t)!(r?.ipa[t] ?? null));
+        })
+        .catch(() => {
+          chunk.forEach((t) => {
+            ipaCache.delete(`${lang}:${t}`);
+            waiting.get(t)!(null);
+          });
+        });
+    }
+  }
+}
 
 /** Erzeugte Lautschrift (eSpeak NG) für Wörter ohne Aussprache-Angabe; null offline/bei Fehler. */
 export function generatedIpa(lang: LangCode, text: string): Promise<string | null> {
-  const key = `${lang}:${text}`;
+  const t = text.slice(0, 100);
+  const key = `${lang}:${t}`;
   let hit = ipaCache.get(key);
   if (!hit) {
-    hit = fetch(apiUrl(`/audio/ipa?lang=${lang}&text=${encodeURIComponent(text.slice(0, 100))}`))
-      .then((r) => (r.ok ? (r.json() as Promise<{ ipa: string | null }>) : { ipa: null }))
-      .then((r) => r.ipa)
-      .catch(() => {
-        ipaCache.delete(key);
-        return null;
-      });
+    hit = new Promise((resolve) => {
+      let waiting = ipaPending.get(lang);
+      if (!waiting) ipaPending.set(lang, (waiting = new Map()));
+      waiting.set(t, resolve);
+      ipaTimer ??= setTimeout(flushIpa, 30);
+    });
     ipaCache.set(key, hit);
   }
   return hit;

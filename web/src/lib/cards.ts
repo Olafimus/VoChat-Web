@@ -1,4 +1,4 @@
-import { lemmaKey, newSchedule, wordRefKey, type Grade, type LangCode, type LexemeSummary, type Mode, type Cefr } from "@vochat/shared";
+import { answerVariants, lemmaKey, newSchedule, normalizeAnswer, wordRefKey, type Grade, type LangCode, type LexemeSummary, type Mode, type Cefr } from "@vochat/shared";
 import type { ReviewRow } from "../local/collections";
 import { readLearning, scheduleFor } from "./learning";
 import type { Collections, CardRow } from "../local/collections";
@@ -146,6 +146,25 @@ export function editCard(
     d.custom = [...new Set([...(d.custom ?? []), ...changed])];
     d.updatedAt = Date.now();
   });
+}
+
+/** Höchstzahl weiterer Übersetzungen je Karte (wie im Schema). */
+export const MAX_GLOSSES = 20;
+
+/**
+ * Getippte Antwort als weitere Übersetzung übernehmen. „glosses“ ist persönlich (kein „custom“-Feld).
+ * Liefert „exists“ (gleichwertiger Eintrag vorhanden oder leer), „full“ (Höchstzahl erreicht) oder „added“.
+ */
+export function addGloss(collections: Collections, card: CardRow, text: string): "added" | "exists" | "full" {
+  const value = text.trim().slice(0, 200);
+  const key = normalizeAnswer(value);
+  if (!key) return "exists";
+  const known = allGlosses(card).some((g) => normalizeAnswer(g) === key || answerVariants(g).some((v) => normalizeAnswer(v) === key));
+  if (known) return "exists";
+  const glosses = card.glosses ?? [];
+  if (glosses.length >= MAX_GLOSSES) return "full";
+  editCard(collections, card, { glosses: [...glosses, value] });
+  return "added";
 }
 
 /** Eigenen Wert verwerfen: Das Feld folgt wieder dem Wörterbuch (übernommen beim nächsten Abgleich). */

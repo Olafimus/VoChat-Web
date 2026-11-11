@@ -1,4 +1,4 @@
-import { isLangCode, type LangCode } from "@vochat/shared";
+import { isLangCode, lemmaKey, type LangCode, type ReviewLexeme, type ReviewSummary } from "@vochat/shared";
 import type { Db, Param } from "./db/index.js";
 import { logAudit } from "./audit.js";
 import { addSense, addTranslation } from "./importers/common.js";
@@ -163,6 +163,142 @@ export async function reviewStats(db: Db, lang: LangCode) {
     [lang, lang, lang],
   );
   return { approved: Number(row?.approved ?? 0), needsFix: Number(row?.needs_fix ?? 0), suspicious: Number(row?.suspicious ?? 0) };
+}
+
+/* ---------- Alle Vokabeln (durchsuchbar) ---------- */
+
+export interface ReviewListOpts {
+  lang: LangCode;
+  glossLang: LangCode;
+  q?: string;
+  status: "all" | ReviewStatus;
+  gloss: "any" | "missing" | "present";
+  level?: string;
+  sort: "rank" | "alpha";
+  limit: number;
+  offset: number;
+}
+
+const VISIBLE_GLOSS = "EXISTS (SELECT 1 FROM senses s WHERE s.lexeme_id = l.id AND s.hidden = 0 AND s.gloss_lang = ?)";
+
+function listWhere(opts: ReviewListOpts): { where: string[]; params: Param[] } {
+  const where = ["l.lang = ?", "l.hidden = 0"];
+  const params: Param[] = [opts.lang];
+  if (opts.status === "unreviewed") where.push("r.status IS NULL");
+  else if (opts.status !== "all") {
+    where.push("r.status = ?");
+    params.push(opts.status);
+  }
+  if (opts.gloss === "missing") {
+    where.push(`NOT ${VISIBLE_GLOSS}`);
+    params.push(opts.glossLang);
+  } else if (opts.gloss === "present") {
+    where.push(VISIBLE_GLOSS);
+    params.push(opts.glossLang);
+  }
+  if (opts.level) {
+    where.push("l.cefr = ?");
+    params.push(opts.level);
+  }
+  const q = opts.q?.trim();
+  if (q) {
+    // Wortschlüssel (Lemma und gebeugte Formen) als Präfix; Aussprache und Bedeutungen als Teilstring.
+    const key = lemmaKey(q);
+    const like = `%${q.toLowerCase().replace(/[!%_]/g, (m) => `!${m}`)}%`;
+    const parts = [
+      "LOWER(l.romanization) LIKE ? ESCAPE '!'",
+      "EXISTS (SELECT 1 FROM senses s WHERE s.lexeme_id = l.id AND s.hidden = 0 AND s.gloss_lang = ? AND LOWER(s.gloss) LIKE ? ESCAPE '!')",
+    ];
+    const qp: Param[] = [like, opts.glossLang, like];
+    if (key) {
+      parts.unshift("(l.lemma_key >= ? AND l.lemma_key < ?)", "EXISTS (SELECT 1 FROM lexeme_forms f WHERE f.lexeme_id = l.id AND f.form_key >= ? AND f.form_key < ?)");
+      qp.unshift(key, key + "￿", key, key + "￿");
+    }
+    where.push(`(${parts.join(" OR ")})`);
+    params.push(...qp);
+  }
+  return { where, params };
+}
+
+const LIST_FROM = `FROM lexemes l LEFT JOIN entry_reviews r ON r.lexeme_id = l.id`;
+
+export async function reviewLexemes(db: Db, opts: ReviewListOpts): Promise<{ total: number; items: ReviewLexeme[] }> {
+  const { where, params } = listWhere(opts);
+  const totalRow = await db.get<{ n: number }>(`SELECT COUNT(*) AS n ${LIST_FROM} WHERE ${where.join(" AND ")}`, params);
+  const total = Number(totalRow?.n ?? 0);
+  const order =
+    opts.sort === "alpha"
+      ? "ORDER BY l.lemma_key, l.lemma, l.id"
+      : "ORDER BY CASE WHEN l.frequency_rank IS NULL THEN 1 ELSE 0 END, l.frequency_rank, l.id";
+  const rows = await db.all<{
+    id: number;
+    lang: string;
+    lemma: string;
+    pos: string;
+    romanization: string | null;
+    cefr: string | null;
+    frequency_rank: number | null;
+    status: string | null;
+    note: string | null;
+    reviewed_at: number | null;
+  }>(
+    `SELECT l.id, l.lang, l.lemma, l.pos, l.romanization, l.cefr, l.frequency_rank, r.status, r.note, r.reviewed_at
+     ${LIST_FROM} WHERE ${where.join(" AND ")} ${order} LIMIT ? OFFSET ?`,
+    [...params, opts.limit, opts.offset],
+  );
+  if (rows.length === 0) return { total, items: [] };
+  const ids = rows.map((r) => Number(r.id));
+  const marks = ids.map(() => "?").join(",");
+  const [senses, translations] = await Promise.all([
+    db.all<{ id: number; lexeme_id: number; position: number; gloss_lang: string; gloss: string; source: string }>(
+      `SELECT id, lexeme_id, position, gloss_lang, gloss, source FROM senses
+       WHERE hidden = 0 AND gloss_lang IN (?, 'en') AND lexeme_id IN (${marks}) ORDER BY lexeme_id, position, id`,
+      [opts.glossLang, ...ids],
+    ),
+    db.all<{ id: number; lexeme_id: number; target_lang: string; target_lemma: string; source: string }>(
+      `SELECT id, lexeme_id, target_lang, target_lemma, source FROM translations
+       WHERE hidden = 0 AND target_lang = ? AND lexeme_id IN (${marks}) ORDER BY lexeme_id, id`,
+      [opts.glossLang, ...ids],
+    ),
+  ]);
+  const items = rows.map((r): ReviewLexeme => {
+    const id = Number(r.id);
+    const mine = senses.filter((s) => Number(s.lexeme_id) === id);
+    // Englisch nur als Rückfall zum Übersetzen, wenn es keine Bedeutung in der Prüfsprache gibt.
+    const inLang = mine.filter((s) => s.gloss_lang === opts.glossLang);
+    return {
+      id,
+      lang: r.lang as LangCode,
+      lemma: r.lemma,
+      pos: r.pos || null,
+      romanization: r.romanization,
+      cefr: r.cefr,
+      frequencyRank: r.frequency_rank === null ? null : Number(r.frequency_rank),
+      status: (r.status as ReviewStatus | null) ?? "unreviewed",
+      note: r.note,
+      reviewedAt: r.reviewed_at === null ? null : Number(r.reviewed_at),
+      senses: (inLang.length > 0 ? inLang : mine).map((s) => ({ id: Number(s.id), position: Number(s.position), glossLang: s.gloss_lang, gloss: s.gloss, source: s.source })),
+      translations: translations
+        .filter((t) => Number(t.lexeme_id) === id)
+        .map((t) => ({ id: Number(t.id), targetLang: t.target_lang, targetLemma: t.target_lemma, source: t.source })),
+    };
+  });
+  return { total, items };
+}
+
+export async function reviewSummary(db: Db, lang: LangCode, glossLang: LangCode): Promise<ReviewSummary> {
+  const row = await db.get<{ total: number; approved: number; needs_fix: number; missing: number }>(
+    `SELECT COUNT(*) AS total,
+            COALESCE(SUM(CASE WHEN r.status = 'approved' THEN 1 ELSE 0 END), 0) AS approved,
+            COALESCE(SUM(CASE WHEN r.status = 'needs_fix' THEN 1 ELSE 0 END), 0) AS needs_fix,
+            COALESCE(SUM(CASE WHEN ${VISIBLE_GLOSS} THEN 0 ELSE 1 END), 0) AS missing
+     ${LIST_FROM} WHERE l.lang = ? AND l.hidden = 0`,
+    [glossLang, lang],
+  );
+  const total = Number(row?.total ?? 0);
+  const approved = Number(row?.approved ?? 0);
+  const needsFix = Number(row?.needs_fix ?? 0);
+  return { total, approved, needsFix, unreviewed: total - approved - needsFix, missingGloss: Number(row?.missing ?? 0) };
 }
 
 /* ---------- Aktionen ---------- */

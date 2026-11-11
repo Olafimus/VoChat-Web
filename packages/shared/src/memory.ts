@@ -107,7 +107,12 @@ export function nextState(prev: MemoryState, grade: Grade, elapsedDays: number):
 export interface ReviewInput {
   at: number;
   grade: Grade;
+  /** Erkennen zählt weniger als Abrufen (siehe `direction.ts`); fehlt = wie Abrufen. */
+  direction?: "recognize" | "produce" | null;
 }
+
+/** Richtige Erkennen-Antworten: nur ein Teil des Zuwachses (Erkennen ist leichter als Abrufen). */
+const RECOGNITION_GAIN = 0.6;
 
 /** Ein Schritt der Lernhistorie – genau das, was die Statistik dem Nutzer zeigt. */
 export interface ReplayStep {
@@ -158,8 +163,11 @@ export function replay(reviews: ReviewInput[]): Replay {
     } else {
       const elapsed = (rv.at - last) / DAY_MS;
       const recall = retrievability(elapsed, state.stability);
-      const before = state.stability;
+      const before: number = state.stability;
       state = nextState(state, rv.grade, elapsed);
+      if (rv.direction === "recognize" && rv.grade !== "again" && state.stability > before) {
+        state = { ...state, stability: before + (state.stability - before) * RECOGNITION_GAIN };
+      }
       const gain = state.stability / before;
       if (rv.grade === "again") lapses++;
       steps.push({

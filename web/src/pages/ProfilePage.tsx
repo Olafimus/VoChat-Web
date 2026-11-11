@@ -1,5 +1,6 @@
+import { Link } from "react-router-dom";
 import { useEffect, useState, type FormEvent } from "react";
-import { CEFR_LEVELS, LANGUAGES, LANG_CODES, type Cefr, type LangCode } from "@vochat/shared";
+import { LANGUAGES, LANG_CODES, levelOptions, type Cefr, type LangCode } from "@vochat/shared";
 import { api, ApiError, community, media } from "../api/client";
 import { Avatar } from "../components/Avatar";
 import { useSession, useSyncStatus } from "../session";
@@ -122,8 +123,8 @@ export function ProfilePage() {
                     aria-label={`Ziel-Niveau ${LANGUAGES[l].name}`}
                   >
                     <option value="">kein Ziel</option>
-                    {CEFR_LEVELS.map((c) => (
-                      <option key={c} value={c}>Ziel {c}</option>
+                    {levelOptions(l).map((o) => (
+                      <option key={o.value} value={o.value}>Ziel {o.label}</option>
                     ))}
                   </select>
                 )}
@@ -216,6 +217,10 @@ export function ProfilePage() {
             />
           </>
         )}
+      </section>
+
+      <section className="card small">
+        <Link to="/about">Quellen & Lizenzen</Link> – woher Wörter, Niveau-Listen, Schrift und Aussprache kommen.
       </section>
     </div>
   );

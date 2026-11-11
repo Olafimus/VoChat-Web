@@ -4,6 +4,7 @@ import { addGloss, addLexeme, testDb } from "./helpers.js";
 import { parseCsv } from "../src/importers/common.js";
 import { importFreedict } from "../src/importers/freedict.js";
 import { importFrequency } from "../src/importers/frequency.js";
+import { importJmdict, jmdictHeadword, jmdictPos } from "../src/importers/jmdict.js";
 import { importKaikki } from "../src/importers/kaikki.js";
 import { commonsMp3, parseCommonsFile } from "../src/importers/commons.js";
 import { importWordhoard } from "../src/importers/wordhoard.js";
@@ -15,6 +16,50 @@ describe("parseCsv", () => {
       ["a", "b"],
       ["x, y", 'say "hi"'],
     ]);
+  });
+});
+
+describe("jmdict", () => {
+  const word = (over: object = {}) => ({
+    id: "1",
+    kanji: [{ common: true, text: "食べる", tags: [] }],
+    kana: [{ common: true, text: "たべる", tags: [], appliesToKanji: ["*"] }],
+    sense: [{ partOfSpeech: ["v1", "vt"], misc: [], gloss: [{ lang: "eng", text: "to eat" }] }],
+    ...over,
+  });
+  const file = (dictDate: string) => JSON.stringify({ version: "3", dictDate, tags: {}, words: [word()] });
+
+  it("maps part of speech and picks lemma and reading", () => {
+    expect(jmdictPos(["v5r", "vt"])).toBe("verb");
+    expect(jmdictPos(["adj-i"])).toBe("adjective");
+    expect(jmdictHeadword(word() as never)).toEqual({ lemma: "食べる", alt: "たべる", reading: "たべる", variants: ["たべる"] });
+    const uk = word({ sense: [{ partOfSpeech: ["n"], misc: ["uk"], gloss: [] }] });
+    expect(jmdictHeadword(uk as never)?.lemma).toBe("たべる");
+  });
+
+  it("puts a second file with fewer senses on the same lexeme, even if only the first file marks it usually-kana", async () => {
+    const db = await testDb();
+    const sense = (misc: string[], pos: string, text: string, lang: string) => ({ partOfSpeech: [pos], misc, gloss: [{ lang, text }] });
+    const eng = word({ sense: [sense(["uk"], "n", "dog", "eng"), sense([], "n-suf", "x", "eng")] });
+    const ger = word({ sense: [sense([], "n-suf", "x", "ger"), sense([], "n", "Hund", "ger")] });
+    const pack = (w: object) => JSON.stringify({ version: "3", dictDate: "2026-10-26", tags: {}, words: [w] });
+    await importJmdict(db, { json: pack(eng), kind: "glosses" });
+    await importJmdict(db, { json: pack(ger), kind: "glosses" });
+    const n = (await db.get("SELECT COUNT(*) AS n FROM lexemes WHERE lang = 'ja'")) as { n: number };
+    expect(n.n).toBe(1);
+  });
+
+  it("imports glosses, skips the same or an older version, replaces with a newer one", async () => {
+    const db = await testDb();
+    expect((await importJmdict(db, { json: file("2026-10-26"), kind: "glosses" })).rows).toBe(1);
+    expect((await importJmdict(db, { json: file("2026-10-26"), kind: "glosses" })).skipped).toBe(true);
+    expect((await importJmdict(db, { json: file("2016-02-26"), kind: "glosses" })).skipped).toBe(true);
+    expect((await importJmdict(db, { json: file("2027-01-01"), kind: "glosses" })).skipped).toBe(false);
+    const row = (await db.get("SELECT l.romanization, COUNT(s.id) AS n FROM lexemes l JOIN senses s ON s.lexeme_id = l.id WHERE l.lemma = '食べる'")) as {
+      romanization: string;
+      n: number;
+    };
+    expect(row).toMatchObject({ romanization: "たべる", n: 1 });
   });
 });
 

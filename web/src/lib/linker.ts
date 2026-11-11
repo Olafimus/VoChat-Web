@@ -96,6 +96,8 @@ export async function linkWithDictionary(
       const proposal: NonNullable<CardRow["pendingUpdate"]>["fields"] = {};
       const consider = (field: "gloss" | "pronunciation" | "cefr", current: string | null, next: string | null) => {
         if (custom.has(field) || !next || next === current) return;
+        // „(en) …“ ist nur der Rückfall, wenn es keine Bedeutung in der Muttersprache gibt – er verdrängt keine vorhandene.
+        if (field === "gloss" && current && next.startsWith("(en) ")) return;
         if (!current) (patch as Record<string, unknown>)[field] = next;
         else proposal[field] = { from: current, to: next };
       };

@@ -105,14 +105,14 @@ export type ReviewRow = Row & {
   outcome: "right" | "wrong";
   grade?: "again" | "hard" | "good" | "easy" | null;
   responseMs?: number | null;
-  mode: "flip" | "reverse" | "type" | "manual";
+  mode: "flip" | "reverse" | "type" | "type_meaning" | "manual";
   typed: string | null;
   at: number;
 };
 
 export type MediaCollectionRow = Row & {
   kind: "path" | "media";
-  mediaType: "book" | "song" | "film" | "series" | "other" | null;
+  mediaType: "topic" | "book" | "song" | "film" | "series" | "other" | null;
   title: string;
   description: string;
   lang: string;
