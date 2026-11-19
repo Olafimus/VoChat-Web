@@ -87,9 +87,10 @@ describe("judgeAnswer", () => {
     expect(judgeAnswer(["Haus"], " haus. ").verdict).toBe("correct");
   });
 
-  it("tolerates one typo in a 10-letter word", () => {
-    // "Schmetterling" (13) -> 1 Fehler erlaubt
+  it("tolerates typos in longer words", () => {
+    // "Schmetterling" (13) -> 2 Fehler erlaubt
     expect(judgeAnswer(["Schmetterling"], "Schmetterlng").verdict).toBe("typo");
+    expect(judgeAnswer(["Schmetterling"], "Schmeterlng").verdict).toBe("typo");
     // Vertauschte Buchstaben zählen als ein Fehler (Damerau).
     expect(judgeAnswer(["Gehirnwindung"], "Gehirnwindnug").verdict).toBe("typo");
     expect(judgeAnswer(["Gehirnwindung"], "Gehirnwndg").verdict).toBe("wrong");
@@ -100,9 +101,11 @@ describe("judgeAnswer", () => {
     expect(judgeAnswer(["Haus"], "Hau").verdict).toBe("wrong");
   });
 
-  it("allows one error at exactly ten letters and not at nine", () => {
-    expect(judgeAnswer(["abcdefghij"], "abcdefghix").verdict).toBe("typo");
-    expect(judgeAnswer(["abcdefghi"], "abcdefghx").verdict).toBe("wrong");
+  it("allows one error from five letters and two from twelve", () => {
+    expect(judgeAnswer(["sieben"], "seiben").verdict).toBe("typo");
+    expect(judgeAnswer(["abcde"], "abcdx").verdict).toBe("typo");
+    expect(judgeAnswer(["abcdefghijk"], "abcdefghixx").verdict).toBe("wrong");
+    expect(judgeAnswer(["abcdefghijkl"], "abcdefghijxx").verdict).toBe("typo");
   });
 
   it("matches any of several accepted meanings", () => {

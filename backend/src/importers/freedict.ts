@@ -1,5 +1,5 @@
 import type { Db } from "../db/index.js";
-import { addSense, addTranslation, clearSource, recordRun, upsertLexeme } from "./common.js";
+import { addSense, clearSource, recordRun, upsertLexeme } from "./common.js";
 
 const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'" };
 
@@ -29,9 +29,7 @@ export async function importFreedict(db: Db, opts: { from: string; to: string; f
       const pos = decode(/<pos\b[^>]*>([\s\S]*?)<\/pos>/.exec(body)?.[1] ?? "");
       const id = await upsertLexeme(t, opts.from, lemma, pos);
       for (const [, quote] of body.matchAll(/<cit\b[^>]*type="trans"[^>]*>[\s\S]*?<quote\b[^>]*>([\s\S]*?)<\/quote>/g)) {
-        const gloss = decode(quote);
-        await addSense(t, id, opts.to, gloss, source);
-        await addTranslation(t, id, opts.to, gloss, source);
+        await addSense(t, id, opts.to, decode(quote), source);
       }
       rows++;
     }

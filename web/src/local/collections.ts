@@ -60,6 +60,8 @@ export type CardRow = Row & {
   lemma: string;
   lexemeId: number | null;
   gloss: string | null;
+  /** Sprache von `gloss`/`glosses`; fehlt oder null bei älteren Karten (gilt als Muttersprache des Besitzers). */
+  glossLang?: string | null;
   pronunciation: string | null;
   /** Vom Nutzer geänderte Felder; diese überschreibt der Abgleich mit dem Wörterbuch nicht. */
   custom: ("lemma" | "gloss" | "pronunciation" | "cefr")[];
@@ -85,7 +87,12 @@ export type CardRow = Row & {
   resetAt?: number | null;
   rank?: number | null;
   origin?: string | null;
-  pendingUpdate?: { fields: Partial<Record<"gloss" | "pronunciation" | "cefr", { from: string | null; to: string | null }>>; at: number } | null;
+  pendingUpdate?: {
+    fields: Partial<Record<"gloss" | "pronunciation" | "cefr", { from: string | null; to: string | null }>>;
+    at: number;
+    /** Sprache der vorgeschlagenen Bedeutung (wird bei Zustimmung zu `glossLang`); fehlt bei älteren Vorschlägen. */
+    glossLang?: string | null;
+  } | null;
   ignoredUpdate?: string | null;
 };
 
@@ -119,7 +126,9 @@ export type MediaCollectionRow = Row & {
   level: string | null;
   visibility: "private" | "public";
   ownerName: string;
-  items: { lemma: string; lang: string; lexemeId: number | null; gloss: string | null; pronunciation?: string | null; cefr: string | null }[];
+  /** Sprache der Bedeutungen in `items`; fehlt oder null bei älteren Sammlungen (unbekannt). */
+  glossLang?: string | null;
+  items: { lemma: string; lang: string; lexemeId: number | null; gloss: string | null; glossLang?: string | null; pronunciation?: string | null; cefr: string | null }[];
   createdAt: number;
 };
 

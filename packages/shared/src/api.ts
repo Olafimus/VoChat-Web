@@ -9,7 +9,11 @@ export interface UserProfile {
   bio: string;
   avatarUrl: string | null;
   nativeLang: LangCode;
-  learnLangs: { lang: LangCode; targetCefr: (typeof CEFR_LEVELS)[number] | null }[];
+  /**
+   * Lernsprachen. `targetCefr` ist das Ziel, `level` der selbst eingeschätzte aktuelle Stand
+   * (beim Onboarding gefragt; fehlt/null = unbekannt bzw. Anfänger ohne Vorkenntnisse).
+   */
+  learnLangs: { lang: LangCode; targetCefr: (typeof CEFR_LEVELS)[number] | null; level?: (typeof CEFR_LEVELS)[number] | null }[];
   /** Öffentliches Profil: auffindbar und ohne Zustimmung folgbar. */
   profilePublic: boolean;
   /** Lernfortschritt für Freunde sichtbar. */
@@ -55,8 +59,10 @@ export interface LexemeSummary {
   gender: string | null;
   cefr: string | null;
   frequencyRank: number | null;
-  /** Erste Übersetzung/Gloss in der Sprache des Nutzers, falls vorhanden. */
+  /** Erste Bedeutung in der Sprache des Nutzers; sonst die erste englische (siehe `glossLang`); sonst null. */
   gloss: string | null;
+  /** Sprache von `gloss` (null, wenn es keine Bedeutung gibt). */
+  glossLang: string | null;
   /** Aussprache in lateinischer Umschrift (bei Persisch z. B. "āb"); null, wenn unbekannt. */
   romanization: string | null;
 }
@@ -75,17 +81,10 @@ export interface Example {
   source: string;
 }
 
-export interface Translation {
-  targetLang: LangCode;
-  targetLemma: string;
-  source: string;
-}
-
 export interface LexemeDetail extends LexemeSummary {
   romanization: string | null;
   senses: Sense[];
   examples: Example[];
-  translations: Translation[];
   categories: { name: string; kind: string }[];
   /** Lautschrift aus dem Wörterbuch (z. B. Wiktionary). */
   ipa?: string | null;
@@ -95,6 +94,15 @@ export interface LexemeDetail extends LexemeSummary {
   forms?: { form: string; tags: string[] }[];
   /** Wortbeziehungen; `lexemeId` ist gesetzt, wenn das Ziel selbst im Wörterbuch steht. */
   relations?: { kind: string; lemma: string; lexemeId: number | null }[];
+  /**
+   * Dieser Eintrag ist nur eine Wortform eines anderen (z. B. کنم → کردن). `label` beschreibt die Form
+   * („1. Person Singular Präsens Konjunktiv“), null wenn unbekannt; `gloss` ist die Bedeutung des Grundworts.
+   */
+  formOf?: { lexemeId: number; lemma: string; romanization: string | null; gloss: string | null; label: string | null } | null;
+  /** Mit `formOf`: Eintrag mit eigener Bedeutung, nur zusätzlich Form des Grundworts („Auch: Plural von …“). */
+  formOwn?: boolean;
+  /** Eigene Wörterbucheinträge, die Formen dieses Worts sind (Gegenrichtung zu `formOf`), häufigste zuerst. */
+  formLexemes?: { lexemeId: number; form: string; romanization: string | null; label: string | null }[];
 }
 
 export interface AudioRecording {
@@ -117,6 +125,8 @@ export interface CatalogItem {
   lang: LangCode;
   lexemeId: number | null;
   gloss: string | null;
+  /** Sprache von `gloss`, wenn bekannt. */
+  glossLang?: string | null;
   pronunciation?: string | null;
   cefr: string | null;
   /** Häufigkeitsrang (nur bei eingebauten Lernpfaden). */
@@ -132,11 +142,13 @@ export interface CatalogCollection {
   lang: LangCode;
   level: (typeof CEFR_LEVELS)[number] | null;
   ownerName: string;
+  /** Sprache der kuratierten Bedeutungen der Sammlung; null/fehlt = unbekannt. */
+  glossLang?: string | null;
   itemCount: number;
   rating: { average: number | null; count: number };
   items?: CatalogItem[];
   /** Einstiegspfade: Beispielsätze, die sich mit den Wörtern dieses Schritts bilden lassen. */
-  sentences?: { text: string; de: string }[];
+  sentences?: { text: string; translation: string; translationLang: string }[];
   /** Position in einer Reihe aufeinander aufbauender Schritte (1 = Anfang). */
   step?: number;
 }
@@ -221,7 +233,7 @@ export interface ImportRun {
   importedAt: number;
 }
 
-/** Eintrag der Expertenübersicht „Alle Vokabeln“ (GET /review/lexemes). */
+/** Eintrag der Expertenübersicht „Alle Vokabeln“ (GET /review/lexemes); `status` gilt für das Sprachpaar Lexem-Sprache -> Prüfsprache. */
 export interface ReviewLexeme {
   id: number;
   lang: LangCode;
@@ -235,8 +247,6 @@ export interface ReviewLexeme {
   reviewedAt: number | null;
   /** Sichtbare Bedeutungen in der Prüfsprache; nur wenn es keine gibt, die englischen (zum Übersetzen). */
   senses: { id: number; position: number; glossLang: string; gloss: string; source: string }[];
-  /** Sichtbare Übersetzungen in die Prüfsprache. */
-  translations: { id: number; targetLang: string; targetLemma: string; source: string }[];
 }
 
 export interface ReviewLexemeList {

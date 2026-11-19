@@ -5,6 +5,11 @@ export function LangBadge({ lang }: { lang: LangCode }) {
   return <span className="badge">{LANGUAGES[lang].name}</span>;
 }
 
+/** Kleines Sprachkürzel vor einer Bedeutung, die nicht in der Muttersprache vorliegt (z. B. englischer Rückfall). */
+export function GlossLangTag({ lang }: { lang: string }) {
+  return <span className="badge subtle gloss-lang" title={LANGUAGES[lang as LangCode]?.name ?? lang}>{lang.toUpperCase()}</span>;
+}
+
 /** Niveau-Badge; mit `lang` in der Skala der Sprache (Japanisch: JLPT N5–N1). */
 export function CefrBadge({ level, lang }: { level: string | null | undefined; lang?: string | null }) {
   if (!level) return null;

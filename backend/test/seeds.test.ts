@@ -1,7 +1,9 @@
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { gzipSync } from "node:zlib";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { untarFile } from "../src/seeds/dictionary.js";
 import { createApp } from "../src/app.js";
 import { grantRole } from "../src/community.js";
 import type { Db } from "../src/db/index.js";
@@ -77,8 +79,8 @@ describe("admin seeds", () => {
     const lexeme = await addLexeme(db, { lang: "de", lemma: "Haus" });
     await db.run("INSERT INTO import_runs (source, lang, file, rows, imported_at) VALUES ('wordhoard', 'de', 'x.csv', 5, 1)");
     const overview = await (await req("/admin/seeds", { token: a.token })).json();
-    expect(overview.tasks.map((t: { id: string }) => t.id)).toEqual(["starter", "jmdict", "public-collections"]);
-    expect(overview.tasks[2].needs).toEqual(["starter", "jmdict"]);
+    // Nur der Gesamt-Job ist sichtbar; die Bausteine laufen in fester Reihenfolge darin.
+    expect(overview.tasks.map((t: { id: string }) => t.id)).toEqual(["initial", "snapshot", "link-forms"]);
     expect(overview.runs).toEqual([{ source: "wordhoard", lang: "de", file: "x.csv", rows: 5, importedAt: 1 }]);
     expect(overview.languages).toEqual([expect.objectContaining({ lang: "de", lexemes: 1 })]);
     expect(overview.jobs).toEqual([]);
@@ -93,13 +95,77 @@ describe("admin seeds", () => {
 
   it("refuses unavailable tasks and names the missing files", async () => {
     const a = await admin();
-    configureSeeds({ cacheDir: join(tmp, "leer") });
-    const res = await req("/admin/seeds/jmdict/run", { token: a.token, body: {} });
+    configureSeeds({ seedDir: join(tmp, "leer") });
+    const res = await req("/admin/seeds/public-collections/run", { token: a.token, body: {} });
     expect(res.status).toBe(400);
     const body = await res.json();
-    expect(body.missing).toHaveLength(3);
-    expect(body.missing[0]).toContain("jmdict-eng-");
+    expect(body.missing).toHaveLength(1);
   });
+
+  it("downloads missing JMdict files from the latest jmdict-simplified release", async () => {
+    const a = await admin();
+    const cache = join(tmp, "cache");
+    configureSeeds({ cacheDir: cache });
+    const words = (lang: string) => [{ id: "1", kanji: [{ text: "猫", common: true, tags: [] }], kana: [{ text: "ねこ", common: true, tags: [], appliesToKanji: ["*"] }], sense: [{ partOfSpeech: ["n"], gloss: [{ lang, text: lang === "eng" ? "cat" : "Katze" }], examples: [] }] }];
+    const dict = (lang: string) => JSON.stringify({ version: "3.6.2", languages: [lang], dictDate: "2026-11-09", words: words(lang) });
+    const tag = "3.6.2+20261109214828";
+    const files: Record<string, string> = {
+      [`jmdict-eng-${tag}.json.tgz`]: dict("eng"),
+      [`jmdict-ger-${tag}.json.tgz`]: dict("ger"),
+      [`jmdict-examples-eng-${tag}.json.tgz`]: dict("eng"),
+    };
+    const fetched: string[] = [];
+    vi.stubGlobal("fetch", async (url: string) => {
+      fetched.push(url);
+      if (url.includes("api.github.com")) {
+        const assets = [`jmdict-eng-common-${tag}.json.tgz`, ...Object.keys(files)].map((name) => ({ name, browser_download_url: `https://dl/${name}` }));
+        return new Response(JSON.stringify({ tag_name: tag, assets }));
+      }
+      const name = url.replace("https://dl/", "");
+      return new Response(gzipSync(tarOf(name.replace(/\+\d+\.json\.tgz$/, ".json"), files[name])));
+    });
+    try {
+      const res = await req("/admin/seeds/jmdict/run", { token: a.token, body: {} });
+      expect(res.status).toBe(202);
+      const job = await waitFor(a.token, ((await res.json()) as Job).id);
+      expect(job.error).toBeNull();
+      expect(job.status).toBe("done");
+    } finally {
+      vi.unstubAllGlobals();
+    }
+    // Release nur einmal abgefragt, die "common"-Variante nicht genommen
+    expect(fetched.filter((u) => u.includes("api.github.com"))).toHaveLength(1);
+    expect(fetched.some((u) => u.includes("common"))).toBe(false);
+    expect(readdirSync(cache).sort()).toEqual(["jmdict-eng-3.6.2.json", "jmdict-examples-eng-3.6.2.json", "jmdict-ger-3.6.2.json"]);
+    expect(await db.get("SELECT 1 AS ok FROM lexemes WHERE lang = 'ja' AND lemma = '猫'")).toBeTruthy();
+  });
+});
+
+/** Minimales ustar-Archiv mit einer Datei (für die Download-Tests). */
+function tarOf(name: string, content: string): Buffer {
+  const data = Buffer.from(content);
+  const h = Buffer.alloc(512);
+  h.write(name, 0);
+  h.write("0000644\0", 100);
+  h.write(`${data.length.toString(8).padStart(11, "0")}\0`, 124);
+  h.write("0", 156);
+  h.write("ustar\0", 257);
+  return Buffer.concat([h, data, Buffer.alloc((512 - (data.length % 512)) % 512), Buffer.alloc(1024)]);
+}
+
+describe("untarFile", () => {
+  it("finds the file by extension, also with GNU long names", () => {
+    expect(untarFile(tarOf("x.json", "{}"), ".json")).toEqual({ name: "x.json", data: Buffer.from("{}") });
+    const long = `${"a".repeat(120)}.json`;
+    const longHeader = tarOf("././@LongLink", long);
+    longHeader[156] = 0x4c;
+    const archive = Buffer.concat([longHeader.subarray(0, 1024), tarOf("kurz", "[1]")]);
+    expect(untarFile(archive, ".json")).toEqual({ name: long, data: Buffer.from("[1]") });
+    expect(untarFile(tarOf("x.txt", "a"), ".json")).toBeNull();
+  });
+});
+
+describe("admin seeds (continued)", () => {
 
   it("runs public-collections: curated gloss first, short dictionary terms appended", async () => {
     const a = await admin();

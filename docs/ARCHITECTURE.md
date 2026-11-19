@@ -212,11 +212,15 @@ ohne Medien-Speicher ist das Einsprechen ausgeblendet. Lizenz der Beiträge: CC 
 
 Wörterbuch (global, read-only für Nutzer):
 
-- `lexemes(lang, lemma, pos, gender, cefr, romanization, frequency_rank, frequency_count)`
-- `senses(lexeme_id, position, gloss_lang, gloss, source)` – Bedeutungen je Sprache der Erklärung
+- `lexemes(lang, lemma, pos, gender, cefr, romanization, frequency_rank, frequency_count, common)`
+  `common` = laut Quelle gebräuchlich (JMdict); ordnet Suche und Listen dort, wo ein Häufigkeitsrang fehlt.
+- `senses(lexeme_id, position, gloss_lang, gloss, source, hidden)` – **die** Bedeutungstabelle: Bedeutungen je Sprachpaar
+  (Sprache des Lexems → `gloss_lang`). Übersetzungen in andere Sprachen sind einfach Bedeutungen in dieser Sprache; eine
+  eigene Übersetzungstabelle gibt es nicht mehr (Migration 0009). Dieselbe Bedeutung (Text ohne Beachtung der Groß-/
+  Kleinschreibung) wird je Lexem und Sprache nur einmal angelegt.
 - `examples(lexeme_id, text, translation, translation_lang, source)` – Beispielsätze
-- `translations(lexeme_id, target_lang, target_lemma, source)` – Übersetzungen in Zielsprachen
 - `categories(name, kind)` + `lexeme_categories` – Themen, Niveaus, Kategorien
+- `entry_reviews(lexeme_id, gloss_lang, status, …)` – Prüfstatus je Sprachpaar; `suspicions.gloss_lang` (NULL = jede Sprache)
 - `import_runs` – Protokoll der Importe
 
 Nutzer (synchronisiert bzw. serverseitig):
@@ -231,6 +235,8 @@ SRS-Werte (Ease, Intervall, Fälligkeit). Die SRS-Logik (`packages/shared/src/sr
 
 - Jeder Nutzer hat eine **Muttersprache** (`nativeLang`) und beliebig viele **Lernsprachen** mit Ziel-Niveau.
 - Die Wörterbuch-Antworten liefern Bedeutungen bevorzugt in der Muttersprache (`senses.gloss_lang`), sonst auf Englisch.
+  Die Sprache der Kurzbedeutung steht ausdrücklich in `glossLang` (kein Textpräfix); die Oberfläche zeigt bei Abweichung
+  von der Muttersprache ein Sprachkürzel davor.
 - Neue Sprachen: Eintrag in `packages/shared/src/languages.ts`, dann Importdaten laden. Die DB-Struktur braucht keine Änderung.
 
 ## Foto → Text → Vokabeln (OCR)
@@ -284,10 +290,12 @@ Knopf an/aus, Stimme (automatisch / nur Gerät / nur erzeugt), Autoplay beim Ler
 ## Expertenprüfung, Verlauf und Punkte
 
 - Jedes Lexem gilt als **ungeprüft**, bis ein Experte der Sprache (oder Admin) es prüft – auch importierte Standarddaten.
+  Die Prüfung gilt je **Sprachpaar** (z. B. Persisch→Deutsch); Persisch→Englisch bleibt davon unberührt. Warteschlange,
+  Liste und Zusammenfassung werden für die gewählte „Übersetzungen in“-Sprache ausgewertet.
 - Seite „Experten“ (Community): Filter offen / verdächtig / mit Fehler / geprüft; Aussprache setzen, Bedeutungen korrigieren,
-  ergänzen, entfernen, Übersetzungen ergänzen/entfernen, als geprüft markieren oder Fehler melden.
-- **Verdachts-Weitergabe:** Wird eine Bedeutung korrigiert/entfernt, werden andere Einträge mit derselben Glosse markiert;
-  wird eine Übersetzung ergänzt/entfernt, alle Lexeme mit derselben Übersetzung. Sie stehen dann oben in der Warteschlange.
+  ergänzen, entfernen, als geprüft markieren oder Fehler melden (je Sprachpaar).
+- **Verdachts-Weitergabe:** Wird eine Bedeutung korrigiert/entfernt, werden andere Einträge mit derselben Bedeutung in
+  derselben Sprache markiert. Sie stehen dann im betroffenen Sprachpaar oben in der Warteschlange.
 - **Verlauf** (`audit_log`): jede Aktion mit Wer/Wann/Was (alt → neu), öffentlich je Wort abrufbar.
 - **Kommentare** als Baum mit Auf-/Abwertung an Beiträgen, Wörtern, Sammlungen und Challenges – so lässt sich auch eine
   Bewertung bewerten und diskutieren.
@@ -311,7 +319,8 @@ Das Wörterbuch wächst durch Beiträge der Community. Ein Beitrag erscheint ers
 | Experte (je Sprache) | verbindlich verifizieren oder ablehnen, Beiträge der Sprache widerrufen |
 | Admin | alles, Experten ernennen; vergeben vom Betreiber per Kommando (`npm run admin:grant`), nie automatisch |
 
-Beitragsarten: neues Wort, Bedeutung, Beispielsatz, Übersetzung, Widerruf (Ausblenden fehlerhafter Angaben).
+Beitragsarten: neues Wort, Bedeutung (mit Sprache), Beispielsatz, Aussprache, Widerruf (Ausblenden fehlerhafter Angaben).
+Früher gespeicherte Übersetzungs-Beiträge bleiben les- und entscheidbar: Verifizieren legt eine Bedeutung in der Zielsprache an.
 
 Abstimmung: Experten entscheiden sofort. Sonst entscheiden übereinstimmende Stimmen (Standard 3 Richtig bzw. 3 Falsch,
 per `COMMUNITY_VERIFY_THRESHOLD` / `COMMUNITY_REJECT_THRESHOLD`). Eigene Beiträge kann man nicht bewerten.

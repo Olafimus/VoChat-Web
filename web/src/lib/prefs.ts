@@ -1,3 +1,6 @@
+/** Gesetzt, sobald die Einführung (/welcome) abgeschlossen oder übersprungen wurde. */
+export const ONBOARDED_KEY = "vochat.onboarded";
+
 /** Kleine, geräteweite Einstellungen (z. B. aktive Lernsprache). Fehler werden ignoriert. */
 export const prefs = {
   get(key: string): string | null {

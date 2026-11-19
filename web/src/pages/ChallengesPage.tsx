@@ -130,7 +130,7 @@ function ChallengeView({ id, onBack }: { id: string; onBack: () => void }) {
   const lang = detail.lang as LangCode;
   const learnMissing = () =>
     cov.missing.forEach((i) =>
-      addCard(collections, { lang, lemma: i.lemma, lexemeId: i.lexemeId, gloss: i.gloss, pronunciation: i.pronunciation, cefr: i.cefr, origin: `challenge:${detail.id}` }),
+      addCard(collections, { lang, lemma: i.lemma, lexemeId: i.lexemeId, gloss: i.gloss, glossLang: i.glossLang ?? null, pronunciation: i.pronunciation, cefr: i.cefr, origin: `challenge:${detail.id}` }),
     );
 
   return (
@@ -177,7 +177,7 @@ function ChallengeView({ id, onBack }: { id: string; onBack: () => void }) {
         <ul className="list">
           {detail.items.map((i) => (
             <li key={`${i.lemma}-${i.lexemeId ?? ""}`} className="row card-line">
-              <WordView lexemeId={i.lexemeId} lemma={i.lemma} lang={lang} pronunciation={i.pronunciation} gloss={i.gloss} cefr={i.cefr} />
+              <WordView lexemeId={i.lexemeId} lemma={i.lemma} lang={lang} pronunciation={i.pronunciation} gloss={i.gloss} glossLang={i.glossLang} cefr={i.cefr} />
             </li>
           ))}
         </ul>
@@ -191,7 +191,7 @@ function ChallengeView({ id, onBack }: { id: string; onBack: () => void }) {
 }
 
 function CreateChallenge({ onDone }: { onDone: (id: string | null) => void }) {
-  const { token, collections } = useSession();
+  const { token, collections, user } = useSession();
   const own = ((useLiveQuery((q) => collections.collections).data ?? []) as MediaCollectionRow[]).filter((c) => !c.deleted && c.items.length > 0);
   const [friends, setFriends] = useState<PersonRef[] | null>(null);
   const [collectionId, setCollectionId] = useState<string>("");
@@ -215,7 +215,7 @@ function CreateChallenge({ onDone }: { onDone: (id: string | null) => void }) {
         lang: chosen.lang,
         days,
         invite,
-        items: chosen.items.map((i) => ({ lemma: i.lemma, lang: i.lang as LangCode, lexemeId: i.lexemeId, gloss: i.gloss, pronunciation: i.pronunciation ?? null, cefr: (i.cefr as never) ?? null })),
+        items: chosen.items.map((i) => ({ lemma: i.lemma, lang: i.lang as LangCode, lexemeId: i.lexemeId, gloss: i.gloss, glossLang: i.gloss ? (i.glossLang ?? chosen.glossLang ?? user.nativeLang) as LangCode : null, pronunciation: i.pronunciation ?? null, cefr: (i.cefr as never) ?? null })),
       });
       onDone(res.id);
     } catch (err) {

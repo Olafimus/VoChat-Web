@@ -9,6 +9,8 @@ export interface NewCard {
   lemma: string;
   lexemeId: number | null;
   gloss: string | null;
+  /** Sprache von `gloss`; null = unbekannt (gilt als Muttersprache). */
+  glossLang?: string | null;
   pronunciation?: string | null;
   cefr: Cefr | null;
   /** Felder, die als eigene Werte gelten (nicht vom Wörterbuch überschrieben). */
@@ -28,6 +30,7 @@ export function addCard(collections: Collections, input: NewCard): string {
     lemma: input.lemma,
     lexemeId: input.lexemeId,
     gloss: input.gloss,
+    glossLang: input.glossLang ?? null,
     pronunciation: input.pronunciation ?? null,
     custom: input.custom ?? [],
     note: "",
@@ -57,7 +60,15 @@ export function addCard(collections: Collections, input: NewCard): string {
   return row.id;
 }
 
-export function addCardFromLexeme(collections: Collections, lexeme: LexemeSummary, lang: LangCode, origin: string | null = null): void {
+/** Sprache der Bedeutung einer Karte: die gespeicherte, bei älteren Karten die Muttersprache. */
+export const cardGlossLang = (card: Pick<CardRow, "glossLang">, native: string): string => card.glossLang ?? native;
+
+/** Abweichende Bedeutungssprache zum Kennzeichnen (GlossLangTag); null, wenn sie der Muttersprache entspricht oder unbekannt ist. */
+export const foreignGlossLang = (card: Pick<CardRow, "glossLang">, native: string): string | null =>
+  card.glossLang && card.glossLang !== native ? card.glossLang : null;
+
+/** Karte aus einem Wörterbuch-Eintrag; die Bedeutung behält ihre Sprache (Rückfall: Muttersprache des Nutzers). */
+export function addCardFromLexeme(collections: Collections, lexeme: LexemeSummary, lang: LangCode, origin: string | null, native: LangCode): void {
   addCard(collections, {
     rank: lexeme.frequencyRank,
     origin,
@@ -65,6 +76,7 @@ export function addCardFromLexeme(collections: Collections, lexeme: LexemeSummar
     lemma: lexeme.lemma,
     lexemeId: lexeme.id,
     gloss: lexeme.gloss,
+    glossLang: lexeme.glossLang ?? native,
     pronunciation: lexeme.romanization,
     cefr: (lexeme.cefr as Cefr | null) ?? null,
   });
@@ -76,7 +88,7 @@ export function addCardFromLexeme(collections: Collections, lexeme: LexemeSummar
  */
 export function addOwnWord(
   collections: Collections,
-  input: { lang: LangCode; lemma: string; gloss?: string | null; pronunciation?: string | null; origin?: string | null },
+  input: { lang: LangCode; lemma: string; gloss?: string | null; pronunciation?: string | null; origin?: string | null; native: LangCode },
 ): string {
   const gloss = input.gloss?.trim() || null;
   const pronunciation = input.pronunciation?.trim() || null;
@@ -85,6 +97,7 @@ export function addOwnWord(
     lemma: input.lemma.trim(),
     lexemeId: null,
     gloss,
+    glossLang: input.native, // selbst getippte Bedeutung: in der Muttersprache
     pronunciation,
     cefr: null,
     origin: input.origin ?? "manual",
@@ -94,6 +107,15 @@ export function addOwnWord(
 
 /** Alle Übersetzungen einer Karte: Hauptbedeutung zuerst, dann die weiteren – ohne Dubletten (gleicher Wortschlüssel). */
 export const allGlosses = (card: Pick<CardRow, "gloss" | "glosses">): string[] => uniqueByKey([...(card.gloss ? [card.gloss] : []), ...(card.glosses ?? [])]);
+
+/**
+ * Bedeutungen fürs Abfragen: ohne Einträge, die nur die Übersetzung eines Beispielsatzes sind
+ * (Altdaten wie را → „er hat das Auto verkauft“). Im Vordergrund steht das Wort, Sätze gehören in die Beispiele.
+ */
+export function learnGlosses(card: Pick<CardRow, "gloss" | "glosses" | "examples">): string[] {
+  const sentences = new Set((card.examples ?? []).map((e) => e.translation?.trim().toLowerCase()).filter(Boolean));
+  return allGlosses(card).filter((g) => !(sentences.has(g.trim().toLowerCase()) && g.trim().split(/\s+/).length >= 3));
+}
 
 /** Einträge mit gleichem Wortschlüssel („Haus“, „haus “) nur einmal, erste Schreibung gewinnt. */
 export function uniqueByKey(values: readonly string[]): string[] {
@@ -138,11 +160,15 @@ export function editCard(
   collections: Collections,
   card: CardRow,
   patch: Partial<Pick<CardRow, EditableField | "note" | "glosses" | "examples">>,
+  native?: LangCode,
 ): void {
   const personal = ["note", "glosses", "examples"];
   const changed = (Object.keys(patch) as (keyof typeof patch)[]).filter((k) => !personal.includes(k) && patch[k] !== card[k]) as EditableField[];
+  // Selbst getippte Bedeutungen: Hatte die Karte noch keine Bedeutungssprache, ist es die Muttersprache; sonst bleibt sie.
+  const glossTouched = changed.includes("gloss") || (patch.glosses !== undefined && JSON.stringify(patch.glosses) !== JSON.stringify(card.glosses ?? []));
   collections.cards.update(card.id, (d) => {
     Object.assign(d, patch);
+    if (native && glossTouched && !d.glossLang && (d.gloss || (d.glosses ?? []).length > 0)) d.glossLang = native;
     d.custom = [...new Set([...(d.custom ?? []), ...changed])];
     d.updatedAt = Date.now();
   });
@@ -155,7 +181,7 @@ export const MAX_GLOSSES = 20;
  * Getippte Antwort als weitere Übersetzung übernehmen. „glosses“ ist persönlich (kein „custom“-Feld).
  * Liefert „exists“ (gleichwertiger Eintrag vorhanden oder leer), „full“ (Höchstzahl erreicht) oder „added“.
  */
-export function addGloss(collections: Collections, card: CardRow, text: string): "added" | "exists" | "full" {
+export function addGloss(collections: Collections, card: CardRow, text: string, native: LangCode): "added" | "exists" | "full" {
   const value = text.trim().slice(0, 200);
   const key = normalizeAnswer(value);
   if (!key) return "exists";
@@ -163,7 +189,7 @@ export function addGloss(collections: Collections, card: CardRow, text: string):
   if (known) return "exists";
   const glosses = card.glosses ?? [];
   if (glosses.length >= MAX_GLOSSES) return "full";
-  editCard(collections, card, { glosses: [...glosses, value] });
+  editCard(collections, card, { glosses: [...glosses, value] }, native);
   return "added";
 }
 
@@ -294,7 +320,10 @@ export function migrateSchedules(collections: Collections, cards: CardRow[]): nu
 export function acceptUpdate(collections: Collections, card: CardRow, opts: { resetLearning: boolean }): void {
   const fields = card.pendingUpdate?.fields ?? {};
   const patch: Partial<CardRow> = { pendingUpdate: null, ignoredUpdate: null };
-  if (fields.gloss) patch.gloss = fields.gloss.to;
+  if (fields.gloss) {
+    patch.gloss = fields.gloss.to;
+    if (card.pendingUpdate?.glossLang) patch.glossLang = card.pendingUpdate.glossLang; // Bedeutung in neuer Sprache
+  }
   if (fields.pronunciation) patch.pronunciation = fields.pronunciation.to;
   if (fields.cefr) patch.cefr = fields.cefr.to;
   if (opts.resetLearning) reschedule(collections, card, { ...patch, resetAt: Date.now() + 1 });

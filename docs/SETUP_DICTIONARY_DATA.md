@@ -7,8 +7,11 @@ stehen in [DICTIONARY_SOURCES.md](DICTIONARY_SOURCES.md).
 ## Reihenfolge
 
 1. **Grundausstattung** (`starter`): wordhoard (de/en/es), FreeDict es-en, Legacy fa-de, Häufigkeitslisten. Braucht Internet, ca. 15 s.
-2. **Japanisch (JMdict)** (`jmdict`): englisch, dann deutsch, dann Beispielsätze. Die Dateien müssen vorher in `backend/data/cache/` liegen (siehe unten).
-3. **Lieder und Themen** (`public-collections`): öffentliche Sammlungen aus `backend/data/seeds/`. Läuft zuletzt, weil die Wörter mit dem Wörterbuch verknüpft
+2. **Japanisch (JMdict)** (`jmdict`): englisch, dann deutsch, dann Beispielsätze. Fehlende Dateien lädt der Admin-Bereich selbst aus dem neuesten jmdict-simplified-Release (siehe unten).
+3. **Wiktionary Persisch** (`kaikki`) und **deutsche Bedeutungen für Persisch** (`translations`).
+4. **Ergänzungen** (`supplement`): füllt Lücken für Persisch und Japanisch (siehe DICTIONARY_SOURCES.md, „Ergänzungen“). Nach allen Wörterbüchern.
+5. **Häufigkeiten** (`frequency`): Ränge nur für vorhandene Einträge – deshalb nach den Ergänzungen.
+6. **Lieder und Themen** (`public-collections`): öffentliche Sammlungen aus `backend/data/seeds/`. Läuft zuletzt, weil die Wörter mit dem Wörterbuch verknüpft
    werden. Die kuratierte Bedeutung aus der Seed-Datei bleibt vorn; kurze Begriffe aus dem Wörterbuch werden ergänzt (höchstens vier Alternativen).
 
 ## Weg 1: im Admin-Bereich (empfohlen)
@@ -52,7 +55,24 @@ Der JMdict-Import im Admin-Bereich sucht in `backend/data/cache/` nach den entpa
 - `jmdict-ger-<version>.json`
 - `jmdict-examples-eng-<version>.json`
 
-Fehlt eine davon, ist die Aufgabe nicht verfügbar und der Admin-Bereich nennt die fehlenden Dateien.
+Fehlt eine davon, wird sie aus dem neuesten Release von https://github.com/scriptin/jmdict-simplified geladen
+(Dateinamen über die GitHub-API, `.tgz` ~35 MB zusammen) und entpackt in den Cache gelegt. Liegt eine Datei schon im Cache,
+wird nichts heruntergeladen – auch nicht, wenn es inzwischen ein neueres Release gibt. Für ein Update die alten
+`jmdict-*.json` aus dem Cache löschen und den Import erneut starten.
+
+## Weg 3: alles auf einmal, ohne Server (empfohlen für einen neuen Snapshot)
+
+```bash
+# aus backend/: baut das ganze Wörterbuch in eine eigene SQLite-Datei (ca. 3 Minuten, wenn die Downloads im Cache liegen)
+npm run seed -- initial --db data/build.db
+npm run snapshot:export -- data/snapshot/vochat-content.jsonl.gz --db data/build.db
+```
+
+`npm run seed -- <aufgabe>` startet dieselben Aufgaben wie der Admin-Bereich (`initial`, `starter`, `jmdict`, `kaikki`,
+`translations`, `supplement`, `frequency`, `public-collections`, `snapshot`); `--db` wählt die Datenbank, sonst gilt
+`DATABASE_URL` bzw. `data/vochat.db`. Den Snapshot danach in eine Datenbank mit leerem Wörterbuch einspielen
+(`npm run db:reset` und Server starten – er wird automatisch geladen – oder `npm run snapshot:import`).
+Über Postgres dauert derselbe Aufbau deutlich länger als mit SQLite; der Weg über den Snapshot ist der schnellere.
 
 ## Wichtig beim Japanisch-Import
 
@@ -63,8 +83,28 @@ Fehlt eine davon, ist die Aufgabe nicht verfügbar und der Admin-Bereich nennt d
   Wer eine neuere JMdict-Version einspielt, nimmt einfach die neuen Dateien aus dem Release.
 - Nicht verwenden: FreeDict `jpn-eng.tei` (derselbe Inhalt, Stand 2016, ohne Deutsch und Beispiele).
 - Der Import ist pro Quelle idempotent (`jmdict:eng`, `jmdict:ger`, `jmdict-examples:eng`).
-- Erwartete Größenordnung nach dem Import: ca. 218.000 japanische Lexeme (davon ca. 1.700 nur mit deutscher Bedeutung, weil die deutsche Datei dort eine andere Wortart führt), ca. 32.000 Beispielsätze.
+- Erwartete Größenordnung nach dem Import: ca. 217.000 japanische Lexeme, ca. 32.000 Beispielsätze.
   Prüfung: `select lemma, count(*) c from lexemes where lang='ja' group by lemma having c>1` zeigt echte Homographen (JMdict hat viele Einträge mit gleichem Lemma und anderer Wortart).
+
+## Initial-Datenbank (Inhalts-Snapshot)
+
+Statt alle Quellen auf jeder Installation neu zu importieren, einmal kuratieren und den Inhalt exportieren:
+
+- **Export:** Verwaltung → Daten → „Snapshot herunterladen“ (signierter Link, 5 Minuten gültig) oder
+  `npm run snapshot:export -w backend -- data/snapshot/vochat-content.jsonl.gz`.
+- **Inhalt:** Lexeme mit Formen, Bedeutungen, Beispielen, Kategorien, Beugungen, Beziehungen, Commons-Aufnahmen,
+  Experten-Bewertungen (ohne Prüfer), `import_runs` (damit spätere Importe die Versionen kennen) und die öffentlichen
+  VoChat-Sammlungen des Systemkontos. **Nicht** enthalten: Konten, Sitzungen, Lernstände, Chats, Kommentare,
+  Vorschläge, eigene Aufnahmen, `app_settings` (Geheimnis der Installation).
+- **Format:** gzip-komprimiertes JSONL, unabhängig vom Dialekt (SQLite ↔ Postgres). Kopfzeile mit Schema-Version,
+  je Tabelle Spaltenliste und Zeilen als Arrays, am Ende eine Prüfmarke mit den Zeilenzahlen. Fehlt sie, wird nichts übernommen.
+- **Import:** nur in eine Datenbank mit leerem Wörterbuch, in einer Transaktion, IDs bleiben erhalten.
+  Spalten, die das aktuelle Schema nicht mehr hat, werden mit Hinweis übergangen; neue Spalten bekommen ihren
+  Standardwert. Ein Snapshot einer *neueren* Schema-Version wird abgelehnt.
+  - Admin-Bereich: „Initial-Datenbank einspielen“
+  - Konsole: `npm run snapshot:import -w backend -- <datei>`
+  - automatisch beim Serverstart, wenn das Wörterbuch leer ist und `backend/data/snapshot/vochat-content.jsonl.gz`
+    existiert (z. B. ins Image gebacken) oder `CONTENT_SNAPSHOT` auf eine Datei/https-URL zeigt. `AUTO_SNAPSHOT=off` schaltet das ab.
 
 ## Zeichen (Kana/Kanji)
 

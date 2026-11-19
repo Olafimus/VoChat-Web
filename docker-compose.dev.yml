@@ -1,0 +1,26 @@
+# Entwicklung: nur die Datenbank (Postgres wie in Produktion), auf einem ungewöhnlichen Port,
+# damit sie sich nicht mit anderen lokalen Postgres-Instanzen in die Quere kommt.
+#   npm run db:up      starten
+#   npm run db:down    stoppen (Daten bleiben)
+#   npm run db:reset   alles löschen und leer neu starten
+name: vochat-dev
+
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: vochat
+      POSTGRES_USER: vochat
+      POSTGRES_PASSWORD: vochat
+    ports:
+      - "127.0.0.1:41543:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U vochat -d vochat"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  pgdata:

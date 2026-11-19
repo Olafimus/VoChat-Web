@@ -1,0 +1,13 @@
+# HTTPS für VoChat im LAN mit Caddys eigener lokaler CA.
+# Das Zertifikat ist nur gültig, wenn das Handy der CA vertraut (siehe README: root.crt installieren).
+{
+	local_certs
+	skip_install_trust
+	auto_https disable_redirects
+	# Aufruf per IP schickt kein SNI – dann trotzdem das Zertifikat für PI_HOST verwenden
+	default_sni {$PI_HOST}
+}
+
+{$PI_HOST} {
+	reverse_proxy web:80
+}

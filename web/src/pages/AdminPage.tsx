@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import { Link } from "react-router-dom";
 import { LANGUAGES, LANG_CODES, type LangCode } from "@vochat/shared";
-import { admin, ApiError, type AdminFilter, type AdminStats, type AdminUser, type ImportRun, type MailStatus, type SeedJob, type SeedOverview, type SeedTaskInfo } from "../api/client";
+import { admin, ApiError, apiUrl, type AdminFilter, type AdminStats, type AdminUser, type ImportRun, type MailStatus, type SeedJob, type SeedOverview, type SeedTaskInfo } from "../api/client";
 import { PageHeader } from "../components/PageHeader";
 import { Empty } from "../components/ui";
 import { IconClose, IconPlus, IconSearch, IconShield } from "../components/icons";
@@ -402,11 +402,48 @@ function lastRun(task: SeedTaskInfo, runs: ImportRun[], jobs: SeedJob[]): string
   const matches: Record<string, (r: ImportRun) => boolean> = {
     starter: (r) => ["wordhoard", "freedict", "legacy-fa-de", "frequency"].includes(r.source),
     jmdict: (r) => r.source.startsWith("jmdict"),
+    snapshot: (r) => r.source === "snapshot",
+    kaikki: (r) => r.source === "kaikki",
+    initial: () => true,
   };
   const run = runs.find(matches[task.id] ?? (() => false));
   const at = Math.max(job?.finishedAt ?? 0, run?.importedAt ?? 0);
   if (!at) return null;
   return time(at) + (job?.status === "failed" && (job.finishedAt ?? 0) >= (run?.importedAt ?? 0) ? " (fehlgeschlagen)" : "");
+}
+
+/** Inhalts-Snapshot herunterladen: Grundlage für die Initial-Datenbank neuer Installationen. */
+function ContentSnapshot({ token }: { token: string }) {
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const download = async () => {
+    setBusy(true);
+    setError(null);
+    try {
+      const { url } = await admin.contentSnapshotLink(token);
+      window.location.href = apiUrl(url); // Download per signiertem Link (gilt 5 Minuten)
+    } catch (err) {
+      setError(errorText(err));
+    } finally {
+      setBusy(false);
+    }
+  };
+  return (
+    <section className="card stack">
+      <h2>Inhalte exportieren</h2>
+      <div className="muted">
+        Lädt Wörterbuch, Experten-Bewertungen sowie Lieder und Themen als Datei herunter – ohne Konten, Lernstände, Chats oder eigene
+        Aufnahmen. Auf einer neuen Installation lässt sie sich mit „Initial-Datenbank einspielen“ statt aller Einzel-Importe verwenden
+        (Datei nach <code>data/snapshot/vochat-content.jsonl.gz</code> legen oder <code>CONTENT_SNAPSHOT</code> setzen).
+      </div>
+      <div className="row">
+        <button type="button" disabled={busy} onClick={() => void download()}>
+          {busy ? "Bereite vor …" : "Snapshot herunterladen"}
+        </button>
+      </div>
+      {error && <div className="error small">{error}</div>}
+    </section>
+  );
 }
 
 /** Wörterbuch-Importe und Seeds: starten, Fortschritt verfolgen, Verlauf ansehen. */
@@ -468,7 +505,7 @@ function Data({ token }: { token: string }) {
     setMsg(null);
     setServerBusy(false);
     try {
-      setJob(await admin.runSeed(token, task.id, task.id === "jmdict" ? { force } : {}));
+      setJob(await admin.runSeed(token, task.id, { force }));
     } catch (err) {
       setMsg({ text: errorText(err), error: true });
     } finally {
@@ -488,7 +525,7 @@ function Data({ token }: { token: string }) {
         ))}
       </div>
       <div className="muted small">
-        Empfohlene Reihenfolge: Grundausstattung, Japanisch (JMdict), Lieder und Themen. Die Dateien liegen auf dem Server, siehe <code>docs/SETUP_DICTIONARY_DATA.md</code>.
+        Ein Job baut alles in der richtigen Reihenfolge auf. Große Quelldateien (JMdict, kaikki.org) liegen auf dem Server, siehe <code>docs/SETUP_DICTIONARY_DATA.md</code>.
       </div>
       {overview.tasks.map((task) => {
         const last = lastRun(task, overview.runs, overview.jobs);
@@ -515,12 +552,10 @@ function Data({ token }: { token: string }) {
                 Siehe docs/SETUP_DICTIONARY_DATA.md.
               </div>
             )}
-            {task.id === "jmdict" && (
-              <label className="row small">
-                <input type="checkbox" checked={force} onChange={(e) => setForce(e.target.checked)} />
-                Erneut importieren, auch wenn die Version schon vorhanden ist
-              </label>
-            )}
+            <label className="row small">
+              <input type="checkbox" checked={force} onChange={(e) => setForce(e.target.checked)} />
+              JMdict erneut importieren, auch wenn die Version schon vorhanden ist
+            </label>
             <div className="row">
               <button type="button" className="primary" disabled={!task.available || running || starting} onClick={() => void start(task)}>
                 {job?.taskId === task.id && running ? "Läuft …" : "Ausführen"}
@@ -530,6 +565,7 @@ function Data({ token }: { token: string }) {
         );
       })}
       {msg && <div className={msg.error ? "error" : "muted"} role="status">{msg.text}</div>}
+      <ContentSnapshot token={token} />
       {job && (
         <section className="card stack">
           <h2>{titleOf(job.taskId)}</h2>

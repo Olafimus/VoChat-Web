@@ -8,7 +8,7 @@ const securityHeaders = Object.fromEntries(
   [...readFileSync(new URL("./security-headers.conf", import.meta.url), "utf8").matchAll(/^add_header ([\w-]+) "([^"]+)"/gm)].map((m) => [m[1], m[2]]),
 );
 
-// Entwicklung: /api wird ans Backend (Port 8787) weitergeleitet.
+// Entwicklung: /api wird ans Backend (Port 41787) weitergeleitet.
 export default defineConfig({
   plugins: [
     react(),
@@ -70,12 +70,14 @@ export default defineConfig({
       devOptions: { enabled: false },
     }),
   ],
-  preview: { port: 4173, headers: securityHeaders },
+  // Ungewöhnliche feste Ports, damit sich parallel laufende Projekte nicht in die Quere kommen.
+  preview: { port: 41740, strictPort: true, headers: securityHeaders },
   server: {
-    port: 5173,
+    port: 41730,
+    strictPort: true,
     proxy: {
       "/api": {
-        target: process.env.VITE_BACKEND_URL ?? "http://localhost:8787",
+        target: process.env.VITE_BACKEND_URL ?? "http://localhost:41787",
         changeOrigin: true,
         rewrite: (path) => path.replace(/^\/api/, ""),
       },

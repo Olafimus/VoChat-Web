@@ -8,6 +8,11 @@
     "web"
   ],
   "scripts": {
+    "predev": "node scripts/ensure-db.mjs",
+    "db:up": "node scripts/ensure-db.mjs",
+    "db:down": "docker compose -f docker-compose.dev.yml down",
+    "db:reset": "docker compose -f docker-compose.dev.yml down -v && docker compose -f docker-compose.dev.yml up -d --wait",
+    "dev": "concurrently -n api,web -c blue,magenta \"npm run dev:backend\" \"npm run dev:web\"",
     "dev:backend": "npm run dev -w backend",
     "dev:web": "npm run dev -w web",
     "build": "npm run build -w packages/shared && npm run build -w backend && npm run build -w web",
@@ -15,5 +20,8 @@
   },
   "engines": {
     "node": ">=22.13"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
   }
 }

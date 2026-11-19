@@ -12,17 +12,20 @@ synchronisiert, sobald eine Verbindung besteht.
 
 ## Einrichtung
 
-Voraussetzung: Node.js ≥ 22.13 (eingebautes SQLite).
+Voraussetzung: Node.js ≥ 22.13, Docker (für die Entwicklungs-Datenbank).
 
 ```bash
 npm install
-npm run import:dictionary -w backend -- starter   # Wörterbuchdaten laden (ca. 15 s, braucht Internet) – oder später als Admin unter Verwaltung → Daten
-npm run dev:backend                               # API auf http://localhost:8787
-npm run dev:web                                   # App auf http://localhost:5173
+cp backend/.env.example backend/.env              # DATABASE_URL für das Backend
+npm run dev                                       # startet Docker/Postgres (localhost:41543), API auf :41787, App auf :41730
 ```
 
-Datenbank: Ohne weitere Angabe nutzt das Backend SQLite (`backend/data/vochat.db`). Mit
-`DATABASE_URL=postgres://…` läuft es gegen PostgreSQL, mit `DATABASE_URL=pglite:` gegen ein
+Danach als Admin unter Verwaltung → Daten einmal „Wörterbuch und Inhalte aufbauen“ ausführen
+(alle Importe in der richtigen Reihenfolge; erneutes Ausführen ist unbedenklich).
+`npm run db:reset` löscht die Entwicklungs-Datenbank und startet sie leer neu.
+
+Datenbank: `backend/.env` wird von `npm run dev` und den Backend-Scripts gelesen. Ohne `DATABASE_URL`
+nutzt das Backend SQLite (`backend/data/vochat.db`), mit `DATABASE_URL=pglite:` ein
 eingebettetes Postgres (ohne Server). Das Schema wird beim Start über Migrationen
 (`backend/migrations/<dialekt>/`) automatisch angelegt und aktualisiert.
 
@@ -171,12 +174,12 @@ Datenbank löschen und `starter` erneut ausführen.
 
 | Variable | Standard | Zweck |
 |---|---|---|
-| `PORT` | `8787` | Port der API |
+| `PORT` | `41787` | Port der API (Docker: `8787`) |
 | `DATABASE_URL` | – | `postgres://…` (Postgres), `pglite:[pfad]` (eingebettet); leer = SQLite |
 | `DB_PATH` | `data/vochat.db` | SQLite-Datei, wenn `DATABASE_URL` leer ist |
 | `TRUST_PROXY` | – | `1` hinter einem Proxy (nginx): Client-IP aus `X-Real-IP` für die Ratenbegrenzung |
-| `CORS_ORIGINS` | `http://localhost:5173` | Erlaubte Web-Origins (kommagetrennt) |
-| `VITE_BACKEND_URL` | `http://localhost:8787` | Ziel des Dev-Proxys `/api` |
+| `CORS_ORIGINS` | `http://localhost:41730` | Erlaubte Web-Origins (kommagetrennt) |
+| `VITE_BACKEND_URL` | `http://localhost:41787` | Ziel des Dev-Proxys `/api` |
 | `VITE_API_URL` | `/api` | API-Basis für Produktionsbuilds |
 | `TTS` | an | `off` schaltet die erzeugte Aussprache (eSpeak NG) ab |
 | `TTS_CACHE_DIR` | `data/tts-cache` | Cache für erzeugte Audiodateien (leer = nur Speicher) |
@@ -228,5 +231,9 @@ Alle Importe und Seeds lassen sich auch ohne Konsole starten: als Admin unter **
 vergeben, weil E-Mail-Adressen nicht verifiziert werden.
 
 **Öffentlich betreiben:** `PUBLIC_ORIGIN` auf die echte URL setzen (z. B. `https://vochat.example.com`), da sie als `CORS_ORIGINS` verwendet wird.
+
+**Raspberry Pi / fertige Images:** `scripts/docker-build.ps1 -Push` baut Backend und Web für amd64 und arm64 und
+lädt sie nach Docker Hub (`olafimus/olivers-master-repo:vochat-backend-<tag>` / `vochat-web-<tag>`). Compose-Datei,
+HTTPS (Caddy) und Anleitung für den Pi liegen in [deploy/raspi/](deploy/raspi/README.md).
 
 **S3-Medien:** Der Treiber `MEDIA_DRIVER=s3` braucht `@aws-sdk/client-s3` im Backend-Image; das Paket ist standardmäßig nicht enthalten und muss selbst nachinstalliert werden.

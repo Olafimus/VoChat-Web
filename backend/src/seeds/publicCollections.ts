@@ -9,11 +9,13 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { collectionSchema, lemmaKey } from "@vochat/shared";
 import type { Db } from "../db/index.js";
+import { SYSTEM_USER_ID } from "../catalog.js";
 import { syncPublicCollection } from "../sync.js";
+import { ensureSystemUser } from "../snapshot.js";
 import { backendDir } from "./dictionary.js";
 
 export const SEED_DIR = join(backendDir, "data", "seeds");
-const SYSTEM_ID = "system-vochat";
+const SYSTEM_ID = SYSTEM_USER_ID;
 const MAX_ALTERNATIVES = 4;
 const MAX_EXTRA_LENGTH = 25;
 
@@ -65,9 +67,13 @@ export async function seedPublicCollections(
          (SELECT COUNT(*) FROM senses s WHERE s.lexeme_id = l.id AND s.hidden = 0 AND s.gloss_lang = 'de') AS de,
          (SELECT COUNT(*) FROM senses s WHERE s.lexeme_id = l.id AND s.hidden = 0 AND s.gloss_lang = 'en') AS en
        FROM lexemes l
-       WHERE l.lang = ? AND l.hidden = 0
-         AND (l.lemma = ? OR l.lemma_key = ? OR l.id IN (SELECT lexeme_id FROM lexeme_forms WHERE lang = ? AND form_key = ?))`,
-      [lang, item.lemma, key, lang, key],
+       WHERE l.hidden = 0
+         AND l.id IN (
+           -- Drei Suchen über je einen Index statt eines ODER über die ganze Sprache (bei 200.000 japanischen Einträgen sonst Sekunden je Wort).
+           SELECT id FROM lexemes WHERE lang = ? AND lemma = ?
+           UNION SELECT id FROM lexemes WHERE lang = ? AND lemma_key = ?
+           UNION SELECT lexeme_id FROM lexeme_forms WHERE lang = ? AND form_key = ?)`,
+      [lang, item.lemma, lang, key, lang, key],
     );
     const verbLike = lang === "ja" && /[るうくぐすつぬぶむ]$/.test(item.lemma);
     const scored = candidates
@@ -117,12 +123,7 @@ export async function seedPublicCollections(
   for (const c of collections) resolved.set(c.id, await resolveItems(c.lang, c.items));
 
   await db.tx(async (t) => {
-    // Systemkonto: Passwort-Hash im ungültigen Format, Anmeldung daher unmöglich.
-    await t.run(
-      `INSERT INTO users (id, email, name, password_hash, native_lang, created_at, profile_public)
-       VALUES (?, 'system@vochat.invalid', 'VoChat', 'disabled', 'de', ?, 1) ON CONFLICT (id) DO NOTHING`,
-      [SYSTEM_ID, now],
-    );
+    await ensureSystemUser(t, now);
     for (const c of collections) {
       const row = collectionSchema.parse({
         id: c.id,
@@ -134,6 +135,7 @@ export async function seedPublicCollections(
         level: c.level,
         visibility: "public",
         ownerName: "VoChat",
+        glossLang: "de", // kuratierte Bedeutungen der Seed-Dateien sind deutsch
         items: resolved.get(c.id)!,
         createdAt: now,
         updatedAt: now,

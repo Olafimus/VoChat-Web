@@ -3,7 +3,7 @@ const { execFileSync } = require("node:child_process");
 const path = require("node:path");
 // Foto → Vokabeln (echte OCR), Aussprache-Knopf, Challenges und Expertenseite auf drei Viewports.
 // Voraussetzung: Backend (data/vochat.db) und Web laufen. Ausgabe: SHOTS_DIR (Standard ./e2e-shots)
-const BASE = process.env.BASE_URL || "http://localhost:5173";
+const BASE = process.env.BASE_URL || "http://localhost:417400";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
 const VIEWPORTS = [
   { name: "mobile", width: 375, height: 812, isMobile: true, hasTouch: true },
@@ -48,12 +48,13 @@ const overflow = (page) =>
       await page.getByText(/Angemeldet als/).waitFor({ timeout: 15000 });
       execFileSync("npm", ["run", "-s", "admin:grant", "-w", "backend", "--", "--email", email, "--role", "expert", "--lang", "es"], {
         cwd: path.resolve(__dirname, "../.."),
+        shell: true,
         stdio: "ignore",
       });
 
       // Foto → Vokabeln
       await page.goto(BASE + "/scan", { waitUntil: "load" });
-      await page.getByLabel("Sprache des Textes").selectOption("es");
+      await page.getByText("Sprache des Textes").waitFor(); // Sprache folgt der Fokussprache (nur Spanisch gelernt)
       await page.locator('input[type=file]').nth(1).setInputFiles(img);
       await page.getByText(/Sicherheit \d+ %/).waitFor({ timeout: 90000 });
       const text = await page.locator("textarea").inputValue();
@@ -81,6 +82,7 @@ const overflow = (page) =>
       await shot("challenges");
       report.push("challenges:" + (await overflow(page)).join(","));
       await page.getByRole("button", { name: "Experten" }).click();
+      await page.getByRole("tab", { name: "Warteschlange" }).click();
       await page.locator(".review-card").first().waitFor({ timeout: 15000 });
       await page.getByRole("button", { name: "Verlauf" }).first().click();
       await shot("review");

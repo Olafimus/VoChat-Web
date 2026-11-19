@@ -15,14 +15,19 @@ import {
   type RoadmapStation,
 } from "@vochat/shared";
 import type { Db, Param } from "./db/index.js";
-import { browseLexemes, resolveWords } from "./dictionary.js";
+import { browseLexemes, lexemesByIds, resolveWords } from "./dictionary.js";
 import { parseStarterWord, ROADMAPS, STARTER_PATHS } from "./starter-paths.js";
 
 /** Niveau-Listen (z. B. JLPT), eine Datei je Sprache: `<lang>.json`. */
 const LEVELS_DIR = process.env.LEVELS_DIR ?? fileURLToPath(new URL("../reference/levels/", import.meta.url));
 
+/** Konto der kuratierten Sammlungen (Seeds); ihre Bedeutungen sind deutsch, auch ohne Eintrag in `gloss_lang`. */
+export const SYSTEM_USER_ID = "system-vochat";
+
 interface PublicRow {
   id: string;
+  user_id: string;
+  gloss_lang: string | null;
   kind: "path" | "media";
   media_type: string | null;
   lang: LangCode;
@@ -49,6 +54,10 @@ const RATING_JOIN = `LEFT JOIN (
     FROM ratings GROUP BY collection_id
   ) r ON r.collection_id = p.id`;
 
+/** Sprache der Bedeutungen einer Sammlung: gespeichert, sonst Deutsch bei Systemsammlungen, sonst unbekannt. */
+const collectionGlossLang = (row: Pick<PublicRow, "user_id" | "gloss_lang">): string | null =>
+  row.gloss_lang ?? (row.user_id === SYSTEM_USER_ID ? "de" : null);
+
 function toCatalog(row: PublicRow, withItems: boolean): CatalogCollection {
   const avg = row.rating_avg === null ? null : Math.round(Number(row.rating_avg) * 10) / 10;
   return {
@@ -60,6 +69,7 @@ function toCatalog(row: PublicRow, withItems: boolean): CatalogCollection {
     lang: row.lang,
     level: row.level,
     ownerName: row.owner_name,
+    glossLang: collectionGlossLang(row),
     itemCount: Number(row.item_count),
     rating: { average: avg, count: Number(row.rating_count ?? 0) },
     ...(withItems && row.items ? { items: JSON.parse(row.items) as CatalogItem[] } : {}),
@@ -90,7 +100,7 @@ export async function listPublicCollections(
   }
   const order = sort === "rating" ? "COALESCE(r.rating_avg, 0) DESC, COALESCE(r.rating_count, 0) DESC, p.updated_at DESC" : "p.updated_at DESC";
   const rows = await db.all<PublicRow>(
-    `SELECT p.id, p.kind, p.media_type, p.lang, p.level, p.title, p.description, p.owner_name, p.item_count,
+    `SELECT p.id, p.user_id, p.gloss_lang, p.kind, p.media_type, p.lang, p.level, p.title, p.description, p.owner_name, p.item_count,
             r.rating_avg, r.rating_count
      FROM public_collections p ${RATING_JOIN}
      ${where.length ? `WHERE ${where.join(" AND ")}` : ""}
@@ -100,14 +110,46 @@ export async function listPublicCollections(
   return rows.map((r) => toCatalog(r, false));
 }
 
-export async function getPublicCollection(db: Db, id: string): Promise<CatalogCollection | null> {
+/** Öffentliche Sammlung mit Wortliste; die Bedeutungen kommen möglichst in `nativeLang` (siehe `localizeGlosses`). */
+export async function getPublicCollection(db: Db, id: string, nativeLang: LangCode = "de"): Promise<CatalogCollection | null> {
   const row = await db.get<PublicRow>(
-    `SELECT p.id, p.kind, p.media_type, p.lang, p.level, p.title, p.description, p.owner_name, p.item_count, p.items,
+    `SELECT p.id, p.user_id, p.gloss_lang, p.kind, p.media_type, p.lang, p.level, p.title, p.description, p.owner_name, p.item_count, p.items,
             r.rating_avg, r.rating_count
      FROM public_collections p ${RATING_JOIN} WHERE p.id = ?`,
     [id],
   );
-  return row ? toCatalog(row, true) : null;
+  if (!row) return null;
+  const coll = toCatalog(row, true);
+  if (coll.items) coll.items = await localizeGlosses(db, coll.items, coll.glossLang ?? null, nativeLang);
+  return coll;
+}
+
+/**
+ * Bedeutungen von Wortlisten in die Muttersprache bringen – für alle Listen mit kuratierten Bedeutungen
+ * (öffentliche Sammlungen, Einstiegsschritte). Je Wort:
+ * 1. Ist die kuratierte Bedeutung (Sprache: die am Wort, sonst `curatedLang`) in `nativeLang`, bleibt sie.
+ * 2. Sonst gewinnt die Wörterbuch-Bedeutung in `nativeLang`, wenn das Wort verknüpft ist und eine sichtbare hat
+ *    (gleiche Auswahl wie bei den Wort-Zusammenfassungen).
+ * 3. Sonst bleibt die kuratierte Bedeutung mit ihrer eigenen Sprache (null, wenn unbekannt), damit die Oberfläche sie kennzeichnen kann.
+ * Die Wörterbuch-Abfragen laufen gebündelt (je 500 Wörter eine), nicht je Wort.
+ */
+export async function localizeGlosses<T extends { lexemeId: number | null; gloss: string | null; glossLang?: string | null }>(
+  db: Db,
+  items: T[],
+  curatedLang: string | null,
+  nativeLang: LangCode,
+): Promise<T[]> {
+  const own = (i: T) => (i.gloss ? (i.glossLang ?? curatedLang) : null);
+  const ids = [...new Set(items.filter((i) => i.lexemeId && own(i) !== nativeLang).map((i) => i.lexemeId!))];
+  const dict = new Map<number, LexemeSummary>();
+  for (let n = 0; n < ids.length; n += 500) for (const l of await lexemesByIds(db, ids.slice(n, n + 500), nativeLang)) dict.set(l.id, l);
+  return items.map((i) => {
+    const lang = own(i);
+    if (lang === nativeLang) return { ...i, glossLang: lang };
+    const hit = i.lexemeId ? dict.get(i.lexemeId) : undefined;
+    if (hit?.gloss && hit.glossLang === nativeLang) return { ...i, gloss: hit.gloss, glossLang: nativeLang };
+    return { ...i, glossLang: lang };
+  });
 }
 
 export async function upsertRating(db: Db, collectionId: string, userId: string, difficulty: number, now: number): Promise<boolean> {
@@ -217,6 +259,20 @@ export async function levelChecks(db: Db, lang: LangCode, nativeLang: LangCode):
       const named = /^cefr-([abc][12])$/i.exec(level.id)?.[1]?.toUpperCase() as Cefr | undefined;
       const cefr = jlpt ? (CEFR_OF_JLPT[jlpt] ?? null) : (named ?? null);
       const resolved = await resolveWordsChunked(db, lang, words.map((w) => w.lemma), nativeLang);
+      // Bedeutungen der Datei stehen in `file.glossLang`; in der Muttersprache kommen sie aus dem Wörterbuch (localizeGlosses).
+      const fileLang = file.glossLang ?? null;
+      const items = words.map((w) => {
+        const hit = matchHit(resolved.get(lemmaKey(w.lemma)) ?? null, w, lang);
+        return {
+          lemma: w.lemma,
+          lang,
+          lexemeId: hit?.id ?? null,
+          gloss: w.de || null,
+          glossLang: w.de ? fileLang : null,
+          pronunciation: w.reading ?? hit?.romanization ?? null,
+          cefr: cefr ?? hit?.cefr ?? null,
+        } satisfies CatalogItem;
+      });
       out.push({
         id: `file:${fileIndex}:${level.id}`,
         label: level.label,
@@ -224,17 +280,7 @@ export async function levelChecks(db: Db, lang: LangCode, nativeLang: LangCode):
         description: file.source,
         estimated: !!file.estimated,
         nonCommercial: !!file.nonCommercial,
-        items: words.map((w) => {
-          const hit = matchHit(resolved.get(lemmaKey(w.lemma)) ?? null, w, lang);
-          return {
-            lemma: w.lemma,
-            lang,
-            lexemeId: hit?.id ?? null,
-            gloss: hit?.gloss || w.de || null, // Datei-Bedeutung (meist Englisch) nur als Rückfall
-            pronunciation: w.reading ?? hit?.romanization ?? null,
-            cefr: cefr ?? hit?.cefr ?? null,
-          };
-        }),
+        items: await localizeGlosses(db, items, fileLang, nativeLang),
       });
     }
   }
@@ -243,7 +289,7 @@ export async function levelChecks(db: Db, lang: LangCode, nativeLang: LangCode):
     ? []
     : await db.all<{ cefr: string }>("SELECT DISTINCT cefr FROM lexemes WHERE lang = ? AND hidden = 0 AND cefr IS NOT NULL ORDER BY cefr", [lang]);
   for (const { cefr } of levels) {
-    const rows = await browseLexemes(db, { lang, nativeLang, cefr: cefr as (typeof CEFR_LEVELS)[number], limit: 5000, offset: 0 });
+    const { items: rows } = await browseLexemes(db, { lang, nativeLang, cefr: cefr as (typeof CEFR_LEVELS)[number], limit: 5000, offset: 0 });
     const seen = new Set<string>();
     const items = rows.filter((r) => !seen.has(lemmaKey(r.lemma)) && seen.add(lemmaKey(r.lemma)));
     out.push({
@@ -251,7 +297,7 @@ export async function levelChecks(db: Db, lang: LangCode, nativeLang: LangCode):
       label: `Niveau ${cefr}`,
       order: 100 + CEFR_LEVELS.indexOf(cefr as (typeof CEFR_LEVELS)[number]),
       description: "Wörter dieses Niveaus laut Wörterbuch (geschätzt)",
-      items: items.map((r) => ({ lemma: r.lemma, lang, lexemeId: r.id, gloss: r.gloss, pronunciation: r.romanization, cefr: r.cefr, rank: r.frequencyRank })),
+      items: items.map((r) => ({ lemma: r.lemma, lang, lexemeId: r.id, gloss: r.gloss, glossLang: r.glossLang, pronunciation: r.romanization, cefr: r.cefr, rank: r.frequencyRank })),
     });
   }
   for (const p of (await builtinPaths(db, lang)).filter((p) => p.step)) {
@@ -281,6 +327,8 @@ interface LevelFile {
   estimated?: boolean;
   /** Lizenz erlaubt nur nicht-kommerzielle Nutzung (Datei `<lang>.nc.json`). */
   nonCommercial?: boolean;
+  /** Sprache der Bedeutungen in `words` (fehlt, wenn die Datei keine enthält). */
+  glossLang?: string;
   levels: { id: string; label: string; words: string[] }[];
 }
 const levelFiles = new Map<string, LevelFile[]>();
@@ -307,21 +355,30 @@ async function starterDetail(db: Db, base: CatalogCollection, nativeLang: LangCo
   if (!step) return null;
   const words = step.words.map(parseStarterWord);
   const resolved = await resolveWords(db, base.lang, words.map((w) => w.lemma), nativeLang);
+  // Kuratiert sind die Bedeutungen deutsch; für andere Muttersprachen kommt die Bedeutung aus dem Wörterbuch (localizeGlosses).
+  const items = words.map((w) => {
+    const hit = matchHit(resolved.get(lemmaKey(w.lemma)) ?? null, w, base.lang);
+    return {
+      lemma: w.lemma,
+      lang: base.lang,
+      lexemeId: hit?.id ?? null,
+      gloss: w.de || null,
+      glossLang: w.de ? "de" : null,
+      pronunciation: w.reading ?? hit?.romanization ?? null,
+      cefr: step.level,
+      rank: hit?.frequencyRank ?? null,
+    } satisfies CatalogItem;
+  });
   return {
     ...base,
-    sentences: step.sentences.map(([text, de]) => ({ text, de })),
-    items: words.map((w) => {
-      const hit = matchHit(resolved.get(lemmaKey(w.lemma)) ?? null, w, base.lang);
-      return {
-        lemma: w.lemma,
-        lang: base.lang,
-        lexemeId: hit?.id ?? null,
-        gloss: nativeLang === "de" || !hit?.gloss ? w.de : hit.gloss,
-        pronunciation: w.reading ?? hit?.romanization ?? null,
-        cefr: step.level,
-        rank: hit?.frequencyRank ?? null,
-      };
-    }),
+    glossLang: "de",
+    // Übersetzung in der Muttersprache, wenn vorhanden (de, en); sonst Englisch.
+    sentences: step.sentences.map(([text, de, en]) => ({
+      text,
+      translation: nativeLang === "de" ? de : en,
+      translationLang: nativeLang === "de" ? "de" : "en",
+    })),
+    items: await localizeGlosses(db, items, "de", nativeLang),
   };
 }
 
@@ -338,7 +395,7 @@ export async function builtinPathDetail(db: Db, id: string, nativeLang: LangCode
   const base = isTop ? top500(lang as LangCode) : (await builtinPaths(db, lang as LangCode)).find((p) => p.id === id);
   if (!base) return null;
   const want = isTop ? 500 : 300;
-  const fetched = await browseLexemes(db, {
+  const { items: fetched } = await browseLexemes(db, {
     lang: lang as LangCode,
     nativeLang,
     cefr: isTop ? undefined : (level as (typeof CEFR_LEVELS)[number]),
@@ -355,6 +412,6 @@ export async function builtinPathDetail(db: Db, id: string, nativeLang: LangCode
   const rows = [...seen.values()].slice(0, want);
   return {
     ...base,
-    items: rows.map((r) => ({ lemma: r.lemma, lang: r.lang, lexemeId: r.id, gloss: r.gloss, pronunciation: r.romanization, cefr: r.cefr, rank: r.frequencyRank })),
+    items: rows.map((r) => ({ lemma: r.lemma, lang: r.lang, lexemeId: r.id, gloss: r.gloss, glossLang: r.glossLang, pronunciation: r.romanization, cefr: r.cefr, rank: r.frequencyRank })),
   };
 }

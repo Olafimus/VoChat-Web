@@ -3,8 +3,8 @@ const { execFileSync } = require("node:child_process");
 const path = require("node:path");
 // Korrektur-Benachrichtigung: Wort in der Sammlung, Experte korrigiert die Bedeutung → Lernende sehen den
 // genauen Diff, entscheiden über Übernehmen/Ignorieren und ob der Lernstand bleibt.
-const BASE = process.env.BASE_URL || "http://localhost:5173";
-const API = process.env.API_URL || "http://localhost:8787";
+const BASE = process.env.BASE_URL || "http://localhost:417400";
+const API = process.env.API_URL || "http://localhost:41787";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
 (async () => {
   const browser = await chromium.launch();
@@ -19,13 +19,14 @@ const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
   await konto.getByLabel("Name", { exact: true }).fill("Korrektur-Test");
   await konto.getByLabel("E-Mail").fill(email);
   await konto.getByLabel(/Passwort/).fill("geheimes-passwort");
+  // Muttersprache Englisch: Korrekturen der englischen Bedeutung werden nur Lernenden mit dieser Muttersprache vorgeschlagen
+  await konto.getByLabel("Muttersprache").selectOption({ label: "English" });
   await konto.locator("button.primary").click();
   await page.getByText(/Angemeldet als/).waitFor({ timeout: 15000 });
 
   // Ein Wort aus dem Top-500-Pfad, einmal lernen
-  await page.goto(BASE + "/paths", { waitUntil: "load" });
-  await page.getByRole("button", { name: /Top 500/ }).first().click();
-  await page.getByRole("button", { name: "+ Lernen" }).first().click();
+  await page.goto(BASE + "/paths?open=builtin:es:top500", { waitUntil: "load" });
+  await page.getByRole("button", { name: "+ Lernliste" }).first().click();
   await page.waitForTimeout(600);
   await page.goto(BASE + "/learn", { waitUntil: "load" });
   await page.getByRole("button", { name: "Bedeutung zeigen" }).click();
@@ -41,6 +42,7 @@ const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
   // Experte (hier dieselbe Person mit Rolle) korrigiert die englische Bedeutung
   execFileSync("npm", ["run", "-s", "admin:grant", "-w", "backend", "--", "--email", email, "--role", "expert", "--lang", "es"], {
     cwd: path.resolve(__dirname, "../.."),
+    shell: true,
     stdio: "ignore",
   });
   const auth = { authorization: `Bearer ${token}`, "content-type": "application/json" };
@@ -63,7 +65,8 @@ const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
   await page.waitForTimeout(800);
   await page.screenshot({ path: `${SHOTS}/corrections-mobile.png`, fullPage: false });
   await page.goto(BASE + "/", { waitUntil: "load" });
-  log("Startseite:", (await page.locator(".notice-link").innerText().catch(() => "fehlt")).replace(/\s+/g, " "));
+  await page.locator('a.notice-link[href="/vocab"]').waitFor({ timeout: 5000 }).catch(() => {});
+  log("Startseite:", (await page.locator('a.notice-link[href="/vocab"]').innerText().catch(() => "fehlt")).replace(/\s+/g, " "));
   await page.goto(BASE + "/vocab", { waitUntil: "load" });
   await page.locator(".updates").getByRole("button", { name: "Übernehmen" }).click();
   await page.waitForTimeout(500);

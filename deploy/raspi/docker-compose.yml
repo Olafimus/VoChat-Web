@@ -1,0 +1,101 @@
+# VoChat auf dem Raspberry Pi (arm64, Raspberry Pi OS 64-bit).
+# Nutzt nur fertige Images von Docker Hub – kein Build auf dem Pi.
+#
+#   cp .env.example .env                    # Werte setzen (POSTGRES_PASSWORD, ADMIN_*, PI_HOST)
+#   docker login                            # Repo ist privat
+#   docker compose up -d                    # App auf http://<pi>:8090
+#   docker compose --profile https up -d    # zusätzlich HTTPS auf https://<pi>:8443 (fürs Handy empfohlen)
+name: vochat
+
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    logging: *logging
+    environment:
+      POSTGRES_DB: vochat
+      POSTGRES_USER: vochat
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U vochat -d vochat"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  backend:
+    image: ${IMAGE_REPO:-olafimus/olivers-master-repo}:vochat-backend-${TAG:-latest}
+    restart: unless-stopped
+    logging: *logging
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://vochat:${POSTGRES_PASSWORD}@db:5432/vochat
+      PORT: "8787"
+      TRUST_PROXY: "1"
+      CORS_ORIGINS: ${PUBLIC_ORIGIN:-http://localhost:8090}
+      PUBLIC_URL: ${PUBLIC_ORIGIN:-http://localhost:8090}
+      MEDIA_DRIVER: ${MEDIA_DRIVER:-local}
+      MEDIA_LOCAL_DIR: /app/backend/data/media
+      TTS_CACHE_DIR: /app/backend/data/media/tts-cache
+      APP_SECRET: ${APP_SECRET:-}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      ADMIN_NAME: ${ADMIN_NAME:-}
+      ADMIN_NATIVE_LANG: ${ADMIN_NATIVE_LANG:-}
+      ADMIN_PASSWORD_RESET: ${ADMIN_PASSWORD_RESET:-}
+      # Initial-Datenbank (Inhalts-Snapshot): Pfad im Container oder https-URL; wird bei leerem Wörterbuch eingespielt
+      CONTENT_SNAPSHOT: ${CONTENT_SNAPSHOT:-}
+      AUTO_SNAPSHOT: ${AUTO_SNAPSHOT:-}
+      MAIL_DRIVER: ${MAIL_DRIVER:-none}
+      MAIL_FROM: ${MAIL_FROM:-}
+      GMAIL_USER: ${GMAIL_USER:-}
+      GMAIL_APP_PASSWORD: ${GMAIL_APP_PASSWORD:-}
+    volumes:
+      - media:/app/backend/data/media
+      # Download-Cache der Wörterbuch-Importe (Verwaltung → Daten), überlebt Updates
+      - cache:/app/backend/data/cache
+
+  web:
+    image: ${IMAGE_REPO:-olafimus/olivers-master-repo}:vochat-web-${TAG:-latest}
+    restart: unless-stopped
+    logging: *logging
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "${WEB_PORT:-8090}:80"
+
+  # HTTPS mit eigener lokaler CA (Caddy). Nötig fürs Handy: Mikrofon, App-Installation (PWA) und
+  # Offline-Modus gibt es im Browser nur über HTTPS.
+  caddy:
+    profiles: ["https"]
+    image: caddy:2-alpine
+    restart: unless-stopped
+    logging: *logging
+    depends_on:
+      - web
+    environment:
+      PI_HOST: ${PI_HOST:?set PI_HOST (IP oder Hostname des Pi)}
+    ports:
+      - "${HTTPS_PORT:-8443}:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  pgdata:
+  media:
+  cache:
+  caddy-data:
+  caddy-config:

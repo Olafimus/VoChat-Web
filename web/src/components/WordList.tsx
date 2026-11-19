@@ -5,8 +5,9 @@ import { api } from "../api/client";
 import { useSession } from "../session";
 import { setActiveLang } from "../lib/lang";
 import { addCard, hasCardWord } from "../lib/cards";
-import { newMediaCollection } from "../lib/collections";
+import { commonGlossLang, newMediaCollection } from "../lib/collections";
 import type { CardRow } from "../local/collections";
+import { GlossLangTag } from "./ui";
 import { WordView } from "./WordView";
 import { IconBack, IconCheck, IconPlay, IconStar } from "./icons";
 
@@ -45,7 +46,8 @@ export function CatalogDetail({ id, lang, native, onBack, cards }: { id: string;
       level: detail.level,
       visibility: "private",
       ownerName: user.name,
-      items: detailItems.map((i) => ({ lemma: i.lemma, lang: i.lang, lexemeId: i.lexemeId, gloss: i.gloss, pronunciation: i.pronunciation ?? null, cefr: i.cefr })),
+      glossLang: commonGlossLang(detailItems, detail.glossLang ?? null),
+      items: detailItems.map((i) => ({ lemma: i.lemma, lang: i.lang, lexemeId: i.lexemeId, gloss: i.gloss, glossLang: i.glossLang ?? detail.glossLang ?? null, pronunciation: i.pronunciation ?? null, cefr: i.cefr })),
     });
     void collections.collections.insert(row);
     setCopied(true);
@@ -64,7 +66,7 @@ export function CatalogDetail({ id, lang, native, onBack, cards }: { id: string;
               {detail.sentences.map((s) => (
                 <li key={s.text}>
                   <span lang={lang} dir={lang === "fa" ? "rtl" : "ltr"}>{s.text}</span>
-                  <span className="muted small">{s.de}</span>
+                  <span className="muted small">{s.translationLang !== native && <><GlossLangTag lang={s.translationLang} />{" "}</>}{s.translation}</span>
                 </li>
               ))}
             </ul>
@@ -82,8 +84,9 @@ export function CatalogDetail({ id, lang, native, onBack, cards }: { id: string;
 }
 
 
-export function addCardOf(collections: Parameters<typeof addCard>[0], i: { lang: string; lemma: string; lexemeId?: number | null; gloss: string | null; pronunciation?: string | null; cefr: string | null; rank?: number | null }) {
-  addCard(collections, { lang: i.lang as LangCode, lemma: i.lemma, lexemeId: i.lexemeId ?? null, gloss: i.gloss, pronunciation: i.pronunciation ?? null, cefr: (i.cefr as Cefr | null) ?? null, origin: "collection:", rank: i.rank ?? null });
+/** Karte aus einem Listenwort; die Bedeutung behält ihre Sprache (`glossLang` des Wortes, sonst `fallbackLang`). */
+export function addCardOf(collections: Parameters<typeof addCard>[0], i: { lang: string; lemma: string; lexemeId?: number | null; gloss: string | null; glossLang?: string | null; pronunciation?: string | null; cefr: string | null; rank?: number | null }, fallbackLang: LangCode) {
+  addCard(collections, { lang: i.lang as LangCode, lemma: i.lemma, lexemeId: i.lexemeId ?? null, gloss: i.gloss, glossLang: i.glossLang ?? fallbackLang, pronunciation: i.pronunciation ?? null, cefr: (i.cefr as Cefr | null) ?? null, origin: "collection:", rank: i.rank ?? null });
 }
 
 /* ---------- Gemeinsame Bausteine ---------- */
@@ -95,7 +98,7 @@ export type MissingItem = Parameters<typeof addCardOf>[1];
  * „Zur Lernliste“ legt sie nur an und bestätigt das sichtbar.
  */
 export function LearnMissing({ missing, lang }: { missing: MissingItem[]; lang: LangCode }) {
-  const { collections } = useSession();
+  const { collections, user } = useSession();
   const navigate = useNavigate();
   const [added, setAdded] = useState<number | null>(null);
   useEffect(() => {
@@ -105,7 +108,7 @@ export function LearnMissing({ missing, lang }: { missing: MissingItem[]; lang: 
   }, [added]);
 
   const addAll = () => {
-    missing.forEach((i) => addCardOf(collections, i));
+    missing.forEach((i) => addCardOf(collections, i, user.nativeLang));
     return missing.length;
   };
   const learnNow = () => {
@@ -144,23 +147,25 @@ export function Coverage({ ratio, known, learning, total }: { ratio: number; kno
   );
 }
 
-export function ItemList({ items, lang, cards }: { items: { lemma: string; lang: string; gloss: string | null; pronunciation?: string | null; cefr: string | null; lexemeId?: number | null | undefined }[]; lang: LangCode; cards: CardRow[] }) {
-  const { collections } = useSession();
+/** `defaultGlossLang`: Sprache der Bedeutungen für Wörter ohne eigene Angabe (z. B. `glossLang` der Sammlung). */
+export function ItemList({ items, lang, cards, defaultGlossLang = null }: { items: { lemma: string; lang: string; gloss: string | null; glossLang?: string | null; pronunciation?: string | null; cefr: string | null; lexemeId?: number | null | undefined }[]; lang: LangCode; cards: CardRow[]; defaultGlossLang?: string | null }) {
+  const { collections, user } = useSession();
   return (
     <ul className="list">
-      {items.map((i, idx) => {
+      {items.map((raw, idx) => {
+        const i = { ...raw, glossLang: raw.glossLang ?? defaultGlossLang };
         const known = hasCardWord(cards, i.lang, i.lemma, i.lexemeId);
         const card = cards.find((c) => !c.deleted && c.lang === i.lang && c.lemma.toLocaleLowerCase("de") === i.lemma.toLocaleLowerCase("de"));
         return (
           <li key={`${i.lemma}-${idx}`} className="row card-line">
-            <WordView lexemeId={i.lexemeId} lemma={i.lemma} lang={lang} pronunciation={i.pronunciation} gloss={i.gloss} cefr={i.cefr} />
+            <WordView lexemeId={i.lexemeId} lemma={i.lemma} lang={lang} pronunciation={i.pronunciation} gloss={i.gloss} glossLang={i.glossLang} cefr={i.cefr} />
             <span className="spacer" />
             {card?.status === "review" || card?.status === "mastered" ? (
               <span className="badge">bekannt</span>
             ) : known ? (
               <span className="badge subtle">in Arbeit</span>
             ) : (
-              <button className="small-btn" onClick={() => addCardOf(collections, i)} title="Zur Lernliste hinzufügen">+ Lernliste</button>
+              <button className="small-btn" onClick={() => addCardOf(collections, i, user.nativeLang)} title="Zur Lernliste hinzufügen">+ Lernliste</button>
             )}
           </li>
         );

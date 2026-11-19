@@ -7,7 +7,6 @@ export const isKnownLang = (value: string): value is LangCode => (LANG_CODES as 
 export async function clearSource(db: Db, source: string): Promise<void> {
   await db.run("DELETE FROM senses WHERE source = ?", [source]);
   await db.run("DELETE FROM examples WHERE source = ?", [source]);
-  await db.run("DELETE FROM translations WHERE source = ?", [source]);
   await db.run("DELETE FROM lexeme_audio WHERE source = ?", [source]);
   await db.run("DELETE FROM lexeme_inflections WHERE source = ?", [source]);
   await db.run("DELETE FROM lexeme_relations WHERE source = ?", [source]);
@@ -59,9 +58,19 @@ export async function addForm(db: Db, lexemeId: number, lang: string, form: stri
  * Gebeugte Form mit grammatischen Tags: lesbar für die Anzeige und als Wortschlüssel für die Suche
  * (so findet „sah“ weiterhin „sehen“). Tags vorher mit normalizeFormTags/parseShortTags vereinheitlichen.
  */
+/** Schrift, in der Formen einer Sprache stehen müssen (Quellen mischen Umschriften und fremde Schriften unter). */
+const SCRIPT: Record<string, RegExp> = {
+  fa: /\p{Script=Arabic}/u,
+  ja: /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u,
+  de: /\p{Script=Latin}/u,
+  en: /\p{Script=Latin}/u,
+  es: /\p{Script=Latin}/u,
+};
+export const formMatchesScript = (lang: string, form: string): boolean => !SCRIPT[lang] || SCRIPT[lang].test(form);
+
 export async function addInflection(db: Db, lexemeId: number, lang: string, form: string, tags: readonly string[], position: number, source: string): Promise<void> {
   const text = form.replace(/\s+/g, " ").trim();
-  if (!text || text.length > 200) return;
+  if (!text || text.length > 200 || !formMatchesScript(lang, text)) return;
   await addForm(db, lexemeId, lang, text);
   await db.run(
     "INSERT INTO lexeme_inflections (lexeme_id, form, tags, position, source) VALUES (?, ?, ?, ?, ?) ON CONFLICT DO NOTHING",
@@ -80,20 +89,27 @@ export async function addRelation(db: Db, lexemeId: number, kind: RelationKind, 
   );
 }
 
-export async function addSense(db: Db, lexemeId: number, glossLang: string, gloss: string, source: string): Promise<void> {
+/**
+ * Bedeutung eines Lexems in einer Sprache (Sprachpaar Lexem-Sprache -> glossLang). Eine sichtbare Bedeutung
+ * mit gleichem Text (ohne Beachtung der Groß-/Kleinschreibung) wird nicht doppelt angelegt; dann kommt die
+ * vorhandene zurück. Rückgabe: ID der Bedeutung (null bei leerem Text).
+ */
+export async function addSense(db: Db, lexemeId: number, glossLang: string, gloss: string, source: string): Promise<number | null> {
   const text = gloss.replace(/\s+/g, " ").trim();
-  if (!text) return;
-  const row = await db.get<{ p: number }>("SELECT COALESCE(MAX(position), -1) + 1 AS p FROM senses WHERE lexeme_id = ? AND gloss_lang = ?", [
-    lexemeId,
-    glossLang,
-  ]);
-  await db.run("INSERT INTO senses (lexeme_id, position, gloss_lang, gloss, source) VALUES (?, ?, ?, ?, ?)", [
-    lexemeId,
-    Number(row?.p ?? 0),
-    glossLang,
-    text,
-    source,
-  ]);
+  if (!text) return null;
+  const rows = await db.all<{ id: number; position: number; gloss: string; hidden: number }>(
+    "SELECT id, position, gloss, hidden FROM senses WHERE lexeme_id = ? AND gloss_lang = ?",
+    [lexemeId, glossLang],
+  );
+  const lower = text.toLowerCase();
+  const same = rows.find((r) => Number(r.hidden) === 0 && r.gloss.toLowerCase() === lower);
+  if (same) return Number(same.id);
+  const position = rows.reduce((max, r) => Math.max(max, Number(r.position)), -1) + 1;
+  const inserted = await db.get<{ id: number }>(
+    "INSERT INTO senses (lexeme_id, position, gloss_lang, gloss, source) VALUES (?, ?, ?, ?, ?) RETURNING id",
+    [lexemeId, position, glossLang, text, source],
+  );
+  return Number(inserted!.id);
 }
 
 export async function addExample(
@@ -113,16 +129,6 @@ export async function addExample(
     translationLang,
     source,
   ]);
-}
-
-export async function addTranslation(db: Db, lexemeId: number, targetLang: string, targetLemma: string, source: string): Promise<void> {
-  const lemma = targetLemma.trim();
-  if (!lemma || !isKnownLang(targetLang)) return;
-  await db.run(
-    `INSERT INTO translations (lexeme_id, target_lang, target_lemma, source) VALUES (?, ?, ?, ?)
-     ON CONFLICT (lexeme_id, target_lang, target_lemma) DO NOTHING`,
-    [lexemeId, targetLang, lemma, source],
-  );
 }
 
 export async function addCategory(db: Db, lexemeId: number, name: string, kind: string): Promise<void> {

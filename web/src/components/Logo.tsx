@@ -4,9 +4,9 @@ export function Logo({ size = 28 }: { size?: number }) {
     <svg width={size} height={size} viewBox="0 0 64 64" aria-hidden focusable="false">
       <defs>
         <linearGradient id="vochat-logo-g" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#5b3df5" />
-          <stop offset=".55" stopColor="#8b5cf6" />
-          <stop offset="1" stopColor="#c056f0" />
+          <stop offset="0" style={{ stopColor: "var(--grad-a)" }} />
+          <stop offset=".55" style={{ stopColor: "var(--grad-b)" }} />
+          <stop offset="1" style={{ stopColor: "var(--grad-c)" }} />
         </linearGradient>
       </defs>
       <path
@@ -14,7 +14,7 @@ export function Logo({ size = 28 }: { size?: number }) {
         fill="url(#vochat-logo-g)"
       />
       <path d="M20.5 22.5 30 39.5 44.5 16.5" fill="none" stroke="#fff" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
-      <circle cx="48.5" cy="12.5" r="5" fill="#b7e630" stroke="#fff" strokeWidth="2.5" />
+      <circle cx="48.5" cy="12.5" r="5" style={{ fill: "var(--lime)" }} stroke="#fff" strokeWidth="2.5" />
     </svg>
   );
 }

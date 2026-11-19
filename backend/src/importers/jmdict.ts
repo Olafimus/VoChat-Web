@@ -1,5 +1,5 @@
 import type { Db } from "../db/index.js";
-import { addCategory, addExample, addForm, addRelation, addSense, addTranslation, clearSource, recordRun, upsertLexeme } from "./common.js";
+import { addCategory, addExample, addForm, addRelation, addSense, clearSource, recordRun, upsertLexeme } from "./common.js";
 
 /**
  * JMdict im Format von jmdict-simplified (https://github.com/scriptin/jmdict-simplified, JSON):
@@ -40,7 +40,6 @@ const GLOSS_LANG: Record<string, string> = { eng: "en", ger: "de", spa: "es" };
 /** Selten, irregulär oder veraltet geschriebene Kanji taugen nicht als Lemma. */
 const BAD_KANJI_TAGS = new Set(["rK", "iK", "oK", "sK"]);
 const MAX_SENSES = 8;
-const MAX_TRANSLATIONS_PER_SENSE = 3;
 const MAX_EXAMPLES = 5;
 
 /** JMdict-Wortartkürzel → die Bezeichnungen, die auch die anderen Importer verwenden. */
@@ -67,7 +66,9 @@ export function jmdictPos(tags: readonly string[]): string {
 
 /** Lemma, Lesung und Schreibvarianten eines Eintrags – bei „meist in Kana geschrieben“ ist das Kana das Lemma. */
 export function jmdictHeadword(w: JmdictWord): { lemma: string; alt: string; reading: string; variants: string[] } | null {
-  const kanji = w.kanji.find((k) => k.common && !k.tags.some((t) => BAD_KANJI_TAGS.has(t))) ?? w.kanji.find((k) => !k.tags.some((t) => BAD_KANJI_TAGS.has(t))) ?? w.kanji[0];
+  // Sind alle Kanji-Schreibungen selten, veraltet oder nur zum Suchen gedacht (の: 乃, 之), ist das Kana das Stichwort;
+  // die Kanji bleiben als Schreibvarianten suchbar.
+  const kanji = w.kanji.find((k) => k.common && !k.tags.some((t) => BAD_KANJI_TAGS.has(t))) ?? w.kanji.find((k) => !k.tags.some((t) => BAD_KANJI_TAGS.has(t)));
   const usuallyKana = w.sense[0]?.misc?.includes("uk") ?? false;
   const pickKana = (forKanji?: string) => {
     const fits = w.kana.filter((k) => !forKanji || k.appliesToKanji.includes("*") || k.appliesToKanji.includes(forKanji) || k.appliesToKanji.length === 0);
@@ -83,6 +84,12 @@ export function jmdictHeadword(w: JmdictWord): { lemma: string; alt: string; rea
 }
 
 /**
+ * `source` so vergleichen, dass die Datenbank über das Lexem sucht und nicht über den Index auf `source`: Der träfe
+ * bei einer Quelle mit Hunderttausenden Zeilen fast alles – je Eintrag ein Durchlauf, der Import dauerte Stunden.
+ */
+const BY_LEXEME = (column: string) => `(${column} || '')`;
+
+/**
  * Lexem des Eintrags: ein vorhandenes mit gleichem Lemma (Kanji- oder Kana-Variante), dessen Wortart irgendein Sinn
  * dieses Eintrags trägt, sonst ein neues mit der Wortart des ersten Sinns. So landen -eng, -ger und die Beispiele auf demselben Lexem, auch
  * wenn eine Datei weniger Sinne hat und ihr erster Sinn eine andere Wortart liefert.
@@ -96,14 +103,14 @@ async function resolveLexeme(db: Db, head: { lemma: string; alt: string }, w: Jm
     const lemmas = [...new Set([head.lemma, head.alt])];
     const base = await db.all<{ id: number; pos: string }>(
       `SELECT l.id, l.pos FROM lexemes l WHERE l.lang = 'ja' AND l.lemma IN (${lemmas.map(() => "?").join(", ")})
-         AND EXISTS (SELECT 1 FROM senses s WHERE s.lexeme_id = l.id AND s.source = 'jmdict:eng') ORDER BY l.id`,
+         AND EXISTS (SELECT 1 FROM senses s WHERE s.lexeme_id = l.id AND ${BY_LEXEME("s.source")} = 'jmdict:eng') ORDER BY l.id`,
       lemmas,
     );
     const byPos = base.find((b) => b.pos === first) ?? base.find((b) => b.pos !== "" && all.includes(b.pos));
     if (byPos) return Number(byPos.id);
     const table = examples ? "examples" : "senses";
     const free: number[] = [];
-    for (const b of base) if (!(await db.get(`SELECT 1 AS x FROM ${table} WHERE lexeme_id = ? AND source = ? LIMIT 1`, [b.id, source]))) free.push(Number(b.id));
+    for (const b of base) if (!(await db.get(`SELECT 1 AS x FROM ${table} WHERE lexeme_id = ? AND ${BY_LEXEME("source")} = ? LIMIT 1`, [b.id, source]))) free.push(Number(b.id));
     if (free.length === 1) return free[0];
   }
   for (const lemma of new Set([head.lemma, head.alt])) {
@@ -113,7 +120,7 @@ async function resolveLexeme(db: Db, head: { lemma: string; alt: string }, w: Jm
     // Die andere Schreibweise nur nehmen, wenn dieses Lexem aus der aktuellen Quelle noch nichts hat – sonst wäre es ein anderer Eintrag.
     if (lemma !== head.lemma) {
       const table = examples ? "examples" : "senses";
-      const used = await db.get(`SELECT 1 AS x FROM ${table} WHERE lexeme_id = ? AND source = ? LIMIT 1`, [hit.id, source]);
+      const used = await db.get(`SELECT 1 AS x FROM ${table} WHERE lexeme_id = ? AND ${BY_LEXEME("source")} = ? LIMIT 1`, [hit.id, source]);
       if (used) continue;
     }
     return Number(hit.id);
@@ -166,12 +173,13 @@ export async function importJmdict(
         }
       } else {
         if (head.reading) await t.run("UPDATE lexemes SET romanization = COALESCE(romanization, ?) WHERE id = ?", [head.reading, id]);
+        // „common“ = steht in den Häufigkeitslisten von JMdict (news, ichi, spec, gai): ordnet die Suche vor seltene Wörter.
+        if (w.kanji.some((k) => k.common) || w.kana.some((k) => k.common)) await t.run("UPDATE lexemes SET common = 1 WHERE id = ? AND common = 0", [id]);
         for (const v of head.variants) await addForm(t, id, "ja", v);
         for (const s of w.sense.slice(0, MAX_SENSES)) {
           const glosses = s.gloss.map((g) => g.text).filter(Boolean);
           if (glosses.length === 0) continue;
           await addSense(t, id, glossLang, glosses.join("; "), source);
-          for (const g of glosses.slice(0, MAX_TRANSLATIONS_PER_SENSE)) await addTranslation(t, id, glossLang, g, source);
           for (const f of s.field ?? []) await addCategory(t, id, data.tags[f] ?? f, source);
           for (const [kind, refs] of [["related", s.related], ["antonym", s.antonym]] as const) {
             for (const ref of refs ?? []) if (typeof ref[0] === "string") await addRelation(t, id, kind, ref[0], source);

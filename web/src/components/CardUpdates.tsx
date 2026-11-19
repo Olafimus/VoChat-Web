@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
-import { isSubstantialChange } from "@vochat/shared";
+import { isSubstantialChange, LANGUAGES, type LangCode } from "@vochat/shared";
 import { review, type HistoryEntry } from "../api/client";
 import { useSession } from "../session";
 import type { CardRow } from "../local/collections";
-import { acceptUpdate, ignoreUpdate } from "../lib/cards";
+import { acceptUpdate, cardGlossLang, ignoreUpdate } from "../lib/cards";
 import { updateSignature } from "../lib/linker";
 import { DiffText } from "./DiffText";
 import { WordView } from "./WordView";
@@ -50,8 +50,12 @@ export function CardUpdates({ cards }: { cards: CardRow[] }) {
 }
 
 function UpdateItem({ card }: { card: CardRow }) {
-  const { collections } = useSession();
+  const { collections, user } = useSession();
   const fields = card.pendingUpdate!.fields;
+  // Bedeutung wechselt die Sprache (z. B. war nur englisch da, jetzt gibt es sie in der Muttersprache)
+  const newLang = fields.gloss ? card.pendingUpdate!.glossLang ?? null : null;
+  const langChanged = !!newLang && newLang !== cardGlossLang(card, user.nativeLang);
+  const langName = newLang ? LANGUAGES[newLang as LangCode]?.name ?? newLang : "";
   const meaningChanged = !!fields.gloss && isSubstantialChange(fields.gloss.from, fields.gloss.to);
   const [reset, setReset] = useState(meaningChanged && card.reps > 0);
   const [why, setWhy] = useState<HistoryEntry | null>(null);
@@ -68,8 +72,18 @@ function UpdateItem({ card }: { card: CardRow }) {
       <WordView lexemeId={card.lexemeId} lemma={card.lemma} lang={card.lang as never} pronunciation={card.pronunciation} />
       {(Object.keys(fields) as (keyof typeof fields)[]).map((f) => (
         <div key={f} className="small">
-          <span className="muted">{FIELD_LABEL[f]}: </span>
-          <DiffText before={fields[f]!.from ?? ""} after={fields[f]!.to ?? ""} />
+          {f === "gloss" && langChanged ? (
+            <>
+              <span className="muted">Bedeutung jetzt auf {langName} verfügbar: </span>
+              <b>{fields[f]!.to}</b>
+              <span className="muted"> (bisher: {fields[f]!.from})</span>
+            </>
+          ) : (
+            <>
+              <span className="muted">{FIELD_LABEL[f]}: </span>
+              <DiffText before={fields[f]!.from ?? ""} after={fields[f]!.to ?? ""} />
+            </>
+          )}
         </div>
       ))}
       {why && (

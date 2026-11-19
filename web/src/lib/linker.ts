@@ -13,7 +13,8 @@ const chunks = <T,>(list: T[], size: number) => Array.from({ length: Math.ceil(l
  * Abgleich eigener Daten mit dem Wörterbuch – nachträglich und automatisch:
  * 1. Unverknüpfte Karten werden über ihre Schreibung (Wortschlüssel) aufgelöst und verknüpft.
  * 2. Verknüpfte Karten übernehmen neue Wörterbuchwerte (Bedeutung, Aussprache, Niveau),
- *    außer in Feldern, die der Nutzer selbst geändert hat.
+ *    außer in Feldern, die der Nutzer selbst geändert hat. Karten kennen die Sprache ihrer Bedeutung
+ *    (`glossLang`, null = Muttersprache): Gibt es die Bedeutung inzwischen in der Muttersprache, wird sie vorgeschlagen.
  * 3. Wörter in eigenen Sammlungen werden ebenfalls verknüpft.
  * Geschrieben wird nur bei echten Änderungen, damit der Sync nicht unnötig läuft.
  */
@@ -56,7 +57,10 @@ export async function linkWithDictionary(
     const custom = new Set(card.custom ?? []);
     collections.cards.update(card.id, (d) => {
       d.lexemeId = hit.id;
-      if (!custom.has("gloss") && !d.gloss && hit.gloss) d.gloss = hit.gloss;
+      if (!custom.has("gloss") && !d.gloss && hit.gloss) {
+        d.gloss = hit.gloss;
+        d.glossLang = hit.glossLang ?? native;
+      }
       if (!custom.has("pronunciation") && !d.pronunciation && hit.romanization) d.pronunciation = hit.romanization;
       if (!custom.has("cefr") && !d.cefr && hit.cefr) d.cefr = hit.cefr;
       if (hit.frequencyRank) d.rank = hit.frequencyRank;
@@ -73,7 +77,7 @@ export async function linkWithDictionary(
       if (!hit) return i;
       changed = true;
       items++;
-      return { ...i, lexemeId: hit.id, gloss: i.gloss ?? hit.gloss, pronunciation: i.pronunciation ?? hit.romanization, cefr: i.cefr ?? hit.cefr };
+      return { ...i, lexemeId: hit.id, gloss: i.gloss ?? hit.gloss, glossLang: i.gloss ? (i.glossLang ?? null) : hit.gloss ? hit.glossLang : (i.glossLang ?? null), pronunciation: i.pronunciation ?? hit.romanization, cefr: i.cefr ?? hit.cefr };
     });
     if (changed) {
       collections.collections.update(coll.id, (d) => {
@@ -94,10 +98,27 @@ export async function linkWithDictionary(
       const patch: Partial<CardRow> = {};
       // Leere Felder werden still ergänzt; geänderte Werte werden als Korrektur vorgeschlagen (mit Diff).
       const proposal: NonNullable<CardRow["pendingUpdate"]>["fields"] = {};
+      const cardLang = card.glossLang ?? native;
+      let proposedLang: string | null = null;
       const consider = (field: "gloss" | "pronunciation" | "cefr", current: string | null, next: string | null) => {
-        if (custom.has(field) || !next || next === current) return;
-        // „(en) …“ ist nur der Rückfall, wenn es keine Bedeutung in der Muttersprache gibt – er verdrängt keine vorhandene.
-        if (field === "gloss" && current && next.startsWith("(en) ")) return;
+        if (custom.has(field) || !next) return;
+        if (field === "gloss") {
+          if (!current) {
+            patch.gloss = next; // leer: still ergänzen, samt Sprache
+            patch.glossLang = main.glossLang ?? native;
+            return;
+          }
+          // Ein Rückfall (Bedeutung nicht in der Muttersprache) verdrängt keine vorhandene Bedeutung.
+          if (main.glossLang !== native) return;
+          if (next === current) {
+            if (cardLang !== native) patch.glossLang = native; // gleicher Text, nur die Sprache stimmte nicht
+            return;
+          }
+          proposal.gloss = { from: current, to: next };
+          proposedLang = main.glossLang; // == native: bei Zustimmung gilt die Bedeutung in der Muttersprache
+          return;
+        }
+        if (next === current) return;
         if (!current) (patch as Record<string, unknown>)[field] = next;
         else proposal[field] = { from: current, to: next };
       };
@@ -108,7 +129,7 @@ export async function linkWithDictionary(
       if (Object.keys(proposal).length > 0) {
         const signature = updateSignature(proposal);
         const same = card.pendingUpdate && updateSignature(card.pendingUpdate.fields) === signature;
-        if (signature !== card.ignoredUpdate && !same) patch.pendingUpdate = { fields: proposal, at: Date.now() };
+        if (signature !== card.ignoredUpdate && !same) patch.pendingUpdate = { fields: proposal, at: Date.now(), ...(proposedLang ? { glossLang: proposedLang } : {}) };
       } else if (card.pendingUpdate) patch.pendingUpdate = null; // erledigt (z. B. inzwischen gleich)
       if (Object.keys(patch).length === 0) continue;
       collections.cards.update(card.id, (d) => {

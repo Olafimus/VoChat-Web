@@ -1,12 +1,13 @@
 {
  "source": "Geschätzt nach Häufigkeit: Leipzig Corpora Collection pes_wikipedia_2021_1M (CC BY 4.0; Goldhahn, Eckart, Quasthoff 2012) und FrequencyWords fa_50k/OpenSubtitles 2018 (hermitdave, CC BY-SA 4.0); Wortformen über Wiktionary-Daten von kaikki.org/wiktextract (CC BY-SA 4.0) auf Grundformen zurückgeführt. Keine offizielle Einstufung.",
  "estimated": true,
+ "glossLang": "en",
  "levels": [
   {
    "id": "cefr-a1",
    "label": "Niveau A1 (geschätzt)",
    "words": [
-    "بودن||to exist; to be (See the Usage Notes)",
+    "بودن||to exist; to be",
     "کردن||to do; to make",
     "و||expressing two elements to be taken together or in addition to each other:; connecting words to each other: and",
     "کی||when?",

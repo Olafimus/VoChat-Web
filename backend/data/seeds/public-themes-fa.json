@@ -875,6 +875,1747 @@
           "pronunciation": "xānedār"
         }
       ]
+    },
+    {
+      "id": "theme-fa-family",
+      "title": "Familie",
+      "mediaType": "topic",
+      "description": "Familienmitglieder und Verwandte – wer gehört zu wem.",
+      "level": "A1",
+      "items": [
+        {
+          "lemma": "خانواده",
+          "gloss": "Familie",
+          "pronunciation": "xānevāde"
+        },
+        {
+          "lemma": "والدین",
+          "gloss": "Eltern",
+          "pronunciation": "vāledeyn"
+        },
+        {
+          "lemma": "پدر",
+          "gloss": "Vater",
+          "pronunciation": "pedar"
+        },
+        {
+          "lemma": "مادر",
+          "gloss": "Mutter",
+          "pronunciation": "mādar"
+        },
+        {
+          "lemma": "پسر",
+          "gloss": "Sohn; Junge",
+          "pronunciation": "pesar"
+        },
+        {
+          "lemma": "دختر",
+          "gloss": "Tochter; Mädchen",
+          "pronunciation": "doxtar"
+        },
+        {
+          "lemma": "برادر",
+          "gloss": "Bruder",
+          "pronunciation": "barādar"
+        },
+        {
+          "lemma": "خواهر",
+          "gloss": "Schwester",
+          "pronunciation": "xāhar"
+        },
+        {
+          "lemma": "پدربزرگ",
+          "gloss": "Großvater",
+          "pronunciation": "pedarbozorg"
+        },
+        {
+          "lemma": "مادربزرگ",
+          "gloss": "Großmutter",
+          "pronunciation": "mādarbozorg"
+        },
+        {
+          "lemma": "نوه",
+          "gloss": "Enkelkind",
+          "pronunciation": "nave"
+        },
+        {
+          "lemma": "عمو",
+          "gloss": "Onkel (Bruder des Vaters)",
+          "pronunciation": "amu"
+        },
+        {
+          "lemma": "عمه",
+          "gloss": "Tante (Schwester des Vaters)",
+          "pronunciation": "amme"
+        },
+        {
+          "lemma": "دایی",
+          "gloss": "Onkel (Bruder der Mutter)",
+          "pronunciation": "dāyi"
+        },
+        {
+          "lemma": "خاله",
+          "gloss": "Tante (Schwester der Mutter)",
+          "pronunciation": "xāle"
+        },
+        {
+          "lemma": "پسرعمو",
+          "gloss": "Cousin (Sohn des Onkels väterlicherseits)",
+          "pronunciation": "pesar-amu"
+        },
+        {
+          "lemma": "دخترعمو",
+          "gloss": "Cousine (Tochter des Onkels väterlicherseits)",
+          "pronunciation": "doxtar-amu"
+        },
+        {
+          "lemma": "پسرخاله",
+          "gloss": "Cousin (Sohn der Tante mütterlicherseits)",
+          "pronunciation": "pesar-xāle"
+        },
+        {
+          "lemma": "دخترخاله",
+          "gloss": "Cousine (Tochter der Tante mütterlicherseits)",
+          "pronunciation": "doxtar-xāle"
+        },
+        {
+          "lemma": "همسر",
+          "gloss": "Ehepartner(in)",
+          "pronunciation": "hamsar"
+        },
+        {
+          "lemma": "شوهر",
+          "gloss": "Ehemann",
+          "pronunciation": "šowhar"
+        },
+        {
+          "lemma": "زن",
+          "gloss": "Frau; Ehefrau",
+          "pronunciation": "zan"
+        },
+        {
+          "lemma": "داماد",
+          "gloss": "Schwiegersohn; Bräutigam",
+          "pronunciation": "dāmād"
+        },
+        {
+          "lemma": "عروس",
+          "gloss": "Schwiegertochter; Braut",
+          "pronunciation": "arus"
+        },
+        {
+          "lemma": "بچه",
+          "gloss": "Kind",
+          "pronunciation": "bačče"
+        },
+        {
+          "lemma": "فرزند",
+          "gloss": "Kind, Nachkomme",
+          "pronunciation": "farzand"
+        },
+        {
+          "lemma": "نوزاد",
+          "gloss": "Säugling, Neugeborenes",
+          "pronunciation": "nowzād"
+        },
+        {
+          "lemma": "دوقلو",
+          "gloss": "Zwilling",
+          "pronunciation": "doqolu"
+        },
+        {
+          "lemma": "خویشاوند",
+          "gloss": "Verwandte(r)",
+          "pronunciation": "xišāvand"
+        },
+        {
+          "lemma": "فامیل",
+          "gloss": "Verwandtschaft; Familienname",
+          "pronunciation": "fāmil"
+        },
+        {
+          "lemma": "همسایه",
+          "gloss": "Nachbar(in)",
+          "pronunciation": "hamsāye"
+        },
+        {
+          "lemma": "مهمان",
+          "gloss": "Gast",
+          "pronunciation": "mehmān"
+        }
+      ]
+    },
+    {
+      "id": "theme-fa-food",
+      "title": "Essen & Trinken",
+      "mediaType": "topic",
+      "description": "Lebensmittel, Getränke und typische Gerichte.",
+      "level": "A1",
+      "items": [
+        {
+          "lemma": "غذا",
+          "gloss": "Essen, Speise",
+          "pronunciation": "qazā"
+        },
+        {
+          "lemma": "نان",
+          "gloss": "Brot",
+          "pronunciation": "nān"
+        },
+        {
+          "lemma": "برنج",
+          "gloss": "Reis",
+          "pronunciation": "berenj"
+        },
+        {
+          "lemma": "پلو",
+          "gloss": "Reisgericht (Pilaw)",
+          "pronunciation": "polow"
+        },
+        {
+          "lemma": "کباب",
+          "gloss": "Kebab, Gegrilltes",
+          "pronunciation": "kabāb"
+        },
+        {
+          "lemma": "آش",
+          "gloss": "dicke Suppe (Āsh)",
+          "pronunciation": "āš"
+        },
+        {
+          "lemma": "سوپ",
+          "gloss": "Suppe",
+          "pronunciation": "sup"
+        },
+        {
+          "lemma": "سالاد",
+          "gloss": "Salat",
+          "pronunciation": "sālād"
+        },
+        {
+          "lemma": "گوشت",
+          "gloss": "Fleisch",
+          "pronunciation": "gušt"
+        },
+        {
+          "lemma": "مرغ",
+          "gloss": "Huhn",
+          "pronunciation": "morq"
+        },
+        {
+          "lemma": "ماهی",
+          "gloss": "Fisch",
+          "pronunciation": "māhi"
+        },
+        {
+          "lemma": "تخم‌مرغ",
+          "gloss": "Ei",
+          "pronunciation": "toxm-e morq"
+        },
+        {
+          "lemma": "پنیر",
+          "gloss": "Käse",
+          "pronunciation": "panir"
+        },
+        {
+          "lemma": "کره",
+          "gloss": "Butter",
+          "pronunciation": "kare"
+        },
+        {
+          "lemma": "ماست",
+          "gloss": "Joghurt",
+          "pronunciation": "māst"
+        },
+        {
+          "lemma": "میوه",
+          "gloss": "Obst, Frucht",
+          "pronunciation": "mive"
+        },
+        {
+          "lemma": "سیب",
+          "gloss": "Apfel",
+          "pronunciation": "sib"
+        },
+        {
+          "lemma": "موز",
+          "gloss": "Banane",
+          "pronunciation": "moz"
+        },
+        {
+          "lemma": "پرتقال",
+          "gloss": "Orange",
+          "pronunciation": "porteqāl"
+        },
+        {
+          "lemma": "انگور",
+          "gloss": "Weintrauben",
+          "pronunciation": "angur"
+        },
+        {
+          "lemma": "هندوانه",
+          "gloss": "Wassermelone",
+          "pronunciation": "hendevāne"
+        },
+        {
+          "lemma": "سبزی",
+          "gloss": "Gemüse; Kräuter",
+          "pronunciation": "sabzi"
+        },
+        {
+          "lemma": "سیب‌زمینی",
+          "gloss": "Kartoffel",
+          "pronunciation": "sibzamini"
+        },
+        {
+          "lemma": "گوجه‌فرنگی",
+          "gloss": "Tomate",
+          "pronunciation": "gowje-farangi"
+        },
+        {
+          "lemma": "پیاز",
+          "gloss": "Zwiebel",
+          "pronunciation": "piyāz"
+        },
+        {
+          "lemma": "خیار",
+          "gloss": "Gurke",
+          "pronunciation": "xiyār"
+        },
+        {
+          "lemma": "هویج",
+          "gloss": "Karotte",
+          "pronunciation": "havij"
+        },
+        {
+          "lemma": "نمک",
+          "gloss": "Salz",
+          "pronunciation": "namak"
+        },
+        {
+          "lemma": "شکر",
+          "gloss": "Zucker",
+          "pronunciation": "šekar"
+        },
+        {
+          "lemma": "فلفل",
+          "gloss": "Pfeffer",
+          "pronunciation": "felfel"
+        },
+        {
+          "lemma": "عسل",
+          "gloss": "Honig",
+          "pronunciation": "asal"
+        },
+        {
+          "lemma": "آب",
+          "gloss": "Wasser",
+          "pronunciation": "āb"
+        },
+        {
+          "lemma": "چای",
+          "gloss": "Tee",
+          "pronunciation": "čāy"
+        },
+        {
+          "lemma": "قهوه",
+          "gloss": "Kaffee",
+          "pronunciation": "qahve"
+        },
+        {
+          "lemma": "شیر",
+          "gloss": "Milch",
+          "pronunciation": "šir"
+        },
+        {
+          "lemma": "آبمیوه",
+          "gloss": "Fruchtsaft",
+          "pronunciation": "ābmive"
+        },
+        {
+          "lemma": "نوشابه",
+          "gloss": "Softdrink, Limonade",
+          "pronunciation": "nušābe"
+        },
+        {
+          "lemma": "دوغ",
+          "gloss": "Joghurtgetränk (Dugh)",
+          "pronunciation": "dowq"
+        },
+        {
+          "lemma": "کیک",
+          "gloss": "Kuchen, Torte",
+          "pronunciation": "keyk"
+        },
+        {
+          "lemma": "بستنی",
+          "gloss": "Eis, Speiseeis",
+          "pronunciation": "bastani"
+        }
+      ]
+    },
+    {
+      "id": "theme-fa-numbers",
+      "title": "Zahlen",
+      "mediaType": "topic",
+      "description": "Zahlen von null bis zur Million sowie Ordnungszahlen und Bruchteile.",
+      "level": "A1",
+      "items": [
+        {
+          "lemma": "صفر",
+          "gloss": "null",
+          "pronunciation": "sefr"
+        },
+        {
+          "lemma": "یک",
+          "gloss": "eins",
+          "pronunciation": "yek"
+        },
+        {
+          "lemma": "دو",
+          "gloss": "zwei",
+          "pronunciation": "do"
+        },
+        {
+          "lemma": "سه",
+          "gloss": "drei",
+          "pronunciation": "se"
+        },
+        {
+          "lemma": "چهار",
+          "gloss": "vier",
+          "pronunciation": "čahār"
+        },
+        {
+          "lemma": "پنج",
+          "gloss": "fünf",
+          "pronunciation": "panj"
+        },
+        {
+          "lemma": "شش",
+          "gloss": "sechs",
+          "pronunciation": "šeš"
+        },
+        {
+          "lemma": "هفت",
+          "gloss": "sieben",
+          "pronunciation": "haft"
+        },
+        {
+          "lemma": "هشت",
+          "gloss": "acht",
+          "pronunciation": "hašt"
+        },
+        {
+          "lemma": "نه",
+          "gloss": "neun",
+          "pronunciation": "noh"
+        },
+        {
+          "lemma": "ده",
+          "gloss": "zehn",
+          "pronunciation": "dah"
+        },
+        {
+          "lemma": "یازده",
+          "gloss": "elf",
+          "pronunciation": "yāzdah"
+        },
+        {
+          "lemma": "دوازده",
+          "gloss": "zwölf",
+          "pronunciation": "davāzdah"
+        },
+        {
+          "lemma": "سیزده",
+          "gloss": "dreizehn",
+          "pronunciation": "sizdah"
+        },
+        {
+          "lemma": "چهارده",
+          "gloss": "vierzehn",
+          "pronunciation": "čahārdah"
+        },
+        {
+          "lemma": "پانزده",
+          "gloss": "fünfzehn",
+          "pronunciation": "pānzdah"
+        },
+        {
+          "lemma": "شانزده",
+          "gloss": "sechzehn",
+          "pronunciation": "šānzdah"
+        },
+        {
+          "lemma": "هفده",
+          "gloss": "siebzehn",
+          "pronunciation": "hefdah"
+        },
+        {
+          "lemma": "هجده",
+          "gloss": "achtzehn",
+          "pronunciation": "hejdah"
+        },
+        {
+          "lemma": "نوزده",
+          "gloss": "neunzehn",
+          "pronunciation": "nuzdah"
+        },
+        {
+          "lemma": "بیست",
+          "gloss": "zwanzig",
+          "pronunciation": "bist"
+        },
+        {
+          "lemma": "سی",
+          "gloss": "dreißig",
+          "pronunciation": "si"
+        },
+        {
+          "lemma": "چهل",
+          "gloss": "vierzig",
+          "pronunciation": "čehel"
+        },
+        {
+          "lemma": "پنجاه",
+          "gloss": "fünfzig",
+          "pronunciation": "panjāh"
+        },
+        {
+          "lemma": "شصت",
+          "gloss": "sechzig",
+          "pronunciation": "šast"
+        },
+        {
+          "lemma": "هفتاد",
+          "gloss": "siebzig",
+          "pronunciation": "haftād"
+        },
+        {
+          "lemma": "هشتاد",
+          "gloss": "achtzig",
+          "pronunciation": "haštād"
+        },
+        {
+          "lemma": "نود",
+          "gloss": "neunzig",
+          "pronunciation": "navad"
+        },
+        {
+          "lemma": "صد",
+          "gloss": "hundert",
+          "pronunciation": "sad"
+        },
+        {
+          "lemma": "دویست",
+          "gloss": "zweihundert",
+          "pronunciation": "devist"
+        },
+        {
+          "lemma": "پانصد",
+          "gloss": "fünfhundert",
+          "pronunciation": "pānsad"
+        },
+        {
+          "lemma": "هزار",
+          "gloss": "tausend",
+          "pronunciation": "hezār"
+        },
+        {
+          "lemma": "میلیون",
+          "gloss": "Million",
+          "pronunciation": "milyun"
+        },
+        {
+          "lemma": "اول",
+          "gloss": "erste(r)",
+          "pronunciation": "avval"
+        },
+        {
+          "lemma": "دوم",
+          "gloss": "zweite(r)",
+          "pronunciation": "dovvom"
+        },
+        {
+          "lemma": "سوم",
+          "gloss": "dritte(r)",
+          "pronunciation": "sevvom"
+        },
+        {
+          "lemma": "نیم",
+          "gloss": "halb",
+          "pronunciation": "nim"
+        },
+        {
+          "lemma": "نصف",
+          "gloss": "Hälfte",
+          "pronunciation": "nesf"
+        }
+      ]
+    },
+    {
+      "id": "theme-fa-body",
+      "title": "Körper & Gesundheit",
+      "mediaType": "topic",
+      "description": "Körperteile, häufige Beschwerden und Wörter für den Arztbesuch.",
+      "level": "A2",
+      "items": [
+        {
+          "lemma": "بدن",
+          "gloss": "Körper",
+          "pronunciation": "badan"
+        },
+        {
+          "lemma": "سر",
+          "gloss": "Kopf",
+          "pronunciation": "sar"
+        },
+        {
+          "lemma": "صورت",
+          "gloss": "Gesicht",
+          "pronunciation": "surat"
+        },
+        {
+          "lemma": "مو",
+          "gloss": "Haar, Haare",
+          "pronunciation": "mu"
+        },
+        {
+          "lemma": "چشم",
+          "gloss": "Auge",
+          "pronunciation": "češm"
+        },
+        {
+          "lemma": "ابرو",
+          "gloss": "Augenbraue",
+          "pronunciation": "abru"
+        },
+        {
+          "lemma": "گوش",
+          "gloss": "Ohr",
+          "pronunciation": "guš"
+        },
+        {
+          "lemma": "بینی",
+          "gloss": "Nase",
+          "pronunciation": "bini"
+        },
+        {
+          "lemma": "دهان",
+          "gloss": "Mund",
+          "pronunciation": "dahān"
+        },
+        {
+          "lemma": "دندان",
+          "gloss": "Zahn",
+          "pronunciation": "dandān"
+        },
+        {
+          "lemma": "زبان",
+          "gloss": "Zunge; Sprache",
+          "pronunciation": "zabān"
+        },
+        {
+          "lemma": "لب",
+          "gloss": "Lippe",
+          "pronunciation": "lab"
+        },
+        {
+          "lemma": "گردن",
+          "gloss": "Hals, Nacken",
+          "pronunciation": "gardan"
+        },
+        {
+          "lemma": "شانه",
+          "gloss": "Schulter; Kamm",
+          "pronunciation": "šāne"
+        },
+        {
+          "lemma": "دست",
+          "gloss": "Hand",
+          "pronunciation": "dast"
+        },
+        {
+          "lemma": "بازو",
+          "gloss": "Arm, Oberarm",
+          "pronunciation": "bāzu"
+        },
+        {
+          "lemma": "انگشت",
+          "gloss": "Finger",
+          "pronunciation": "angošt"
+        },
+        {
+          "lemma": "ناخن",
+          "gloss": "Nagel, Fingernagel",
+          "pronunciation": "nāxon"
+        },
+        {
+          "lemma": "سینه",
+          "gloss": "Brust",
+          "pronunciation": "sine"
+        },
+        {
+          "lemma": "شکم",
+          "gloss": "Bauch",
+          "pronunciation": "šekam"
+        },
+        {
+          "lemma": "پشت",
+          "gloss": "Rücken; hinter",
+          "pronunciation": "pošt"
+        },
+        {
+          "lemma": "کمر",
+          "gloss": "Taille, Kreuz, Rücken (unten)",
+          "pronunciation": "kamar"
+        },
+        {
+          "lemma": "پا",
+          "gloss": "Fuß, Bein",
+          "pronunciation": "pā"
+        },
+        {
+          "lemma": "زانو",
+          "gloss": "Knie",
+          "pronunciation": "zānu"
+        },
+        {
+          "lemma": "قلب",
+          "gloss": "Herz",
+          "pronunciation": "qalb"
+        },
+        {
+          "lemma": "مغز",
+          "gloss": "Gehirn",
+          "pronunciation": "maqz"
+        },
+        {
+          "lemma": "پوست",
+          "gloss": "Haut",
+          "pronunciation": "pust"
+        },
+        {
+          "lemma": "استخوان",
+          "gloss": "Knochen",
+          "pronunciation": "ostoxān"
+        },
+        {
+          "lemma": "خون",
+          "gloss": "Blut",
+          "pronunciation": "xun"
+        },
+        {
+          "lemma": "بیماری",
+          "gloss": "Krankheit",
+          "pronunciation": "bimāri"
+        },
+        {
+          "lemma": "تب",
+          "gloss": "Fieber",
+          "pronunciation": "tab"
+        },
+        {
+          "lemma": "سرماخوردگی",
+          "gloss": "Erkältung",
+          "pronunciation": "sarmāxordegi"
+        },
+        {
+          "lemma": "سرفه",
+          "gloss": "Husten",
+          "pronunciation": "sorfe"
+        },
+        {
+          "lemma": "سردرد",
+          "gloss": "Kopfschmerzen",
+          "pronunciation": "sardard"
+        },
+        {
+          "lemma": "دل‌درد",
+          "gloss": "Bauchschmerzen",
+          "pronunciation": "deldard"
+        },
+        {
+          "lemma": "قرص",
+          "gloss": "Tablette",
+          "pronunciation": "qors"
+        },
+        {
+          "lemma": "داروخانه",
+          "gloss": "Apotheke",
+          "pronunciation": "dāruxāne"
+        },
+        {
+          "lemma": "سالم",
+          "gloss": "gesund",
+          "pronunciation": "sālem"
+        },
+        {
+          "lemma": "بیمار",
+          "gloss": "krank",
+          "pronunciation": "bimār"
+        }
+      ]
+    },
+    {
+      "id": "theme-fa-home",
+      "title": "Zuhause & Möbel",
+      "mediaType": "topic",
+      "description": "Räume, Möbel und Dinge im Haushalt.",
+      "level": "A2",
+      "items": [
+        {
+          "lemma": "خانه",
+          "gloss": "Haus, Zuhause",
+          "pronunciation": "xāne"
+        },
+        {
+          "lemma": "آپارتمان",
+          "gloss": "Wohnung",
+          "pronunciation": "āpārtemān"
+        },
+        {
+          "lemma": "اتاق",
+          "gloss": "Zimmer",
+          "pronunciation": "otāq"
+        },
+        {
+          "lemma": "اتاق خواب",
+          "gloss": "Schlafzimmer",
+          "pronunciation": "otāq-e xāb"
+        },
+        {
+          "lemma": "اتاق نشیمن",
+          "gloss": "Wohnzimmer",
+          "pronunciation": "otāq-e nešiman"
+        },
+        {
+          "lemma": "آشپزخانه",
+          "gloss": "Küche",
+          "pronunciation": "āšpazxāne"
+        },
+        {
+          "lemma": "حمام",
+          "gloss": "Badezimmer; Bad",
+          "pronunciation": "hamām"
+        },
+        {
+          "lemma": "دستشویی",
+          "gloss": "Toilette",
+          "pronunciation": "dastšuyi"
+        },
+        {
+          "lemma": "بالکن",
+          "gloss": "Balkon",
+          "pronunciation": "bālkon"
+        },
+        {
+          "lemma": "حیاط",
+          "gloss": "Hof, Innenhof",
+          "pronunciation": "hayāt"
+        },
+        {
+          "lemma": "در",
+          "gloss": "Tür",
+          "pronunciation": "dar"
+        },
+        {
+          "lemma": "پنجره",
+          "gloss": "Fenster",
+          "pronunciation": "panjere"
+        },
+        {
+          "lemma": "دیوار",
+          "gloss": "Wand, Mauer",
+          "pronunciation": "divār"
+        },
+        {
+          "lemma": "سقف",
+          "gloss": "Decke (des Raums), Dach",
+          "pronunciation": "saqf"
+        },
+        {
+          "lemma": "کف",
+          "gloss": "Boden, Fußboden",
+          "pronunciation": "kaf"
+        },
+        {
+          "lemma": "پله",
+          "gloss": "Stufe; Treppe",
+          "pronunciation": "pelle"
+        },
+        {
+          "lemma": "آسانسور",
+          "gloss": "Aufzug, Fahrstuhl",
+          "pronunciation": "āsānsor"
+        },
+        {
+          "lemma": "کلید",
+          "gloss": "Schlüssel",
+          "pronunciation": "kelid"
+        },
+        {
+          "lemma": "مبل",
+          "gloss": "Sofa, Polstermöbel",
+          "pronunciation": "mobl"
+        },
+        {
+          "lemma": "صندلی",
+          "gloss": "Stuhl",
+          "pronunciation": "sandali"
+        },
+        {
+          "lemma": "میز",
+          "gloss": "Tisch",
+          "pronunciation": "miz"
+        },
+        {
+          "lemma": "تخت",
+          "gloss": "Bett",
+          "pronunciation": "taxt"
+        },
+        {
+          "lemma": "کمد",
+          "gloss": "Schrank, Kommode",
+          "pronunciation": "komod"
+        },
+        {
+          "lemma": "قفسه",
+          "gloss": "Regal",
+          "pronunciation": "qafase"
+        },
+        {
+          "lemma": "فرش",
+          "gloss": "Teppich",
+          "pronunciation": "farš"
+        },
+        {
+          "lemma": "پرده",
+          "gloss": "Vorhang",
+          "pronunciation": "parde"
+        },
+        {
+          "lemma": "چراغ",
+          "gloss": "Lampe, Licht",
+          "pronunciation": "čerāq"
+        },
+        {
+          "lemma": "آینه",
+          "gloss": "Spiegel",
+          "pronunciation": "āyene"
+        },
+        {
+          "lemma": "بالش",
+          "gloss": "Kissen",
+          "pronunciation": "bāleš"
+        },
+        {
+          "lemma": "لحاف",
+          "gloss": "Bettdecke, Steppdecke",
+          "pronunciation": "lahāf"
+        },
+        {
+          "lemma": "یخچال",
+          "gloss": "Kühlschrank",
+          "pronunciation": "yaxčāl"
+        },
+        {
+          "lemma": "اجاق",
+          "gloss": "Herd",
+          "pronunciation": "ojāq"
+        },
+        {
+          "lemma": "ماشین لباسشویی",
+          "gloss": "Waschmaschine",
+          "pronunciation": "māšin-e lebāsšuyi"
+        },
+        {
+          "lemma": "جاروبرقی",
+          "gloss": "Staubsauger",
+          "pronunciation": "jāru-barqi"
+        },
+        {
+          "lemma": "ظرف",
+          "gloss": "Geschirr; Gefäß",
+          "pronunciation": "zarf"
+        },
+        {
+          "lemma": "اجاره",
+          "gloss": "Miete",
+          "pronunciation": "ejāre"
+        },
+        {
+          "lemma": "صاحب‌خانه",
+          "gloss": "Vermieter(in), Hausbesitzer(in)",
+          "pronunciation": "sāheb-xāne"
+        }
+      ]
+    },
+    {
+      "id": "theme-fa-travel",
+      "title": "Reisen & Verkehr",
+      "mediaType": "topic",
+      "description": "Verkehrsmittel, Gepäck, Unterkunft und Wörter für unterwegs.",
+      "level": "A2",
+      "items": [
+        {
+          "lemma": "سفر",
+          "gloss": "Reise",
+          "pronunciation": "safar"
+        },
+        {
+          "lemma": "مسافر",
+          "gloss": "Reisende(r), Fahrgast",
+          "pronunciation": "mosāfer"
+        },
+        {
+          "lemma": "گردشگر",
+          "gloss": "Tourist(in)",
+          "pronunciation": "gardešgar"
+        },
+        {
+          "lemma": "مقصد",
+          "gloss": "Reiseziel, Ziel",
+          "pronunciation": "maqsad"
+        },
+        {
+          "lemma": "بلیت",
+          "gloss": "Fahrkarte, Ticket",
+          "pronunciation": "belit"
+        },
+        {
+          "lemma": "گذرنامه",
+          "gloss": "Reisepass",
+          "pronunciation": "gozarnāme"
+        },
+        {
+          "lemma": "ویزا",
+          "gloss": "Visum",
+          "pronunciation": "vizā"
+        },
+        {
+          "lemma": "چمدان",
+          "gloss": "Koffer",
+          "pronunciation": "čamedān"
+        },
+        {
+          "lemma": "کوله‌پشتی",
+          "gloss": "Rucksack",
+          "pronunciation": "kulepošti"
+        },
+        {
+          "lemma": "فرودگاه",
+          "gloss": "Flughafen",
+          "pronunciation": "forudgāh"
+        },
+        {
+          "lemma": "هواپیما",
+          "gloss": "Flugzeug",
+          "pronunciation": "havāpeymā"
+        },
+        {
+          "lemma": "پرواز",
+          "gloss": "Flug",
+          "pronunciation": "parvāz"
+        },
+        {
+          "lemma": "ایستگاه",
+          "gloss": "Haltestelle, Bahnhof",
+          "pronunciation": "istgāh"
+        },
+        {
+          "lemma": "قطار",
+          "gloss": "Zug",
+          "pronunciation": "qatār"
+        },
+        {
+          "lemma": "اتوبوس",
+          "gloss": "Bus",
+          "pronunciation": "otobus"
+        },
+        {
+          "lemma": "مترو",
+          "gloss": "U-Bahn",
+          "pronunciation": "metro"
+        },
+        {
+          "lemma": "تاکسی",
+          "gloss": "Taxi",
+          "pronunciation": "tāksi"
+        },
+        {
+          "lemma": "ماشین",
+          "gloss": "Auto, Wagen",
+          "pronunciation": "māšin"
+        },
+        {
+          "lemma": "دوچرخه",
+          "gloss": "Fahrrad",
+          "pronunciation": "docarxe"
+        },
+        {
+          "lemma": "موتور",
+          "gloss": "Motorrad; Motor",
+          "pronunciation": "motor"
+        },
+        {
+          "lemma": "کشتی",
+          "gloss": "Schiff",
+          "pronunciation": "kešti"
+        },
+        {
+          "lemma": "بندر",
+          "gloss": "Hafen",
+          "pronunciation": "bandar"
+        },
+        {
+          "lemma": "جاده",
+          "gloss": "Landstraße, Straße",
+          "pronunciation": "jāde"
+        },
+        {
+          "lemma": "بزرگراه",
+          "gloss": "Autobahn, Schnellstraße",
+          "pronunciation": "bozorgrāh"
+        },
+        {
+          "lemma": "چراغ قرمز",
+          "gloss": "rote Ampel",
+          "pronunciation": "čerāq-e qermez"
+        },
+        {
+          "lemma": "بنزین",
+          "gloss": "Benzin",
+          "pronunciation": "benzin"
+        },
+        {
+          "lemma": "پمپ بنزین",
+          "gloss": "Tankstelle",
+          "pronunciation": "pomp-e benzin"
+        },
+        {
+          "lemma": "راننده",
+          "gloss": "Fahrer(in)",
+          "pronunciation": "rānande"
+        },
+        {
+          "lemma": "رانندگی کردن",
+          "gloss": "Auto fahren",
+          "pronunciation": "rānandegi kardan"
+        },
+        {
+          "lemma": "هتل",
+          "gloss": "Hotel",
+          "pronunciation": "hotel"
+        },
+        {
+          "lemma": "مسافرخانه",
+          "gloss": "Pension, einfache Unterkunft",
+          "pronunciation": "mosāferxāne"
+        },
+        {
+          "lemma": "رزرو کردن",
+          "gloss": "reservieren, buchen",
+          "pronunciation": "rezerv kardan"
+        },
+        {
+          "lemma": "تأخیر",
+          "gloss": "Verspätung",
+          "pronunciation": "ta'xir"
+        },
+        {
+          "lemma": "گم شدن",
+          "gloss": "sich verirren; verloren gehen",
+          "pronunciation": "gom šodan"
+        },
+        {
+          "lemma": "ورودی",
+          "gloss": "Eingang",
+          "pronunciation": "vorudi"
+        },
+        {
+          "lemma": "خروجی",
+          "gloss": "Ausgang",
+          "pronunciation": "xoruji"
+        },
+        {
+          "lemma": "گمرک",
+          "gloss": "Zoll",
+          "pronunciation": "gomrok"
+        },
+        {
+          "lemma": "رفت و برگشت",
+          "gloss": "Hin- und Rückfahrt",
+          "pronunciation": "raft-o-bargašt"
+        },
+        {
+          "lemma": "یک‌طرفه",
+          "gloss": "einfach (nur Hinfahrt); Einbahn-",
+          "pronunciation": "yektarafe"
+        }
+      ]
+    },
+    {
+      "id": "theme-fa-emotions",
+      "title": "Gefühle",
+      "mediaType": "topic",
+      "description": "Gefühle und Charaktereigenschaften – über innere Zustände sprechen.",
+      "level": "B1",
+      "items": [
+        {
+          "lemma": "احساس",
+          "gloss": "Gefühl, Empfindung",
+          "pronunciation": "ehsās"
+        },
+        {
+          "lemma": "خوشحال",
+          "gloss": "froh, glücklich",
+          "pronunciation": "xošhāl"
+        },
+        {
+          "lemma": "ناراحت",
+          "gloss": "traurig, betrübt",
+          "pronunciation": "nārāhat"
+        },
+        {
+          "lemma": "عصبانی",
+          "gloss": "wütend, gereizt",
+          "pronunciation": "asabāni"
+        },
+        {
+          "lemma": "نگران",
+          "gloss": "besorgt, beunruhigt",
+          "pronunciation": "negarān"
+        },
+        {
+          "lemma": "ترس",
+          "gloss": "Angst, Furcht",
+          "pronunciation": "tars"
+        },
+        {
+          "lemma": "ترسیده",
+          "gloss": "ängstlich, erschrocken",
+          "pronunciation": "tarside"
+        },
+        {
+          "lemma": "عشق",
+          "gloss": "Liebe",
+          "pronunciation": "ešq"
+        },
+        {
+          "lemma": "نفرت",
+          "gloss": "Hass, Abscheu",
+          "pronunciation": "nefrat"
+        },
+        {
+          "lemma": "خوشبخت",
+          "gloss": "glücklich (vom Schicksal begünstigt)",
+          "pronunciation": "xošbaxt"
+        },
+        {
+          "lemma": "بدبخت",
+          "gloss": "unglücklich, elend",
+          "pronunciation": "badbaxt"
+        },
+        {
+          "lemma": "تنها",
+          "gloss": "allein, einsam",
+          "pronunciation": "tanhā"
+        },
+        {
+          "lemma": "تنهایی",
+          "gloss": "Einsamkeit, Alleinsein",
+          "pronunciation": "tanhāyi"
+        },
+        {
+          "lemma": "امید",
+          "gloss": "Hoffnung",
+          "pronunciation": "omid"
+        },
+        {
+          "lemma": "ناامید",
+          "gloss": "hoffnungslos, enttäuscht",
+          "pronunciation": "nāomid"
+        },
+        {
+          "lemma": "خجالتی",
+          "gloss": "schüchtern",
+          "pronunciation": "xejālati"
+        },
+        {
+          "lemma": "حسود",
+          "gloss": "neidisch, eifersüchtig",
+          "pronunciation": "hasud"
+        },
+        {
+          "lemma": "غرور",
+          "gloss": "Stolz, Hochmut",
+          "pronunciation": "qorur"
+        },
+        {
+          "lemma": "مغرور",
+          "gloss": "stolz, eingebildet",
+          "pronunciation": "maqrur"
+        },
+        {
+          "lemma": "شرم",
+          "gloss": "Scham",
+          "pronunciation": "šarm"
+        },
+        {
+          "lemma": "خنده",
+          "gloss": "Lachen",
+          "pronunciation": "xande"
+        },
+        {
+          "lemma": "لبخند",
+          "gloss": "Lächeln",
+          "pronunciation": "labxand"
+        },
+        {
+          "lemma": "گریه",
+          "gloss": "Weinen",
+          "pronunciation": "gerye"
+        },
+        {
+          "lemma": "اشک",
+          "gloss": "Träne",
+          "pronunciation": "ašk"
+        },
+        {
+          "lemma": "هیجان",
+          "gloss": "Aufregung, Begeisterung",
+          "pronunciation": "hayajān"
+        },
+        {
+          "lemma": "هیجان‌زده",
+          "gloss": "aufgeregt",
+          "pronunciation": "hayajānzade"
+        },
+        {
+          "lemma": "آرامش",
+          "gloss": "Ruhe, Gelassenheit",
+          "pronunciation": "ārāmeš"
+        },
+        {
+          "lemma": "استرس",
+          "gloss": "Stress",
+          "pronunciation": "esteres"
+        },
+        {
+          "lemma": "دلتنگی",
+          "gloss": "Sehnsucht, Wehmut",
+          "pronunciation": "deltangi"
+        },
+        {
+          "lemma": "پشیمان",
+          "gloss": "reumütig, bedauernd",
+          "pronunciation": "pašimān"
+        },
+        {
+          "lemma": "حسرت",
+          "gloss": "wehmütiges Bedauern, Sehnsucht",
+          "pronunciation": "hasrat"
+        },
+        {
+          "lemma": "شوق",
+          "gloss": "Begeisterung, Eifer",
+          "pronunciation": "šowq"
+        },
+        {
+          "lemma": "علاقه",
+          "gloss": "Interesse, Zuneigung",
+          "pronunciation": "alāqe"
+        },
+        {
+          "lemma": "بی‌حوصله",
+          "gloss": "lustlos, ungeduldig",
+          "pronunciation": "bihowsele"
+        },
+        {
+          "lemma": "دلخور",
+          "gloss": "gekränkt, verstimmt",
+          "pronunciation": "delxor"
+        }
+      ]
+    },
+    {
+      "id": "theme-fa-politeness",
+      "title": "Höflichkeit & Ta'arof",
+      "mediaType": "topic",
+      "description": "Höfliche Wendungen, Gruß- und Dankesformeln sowie typische Ta'arof-Ausdrücke – als feste Wendungen lernen.",
+      "level": "A2",
+      "items": [
+        {
+          "lemma": "سلام علیکم",
+          "gloss": "Friede sei mit euch (förmlicher Gruß)",
+          "pronunciation": "salām aleykom"
+        },
+        {
+          "lemma": "حال شما چطور است",
+          "gloss": "Wie geht es Ihnen?",
+          "pronunciation": "hāl-e šomā četor ast"
+        },
+        {
+          "lemma": "خوبم، ممنون",
+          "gloss": "Gut, danke",
+          "pronunciation": "xubam, mamnun"
+        },
+        {
+          "lemma": "خواهش می‌کنم",
+          "gloss": "Bitte sehr; gern geschehen",
+          "pronunciation": "xāheš mikonam"
+        },
+        {
+          "lemma": "بفرمایید",
+          "gloss": "Bitte (sehr), bitte schön; nehmen Sie Platz",
+          "pronunciation": "befarmāyid"
+        },
+        {
+          "lemma": "خوش آمدید",
+          "gloss": "Willkommen",
+          "pronunciation": "xoš āmadid"
+        },
+        {
+          "lemma": "صبح بخیر",
+          "gloss": "Guten Morgen",
+          "pronunciation": "sobh bexeyr"
+        },
+        {
+          "lemma": "روز بخیر",
+          "gloss": "Guten Tag",
+          "pronunciation": "ruz bexeyr"
+        },
+        {
+          "lemma": "شب بخیر",
+          "gloss": "Guten Abend; Gute Nacht",
+          "pronunciation": "šab bexeyr"
+        },
+        {
+          "lemma": "خداحافظ",
+          "gloss": "Auf Wiedersehen",
+          "pronunciation": "xodāhāfez"
+        },
+        {
+          "lemma": "خدانگهدار",
+          "gloss": "Auf Wiedersehen (wörtlich: Gott behüte)",
+          "pronunciation": "xodā negahdār"
+        },
+        {
+          "lemma": "متشکرم",
+          "gloss": "Ich danke Ihnen",
+          "pronunciation": "motešakkeram"
+        },
+        {
+          "lemma": "دستتان درد نکند",
+          "gloss": "Danke für Ihre Mühe (wörtlich: möge Ihre Hand nicht schmerzen)",
+          "pronunciation": "dastetān dard nakonad"
+        },
+        {
+          "lemma": "خسته نباشید",
+          "gloss": "Gruß an jemanden bei der Arbeit (wörtlich: seien Sie nicht müde)",
+          "pronunciation": "xaste nabāšid"
+        },
+        {
+          "lemma": "نوش جان",
+          "gloss": "Guten Appetit; Wohl bekomm's",
+          "pronunciation": "nuš-e jān"
+        },
+        {
+          "lemma": "به سلامتی",
+          "gloss": "Zum Wohl; Gesundheit",
+          "pronunciation": "be salāmati"
+        },
+        {
+          "lemma": "تعارف نکنید",
+          "gloss": "Machen Sie keine Umstände; greifen Sie zu",
+          "pronunciation": "ta'ārof nakonid"
+        },
+        {
+          "lemma": "قابلی ندارد",
+          "gloss": "Nicht der Rede wert (wörtlich: es ist nicht würdig)",
+          "pronunciation": "qābeli nadārad"
+        },
+        {
+          "lemma": "قربان شما",
+          "gloss": "Zu Diensten; Ihr ergebener Diener (höfliche Erwiderung)",
+          "pronunciation": "qorbān-e šomā"
+        },
+        {
+          "lemma": "اختیار دارید",
+          "gloss": "Aber nicht doch! (bescheidene Zurückweisung eines Lobs)",
+          "pronunciation": "extiyār dārid"
+        },
+        {
+          "lemma": "لطف دارید",
+          "gloss": "Das ist sehr freundlich von Ihnen",
+          "pronunciation": "lotf dārid"
+        },
+        {
+          "lemma": "چشم",
+          "gloss": "Sehr gern, wird gemacht (wörtlich: auf meine Augen)",
+          "pronunciation": "češm"
+        },
+        {
+          "lemma": "ببخشید مزاحم شدم",
+          "gloss": "Entschuldigen Sie die Störung",
+          "pronunciation": "bebaxšid mozāhem šodam"
+        },
+        {
+          "lemma": "ببخشید که دیر کردم",
+          "gloss": "Entschuldigung, dass ich zu spät bin",
+          "pronunciation": "bebaxšid ke dir kardam"
+        },
+        {
+          "lemma": "معذرت می‌خواهم",
+          "gloss": "Ich bitte um Entschuldigung",
+          "pronunciation": "ma'zerat mixāham"
+        },
+        {
+          "lemma": "با اجازه",
+          "gloss": "Mit Ihrer Erlaubnis (z. B. beim Gehen)",
+          "pronunciation": "bā ejāze"
+        },
+        {
+          "lemma": "ان‌شاءالله",
+          "gloss": "so Gott will; hoffentlich",
+          "pronunciation": "inšāllāh"
+        },
+        {
+          "lemma": "ماشاءالله",
+          "gloss": "Wie wunderbar! (Ausruf der Bewunderung)",
+          "pronunciation": "māšāllāh"
+        },
+        {
+          "lemma": "موفق باشید",
+          "gloss": "Viel Erfolg",
+          "pronunciation": "movaffaq bāšid"
+        },
+        {
+          "lemma": "سلامت باشید",
+          "gloss": "Bleiben Sie gesund (Dank, Abschied)",
+          "pronunciation": "salāmat bāšid"
+        },
+        {
+          "lemma": "تولدت مبارک",
+          "gloss": "Alles Gute zum Geburtstag",
+          "pronunciation": "tavallodat mobārak"
+        },
+        {
+          "lemma": "سال نو مبارک",
+          "gloss": "Frohes neues Jahr",
+          "pronunciation": "sāl-e now mobārak"
+        },
+        {
+          "lemma": "خوش گذشت",
+          "gloss": "Es war schön; wir hatten viel Spaß",
+          "pronunciation": "xoš gozašt"
+        }
+      ]
+    },
+    {
+      "id": "theme-fa-nature",
+      "title": "Natur & Landschaft",
+      "mediaType": "topic",
+      "description": "Landschaften, Himmel, Pflanzen und Umweltwörter.",
+      "level": "B1",
+      "items": [
+        {
+          "lemma": "طبیعت",
+          "gloss": "Natur",
+          "pronunciation": "tabi'at"
+        },
+        {
+          "lemma": "کوه",
+          "gloss": "Berg",
+          "pronunciation": "kuh"
+        },
+        {
+          "lemma": "قله",
+          "gloss": "Gipfel",
+          "pronunciation": "qolle"
+        },
+        {
+          "lemma": "دریا",
+          "gloss": "Meer",
+          "pronunciation": "daryā"
+        },
+        {
+          "lemma": "دریاچه",
+          "gloss": "See",
+          "pronunciation": "daryāče"
+        },
+        {
+          "lemma": "رودخانه",
+          "gloss": "Fluss",
+          "pronunciation": "rudxāne"
+        },
+        {
+          "lemma": "چشمه",
+          "gloss": "Quelle",
+          "pronunciation": "češme"
+        },
+        {
+          "lemma": "آبشار",
+          "gloss": "Wasserfall",
+          "pronunciation": "ābšār"
+        },
+        {
+          "lemma": "جنگل",
+          "gloss": "Wald",
+          "pronunciation": "jangal"
+        },
+        {
+          "lemma": "بیابان",
+          "gloss": "Wüste",
+          "pronunciation": "biyābān"
+        },
+        {
+          "lemma": "دشت",
+          "gloss": "Ebene, Steppe",
+          "pronunciation": "dašt"
+        },
+        {
+          "lemma": "تپه",
+          "gloss": "Hügel",
+          "pronunciation": "tappe"
+        },
+        {
+          "lemma": "دره",
+          "gloss": "Tal",
+          "pronunciation": "darre"
+        },
+        {
+          "lemma": "غار",
+          "gloss": "Höhle",
+          "pronunciation": "qār"
+        },
+        {
+          "lemma": "جزیره",
+          "gloss": "Insel",
+          "pronunciation": "jazire"
+        },
+        {
+          "lemma": "ساحل",
+          "gloss": "Küste, Strand",
+          "pronunciation": "sāhel"
+        },
+        {
+          "lemma": "ماسه",
+          "gloss": "Sand",
+          "pronunciation": "māse"
+        },
+        {
+          "lemma": "سنگ",
+          "gloss": "Stein",
+          "pronunciation": "sang"
+        },
+        {
+          "lemma": "خاک",
+          "gloss": "Erde, Boden",
+          "pronunciation": "xāk"
+        },
+        {
+          "lemma": "آتش",
+          "gloss": "Feuer",
+          "pronunciation": "ātaš"
+        },
+        {
+          "lemma": "آسمان",
+          "gloss": "Himmel",
+          "pronunciation": "āsemān"
+        },
+        {
+          "lemma": "خورشید",
+          "gloss": "Sonne",
+          "pronunciation": "xoršid"
+        },
+        {
+          "lemma": "ستاره",
+          "gloss": "Stern",
+          "pronunciation": "setāre"
+        },
+        {
+          "lemma": "ابر",
+          "gloss": "Wolke",
+          "pronunciation": "abr"
+        },
+        {
+          "lemma": "باد",
+          "gloss": "Wind",
+          "pronunciation": "bād"
+        },
+        {
+          "lemma": "برف",
+          "gloss": "Schnee",
+          "pronunciation": "barf"
+        },
+        {
+          "lemma": "رعد و برق",
+          "gloss": "Donner und Blitz",
+          "pronunciation": "ra'd-o-barq"
+        },
+        {
+          "lemma": "زلزله",
+          "gloss": "Erdbeben",
+          "pronunciation": "zelzele"
+        },
+        {
+          "lemma": "درخت",
+          "gloss": "Baum",
+          "pronunciation": "deraxt"
+        },
+        {
+          "lemma": "گل",
+          "gloss": "Blume",
+          "pronunciation": "gol"
+        },
+        {
+          "lemma": "علف",
+          "gloss": "Gras",
+          "pronunciation": "alaf"
+        },
+        {
+          "lemma": "برگ",
+          "gloss": "Blatt",
+          "pronunciation": "barg"
+        },
+        {
+          "lemma": "ریشه",
+          "gloss": "Wurzel",
+          "pronunciation": "riše"
+        },
+        {
+          "lemma": "پرنده",
+          "gloss": "Vogel",
+          "pronunciation": "parande"
+        },
+        {
+          "lemma": "باغ",
+          "gloss": "Garten, Obstgarten",
+          "pronunciation": "bāq"
+        },
+        {
+          "lemma": "مزرعه",
+          "gloss": "Feld, Landgut",
+          "pronunciation": "mazra'e"
+        },
+        {
+          "lemma": "منظره",
+          "gloss": "Landschaft, Aussicht",
+          "pronunciation": "manzare"
+        },
+        {
+          "lemma": "محیط زیست",
+          "gloss": "Umwelt",
+          "pronunciation": "mohit-e zist"
+        },
+        {
+          "lemma": "آلودگی",
+          "gloss": "Verschmutzung",
+          "pronunciation": "āludegi"
+        }
+      ]
     }
   ]
 }

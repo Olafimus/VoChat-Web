@@ -13,7 +13,7 @@ const KIND_LABEL: Record<CommunityRow["kind"], string> = {
   lexeme: "Neues Wort",
   sense: "Bedeutung",
   example: "Beispielsatz",
-  translation: "Übersetzung",
+  translation: "Übersetzung (alt)",
   retract: "Widerruf",
 };
 
@@ -130,23 +130,28 @@ function ContributionBody({ row }: { row: CommunityRow }) {
     case "lexeme":
       return <div><Lemma lang={lang}>{String(p.lemma)}</Lemma> <span className="gloss">= {String(p.gloss)}</span> {p.cefr && <CefrBadge level={String(p.cefr)} lang={lang} />}</div>;
     case "sense":
-      return <div>Bedeutung zu Lexem #{String(p.lexemeId)}: <b>{String(p.gloss)}</b></div>;
+      return <div>Bedeutung{p.glossLang ? ` (${String(p.glossLang)})` : ""} zu Lexem #{String(p.lexemeId)}: <b>{String(p.gloss)}</b></div>;
     case "example":
       return <div><Lemma lang={lang}>{String(p.text)}</Lemma>{p.translation && <div className="muted small">{String(p.translation)}</div>}</div>;
     case "translation":
-      return <div>Lexem #{String(p.lexemeId)} → {String(p.targetLang)}: <b>{String(p.targetLemma)}</b></div>;
+      // Früher gespeicherte Übersetzungsvorschläge; beim Verifizieren entsteht eine Bedeutung in der Zielsprache.
+      return <div>Bedeutung ({String(p.targetLang)}) zu Lexem #{String(p.lexemeId)}: <b>{String(p.targetLemma)}</b></div>;
     case "retract":
       return <div>Widerruf von {String(p.target)} #{String(p.targetId)}: <i>{String(p.reason)}</i></div>;
   }
 }
 
+/** Vorschlagsarten, die neu eingereicht werden können („translation“ nur noch als Altbestand). */
+type SuggestKind = Exclude<CommunityRow["kind"], "translation">;
+
 function Suggest({ token, nativeLang }: { token: string; nativeLang: LangCode }) {
-  const [kind, setKind] = useState<CommunityRow["kind"]>("sense");
+  const [kind, setKind] = useState<SuggestKind>("sense");
+  const [glossLang, setGlossLang] = useState<LangCode>(nativeLang);
   const [lang, setLang] = useState<LangCode>("fa");
   const [query, setQuery] = useState("");
   const [hits, setHits] = useState<LexemeSummary[]>([]);
   const [target, setTarget] = useState<LexemeSummary | null>(null);
-  const [text, setText] = useState({ lemma: "", pos: "", gloss: "", example: "", translation: "", targetLang: "de" as LangCode, targetLemma: "", reason: "" });
+  const [text, setText] = useState({ lemma: "", pos: "", gloss: "", example: "", translation: "", reason: "" });
   const [msg, setMsg] = useState<string | null>(null);
 
   useEffect(() => {
@@ -162,18 +167,17 @@ function Suggest({ token, nativeLang }: { token: string; nativeLang: LangCode })
     e.preventDefault();
     setMsg(null);
     const base = { lexemeId: target?.id ?? 0 };
-    const payloads: Record<CommunityRow["kind"], unknown> = {
+    const payloads: Record<SuggestKind, unknown> = {
       pronunciation: { kind: "pronunciation", lexemeId: target?.id ?? 0, romanization: text.gloss },
       lexeme: { kind: "lexeme", lang, lemma: text.lemma, pos: text.pos, glossLang: nativeLang, gloss: text.gloss },
-      sense: { kind: "sense", lexemeId: base.lexemeId, glossLang: nativeLang, gloss: text.gloss },
+      sense: { kind: "sense", lexemeId: base.lexemeId, glossLang, gloss: text.gloss },
       example: { kind: "example", lexemeId: base.lexemeId, text: text.example, translation: text.translation || null, translationLang: text.translation ? nativeLang : null },
-      translation: { kind: "translation", lexemeId: base.lexemeId, targetLang: text.targetLang, targetLemma: text.targetLemma },
       retract: { kind: "retract", target: "sense", targetId: base.lexemeId, reason: text.reason },
     };
     try {
       await community.submit(token, payloads[kind]);
       setMsg("Danke! Dein Vorschlag wartet auf Prüfung.");
-      setText({ ...text, gloss: "", example: "", translation: "", targetLemma: "", reason: "", lemma: "", pos: "" });
+      setText({ ...text, gloss: "", example: "", translation: "", reason: "", lemma: "", pos: "" });
     } catch (err) {
       setMsg(err instanceof ApiError && err.status === 429 ? "Du hast schon sehr viele offene Vorschläge." : "Der Vorschlag konnte nicht gespeichert werden.");
     }
@@ -186,8 +190,8 @@ function Suggest({ token, nativeLang }: { token: string; nativeLang: LangCode })
       <h2>Vorschlagen</h2>
       <label>
         Was möchtest du ergänzen?
-        <select value={kind} onChange={(e) => setKind(e.target.value as CommunityRow["kind"])}>
-          {(Object.keys(KIND_LABEL) as CommunityRow["kind"][]).map((k) => (
+        <select value={kind} onChange={(e) => setKind(e.target.value as SuggestKind)}>
+          {(Object.keys(KIND_LABEL) as CommunityRow["kind"][]).filter((k): k is SuggestKind => k !== "translation").map((k) => (
             <option key={k} value={k}>{KIND_LABEL[k]}</option>
           ))}
         </select>
@@ -223,26 +227,25 @@ function Suggest({ token, nativeLang }: { token: string; nativeLang: LangCode })
           <label>Bedeutung ({LANGUAGES[nativeLang].name})<input required value={text.gloss} onChange={(e) => setText({ ...text, gloss: e.target.value })} /></label>
         </>
       )}
-      {kind === "sense" && <label>Weitere Bedeutung ({LANGUAGES[nativeLang].name})<input required disabled={!target} value={text.gloss} onChange={(e) => setText({ ...text, gloss: e.target.value })} /></label>}
+      {kind === "sense" && (
+        <>
+          <label>Sprache der Bedeutung
+            <select value={glossLang} onChange={(e) => setGlossLang(e.target.value as LangCode)}>
+              {LANG_CODES.filter((l) => l !== lang).map((l) => <option key={l} value={l}>{LANGUAGES[l].name}</option>)}
+            </select>
+          </label>
+          <label>Weitere Bedeutung ({LANGUAGES[glossLang].name})<input required disabled={!target} value={text.gloss} onChange={(e) => setText({ ...text, gloss: e.target.value })} /></label>
+        </>
+      )}
       {kind === "example" && (
         <>
           <label>Beispielsatz<input required disabled={!target} value={text.example} onChange={(e) => setText({ ...text, example: e.target.value })} dir={lang === "fa" ? "rtl" : "ltr"} /></label>
           <label>Übersetzung (optional)<input disabled={!target} value={text.translation} onChange={(e) => setText({ ...text, translation: e.target.value })} /></label>
         </>
       )}
-      {kind === "translation" && (
-        <>
-          <label>Zielsprache
-            <select value={text.targetLang} onChange={(e) => setText({ ...text, targetLang: e.target.value as LangCode })}>
-              {LANG_CODES.filter((l) => l !== lang).map((l) => <option key={l} value={l}>{LANGUAGES[l].name}</option>)}
-            </select>
-          </label>
-          <label>Übersetzung<input required disabled={!target} value={text.targetLemma} onChange={(e) => setText({ ...text, targetLemma: e.target.value })} /></label>
-        </>
-      )}
       {kind === "retract" && (
         <>
-          <label>Lexem-ID der falschen Angabe<input required type="number" value={target?.id ?? ""} onChange={(e) => setTarget({ id: Number(e.target.value), lemma: "", lang, pos: null, gender: null, cefr: null, frequencyRank: null, gloss: null, romanization: null })} /></label>
+          <label>Lexem-ID der falschen Angabe<input required type="number" value={target?.id ?? ""} onChange={(e) => setTarget({ id: Number(e.target.value), lemma: "", lang, pos: null, gender: null, cefr: null, frequencyRank: null, gloss: null, glossLang: null, romanization: null })} /></label>
           <label>Begründung<input required minLength={3} value={text.reason} onChange={(e) => setText({ ...text, reason: e.target.value })} /></label>
         </>
       )}

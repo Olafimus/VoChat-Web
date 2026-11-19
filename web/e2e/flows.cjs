@@ -1,7 +1,7 @@
 const { chromium } = require("playwright");
 // Start: npm i -D playwright && npx playwright install chromium (oder PLAYWRIGHT_CHROMIUM_EXECUTABLE nutzen)
 // Voraussetzung: Backend und Web laufen. Ausgabe: SHOTS_DIR (Standard ./e2e-shots)
-const BASE = process.env.BASE_URL || "http://localhost:5173";
+const BASE = process.env.BASE_URL || "http://localhost:417400";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
 const VIEWPORTS = [
   { name: "mobile", width: 375, height: 812, isMobile: true, hasTouch: true },
@@ -36,7 +36,7 @@ const overflow = (page) => page.evaluate(() => {
       await page.getByRole("button", { name: "Speichern" }).first().click();
       await page.getByText("Gespeichert.").waitFor({ timeout: 10000 });
       await page.goto(base + "/chat/assistant", { waitUntil: "load" });
-      await page.getByLabel("Lernsprache").selectOption({ label: "Persisch" });
+      // Einzige Lernsprache Persisch ist automatisch die Fokussprache
       await page.getByLabel("Nachricht").fill("آب");
       await page.getByRole("button", { name: "Senden" }).click();
       await page.getByRole("button", { name: "+ Lernen" }).first().waitFor({ timeout: 15000 });
@@ -45,25 +45,26 @@ const overflow = (page) => page.evaluate(() => {
       await page.waitForTimeout(500);
       // Lernen: erst Tippen mit falscher Antwort (Karte bleibt in der Runde), dann Karteikarte
       await page.goto(base + "/learn", { waitUntil: "load" });
+      await page.locator("button.learn-summary").click(); // Einstellungen sind eingeklappt
       await page.getByRole("button", { name: "Tippen" }).click();
-      await page.getByLabel("Antwort").fill("Hallo");
+      await page.getByRole("textbox", { name: "Antwort" }).fill("Hallo");
       await page.getByRole("button", { name: "Prüfen" }).click();
       await page.getByText(/Leider falsch/).waitFor({ timeout: 8000 });
       await shot("learn-typing-wrong");
       report.push("typing:" + (await overflow(page)).join(","));
       await page.getByRole("button", { name: "Weiter" }).click();
-      await page.getByLabel("Antwort").waitFor({ timeout: 8000 }); // falsche Karte kommt in der Runde wieder
+      await page.getByRole("textbox", { name: "Antwort" }).waitFor({ timeout: 8000 }); // falsche Karte kommt in der Runde wieder
       await shot("learn-done");
       report.push("learn-done:" + (await overflow(page)).join(","));
       // Lernpfade: Medien + eigene Sammlung mit Abgleich
-      await page.goto(base + "/paths", { waitUntil: "load" });
+      await page.goto(base + "/collections", { waitUntil: "load" });
       await page.getByRole("button", { name: "Meine" }).click();
       await page.getByRole("button", { name: "+ Neue Sammlung" }).click();
       await page.getByLabel("Titel").fill("Mein Lied mit einem sehr langen Titel zum Testen der Umbrüche");
       await page.getByLabel(/Wortliste/).fill("آب\nخانه = Haus\nکتاب = Buch\nدرخت = Baum");
       await page.getByRole("button", { name: "Speichern" }).click();
       await page.getByRole("button", { name: /Mein Lied mit einem/ }).click();
-      await page.getByText(/Fehlende Wörter lernen/).waitFor({ timeout: 8000 });
+      await page.getByRole("button", { name: /Jetzt lernen \(/ }).waitFor({ timeout: 8000 });
       await shot("collection-detail");
       report.push("collection:" + (await overflow(page)).join(","));
       // Anonym: Community ist gesperrt, mit Hinweis

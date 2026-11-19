@@ -11,6 +11,7 @@ import { randomBytes } from "node:crypto";
 import type { Db } from "./db/index.js";
 import { createMailAdapter, MailService } from "./mail/index.js";
 import { bootstrapAdmin, loadInitialAdmin } from "./bootstrap.js";
+import { autoImportSnapshot } from "./seeds/jobs.js";
 
 /** Dauerhaftes Geheimnis der Installation: aus APP_SECRET oder einmalig erzeugt und in der DB gespeichert. */
 async function loadAppSecret(db: Db, fromEnv: string | undefined): Promise<string> {
@@ -50,6 +51,9 @@ const app = createApp({
   tts: config.tts ? new Tts(config.ttsCacheDir) : null,
   mail,
 });
+
+// Frische Installation mit konfiguriertem Inhalts-Snapshot: Wörterbuch im Hintergrund einspielen.
+await autoImportSnapshot(db);
 
 const label = /^postgres/.test(config.database) ? "Postgres" : config.database.startsWith("pglite:") ? "PGlite" : `SQLite (${config.database})`;
 const server = serve({ fetch: app.fetch, port: config.port }, (info) => {

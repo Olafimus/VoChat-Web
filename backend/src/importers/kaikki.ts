@@ -1,6 +1,6 @@
 import { KAIKKI_RELATION_FIELDS, LANG_CODES, lemmaKey, normalizeFormTags, RELATION_KINDS } from "@vochat/shared";
 import type { Db } from "../db/index.js";
-import { addAudio, addCategory, addExample, addInflection, addRelation, addSense, addTranslation, clearSource, recordRun, upsertLexeme } from "./common.js";
+import { addAudio, addCategory, addExample, addInflection, addRelation, addSense, clearSource, recordRun, upsertLexeme } from "./common.js";
 
 const GENDER_TAGS: Record<string, string> = { masculine: "m", feminine: "f", neuter: "n" };
 const KNOWN_LANG_CODES = new Set<string>(LANG_CODES);
@@ -48,7 +48,16 @@ interface KaikkiEntry {
  */
 export async function importKaikki(
   db: Db,
-  opts: { lang: string; glossLang: string; file: string; text: string; maxSenses?: number; maxExamples?: number },
+  opts: {
+    lang: string;
+    glossLang: string;
+    file: string;
+    /** Ganze Datei als Text (kleine Dateien, Tests) – oder zeilenweise gestreamt (große Dateien, siehe `jsonlLines`). */
+    text?: string;
+    lines?: AsyncIterable<string>;
+    maxSenses?: number;
+    maxExamples?: number;
+  },
 ): Promise<number> {
   const source = `kaikki:${opts.lang}`;
   const maxSenses = opts.maxSenses ?? 12;
@@ -57,7 +66,7 @@ export async function importKaikki(
 
   await db.tx(async (t) => {
     await clearSource(t, source);
-    for (const line of opts.text.split("\n")) {
+    for await (const line of opts.lines ?? (opts.text ?? "").split("\n")) {
       if (!line.trim()) continue;
       let entry: KaikkiEntry;
       try {
@@ -70,9 +79,9 @@ export async function importKaikki(
       const id = await upsertLexeme(t, opts.lang, entry.word, entry.pos ?? "");
       const entryGender = genderFrom(entry.tags);
       if (entryGender) await t.run("UPDATE lexemes SET gender = COALESCE(gender, ?) WHERE id = ?", [entryGender, id]);
-      const roman = entry.sounds?.find((s) => s.roman)?.roman;
+      const roman = kaikkiRomanization(entry);
       if (roman) await t.run("UPDATE lexemes SET romanization = COALESCE(romanization, ?) WHERE id = ?", [roman, id]);
-      const ipa = entry.sounds?.find((s) => s.ipa)?.ipa;
+      const ipa = kaikkiIpa(entry, opts.lang);
       if (ipa) await t.run("UPDATE lexemes SET ipa = COALESCE(ipa, ?) WHERE id = ?", [ipa, id]);
       // Aufnahmen von Wikimedia Commons (meist CC BY-SA); MP3 bevorzugt, weil überall abspielbar.
       for (const s of (entry.sounds ?? []).filter((s) => s.mp3_url || s.ogg_url).slice(0, 3)) {
@@ -117,13 +126,37 @@ export async function importKaikki(
         }
       }
       for (const tr of entry.translations ?? []) {
-        if (tr.lang_code && KNOWN_LANG_CODES.has(tr.lang_code) && tr.word) await addTranslation(t, id, tr.lang_code, tr.word, source);
+        if (tr.lang_code && KNOWN_LANG_CODES.has(tr.lang_code) && tr.lang_code !== opts.lang && tr.word) await addSense(t, id, tr.lang_code, tr.word, source);
       }
       rows++;
     }
     await recordRun(t, "kaikki", opts.lang, opts.file, rows);
   });
   return rows;
+}
+
+/**
+ * Umschrift des Stichworts. Wiktextract führt sie als Form mit dem Tag „romanization“ (`sounds[].roman` gibt es nur
+ * vereinzelt). Persisch hat meist zwei: zuerst die klassische (kitāb), zuletzt die heutige iranische (ketâb) – die
+ * letzte ist die, die Lernende hören.
+ */
+export function kaikkiRomanization(entry: Pick<KaikkiEntry, "forms" | "sounds">): string | null {
+  // Nur echte Umschriften: bei Lauten und Satzzeichen steht dort manchmal bloß „-“.
+  const forms = (entry.forms ?? []).filter((f) => f.form && /\p{L}/u.test(f.form) && (f.tags ?? []).includes("romanization"));
+  return forms.at(-1)?.form?.trim() || entry.sounds?.find((s) => s.roman)?.roman?.trim() || null;
+}
+
+/** Regionen, deren Aussprache je Sprache bevorzugt wird (sonst die erste angegebene). */
+const IPA_REGIONS: Record<string, string[]> = { fa: ["Iran", "Tehrani", "Tehran"] };
+
+/** Lautschrift: für Persisch die iranische statt der zuerst genannten klassischen (/kiˈtaːb/ → [kʰʲeˈt̪ʰɒːb̥]). */
+export function kaikkiIpa(entry: Pick<KaikkiEntry, "sounds">, lang: string): string | null {
+  const sounds = (entry.sounds ?? []).filter((s) => s.ipa);
+  for (const region of IPA_REGIONS[lang] ?? []) {
+    const hit = sounds.find((s) => (s.tags ?? []).includes(region));
+    if (hit) return hit.ipa!;
+  }
+  return sounds[0]?.ipa ?? null;
 }
 
 function genderFrom(tags: string[] | undefined): string | null {

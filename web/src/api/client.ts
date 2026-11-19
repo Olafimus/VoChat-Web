@@ -71,9 +71,9 @@ export const api = {
 
   search: (lang: LangCode, q: string, native: LangCode) =>
     request<LexemeSummary[]>(`/dictionary/search?lang=${lang}&q=${encodeURIComponent(q)}&limit=8&native=${native}`),
-  browse: (lang: LangCode, cefr: string | null, offset: number, native: LangCode) =>
-    request<LexemeSummary[]>(
-      `/dictionary/browse?lang=${lang}${cefr ? `&cefr=${cefr}` : ""}&limit=50&offset=${offset}&native=${native}`,
+  browse: (o: { lang: LangCode; native: LangCode; cefr?: string | null; q?: string; sort?: "rank" | "alpha" | "alpha_desc" | "level"; glossed?: boolean; offset: number; limit: number }) =>
+    request<{ total: number; items: LexemeSummary[] }>(
+      `/dictionary/browse?lang=${o.lang}&native=${o.native}${o.cefr ? `&cefr=${o.cefr}` : ""}${o.q ? `&q=${encodeURIComponent(o.q)}` : ""}&sort=${o.sort ?? "rank"}${o.glossed ? "&glossed=1" : ""}&limit=${o.limit}&offset=${o.offset}`,
     ),
   lexeme: (id: number, native: LangCode) => request<LexemeDetail>(`/dictionary/lexemes/${id}?native=${native}`),
 
@@ -86,8 +86,9 @@ export const api = {
     const qs = new URLSearchParams(Object.entries(params).filter(([, v]) => v) as [string, string][]).toString();
     return request<CatalogCollection[]>(`/catalog/collections${qs ? `?${qs}` : ""}`, { token });
   },
-  publicCollection: (id: string, token?: string | null) =>
-    request<CatalogCollection & { myRating: number | null }>(`/catalog/collections/${encodeURIComponent(id)}`, { token }),
+  /** `native`: Bedeutungen kommen möglichst in dieser Sprache (sonst die kuratierten mit ihrer Sprache). */
+  publicCollection: (id: string, native: LangCode, token?: string | null) =>
+    request<CatalogCollection & { myRating: number | null }>(`/catalog/collections/${encodeURIComponent(id)}?native=${native}`, { token }),
   rate: (token: string, id: string, difficulty: number) =>
     request<{ ok: boolean }>(`/catalog/collections/${encodeURIComponent(id)}/rating`, { method: "PUT", body: { difficulty }, token }),
 };
@@ -117,6 +118,7 @@ export const community = {
 
 export interface CommunityRow {
   id: number;
+  /** „translation“ gibt es nur noch bei früher gespeicherten Beiträgen (neue Vorschläge sind „sense“ mit Sprache). */
   kind: "lexeme" | "sense" | "example" | "translation" | "retract" | "pronunciation";
   lang: string;
   payload: Record<string, unknown>;
@@ -237,7 +239,6 @@ export interface ReviewEntry {
   suspicions: { reason: string; score: number }[];
   recordings: { id: number; url: string; speaker: string | null; status: string; createdAt: number }[];
   senses: { id: number; glossLang: string; gloss: string; source: string }[];
-  translations: { id: number; targetLang: string; targetLemma: string; source: string }[];
   examples: { id: number; text: string; translation: string | null; source: string }[];
 }
 
@@ -250,9 +251,9 @@ export interface HistoryEntry {
 }
 
 export const review = {
-  queue: (token: string, lang: string, filter: string, offset = 0, limit = 15) =>
+  queue: (token: string, lang: string, glossLang: string, filter: string, offset = 0, limit = 15) =>
     request<{ stats: { approved: number; needsFix: number; suspicious: number }; entries: ReviewEntry[] }>(
-      `/review/queue?lang=${lang}&filter=${filter}&offset=${offset}&limit=${limit}`,
+      `/review/queue?lang=${lang}&glossLang=${glossLang}&filter=${filter}&offset=${offset}&limit=${limit}`,
       { token },
     ),
   act: (token: string, lexemeId: number, body: Record<string, unknown>) =>
@@ -462,4 +463,6 @@ export const admin = {
   runSeed: (token: string, taskId: string, body: { force?: boolean } = {}) =>
     request<SeedJob>(`/admin/seeds/${encodeURIComponent(taskId)}/run`, { method: "POST", body, token }),
   seedJob: (token: string, id: string) => request<SeedJob>(`/admin/seeds/jobs/${encodeURIComponent(id)}`, { token }),
+  /** Kurzlebiger signierter Link zum Herunterladen des Inhalts-Snapshots (Browser-Downloads senden keinen Token). */
+  contentSnapshotLink: (token: string) => request<{ url: string }>("/admin/content-snapshot/link", { method: "POST", body: {}, token }),
 };

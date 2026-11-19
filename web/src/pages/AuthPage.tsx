@@ -1,6 +1,7 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { LANGUAGES, LANG_CODES, type AuthResponse, type LangCode } from "@vochat/shared";
 import { api, ApiError, media } from "../api/client";
+import { useSession } from "../session";
 
 /** Anmelde- und Registrierungsformular. Optional: nur für die Synchronisation nötig. */
 export function AuthForm({ onAuthenticated }: { onAuthenticated: (token: string, user: AuthResponse["user"]) => void }) {
@@ -12,7 +13,9 @@ export function AuthForm({ onAuthenticated }: { onAuthenticated: (token: string,
   }, []);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [form, setForm] = useState({ email: "", password: "", name: "", nativeLang: "de" as LangCode });
+  // Muttersprache aus dem bisherigen (lokalen) Profil übernehmen, statt fest Deutsch vorzuschlagen.
+  const { user } = useSession();
+  const [form, setForm] = useState({ email: "", password: "", name: "", nativeLang: user.nativeLang as LangCode });
 
   const submit = async (e: FormEvent) => {
     e.preventDefault();

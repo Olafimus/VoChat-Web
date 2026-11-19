@@ -1,11 +1,11 @@
 import { Link } from "react-router-dom";
 import { useEffect, useState, type FormEvent } from "react";
-import { LANGUAGES, LANG_CODES, levelOptions, type Cefr, type LangCode } from "@vochat/shared";
+import { LANGUAGES, LANG_CODES, levelOptions, type Cefr, type LangCode, type UserProfile } from "@vochat/shared";
 import { api, ApiError, community, media } from "../api/client";
 import { Avatar } from "../components/Avatar";
 import { useSession, useSyncStatus } from "../session";
 import { AuthForm } from "./AuthPage";
-import { getTheme, setTheme, type Theme } from "../lib/theme";
+import { ACCENT_PRESETS, getAccent, getSecondary, getTheme, setAccent, setSecondary, setTheme, type Theme } from "../lib/theme";
 import { readDisplay, writeDisplay, type DisplayPrefs } from "../lib/display";
 import { WordView } from "../components/WordView";
 import { InstallApp } from "../components/PwaBanner";
@@ -13,6 +13,7 @@ import { IconSpeak } from "../components/icons";
 
 export function ProfilePage() {
   const { user, token, updateProfile, replaceProfile, connect, disconnect, collections } = useSession();
+  const [theme, setThemeState] = useState(getTheme);
   const [bio, setBio] = useState(user.bio);
   const [profilePublic, setProfilePublic] = useState(user.profilePublic);
   const [showProgress, setShowProgress] = useState(user.showProgress);
@@ -47,7 +48,7 @@ export function ProfilePage() {
   const status = useSyncStatus();
   const [name, setName] = useState(user.name);
   const [nativeLang, setNativeLang] = useState<LangCode>(user.nativeLang);
-  const [learn, setLearn] = useState<{ lang: LangCode; targetCefr: Cefr | null }[]>(user.learnLangs);
+  const [learn, setLearn] = useState<UserProfile["learnLangs"]>(user.learnLangs);
   const [saved, setSaved] = useState<string | null>(null);
 
   // Nach An- oder Abmelden wechselt das Profil: Formular mit den Werten des neuen Profils füllen,
@@ -65,7 +66,7 @@ export function ProfilePage() {
 
   const toggle = (lang: LangCode) => {
     setLearn((prev) =>
-      prev.some((l) => l.lang === lang) ? prev.filter((l) => l.lang !== lang) : [...prev, { lang, targetCefr: "B1" }],
+      prev.some((l) => l.lang === lang) ? prev.filter((l) => l.lang !== lang) : [...prev, { lang, targetCefr: "B1", level: null }],
     );
   };
 
@@ -116,6 +117,20 @@ export function ProfilePage() {
                 </label>
                 {entry && (
                   <select
+                    value={entry.level ?? ""}
+                    onChange={(e) =>
+                      setLearn((prev) => prev.map((x) => (x.lang === l ? { ...x, level: (e.target.value || null) as Cefr | null } : x)))
+                    }
+                    aria-label={`Aktueller Stand ${LANGUAGES[l].name}`}
+                  >
+                    <option value="">Ganz neu</option>
+                    {levelOptions(l).map((o) => (
+                      <option key={o.value} value={o.value}>Stand {o.label}</option>
+                    ))}
+                  </select>
+                )}
+                {entry && (
+                  <select
                     value={entry.targetCefr ?? ""}
                     onChange={(e) =>
                       setLearn((prev) => prev.map((x) => (x.lang === l ? { ...x, targetCefr: (e.target.value || null) as Cefr | null } : x)))
@@ -135,6 +150,7 @@ export function ProfilePage() {
         {saved && <div className="muted small" role="status">{saved}</div>}
         <div className="row">
           <button className="primary">Speichern</button>
+          <Link to="/welcome" className="small">Einführung erneut ansehen</Link>
         </div>
       </form>
 
@@ -152,12 +168,13 @@ export function ProfilePage() {
         <h2>Darstellung</h2>
         <label>
           Farbschema
-          <select value={getTheme()} onChange={(e) => setTheme(e.target.value as Theme)}>
+          <select value={theme} onChange={(e) => { setTheme(e.target.value as Theme); setThemeState(e.target.value as Theme); }}>
             <option value="system">wie im System</option>
             <option value="light">hell</option>
             <option value="dark">dunkel</option>
           </select>
         </label>
+        <AccentPicker />
       </section>
 
       <section className="card stack">
@@ -294,5 +311,69 @@ function ReputationCard() {
         {rep.commentScore} · {rep.expertActions} Expertenprüfungen
       </div>
     </section>
+  );
+}
+
+/** Hauptfarbe wählen: Vorlagen oder eigene Farbe. Alle anderen Farben leiten sich daraus ab. */
+function AccentPicker() {
+  const [accent, setAccentState] = useState(getAccent);
+  const pick = (color: string) => {
+    setAccent(color);
+    setAccentState(color.toLowerCase());
+  };
+  const custom = !ACCENT_PRESETS.some((p) => p.color === accent);
+  const [secondary, setSecondaryState] = useState(getSecondary);
+  const pickSecondary = (color: string | null) => {
+    setSecondary(color);
+    setSecondaryState(color?.toLowerCase() ?? null);
+  };
+  const secondaryPresets = ACCENT_PRESETS.filter((p) => p.name !== "Graphit");
+  const customSecondary = secondary !== null && !secondaryPresets.some((p) => p.color === secondary);
+  return (
+    <div className="stack">
+      <span className="muted small">Hauptfarbe – Zweitfarbe, Hintergründe und Diagramme passen sich an.</span>
+      <div className="swatches" role="radiogroup" aria-label="Hauptfarbe">
+        {ACCENT_PRESETS.map((p) => (
+          <button
+            key={p.color}
+            type="button"
+            role="radio"
+            aria-checked={accent === p.color}
+            className={`swatch ${accent === p.color ? "on" : ""}`}
+            style={{ background: p.color }}
+            title={p.name}
+            aria-label={p.name}
+            onClick={() => pick(p.color)}
+          />
+        ))}
+        <label className={`swatch custom ${custom ? "on" : ""}`} title="Eigene Farbe" style={custom ? { background: accent } : undefined}>
+          <span aria-hidden>+</span>
+          <input type="color" value={accent} onChange={(e) => pick(e.target.value)} aria-label="Eigene Farbe" />
+        </label>
+      </div>
+      <span className="muted small">Zweitfarbe – für Hervorhebungen, Serien-Abzeichen und Warmtöne. „Auto“ passt sie zur Hauptfarbe an.</span>
+      <div className="swatches" role="radiogroup" aria-label="Zweitfarbe">
+        <button type="button" role="radio" aria-checked={secondary === null} className={`swatch auto ${secondary === null ? "on" : ""}`} onClick={() => pickSecondary(null)} title="Automatisch">
+          Auto
+        </button>
+        {secondaryPresets.map((p) => (
+          <button
+            key={p.color}
+            type="button"
+            role="radio"
+            aria-checked={secondary === p.color}
+            className={`swatch ${secondary === p.color ? "on" : ""}`}
+            style={{ background: p.color }}
+            title={p.name}
+            aria-label={p.name}
+            onClick={() => pickSecondary(p.color)}
+          />
+        ))}
+        <label className={`swatch custom ${customSecondary ? "on" : ""}`} title="Eigene Farbe" style={customSecondary ? { background: secondary } : undefined}>
+          <span aria-hidden>+</span>
+          <input type="color" value={secondary ?? "#ff6b4a"} onChange={(e) => pickSecondary(e.target.value)} aria-label="Eigene Zweitfarbe" />
+        </label>
+      </div>
+    </div>
   );
 }

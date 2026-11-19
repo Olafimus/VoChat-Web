@@ -131,6 +131,7 @@ export async function weeklyChallenge(db: Db, lang: LangCode, now: number): Prom
     lang,
     lexemeId: Number(r.id),
     gloss: null,
+    glossLang: null,
     pronunciation: r.romanization,
     cefr: (r.cefr as ChallengeItem["cefr"]) ?? null,
   }));
@@ -184,7 +185,8 @@ export async function challengeDetail(db: Db, viewer: string, id: string): Promi
   const row = await db.get<Row>(`${SELECT} WHERE c.id = ?`, [viewer, id]);
   if (!row) return null;
   if (row.kind !== "weekly" && !row.my_status) return null;
-  const items = JSON.parse(row.items) as ChallengeItem[];
+  // Ältere Challenges kennen kein `glossLang`: als null ausliefern (gilt als Muttersprache).
+  const items = (JSON.parse(row.items) as ChallengeItem[]).map((i) => ({ ...i, glossLang: i.glossLang ?? null }));
   const keys = [...new Set(items.map((i) => `${i.lang}:${lemmaKey(i.lemma)}`))];
   const ids = [...new Set(items.map((i) => i.lexemeId).filter((x): x is number => !!x))];
 

@@ -24,6 +24,8 @@ export const cardSchema = z.object({
   note: z.string().max(2000),
   /** Weitere Übersetzungen neben der Hauptbedeutung `gloss`. */
   glosses: z.array(z.string().trim().min(1).max(200)).max(20).default([]),
+  /** Sprache von `gloss`/`glosses`; null = ältere Karte, gilt als Muttersprache des Besitzers. */
+  glossLang: langSchema.nullable().default(null),
   /** Eigene Beispielsätze mit optionaler Übersetzung. */
   examples: z
     .array(z.object({ text: z.string().trim().min(1).max(500), translation: z.string().trim().max(500).nullable().default(null) }))
@@ -56,8 +58,10 @@ export const cardSchema = z.object({
    */
   pendingUpdate: z
     .object({
-      fields: z.record(z.enum(["gloss", "pronunciation", "cefr"]), z.object({ from: z.string().nullable(), to: z.string().nullable() })),
+      fields: z.partialRecord(z.enum(["gloss", "pronunciation", "cefr"]), z.object({ from: z.string().nullable(), to: z.string().nullable() })),
       at: timestamp,
+      /** Sprache der vorgeschlagenen Bedeutung; wird bei Zustimmung zur `glossLang` der Karte. Fehlt bei älteren Vorschlägen. */
+      glossLang: langSchema.nullable().optional(),
     })
     .nullable()
     .default(null),
@@ -118,6 +122,8 @@ export const collectionSchema = z.object({
   level: cefrSchema.nullable(),
   visibility: z.enum(["private", "public"]),
   ownerName: z.string().max(100),
+  /** Sprache der Bedeutungen in `items` (sofern nicht je Wort angegeben); null = unbekannt (ältere Sammlungen). */
+  glossLang: langSchema.nullable().default(null),
   items: z
     .array(
       z.object({
@@ -125,6 +131,8 @@ export const collectionSchema = z.object({
         lang: langSchema,
         lexemeId: z.number().int().nullable(),
         gloss: z.string().max(500).nullable(),
+        /** Sprache dieser Bedeutung, wenn sie von `glossLang` der Sammlung abweicht (z. B. nach dem Übernehmen). */
+        glossLang: langSchema.nullable().default(null),
         pronunciation: z.string().max(200).nullable().default(null),
         cefr: cefrSchema.nullable(),
       }),
@@ -213,7 +221,7 @@ export const profileUpdateSchema = z.object({
   showProgress: z.boolean().optional(),
   nativeLang: langSchema.optional(),
   learnLangs: z
-    .array(z.object({ lang: langSchema, targetCefr: cefrSchema.nullable() }))
+    .array(z.object({ lang: langSchema, targetCefr: cefrSchema.nullable(), level: cefrSchema.nullable().optional() }))
     .max(10)
     .optional(),
 });

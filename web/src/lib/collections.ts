@@ -7,8 +7,16 @@ export interface ItemDraft {
   lang: LangCode;
   lexemeId: number | null;
   gloss: string | null;
+  /** Sprache von `gloss`; null = unbekannt. */
+  glossLang?: string | null;
   pronunciation: string | null;
   cefr: string | null;
+}
+
+/** Gemeinsame Bedeutungssprache der Wörter einer Liste (nur Wörter mit Bedeutung); null, wenn gemischt oder unbekannt. */
+export function commonGlossLang(items: { gloss: string | null; glossLang?: string | null }[], fallback: string | null = null): string | null {
+  const langs = new Set(items.filter((i) => i.gloss).map((i) => i.glossLang ?? fallback));
+  return langs.size === 1 ? [...langs][0] : null;
 }
 
 /**
@@ -44,6 +52,8 @@ export function newMediaCollection(input: {
   level: string | null;
   visibility: "private" | "public";
   ownerName: string;
+  /** Sprache der Bedeutungen (bei neuen Sammlungen die Muttersprache des Erstellers). */
+  glossLang: string | null;
   items: ItemDraft[];
 }): MediaCollectionRow {
   const now = Date.now();

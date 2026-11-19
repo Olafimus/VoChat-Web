@@ -7,6 +7,8 @@ export const challengeItemSchema = z.object({
   lang: langSchema,
   lexemeId: z.number().int().positive().nullable().default(null),
   gloss: z.string().max(500).nullable().default(null),
+  /** Sprache von `gloss`; null bei älteren Challenges (unbekannt, gilt als Muttersprache). */
+  glossLang: langSchema.nullable().default(null),
   pronunciation: z.string().max(200).nullable().default(null),
   cefr: cefrSchema.nullable().default(null),
 });

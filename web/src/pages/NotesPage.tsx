@@ -105,9 +105,11 @@ function NoteEditor({ id }: { id: string }) {
 
   const [title, setTitle] = useState(existing?.title ?? "");
   const [body, setBody] = useState(existing?.body ?? "");
-  // Neue Notizen erhalten die Fokussprache; bestehende behalten ihre Sprache.
+  // Neue Notizen erhalten die Fokussprache; bestehende behalten ihre Sprache (hatten sie keine, gilt beim Ankreuzen die Fokussprache).
   const [focusLang] = useActiveLang();
-  const lang = (isNew ? focusLang : ((existing?.lang as LangCode | null) ?? "")) as LangCode | "";
+  const [noLang, setNoLang] = useState(existing ? !existing.lang : false);
+  const scopeLang = (isNew ? focusLang : ((existing?.lang as LangCode | null) ?? focusLang)) as LangCode;
+  const lang: LangCode | "" = noLang ? "" : scopeLang;
   const [pinned, setPinned] = useState(existing?.pinned ?? false);
   const [links, setLinks] = useState<NoteLink[]>(existing?.links ?? []);
 
@@ -194,8 +196,12 @@ function NoteEditor({ id }: { id: string }) {
         </label>
         <div className="row">
           <div style={{ flex: 1 }} className="muted small">
-            {lang ? `Sprache: ${LANGUAGES[lang].name}` : "Ohne Sprache"}
+            {lang ? `Sprache: ${LANGUAGES[lang].name}` : "Ohne Sprachbezug"}
           </div>
+          <label className="inline small">
+            <input type="checkbox" checked={noLang} onChange={(e) => setNoLang(e.target.checked)} />
+            Ohne Sprachbezug (in allen Sprachen sichtbar)
+          </label>
           <button type="button" className={`small-btn ${pinned ? "on" : ""}`} aria-pressed={pinned} onClick={() => setPinned(!pinned)}>
             <IconPin size={15} aria-hidden /> {pinned ? "Angeheftet" : "Anheften"}
           </button>

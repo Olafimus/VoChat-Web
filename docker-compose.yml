@@ -36,6 +36,9 @@ services:
       ADMIN_NAME: ${ADMIN_NAME:-}
       ADMIN_NATIVE_LANG: ${ADMIN_NATIVE_LANG:-}
       ADMIN_PASSWORD_RESET: ${ADMIN_PASSWORD_RESET:-}
+      # Initial-Datenbank (Inhalts-Snapshot): Pfad im Container oder https-URL; wird bei leerem Wörterbuch eingespielt
+      CONTENT_SNAPSHOT: ${CONTENT_SNAPSHOT:-}
+      AUTO_SNAPSHOT: ${AUTO_SNAPSHOT:-}
       # E-Mail: none | console | smtp | gmail (siehe .env.example)
       MAIL_DRIVER: ${MAIL_DRIVER:-none}
       MAIL_FROM: ${MAIL_FROM:-}

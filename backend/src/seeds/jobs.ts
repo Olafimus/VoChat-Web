@@ -9,8 +9,34 @@ import type { ImportRun, SeedJob, SeedOverview, SeedTaskInfo } from "@vochat/sha
 import type { Db } from "../db/index.js";
 import { languageStats } from "../dictionary.js";
 import { importJmdict } from "../importers/jmdict.js";
-import { backendDir, cacheDir as defaultCacheDir, FREEDICT_BASE, FREQ_BASE, runStarter, sourcesDir } from "./dictionary.js";
+import { importKaikki } from "../importers/kaikki.js";
+import { importLegacyFaDe } from "../importers/legacy-fa-de.js";
+import { importWiktionaryTranslations } from "../importers/wiktionary-translations.js";
+import {
+  BASE_STEPS,
+  backendDir,
+  cacheDir as defaultCacheDir,
+  downloadJmdict,
+  downloadToCache,
+  fetchJmdictRelease,
+  FREEDICT_BASE,
+  JMDICT_RELEASES,
+  type JmdictRelease,
+  FREQ_BASE,
+  FREQUENCY_STEPS,
+  jsonlLines,
+  kaikkiUrl,
+  LINK_FORMS_STEPS,
+  runSteps,
+  sourcesDir,
+  SUPPLEMENT_LANGS,
+  SUPPLEMENT_STEPS,
+  supplementFile,
+  WIKTIONARY_TRANSLATION_SOURCES,
+} from "./dictionary.js";
 import { SEED_DIR, seedPublicCollections } from "./publicCollections.js";
+import { recordRun } from "../importers/common.js";
+import { dictionaryIsEmpty, importSnapshot } from "../snapshot.js";
 
 export type { SeedJob };
 
@@ -21,16 +47,22 @@ export interface SeedTask {
   group: "dictionary" | "content";
   /** Aufgaben, die vorher gelaufen sein sollten (nur Hinweis). */
   needs?: string[];
+  /** Baustein von „initial“: nicht im Admin-Bereich gelistet, per API (Tests, Fehlersuche) aber startbar. */
+  internal?: boolean;
   sources: { label: string; path?: string; url?: string }[];
   available(): { ok: boolean; missing: string[] };
   run(db: Db, log: (line: string) => void, opts: { force?: boolean }): Promise<void>;
 }
 
+/** Inhalts-Snapshot („Initial-Datenbank“): Datei oder https-URL; Standard liegt neben den Seeds. */
+const defaultSnapshot = () => process.env.CONTENT_SNAPSHOT || join(backendDir, "data", "snapshot", "vochat-content.jsonl.gz");
+
 /** Verzeichnisse; für Tests überschreibbar. */
-const dirs = { cacheDir: defaultCacheDir, seedDir: SEED_DIR };
-export function configureSeeds(o: { cacheDir?: string; seedDir?: string }): void {
+const dirs = { cacheDir: defaultCacheDir, seedDir: SEED_DIR, snapshot: defaultSnapshot() };
+export function configureSeeds(o: { cacheDir?: string; seedDir?: string; snapshot?: string }): void {
   if (o.cacheDir) dirs.cacheDir = o.cacheDir;
   if (o.seedDir) dirs.seedDir = o.seedDir;
+  if (o.snapshot) dirs.snapshot = o.snapshot;
   SEED_TASKS.splice(0, SEED_TASKS.length, ...builtinTasks()); // Quellenpfade neu berechnen
 }
 
@@ -47,49 +79,68 @@ function newestFile(dir: string, pattern: RegExp): string | null {
 const JMDICT_FILES = [
   { key: "eng", label: "JMdict englisch", pattern: /^jmdict-eng-.+\.json$/, glob: "jmdict-eng-*.json" },
   { key: "ger", label: "JMdict deutsch", pattern: /^jmdict-ger-.+\.json$/, glob: "jmdict-ger-*.json" },
-  { key: "examples", label: "JMdict Beispielsätze", pattern: /^jmdict-examples-eng-.+\.json$/, glob: "jmdict-examples-eng-*.json" },
+  { key: "examples-eng", label: "JMdict Beispielsätze", pattern: /^jmdict-examples-eng-.+\.json$/, glob: "jmdict-examples-eng-*.json" },
 ] as const;
 
 const jmdictFile = (f: (typeof JMDICT_FILES)[number]) => newestFile(dirs.cacheDir, f.pattern);
 
+/**
+ * kaikki.org-Extrakte (Wiktionary, englische Bedeutungen). Persisch (~100 MB) wird automatisch geladen –
+ * dort gibt es sonst kaum Bedeutungen. Spanisch/Deutsch/Englisch sind 1–3,5 GB groß und haben schon andere
+ * Quellen; sie werden nur importiert, wenn die Datei von Hand in den Cache gelegt wurde.
+ */
+const KAIKKI_FILES = [
+  { lang: "fa", name: "Persian", auto: true },
+  { lang: "es", name: "Spanish", auto: false },
+  { lang: "de", name: "German", auto: false },
+  { lang: "en", name: "English", auto: false },
+] as const;
+const kaikkiPath = (name: string) => join(dirs.cacheDir, `kaikki.org-dictionary-${name}.jsonl`);
+
+const LEGACY_FA_DE = join(sourcesDir, "legacy-fa-de.json");
 const STARTER_FILES = [
   ...["de", "en", "es"].map((l) => ({ label: `wordhoard ${l}`, path: join(sourcesDir, `wordhoard-${l}-top2000.csv`) })),
-  { label: "Legacy Persisch-Deutsch", path: join(sourcesDir, "legacy-fa-de.json") },
+  { label: "Legacy Persisch-Deutsch", path: LEGACY_FA_DE },
 ];
 
 function builtinTasks(): SeedTask[] {
-  return [
+  const tasks: SeedTask[] = [
     {
       id: "starter",
       title: "Grundausstattung",
-      description: "Wortlisten für Deutsch, Englisch und Spanisch, FreeDict Spanisch-Englisch, Persisch-Deutsch und Häufigkeitslisten. Braucht Internet.",
+      description: "Wortlisten für Deutsch, Englisch und Spanisch, FreeDict Spanisch-Englisch und Persisch-Deutsch. Braucht Internet.",
       group: "dictionary",
+      internal: true,
       sources: [
         ...STARTER_FILES.map((f) => ({ label: f.label, path: shown(f.path) })),
         { label: "FreeDict Spanisch-Englisch", url: `${FREEDICT_BASE}/spa-eng/spa-eng.tei` },
-        { label: "Häufigkeitslisten (de, en, es, fa)", url: `${FREQ_BASE}/<sprache>/<sprache>_50k.txt` },
       ],
       available: () => {
         const missing = STARTER_FILES.filter((f) => !existsSync(f.path)).map((f) => shown(f.path));
         return { ok: missing.length === 0, missing };
       },
-      run: (db, log) => runStarter(db, log, dirs.cacheDir),
+      run: (db, log) => runSteps(db, BASE_STEPS, log, dirs.cacheDir),
     },
     {
       id: "jmdict",
       title: "Japanisch (JMdict)",
-      description: "Japanisches Wörterbuch aus jmdict-simplified: erst englische, dann deutsche Bedeutungen, danach Beispielsätze.",
+      description:
+        "Japanisches Wörterbuch aus jmdict-simplified: erst englische, dann deutsche Bedeutungen, danach Beispielsätze. Fehlende Dateien werden aus dem neuesten Release geladen (~35 MB).",
       group: "dictionary",
-      sources: JMDICT_FILES.map((f) => ({ label: f.label, path: `${shown(dirs.cacheDir)}/${f.glob}` })),
-      available: () => {
-        const missing = JMDICT_FILES.filter((f) => !jmdictFile(f)).map((f) => `${shown(dirs.cacheDir)}/${f.glob}`);
-        return { ok: missing.length === 0, missing };
-      },
+      internal: true,
+      sources: JMDICT_FILES.map((f) => ({ label: f.label, url: `${JMDICT_RELEASES} (${f.glob}.tgz)` })),
+      // Liegen die Dateien nicht im Cache, lädt run() sie herunter.
+      available: () => ({ ok: true, missing: [] }),
       async run(db, log, opts) {
+        let release: JmdictRelease | null = null;
         // Reihenfolge ist wichtig: die deutsche Datei wird dem englischen Lexem zugeordnet.
         for (const [f, kind] of [[JMDICT_FILES[0], "glosses"], [JMDICT_FILES[1], "glosses"], [JMDICT_FILES[2], "examples"]] as const) {
-          const file = jmdictFile(f);
-          if (!file) throw new Error(`Datei fehlt: ${f.glob}`);
+          let file = jmdictFile(f);
+          if (!file) {
+            release ??= await fetchJmdictRelease();
+            log(`→ ${f.label}: nicht im Cache, lade Release ${release.tag}`);
+            file = await downloadJmdict(f.key, release, log, dirs.cacheDir);
+          }
           log(`→ ${f.label}: ${file.split(/[\\/]/).pop()}`);
           const r = await importJmdict(db, { json: readFileSync(file, "utf8"), kind, force: !!opts.force, log });
           log(
@@ -101,10 +152,102 @@ function builtinTasks(): SeedTask[] {
       },
     },
     {
+      id: "kaikki",
+      title: "Wiktionary (kaikki.org)",
+      description:
+        "Bedeutungen (englisch), Beispielsätze, Formen und Beziehungen aus Wiktionary. Persisch wird automatisch geladen (~100 MB); große Sprachen nur, wenn ihre Datei im Cache liegt.",
+      group: "dictionary",
+      internal: true,
+      needs: ["starter"],
+      sources: KAIKKI_FILES.map((f) => (f.auto ? { label: `kaikki ${f.name}`, url: kaikkiUrl(f.name) } : { label: `kaikki ${f.name} (optional)`, path: shown(kaikkiPath(f.name)) })),
+      available: () => ({ ok: true, missing: [] }),
+      async run(db, log) {
+        for (const f of KAIKKI_FILES) {
+          if (!f.auto && !existsSync(kaikkiPath(f.name))) continue;
+          log(`→ kaikki ${f.name}`);
+          const path = f.auto ? await downloadToCache(kaikkiUrl(f.name), log, dirs.cacheDir) : kaikkiPath(f.name);
+          const n = await importKaikki(db, { lang: f.lang, glossLang: "en", file: path, lines: jsonlLines(path) });
+          log(`  ${n} Einträge`);
+          if (f.lang === "fa" && existsSync(LEGACY_FA_DE)) {
+            // Die Legacy-Liste kennt keine Wortart: Vor Wiktionary landet ihre Bedeutung beim ersten gleich geschriebenen
+            // Eintrag („Druck“ beim Verbstamm فشار statt beim Substantiv). Jetzt, wo die Wortarten da sind, neu zuordnen.
+            log("→ Legacy Persisch-Deutsch den passenden Wortarten zuordnen");
+            const rows = await importLegacyFaDe(db, LEGACY_FA_DE, readFileSync(LEGACY_FA_DE, "utf8"));
+            log(`  ${rows} Vokabeln`);
+          }
+        }
+      },
+    },
+    {
+      id: "translations",
+      title: "Deutsche Bedeutungen für Persisch (Wiktionary-Übersetzungen)",
+      description:
+        "Persisch-Deutsch-Paare aus den Übersetzungstabellen des englischen und deutschen Wiktionary – nur innerhalb derselben Bedeutung, ohne Raten über Englisch. Lädt einmalig ~850 MB.",
+      group: "dictionary",
+      internal: true,
+      needs: ["starter", "kaikki"],
+      sources: WIKTIONARY_TRANSLATION_SOURCES.map((s) => ({ label: s.label, url: s.url })),
+      available: () => ({ ok: true, missing: [] }),
+      async run(db, log) {
+        for (const s of WIKTIONARY_TRANSLATION_SOURCES) {
+          log(`→ ${s.label}`);
+          const path = await downloadToCache(s.url, log, dirs.cacheDir);
+          const r = await importWiktionaryTranslations(db, {
+            target: "fa",
+            glossLang: "de",
+            source: `${s.source}:fa-de`,
+            file: path,
+            lines: jsonlLines(path),
+            glossesInGlossLang: s.glossesInGlossLang,
+            log,
+          });
+          log(`  ${r.entries} Einträge, ${r.pairs} deutsche Bedeutungen, ${r.created} Wörter neu`);
+        }
+      },
+    },
+    {
+      id: "supplement",
+      title: "Ergänzungen (Persisch, Japanisch)",
+      description:
+        "Füllt Lücken, die nach den Importen bleiben: fehlende deutsche Bedeutungen und einzelne fehlende Wörter (maschinell erzeugt, Quelle „ai:…“, nur wo sonst nichts steht), deutsche Verweise wie „Plural von …“ und persische Schreibvarianten.",
+      group: "dictionary",
+      internal: true,
+      needs: ["starter", "jmdict", "kaikki", "translations"],
+      sources: SUPPLEMENT_LANGS.map((lang) => ({ label: `Ergänzungen ${lang}`, path: shown(supplementFile(lang)) })),
+      available: () => {
+        const missing = SUPPLEMENT_LANGS.map(supplementFile).filter((f) => !existsSync(f)).map(shown);
+        return { ok: missing.length === 0, missing };
+      },
+      run: (db, log) => runSteps(db, SUPPLEMENT_STEPS, log, dirs.cacheDir),
+    },
+    {
+      id: "frequency",
+      title: "Häufigkeiten",
+      description: "Häufigkeitsränge aus Untertiteln (de, en, es, fa, ja) für vorhandene Einträge. Braucht Internet.",
+      group: "dictionary",
+      internal: true,
+      needs: ["starter", "jmdict", "kaikki", "supplement"],
+      sources: [{ label: "Häufigkeitslisten (de, en, es, fa, ja)", url: `${FREQ_BASE}/<sprache>/<sprache>_50k.txt` }],
+      available: () => ({ ok: true, missing: [] }),
+      run: (db, log) => runSteps(db, FREQUENCY_STEPS, log, dirs.cacheDir),
+    },
+    {
+      id: "link-forms",
+      title: "Wortformen zuordnen",
+      description:
+        "Fasst Wortformen (z. B. کنم, کردم) unter ihrem Grundwort (کردن) zusammen: Im Wörterbuch und in der Suche erscheint nur das Grundwort, die Formen stehen in dessen Detailansicht. Arbeitet auf vorhandenen Daten, ohne Download; erneut ausführen ist unbedenklich.",
+      group: "dictionary",
+      needs: ["supplement", "frequency"],
+      sources: [],
+      available: () => ({ ok: true, missing: [] }),
+      run: (db, log) => runSteps(db, LINK_FORMS_STEPS, log, dirs.cacheDir),
+    },
+    {
       id: "public-collections",
       title: "Lieder und Themen",
       description: "Öffentliche Sammlungen (Lieder, Themenlisten) aus den Seed-Dateien; Wörter werden mit dem Wörterbuch verknüpft.",
       group: "content",
+      internal: true,
       needs: ["starter", "jmdict"],
       sources: [{ label: "Seed-Dateien", path: `${shown(dirs.seedDir)}/public-(songs|themes)-<sprache>.json` }],
       available: () => (existsSync(dirs.seedDir) ? { ok: true, missing: [] } : { ok: false, missing: [shown(dirs.seedDir)] }),
@@ -113,6 +256,66 @@ function builtinTasks(): SeedTask[] {
       },
     },
   ];
+  // Alles in der richtigen Reihenfolge: erst die Wörterbücher, dann die Häufigkeiten (nur für vorhandene Einträge),
+  // zuletzt die Sammlungen (die mit dem Wörterbuch verknüpft werden). Optionale Quellen ohne Dateien werden übersprungen.
+  // Jeder Schritt ersetzt nur seine eigenen Daten – erneutes Ausführen ist unbedenklich.
+  const initial: SeedTask = {
+    id: "initial",
+    title: "Wörterbuch und Inhalte aufbauen",
+    description:
+      "Importiert alles in der richtigen Reihenfolge: Grundausstattung (de, en, es, Persisch-Deutsch), Japanisch (JMdict), Wiktionary Persisch (kaikki.org), deutsche Bedeutungen für Persisch aus Wiktionary-Übersetzungen, Ergänzungen für Persisch und Japanisch, Häufigkeiten, Lieder und Themen. Lädt beim ersten Mal rund 1 GB. Braucht Internet; fehlende optionale Dateien werden übersprungen. Erneut ausführen ist unbedenklich.",
+    group: "dictionary",
+    sources: tasks.flatMap((t) => t.sources),
+    available: () => tasks[0].available(),
+    async run(db, log, opts) {
+      for (const task of tasks) {
+        const a = task.available();
+        if (!a.ok) {
+          if (task.id === "starter") throw new Error(`Grundausstattung nicht verfügbar: ${a.missing.join(", ")}`);
+          log(`⏭ ${task.title}: übersprungen (fehlt: ${a.missing.join(", ")})`);
+          continue;
+        }
+        log(`▶ ${task.title}`);
+        await task.run(db, log, opts);
+      }
+    },
+  };
+  const snapshot: SeedTask = {
+    id: "snapshot",
+    title: "Initial-Datenbank einspielen",
+    description:
+      "Spielt einen exportierten Inhalts-Snapshot ein (Wörterbuch, Experten-Bewertungen, Lieder und Themen – ohne Nutzer) – statt aller Einzel-Importe. Nur in eine Datenbank mit leerem Wörterbuch.",
+    group: "dictionary",
+    sources: [isUrl(dirs.snapshot) ? { label: "Snapshot", url: dirs.snapshot } : { label: "Snapshot", path: shown(dirs.snapshot) }],
+    available: () => (isUrl(dirs.snapshot) || existsSync(dirs.snapshot) ? { ok: true, missing: [] } : { ok: false, missing: [shown(dirs.snapshot)] }),
+    async run(db, log) {
+      const path = isUrl(dirs.snapshot) ? await downloadToCache(dirs.snapshot, log, dirs.cacheDir) : dirs.snapshot;
+      log(`→ ${path.split(/[\\/]/).pop()}`);
+      const r = await importSnapshot(db, jsonlLines(path), log);
+      const rows = Object.values(r.tables).reduce((a, b) => a + b, 0);
+      await recordRun(db, "snapshot", null, `${path.split(/[\\/]/).pop()}@${new Date(r.createdAt).toISOString().slice(0, 10)}`, rows);
+    },
+  };
+  return [initial, snapshot, ...tasks];
+}
+
+const isUrl = (s: string) => /^https?:\/\//.test(s);
+
+/**
+ * Beim Serverstart: Liegt ein Snapshot vor (CONTENT_SNAPSHOT oder data/snapshot/vochat-content.jsonl.gz, z. B. ins
+ * Image gebacken) und ist das Wörterbuch leer, wird er im Hintergrund eingespielt – eine frische Installation ist
+ * dann ohne Seeds und Downloads startklar. AUTO_SNAPSHOT=off schaltet das ab.
+ */
+export async function autoImportSnapshot(db: Db, log: (line: string) => void = console.log): Promise<SeedJob | null> {
+  if (process.env.AUTO_SNAPSHOT === "off") return null;
+  const task = SEED_TASKS.find((t) => t.id === "snapshot")!;
+  if (!task.available().ok) {
+    if (process.env.CONTENT_SNAPSHOT) log(`[snapshot] CONTENT_SNAPSHOT=${process.env.CONTENT_SNAPSHOT} nicht gefunden – nichts eingespielt.`);
+    return null;
+  }
+  if (!(await dictionaryIsEmpty(db))) return null;
+  log(`[snapshot] Wörterbuch leer – spiele ${dirs.snapshot} im Hintergrund ein (Fortschritt: Verwaltung → Daten).`);
+  return startSeedJob(db, "snapshot", {}, "server");
 }
 
 export const SEED_TASKS: SeedTask[] = builtinTasks();
@@ -130,6 +333,7 @@ export function resetSeeds(): void {
   running = null;
   dirs.cacheDir = defaultCacheDir;
   dirs.seedDir = SEED_DIR;
+  dirs.snapshot = defaultSnapshot();
   SEED_TASKS.splice(0, SEED_TASKS.length, ...builtinTasks());
 }
 
@@ -188,7 +392,7 @@ export function startSeedJob(db: Db, taskId: string, opts: { force?: boolean }, 
 }
 
 export function seedTaskInfos(): SeedTaskInfo[] {
-  return SEED_TASKS.map((t) => {
+  return SEED_TASKS.filter((t) => !t.internal).map((t) => {
     const a = t.available();
     return { id: t.id, title: t.title, description: t.description, group: t.group, needs: t.needs ?? [], sources: t.sources, available: a.ok, missing: a.missing };
   });

@@ -188,8 +188,13 @@ export function answerVariants(gloss: string): string[] {
   return out;
 }
 
+/**
+ * Erlaubte Tippfehler (Damerau-Levenshtein, Vertauschung = 1): kurze Wörter bis 4 Zeichen exakt
+ * („Haus“/„Hous“ sind verschiedene Wörter), ab 5 Zeichen einer („seiben“ → „sieben“), ab 12 Zeichen zwei.
+ */
 export function allowedErrors(normalized: string): number {
-  return Math.floor([...normalized].length / 10);
+  const n = [...normalized].length;
+  return n < 5 ? 0 : n < 12 ? 1 : 2;
 }
 
 /** Bewertet eine getippte Antwort gegen eine oder mehrere akzeptierte Lösungen. */

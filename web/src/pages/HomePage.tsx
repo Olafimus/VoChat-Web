@@ -93,7 +93,14 @@ export function HomePage() {
 
       <section className="stack">
         <h2 className="section-title"><IconCards size={20} aria-hidden /> Heute lernen</h2>
-        {perLang.length === 0 && <Empty>Wähle im Profil eine Sprache, die du lernen willst.</Empty>}
+        {perLang.length === 0 && (
+          <Empty>
+            <div className="stack">
+              <span>Wähle eine Sprache, die du lernen willst – in wenigen Schritten richten wir dir einen passenden Einstieg ein.</span>
+              <Link to="/welcome" className="button primary">Einrichtung starten</Link>
+            </div>
+          </Empty>
+        )}
         <div className="home-grid">
           {perLang.map(({ lang, plan, total, stats }) => {
             const reviewsDue = plan.due + plan.relearn;
@@ -123,19 +130,20 @@ export function HomePage() {
                         <span className="icon-line"><IconTimer size={14} aria-hidden /> <b>{plan.minutes}</b> Min.</span>
                       </div>
                       {plan.notes[0] && <p className="muted small">{plan.notes[0]}</p>}
-                      <div className="block-actions">
-                        <button className="primary" onClick={() => start(lang)}>
-                          <IconPlay size={16} fill="currentColor" aria-hidden /> Lernblock starten · {Math.min(settings.blockSize, plan.items.length)}
-                        </button>
-                        {multi && !isFocus && <button className="small-btn" onClick={() => setLang(lang)}>Fokus setzen</button>}
-                      </div>
                     </>
                   )}
-                  {/* Auch ohne Lernblock (leer oder erledigt) lässt sich der Fokus setzen. */}
-                  {multi && !isFocus && (total === 0 || nothing) && (
-                    <div className="block-actions"><button className="small-btn" onClick={() => setLang(lang)}>Fokus setzen</button></div>
-                  )}
                 </div>
+                {/* Aktionen über die volle Kartenbreite – neben dem Ring wäre die Spalte zu schmal. */}
+                {((total > 0 && !nothing) || (multi && !isFocus)) && (
+                  <div className="block-actions">
+                    {total > 0 && !nothing && (
+                      <button className="primary" onClick={() => start(lang)}>
+                        <IconPlay size={16} fill="currentColor" aria-hidden /> Lernblock starten · {Math.min(settings.blockSize, plan.items.length)}
+                      </button>
+                    )}
+                    {multi && !isFocus && <button className="small-btn" onClick={() => setLang(lang)}>Fokus setzen</button>}
+                  </div>
+                )}
               </div>
             );
           })}

@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
 import { buildPlan, computeInsights, computeStats, LANGUAGES, type Cefr, type LangCode } from "@vochat/shared";
 import { AreaChart, BarChart, Heatmap, Meter } from "../components/charts";
+import { AutoAdvanceSelect } from "../components/AutoAdvanceSelect";
 import { useSession } from "../session";
 import { useActiveLang } from "../lib/lang";
 import type { CardRow, ReviewRow } from "../local/collections";
@@ -255,6 +256,10 @@ export function StatsPage() {
               <option value="card">Karteikarte (aufdecken)</option>
               <option value="type">Tippen</option>
             </select>
+          </label>
+          <label className="inline">
+            Bei richtiger Antwort
+            <AutoAdvanceSelect value={settings.autoAdvanceMs} onChange={(autoAdvanceMs) => update({ autoAdvanceMs })} />
           </label>
         </div>
         <span className="muted small">

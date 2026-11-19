@@ -43,7 +43,7 @@ export class MailService {
   ) {
     this.from = o.from ?? "VoChat <noreply@localhost>";
     this.replyTo = o.replyTo;
-    this.publicUrl = (o.publicUrl ?? "http://localhost:5173").replace(/\/+$/, "");
+    this.publicUrl = (o.publicUrl ?? "http://localhost:41730").replace(/\/+$/, "");
     this.appName = o.appName ?? "VoChat";
     this.log = o.log ?? ((m) => console.error(m));
   }

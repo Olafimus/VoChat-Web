@@ -101,8 +101,8 @@ export function ScanPage() {
   const learnSelected = () => {
     if (!analysis) return;
     let n = 0;
-    for (const m of analysis.fresh) if (selected.has(`l:${m.id}`) && !hasCardWord(cards, lang, m.lemma, m.id)) (addCardFromLexeme(collections, m, lang, "scan"), n++);
-    for (const w of analysis.missing) if (selected.has(`w:${w}`) && !hasCardWord(cards, lang, w)) (addOwnWord(collections, { lang, lemma: w, origin: "scan" }), n++);
+    for (const m of analysis.fresh) if (selected.has(`l:${m.id}`) && !hasCardWord(cards, lang, m.lemma, m.id)) (addCardFromLexeme(collections, m, lang, "scan", user.nativeLang), n++);
+    for (const w of analysis.missing) if (selected.has(`w:${w}`) && !hasCardWord(cards, lang, w)) (addOwnWord(collections, { lang, lemma: w, origin: "scan", native: user.nativeLang }), n++);
     setMsg(`${n} Wörter zum Lernen hinzugefügt.`);
     setSelected(new Set());
   };
@@ -112,7 +112,7 @@ export function ScanPage() {
     const items: Parameters<typeof newMediaCollection>[0]["items"] = [
       ...analysis.known,
       ...analysis.fresh,
-    ].map((m) => ({ lemma: m.lemma, lang, lexemeId: m.id, gloss: m.gloss, pronunciation: m.romanization, cefr: (m.cefr as Cefr | null) ?? null }));
+    ].map((m) => ({ lemma: m.lemma, lang, lexemeId: m.id, gloss: m.gloss, glossLang: m.glossLang, pronunciation: m.romanization, cefr: (m.cefr as Cefr | null) ?? null }));
     const seen = new Set(items.map((i) => lemmaKey(i.lemma)));
     for (const w of analysis.missing) if (!seen.has(lemmaKey(w))) items.push({ lemma: w, lang, lexemeId: null, gloss: null, pronunciation: null, cefr: null });
     const row = newMediaCollection({
@@ -124,6 +124,7 @@ export function ScanPage() {
       level: null,
       visibility: "private",
       ownerName: user.name,
+      glossLang: user.nativeLang,
       items,
     });
     void collections.collections.insert(row);
@@ -213,7 +214,7 @@ export function ScanPage() {
               {analysis.fresh.map((m) => (
                 <li key={m.id} className="row">
                   <input type="checkbox" checked={selected.has(`l:${m.id}`)} onChange={() => toggle(`l:${m.id}`)} aria-label={`${m.lemma} auswählen`} />
-                  <WordView lexemeId={m.id} lemma={m.lemma} lang={lang} pronunciation={m.romanization} gloss={m.gloss} cefr={m.cefr} />
+                  <WordView lexemeId={m.id} lemma={m.lemma} lang={lang} pronunciation={m.romanization} gloss={m.gloss} glossLang={m.glossLang} cefr={m.cefr} />
                   {formsOf(m.id) && <span className="muted small">im Text: {formsOf(m.id)}</span>}
                 </li>
               ))}
@@ -238,7 +239,7 @@ export function ScanPage() {
               <ul className="list">
                 {analysis.known.map((m) => (
                   <li key={m.id}>
-                    <WordView lexemeId={m.id} lemma={m.lemma} lang={lang} pronunciation={m.romanization} gloss={m.gloss} cefr={m.cefr} />
+                    <WordView lexemeId={m.id} lemma={m.lemma} lang={lang} pronunciation={m.romanization} gloss={m.gloss} glossLang={m.glossLang} cefr={m.cefr} />
                   </li>
                 ))}
               </ul>

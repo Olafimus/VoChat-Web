@@ -575,9 +575,9 @@ function LearnDialog({ text, onClose }: { text: string; onClose: () => void }) {
             const has = hasCardWord(cards, lang, m.lemma, m.id);
             return (
               <li key={m.id} className="row">
-                <WordView lexemeId={m.id} lemma={m.lemma} lang={lang} pronunciation={m.romanization} gloss={m.gloss} cefr={m.cefr} />
+                <WordView lexemeId={m.id} lemma={m.lemma} lang={lang} pronunciation={m.romanization} gloss={m.gloss} glossLang={m.glossLang} cefr={m.cefr} />
                 <span className="spacer" />
-                {has ? <span className="muted small icon-line"><IconCheck size={14} /> in deiner Sammlung</span> : <button className="small-btn" onClick={() => addCardFromLexeme(collections, m, lang, "chat")}>+ Lernen</button>}
+                {has ? <span className="muted small icon-line"><IconCheck size={14} /> in deiner Sammlung</span> : <button className="small-btn" onClick={() => addCardFromLexeme(collections, m, lang, "chat", user.nativeLang)}>+ Lernen</button>}
               </li>
             );
           })}
@@ -585,7 +585,7 @@ function LearnDialog({ text, onClose }: { text: string; onClose: () => void }) {
             <li key={w} className="row">
               <span>{w}</span> <span className="muted small">nicht im Wörterbuch</span>
               <span className="spacer" />
-              <button className="small-btn" onClick={() => addOwnWord(collections, { lang, lemma: w, origin: "chat" })}>+ Eigenes Wort</button>
+              <button className="small-btn" onClick={() => addOwnWord(collections, { lang, lemma: w, origin: "chat", native: user.nativeLang })}>+ Eigenes Wort</button>
             </li>
           ))}
         </ul>

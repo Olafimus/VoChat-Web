@@ -94,12 +94,12 @@ export async function syncPublicCollection(db: Db, userId: string, c: Collection
     return;
   }
   await db.run(
-    `INSERT INTO public_collections (id, user_id, kind, media_type, lang, level, title, title_key, description, owner_name, item_count, items, updated_at)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+    `INSERT INTO public_collections (id, user_id, kind, media_type, lang, level, title, title_key, description, owner_name, item_count, items, updated_at, gloss_lang)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
      ON CONFLICT (id) DO UPDATE SET
        kind = excluded.kind, media_type = excluded.media_type, lang = excluded.lang, level = excluded.level,
        title = excluded.title, title_key = excluded.title_key, description = excluded.description,
-       owner_name = excluded.owner_name, item_count = excluded.item_count, items = excluded.items, updated_at = excluded.updated_at
+       owner_name = excluded.owner_name, item_count = excluded.item_count, items = excluded.items, updated_at = excluded.updated_at, gloss_lang = excluded.gloss_lang
      WHERE public_collections.user_id = excluded.user_id`,
     [
       c.id,
@@ -115,6 +115,7 @@ export async function syncPublicCollection(db: Db, userId: string, c: Collection
       c.items.length,
       JSON.stringify(c.items),
       c.updatedAt,
+      c.glossLang ?? null,
     ],
   );
 }

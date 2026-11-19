@@ -3,7 +3,8 @@ import { Link } from "react-router-dom";
 import { wordRefKey, type LangCode } from "@vochat/shared";
 import { useSession } from "../session";
 import type { CardRow, NoteRow } from "../local/collections";
-import { Lemma } from "./ui";
+import { foreignGlossLang, learnGlosses } from "../lib/cards";
+import { GlossLangTag, Lemma } from "./ui";
 import { IconNotes } from "./icons";
 
 /** Notizen, die auf diese Karte verweisen – über die ID oder Sprache + Wortschlüssel. */
@@ -20,7 +21,10 @@ export function useNotesFor(card: Pick<CardRow, "id" | "lang" | "lemma">): NoteR
  */
 export function CardExtras({ card, showNote = true }: { card: CardRow; showNote?: boolean }) {
   const notes = useNotesFor(card);
-  const glosses = card.glosses ?? [];
+  const { user } = useSession();
+  const foreign = foreignGlossLang(card, user.nativeLang);
+  const shown = new Set(learnGlosses(card));
+  const glosses = (card.glosses ?? []).filter((g) => shown.has(g));
   const examples = card.examples ?? [];
   const note = showNote ? card.note.trim() : "";
   if (!glosses.length && !examples.length && !note && !notes.length) return null;
@@ -29,7 +33,7 @@ export function CardExtras({ card, showNote = true }: { card: CardRow; showNote?
       {glosses.length > 0 && (
         <div className="chips" aria-label="Weitere Übersetzungen">
           {glosses.map((g) => (
-            <span key={g} className="chip">{g}</span>
+            <span key={g} className="chip">{foreign && <><GlossLangTag lang={foreign} />{" "}</>}{g}</span>
           ))}
         </div>
       )}

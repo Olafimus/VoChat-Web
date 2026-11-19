@@ -1,5 +1,7 @@
 # Build-Kontext: Repo-Root
-FROM node:22.14-bookworm-slim AS build
+# Die Build-Stufe läuft immer auf der Plattform des Build-Rechners (das Ergebnis sind statische Dateien) –
+# beim Multi-Arch-Build für den Pi wird so nicht per Emulation gebaut.
+FROM --platform=$BUILDPLATFORM node:22.14-bookworm-slim AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
 COPY packages/shared/package.json packages/shared/

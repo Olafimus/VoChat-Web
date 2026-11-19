@@ -1,6 +1,6 @@
 import { contributionPayloadSchema, type ContributionPayload, type ContributionStatus, type LangCode } from "@vochat/shared";
 import type { Db, Param } from "./db/index.js";
-import { addExample, addSense, addTranslation, upsertLexemeInfo } from "./importers/common.js";
+import { addExample, addSense, upsertLexemeInfo } from "./importers/common.js";
 import { logAudit } from "./audit.js";
 
 export interface CommunityOptions {
@@ -11,7 +11,18 @@ export interface CommunityOptions {
 
 export const DEFAULT_COMMUNITY: CommunityOptions = { verifyThreshold: 3, rejectThreshold: 3, maxPendingPerUser: 30 };
 
-const TABLE: Record<string, string> = { lexeme: "lexemes", sense: "senses", example: "examples", translation: "translations" };
+const TABLE: Record<string, string> = { lexeme: "lexemes", sense: "senses", example: "examples" };
+
+/**
+ * Früher gespeicherte Beiträge der entfernten Art „translation“ (und deren Widerruf). Neue gibt es nicht mehr;
+ * bereits gespeicherte bleiben les- und entscheidbar: Verifizieren legt eine Bedeutung in der Zielsprache an,
+ * der Widerruf einer alten Übersetzung (Tabelle gibt es nicht mehr) ist ein No-op.
+ */
+type LegacyPayload =
+  | { kind: "translation"; lexemeId: number; targetLang: string; targetLemma: string }
+  | { kind: "retract"; target: "translation"; targetId: number; reason?: string };
+type StoredPayload = ContributionPayload | LegacyPayload;
+const isLegacyRetract = (p: StoredPayload): p is Extract<LegacyPayload, { kind: "retract" }> => p.kind === "retract" && (p.target as string) === "translation";
 
 /* ---------- Rollen ---------- */
 
@@ -73,7 +84,6 @@ export async function submitContribution(db: Db, authorId: string, raw: unknown,
 
   const lang = await langFor(db, payload);
   if (!lang) return { ok: false, status: 404, error: "target not found" };
-  if (payload.kind === "translation" && payload.targetLang === lang) return { ok: false, status: 400, error: "same language" };
 
   const row = await db.get<{ id: number }>(
     "INSERT INTO contributions (kind, lang, payload, status, author_id, created_at) VALUES (?, ?, ?, 'pending', ?, ?) RETURNING id",
@@ -96,8 +106,9 @@ async function fillIfEmpty(db: Db, column: "romanization" | "gender" | "cefr", v
 }
 
 /** Wendet einen verifizierten Beitrag auf das Wörterbuch an. Alle Zeilen tragen die Quelle `community:<id>`. */
-async function apply(db: Db, id: number, payload: ContributionPayload): Promise<ResultInfo> {
+async function apply(db: Db, id: number, payload: StoredPayload): Promise<ResultInfo> {
   const source = `community:${id}`;
+  if (isLegacyRetract(payload)) return { lexemeId: null };
   switch (payload.kind) {
     case "lexeme": {
       const { id: lexemeId, created } = await upsertLexemeInfo(db, payload.lang, payload.lemma, payload.pos);
@@ -117,7 +128,7 @@ async function apply(db: Db, id: number, payload: ContributionPayload): Promise<
       await addExample(db, payload.lexemeId, payload.text, payload.translation, payload.translationLang, source);
       return { lexemeId: payload.lexemeId };
     case "translation":
-      await addTranslation(db, payload.lexemeId, payload.targetLang, payload.targetLemma, source);
+      await addSense(db, payload.lexemeId, payload.targetLang, payload.targetLemma, source);
       return { lexemeId: payload.lexemeId };
     case "retract":
       await db.run(`UPDATE ${TABLE[payload.target]} SET hidden = 1 WHERE id = ?`, [payload.targetId]);
@@ -126,13 +137,14 @@ async function apply(db: Db, id: number, payload: ContributionPayload): Promise<
 }
 
 /** Macht eine angewandte Änderung rückgängig (Widerruf). Nichts wird gelöscht, nur ausgeblendet oder geleert. */
-async function unapply(db: Db, id: number, payload: ContributionPayload, info: ResultInfo): Promise<void> {
+async function unapply(db: Db, id: number, payload: StoredPayload, info: ResultInfo): Promise<void> {
   const source = `community:${id}`;
+  if (isLegacyRetract(payload)) return;
   if (payload.kind === "retract") {
     await db.run(`UPDATE ${TABLE[payload.target]} SET hidden = 0 WHERE id = ?`, [payload.targetId]);
     return;
   }
-  for (const table of ["senses", "examples", "translations"]) {
+  for (const table of ["senses", "examples"]) {
     await db.run(`UPDATE ${table} SET hidden = 1 WHERE source = ?`, [source]);
   }
   // Ein Lexem nur ausblenden, wenn dieser Beitrag es angelegt hat – nie einen bestehenden Eintrag.
@@ -226,7 +238,7 @@ export function decide(db: Db, id: number, deciderId: string, decision: "verify"
       const info: ResultInfo = c.result_info
         ? (JSON.parse(c.result_info) as ResultInfo)
         : { lexemeId: c.result_lexeme_id === null ? null : Number(c.result_lexeme_id) };
-      await unapply(t, id, JSON.parse(c.payload) as ContributionPayload, info);
+      await unapply(t, id, JSON.parse(c.payload) as StoredPayload, info);
       await logAudit(t, { actorId: deciderId, action: "contribution.revoked", lang: c.lang, lexemeId: info.lexemeId, itemType: "contribution", itemId: id }, now);
       return { ok: true, status: "revoked" };
     }
@@ -250,7 +262,7 @@ async function finalize(db: Db, c: ContributionRow, decision: "verified" | "reje
   if (claimed.changes === 0) return false;
   let lexemeId: number | null = null;
   if (decision === "verified") {
-    const info = await apply(db, Number(c.id), JSON.parse(c.payload) as ContributionPayload);
+    const info = await apply(db, Number(c.id), JSON.parse(c.payload) as StoredPayload);
     lexemeId = info.lexemeId;
     await db.run("UPDATE contributions SET result_lexeme_id = ?, result_info = ? WHERE id = ?", [info.lexemeId, JSON.stringify(info), c.id]);
   }

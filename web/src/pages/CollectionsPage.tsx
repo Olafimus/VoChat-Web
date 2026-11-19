@@ -6,7 +6,7 @@ import { api, ApiError } from "../api/client";
 import { extract } from "../api/client";
 import { useSession, useSyncStatus } from "../session";
 import { useActiveLang } from "../lib/lang";
-import { newMediaCollection, parseItemLines } from "../lib/collections";
+import { commonGlossLang, newMediaCollection, parseItemLines } from "../lib/collections";
 import { useGlyphIndex, useGlyphProgress } from "../lib/glyphs";
 import type { CardRow, MediaCollectionRow } from "../local/collections";
 import { CefrBadge, Empty, Lemma } from "../components/ui";
@@ -153,14 +153,14 @@ function MediaDetail({ id, cards, onBack }: { id: string; cards: CardRow[]; onBa
 
   const load = () =>
     api
-      .publicCollection(id, token)
+      .publicCollection(id, user.nativeLang, token)
       .then(setDetail)
       .catch(() => setError("Medium nicht verfügbar."));
 
   useEffect(() => {
     void load();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [id, token]);
+  }, [id, token, user.nativeLang]);
 
   if (error) return <div className="error">{error}</div>;
   if (!detail?.items) return <div className="muted">Lade …</div>;
@@ -178,7 +178,8 @@ function MediaDetail({ id, cards, onBack }: { id: string; cards: CardRow[]; onBa
       level: detail.level,
       visibility: "private",
       ownerName: user.name,
-      items: detailItems.map((i) => ({ lemma: i.lemma, lang: i.lang, lexemeId: i.lexemeId, gloss: i.gloss, pronunciation: i.pronunciation ?? null, cefr: i.cefr })),
+      glossLang: commonGlossLang(detailItems, detail.glossLang ?? null),
+      items: detailItems.map((i) => ({ lemma: i.lemma, lang: i.lang, lexemeId: i.lexemeId, gloss: i.gloss, glossLang: i.glossLang ?? detail.glossLang ?? null, pronunciation: i.pronunciation ?? null, cefr: i.cefr })),
     });
     void collections.collections.insert(row);
   };
@@ -290,7 +291,18 @@ function CreateCollection({ onDone, defaultLang }: { onDone: () => void; default
   const [level, setLevel] = useState<string>("");
   const [text, setText] = useState("");
   const [share, setShare] = useState(false);
-  const items = useMemo(() => parseItemLines(text, lang), [text, lang]);
+  /** Bedeutungen aus dem Wörterbuch-Abgleich samt ihrer Sprache (Lemma → Bedeutung); die Textzeilen tragen die Sprache nicht. */
+  const [extracted, setExtracted] = useState<Record<string, { gloss: string; glossLang: string }>>({});
+  // Unveränderte Abgleich-Zeilen behalten die Sprache ihres Treffers (z. B. englischer Rückfall);
+  // getippte oder geänderte Bedeutungen gelten als Muttersprache.
+  const items = useMemo(
+    () =>
+      parseItemLines(text, lang).map((i) => ({
+        ...i,
+        glossLang: i.gloss ? (extracted[i.lemma]?.gloss === i.gloss ? extracted[i.lemma].glossLang : user.nativeLang) : null,
+      })),
+    [text, lang, extracted, user.nativeLang],
+  );
   const [extractInfo, setExtractInfo] = useState<string | null>(null);
 
   /** Ersetzt den Text durch die im Wörterbuch gefundenen Wörter (mit Bedeutung), unbekannte bleiben als Hinweis. */
@@ -311,6 +323,11 @@ function CreateCollection({ onDone, defaultLang }: { onDone: () => void; default
         }),
         ...unknown,
       ];
+      setExtracted((prev) => {
+        const next = { ...prev };
+        for (const m of matches) if (m.gloss) next[m.lemma] = { gloss: m.gloss, glossLang: m.glossLang ?? user.nativeLang };
+        return next;
+      });
       setText((prev) => [prev.trim(), ...lines].filter(Boolean).join("\n"));
       setSource("");
       setExtractInfo(
@@ -335,6 +352,7 @@ function CreateCollection({ onDone, defaultLang }: { onDone: () => void; default
       level: level || null,
       visibility: share ? "public" : "private",
       ownerName: user.name,
+      glossLang: commonGlossLang(items, user.nativeLang), // getippt = Muttersprache, Wörterbuch-Treffer behalten ihre Sprache
       items,
     });
     void collections.collections.insert(row);
@@ -442,7 +460,7 @@ function OwnDetail({ c, cards, onBack, engine, token }: { c: MediaCollectionRow;
         </div>
         {!token && <div className="muted small">Teilen ist mit Konto möglich.</div>}
       </div>
-      <ItemList items={c.items} lang={c.lang as LangCode} cards={cards} />
+      <ItemList items={c.items} lang={c.lang as LangCode} cards={cards} defaultGlossLang={c.glossLang ?? null} />
     </div>
   );
 }

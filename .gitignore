@@ -13,3 +13,5 @@ backend/data/cache
 web/public/tesseract
 backend/data/tts-cache
 backend/data/media
+# Inhalts-Snapshot (Initial-Datenbank): groß, wird beim Image-Build mitgenommen, aber nicht eingecheckt
+backend/data/snapshot

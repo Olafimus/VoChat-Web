@@ -3,9 +3,9 @@ const { execFileSync } = require("node:child_process");
 const path = require("node:path");
 // Chat-Test: zwei Konten, 5000 Nachrichten (virtualisiert), Echtzeit, Antworten, Reaktionen, Korrektur,
 // Bild, Sprachnachricht, Links und Skript-Injektion. Misst DOM-Größe, Ladezeit und Bildrate.
-// Voraussetzung: Backend (MEDIA_DRIVER=local, :8787) und Web laufen. BASE_URL z. B. http://localhost:4173 (Preview).
-const BASE = process.env.BASE_URL || "http://localhost:5173";
-const API = process.env.API_URL || "http://localhost:8787";
+// Voraussetzung: Backend (MEDIA_DRIVER=local, :41787) und Web laufen. BASE_URL z. B. http://localhost:41740 (Preview).
+const BASE = process.env.BASE_URL || "http://localhost:417400";
+const API = process.env.API_URL || "http://localhost:41787";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
 const COUNT = Number(process.env.COUNT || 5000);
 const root = path.resolve(__dirname, "../..");
@@ -47,7 +47,7 @@ const overflow = (page) =>
   await register(anna.email, anna.name);
   await register(ben.email, ben.name);
   const seeded = JSON.parse(
-    execFileSync("npm", ["run", "-s", "seed:chat", "-w", "backend", "--", "--a", anna.email, "--b", ben.email, "--count", String(COUNT)], { cwd: root }).toString().trim().split("\n").pop(),
+    execFileSync("npm", ["run", "-s", "seed:chat", "-w", "backend", "--", "--a", anna.email, "--b", ben.email, "--count", String(COUNT)], { cwd: root, shell: true }).toString().trim().split("\n").pop(),
   );
   const conv = seeded.conversationId;
   const report = [];
@@ -204,7 +204,7 @@ const overflow = (page) =>
   await b.getByRole("button", { name: "Emoji" }).click();
 
   // Offline: Chat öffnet aus dem lokalen Speicher (TanStack DB / IndexedDB; App-Shell vom Service Worker)
-  if (/:4173/.test(BASE)) {
+  if (/:41740/.test(BASE)) {
     await ctxB.setOffline(true);
     await b.goto(`${BASE}/chat/${conv}`).catch(() => {});
     await b.locator(".msg .bubble").last().waitFor({ timeout: 10000 });

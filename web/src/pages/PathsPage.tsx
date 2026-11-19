@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { LANGUAGES, type CatalogCollection, type GlyphScript, type LangCode, type RoadmapStation } from "@vochat/shared";
 import { useGlyphProgress } from "../lib/glyphs";
 import { api } from "../api/client";
@@ -30,13 +30,18 @@ export function PathsPage() {
   const [error, setError] = useState<string | null>(null);
   const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
   const status = useSyncStatus();
+  const [params, setParams] = useSearchParams();
+  const openParam = params.get("open");
 
   useEffect(() => {
     setStations(null);
     setOpen(null);
     setError(null);
     api.roadmap(lang).then(setStations).catch(() => setError("Lernpfad konnte nicht geladen werden."));
-  }, [lang]);
+    // Direktlink (/paths?open=<id>), z. B. aus der Einführung
+    if (openParam) api.pathDetail(openParam, user.nativeLang).then(setOpen).catch(() => setError("Schritt nicht verfügbar."));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [lang, openParam]);
 
   const glyphRows = useGlyphProgress(lang);
   const glyphSeen = useMemo(() => {
@@ -48,7 +53,7 @@ export function PathsPage() {
   const openPath = (p: CatalogCollection) => api.pathDetail(p.id, user.nativeLang).then(setOpen).catch(() => setError("Schritt nicht verfügbar."));
 
   if (learning.length === 0) return <Empty>Wähle unter Profil eine Lernsprache.</Empty>;
-  if (open) return <CatalogDetail id={open.id} lang={lang} native={user.nativeLang} onBack={() => setOpen(null)} cards={cards} />;
+  if (open) return <CatalogDetail id={open.id} lang={lang} native={user.nativeLang} onBack={() => { setOpen(null); if (openParam) setParams({}, { replace: true }); }} cards={cards} />;
 
   return (
     <div className="stack">

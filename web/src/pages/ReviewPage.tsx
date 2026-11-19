@@ -24,8 +24,8 @@ const ACTION_LABEL: Record<string, string> = {
   "sense.edit": "Bedeutung korrigiert",
   "sense.hide": "Bedeutung entfernt",
   "sense.add": "Bedeutung ergänzt",
-  "translation.add": "Übersetzung ergänzt",
-  "translation.hide": "Übersetzung entfernt",
+  "translation.add": "Übersetzung ergänzt", // nur noch in alten Protokolleinträgen
+  "translation.hide": "Übersetzung entfernt", // nur noch in alten Protokolleinträgen
   "pronunciation.set": "Aussprache gesetzt",
   "recording.add": "Aufnahme hochgeladen",
   "recording.approve": "Aufnahme freigegeben",
@@ -79,18 +79,20 @@ export function ReviewPage() {
             ))}
           </select>
         )}
-        {view === "all" && (
-          <label className="row small" style={{ gap: "0.4rem" }}>
-            <span className="muted">Übersetzungen in:</span>
-            <select value={glossLang} onChange={(e) => setGlossPick(e.target.value as LangCode)} aria-label="Übersetzungen in">
-              {LANG_CODES.filter((l) => l !== lang).map((l) => (
-                <option key={l} value={l}>{LANGUAGES[l].name}</option>
-              ))}
-            </select>
-          </label>
-        )}
+        <label className="inline">
+          <span className="muted small">Übersetzungen in:</span>
+          <select value={glossLang} onChange={(e) => setGlossPick(e.target.value as LangCode)} aria-label="Übersetzungen in">
+            {LANG_CODES.filter((l) => l !== lang).map((l) => (
+              <option key={l} value={l}>{LANGUAGES[l].name}</option>
+            ))}
+          </select>
+        </label>
       </div>
-      {view === "all" ? <AllView key={`${lang}-${glossLang}`} token={token} lang={lang} glossLang={glossLang} /> : <QueueView key={lang} token={token} lang={lang} />}
+      {view === "all" ? (
+        <AllView key={`${lang}-${glossLang}`} token={token} lang={lang} glossLang={glossLang} />
+      ) : (
+        <QueueView key={`${lang}-${glossLang}`} token={token} lang={lang} glossLang={glossLang} />
+      )}
     </div>
   );
 }
@@ -191,7 +193,7 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
 
   const flag = (item: ReviewLexeme) => {
     const note = window.prompt("Was ist falsch?", item.status === "needs_fix" ? (item.note ?? "") : "");
-    if (note?.trim()) void act(item, { action: "flag", note: note.trim() });
+    if (note?.trim()) void act(item, { action: "flag", glossLang, note: note.trim() });
   };
 
   const glossName = LANGUAGES[glossLang].name;
@@ -268,7 +270,7 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
               {it.status === "needs_fix" && it.note && <div className="muted small">Fehler: {it.note}</div>}
             </div>
             <div className="row">
-              <button className="small-btn primary" onClick={() => act(it, { action: "approve" })} disabled={it.status === "approved"}>
+              <button className="small-btn primary" onClick={() => act(it, { action: "approve", glossLang })} disabled={it.status === "approved"}>
                 <IconCheck size={15} aria-hidden /> Passt
               </button>
               <button className="small-btn" onClick={() => flag(it)}>
@@ -285,9 +287,7 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
                   lang={it.lang}
                   romanization={it.romanization}
                   senses={it.senses}
-                  translations={it.translations}
                   addGlossLang={glossLang}
-                  defaultTrLang={glossLang}
                   onAct={(body) => act(it, body)}
                 />
               </div>
@@ -309,9 +309,8 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
 
 /* ---------- Warteschlange ---------- */
 
-/** Verdächtige Einträge – ähnlich zu kürzlich korrigierten – stehen oben. */
-function QueueView({ token, lang }: { token: string; lang: LangCode }) {
-  const { user } = useSession();
+/** Verdächtige Einträge – ähnlich zu kürzlich korrigierten – stehen oben. Status und Verdacht gelten für das gewählte Sprachpaar. */
+function QueueView({ token, lang, glossLang }: { token: string; lang: LangCode; glossLang: LangCode }) {
   const [filter, setFilter] = useState<Filter>("open");
   const [data, setData] = useState<{ stats: { approved: number; needsFix: number; suspicious: number }; entries: ReviewEntry[] } | null>(null);
   const [msg, setMsg] = useState<string | null>(null);
@@ -319,9 +318,9 @@ function QueueView({ token, lang }: { token: string; lang: LangCode }) {
   const PAGE = 15;
   const load = () => {
     // Nach einer Aktion neu laden, ohne die bereits geöffneten Seiten zu verlieren.
-    review.queue(token, lang, filter, 0, PAGE * pages).then(setData).catch(() => setMsg("Warteschlange konnte nicht geladen werden."));
+    review.queue(token, lang, glossLang, filter, 0, PAGE * pages).then(setData).catch(() => setMsg("Warteschlange konnte nicht geladen werden."));
   };
-  useEffect(load, [token, lang, filter, pages]);
+  useEffect(load, [token, lang, glossLang, filter, pages]);
   useEffect(() => setPages(1), [lang, filter]);
 
   const act = async (lexemeId: number, body: Record<string, unknown>) => {
@@ -352,7 +351,7 @@ function QueueView({ token, lang }: { token: string; lang: LangCode }) {
       {data?.entries.length === 0 && <Empty>Nichts zu prüfen in dieser Ansicht.</Empty>}
       <ul className="list">
         {data?.entries.map((e) => (
-          <ReviewCard key={e.id} entry={e} nativeLang={user.nativeLang} onAct={(body) => act(e.id, body)} />
+          <ReviewCard key={e.id} entry={e} glossLang={glossLang} onAct={(body) => act(e.id, body)} />
         ))}
       </ul>
       {data && data.entries.length >= PAGE * pages && PAGE * pages < 50 && (
@@ -362,28 +361,23 @@ function QueueView({ token, lang }: { token: string; lang: LangCode }) {
   );
 }
 
-/** Aussprache, Bedeutungen und Übersetzungen eines Eintrags bearbeiten – gemeinsam für Warteschlange und Gesamtliste. */
+/** Aussprache und Bedeutungen eines Eintrags bearbeiten – gemeinsam für Warteschlange und Gesamtliste. */
 function EntryEditor({
   lang,
   romanization,
   senses,
-  translations,
   addGlossLang,
-  defaultTrLang,
   onAct,
 }: {
   lang: LangCode;
   romanization: string | null;
   senses: { id: number; glossLang: string; gloss: string; source: string }[];
-  translations: { id: number; targetLang: string; targetLemma: string; source: string }[];
   addGlossLang: LangCode;
-  defaultTrLang: LangCode;
   onAct: (body: Record<string, unknown>) => void;
 }) {
   const [editing, setEditing] = useState<number | null>(null);
   const [editText, setEditText] = useState("");
   const [newSense, setNewSense] = useState("");
-  const [newTr, setNewTr] = useState({ lang: defaultTrLang, lemma: "" });
   const [pron, setPron] = useState(romanization ?? "");
   // Nach dem Speichern bzw. Nachladen die Aussprache aus den Daten übernehmen.
   useEffect(() => setPron(romanization ?? ""), [romanization]);
@@ -421,32 +415,11 @@ function EntryEditor({
           <button className="small-btn" disabled={!newSense.trim()} onClick={() => { onAct({ action: "addSense", glossLang: addGlossLang, gloss: newSense.trim() }); setNewSense(""); }}>Hinzufügen</button>
         </div>
       </div>
-      <div className="stack" style={{ gap: "0.3rem" }}>
-        <b className="small">Übersetzungen</b>
-        {translations.length === 0 && <span className="muted small">keine</span>}
-        {translations.map((t) => (
-          <div key={t.id} className="review-line">
-            <span className="review-text">{t.targetLemma} <span className="muted small">{t.targetLang} · {t.source}</span></span>
-            <span className="review-actions">
-              <button className="link small danger" onClick={() => onAct({ action: "hideTranslation", translationId: t.id })}>Entfernen</button>
-            </span>
-          </div>
-        ))}
-        <div className="row">
-          <select value={newTr.lang} onChange={(e) => setNewTr({ ...newTr, lang: e.target.value as LangCode })} aria-label="Zielsprache" style={{ width: "auto" }}>
-            {LANG_CODES.filter((l) => l !== lang).map((l) => (
-              <option key={l} value={l}>{l}</option>
-            ))}
-          </select>
-          <input value={newTr.lemma} onChange={(e) => setNewTr({ ...newTr, lemma: e.target.value })} placeholder="Übersetzung ergänzen" style={{ flex: 1 }} aria-label="Übersetzung ergänzen" />
-          <button className="small-btn" disabled={!newTr.lemma.trim()} onClick={() => { onAct({ action: "addTranslation", targetLang: newTr.lang, targetLemma: newTr.lemma.trim() }); setNewTr({ ...newTr, lemma: "" }); }}>Hinzufügen</button>
-        </div>
-      </div>
     </>
   );
 }
 
-function ReviewCard({ entry, nativeLang, onAct }: { entry: ReviewEntry; nativeLang: LangCode; onAct: (body: Record<string, unknown>) => void }) {
+function ReviewCard({ entry, glossLang, onAct }: { entry: ReviewEntry; glossLang: LangCode; onAct: (body: Record<string, unknown>) => void }) {
   const [panel, setPanel] = useState<"none" | "history" | "comments">("none");
   const [history, setHistory] = useState<HistoryEntry[] | null>(null);
 
@@ -475,9 +448,7 @@ function ReviewCard({ entry, nativeLang, onAct }: { entry: ReviewEntry; nativeLa
         lang={entry.lang}
         romanization={entry.romanization}
         senses={entry.senses}
-        translations={entry.translations}
-        addGlossLang={nativeLang}
-        defaultTrLang="en"
+        addGlossLang={glossLang}
         onAct={onAct}
       />
       {entry.recordings.length > 0 && (
@@ -507,12 +478,12 @@ function ReviewCard({ entry, nativeLang, onAct }: { entry: ReviewEntry; nativeLa
         </ul>
       )}
       <div className="row">
-        <button className="small-btn primary" onClick={() => onAct({ action: "approve" })}><IconCheck size={15} aria-hidden /> Geprüft</button>
+        <button className="small-btn primary" onClick={() => onAct({ action: "approve", glossLang })}><IconCheck size={15} aria-hidden /> Geprüft</button>
         <button
           className="small-btn"
           onClick={() => {
             const note = window.prompt("Was ist falsch?");
-            if (note?.trim()) onAct({ action: "flag", note: note.trim() });
+            if (note?.trim()) onAct({ action: "flag", glossLang, note: note.trim() });
           }}
         >
           <IconAlert size={15} aria-hidden /> Fehler melden
@@ -529,6 +500,7 @@ function ReviewCard({ entry, nativeLang, onAct }: { entry: ReviewEntry; nativeLa
             <li key={h.id}>
               <span className="muted">{new Date(h.at).toLocaleString("de-DE", { dateStyle: "short", timeStyle: "short" })}</span>{" "}
               <b>{h.actor?.name ?? "System"}</b> {ACTION_LABEL[h.action] ?? h.action}
+              {h.details && typeof h.details.glossLang === "string" && h.action.startsWith("review.") ? ` (${h.details.glossLang})` : ""}
               {h.details && "from" in h.details ? ` („${String(h.details.from ?? "–")}“ → „${String(h.details.to ?? "–")}“)` : ""}
               {h.details && "note" in h.details && h.details.note ? `: ${String(h.details.note)}` : ""}
             </li>

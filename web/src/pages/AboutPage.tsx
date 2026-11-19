@@ -20,9 +20,10 @@ const SECTIONS: { title: string; intro?: string; sources: Source[] }[] = [
       { name: "Tatoeba", url: "https://tatoeba.org", use: "Beispielsätze mit Übersetzung", license: "CC BY 2.0 FR", licenseUrl: "https://creativecommons.org/licenses/by/2.0/fr/" },
       { name: "wordhoard", url: "https://github.com/natema/wordhoard", use: "Deutsch, Englisch, Spanisch: Wortart, Genus, Formen, Niveau-Schätzung", license: "CC BY-SA 4.0", licenseUrl: BY_SA_4 },
       { name: "FreeDict spa-eng", url: "https://freedict.org", use: "Spanisch–Englisch", license: "GPL-2.0 oder neuer", licenseUrl: "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html" },
-      { name: "FrequencyWords (OpenSubtitles 2018)", url: "https://github.com/hermitdave/FrequencyWords", use: "Häufigkeitsränge; Persisch: Niveau-Schätzung", license: "CC BY-SA 4.0 (Inhalt), MIT (Code)", licenseUrl: BY_SA_4 },
-      { name: "Wiktionary über kaikki.org / wiktextract", url: "https://kaikki.org", use: "Persisch: Wortformen für die Niveau-Schätzung", license: "CC BY-SA 4.0 / GFDL", licenseUrl: BY_SA_4 },
+      { name: "FrequencyWords (OpenSubtitles 2018, Japanisch 2016)", url: "https://github.com/hermitdave/FrequencyWords", use: "Häufigkeitsränge; Persisch: Niveau-Schätzung", license: "CC BY-SA 4.0 (Inhalt), MIT (Code)", licenseUrl: BY_SA_4 },
+      { name: "Wiktionary über kaikki.org / wiktextract", url: "https://kaikki.org", use: "Persisch: Bedeutungen, Beispielsätze, Umschrift, Wortformen", license: "CC BY-SA 4.0 / GFDL", licenseUrl: BY_SA_4 },
       { name: "Persisch–Deutsch-Wörterbuch (FarsInGerman)", url: "#", use: "Persische Wörter mit Aussprache und deutschen Bedeutungen", license: "eigene Daten" },
+      { name: "Ergänzungen (maschinell erzeugt)", url: "#", use: "Persisch und Japanisch: deutsche Bedeutungen, wo die Quellen keine haben, und einzelne fehlende Wörter", license: "eigene Daten", note: "Von einem Sprachmodell geschrieben und noch nicht von Muttersprachlern geprüft; nur dort, wo sonst keine Bedeutung stünde." },
     ],
   },
   {

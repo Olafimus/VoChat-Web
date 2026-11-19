@@ -7,7 +7,7 @@
  *   `@aws-sdk/client-s3`, das erst bei Aktivierung installiert wird.
  */
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
-import { dirname, resolve } from "node:path";
+import { dirname, resolve, sep } from "node:path";
 
 export interface StoredObject {
   body: Uint8Array;
@@ -45,7 +45,7 @@ export class LocalMediaStore implements MediaStore {
 
   private path(key: string): string {
     const full = resolve(this.dir, key);
-    if (!full.startsWith(resolve(this.dir) + "/")) throw new Error("invalid key");
+    if (!full.startsWith(resolve(this.dir) + sep)) throw new Error("invalid key");
     return full;
   }
 

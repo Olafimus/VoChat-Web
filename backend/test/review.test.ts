@@ -95,8 +95,8 @@ describe("review: alle Vokabeln", () => {
 
   it("reflects approve, flag and editSense in listing and summary", async () => {
     expect((await get("/review/summary?lang=fa", expert)).body).toEqual({ total: 4, approved: 0, needsFix: 0, unreviewed: 4, missingGloss: 2 });
-    expect((await act(1, { action: "approve" })).status).toBe(200);
-    expect((await act(3, { action: "flag", note: "falsch" })).status).toBe(200);
+    expect((await act(1, { action: "approve", glossLang: "de" })).status).toBe(200);
+    expect((await act(3, { action: "flag", glossLang: "de", note: "falsch" })).status).toBe(200);
     expect((await get("/review/summary?lang=fa", expert)).body).toEqual({ total: 4, approved: 1, needsFix: 1, unreviewed: 2, missingGloss: 2 });
     const ids = async (s: string) => (await get(`/review/lexemes?lang=fa&status=${s}`, expert)).body.items.map((i: any) => i.id);
     expect(await ids("approved")).toEqual([1]);

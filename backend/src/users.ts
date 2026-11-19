@@ -49,8 +49,8 @@ export async function loadProfile(db: Db, userId: string): Promise<UserProfile |
     [userId],
   );
   if (!user) return null;
-  const langs = await db.all<{ lang: LangCode; target_cefr: (typeof CEFR_LEVELS)[number] | null }>(
-    "SELECT lang, target_cefr FROM user_learn_langs WHERE user_id = ? ORDER BY lang",
+  const langs = await db.all<{ lang: LangCode; target_cefr: (typeof CEFR_LEVELS)[number] | null; level: (typeof CEFR_LEVELS)[number] | null }>(
+    "SELECT lang, target_cefr, level FROM user_learn_langs WHERE user_id = ? ORDER BY lang",
     [userId],
   );
   const roles = await db.all<{ role: string; lang: string }>("SELECT role, lang FROM user_roles WHERE user_id = ? ORDER BY role, lang", [userId]);
@@ -61,7 +61,7 @@ export async function loadProfile(db: Db, userId: string): Promise<UserProfile |
     bio: user.bio,
     avatarUrl: avatarUrl(user),
     nativeLang: user.native_lang as LangCode,
-    learnLangs: langs.map((l) => ({ lang: l.lang, targetCefr: l.target_cefr })),
+    learnLangs: langs.map((l) => ({ lang: l.lang, targetCefr: l.target_cefr, level: l.level ?? null })),
     profilePublic: Number(user.profile_public) === 1,
     showProgress: Number(user.show_progress) === 1,
     roles,

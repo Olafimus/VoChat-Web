@@ -1,12 +1,14 @@
 const { chromium } = require("playwright");
 const path = require("node:path");
 // Produktions-Build (vite preview mit nginx-CSP): CSP-Verstöße, Service Worker, Manifest/Installierbarkeit,
-// Offline-Start und Texterkennung unter CSP. BASE_URL z. B. http://localhost:4173
-const BASE = process.env.BASE_URL || "http://localhost:4173";
+// Offline-Start und Texterkennung unter CSP. BASE_URL z. B. http://localhost:41740
+const BASE = process.env.BASE_URL || "http://localhost:41740";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
 (async () => {
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true });
+  // Frischer Kontext würde auf die Einführung (/welcome) umgeleitet – hier geht es um die App-Hülle.
+  await ctx.addInitScript(() => localStorage.setItem("vochat.onboarded", "1"));
   const page = await ctx.newPage();
   const csp = [];
   const errors = [];

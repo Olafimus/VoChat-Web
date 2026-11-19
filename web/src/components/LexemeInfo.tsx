@@ -1,58 +1,90 @@
 import { Recordings } from "./Recordings";
 import { useEffect, useState } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
-import { groupForms, RELATION_KINDS, RELATION_LABEL, type LangCode, type LexemeDetail, type RelationKind } from "@vochat/shared";
+import { groupForms, LANGUAGES, RELATION_KINDS, RELATION_LABEL, type LangCode, type LexemeDetail, type RelationKind } from "@vochat/shared";
 import { api } from "../api/client";
 import { useSession } from "../session";
 import type { CardRow } from "../local/collections";
 import { addCardFromLexeme, hasCardWord } from "../lib/cards";
-import { CefrBadge, Lemma } from "./ui";
+import { CefrBadge, GlossLangTag, Lemma } from "./ui";
 import { IconPlus } from "./icons";
 
-/** Vollansicht eines Eintrags: Bedeutungen, Übersetzungen, Beispielsätze, Kategorien. */
+/** Vollansicht eines Eintrags: Bedeutungen (nach Sprache gruppiert), Beispielsätze, Kategorien. */
 export function LexemeInfo({ lexemeId, lang }: { lexemeId: number; lang: LangCode }) {
   const { user } = useSession();
   const [detail, setDetail] = useState<LexemeDetail | null>(null);
   const [error, setError] = useState<string | null>(null);
+  // Zu Grundwort oder Form wechseln, ohne die umgebende Ansicht zu verlassen; „zurück“ geht den Weg rückwärts.
+  const [trail, setTrail] = useState<number[]>([]);
+  const currentId = trail.length > 0 ? trail[trail.length - 1] : lexemeId;
+
+  useEffect(() => setTrail([]), [lexemeId]);
+
+  const open = (id: number) => {
+    setDetail(null);
+    setTrail((t) => [...t, id]);
+  };
+  const back = () => {
+    setDetail(null);
+    setTrail((t) => t.slice(0, -1));
+  };
 
   useEffect(() => {
     let alive = true;
     api
-      .lexeme(lexemeId, user.nativeLang)
+      .lexeme(currentId, user.nativeLang)
       .then((d) => alive && setDetail(d))
       .catch(() => alive && setError("Details nicht verfügbar (offline?)"));
     return () => {
       alive = false;
     };
-  }, [user.nativeLang, lexemeId]);
+  }, [user.nativeLang, currentId]);
 
+  // Eigene Bedeutung und nur zusätzlich Form eines anderen Worts.
+  const formOwn = !!detail?.formOwn;
+  const backLink = trail.length > 0 && (
+    <button type="button" className="link small" onClick={back}>‹ zurück</button>
+  );
   if (error) return <div className="muted small">{error}</div>;
-  if (!detail) return <div className="muted small">Lade Details …</div>;
+  if (!detail) return <div className="muted small">{backLink} Lade Details …</div>;
+
+  // Bedeutungen je Sprache; die Muttersprache steht zuerst (die API liefert sie in dieser Reihenfolge).
+  const senseGroups = new Map<string, typeof detail.senses>();
+  for (const s of detail.senses) senseGroups.set(s.glossLang, [...(senseGroups.get(s.glossLang) ?? []), s]);
 
   return (
     <div className="info">
+      {backLink}
+      {detail.formOf && (
+        <div>
+          <button type="button" className="link" onClick={() => open(detail.formOf!.lexemeId)}>
+            {formOwn ? `Auch: ${detail.formOf.label ?? "Form"} von ` : "Form von "}<Lemma lang={lang}>{detail.formOf.lemma}</Lemma>
+            {detail.formOf.romanization ? ` [${detail.formOf.romanization}]` : ""}
+            {detail.formOf.gloss ? ` – ${detail.formOf.gloss}` : ""}
+          </button>
+          {!formOwn && detail.formOf.label && <div className="muted small">{detail.formOf.label}</div>}
+        </div>
+      )}
       {(detail.romanization || detail.ipa) && (
         <div className="muted small">
           Aussprache: {[detail.romanization, detail.ipa ? `IPA ${detail.ipa}` : null].filter(Boolean).join(" · ")}
         </div>
       )}
       <Recordings lexemeId={detail.id} lemma={detail.lemma} />
-      {detail.senses.length > 0 && (
-        <ol className="senses">
-          {detail.senses.slice(0, 12).map((s) => (
-            <li key={`${s.glossLang}-${s.position}-${s.gloss}`}>
-              {s.gloss}
-              {s.glossLang !== "de" && <span className="muted small"> ({s.glossLang})</span>}
-            </li>
-          ))}
-        </ol>
-      )}
-      {detail.translations.length > 0 && (
-        <div className="small">
-          <span className="muted">Übersetzungen: </span>
-          {detail.translations.slice(0, 12).map((t) => `${t.targetLemma} (${t.targetLang})`).join(" · ")}
+      {[...senseGroups].map(([glossLang, list]) => (
+        <div key={glossLang}>
+          {glossLang !== user.nativeLang && (
+            <div className="small">
+              <GlossLangTag lang={glossLang} /> <span className="muted">{LANGUAGES[glossLang as LangCode]?.name ?? glossLang}</span>
+            </div>
+          )}
+          <ol className="senses">
+            {list.slice(0, 12).map((s) => (
+              <li key={`${s.glossLang}-${s.position}-${s.gloss}`}>{s.gloss}</li>
+            ))}
+          </ol>
         </div>
-      )}
+      ))}
       {detail.examples.length > 0 && (
         <ul className="examples">
           {detail.examples.slice(0, 6).map((e, i) => (
@@ -63,7 +95,9 @@ export function LexemeInfo({ lexemeId, lang }: { lexemeId: number; lang: LangCod
           ))}
         </ul>
       )}
-      {detail.forms && detail.forms.length > 0 && <Forms forms={detail.forms} lang={lang} />}
+      {((detail.forms && detail.forms.length > 0) || (detail.formLexemes && detail.formLexemes.length > 0)) && (
+        <Forms key={detail.id} forms={detail.forms ?? []} formLexemes={detail.formLexemes ?? []} rootLemma={detail.formOf?.lemma ?? null} currentId={detail.id} collapsed={formOwn} lang={lang} onOpen={open} />
+      )}
       {detail.relations && detail.relations.length > 0 && <Relations relations={detail.relations} lang={lang} />}
       {detail.categories.length > 0 && (
         <div className="chips">
@@ -77,12 +111,57 @@ export function LexemeInfo({ lexemeId, lang }: { lexemeId: number; lang: LangCod
   );
 }
 
-/** Konjugation, Deklination, Steigerung – gruppiert, standardmäßig eingeklappt. */
-function Forms({ forms, lang }: { forms: NonNullable<LexemeDetail["forms"]>; lang: LangCode }) {
+/**
+ * Konjugation, Deklination, Steigerung – gruppiert, standardmäßig eingeklappt. Hat das Wort eigene Formen-Einträge
+ * (کنم, کردم …), stehen sie als Liste obenan und der Abschnitt ist offen.
+ */
+function Forms({
+  forms,
+  formLexemes,
+  rootLemma,
+  currentId,
+  collapsed,
+  lang,
+  onOpen,
+}: {
+  forms: NonNullable<LexemeDetail["forms"]>;
+  formLexemes: NonNullable<LexemeDetail["formLexemes"]>;
+  /** Gesetzt, wenn der aktuelle Eintrag selbst eine Form ist: dann zeigt der Abschnitt die Formen des Roots. */
+  rootLemma: string | null;
+  currentId: number;
+  /** Wort mit eigener Bedeutung: Familie des Roots nur auf Wunsch aufklappen. */
+  collapsed: boolean;
+  lang: LangCode;
+  onOpen: (id: number) => void;
+}) {
   const groups = groupForms(forms, lang);
+  const seen = new Set<string>();
+  const entries = formLexemes.filter((f) => !seen.has(f.form) && !!seen.add(f.form));
   return (
-    <details className="forms">
-      <summary>Formen <span className="muted small">({forms.length})</span></summary>
+    <details className="forms" open={entries.length > 0 && !collapsed}>
+      <summary>
+        Formen{rootLemma && <> von <Lemma lang={lang}>{rootLemma}</Lemma></>} <span className="muted small">({entries.length > 0 ? entries.length : forms.length})</span>
+      </summary>
+      {entries.length > 0 && (
+        <ul className="form-lexemes">
+          {entries.map((f) => (
+            <li key={f.lexemeId}>
+              {f.lexemeId === currentId ? (
+                <strong aria-current="true">
+                  <Lemma lang={lang}>{f.form}</Lemma>
+                  {f.romanization ? ` [${f.romanization}]` : ""}
+                </strong>
+              ) : (
+                <button type="button" className="link" onClick={() => onOpen(f.lexemeId)}>
+                  <Lemma lang={lang}>{f.form}</Lemma>
+                  {f.romanization ? ` [${f.romanization}]` : ""}
+                </button>
+              )}
+              {f.label && <span className="muted small"> – {f.label}</span>}
+            </li>
+          ))}
+        </ul>
+      )}
       <div className="form-groups">
         {groups.map((g) => (
           <section key={g.title} className="form-group">
@@ -130,7 +209,7 @@ function Relations({ relations, lang }: { relations: NonNullable<LexemeDetail["r
   const learn = async (id: number) => {
     setBusy(id);
     try {
-      addCardFromLexeme(collections, await api.lexeme(id, user.nativeLang), lang, "relation");
+      addCardFromLexeme(collections, await api.lexeme(id, user.nativeLang), lang, "relation", user.nativeLang);
     } finally {
       setBusy(null);
     }

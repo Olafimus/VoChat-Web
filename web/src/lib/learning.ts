@@ -27,7 +27,12 @@ export interface LearningSettings {
   direction: DirectionPref;
   /** Antwort eintippen statt aufdecken und selbst bewerten. */
   typing: boolean;
+  /** Tippen: nach richtiger Antwort automatisch weiter nach so vielen ms; 0 = erst auf „Weiter“. */
+  autoAdvanceMs: number;
 }
+
+/** Wählbare Wartezeiten für „automatisch weiter“ (0 = aus). */
+export const AUTO_ADVANCE_OPTIONS = [0, 700, 1100, 1800, 3000] as const;
 
 export const DEFAULT_LEARNING: LearningSettings = {
   retention: DEFAULT_PLANNER.retention,
@@ -36,6 +41,7 @@ export const DEFAULT_LEARNING: LearningSettings = {
   blockSize: 20,
   direction: "auto",
   typing: false,
+  autoAdvanceMs: 1100,
 };
 
 const KEY = "vochat.learning";

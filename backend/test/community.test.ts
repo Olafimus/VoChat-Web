@@ -178,3 +178,42 @@ describe("community contributions", () => {
     expect(res.status).toBe(401);
   });
 });
+
+describe("legacy translation contributions", () => {
+  const legacy = async (payload: object, status = "pending") => {
+    const author = await user("legacy-author@example.com");
+    const row = await db.get<{ id: number }>(
+      "INSERT INTO contributions (kind, lang, payload, status, author_id, created_at) VALUES (?, 'fa', ?, ?, ?, ?) RETURNING id",
+      [(payload as { kind: string }).kind, JSON.stringify(payload), status, author.user.id, Date.now()],
+    );
+    return Number(row!.id);
+  };
+
+  it("no longer accepts new translation contributions", async () => {
+    const author = await user("t1@example.com");
+    const res = await post("/community/contributions", { payload: { kind: "translation", lexemeId: 1, targetLang: "en", targetLemma: "water" } }, author.token);
+    expect(res.status).toBe(400);
+    const res2 = await post("/community/contributions", { payload: { kind: "retract", target: "translation", targetId: 1, reason: "falsch" } }, author.token);
+    expect(res2.status).toBe(400);
+  });
+
+  it("still lists a stored translation contribution and applies it as a sense when verified, revoking hides it", async () => {
+    const id = await legacy({ kind: "translation", lexemeId: 1, targetLang: "en", targetLemma: "water" });
+    const adminUser = await admin();
+    const list = await (await get("/community/contributions?status=pending", adminUser.token)).json();
+    expect(JSON.stringify(list)).toContain('"targetLemma":"water"');
+    expect((await post(`/community/contributions/${id}/decide`, { decision: "verify" }, adminUser.token)).status).toBe(200);
+    const detail = await (await get("/dictionary/lexemes/1?native=en")).json();
+    expect(detail.senses.find((s: { gloss: string }) => s.gloss === "water")).toMatchObject({ glossLang: "en", source: `community:${id}` });
+    expect((await post(`/community/contributions/${id}/decide`, { decision: "revoke" }, adminUser.token)).status).toBe(200);
+    expect((await (await get("/dictionary/lexemes/1?native=en")).json()).senses.map((s: { gloss: string }) => s.gloss)).not.toContain("water");
+  });
+
+  it("verifies and revokes a stored retraction of a translation without error", async () => {
+    const id = await legacy({ kind: "retract", target: "translation", targetId: 99, reason: "falsch" });
+    const adminUser = await admin();
+    expect((await post(`/community/contributions/${id}/decide`, { decision: "verify" }, adminUser.token)).status).toBe(200);
+    expect((await post(`/community/contributions/${id}/decide`, { decision: "revoke" }, adminUser.token)).status).toBe(200);
+    expect((await (await get("/dictionary/lexemes/1?native=de")).json()).senses.map((s: { gloss: string }) => s.gloss)).toEqual(["Wasser"]);
+  });
+});

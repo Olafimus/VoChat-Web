@@ -20,11 +20,13 @@ COPY --chown=node:node package.json package-lock.json ./
 COPY --chown=node:node packages/shared ./packages/shared
 COPY --chown=node:node backend ./backend
 # Das Workspace-Manifest verweist auf web; fuer den Start wird es nicht benoetigt.
-RUN mkdir -p /app/backend/data/media && chown -R node:node /app/backend/data
+# cache wird vom Compose-Volume gemountet: den Ordner anlegen, damit Docker das Volume für "node" anlegt (sonst root → EACCES beim Download)
+RUN mkdir -p /app/backend/data/media /app/backend/data/cache && chown -R node:node /app/backend/data
 USER node
 WORKDIR /app/backend
-# Persistente Daten (SQLite-Fallback, Medien, Cache)
-VOLUME ["/app/backend/data"]
+# Persistente Daten (Medien, Download-Cache) per Compose-Volume auf die Unterordner von /app/backend/data mounten.
+# Kein VOLUME für den ganzen Ordner: sonst würden die mitgelieferten Seed-Dateien (data/seeds, data/sources)
+# in einem anonymen Volume eingefroren und nach einem Image-Update nicht mehr aktualisiert.
 EXPOSE 8787
 HEALTHCHECK --interval=15s --timeout=5s --start-period=20s --retries=5 \
   CMD node -e "fetch('http://127.0.0.1:'+(process.env.PORT||8787)+'/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"

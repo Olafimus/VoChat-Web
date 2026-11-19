@@ -8,7 +8,7 @@ import { cefrSchema, langSchema } from "./schemas.js";
 export const ROLES = ["admin", "expert"] as const;
 export type Role = (typeof ROLES)[number];
 
-export const RETRACTABLE = ["lexeme", "sense", "example", "translation"] as const;
+export const RETRACTABLE = ["lexeme", "sense", "example"] as const;
 
 const id = z.number().int().positive();
 
@@ -41,12 +41,6 @@ export const contributionPayloadSchema = z.discriminatedUnion("kind", [
     text: z.string().trim().min(1).max(500),
     translation: z.string().trim().max(500).nullable().default(null),
     translationLang: langSchema.nullable().default(null),
-  }),
-  z.object({
-    kind: z.literal("translation"),
-    lexemeId: id,
-    targetLang: langSchema,
-    targetLemma: z.string().trim().min(1).max(200),
   }),
   z.object({
     kind: z.literal("retract"),

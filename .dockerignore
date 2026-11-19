@@ -3,8 +3,13 @@
 backend/data/*.db*
 backend/data/cache
 backend/data/media
+backend/data/tts-cache
 .git
+.claude
+.vscode
+deploy
 e2e-shots
+web/e2e
 docs/ui-screenshots
 *.log
 .env*

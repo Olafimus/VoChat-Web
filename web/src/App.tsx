@@ -20,13 +20,24 @@ import { NotesPage } from "./pages/NotesPage";
 import { GoalsPage } from "./pages/GoalsPage";
 import { GlyphsPage } from "./pages/GlyphsPage";
 import { ResetPasswordPage } from "./pages/ResetPasswordPage";
+import { OnboardingPage } from "./pages/OnboardingPage";
+import { useSession } from "./session";
+import { ONBOARDED_KEY, prefs } from "./lib/prefs";
+
+/** Startseite; brandneue Nutzer (ohne Konto, ohne Lernsprache) werden einmalig zur Einführung geleitet. */
+function Home() {
+  const { user, token } = useSession();
+  if (!prefs.get(ONBOARDED_KEY) && !token && user.learnLangs.length === 0) return <Navigate to="/welcome" replace />;
+  return <HomePage />;
+}
 
 export function App() {
   return (
     <BrowserRouter>
       <Routes>
+        <Route path="welcome" element={<OnboardingPage />} />
         <Route element={<Layout />}>
-          <Route index element={<HomePage />} />
+          <Route index element={<Home />} />
           <Route path="chat" element={<ChatsPage />} />
           <Route path="chat/assistant" element={<ChatPage />} />
           <Route path="chat/:id" element={<ConversationPage />} />

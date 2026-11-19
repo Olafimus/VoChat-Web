@@ -18,19 +18,25 @@ import {
   type Mode,
   type Cefr,
   type PlanItem,
+  type PlannerSettings,
+  type RoadmapStation,
 } from "@vochat/shared";
 import { useSession } from "../session";
 import { useActiveLang } from "../lib/lang";
-import { addGloss, allGlosses, markKnown, recordAnswer, setIgnored } from "../lib/cards";
+import { addGloss, allGlosses, cardGlossLang, learnGlosses, foreignGlossLang, markKnown, recordAnswer, setIgnored } from "../lib/cards";
 import { CardExtras } from "../components/CardExtras";
-import { formatDays, historyOf, plannerSettings, scheduleFor, startOfToday, toPlannerCard, useLearningSettings } from "../lib/learning";
+import { formatDays, historyOf, plannerSettings, scheduleFor, startOfToday, toPlannerCard, useLearningSettings, writeLearning } from "../lib/learning";
+import { AutoAdvanceSelect } from "../components/AutoAdvanceSelect";
+import { WordDetails } from "../components/WordDetails";
 import type { CardRow, ReviewRow } from "../local/collections";
-import { CefrBadge, Empty } from "../components/ui";
+import { CefrBadge, Empty, GlossLangTag } from "../components/ui";
 import { WordView } from "../components/WordView";
 import { useDisplay } from "../lib/display";
 import { playPronunciation } from "../lib/audio";
 import { kanaReading } from "../lib/kana";
-import { IconCheck, IconFlame, IconLanguages, IconSettings, IconStats } from "../components/icons";
+import { IconChats, IconCheck, IconFlame, IconLanguages, IconPaths, IconSettings, IconStats } from "../components/icons";
+import { api } from "../api/client";
+import { useGlyphProgress } from "../lib/glyphs";
 import { PageHeader } from "../components/PageHeader";
 import { IconCards } from "../components/icons";
 
@@ -39,9 +45,6 @@ const DIR_HINT: Record<DirectionPref, string> = {
   recognize: "Fremdwort sehen, Bedeutung nennen",
   produce: "Bedeutung sehen, Fremdwort nennen",
 };
-
-/** So lange bleibt „Richtig!“ beim Tippen stehen, bevor die nächste Karte kommt. */
-const CORRECT_PAUSE_MS = 1100;
 
 /** Modus, wie er protokolliert wird – aus Richtung und Antwortart. */
 const modeFor = (direction: Direction, typing: boolean): Mode =>
@@ -71,8 +74,10 @@ export function LearnPage() {
   const [dirPref, setDirPref] = useState<DirectionPref>(settings.direction);
   const [typing, setTyping] = useState(settings.typing);
   const [showSettings, setShowSettings] = useState(false);
-  // Richtige Tipp-Antwort: Bestätigung kurz zeigen, danach weiter.
+  // Richtige Tipp-Antwort: Bestätigung kurz zeigen, danach weiter (Dauer einstellbar, 0 = erst auf „Weiter“).
   const correctTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const [autoRunning, setAutoRunning] = useState(false);
+  const [showDetails, setShowDetails] = useState(false);
   const pendingCorrect = useRef<(() => void) | null>(null);
   // Antwortzeit der getippten Antwort (für „Als richtig werten“ nach der Prüfung).
   const answerMs = useRef(0);
@@ -92,8 +97,11 @@ export function LearnPage() {
   const [total, setTotal] = useState(0);
   const [feedback, setFeedback] = useState<"right" | "wrong" | null>(null);
   const [sessionKey, setSessionKey] = useState(0);
+  // Wunsch für die nächste Runde: weitere neue Wörter über das Tageslimit hinaus oder (wenn nichts fällig ist) Wiederholungen vorziehen.
+  const nextRound = useRef<"more" | "ahead" | null>(null);
 
   const langCards = useMemo(() => cards.filter((c) => !c.deleted && c.lang === lang), [cards, lang]);
+  const freshLeft = useMemo(() => langCards.filter((c) => !c.ignored && (c.status === "new" || !c.lastReviewAt)).length, [langCards]);
 
   // Warteschlange nur bei Wechsel von Sprache oder Umfang neu aufbauen (nicht bei jeder Änderung).
   useEffect(() => {
@@ -101,17 +109,43 @@ export function LearnPage() {
     const ids = new Set(langCards.map((c) => c.id));
     const targetCefr = (user.learnLangs.find((l) => l.lang === lang)?.targetCefr ?? null) as Cefr | null;
     const activeOrigins = [...new Set(langCards.map((c) => c.origin).filter((o): o is string => !!o?.startsWith("challenge:")))];
-    const plan = buildPlan(
-      langCards.map(toPlannerCard),
-      reviews.filter((r) => ids.has(r.cardId)),
-      plannerSettings(settings, { targetCefr, activeOrigins }),
-      now,
-      startOfToday(now),
-    );
-    const items = scope === "block" ? plan.items.slice(0, settings.blockSize) : plan.items;
+    const plan = (extra: Partial<PlannerSettings> = {}) =>
+      buildPlan(
+        langCards.map(toPlannerCard),
+        reviews.filter((r) => ids.has(r.cardId)),
+        plannerSettings(settings, { targetCefr, activeOrigins, ...extra }),
+        now,
+        startOfToday(now),
+      );
+    const base = plan();
+    const request = nextRound.current;
+    nextRound.current = null;
+    let items = scope === "block" ? base.items.slice(0, settings.blockSize) : base.items;
+    let notes = base.notes;
+    if (request === "more") {
+      // Ausdrücklich gewünscht: ein weiterer Block neuer Wörter, ohne Tageslimit und Rückstandsbremse.
+      const more = plan({ newPerDay: base.newIntroducedToday + settings.blockSize, maxReviewsPerDay: Number.MAX_SAFE_INTEGER });
+      items = more.items.filter((i) => i.kind === "new").slice(0, settings.blockSize);
+      notes = [`${items.length} zusätzliche neue Wörter – über dein Tageslimit hinaus.`];
+    } else if (request === "ahead" && items.length === 0) {
+      // Nichts fällig: die Wörter vorziehen, die als Nächstes fällig würden.
+      items = langCards
+        .filter((c) => !c.ignored && c.status !== "new" && c.lastReviewAt)
+        .sort((a, b) => a.dueAt - b.dueAt)
+        .slice(0, settings.blockSize)
+        .map((c) => ({
+          cardId: c.id,
+          kind: "review" as const,
+          recallNow: null,
+          score: 0,
+          reasons: [`vorgezogen – regulär fällig in ${formatDays(Math.max(0, (c.dueAt - now) / 86_400_000))}`],
+        }));
+      notes = items.length ? ["Nichts fällig – diese Wörter kämen als Nächstes dran und werden vorgezogen."] : [];
+    }
     setQueue(items.map((i) => i.cardId));
     setPlanInfo(Object.fromEntries(items.map((i) => [i.cardId, i])));
-    setPlanNotes(plan.notes);
+    setPlanNotes(notes);
+    setTotal(items.length);
     setScore({ right: 0, wrong: 0 });
     setStreak(0);
     setBestStreak(0);
@@ -130,7 +164,12 @@ export function LearnPage() {
   // Richtung je Karte: fest eingestellt oder (Auto) nach bisherigen Antworten in beide Richtungen.
   // Bewusst nur beim Kartenwechsel neu bestimmen, nicht wenn die eigene Antwort gespeichert wird.
   const history = useMemo(() => (current ? historyOf(current, reviews) : []), [current?.id, queue.length]); // eslint-disable-line react-hooks/exhaustive-deps
-  const pick = useMemo(() => pickDirection(history, dirPref), [history, dirPref]);
+  // Ohne echte Bedeutung (nur ein Beispielsatz) lässt sich das Wort nicht aus der Bedeutung abrufen – dann nur erkennen.
+  const noMeaning = !!current && learnGlosses(current).length === 0;
+  const pick = useMemo(
+    () => (noMeaning ? { direction: "recognize" as const, reason: "keine eigene Bedeutung gespeichert – nur erkennen" } : pickDirection(history, dirPref)),
+    [history, dirPref, noMeaning],
+  );
   const direction = pick.direction;
   const format = modeFor(direction, typing);
   const recognize = direction === "recognize";
@@ -149,6 +188,7 @@ export function LearnPage() {
   useEffect(() => {
     shownAt.current = Date.now();
     setShowWhy(false);
+    setShowDetails(false);
   }, [current?.id, queue.length]);
 
   const resetCard = () => {
@@ -207,22 +247,43 @@ export function LearnPage() {
     const ms = Date.now() - shownAt.current;
     answerMs.current = ms;
     if (result.verdict === "correct") {
-      // Erst kurz bestätigen („Richtig!“ mit Animation), dann automatisch weiter – Enter geht sofort weiter.
+      // Erst kurz bestätigen („Richtig!“ mit Animation), dann je nach Einstellung automatisch weiter – Enter geht sofort weiter.
       const grade: Grade = ms > 20_000 ? "hard" : "good";
       const value = typed;
       pendingCorrect.current = () => finish(grade, value, ms);
-      correctTimer.current = setTimeout(advanceCorrect, CORRECT_PAUSE_MS);
+      if (settings.autoAdvanceMs > 0) {
+        correctTimer.current = setTimeout(advanceCorrect, settings.autoAdvanceMs);
+        setAutoRunning(true);
+      }
     }
     // Tippfehler: Korrektur zeigen, Nutzer bestätigt mit "Weiter" (wird als richtig gewertet)
   };
 
-  function advanceCorrect() {
+  function pauseAuto() {
     if (correctTimer.current) clearTimeout(correctTimer.current);
     correctTimer.current = null;
+    setAutoRunning(false);
+  }
+
+  function advanceCorrect() {
+    pauseAuto();
     const run = pendingCorrect.current;
     pendingCorrect.current = null;
     run?.();
   }
+
+  /** Details zum Wort: hält „automatisch weiter“ an; nach dem Schließen liegt der Fokus wieder auf dem Weiter-Knopf. */
+  const openDetails = () => {
+    pauseAuto();
+    setShowDetails(true);
+  };
+  const closeDetails = () => {
+    setShowDetails(false);
+    requestAnimationFrame(() => document.querySelector<HTMLElement>(".flashcard [data-next]")?.focus());
+  };
+  const detailsButton = (
+    <button className="small-btn wide" type="button" onClick={openDetails}>Details zum Wort</button>
+  );
 
   const continueAfterTypo = () => {
     if (!current || !judgement) return;
@@ -234,7 +295,7 @@ export function LearnPage() {
   /** „Als richtig werten“: wie eine richtige Tipp-Antwort (gut, bei sehr langsamer Antwort schwer). Optional die Eingabe als Übersetzung merken. */
   const acceptTyped = (saveAsGloss: boolean) => {
     if (!current || !judgement || judgement.verdict === "correct") return;
-    if (saveAsGloss) addGloss(collections, current, typed); // bei voller Liste: nur bewerten
+    if (saveAsGloss) addGloss(collections, current, typed, user.nativeLang); // bei voller Liste: nur bewerten
     finish(answerMs.current > 20_000 ? "hard" : "good", typed, answerMs.current);
   };
 
@@ -257,9 +318,14 @@ export function LearnPage() {
 
   const target = LANGUAGES[lang].name;
   const native = LANGUAGES[user.nativeLang as LangCode]?.name ?? "Deutsch";
-  const glossText = current ? allGlosses(current).join(" · ") : "";
+  // Sprache der Bedeutung dieser Karte (bei älteren Karten die Muttersprache); sie bestimmt Beschriftung und Eingabesprache.
+  const glossCode = current ? cardGlossLang(current, user.nativeLang) : user.nativeLang;
+  const glossName = LANGUAGES[glossCode as LangCode]?.name ?? native;
+  const foreign = current ? foreignGlossLang(current, user.nativeLang) : null;
+  const glossTag = foreign && <><GlossLangTag lang={foreign} />{" "}</>;
+  const glossText = current ? learnGlosses(current).join(" · ") : "";
   // Anzeige der Lösung beim Tippen: saubere Hauptform, die übrigen Bedeutungen gedämpft darunter.
-  const shownGlosses = current ? allGlosses(current).flatMap((g) => splitAnswers(g).map((a) => answerVariants(a)[0] ?? a)) : [];
+  const shownGlosses = current ? learnGlosses(current).flatMap((g) => splitAnswers(g).map((a) => answerVariants(a)[0] ?? a)) : [];
   const mainGloss = shownGlosses[0] ?? "";
   const otherGlosses = [...new Set(shownGlosses.slice(1))].filter((g) => g !== mainGloss);
   const nativeCode = user.nativeLang.toUpperCase();
@@ -294,6 +360,12 @@ export function LearnPage() {
             Alles für heute
           </button>
         </div>
+        {typing && (
+          <label className="inline small">
+            Bei richtiger Antwort
+            <AutoAdvanceSelect value={settings.autoAdvanceMs} onChange={(autoAdvanceMs) => writeLearning({ ...settings, autoAdvanceMs })} />
+          </label>
+        )}
         <Link to="/stats" className="small icon-line"><IconStats size={15} aria-hidden /> Statistik & Standard-Einstellungen</Link>
         {glyphLink}
       </div>}
@@ -321,11 +393,21 @@ export function LearnPage() {
           <p className="muted">
             {score.right + score.wrong > 0
               ? `${score.right} richtig · ${score.wrong} falsch · beste Serie ${bestStreak} · ${Math.round((score.right / (score.right + score.wrong)) * 100)} % richtig.`
-              : "Alle fälligen Wörter sitzen, und das Tageslimit für neue Wörter ist erreicht. Mehr dazu in der Statistik."}
+              : freshLeft > 0
+                ? "Alle fälligen Wörter sitzen, und das Tageslimit für neue Wörter ist erreicht – du kannst trotzdem weitermachen."
+                : "Alle fälligen Wörter sitzen. Hol dir neue Wörter aus dem Lernpfad oder übe Wiederholungen vorgezogen."}
           </p>
           <div className="row center-row">
-            <button className="primary" onClick={() => setSessionKey((k) => k + 1)}>Nochmal starten</button>
+            <button className="primary" autoFocus onClick={() => { nextRound.current = "ahead"; setSessionKey((k) => k + 1); }}>
+              Nochmal starten
+            </button>
+            {freshLeft > 0 && (
+              <button onClick={() => { nextRound.current = "more"; setSessionKey((k) => k + 1); }} title="Über das Tageslimit hinaus">
+                +{Math.min(settings.blockSize, freshLeft)} neue Wörter
+              </button>
+            )}
           </div>
+          <NextSteps lang={lang} cardCount={langCards.length} freshLeft={freshLeft} />
         </div>
       ) : (
         <div className={`flip-scene ${feedback ? `fb-${feedback}` : ""}`} key={`${current.id}-${queue.length}`} onAnimationEnd={() => setFeedback(null)}>
@@ -336,7 +418,7 @@ export function LearnPage() {
                 {KIND_LABEL[planInfo[current.id].kind]} · warum?
               </button>
             )}
-            <span className="badge subtle" title={pick.reason}>{recognize ? `${target} → ${native}` : `${native} → ${target}`}</span>
+            <span className="badge subtle" title={pick.reason}>{recognize ? `${target} → ${glossName}` : `${glossName} → ${target}`}</span>
           </div>
           {showWhy && planInfo[current.id] && (
             <ul className="why-list small">
@@ -362,22 +444,23 @@ export function LearnPage() {
           {!typing && (
             <>
               {!revealed ? (
-                <button className="primary wide" onClick={() => setRevealed(true)}>
+                <button className="primary wide" autoFocus data-next onClick={() => setRevealed(true)}>
                   {recognize ? "Bedeutung zeigen" : "Wort zeigen"}
                 </button>
               ) : (
                 <>
                   <div className="answer reveal" key="answer">
                     {recognize ? (
-                      glossText || <span className="muted">(keine Bedeutung gespeichert)</span>
+                      glossText ? <>{glossTag}{glossText}</> : <span className="muted">(keine eigene Bedeutung – siehe Beispiele)</span>
                     ) : (
                       <WordView lexemeId={current.lexemeId} lemma={current.lemma} lang={current.lang as LangCode} pronunciation={current.pronunciation} large />
                     )}
                   </div>
                   <CardExtras card={current} />
+                  {detailsButton}
                   <div className="grades">
                     {GRADES.map((g) => (
-                      <button key={g.grade} className={`grade grade-${g.grade}`} onClick={() => finish(g.grade, null)}>
+                      <button key={g.grade} className={`grade grade-${g.grade}`} autoFocus={g.grade === "good"} data-next={g.grade === "good" || undefined} onClick={() => finish(g.grade, null)}>
                         <span>{g.label}</span>
                         <small>{preview(g.grade)}</small>
                       </button>
@@ -400,12 +483,12 @@ export function LearnPage() {
               <input
                 value={typed}
                 onChange={(e) => setTyped(e.target.value)}
-                placeholder={recognize ? `Bedeutung auf ${native} eintippen …` : "Wort eintippen …"}
+                placeholder={recognize ? `Bedeutung auf ${glossName} eintippen …` : "Wort eintippen …"}
                 aria-label="Antwort"
                 autoFocus
                 disabled={judgement !== null}
                 dir={!recognize && current.lang === "fa" ? "rtl" : "ltr"}
-                lang={recognize ? user.nativeLang : current.lang}
+                lang={recognize ? glossCode : current.lang}
               />
               {judgement && (
                 <div className={`verdict verdict-${judgement.verdict}`} role="status">
@@ -415,8 +498,8 @@ export function LearnPage() {
                     </span>
                   )}
                   {!recognize && judgement.verdict !== "wrong" && <WordView lexemeId={current.lexemeId} lemma={current.lemma} lang={current.lang as LangCode} pronunciation={current.pronunciation} />}
-                  {recognize && judgement.verdict === "correct" && glossText && <span className="small">{glossText}</span>}
-                  {judgement.verdict === "correct" && <span className="verdict-timer" aria-hidden style={{ animationDuration: `${CORRECT_PAUSE_MS}ms` }} />}
+                  {recognize && judgement.verdict === "correct" && glossText && <span className="small">{glossTag}{glossText}</span>}
+                  {judgement.verdict === "correct" && autoRunning && <span className="verdict-timer" aria-hidden style={{ animationDuration: `${settings.autoAdvanceMs}ms` }} />}
                   {judgement.verdict === "typo"
                     ? `Fast – richtig ist „${judgement.expected}“ (ein Tippfehler ist erlaubt).`
                     : judgement.verdict === "correct"
@@ -433,7 +516,7 @@ export function LearnPage() {
                 <button className="primary wide" type="submit" disabled={!typed.trim()}>Prüfen</button>
               ) : (
                 <>
-                  <button className="primary wide" type="submit">Weiter</button>
+                  <button className="primary wide" type="submit" autoFocus data-next>Weiter</button>
                   {judgement.verdict !== "correct" && (
                     <button className="small-btn wide" type="button" onClick={() => acceptTyped(false)}>Als richtig werten</button>
                   )}
@@ -442,6 +525,7 @@ export function LearnPage() {
                       Als richtig werten und als Übersetzung übernehmen
                     </button>
                   )}
+                  {detailsButton}
                 </>
               )}
             </form>
@@ -450,6 +534,74 @@ export function LearnPage() {
         </div>
         </div>
       )}
+      {showDetails && current && <WordDetails card={current} onClose={closeDetails} />}
+    </div>
+  );
+}
+
+const GLYPH_TOTAL = { hiragana: 46, katakana: 46, kanji: 79 } as const;
+const GLYPH_NAME = { hiragana: "Hiragana", katakana: "Katakana", kanji: "Kanji" } as const;
+
+/**
+ * Empfehlungen nach einer Runde: der nächste offene Lernpfad-Schritt (Schrift oder Wörter),
+ * Wörter im Chat anwenden, Statistik. Ein Wort-Schritt gilt grob als erledigt, wenn man
+ * mindestens so viele Wörter hat wie die Schritte bis dahin zusammen.
+ */
+function NextSteps({ lang, cardCount, freshLeft }: { lang: LangCode; cardCount: number; freshLeft: number }) {
+  const [stations, setStations] = useState<RoadmapStation[] | null>(null);
+  useEffect(() => {
+    let alive = true;
+    api.roadmap(lang).then((s) => alive && setStations(s)).catch(() => undefined);
+    return () => { alive = false; };
+  }, [lang]);
+  const glyphRows = useGlyphProgress(lang);
+
+  const next = useMemo(() => {
+    if (!stations) return null;
+    const seen = { hiragana: 0, katakana: 0, kanji: 0 };
+    for (const r of glyphRows.values()) if (r.read || r.write || r.traces > 0) seen[r.script as keyof typeof seen]++;
+    let words = 0;
+    for (const s of stations) {
+      if (s.kind === "glyphs") {
+        if (seen[s.script] < GLYPH_TOTAL[s.script])
+          return { to: `/glyphs?script=${s.script}`, label: `${GLYPH_NAME[s.script]} üben`, hint: `${seen[s.script]} von ${GLYPH_TOTAL[s.script]} Zeichen geübt` };
+        continue;
+      }
+      const c = s.kind === "words" ? s.path : s.collection;
+      words += c.itemCount;
+      if (cardCount < words) {
+        return s.kind === "words"
+          ? { to: "/paths", label: c.title.replace(/^Schritt \d+: /, "Nächste Wörter: "), hint: `${c.itemCount} Wörter im Lernpfad` }
+          : { to: `/collections?open=${encodeURIComponent(c.id)}`, label: c.title, hint: s.note };
+      }
+    }
+    return null;
+  }, [stations, glyphRows, cardCount]);
+
+  return (
+    <div className="next-steps">
+      <div className="muted small">Wie geht es weiter?</div>
+      {next ? (
+        <Link to={next.to} className="next-step">
+          <IconPaths size={18} aria-hidden />
+          <span><b>{next.label}</b><small className="muted">{next.hint}</small></span>
+        </Link>
+      ) : (
+        freshLeft === 0 && (
+          <Link to="/paths" className="next-step">
+            <IconPaths size={18} aria-hidden />
+            <span><b>Neue Wörter holen</b><small className="muted">Lernpfad und Sammlungen</small></span>
+          </Link>
+        )
+      )}
+      <Link to="/chat" className="next-step">
+        <IconChats size={18} aria-hidden />
+        <span><b>Im Chat anwenden</b><small className="muted">Die gelernten Wörter in einem Gespräch benutzen</small></span>
+      </Link>
+      <Link to="/stats" className="next-step">
+        <IconStats size={18} aria-hidden />
+        <span><b>Statistik</b><small className="muted">Fortschritt, Prognose und Standard-Einstellungen</small></span>
+      </Link>
     </div>
   );
 }
@@ -465,7 +617,7 @@ function Confetti() {
           style={{
             left: `${(i * 37) % 100}%`,
             animationDelay: `${(i % 9) * 0.05}s`,
-            background: ["#f59e0b", "#4f46e5", "#16a34a", "#e11d48", "#0ea5e9"][i % 5],
+            background: ["var(--coral)", "var(--accent)", "var(--lime)", "var(--accent-2)", "var(--ok)"][i % 5],
             transform: `rotate(${(i * 53) % 360}deg)`,
           }}
         />
@@ -479,7 +631,13 @@ function PromptWord({ card }: { card: CardRow }) {
 }
 
 function PromptMeaning({ card }: { card: CardRow }) {
-  const all = allGlosses(card).flatMap(splitAnswers);
-  return <div className="answer">{all.length ? [...new Set(all)].join(" · ") : <span className="muted">(keine Bedeutung)</span>}</div>;
+  const { user } = useSession();
+  const foreign = foreignGlossLang(card, user.nativeLang);
+  const all = learnGlosses(card).flatMap(splitAnswers);
+  return (
+    <div className="answer">
+      {all.length ? <>{foreign && <><GlossLangTag lang={foreign} />{" "}</>}{[...new Set(all)].join(" · ")}</> : <span className="muted">(keine Bedeutung)</span>}
+    </div>
+  );
 }
 

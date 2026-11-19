@@ -11,7 +11,17 @@ const write = (name, obj) => {
   fs.writeFileSync(`${OUT}/${name}`, JSON.stringify(obj, null, 1));
   console.log(name, obj.levels.map((l) => `${l.id}:${l.words.length}`).join(" "));
 };
-const clean = (s) => s.replace(/\|/g, "/").trim();
+// Wiktionary-Verweise wie „(See the Usage Notes)“ sind keine Bedeutung.
+const clean = (s) => s.replace(/\|/g, "/").replace(/\s*\((?:see|cf\.)[^)]*\)/gi, "").trim();
+// CEFRLex enthält Tagger-Reste: Platzhalter (@card@), aufgelöste Verschmelzungen (an+die), Satzzeichen, einzelne Buchstaben.
+// Mehrwortausdrücke sind mit „_“ verbunden.
+const ONE_LETTER_WORDS = new Set(["a", "e", "o", "u", "y"]); // Spanisch
+const lexWord = (raw) => {
+  const w = raw.replace(/_/g, " ").trim();
+  if (!/^\p{L}[\p{L}\p{M}' -]*$/u.test(w)) return null;
+  if ([...w].length === 1 && !ONE_LETTER_WORDS.has(w)) return null;
+  return w;
+};
 
 /* ---------- Persisch: Häufigkeit → Grundform → Stufen ---------- */
 const norm = (s) =>
@@ -81,6 +91,7 @@ write("fa.json", {
   source:
     "Geschätzt nach Häufigkeit: Leipzig Corpora Collection pes_wikipedia_2021_1M (CC BY 4.0; Goldhahn, Eckart, Quasthoff 2012) und FrequencyWords fa_50k/OpenSubtitles 2018 (hermitdave, CC BY-SA 4.0); Wortformen über Wiktionary-Daten von kaikki.org/wiktextract (CC BY-SA 4.0) auf Grundformen zurückgeführt. Keine offizielle Einstufung.",
   estimated: true,
+  glossLang: "en",
   levels: BANDS.map(([id, label, n]) => {
     const words = ranked.slice(at, at + n).map((l) => `${l.word}||${clean(l.gloss)}`);
     at += n;
@@ -96,7 +107,8 @@ function cefrlex(file, levels, skipTag) {
   const di = levels.map((l) => h.indexOf(`nb_doc@${l}`));
   const best = new Map(); // Wort -> früheste Stufe (über alle Wortarten)
   for (const r of rows.slice(1)) {
-    if (skipTag.test(r[1]) || !r[0] || /\d/.test(r[0])) continue;
+    r[0] = lexWord(r[0] ?? "");
+    if (skipTag.test(r[1]) || !r[0]) continue;
     // Stufe = erste Stufe, in der das Wort in mindestens 3 Texten vorkommt (CEFRLex-Konvention, gegen Zufallstreffer)
     const i = levels.findIndex((_, k) => Number(r[fi[k]]) > 0 && Number(r[di[k]]) >= 3);
     if (i < 0) continue;

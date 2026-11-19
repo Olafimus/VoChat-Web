@@ -16,7 +16,7 @@ import {
 import { consumePasswordReset, createPasswordReset, RESET_TTL_MS, createSession, deleteSession, hashPassword, requireAuth, optionalAuth, maybeUserId, verifyPassword, currentUserId } from "./auth.js";
 import { builtinPathDetail, builtinPaths, getPublicCollection, levelChecks, listPublicCollections, myRating, roadmap, upsertRating } from "./catalog.js";
 import type { Db } from "./db/index.js";
-import { browseLexemes, extractWords, languageStats, lexemeDetail, lexemesByIds, resolveWords, searchLexemes } from "./dictionary.js";
+import { BROWSE_SORTS, browseLexemes, extractWords, type BrowseSort, languageStats, lexemeDetail, lexemesByIds, resolveWords, searchLexemes } from "./dictionary.js";
 import { bodyLimit } from "hono/body-limit";
 import { rateLimit } from "./ratelimit.js";
 import { normalizeTtsText, Tts } from "./tts.js";
@@ -43,7 +43,10 @@ import {
   sendText,
   toggleReaction,
 } from "./chat.js";
-import { verifyMediaSignature } from "./users.js";
+import { signMedia, verifyMediaSignature } from "./users.js";
+import { Readable } from "node:stream";
+import { createGzip } from "node:zlib";
+import { snapshotLines } from "./snapshot.js";
 import { deleteRecording, MAX_RECORDING_BYTES, recordingByFile, recordingOwner, recordingsFor, saveRecording } from "./recordings.js";
 import { createUser, findUserByEmail, loadProfile, authResponse, setAvatarSecret, verifyAvatarSignature } from "./users.js";
 import { pullChanges, pushOps } from "./sync.js";
@@ -102,7 +105,7 @@ const IPA_BATCH_MAX = 100;
 export function createApp({
   db,
   now = Date.now,
-  corsOrigins = ["http://localhost:5173"],
+  corsOrigins = ["http://localhost:41730"],
   appSecret,
   community = DEFAULT_COMMUNITY,
   media = null,
@@ -230,7 +233,7 @@ export function createApp({
       if (d.learnLangs) {
         await t.run("DELETE FROM user_learn_langs WHERE user_id = ?", [userId]);
         const langs = [...new Map(d.learnLangs.map((l) => [l.lang, l])).values()];
-        for (const l of langs) await t.run("INSERT INTO user_learn_langs (user_id, lang, target_cefr) VALUES (?, ?, ?)", [userId, l.lang, l.targetCefr]);
+        for (const l of langs) await t.run("INSERT INTO user_learn_langs (user_id, lang, target_cefr, level) VALUES (?, ?, ?, ?)", [userId, l.lang, l.targetCefr, l.level ?? null]);
       }
     });
     return c.json(await loadProfile(db, userId));
@@ -377,7 +380,10 @@ export function createApp({
     const nativeLang = nativeParam(c.req.query("native"));
     const limit = Math.min(100, Math.max(1, Number(c.req.query("limit") ?? 50) || 50));
     const offset = Math.max(0, Number(c.req.query("offset") ?? 0) || 0);
-    return c.json(await browseLexemes(db, { lang, nativeLang, cefr: cefr as Cefr | undefined, limit, offset }));
+    const q = c.req.query("q") ?? "";
+    const sort = c.req.query("sort") ?? "rank";
+    if (q.length > 100 || !(BROWSE_SORTS as readonly string[]).includes(sort)) return c.json({ error: "invalid input" }, 400);
+    return c.json(await browseLexemes(db, { lang, nativeLang, cefr: cefr as Cefr | undefined, q, sort: sort as BrowseSort, glossed: c.req.query("glossed") === "1", limit, offset }));
   });
 
   /** Wörter aus einem Text (Chat-Nachricht, eingefügter Text) gegen das Wörterbuch abgleichen. */
@@ -771,6 +777,13 @@ export function createApp({
   // ---- Expertenprüfung: Warteschlange, Aktionen, Protokoll --------------
   const requireReviewer = async (c: Context, lang: string) => isLangCode(lang) && (await canDecide(db, currentUserId(c), lang));
 
+  /** Prüfsprache der Übersetzungen: Parameter, sonst die Muttersprache des Nutzers. */
+  const reviewGlossLang = async (c: Context, raw: string | undefined): Promise<LangCode | null> => {
+    if (raw !== undefined && raw !== "") return isLangCode(raw) ? raw : null;
+    const u = await db.get<{ native_lang: string }>("SELECT native_lang FROM users WHERE id = ?", [currentUserId(c)]);
+    return u && isLangCode(u.native_lang) ? u.native_lang : null;
+  };
+
   app.get("/review/queue", auth, async (c) => {
     const lang = c.req.query("lang") ?? "";
     if (!(await requireReviewer(c, lang))) return c.json({ error: "forbidden" }, 403);
@@ -779,9 +792,11 @@ export function createApp({
       : "open";
     const limit = Math.min(50, Math.max(1, Number(c.req.query("limit") ?? 20) || 20));
     const offset = Math.max(0, Number(c.req.query("offset") ?? 0) || 0);
+    const glossLang = await reviewGlossLang(c, c.req.query("glossLang"));
+    if (!glossLang) return c.json({ error: "invalid input" }, 400);
     return c.json({
-      stats: await reviewStats(db, lang as LangCode),
-      entries: await reviewQueue(db, { lang: lang as LangCode, filter, limit, offset }),
+      stats: await reviewStats(db, lang as LangCode, glossLang),
+      entries: await reviewQueue(db, { lang: lang as LangCode, glossLang, filter, limit, offset }),
     });
   });
 
@@ -796,13 +811,6 @@ export function createApp({
     limit: z.coerce.number().int().min(1).max(100).default(50),
     offset: z.coerce.number().int().min(0).default(0),
   });
-  /** Prüfsprache der Übersetzungen: Parameter, sonst die Muttersprache des Nutzers. */
-  const reviewGlossLang = async (c: Context, raw: string | undefined): Promise<LangCode | null> => {
-    if (raw !== undefined && raw !== "") return isLangCode(raw) ? raw : null;
-    const u = await db.get<{ native_lang: string }>("SELECT native_lang FROM users WHERE id = ?", [currentUserId(c)]);
-    return u && isLangCode(u.native_lang) ? u.native_lang : null;
-  };
-
   app.get("/review/lexemes", auth, async (c) => {
     const parsed = reviewListSchema.safeParse(c.req.query());
     if (!parsed.success) return c.json({ error: "invalid input" }, 400);
@@ -829,13 +837,11 @@ export function createApp({
     const body = (await c.req.json().catch(() => null)) as ExpertAction | null;
     const valid =
       body &&
-      ((body.action === "approve") ||
-        (body.action === "flag" && typeof body.note === "string" && body.note.trim().length > 0 && body.note.length <= 500) ||
+      ((body.action === "approve" && typeof body.glossLang === "string" && isLangCode(body.glossLang)) ||
+        (body.action === "flag" && typeof body.glossLang === "string" && isLangCode(body.glossLang) && typeof body.note === "string" && body.note.trim().length > 0 && body.note.length <= 500) ||
         (body.action === "hideSense" && Number.isInteger(body.senseId)) ||
         (body.action === "editSense" && Number.isInteger(body.senseId) && typeof body.gloss === "string" && body.gloss.trim() && body.gloss.length <= 500) ||
         (body.action === "addSense" && typeof body.gloss === "string" && body.gloss.length <= 500 && typeof body.glossLang === "string") ||
-        (body.action === "addTranslation" && typeof body.targetLemma === "string" && body.targetLemma.length <= 200 && typeof body.targetLang === "string") ||
-        (body.action === "hideTranslation" && Number.isInteger(body.translationId)) ||
         ((body.action === "approveRecording" || body.action === "hideRecording") && Number.isInteger(body.recordingId)) ||
         (body.action === "setPronunciation" && (body.romanization === null || (typeof body.romanization === "string" && body.romanization.length <= 200))));
     if (!valid) return c.json({ error: "invalid input" }, 400);
@@ -1074,6 +1080,30 @@ export function createApp({
     }
   });
 
+  // ---- Admin: Inhalts-Snapshot (Wörterbuch + öffentliche Sammlungen, ohne Nutzer) herunterladen ----
+  // Browser-Downloads schicken keinen Authorization-Header: der Admin holt sich einen kurzlebigen signierten Link.
+  app.post("/admin/content-snapshot/link", async (c) => {
+    const exp = now() + 5 * 60_000;
+    await logAudit(db, { actorId: currentUserId(c), action: "admin.content_snapshot", itemType: "snapshot", itemId: String(exp) }, now());
+    return c.json({ url: `/content-snapshot?exp=${exp}&s=${signMedia(`content-snapshot:${exp}`)}` });
+  });
+
+  app.get("/content-snapshot", (c) => {
+    const exp = Number(c.req.query("exp"));
+    if (!Number.isFinite(exp) || exp < now() || !verifyMediaSignature(`content-snapshot:${exp}`, c.req.query("s") ?? "")) {
+      return c.json({ error: "link expired or invalid" }, 403);
+    }
+    const day = new Date(now()).toISOString().slice(0, 10);
+    const body = Readable.from(snapshotLines(db, now())).pipe(createGzip());
+    return new Response(Readable.toWeb(body) as ReadableStream, {
+      headers: {
+        "content-type": "application/gzip",
+        "content-disposition": `attachment; filename="vochat-content-${day}.jsonl.gz"`,
+        "cache-control": "no-store",
+      },
+    });
+  });
+
   // ---- Katalog: Lernpfade & Medien-Sammlungen (öffentlich lesbar) ------
   app.get("/catalog/paths", async (c) => {
     const lang = c.req.query("lang") ?? "";
@@ -1120,7 +1150,7 @@ export function createApp({
   });
 
   app.get("/catalog/collections/:id", maybeAuth, async (c) => {
-    const found = await getPublicCollection(db, c.req.param("id"));
+    const found = await getPublicCollection(db, c.req.param("id"), nativeParam(c.req.query("native")));
     if (!found) return c.json({ error: "not found" }, 404);
     const userId = maybeUserId(c);
     return c.json({ ...found, myRating: userId ? await myRating(db, found.id, userId) : null });

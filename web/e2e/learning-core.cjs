@@ -1,7 +1,7 @@
 const { chromium } = require("playwright");
 // Startseite, Lernplaner („warum?“, Intervall-Vorschau), Statistik, Lernverlauf einer Karte und
 // eigene Aufnahme (simuliertes Mikrofon). Voraussetzung: Backend mit MEDIA_DRIVER=local und Web laufen.
-const BASE = process.env.BASE_URL || "http://localhost:5173";
+const BASE = process.env.BASE_URL || "http://localhost:417400";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
 const VIEWPORTS = [
   { name: "mobile", width: 375, height: 812, isMobile: true, hasTouch: true },
@@ -37,8 +37,7 @@ const overflow = (page) =>
       await page.getByText(/Angemeldet als/).waitFor({ timeout: 15000 });
 
       // Wörter aus dem Top-500-Pfad
-      await page.goto(BASE + "/paths", { waitUntil: "load" });
-      await page.getByRole("button", { name: /Top 500/ }).first().click();
+      await page.goto(BASE + "/paths?open=builtin:es:top500", { waitUntil: "load" });
       await page.getByRole("button", { name: /Fehlende Wörter lernen|lernen \(/ }).first().click();
       await page.waitForTimeout(800);
 

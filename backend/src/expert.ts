@@ -1,13 +1,17 @@
 import { isLangCode, lemmaKey, type LangCode, type ReviewLexeme, type ReviewSummary } from "@vochat/shared";
 import type { Db, Param } from "./db/index.js";
 import { logAudit } from "./audit.js";
-import { addSense, addTranslation } from "./importers/common.js";
+import { addSense } from "./importers/common.js";
+import { lexemeSearchClause } from "./dictionary.js";
 
 /**
  * Expertenprüfung des Wörterbuchs. Alles gilt als ungeprüft, bis ein Experte der Sprache (oder
  * ein Admin) es prüft – auch importierte Standarddaten. Jede Aktion wird protokolliert.
  * Korrekturen erzeugen „Verdachtsfälle“: Einträge mit derselben (vermutlich ebenfalls falschen)
- * Bedeutung oder Übersetzung rücken in der Warteschlange nach vorn.
+ * Bedeutung rücken in der Warteschlange nach vorn.
+ * Der Prüfstatus gilt je Sprachpaar (Sprache des Lexems -> Bedeutungssprache): Wer Persisch->Deutsch prüft,
+ * hat Persisch->Englisch damit nicht geprüft. Verdachtsfälle tragen die Bedeutungssprache ihres Texts
+ * (NULL = gilt für jede Sprache).
  */
 
 export type ReviewStatus = "unreviewed" | "approved" | "needs_fix";
@@ -15,32 +19,22 @@ export type QueueFilter = "open" | "suspicious" | "needs_fix" | "approved" | "re
 
 const SUSPICION_LIMIT = 50;
 
-async function markSuspicious(db: Db, lexemeIds: number[], reason: string, score: number, auditId: number, now: number) {
+async function markSuspicious(db: Db, lexemeIds: number[], reason: string, score: number, auditId: number, now: number, glossLang: string) {
   for (const id of lexemeIds) {
     await db.run(
-      `INSERT INTO suspicions (lexeme_id, reason, score, trigger_audit_id, created_at) VALUES (?, ?, ?, ?, ?)
+      `INSERT INTO suspicions (lexeme_id, reason, score, trigger_audit_id, created_at, gloss_lang) VALUES (?, ?, ?, ?, ?, ?)
        ON CONFLICT (lexeme_id, reason, trigger_audit_id) DO NOTHING`,
-      [id, reason, score, auditId, now],
+      [id, reason, score, auditId, now, glossLang],
     );
   }
 }
 
-/** Andere Einträge derselben Sprache mit genau dieser sichtbaren Bedeutung. */
-async function sameGloss(db: Db, lang: string, gloss: string, exceptLexeme: number): Promise<number[]> {
+/** Andere Einträge derselben Sprache mit genau dieser sichtbaren Bedeutung (in derselben Bedeutungssprache). */
+async function sameGloss(db: Db, lang: string, glossLang: string, gloss: string, exceptLexeme: number): Promise<number[]> {
   const rows = await db.all<{ id: number }>(
     `SELECT DISTINCT s.lexeme_id AS id FROM senses s JOIN lexemes l ON l.id = s.lexeme_id
-     WHERE l.lang = ? AND l.hidden = 0 AND s.hidden = 0 AND s.gloss = ? AND s.lexeme_id <> ? LIMIT ?`,
-    [lang, gloss, exceptLexeme, SUSPICION_LIMIT],
-  );
-  return rows.map((r) => Number(r.id));
-}
-
-/** Andere Einträge derselben Sprache mit derselben sichtbaren Übersetzung. */
-async function sameTranslation(db: Db, lang: string, targetLang: string, targetLemma: string, exceptLexeme: number): Promise<number[]> {
-  const rows = await db.all<{ id: number }>(
-    `SELECT DISTINCT t.lexeme_id AS id FROM translations t JOIN lexemes l ON l.id = t.lexeme_id
-     WHERE l.lang = ? AND l.hidden = 0 AND t.hidden = 0 AND t.target_lang = ? AND t.target_lemma = ? AND t.lexeme_id <> ? LIMIT ?`,
-    [lang, targetLang, targetLemma, exceptLexeme, SUSPICION_LIMIT],
+     WHERE l.lang = ? AND l.hidden = 0 AND s.hidden = 0 AND s.gloss_lang = ? AND s.gloss = ? AND s.lexeme_id <> ? LIMIT ?`,
+    [lang, glossLang, gloss, exceptLexeme, SUSPICION_LIMIT],
   );
   return rows.map((r) => Number(r.id));
 }
@@ -63,19 +57,18 @@ export interface QueueEntry {
   reviewedAt: number | null;
   suspicions: { reason: string; score: number }[];
   senses: { id: number; glossLang: string; gloss: string; source: string }[];
-  translations: { id: number; targetLang: string; targetLemma: string; source: string }[];
   examples: { id: number; text: string; translation: string | null; source: string }[];
   /** Eigene Aufnahmen von Nutzern (freigegeben oder ausstehend). */
   recordings: { id: number; url: string; speaker: string | null; status: string; createdAt: number }[];
 }
 
-export async function reviewQueue(db: Db, opts: { lang: LangCode; filter: QueueFilter; limit: number; offset: number }): Promise<QueueEntry[]> {
+/** Status und Verdachtsfälle gelten für das Sprachpaar `lang` -> `glossLang`. */
+export async function reviewQueue(db: Db, opts: { lang: LangCode; glossLang: LangCode; filter: QueueFilter; limit: number; offset: number }): Promise<QueueEntry[]> {
   const where = ["l.lang = ?", "l.hidden = 0"];
   const params: Param[] = [opts.lang];
-  // Nur Einträge mit Inhalt (Bedeutung, Übersetzung oder Aussprache) – reine Häufigkeitszeilen lohnen keine Prüfung.
+  // Nur Einträge mit Inhalt (Bedeutung oder Aussprache) – reine Häufigkeitszeilen lohnen keine Prüfung.
   if (opts.filter !== "recordings") where.push(`(l.romanization IS NOT NULL
-    OR EXISTS (SELECT 1 FROM senses s WHERE s.lexeme_id = l.id AND s.hidden = 0)
-    OR EXISTS (SELECT 1 FROM translations t WHERE t.lexeme_id = l.id AND t.hidden = 0))`);
+    OR EXISTS (SELECT 1 FROM senses s WHERE s.lexeme_id = l.id AND s.hidden = 0))`);
   if (opts.filter === "open") where.push("(r.status IS NULL OR r.status = 'needs_fix' OR sp.score IS NOT NULL)");
   if (opts.filter === "suspicious") where.push("sp.score IS NOT NULL");
   if (opts.filter === "needs_fix") where.push("r.status = 'needs_fix'");
@@ -97,25 +90,22 @@ export async function reviewQueue(db: Db, opts: { lang: LangCode; filter: QueueF
     `SELECT l.id, l.lang, l.lemma, l.pos, l.romanization, l.frequency_rank,
             r.status, u.name AS reviewer, r.reviewed_at, sp.score
      FROM lexemes l
-     LEFT JOIN entry_reviews r ON r.lexeme_id = l.id
+     LEFT JOIN entry_reviews r ON r.lexeme_id = l.id AND r.gloss_lang = ?
      LEFT JOIN users u ON u.id = r.reviewer_id
-     LEFT JOIN (SELECT lexeme_id, MAX(score) AS score FROM suspicions WHERE resolved = 0 GROUP BY lexeme_id) sp ON sp.lexeme_id = l.id
+     LEFT JOIN (SELECT lexeme_id, MAX(score) AS score FROM suspicions WHERE resolved = 0 AND (gloss_lang IS NULL OR gloss_lang = ?) GROUP BY lexeme_id) sp
+       ON sp.lexeme_id = l.id
      WHERE ${where.join(" AND ")}
      ORDER BY CASE WHEN sp.score IS NULL THEN 1 ELSE 0 END, sp.score DESC, CASE WHEN r.status = 'needs_fix' THEN 0 ELSE 1 END,
               CASE WHEN l.frequency_rank IS NULL THEN 1 ELSE 0 END, l.frequency_rank, l.id
      LIMIT ? OFFSET ?`,
-    [...params, opts.limit, opts.offset],
+    [opts.glossLang, opts.glossLang, ...params, opts.limit, opts.offset],
   );
   if (rows.length === 0) return [];
   const ids = rows.map((r) => Number(r.id));
   const marks = ids.map(() => "?").join(",");
-  const [senses, translations, examples, suspicions, recordings] = await Promise.all([
+  const [senses, examples, suspicions, recordings] = await Promise.all([
     db.all<{ id: number; lexeme_id: number; gloss_lang: string; gloss: string; source: string }>(
       `SELECT id, lexeme_id, gloss_lang, gloss, source FROM senses WHERE hidden = 0 AND lexeme_id IN (${marks}) ORDER BY lexeme_id, gloss_lang, position`,
-      ids,
-    ),
-    db.all<{ id: number; lexeme_id: number; target_lang: string; target_lemma: string; source: string }>(
-      `SELECT id, lexeme_id, target_lang, target_lemma, source FROM translations WHERE hidden = 0 AND lexeme_id IN (${marks}) ORDER BY lexeme_id, target_lang, id`,
       ids,
     ),
     db.all<{ id: number; lexeme_id: number; text: string; translation: string | null; source: string }>(
@@ -123,8 +113,8 @@ export async function reviewQueue(db: Db, opts: { lang: LangCode; filter: QueueF
       ids,
     ),
     db.all<{ lexeme_id: number; reason: string; score: number }>(
-      `SELECT lexeme_id, reason, MAX(score) AS score FROM suspicions WHERE resolved = 0 AND lexeme_id IN (${marks}) GROUP BY lexeme_id, reason`,
-      ids,
+      `SELECT lexeme_id, reason, MAX(score) AS score FROM suspicions WHERE resolved = 0 AND (gloss_lang IS NULL OR gloss_lang = ?) AND lexeme_id IN (${marks}) GROUP BY lexeme_id, reason`,
+      [opts.glossLang, ...ids],
     ),
     db.all<{ id: number; lexeme_id: number; url: string; speaker: string | null; status: string; created_at: number }>(
       `SELECT a.id, a.lexeme_id, a.url, u.name AS speaker, a.status, a.created_at FROM lexeme_audio a LEFT JOIN users u ON u.id = a.user_id
@@ -147,20 +137,20 @@ export async function reviewQueue(db: Db, opts: { lang: LangCode; filter: QueueF
       reviewedAt: r.reviewed_at === null ? null : Number(r.reviewed_at),
       suspicions: by(suspicions, id).map((s) => ({ reason: s.reason, score: Number(s.score) })),
       senses: by(senses, id).map((s) => ({ id: Number(s.id), glossLang: s.gloss_lang, gloss: s.gloss, source: s.source })),
-      translations: by(translations, id).map((t) => ({ id: Number(t.id), targetLang: t.target_lang, targetLemma: t.target_lemma, source: t.source })),
       examples: by(examples, id).slice(0, 5).map((e) => ({ id: Number(e.id), text: e.text, translation: e.translation, source: e.source })),
       recordings: by(recordings, id).map((a) => ({ id: Number(a.id), url: a.url, speaker: a.speaker, status: a.status, createdAt: Number(a.created_at) })),
     };
   });
 }
 
-export async function reviewStats(db: Db, lang: LangCode) {
+export async function reviewStats(db: Db, lang: LangCode, glossLang: LangCode) {
   const row = await db.get<{ approved: number; needs_fix: number; suspicious: number }>(
     `SELECT
-       (SELECT COUNT(*) FROM entry_reviews r JOIN lexemes l ON l.id = r.lexeme_id WHERE l.lang = ? AND r.status = 'approved') AS approved,
-       (SELECT COUNT(*) FROM entry_reviews r JOIN lexemes l ON l.id = r.lexeme_id WHERE l.lang = ? AND r.status = 'needs_fix') AS needs_fix,
-       (SELECT COUNT(DISTINCT s.lexeme_id) FROM suspicions s JOIN lexemes l ON l.id = s.lexeme_id WHERE l.lang = ? AND s.resolved = 0) AS suspicious`,
-    [lang, lang, lang],
+       (SELECT COUNT(*) FROM entry_reviews r JOIN lexemes l ON l.id = r.lexeme_id WHERE l.lang = ? AND r.gloss_lang = ? AND r.status = 'approved') AS approved,
+       (SELECT COUNT(*) FROM entry_reviews r JOIN lexemes l ON l.id = r.lexeme_id WHERE l.lang = ? AND r.gloss_lang = ? AND r.status = 'needs_fix') AS needs_fix,
+       (SELECT COUNT(DISTINCT s.lexeme_id) FROM suspicions s JOIN lexemes l ON l.id = s.lexeme_id
+         WHERE l.lang = ? AND s.resolved = 0 AND (s.gloss_lang IS NULL OR s.gloss_lang = ?)) AS suspicious`,
+    [lang, glossLang, lang, glossLang, lang, glossLang],
   );
   return { approved: Number(row?.approved ?? 0), needsFix: Number(row?.needs_fix ?? 0), suspicious: Number(row?.suspicious ?? 0) };
 }
@@ -200,31 +190,21 @@ function listWhere(opts: ReviewListOpts): { where: string[]; params: Param[] } {
     where.push("l.cefr = ?");
     params.push(opts.level);
   }
-  const q = opts.q?.trim();
-  if (q) {
-    // Wortschlüssel (Lemma und gebeugte Formen) als Präfix; Aussprache und Bedeutungen als Teilstring.
-    const key = lemmaKey(q);
-    const like = `%${q.toLowerCase().replace(/[!%_]/g, (m) => `!${m}`)}%`;
-    const parts = [
-      "LOWER(l.romanization) LIKE ? ESCAPE '!'",
-      "EXISTS (SELECT 1 FROM senses s WHERE s.lexeme_id = l.id AND s.hidden = 0 AND s.gloss_lang = ? AND LOWER(s.gloss) LIKE ? ESCAPE '!')",
-    ];
-    const qp: Param[] = [like, opts.glossLang, like];
-    if (key) {
-      parts.unshift("(l.lemma_key >= ? AND l.lemma_key < ?)", "EXISTS (SELECT 1 FROM lexeme_forms f WHERE f.lexeme_id = l.id AND f.form_key >= ? AND f.form_key < ?)");
-      qp.unshift(key, key + "￿", key, key + "￿");
-    }
-    where.push(`(${parts.join(" OR ")})`);
-    params.push(...qp);
+  // Wortschlüssel (Lemma und gebeugte Formen) als Präfix; Aussprache und Bedeutungen als Teilstring.
+  const search = lexemeSearchClause(opts.q, opts.glossLang);
+  if (search) {
+    where.push(search.sql);
+    params.push(...search.params);
   }
   return { where, params };
 }
 
-const LIST_FROM = `FROM lexemes l LEFT JOIN entry_reviews r ON r.lexeme_id = l.id`;
+/** Der erste Parameter ist die Bedeutungssprache des Sprachpaars, dessen Prüfstatus gelesen wird. */
+const LIST_FROM = `FROM lexemes l LEFT JOIN entry_reviews r ON r.lexeme_id = l.id AND r.gloss_lang = ?`;
 
 export async function reviewLexemes(db: Db, opts: ReviewListOpts): Promise<{ total: number; items: ReviewLexeme[] }> {
   const { where, params } = listWhere(opts);
-  const totalRow = await db.get<{ n: number }>(`SELECT COUNT(*) AS n ${LIST_FROM} WHERE ${where.join(" AND ")}`, params);
+  const totalRow = await db.get<{ n: number }>(`SELECT COUNT(*) AS n ${LIST_FROM} WHERE ${where.join(" AND ")}`, [opts.glossLang, ...params]);
   const total = Number(totalRow?.n ?? 0);
   const order =
     opts.sort === "alpha"
@@ -244,23 +224,16 @@ export async function reviewLexemes(db: Db, opts: ReviewListOpts): Promise<{ tot
   }>(
     `SELECT l.id, l.lang, l.lemma, l.pos, l.romanization, l.cefr, l.frequency_rank, r.status, r.note, r.reviewed_at
      ${LIST_FROM} WHERE ${where.join(" AND ")} ${order} LIMIT ? OFFSET ?`,
-    [...params, opts.limit, opts.offset],
+    [opts.glossLang, ...params, opts.limit, opts.offset],
   );
   if (rows.length === 0) return { total, items: [] };
   const ids = rows.map((r) => Number(r.id));
   const marks = ids.map(() => "?").join(",");
-  const [senses, translations] = await Promise.all([
-    db.all<{ id: number; lexeme_id: number; position: number; gloss_lang: string; gloss: string; source: string }>(
-      `SELECT id, lexeme_id, position, gloss_lang, gloss, source FROM senses
-       WHERE hidden = 0 AND gloss_lang IN (?, 'en') AND lexeme_id IN (${marks}) ORDER BY lexeme_id, position, id`,
-      [opts.glossLang, ...ids],
-    ),
-    db.all<{ id: number; lexeme_id: number; target_lang: string; target_lemma: string; source: string }>(
-      `SELECT id, lexeme_id, target_lang, target_lemma, source FROM translations
-       WHERE hidden = 0 AND target_lang = ? AND lexeme_id IN (${marks}) ORDER BY lexeme_id, id`,
-      [opts.glossLang, ...ids],
-    ),
-  ]);
+  const senses = await db.all<{ id: number; lexeme_id: number; position: number; gloss_lang: string; gloss: string; source: string }>(
+    `SELECT id, lexeme_id, position, gloss_lang, gloss, source FROM senses
+     WHERE hidden = 0 AND gloss_lang IN (?, 'en') AND lexeme_id IN (${marks}) ORDER BY lexeme_id, position, id`,
+    [opts.glossLang, ...ids],
+  );
   const items = rows.map((r): ReviewLexeme => {
     const id = Number(r.id);
     const mine = senses.filter((s) => Number(s.lexeme_id) === id);
@@ -278,9 +251,6 @@ export async function reviewLexemes(db: Db, opts: ReviewListOpts): Promise<{ tot
       note: r.note,
       reviewedAt: r.reviewed_at === null ? null : Number(r.reviewed_at),
       senses: (inLang.length > 0 ? inLang : mine).map((s) => ({ id: Number(s.id), position: Number(s.position), glossLang: s.gloss_lang, gloss: s.gloss, source: s.source })),
-      translations: translations
-        .filter((t) => Number(t.lexeme_id) === id)
-        .map((t) => ({ id: Number(t.id), targetLang: t.target_lang, targetLemma: t.target_lemma, source: t.source })),
     };
   });
   return { total, items };
@@ -293,7 +263,7 @@ export async function reviewSummary(db: Db, lang: LangCode, glossLang: LangCode)
             COALESCE(SUM(CASE WHEN r.status = 'needs_fix' THEN 1 ELSE 0 END), 0) AS needs_fix,
             COALESCE(SUM(CASE WHEN ${VISIBLE_GLOSS} THEN 0 ELSE 1 END), 0) AS missing
      ${LIST_FROM} WHERE l.lang = ? AND l.hidden = 0`,
-    [glossLang, lang],
+    [glossLang, glossLang, lang],
   );
   const total = Number(row?.total ?? 0);
   const approved = Number(row?.approved ?? 0);
@@ -304,13 +274,11 @@ export async function reviewSummary(db: Db, lang: LangCode, glossLang: LangCode)
 /* ---------- Aktionen ---------- */
 
 export type ExpertAction =
-  | { action: "approve"; note?: string }
-  | { action: "flag"; note: string }
+  | { action: "approve"; glossLang: string; note?: string }
+  | { action: "flag"; glossLang: string; note: string }
   | { action: "hideSense"; senseId: number; reason?: string }
   | { action: "editSense"; senseId: number; gloss: string }
   | { action: "addSense"; glossLang: string; gloss: string }
-  | { action: "addTranslation"; targetLang: string; targetLemma: string }
-  | { action: "hideTranslation"; translationId: number; reason?: string }
   | { action: "setPronunciation"; romanization: string | null }
   | { action: "approveRecording"; recordingId: number }
   | { action: "hideRecording"; recordingId: number };
@@ -332,16 +300,19 @@ export function expertAction(db: Db, actorId: string, lexemeId: number, a: Exper
     switch (a.action) {
       case "approve":
       case "flag": {
+        if (!isLangCode(a.glossLang)) return { ok: false, status: 400, error: "invalid input" };
         const status = a.action === "approve" ? "approved" : "needs_fix";
         await t.run(
-          `INSERT INTO entry_reviews (lexeme_id, status, reviewer_id, reviewed_at, note) VALUES (?, ?, ?, ?, ?)
-           ON CONFLICT (lexeme_id) DO UPDATE SET status = excluded.status, reviewer_id = excluded.reviewer_id,
+          `INSERT INTO entry_reviews (lexeme_id, gloss_lang, status, reviewer_id, reviewed_at, note) VALUES (?, ?, ?, ?, ?, ?)
+           ON CONFLICT (lexeme_id, gloss_lang) DO UPDATE SET status = excluded.status, reviewer_id = excluded.reviewer_id,
              reviewed_at = excluded.reviewed_at, note = excluded.note`,
-          [lexemeId, status, actorId, now, a.note ?? null],
+          [lexemeId, a.glossLang, status, actorId, now, a.note ?? null],
         );
-        // Geprüft: offene Verdachtsfälle zu diesem Eintrag sind erledigt.
-        if (status === "approved") await t.run("UPDATE suspicions SET resolved = 1 WHERE lexeme_id = ? AND resolved = 0", [lexemeId]);
-        await audit(`review.${a.action}`, { note: a.note ?? null });
+        // Geprüft: offene Verdachtsfälle zu diesem Sprachpaar (und sprachunabhängige) sind erledigt.
+        if (status === "approved") {
+          await t.run("UPDATE suspicions SET resolved = 1 WHERE lexeme_id = ? AND resolved = 0 AND (gloss_lang IS NULL OR gloss_lang = ?)", [lexemeId, a.glossLang]);
+        }
+        await audit(`review.${a.action}`, { glossLang: a.glossLang, note: a.note ?? null });
         break;
       }
       case "hideSense":
@@ -364,8 +335,8 @@ export function expertAction(db: Db, actorId: string, lexemeId: number, a: Exper
         } else {
           auditId = await audit("sense.hide", { gloss: sense.gloss, reason: a.reason ?? null }, "sense", a.senseId);
         }
-        const related = await sameGloss(t, lang, sense.gloss, lexemeId);
-        await markSuspicious(t, related, `Gleiche Bedeutung „${sense.gloss}“ wurde bei einem anderen Eintrag korrigiert`, 3, auditId, now);
+        const related = await sameGloss(t, lang, sense.gloss_lang, sense.gloss, lexemeId);
+        await markSuspicious(t, related, `Gleiche Bedeutung „${sense.gloss}“ wurde bei einem anderen Eintrag korrigiert`, 3, auditId, now, sense.gloss_lang);
         suspicious = related.length;
         break;
       }
@@ -373,29 +344,6 @@ export function expertAction(db: Db, actorId: string, lexemeId: number, a: Exper
         if (!isLangCode(a.glossLang) || !a.gloss.trim()) return { ok: false, status: 400, error: "invalid input" };
         await addSense(t, lexemeId, a.glossLang, a.gloss, `expert:${actorId}`);
         await audit("sense.add", { gloss: a.gloss.trim(), glossLang: a.glossLang });
-        break;
-      }
-      case "addTranslation": {
-        if (!isLangCode(a.targetLang) || a.targetLang === lang || !a.targetLemma.trim()) return { ok: false, status: 400, error: "invalid input" };
-        await addTranslation(t, lexemeId, a.targetLang, a.targetLemma, `expert:${actorId}`);
-        const auditId = await audit("translation.add", { targetLang: a.targetLang, targetLemma: a.targetLemma.trim() });
-        // Andere Einträge mit derselben Übersetzung prüfen: Sie meinen dann vermutlich etwas anderes.
-        const related = await sameTranslation(t, lang, a.targetLang, a.targetLemma.trim(), lexemeId);
-        await markSuspicious(t, related, `Hat ebenfalls die Übersetzung „${a.targetLemma.trim()}“ (${a.targetLang}) – bitte abgrenzen`, 2, auditId, now);
-        suspicious = related.length;
-        break;
-      }
-      case "hideTranslation": {
-        const tr = await t.get<{ target_lang: string; target_lemma: string }>(
-          "SELECT target_lang, target_lemma FROM translations WHERE id = ? AND lexeme_id = ? AND hidden = 0",
-          [a.translationId, lexemeId],
-        );
-        if (!tr) return { ok: false, status: 404, error: "translation not found" };
-        await t.run("UPDATE translations SET hidden = 1 WHERE id = ?", [a.translationId]);
-        const auditId = await audit("translation.hide", { targetLang: tr.target_lang, targetLemma: tr.target_lemma, reason: a.reason ?? null }, "translation", a.translationId);
-        const related = await sameTranslation(t, lang, tr.target_lang, tr.target_lemma, lexemeId);
-        await markSuspicious(t, related, `Die Übersetzung „${tr.target_lemma}“ wurde bei einem anderen Eintrag als falsch entfernt`, 3, auditId, now);
-        suspicious = related.length;
         break;
       }
       case "approveRecording":

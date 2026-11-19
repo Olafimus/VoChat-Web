@@ -1,0 +1,998 @@
+{"lemma": "いけない", "pos": "expression", "de": ["schlecht, falsch, unartig", "nicht dürfen, nicht sollen", "nutzlos, aussichtslos"]}
+{"lemma": "いらっしゃる", "pos": "verb", "de": ["kommen, gehen, da sein (ehrerbietig)", "(gerade etwas) tun (ehrerbietig)"]}
+{"lemma": "うねり", "pos": "noun", "de": ["Wellenbewegung, Windung, Schlängeln", "Dünung, Seegang"]}
+{"lemma": "おっさん", "pos": "noun", "de": ["Mann mittleren Alters, Alter (salopp)", "buddhistischer Priester"]}
+{"lemma": "おめでとうございます", "pos": "expression", "de": ["herzlichen Glückwunsch (höflich)"]}
+{"lemma": "お願いします", "pos": "expression", "de": ["bitte (höflich)"], "reading": "おねがいします"}
+{"lemma": "お願いいたします", "pos": "expression", "de": ["bitte (sehr höflich)"], "reading": "おねがいいたします"}
+{"lemma": "お帰りなさい", "pos": "interjection", "de": ["willkommen zu Hause"], "reading": "おかえりなさい"}
+{"lemma": "お邪魔します", "pos": "expression", "de": ["Entschuldigen Sie die Störung (beim Betreten einer Wohnung)"], "reading": "おじゃまします"}
+{"lemma": "おはようございます", "pos": "interjection", "de": ["guten Morgen (höflich)"]}
+{"lemma": "お誕生日おめでとうございます", "pos": "expression", "de": ["herzlichen Glückwunsch zum Geburtstag"], "reading": "おたんじょうびおめでとうございます"}
+{"lemma": "かしこまりました", "pos": "expression", "de": ["sehr wohl!, gewiss!, verstanden! (höflich)"]}
+{"lemma": "から", "pos": "particle", "de": ["von, aus, ab, seit", "durch, über", "weil, da"]}
+{"lemma": "くどくど", "pos": "adverb", "de": ["langatmig, weitschweifig, immer wieder (erklären, klagen)"]}
+{"lemma": "くらべ", "pos": "noun", "de": ["Vergleich, Wettstreit"]}
+{"lemma": "こうすると", "pos": "expression", "de": ["wenn man es so macht, dann …"]}
+{"lemma": "こうすれば", "pos": "expression", "de": ["wenn man es so macht"]}
+{"lemma": "こそ", "pos": "particle", "de": ["gerade, eben, genau (hervorhebende Partikel)", "zwar … aber", "gerade weil"]}
+{"lemma": "こちらこそ", "pos": "expression", "de": ["ganz meinerseits, ich habe zu danken"]}
+{"lemma": "コツコツ", "pos": "adverb", "de": ["stetig, unermüdlich, Schritt für Schritt", "klopf, klopf (Klopf- oder Klackgeräusch)"]}
+{"lemma": "ことがある", "pos": "expression", "de": ["schon einmal getan haben, vorgekommen sein", "manchmal vorkommen"]}
+{"lemma": "ことができる", "pos": "expression", "de": ["können, imstande sein, möglich sein"]}
+{"lemma": "ことになる", "pos": "expression", "de": ["beschlossen worden sein, so geregelt sein", "darauf hinauslaufen, bedeuten"]}
+{"lemma": "ことによって", "pos": "expression", "de": ["durch, mittels, indem man …"]}
+{"lemma": "このため", "pos": "expression", "de": ["deshalb, aus diesem Grund"]}
+{"lemma": "これら", "pos": "pronoun", "de": ["diese (Plural)"]}
+{"lemma": "ごちそうさまでした", "pos": "expression", "de": ["Danke für das Essen, es hat sehr gut geschmeckt"]}
+{"lemma": "させる", "pos": "verb", "de": ["(jemanden etwas) tun lassen, veranlassen", "erlauben (Kausativ von する)"]}
+{"lemma": "さん", "pos": "suffix", "de": ["Herr, Frau (höfliche Anrede nach dem Namen)"]}
+{"lemma": "しまった", "pos": "interjection", "de": ["Mist!, verflixt!, oje!"]}
+{"lemma": "しみじみ", "pos": "adverb", "de": ["tief (empfinden), innig, von Herzen", "ruhig, still", "aufmerksam, eingehend (betrachten)"]}
+{"lemma": "しゃがむ", "pos": "verb", "de": ["sich hinhocken, in die Hocke gehen, kauern"]}
+{"lemma": "じっと", "pos": "adverb", "de": ["regungslos, still", "unverwandt, aufmerksam (blicken, zuhören)", "geduldig (ertragen)"]}
+{"lemma": "すべき", "pos": "expression", "de": ["sollte (getan werden), man sollte"]}
+{"lemma": "せず", "pos": "expression", "de": ["ohne zu tun"]}
+{"lemma": "せずに", "pos": "adverb", "de": ["ohne zu tun, statt zu"]}
+{"lemma": "せめて", "pos": "adverb", "de": ["wenigstens, zumindest"]}
+{"lemma": "そう", "pos": "auxiliary", "de": ["scheint zu, sieht aus wie, so aussehend als ob"]}
+{"lemma": "そうだ", "pos": "interjection", "de": ["so ist es, das stimmt, ach ja", "man sagt, es heißt, ich habe gehört, dass"]}
+{"lemma": "それら", "pos": "pronoun", "de": ["jene, diese da (Plural)"]}
+{"lemma": "たった", "pos": "adjective", "de": ["nur, bloß, lediglich"]}
+{"lemma": "たびに", "pos": "adverb", "de": ["jedes Mal (wenn), immer wenn"]}
+{"lemma": "だけ", "pos": "particle", "de": ["nur, bloß, allein", "so viel wie, in dem Maße wie"]}
+{"lemma": "だけでなく", "pos": "expression", "de": ["nicht nur … (sondern auch)"]}
+{"lemma": "だらけ", "pos": "noun", "de": ["voller …, übersät mit", "über und über bedeckt mit (Blut, Schlamm usw.)"]}
+{"lemma": "ちゃん", "pos": "suffix", "de": ["Anredesuffix für vertraute Personen (v. a. Kinder, Mädchen)"]}
+{"lemma": "っぱなし", "pos": "suffix", "de": ["(etwas) so lassen (an, offen, unerledigt)", "ununterbrochen, die ganze Zeit"]}
+{"lemma": "つつ", "pos": "particle", "de": ["während, indem", "obwohl, trotz"]}
+{"lemma": "と", "pos": "particle", "de": ["wenn, falls, sobald", "und", "mit, zusammen mit"]}
+{"lemma": "というもの", "pos": "expression", "de": ["so etwas wie …, das, was man … nennt"]}
+{"lemma": "として", "pos": "expression", "de": ["als (in der Rolle von), für", "abgesehen von …", "nicht einmal"]}
+{"lemma": "としても", "pos": "expression", "de": ["selbst wenn, auch angenommen, dass", "auch als …"]}
+{"lemma": "とすると", "pos": "conjunction", "de": ["dann, wenn dem so ist, angenommen"]}
+{"lemma": "とんだ", "pos": "adjective", "de": ["unerwartet, seltsam", "schlimm, furchtbar, unerhört", "sehr, äußerst"]}
+{"lemma": "というわけ", "pos": "expression", "de": ["deshalb, das ist der Grund, es ist so, dass", "also, somit"]}
+{"lemma": "といえば", "pos": "expression", "de": ["apropos …, wenn wir schon von … sprechen", "was … angeht"]}
+{"lemma": "どうしたの", "pos": "expression", "de": ["was ist los?, was hast du?", "was ist (mit …) passiert?"]}
+{"lemma": "どうぞよろしく", "pos": "expression", "de": ["sehr erfreut, angenehm", "schöne Grüße (an jemanden)"]}
+{"lemma": "どうにか", "pos": "adverb", "de": ["irgendwie, auf die eine oder andere Weise", "gerade so, mit Mühe"]}
+{"lemma": "どうやら", "pos": "adverb", "de": ["anscheinend, wahrscheinlich, wie es scheint", "irgendwie, mit Mühe und Not"]}
+{"lemma": "どなたでも", "pos": "adverb", "de": ["jeder, wer auch immer (höflich)"]}
+{"lemma": "なら", "pos": "auxiliary", "de": ["wenn, falls, wenn es so ist", "was … betrifft", "in dem Fall"]}
+{"lemma": "なんか", "pos": "particle", "de": ["so etwas wie …, etwa, zum Beispiel", "solche wie … (abschwächend oder abwertend)", "irgendwie"]}
+{"lemma": "において", "pos": "expression", "de": ["in, an, bei, zu (Ort, Zeit)", "in Bezug auf, hinsichtlich"]}
+{"lemma": "における", "pos": "expression", "de": ["in, an, bei", "bezüglich, hinsichtlich"]}
+{"lemma": "にとって", "pos": "expression", "de": ["für (jemanden), aus der Sicht von, was … betrifft"]}
+{"lemma": "にも", "pos": "expression", "de": ["auch (in, an, für …), ebenfalls", "nicht einmal", "selbst wenn man wollte (… geht nicht)"]}
+{"lemma": "によって", "pos": "expression", "de": ["durch, mittels, aufgrund von, wegen", "je nach, gemäß"]}
+{"lemma": "によって異なる", "pos": "expression", "de": ["je nach … verschieden sein, von … abhängen"], "reading": "によってことなる"}
+{"lemma": "による", "pos": "expression", "de": ["beruhen auf, zurückgehen auf, abhängen von", "durch, aufgrund von, laut"]}
+{"lemma": "によると", "pos": "expression", "de": ["laut, nach (Angaben von), zufolge"]}
+{"lemma": "に加えて", "pos": "expression", "de": ["zusätzlich zu, außer"], "reading": "にくわえて"}
+{"lemma": "に関して", "pos": "expression", "de": ["bezüglich, hinsichtlich, betreffend, über"], "reading": "にかんして"}
+{"lemma": "について", "pos": "expression", "de": ["über, bezüglich, betreffend", "pro, je"]}
+{"lemma": "に対して", "pos": "expression", "de": ["gegenüber, zu, gegen", "im Gegensatz zu, im Vergleich zu", "pro"], "reading": "にたいして"}
+{"lemma": "に対する", "pos": "expression", "de": ["gegenüber, in Bezug auf, gegen"], "reading": "にたいする"}
+{"lemma": "のたびに", "pos": "expression", "de": ["jedes Mal bei, anlässlich"]}
+{"lemma": "のに", "pos": "particle", "de": ["obwohl, trotzdem, dabei", "während, wohingegen", "wenn doch nur"]}
+{"lemma": "のみ", "pos": "suffix", "de": ["nur, lediglich, nichts als"]}
+{"lemma": "ばかり", "pos": "particle", "de": ["nur, bloß, nichts als", "ungefähr, etwa", "gerade eben (getan)"]}
+{"lemma": "バラバラ", "pos": "adjective", "de": ["verstreut, zerstreut, auseinander, in Stücken", "uneinheitlich", "prasselnd (Regen, Körner)"]}
+{"lemma": "ぶつかる", "pos": "verb", "de": ["stoßen (gegen), prallen, zusammenstoßen", "stoßen auf, begegnen (Schwierigkeiten)", "aneinandergeraten, kollidieren (Meinungen, Termine)"]}
+{"lemma": "ぼんやり", "pos": "adverb", "de": ["undeutlich, verschwommen, vage", "geistesabwesend, zerstreut, gedankenverloren", "untätig, müßig"]}
+{"lemma": "めく", "pos": "suffix", "de": ["Anzeichen von … zeigen, wie … wirken, -artig werden (z. B. 春めく „frühlingshaft werden“)"]}
+{"lemma": "ゆらゆら", "pos": "adverb", "de": ["schwankend, schaukelnd, wiegend, flackernd"]}
+{"lemma": "ように", "pos": "expression", "de": ["wie, so wie", "damit, sodass, um zu", "(am Satzende) möge …, bitte denk daran zu …"]}
+{"lemma": "ようにする", "pos": "expression", "de": ["dafür sorgen, dass …", "darauf achten, dass …", "versuchen zu …"]}
+{"lemma": "ようになる", "pos": "expression", "de": ["dahin kommen, dass …", "allmählich können, anfangen zu …"]}
+{"lemma": "よれば", "pos": "expression", "de": ["laut, nach, zufolge"]}
+{"lemma": "らしい", "pos": "adjective", "de": ["scheinen, anscheinend, wohl", "typisch für, wie es sich für … gehört, -haft"]}
+{"lemma": "アイドル", "pos": "noun", "de": ["Idol (junger Popstar, meist in einer Boy- oder Girlgroup)", "Idol, Star, Kultfigur", "Götzenbild"]}
+{"lemma": "アクセル", "pos": "noun", "de": ["Gaspedal"]}
+{"lemma": "アコード", "pos": "noun", "de": ["Akkord, Übereinkunft"]}
+{"lemma": "アド", "pos": "noun", "de": ["Anzeige, Werbung"]}
+{"lemma": "アンチ", "pos": "prefix", "de": ["anti-", "Hater, Gegner"]}
+{"lemma": "イコール", "pos": "adjective", "de": ["gleich, gleichbedeutend", "Gleichheitszeichen", "ist gleich"]}
+{"lemma": "イラク", "pos": "noun", "de": ["Irak"]}
+{"lemma": "インターチェンジ", "pos": "noun", "de": ["Autobahnanschlussstelle, Autobahnkreuz"]}
+{"lemma": "ウィーク", "pos": "noun", "de": ["Woche"]}
+{"lemma": "ウェア", "pos": "noun", "de": ["Kleidung, -bekleidung"]}
+{"lemma": "ウラン", "pos": "noun", "de": ["Uran"]}
+{"lemma": "エール", "pos": "noun", "de": ["Anfeuerungsruf, Zuruf, Ermutigung"]}
+{"lemma": "エコノミスト", "pos": "noun", "de": ["Ökonom, Wirtschaftswissenschaftler"]}
+{"lemma": "エレキ", "pos": "noun", "de": ["Elektrizität", "E-Gitarre"]}
+{"lemma": "オーラ", "pos": "noun", "de": ["Aura"]}
+{"lemma": "オタク", "pos": "noun", "de": ["Otaku, Nerd, Freak, Fan"]}
+{"lemma": "カール", "pos": "noun", "de": ["Locke, Lockenwelle"]}
+{"lemma": "カップリングシュガー", "pos": "noun", "de": ["Kupplungszucker (Glucosylsaccharose)"]}
+{"lemma": "カドミウム", "pos": "noun", "de": ["Cadmium"]}
+{"lemma": "カブ", "pos": "noun", "de": ["Tierjunges, Jungtier", "Wölfling (Pfadfinder)"]}
+{"lemma": "カリウム", "pos": "noun", "de": ["Kalium"]}
+{"lemma": "カリフォルニア", "pos": "noun", "de": ["Kalifornien"]}
+{"lemma": "カルシウム", "pos": "noun", "de": ["Kalzium"]}
+{"lemma": "カロライナ", "pos": "noun", "de": ["Carolina"]}
+{"lemma": "カロリー", "pos": "noun", "de": ["Kalorie"]}
+{"lemma": "カンガルー", "pos": "noun", "de": ["Känguru"]}
+{"lemma": "ガード", "pos": "noun", "de": ["Bewachung, Schutz, Deckung", "Wache, Wächter"]}
+{"lemma": "ガウシアン", "pos": "noun", "de": ["Gauß-, gaußsch"]}
+{"lemma": "ガスマスク", "pos": "noun", "de": ["Gasmaske"]}
+{"lemma": "ガリウム", "pos": "noun", "de": ["Gallium"]}
+{"lemma": "ガリバー", "pos": "noun", "de": ["Gulliver", "Branchenriese, überragender Marktführer"]}
+{"lemma": "ガン", "pos": "noun", "de": ["Schusswaffe, Pistole, Gewehr"]}
+{"lemma": "キー", "pos": "noun", "de": ["Schlüssel", "Taste", "Tonart", "entscheidender Punkt"]}
+{"lemma": "キープ", "pos": "verb", "de": ["halten, behaupten (z. B. Führung, Niveau)", "reservieren, zurücklegen", "den Ball halten"]}
+{"lemma": "キーマン", "pos": "noun", "de": ["Schlüsselfigur"]}
+{"lemma": "キャッシング", "pos": "noun", "de": ["Caching", "Bargeldkredit, Barvorschuss"]}
+{"lemma": "キャメル", "pos": "noun", "de": ["Kamel", "Kamelhaarfarbe"]}
+{"lemma": "キャリア", "pos": "noun", "de": ["Karriere, Laufbahn, Berufserfahrung", "hoher Beamter (mit bestandener höchster Staatsprüfung)", "Netzbetreiber, Träger"]}
+{"lemma": "キャンプイン", "pos": "noun", "de": ["Beginn des Trainingslagers"]}
+{"lemma": "キリル", "pos": "noun", "de": ["kyrillisch"]}
+{"lemma": "キロ", "pos": "prefix", "de": ["Kilo-", "Kilogramm", "Kilometer"]}
+{"lemma": "キロワット", "pos": "noun", "de": ["Kilowatt"]}
+{"lemma": "クラーク", "pos": "noun", "de": ["Büroangestellter, Sachbearbeiter"]}
+{"lemma": "クラッシュ", "pos": "noun", "de": ["Zusammenstoß, Unfall, Crash", "Absturz (Computer)"]}
+{"lemma": "クラフト", "pos": "noun", "de": ["Handwerk, Kunsthandwerk, Handarbeit"]}
+{"lemma": "クローズ", "pos": "noun", "de": ["Schließung, Schließen", "Nahaufnahme"]}
+{"lemma": "クロール", "pos": "noun", "de": ["Kraulen, Kraulschwimmen", "Crawling (Web)"]}
+{"lemma": "ケア", "pos": "noun", "de": ["Pflege, Betreuung, Fürsorge"]}
+{"lemma": "ケルン", "pos": "noun", "de": ["Köln"]}
+{"lemma": "ココム", "pos": "noun", "de": ["COCOM (Koordinationsausschuss für Ausfuhrkontrollen gegenüber kommunistischen Ländern)"]}
+{"lemma": "コック", "pos": "noun", "de": ["Koch"]}
+{"lemma": "コバルト", "pos": "noun", "de": ["Kobalt", "Kobaltblau"]}
+{"lemma": "コロン", "pos": "noun", "de": ["Doppelpunkt"]}
+{"lemma": "ゴキブリ", "pos": "noun", "de": ["Kakerlake, Küchenschabe"]}
+{"lemma": "サイエンス", "pos": "noun", "de": ["Wissenschaft, Naturwissenschaft"]}
+{"lemma": "サッカー", "pos": "noun", "de": ["Fußball"]}
+{"lemma": "サンダーバード", "pos": "noun", "de": ["Donnervogel (Fabelwesen nordamerikanischer Ureinwohner)"]}
+{"lemma": "サンフランシスコ", "pos": "noun", "de": ["San Francisco"]}
+{"lemma": "シート", "pos": "noun", "de": ["Sitz", "Plane, Folie, Blatt, Bogen"]}
+{"lemma": "シーン", "pos": "noun", "de": ["Szene, Anblick, Schauplatz"]}
+{"lemma": "シカゴ", "pos": "noun", "de": ["Chicago"]}
+{"lemma": "シックスナイン", "pos": "noun", "de": ["sechs Neunen (99,9999 %)", "Neunundsechzig (Sexstellung)"]}
+{"lemma": "ショートカット", "pos": "noun", "de": ["Abkürzung", "Tastenkürzel", "Kurzhaarschnitt"]}
+{"lemma": "シロップ", "pos": "noun", "de": ["Sirup"]}
+{"lemma": "シングル", "pos": "noun", "de": ["einzeln, Einzel-", "Single (Platte)", "Einzelzimmer, Einzelbett", "Alleinstehender", "einreihig (Jackett)"]}
+{"lemma": "ジーン", "pos": "noun", "de": ["Gen"]}
+{"lemma": "ＪＡＳ", "pos": "noun", "de": ["JAS (Japanischer Agrarstandard)"], "reading": "ジャス"}
+{"lemma": "ジャスミン", "pos": "noun", "de": ["Jasmin"]}
+{"lemma": "ジャンキー", "pos": "noun", "de": ["Junkie, Drogensüchtiger", "Süchtiger, Besessener (von etwas)"]}
+{"lemma": "スコール", "pos": "noun", "de": ["Bö, Sturmbö, tropischer Regenschauer"]}
+{"lemma": "スタッフ", "pos": "noun", "de": ["Personal, Mitarbeiter, Stab"]}
+{"lemma": "スタブ", "pos": "noun", "de": ["Stub, Stummel, Kontrollabschnitt"]}
+{"lemma": "スタンフォード", "pos": "noun", "de": ["Stanford"]}
+{"lemma": "ステートアマ", "pos": "noun", "de": ["Staatsamateur (staatlich geförderter Sportler)"]}
+{"lemma": "ストール", "pos": "noun", "de": ["Stola, Schal"]}
+{"lemma": "ストーンウォッシュ", "pos": "noun", "de": ["Stonewash, stonewashed (Jeans usw.)"]}
+{"lemma": "ストック", "pos": "noun", "de": ["Vorrat, Lagerbestand", "Bevorratung", "Brühe, Fond", "Skistock", "Aktie"]}
+{"lemma": "ストロンチウム", "pos": "noun", "de": ["Strontium"]}
+{"lemma": "スパン", "pos": "noun", "de": ["Spanne, Zeitspanne, Spannweite"]}
+{"lemma": "スプリント", "pos": "noun", "de": ["Sprint"]}
+{"lemma": "スペーシング", "pos": "noun", "de": ["Zeilen- oder Zeichenabstand, Abstand"]}
+{"lemma": "スペンサージャケット", "pos": "noun", "de": ["Spenzer (kurze Jacke)"]}
+{"lemma": "セシウム", "pos": "noun", "de": ["Cäsium"]}
+{"lemma": "セブン", "pos": "noun", "de": ["sieben"]}
+{"lemma": "センチメートル", "pos": "noun", "de": ["Zentimeter"]}
+{"lemma": "ソーイングセット", "pos": "noun", "de": ["Nähset, Nähzeug"]}
+{"lemma": "ソ連", "pos": "noun", "de": ["Sowjetunion, UdSSR"], "reading": "ソれん"}
+{"lemma": "タイゲーム", "pos": "noun", "de": ["Unentschieden (Spiel)"]}
+{"lemma": "タイムズ", "pos": "noun", "de": ["Times (Zeitung)"]}
+{"lemma": "ダイヤ", "pos": "noun", "de": ["Diamant", "Karo (Kartenfarbe)", "Fahrplan"]}
+{"lemma": "ダブる", "pos": "verb", "de": ["sich doppeln, doppelt vorkommen", "sich überschneiden, zusammenfallen (Termine)", "sitzen bleiben, ein Jahr wiederholen"]}
+{"lemma": "ダントツ", "pos": "noun", "de": ["mit Abstand der Beste, unangefochten an der Spitze"]}
+{"lemma": "チーズ", "pos": "noun", "de": ["Käse", "„Cheese“ (beim Fotografieren)", "T-Stück (Rohrleitung)"]}
+{"lemma": "チェンジャー", "pos": "noun", "de": ["Wechsler"]}
+{"lemma": "チタン", "pos": "noun", "de": ["Titan (Metall)"]}
+{"lemma": "チップ", "pos": "noun", "de": ["Trinkgeld", "Chip, Span", "Mikrochip", "Spitze (eines Kugelschreibers)"]}
+{"lemma": "ちび", "pos": "noun", "de": ["Knirps, Kleines", "Zwerg, kleiner Mensch", "kleines Tier", "Chibi (verniedlichte Darstellung)"]}
+{"lemma": "チャート", "pos": "noun", "de": ["Diagramm, Tabelle, Karte", "Hitparade, Charts"]}
+{"lemma": "チャック", "pos": "noun", "de": ["Reißverschluss"]}
+{"lemma": "チョーク", "pos": "noun", "de": ["Kreide"]}
+{"lemma": "チリ", "pos": "noun", "de": ["Chile"]}
+{"lemma": "ツーリング", "pos": "noun", "de": ["Tour, Ausfahrt (mit Auto, Motorrad, Fahrrad)"]}
+{"lemma": "ティー", "pos": "noun", "de": ["Tee", "T (Buchstabe)", "Tee (Golf)"]}
+{"lemma": "テトラクロロエチレン", "pos": "noun", "de": ["Tetrachlorethylen"]}
+{"lemma": "テレクラ", "pos": "noun", "de": ["Telefonclub (Telefon-Kontakt- und Sexdienst)"]}
+{"lemma": "テン", "pos": "noun", "de": ["zehn"]}
+{"lemma": "ディストーション", "pos": "noun", "de": ["Verzerrung"]}
+{"lemma": "ディフェンス", "pos": "noun", "de": ["Verteidigung, Abwehr (bes. im Sport)"]}
+{"lemma": "デザート", "pos": "noun", "de": ["Nachtisch, Dessert"]}
+{"lemma": "デシ", "pos": "prefix", "de": ["Dezi-"]}
+{"lemma": "トール", "pos": "noun", "de": ["Maut, Gebühr"]}
+{"lemma": "トップスター", "pos": "noun", "de": ["Topstar (bes. Darstellerin der männlichen Hauptrollen im Takarazuka-Theater)"]}
+{"lemma": "トミーガン", "pos": "noun", "de": ["Tommy Gun (Thompson-Maschinenpistole)"]}
+{"lemma": "トラック", "pos": "noun", "de": ["Lastwagen, Lkw", "Laufbahn, Rennbahn", "Spur (Tonspur)"]}
+{"lemma": "トランス", "pos": "noun", "de": ["Transformator, Trafo", "Trance"]}
+{"lemma": "トリウム", "pos": "noun", "de": ["Thorium"]}
+{"lemma": "トレッカー", "pos": "noun", "de": ["Trekker, Bergwanderer"]}
+{"lemma": "ト長調", "pos": "noun", "de": ["G-Dur"], "reading": "トちょうちょう"}
+{"lemma": "ドーク", "pos": "noun", "de": ["Gemäßigte, Zentristen (Politik)"]}
+{"lemma": "ドーマーウインドー", "pos": "noun", "de": ["Dachgaube, Gaubenfenster"]}
+{"lemma": "ドラム", "pos": "noun", "de": ["Trommel, Schlagzeug", "Fass, Trommel (Behälter)"]}
+{"lemma": "ナイン", "pos": "noun", "de": ["neun", "Mannschaft, Neun (Baseball)"]}
+{"lemma": "ナショナルチェーン", "pos": "noun", "de": ["landesweite Kette (Handel)"]}
+{"lemma": "ナショナルリーグ", "pos": "noun", "de": ["National League (Baseball)"]}
+{"lemma": "ナトリウム", "pos": "noun", "de": ["Natrium"]}
+{"lemma": "ナポレオン", "pos": "noun", "de": ["Napoleon", "Napoleon (japanisches Stichkartenspiel)"]}
+{"lemma": "ナンバーワン", "pos": "noun", "de": ["Nummer eins, der Beste"]}
+{"lemma": "ニック", "pos": "noun", "de": ["Kerbe, Einschnitt"]}
+{"lemma": "ニッケル", "pos": "noun", "de": ["Nickel"]}
+{"lemma": "ニューヨーカー", "pos": "noun", "de": ["New Yorker"]}
+{"lemma": "ニューリーダー", "pos": "noun", "de": ["neuer Anführer, neue Führungsfigur"]}
+{"lemma": "ネイキッド", "pos": "adjective", "de": ["nackt", "Naked Bike"]}
+{"lemma": "ネオ", "pos": "noun", "de": ["neo-"]}
+{"lemma": "ネオン", "pos": "noun", "de": ["Neon", "Neonreklame"]}
+{"lemma": "ネス", "pos": "suffix", "de": ["-heit, -keit (englisches Suffix -ness)"]}
+{"lemma": "ノーヒットノーランゲーム", "pos": "noun", "de": ["No-Hitter (Baseballspiel ohne gegnerischen Hit und Run)"]}
+{"lemma": "ノーマライズ", "pos": "noun", "de": ["Normalisierung, Normalisieren"]}
+{"lemma": "ノン", "pos": "prefix", "de": ["nicht-, non-"]}
+{"lemma": "ハロン", "pos": "noun", "de": ["Halon"]}
+{"lemma": "バウサイド", "pos": "noun", "de": ["Bugseite (Rudern)"]}
+{"lemma": "バス", "pos": "noun", "de": ["Bus", "Bad, Badewanne", "Bass"]}
+{"lemma": "バッティング", "pos": "noun", "de": ["Schlagen (Baseball), Schlagtechnik", "Terminüberschneidung", "Kopfstoß (Boxen)"]}
+{"lemma": "バナナ", "pos": "noun", "de": ["Banane"]}
+{"lemma": "バムバム", "pos": "noun", "de": ["Bum-Bum (Name eines japanischen Popsongs)"]}
+{"lemma": "バリウム", "pos": "noun", "de": ["Barium", "Bariumbrei (Röntgenkontrastmittel)"]}
+{"lemma": "バルカンラバー", "pos": "noun", "de": ["vulkanisierter Gummi"]}
+{"lemma": "バレー", "pos": "noun", "de": ["Volleyball", "Ballett"]}
+{"lemma": "バン", "pos": "noun", "de": ["Dutt, Haarknoten", "Lieferwagen, Van"]}
+{"lemma": "パーセント", "pos": "noun", "de": ["Prozent"]}
+{"lemma": "パイオニア", "pos": "noun", "de": ["Pionier, Wegbereiter"]}
+{"lemma": "パステル", "pos": "noun", "de": ["Pastell, Pastellfarbe"]}
+{"lemma": "パッティング", "pos": "noun", "de": ["Tätscheln, Abklopfen", "Putten (Golf)"]}
+{"lemma": "パット", "pos": "noun", "de": ["Putt (Golf)"]}
+{"lemma": "パテ", "pos": "noun", "de": ["Kitt, Spachtelmasse", "Pastete"]}
+{"lemma": "パトリオティズム", "pos": "noun", "de": ["Patriotismus"]}
+{"lemma": "パパイヤ", "pos": "noun", "de": ["Papaya"]}
+{"lemma": "パンアメリカニズム", "pos": "noun", "de": ["Panamerikanismus"]}
+{"lemma": "ヒア", "pos": "noun", "de": ["Hören", "hier"]}
+{"lemma": "ビート", "pos": "noun", "de": ["Rübe, Rote Bete", "Beat, Takt"]}
+{"lemma": "ビット", "pos": "noun", "de": ["Bit (Informatik)", "Bohrer-Einsatz, Schrauberbit"]}
+{"lemma": "ビル", "pos": "noun", "de": ["Hochhaus, (mehrstöckiges) Gebäude", "Rechnung", "Banknote"]}
+{"lemma": "ピーターパンシンドローム", "pos": "noun", "de": ["Peter-Pan-Syndrom"]}
+{"lemma": "ピーピングトム", "pos": "noun", "de": ["Spanner, Voyeur"]}
+{"lemma": "ピープルズキャピタリズム", "pos": "noun", "de": ["Volkskapitalismus"]}
+{"lemma": "ピケ", "pos": "noun", "de": ["Pikee (Stoff)", "Streikposten"]}
+{"lemma": "ピコ", "pos": "prefix", "de": ["Piko-"]}
+{"lemma": "ピリ", "pos": "noun", "de": ["Spielabschnitt, Drittel, Periode"]}
+{"lemma": "ピン", "pos": "noun", "de": ["Nadel, Stecknadel, Haarnadel, Pin", "Kegel (Bowling)", "Fahnenstange (Golf)"]}
+{"lemma": "ピンポイント", "pos": "noun", "de": ["punktgenau, gezielt, Präzisions-"]}
+{"lemma": "ピンポン", "pos": "noun", "de": ["Tischtennis, Pingpong"]}
+{"lemma": "フード", "pos": "noun", "de": ["Kapuze, Haube", "Lebensmittel, Essen"]}
+{"lemma": "ファイブスター", "pos": "noun", "de": ["Fünf-Sterne-"]}
+{"lemma": "ファイリングシステム", "pos": "noun", "de": ["Ablagesystem"]}
+{"lemma": "ファシリティ", "pos": "noun", "de": ["Einrichtung, Anlage"]}
+{"lemma": "ファラウェイ", "pos": "noun", "de": ["weit entfernt, fern"]}
+{"lemma": "ファンク", "pos": "noun", "de": ["Funk (Musik)"]}
+{"lemma": "ファンクラブ", "pos": "noun", "de": ["Fanclub"]}
+{"lemma": "フィナカップ", "pos": "noun", "de": ["FINA-Pokal (Schwimmen)"]}
+{"lemma": "フォース", "pos": "noun", "de": ["Kraft, Gewalt", "die Macht (in Star Wars)", "vierter"]}
+{"lemma": "フォーム", "pos": "noun", "de": ["Form, Haltung (Sport)", "Formular", "Schaum"]}
+{"lemma": "フォア", "pos": "noun", "de": ["vier", "Vorhand", "Vierer (Ruderboot)"]}
+{"lemma": "フォスターチャイルド", "pos": "noun", "de": ["Pflegekind"]}
+{"lemma": "フォワード", "pos": "noun", "de": ["Stürmer, Angreifer", "Weiterleitung (E-Mail)", "Termingeschäft"]}
+{"lemma": "フライ", "pos": "noun", "de": ["Frittiertes, paniert Gebackenes", "Flugball (Baseball)"]}
+{"lemma": "フラッシュ", "pos": "noun", "de": ["Blitz, Blitzlicht", "kurze Einblendung (Film)", "Eilmeldung", "Flush (Poker)"]}
+{"lemma": "フラン", "pos": "noun", "de": ["Franc, Franken (Währung)", "Flan"]}
+{"lemma": "フリーキック", "pos": "noun", "de": ["Freistoß"]}
+{"lemma": "フリーマーケット", "pos": "noun", "de": ["Flohmarkt"]}
+{"lemma": "フレーム", "pos": "noun", "de": ["Rahmen, Gestell", "Einzelbild"]}
+{"lemma": "フレックス", "pos": "noun", "de": ["Gleitzeit", "Flex, Biegsamkeit (Golfschaft)"]}
+{"lemma": "フレンズ", "pos": "noun", "de": ["Freunde"]}
+{"lemma": "フレンドリー", "pos": "adjective", "de": ["freundlich, zugänglich, benutzerfreundlich"]}
+{"lemma": "フローズンフード", "pos": "noun", "de": ["Tiefkühlkost"]}
+{"lemma": "フロック", "pos": "noun", "de": ["Zufallstreffer, Glückstreffer", "Gehrock"]}
+{"lemma": "フロリダ", "pos": "noun", "de": ["Florida"]}
+{"lemma": "ブッカー", "pos": "noun", "de": ["Booker, Agent für Buchungen"]}
+{"lemma": "ブリージング", "pos": "noun", "de": ["Atmen, Atmung"]}
+{"lemma": "ブリスベン", "pos": "noun", "de": ["Brisbane"]}
+{"lemma": "ブローチ", "pos": "noun", "de": ["Brosche"]}
+{"lemma": "ブンド", "pos": "noun", "de": ["Bund (z. B. Kommunistischer Bund)"]}
+{"lemma": "プー太郎", "pos": "noun", "de": ["Arbeitsloser, Herumtreiber, Nichtstuer", "Tagelöhner"], "reading": "プータロー"}
+{"lemma": "プラチナ", "pos": "noun", "de": ["Platin"]}
+{"lemma": "プランタン", "pos": "noun", "de": ["Frühling"]}
+{"lemma": "プレ", "pos": "prefix", "de": ["vor-, prä-, Vor-"]}
+{"lemma": "プルトニウム", "pos": "noun", "de": ["Plutonium"]}
+{"lemma": "ヘクタール", "pos": "noun", "de": ["Hektar"]}
+{"lemma": "ヘクト", "pos": "noun", "de": ["Hekto-"]}
+{"lemma": "ヘム", "pos": "noun", "de": ["Saum", "Häm"]}
+{"lemma": "ヘラルド", "pos": "noun", "de": ["Herold, Bote"]}
+{"lemma": "ヘリウム", "pos": "noun", "de": ["Helium"]}
+{"lemma": "ヘルツ", "pos": "noun", "de": ["Hertz"]}
+{"lemma": "ベース", "pos": "noun", "de": ["Basis, Grundlage, Grundzutat", "Stützpunkt", "Base (Baseball)", "Bass"]}
+{"lemma": "ベア", "pos": "noun", "de": ["Erhöhung des Grundgehalts", "Bär"]}
+{"lemma": "ベタ", "pos": "noun", "de": ["Kampffisch (Betta)"]}
+{"lemma": "ベネチアングラス", "pos": "noun", "de": ["venezianisches Glas"]}
+{"lemma": "ベル", "pos": "noun", "de": ["Glocke, Klingel"]}
+{"lemma": "ペール", "pos": "adjective", "de": ["blass, hell (Farbton)"]}
+{"lemma": "ペスト", "pos": "noun", "de": ["Pest"]}
+{"lemma": "ペンキ", "pos": "noun", "de": ["Farbe, Anstrichfarbe, Lack"]}
+{"lemma": "ホース", "pos": "noun", "de": ["Schlauch"]}
+{"lemma": "ホーム", "pos": "noun", "de": ["Bahnsteig", "Zuhause, Heim", "Heimspiel"]}
+{"lemma": "ホームラン", "pos": "noun", "de": ["Homerun"]}
+{"lemma": "ホームルーム", "pos": "noun", "de": ["Klassenstunde, Klassenleiterstunde"]}
+{"lemma": "ホール", "pos": "noun", "de": ["Halle, Saal", "Gastraum (eines Restaurants)", "Loch"]}
+{"lemma": "ホーン", "pos": "noun", "de": ["Horn, Hupe", "Hornlautsprecher"]}
+{"lemma": "ボーイング", "pos": "noun", "de": ["Bogenführung (Streichinstrument)", "Boeing"]}
+{"lemma": "ボールド", "pos": "noun", "de": ["Fettdruck, fett"]}
+{"lemma": "ボンド", "pos": "noun", "de": ["Klebstoff, Leim", "Anleihe", "Bindung"]}
+{"lemma": "ポーズ", "pos": "noun", "de": ["Pose, Haltung", "Getue, Fassade", "Pause"]}
+{"lemma": "ポリ", "pos": "prefix", "de": ["Poly-", "Polyethylen", "Polyphonie"]}
+{"lemma": "ポリス", "pos": "noun", "de": ["Polizei, Polizist"]}
+{"lemma": "ポンド", "pos": "noun", "de": ["Pfund (Gewicht)", "Pfund (Währung)"]}
+{"lemma": "ポンプ", "pos": "noun", "de": ["Pumpe"]}
+{"lemma": "ポンポン", "pos": "noun", "de": ["Pompon, Bommel"]}
+{"lemma": "マウンテン", "pos": "noun", "de": ["Berg"]}
+{"lemma": "マカダム", "pos": "noun", "de": ["Makadam (Straßenbelag)"]}
+{"lemma": "マグネシウム", "pos": "noun", "de": ["Magnesium"]}
+{"lemma": "マスト", "pos": "noun", "de": ["Mast (Schiff)", "Muss, Pflicht"]}
+{"lemma": "マック", "pos": "noun", "de": ["McDonald's", "Mac (Computer)"]}
+{"lemma": "マックス", "pos": "noun", "de": ["Maximum, Höchstwert", "bis zum Äußersten"]}
+{"lemma": "マット", "pos": "noun", "de": ["Matte", "Ringboden", "matt"]}
+{"lemma": "マルチ", "pos": "prefix", "de": ["Multi-", "Multiposting", "Multi-Level-Marketing, Schneeballsystem"]}
+{"lemma": "ミール", "pos": "noun", "de": ["Mehl, Schrot (gemahlenes Getreide)", "Mahlzeit"]}
+{"lemma": "ミドルホール", "pos": "noun", "de": ["Par-4-Loch (Golf)"]}
+{"lemma": "ミニバッファ", "pos": "noun", "de": ["Minibuffer (Emacs)"]}
+{"lemma": "ミリ", "pos": "prefix", "de": ["Milli-", "Millimeter"]}
+{"lemma": "ミリグラム", "pos": "noun", "de": ["Milligramm"]}
+{"lemma": "ミリバール", "pos": "noun", "de": ["Millibar"]}
+{"lemma": "ムール", "pos": "noun", "de": ["Miesmuscheln"]}
+{"lemma": "メッシュ", "pos": "noun", "de": ["Netz, Gitter, Masche", "Strähnchen (Haare)"]}
+{"lemma": "メッセ", "pos": "noun", "de": ["Messe, Messegelände"]}
+{"lemma": "メリー", "pos": "adjective", "de": ["fröhlich", "Mobile (über dem Babybett)"]}
+{"lemma": "モード", "pos": "noun", "de": ["Modus, Einstellung, Art und Weise", "Stimmung, Verfassung", "Mode"]}
+{"lemma": "モービルハウス", "pos": "noun", "de": ["Wohnmobil, Mobilheim"]}
+{"lemma": "モデム", "pos": "noun", "de": ["Modem"]}
+{"lemma": "モニタリング", "pos": "noun", "de": ["Überwachung, Monitoring"]}
+{"lemma": "モノ", "pos": "adjective", "de": ["mono, Einzel-"]}
+{"lemma": "モンパリ", "pos": "noun", "de": ["mein Paris"]}
+{"lemma": "ヤンマ", "pos": "noun", "de": ["Klagen, Jammern"]}
+{"lemma": "ユーカリ", "pos": "noun", "de": ["Eukalyptus"]}
+{"lemma": "ユース", "pos": "noun", "de": ["Jugend"]}
+{"lemma": "ユーレカ", "pos": "noun", "de": ["heureka"]}
+{"lemma": "ユタ", "pos": "noun", "de": ["Utah"]}
+{"lemma": "ライアビリティー", "pos": "noun", "de": ["Haftung, Verbindlichkeit"]}
+{"lemma": "ライフ", "pos": "noun", "de": ["Leben"]}
+{"lemma": "ラガー", "pos": "noun", "de": ["Rugby, Rugbyspieler", "Lagerbier"]}
+{"lemma": "ラジウム", "pos": "noun", "de": ["Radium"]}
+{"lemma": "ラダー", "pos": "noun", "de": ["Ruder, Steuerruder", "Leiter"]}
+{"lemma": "ラック", "pos": "noun", "de": ["Regal, Gestell, Ständer", "Ruck (Rugby)"]}
+{"lemma": "ラッピング", "pos": "noun", "de": ["Verpackung, Einpacken (als Geschenk)"]}
+{"lemma": "ラドン", "pos": "noun", "de": ["Radon"]}
+{"lemma": "ラフト", "pos": "noun", "de": ["Floß, Schlauchboot"]}
+{"lemma": "ラマ", "pos": "noun", "de": ["Lama"]}
+{"lemma": "ラン", "pos": "noun", "de": ["Lauf, Run", "LAN", "Laufmasche"]}
+{"lemma": "ランプ", "pos": "noun", "de": ["Lampe, Licht", "Auffahrt, Rampe"]}
+{"lemma": "リーク", "pos": "noun", "de": ["Leck, undichte Stelle", "Durchsickern (von Informationen)", "Kriechstrom"]}
+{"lemma": "リーディング", "pos": "noun", "de": ["Lesen, Lektüre", "führend"]}
+{"lemma": "リクルーター", "pos": "noun", "de": ["Personalwerber, Recruiter"]}
+{"lemma": "リス", "pos": "noun", "de": ["Riss, Bruch", "Lithografie", "Eichhörnchen"]}
+{"lemma": "リチウム", "pos": "noun", "de": ["Lithium"]}
+{"lemma": "リッターカー", "pos": "noun", "de": ["Auto mit 1-Liter-Motor"]}
+{"lemma": "リットル", "pos": "noun", "de": ["Liter"]}
+{"lemma": "リファイナンス", "pos": "noun", "de": ["Refinanzierung"]}
+{"lemma": "リプライ", "pos": "noun", "de": ["Antwort, Reply"]}
+{"lemma": "リミテッド", "pos": "adjective", "de": ["begrenzt, limitiert"]}
+{"lemma": "リラ", "pos": "noun", "de": ["Flieder", "Lira"]}
+{"lemma": "ルート", "pos": "noun", "de": ["Route, Weg, Strecke", "Kanal (Vertrieb, Beziehungen)", "Wurzel (Mathematik)"]}
+{"lemma": "レース", "pos": "noun", "de": ["Rennen, Wettlauf", "Spitze (Stoff)"]}
+{"lemma": "レインボーフィッシュ", "pos": "noun", "de": ["Regenbogenfisch"]}
+{"lemma": "レス", "pos": "noun", "de": ["Antwort, Erwiderung (im Internet)", "-los"]}
+{"lemma": "レディー", "pos": "noun", "de": ["Dame"]}
+{"lemma": "レバー", "pos": "noun", "de": ["Leber", "Hebel"]}
+{"lemma": "レビュー", "pos": "noun", "de": ["Rezension, Besprechung, Bewertung", "Revue"]}
+{"lemma": "ロード", "pos": "noun", "de": ["Straße", "Laden (Daten)"]}
+{"lemma": "ロール", "pos": "noun", "de": ["Rolle, Aufrollen", "Brötchen", "Walze", "Rolle (Funktion)"]}
+{"lemma": "ローン", "pos": "noun", "de": ["Darlehen, Kredit", "Rasen"]}
+{"lemma": "ロイヤリティ", "pos": "noun", "de": ["Lizenzgebühr, Tantieme", "Loyalität"]}
+{"lemma": "ロケット", "pos": "noun", "de": ["Rakete", "Medaillon"]}
+{"lemma": "ロス", "pos": "noun", "de": ["Verlust, Verschwendung (z. B. Zeit)", "Verlustgefühl"]}
+{"lemma": "ワード", "pos": "noun", "de": ["Wort", "Word (Software)"]}
+{"lemma": "ワールドカップ", "pos": "noun", "de": ["Weltmeisterschaft, Weltcup"]}
+{"lemma": "ワイズ", "pos": "noun", "de": ["weise, klug"]}
+{"lemma": "ワラント", "pos": "noun", "de": ["Optionsschein"]}
+{"lemma": "１", "pos": "numeral", "de": ["eins"], "reading": "ワン"}
+{"lemma": "握らす", "pos": "verb", "de": ["(jemandem etwas) in die Hand drücken, in die Hand geben", "zustecken (Geld)"], "reading": "にぎらす"}
+{"lemma": "くらい", "pos": "suffix", "de": ["ungefähr, etwa", "so sehr, dass, in dem Maße", "so … wie"]}
+{"lemma": "以内", "pos": "noun", "de": ["innerhalb, binnen, weniger als"], "reading": "いない"}
+{"lemma": "以来", "pos": "noun", "de": ["seit, seitdem"], "reading": "いらい"}
+{"lemma": "１０００", "pos": "numeral", "de": ["eintausend"], "reading": "いっせん"}
+{"lemma": "沿って", "pos": "expression", "de": ["entlang, längs", "gemäß, entsprechend"], "reading": "そって"}
+{"lemma": "おいて", "pos": "expression", "de": ["in, an, bei (Ort, Zeit)", "hinsichtlich, was … betrifft"]}
+{"lemma": "どれどれ", "pos": "pronoun", "de": ["welches denn", "na, zeig mal, lass mal sehen"]}
+{"lemma": "いつ", "pos": "pronoun", "de": ["wann", "gewöhnliche Zeit, sonst"]}
+{"lemma": "いつ頃", "pos": "noun", "de": ["wann ungefähr, um welche Zeit"], "reading": "いつごろ"}
+{"lemma": "どうぞ", "pos": "adverb", "de": ["bitte", "gern, nur zu, selbstverständlich", "bitte sehr (beim Überreichen)"]}
+{"lemma": "佳句", "pos": "noun", "de": ["schöne Passage (in der Literatur), gelungener Vers"], "reading": "かく"}
+{"lemma": "家", "pos": "suffix", "de": ["Haus, Familie (Suffix, z. B. 徳川家 „das Haus Tokugawa“)"], "reading": "け"}
+{"lemma": "科", "pos": "noun", "de": ["Abteilung (Universität, Krankenhaus)", "Fach, Studienzweig", "Familie (Biologie)"], "reading": "か"}
+{"lemma": "過ぎ", "pos": "noun", "de": ["nach, über … hinaus (Zeit, Alter)", "zu viel, Über- (z. B. 食べ過ぎ „zu viel essen“)"], "reading": "すぎ"}
+{"lemma": "回目", "pos": "suffix", "de": ["-tes Mal (z. B. 三回目 „das dritte Mal“)"], "reading": "かいめ"}
+{"lemma": "他に", "pos": "expression", "de": ["außerdem, sonst, zusätzlich"], "reading": "ほかに"}
+{"lemma": "蓋", "pos": "noun", "de": ["Deckel, Verschluss"], "reading": "ふた"}
+{"lemma": "街", "pos": "noun", "de": ["-straße, -viertel, -gegend"], "reading": "がい"}
+{"lemma": "各", "pos": "prefix", "de": ["jeder, jeweils, alle"], "reading": "かく"}
+{"lemma": "学芸", "pos": "noun", "de": ["Künste und Wissenschaften, Geisteswissenschaften"], "reading": "がくげい"}
+{"lemma": "学卒", "pos": "noun", "de": ["Hochschulabsolvent"], "reading": "がくそつ"}
+{"lemma": "叶う", "pos": "verb", "de": ["in Erfüllung gehen, wahr werden (Wunsch, Traum)"], "reading": "かなう"}
+{"lemma": "叶える", "pos": "verb", "de": ["erfüllen, gewähren (Wunsch, Bitte), wahr machen"], "reading": "かなえる"}
+{"lemma": "まるで", "pos": "adverb", "de": ["als ob, ganz wie, geradezu", "(mit Verneinung) überhaupt nicht, ganz und gar nicht", "völlig, gänzlich"]}
+{"lemma": "岩間", "pos": "noun", "de": ["zwischen den Felsen"], "reading": "いわま"}
+{"lemma": "幾", "pos": "prefix", "de": ["einige, mehrere", "viele", "wie viele"], "reading": "いく"}
+{"lemma": "詰まらせる", "pos": "verb", "de": ["verstopfen, blockieren", "(im Hals) stecken lassen, ins Stocken bringen"], "reading": "つまらせる"}
+{"lemma": "休する", "pos": "verb", "de": ["zu Ende gehen, enden", "ruhen"], "reading": "きゅうする"}
+{"lemma": "汲む", "pos": "verb", "de": ["schöpfen (Wasser), pumpen", "einschenken", "berücksichtigen, nachempfinden (Gefühle, Lage)"], "reading": "くむ"}
+{"lemma": "京阪", "pos": "noun", "de": ["Kyōto und Ōsaka, Raum Kyōto-Ōsaka"], "reading": "けいはん"}
+{"lemma": "ども", "pos": "suffix", "de": ["wir, ich (bescheiden)", "Pluralsuffix (herablassend für 2. oder 3. Person)"]}
+{"lemma": "饗宴", "pos": "noun", "de": ["Festmahl, Bankett, Gelage"], "reading": "きょうえん"}
+{"lemma": "桐", "pos": "noun", "de": ["Paulownie, Blauglockenbaum"], "reading": "きり"}
+{"lemma": "熊", "pos": "noun", "de": ["Bär"], "reading": "くま"}
+{"lemma": "君", "pos": "suffix", "de": ["Anredesuffix für Jungen, jüngere Männer und Untergebene (-kun)"], "reading": "くん"}
+{"lemma": "系", "pos": "noun", "de": ["System, Abstammungslinie, Gruppe, -artig", "Korollar (Mathematik)", "System (Geologie)"], "reading": "けい"}
+{"lemma": "撃つ", "pos": "verb", "de": ["schießen, feuern, abschießen"], "reading": "うつ"}
+{"lemma": "固め", "pos": "noun", "de": ["Härten, Festigen", "Gelöbnis, Schwur", "Verteidigung, Bewachung"], "reading": "かため"}
+{"lemma": "ご", "pos": "prefix", "de": ["Höflichkeitspräfix (ehrend oder bescheiden, vor sinojapanischen Wörtern)"]}
+{"lemma": "ご協力", "pos": "noun", "de": ["Mitarbeit, Zusammenarbeit, Unterstützung (höflich)"], "reading": "ごきょうりょく"}
+{"lemma": "ごちそうさま", "pos": "interjection", "de": ["Danke für das Essen, es hat geschmeckt", "danke für den schönen Anblick (ironisch zu Verliebten)"]}
+{"lemma": "ご連絡", "pos": "noun", "de": ["Kontaktaufnahme, Benachrichtigung, Nachricht (höflich)"], "reading": "ごれんらく"}
+{"lemma": "向け", "pos": "noun", "de": ["bestimmt für, ausgerichtet auf, gedacht für"], "reading": "むけ"}
+{"lemma": "垢", "pos": "noun", "de": ["Schmutz, Dreck (auf der Haut)", "Belag, Kesselstein"], "reading": "あか"}
+{"lemma": "考えてみれば", "pos": "expression", "de": ["wenn man es recht bedenkt, bei genauer Überlegung"], "reading": "かんがえてみれば"}
+{"lemma": "号車", "pos": "suffix", "de": ["Wagen Nummer … (Zählsuffix für Zugwagen)"], "reading": "ごうしゃ"}
+{"lemma": "腰", "pos": "noun", "de": ["Hüfte, Lende, Kreuz, Taille", "Festigkeit, Biss, Elastizität (von Haar, Nudeln, Papier)"], "reading": "こし"}
+{"lemma": "こんにちは", "pos": "interjection", "de": ["guten Tag, hallo"]}
+{"lemma": "恨む", "pos": "verb", "de": ["grollen, übel nehmen, nachtragen, hassen"], "reading": "うらむ"}
+{"lemma": "債", "pos": "noun", "de": ["Schuld, Anleihe, Darlehen"], "reading": "さい"}
+{"lemma": "再", "pos": "prefix", "de": ["wieder-, erneut, Re-"], "reading": "さい"}
+{"lemma": "妻", "pos": "noun", "de": ["Ehefrau", "Garnitur, Beilage (bes. zu Sashimi)", "Beiwerk"], "reading": "つま"}
+{"lemma": "裁つ", "pos": "verb", "de": ["zuschneiden (Stoff)"], "reading": "たつ"}
+{"lemma": "昨", "pos": "prefix", "de": ["letzt-, vorig-, gestrig-"], "reading": "さく"}
+{"lemma": "冊", "pos": "counter", "de": ["Zählwort für Bücher und Hefte", "Band"], "reading": "さつ"}
+{"lemma": "お皿", "pos": "noun", "de": ["Teller, Schüssel (höflich)"], "reading": "おさら"}
+{"lemma": "斬る", "pos": "verb", "de": ["(mit einer Klinge) töten, niederhauen", "abschlagen", "scharf kritisieren"], "reading": "きる"}
+{"lemma": "刺し", "pos": "noun", "de": ["Probenstecher (für Reissäcke)", "Sashimi", "Stechen, Stich"], "reading": "さし"}
+{"lemma": "４時", "pos": "noun", "de": ["vier Uhr"], "reading": "よじ"}
+{"lemma": "誌", "pos": "noun", "de": ["-zeitschrift, Magazin", "Zählwort für Zeitschriften"], "reading": "し"}
+{"lemma": "ことによる", "pos": "expression", "de": ["je nach den Umständen, unter Umständen", "bedingt durch"]}
+{"lemma": "失礼しました", "pos": "expression", "de": ["Verzeihung, es tut mir leid, entschuldigen Sie (die Unhöflichkeit)"], "reading": "しつれいしました"}
+{"lemma": "射す", "pos": "verb", "de": ["scheinen, hereinfallen (Licht, Sonne)"], "reading": "さす"}
+{"lemma": "斜陽", "pos": "noun", "de": ["untergehende Sonne, Abendsonne", "Niedergang (z. B. einer Branche)"], "reading": "しゃよう"}
+{"lemma": "弱", "pos": "suffix", "de": ["etwas weniger als, knapp", "Schwäche, die Schwachen, schwach (Einstellung)", "-untere Stufe (Erdbebenintensität)"], "reading": "じゃく"}
+{"lemma": "お酒", "pos": "noun", "de": ["Alkohol, Sake (höflich)"], "reading": "おさけ"}
+{"lemma": "住む", "pos": "verb", "de": ["wohnen, leben, ansässig sein"], "reading": "すむ"}
+{"lemma": "準", "pos": "prefix", "de": ["halb-, quasi-, Vize-, außerordentlich"], "reading": "じゅん"}
+{"lemma": "ところで", "pos": "conjunction", "de": ["übrigens, nebenbei bemerkt, nun", "selbst wenn, egal wie"]}
+{"lemma": "書く", "pos": "verb", "de": ["schreiben, verfassen", "zeichnen, malen"], "reading": "かく"}
+{"lemma": "諸", "pos": "prefix", "de": ["verschiedene, viele, mehrere"], "reading": "しょ"}
+{"lemma": "女子高", "pos": "noun", "de": ["Mädchenoberschule"], "reading": "じょしこう"}
+{"lemma": "症", "pos": "suffix", "de": ["Krankheit, Leiden, -ose, -pathie (Suffix)"], "reading": "しょう"}
+{"lemma": "笑い", "pos": "noun", "de": ["Lachen, Gelächter", "Lächeln", "Spott, Hohnlächeln"], "reading": "わらい"}
+{"lemma": "象", "pos": "noun", "de": ["Form, Gestalt, Erscheinung, Phänomen"], "reading": "しょう"}
+{"lemma": "畳", "pos": "counter", "de": ["Tatami-Matte (Zählwort, bes. als Maß für die Zimmergröße)"], "reading": "じょう"}
+{"lemma": "伸し", "pos": "noun", "de": ["Strecken, Dehnen", "Seitenschwimmen"], "reading": "のし"}
+{"lemma": "信販会社", "pos": "noun", "de": ["Kreditgesellschaft"], "reading": "しんぱんがいしゃ"}
+{"lemma": "ぶり", "pos": "suffix", "de": ["Art, Weise, Stil", "nach (z. B. zehn Jahren) zum ersten Mal wieder", "-groß, Portion"]}
+{"lemma": "人前", "pos": "noun", "de": ["Portion (Essen für … Personen)"], "reading": "にんまえ"}
+{"lemma": "塵", "pos": "noun", "de": ["Staub", "Müll, Abfall", "winzige Menge, Kleinigkeit"], "reading": "ちり"}
+{"lemma": "すまし顔", "pos": "noun", "de": ["ungerührte Miene, gleichgültiger Gesichtsausdruck, Unschuldsmiene"], "reading": "すましがお"}
+{"lemma": "製", "pos": "noun", "de": ["hergestellt in/von, aus … gemacht, -fabrikat"], "reading": "せい"}
+{"lemma": "雪国", "pos": "noun", "de": ["Schneeland, schneereiche Gegend"], "reading": "ゆきぐに"}
+{"lemma": "前", "pos": "noun", "de": ["vorherig, ehemalig, Ex-", "vor-, prä-", "vor"], "reading": "ぜん"}
+{"lemma": "全", "pos": "prefix", "de": ["ganz, gesamt, alle, voll-", "insgesamt"], "reading": "ぜん"}
+{"lemma": "全日", "pos": "noun", "de": ["alle Tage, ganztägig"], "reading": "ぜんじつ"}
+{"lemma": "双", "pos": "noun", "de": ["Paar"], "reading": "そう"}
+{"lemma": "総", "pos": "prefix", "de": ["gesamt, ganz, brutto, allgemein, General-"], "reading": "そう"}
+{"lemma": "総評", "pos": "noun", "de": ["allgemeine Bewertung, Gesamturteil, Gesamtkritik"], "reading": "そうひょう"}
+{"lemma": "贈り主", "pos": "noun", "de": ["Schenker, Absender (eines Geschenks)"], "reading": "おくりぬし"}
+{"lemma": "それなら", "pos": "conjunction", "de": ["wenn das so ist, in dem Fall, dann"]}
+{"lemma": "他派", "pos": "noun", "de": ["die andere Gruppe, andere Partei, andere Schule"], "reading": "たは"}
+{"lemma": "帯", "pos": "noun", "de": ["Band, Gürtel, Zone (z. B. Zeitzone, Asteroidengürtel)"], "reading": "たい"}
+{"lemma": "いただきます", "pos": "expression", "de": ["guten Appetit", "ich nehme dankend an (vor dem Essen gesagt)"]}
+{"lemma": "第", "pos": "prefix", "de": ["Präfix zur Bildung von Ordnungszahlen (Nr., -ter)"], "reading": "だい"}
+{"lemma": "たち", "pos": "suffix", "de": ["Pluralsuffix (bes. für Personen und Tiere)"]}
+{"lemma": "中前", "pos": "noun", "de": ["vor dem Mittelfeld (Baseball)"], "reading": "ちゅうぜん"}
+{"lemma": "丁目", "pos": "suffix", "de": ["Chōme (nummerierter Stadtbezirk, Häuserblock)"], "reading": "ちょうめ"}
+{"lemma": "庁", "pos": "noun", "de": ["Behörde, Amt"], "reading": "ちょう"}
+{"lemma": "朝日", "pos": "noun", "de": ["Morgensonne, aufgehende Sonne"], "reading": "あさひ"}
+{"lemma": "超", "pos": "prefix", "de": ["super-, ultra-, hyper-, über-", "extrem, total, echt (umgangssprachlich)"], "reading": "ちょう"}
+{"lemma": "すぐそば", "pos": "noun", "de": ["gleich neben, direkt daneben, ganz in der Nähe"]}
+{"lemma": "通り", "pos": "noun", "de": ["gemäß, entsprechend, wie", "ungefähr", "-straße, Allee"], "reading": "どおり"}
+{"lemma": "的", "pos": "suffix", "de": ["-isch, -lich, -mäßig, -artig", "so etwas wie"], "reading": "てき"}
+{"lemma": "殿", "pos": "suffix", "de": ["Herr, Frau (formelles Anredesuffix, bes. in Schriftstücken)"], "reading": "どの"}
+{"lemma": "ともあれ", "pos": "adverb", "de": ["jedenfalls, wie dem auch sei"]}
+{"lemma": "島内", "pos": "noun", "de": ["auf der Insel, innerhalb der Insel"], "reading": "とうない"}
+{"lemma": "当てる", "pos": "verb", "de": ["treffen", "aussetzen (z. B. der Sonne)", "anlegen, auflegen, daranhalten", "erraten", "zuteilen, verwenden (für)"], "reading": "あてる"}
+{"lemma": "動", "pos": "noun", "de": ["Bewegung"], "reading": "どう"}
+{"lemma": "同", "pos": "prefix", "de": ["derselbe, der genannte, gleich", "ebenso"], "reading": "どう"}
+{"lemma": "ながら", "pos": "particle", "de": ["während, bei, indem", "obwohl, trotz", "alle, beide, ganz"]}
+{"lemma": "二宮", "pos": "noun", "de": ["die zwei Ise-Schreine"], "reading": "にぐう"}
+{"lemma": "二十世紀", "pos": "noun", "de": ["zwanzigstes Jahrhundert", "Nijisseiki-Birne (Nashi-Sorte)"], "reading": "にじっせいき"}
+{"lemma": "入り込み", "pos": "noun", "de": ["gemeinsames Eintreten", "nicht reservierte Plätze für das Publikum"], "reading": "いりごみ"}
+{"lemma": "年後", "pos": "expression", "de": ["Jahre später, nach … Jahren"], "reading": "ねんご"}
+{"lemma": "年生", "pos": "suffix", "de": ["Schüler oder Student im …ten Jahr, -klässler"], "reading": "ねんせい"}
+{"lemma": "発", "pos": "noun", "de": ["Abfahrt, ab … (Ort, Uhrzeit)", "abgesandt aus, datiert", "Zählwort für Triebwerke, Schüsse"], "reading": "はつ"}
+{"lemma": "番目", "pos": "counter", "de": ["der …te (Ordnungszahlsuffix)", "Akt, Teil einer Kabuki-Aufführung"], "reading": "ばんめ"}
+{"lemma": "革", "pos": "noun", "de": ["Leder"], "reading": "かわ"}
+{"lemma": "費", "pos": "noun", "de": ["Kosten, Ausgaben, -gebühr"], "reading": "ひ"}
+{"lemma": "表立って", "pos": "expression", "de": ["öffentlich, offen, offiziell, nach außen hin"], "reading": "おもてだって"}
+{"lemma": "風", "pos": "noun", "de": ["Art, Weise, Stil", "Anschein, Aussehen", "Sitte, Brauch"], "reading": "ふう"}
+{"lemma": "勉強中", "pos": "expression", "de": ["beim Lernen, gerade am Lernen"], "reading": "べんきょうちゅう"}
+{"lemma": "保育", "pos": "noun", "de": ["Kinderbetreuung, Kinderpflege, Erziehung"], "reading": "ほいく"}
+{"lemma": "舗", "pos": "noun", "de": ["Laden, Geschäft", "Zählwort für faltbare Dinge (z. B. Landkarten)"], "reading": "ほ"}
+{"lemma": "放れる", "pos": "verb", "de": ["sich lösen, freikommen, losgelassen werden"], "reading": "はなれる"}
+{"lemma": "放題", "pos": "suffix", "de": ["nach Belieben, so viel man will (z. B. 食べ放題 „All you can eat“)"], "reading": "ほうだい"}
+{"lemma": "蜂", "pos": "noun", "de": ["Biene, Wespe, Hornisse"], "reading": "はち"}
+{"lemma": "枚", "pos": "counter", "de": ["Zählwort für flache, dünne Dinge (Blätter, Teller, Münzen, Hemden)"], "reading": "まい"}
+{"lemma": "ごと", "pos": "noun", "de": ["jeder, alle (nachgestellt, z. B. 日毎 „jeden Tag“)"]}
+{"lemma": "毎", "pos": "prefix", "de": ["jeden, jede, jedes (z. B. 毎週 „jede Woche“)"], "reading": "まい"}
+{"lemma": "ごとに", "pos": "expression", "de": ["jeweils, jedes Mal, alle … (in Abständen von)"]}
+{"lemma": "末", "pos": "noun", "de": ["Ende (z. B. 月末 „Monatsende“)", "Pulver"], "reading": "まつ"}
+{"lemma": "味の素", "pos": "noun", "de": ["Ajinomoto (Markenname für Mononatriumglutamat)"], "reading": "あじのもと"}
+{"lemma": "巳", "pos": "noun", "de": ["Schlange (6. Zeichen des chinesischen Tierkreises)", "Stunde der Schlange (ca. 9–11 Uhr)", "Südsüdost"], "reading": "み"}
+{"lemma": "もっとも", "pos": "conjunction", "de": ["allerdings, freilich, jedoch", "vernünftig, berechtigt, natürlich"]}
+{"lemma": "ありがとうございます", "pos": "expression", "de": ["vielen Dank, danke schön"]}
+{"lemma": "裏面", "pos": "noun", "de": ["Rückseite", "B-Seite (Schallplatte)", "versteckte Level (Videospiel)"], "reading": "うらめん"}
+{"lemma": "流", "pos": "suffix", "de": ["Art, Stil, Weise", "Schule, Richtung (z. B. Ikebana)", "Klasse, Rang (z. B. 一流 „erstklassig“)"], "reading": "りゅう"}
+{"lemma": "料", "pos": "noun", "de": ["Gebühr, Entgelt, -preis", "Material"], "reading": "りょう"}
+{"lemma": "力", "pos": "suffix", "de": ["Kraft, Fähigkeit, Vermögen (Suffix, z. B. 学力 „schulische Leistungsfähigkeit“)"], "reading": "りょく"}
+{"lemma": "六十四分音符", "pos": "noun", "de": ["Vierundsechzigstelnote"], "reading": "ろくじゅうしぶおんぷ"}
+{"lemma": "わら", "pos": "noun", "de": ["Stroh"]}
+{"lemma": "もぐ", "pos": "verb", "de": ["abpflücken, abdrehen, abreißen (z. B. Äpfel)"]}
+{"lemma": "碗", "pos": "noun", "de": ["Schale, Schüssel (aus Keramik oder Porzellan)", "Zählwort für Schalen (Essen, Getränke)"], "reading": "わん"}
+{"lemma": "翔る", "pos": "verb", "de": ["schweben, fliegen, sich aufschwingen", "rennen, dahinjagen"], "reading": "かける"}
+{"lemma": "しつけ", "pos": "noun", "de": ["Erziehung, Disziplin, Anstandslehre"]}
+{"lemma": "亥", "pos": "noun", "de": ["Eber, Schwein (12. Zeichen des chinesischen Tierkreises)", "Stunde des Ebers (ca. 21–23 Uhr)", "Nordnordwest"], "reading": "い"}
+{"lemma": "雁", "pos": "noun", "de": ["Wildgans"], "reading": "がん"}
+{"lemma": "かな", "pos": "particle", "de": ["wie …!, ach! (klassische Ausrufepartikel)"]}
+{"lemma": "注ぎ込む", "pos": "verb", "de": ["hineingießen, einfüllen", "hineinstecken, investieren (Geld, Kraft)"], "reading": "そそぎこむ"}
+{"lemma": "店", "pos": "noun", "de": ["Laden, Geschäft, Lokal (Suffix, z. B. 喫茶店 „Café“)"], "reading": "てん"}
+{"lemma": "など", "pos": "particle", "de": ["und so weiter, usw., und dergleichen", "oder so, etwa", "so etwas wie (abwertend)"]}
+{"lemma": "等", "pos": "noun", "de": ["Klasse, Rang, Stufe", "und so weiter, usw.", "gleich, iso-"], "reading": "とう"}
+{"lemma": "この", "pos": "adjective", "de": ["dieser, diese, dieses", "die letzten (z. B. Jahre)"]}
+{"lemma": "博", "pos": "noun", "de": ["Doktor (akademischer Grad)", "Ausstellung, Messe"], "reading": "はく"}
+{"lemma": "匹", "pos": "counter", "de": ["Zählwort für kleine Tiere", "Zählwort für Stoffrollen"], "reading": "ひき"}
+{"lemma": "佚", "pos": "noun", "de": ["Behaglichkeit, Muße"], "reading": "いつ"}
+{"lemma": "卸", "pos": "noun", "de": ["Großhandel"], "reading": "おろし"}
+{"lemma": "さらう", "pos": "verb", "de": ["wegspülen, wegfegen, fortreißen", "ausbaggern, ausräumen"]}
+{"lemma": "着", "pos": "noun", "de": ["Ankunft, an (Ort, Uhrzeit)", "Zählwort für Kleidungsstücke", "Platz (im Rennen, z. B. 一着 „Erster“)"], "reading": "ちゃく"}
+{"lemma": "とかす", "pos": "verb", "de": ["kämmen, bürsten, entwirren"]}
+{"lemma": "取扱注意", "pos": "noun", "de": ["Vorsicht bei der Handhabung, vorsichtig behandeln (Warnhinweis)"], "reading": "とりあつかいちゅうい"}
+{"lemma": "沿い", "pos": "suffix", "de": ["entlang, an (z. B. 川沿い „am Fluss entlang“)"], "reading": "ぞい"}
+{"lemma": "セ氏", "pos": "noun", "de": ["Celsius"], "reading": "セし"}
+{"lemma": "ばあさん", "pos": "noun", "de": ["Großmutter, Oma", "alte Frau"]}
+{"lemma": "申し訳ありません", "pos": "expression", "de": ["es tut mir sehr leid, ich bitte um Entschuldigung", "vielen Dank (für die Mühe)"], "reading": "もうしわけありません"}
+{"lemma": "いけません", "pos": "expression", "de": ["schlecht, falsch, nicht gut", "hoffnungslos", "nicht dürfen (höflich)"]}
+{"lemma": "ドラム缶", "pos": "noun", "de": ["Fass, Tonne (z. B. für Öl, Benzin), Blechfass"], "reading": "ドラムかん"}
+{"lemma": "一校", "pos": "noun", "de": ["eine Schule", "die ganze Schule", "erste Korrektur, erster Korrekturabzug"], "reading": "いっこう"}
+{"lemma": "一問", "pos": "noun", "de": ["eine Frage, eine Aufgabe"], "reading": "いちもん"}
+{"lemma": "回戦", "pos": "noun", "de": ["Wettkampf über … Runden", "Spiel der …ten Runde"], "reading": "かいせん"}
+{"lemma": "開発部", "pos": "noun", "de": ["Entwicklungsabteilung"], "reading": "かいはつぶ"}
+{"lemma": "棋院", "pos": "noun", "de": ["Go-Institut, Go-Verband, Go-Klub"], "reading": "きいん"}
+{"lemma": "犠飛", "pos": "noun", "de": ["Sacrifice Fly (Opferflugball im Baseball)"], "reading": "ぎひ"}
+{"lemma": "義務付け", "pos": "noun", "de": ["Verpflichtung, Auferlegung einer Pflicht"], "reading": "ぎむづけ"}
+{"lemma": "はじめまして", "pos": "expression", "de": ["sehr erfreut, freut mich, Sie kennenzulernen"]}
+{"lemma": "１４日", "pos": "noun", "de": ["der 14. (Tag des Monats)", "14 Tage"], "reading": "じゅうよっか"}
+{"lemma": "研究官", "pos": "noun", "de": ["wissenschaftlicher Beamter, Forschungsbeamter"], "reading": "けんきゅうかん"}
+{"lemma": "皇民党", "pos": "noun", "de": ["Kōmintō (ultranationalistische „Kaiserliche Volkspartei“)"], "reading": "こうみんとう"}
+{"lemma": "がる", "pos": "suffix", "de": ["(bei anderen) Anzeichen von … zeigen, sich … fühlen (z. B. 寒がる „frieren, über Kälte klagen“)", "sich aufführen wie, so tun als ob"]}
+{"lemma": "となると", "pos": "expression", "de": ["wenn es um … geht, was … betrifft", "wenn es so kommt, dass"]}
+{"lemma": "とも", "pos": "particle", "de": ["gewiss, natürlich, freilich", "selbst wenn, egal (wie, was …)", "beide, alle (z. B. 二人とも)"]}
+{"lemma": "どうか", "pos": "adverb", "de": ["bitte (inständig)", "irgendwie", "ob (… oder nicht)"]}
+{"lemma": "なければならない", "pos": "expression", "de": ["müssen, tun müssen"]}
+{"lemma": "かむ", "pos": "verb", "de": ["(sich die Nase) putzen, schnäuzen"]}
+{"lemma": "越し", "pos": "noun", "de": ["über … hinweg, durch … hindurch (z. B. 窓越し „durch das Fenster“)", "seit, über (einen Zeitraum hinweg)"], "reading": "ごし"}
+{"lemma": "問", "pos": "suffix", "de": ["Zählwort für Fragen und Aufgaben"], "reading": "もん"}
+{"lemma": "飛ばし", "pos": "noun", "de": ["Tobashi (Verschleierung von Verlusten durch Verschieben fauler Papiere oder Kredite)"], "reading": "とばし"}
+{"lemma": "カチューシャ", "pos": "noun", "de": ["Haarreif"]}
+{"lemma": "待ち", "pos": "noun", "de": ["Warten, Wartezeit", "Wartestein (Mahjong)"], "reading": "まち"}
+{"lemma": "戻し", "pos": "noun", "de": ["Rückgabe, Zurückstellen", "Einweichen (von Trockenware)"], "reading": "もどし"}
+{"lemma": "躍り", "pos": "noun", "de": ["Springen, Hüpfen, Sprung"], "reading": "おどり"}
+{"lemma": "ホームページ", "pos": "noun", "de": ["Homepage, Startseite", "Webseite, Website"]}
+{"lemma": "ストーカー", "pos": "noun", "de": ["Stalker"]}
+{"lemma": "スピア", "pos": "noun", "de": ["Speer"]}
+{"lemma": "オーガ", "pos": "noun", "de": ["Oger"]}
+{"lemma": "スティンガー", "pos": "noun", "de": ["Stinger (Cocktail; Flugabwehrrakete)", "Stachel"]}
+{"lemma": "デミ", "pos": "prefix", "de": ["halb-, Demi-"]}
+{"lemma": "トルーパー", "pos": "noun", "de": ["Soldat, Kavallerist, Trooper"]}
+{"lemma": "ビースト", "pos": "noun", "de": ["Bestie, Biest"]}
+{"lemma": "混ぜ合わす", "pos": "verb", "de": ["vermischen, zusammenmischen, vermengen"], "reading": "まぜあわす"}
+{"lemma": "最重点", "pos": "noun", "de": ["wichtigster Punkt, höchste Priorität"], "reading": "さいじゅうてん"}
+{"lemma": "最優遇", "pos": "noun", "de": ["Meistbegünstigung, bevorzugteste Behandlung"], "reading": "さいゆうぐう"}
+{"lemma": "作付面積", "pos": "noun", "de": ["Anbaufläche"], "reading": "さくづけめんせき"}
+{"lemma": "司法裁判", "pos": "noun", "de": ["Gerichtsverfahren, gerichtliche Entscheidung"], "reading": "しほうさいばん"}
+{"lemma": "四死球", "pos": "noun", "de": ["Walks und Hit-by-Pitches (Baseball)"], "reading": "ししきゅう"}
+{"lemma": "時半", "pos": "suffix", "de": ["halb nach … (Uhrzeit, z. B. 三時半 „halb vier“)"], "reading": "じはん"}
+{"lemma": "実態調査", "pos": "noun", "de": ["Bestandsaufnahme, Untersuchung der tatsächlichen Lage, Tatsachenerhebung"], "reading": "じったいちょうさ"}
+{"lemma": "同率", "pos": "noun", "de": ["gleicher Anteil, gleicher Prozentsatz", "punktgleich"], "reading": "どうりつ"}
+{"lemma": "拡大均衡", "pos": "noun", "de": ["Gleichgewicht bei Expansion, expansives Gleichgewicht"], "reading": "かくだいきんこう"}
+{"lemma": "年中無休", "pos": "adjective", "de": ["das ganze Jahr über geöffnet, ohne Ruhetag"], "reading": "ねんじゅうむきゅう"}
+{"lemma": "電源開発", "pos": "noun", "de": ["Erschließung von Stromquellen, Ausbau der Stromerzeugung"], "reading": "でんげんかいはつ"}
+{"lemma": "気味", "pos": "noun", "de": ["Anflug von, leicht …, zu … neigend (z. B. 風邪気味 „leicht erkältet“)"], "reading": "ぎみ"}
+{"lemma": "痩身", "pos": "noun", "de": ["schlanke Figur, schlanker Körper", "Abnehmen, Schlankheitskur"], "reading": "そうしん"}
+{"lemma": "担ぎ", "pos": "noun", "de": ["Träger", "Tragen"], "reading": "かつぎ"}
+{"lemma": "断らず", "pos": "expression", "de": ["ohne Erlaubnis, ohne Bescheid zu sagen"], "reading": "ことわらず"}
+{"lemma": "千九百年代", "pos": "noun", "de": ["die 1900er Jahre"], "reading": "せんきゅうひゃくねんだい"}
+{"lemma": "ついてる", "pos": "expression", "de": ["Glück haben", "dran sein, dabei sein, versehen sein mit, enthalten"]}
+{"lemma": "同市", "pos": "noun", "de": ["dieselbe Stadt, die genannte Stadt"], "reading": "どうし"}
+{"lemma": "残った分", "pos": "expression", "de": ["Rest, übrig gebliebener Teil"], "reading": "のこったぶん"}
+{"lemma": "必死になって", "pos": "expression", "de": ["verzweifelt, aus Leibeskräften, wie besessen"], "reading": "ひっしになって"}
+{"lemma": "向かって左", "pos": "expression", "de": ["links vom Betrachter aus"], "reading": "むかってひだり"}
+{"lemma": "泊", "pos": "counter", "de": ["Zählwort für Übernachtungen", "Übernachtung"], "reading": "はく"}
+{"lemma": "という", "pos": "expression", "de": ["genannt, namens, dass (zitierend)", "nicht weniger als, ganze …", "alle, jeder einzelne"]}
+{"lemma": "不", "pos": "prefix", "de": ["un-, nicht-, miss-"], "reading": "ふ"}
+{"lemma": "だろう", "pos": "expression", "de": ["wohl, wahrscheinlich, vermutlich", "nicht wahr?, oder?"]}
+{"lemma": "紹介文", "pos": "noun", "de": ["Vorstellungstext, einführender Text"], "reading": "しょうかいぶん"}
+{"lemma": "貸出用", "pos": "noun", "de": ["zur Ausleihe bestimmt, Leih-"], "reading": "かしだしよう"}
+{"lemma": "磯", "pos": "noun", "de": ["(felsige) Küste, Strand, Gestade"], "reading": "いそ"}
+{"lemma": "軽", "pos": "prefix", "de": ["leicht, Leicht-", "Kei-Car (Kleinstwagen bis 660 cm³)"], "reading": "けい"}
+{"lemma": "集", "pos": "noun", "de": ["Sammlung, -sammlung (z. B. 詩集 „Gedichtband“)"], "reading": "しゅう"}
+{"lemma": "著", "pos": "noun", "de": ["Werk, Buch", "verfasst von"], "reading": "ちょ"}
+{"lemma": "汎", "pos": "prefix", "de": ["pan-, all-"], "reading": "はん"}
+{"lemma": "張り", "pos": "suffix", "de": ["im Stil von, nach Art von, an … erinnernd", "bespannt mit, belegt mit"], "reading": "ばり"}
+{"lemma": "お手数", "pos": "noun", "de": ["Mühe, Umstände (höflich)"], "reading": "おてすう"}
+{"lemma": "良き", "pos": "noun", "de": ["das Gute", "gut, schön (attributiv, gehoben)"], "reading": "よき"}
+{"lemma": "あいつら", "pos": "pronoun", "de": ["die da, diese Kerle (abwertend)"]}
+{"lemma": "底打ち", "pos": "noun", "de": ["Erreichen der Talsohle, Bodenbildung (Kurse, Konjunktur)"], "reading": "そこうち"}
+{"lemma": "日本経済", "pos": "noun", "de": ["japanische Wirtschaft"], "reading": "にほんけいざい"}
+{"lemma": "イケメン", "pos": "noun", "de": ["gut aussehender Mann, Schönling"]}
+{"lemma": "そういった", "pos": "expression", "de": ["solch, derartig, so ein"]}
+{"lemma": "そうした", "pos": "expression", "de": ["solch, derartig"]}
+{"lemma": "そうですが", "pos": "expression", "de": ["das stimmt zwar, aber …"]}
+{"lemma": "それにしても", "pos": "expression", "de": ["trotzdem, dennoch, immerhin, wie dem auch sei"]}
+{"lemma": "おばあちゃん", "pos": "noun", "de": ["Oma, Großmutter (vertraulich)", "alte Frau"]}
+{"lemma": "ばあちゃん", "pos": "noun", "de": ["Oma, Großmutter (vertraulich)", "alte Frau"]}
+{"lemma": "ちゃう", "pos": "auxiliary", "de": ["ganz und gar tun, zu Ende tun", "versehentlich tun (umgangssprachlich für てしまう)"]}
+{"lemma": "ちゃう", "pos": "interjection", "de": ["nein, falsch, so ist das nicht (Kansai-Dialekt)", "nicht wahr?"]}
+{"lemma": "にわたって", "pos": "expression", "de": ["über … hinweg, während, über einen Zeitraum von …"]}
+{"lemma": "もうすぐ", "pos": "expression", "de": ["bald, gleich, in Kürze, fast"]}
+{"lemma": "やった", "pos": "interjection", "de": ["hurra!, juhu!, geschafft!"]}
+{"lemma": "たい", "pos": "auxiliary", "de": ["möchten, wollen (Wunschform, z. B. 食べたい „essen wollen“)"]}
+{"lemma": "かい", "pos": "particle", "de": ["Fragepartikel am Satzende (vertraulich; ja?, nicht wahr?)"]}
+{"lemma": "行ってきます", "pos": "expression", "de": ["ich gehe dann, bis später (beim Verlassen des Hauses)"], "reading": "いってきます"}
+{"lemma": "時", "pos": "suffix", "de": ["Uhr (Uhrzeit)", "Zeit, wenn, während (Suffix)"], "reading": "じ"}
+{"lemma": "ほっといて", "pos": "expression", "de": ["lass mich in Ruhe!"]}
+{"lemma": "ほっといてくれ", "pos": "expression", "de": ["lass mich in Ruhe!"]}
+{"lemma": "またね", "pos": "interjection", "de": ["bis dann, tschüss, bis später"]}
+{"lemma": "それより", "pos": "conjunction", "de": ["davon abgesehen, viel wichtiger, vielmehr"]}
+{"lemma": "からには", "pos": "expression", "de": ["da nun einmal, weil … (also auch), solange"]}
+{"lemma": "にしても", "pos": "expression", "de": ["selbst wenn, auch wenn, zugegeben dass", "auch, sogar", "ob … oder"]}
+{"lemma": "しかない", "pos": "expression", "de": ["nichts anderes übrig bleiben als, nur noch … können", "es gibt nur, nichts als"]}
+{"lemma": "ではないか", "pos": "expression", "de": ["nicht wahr?, ist es nicht so?", "lasst uns doch …, wollen wir nicht …?"]}
+{"lemma": "べきではない", "pos": "expression", "de": ["sollte nicht, darf nicht"]}
+{"lemma": "は", "pos": "particle", "de": ["Themapartikel (kennzeichnet das Satzthema)", "kennzeichnet einen Kontrast", "betonend"]}
+{"lemma": "とは", "pos": "expression", "de": ["bedeutet, heißt (kennzeichnet das zu Definierende)", "dass … (zitierend, Ausdruck von Erstaunen)", "mit"]}
+{"lemma": "で", "pos": "particle", "de": ["in, an, bei (Ort der Handlung)", "mit, durch, mittels", "wegen", "und (Te-Form der Kopula)"]}
+{"lemma": "ものの", "pos": "particle", "de": ["obwohl, zwar … aber"]}
+{"lemma": "ば", "pos": "particle", "de": ["wenn, falls (Konditionalendung)", "und", "warum nicht …?"]}
+{"lemma": "たら", "pos": "particle", "de": ["wenn, falls, nachdem (Konditionalendung)", "was … betrifft", "wie wäre es, wenn …?"]}
+{"lemma": "たり", "pos": "particle", "de": ["mal … mal …, … und … (Aufzählung beispielhafter Handlungen)", "solche Dinge tun wie …"]}
+{"lemma": "なり", "pos": "particle", "de": ["oder dergleichen, zum Beispiel", "… oder …", "sobald, kaum dass"]}
+{"lemma": "ね", "pos": "particle", "de": ["nicht wahr?, gell?, oder?", "du, hör mal, he", "weißt du"]}
+{"lemma": "ぞ", "pos": "particle", "de": ["betonende Satzschlusspartikel (männlich, nachdrücklich)", "hervorhebend", "irgend- (z. B. 誰ぞ „irgendwer“)"]}
+{"lemma": "にかけて", "pos": "expression", "de": ["bis, bis hin zu, über (einen Zeitraum, Bereich)", "was … angeht (Fachgebiet)", "bei (z. B. Gott schwören)"]}
+{"lemma": "でさえ", "pos": "expression", "de": ["selbst, sogar (z. B. selbst ein Kind)", "solange nur, wenn nur"]}
+{"lemma": "ユーズド", "pos": "noun", "de": ["gebraucht, Gebraucht-"]}
+{"lemma": "わけがない", "pos": "expression", "de": ["es ist ausgeschlossen, dass …, es kann nicht sein, dass …", "kinderleicht"]}
+{"lemma": "なりに", "pos": "expression", "de": ["auf seine eigene Art, für seine Verhältnisse, entsprechend"]}
+{"lemma": "それなのに", "pos": "conjunction", "de": ["und doch, trotzdem, dessen ungeachtet"]}
+{"lemma": "さえあれば", "pos": "expression", "de": ["wenn man nur … hat, solange man … hat"]}
+{"lemma": "ざるを得ない", "pos": "expression", "de": ["nicht umhinkönnen zu, müssen, gezwungen sein zu"], "reading": "ざるをえない"}
+{"lemma": "何人か", "pos": "expression", "de": ["einige Leute, mehrere Personen"], "reading": "なんにんか"}
+{"lemma": "ら", "pos": "suffix", "de": ["Pluralsuffix (z. B. 彼ら „sie“)", "ungefähr, Gegend von (Richtung, Ort)"]}
+{"lemma": "間", "pos": "noun", "de": ["Zeitraum, Intervall, -lang", "zwischen, unter, inter-", "günstige Gelegenheit"], "reading": "かん"}
+{"lemma": "位", "pos": "counter", "de": ["Rang, Platz (z. B. 一位 „erster Platz“)", "Dezimalstelle", "Zählwort für Seelen Verstorbener"], "reading": "い"}
+{"lemma": "だてらに", "pos": "suffix", "de": ["ganz untypisch für …, obwohl man (nur) … ist (z. B. 女だてらに)"]}
+{"lemma": "とは限らない", "pos": "expression", "de": ["nicht unbedingt, nicht immer, es ist nicht gesagt, dass …"], "reading": "とはかぎらない"}
+{"lemma": "シェイプ", "pos": "noun", "de": ["Form, Gestalt, Figur"]}
+{"lemma": "予想以上", "pos": "adverb", "de": ["mehr als erwartet, über Erwarten"], "reading": "よそういじょう"}
+{"lemma": "大", "pos": "prefix", "de": ["groß, Groß-, Haupt-, schwer, stark", "älter", "letzter, endgültig"], "reading": "おお"}
+{"lemma": "どうでもいい", "pos": "expression", "de": ["egal, unwichtig, belanglos", "wie auch immer, mir gleich"]}
+{"lemma": "小", "pos": "noun", "de": ["Kleinheit, Kleines, klein", "kurzer Monat (mit weniger als 31 Tagen)", "Urin, kleines Geschäft"], "reading": "しょう"}
+{"lemma": "中", "pos": "suffix", "de": ["den ganzen … hindurch (z. B. 一日中 „den ganzen Tag“)", "im Laufe von, innerhalb", "überall in (z. B. 世界中 „auf der ganzen Welt“)"], "reading": "じゅう"}
+{"lemma": "っぽい", "pos": "suffix", "de": ["-lich, -haft, -artig, wie … wirkend (z. B. 子供っぽい „kindisch“)"]}
+{"lemma": "ならない", "pos": "expression", "de": ["nicht anders können als, unerträglich, furchtbar (z. B. 気になってならない)", "nicht dürfen", "müssen"]}
+{"lemma": "になると", "pos": "expression", "de": ["wenn es … wird, wenn es um … geht"]}
+{"lemma": "そうすれば", "pos": "conjunction", "de": ["wenn man das tut, dann, in dem Fall"]}
+{"lemma": "バファリン", "pos": "noun", "de": ["Bufferin (Markenname eines gepufferten Aspirins)"]}
+{"lemma": "もどき", "pos": "suffix", "de": ["-artig, Pseudo-, Schein-, Imitat (z. B. がんもどき)", "Nachahmung, Fälschung", "komische Figur, die die Hauptfigur nachäfft"]}
+{"lemma": "ああ", "pos": "adverb", "de": ["so, auf jene Weise, derart"]}
+{"lemma": "かぶれ", "pos": "noun", "de": ["Hautausschlag (durch Reizstoff)", "Beeinflussung", "Schwärmerei, Affigkeit (z. B. 西洋かぶれ „Westlerei“)"]}
+{"lemma": "かね", "pos": "particle", "de": ["zweifelnde Fragepartikel am Satzende (ob wohl …?)"]}
+{"lemma": "し", "pos": "particle", "de": ["und, außerdem, zudem", "weil, da (Aufzählung von Gründen)"]}
+{"lemma": "カ国", "pos": "counter", "de": ["Zählwort für Länder"], "reading": "かこく"}
+{"lemma": "って", "pos": "particle", "de": ["hat gesagt, sagt man, dass (zitierend, umgangssprachlich)", "was … betrifft (Thema)", "selbst wenn"]}
+{"lemma": "かどうか", "pos": "expression", "de": ["ob (… oder nicht)"]}
+{"lemma": "のです", "pos": "expression", "de": ["es ist nämlich so, dass …, denn (erklärend, höflich)"]}
+{"lemma": "日本初", "pos": "noun", "de": ["erstmals in Japan, das Erste seiner Art in Japan"], "reading": "にほんはつ"}
+{"lemma": "いってらっしゃい", "pos": "interjection", "de": ["bis später, mach's gut, komm gut wieder (zu jemandem, der das Haus verlässt)"]}
+{"lemma": "しないのではないか", "pos": "expression", "de": ["ich fürchte, … wird nicht …", "wahrscheinlich nicht"]}
+{"lemma": "だ", "pos": "auxiliary", "de": ["sein, ist (Kopula, schlichte Form)"]}
+{"lemma": "なんて", "pos": "particle", "de": ["so etwas wie, solche wie (abschwächend oder abwertend)", "dass …! (Erstaunen, Geringschätzung)"]}
+{"lemma": "それはさておき", "pos": "expression", "de": ["davon abgesehen, um zum Thema zurückzukommen"]}
+{"lemma": "たる", "pos": "auxiliary", "de": ["der/die … ist, in der Eigenschaft als (gehoben, attributiv)"]}
+{"lemma": "こいつら", "pos": "pronoun", "de": ["die hier, diese Kerle (abwertend)"]}
+{"lemma": "そうか", "pos": "expression", "de": ["ach so, ist das so?", "verstehe, aha"]}
+{"lemma": "着", "pos": "noun", "de": ["Kleidung, -kleidung (z. B. 水着 „Badeanzug“)"], "reading": "ぎ"}
+{"lemma": "だい", "pos": "particle", "de": ["Fragepartikel am Satzende (vertraulich, männlich)", "ist (Kopula, betonend)"]}
+{"lemma": "でもない", "pos": "expression", "de": ["ist auch nicht …, weder … noch …", "nicht einmal"]}
+{"lemma": "までもない", "pos": "expression", "de": ["es ist nicht nötig zu …, es erübrigt sich zu …"]}
+{"lemma": "でもある", "pos": "verb", "de": ["auch … sein, zugleich … sein"]}
+{"lemma": "誰にでも", "pos": "expression", "de": ["jedem, für jeden, bei jedem (beliebigen)"], "reading": "だれにでも"}
+{"lemma": "内", "pos": "suffix", "de": ["innerhalb, in (Suffix, z. B. 社内 „firmenintern“)"], "reading": "ない"}
+{"lemma": "かもしれん", "pos": "expression", "de": ["vielleicht, möglicherweise, kann sein"]}
+{"lemma": "とすれば", "pos": "conjunction", "de": ["dann, wenn dem so ist, angenommen"]}
+{"lemma": "となれば", "pos": "expression", "de": ["wenn es um … geht, wenn es dazu kommt"]}
+{"lemma": "となったら", "pos": "expression", "de": ["wenn es um … geht, wenn es dazu kommt"]}
+{"lemma": "となる", "pos": "expression", "de": ["werden (zu), sich ergeben, sein"]}
+{"lemma": "ブチ切れ", "pos": "noun", "de": ["Ausrasten, völliges Ausflippen"], "reading": "ぶちぎれ"}
+{"lemma": "ファンサイト", "pos": "noun", "de": ["Fanseite (Website von Fans)"]}
+{"lemma": "いつになく", "pos": "adverb", "de": ["ungewöhnlich, ungewohnt, anders als sonst"]}
+{"lemma": "それらしい", "pos": "adjective", "de": ["so etwas in der Art, dergleichen", "echt wirkend, glaubhaft, überzeugend"]}
+{"lemma": "お一人様", "pos": "noun", "de": ["eine Person, ein Gast (höflich)", "alleinstehende ältere Frau", "jemand, der gern allein ausgeht"], "reading": "おひとりさま"}
+{"lemma": "質問をする", "pos": "expression", "de": ["eine Frage stellen, fragen"], "reading": "しつもんをする"}
+{"lemma": "とく", "pos": "auxiliary", "de": ["(etwas) im Voraus tun, schon einmal erledigen (umgangssprachlich für ておく)"]}
+{"lemma": "本来なら", "pos": "expression", "de": ["eigentlich, von Rechts wegen, normalerweise"], "reading": "ほんらいなら"}
+{"lemma": "たがる", "pos": "auxiliary", "de": ["(bei Dritten) gern … wollen, darauf aus sein zu … (z. B. 行きたがる „unbedingt gehen wollen“)"]}
+{"lemma": "世界各地", "pos": "noun", "de": ["überall auf der Welt, alle Teile der Welt"], "reading": "せかいかくち"}
+{"lemma": "コロナウイルス", "pos": "noun", "de": ["Coronavirus"]}
+{"lemma": "だっけ", "pos": "expression", "de": ["war es …?, wie war das noch?, wenn ich mich recht erinnere", "früher … immer"]}
+{"lemma": "最新研究", "pos": "noun", "de": ["neueste Forschung"], "reading": "さいしんけんきゅう"}
+{"lemma": "新概念", "pos": "noun", "de": ["neues Konzept, neuer Begriff"], "reading": "しんがいねん"}
+{"lemma": "日本社会", "pos": "noun", "de": ["japanische Gesellschaft"], "reading": "にほんしゃかい"}
+{"lemma": "設定可能", "pos": "noun", "de": ["einstellbar, konfigurierbar"], "reading": "せっていかのう"}
+{"lemma": "相互交流", "pos": "noun", "de": ["gegenseitiger Austausch"], "reading": "そうごこうりゅう"}
+{"lemma": "最新ニュース", "pos": "noun", "de": ["neueste Nachrichten"], "reading": "さいしんニュース"}
+{"lemma": "よろしくお願いします", "pos": "expression", "de": ["sehr erfreut, auf gute Zusammenarbeit", "ich bitte darum, ich verlasse mich auf Sie"], "reading": "よろしくおねがいします"}
+{"lemma": "よろしくお願いいたします", "pos": "expression", "de": ["sehr erfreut, auf gute Zusammenarbeit (sehr höflich)", "ich bitte höflichst darum"], "reading": "よろしくおねがいいたします"}
+{"lemma": "なしには", "pos": "expression", "de": ["ohne"]}
+{"lemma": "どうにもならない", "pos": "expression", "de": ["hoffnungslos, aussichtslos, nichts zu machen"]}
+{"lemma": "朝一番", "pos": "noun", "de": ["gleich am Morgen, als Erstes am Morgen"], "reading": "あさいちばん"}
+{"lemma": "ながらも", "pos": "expression", "de": ["obwohl, trotz, wenngleich", "während, indem"]}
+{"lemma": "それでいて", "pos": "conjunction", "de": ["und dennoch, trotz alledem"]}
+{"lemma": "に際して", "pos": "expression", "de": ["anlässlich, bei, zum Zeitpunkt von"], "reading": "にさいして"}
+{"lemma": "といっても", "pos": "conjunction", "de": ["auch wenn man sagt, obwohl es … heißt, allerdings"]}
+{"lemma": "ということは", "pos": "expression", "de": ["das heißt also, das bedeutet"]}
+{"lemma": "あっての", "pos": "adjective", "de": ["nur dank … möglich, ohne … nicht denkbar (z. B. お客様あっての商売)"]}
+{"lemma": "ところを", "pos": "particle", "de": ["obwohl (gerade …), wo doch (eigentlich …)"]}
+{"lemma": "にあっては", "pos": "conjunction", "de": ["in, bei, unter (den Umständen von), was … betrifft (gehoben)"]}
+{"lemma": "ということはない", "pos": "expression", "de": ["es kommt nicht vor, dass …", "es ist nicht so, dass …"]}
+{"lemma": "とする", "pos": "expression", "de": ["versuchen zu …, im Begriff sein zu …", "beschließen zu …", "annehmen, ansehen als, festlegen als"]}
+{"lemma": "生まれ育つ", "pos": "verb", "de": ["geboren und aufgewachsen sein"], "reading": "うまれそだつ"}
+{"lemma": "受付中", "pos": "adverb", "de": ["Annahme läuft, Anmeldungen werden entgegengenommen"], "reading": "うけつけちゅう"}
+{"lemma": "時は金なり", "pos": "expression", "de": ["Zeit ist Geld"], "reading": "ときはかねなり"}
+{"lemma": "なのだ", "pos": "auxiliary", "de": ["es ist (nämlich) so, dass … (nachdrücklich erklärend)"]}
+{"lemma": "でなければならない", "pos": "expression", "de": ["… sein müssen, … zu sein haben"]}
+{"lemma": "種類豊富", "pos": "noun", "de": ["große Auswahl, reich an Sorten, vielfältig"], "reading": "しゅるいほうふ"}
+{"lemma": "日本企業", "pos": "noun", "de": ["japanisches Unternehmen"], "reading": "にほんきぎょう"}
+{"lemma": "ゆうパック", "pos": "noun", "de": ["Yu-Pack (Inlandspaketdienst der japanischen Post)"]}
+{"lemma": "学会誌", "pos": "noun", "de": ["Fachzeitschrift einer wissenschaftlichen Gesellschaft"], "reading": "がっかいし"}
+{"lemma": "世界各国", "pos": "noun", "de": ["alle Länder der Welt, Länder in aller Welt"], "reading": "せかいかっこく"}
+{"lemma": "後", "pos": "noun", "de": ["nach, später (Suffix, z. B. 三日後 „drei Tage später“)"], "reading": "ご"}
+{"lemma": "そそられる", "pos": "verb", "de": ["gereizt werden, angeregt werden, Lust bekommen (z. B. 興味をそそられる)"]}
+{"lemma": "お待たせしました", "pos": "expression", "de": ["danke fürs Warten, entschuldigen Sie die Wartezeit"], "reading": "おまたせしました"}
+{"lemma": "人", "pos": "counter", "de": ["Zählwort für Personen"], "reading": "にん"}
+{"lemma": "小", "pos": "prefix", "de": ["klein, Klein-", "knapp, fast", "ein wenig, irgendwie"], "reading": "こ"}
+{"lemma": "に限って", "pos": "expression", "de": ["gerade (bei), ausgerechnet, nur im Fall von"], "reading": "にかぎって"}
+{"lemma": "ウェブログ", "pos": "noun", "de": ["Weblog, Blog"]}
+{"lemma": "方がいい", "pos": "expression", "de": ["es wäre besser zu …, man sollte lieber …"], "reading": "ほうがいい"}
+{"lemma": "少", "pos": "prefix", "de": ["wenig, gering, klein"], "reading": "しょう"}
+{"lemma": "どこにも", "pos": "adverb", "de": ["nirgends, nirgendwo (mit Verneinung)", "überall"]}
+{"lemma": "すっごい", "pos": "adjective", "de": ["Wahnsinn, unglaublich, toll", "furchtbar", "enorm (betont für すごい)"]}
+{"lemma": "サプリ", "pos": "noun", "de": ["Nahrungsergänzungsmittel"]}
+{"lemma": "なさい", "pos": "auxiliary", "de": ["tu …!, mach …! (höfliche Befehlsform)"]}
+{"lemma": "そのうちに", "pos": "expression", "de": ["bald, demnächst, über kurz oder lang, irgendwann"]}
+{"lemma": "どなたか", "pos": "noun", "de": ["jemand (höflich)"]}
+{"lemma": "そんでもって", "pos": "conjunction", "de": ["und dann, und außerdem, und deshalb (umgangssprachlich)"]}
+{"lemma": "したい", "pos": "adjective", "de": ["tun wollen, möchten"]}
+{"lemma": "まい", "pos": "auxiliary", "de": ["wird wohl nicht, wahrscheinlich nicht", "nicht wollen, nicht beabsichtigen (verneinter Vermutungs- und Willensausdruck)"]}
+{"lemma": "ませんか", "pos": "expression", "de": ["wollen Sie nicht …?, möchten Sie nicht …? (höfliche Einladung)", "nicht …?"]}
+{"lemma": "ましょうか", "pos": "expression", "de": ["soll ich …?, sollen wir …?"]}
+{"lemma": "ちょびっと", "pos": "adverb", "de": ["ein bisschen, ein klein wenig"]}
+{"lemma": "プレイリスト", "pos": "noun", "de": ["Playlist, Wiedergabeliste"]}
+{"lemma": "ご遠慮ください", "pos": "expression", "de": ["bitte unterlassen Sie …, bitte sehen Sie davon ab"], "reading": "ごえんりょください"}
+{"lemma": "コンピレーション", "pos": "noun", "de": ["Kompilation, Zusammenstellung, Sampler"]}
+{"lemma": "言いようがない", "pos": "expression", "de": ["unbeschreiblich, nicht in Worte zu fassen"], "reading": "いいようがない"}
+{"lemma": "どこにもない", "pos": "expression", "de": ["nirgends vorhanden, nirgendwo"]}
+{"lemma": "ことにする", "pos": "expression", "de": ["beschließen zu", "so tun als ob, es dabei belassen, dass", "es sich zur Regel machen"]}
+{"lemma": "には", "pos": "expression", "de": ["zu, für, in, an, bei (betont)", "um zu, für", "was … betrifft"]}
+{"lemma": "お風呂", "pos": "noun", "de": ["Bad, Badewanne (höflich)"], "reading": "おふろ"}
+{"lemma": "電池切れ", "pos": "noun", "de": ["leerer Akku, leere Batterie", "Erschöpfung, keine Energie mehr"], "reading": "でんちぎれ"}
+{"lemma": "ぜひぜひ", "pos": "adverb", "de": ["unbedingt, auf jeden Fall, ganz bestimmt"]}
+{"lemma": "カキコ", "pos": "noun", "de": ["Posting, Beitrag (in einem Forum), Kommentar (Internetslang)"]}
+{"lemma": "までなら", "pos": "expression", "de": ["bis zu …, bis … (wäre in Ordnung)"]}
+{"lemma": "外", "pos": "suffix", "de": ["außerhalb von, außer- (Suffix, z. B. 時間外 „außerhalb der Dienstzeit“)"], "reading": "がい"}
+{"lemma": "失敗談", "pos": "noun", "de": ["Geschichte eines Misserfolgs, Erfahrungsbericht über einen Fehlschlag"], "reading": "しっぱいだん"}
+{"lemma": "メタボリック", "pos": "noun", "de": ["metabolisch, Stoffwechsel-"]}
+{"lemma": "もうすっかり", "pos": "expression", "de": ["schon ganz, bereits völlig"]}
+{"lemma": "このうち", "pos": "expression", "de": ["davon, unter diesen, hiervon"]}
+{"lemma": "変更届", "pos": "noun", "de": ["Änderungsmitteilung, Änderungsanzeige"], "reading": "へんこうとどけ"}
+{"lemma": "わけじゃない", "pos": "expression", "de": ["das heißt nicht, dass …", "es ist nicht so, dass …"]}
+{"lemma": "よくあるご質問", "pos": "expression", "de": ["häufig gestellte Fragen, FAQ"], "reading": "よくあるごしつもん"}
+{"lemma": "未", "pos": "prefix", "de": ["noch nicht, un- (Präfix, z. B. 未完成 „unvollendet“)"], "reading": "み"}
+{"lemma": "低料金", "pos": "noun", "de": ["niedrige Gebühren, günstiger Tarif"], "reading": "ていりょうきん"}
+{"lemma": "最後の舞台", "pos": "expression", "de": ["letzter Auftritt, Schwanengesang"], "reading": "さいごのぶたい"}
+{"lemma": "トレジャー", "pos": "noun", "de": ["Schatz"]}
+{"lemma": "でございます", "pos": "copula", "de": ["sein, ist (sehr höfliche Kopula)"]}
+{"lemma": "なくてはいけない", "pos": "expression", "de": ["unentbehrlich sein, nicht ohne … gehen", "müssen"]}
+{"lemma": "であります", "pos": "expression", "de": ["sein, ist (förmliche Kopula)"]}
+{"lemma": "ない", "pos": "auxiliary", "de": ["nicht (Verneinungsendung)"]}
+{"lemma": "いろいろあって", "pos": "expression", "de": ["aus verschiedenen Gründen, nach allerlei Vorkommnissen"]}
+{"lemma": "するべき", "pos": "expression", "de": ["sollte tun, müsste tun"]}
+{"lemma": "直", "pos": "noun", "de": ["Atai (erblicher Titel regionaler Verwalter im alten Japan)"], "reading": "あたい"}
+{"lemma": "ことにより", "pos": "expression", "de": ["durch, indem, aufgrund von"]}
+{"lemma": "サイン入り", "pos": "adjective", "de": ["signiert, mit Autogramm"], "reading": "サインいり"}
+{"lemma": "される", "pos": "verb", "de": ["getan werden (Passiv von する)", "tun (ehrerbietig)"]}
+{"lemma": "サーセン", "pos": "expression", "de": ["Tschuldigung, sorry (Slang für すみません)"]}
+{"lemma": "何なのか", "pos": "expression", "de": ["was es (eigentlich) ist, was dahintersteckt"], "reading": "なんなのか"}
+{"lemma": "失礼します", "pos": "expression", "de": ["entschuldigen Sie, Verzeihung", "auf Wiedersehen (beim Gehen)", "ich erlaube mir (einzutreten)"], "reading": "しつれいします"}
+{"lemma": "分間", "pos": "counter", "de": ["… Minuten lang (Zählwort für Minutendauer)"], "reading": "ふんかん"}
+{"lemma": "いい加減にしろ", "pos": "expression", "de": ["jetzt reicht's!, hör endlich auf!"], "reading": "いいかげんにしろ"}
+{"lemma": "並び替える", "pos": "verb", "de": ["umordnen, neu anordnen, sortieren"], "reading": "ならびかえる"}
+{"lemma": "ないといけない", "pos": "expression", "de": ["müssen", "unbedingt nötig sein"]}
+{"lemma": "お小遣い", "pos": "noun", "de": ["Taschengeld"], "reading": "おこづかい"}
+{"lemma": "パスケース", "pos": "noun", "de": ["Etui für die Zeitkarte, Fahrkartenhülle"]}
+{"lemma": "あってない", "pos": "expression", "de": ["so gut wie nicht vorhanden, nur dem Namen nach vorhanden"]}
+{"lemma": "若い頃", "pos": "expression", "de": ["Jugendzeit, junge Jahre, als man jung war"], "reading": "わかいころ"}
+{"lemma": "無", "pos": "prefix", "de": ["un-, nicht-", "schlecht, miss-"], "reading": "ぶ"}
+{"lemma": "まとまった", "pos": "expression", "de": ["größer, ansehnlich, beträchtlich (Summe, Menge, Zeit)", "geschlossen, zusammenhängend, einheitlich"]}
+{"lemma": "ＤＶＤプレーヤー", "pos": "noun", "de": ["DVD-Player"], "reading": "ディーブイディープレーヤー"}
+{"lemma": "というより", "pos": "expression", "de": ["vielmehr, eher … als"]}
+{"lemma": "ですか", "pos": "expression", "de": ["Fragepartikel (höflich; … ?)"]}
+{"lemma": "わね", "pos": "expression", "de": ["nicht wahr?, wirklich (Satzschluss, weiblich)"]}
+{"lemma": "ニューウェーブ", "pos": "noun", "de": ["New Wave, Neue Welle"]}
+{"lemma": "に伴い", "pos": "expression", "de": ["im Zuge von, mit, infolge von, einhergehend mit"], "reading": "にともない"}
+{"lemma": "そうなると", "pos": "expression", "de": ["wenn dem so ist, wenn es so kommt, dann"]}
+{"lemma": "しようとする", "pos": "expression", "de": ["versuchen zu tun, im Begriff sein zu tun"]}
+{"lemma": "ああああ", "pos": "interjection", "de": ["aaah!, oh nein!, ach je!"]}
+{"lemma": "どちらにせよ", "pos": "expression", "de": ["so oder so, in jedem Fall (bei zwei Möglichkeiten)"]}
+{"lemma": "ことがない", "pos": "expression", "de": ["noch nie getan haben, noch nie vorgekommen sein", "nie vorkommen"]}
+{"lemma": "ないといけません", "pos": "expression", "de": ["müssen", "unbedingt nötig sein (höflich)"]}
+{"lemma": "まだまだこれから", "pos": "expression", "de": ["das war noch längst nicht alles, es fängt gerade erst an"]}
+{"lemma": "か否か", "pos": "expression", "de": ["ob … oder nicht"], "reading": "かいなか"}
+{"lemma": "いっそ", "pos": "adverb", "de": ["lieber gleich, eher, dann schon", "im Gegenteil, eher noch"]}
+{"lemma": "お買い得", "pos": "noun", "de": ["Schnäppchen, günstiger Kauf, preiswert"], "reading": "おかいどく"}
+{"lemma": "に従って", "pos": "expression", "de": ["gemäß, entsprechend, zufolge", "in dem Maße wie, je … desto"], "reading": "にしたがって"}
+{"lemma": "たって", "pos": "particle", "de": ["selbst wenn, auch wenn", "auch wenn man sagt"]}
+{"lemma": "に向けて", "pos": "expression", "de": ["in Richtung auf, im Hinblick auf, mit dem Ziel"], "reading": "にむけて"}
+{"lemma": "勢", "pos": "noun", "de": ["Gruppe, Lager, Kontingent (z. B. 日本勢 „die japanischen Teilnehmer“)"], "reading": "ぜい"}
+{"lemma": "昔のまま", "pos": "expression", "de": ["wie früher, unverändert wie einst"], "reading": "むかしのまま"}
+{"lemma": "コーチング", "pos": "noun", "de": ["Coaching"]}
+{"lemma": "よね", "pos": "expression", "de": ["nicht wahr?, oder? (Bestätigung suchend)"]}
+{"lemma": "までも", "pos": "expression", "de": ["bis hin zu, sogar", "es ist nicht nötig zu …", "wenn auch nicht …, so doch"]}
+{"lemma": "これこそ", "pos": "expression", "de": ["genau das, eben dies"]}
+{"lemma": "そういや", "pos": "expression", "de": ["da fällt mir ein, wo du es sagst, übrigens"]}
+{"lemma": "２２日", "pos": "noun", "de": ["der 22. (Tag des Monats)", "22 Tage"], "reading": "にじゅうににち"}
+{"lemma": "２３日", "pos": "noun", "de": ["der 23. (Tag des Monats)", "23 Tage"], "reading": "にじゅうさんにち"}
+{"lemma": "２５日", "pos": "noun", "de": ["der 25. (Tag des Monats)", "25 Tage"], "reading": "にじゅうごにち"}
+{"lemma": "２７日", "pos": "noun", "de": ["der 27. (Tag des Monats)", "27 Tage"], "reading": "にじゅうしちにち"}
+{"lemma": "２８日", "pos": "noun", "de": ["der 28. (Tag des Monats)", "28 Tage"], "reading": "にじゅうはちにち"}
+{"lemma": "２９日", "pos": "noun", "de": ["der 29. (Tag des Monats)", "29 Tage"], "reading": "にじゅうくにち"}
+{"lemma": "関西人", "pos": "noun", "de": ["Person aus Kansai, Kansai-Bewohner"], "reading": "かんさいじん"}
+{"lemma": "どのように", "pos": "expression", "de": ["wie, auf welche Weise"]}
+{"lemma": "じゃない", "pos": "expression", "de": ["ist nicht, bin nicht, sind nicht", "nicht wahr?, doch!"]}
+{"lemma": "その中", "pos": "expression", "de": ["darin, darunter, davon"], "reading": "そのなか"}
+{"lemma": "そうしたら", "pos": "conjunction", "de": ["dann, daraufhin, in dem Fall"]}
+{"lemma": "栄", "pos": "noun", "de": ["Schmuck, Zierde, Verzierung"], "reading": "はやし"}
+{"lemma": "にくい", "pos": "suffix", "de": ["schwer zu …, schwierig zu … (z. B. 読みにくい „schwer zu lesen“)"]}
+{"lemma": "ことによると", "pos": "expression", "de": ["vielleicht, möglicherweise, unter Umständen"]}
+{"lemma": "もの", "pos": "particle", "de": ["denn, weil doch (begründend, entschuldigend; Satzschluss)", "Ausdruck von Unzufriedenheit oder Quengeln"]}
+{"lemma": "冊", "pos": "noun", "de": ["kaiserliches Edikt zur Verleihung von Adelstiteln (im alten China)"], "reading": "さく"}
+{"lemma": "そうこうしているうちに", "pos": "expression", "de": ["inzwischen, unterdessen, währenddessen"]}
+{"lemma": "知っての通り", "pos": "expression", "de": ["wie Sie wissen, bekanntlich"], "reading": "しってのとおり"}
+{"lemma": "ビール", "pos": "noun", "de": ["Bier"]}
+{"lemma": "いつになったら", "pos": "expression", "de": ["wann endlich, wie lange noch bis"]}
+{"lemma": "かりゆしウェア", "pos": "noun", "de": ["Kariyushi-Hemd (okinawanisches Hemd ähnlich dem Aloha-Hemd)"]}
+{"lemma": "じゃないか", "pos": "expression", "de": ["nicht wahr?, ist doch so!", "lasst uns doch …, wie wäre es mit …?"]}
+{"lemma": "ちゃうか", "pos": "expression", "de": ["nicht wahr?, oder nicht? (Kansai-Dialekt)"]}
+{"lemma": "いい", "pos": "adjective", "de": ["gut, schön, angenehm, nett", "genug, in Ordnung, bereit", "günstig, vorteilhaft"]}
+{"lemma": "入店", "pos": "noun", "de": ["Betreten eines Geschäfts oder Lokals", "Arbeitsantritt in einem Geschäft", "Eröffnung eines Ladens (in einem Kaufhaus)"], "reading": "にゅうてん"}
+{"lemma": "ではない", "pos": "expression", "de": ["ist nicht, bin nicht, sind nicht"]}
+{"lemma": "中にも", "pos": "expression", "de": ["darunter (vor allem), insbesondere", "zugleich"], "reading": "なかにも"}
+{"lemma": "全点", "pos": "noun", "de": ["alle Artikel, alle Punkte"], "reading": "ぜんてん"}
+{"lemma": "でしょうか", "pos": "expression", "de": ["nicht wahr?, ob wohl …? (höfliche Frage)"]}
+{"lemma": "だろうか", "pos": "expression", "de": ["ob wohl …?, ich frage mich, ob"]}
+{"lemma": "毎日のように", "pos": "expression", "de": ["fast jeden Tag, beinahe täglich"], "reading": "まいにちのように"}
+{"lemma": "お", "pos": "prefix", "de": ["Höflichkeitspräfix (ehrend oder bescheiden, vor japanischen Wörtern)"]}
+{"lemma": "すら", "pos": "particle", "de": ["sogar, selbst, nicht einmal"]}
+{"lemma": "子供の頃", "pos": "expression", "de": ["Kindheit, als man Kind war"], "reading": "こどものころ"}
+{"lemma": "いらして", "pos": "expression", "de": ["kommend, gehend, seiend (ehrerbietige Te-Form von いらっしゃる)"]}
+{"lemma": "いいね", "pos": "interjection", "de": ["schön!, das ist gut!", "Like, „Gefällt mir“", "verstanden?, klar?"]}
+{"lemma": "お手数ですが", "pos": "expression", "de": ["entschuldigen Sie die Umstände, aber …"], "reading": "おてすうですが"}
+{"lemma": "てる", "pos": "expression", "de": ["gerade dabei sein zu …, … haben/sein (umgangssprachlich für ている)"]}
+{"lemma": "何とも言えない", "pos": "expression", "de": ["unbeschreiblich, schwer zu sagen, man kann nichts Bestimmtes sagen"], "reading": "なんともいえない"}
+{"lemma": "なきゃいけない", "pos": "expression", "de": ["müssen", "unentbehrlich sein (umgangssprachlich)"]}
+{"lemma": "なくちゃいけない", "pos": "expression", "de": ["müssen", "unentbehrlich sein (umgangssprachlich)"]}
+{"lemma": "なくてはいけません", "pos": "expression", "de": ["müssen", "unentbehrlich sein (höflich)"]}
+{"lemma": "おろか", "pos": "expression", "de": ["geschweige denn, ganz zu schweigen von", "nachlässig, achtlos"]}
+{"lemma": "発", "pos": "noun", "de": ["grüner Drache (Mahjong-Stein)"], "reading": "ハツ"}
+{"lemma": "才", "pos": "noun", "de": ["Begabung, Talent, Fähigkeit", "Sai (altes Hohlmaß, ca. 1,8 ml)", "Jahre alt (Schreibvariante von 歳)"], "reading": "さい"}
+{"lemma": "抑える", "pos": "verb", "de": ["in Grenzen halten, unterdrücken, zügeln (Ausgaben, Gefühle)", "aufhalten, eindämmen, niederhalten"], "reading": "おさえる"}
+{"lemma": "どちらでもない", "pos": "expression", "de": ["keines von beiden, weder noch"]}
+{"lemma": "そうです", "pos": "interjection", "de": ["so ist es, das stimmt", "man sagt, es heißt (höflich)"]}
+{"lemma": "真中", "pos": "noun", "de": ["Mitte, Zentrum"], "reading": "まなか"}
+{"lemma": "プロフィール画像", "pos": "noun", "de": ["Profilbild"], "reading": "プロフィールがぞう"}
+{"lemma": "なんというか", "pos": "expression", "de": ["wie soll ich sagen, sozusagen"]}
+{"lemma": "利用方法", "pos": "noun", "de": ["Nutzungsweise, Art der Benutzung, Anleitung"], "reading": "りようほうほう"}
+{"lemma": "誠にありがとうございます", "pos": "expression", "de": ["haben Sie vielen herzlichen Dank"], "reading": "まことにありがとうございます"}
+{"lemma": "お支払い方法", "pos": "noun", "de": ["Zahlungsart, Zahlungsweise"], "reading": "おしはらいほうほう"}
+{"lemma": "ような気がする", "pos": "expression", "de": ["das Gefühl haben, dass …, mir ist, als ob …"], "reading": "ようなきがする"}
+{"lemma": "令和", "pos": "noun", "de": ["Reiwa (Ära ab 1. Mai 2019)"], "reading": "れいわ"}
+{"lemma": "売れ筋ランキング", "pos": "noun", "de": ["Bestsellerliste, Rangliste der meistverkauften Produkte"], "reading": "うれすじランキング"}
+{"lemma": "にあたっては", "pos": "expression", "de": ["bei, anlässlich, im Hinblick auf"]}
+{"lemma": "そんな中", "pos": "expression", "de": ["inmitten dessen, unter diesen Umständen"], "reading": "そんななか"}
+{"lemma": "新商品", "pos": "noun", "de": ["neues Produkt, Neuheit"], "reading": "しんしょうひん"}
+{"lemma": "ママさん", "pos": "noun", "de": ["Wirtin, Besitzerin (einer Bar)", "Mutter, Hausfrau", "Frauchen (Haustierbesitzerin)"]}
+{"lemma": "ホール", "pos": "noun", "de": ["Loch", "Loch (Golf)", "Defektelektron"]}
+{"lemma": "コート", "pos": "noun", "de": ["Spielfeld, Platz (Tennis, Basketball usw.)", "Mantel"]}
+{"lemma": "ラム", "pos": "noun", "de": ["Rum", "Lamm, Lammfleisch"]}
+{"lemma": "連れ", "pos": "suffix", "de": ["in Begleitung von, mit … zusammen (z. B. 子供連れ „mit Kind“)", "solche wie"], "reading": "づれ"}
+{"lemma": "お時間", "pos": "noun", "de": ["(Ihre) Zeit (höflich)"], "reading": "おじかん"}
+{"lemma": "お店", "pos": "noun", "de": ["Laden, Geschäft, Lokal (höflich)"], "reading": "おみせ"}
+{"lemma": "公開中", "pos": "expression", "de": ["jetzt zu sehen, läuft gerade (Film, Ausstellung), aktuell verfügbar"], "reading": "こうかいちゅう"}
+{"lemma": "新型コロナウイルス感染症", "pos": "noun", "de": ["COVID-19, Coronavirus-Krankheit 2019"], "reading": "しんがたコロナウイルスかんせんしょう"}
+{"lemma": "訊く", "pos": "verb", "de": ["fragen, sich erkundigen"], "reading": "きく"}
+{"lemma": "サンド", "pos": "noun", "de": ["Sandwich", "Sand"]}
+{"lemma": "緊急事態宣言", "pos": "noun", "de": ["Ausrufung des Notstands, Notstandserklärung"], "reading": "きんきゅうじたいせんげん"}
+{"lemma": "ライター", "pos": "noun", "de": ["Autor, Texter", "Feuerzeug"]}
+{"lemma": "コロナ禍", "pos": "noun", "de": ["Corona-Krise, Corona-Pandemie"], "reading": "コロナか"}
+{"lemma": "ありがとうございました", "pos": "expression", "de": ["vielen Dank (für etwas Abgeschlossenes)"]}
+{"lemma": "先立って", "pos": "expression", "de": ["vor, im Vorfeld von", "neulich, vor einiger Zeit"], "reading": "さきだって"}
+{"lemma": "パラパラ", "pos": "noun", "de": ["Para Para (japanischer Discotanz mit synchronen Armbewegungen)"]}
+{"lemma": "大好評", "pos": "adjective", "de": ["sehr beliebt, großer Anklang, hochgelobt"], "reading": "だいこうひょう"}
+{"lemma": "特別価格", "pos": "noun", "de": ["Sonderpreis, Aktionspreis"], "reading": "とくべつかかく"}
+{"lemma": "月の兎", "pos": "expression", "de": ["Mondhase (Fabelwesen, das auf dem Mond lebt)"], "reading": "つきのうさぎ"}
+{"lemma": "大集合", "pos": "noun", "de": ["großes Treffen, große Zusammenkunft"], "reading": "だいしゅうごう"}
+{"lemma": "問題ない", "pos": "expression", "de": ["kein Problem, in Ordnung, unbedenklich"], "reading": "もんだいない"}
+{"lemma": "のだ", "pos": "expression", "de": ["es ist nämlich so, dass …, denn (erklärend)"]}
+{"lemma": "混む", "pos": "verb", "de": ["voll sein, überfüllt sein, verstopft sein"], "reading": "こむ"}
+{"lemma": "仲間たち", "pos": "noun", "de": ["Gefährten, Freunde, Kameraden"], "reading": "なかまたち"}
+{"lemma": "お見積もり", "pos": "noun", "de": ["Kostenvoranschlag, Angebot (höflich)"], "reading": "おみつもり"}
+{"lemma": "でしかない", "pos": "expression", "de": ["nichts weiter sein als, lediglich … sein"]}
+{"lemma": "新築マンション", "pos": "noun", "de": ["neu gebaute Eigentumswohnung, Neubauwohnung"], "reading": "しんちくマンション"}
+{"lemma": "これを機に", "pos": "expression", "de": ["bei dieser Gelegenheit, dies zum Anlass nehmend"], "reading": "これをきに"}
+{"lemma": "小ネタ", "pos": "noun", "de": ["kleine Anekdote, kleiner Stoff (für Artikel o. Ä.)", "kleiner Gag"], "reading": "こネタ"}
+{"lemma": "受講料", "pos": "noun", "de": ["Kursgebühr, Teilnahmegebühr"], "reading": "じゅこうりょう"}
+{"lemma": "多し", "pos": "adjective", "de": ["zahlreich, häufig (klassisch)"], "reading": "おおし"}
+{"lemma": "決済方法", "pos": "noun", "de": ["Zahlungsmethode, Zahlungsart"], "reading": "けっさいほうほう"}
+{"lemma": "配送先", "pos": "noun", "de": ["Lieferadresse, Zustelladresse"], "reading": "はいそうさき"}
+{"lemma": "カラー", "pos": "noun", "de": ["Kragen", "Farbe"]}
+{"lemma": "お名前", "pos": "noun", "de": ["(Ihr) Name (höflich)"], "reading": "おなまえ"}
+{"lemma": "大注目", "pos": "noun", "de": ["große Aufmerksamkeit, starke Beachtung"], "reading": "だいちゅうもく"}
+{"lemma": "そっか", "pos": "interjection", "de": ["ach so, verstehe, alles klar"]}
+{"lemma": "男たち", "pos": "noun", "de": ["Männer"], "reading": "おとこたち"}
+{"lemma": "初心者向け", "pos": "adjective", "de": ["für Anfänger (geeignet), anfängerfreundlich"], "reading": "しょしんしゃむけ"}
+{"lemma": "お酢", "pos": "noun", "de": ["Essig (höflich)"], "reading": "おす"}
+{"lemma": "ってことは", "pos": "expression", "de": ["das heißt also, das bedeutet (umgangssprachlich)"]}
+{"lemma": "迷惑行為", "pos": "noun", "de": ["belästigendes Verhalten, Störung, Belästigung"], "reading": "めいわくこうい"}
+{"lemma": "いいや", "pos": "interjection", "de": ["nein, nee"]}
+{"lemma": "発つ", "pos": "verb", "de": ["abreisen, aufbrechen, abfahren"], "reading": "たつ"}
+{"lemma": "キャップ", "pos": "noun", "de": ["Leiter, Chef, Kapitän (eines Teams)", "Kappe, Mütze", "Verschlusskappe"]}
+{"lemma": "レア", "pos": "noun", "de": ["Nandu (Laufvogel)", "Rhea (Göttin; Saturnmond)", "selten, rar", "blutig (Steak)"]}
+{"lemma": "ポーチ", "pos": "noun", "de": ["Täschchen, Beutel, Kulturtäschchen"]}
+{"lemma": "ライト", "pos": "noun", "de": ["rechts", "Rechtsfeld, Right Fielder (Baseball)", "Licht", "leicht"]}
+{"lemma": "それじゃ", "pos": "conjunction", "de": ["also dann, na dann", "dann, so", "wenn dem so ist, in dem Fall"]}
+{"lemma": "お試しあれ", "pos": "interjection", "de": ["probieren Sie es aus!"], "reading": "おためしあれ"}
+{"lemma": "ご了承ください", "pos": "expression", "de": ["bitte haben Sie Verständnis, bitte beachten Sie"], "reading": "ごりょうしょうください"}
+{"lemma": "シリアル", "pos": "noun", "de": ["Frühstücksflocken, Cerealien", "seriell"]}
+{"lemma": "イースト", "pos": "noun", "de": ["Hefe", "Osten"]}
+{"lemma": "ドドン", "pos": "adverb", "de": ["mit einem Bumm, mit Getöse, mit Donnern"]}
+{"lemma": "にて", "pos": "particle", "de": ["in, an, bei (schriftsprachlich für で)", "mit, durch"]}
+{"lemma": "スイート", "pos": "noun", "de": ["Suite (Hotel)", "Suite (Musik)", "süß"]}
+{"lemma": "ラバー", "pos": "noun", "de": ["Gummi", "Liebhaber"]}
+{"lemma": "ＳＷＩＦＴ", "pos": "noun", "de": ["SWIFT (internationales Zahlungsnetzwerk der Banken)", "SWIFT-Code"], "reading": "スウィフト"}
+{"lemma": "かり", "pos": "noun", "de": ["Wildgans", "Eichel (des Penis)"]}
+{"lemma": "救われる", "pos": "verb", "de": ["gerettet werden", "erlöst werden, einen Ausgleich finden", "erleichtert sein, Trost finden"], "reading": "すくわれる"}
+{"lemma": "だったりして", "pos": "expression", "de": ["könnte es sein, dass …?, vielleicht ja doch … (scherzhaft)"]}
+{"lemma": "んす", "pos": "expression", "de": ["es ist nämlich so, dass … (Slang für のです)"]}
+{"lemma": "かと", "pos": "expression", "de": ["ich dachte, vielleicht …", "… oder so"]}
+{"lemma": "リピ", "pos": "noun", "de": ["Wiederholung, Wiederkauf, erneutes Bestellen (Slang)"]}
+{"lemma": "参考までに", "pos": "expression", "de": ["zur Information, als Anhaltspunkt"], "reading": "さんこうまでに"}
+{"lemma": "幸いです", "pos": "expression", "de": ["ich wäre dankbar (wenn …), es würde mich freuen"], "reading": "さいわいです"}
+{"lemma": "月", "pos": "noun", "de": ["Monat (Suffix für Monatsnamen, z. B. 一月 „Januar“)"], "reading": "がつ"}
+{"lemma": "麻婆", "pos": "noun", "de": ["Mapo (Sichuan-Gericht mit Hackfleisch in scharfer Soße)", "Mapo-Tofu"], "reading": "マーボー"}
+{"lemma": "につきまして", "pos": "expression", "de": ["über, bezüglich, betreffend (höflich)"]}
+{"lemma": "はっはっ", "pos": "interjection", "de": ["haha (herzhaftes Lachen)", "hechelnd, keuchend"]}
+{"lemma": "ちゃん", "pos": "noun", "de": ["Papa, Vater"]}
+{"lemma": "といい", "pos": "expression", "de": ["hoffentlich …, es wäre schön, wenn …"]}
+{"lemma": "ヤード", "pos": "noun", "de": ["Yard (Längenmaß)", "Betriebshof, Lagerplatz", "Schrottplatz, Autoverwertung", "Rangierbahnhof"]}
+{"lemma": "パクリ", "pos": "noun", "de": ["Klauen, Mopsen", "Plagiat, Abklatsch, Nachmache"]}

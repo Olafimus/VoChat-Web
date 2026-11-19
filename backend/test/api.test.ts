@@ -85,7 +85,7 @@ describe("auth", () => {
     });
     const body = await res.json();
     expect(body.nativeLang).toBe("en");
-    expect(body.learnLangs).toEqual([{ lang: "fa", targetCefr: "B1" }]);
+    expect(body.learnLangs).toEqual([{ lang: "fa", targetCefr: "B1", level: null }]);
   });
 });
 
@@ -232,7 +232,6 @@ describe("dictionary", () => {
     await addLexeme(db, { id: 3, lang: "de", lemma: "Hund", pos: "noun", rank: 900 });
     await addGloss(db, 1, "en", "house", 0);
     await addGloss(db, 1, "fa", "خانه", 1);
-    await db.run("INSERT INTO translations (lexeme_id, target_lang, target_lemma, source) VALUES (1, 'en', 'house', 't')");
   });
 
   it("finds exact matches first, case-insensitively, with a gloss in the native language", async () => {
@@ -243,18 +242,51 @@ describe("dictionary", () => {
     expect(res.map((r: { lemma: string }) => r.lemma)).toContain("Hausa");
   });
 
-  it("returns lexeme details with senses and translations", async () => {
+  it("returns lexeme details with senses of all languages, the native one first", async () => {
     const { token } = await register("j@example.com", "en");
     const detail = await (await app.request("/dictionary/lexemes/1?native=en", get(token))).json();
-    expect(detail.senses[0].gloss).toBe("house");
-    expect(detail.translations[0].targetLemma).toBe("house");
+    expect(detail.senses[0]).toMatchObject({ glossLang: "en", gloss: "house" });
+    expect(detail.senses.map((s: { glossLang: string }) => s.glossLang)).toEqual(["en", "fa"]);
+    expect(detail.glossLang).toBe("en");
+    expect(detail).not.toHaveProperty("translations");
+  });
+
+  it("falls back to the English gloss with an explicit glossLang and without a text prefix", async () => {
+    const { token } = await register("k2@example.com", "de");
+    const res = await (await app.request("/dictionary/search?lang=de&q=haus&native=de", get(token))).json();
+    expect(res[0]).toMatchObject({ lemma: "Haus", gloss: "house", glossLang: "en" });
+    const detail = await (await app.request("/dictionary/lexemes/1?native=de", get(token))).json();
+    expect(detail).toMatchObject({ gloss: "house", glossLang: "en" });
+    await addGloss(db, 1, "de", "Gebäude", 0);
+    const own = await (await app.request("/dictionary/lexemes/1?native=de", get(token))).json();
+    expect(own).toMatchObject({ gloss: "Gebäude", glossLang: "de" });
+    // ohne jede Bedeutung: keine Sprache
+    const none = await (await app.request("/dictionary/lexemes/3?native=de", get(token))).json();
+    expect(none).toMatchObject({ gloss: null, glossLang: null });
   });
 
   it("filters by CEFR level", async () => {
     const { token } = await register("k@example.com");
     await db.run("UPDATE lexemes SET cefr = 'A1' WHERE id = 1");
     const res = await (await app.request("/dictionary/browse?lang=de&cefr=A1", get(token))).json();
-    expect(res.map((r: { id: number }) => r.id)).toEqual([1]);
+    expect(res.total).toBe(1);
+    expect(res.items.map((r: { id: number }) => r.id)).toEqual([1]);
+  });
+
+  it("browses with search, sorting and a total for paging", async () => {
+    const { token } = await register("k3@example.com", "en");
+    const page = async (qs: string) => (await (await app.request(`/dictionary/browse?lang=de&native=en&${qs}`, get(token))).json()) as { total: number; items: { lemma: string }[] };
+    const byRank = await page("limit=2");
+    expect(byRank.total).toBe(3);
+    expect(byRank.items.map((r) => r.lemma)).toEqual(["Haus", "Hund"]);
+    expect((await page("sort=alpha")).items.map((r) => r.lemma)).toEqual(["Haus", "Hausa", "Hund"]);
+    expect((await page("sort=alpha_desc&limit=1&offset=1")).items.map((r) => r.lemma)).toEqual(["Hausa"]);
+    // Suche über Lemma-Präfix und Bedeutung
+    expect((await page("q=haus")).total).toBe(2);
+    expect((await page("q=ouse")).items.map((r) => r.lemma)).toEqual(["Haus"]);
+    expect((await app.request("/dictionary/browse?lang=de&sort=bogus", get(token))).status).toBe(400);
+    // nur Einträge mit Bedeutung
+    expect((await page("glossed=1")).items.map((r) => r.lemma)).toEqual(["Haus"]);
   });
 
   it("imports legacy Farsi data and wordhoard CSV", async () => {
@@ -355,6 +387,12 @@ describe("built-in paths", () => {
     const step = await (await app.request("/catalog/paths/builtin:ja:start1?native=de")).json();
     expect(step.items.length).toBeLessThanOrEqual(110);
     expect(step.sentences.length).toBeGreaterThan(0);
+    expect(step.sentences[0]).toEqual({ text: "私は学生です。", translation: "Ich bin Student(in).", translationLang: "de" });
+    // Andere Muttersprachen bekommen die englische Übersetzung, Englisch selbst auch.
+    for (const native of ["en", "es"]) {
+      const other = await (await app.request(`/catalog/paths/builtin:ja:start1?native=${native}`)).json();
+      expect(other.sentences[0]).toEqual({ text: "私は学生です。", translation: "I'm a student.", translationLang: "en" });
+    }
     const watashi = step.items.find((i: { lemma: string }) => i.lemma === "私");
     expect(watashi).toMatchObject({ lexemeId: 811, gloss: "ich", pronunciation: "わたし" });
   });
@@ -373,6 +411,24 @@ describe("built-in paths", () => {
     expect(n5.label).toBe("JLPT N5");
     expect(n5.items.length).toBeGreaterThan(500);
     expect(n5.items.find((i: { lemma: string }) => i.lemma === "あさって")).toMatchObject({ lexemeId: 821, cefr: "A1" });
+  });
+
+  it("serves level-list glosses in the native language, else the list's own gloss tagged with its language", async () => {
+    await addLexeme(db, { id: 822, lang: "ja", lemma: "あそこ", pos: "pronoun", rank: 901 });
+    await addGloss(db, 822, "de", "dort drüben");
+    const find = async (native: string, lemma: string) => {
+      const checks = await (await app.request(`/catalog/levels?lang=ja&native=${native}`)).json();
+      return checks.find((c: { id: string }) => c.id === "file:0:jlpt-n5").items.find((i: { lemma: string }) => i.lemma === lemma);
+    };
+    // Wörterbuch hat Deutsch: gewinnt gegen die englische Bedeutung der Liste.
+    expect(await find("de", "あそこ")).toMatchObject({ gloss: "dort drüben", glossLang: "de" });
+    // Kein Deutsch im Wörterbuch: Bedeutung der Liste, als Englisch gekennzeichnet.
+    expect(await find("de", "あさって")).toMatchObject({ gloss: "day after tomorrow", glossLang: "en" });
+    // Muttersprache Englisch: die Liste selbst ist schon passend.
+    expect(await find("en", "あそこ")).toMatchObject({ gloss: "over there", glossLang: "en" });
+    // Varianten wie „いい/よい“ sind auf eine Schreibung reduziert.
+    const n5 = (await (await app.request("/catalog/levels?lang=ja&native=de")).json()).find((c: { id: string }) => c.id === "file:0:jlpt-n5");
+    expect(n5.items.some((i: { lemma: string }) => /[\/、(]/.test(i.lemma))).toBe(false);
   });
 });
 

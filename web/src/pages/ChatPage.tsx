@@ -167,9 +167,9 @@ export function ChatPage() {
                 payload={m.payload as LookupPayload}
                 lang={lang}
                 isAdded={(id) => hasCardFor(cards, id)}
-                onAdd={(lexeme) => addCardFromLexeme(collections, lexeme, lang, "chat")}
+                onAdd={(lexeme) => addCardFromLexeme(collections, lexeme, lang, "chat", user.nativeLang)}
                 ownExists={hasCardWord(cards, lang, (m.payload as LookupPayload).query)}
-                onAddOwn={(word) => addOwnWord(collections, { lang, lemma: word, origin: "chat" })}
+                onAddOwn={(word) => addOwnWord(collections, { lang, lemma: word, origin: "chat", native: user.nativeLang })}
               />
             )}
             {m.kind === "extract" && (
@@ -178,7 +178,7 @@ export function ChatPage() {
                 payload={m.payload as ExtractResult}
                 lang={lang}
                 cards={cards}
-                onAdd={(lexeme) => addCardFromLexeme(collections, lexeme, lang, "chat")}
+                onAdd={(lexeme) => addCardFromLexeme(collections, lexeme, lang, "chat", user.nativeLang)}
               />
             )}
             {(m.kind === "text" || m.kind === "system") && editing?.id !== m.id && <span>{m.body}</span>}
@@ -261,7 +261,7 @@ function LookupMessage({
         <div key={r.id} className="lookup-item">
           <div className="row">
             <button className="link" onClick={() => setOpen(open === r.id ? null : r.id)} aria-expanded={open === r.id}>
-              <WordView lexemeId={r.id} lemma={r.lemma} lang={lang} pronunciation={r.romanization} gloss={r.gloss} cefr={r.cefr} pos={r.pos} gender={r.gender} />
+              <WordView lexemeId={r.id} lemma={r.lemma} lang={lang} pronunciation={r.romanization} gloss={r.gloss} glossLang={r.glossLang} cefr={r.cefr} pos={r.pos} gender={r.gender} />
             </button>
             <span className="spacer" />
             {isAdded(r.id) ? (
@@ -297,7 +297,7 @@ function ExtractMessage({
       {payload.matches.length === 0 && <div>Keine bekannten Wörter gefunden.</div>}
       {payload.matches.map((m) => (
         <div key={m.id} className="row">
-          <WordView lexemeId={m.id} lemma={m.lemma} lang={lang} pronunciation={m.romanization} gloss={m.gloss} cefr={m.cefr} />
+          <WordView lexemeId={m.id} lemma={m.lemma} lang={lang} pronunciation={m.romanization} gloss={m.gloss} glossLang={m.glossLang} cefr={m.cefr} />
           <span className="spacer" />
           {fresh.some((f) => f.id === m.id) ? (
             <button className="small-btn" onClick={() => onAdd(m)}>+ Lernen</button>

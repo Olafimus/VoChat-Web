@@ -71,6 +71,27 @@ describe("challenges", () => {
     ]);
   });
 
+  it("keeps the gloss language of challenge items and accepts old items without it", async () => {
+    const a = await user("ch-gl-a@example.com");
+    const b = await user("ch-gl-b@example.com");
+    await befriend(a, b);
+    const items = [
+      { lemma: "آب", lang: "fa", gloss: "water", glossLang: "en" },
+      { lemma: "خانه", lang: "fa", gloss: "Haus" },
+    ];
+    const created = await req("/challenges", a.token, "POST", { kind: "duel", title: "Duell", lang: "fa", items, days: 7, invite: [b.user.id] });
+    expect(created.status).toBe(201);
+    const { id } = await created.json();
+    const detail = await (await req(`/challenges/${id}`, a.token)).json();
+    expect(detail.items.map((i: { glossLang: string | null }) => i.glossLang)).toEqual(["en", null]);
+
+    // Alt gespeicherte Items ohne glossLang bleiben lesbar und liefern null.
+    await db.run("UPDATE challenges SET items = ? WHERE id = ?", [JSON.stringify([{ lemma: "آب", lang: "fa", lexemeId: null, gloss: "Wasser", pronunciation: null, cefr: null }]), id]);
+    const old = await (await req(`/challenges/${id}`, a.token)).json();
+    expect(old.items[0].gloss).toBe("Wasser");
+    expect(old.items[0].glossLang).toBeNull();
+  });
+
   it("only allows friends to be invited", async () => {
     const a = await user("ch-c@example.com");
     const stranger = await user("ch-d@example.com");
@@ -125,7 +146,7 @@ describe("expert review with suspicion propagation and history", () => {
     expect(q2.entries[0].id).toBe(b); // verdächtiger Eintrag ganz oben
     expect(q2.entries[0].suspicions[0].reason).toContain("Löwe");
 
-    await req(`/review/lexemes/${b}`, expert.token, "POST", { action: "approve" });
+    await req(`/review/lexemes/${b}`, expert.token, "POST", { action: "approve", glossLang: "de" });
     const q3 = await (await req("/review/queue?lang=fa&filter=suspicious", expert.token)).json();
     expect(q3.entries).toHaveLength(0);
 
@@ -133,14 +154,60 @@ describe("expert review with suspicion propagation and history", () => {
     expect(history[0]).toMatchObject({ action: "sense.edit", actor: { name: "Experte" }, details: { from: "Löwe", to: "Milch / Löwe" } });
   });
 
-  it("marks entries sharing a newly added translation as suspicious", async () => {
+  it("scopes suspicion and review status to the gloss language of the corrected meaning", async () => {
     const expert = await user("exp2@example.com");
     await grantRole(db, expert.user.id, "expert", "fa", now);
     const a = await addLexeme(db, { lang: "fa", lemma: "دست", rank: 1 });
     const b = await addLexeme(db, { lang: "fa", lemma: "دسته", rank: 2 });
-    await db.run("INSERT INTO translations (lexeme_id, target_lang, target_lemma, source) VALUES (?, 'en', 'hand', 't')", [b]);
-    const r = await (await req(`/review/lexemes/${a}`, expert.token, "POST", { action: "addTranslation", targetLang: "en", targetLemma: "hand" })).json();
+    await addGloss(db, a, "en", "hand");
+    await addGloss(db, b, "en", "hand"); // gleicher (vermutlich falscher) englischer Text bei b
+    await addGloss(db, b, "de", "Hand");
+    const senseId = (await db.get<{ id: number }>("SELECT id FROM senses WHERE lexeme_id = ? AND gloss_lang = 'en'", [a]))!.id;
+    const r = await (await req(`/review/lexemes/${a}`, expert.token, "POST", { action: "editSense", senseId, gloss: "palm" })).json();
     expect(r.suspicious).toBe(1);
+    const qEn = await (await req("/review/queue?lang=fa&filter=suspicious&glossLang=en", expert.token)).json();
+    expect(qEn.entries.map((e: { id: number }) => e.id)).toEqual([b]);
+    expect(qEn.stats.suspicious).toBe(1);
+    // in der Sprachrichtung fa -> de ist nichts verdächtig
+    const qDe = await (await req("/review/queue?lang=fa&filter=suspicious", expert.token)).json();
+    expect(qDe.entries).toHaveLength(0);
+    expect(qDe.stats.suspicious).toBe(0);
+    // Freigabe für de löst den en-Verdacht nicht auf, Freigabe für en schon
+    await req(`/review/lexemes/${b}`, expert.token, "POST", { action: "approve", glossLang: "de" });
+    expect((await (await req("/review/queue?lang=fa&filter=suspicious&glossLang=en", expert.token)).json()).entries).toHaveLength(1);
+    await req(`/review/lexemes/${b}`, expert.token, "POST", { action: "approve", glossLang: "en" });
+    expect((await (await req("/review/queue?lang=fa&filter=suspicious&glossLang=en", expert.token)).json()).entries).toHaveLength(0);
+  });
+
+  it("keeps the review status per language pair: approving fa->de leaves fa->en unreviewed", async () => {
+    const expert = await user("exp3@example.com");
+    await grantRole(db, expert.user.id, "expert", "fa", now);
+    const a = await addLexeme(db, { lang: "fa", lemma: "آب", rank: 1 });
+    await addGloss(db, a, "de", "Wasser");
+    await addGloss(db, a, "en", "water");
+    expect((await req(`/review/lexemes/${a}`, expert.token, "POST", { action: "approve" })).status).toBe(400); // Sprache ist Pflicht
+    expect((await req(`/review/lexemes/${a}`, expert.token, "POST", { action: "approve", glossLang: "de" })).status).toBe(200);
+
+    const list = async (glossLang: string, status = "all") => (await (await req(`/review/lexemes?lang=fa&glossLang=${glossLang}&status=${status}`, expert.token)).json()).items;
+    expect((await list("de"))[0].status).toBe("approved");
+    expect((await list("en"))[0].status).toBe("unreviewed");
+    expect(await list("en", "approved")).toHaveLength(0);
+    const summary = async (glossLang: string) => (await (await req(`/review/summary?lang=fa&glossLang=${glossLang}`, expert.token)).json());
+    expect(await summary("de")).toMatchObject({ approved: 1, unreviewed: 0 });
+    expect(await summary("en")).toMatchObject({ approved: 0, unreviewed: 1 });
+    const queue = async (glossLang: string, filter: string) => (await (await req(`/review/queue?lang=fa&glossLang=${glossLang}&filter=${filter}`, expert.token)).json());
+    expect((await queue("de", "approved")).entries.map((e: { id: number }) => e.id)).toEqual([a]);
+    expect((await queue("de", "open")).entries).toHaveLength(0);
+    expect((await queue("en", "approved")).entries).toHaveLength(0);
+    const open = await queue("en", "open");
+    expect(open.entries.map((e: { id: number }) => e.id)).toEqual([a]);
+    expect(open.entries[0].status).toBe("unreviewed");
+    expect(open.stats).toMatchObject({ approved: 0 });
+    // das Protokoll nennt die Sprache
+    const history = await (await req(`/history/lexemes/${a}`)).json();
+    expect(history[0]).toMatchObject({ action: "review.approve", details: { glossLang: "de" } });
+    // ungültige Sprache der Warteschlange
+    expect((await req("/review/queue?lang=fa&glossLang=xx", expert.token)).status).toBe(400);
   });
 
   it("denies the review queue to non-experts and experts of other languages", async () => {
