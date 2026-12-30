@@ -1,0 +1,41 @@
+group: essen
+title: Kochen und Backen | Cooking and baking | آشپزی و شیرینی‌پزی
+description: Schälen, braten, umrühren, backen: was in der Küche wirklich passiert. | Peel, fry, stir, bake: what actually happens in the kitchen. | پوست کندن، سرخ کردن، هم زدن و پختن: آنچه واقعاً در آشپزخانه اتفاق می‌افتد.
+langs: de, en, fa, ja
+== words
+kochen | verb | A1 | cook | A1 | آشپزی کردن | āšpazi kardan | A1 | 料理する | りょうりする | N5
+backen | verb | A2 | bake | A2 | پختن در فر | poxtan dar fer | B1 | 焼く | やく | N4
+braten | verb | A2 | fry | A2 | سرخ کردن | sorx kardan | A2 | 炒める | いためる | N2
+frittieren | verb | B2 | deep-fry | B2 | غوطه‌ور سرخ کردن | qutevar sorx kardan | C1 | 揚げる | あげる | N2
+schälen | verb | B1 | peel | B1 | پوست کندن | pust kandan | A2 | 皮をむく | かわをむく | N2
+schneiden | verb | A2 | cut | A1 | بریدن | boridan | A2 | 切る | きる | N5
+hacken | verb | B2 | chop | B1 | ساطوری کردن | sāturi kardan | B2 | 刻む | きざむ | N1
+reiben | verb | B1 | grate | B2 | رنده کردن | rande kardan | B1 | すりおろす | すりおろす | N1
+umrühren | verb | B1 | stir | B1 | هم زدن | ham zadan | A2 | かき混ぜる | かきまぜる | N2
+kneten | verb | B2 | knead | B2 | ورز دادن | varz dādan | B2 | こねる | こねる | N1
+ausrollen | verb | C1 | roll out | B2 | پهن کردن خمیر | pahn kardan-e xamir | C1 | 生地を伸ばす | きじをのばす | N2
+schlagen | verb | A2 | whisk | B2 | با همزن زدن | bā hamzan zadan | B1 | 泡立てる | あわだてる | N1
+dämpfen | verb | C1 | steam | B1 | بخارپز کردن | boxārpaz kardan | B2 | 蒸す | むす | N1
+marinieren | verb | B2 | marinate | C1 | مزه‌دار کردن | mazedār kardan | B2 | 漬け込む | つけこむ | N1
+würzen | verb | B1 | season | B2 | ادویه زدن | advie zadan | B1 | 味付けする | あじつけする | N2
+abschmecken | verb | C1 | season to taste | C1 | چشیدن و تنظیم مزه | češidan va tanzim-e maze | C1 | 味を調える | あじをととのえる | N1
+abgießen | verb | B2 | drain | B2 | آبکش کردن | ābkeš kardan | B1 | 湯を切る | ゆをきる | N3
+aufwärmen | verb | B1 | reheat | B2 | گرم کردن | garm kardan | A2 | 温め直す | あたためなおす | N3
+anbrennen | verb | B2 | burn on the bottom | B2 | ته گرفتن | tah gereftan | B2 | 焦げ付く | こげつく | N1
+überkochen | verb | B2 | boil over | B2 | سر رفتن | sar raftan | B1 | 吹きこぼれる | ふきこぼれる | N1
+den Tisch decken | expr | A2 | set the table | A2 | میز را چیدن | miz rā čidan | B1 | 食卓の用意をする | しょくたくのよういをする | N2
+Topf | m | A2 | pot | A2 | قابلمه | qāblame | A2 | 鍋 | なべ | N3
+Pfanne | f | A2 | frying pan | B1 | ماهیتابه | māhitābe | A2 | フライパン | フライパン | N3
+Deckel | m | B1 | lid | B1 | در قابلمه | dar-e qāblame | B1 | ふた | ふた | N3
+Schneidebrett | n | B2 | cutting board | B2 | تخته‌ی آشپزی | taxte-ye āšpazi | B2 | まな板 | まないた | N2
+Sparschäler | m | C1 | peeler | B2 | پوست‌کن | pustkan | B2 | ピーラー | ピーラー | N1
+Schneebesen | m | C1 | whisk for eggs | C1 | همزن دستی | hamzan-e dasti | B2 | 泡立て器 | あわだてき | N1
+Nudelholz | n | C1 | rolling pin | C1 | وردنه | vardane | C1 | めん棒 | めんぼう | N1
+Sieb | n | B2 | sieve | B2 | صافی | sāfi | B1 | ざる | ざる | N1
+Backofen | m | B1 | oven | A2 | فر | fer | B1 | オーブン | オーブン | N3
+Backblech | n | B2 | baking tray | B2 | سینی فر | sini-ye fer | C1 | 天板 | てんぱん | N1
+Teig | m | B1 | dough | B2 | خمیر | xamir | B1 | 生地 | きじ | N2
+Mehl | n | A2 | flour | B1 | آرد | ārd | A2 | 小麦粉 | こむぎこ | N3
+Hefe | f | B2 | yeast | C1 | مخمر | moxammer | C1 | イースト | イースト | N1
+Zutaten | pl | B1 | ingredients | B1 | مواد لازم | mavād-e lāzem | B1 | 材料 | ざいりょう | N3
+Rezept | n | A2 | recipe | B1 | دستور پخت | dastur-e poxt | B1 | レシピ | レシピ | N3

@@ -1,0 +1,39 @@
+group: alltag
+title: Geburtstag und Feiern | Birthdays and parties | تولد و مهمانی
+description: Einladen, gratulieren, schenken und zusammen feiern. | Inviting, congratulating, giving presents and celebrating together. | دعوت کردن، تبریک گفتن، هدیه دادن و با هم جشن گرفتن.
+langs: de, en, fa, ja
+== words
+feiern | verb | A2 | celebrate | B1 | جشن گرفتن | jašn gereftan | B1 | 祝う | いわう | N3
+einladen | verb | A2 | invite | A2 | دعوت کردن | da'vat kardan | A2 | 招待する | しょうたいする | N3
+gratulieren | verb | A2 | congratulate | B2 | تبریک گفتن | tabrik goftan | A2 | お祝いを言う | おいわいをいう | N3
+schenken | verb | A2 | give as a present | B1 | هدیه دادن | hediye dādan | A2 | 贈る | おくる | N3
+auspacken | verb | B1 | unwrap | C1 | باز کردن کادو | bāz kardan-e kādo | B1 | 開ける | あける | N5
+auspusten | verb | C1 | blow out | B2 | فوت کردن | fut kardan | B1 | 吹き消す | ふきけす | N1
+anstoßen | verb | B2 | toast | C1 | به سلامتی نوشیدن | be salāmati nušidan | C1 | 乾杯する | かんぱいする | N3
+absagen | verb | B1 | cancel | B1 | لغو کردن | laqv kardan | B2 | 断る | ことわる | N3
+zusagen | verb | B2 | accept the invitation | B2 | دعوت را پذیرفتن | da'vat rā paziroftan | B2 | 出席の返事をする | しゅっせきのへんじをする | N2
+vorbeikommen | verb | B1 | drop by | B2 | سر زدن | sar zadan | B2 | 立ち寄る | たちよる | N2
+sich amüsieren | verb | B2 | have fun | A2 | خوش گذراندن | xoš gozarāndan | B1 | 楽しむ | たのしむ | N4
+überraschen | verb | B1 | take by surprise | B1 | غافلگیر کردن | qāfelgir kardan | B2 | 驚かせる | おどろかせる | N3
+dekorieren | verb | B1 | decorate | B1 | تزیین کردن | taz'in kardan | B1 | 飾る | かざる | N3
+nachfeiern | verb | C1 | celebrate belatedly | C2 | بعداً جشن گرفتن | ba'dan jašn gereftan | B2 | 後でお祝いする | あとでおいわいする | N3
+Geburtstag | m | A1 | birthday | A1 | تولد | tavallod | A1 | 誕生日 | たんじょうび | N5
+Feier | f | B1 | celebration | B1 | جشن | jašn | A2 | お祝い会 | おいわいかい | N3
+Party | f | A1 | party | A1 | مهمانی | mehmāni | A2 | パーティー | パーティー | N5
+Einladung | f | B1 | invitation | B1 | دعوت‌نامه | da'vat-nāme | B1 | 招待状 | しょうたいじょう | N2
+Gast | m | A2 | guest | A2 | مهمان | mehmān | A2 | お客さん | おきゃくさん | N5
+Gastgeber | m | B2 | host | B1 | میزبان | mizbān | B1 | 主催者 | しゅさいしゃ | N2
+Geschenk | n | A1 | present | A2 | هدیه | hediye | A2 | プレゼント | プレゼント | N5
+Geschenkpapier | n | B1 | wrapping paper | B2 | کاغذ کادو | kāqaz-e kādo | B1 | 包装紙 | ほうそうし | N1
+Torte | f | A2 | layer cake | B2 | کیک تولد | keyk-e tavallod | A2 | ホールケーキ | ホールケーキ | N3
+Kerze | f | B1 | candle | B1 | شمع | šam' | B1 | ろうそく | ろうそく | N2
+Luftballon | m | B1 | balloon | B1 | بادکنک | bādkonak | B1 | 風船 | ふうせん | N2
+Überraschung | f | A2 | surprise | A2 | سورپرایز | surprāyz | B1 | サプライズ | サプライズ | N2
+Wunsch | m | B1 | wish | B1 | آرزو | ārezu | B1 | 願い事 | ねがいごと | N2
+Ständchen | n | C2 | serenade | C2 | آواز تولدت مبارک | āvāz-e tavallodet mobārak | B1 | お祝いの歌 | おいわいのうた | N3
+Jubiläum | n | B2 | anniversary | B2 | سالگرد | sālgard | B1 | 記念日 | きねんび | N2
+Mitbringsel | n | C1 | small gift | B1 | سوغاتی | soqāti | B2 | 手土産 | てみやげ | N1
+Stimmung | f | B1 | atmosphere | B2 | حال‌وهوا | hāl-o-havā | B2 | 雰囲気 | ふんいき | N2
+ausgelassen | adj | C1 | boisterous | C2 | پرشور | por-šur | C1 | にぎやかな | にぎやかな | N4
+Alles Gute zum Geburtstag | expr | A1 | Happy birthday | A1 | تولدت مبارک | tavallodet mobārak | A1 | お誕生日おめでとう | おたんじょうびおめでとう | N5
+Prost | intj | A2 | Cheers | B1 | به سلامتی | be salāmati | B1 | 乾杯 | かんぱい | N3

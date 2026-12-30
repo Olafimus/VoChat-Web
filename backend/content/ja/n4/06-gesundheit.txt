@@ -1,0 +1,49 @@
+title: Beim Arzt: Gesundheit und Unfälle | At the doctor: health and accidents | نزد پزشک: سلامت و حوادث
+description: Du kannst sagen, wie es dir geht, und über Krankheiten, Gefühle und Notfälle sprechen. | You can say how you feel and talk about illness, emotions and emergencies. | شما می‌توانید حالتان را بیان کنید و دربارهٔ بیماری، احساسات و موقعیت‌های اضطراری صحبت کنید.
+== sentences
+熱があって気分が悪いので、病院へ行きます。 | Ich habe Fieber und fühle mich schlecht, deshalb gehe ich ins Krankenhaus. | I have a fever and feel unwell, so I'm going to the hospital.
+事故でけがをした人は、すぐ入院しました。 | Der beim Unfall Verletzte kam sofort ins Krankenhaus. | The person injured in the accident was hospitalized at once.
+地震や火事のときは、安全な所へ逃げてください。 | Fliehen Sie bei Erdbeben oder Feuer an einen sicheren Ort. | In an earthquake or fire, escape to a safe place.
+看護師さんの注射は怖くなかったです。 | Die Spritze der Krankenschwester war nicht schlimm. | The nurse's injection wasn't scary.
+病気が治って退院できたので、本当にうれしいです。 | Ich bin wirklich froh, dass ich gesund bin und das Krankenhaus verlassen durfte. | I'm really glad that I recovered and could leave the hospital.
+台風の夜は眠ることができませんでした。 | In der Taifunnacht konnte ich nicht schlafen. | I couldn't sleep on the night of the typhoon.
+== words
+熱 | ねつ | noun | Fieber, Hitze | fever, heat | تب، حرارت | 子どもは朝から熱があります。 | Das Kind hat seit dem Morgen Fieber. | The child has had a fever since this morning.
+泣く | なく | verb | weinen | to cry | گریه کردن | 赤ちゃんが大きい声で泣いています。 | Das Baby weint laut. | The baby is crying loudly.
+事故 | じこ | noun | Unfall | accident | تصادف، حادثه | 駅の前で事故がありました。 | Vor dem Bahnhof gab es einen Unfall. | There was an accident in front of the station.
+歯医者 | はいしゃ | noun | Zahnarzt | dentist | دندان‌پزشک | 午後、歯医者に行きます。 | Am Nachmittag gehe ich zum Zahnarzt. | I'm going to the dentist this afternoon.
+うれしい | うれしい | adj | froh, glücklich | glad, happy | خوشحال | 手紙をもらって、うれしいです。 | Ich freue mich über den Brief. | I'm happy to get the letter.
+安全 | あんぜん | adj | sicher | safe | امن | この町は夜も安全です。 | Diese Stadt ist auch nachts sicher. | This town is safe even at night.
+起す | おこす | verb | wecken, aufrichten | to wake, to raise up | بیدار کردن | 明日は六時に起してください。 | Bitte wecken Sie mich morgen um sechs. | Please wake me at six tomorrow.
+気持ち | きもち | noun | Gefühl, Befinden | feeling, mood | احساس، حال | 朝のさんぽは気持ちがいいです。 | Ein Morgenspaziergang tut gut. | A morning walk feels good.
+注射 | ちゅうしゃ | noun | Spritze | injection | آمپول، تزریق | 病院で注射をしました。 | Im Krankenhaus habe ich eine Spritze bekommen. | I got an injection at the hospital.
+怒る | おこる | verb | wütend werden, schimpfen | to get angry | عصبانی شدن | おそく帰ったので、父が怒りました。 | Weil ich spät heimkam, wurde mein Vater wütend. | My father got angry because I came home late.
+地震 | じしん | noun | Erdbeben | earthquake | زلزله | ゆうべ、小さい地震がありました。 | Gestern Abend gab es ein kleines Erdbeben. | There was a small earthquake last night.
+具合 | ぐあい | noun | Befinden, Zustand | condition, state of health | وضع حال | 体の具合はいかがですか。 | Wie geht es Ihnen gesundheitlich? | How are you feeling?
+夢 | ゆめ | noun | Traum | dream | خواب، رؤیا | ゆうべ、ふしぎな夢を見ました。 | Letzte Nacht hatte ich einen seltsamen Traum. | I had a strange dream last night.
+怖い | こわい | adj | furchterregend, Angst haben | scary, afraid | ترسناک | 私は大きい犬が怖いです。 | Ich habe Angst vor großen Hunden. | I am afraid of big dogs.
+入院 | にゅういん | noun | Krankenhausaufenthalt, Einweisung | hospitalization | بستری شدن | 祖父は先週、入院しました。 | Mein Großvater kam letzte Woche ins Krankenhaus. | My grandfather was hospitalized last week.
+珍しい | めずらしい | adj | selten, ungewöhnlich | rare, unusual | کمیاب، غیرعادی | 五月にこんなに暑いのは珍しいです。 | So eine Hitze ist im Mai ungewöhnlich. | It is unusual to be this hot in May.
+寝坊 | ねぼう | noun | Verschlafen, Langschläfer | oversleeping, late riser | خواب ماندن | 今朝は寝坊して、バスに乗れませんでした。 | Heute Morgen habe ich verschlafen und den Bus verpasst. | I overslept this morning and missed the bus.
+危険 | きけん | adj | gefährlich | dangerous | خطرناک | この川で泳ぐのは危険です。 | In diesem Fluss zu schwimmen ist gefährlich. | Swimming in this river is dangerous.
+看護師 | かんごし | noun | Krankenschwester | nurse (female) | پرستار (زن) | 姉は看護師になりました。 | Meine ältere Schwester ist Krankenschwester geworden. | My older sister became a nurse.
+笑う | わらう | verb | lachen, lächeln | to laugh, to smile | خندیدن | みんなはその話を聞いて笑いました。 | Alle lachten, als sie die Geschichte hörten. | Everyone laughed at the story.
+火事 | かじ | noun | Brand, Feuer | fire | آتش‌سوزی | 近くで火事がありました。 | In der Nähe hat es gebrannt. | There was a fire nearby.
+気分 | きぶん | noun | Befinden, Stimmung | feeling, mood | حال و حوصله | バスの中で気分が悪くなりました。 | Im Bus ist mir schlecht geworden. | I started to feel sick on the bus.
+眠い | ねむい | adj | müde, schläfrig | sleepy | خواب‌آلود | 昼ご飯の後は眠いです。 | Nach dem Mittagessen bin ich schläfrig. | I get sleepy after lunch.
+倒れる | たおれる | verb | umfallen, zusammenbrechen | to fall down, to collapse | افتادن، از پا درآمدن | 強い風で木が倒れました。 | Der starke Wind hat einen Baum umgeworfen. | A tree fell down in the strong wind.
+一生懸命 | いっしょうけんめい | adv | mit aller Kraft, eifrig | as hard as one can | با تمام توان | 医者になるために一生懸命勉強しています。 | Ich lerne mit aller Kraft, um Arzt zu werden. | I am studying as hard as I can to become a doctor.
+退院 | たいいん | noun | Entlassung aus dem Krankenhaus | discharge from hospital | ترخیص از بیمارستان | 母は来週、退院します。 | Meine Mutter wird nächste Woche entlassen. | My mother will leave the hospital next week.
+びっくりする | びっくりする | verb | erschrecken, staunen | to be startled, to be surprised | جا خوردن | 大きい音にびっくりしました。 | Ich bin bei dem lauten Geräusch erschrocken. | I was startled by the loud noise.
+台風 | たいふう | noun | Taifun | typhoon | توفان تایفون | 台風で電車が止まりました。 | Wegen des Taifuns standen die Züge still. | The trains stopped because of the typhoon.
+治る | なおる | verb | heilen, gesund werden | to get well, to heal | خوب شدن (بیماری) | かぜはもう治りました。 | Die Erkältung ist schon vorbei. | My cold is already gone.
+気 | き | noun | Sinn, Geist, Aufmerksamkeit | mind, spirit | حواس، دل | 車に気をつけてください。 | Bitte pass auf die Autos auf. | Please watch out for cars.
+無理 | むり | adj | unmöglich, übermäßig | impossible, unreasonable | غیرممکن، زیاده از حد | 熱があるから、今日は無理です。 | Ich habe Fieber, heute geht es nicht. | I have a fever, so I can't manage it today.
+眠る | ねむる | verb | schlafen | to sleep | خوابیدن | 病気の時はよく眠ってください。 | Wenn Sie krank sind, schlafen Sie viel. | Sleep well when you are sick.
+悲しい | かなしい | adj | traurig | sad | غمگین | 犬が死んで、とても悲しいです。 | Der Hund ist gestorben, ich bin sehr traurig. | My dog died and I am very sad.
+逃げる | にげる | verb | fliehen, weglaufen | to escape, to run away | فرار کردن | ねこが部屋から逃げました。 | Die Katze ist aus dem Zimmer entwischt. | The cat escaped from the room.
+注意 | ちゅうい | noun | Vorsicht, Achtung | caution, attention | احتیاط، توجه | 道をわたる時は注意してください。 | Seien Sie beim Überqueren der Straße vorsichtig. | Be careful when crossing the street.
+けがする | けがする | verb | sich verletzen | to get injured | مجروح شدن | サッカーで足をけがしました。 | Ich habe mir beim Fußball das Bein verletzt. | I hurt my leg playing soccer.
+驚く | おどろく | verb | überrascht sein | to be surprised | تعجب کردن | そのニュースを聞いて驚きました。 | Ich war überrascht, als ich die Nachricht hörte. | I was surprised to hear the news.
+医学 | いがく | noun | Medizin (Wissenschaft) | medical science | علم پزشکی | 兄は大学で医学を勉強しています。 | Mein Bruder studiert Medizin. | My brother studies medicine at university.
+恥ずかしい | はずかしい | adj | peinlich, verlegen | embarrassed, shy | خجالت‌آور، خجالت‌زده | 人の前で歌うのは恥ずかしいです。 | Vor anderen zu singen ist mir peinlich. | Singing in front of people is embarrassing.

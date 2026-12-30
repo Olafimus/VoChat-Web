@@ -1,0 +1,32 @@
+{
+"id":"zeitsaetze","topic":"syntax",
+"title":{"de":"Zeitsätze: als, bevor, nachdem, bis","en":"Time clauses: when, before, after, until"},
+"summary":{"de":"Du kannst Ereignisse zeitlich miteinander verbinden.","en":"You can link events in time."},
+"blocks":[
+{"type":"text","text":{"de":"Zeitsätze stehen meist **vor** dem Hauptsatz. Die wichtigsten Wörter sind وقتی (als, wenn), قبل از اینکه (bevor), بعد از اینکه (nachdem) und تا (bis, sobald). Welche Verbform folgt, hängt vom Bindewort ab.","en":"Time clauses usually come **before** the main clause. The key words are وقتی (when), قبل از اینکه (before), بعد از اینکه (after) and تا (until, as soon as). The verb form depends on the conjunction."}},
+{"type":"table","head":[{"de":"Bindewort","en":"Conjunction"},{"de":"Umschrift","en":"Transcription"},{"de":"Verbform","en":"Verb form"}],"rows":[["وقتی (که)","vaqti (ke)",{"de":"Zeit wie gemeint","en":"tense as meant"}],["قبل از اینکه","qabl az inke",{"de":"immer Konjunktiv","en":"always subjunctive"}],["بعد از اینکه","ba'd az inke",{"de":"meist Vergangenheit","en":"usually past"}],["تا","tā",{"de":"bis: Konjunktiv; sobald: Vergangenheit","en":"until: subjunctive; as soon as: past"}]]},
+{"type":"examples","items":[
+{"text":"**وقتی** بچه بودم، در شیراز زندگی می‌کردم.","reading":"vaqti bačče budam, dar Širāz zendegi mikardam","de":"Als ich ein Kind war, lebte ich in Schiras.","en":"When I was a child, I lived in Shiraz."},
+{"text":"**قبل از اینکه** بروی، چراغ را خاموش کن.","reading":"qabl az inke beravi, čerāq rā xāmuš kon","de":"Bevor du gehst, mach das Licht aus.","en":"Before you go, turn off the light."},
+{"text":"**قبل از اینکه** باران ببارد، رسیدیم.","reading":"qabl az inke bārān bebārad, residim","de":"Wir kamen an, bevor es regnete.","en":"We arrived before it rained."},
+{"text":"**بعد از اینکه** شام خوردیم، قدم زدیم.","reading":"ba'd az inke šām xordim, qadam zadim","de":"Nachdem wir zu Abend gegessen hatten, gingen wir spazieren.","en":"After we had eaten dinner, we took a walk."},
+{"text":"صبر کن **تا** من برگردم.","reading":"sabr kon tā man bargardam","de":"Warte, bis ich zurückkomme.","en":"Wait until I come back."},
+{"text":"**تا** مرا دید، خندید.","reading":"tā marā did, xandid","de":"Sobald er mich sah, lachte er.","en":"As soon as he saw me, he laughed."}
+]},
+{"type":"tip","text":{"de":"Nach قبل از اینکه steht der Konjunktiv auch dann, wenn alles in der Vergangenheit liegt: قبل از اینکه **بروم**، زنگ زد „er rief an, bevor ich ging“.","en":"After قبل از اینکه the subjunctive is used even when everything is in the past: قبل از اینکه **بروم**، زنگ زد “he called before I left”."}},
+{"type":"tip","text":{"de":"Für eine künftige Handlung nimmt man nach وقتی und بعد از اینکه gern die Vergangenheitsform: وقتی **رسیدی**، زنگ بزن „ruf an, wenn du angekommen bist“.","en":"For a future action, وقتی and بعد از اینکه often take the past form: وقتی **رسیدی**، زنگ بزن “call when you've arrived”."}}
+],
+"exercises":[
+{"type":"choice","q":"قبل از اینکه غذا ___، دست‌هایت را بشور.","options":["خوردی","بخوری","می‌خوردی","خورده‌ای"],"answer":1,"tr":{"de":"Bevor du isst, wasch dir die Hände.","en":"Before you eat, wash your hands."}},
+{"type":"choice","q":"___ جوان بود، فوتبال بازی می‌کرد.","options":["وقتی","تا","قبل از اینکه"],"answer":0,"tr":{"de":"Als er jung war, spielte er Fußball.","en":"When he was young, he played football."}},
+{"type":"choice","q":"بعد از اینکه درسم تمام ___، کار پیدا کردم.","options":["بشود","می‌شود","شود","شد"],"answer":3,"tr":{"de":"Nachdem mein Studium beendet war, fand ich Arbeit.","en":"After I finished my studies, I found work."}},
+{"type":"choice","q":"اینجا بنشین تا من چای ___.","options":["آوردم","بیاورم","آورده‌ام"],"answer":1,"tr":{"de":"Setz dich hierher, bis ich den Tee bringe.","en":"Sit here until I bring the tea."}},
+{"type":"choice","q":"___ اینکه فیلم تمام شود، خوابم برد.","options":["بعد از","تا","قبل از"],"answer":2,"tr":{"de":"Bevor der Film zu Ende war, schlief ich ein.","en":"I fell asleep before the film ended."}},
+{"type":"choice","q":"قبل از اینکه مهمان‌ها ___، خانه را تمیز کردیم.","options":["بیایند","آمدند","می‌آیند","آمده‌اند"],"answer":0,"tr":{"de":"Bevor die Gäste kamen, haben wir das Haus geputzt.","en":"We cleaned the house before the guests came."},"why":{"de":"قبل از اینکه + Konjunktiv, auch in der Vergangenheit.","en":"قبل از اینکه + subjunctive, even in the past."}},
+{"type":"type","q":"___ از اینکه غذا خوردیم، ظرف‌ها را شستیم.","answers":["بعد","پس"],"tr":{"de":"Nachdem wir gegessen hatten, spülten wir das Geschirr.","en":"After we ate, we washed the dishes."}},
+{"type":"type","q":"قبل از اینکه به خانه ___، نان می‌خرم. (رفتن، من)","answers":["بروم"],"tr":{"de":"Bevor ich nach Hause gehe, kaufe ich Brot.","en":"Before I go home, I'll buy bread."}},
+{"type":"order","parts":["وقتی","به","خانه","رسیدم","برق","رفته","بود"],"tr":{"de":"Als ich zu Hause ankam, war der Strom ausgefallen.","en":"When I got home, the power had gone out."}},
+{"type":"order","parts":["صبر","می‌کنم","تا","تو","بیایی"],"tr":{"de":"Ich warte, bis du kommst.","en":"I'll wait until you come."}},
+{"type":"order","parts":["بعد","از","اینکه","رسیدی","به","من","زنگ","بزن"],"tr":{"de":"Ruf mich an, nachdem du angekommen bist.","en":"Call me after you arrive."}}
+]
+}

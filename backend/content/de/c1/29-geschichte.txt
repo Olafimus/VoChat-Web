@@ -1,0 +1,50 @@
+title: Geschichte und Erinnerungskultur | History and remembrance | تاریخ و فرهنگ یادبود
+description: Du kannst über Epochen, historische Ereignisse und das Gedenken daran sprechen. | You can talk about eras, historical events and how they are remembered. | شما می‌توانید دربارهٔ دوره‌های تاریخی، رویدادها و یادبود آن‌ها صحبت کنید.
+== sentences
+Im Mittelalter herrschte der Adel über weite Teile des Landes. | In the Middle Ages the nobility ruled over large parts of the country. | در قرون وسطی اشراف بر بخش‌های بزرگی از کشور حکومت می‌کردند.
+Die Gedenkstätte bewahrt die Erinnerungen vieler Zeitzeugen auf. | The memorial site preserves the memories of many contemporary witnesses. | این یادمان خاطرات بسیاری از شاهدان آن دوران را نگه می‌دارد.
+Der Mauerfall gilt als Zäsur in der deutschen Geschichte. | The fall of the Wall is regarded as a turning point in German history. | فروپاشی دیوار نقطه عطفی در تاریخ آلمان به شمار می‌رود.
+Die Fundstücke der Ausgrabung lassen sich genau datieren. | The finds from the excavation can be dated precisely. | تاریخ اشیای به‌دست‌آمده از کاوش را می‌توان دقیق تعیین کرد.
+Nach der Kapitulation begann der mühsame Wiederaufbau der Stadt. | After the surrender the laborious reconstruction of the city began. | پس از تسلیم، بازسازی دشوار شهر آغاز شد.
+Im Archiv lagern Dokumente, die bis ins Kaiserreich zurückreichen. | The archive holds documents going back to the imperial era. | در بایگانی اسنادی نگهداری می‌شود که به دوران امپراتوری بازمی‌گردند.
+== words
+Mittelalter | n | Middle Ages | قرون وسطی | Die Burg stammt noch aus dem Mittelalter. | The castle dates back to the Middle Ages. | این قلعه از قرون وسطی باقی مانده است.
+erobern | verb | to conquer, to capture | فتح کردن, تسخیر کردن | Das Heer wollte die Stadt im Sturm erobern. | The army wanted to take the city by storm. | سپاه می‌خواست شهر را با یورش تسخیر کند.
+Zeitzeuge | m | contemporary witness, eyewitness | شاهد عینی آن دوران | Ein Zeitzeuge berichtete den Schülern von seiner Flucht. | An eyewitness told the pupils about his escape. | یک شاهد آن دوران از فرار خود برای دانش‌آموزان گفت.
+Monarchie | f | monarchy | پادشاهی, سلطنت | Nach dem Krieg wurde die Monarchie abgeschafft. | After the war the monarchy was abolished. | پس از جنگ، سلطنت برچیده شد.
+neuzeitlich | adj | modern-era, early modern | متعلق به عصر جدید | Unter der Kirche liegen mittelalterliche und neuzeitliche Schichten. | Beneath the church lie medieval and modern-era layers. | زیر کلیسا لایه‌هایی از قرون وسطی و عصر جدید قرار دارد.
+Leibeigenschaft | f | serfdom | سرف‌داری, بندگی رعیت | Die Leibeigenschaft band die Bauern an das Land. | Serfdom tied the peasants to the land. | سرف‌داری دهقانان را به زمین وابسته می‌کرد.
+Fundstück | n | find, artefact | شیء یافت‌شده | Das älteste Fundstück ist eine kleine Figur aus Ton. | The oldest find is a small clay figure. | قدیمی‌ترین شیء یافت‌شده پیکرهٔ کوچکی از سفال است.
+sich ereignen | verb | to occur, to happen | رخ دادن, اتفاق افتادن | Das Unglück ereignete sich in den frühen Morgenstunden. | The accident occurred in the early hours of the morning. | این حادثه در ساعات اولیهٔ بامداد رخ داد.
+Antike | f | antiquity | دوران باستان | Schon in der Antike handelten die Menschen mit Gewürzen. | Even in antiquity people traded in spices. | حتی در دوران باستان مردم ادویه داد و ستد می‌کردند.
+Untertan | m | subject (of a ruler) | رعیت, تبعه | Jeder Untertan musste dem König die Treue schwören. | Every subject had to swear allegiance to the king. | هر رعیتی باید به پادشاه سوگند وفاداری می‌خورد.
+Mahnmal | n | memorial (as a warning) | بنای یادبود عبرت‌آموز | Das Mahnmal erinnert an die Opfer des Krieges. | The memorial commemorates the victims of the war. | این بنای یادبود یادآور قربانیان جنگ است.
+überliefern | verb | to hand down, to pass on | نقل کردن, به نسل‌های بعد رساندن | Die Lieder wurden lange nur mündlich überliefert. | The songs were handed down only orally for a long time. | این ترانه‌ها مدت‌ها فقط به‌صورت شفاهی نقل می‌شدند.
+Kreuzzug | m | crusade | جنگ صلیبی | Viele Ritter kehrten vom Kreuzzug nie zurück. | Many knights never returned from the crusade. | بسیاری از شوالیه‌ها هرگز از جنگ صلیبی بازنگشتند.
+Jahrhundertwende | f | turn of the century | آغاز قرن, گذار قرن | Um die Jahrhundertwende wuchsen die Städte rasant. | Around the turn of the century the cities grew rapidly. | در آستانهٔ قرن جدید شهرها به‌سرعت بزرگ شدند.
+historisch belegt | expr | historically documented | از نظر تاریخی مستند | Ob der Held wirklich lebte, ist nicht historisch belegt. | Whether the hero really lived is not historically documented. | اینکه آن قهرمان واقعاً زیسته، از نظر تاریخی مستند نیست.
+Bürgertum | n | middle class, bourgeoisie | طبقهٔ متوسط شهری, بورژوازی | Mit dem Handel gewann das Bürgertum an Einfluss. | With trade the middle class gained influence. | با رونق تجارت، طبقهٔ متوسط شهری نفوذ بیشتری یافت.
+Ausgrabung | f | excavation | کاوش باستان‌شناسی | Die Ausgrabung brachte die Reste eines Tempels ans Licht. | The excavation brought the remains of a temple to light. | کاوش بقایای یک معبد را آشکار کرد.
+stürzen | verb | to overthrow, to topple | سرنگون کردن, برانداختن | Die Aufständischen wollten den Herrscher stürzen. | The rebels wanted to overthrow the ruler. | شورشیان می‌خواستند فرمانروا را سرنگون کنند.
+Vorzeit | f | prehistoric times | پیش از تاریخ, روزگار کهن | Die Höhlenbilder stammen aus grauer Vorzeit. | The cave paintings date from the mists of prehistory. | نقاشی‌های غار به روزگاران بسیار کهن برمی‌گردند.
+Wiedervereinigung | f | reunification | اتحاد دوباره | Die Wiedervereinigung veränderte das Leben von Millionen Menschen. | Reunification changed the lives of millions of people. | اتحاد دوباره زندگی میلیون‌ها نفر را دگرگون کرد.
+einstmals | adv | once, in former times | روزگاری, در گذشته | Hier stand einstmals ein prächtiges Schloss. | A magnificent palace once stood here. | روزگاری کاخی باشکوه اینجا قرار داشت.
+Kolonie | f | colony | مستعمره | Die Insel war jahrhundertelang eine Kolonie. | The island was a colony for centuries. | آن جزیره قرن‌ها مستعمره بود.
+Überlieferung | f | tradition, account handed down | روایت, نقل سینه‌به‌سینه | Nach der Überlieferung gründete ein Fischer das Dorf. | According to tradition, a fisherman founded the village. | بنا بر روایت، ماهیگیری این روستا را بنا نهاد.
+datieren | verb | to date | تاریخ‌گذاری کردن | Fachleute datieren die Münze auf das dritte Jahrhundert. | Experts date the coin to the third century. | کارشناسان تاریخ این سکه را قرن سوم می‌دانند.
+Herrschaft | f | rule, reign | حکومت, فرمانروایی | Unter seiner Herrschaft erlebte das Land eine Blütezeit. | Under his rule the country flourished. | در دوران حکومت او کشور شکوفا شد.
+Gedenkstätte | f | memorial site | یادمان, مکان یادبود | Unsere Klasse besuchte eine Gedenkstätte in der Nähe. | Our class visited a memorial site nearby. | کلاس ما از یادمانی در همان نزدیکی دیدن کرد.
+ausgraben | verb | to excavate, to dig up | از خاک بیرون آوردن | Archäologen haben eine alte Siedlung ausgegraben. | Archaeologists have excavated an old settlement. | باستان‌شناسان سکونتگاهی کهن را از خاک بیرون آورده‌اند.
+Adel | m | nobility | اشراف | Der Adel besaß damals fast das gesamte Land. | At that time the nobility owned almost all the land. | در آن زمان اشراف تقریباً همهٔ زمین‌ها را در اختیار داشتند.
+Mauerfall | m | fall of the Berlin Wall | فروپاشی دیوار برلین | Kurz nach dem Mauerfall zog sie nach Berlin. | Shortly after the fall of the Wall she moved to Berlin. | کمی پس از فروپاشی دیوار، او به برلین نقل مکان کرد.
+zurückreichen | verb | to go back, to date back | به گذشته بازگشتن, قدمت داشتن | Die Wurzeln des Festes reichen weit zurück. | The roots of the festival go back a long way. | ریشه‌های این جشن به گذشته‌های دور بازمی‌گردد.
+Kaiserreich | n | empire | امپراتوری | Das Kaiserreich zerfiel am Ende des Krieges. | The empire collapsed at the end of the war. | امپراتوری در پایان جنگ از هم پاشید.
+Verherrlichung | f | glorification | تجلیل افراطی, ستایش | Kritiker warfen dem Film die Verherrlichung von Gewalt vor. | Critics accused the film of glorifying violence. | منتقدان فیلم را به ستایش خشونت متهم کردند.
+Belagerung | f | siege | محاصره | Die Belagerung der Festung dauerte fast ein Jahr. | The siege of the fortress lasted almost a year. | محاصرهٔ دژ نزدیک به یک سال طول کشید.
+mittelalterlich | adj | medieval | قرون‌وسطایی | Die mittelalterliche Altstadt zieht viele Besucher an. | The medieval old town attracts many visitors. | بافت قدیمی قرون‌وسطایی شهر بازدیدکنندگان زیادی جذب می‌کند.
+Archiv | n | archive | بایگانی, آرشیو | Im Archiv fand sie den Brief ihres Urgroßvaters. | In the archive she found her great-grandfather's letter. | او در بایگانی نامهٔ پدربزرگِ پدرش را پیدا کرد.
+Zäsur | f | turning point, caesura | نقطه عطف, گسست | Der Krieg bedeutete eine tiefe Zäsur für das Land. | The war marked a deep turning point for the country. | جنگ برای کشور نقطه عطفی عمیق بود.
+Wiederaufbau | m | reconstruction | بازسازی | Beim Wiederaufbau halfen Freiwillige aus der ganzen Region. | Volunteers from all over the region helped with the reconstruction. | داوطلبانی از سراسر منطقه در بازسازی کمک کردند.
+herrschen über | expr | to rule over, to reign over | حکومت کردن بر, فرمان راندن بر | Die Könige herrschten über ein riesiges Reich. | The kings ruled over a vast empire. | پادشاهان بر قلمرویی پهناور حکومت می‌کردند.
+Neuzeit | f | modern era | عصر جدید | Der Buchdruck gilt als Beginn der Neuzeit. | The printing press is seen as the start of the modern era. | صنعت چاپ را آغاز عصر جدید می‌دانند.
+Kapitulation | f | surrender, capitulation | تسلیم | Die Kapitulation beendete die monatelangen Kämpfe. | The surrender ended months of fighting. | تسلیم به ماه‌ها نبرد پایان داد.

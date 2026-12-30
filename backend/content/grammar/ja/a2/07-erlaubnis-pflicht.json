@@ -1,0 +1,30 @@
+{"id":"erlaubnis-pflicht","topic":"mood",
+"title":{"de":"Dürfen, nicht dürfen, müssen","en":"May, must not, must"},
+"summary":{"de":"Du kannst um Erlaubnis fragen, Verbote verstehen und Pflichten nennen.","en":"You can ask permission, understand bans and talk about duties."},
+"blocks":[
+{"type":"text","text":{"de":"**～てもいい** heißt „dürfen“, **～てはいけない** „nicht dürfen“. Beide hängen an die て-Form. Mit です bzw. いけません wird es höflich.","en":"**～てもいい** means “may”, **～てはいけない** “must not”. Both attach to the て form. Add です or いけません to be polite."}},
+{"type":"table","head":[{"de":"Bedeutung","en":"Meaning"},{"de":"Form","en":"Form"},{"de":"Beispiel","en":"Example"}],"rows":[
+[{"de":"dürfen","en":"may"},"て + もいい","帰ってもいい"],
+[{"de":"nicht dürfen","en":"must not"},"て + はいけない","帰ってはいけない"],
+[{"de":"müssen","en":"must"},"ない→なければならない","帰らなければならない"],
+[{"de":"nicht müssen","en":"don't have to"},"ない→なくてもいい","帰らなくてもいい"]]},
+{"type":"examples","items":[
+{"text":"ここに**座ってもいいですか**。","reading":"ここにすわってもいいですか。","de":"Darf ich mich hier hinsetzen?","en":"May I sit here?"},
+{"text":"美術館で写真を**撮ってはいけません**。","reading":"びじゅつかんでしゃしんをとってはいけません。","de":"Im Museum darf man nicht fotografieren.","en":"You must not take photos in the museum."},
+{"text":"もう**帰らなければなりません**。","reading":"もうかえらなければなりません。","de":"Ich muss jetzt nach Hause.","en":"I have to go home now."},
+{"text":"明日は**来なくてもいいです**。","reading":"あしたはこなくてもいいです。","de":"Morgen musst du nicht kommen.","en":"You don't have to come tomorrow."},
+{"text":"薬を毎日**飲まなければいけない**。","reading":"くすりをまいにちのまなければいけない。","de":"Ich muss die Medizin jeden Tag nehmen.","en":"I have to take the medicine every day."}]},
+{"type":"text","text":{"de":"Für „müssen“ streichst du das い von ない und hängst **ければならない** oder **ければいけない** an. Locker sagt man なきゃ: もう行かなきゃ. Die Antwort „nein, nicht“ auf eine Frage nach Erlaubnis ist sanfter mit ちょっと…","en":"For “must”, drop the い of ない and add **ければならない** or **ければいけない**. Casually people say なきゃ: もう行かなきゃ. A soft “no” to a request is ちょっと…"}},
+{"type":"tip","text":{"de":"„Nicht müssen“ (なくてもいい) und „nicht dürfen“ (てはいけない) sind ganz verschieden. Wer 来なくてもいい sagt, verbietet nichts.","en":"“Don't have to” (なくてもいい) and “must not” (てはいけない) differ a lot. 来なくてもいい forbids nothing."}}],
+"exercises":[
+{"type":"choice","q":"まどを ___もいいですか。","options":["あけた","あける","あけて","あけない"],"answer":2,"tr":{"de":"Darf ich das Fenster öffnen?","en":"May I open the window?"},"why":{"de":"て-Form + もいい.","en":"て form + もいい."}},
+{"type":"choice","q":"ここで たばこを すって___。","options":["はいけません","もいけません","はなりましょう","がいけません"],"answer":0,"tr":{"de":"Hier darf man nicht rauchen.","en":"You must not smoke here."}},
+{"type":"choice","q":"しゅくだいを ___ならない。","options":["しないければ","しなければ","しなくて","しないなら"],"answer":1,"tr":{"de":"Ich muss Hausaufgaben machen.","en":"I have to do homework."},"why":{"de":"しない → しなければ.","en":"しない → しなければ."}},
+{"type":"choice","q":"日曜日は はやく ___もいいです。","options":["おきないくて","おきなければ","おきなく","おきなくて"],"answer":3,"tr":{"de":"Sonntags muss ich nicht früh aufstehen.","en":"On Sundays I don't have to get up early."},"why":{"de":"ない → なくてもいい.","en":"ない → なくてもいい."}},
+{"type":"choice","q":"びょういんでは でんわを ___はいけません。","options":["つかって","つかいて","つかうて","つかた"],"answer":0,"tr":{"de":"Im Krankenhaus darf man nicht telefonieren.","en":"You must not use your phone in the hospital."},"why":{"de":"つかう → つかって.","en":"つかう → つかって."}},
+{"type":"choice","q":"A: ここに すわってもいいですか。 B: はい、___。","options":["いけません","どうぞ","すみません","だめです"],"answer":1,"tr":{"de":"A: Darf ich mich hier setzen? B: Ja, bitte.","en":"A: May I sit here? B: Yes, please do."}},
+{"type":"type","q":"くつを ___ならない。（ぬぐ・müssen / must）","answers":["ぬがなければ","脱がなければ"],"tr":{"de":"Man muss die Schuhe ausziehen.","en":"You have to take off your shoes."}},
+{"type":"type","q":"もう ___もいいですか。（帰る）","answers":["帰って","かえって"],"tr":{"de":"Darf ich jetzt nach Hause gehen?","en":"May I go home now?"}},
+{"type":"type","q":"あしたは べんとうを ___もいいです。（作る・nicht müssen / don’t have to）","answers":["作らなくて","つくらなくて"],"tr":{"de":"Morgen musst du kein Lunchpaket machen.","en":"You don't have to make a lunch box tomorrow."}},
+{"type":"order","parts":["この紙に","名前を","書かなければ","なりません。"],"also":[[1,0,2,3]],"tr":{"de":"Man muss den Namen auf dieses Blatt schreiben.","en":"You have to write your name on this sheet."}},
+{"type":"order","parts":["ここで","泳いでは","いけません。"],"tr":{"de":"Hier darf man nicht schwimmen.","en":"You must not swim here."}}]}

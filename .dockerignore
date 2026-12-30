@@ -11,5 +11,5 @@ deploy
 e2e-shots
 web/e2e
 docs/ui-screenshots
-*.log
-.env*
+**/*.log
+**/.env*

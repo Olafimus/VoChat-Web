@@ -1,0 +1,28 @@
+{"id":"rolle-und-rang","topic":"noun",
+"title":{"de":"Stufe und Rolle: ～ともなると, ～たる者, ～なりに","en":"Level and role: ～ともなると, ～たる者, ～なりに"},
+"summary":{"de":"Du kannst sagen, was auf einer bestimmten Stufe gilt, was eine Rolle verlangt und was jemand auf seine Weise leistet.","en":"You can say what applies at a certain level, what a role demands and what someone does in their own way."},
+"blocks":[
+{"type":"text","text":{"de":"**～ともなると / ～ともなれば** heißt „wenn es erst einmal … ist“: Auf dieser hohen Stufe sieht die Lage anders aus als sonst.","en":"**～ともなると / ～ともなれば** means 'once it comes to …': at that higher level things are different."}},
+{"type":"text","text":{"de":"**～たる者** heißt „wer ein … ist“ und steht vor einer Pflicht (oft ～べきだ). Das Nomen ist eine angesehene Rolle. **～なりに / ～なりの** heißt „auf seine Art“: innerhalb der eigenen, begrenzten Möglichkeiten.","en":"**～たる者** means 'anyone who is a …' and precedes a duty (often ～べきだ). The noun is a respected role. **～なりに / ～なりの** means 'in one's own way': within one's own limited means."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Anschluss","en":"Attaches to"},{"de":"Beispiel","en":"Example"}],"rows":[
+["～ともなると",{"de":"Nomen, Verb","en":"noun, verb"},"社長ともなると"],
+["～たる者",{"de":"Nomen (Rolle)","en":"noun (role)"},"教師たる者"],
+["～なりに / なりの N",{"de":"Nomen, schlichte Form","en":"noun, plain form"},"私なりに"]]},
+{"type":"examples","items":[
+{"text":"大学四年生**ともなると**、就職で忙しくなる。","reading":"だいがくよねんせいともなると、しゅうしょくでいそがしくなる。","de":"Im vierten Studienjahr hat man dann mit der Stellensuche viel zu tun.","en":"Once you are a fourth-year student, job hunting keeps you busy."},
+{"text":"十二月**ともなれば**、この町は雪に覆われる。","reading":"じゅうにがつともなれば、このまちはゆきにおおわれる。","de":"Kommt erst der Dezember, liegt die Stadt unter Schnee.","en":"Come December, the town is covered in snow."},
+{"text":"医者**たる者**、患者の秘密を守るべきだ。","reading":"いしゃたるもの、かんじゃのひみつをまもるべきだ。","de":"Wer Arzt ist, hat die Geheimnisse der Patienten zu wahren.","en":"A doctor must keep patients' confidences."},
+{"text":"子どもは子ども**なりに**心配している。","reading":"こどもはこどもなりにしんぱいしている。","de":"Das Kind macht sich auf seine Weise Sorgen.","en":"The child worries in its own way."},
+{"text":"私**なりの**考えを述べます。","reading":"わたしなりのかんがえをのべます。","de":"Ich sage, wie ich persönlich darüber denke.","en":"I will give my own view, for what it is worth."}]},
+{"type":"tip","text":{"de":"**なりに** nicht auf höhergestellte Personen anwenden: 先生なりに kann herablassend klingen. Nicht verwechseln mit ～なり („kaum …“) nach Verben.","en":"Avoid **なりに** about superiors: 先生なりに can sound condescending. Do not confuse it with ～なり ('the moment …') after verbs."}}],
+"exercises":[
+{"type":"choice","q":"一国の首相___、自由な時間はほとんどない。","options":["なりに","たりとも","ともなると","ながらに"],"answer":2,"tr":{"de":"Als Regierungschef eines Landes hat man so gut wie keine freie Zeit.","en":"Once you are prime minister of a country, you have hardly any free time."}},
+{"type":"choice","q":"政治家___者、うそをついてはならない。","options":["たる","たり","ある","どる"],"answer":0,"tr":{"de":"Wer Politiker ist, darf nicht lügen.","en":"A politician must not lie."}},
+{"type":"choice","q":"給料は少ないが、少ない___楽しく暮らしている。","options":["ともなると","なりに","たる者","ならでは"],"answer":1,"tr":{"de":"Der Lohn ist klein, aber im Rahmen dessen leben wir vergnügt.","en":"The pay is small, but we live happily within it."},"why":{"de":"い-Adj. + なりに.","en":"i-adjective + なりに."}},
+{"type":"choice","q":"彼には彼___事情があるのだろう。","options":["ともの","たるの","なりに","なりの"],"answer":3,"tr":{"de":"Er wird wohl seine eigenen Gründe haben.","en":"He no doubt has circumstances of his own."},"why":{"de":"Vor einem Nomen: なりの.","en":"Before a noun: なりの."}},
+{"type":"choice","q":"週末___、この公園は家族連れでにぎわう。","options":["たる者","ともなれば","なりに","とはいえ"],"answer":1,"tr":{"de":"Wenn Wochenende ist, wimmelt es im Park von Familien.","en":"Come the weekend, the park is full of families."}},
+{"type":"choice","q":"リーダー___者は、責任から逃げてはいけない。","options":["ともなる","なりの","たる","なりに"],"answer":2,"tr":{"de":"Wer führt, darf nicht vor der Verantwortung davonlaufen.","en":"A leader must not run from responsibility."}},
+{"type":"type","q":"新人の私も、私___に努力しています。","answers":["なり"],"tr":{"de":"Auch ich als Neuling strenge mich auf meine Weise an.","en":"Even as a newcomer, I am doing my best in my own way."}},
+{"type":"type","q":"部長と___と、仕事の責任も重くなる。","answers":["もなる"],"tr":{"de":"Wird man erst Abteilungsleiter, wiegt auch die Verantwortung schwerer.","en":"Once you become a department head, your responsibility grows too."}},
+{"type":"order","parts":["教育者","たる者、","生徒の手本に","なるべきだ。"],"tr":{"de":"Wer erzieht, sollte den Schülern ein Vorbild sein.","en":"An educator should be a model for the pupils."}},
+{"type":"order","parts":["新入社員は","新入社員","なりに","よく","頑張った。"],"tr":{"de":"Die neuen Angestellten haben sich für Neulinge wacker geschlagen.","en":"For newcomers, the new employees did well."}}]}

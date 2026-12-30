@@ -1,0 +1,40 @@
+group: gefuehle
+title: Gefühle | Feelings | احساسات
+description: Freude, Ärger, Angst und wie man sie zeigt. | Joy, anger, fear and how we show them. | شادی، خشم، ترس و چگونگی نشان دادن آن‌ها.
+langs: de, en, ja
+== words
+Gefühl | n | B1 | feeling | B1 | احساس | ehsās | B1 | 気持ち | きもち | N4
+sich fühlen | verb | A2 | feel | A2 | احساس کردن | ehsās kardan | B1 | 感じる | かんじる | N3
+glücklich | adj | A2 | happy | A1 | خوشحال | xošhāl | A2 | 幸せ | しあわせ | N3
+traurig | adj | A1 | sad | A1 | غمگین | qamgin | B1 | 悲しい | かなしい | N4
+wütend | adj | B1 | angry | A2 | عصبانی | asabāni | A2 | 腹を立てた | はらをたてた | N2
+ängstlich | adj | B1 | anxious | B2 | مضطرب | moztareb | B2 | 不安 | ふあん | N3
+nervös | adj | A2 | nervous | B1 | دستپاچه | dastpāče | B2 | 緊張した | きんちょうした | N2
+stolz | adj | B1 | proud | B1 | مفتخر | moftaxar | B2 | 誇らしい | ほこらしい | N1
+neidisch | adj | B2 | envious | C1 | حسود | hasud | B2 | うらやましい | うらやましい | N3
+eifersüchtig | adj | B2 | jealous | B2 | غیرتی | qeyrati | C1 | 嫉妬深い | しっとぶかい | N1
+einsam | adj | B1 | lonely | B1 | تنها | tanhā | A2 | 寂しい | さびしい | N3
+enttäuscht | adj | B1 | disappointed | B1 | ناامید | nāomid | B1 | がっかりした | がっかりした | N3
+erleichtert | adj | B2 | relieved | B2 | آسوده‌خاطر | āsude-xāter | C1 | ほっとした | ほっとした | N2
+überrascht | adj | B1 | surprised | A2 | غافلگیر | qāfelgir | B2 | びっくりした | びっくりした | N4
+verlegen | adj | C1 | embarrassed | B2 | خجالت‌زده | xejālat-zade | B2 | 照れくさい | てれくさい | N1
+sich schämen | verb | B2 | be ashamed | B2 | خجالت کشیدن | xejālat kešidan | B1 | 恥じる | はじる | N1
+sich freuen | verb | A2 | be glad | A2 | خوشحال شدن | xošhāl šodan | A2 | 喜ぶ | よろこぶ | N3
+sich ärgern | verb | B1 | be annoyed | B2 | دلخور شدن | delxor šodan | B2 | むかつく | むかつく | N1
+sich fürchten | verb | B2 | be afraid | A2 | ترسیدن | tarsidan | A2 | 怖がる | こわがる | N3
+sich sorgen | verb | B2 | worry | B1 | نگران بودن | negarān budan | B1 | 心配する | しんぱいする | N4
+vermissen | verb | A2 | miss | A2 | دلتنگ شدن | deltang šodan | B1 | 恋しく思う | こいしくおもう | N2
+weinen | verb | A2 | cry | A2 | گریه کردن | gerye kardan | A2 | 泣く | なく | N4
+lachen | verb | A1 | laugh | A2 | خندیدن | xandidan | A2 | 笑う | わらう | N4
+lächeln | verb | A2 | smile | A2 | لبخند زدن | labxand zadan | B1 | 微笑む | ほほえむ | N1
+seufzen | verb | C1 | sigh | C1 | آه کشیدن | āh kešidan | C1 | ため息をつく | ためいきをつく | N1
+erschrecken | verb | B2 | get a fright | B2 | جا خوردن | jā xordan | C1 | ぎょっとする | ぎょっとする | N1
+sich langweilen | verb | B1 | be bored | B1 | حوصله سر رفتن | howsele sar raftan | B1 | 退屈する | たいくつする | N2
+sich beruhigen | verb | B1 | calm down | B1 | آرام شدن | ārām šodan | B1 | 落ち着く | おちつく | N3
+Freude | f | B1 | joy | B2 | شادی | šādi | B1 | 喜び | よろこび | N2
+Wut | f | B2 | rage | C1 | خشم | xašm | B2 | 怒り | いかり | N1
+Angst | f | A2 | fear | B1 | ترس | tars | A2 | 恐怖 | きょうふ | N1
+Sehnsucht | f | C1 | longing | C1 | حسرت | hasrat | C1 | 憧れ | あこがれ | N1
+Mitleid | n | C1 | pity | B2 | ترحم | tarahhom | C1 | 同情 | どうじょう | N1
+Heimweh | n | B2 | homesickness | B2 | غم غربت | qam-e qorbat | C1 | ホームシック | ホームシック | N1
+schlechte Laune | expr | B1 | bad mood | B1 | بدخلقی | badxolqi | C1 | 不機嫌 | ふきげん | N1

@@ -1,0 +1,27 @@
+{"id":"seit-und-kaum","topic":"tense",
+"title":{"de":"Seit, erst wenn, kaum: ～て以来, ～てからでないと, ～た途端","en":"Since, not until, the moment: ～て以来, ～てからでないと, ～た途端"},
+"summary":{"de":"Du kannst zeitliche Abfolgen genau ausdrücken: seitdem, erst nachdem und kaum dass.","en":"You can express sequences precisely: ever since, only after and the moment."},
+"blocks":[
+{"type":"text","text":{"de":"**～て以来** heißt „seit … (durchgehend bis jetzt)“. **～てからでないと** heißt „wenn man nicht erst …, geht es nicht“. **～た途端(に)** heißt „in dem Augenblick, als …“: Etwas Unerwartetes passiert.","en":"**～て以来** means 'ever since … (up to now)'. **～てからでないと** means 'unless one first …, it is impossible'. **～た途端(に)** means 'the very moment …': something unexpected happens."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"danach steht","en":"followed by"},{"de":"Beispiel","en":"Example"}],"rows":[
+["V て以来",{"de":"ein andauernder Zustand","en":"a continuing state"},"来日して以来"],
+["V てからでないと",{"de":"etwas Verneintes oder Schwieriges","en":"something negative or difficult"},"確認してからでないと"],
+["V た途端(に)",{"de":"plötzliches Ereignis in der Vergangenheit","en":"sudden past event"},"立った途端に"]]},
+{"type":"examples","items":[
+{"text":"日本に来**て以来**、一度も帰国していない。","reading":"にほんにきていらい、いちどもきこくしていない。","de":"Seit ich in Japan bin, war ich kein einziges Mal zu Hause.","en":"Since coming to Japan I have not been home once."},
+{"text":"卒業**して以来**、彼とは会っていません。","reading":"そつぎょうしていらい、かれとはあっていません。","de":"Seit dem Abschluss habe ich ihn nicht gesehen.","en":"I have not seen him since graduation."},
+{"text":"上司に聞い**てからでないと**、お答えできません。","reading":"じょうしにきいてからでないと、おこたえできません。","de":"Ohne erst den Vorgesetzten zu fragen, kann ich nicht antworten.","en":"I cannot answer until I have asked my boss."},
+{"text":"立ち上がった**途端に**、めまいがした。","reading":"たちあがったとたんに、めまいがした。","de":"Kaum stand ich auf, wurde mir schwindlig.","en":"The moment I stood up, I felt dizzy."},
+{"text":"ドアを開けた**途端**、猫が飛び出した。","reading":"どあをあけたとたん、ねこがとびだした。","de":"Kaum hatte ich die Tür geöffnet, schoss die Katze hinaus.","en":"As soon as I opened the door, the cat dashed out."}]},
+{"type":"tip","text":{"de":"Nach **た途端** steht nie ein eigenes Vorhaben oder ein Befehl. Dafür nimmt man たらすぐ: 帰ったらすぐ電話して.","en":"**た途端** is never followed by your own intention or a command. Use たらすぐ instead: 帰ったらすぐ電話して."}}],
+"exercises":[
+{"type":"choice","q":"この町に引っ越して___、毎朝走っている。","options":["途端","以来","からでないと","次第"],"answer":1,"tr":{"de":"Seit ich in diese Stadt gezogen bin, laufe ich jeden Morgen.","en":"Ever since moving to this town I have run every morning."}},
+{"type":"choice","q":"窓を開けた___、強い風が入ってきた。","options":["途端に","以来","うえで","次第"],"answer":0,"tr":{"de":"Kaum hatte ich das Fenster geöffnet, fuhr ein starker Wind herein.","en":"The moment I opened the window, a strong wind blew in."}},
+{"type":"choice","q":"よく調べて___でないと、契約できません。","options":["以来","まで","から","のち"],"answer":2,"tr":{"de":"Ohne gründliche Prüfung kann ich den Vertrag nicht abschließen.","en":"I cannot sign the contract without checking carefully first."}},
+{"type":"choice","q":"ベルが___途端、学生たちは教室を出た。","options":["鳴る","鳴って","鳴り","鳴った"],"answer":3,"tr":{"de":"Kaum läutete es, verließen die Studierenden den Raum.","en":"The moment the bell rang, the students left the room."},"why":{"de":"V た + 途端.","en":"V た + 途端."}},
+{"type":"choice","q":"手を___からでないと、食べてはいけません。","options":["洗った","洗って","洗う","洗い"],"answer":1,"tr":{"de":"Erst Hände waschen, sonst gibt es kein Essen.","en":"You may not eat until you have washed your hands."}},
+{"type":"choice","q":"入社して___、一度も休んだことがない。","options":["途端","ばかりに","以来","末に"],"answer":2,"tr":{"de":"Seit meinem Eintritt in die Firma habe ich nie gefehlt.","en":"I have not taken a single day off since joining the company."}},
+{"type":"type","q":"結婚して___、料理をするようになった。","answers":["以来","いらい","から","からは"],"tr":{"de":"Seit der Heirat koche ich.","en":"I have been cooking ever since I got married."}},
+{"type":"type","q":"お酒を飲んだ___、顔が赤くなった。","answers":["途端","とたん","途端に","とたんに"],"tr":{"de":"Kaum hatte ich getrunken, wurde mein Gesicht rot.","en":"The moment I drank, my face turned red."}},
+{"type":"order","parts":["実際に","見てからで","ないと、","よいかどうか","わからない。"],"tr":{"de":"Ohne es wirklich gesehen zu haben, weiß ich nicht, ob es gut ist.","en":"I cannot tell whether it is good until I actually see it."}},
+{"type":"order","parts":["電車を","降りた","途端に、","雨が","降り出した。"],"tr":{"de":"Kaum war ich ausgestiegen, fing es an zu regnen.","en":"The moment I got off the train, it started to rain."}}]}

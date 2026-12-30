@@ -1,0 +1,39 @@
+group: grundlagen
+title: Berufe | Jobs | شغل‌ها
+description: Berufe und wie man über seine Arbeit spricht. | Jobs and how to talk about your work. | شغل‌ها و حرف زدن دربارهٔ کار.
+langs: de, en
+== words
+Beruf | m | A1 | profession | B1 | شغل | šoql | A2 | 職業 | しょくぎょう | N3
+Arzt | m | A1 | doctor | A1 | پزشک | pezešk | A2 | 医者 | いしゃ | N5
+Krankenpfleger | m | B1 | nurse | A2 | پرستار | parastār | A2 | 看護師 | かんごし | N3
+Lehrer | m | A1 | teacher | A1 | معلم | mo'allem | A1 | 先生 | せんせい | N5
+Erzieher | m | B1 | nursery teacher | B2 | مربی مهدکودک | morabbi-ye mahd-e kudak | B2 | 保育士 | ほいくし | N1
+Ingenieur | m | A2 | engineer | A2 | مهندس | mohandes | A2 | 技術者 | ぎじゅつしゃ | N2
+Programmierer | m | B1 | programmer | B1 | برنامه‌نویس | barnāmenevis | B1 | プログラマー | プログラマー | N2
+Verkäufer | m | A2 | shop assistant | B1 | فروشنده | forušande | A2 | 店員 | てんいん | N4
+Koch | m | A2 | cook | A2 | آشپز | āšpaz | A2 | 料理人 | りょうりにん | N3
+Bäcker | m | A2 | baker | B1 | نانوا | nānvā | B1 | パン職人 | パンしょくにん | N1
+Friseur | m | A2 | hairdresser | B1 | آرایشگر | ārāyešgar | B1 | 美容師 | びようし | N2
+Elektriker | m | B1 | electrician | B1 | برق‌کار | barqkār | B2 | 電気工事士 | でんきこうじし | N1
+Klempner | m | B2 | plumber | B2 | لوله‌کش | lulekeš | B1 | 配管工 | はいかんこう | N1
+Schreiner | m | C1 | carpenter | B2 | نجار | najjār | B2 | 大工 | だいく | N2
+Maler | m | A2 | painter | B1 | نقاش | naqqāš | B1 | 画家 | がか | N3
+Anwalt | m | B1 | lawyer | B1 | وکیل | vakil | B1 | 弁護士 | べんごし | N2
+Richter | m | B2 | judge | B2 | قاضی | qāzi | B2 | 裁判官 | さいばんかん | N1
+Polizist | m | A2 | police officer | A2 | پلیس | polis | A2 | 警察官 | けいさつかん | N3
+Feuerwehrmann | m | B1 | firefighter | B1 | آتش‌نشان | ātaš-nešān | B1 | 消防士 | しょうぼうし | N2
+Bauer | m | B1 | farmer | A2 | کشاورز | kešāvarz | B1 | 農家 | のうか | N3
+Beamte | m | B2 | civil servant | B2 | کارمند دولت | kārmand-e dowlat | B1 | 公務員 | こうむいん | N2
+Chef | m | A2 | boss | B1 | رئیس | ra'is | A2 | 上司 | じょうし | N2
+Kollege | m | A2 | colleague | B1 | همکار | hamkār | B1 | 同僚 | どうりょう | N2
+Azubi | m | B1 | apprentice | B2 | کارآموز | kārāmuz | B2 | 見習い | みならい | N1
+arbeiten | verb | A1 | work | A1 | کار کردن | kār kardan | A1 | 働く | はたらく | N5
+verdienen | verb | B1 | earn | B1 | درآمد داشتن | darāmad dāštan | B1 | 稼ぐ | かせぐ | N2
+sich bewerben | verb | B1 | apply | B1 | درخواست کار دادن | darxāst-e kār dādan | B2 | 応募する | おうぼする | N1
+einstellen | verb | B2 | hire | B2 | استخدام کردن | estexdām kardan | B2 | 雇う | やとう | N2
+kündigen | verb | B1 | resign | B2 | استعفا دادن | este'fā dādan | B2 | 辞める | やめる | N4
+entlassen | verb | B2 | dismiss | C1 | اخراج کردن | exrāj kardan | B2 | 解雇する | かいこする | N1
+befördern | verb | C1 | promote | B2 | ترفیع دادن | tarfi' dādan | C1 | 昇進させる | しょうしんさせる | N1
+selbstständig | adj | B2 | self-employed | B2 | خویش‌فرما | xiš-farmā | C2 | 自営業 | じえいぎょう | N1
+Feierabend machen | verb | B1 | knock off work | C1 | کار را تعطیل کردن | kār rā ta'til kardan | B2 | 仕事を終える | しごとをおえる | N3
+in Rente gehen | verb | B1 | retire | B2 | بازنشسته شدن | bāznešaste šodan | B2 | 定年退職する | ていねんたいしょくする | N1

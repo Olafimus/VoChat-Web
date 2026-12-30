@@ -2,13 +2,14 @@ import { useState } from "react";
 import type { LangCode } from "@vochat/shared";
 import { playPronunciation, type PlayResult } from "../lib/audio";
 import { useDisplay } from "../lib/display";
+import { t } from "../lib/i18n";
 import { IconMute, IconSpeak } from "./icons";
 
 const TITLE: Record<PlayResult, string> = {
-  recording: "Aufnahme (Lingua Libre / Wikimedia Commons)",
-  device: "Gerätestimme",
-  generated: "Erzeugte Aussprache (eSpeak NG)",
-  failed: "Aussprache nicht verfügbar (offline?)",
+  recording: t("Aufnahme (Lingua Libre / Wikimedia Commons)"),
+  device: t("Gerätestimme"),
+  generated: t("Erzeugte Aussprache (eSpeak NG)"),
+  failed: t("Aussprache nicht verfügbar (offline?)"),
 };
 
 /** Lautsprecher-Knopf: spielt die Aussprache ab. Lange drücken bzw. Rechtsklick = langsam. */
@@ -25,8 +26,8 @@ export function SpeakButton({ lang, text, lexemeId }: { lang: LangCode; text: st
     <button
       type="button"
       className={`speak ${state.busy ? "busy" : ""} ${state.last === "failed" ? "failed" : ""}`}
-      aria-label={`„${text}“ anhören`}
-      title={state.last ? TITLE[state.last] : "Anhören (Rechtsklick: langsam)"}
+      aria-label={t("„{text}“ anhören", { text })}
+      title={state.last ? TITLE[state.last] : t("Anhören (Rechtsklick: langsam)")}
       onClick={(e) => {
         e.stopPropagation();
         void play(false);

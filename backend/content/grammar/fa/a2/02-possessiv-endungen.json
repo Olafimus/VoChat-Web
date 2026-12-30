@@ -1,0 +1,28 @@
+{"id":"possessiv-endungen","topic":"pronoun",
+"title":{"de":"Besitzendungen: ـم، ـت، ـش","en":"Possessive endings: ـم، ـت، ـش"},
+"summary":{"de":"Du sagst „mein, dein, sein“ mit Endungen am Wort.","en":"You express my, your, his with endings on the word."},
+"blocks":[
+{"type":"text","text":{"de":"Neben der Ezafe (کتابِ من) kann man den Besitz als **Endung** ans Wort hängen: کتابم. Das ist im Alltag sehr häufig.","en":"Besides the ezafe (کتابِ من) you can attach possession as an **ending** to the word: کتابم. It is very common."}},
+{"type":"table","head":[{"de":"Person","en":"Person"},{"de":"Endung","en":"Ending"},{"de":"mit کتاب","en":"with کتاب"},{"de":"Umschrift","en":"Romanization"}],"rows":[["من","ـم","کتابم","ketābam"],["تو","ـت","کتابت","ketābat"],["او","ـش","کتابش","ketābaš"],["ما","ـمان","کتابمان","ketābemān"],["شما","ـتان","کتابتان","ketābetān"],["آنها","ـشان","کتابشان","ketābešān"]]},
+{"type":"text","text":{"de":"Nach ا und و kommt ein ی dazwischen: **پایم** (pāyam), **عمویم**. Nach ـه schreibt man **خانه‌ام**, خانه‌ات, خانه‌اش, aber خانه‌مان. Mit را: کتابم را.","en":"After ا and و a ی is inserted: **پایم** (pāyam), **عمویم**. After ـه write **خانه‌ام**, خانه‌ات, خانه‌اش, but خانه‌مان. With را: کتابم را."}},
+{"type":"examples","items":[
+{"text":"**مادرم** معلم است.","reading":"mādaram mo'allem ast","de":"Meine Mutter ist Lehrerin.","en":"My mother is a teacher."},
+{"text":"**اسمت** چیست؟","reading":"esmat čist?","de":"Wie heißt du?","en":"What is your name?"},
+{"text":"**خانه‌اش** کوچک است.","reading":"xāne-aš kučak ast","de":"Sein Haus ist klein.","en":"His house is small."},
+{"text":"**دوستمان** فردا می‌آید.","reading":"dustemān fardā miāyad","de":"Unser Freund kommt morgen.","en":"Our friend is coming tomorrow."},
+{"text":"**کیفم** را گم کردم.","reading":"kifam rā gom kardam","de":"Ich habe meine Tasche verloren.","en":"I lost my bag."}]},
+{"type":"tip","text":{"de":"Entweder Endung oder Ezafe, nicht beides: کتابم oder کتابِ من, nicht کتابم من.","en":"Use either the ending or the ezafe, not both: کتابم or کتابِ من, not کتابم من."}}
+],
+"exercises":[
+{"type":"choice","q":{"de":"«mein Buch» heißt ___.","en":"«my book» is ___."},"options":["کتابت","کتابم","کتابش","کتابمان"],"answer":1,"tr":{"de":"mein Buch","en":"my book"}},
+{"type":"choice","q":"اسم___ چیست؟","options":["ـم","ـش","ـت","ـند"],"answer":2,"tr":{"de":"Wie heißt du?","en":"What is your name?"}},
+{"type":"choice","q":{"de":"«sein Vater» heißt ___.","en":"«his father» is ___."},"options":["پدرش","پدرت","پدرم","پدرمان"],"answer":0,"tr":{"de":"sein Vater","en":"his father"}},
+{"type":"choice","q":{"de":"«unser Haus» heißt ___.","en":"«our house» is ___."},"options":["خانه‌مان","خانه‌ام","خانه‌شان","خانه‌تان"],"answer":0,"tr":{"de":"unser Haus","en":"our house"}},
+{"type":"choice","q":{"de":"«mein Haus» heißt ___.","en":"«my house» is ___."},"options":["خانه‌ام","خانهم","خانه یم","خانه‌م‌ی"],"answer":0,"tr":{"de":"mein Haus","en":"my house"},"why":{"de":"Nach ـه steht ‌ام mit Halbabstand.","en":"After ـه use ‌ام with a half space."}},
+{"type":"choice","q":"پا___ درد می‌کند.","options":["ت","‌ام","ی","یم"],"answer":3,"tr":{"de":"Mein Fuß tut weh.","en":"My foot hurts."}},
+{"type":"choice","q":"کلید___ کجاست؟","options":["ـم","ـتان","ـمان","ـشان"],"answer":1,"tr":{"de":"Wo ist Ihr Schlüssel?","en":"Where is your key?"}},
+{"type":"type","q":"من دوست___ را دیدم.","answers":["ش","ـش"],"tr":{"de":"Ich habe seinen Freund gesehen. (Schreibe nur die Endung.)","en":"I saw his friend. (Type only the ending.)"}},
+{"type":"type","q":"این کیف___ است.","answers":["م","ـم"],"tr":{"de":"Das ist meine Tasche. (Nur die Endung.)","en":"This is my bag. (Ending only.)"}},
+{"type":"order","parts":["مادرم","معلم","است"],"tr":{"de":"Meine Mutter ist Lehrerin.","en":"My mother is a teacher."}},
+{"type":"order","parts":["من","کیفم","را","گم","کردم"],"tr":{"de":"Ich habe meine Tasche verloren.","en":"I lost my bag."}}
+]}

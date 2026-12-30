@@ -60,6 +60,12 @@ export default defineConfig({
             options: { cacheName: "glyphs", expiration: { maxEntries: 60 } },
           },
           {
+            // Grammatik-Lektionen und Nomenliste – beim Öffnen der Grammatik geladen, danach offline
+            urlPattern: ({ url }) => url.pathname.startsWith("/grammar/") && url.pathname.endsWith(".json"),
+            handler: "StaleWhileRevalidate",
+            options: { cacheName: "grammar", expiration: { maxEntries: 40 } },
+          },
+          {
             // Öffentliche Aussprache-Aufnahmen (Wikimedia) – einmal geladen, offline abspielbar
             urlPattern: ({ url }) => url.hostname === "upload.wikimedia.org",
             handler: "CacheFirst",
@@ -75,6 +81,9 @@ export default defineConfig({
   server: {
     port: 41730,
     strictPort: true,
+    // Zugriff vom Handy über Tailscale (`tailscale serve --bg 41730`, leitet an 127.0.0.1 weiter)
+    host: "127.0.0.1",
+    allowedHosts: [".ts.net"],
     proxy: {
       "/api": {
         target: process.env.VITE_BACKEND_URL ?? "http://localhost:41787",

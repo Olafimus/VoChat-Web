@@ -1,0 +1,51 @@
+title: Kunst und Kultur | Art and culture | هنر و فرهنگ
+description: Du kannst über Ausstellungen, Theater, Musik und Filme sprechen und deine Eindrücke beschreiben. | You can talk about exhibitions, theatre, music and films and describe your impressions. | می‌توانید درباره نمایشگاه، تئاتر، موسیقی و فیلم صحبت کنید و برداشت خود را بیان کنید.
+== sentences
+Bei der Premiere gab es langen Beifall für die Darsteller. | At the premiere there was long applause for the performers. | در شب نخست اجرا، بازیگران مدت زیادی تشویق شدند.
+Die Verfilmung ist genauso fesselnd wie das Buch. | The film adaptation is just as gripping as the book. | اقتباس سینمایی به اندازه کتاب گیراست.
+In der Galerie werden Skulpturen aus verschiedenen Epochen gezeigt. | The gallery shows sculptures from various periods. | در گالری مجسمه‌هایی از دوره‌های مختلف نمایش داده می‌شود.
+Der Dirigent und das Orchester gaben am Ende zwei Zugaben. | At the end the conductor and the orchestra gave two encores. | در پایان رهبر ارکستر و نوازندگان دو قطعه اضافه اجرا کردند.
+Sie verkörpert die Hauptrolle in einer modernen Inszenierung. | She plays the lead role in a modern production. | او نقش اصلی را در اجرایی مدرن بازی می‌کند.
+Studierende bekommen bei der Museumsführung eine Eintrittsermäßigung. | Students get a discount on admission for the museum tour. | دانشجویان برای بازدید با راهنمای موزه تخفیف بلیت می‌گیرند.
+== words
+Kunstwerk | n | work of art | اثر هنری | Dieses Kunstwerk besteht vollständig aus altem Metall. | This work of art is made entirely of old metal. | این اثر هنری کاملاً از فلز کهنه ساخته شده است.
+Uraufführung | f | world premiere | نخستین اجرا | Die Uraufführung der Oper fand in Wien statt. | The world premiere of the opera took place in Vienna. | نخستین اجرای این اپرا در وین برگزار شد.
+Dirigent | m | conductor | رهبر ارکستر | Der Dirigent hob den Taktstock, und es wurde still. | The conductor raised his baton and silence fell. | رهبر ارکستر چوب رهبری را بالا برد و سالن ساکت شد.
+zeitgenössisch | adj | contemporary | معاصر | Das Museum sammelt vor allem zeitgenössische Kunst. | The museum mainly collects contemporary art. | این موزه بیشتر آثار هنر معاصر را جمع می‌کند.
+Skulptur | f | sculpture | مجسمه | Vor dem Rathaus steht eine große Skulptur aus Stein. | A large stone sculpture stands in front of the town hall. | جلوی شهرداری مجسمه بزرگی از سنگ قرار دارد.
+applaudieren | verb | to applaud | کف زدن, تشویق کردن | Das Publikum stand auf und applaudierte minutenlang. | The audience stood up and applauded for minutes. | تماشاگران بلند شدند و چند دقیقه کف زدند.
+Hauptfigur | f | main character | شخصیت اصلی | Die Hauptfigur des Romans ist eine junge Ärztin. | The main character of the novel is a young doctor. | شخصیت اصلی رمان یک پزشک جوان است.
+Spielzeit | f | theatre season, running time | فصل اجرا | In dieser Spielzeit stehen drei neue Stücke auf dem Programm. | Three new plays are on the programme this season. | در این فصل سه نمایش تازه در برنامه است.
+eindrucksvoll | adj | impressive | چشمگیر, تأثیرگذار | Die Fotos zeigen eindrucksvoll das Leben in den Bergen. | The photos show life in the mountains impressively. | عکس‌ها زندگی در کوهستان را به شکلی تأثیرگذار نشان می‌دهند.
+Komponist | m | composer | آهنگساز | Der Komponist schrieb die Sinfonie in nur wenigen Wochen. | The composer wrote the symphony in just a few weeks. | آهنگساز این سمفونی را فقط در چند هفته نوشت.
+Vernissage | f | exhibition opening | مراسم افتتاح نمایشگاه | Zur Vernissage am Freitag sind alle herzlich eingeladen. | Everyone is warmly invited to the opening on Friday. | همه به مراسم افتتاح نمایشگاه در روز جمعه دعوت‌اند.
+inszenieren | verb | to stage, to direct | به صحنه بردن | Die junge Regisseurin inszeniert das Stück völlig neu. | The young director is staging the play in a completely new way. | کارگردان جوان نمایش را به شیوه‌ای کاملاً تازه به صحنه می‌برد.
+Drehbuch | n | screenplay | فیلم‌نامه | Für das Drehbuch hat er einen Preis bekommen. | He received an award for the screenplay. | او برای فیلم‌نامه جایزه گرفت.
+klassisch | adj | classical | کلاسیک | Abends höre ich am liebsten klassische Musik. | In the evenings I like listening to classical music best. | عصرها بیش از همه دوست دارم موسیقی کلاسیک گوش کنم.
+Zuschauerraum | m | auditorium | سالن تماشاگران | Im Zuschauerraum ging langsam das Licht aus. | In the auditorium the lights slowly went out. | چراغ‌های سالن تماشاگران آرام‌آرام خاموش شد.
+Kulturerbe | n | cultural heritage | میراث فرهنگی | Die Altstadt gehört zum Kulturerbe der Menschheit. | The old town is part of humanity's cultural heritage. | بافت قدیمی شهر جزو میراث فرهنگی بشر است.
+ergreifend | adj | moving | تکان‌دهنده, احساس‌برانگیز | Die letzte Szene war für viele sehr ergreifend. | The last scene was very moving for many people. | صحنه آخر برای خیلی‌ها بسیار تکان‌دهنده بود.
+Nebenrolle | f | supporting role | نقش فرعی | Anfangs spielte sie nur kleine Nebenrollen im Theater. | At first she only played small supporting roles in the theatre. | او در آغاز فقط نقش‌های کوچک فرعی در تئاتر بازی می‌کرد.
+Stilrichtung | f | style, artistic movement | سبک | Welche Stilrichtung gefällt Ihnen in der Malerei besonders? | Which style of painting do you particularly like? | کدام سبک نقاشی را بیشتر دوست دارید؟
+proben | verb | to rehearse | تمرین کردن | Der Chor probt jeden Dienstagabend im Gemeindehaus. | The choir rehearses every Tuesday evening in the community hall. | گروه کر هر سه‌شنبه شب در سالن محله تمرین می‌کند.
+Programmheft | n | programme booklet | دفترچه برنامه | Im Programmheft stehen alle Namen der Schauspieler. | All the actors' names are in the programme booklet. | نام همه بازیگران در دفترچه برنامه نوشته شده است.
+darbieten | verb | to perform, to present | اجرا کردن, ارائه دادن | Die Tänzer boten einen traditionellen Volkstanz dar. | The dancers performed a traditional folk dance. | رقصندگان یک رقص محلی سنتی اجرا کردند.
+Verfilmung | f | film adaptation | اقتباس سینمایی | Die Verfilmung des Romans kommt im Herbst ins Kino. | The film adaptation of the novel comes to cinemas in autumn. | اقتباس سینمایی این رمان پاییز اکران می‌شود.
+Freilichtbühne | f | open-air stage | صحنه روباز | Im Sommer wird auf der Freilichtbühne Theater gespielt. | In summer plays are performed on the open-air stage. | تابستان‌ها روی صحنه روباز نمایش اجرا می‌شود.
+avantgardistisch | adj | avant-garde | پیشرو, آوانگارد | Seine avantgardistischen Bilder haben damals viele schockiert. | His avant-garde paintings shocked many people back then. | تابلوهای آوانگارد او آن زمان خیلی‌ها را شوکه کرد.
+Beifall | m | applause | تشویق, کف زدن | Nach dem Solo gab es lauten Beifall. | There was loud applause after the solo. | بعد از تک‌نوازی تشویق پرشوری شد.
+Kulturbetrieb | m | cultural sector, arts scene | فضای فرهنگی و هنری | Der Kulturbetrieb leidet seit Jahren unter Kürzungen. | The arts sector has been suffering from cuts for years. | فضای فرهنگی سال‌هاست از کاهش بودجه رنج می‌برد.
+komponieren | verb | to compose | آهنگ ساختن | Sie komponiert Musik für Filme und Serien. | She composes music for films and series. | او برای فیلم‌ها و سریال‌ها آهنگ می‌سازد.
+Epoche | f | era, period | دوره, عصر | Jede Epoche hat ihren eigenen Baustil. | Every era has its own architectural style. | هر دوره سبک معماری خودش را دارد.
+Hauptrolle | f | leading role | نقش اصلی | Wer spielt in dem Film die Hauptrolle? | Who plays the leading role in the film? | چه کسی نقش اصلی فیلم را بازی می‌کند؟
+kuratieren | verb | to curate | گردآوری و برپا کردن نمایشگاه | Eine Kunsthistorikerin kuratiert die neue Ausstellung. | An art historian is curating the new exhibition. | یک تاریخ‌نگار هنر نمایشگاه جدید را برپا می‌کند.
+sehenswert | adj | worth seeing | دیدنی | Die Ausstellung über die Antike ist wirklich sehenswert. | The exhibition on antiquity is really worth seeing. | نمایشگاه دوران باستان واقعاً دیدنی است.
+Inszenierung | f | staging, production | اجرا, کارگردانی صحنه | Die moderne Inszenierung hat nicht allen gefallen. | Not everyone liked the modern production. | همه این اجرای مدرن را نپسندیدند.
+Zugabe | f | encore | اجرای اضافه | Das Publikum rief immer wieder nach einer Zugabe. | The audience kept calling for an encore. | تماشاگران پشت سر هم اجرای اضافه می‌خواستند.
+Galerie | f | gallery | گالری, نگارخانه | Die kleine Galerie stellt junge Künstler aus. | The small gallery exhibits young artists. | این گالری کوچک آثار هنرمندان جوان را نمایش می‌دهد.
+verkörpern | verb | to portray, to embody | ایفای نقش کردن, تجسم بخشیدن | Er verkörpert den alten König sehr überzeugend. | He portrays the old king very convincingly. | او نقش پادشاه پیر را بسیار باورپذیر بازی می‌کند.
+Eintrittsermäßigung | f | reduced admission | تخفیف بلیت ورودی | Mit dem Ausweis erhalten Sie eine Eintrittsermäßigung. | With the ID card you get reduced admission. | با این کارت برای ورودی تخفیف می‌گیرید.
+Darsteller | m | performer, actor | بازیگر | Alle Darsteller verbeugten sich am Ende gemeinsam. | All the performers took a bow together at the end. | در پایان همه بازیگران با هم تعظیم کردند.
+fesselnd | adj | gripping | گیرا, جذاب | Sie erzählt so fesselnd, dass alle zuhören. | She tells stories so grippingly that everyone listens. | او آن‌قدر گیرا تعریف می‌کند که همه گوش می‌دهند.
+Museumsführung | f | guided museum tour | بازدید با راهنمای موزه | Die Museumsführung dauert ungefähr eine Stunde. | The guided museum tour lasts about an hour. | بازدید با راهنمای موزه حدود یک ساعت طول می‌کشد.
+Premiere | f | premiere | شب نخست اجرا | Für die Premiere sind schon alle Karten verkauft. | All tickets for the premiere have already been sold. | همه بلیت‌های شب نخست اجرا فروخته شده است.

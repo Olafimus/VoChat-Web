@@ -1,0 +1,32 @@
+{"id":"te-kudasai-imasu","topic":"verb",
+"title":{"de":"～てください und ～ています","en":"～てください and ～ています"},
+"summary":{"de":"Du kannst höflich um etwas bitten und sagen, was gerade passiert.","en":"You can ask politely for something and say what is happening now."},
+"blocks":[
+{"type":"text","text":{"de":"**て-Form + ください** ist eine höfliche Bitte: „Bitte tu …“. **て-Form + います** sagt, dass etwas **gerade läuft** oder ein **Zustand** andauert.","en":"**て-form + ください** is a polite request: “Please …”. **て-form + います** says something is **in progress** or a **state** continues."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Beispiel","en":"Example"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+["～てください","待ってください",{"de":"Bitte warte.","en":"Please wait."}],
+["～ています","食べています",{"de":"esse gerade","en":"am eating"}],
+[{"de":"Zustand","en":"state"},"東京に住んでいます",{"de":"wohne in Tokio","en":"live in Tokyo"}],
+[{"de":"Zustand","en":"state"},"結婚しています",{"de":"bin verheiratet","en":"am married"}],
+[{"de":"verneint","en":"negative"},"知りません",{"de":"weiß es nicht","en":"don't know"}]]},
+{"type":"examples","items":[
+{"text":"ちょっと**待ってください**。","reading":"ちょっとまってください。","de":"Warte bitte kurz.","en":"Please wait a moment."},
+{"text":"名前を**書いてください**。","reading":"なまえをかいてください。","de":"Schreib bitte deinen Namen.","en":"Please write your name."},
+{"text":"今、本を**読んでいます**。","reading":"いま、ほんをよんでいます。","de":"Ich lese gerade ein Buch.","en":"I'm reading a book now."},
+{"text":"姉は大阪に**住んでいます**。","reading":"あねはおおさかにすんでいます。","de":"Meine Schwester wohnt in Osaka.","en":"My sister lives in Osaka."},
+{"text":"母は銀行で**働いています**。","reading":"はははぎんこうではたらいています。","de":"Meine Mutter arbeitet bei einer Bank.","en":"My mother works at a bank."}]},
+{"type":"tip","text":{"de":"„Ich weiß es“ heißt **知っています**, „Ich weiß es nicht“ aber **知りません** (nicht 知っていません). Höheren Personen gegenüber klingt ～てください wie eine Anweisung.","en":"“I know” is **知っています**, but “I don't know” is **知りません** (not 知っていません). To superiors ～てください can sound like an instruction."}}
+],
+"exercises":[
+{"type":"choice","q":"すみません、もういちど___ください。","options":["いいて","いって","いいで"],"answer":1,"tr":{"de":"Entschuldigung, sag es bitte noch einmal.","en":"Excuse me, please say it once more."},"why":{"de":"いう → いって.","en":"いう → いって."}},
+{"type":"choice","q":"ここにすわって___。","options":["ください","います","です"],"answer":0,"tr":{"de":"Setz dich bitte hierhin.","en":"Please sit here."}},
+{"type":"choice","q":"いま、ごはんを___います。","options":["たべる","たべます","たべて"],"answer":2,"tr":{"de":"Ich esse gerade.","en":"I'm eating now."}},
+{"type":"choice","q":"あには きょうとに___います。","options":["すみて","すいて","すんで"],"answer":2,"tr":{"de":"Mein Bruder wohnt in Kyoto.","en":"My brother lives in Kyoto."}},
+{"type":"choice","q":"A：たなかさんをしっていますか。 B：いいえ、___。","options":["しりません","しっていません","しります"],"answer":0},
+{"type":"choice","q":"まどを___ください。","options":["あけて","あけって","あいけて"],"answer":0,"tr":{"de":"Öffne bitte das Fenster.","en":"Please open the window."}},
+{"type":"type","q":"しゃしんを___ください。(とる)","answers":["とって","撮って"],"tr":{"de":"Mach bitte ein Foto.","en":"Please take a photo."}},
+{"type":"type","q":"こどもがこうえんで___います。(あそぶ)","answers":["あそんで","遊んで"],"tr":{"de":"Die Kinder spielen im Park.","en":"The children are playing in the park."}},
+{"type":"type","q":"すこし___ください。(まつ)","answers":["まって","待って"],"tr":{"de":"Warte bitte ein wenig.","en":"Please wait a little."}},
+{"type":"order","parts":["ここに","なまえを","かいて","ください"],"also":[[1,0,2,3]],"tr":{"de":"Schreib bitte hier deinen Namen hin.","en":"Please write your name here."}},
+{"type":"order","parts":["ちち","は","いま","ねて","います"],"also":[[2,0,1,3,4]],"tr":{"de":"Mein Vater schläft gerade.","en":"My father is sleeping now."}}
+]}

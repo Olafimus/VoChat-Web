@@ -1,3 +1,4 @@
+import { msg } from "@vochat/shared";
 import type { Db } from "./db/index.js";
 
 /**
@@ -23,6 +24,9 @@ export interface Notification {
 }
 
 type Row = { at: number; actor_id: string | null; actor_name: string | null; target: string | null; extra: string | null };
+
+/** Setzt einen Wert in die Vorlage ein; die Vorlage ist zugleich der Übersetzungsschlüssel im Client. */
+const fill = (template: string, value: string) => template.replace(/\{\w+\}/, () => value);
 
 export async function notifications(db: Db, me: string, now: number, limit = 30): Promise<Notification[]> {
   const q = (sql: string, params: unknown[]) => db.all<Row>(sql, params as never[]);
@@ -80,18 +84,18 @@ export async function notifications(db: Db, me: string, now: number, limit = 30)
     return t.length > 80 ? `${t.slice(0, 77)}…` : t;
   };
   const out: Notification[] = [
-    ...friendReq.map((r) => ({ kind: "friend_request" as const, at: Number(r.at), actor: actor(r), target: `user:${r.actor_id}`, text: "möchte mit dir befreundet sein" })),
-    ...followReq.map((r) => ({ kind: "follow_request" as const, at: Number(r.at), actor: actor(r), target: `user:${r.actor_id}`, text: "möchte dir folgen" })),
-    ...followers.map((r) => ({ kind: "new_follower" as const, at: Number(r.at), actor: actor(r), target: `user:${r.actor_id}`, text: "folgt dir jetzt" })),
-    ...invites.map((r) => ({ kind: "challenge_invite" as const, at: Number(r.at), actor: actor(r), target: `challenge:${r.target}`, text: `lädt dich zur Challenge „${snippet(r.extra)}“ ein` })),
-    ...replies.map((r) => ({ kind: "comment_reply" as const, at: Number(r.at), actor: actor(r), target: r.target, text: `hat geantwortet: „${snippet(r.extra)}“` })),
-    ...onContrib.map((r) => ({ kind: "comment_on_contribution" as const, at: Number(r.at), actor: actor(r), target: r.target, text: `kommentiert deinen Vorschlag: „${snippet(r.extra)}“` })),
+    ...friendReq.map((r) => ({ kind: "friend_request" as const, at: Number(r.at), actor: actor(r), target: `user:${r.actor_id}`, text: msg("möchte mit dir befreundet sein") })),
+    ...followReq.map((r) => ({ kind: "follow_request" as const, at: Number(r.at), actor: actor(r), target: `user:${r.actor_id}`, text: msg("möchte dir folgen") })),
+    ...followers.map((r) => ({ kind: "new_follower" as const, at: Number(r.at), actor: actor(r), target: `user:${r.actor_id}`, text: msg("folgt dir jetzt") })),
+    ...invites.map((r) => ({ kind: "challenge_invite" as const, at: Number(r.at), actor: actor(r), target: `challenge:${r.target}`, text: fill(msg("lädt dich zur Challenge „{title}“ ein"), snippet(r.extra)) })),
+    ...replies.map((r) => ({ kind: "comment_reply" as const, at: Number(r.at), actor: actor(r), target: r.target, text: fill(msg("hat geantwortet: „{text}“"), snippet(r.extra)) })),
+    ...onContrib.map((r) => ({ kind: "comment_on_contribution" as const, at: Number(r.at), actor: actor(r), target: r.target, text: fill(msg("kommentiert deinen Vorschlag: „{text}“"), snippet(r.extra)) })),
     ...decided.map((r) => {
       const [status, payload] = (r.extra ?? "").split(/\|(.*)/s);
       let word = "";
       try {
         const p = JSON.parse(payload ?? "{}") as { lemma?: string };
-        word = p.lemma ? ` „${p.lemma}“` : "";
+        word = p.lemma ?? "";
       } catch {
         /* altes Format */
       }
@@ -100,7 +104,12 @@ export async function notifications(db: Db, me: string, now: number, limit = 30)
         at: Number(r.at),
         actor: null,
         target: r.target,
-        text: status === "verified" ? `Dein Vorschlag${word} wurde verifiziert ✓` : `Dein Vorschlag${word} wurde abgelehnt`,
+        text: fill(
+          status === "verified"
+            ? word ? msg("Dein Vorschlag „{word}“ wurde verifiziert ✓") : msg("Dein Vorschlag wurde verifiziert ✓")
+            : word ? msg("Dein Vorschlag „{word}“ wurde abgelehnt") : msg("Dein Vorschlag wurde abgelehnt"),
+          word,
+        ),
       };
     }),
   ];

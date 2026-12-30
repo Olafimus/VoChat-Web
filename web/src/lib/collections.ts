@@ -1,5 +1,8 @@
-import type { LangCode, MEDIA_TYPES } from "@vochat/shared";
-import type { MediaCollectionRow } from "../local/collections";
+import { useMemo } from "react";
+import { useLiveQuery } from "@tanstack/react-db";
+import { collectionTree, type LangCode, type MEDIA_TYPES } from "@vochat/shared";
+import type { Collections, MediaCollectionRow } from "../local/collections";
+import { useSession } from "../session";
 import { newId } from "./ids";
 
 export interface ItemDraft {
@@ -54,8 +57,35 @@ export function newMediaCollection(input: {
   ownerName: string;
   /** Sprache der Bedeutungen (bei neuen Sammlungen die Muttersprache des Erstellers). */
   glossLang: string | null;
+  parentId?: string | null;
   items: ItemDraft[];
 }): MediaCollectionRow {
   const now = Date.now();
-  return { id: newId(), ...input, createdAt: now, updatedAt: now, deleted: false };
+  return { id: newId(), ...input, parentId: input.parentId ?? null, createdAt: now, updatedAt: now, deleted: false };
+}
+
+/** Eigene Sammlungen als Baum (Buch → Seite). */
+export function useCollectionTree() {
+  const { collections } = useSession();
+  const rows = (useLiveQuery(() => collections.collections).data ?? []) as MediaCollectionRow[];
+  return useMemo(() => collectionTree(rows), [rows]);
+}
+
+/**
+ * Übergeordnete Sammlung aus der Auswahl; eine neue wird als leere Sammlung angelegt. Heißt schon eine
+ * eigenständige Sammlung so, wird diese benutzt, damit kein zweites „Buch“ entsteht.
+ */
+export function resolveParent(
+  collections: Collections,
+  tree: ReturnType<typeof useCollectionTree>,
+  choice: { id: string | null; newTitle: string | null },
+  base: { lang: LangCode; mediaType: (typeof MEDIA_TYPES)[number] | null; ownerName: string; glossLang: string | null },
+): string | null {
+  const title = choice.newTitle?.trim();
+  if (!title) return choice.id;
+  const same = tree.roots.find((r) => r.lang === base.lang && r.title.trim().toLocaleLowerCase("de") === title.toLocaleLowerCase("de"));
+  if (same) return same.id;
+  const row = newMediaCollection({ ...base, kind: "media", mediaType: base.mediaType ?? "other", title, description: "", level: null, visibility: "private", items: [] });
+  void collections.collections.insert(row);
+  return row.id;
 }

@@ -1,12 +1,13 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { collectionSchema } from "@vochat/shared";
-import { ROADMAPS, STARTER_PATHS, parseStarterWord } from "../src/starter-paths.js";
+import { COLLECTION_GROUPS, collectionSchema, GRAMMAR, type LangCode } from "@vochat/shared";
+import { LEVEL_PATHS, ROADMAPS, STARTER_PATHS, parseStarterWord } from "../src/starter-paths.js";
 import { SEED_DIR } from "../src/seeds/publicCollections.js";
+import { loadThemes, themeId } from "../src/themes.js";
 
 type SeedItem = { lemma: string; gloss: string; pronunciation?: string };
-type SeedCollection = { id: string; title: string; mediaType: string; description: string; level: string; items: SeedItem[] };
+type SeedCollection = { id: string; title: string; mediaType: string; description: string; level: string; group?: string; items: SeedItem[] };
 
 function seedCollections(lang: string): SeedCollection[] {
   return readdirSync(SEED_DIR)
@@ -15,18 +16,18 @@ function seedCollections(lang: string): SeedCollection[] {
 }
 
 const ARABIC_VARIANTS = /[يك]/; // arabisches Ya und Kaf; Persisch nutzt ی und ک
+const LEVEL_ORDER = ["A1", "A2", "B1", "B2", "C1", "C2"];
 
 describe("Einstiegspfade", () => {
   for (const [lang, steps] of Object.entries(STARTER_PATHS)) {
     describe(lang, () => {
-      it("Wörter sind „Lemma|Lesung|Bedeutung“ mit Lemma und Bedeutung", () => {
+      it("Wörter haben Lemma und mindestens eine Bedeutung", () => {
         for (const [i, step] of steps!.entries()) {
           expect(step.words.length, `Schritt ${i + 1}`).toBeGreaterThan(0);
           for (const raw of step.words) {
-            expect(raw.split("|").length, raw).toBe(3);
             const w = parseStarterWord(raw);
-            expect(w.lemma, raw).not.toBe("");
-            expect(w.de, raw).not.toBe("");
+            expect(w.lemma.trim(), JSON.stringify(raw)).not.toBe("");
+            expect(Object.values(w.glosses).some((g) => g?.trim()), w.lemma).toBe(true);
           }
         }
       });
@@ -35,36 +36,47 @@ describe("Einstiegspfade", () => {
         const seen = new Map<string, number>();
         for (const [i, step] of steps!.entries()) {
           for (const raw of step.words) {
-            const { lemma } = parseStarterWord(raw);
-            expect(seen.has(lemma), `${lemma} in Schritt ${i + 1} bereits in Schritt ${seen.get(lemma)}`).toBe(false);
-            seen.set(lemma, i + 1);
+            const w = parseStarterWord(raw);
+            // Japanisch: gleiche Schreibung mit anderer Lesung ist ein anderes Wort.
+            const key = lang === "ja" ? `${w.lemma}|${w.reading ?? ""}` : w.lemma;
+            expect(seen.has(key), `${key} in Schritt ${i + 1} bereits in Schritt ${seen.get(key)}`).toBe(false);
+            seen.set(key, i + 1);
           }
         }
       });
 
-      it("Sätze haben Text, Deutsch und Englisch", () => {
+      it("Sätze haben Text und eine Übersetzung", () => {
         for (const step of steps!) {
           expect(step.sentences.length).toBeGreaterThan(0);
           for (const s of step.sentences) {
-            expect(s.length).toBe(3);
-            for (const part of s) expect(part.trim(), s[0]).not.toBe("");
+            expect(s.text.trim()).not.toBe("");
+            expect((s.de ?? s.en ?? "").trim(), s.text).not.toBe("");
           }
         }
       });
 
       it("Titel, Beschreibung und Niveau sind gesetzt", () => {
         for (const step of steps!) {
-          expect(step.title).not.toBe("");
-          expect(step.description).not.toBe("");
-          expect(["A1", "A2", "B1", "B2"]).toContain(step.level);
+          for (const text of [step.title, step.description]) {
+            expect(text.de.trim()).not.toBe("");
+            if (!LEVEL_PATHS.has(lang as LangCode)) continue;
+            expect(text.en?.trim(), text.de).toBeTruthy();
+            expect(text.fa?.trim(), text.de).toBeTruthy();
+          }
+          expect(LEVEL_ORDER).toContain(step.level);
         }
+      });
+
+      it("Niveaus steigen von Schritt zu Schritt nicht ab", () => {
+        const idx = steps!.map((s) => LEVEL_ORDER.indexOf(s.level));
+        expect(idx).toEqual([...idx].sort((a, b) => a - b));
       });
     });
   }
 
   it("Persisch: keine arabischen Buchstaben ي/ك und Lesung nur in lateinischer Umschrift", () => {
     for (const step of STARTER_PATHS.fa!) {
-      for (const text of [...step.words, ...step.sentences.map((s) => s[0])]) expect(text, text).not.toMatch(ARABIC_VARIANTS);
+      for (const text of [...step.words.map((w) => parseStarterWord(w).lemma), ...step.sentences.map((s) => s.text)]) expect(text, text).not.toMatch(ARABIC_VARIANTS);
       for (const raw of step.words) {
         const { lemma, reading } = parseStarterWord(raw);
         if (reading) expect(reading, lemma).not.toMatch(/[؀-ۿ]/);
@@ -74,15 +86,15 @@ describe("Einstiegspfade", () => {
 
   it("Persisch: „می“ steht als Präfix mit Halbraum, nicht als eigenes Wort", () => {
     for (const step of STARTER_PATHS.fa!) {
-      for (const [text] of step.sentences) expect(text).not.toMatch(/(^|\s)ن?می\s/);
+      for (const { text } of step.sentences) expect(text).not.toMatch(/(^|\s)ن?می\s/);
     }
   });
 
-  it("Persisch: Niveaus steigen von Schritt zu Schritt nicht ab", () => {
-    const order = ["A1", "A2", "B1", "B2"];
-    const idx = STARTER_PATHS.fa!.map((s) => order.indexOf(s.level));
-    expect(idx).toEqual([...idx].sort((a, b) => a - b));
+  it("Persisch: geübte Formen stehen im Grammatik-Katalog", () => {
+    const slots = new Set(GRAMMAR.fa!.slots.map((x) => x.id));
+    for (const step of STARTER_PATHS.fa!) for (const id of step.grammar ?? []) expect(slots.has(id), `${step.title.de}: ${id}`).toBe(true);
   });
+
 });
 
 describe("Lernreihenfolge (ROADMAPS)", () => {
@@ -99,7 +111,8 @@ describe("Lernreihenfolge (ROADMAPS)", () => {
       });
 
       it("verweist nur auf Sammlungen aus den Seed-Dateien", () => {
-        const ids = new Set(seedCollections(lang).map((c) => c.id));
+        const themes = loadThemes().filter((t) => (t.langs as string[]).includes(lang));
+        const ids = new Set([...seedCollections(lang).map((c) => c.id), ...themes.map((t) => themeId(t, lang as LangCode))]);
         for (const s of stations!) {
           if ("collection" in s) {
             expect(ids.has(s.collection), s.collection).toBe(true);
@@ -172,5 +185,20 @@ describe("Seed-Sammlungen (Persisch)", () => {
       expect(c.items.length, c.id).toBeLessThanOrEqual(40);
       for (const item of c.items) expect(item.pronunciation?.trim(), `${c.id}: ${item.lemma}`).toBeTruthy();
     }
+  });
+});
+
+describe("Sammlungsgruppen", () => {
+  it("jede Sammlung aus Seed-Dateien und themes.json nennt eine bekannte Gruppe", () => {
+    const seeds = ["fa", "ja"].flatMap(seedCollections);
+    for (const c of [...seeds, ...loadThemes()]) expect(Object.keys(COLLECTION_GROUPS), c.id).toContain(c.group);
+  });
+});
+
+describe("Persisch für Einsteiger", () => {
+  it("beginnt mit dem Alphabet, vor den ersten Wörtern", () => {
+    const fa = ROADMAPS.fa!;
+    expect(fa.slice(0, 2)).toEqual([{ glyphs: "farsi" }, { glyphs: "farsi_forms" }]);
+    expect(fa.findIndex((s) => "glyphs" in s && s.glyphs === "farsi_digits")).toBeGreaterThan(fa.findIndex((s) => "words" in s));
   });
 });

@@ -1,0 +1,50 @@
+title: Eigenschaften und Maße | Qualities and Measures | ویژگی‌ها و اندازه‌ها
+description: Du kannst Dinge bewerten sowie Mengen und Grenzen angeben. | You can judge things and state amounts and limits. | می‌توانید دربارهٔ چیزها نظر بدهید و مقدار و حدود را بیان کنید.
+== sentences
+田中先生は厳しいですが、本当は優しい人です。 | Herr Tanaka ist streng, aber eigentlich ein freundlicher Mensch. | Mr. Tanaka is strict, but he is actually a kind person.
+この川は浅く見えますが、中々深いです。 | Dieser Fluss sieht flach aus, ist aber ziemlich tief. | This river looks shallow, but it is quite deep.
+駅まで五分以内で行ける部屋を探しています。 | Ich suche ein Zimmer, von dem man in höchstens fünf Minuten am Bahnhof ist. | I'm looking for a room within five minutes of the station.
+いい経験ができる機会は大切です。 | Gelegenheiten für gute Erfahrungen sind wichtig. | Opportunities for good experiences are important.
+事故の原因を丁寧にチェックしました。 | Wir haben die Unfallursache sorgfältig geprüft. | We carefully checked the cause of the accident.
+子どもは両方のおもちゃが欲しいと言いました。 | Das Kind sagte, es wolle beide Spielzeuge. | The child said it wanted both toys.
+== words
+おかしい | おかしい | adj | komisch, seltsam | funny, strange | خنده‌دار، عجیب | テレビの音が少しおかしいです。 | Der Ton des Fernsehers ist etwas seltsam. | The TV sound is a bit strange.
+以上 | いじょう | noun | mindestens, über | or more, over | بیش از، به بالا | 十八歳以上の人だけ入れます。 | Nur Personen ab 18 Jahren dürfen hinein. | Only people aged 18 or over may enter.
+深い | ふかい | adj | tief | deep | عمیق | この湖はとても深いです。 | Dieser See ist sehr tief. | This lake is very deep.
+計画 | けいかく | noun | Plan | plan | برنامه، طرح | 夏休みの計画を立てました。 | Ich habe Pläne für die Sommerferien gemacht. | I made plans for the summer vacation.
+変 | へん | adj | seltsam, merkwürdig | strange, odd | عجیب | 冷蔵庫から変なにおいがします。 | Aus dem Kühlschrank kommt ein merkwürdiger Geruch. | There's a strange smell from the fridge.
+億 | おく | num | hundert Millionen | hundred million | صد میلیون | 日本の人口は一億人ぐらいです。 | Japan hat etwa hundert Millionen Einwohner. | Japan's population is about one hundred million.
+優しい | やさしい | adj | freundlich, sanft | kind, gentle | مهربان | 祖母はいつも私に優しいです。 | Meine Großmutter ist immer lieb zu mir. | My grandmother is always kind to me.
+石 | いし | noun | Stein | stone | سنگ | 川で丸い石を拾いました。 | Am Fluss habe ich einen runden Stein aufgehoben. | I picked up a round stone by the river.
+残念 | ざんねん | adj | schade, bedauerlich | disappointing, a pity | حیف، مایهٔ تأسف | 一緒に行けなくて残念です。 | Schade, dass ich nicht mitkommen kann. | It's a pity I can't go with you.
+倍 | ばい | noun | das Doppelte | double, twice | دو برابر | 家の値段が二倍になりました。 | Die Hauspreise haben sich verdoppelt. | House prices have doubled.
+役に立つ | やくにたつ | verb | nützlich sein | to be useful | به درد خوردن | この辞書はとても役に立ちます。 | Dieses Wörterbuch ist sehr nützlich. | This dictionary is very useful.
+普通 | ふつう | adj | normal, gewöhnlich | normal, ordinary | عادی، معمولی | 普通の日は六時に起きます。 | An normalen Tagen stehe ich um sechs auf. | On ordinary days I get up at six.
+凄い | すごい | adj | toll, gewaltig | amazing, terrific | محشر، فوق‌العاده | 昨日の夜は凄い雨でした。 | Gestern Nacht hat es gewaltig geregnet. | There was a tremendous rain last night.
+関係 | かんけい | noun | Beziehung, Zusammenhang | relationship, connection | رابطه، ارتباط | この二つの問題は関係があります。 | Diese beiden Probleme hängen zusammen. | These two problems are connected.
+浅い | あさい | adj | flach, seicht | shallow | کم‌عمق | 子どもは浅いプールで泳ぎます。 | Kinder schwimmen im flachen Becken. | Children swim in the shallow pool.
+以内 | いない | noun | innerhalb, höchstens | within | ظرف، حداکثر | 一週間以内に本を返してください。 | Bitte geben Sie das Buch innerhalb einer Woche zurück. | Please return the book within a week.
+不便 | ふべん | adj | unpraktisch | inconvenient | ناراحت‌کننده، پرزحمت | 車がないと、ここは不便です。 | Ohne Auto ist es hier unpraktisch. | It's inconvenient here without a car.
+おもちゃ | おもちゃ | noun | Spielzeug | toy | اسباب‌بازی | 弟に新しいおもちゃを買いました。 | Ich habe meinem kleinen Bruder ein neues Spielzeug gekauft. | I bought my little brother a new toy.
+中々 | なかなか | adv | ziemlich; (verneint) einfach nicht | quite; not easily | نسبتاً؛ به این راحتی‌ها (منفی) | 朝はバスが中々来ません。 | Morgens kommt der Bus und kommt nicht. | In the morning the bus just won't come.
+十分 | じゅうぶん | adj | genug, ausreichend | enough, sufficient | کافی | 時間は十分ありますから、大丈夫です。 | Wir haben genug Zeit, also alles in Ordnung. | We have enough time, so it's fine.
+厳しい | きびしい | adj | streng, hart | strict, severe | سخت‌گیر | 父は時間に厳しい人です。 | Mein Vater ist sehr streng mit Pünktlichkeit. | My father is strict about time.
+以外 | いがい | noun | außer | other than, except | به جز | 水以外は何も飲んでいません。 | Außer Wasser habe ich nichts getrunken. | I haven't drunk anything except water.
+特別 | とくべつ | adj | besonders, speziell | special | ویژه | 今日は私にとって特別な日です。 | Heute ist ein besonderer Tag für mich. | Today is a special day for me.
+ひどい | ひどい | adj | schlimm, furchtbar | terrible, awful | بد، وحشتناک | ひどいかぜで、声が出ません。 | Wegen einer schlimmen Erkältung habe ich keine Stimme. | I have a terrible cold and lost my voice.
+原因 | げんいん | noun | Ursache | cause | علت | 火事の原因はまだ分かりません。 | Die Brandursache ist noch unbekannt. | The cause of the fire is still unknown.
+まじめ | まじめ | adj | fleißig, ernsthaft | serious, diligent | جدی، درس‌خوان | 妹はまじめな学生です。 | Meine kleine Schwester ist eine fleißige Studentin. | My little sister is a diligent student.
+割合 | わりあい | noun | Anteil, Verhältnis | rate, proportion | نسبت، درصد | 学生の中で女の人の割合は高いです。 | Unter den Studierenden ist der Frauenanteil hoch. | The proportion of women among the students is high.
+自由 | じゆう | adj | frei | free | آزاد | 週末は自由な時間がたくさんあります。 | Am Wochenende habe ich viel freie Zeit. | On weekends I have lots of free time.
+つき | つき | noun | Mond, Monat | moon, month | ماه | 今夜はつきがとてもきれいです。 | Heute Nacht ist der Mond sehr schön. | The moon is very beautiful tonight.
+経験 | けいけん | noun | Erfahrung | experience | تجربه | 私は外国で働いた経験があります。 | Ich habe Erfahrung mit Arbeit im Ausland. | I have experience working abroad.
+だめ | だめ | adj | nicht gut, verboten | no good, not allowed | خراب، ممنوع | ここで写真をとってはだめです。 | Hier darf man nicht fotografieren. | You mustn't take photos here.
+両方 | りょうほう | noun | beides, beide Seiten | both | هر دو | 肉も魚も、両方好きです。 | Fleisch und Fisch, ich mag beides. | Meat and fish, I like both.
+チェックする | チェックする | verb | prüfen, kontrollieren | to check | بررسی کردن | 出かける前にメールをチェックします。 | Bevor ich losgehe, prüfe ich meine E-Mails. | I check my email before going out.
+ほど | ほど | part | etwa, so … wie | about, as … as | حدود، به اندازهٔ | 今年の冬は去年ほど寒くないです。 | Dieser Winter ist nicht so kalt wie der letzte. | This winter isn't as cold as last year's.
+丁寧 | ていねい | adj | höflich, sorgfältig | polite, careful | مؤدب، بادقت | あの店員はとても丁寧です。 | Der Verkäufer dort ist sehr höflich. | That shop assistant is very polite.
+確か | たしか | adj | sicher, gewiss | certain, reliable | مطمئن، قطعی | その話は確かですか。 | Ist das wirklich sicher? | Is that story certain?
+機会 | きかい | noun | Gelegenheit | opportunity | فرصت | また話す機会があるといいですね。 | Hoffentlich gibt es wieder eine Gelegenheit zum Reden. | I hope we'll have a chance to talk again.
+空く | あく | verb | frei werden, leer sein | to become vacant | خالی شدن | やっと電車の席が空きました。 | Endlich ist im Zug ein Platz frei geworden. | A seat on the train finally opened up.
+別 | べつ | adj | anderer, separat | different, separate | دیگر، جدا | 別の色のシャツはありますか。 | Haben Sie das Hemd in einer anderen Farbe? | Do you have the shirt in a different color?
+以下 | いか | noun | höchstens, unter | or less, under | کمتر از، به پایین | 六歳以下の子どもは無料です。 | Kinder bis sechs Jahre sind frei. | Children aged six and under are free.

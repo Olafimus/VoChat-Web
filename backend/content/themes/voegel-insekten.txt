@@ -1,0 +1,41 @@
+group: natur
+title: Vögel und Insekten | Birds and insects | پرندگان و حشرات
+description: Was fliegt, summt, sticht und Nester baut. | What flies, buzzes, stings and builds nests. | آنچه پرواز می‌کند، وزوز می‌کند، نیش می‌زند و لانه می‌سازد.
+langs: de, en, fa, ja
+== words
+Vogel | m | A1 | bird | A1 | پرنده | parande | A1 | 鳥 | とり | N5
+Flügel | m | B1 | wing | B1 | بال | bāl | A2 | 羽 | はね | N2
+Feder | f | B1 | feather | B1 | پَر | par | B1 | 羽毛 | うもう | N1
+Schnabel | m | B2 | beak | B2 | منقار | menqār | B2 | くちばし | くちばし | N1
+Nest | n | B1 | nest | B1 | لانه | lāne | A2 | 巣 | す | N1
+Ei | n | A1 | egg | A1 | تخم | toxm | A2 | 卵 | たまご | N5
+fliegen | verb | A1 | fly | A1 | پرواز کردن | parvāz kardan | A2 | 飛ぶ | とぶ | N4
+zwitschern | verb | B2 | chirp | B2 | جیک‌جیک کردن | jik-jik kardan | B2 | さえずる | さえずる | N1
+brüten | verb | C1 | brood | C1 | روی تخم خوابیدن | ru-ye toxm xābidan | C1 | 卵を温める | たまごをあたためる | N2
+schlüpfen | verb | B2 | hatch | B2 | از تخم بیرون آمدن | az toxm birun āmadan | B2 | 孵る | かえる | N1
+Spatz | m | B1 | sparrow | B2 | گنجشک | gonješk | B1 | すずめ | すずめ | N2
+Taube | f | B1 | pigeon | B1 | کبوتر | kabutar | B1 | 鳩 | はと | N2
+Krähe | f | B2 | crow | B2 | کلاغ | kalāq | A2 | カラス | カラス | N2
+Schwalbe | f | B2 | swallow | C1 | پرستو | parastu | B2 | ツバメ | ツバメ | N1
+Eule | f | B1 | owl | B1 | جغد | joqd | B1 | フクロウ | フクロウ | N1
+Adler | m | B1 | eagle | B1 | عقاب | oqāb | B1 | ワシ | ワシ | N1
+Schwan | m | B1 | swan | B2 | قو | qu | B2 | 白鳥 | はくちょう | N1
+Storch | m | B2 | stork | C1 | لک‌لک | laklak | B2 | コウノトリ | コウノトリ | N1
+Papagei | m | B1 | parrot | B1 | طوطی | tuti | A2 | オウム | オウム | N1
+Specht | m | C1 | woodpecker | C1 | دارکوب | dārkub | B2 | キツツキ | キツツキ | N1
+Zugvogel | m | B2 | migratory bird | C1 | پرنده مهاجر | parande-ye mohājer | B2 | 渡り鳥 | わたりどり | N1
+Insekt | n | B1 | insect | B1 | حشره | hašare | B1 | 虫 | むし | N3
+Biene | f | A2 | bee | A2 | زنبور عسل | zanbur-e asal | A2 | ミツバチ | ミツバチ | N1
+Wespe | f | B1 | wasp | B2 | زنبور | zanbur | B1 | スズメバチ | スズメバチ | N1
+Mücke | f | B1 | mosquito | B1 | پشه | paše | A2 | 蚊 | か | N1
+Fliege | f | A2 | housefly | A2 | مگس | magas | A2 | ハエ | ハエ | N1
+Ameise | f | B1 | ant | B1 | مورچه | murče | A2 | アリ | アリ | N1
+Schmetterling | m | A2 | butterfly | A2 | پروانه | parvāne | A2 | 蝶 | ちょう | N1
+Marienkäfer | m | B2 | ladybird | B2 | کفشدوزک | kafšduzak | B2 | てんとう虫 | てんとうむし | N1
+Spinne | f | A2 | spider | B1 | عنکبوت | ankabut | B1 | クモ | クモ | N1
+Raupe | f | C1 | caterpillar | B2 | کرم پروانه | kerm-e parvāne | B2 | 毛虫 | けむし | N1
+Heuschrecke | f | C1 | grasshopper | C1 | ملخ | malax | B2 | バッタ | バッタ | N1
+stechen | verb | B1 | sting | B1 | نیش زدن | niš zadan | B1 | 刺す | さす | N2
+summen | verb | B2 | buzz | B2 | وزوز کردن | vez-vez kardan | B2 | ぶんぶん飛び回る | ぶんぶんとびまわる | N1
+krabbeln | verb | B2 | crawl | B2 | خزیدن | xazidan | B2 | 這う | はう | N1
+Juckreiz | m | C1 | itch | B2 | خارش | xāreš | B2 | かゆみ | かゆみ | N1

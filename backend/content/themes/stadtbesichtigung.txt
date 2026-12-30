@@ -1,0 +1,39 @@
+group: reisen
+title: Stadtbesichtigung | Sightseeing | گردشگری در شهر
+description: Schlendern, besichtigen, nach dem Weg fragen und Fotos machen. | Stroll, visit sights, ask the way and take photos. | قدم زدن، دیدن جاهای دیدنی، پرسیدن راه و عکس گرفتن.
+langs: de, en, fa, ja
+== words
+besichtigen | verb | B1 | visit a sight | B1 | بازدید کردن | bāzdid kardan | B2 | 見学する | けんがくする | N3
+schlendern | verb | C1 | stroll | B2 | قدم زدن | qadam zadan | B1 | ぶらぶら歩く | ぶらぶらあるく | N2
+nach dem Weg fragen | expr | A2 | ask the way | A2 | راه را پرسیدن | rāh rā porsidan | A2 | 道を尋ねる | みちをたずねる | N3
+fotografieren | verb | A2 | photograph | B1 | عکس گرفتن | aks gereftan | A1 | 写真を撮る | しゃしんをとる | N5
+anschauen | verb | A2 | look at | A1 | تماشا کردن | tamāšā kardan | A2 | 眺める | ながめる | N2
+sich anstellen | verb | B2 | join the queue | B2 | توی صف رفتن | tu-ye saf raftan | B1 | 列に並ぶ | れつにならぶ | N3
+vorbeilaufen | verb | B2 | walk past | B1 | از کنار چیزی گذشتن | az kenār-e čizi gozaštan | B2 | 通り過ぎる | とおりすぎる | N3
+entdecken | verb | B1 | discover | B1 | کشف کردن | kašf kardan | B2 | 発見する | はっけんする | N3
+führen | verb | B1 | guide | B2 | راهنمایی کردن | rāhnamāyi kardan | B1 | 案内する | あんないする | N4
+Sehenswürdigkeit | f | B1 | tourist attraction | B1 | جای دیدنی | jā-ye didani | B1 | 観光名所 | かんこうめいしょ | N2
+Altstadt | f | B1 | old town | B1 | بافت قدیمی شهر | bāft-e qadimi-ye šahr | C1 | 旧市街 | きゅうしがい | N1
+Stadtführung | f | B2 | guided city tour | B2 | تور شهرگردی | tur-e šahrgardi | B2 | 市内観光ツアー | しないかんこうツアー | N2
+Reiseführer | m | B1 | guidebook | B1 | کتاب راهنمای سفر | ketāb-e rāhnamā-ye safar | B2 | ガイドブック | ガイドブック | N3
+Stadtplan | m | A2 | city map | B1 | نقشه‌ی شهر | naqše-ye šahr | A2 | 市街地図 | しがいちず | N2
+Rathaus | n | A2 | town hall | B2 | شهرداری | šahrdāri | B1 | 市役所 | しやくしょ | N3
+Brunnen | m | B2 | fountain | B2 | آب‌نما | ābnamā | C1 | 噴水 | ふんすい | N1
+Denkmal | n | B2 | monument | B2 | بنای یادبود | banā-ye yādbud | B2 | 記念碑 | きねんひ | N1
+Schloss | n | B1 | palace | B1 | کاخ | kāx | B1 | 宮殿 | きゅうでん | N1
+Burg | f | B1 | castle | A2 | قلعه | qal'e | B1 | 城 | しろ | N3
+Dom | m | B1 | cathedral | B2 | کلیسای جامع | kelisā-ye jāme' | C1 | 大聖堂 | だいせいどう | N1
+Moschee | f | A2 | mosque | B1 | مسجد | masjed | A2 | モスク | モスク | N1
+Tempel | m | B1 | temple | B1 | معبد | ma'bad | B2 | お寺 | おてら | N4
+Museum | n | A1 | museum | A2 | موزه | muze | A2 | 博物館 | はくぶつかん | N3
+Ausstellung | f | B1 | exhibition | B1 | نمایشگاه | namāyešgāh | B1 | 展覧会 | てんらんかい | N3
+Eintritt | m | A2 | admission | B2 | ورودی | vorudi | B1 | 入場料 | にゅうじょうりょう | N2
+Gasse | f | B2 | alley | B2 | کوچه | kuče | A2 | 路地 | ろじ | N1
+Platz | m | A2 | square | B1 | میدان | meydān | A2 | 広場 | ひろば | N3
+Brücke | f | A2 | bridge | A2 | پل | pol | A2 | 橋 | はし | N4
+Aussichtsturm | m | B2 | observation tower | B2 | برج دیده‌بانی | borj-e didebāni | C1 | 展望台 | てんぼうだい | N1
+Andenken | n | B2 | souvenir | B1 | سوغاتی | sowqāti | B1 | お土産 | おみやげ | N4
+Weltkulturerbe | n | C1 | world heritage site | C1 | میراث جهانی | mirās-e jahāni | C1 | 世界遺産 | せかいいさん | N1
+geschlossen | adj | A2 | closed | A2 | تعطیل | ta'til | B1 | 休館 | きゅうかん | N1
+sehenswert | adj | C1 | worth seeing | B2 | دیدنی | didani | B1 | 見応えがある | みごたえがある | N1
+sich verabreden | verb | B1 | arrange to meet | B2 | قرار گذاشتن | qarār gozāštan | B1 | 待ち合わせる | まちあわせる | N3

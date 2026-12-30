@@ -1,0 +1,50 @@
+title: Kunst, Theater und Musik | Art, theatre and music | هنر، تئاتر و موسیقی
+description: Du kannst über Ausstellungen, Theater und Musik sprechen. | You can talk about exhibitions, theatre and music. | شما می‌توانید دربارهٔ نمایشگاه، تئاتر و موسیقی صحبت کنید.
+== sentences
+美術館で油絵と版画が展示されています。 | Im Kunstmuseum werden Ölgemälde und Drucke ausgestellt. | Oil paintings and prints are on display at the art museum.
+その劇団は来月、喜劇を上演します。 | Die Theatertruppe führt nächsten Monat eine Komödie auf. | The theatre company will stage a comedy next month.
+遺跡の発掘で古い陶器が見つかりました。 | Bei den Ausgrabungen der Ruinen wurde alte Keramik gefunden. | Old pottery was found during the excavation of the ruins.
+原作を脚色して台本を書きました。 | Ich habe die Vorlage bearbeitet und das Textbuch geschrieben. | I adapted the original work and wrote the script.
+合唱の美しい音色に感動しました。 | Der schöne Klang des Chors hat mich bewegt. | I was moved by the beautiful sound of the choir.
+この寺の仏像は大切な文化財です。 | Die Buddhastatue dieses Tempels ist ein wertvolles Kulturgut. | The Buddha statue of this temple is an important cultural property.
+== words
+油絵 | あぶらえ | noun | Ölgemälde | oil painting | نقاشی رنگ روغن | 祖父は退職してから油絵を始めました。 | Mein Großvater hat nach der Pensionierung mit der Ölmalerei begonnen. | My grandfather took up oil painting after retiring.
+公演 | こうえん | noun | Vorstellung, Aufführung | performance | اجرا | 東京での公演は今週の土曜日までです。 | Die Vorstellungen in Tokio laufen bis diesen Samstag. | The performances in Tokyo run until this Saturday.
+陶器 | とうき | noun | Keramik, Tonware | pottery | سفال | この町は陶器の産地として有名です。 | Diese Stadt ist als Keramikort berühmt. | This town is famous for its pottery.
+脚本 | きゃくほん | noun | Drehbuch | screenplay | فیلم‌نامه | この映画の脚本は監督自身が書きました。 | Das Drehbuch zu diesem Film hat der Regisseur selbst geschrieben. | The director wrote the screenplay for this film himself.
+遺跡 | いせき | noun | Ruinen, Ausgrabungsstätte | ruins, historic site | محوطهٔ باستانی | 夏休みに古代の遺跡を訪ねました。 | In den Sommerferien habe ich antike Ruinen besucht. | I visited ancient ruins during the summer holidays.
+楽譜 | がくふ | noun | Noten, Partitur | sheet music, score | نت موسیقی | 私は楽譜が読めません。 | Ich kann keine Noten lesen. | I cannot read sheet music.
+巧み | たくみ | adj | geschickt, kunstfertig | skillful | ماهرانه | 彼女は筆を巧みに使って絵を描きます。 | Sie malt mit geschickt geführtem Pinsel. | She paints with skillful use of the brush.
+観覧 | かんらん | noun | Besichtigung, Zuschauen | viewing | تماشا | 花火の観覧は無料です。 | Das Zuschauen beim Feuerwerk ist kostenlos. | Watching the fireworks is free.
+駄作 | ださく | noun | schwaches Werk, Machwerk | poor work | اثر بی‌ارزش | その映画は期待外れの駄作でした。 | Der Film war ein enttäuschendes Machwerk. | The film was a disappointing dud.
+仏像 | ぶつぞう | noun | Buddhastatue | Buddhist statue | مجسمهٔ بودا | 奈良で大きな仏像を見ました。 | In Nara habe ich eine große Buddhastatue gesehen. | I saw a large Buddha statue in Nara.
+主演 | しゅえん | noun | Hauptrolle | leading role | نقش اصلی | 若い俳優がその映画で主演します。 | Ein junger Schauspieler spielt in dem Film die Hauptrolle. | A young actor plays the lead in that film.
+版画 | はんが | noun | Druckgrafik, Holzschnitt | woodblock print, print | گراور | 日本の版画は海外でも人気があります。 | Japanische Holzschnitte sind auch im Ausland beliebt. | Japanese prints are popular abroad too.
+戯曲 | ぎきょく | noun | Theaterstück, Drama (Text) | play, drama | نمایشنامه | その作家は小説だけでなく戯曲も書きました。 | Der Schriftsteller schrieb nicht nur Romane, sondern auch Theaterstücke. | The author wrote plays as well as novels.
+伝来 | でんらい | noun | Überlieferung, Einführung (aus dem Ausland) | introduction, transmission | ورود از خارج | 仏教の伝来は日本の文化を大きく変えました。 | Die Einführung des Buddhismus hat die japanische Kultur stark verändert. | The arrival of Buddhism greatly changed Japanese culture.
+合唱 | がっしょう | noun | Chorgesang | chorus | همسرایی | 生徒たちは式で合唱をしました。 | Die Schüler sangen bei der Feier im Chor. | The pupils sang in chorus at the ceremony.
+趣 | おもむき | noun | Reiz, Stimmung | charm, atmosphere | حال‌وهوای دلنشین | この古い庭には独特の趣があります。 | Dieser alte Garten hat einen ganz eigenen Reiz. | This old garden has a charm of its own.
+出品 | しゅっぴん | noun | Ausstellen, Einreichen eines Werks | exhibiting, submitting | عرضه کردن اثر | 彼は展覧会に作品を三点出品しました。 | Er hat drei Werke zur Ausstellung eingereicht. | He submitted three works to the exhibition.
+骨董品 | こっとうひん | noun | Antiquität | antique | عتیقه | 父は骨董品を集めるのが趣味です。 | Mein Vater sammelt als Hobby Antiquitäten. | My father's hobby is collecting antiques.
+演出 | えんしゅつ | noun | Regie, Inszenierung | direction, staging | کارگردانی | 今回の舞台は有名な監督が演出します。 | Das Stück wird diesmal von einem berühmten Regisseur inszeniert. | A famous director is staging this production.
+閲覧 | えつらん | noun | Einsicht, Lesen (vor Ort) | browsing, perusal | مطالعه و بازدید | この資料は図書館で閲覧できます。 | Dieses Material kann man in der Bibliothek einsehen. | This material can be consulted at the library.
+描写 | びょうしゃ | noun | Schilderung, Darstellung | depiction, description | توصیف | この小説は風景の描写が見事です。 | Die Landschaftsschilderungen in diesem Roman sind großartig. | The descriptions of scenery in this novel are superb.
+磁器 | じき | noun | Porzellan | porcelain | چینی | 客には白い磁器の茶碗を出しました。 | Den Gästen habe ich Teeschalen aus weißem Porzellan serviert. | I served the guests tea in white porcelain cups.
+出演 | しゅつえん | noun | Auftritt, Mitwirkung | appearance, performance | ایفای نقش | 有名な歌手がドラマに出演します。 | Eine berühmte Sängerin tritt in der Serie auf. | A famous singer will appear in the drama.
+展示 | てんじ | noun | Ausstellung | exhibition, display | نمایش آثار | ロビーに子供たちの絵が展示されています。 | In der Lobby sind Kinderbilder ausgestellt. | Children's drawings are on display in the lobby.
+音色 | ねいろ | noun | Klangfarbe, Klang | tone, timbre | طنین | このバイオリンは音色がとても柔らかいです。 | Diese Geige hat einen sehr weichen Klang. | This violin has a very soft tone.
+喜劇 | きげき | noun | Komödie | comedy | نمایش کمدی | 悲しい時は喜劇を見ることにしています。 | Wenn ich traurig bin, sehe ich mir eine Komödie an. | When I am sad, I watch a comedy.
+文化財 | ぶんかざい | noun | Kulturgut | cultural property | میراث فرهنگی | 文化財を火事から守る訓練が行われました。 | Es fand eine Übung zum Schutz der Kulturgüter vor Feuer statt. | A drill was held to protect cultural properties from fire.
+吹奏 | すいそう | noun | Blasmusik, Blasen | wind performance | نوازندگی سازهای بادی | 私は高校で吹奏楽部に入っていました。 | An der Oberschule war ich im Blasorchester. | I was in the wind band in high school.
+様式 | ようしき | noun | Stil | style | سبک | この建物は西洋の様式で建てられました。 | Dieses Gebäude wurde im westlichen Stil erbaut. | This building was built in the Western style.
+原作 | げんさく | noun | Originalvorlage | original work | اثر اصلی | 映画より原作の漫画のほうが面白いです。 | Der Original-Manga ist spannender als der Film. | The original manga is more interesting than the film.
+陳列 | ちんれつ | noun | Auslage, Zurschaustellung | display, exhibit | چیدن در ویترین | 店の棚には珍しい品が陳列されています。 | In den Regalen des Ladens sind seltene Waren ausgelegt. | Rare items are displayed on the shop's shelves.
+劇団 | げきだん | noun | Theatertruppe | theatre company | گروه تئاتر | 姉は小さな劇団に所属しています。 | Meine ältere Schwester gehört zu einer kleinen Theatertruppe. | My older sister belongs to a small theatre company.
+風情 | ふぜい | noun | stimmungsvoller Reiz, Flair | elegance, atmosphere | لطف و صفا | 雨の京都には風情があります。 | Kyoto im Regen hat ein besonderes Flair. | Kyoto in the rain has a special atmosphere.
+精巧 | せいこう | adj | fein gearbeitet, kunstvoll | elaborate, exquisite | ظریف و دقیق | この人形はとても精巧に作られています。 | Diese Puppe ist sehr kunstvoll gearbeitet. | This doll is very exquisitely made.
+入賞 | にゅうしょう | noun | Preisgewinn, Platzierung | winning a prize | برنده شدن جایزه | 娘の絵がコンクールで入賞しました。 | Das Bild meiner Tochter wurde beim Wettbewerb prämiert. | My daughter's picture won a prize in the contest.
+発掘 | はっくつ | noun | Ausgrabung | excavation | کاوش | 古い城の跡で発掘が続いています。 | Auf dem Gelände der alten Burg wird weiter gegraben. | Excavation continues at the site of the old castle.
+上演 | じょうえん | noun | Aufführung (Bühne) | staging, performance | روی صحنه بردن | この劇は百年前から上演されています。 | Dieses Stück wird seit hundert Jahren aufgeführt. | This play has been performed for a hundred years.
+独創 | どくそう | noun | Originalität, Schöpferkraft | originality | ابتکار | 彼の作品は独創性に富んでいます。 | Seine Werke sind sehr originell. | His works are full of originality.
+台本 | だいほん | noun | Textbuch, Skript | script | متن نمایش | 俳優は一晩で台本を覚えました。 | Der Schauspieler hat das Textbuch in einer Nacht gelernt. | The actor memorized the script in one night.
+脚色 | きゃくしょく | noun | Bearbeitung, Dramatisierung | dramatization, adaptation | اقتباس نمایشی | 実際の事件を脚色してドラマにしました。 | Ein wahrer Vorfall wurde bearbeitet und als Serie verfilmt. | A real incident was dramatized for television.

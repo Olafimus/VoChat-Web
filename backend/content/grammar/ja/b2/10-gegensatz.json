@@ -1,0 +1,28 @@
+{"id":"gegensatz","topic":"form",
+"title":{"de":"Gegenüberstellen: ～反面, ～一方で, ～どころか","en":"Contrasting: ～反面, ～一方で, ～どころか"},
+"summary":{"de":"Du kannst zwei Seiten einer Sache nennen und eine Erwartung ins Gegenteil verkehren.","en":"You can name two sides of one thing and turn an expectation on its head."},
+"blocks":[
+{"type":"text","text":{"de":"**～反面** nennt zwei gegensätzliche Seiten derselben Sache. **～一方(で)** stellt zwei Sachverhalte nebeneinander; **～一方だ** heißt dagegen „immer mehr“. **～どころか** heißt „von wegen …, sogar (das Gegenteil)“.","en":"**～反面** gives two opposing sides of one thing. **～一方(で)** sets two facts side by side; **～一方だ** instead means 'keeps on'. **～どころか** means 'far from …, in fact (the opposite)'."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"な-Adjektiv / Nomen","en":"na-adj / noun"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+["～反面","便利な反面",{"de":"einerseits …, andererseits","en":"on the other hand"}],
+["～一方で","便利な一方で",{"de":"während zugleich","en":"while also"}],
+["V る + 一方だ","増える一方だ",{"de":"nimmt nur noch zu","en":"keeps increasing"}],
+["～どころか","便利どころか",{"de":"weit entfernt von","en":"far from"}]]},
+{"type":"examples","items":[
+{"text":"一人暮らしは自由な**反面**、寂しいこともある。","reading":"ひとりぐらしはじゆうなはんめん、さびしいこともある。","de":"Allein zu wohnen ist frei, aber manchmal auch einsam.","en":"Living alone is free, but on the other hand it can be lonely."},
+{"text":"兄は働く**一方で**、大学にも通っている。","reading":"あにははたらくいっぽうで、だいがくにもかよっている。","de":"Mein Bruder arbeitet und studiert nebenbei.","en":"My brother works while also attending university."},
+{"text":"物価は上がる**一方だ**。","reading":"ぶっかはあがるいっぽうだ。","de":"Die Preise steigen immer weiter.","en":"Prices just keep rising."},
+{"text":"薬を飲んだが、よくなる**どころか**、悪くなった。","reading":"くすりをのんだが、よくなるどころか、わるくなった。","de":"Ich nahm Medizin, aber statt besser wurde es schlimmer.","en":"I took medicine, but far from improving, I got worse."},
+{"text":"漢字**どころか**、ひらがなも読めない。","reading":"かんじどころか、ひらがなもよめない。","de":"Von Kanji ganz zu schweigen, er kann nicht einmal Hiragana lesen.","en":"Never mind kanji, he cannot even read hiragana."}]},
+{"type":"tip","text":{"de":"**反面** verlangt dasselbe Thema auf beiden Seiten. **一方だ** am Satzende steht nur mit Verben, die eine Veränderung ausdrücken (増える, 悪くなる).","en":"**反面** requires the same topic on both sides. Sentence-final **一方だ** only takes verbs of change (増える, 悪くなる)."}}],
+"exercises":[
+{"type":"choice","q":"この薬はよく効く___、副作用も強い。","options":["どころか","反面","一方だ","おかげで"],"answer":1,"tr":{"de":"Das Mittel wirkt gut, hat aber auch starke Nebenwirkungen.","en":"This drug works well, but it also has strong side effects."}},
+{"type":"choice","q":"忙しくて、旅行___、昼ご飯を食べる時間もない。","options":["どころか","反面","一方","とともに"],"answer":0,"tr":{"de":"Ich habe so viel zu tun, dass an eine Reise nicht zu denken ist, nicht einmal an Mittagessen.","en":"I am so busy that, forget travel, I do not even have time for lunch."}},
+{"type":"choice","q":"最近、英語を使う仕事は増える___だ。","options":["反面","どころ","一方","うえ"],"answer":2,"tr":{"de":"Jobs, in denen man Englisch braucht, nehmen immer mehr zu.","en":"Jobs that require English keep increasing."}},
+{"type":"choice","q":"田舎は静かな___、交通が不便だ。","options":["どころか","かわりの","ばかりか","反面"],"answer":3,"tr":{"de":"Auf dem Land ist es ruhig, dafür ist der Verkehr unpraktisch.","en":"The countryside is quiet, but transport is inconvenient."}},
+{"type":"choice","q":"彼は貯金が___どころか、借金があるそうだ。","options":["あった","ある","あって","あり"],"answer":1,"tr":{"de":"Von Erspartem keine Spur, er soll sogar Schulden haben.","en":"Far from having savings, he apparently has debts."}},
+{"type":"choice","q":"日本では子どもが減る___、高齢者が増えている。","options":["一方で","どころか","ばかりに","一方だ"],"answer":0,"tr":{"de":"In Japan gibt es immer weniger Kinder und zugleich mehr Alte.","en":"In Japan children are decreasing while the elderly increase."}},
+{"type":"type","q":"雨はやむ___か、ますます強くなった。","answers":["どころ"],"tr":{"de":"Statt aufzuhören wurde der Regen noch stärker.","en":"Far from stopping, the rain got even heavier."}},
+{"type":"type","q":"景気は悪くなる___だ。","answers":["一方","いっぽう","ばかり"],"tr":{"de":"Die Konjunktur wird immer schlechter.","en":"The economy just keeps getting worse."}},
+{"type":"order","parts":["この仕事は","給料が高い","反面、","責任も","重い。"],"tr":{"de":"Der Job ist gut bezahlt, bringt aber viel Verantwortung mit sich.","en":"The job pays well but carries heavy responsibility."}},
+{"type":"order","parts":["彼は","手伝う","どころか、","じゃまばかり","している。"],"tr":{"de":"Statt zu helfen stört er nur.","en":"Far from helping, he only gets in the way."}}]}

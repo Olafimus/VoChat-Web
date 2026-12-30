@@ -1,0 +1,31 @@
+{
+"id":"passiv-shodan","topic":"verb",
+"title":{"de":"Passiv mit شدن","en":"The passive with شدن"},
+"summary":{"de":"Du kannst beschreiben, was getan wird, ohne den Handelnden zu nennen.","en":"You can describe what is done without naming who does it."},
+"blocks":[
+{"type":"text","text":{"de":"Das Passiv bildet man mit dem **Partizip** (z. B. نوشته) und **شدن** (šodan, werden). Nur شدن wird gebeugt: نوشته **می‌شود** „wird geschrieben“, نوشته **شد** „wurde geschrieben“.","en":"The passive is formed with the **past participle** (e.g. نوشته) and **شدن** (šodan, to become). Only شدن is conjugated: نوشته **می‌شود** “is written”, نوشته **شد** “was written”."}},
+{"type":"table","caption":{"de":"ساختن (bauen)","en":"ساختن (to build)"},"head":[{"de":"Zeit","en":"Tense"},{"de":"Form","en":"Form"},{"de":"Umschrift","en":"Transcription"}],"rows":[[{"de":"Gegenwart","en":"present"},"ساخته می‌شود","sāxte mišavad"],[{"de":"Vergangenheit","en":"past"},"ساخته شد","sāxte šod"],[{"de":"Perfekt","en":"perfect"},"ساخته شده است","sāxte šode ast"],[{"de":"Zukunft","en":"future"},"ساخته خواهد شد","sāxte xāhad šod"],[{"de":"Konjunktiv","en":"subjunctive"},"ساخته شود","sāxte šavad"]]},
+{"type":"examples","items":[
+{"text":"این مسجد چهارصد سال پیش **ساخته شد**.","reading":"in masjed čahārsad sāl piš sāxte šod","de":"Diese Moschee wurde vor vierhundert Jahren gebaut.","en":"This mosque was built four hundred years ago."},
+{"text":"در ایران زیاد چای **نوشیده می‌شود**.","reading":"dar Irān ziyād čāy nušide mišavad","de":"Im Iran wird viel Tee getrunken.","en":"A lot of tea is drunk in Iran."},
+{"text":"نامه **فرستاده شده است**.","reading":"nāme ferestāde šode ast","de":"Der Brief ist verschickt worden.","en":"The letter has been sent."},
+{"text":"ماشینم **تعمیر شد**.","reading":"māšinam ta'mir šod","de":"Mein Auto wurde repariert.","en":"My car was repaired."},
+{"text":"این رمان **توسط** یک نویسندهٔ جوان **نوشته شده است**.","reading":"in romān tavassot-e yek nevisande-ye javān nevešte šode ast","de":"Dieser Roman wurde von einem jungen Autor geschrieben.","en":"This novel was written by a young author."}
+]},
+{"type":"text","text":{"de":"Bei Verben mit **کردن** wird im Passiv aus کردن einfach **شدن**: تعمیر کردن → تعمیر شدن, باز کردن → باز شدن. Das Objekt wird zum Subjekt, deshalb fällt **را** weg.","en":"With **کردن** verbs, کردن is simply replaced by **شدن** in the passive: تعمیر کردن → تعمیر شدن, باز کردن → باز شدن. The object becomes the subject, so **را** disappears."}},
+{"type":"tip","text":{"de":"Wer etwas tut, kann man mit توسطِ angeben, das klingt förmlich. Im Alltag sagt man lieber aktiv oder ohne Person: در را بستند „man hat die Tür zugemacht“.","en":"The agent can be added with توسطِ, which sounds formal. In everyday speech people prefer the active or an unnamed “they”: در را بستند “they closed the door”."}}
+],
+"exercises":[
+{"type":"choice","q":"این کتاب به ده زبان ترجمه ___ است.","options":["کرده","شده","بوده"],"answer":1,"tr":{"de":"Dieses Buch ist in zehn Sprachen übersetzt worden.","en":"This book has been translated into ten languages."}},
+{"type":"choice","q":"شام ساعت هشت خورده ___.","options":["می‌کند","می‌دهد","می‌شود","می‌زند"],"answer":2,"tr":{"de":"Das Abendessen wird um acht gegessen.","en":"Dinner is eaten at eight."}},
+{"type":"choice","q":"دیروز در ___ شد.","options":["باز","باز را","باز کرده"],"answer":0,"tr":{"de":"Gestern wurde die Tür geöffnet.","en":"Yesterday the door was opened."}},
+{"type":"choice","q":"پل جدید سال آینده ساخته خواهد ___.","options":["شود","می‌شود","شده","شد"],"answer":3,"tr":{"de":"Die neue Brücke wird nächstes Jahr gebaut werden.","en":"The new bridge will be built next year."}},
+{"type":"choice","q":"___ توسط پلیس پیدا شد.","options":["کیف را","کیف","به کیف"],"answer":1,"tr":{"de":"Die Tasche wurde von der Polizei gefunden.","en":"The bag was found by the police."},"why":{"de":"Im Passiv steht das Subjekt ohne را.","en":"The passive subject takes no را."}},
+{"type":"choice","q":"گوشی‌ام باید تعمیر ___.","options":["کنم","شدن","شود","شد"],"answer":2,"tr":{"de":"Mein Handy muss repariert werden.","en":"My phone needs to be repaired."},"why":{"de":"Nach باید steht der Konjunktiv.","en":"باید takes the subjunctive."}},
+{"type":"type","q":"این خانه پارسال فروخته ___. (شدن)","answers":["شد"],"tr":{"de":"Dieses Haus wurde letztes Jahr verkauft.","en":"This house was sold last year."}},
+{"type":"type","q":"در اینجا فارسی صحبت ___. (صحبت کردن، مجهول)","answers":["می‌شود","میشود"],"tr":{"de":"Hier wird Persisch gesprochen.","en":"Persian is spoken here."}},
+{"type":"type","q":"این عکس در تبریز ___ شده است. (گرفتن)","answers":["گرفته"],"tr":{"de":"Dieses Foto wurde in Täbris aufgenommen.","en":"This photo was taken in Tabriz."}},
+{"type":"order","parts":["این","شعر","قرن‌ها","پیش","سروده","شده","است"],"tr":{"de":"Dieses Gedicht wurde vor Jahrhunderten gedichtet.","en":"This poem was composed centuries ago."}},
+{"type":"order","parts":["مغازه‌ها","ساعت","نه","باز","می‌شوند"],"also":[[1,2,0,3,4]],"tr":{"de":"Die Geschäfte werden um neun geöffnet.","en":"The shops are opened at nine."}}
+]
+}

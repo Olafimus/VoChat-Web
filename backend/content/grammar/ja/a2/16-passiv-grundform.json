@@ -1,0 +1,32 @@
+{"id":"passiv-grundform","topic":"verb",
+"title":{"de":"Das Passiv: ～れる und ～られる","en":"The passive: ～れる and ～られる"},
+"summary":{"de":"Du kannst sagen, was jemandem passiert oder von wem etwas gemacht wurde.","en":"You can say what happens to someone and who did it."},
+"blocks":[
+{"type":"text","text":{"de":"Im **Passiv** steht die betroffene Person oder Sache vorn, der Handelnde bekommt **に**. 私は先生にほめられた = Ich wurde von der Lehrerin gelobt. Bei Werken und Gebäuden nennt man den Urheber mit **によって**.","en":"In the **passive** the affected person or thing comes first and the doer takes **に**. 私は先生にほめられた = I was praised by the teacher. For works and buildings the creator takes **によって**."}},
+{"type":"table","head":[{"de":"Gruppe","en":"Group"},{"de":"Wörterbuch","en":"Dictionary"},{"de":"Passiv","en":"Passive"}],"rows":[
+[{"de":"u-Verb (u → a + れる)","en":"u-verb (u → a + れる)"},"書く","書かれる"],
+[{"de":"u-Verb auf う","en":"u-verb in う"},"言う","言われる"],
+[{"de":"u-Verb","en":"u-verb"},"読む","読まれる"],
+[{"de":"ru-Verb","en":"ru-verb"},"見る","見られる"],
+[{"de":"unregelmäßig","en":"irregular"},"する","される"],
+[{"de":"unregelmäßig","en":"irregular"},"来る (くる)","来られる (こられる)"]]},
+{"type":"examples","items":[
+{"text":"弟は母に**叱られました**。","reading":"おとうとはははにしかられました。","de":"Mein Bruder wurde von Mutter geschimpft.","en":"My brother was scolded by our mother."},
+{"text":"この寺は五百年前に**建てられました**。","reading":"このてらはごひゃくねんまえにたてられました。","de":"Dieser Tempel wurde vor 500 Jahren gebaut.","en":"This temple was built 500 years ago."},
+{"text":"駅で知らない人に道を**聞かれました**。","reading":"えきでしらないひとにみちをきかれました。","de":"Am Bahnhof fragte mich ein Fremder nach dem Weg.","en":"A stranger asked me the way at the station."},
+{"text":"電車で足を**踏まれました**。","reading":"でんしゃであしをふまれました。","de":"Im Zug ist mir jemand auf den Fuß getreten.","en":"Someone stepped on my foot on the train."},
+{"text":"帰り道で雨に**降られた**。","reading":"かえりみちであめにふられた。","de":"Auf dem Heimweg hat mich leider der Regen erwischt.","en":"I got rained on on the way home."}]},
+{"type":"text","text":{"de":"Das japanische Passiv drückt oft aus, dass man unter etwas **leidet**: 雨に降られた. Gehört etwas zur betroffenen Person, bleibt es mit を stehen: 足を踏まれた (nicht „mein Fuß wurde“).","en":"The Japanese passive often shows that someone **suffers**: 雨に降られた. A body part or belonging stays with を: 足を踏まれた (not “my foot was”)."}},
+{"type":"tip","text":{"de":"Bei ru-Verben sehen Passiv und Potential gleich aus (見られる). Der Kontext und der に-Teil entscheiden.","en":"With ru-verbs passive and potential look the same (見られる). Context and the に phrase decide."}}],
+"exercises":[
+{"type":"choice","q":"わたしは 先生に ___。","options":["ほめました","ほめられました","ほめさせました","ほめていました"],"answer":1,"tr":{"de":"Ich wurde von der Lehrerin gelobt.","en":"I was praised by the teacher."}},
+{"type":"choice","q":"母___ しかられました。","options":["を","で","に","へ"],"answer":2,"tr":{"de":"Ich wurde von meiner Mutter geschimpft.","en":"I was scolded by my mother."},"why":{"de":"Der Handelnde bekommt に.","en":"The doer takes に."}},
+{"type":"choice","q":"犬に 手を ___。","options":["かまれました","かみました","かめられました","かませました"],"answer":0,"tr":{"de":"Ein Hund hat mich in die Hand gebissen.","en":"A dog bit me on the hand."},"why":{"de":"かむ → かまれる.","en":"かむ → かまれる."}},
+{"type":"choice","q":"この 本は 世界中で ___います。","options":["よめて","よませて","よみられて","よまれて"],"answer":3,"tr":{"de":"Dieses Buch wird auf der ganzen Welt gelesen.","en":"This book is read all over the world."},"why":{"de":"よむ → よまれる.","en":"よむ → よまれる."}},
+{"type":"choice","q":"しらない 人に 「どこから 来ましたか」と ___。","options":["聞きれました","聞かれました","聞けました","聞からました"],"answer":1,"tr":{"de":"Ein Fremder fragte mich, woher ich komme.","en":"A stranger asked me where I'm from."}},
+{"type":"choice","q":"あの 絵は ゴッホ___ かかれました。","options":["によって","について","にとって","として"],"answer":0,"tr":{"de":"Jenes Bild wurde von Van Gogh gemalt.","en":"That picture was painted by Van Gogh."},"why":{"de":"Urheber eines Werks: によって.","en":"Creator of a work: によって."}},
+{"type":"type","q":"わたしは 友だちに パーティーに ___。（しょうたいする・Passiv / passive, ました）","answers":["しょうたいされました","招待されました"],"tr":{"de":"Ich wurde von einem Freund zur Party eingeladen.","en":"I was invited to the party by a friend."}},
+{"type":"type","q":"かばんを だれかに ___ました。（とる・Passiv / passive）","answers":["とられ","取られ","盗られ"],"tr":{"de":"Jemand hat mir die Tasche gestohlen.","en":"Someone stole my bag."}},
+{"type":"type","q":"いもうとに ケーキを ___。（食べる・Passiv / passive, ました）","answers":["食べられました","たべられました"],"tr":{"de":"Meine Schwester hat mir den Kuchen weggegessen.","en":"My little sister ate my cake (to my annoyance)."}},
+{"type":"order","parts":["私は","母に","日記を","読まれました。"],"also":[[1,0,2,3]],"tr":{"de":"Meine Mutter hat (leider) mein Tagebuch gelesen.","en":"My mother read my diary (to my dismay)."}},
+{"type":"order","parts":["このビルは","十年前に","建てられました。"],"also":[[1,0,2]],"tr":{"de":"Dieses Gebäude wurde vor zehn Jahren gebaut.","en":"This building was built ten years ago."}}]}

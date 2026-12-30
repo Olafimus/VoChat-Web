@@ -1,5 +1,5 @@
 import { LANG_CODES, lemmaKey, serializeTags, type LangCode, type RelationKind } from "@vochat/shared";
-import type { Db } from "../db/index.js";
+import type { Db, Param } from "../db/index.js";
 
 export const isKnownLang = (value: string): value is LangCode => (LANG_CODES as string[]).includes(value);
 
@@ -29,7 +29,7 @@ export async function upsertLexemeInfo(db: Db, lang: string, lemma: string, pos:
   const key = lemmaKey(lemma);
 
   if (pos !== "") {
-    const bare = await db.get<{ id: number }>("SELECT id FROM lexemes WHERE lang = ? AND pos = '' AND lemma_key = ? ORDER BY id LIMIT 1", [
+    const bare = await db.get<{ id: number }>("SELECT id FROM lexemes WHERE lang = ? AND pos = '' AND hidden = 0 AND lemma_key = ? ORDER BY id LIMIT 1", [
       lang,
       key,
     ]);
@@ -186,4 +186,25 @@ export async function addAudio(
      ON CONFLICT (lexeme_id, url) DO NOTHING`,
     [lexemeId, a.url, a.source, a.license ?? null, a.speaker ?? null, a.region ?? null, Date.now()],
   );
+}
+
+/** Viele Zeilen in Bündeln einfügen: `into` ist „tabelle (spalten…)“. Vorhandene Zeilen (eindeutige Schlüssel) bleiben. */
+export async function insertMany(db: Db, into: string, rows: Param[][]): Promise<void> {
+  if (rows.length === 0) return;
+  const size = Math.floor(900 / rows[0].length);
+  const marks = `(${rows[0].map(() => "?").join(", ")})`;
+  for (let i = 0; i < rows.length; i += size) {
+    const part = rows.slice(i, i + size);
+    await db.run(`INSERT INTO ${into} VALUES ${Array(part.length).fill(marks).join(", ")} ON CONFLICT DO NOTHING`, part.flat());
+  }
+}
+
+/** Zeilen einer Quelle entfernen (vor einem erneuten Import) – außer an Wörtern, an denen Menschen gearbeitet haben. */
+export async function clearSourceUnlessHuman(db: Db, table: "senses" | "examples" | "lexeme_inflections", source: string, human: ReadonlySet<number>): Promise<void> {
+  const rows = await db.all<{ id: number }>(`SELECT DISTINCT lexeme_id AS id FROM ${table} WHERE source = ?`, [source]);
+  const ids = rows.map((r) => Number(r.id)).filter((id) => !human.has(id));
+  for (let i = 0; i < ids.length; i += 500) {
+    const part = ids.slice(i, i + 500);
+    await db.run(`DELETE FROM ${table} WHERE source = ? AND lexeme_id IN (${part.map(() => "?").join(", ")})`, [source, ...part]);
+  }
 }

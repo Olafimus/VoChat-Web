@@ -1,0 +1,39 @@
+group: gefuehle
+title: Höflichkeit | Politeness | ادب و تعارف
+description: Grüßen, bitten, danken und höflich absagen. | Greeting, asking, thanking and politely declining. | سلام کردن، خواهش، تشکر و رد کردن مؤدبانه.
+langs: de, en, ja
+== words
+Guten Tag | expr | A1 | good afternoon | A1 | روز بخیر | ruz bexeyr | A1 | こんにちは | こんにちは | N5
+Guten Morgen | expr | A1 | good morning | A1 | صبح بخیر | sobh bexeyr | A1 | おはようございます | おはようございます | N5
+Auf Wiedersehen | expr | A1 | goodbye | A1 | خداحافظ | xodāhāfez | A1 | さようなら | さようなら | N5
+Bis bald | expr | A1 | see you soon | A1 | به امید دیدار | be omid-e didār | B1 | またね | またね | N5
+bitte | adv | A1 | please | A1 | لطفاً | lotfan | A1 | お願いします | おねがいします | N5
+danke | intj | A1 | thank you | A1 | ممنون | mamnun | A1 | ありがとうございます | ありがとうございます | N5
+Gern geschehen | expr | A2 | you're welcome | A2 | خواهش می‌کنم | xāheš mikonam | A1 | どういたしまして | どういたしまして | N5
+Entschuldigung | f | A1 | excuse me | A1 | ببخشید | bebaxšid | A1 | すみません | すみません | N5
+Es tut mir leid | expr | A1 | I'm sorry | A1 | متأسفم | mote'assefam | A2 | ごめんなさい | ごめんなさい | N5
+Kein Problem | expr | A2 | no problem | A2 | مشکلی نیست | moškeli nist | A2 | 大丈夫です | だいじょうぶです | N5
+Willkommen | adj | A2 | welcome | A1 | خوش آمدید | xoš āmadid | A2 | いらっしゃいませ | いらっしゃいませ | N4
+Freut mich | expr | A1 | nice to meet you | A1 | خوشبختم | xošbaxtam | A1 | はじめまして | はじめまして | N5
+Gute Besserung | expr | A2 | get well soon | B1 | بلا به دور | balā be dur | C1 | お大事に | おだいじに | N4
+Herzlichen Glückwunsch | expr | A2 | congratulations | A2 | تبریک می‌گویم | tabrik miguyam | A2 | おめでとうございます | おめでとうございます | N4
+Guten Appetit | expr | A1 | enjoy your meal | A2 | نوش جان | nuš-e jān | A2 | いただきます | いただきます | N5
+Viel Erfolg | expr | B1 | good luck | A2 | موفق باشید | movaffaq bāšid | B1 | 頑張ってください | がんばってください | N4
+grüßen | verb | A2 | greet | B2 | سلام کردن | salām kardan | A1 | 挨拶する | あいさつする | N4
+sich bedanken | verb | B1 | express thanks | C1 | تشکر کردن | tašakkor kardan | A2 | お礼を言う | おれいをいう | N3
+bitten | verb | A2 | ask | A1 | خواهش کردن | xāheš kardan | B1 | 頼む | たのむ | N3
+sich verabschieden | verb | B1 | say goodbye | A2 | خداحافظی کردن | xodāhāfezi kardan | A2 | 別れを告げる | わかれをつげる | N1
+duzen | verb | B1 | be on first-name terms | C1 | تو خطاب کردن | to xetāb kardan | C1 | タメ口で話す | タメぐちではなす | N1
+siezen | verb | B1 | address formally | C1 | شما خطاب کردن | šomā xetāb kardan | C1 | 敬語で話す | けいごではなす | N2
+Dürfte ich | expr | B1 | may I | B1 | اجازه هست | ejāze hast | B1 | よろしいですか | よろしいですか | N3
+Könnten Sie | expr | A2 | could you | A2 | ممکن است لطفاً | momken ast lotfan | B1 | していただけますか | していただけますか | N3
+einladen | verb | A2 | invite | A2 | دعوت کردن | da'vat kardan | A2 | 招待する | しょうたいする | N4
+anbieten | verb | B1 | offer | B1 | تعارف کردن | ta'ārof kardan | B2 | 勧める | すすめる | N2
+absagen | verb | B1 | decline | B2 | عذر خواستن | ozr xāstan | C1 | 断る | ことわる | N3
+stören | verb | B1 | disturb | B1 | مزاحم شدن | mozāhem šodan | B1 | お邪魔する | おじゃまする | N3
+Umstände machen | expr | C1 | go to trouble | C1 | زحمت کشیدن | zahmat kešidan | B1 | 手数をかける | てすうをかける | N1
+Mit Vergnügen | expr | B2 | with pleasure | B2 | با کمال میل | bā kamāl-e meyl | B2 | 喜んで | よろこんで | N3
+Gleichfalls | adv | B1 | likewise | B2 | همچنین | hamčenin | B1 | こちらこそ | こちらこそ | N4
+Respekt | m | B1 | respect | B1 | احترام | ehterām | B1 | 敬意 | けいい | N1
+Benehmen | n | C1 | manners | B2 | رفتار | raftār | B1 | 行儀 | ぎょうぎ | N1
+sich verbeugen | verb | C1 | bow | C1 | تعظیم کردن | ta'zim kardan | C1 | お辞儀をする | おじぎをする | N2

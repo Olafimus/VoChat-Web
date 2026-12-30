@@ -1,9 +1,10 @@
 import { useEffect, useMemo } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
-import { goalProgress, knownWords, type Goal, type GoalProgress, type GoalTemplate } from "@vochat/shared";
+import { collectionTree, goalProgress, knownWords, type Goal, type GoalProgress, type GoalTemplate } from "@vochat/shared";
 import { useSession } from "../session";
 import type { CardRow, Collections, GoalRow, MediaCollectionRow, ReviewRow } from "../local/collections";
 import { startOfToday } from "./learning";
+import { t } from "./i18n";
 import { newId } from "./ids";
 
 export interface GoalView {
@@ -24,10 +25,11 @@ export function useGoals(): { all: GoalView[]; active: GoalView[]; finished: Goa
 
   const all = useMemo(() => {
     const now = Date.now();
+    const tree = collectionTree(own);
     const ctx = {
       cards: cards.map((c) => ({ ...c, lexemeId: c.lexemeId, createdAt: c.createdAt })),
       reviews: reviews.map((r) => ({ at: r.at, manual: r.mode === "manual", deleted: r.deleted })),
-      collections: own.map((c) => ({ id: c.id, title: c.title, items: c.items, deleted: c.deleted })),
+      collections: own.map((c) => ({ id: c.id, title: c.title, items: tree.words(c.id), deleted: c.deleted })),
       now,
       dayStart: startOfToday,
     };
@@ -36,7 +38,7 @@ export function useGoals(): { all: GoalView[]; active: GoalView[]; finished: Goa
       .map((g) => ({
         goal: g,
         progress: goalProgress(g as unknown as Goal, ctx),
-        collectionTitle: g.collectionId ? (own.find((c) => c.id === g.collectionId)?.title ?? null) : null,
+        collectionTitle: g.collectionId ? (tree.label(g.collectionId) || (own.find((c) => c.id === g.collectionId)?.title ?? null)) : null,
       }));
   }, [goals, cards, reviews, own]);
 
@@ -70,17 +72,18 @@ export interface GoalDraft {
   difficulty: Goal["difficulty"];
 }
 
-export function draftFromTemplate(t: GoalTemplate, lang: string | null, now = Date.now()): GoalDraft {
+/** Titel und Punkte werden so gespeichert, wie sie beim Anlegen angezeigt werden (Oberflächensprache). */
+export function draftFromTemplate(template: GoalTemplate, lang: string | null, now = Date.now()): GoalDraft {
   return {
-    title: t.title,
-    kind: t.kind,
-    target: t.target,
-    lang: t.kind === "streak" || t.kind === "reviews" || t.kind === "checklist" ? null : lang,
+    title: t(template.title),
+    kind: template.kind,
+    target: template.target,
+    lang: template.kind === "streak" || template.kind === "reviews" || template.kind === "checklist" ? null : lang,
     collectionId: null,
-    deadline: t.days === null ? null : startOfToday(now) + t.days * DAY + DAY - 1,
-    items: t.items ?? [],
-    template: t.id,
-    difficulty: t.difficulty,
+    deadline: template.days === null ? null : startOfToday(now) + template.days * DAY + DAY - 1,
+    items: template.items?.map((item) => t(item)) ?? [],
+    template: template.id,
+    difficulty: template.difficulty,
   };
 }
 

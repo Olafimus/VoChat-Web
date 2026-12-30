@@ -6,6 +6,7 @@ import { addGloss, addLexeme, testDb } from "./helpers.js";
 import { importLegacyFaDe } from "../src/importers/legacy-fa-de.js";
 import { importWordhoard } from "../src/importers/wordhoard.js";
 import { searchLexemes } from "../src/dictionary.js";
+import { LEVEL_PATHS, parseStarterWord, STARTER_PATHS } from "../src/starter-paths.js";
 
 let now = 1_700_000_000_000;
 let app: ReturnType<typeof createApp>;
@@ -216,6 +217,26 @@ describe("sync", () => {
     expect(pull.changes[0]).toMatchObject({ entity: "glyphs", row: { char: "日", read: null, traces: 0, write: { reps: 1, lastMistakes: 0 } } });
   });
 
+  it("syncs word forms and rejects invalid rows", async () => {
+    const { token } = await register("forms@example.com");
+    const form = (patch: Record<string, unknown> = {}) => ({
+      id: "f-card-0000000001-past.1s", cardId: "card-0000000001", lang: "fa", slot: "past.1s", lemma: "رفتن", form: "رفتم", createdAt: 1, updatedAt: 1, deleted: false, ...patch,
+    });
+    const res = await (
+      await app.request("/sync/push", json({ ops: [
+        { entity: "forms", row: form() },
+        { entity: "forms", row: form({ id: "f-card-0000000001-past.3s", slot: "past.3s", form: "" }) },
+      ] }, token))
+    ).json();
+    expect(res.accepted).toBe(1);
+    expect(res.rejected).toHaveLength(1);
+    const track = { stability: 3.2, difficulty: 5, lastReviewAt: 10, lastGrade: "good", dueAt: 99, reps: 1, lapses: 0 };
+    await app.request("/sync/push", json({ ops: [{ entity: "forms", row: form({ track, updatedAt: 2 }) }] }, token));
+    const pull = await (await app.request("/sync/changes?since=0", get(token))).json();
+    expect(pull.changes).toHaveLength(1);
+    expect(pull.changes[0]).toMatchObject({ entity: "forms", row: { form: "رفتم", reading: null, track: { reps: 1, lastMistakes: 0 } } });
+  });
+
   it("keeps users' data separate", async () => {
     const a = await register("g@example.com");
     const b = await register("h@example.com");
@@ -380,21 +401,24 @@ describe("built-in paths", () => {
   });
 
   it("starts Japanese with small curated steps and links only matching words", async () => {
-    await addLexeme(db, { id: 811, lang: "ja", lemma: "私", pos: "pronoun", rank: 10 });
+    // Stufen-Dateien oder Rückfall im Code: die Erwartungen kommen aus der ersten Einheit.
+    const first = STARTER_PATHS.ja![0];
+    const word = parseStarterWord(first.words[0]);
+    await addLexeme(db, { id: 811, lang: "ja", lemma: word.lemma, pos: word.pos ?? "noun", rank: 10, romanization: word.reading });
     const list = await (await app.request("/catalog/paths?lang=ja")).json();
     expect(list[0]).toMatchObject({ id: "builtin:ja:start1", step: 1 });
     expect(list.some((p: { id: string }) => p.id === "builtin:ja:top500")).toBe(false); // ohne Häufigkeitsdaten
     const step = await (await app.request("/catalog/paths/builtin:ja:start1?native=de")).json();
-    expect(step.items.length).toBeLessThanOrEqual(110);
-    expect(step.sentences.length).toBeGreaterThan(0);
-    expect(step.sentences[0]).toEqual({ text: "私は学生です。", translation: "Ich bin Student(in).", translationLang: "de" });
-    // Andere Muttersprachen bekommen die englische Übersetzung, Englisch selbst auch.
-    for (const native of ["en", "es"]) {
-      const other = await (await app.request(`/catalog/paths/builtin:ja:start1?native=${native}`)).json();
-      expect(other.sentences[0]).toEqual({ text: "私は学生です。", translation: "I'm a student.", translationLang: "en" });
+    expect(step.items).toHaveLength(first.words.length);
+    const sentence = first.sentences[0];
+    // Muttersprache zuerst; andere bekommen die englische Übersetzung, Englisch selbst auch.
+    for (const native of ["de", "en", "es"] as const) {
+      const lang = native !== "es" && sentence[native] ? native : sentence.en ? "en" : "de";
+      const res = await (await app.request(`/catalog/paths/builtin:ja:start1?native=${native}`)).json();
+      expect(res.sentences[0]).toEqual({ text: sentence.text, translation: sentence[lang], translationLang: lang });
     }
-    const watashi = step.items.find((i: { lemma: string }) => i.lemma === "私");
-    expect(watashi).toMatchObject({ lexemeId: 811, gloss: "ich", pronunciation: "わたし" });
+    const item = step.items.find((i: { lemma: string }) => i.lemma === word.lemma);
+    expect(item).toMatchObject({ lexemeId: 811, gloss: word.de || word.glosses.en, pronunciation: word.reading });
   });
 
   it("recommends a Japanese roadmap starting with Hiragana and skips missing collections", async () => {
@@ -404,7 +428,17 @@ describe("built-in paths", () => {
     expect(stations.some((s: { kind: string }) => s.kind === "collection")).toBe(false); // in der Test-DB nicht angelegt
   });
 
-  it("checks the level against JLPT lists mapped to internal levels", async () => {
+  it.runIf(LEVEL_PATHS.has("ja"))("checks Japanese levels against the path words and keeps the lists above them", async () => {
+    const checks = await (await app.request("/catalog/levels?lang=ja&native=de")).json();
+    const n5 = checks.find((c: { id: string }) => c.id === "file:0:cefr-a1");
+    expect(n5.label).toBe("JLPT N5 (geschätzt)");
+    expect(n5.items).toHaveLength(STARTER_PATHS.ja!.filter((s) => s.level === "A1").flatMap((s) => s.words).length);
+    const ids = checks.map((c: { id: string }) => c.id);
+    expect(ids).not.toContain("file:1:jlpt-n5");
+    if (!STARTER_PATHS.ja!.some((s) => s.level === "C1")) expect(ids).toContain("file:1:jlpt-n1");
+  });
+
+  it.skipIf(LEVEL_PATHS.has("ja"))("checks the level against JLPT lists mapped to internal levels", async () => {
     await addLexeme(db, { id: 821, lang: "ja", lemma: "あさって", pos: "noun", rank: 900 });
     const checks = await (await app.request("/catalog/levels?lang=ja&native=de")).json();
     const n5 = checks.find((c: { id: string }) => c.id === "file:0:jlpt-n5");
@@ -413,7 +447,7 @@ describe("built-in paths", () => {
     expect(n5.items.find((i: { lemma: string }) => i.lemma === "あさって")).toMatchObject({ lexemeId: 821, cefr: "A1" });
   });
 
-  it("serves level-list glosses in the native language, else the list's own gloss tagged with its language", async () => {
+  it.skipIf(LEVEL_PATHS.has("ja"))("serves level-list glosses in the native language, else the list's own gloss tagged with its language", async () => {
     await addLexeme(db, { id: 822, lang: "ja", lemma: "あそこ", pos: "pronoun", rank: 901 });
     await addGloss(db, 822, "de", "dort drüben");
     const find = async (native: string, lemma: string) => {
@@ -456,7 +490,7 @@ describe("extraction and Japanese", () => {
     const res = await app.request("/dictionary/extract?native=en", { method: "POST", headers: { "content-type": "application/json", authorization: `Bearer ${token}` }, body: JSON.stringify({ lang: "de", text: "Ich esse. Gestern aß ich, heute habe ich gegessen." }) });
     const body = await res.json();
     expect(body.matches.filter((m: { id: number }) => m.id === 903)).toHaveLength(1);
-    expect(body.forms["903"].sort()).toEqual(["aß", "esse", "gegessen"]);
+    expect(body.forms["903"].map((f: { form: string }) => f.form).sort()).toEqual(["aß", "esse", "gegessen"]);
     expect(body.unknown).not.toContain("aß");
   });
 

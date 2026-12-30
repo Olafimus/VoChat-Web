@@ -1,0 +1,32 @@
+{"id":"desu-satz","topic":"syntax",
+"title":{"de":"Der Grundsatz: A は B です","en":"The basic sentence: A は B です"},
+"summary":{"de":"Du kannst dich vorstellen und sagen, was oder wer etwas ist oder nicht ist.","en":"You can introduce yourself and say what or who something is or is not."},
+"blocks":[
+{"type":"text","text":{"de":"Der einfachste japanische Satz heißt **A は B です** (A ist B). は markiert, worüber du sprichst, und wird hier **wa** gesprochen. です steht immer am Satzende und macht den Satz höflich.","en":"The simplest Japanese sentence is **A は B です** (A is B). は marks what you are talking about and is pronounced **wa** here. です always comes at the end and makes the sentence polite."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Japanisch","en":"Japanese"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+[{"de":"Gegenwart","en":"present"},"学生です",{"de":"bin Student","en":"am a student"}],
+[{"de":"verneint","en":"negative"},"学生じゃありません",{"de":"bin kein Student","en":"am not a student"}],
+[{"de":"Vergangenheit","en":"past"},"学生でした",{"de":"war Student","en":"was a student"}],
+[{"de":"verneinte Vergangenheit","en":"negative past"},"学生じゃありませんでした",{"de":"war kein Student","en":"was not a student"}]]},
+{"type":"examples","items":[
+{"text":"私**は**学生**です**。","reading":"わたしはがくせいです。","de":"Ich bin Student.","en":"I am a student."},
+{"text":"田中さん**は**先生**です**。","reading":"たなかさんはせんせいです。","de":"Herr Tanaka ist Lehrer.","en":"Mr. Tanaka is a teacher."},
+{"text":"これは水**じゃありません**。","reading":"これはみずじゃありません。","de":"Das ist kein Wasser.","en":"This is not water."},
+{"text":"きのうは休み**でした**。","reading":"きのうはやすみでした。","de":"Gestern war frei.","en":"Yesterday was a day off."},
+{"text":"ドイツ人**です**。","reading":"ドイツじんです。","de":"(Ich) bin Deutscher.","en":"(I) am German."}]},
+{"type":"tip","text":{"de":"Was aus dem Zusammenhang klar ist, lässt man weg. Wenn du dich vorstellst, klingt 私は ständig wiederholt steif. Und hänge **さん** nie an den eigenen Namen.","en":"Whatever is clear from context is left out. Repeating 私は all the time sounds stiff. And never add **さん** to your own name."}},
+{"type":"text","text":{"de":"じゃありません ist die gesprochene Form. Schriftlich und sehr förmlich sagt man **ではありません** (は wieder als wa).","en":"じゃありません is the spoken form. In writing and very formal speech you use **ではありません** (は again read as wa)."}}
+],
+"exercises":[
+{"type":"choice","q":"わたし___がくせいです。","options":["を","は","に"],"answer":1,"tr":{"de":"Ich bin Student.","en":"I am a student."},"why":{"de":"は markiert das Thema des Satzes.","en":"は marks the topic of the sentence."}},
+{"type":"choice","q":"たなかさんはせんせい___。","options":["です","ます","は"],"answer":0,"tr":{"de":"Herr Tanaka ist Lehrer.","en":"Mr. Tanaka is a teacher."},"why":{"de":"Nach einem Nomen steht です, ます gehört zu Verben.","en":"です follows a noun; ます belongs to verbs."}},
+{"type":"choice","q":"これはコーヒー___。おちゃです。","options":["です","でした","じゃありません"],"answer":2,"tr":{"de":"Das ist kein Kaffee. Es ist Tee.","en":"This is not coffee. It is tea."}},
+{"type":"choice","q":"きのうはあめ___。","options":["です","じゃありません","でした"],"answer":2,"tr":{"de":"Gestern war Regenwetter.","en":"Yesterday was rainy."},"why":{"de":"きのう (gestern) verlangt die Vergangenheit.","en":"きのう (yesterday) requires the past."}},
+{"type":"choice","q":"A：おなまえは？ B：___です。","options":["やまださん","やまだ","やまだは"],"answer":1,"why":{"de":"An den eigenen Namen kommt kein さん.","en":"No さん after your own name."}},
+{"type":"choice","q":"あには___じゃありません。かいしゃいんです。","options":["がくせい","がくせいです","がくせいは"],"answer":0,"tr":{"de":"Mein älterer Bruder ist kein Student. Er ist Angestellter.","en":"My older brother is not a student. He is an office worker."}},
+{"type":"type","q":"わたしはドイツじん___。","answers":["です"],"tr":{"de":"Ich bin Deutscher.","en":"I am German."}},
+{"type":"type","q":"きょうはやすみ___。","answers":["じゃありません","ではありません","じゃないです","ではないです"],"tr":{"de":"Heute ist nicht frei.","en":"Today is not a day off."}},
+{"type":"type","q":"あね___かいしゃいんです。","answers":["は"],"tr":{"de":"Meine ältere Schwester ist Angestellte.","en":"My older sister is an office worker."}},
+{"type":"order","parts":["わたし","は","いしゃ","です"],"tr":{"de":"Ich bin Arzt.","en":"I am a doctor."}},
+{"type":"order","parts":["これ","は","にほんの","おちゃ","じゃありません"],"tr":{"de":"Das ist kein japanischer Tee.","en":"This is not Japanese tea."}}
+]}

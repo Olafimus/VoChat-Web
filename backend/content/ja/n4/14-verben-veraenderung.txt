@@ -1,0 +1,50 @@
+title: Abstrakte Verben: Veränderung und Ergebnis | Abstract Verbs: Change and Result | فعل‌های انتزاعی: تغییر و نتیجه
+description: Du kannst Veränderungen, Entscheidungen und ihre Folgen ausdrücken. | You can express changes, decisions and their results. | می‌توانید تغییرها، تصمیم‌ها و نتیجهٔ آن‌ها را بیان کنید.
+== sentences
+仕事が済んだら、友だちに知らせます。 | Wenn die Arbeit erledigt ist, sage ich meinem Freund Bescheid. | When the work is done, I'll let my friend know.
+日本の生活に慣れて、考え方が変わりました。 | Ich habe mich an das Leben in Japan gewöhnt, und meine Denkweise hat sich verändert. | I got used to life in Japan, and my way of thinking changed.
+なくしたかぎを探して、やっと見つけました。 | Ich habe den verlorenen Schlüssel gesucht und endlich gefunden. | I searched for the lost key and finally found it.
+両方を比べてから、好きなほうを選んでください。 | Vergleichen Sie bitte beide und wählen Sie dann das, was Ihnen gefällt. | Please compare both and then choose the one you like.
+けんかした友だちに謝ろうと思います。 | Ich will mich bei dem Freund entschuldigen, mit dem ich gestritten habe. | I think I'll apologize to the friend I quarreled with.
+雨の日が続いて、川の水が増えました。 | Die Regentage hielten an, und das Wasser im Fluss stieg. | The rainy days continued, and the river rose.
+== words
+増える | ふえる | verb | zunehmen, mehr werden | to increase | زیاد شدن | この町は外国人が増えています。 | In dieser Stadt gibt es immer mehr Ausländer. | The number of foreigners in this town is increasing.
+思う | おもう | verb | denken, meinen | to think | فکر کردن | この本はおもしろいと思います。 | Ich finde dieses Buch interessant. | I think this book is interesting.
+払う | はらう | verb | bezahlen | to pay | پرداختن | レストランでお金を払いました。 | Im Restaurant habe ich bezahlt. | I paid at the restaurant.
+聞こえる | きこえる | verb | zu hören sein | to be audible | به گوش رسیدن | 外から鳥の声が聞こえます。 | Von draußen hört man Vogelstimmen. | You can hear birds outside.
+決める | きめる | verb | entscheiden, festlegen | to decide | تصمیم گرفتن | 旅行の日を決めましょう。 | Legen wir den Reisetag fest. | Let's decide on the day of the trip.
+忘れ物 | わすれもの | noun | vergessene Sache | something forgotten | چیز جامانده | 電車の中に忘れ物をしました。 | Ich habe etwas im Zug liegen lassen. | I left something on the train.
+無くなる | なくなる | verb | ausgehen, verloren gehen | to run out, to be lost | تمام شدن، گم شدن | 冷蔵庫の牛乳が無くなりました。 | Die Milch im Kühlschrank ist alle. | We've run out of milk in the fridge.
+ほめる | ほめる | verb | loben | to praise | تحسین کردن | 先生が私の作文をほめました。 | Der Lehrer hat meinen Aufsatz gelobt. | The teacher praised my composition.
+送る | おくる | verb | schicken, senden | to send | فرستادن | 母に誕生日のプレゼントを送ります。 | Ich schicke meiner Mutter ein Geburtstagsgeschenk. | I'm sending my mother a birthday present.
+変える | かえる | verb | ändern, verändern | to change (something) | تغییر دادن | 予定を変えてもいいですか。 | Darf ich den Plan ändern? | May I change the schedule?
+考える | かんがえる | verb | nachdenken, überlegen | to think about, to consider | اندیشیدن | その問題をよく考えてください。 | Bitte denken Sie gut über dieses Problem nach. | Please think carefully about that problem.
+連れる | つれる | verb | mitnehmen (Person) | to take along | با خود بردن | 子どもを公園へ連れていきます。 | Ich gehe mit dem Kind in den Park. | I take the child to the park.
+過ぎる | すぎる | verb | vorbei sein, vorübergehen | to pass, to exceed | گذشتن | 約束の時間が過ぎました。 | Die verabredete Zeit ist vorbei. | The appointed time has passed.
+しかる | しかる | verb | ausschimpfen, tadeln | to scold | سرزنش کردن | 父は弟をしかりました。 | Mein Vater hat meinen kleinen Bruder ausgeschimpft. | My father scolded my little brother.
+集める | あつめる | verb | sammeln | to collect | جمع کردن | 私は古い切手を集めています。 | Ich sammle alte Briefmarken. | I collect old stamps.
+見える | みえる | verb | zu sehen sein | to be visible | دیده شدن | 私の部屋から海が見えます。 | Von meinem Zimmer aus sieht man das Meer. | You can see the sea from my room.
+祈る | いのる | verb | beten, wünschen | to pray, to wish | دعا کردن | 家族の健康を祈っています。 | Ich bete für die Gesundheit meiner Familie. | I pray for my family's health.
+続く | つづく | verb | andauern, weitergehen | to continue | ادامه داشتن | 会議は三時間続きました。 | Die Besprechung dauerte drei Stunden. | The meeting lasted three hours.
+選ぶ | えらぶ | verb | wählen, auswählen | to choose | انتخاب کردن | 好きな色を選んでください。 | Bitte wählen Sie Ihre Lieblingsfarbe. | Please choose the color you like.
+いじめる | いじめる | verb | ärgern, schikanieren | to bully, to tease | اذیت کردن | 動物をいじめてはいけません。 | Man darf Tiere nicht quälen. | You must not be cruel to animals.
+残る | のこる | verb | übrig bleiben, bleiben | to remain | باقی ماندن | 料理がたくさん残りました。 | Es ist viel Essen übrig geblieben. | A lot of food was left over.
+思い出す | おもいだす | verb | sich erinnern | to remember, to recall | به یاد آوردن | この歌を聞くと、子どものころを思い出します。 | Bei diesem Lied erinnere ich mich an meine Kindheit. | This song reminds me of my childhood.
+伝える | つたえる | verb | ausrichten, mitteilen | to convey, to tell | رساندن (پیام) | ご両親によろしく伝えてください。 | Bitte grüßen Sie Ihre Eltern von mir. | Please give my regards to your parents.
+止める | とめる | verb | anhalten, stoppen | to stop (something) | متوقف کردن | 家の前で車を止めました。 | Ich habe das Auto vor dem Haus angehalten. | I stopped the car in front of the house.
+かまう | かまう | verb | sich kümmern, stören | to mind, to care about | اهمیت دادن | 少し遅くなってもかまいません。 | Es macht nichts, wenn es etwas später wird. | I don't mind if it's a little late.
+見つかる | みつかる | verb | gefunden werden | to be found | پیدا شدن | なくした財布が見つかりました。 | Die verlorene Geldbörse ist wieder aufgetaucht. | The lost wallet has been found.
+決まる | きまる | verb | feststehen, entschieden sein | to be decided | قطعی شدن | 来週の予定が決まりました。 | Der Plan für nächste Woche steht fest. | The schedule for next week has been decided.
+立てる | たてる | verb | aufstellen, hinstellen | to stand up, to set up | برپا کردن | 机の上に家族の写真を立てました。 | Ich habe ein Familienfoto auf dem Schreibtisch aufgestellt. | I stood a family photo on the desk.
+合う | あう | verb | passen, übereinstimmen | to match, to fit | جور بودن | このくつは私の足に合いません。 | Diese Schuhe passen mir nicht. | These shoes don't fit my feet.
+謝る | あやまる | verb | sich entschuldigen | to apologize | عذرخواهی کردن | 遅れたことを友だちに謝りました。 | Ich habe mich bei meinem Freund für die Verspätung entschuldigt. | I apologized to my friend for being late.
+知らせる | しらせる | verb | Bescheid geben, benachrichtigen | to notify | خبر دادن | 着いたら、すぐ知らせてください。 | Gib mir sofort Bescheid, wenn du angekommen bist. | Let me know as soon as you arrive.
+済む | すむ | verb | erledigt sein, fertig werden | to be finished | به انجام رسیدن | 試験が済んで、ほっとしました。 | Die Prüfung ist vorbei, und ich bin erleichtert. | I'm relieved that the exam is over.
+行う | おこなう | verb | durchführen, veranstalten | to carry out, to hold | برگزار کردن | 入学式は大きいホールで行います。 | Die Einschulungsfeier findet in der großen Halle statt. | The entrance ceremony is held in the large hall.
+比べる | くらべる | verb | vergleichen | to compare | مقایسه کردن | 二つの辞書を比べました。 | Ich habe zwei Wörterbücher verglichen. | I compared two dictionaries.
+変わる | かわる | verb | sich ändern | to change | تغییر کردن | 信号が青に変わりました。 | Die Ampel ist auf Grün gesprungen. | The traffic light turned green.
+見つける | みつける | verb | finden, entdecken | to find, to discover | پیدا کردن | いい喫茶店を見つけました。 | Ich habe ein schönes Café entdeckt. | I found a nice café.
+集まる | あつまる | verb | sich versammeln | to gather | جمع شدن | お正月に家族が集まります。 | Zu Neujahr kommt die Familie zusammen. | The family gets together at New Year.
+けんかする | けんかする | verb | sich streiten | to quarrel | دعوا کردن | 子どものとき、よく兄とけんかしました。 | Als Kind habe ich mich oft mit meinem Bruder gestritten. | As a child I often quarreled with my brother.
+慣れる | なれる | verb | sich gewöhnen | to get used to | عادت کردن | 新しい仕事にはもう慣れましたか。 | Haben Sie sich schon an die neue Arbeit gewöhnt? | Have you got used to your new job yet?
+探す | さがす | verb | suchen | to look for | دنبال چیزی گشتن | 駅の近くでアパートを探しています。 | Ich suche eine Wohnung in Bahnhofsnähe. | I'm looking for an apartment near the station.

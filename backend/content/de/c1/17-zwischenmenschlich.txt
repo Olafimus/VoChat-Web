@@ -1,0 +1,50 @@
+title: Konflikte und Umgang, gehoben | Conflicts and social conduct, advanced | تعارض و رفتار اجتماعی، پیشرفته
+description: Du kannst Konflikte, Kränkungen und Versöhnung differenziert besprechen. | You can discuss conflicts, hurt feelings and reconciliation in a nuanced way. | می‌توانید درباره‌ی تعارض، رنجش و آشتی دقیق و سنجیده صحبت کنید.
+== sentences
+Nach dem Zerwürfnis dauerte es Jahre bis zur Aussöhnung. | After the rift it took years until they reconciled. | پس از آن قهر و جدایی، سال‌ها طول کشید تا آشتی کنند.
+Mit etwas Taktgefühl lässt sich manche Kränkung vermeiden. | With a little tact many a hurt can be avoided. | با کمی ظرافت می‌توان از برخی رنجش‌ها جلوگیری کرد.
+Können wir unter vier Augen reden und reinen Tisch machen? | Can we talk in private and clear the air? | می‌شود خصوصی صحبت کنیم و همه‌چیز را روشن کنیم؟
+Gute Freunde bieten Beistand, ohne einen zu bevormunden. | Good friends offer support without patronizing you. | دوستان خوب پشتیبان آدم‌اند بی‌آن‌که برایش قیم‌مآبی کنند.
+Wer andere ständig verspottet, sorgt nur für Zwietracht. | Anyone who constantly mocks others only sows discord. | کسی که مدام دیگران را مسخره می‌کند فقط تفرقه می‌اندازد.
+Mit einem kleinen Zugeständnis fanden sie eine einvernehmliche Lösung. | With a small concession they found an amicable solution. | با یک امتیاز کوچک به راه‌حلی توافقی رسیدند.
+== words
+Zwietracht | f | discord | تفرقه, نفاق | Sein Verhalten säte Zwietracht in der Familie. | His behaviour sowed discord in the family. | رفتار او در خانواده تخم نفاق کاشت.
+nachgiebig | adj | yielding, compliant | کوتاه‌آینده, سازشکار | Die Eltern sind gegenüber den Kindern zu nachgiebig. | The parents are too lenient with the children. | پدر و مادر در برابر بچه‌ها زیادی کوتاه می‌آیند.
+Kränkung | f | hurt, insult | رنجش, دل‌آزردگی | Er hat die alte Kränkung nie vergessen. | He never forgot the old hurt. | او آن دل‌آزردگی قدیمی را هرگز فراموش نکرد.
+beipflichten | verb | to agree with | تأیید کردن, موافقت کردن | In diesem Punkt muss ich Ihnen beipflichten. | On this point I have to agree with you. | در این مورد باید حرف شما را تأیید کنم.
+Spott | m | mockery, ridicule | تمسخر | Für seinen Vorschlag erntete er nur Spott. | All he got for his suggestion was ridicule. | پیشنهادش فقط تمسخر به دنبال داشت.
+Fingerspitzengefühl | n | delicacy, sensitive touch | ظرافت, مهارت در برخورد | Diese Verhandlung verlangt viel Fingerspitzengefühl. | This negotiation requires great delicacy. | این مذاکره ظرافت زیادی می‌طلبد.
+sich überwerfen | verb | to fall out | قهر کردن, به هم زدن | Er hat sich mit seinem Bruder wegen des Erbes überworfen. | He fell out with his brother over the inheritance. | سر ارثیه با برادرش به هم زد.
+Fürsorge | f | care, solicitude | دلسوزی و مراقبت | Die Fürsorge der Nachbarn hat uns sehr geholfen. | The neighbours' care helped us a great deal. | دلسوزی همسایه‌ها خیلی به ما کمک کرد.
+demütigen | verb | to humiliate | تحقیر کردن | Niemand darf einen anderen öffentlich demütigen. | No one may publicly humiliate another person. | هیچ‌کس حق ندارد دیگری را در جمع تحقیر کند.
+Schmeichelei | f | flattery | چاپلوسی | Auf billige Schmeichelei fällt sie nicht herein. | She does not fall for cheap flattery. | او فریب چاپلوسی سطحی را نمی‌خورد.
+reserviert | adj | reserved, distant | محتاط و سرد | Gegenüber Fremden ist er eher reserviert. | He is rather reserved towards strangers. | او با غریبه‌ها کمی سرد و محتاط است.
+Wertschätzung | f | appreciation, esteem | قدردانی, ارج | Viele Angestellte vermissen die Wertschätzung ihrer Arbeit. | Many employees miss appreciation of their work. | بسیاری از کارمندان از نبود قدردانی از کارشان گله دارند.
+brüskieren | verb | to snub | بی‌احترامی کردن | Mit der Absage hat er die Gastgeber brüskiert. | By declining he snubbed the hosts. | با رد دعوت به میزبانان بی‌احترامی کرد.
+Demütigung | f | humiliation | تحقیر | Die Niederlage empfand er als tiefe Demütigung. | He felt the defeat as a deep humiliation. | او آن شکست را تحقیری عمیق می‌دانست.
+heucheln | verb | to feign, to be hypocritical | وانمود کردن, ریا کردن | Sie heuchelte Interesse und gähnte heimlich. | She feigned interest and yawned secretly. | وانمود کرد علاقه‌مند است و پنهانی خمیازه کشید.
+Zuspruch | m | encouragement, support | دلگرمی | Vor dem Auftritt braucht sie etwas Zuspruch. | Before the performance she needs some encouragement. | پیش از اجرا به کمی دلگرمی نیاز دارد.
+Bevormundung | f | paternalism, patronizing | قیم‌مآبی | Die Jugendlichen wehren sich gegen jede Bevormundung. | The young people resist any form of paternalism. | نوجوانان در برابر هر نوع قیم‌مآبی مقاومت می‌کنند.
+mobben | verb | to bully | آزار و اذیت گروهی کردن | Einige Kollegen haben den Neuen monatelang gemobbt. | Some colleagues bullied the newcomer for months. | چند همکار تازه‌وارد را ماه‌ها آزار دادند.
+unversöhnlich | adj | irreconcilable, implacable | آشتی‌ناپذیر | Die beiden Lager stehen sich unversöhnlich gegenüber. | The two camps face each other irreconcilably. | دو جناح آشتی‌ناپذیر روبه‌روی هم ایستاده‌اند.
+Anfeindung | f | hostility | دشمنی, حمله | Trotz aller Anfeindungen blieb sie bei ihrer Meinung. | Despite all the hostility she stuck to her opinion. | با وجود همه‌ی دشمنی‌ها سر نظرش ماند.
+schikanieren | verb | to harass | اذیت کردن, زور گفتن | Der Vorgesetzte schikaniert seine Mitarbeiter ständig. | The superior constantly harasses his staff. | مافوق مدام کارمندانش را اذیت می‌کند.
+Häme | f | malicious glee | طعنه و شماتت | Nach seinem Sturz gab es viel Häme. | After his downfall there was plenty of malicious glee. | پس از سقوطش خیلی‌ها با طعنه و شماتت واکنش نشان دادند.
+Beistand | m | support, assistance | پشتیبانی, یاری | In der schweren Zeit leistete er ihr Beistand. | In the difficult time he gave her support. | در آن دوران سخت یاری‌اش کرد.
+vertraulich | adj | confidential | محرمانه | Bitte behandeln Sie diese Information vertraulich. | Please treat this information confidentially. | لطفاً این اطلاعات را محرمانه نگه دارید.
+Missgunst | f | envy, resentment | حسادت, بدخواهی | Aus Missgunst redete er ihren Erfolg klein. | Out of envy he belittled her success. | از روی حسادت موفقیتش را ناچیز جلوه داد.
+Heuchelei | f | hypocrisy | ریاکاری | Diese Heuchelei halte ich nicht mehr aus. | I cannot stand this hypocrisy any longer. | دیگر این ریاکاری را تحمل نمی‌کنم.
+schmeicheln | verb | to flatter | تملق گفتن | Er schmeichelt der Chefin bei jeder Gelegenheit. | He flatters the boss at every opportunity. | او در هر فرصتی به رئیس تملق می‌گوید.
+Einmischung | f | interference | دخالت | Sie verbat sich jede Einmischung in ihr Privatleben. | She forbade any interference in her private life. | او هرگونه دخالت در زندگی خصوصی‌اش را منع کرد.
+zwischenmenschlich | adj | interpersonal | میان‌فردی | Im Büro gibt es zwischenmenschliche Spannungen. | There are interpersonal tensions in the office. | در اداره تنش‌های میان‌فردی وجود دارد.
+Aussöhnung | f | reconciliation | آشتی | Beide Seiten wünschen sich eine Aussöhnung. | Both sides wish for a reconciliation. | هر دو طرف خواهان آشتی‌اند.
+beistehen | verb | to stand by | پشت کسی بودن, یاری کردن | Meine Freunde standen mir in der Not bei. | My friends stood by me in my hour of need. | دوستانم در روز سختی پشتم بودند.
+Rechtfertigung | f | justification | توجیه | Für dieses Benehmen gibt es keine Rechtfertigung. | There is no justification for this behaviour. | برای این رفتار هیچ توجیهی وجود ندارد.
+verspotten | verb | to mock | مسخره کردن | Die Kinder verspotteten ihn wegen seiner Brille. | The children mocked him because of his glasses. | بچه‌ها به‌خاطر عینکش مسخره‌اش می‌کردند.
+einvernehmlich | adj | amicable, by mutual agreement | توافقی | Der Vertrag wurde einvernehmlich aufgelöst. | The contract was terminated by mutual agreement. | قرارداد توافقی فسخ شد.
+bevormunden | verb | to patronize | برای کسی تصمیم گرفتن, قیمومت کردن | Ich lasse mich nicht länger bevormunden. | I will not let myself be patronized any longer. | دیگر اجازه نمی‌دهم کسی برایم تصمیم بگیرد.
+Zerwürfnis | n | rift, falling-out | قهر, جدایی | Zwischen den Partnern kam es zum Zerwürfnis. | There was a rift between the partners. | میان شرکا شکاف افتاد.
+Taktgefühl | n | tact | ادب و ملاحظه | Er besitzt leider wenig Taktgefühl. | Unfortunately he has little tact. | متأسفانه چندان ملاحظه‌کار نیست.
+Zugeständnis | n | concession | امتیاز, کوتاه آمدن | Ohne Zugeständnisse wird es keine Einigung geben. | Without concessions there will be no agreement. | بدون دادن امتیاز توافقی حاصل نمی‌شود.
+unter vier Augen | expr | in private | خصوصی, دونفره | Das sollten wir unter vier Augen besprechen. | We should discuss that in private. | بهتر است این را خصوصی مطرح کنیم.
+reinen Tisch machen | expr | to clear the air | همه‌چیز را روشن کردن | Vor dem Neubeginn wollen wir reinen Tisch machen. | Before starting afresh we want to clear the air. | پیش از شروع دوباره می‌خواهیم همه‌چیز را روشن کنیم.

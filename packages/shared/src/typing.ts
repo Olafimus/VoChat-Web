@@ -197,6 +197,15 @@ export function allowedErrors(normalized: string): number {
   return n < 5 ? 0 : n < 12 ? 1 : 2;
 }
 
+/**
+ * Gemeinsame Bedeutung zweier Wörter („danke“ bei mersi und mamnun): die erste Antwortmöglichkeit aus `shown`,
+ * die auch in `other` steht. Damit ist das andere Wort zur gezeigten Bedeutung eine richtige Antwort.
+ */
+export function sharedMeaning(shown: string[], other: string[]): string | null {
+  const keys = new Set(other.flatMap(answerVariants).map(normalizeAnswer));
+  return shown.flatMap(answerVariants).find((v) => keys.has(normalizeAnswer(v))) ?? null;
+}
+
 /** Bewertet eine getippte Antwort gegen eine oder mehrere akzeptierte Lösungen. */
 export function judgeAnswer(accepted: string[], typed: string): Judgement {
   const input = normalizeAnswer(typed);

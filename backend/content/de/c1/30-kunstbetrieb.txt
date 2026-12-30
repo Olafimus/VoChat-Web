@@ -1,0 +1,50 @@
+title: Kunstkritik und Ästhetik | Art criticism and aesthetics | نقد هنر و زیبایی‌شناسی
+description: Du kannst Kunstwerke und Aufführungen beschreiben und begründet beurteilen. | You can describe works of art and performances and give a reasoned judgement. | شما می‌توانید آثار هنری و اجراها را توصیف کنید و مستدل دربارهٔ آن‌ها نظر بدهید.
+== sentences
+Die Retrospektive zeigt Meisterwerke aus dem Nachlass des Malers. | The retrospective shows masterpieces from the painter's estate. | این نمایشگاه مروری شاهکارهایی از میراث به‌جامانده از نقاش را نشان می‌دهد.
+Der Kurator erklärte uns die Formensprache jedes einzelnen Exponats. | The curator explained the formal language of each exhibit to us. | کیوریتور زبان فرم تک‌تک آثار را برای ما توضیح داد.
+Bei der Generalprobe hatte das ganze Ensemble Lampenfieber. | At the dress rehearsal the whole ensemble had stage fright. | در تمرین نهایی تمام گروه دچار ترس صحنه بودند.
+Manche Zeitungen verrissen das Stück, andere sangen Lobeshymnen. | Some newspapers panned the play, others sang its praises. | بعضی روزنامه‌ها نمایش را کوبیدند و بعضی دیگر آن را ستودند.
+Das schlichte Bühnenbild lenkte den Blick auf die Darbietung. | The simple stage set drew the eye to the performance. | دکور سادهٔ صحنه نگاه را به اجرا معطوف می‌کرد.
+Ihre wegweisende Farbgebung prägte eine ganze Generation von Künstlern. | Her pioneering use of colour shaped a whole generation of artists. | رنگ‌پردازی پیشگامانهٔ او بر یک نسل کامل از هنرمندان اثر گذاشت.
+== words
+Ästhetik | f | aesthetics | زیبایی‌شناسی | Die Ästhetik dieser Fotos ist sehr eigenwillig. | The aesthetics of these photos are very unusual. | زیبایی‌شناسی این عکس‌ها بسیار خاص است.
+Lampenfieber | n | stage fright | ترس صحنه, دلهرهٔ پیش از اجرا | Vor jedem Auftritt leidet der Sänger unter Lampenfieber. | The singer suffers from stage fright before every performance. | خواننده پیش از هر اجرا دچار دلهرهٔ صحنه می‌شود.
+Kurator | m | curator | کیوریتور, مسئول نمایشگاه | Der Kurator hat die Bilder chronologisch geordnet. | The curator arranged the pictures chronologically. | کیوریتور تابلوها را به ترتیب زمانی چیده است.
+anmutig | adj | graceful, charming | دلنشین, خوش‌خرام | Die Tänzerin bewegte sich anmutig über die Bühne. | The dancer moved gracefully across the stage. | رقصنده با ظرافت روی صحنه حرکت می‌کرد.
+Pinselstrich | m | brushstroke | ضربهٔ قلم‌مو | Jeder Pinselstrich wirkt auf diesem Gemälde lebendig. | Every brushstroke in this painting seems alive. | هر ضربهٔ قلم‌مو در این تابلو زنده به نظر می‌رسد.
+Verriss | m | scathing review | نقد کوبنده | Nach dem Verriss in der Zeitung blieben viele Plätze leer. | After the scathing review in the newspaper many seats stayed empty. | پس از نقد کوبندهٔ روزنامه، بسیاری از صندلی‌ها خالی ماند.
+abstrahieren | verb | to abstract | انتزاع کردن, تجرید کردن | Der Maler abstrahiert die Landschaft zu wenigen Farbflächen. | The painter abstracts the landscape into a few areas of colour. | نقاش منظره را به چند سطح رنگی انتزاع می‌کند.
+Mäzen | m | patron of the arts | حامی هنر | Ohne einen großzügigen Mäzen gäbe es dieses Museum nicht. | Without a generous patron this museum would not exist. | بدون یک حامی دست‌ودلباز این موزه وجود نداشت.
+Stillleben | n | still life | طبیعت بی‌جان | Auf dem Stillleben sieht man Trauben und einen Krug. | The still life shows grapes and a jug. | در این تابلوی طبیعت بی‌جان انگور و کوزه‌ای دیده می‌شود.
+Intendant | m | artistic director (of a theatre) | مدیر هنری تئاتر | Der neue Intendant will jüngeres Publikum ins Theater locken. | The new artistic director wants to attract a younger audience to the theatre. | مدیر هنری جدید می‌خواهد تماشاگران جوان‌تر را به تئاتر بکشاند.
+verschnörkelt | adj | ornate, full of flourishes | پرنقش‌ونگار, پرپیچ‌وتاب | Der Spiegel hat einen verschnörkelten goldenen Rahmen. | The mirror has an ornate golden frame. | آینه قابی طلایی و پرنقش‌ونگار دارد.
+Gestaltung | f | design, layout | طراحی | Für die Gestaltung des Plakats ist eine Grafikerin verantwortlich. | A graphic designer is responsible for the design of the poster. | طراحی پوستر بر عهدهٔ یک گرافیست است.
+Zumutung | f | imposition, affront | تحمیل ناروا, چیز تحمل‌ناپذیر | Drei Stunden auf harten Stühlen waren eine Zumutung. | Three hours on hard chairs were an imposition. | سه ساعت روی صندلی سفت تحمل‌ناپذیر بود.
+rezensieren | verb | to review | نقد کردن, بررسی نوشتن | Sie rezensiert regelmäßig Ausstellungen für ein Magazin. | She regularly reviews exhibitions for a magazine. | او به‌طور منظم برای یک مجله نمایشگاه‌ها را نقد می‌کند.
+Klangfarbe | f | timbre, tone colour | رنگ صدا | Die Klarinette hat eine warme Klangfarbe. | The clarinet has a warm timbre. | کلارینت رنگ صدای گرمی دارد.
+Meisterwerk | n | masterpiece | شاهکار | Viele halten diesen Roman für ein Meisterwerk. | Many consider this novel a masterpiece. | بسیاری این رمان را شاهکار می‌دانند.
+gegenständlich | adj | representational, figurative | فیگوراتیو, عینی‌نگار | Nach Jahren der Abstraktion malt er wieder gegenständlich. | After years of abstraction he is painting figuratively again. | پس از سال‌ها انتزاع، دوباره فیگوراتیو نقاشی می‌کند.
+Requisite | f | prop (theatre) | وسیلهٔ صحنه | Eine wichtige Requisite war kurz vor Beginn verschwunden. | An important prop had disappeared shortly before the start. | کمی پیش از شروع، یکی از وسایل مهم صحنه گم شده بود.
+Holzschnitt | m | woodcut | چاپ چوبی, باسمهٔ چوبی | Der Holzschnitt lebt von starken Kontrasten. | The woodcut thrives on strong contrasts. | جلوهٔ چاپ چوبی در تضادهای قوی آن است.
+schwülstig | adj | bombastic, overblown | پرطمطراق, متکلف | Die Rede klang schwülstig und viel zu lang. | The speech sounded bombastic and far too long. | سخنرانی پرطمطراق و بیش از حد طولانی بود.
+Darbietung | f | performance, presentation | اجرا, نمایش | Das Publikum belohnte die Darbietung mit langem Applaus. | The audience rewarded the performance with long applause. | تماشاگران اجرا را با تشویقی طولانی پاداش دادند.
+Kunstfertigkeit | f | craftsmanship, skill | چیره‌دستی, مهارت هنری | Die Schnitzerei zeigt eine erstaunliche Kunstfertigkeit. | The carving shows astonishing craftsmanship. | این کنده‌کاری چیره‌دستی شگفت‌انگیزی را نشان می‌دهد.
+verreißen | verb | to pan, to tear to pieces | سخت کوبیدن (در نقد) | Die Kritiker haben seinen neuen Film regelrecht verrissen. | The critics absolutely panned his new film. | منتقدان فیلم تازه‌اش را حسابی کوبیدند.
+Exponat | n | exhibit | شیء نمایشی, اثر به‌نمایش‌گذاشته | Bitte berühren Sie die Exponate nicht. | Please do not touch the exhibits. | لطفاً به آثار نمایشگاه دست نزنید.
+urwüchsig | adj | earthy, unspoilt | بکر, طبیعی و دست‌نخورده | Seine Figuren wirken urwüchsig und kraftvoll. | His figures seem earthy and powerful. | پیکره‌های او بکر و پرقدرت به نظر می‌رسند.
+Bühnenbild | n | stage set | طراحی صحنه, دکور صحنه | Das Bühnenbild bestand nur aus einem roten Sofa. | The stage set consisted only of a red sofa. | دکور صحنه تنها یک مبل قرمز بود.
+Radierung | f | etching | گراوور اسیدی, حکاکی | Er sammelt Radierungen aus dem achtzehnten Jahrhundert. | He collects etchings from the eighteenth century. | او گراوورهای قرن هجدهم را جمع می‌کند.
+stilbildend | adj | style-setting, defining a style | سبک‌ساز | Ihre Entwürfe waren für die Mode stilbildend. | Her designs set the style in fashion. | طرح‌های او در دنیای مد سبک‌ساز بودند.
+Kitsch | m | kitsch | کیچ, هنر بازاری | Für die einen ist es Kunst, für andere Kitsch. | For some it is art, for others kitsch. | برای عده‌ای هنر است و برای عده‌ای دیگر کیچ.
+Ensemble | n | ensemble, company | گروه هنری, گروه نمایش | Das Ensemble probt seit Wochen das neue Stück. | The ensemble has been rehearsing the new play for weeks. | گروه هفته‌هاست نمایش تازه را تمرین می‌کند.
+Formensprache | f | formal language, design idiom | زبان فرم | Die Formensprache der Architektin ist klar und reduziert. | The architect's formal language is clear and reduced. | زبان فرم این معمار روشن و کم‌پیرایه است.
+künstlerisch | adj | artistic | هنری | Der Verein legt Wert auf die künstlerische Freiheit. | The association values artistic freedom. | انجمن برای آزادی هنری ارزش قائل است.
+Lobeshymne | f | paean of praise, rave review | ستایش‌نامهٔ پرآب‌وتاب, تمجید فراوان | Die Presse stimmte Lobeshymnen auf den jungen Pianisten an. | The press sang the praises of the young pianist. | مطبوعات زبان به ستایش پیانیست جوان گشودند.
+Retrospektive | f | retrospective | نمایشگاه مروری | Das Museum widmet der Fotografin eine große Retrospektive. | The museum is devoting a major retrospective to the photographer. | موزه نمایشگاه مروری بزرگی به این عکاس اختصاص داده است.
+schlicht | adj | simple, plain | ساده, بی‌پیرایه | Das Kleid ist schlicht, aber sehr elegant. | The dress is simple but very elegant. | پیراهن ساده اما بسیار شیک است.
+Kunstsammler | m | art collector | مجموعه‌دار هنری | Ein privater Kunstsammler hat das Gemälde ersteigert. | A private art collector bought the painting at auction. | یک مجموعه‌دار خصوصی تابلو را در حراج خرید.
+Farbgebung | f | colouring, colour scheme | رنگ‌پردازی | Die warme Farbgebung erinnert an einen Herbstabend. | The warm colouring is reminiscent of an autumn evening. | رنگ‌پردازی گرم یادآور غروبی پاییزی است.
+Generalprobe | f | dress rehearsal | تمرین نهایی | Bei der Generalprobe ging noch einiges schief. | Quite a few things still went wrong at the dress rehearsal. | در تمرین نهایی هنوز خیلی چیزها خراب شد.
+Nachlass | m | estate (of an artist), legacy | آثار و میراث به‌جامانده | Der Nachlass der Dichterin liegt jetzt in der Bibliothek. | The poet's estate is now held in the library. | میراث ادبی شاعر اکنون در کتابخانه است.
+wegweisend | adj | pioneering, trailblazing | پیشگامانه, راهگشا | Seine Arbeit war wegweisend für die moderne Fotografie. | His work was pioneering for modern photography. | کار او برای عکاسی مدرن راهگشا بود.

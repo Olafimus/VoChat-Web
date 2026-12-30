@@ -1,0 +1,49 @@
+title: Formen und Maße | Shapes and measurements | شکل‌ها و اندازه‌ها
+description: Du kannst Formen beschreiben und Maße, Flächen und Mengen angeben. | You can describe shapes and give measurements, areas and amounts. | شما می‌توانید شکل‌ها را توصیف کنید و اندازه، مساحت و مقدار را بیان کنید.
+== sentences
+円い皿と四角い箱を用意しました。 | Ich habe einen runden Teller und eine eckige Schachtel bereitgestellt. | I prepared a round plate and a square box.
+この長方形の面積を計算してください。 | Berechnen Sie bitte die Fläche dieses Rechtecks. | Please calculate the area of this rectangle.
+定規で直線を引き、角度を測ります。 | Ich ziehe mit dem Lineal eine Gerade und messe den Winkel. | I draw a straight line with a ruler and measure the angle.
+荷物の寸法と重量を教えてください。 | Nennen Sie mir bitte Maße und Gewicht des Pakets. | Please tell me the dimensions and weight of the parcel.
+秤で小麦粉を量ってください。 | Wiegen Sie bitte das Mehl auf der Waage ab. | Please weigh the flour on the scales.
+図表を見ると、緯度と気温の関係が分かります。 | Aus der Grafik wird der Zusammenhang zwischen Breitengrad und Temperatur deutlich. | The chart shows the relationship between latitude and temperature.
+== words
+図形 | ずけい | noun | geometrische Figur | figure, shape | شکل هندسی | 紙にいろいろな図形を書きました。 | Ich habe verschiedene Figuren auf das Papier gezeichnet. | I drew various shapes on the paper.
+重量 | じゅうりょう | noun | Gewicht | weight | وزن | この箱の重量は二十キロです。 | Diese Kiste wiegt zwanzig Kilo. | This box weighs twenty kilos.
+長方形 | ちょうほうけい | noun | Rechteck | rectangle | مستطیل | この机は長方形です。 | Dieser Schreibtisch ist rechteckig. | This desk is rectangular.
+三角 | さんかく | noun | Dreieck | triangle | مثلث | おにぎりを三角の形に作ります。 | Ich forme die Reisbällchen dreieckig. | I make the rice balls in a triangle shape.
+直径 | ちょっけい | noun | Durchmesser | diameter | قطر | この木は直径が一メートルあります。 | Dieser Baum hat einen Meter Durchmesser. | This tree is one metre in diameter.
+センチ | センチ | counter | Zentimeter | centimetre | سانتی‌متر | 髪を五センチ切りました。 | Ich habe die Haare fünf Zentimeter gekürzt. | I cut my hair by five centimetres.
+垂直 | すいちょく | adj | senkrecht | vertical, perpendicular | عمودی | 柱は床に垂直に立っています。 | Die Säule steht senkrecht zum Boden. | The pillar stands perpendicular to the floor.
+秤 | はかり | noun | Waage | scales | ترازو | 荷物を秤にのせてください。 | Legen Sie das Paket bitte auf die Waage. | Please put the parcel on the scales.
+円周 | えんしゅう | noun | Kreisumfang | circumference | محیط دایره | 円周の長さを計算します。 | Ich berechne den Kreisumfang. | I calculate the circumference.
+斜め | ななめ | adj | schräg | diagonal, slanted | مایل، کج | 道を斜めに渡るのは危ないです。 | Die Straße schräg zu überqueren ist gefährlich. | Crossing the road diagonally is dangerous.
+四角 | しかく | noun | Viereck | square, rectangle | چهارگوش | 紙を四角に切ってください。 | Schneiden Sie das Papier bitte viereckig zu. | Please cut the paper into a square.
+体積 | たいせき | noun | Volumen | volume | حجم | この石の体積を測りました。 | Ich habe das Volumen dieses Steins gemessen. | I measured the volume of this stone.
+曲線 | きょくせん | noun | Kurve, gebogene Linie | curve | خط خمیده | グラフはゆるい曲線になりました。 | Die Grafik ergab eine flache Kurve. | The graph became a gentle curve.
+広さ | ひろさ | noun | Größe, Fläche | size, spaciousness | وسعت | 部屋の広さはどのくらいですか。 | Wie groß ist das Zimmer? | How large is the room?
+正方形 | せいほうけい | noun | Quadrat | square | مربع | 折り紙は正方形の紙です。 | Origami-Papier ist quadratisch. | Origami paper is square.
+量る | はかる | verb | wiegen, abmessen | to weigh, to measure | وزن کردن | 毎朝、体の重さを量っています。 | Jeden Morgen wiege ich mich. | I weigh myself every morning.
+緯度 | いど | noun | Breitengrad | latitude | عرض جغرافیایی | 東京とテヘランは緯度が近いです。 | Tokio und Teheran liegen auf ähnlichem Breitengrad. | Tokyo and Tehran are at similar latitudes.
+四角い | しかくい | adj | viereckig, eckig | square, rectangular | چهارگوش | 四角いテーブルを買いました。 | Ich habe einen eckigen Tisch gekauft. | I bought a square table.
+リットル | リットル | counter | Liter | litre | لیتر | 水を一日に二リットル飲みます。 | Ich trinke zwei Liter Wasser am Tag. | I drink two litres of water a day.
+頂点 | ちょうてん | noun | Eckpunkt, Höhepunkt | vertex, peak | رأس، اوج | 三角形には頂点が三つあります。 | Ein Dreieck hat drei Eckpunkte. | A triangle has three vertices.
+図表 | ずひょう | noun | Grafik und Tabelle | chart, diagram | نمودار و جدول | 結果を図表にまとめました。 | Ich habe die Ergebnisse in Grafiken zusammengefasst. | I summarized the results in charts.
+粒 | つぶ | noun | Korn, Tropfen, Körnchen | grain, drop | دانه | 米を一粒も残さず食べました。 | Ich habe den Reis bis aufs letzte Korn gegessen. | I ate every grain of rice.
+直角 | ちょっかく | noun | rechter Winkel | right angle | زاویه‌ی قائمه | この二本の線は直角に交わります。 | Diese beiden Linien schneiden sich im rechten Winkel. | These two lines cross at a right angle.
+ミリ | ミリ | counter | Millimeter | millimetre | میلی‌متر | 昨日の雨は三十ミリでした。 | Gestern fielen dreißig Millimeter Regen. | Thirty millimetres of rain fell yesterday.
+楕円 | だえん | noun | Ellipse, Oval | ellipse, oval | بیضی | 鏡は楕円の形をしています。 | Der Spiegel ist oval. | The mirror is oval.
+経度 | けいど | noun | Längengrad | longitude | طول جغرافیایی | 経度が違うと時間も違います。 | Bei anderem Längengrad ist auch die Uhrzeit anders. | A different longitude means a different time.
+面積 | めんせき | noun | Flächeninhalt | area | مساحت | この公園の面積はとても広いです。 | Die Fläche dieses Parks ist sehr groß. | The area of this park is very large.
+円い | まるい | adj | rund, kreisförmig | round, circular | گرد | 円いテーブルの周りに座りました。 | Wir setzten uns um den runden Tisch. | We sat around the round table.
+ダイヤグラム | ダイヤグラム | noun | Diagramm, Bildfahrplan | diagram, train timetable chart | نمودار | 電車の時間はダイヤグラムで示します。 | Die Zugzeiten werden in einem Diagramm dargestellt. | The train times are shown in a diagram.
+寸法 | すんぽう | noun | Abmessungen | dimensions | ابعاد | 棚の寸法を測ってから注文します。 | Ich messe das Regal aus und bestelle dann. | I will measure the shelf before ordering.
+水平 | すいへい | adj | waagerecht | horizontal, level | افقی | 台を水平に置いてください。 | Stellen Sie den Tisch bitte waagerecht auf. | Please set the stand level.
+高度 | こうど | noun | Höhe (über dem Meer) | altitude | ارتفاع | 飛行機の高度は一万メートルです。 | Die Flughöhe beträgt zehntausend Meter. | The plane's altitude is ten thousand metres.
+半径 | はんけい | noun | Radius | radius | شعاع | 駅から半径一キロに学校が三つあります。 | Im Umkreis von einem Kilometer um den Bahnhof liegen drei Schulen. | There are three schools within a one-kilometre radius of the station.
+測る | はかる | verb | messen | to measure | اندازه گرفتن | 熱があるので体温を測りました。 | Weil ich Fieber hatte, habe ich Temperatur gemessen. | I had a fever, so I took my temperature.
+メーター | メーター | noun | Zähler, Messuhr | meter (gauge) | کنتور | ガスのメーターは外にあります。 | Der Gaszähler ist draußen. | The gas meter is outside.
+容積 | ようせき | noun | Fassungsvermögen, Rauminhalt | capacity, volume | گنجایش | この容器の容積は三リットルです。 | Dieser Behälter fasst drei Liter. | This container holds three litres.
+直線 | ちょくせん | noun | gerade Linie | straight line | خط راست | 駅まで直線で五百メートルです。 | Bis zum Bahnhof sind es fünfhundert Meter Luftlinie. | It is five hundred metres to the station in a straight line.
+角度 | かくど | noun | Winkel, Blickwinkel | angle | زاویه | 違う角度から写真を撮りました。 | Ich habe aus einem anderen Winkel fotografiert. | I took a photo from a different angle.
+測量 | そくりょう | noun | Vermessung | surveying | نقشه‌برداری | 家を建てる前に土地を測量します。 | Vor dem Hausbau wird das Grundstück vermessen. | The land is surveyed before building a house.

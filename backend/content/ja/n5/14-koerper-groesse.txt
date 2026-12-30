@@ -1,0 +1,48 @@
+title: Körper, Gesundheit und Größe | Body, health and size | بدن، سلامتی و اندازه
+description: Du kannst sagen, was dir wehtut, und Größe, Länge und Gewicht beschreiben. | You can say what hurts and describe size, length and weight. | شما می‌توانید بگویید کجایتان درد می‌کند و اندازه، طول و وزن را توصیف کنید.
+grammar: ta
+== sentences
+きのうは頭が痛かったので、薬を飲んだあとでねました。 | Gestern hatte ich Kopfweh, also habe ich eine Tablette genommen und dann geschlafen. | I had a headache yesterday, so I took medicine and then went to sleep.
+風邪の時は、早くねたほうがいいです。 | Bei einer Erkältung sollte man früh schlafen gehen. | When you have a cold, you should go to bed early.
+医者に行ったあとで、よくなりました。 | Nachdem ich beim Arzt war, ging es mir wieder gut. | After I went to the doctor, I was fine again.
+弟は背が高くて、手も足も大きいです。 | Mein kleiner Bruder ist groß und hat große Hände und Füße. | My little brother is tall and has big hands and feet.
+重い荷物を持って歩いたので、とても疲れました。 | Ich bin mit schwerem Gepäck gelaufen und bin deshalb sehr müde. | I walked with heavy luggage, so I got very tired.
+この机は、たて六十センチ、長さ一メートルです。 | Dieser Tisch ist sechzig Zentimeter tief und einen Meter lang. | This desk is sixty centimetres deep and one metre long.
+== words
+体 | からだ | noun | Körper | body | بدن | 体にいい食べ物を食べます。 | Ich esse Dinge, die gut für den Körper sind. | I eat food that is good for the body.
+大きい | おおきい | adj | groß | big | بزرگ | 私の町には大きい公園があります。 | In meiner Stadt gibt es einen großen Park. | There is a big park in my town.
+薬 | くすり | noun | Medikament | medicine | دارو | ごはんを食べたあとで薬を飲みます。 | Nach dem Essen nehme ich meine Tablette. | I take my medicine after eating.
+目 | め | noun | Auge | eye | چشم | 妹の目は大きいです。 | Meine kleine Schwester hat große Augen. | My little sister has big eyes.
+長い | ながい | adj | lang | long | دراز، بلند | 姉は長いかみが好きです。 | Meine ältere Schwester mag lange Haare. | My older sister likes long hair.
+痛い | いたい | adj | schmerzhaft, wehtun | painful, sore | دردناک | きのうから足が痛いです。 | Seit gestern tut mir das Bein weh. | My leg has been hurting since yesterday.
+耳 | みみ | noun | Ohr | ear | گوش | うさぎの耳は長いです。 | Hasen haben lange Ohren. | Rabbits have long ears.
+軽い | かるい | adj | leicht (Gewicht) | light | سبک | このかばんは軽いです。 | Diese Tasche ist leicht. | This bag is light.
+風邪 | かぜ | noun | Erkältung | cold (illness) | سرماخوردگی | 風邪を引いたので、休みます。 | Ich habe mich erkältet und bleibe zu Hause. | I have caught a cold, so I will stay home.
+鼻 | はな | noun | Nase | nose | بینی | ぞうの鼻はとても長いです。 | Elefanten haben eine sehr lange Nase. | An elephant's nose is very long.
+キロ | キロ | counter | Kilo, Kilometer | kilo, kilometre | کیلو | りんごを二キロ買いました。 | Ich habe zwei Kilo Äpfel gekauft. | I bought two kilos of apples.
+強い | つよい | adj | stark | strong | قوی | 今日は風が強いです。 | Heute weht ein starker Wind. | The wind is strong today.
+頭 | あたま | noun | Kopf | head | سر | 朝から頭が痛いです。 | Seit dem Morgen habe ich Kopfschmerzen. | I have had a headache since this morning.
+小さな | ちいさな | adj | klein (vor Nomen) | small, little | کوچک | 小さな声で話してください。 | Sprechen Sie bitte leise. | Please speak in a quiet voice.
+医者 | いしゃ | noun | Arzt | doctor | پزشک | 兄は病院で医者をしています。 | Mein älterer Bruder arbeitet als Arzt im Krankenhaus. | My older brother works as a doctor at a hospital.
+口 | くち | noun | Mund | mouth | دهان | 口を大きくあけてください。 | Machen Sie bitte den Mund weit auf. | Please open your mouth wide.
+太い | ふとい | adj | dick (Umfang) | thick, fat | کلفت، ضخیم | この木はとても太いです。 | Dieser Baum ist sehr dick. | This tree is very thick.
+疲れる | つかれる | verb | müde werden | to get tired | خسته شدن | たくさん歩いて、疲れました。 | Ich bin viel gelaufen und bin müde. | I walked a lot and got tired.
+足 | あし | noun | Fuß, Bein | foot, leg | پا | お風呂で足をよくあらいます。 | Beim Baden wasche ich die Füße gründlich. | I wash my feet well in the bath.
+グラム | グラム | counter | Gramm | gram | گرم | 肉を三百グラムください。 | Dreihundert Gramm Fleisch, bitte. | Three hundred grams of meat, please.
+低い | ひくい | adj | niedrig, klein (Statur) | low, short | کوتاه، پایین | あの山は低いです。 | Der Berg dort ist niedrig. | That mountain is low.
+病気 | びょうき | noun | Krankheit | illness | بیماری | 祖母が病気になりました。 | Meine Großmutter ist krank geworden. | My grandmother has become ill.
+手 | て | noun | Hand | hand | دست | 食べる前に手をあらいます。 | Vor dem Essen wasche ich die Hände. | I wash my hands before eating.
+丸い | まるい | adj | rund | round | گرد | 今夜の月は丸いです。 | Der Mond ist heute Nacht rund. | The moon is round tonight.
+大丈夫 | だいじょうぶ | adj | in Ordnung, okay | all right, fine | خوب، مشکلی نیست | 薬を飲んだから、もう大丈夫です。 | Ich habe die Medizin genommen, jetzt geht es. | I took the medicine, so I am fine now.
+声 | こえ | noun | Stimme | voice | صدا | あの人の声はきれいです。 | Diese Person hat eine schöne Stimme. | That person has a beautiful voice.
+短い | みじかい | adj | kurz | short | کوتاه | 冬は昼が短いです。 | Im Winter sind die Tage kurz. | Days are short in winter.
+メートル | メートル | counter | Meter | metre | متر | 駅まで三百メートルです。 | Bis zum Bahnhof sind es dreihundert Meter. | It is three hundred metres to the station.
+背 | せ | noun | Körpergröße, Rücken | height, back | قد، پشت | 父は背が高いです。 | Mein Vater ist groß. | My father is tall.
+弱い | よわい | adj | schwach | weak | ضعیف | 私はお酒に弱いです。 | Ich vertrage Alkohol schlecht. | I can't handle alcohol well.
+小さい | ちいさい | adj | klein | small | ریز، کوچک | この字は小さいです。 | Diese Schrift ist klein. | This writing is small.
+丈夫 | じょうぶ | adj | robust, gesund | sturdy, healthy | محکم، بنیه‌دار | この靴は丈夫です。 | Diese Schuhe sind robust. | These shoes are sturdy.
+死ぬ | しぬ | verb | sterben | to die | مردن | 花に水をやらなかったので、死んでしまいました。 | Ich habe die Blume nicht gegossen, deshalb ist sie eingegangen. | I did not water the flower, so it died.
+大きな | おおきな | adj | groß (vor Nomen) | big, large | بزرگ، عظیم | 駅の前に大きな木があります。 | Vor dem Bahnhof steht ein großer Baum. | There is a big tree in front of the station.
+重い | おもい | adj | schwer (Gewicht) | heavy | سنگین | この辞書は重いです。 | Dieses Wörterbuch ist schwer. | This dictionary is heavy.
+細い | ほそい | adj | dünn, schmal | thin, narrow | باریک | この道は細いです。 | Dieser Weg ist schmal. | This road is narrow.
+たて | たて | noun | Höhe, Länge (senkrecht) | length (vertical) | درازا، عمودی | この紙はたてが三十センチです。 | Dieses Papier ist dreißig Zentimeter hoch. | This paper is thirty centimetres long.

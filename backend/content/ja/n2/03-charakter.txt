@@ -1,0 +1,47 @@
+title: Charakter und Verhalten | Character and behaviour | شخصیت و رفتار
+description: Du kannst Menschen mit ihren Stärken, Schwächen und ihrem Verhalten beschreiben. | You can describe people's strengths, weaknesses and behaviour. | شما می‌توانید آدم‌ها را با نقاط قوت، ضعف و رفتارشان توصیف کنید.
+== sentences
+妹はおとなしいですが、弟はよくふざけます。 | Meine Schwester ist still, mein Bruder macht oft Unsinn. | My sister is quiet, but my brother often fools around.
+彼の長所は素直で謙虚なところです。 | Seine Stärke ist, dass er offen und bescheiden ist. | His strong point is that he is honest and modest.
+威張る人や意地悪な人は好きではありません。 | Ich mag keine Leute, die angeben oder gemein sind. | I do not like people who are bossy or mean.
+呑気な性格は短所にもなります。 | Eine sorglose Art kann auch eine Schwäche sein. | An easygoing nature can also be a weakness.
+子どもを甘やかすのはよくありません。 | Es ist nicht gut, Kinder zu verwöhnen. | It is not good to spoil children.
+朗らかで若々しい先生は頼もしいです。 | Auf den heiteren, jugendlichen Lehrer kann man sich verlassen. | The cheerful, youthful teacher is reliable.
+== words
+おとなしい | おとなしい | adj | ruhig, brav | quiet, gentle | آرام، سربه‌زیر | 隣の犬はおとなしいです。 | Der Hund nebenan ist ruhig. | The dog next door is quiet.
+強引 | ごういん | adj | aufdringlich, gewaltsam durchsetzend | pushy, forceful | زورگویانه | 強引な売り方は困ります。 | Aufdringliche Verkaufsmethoden sind lästig. | Pushy sales methods are a nuisance.
+長所 | ちょうしょ | noun | Stärke, Vorzug | strong point | نقطه‌ی قوت | あなたの長所は何ですか。 | Was ist Ihre Stärke? | What is your strong point?
+からかう | からかう | verb | necken, aufziehen | to tease | سر به سر گذاشتن | 兄はいつも私をからかいます。 | Mein Bruder neckt mich immer. | My brother always teases me.
+しつこい | しつこい | adj | hartnäckig, aufdringlich | persistent, annoying | سمج | しつこい電話に困っています。 | Die hartnäckigen Anrufe nerven mich. | I am bothered by the persistent calls.
+謙虚 | けんきょ | adj | bescheiden | humble, modest | فروتن | 成功しても謙虚な人です。 | Trotz seines Erfolgs ist er bescheiden. | Even when successful, he is humble.
+乱暴 | らんぼう | adj | grob, gewalttätig | rough, violent | خشن | 荷物を乱暴に置かないでください。 | Stellen Sie das Gepäck bitte nicht so grob ab. | Please do not put the luggage down roughly.
+素質 | そしつ | noun | Veranlagung, Talent | aptitude, talent | استعداد | この子には歌手の素質があります。 | Dieses Kind hat das Zeug zum Sänger. | This child has the makings of a singer.
+だらしない | だらしない | adj | schlampig, liederlich | sloppy, untidy | شلخته | だらしない服で会社に行けません。 | In schlampiger Kleidung kann ich nicht ins Büro gehen. | I cannot go to work in sloppy clothes.
+卑怯 | ひきょう | adj | feige, unfair | cowardly, unfair | ناجوانمردانه | 後ろから言うのは卑怯です。 | Hinter dem Rücken zu reden ist feige. | Saying it behind someone's back is cowardly.
+かわいがる | かわいがる | verb | liebevoll behandeln | to dote on, to cherish | ناز و نوازش کردن | 祖母は猫をかわいがっています。 | Meine Großmutter hat ihre Katze sehr lieb. | My grandmother dotes on her cat.
+素直 | すなお | adj | aufrichtig, fügsam | honest, obedient | صادق، حرف‌شنو | 素直に自分の間違いを認めました。 | Er gab seinen Fehler offen zu. | He frankly admitted his mistake.
+勇ましい | いさましい | adj | tapfer | brave | دلیر | 彼の勇ましい話を聞きました。 | Ich hörte von seinen tapferen Taten. | I heard of his brave exploits.
+そそっかしい | そそっかしい | adj | zerstreut, voreilig | careless, hasty | حواس‌پرت، عجول | 私はそそっかしくて、よく傘を忘れます。 | Ich bin zerstreut und vergesse oft meinen Schirm. | I am careless and often forget my umbrella.
+威張る | いばる | verb | angeben, sich aufspielen | to boast, to be bossy | فخر فروختن، قلدری کردن | 彼は部下の前で威張ります。 | Vor seinen Untergebenen spielt er sich auf. | He acts big in front of his subordinates.
+短所 | たんしょ | noun | Schwäche, Nachteil | shortcoming | عیب | だれにでも短所があります。 | Jeder hat Schwächen. | Everyone has shortcomings.
+呑気 | のんき | adj | sorglos, unbekümmert | easygoing, carefree | بی‌خیال | 試験の前なのに呑気ですね。 | Du bist aber sorglos, so kurz vor der Prüfung. | You are very carefree, even before the exam.
+頼もしい | たのもしい | adj | verlässlich | reliable, promising | قابل اتکا | 新しい仲間はとても頼もしいです。 | Der neue Kollege ist sehr verlässlich. | The new colleague is very reliable.
+厚かましい | あつかましい | adj | dreist, unverschämt | shameless, impudent | پررو | 厚かましいお願いですが、手伝ってください。 | Es ist eine dreiste Bitte, aber helfen Sie mir. | It is a shameless request, but please help me.
+振舞う | ふるまう | verb | sich benehmen | to behave | رفتار کردن | 彼女はいつも明るく振舞います。 | Sie gibt sich immer fröhlich. | She always behaves cheerfully.
+欲張り | よくばり | adj | habgierig | greedy | طمع‌کار | 欲張りな人は全部ほしがります。 | Habgierige Menschen wollen alles. | Greedy people want everything.
+謙遜 | けんそん | noun | Bescheidenheit | modesty, humility | تواضع | 上手ですが、彼は謙遜しています。 | Er ist gut, gibt sich aber bescheiden. | He is skilled but speaks modestly of it.
+暴れる | あばれる | verb | toben, randalieren | to rampage, to act violently | آشوب کردن | 酔った客が店で暴れました。 | Ein betrunkener Gast randalierte im Laden. | A drunk customer went wild in the shop.
+ずうずうしい | ずうずうしい | adj | unverschämt, frech | brazen, cheeky | وقیح | ずうずうしい人が列に割り込みました。 | Ein unverschämter Mensch hat sich vorgedrängt. | A brazen person cut into the line.
+率直 | そっちょく | adj | offen, freimütig | frank, candid | رک و صریح | 率直な意見を聞かせてください。 | Sagen Sie mir bitte offen Ihre Meinung. | Please give me your frank opinion.
+弱点 | じゃくてん | noun | Schwachpunkt | weak point | نقطه‌ضعف | 相手の弱点を調べます。 | Ich untersuche die Schwachstelle des Gegners. | I study the opponent's weak point.
+下品 | げひん | adj | vulgär, unfein | vulgar | بی‌ادبانه، مبتذل | 下品な言葉を使ってはいけません。 | Man darf keine vulgären Wörter benutzen. | You must not use vulgar words.
+朗らか | ほがらか | adj | heiter, fröhlich | cheerful | بشاش | 母は朗らかな人です。 | Meine Mutter ist ein heiterer Mensch. | My mother is a cheerful person.
+消極的 | しょうきょくてき | adj | passiv, zurückhaltend | passive | منفعل | 会議で彼は消極的でした。 | In der Sitzung war er zurückhaltend. | He was passive in the meeting.
+生意気 | なまいき | adj | frech, vorlaut | cheeky, impertinent | گستاخ | 生意気なことを言ってすみません。 | Verzeihen Sie, dass ich so vorlaut war. | Sorry for saying something so impertinent.
+甘やかす | あまやかす | verb | verwöhnen | to spoil | لوس کردن | 祖父は孫を甘やかします。 | Der Großvater verwöhnt seine Enkel. | Grandfather spoils his grandchildren.
+偉い | えらい | adj | großartig, bedeutend | great, admirable | بزرگ، قابل تحسین | 一人でできて偉いですね。 | Toll, dass du das allein geschafft hast. | Well done for managing it alone.
+強気 | つよき | adj | selbstsicher, forsch | bold, aggressive | پرجسارت | 彼はいつも強気な発言をします。 | Er äußert sich immer forsch. | He always speaks boldly.
+ふざける | ふざける | verb | herumalbern | to fool around | مسخره‌بازی درآوردن | 授業中にふざけないでください。 | Albert bitte nicht im Unterricht herum. | Please do not fool around in class.
+意地悪 | いじわる | adj | gemein, boshaft | mean, spiteful | بدجنس | 意地悪なことを言わないで。 | Sag nicht so gemeine Sachen. | Don't say such mean things.
+若々しい | わかわかしい | adj | jugendlich | youthful | جوان‌نما | 祖母の声は若々しいです。 | Die Stimme meiner Großmutter klingt jugendlich. | My grandmother's voice sounds youthful.
+狡い | ずるい | adj | schlau, unfair | sly, unfair | زرنگ و متقلب | 一人だけ先に帰るのは狡いです。 | Es ist unfair, als Einziger früher zu gehen. | It is unfair to be the only one to leave early.

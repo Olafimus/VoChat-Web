@@ -1,0 +1,51 @@
+title: Einkaufen und Preise | Shopping and prices | خرید و قیمت‌ها
+description: Du kannst einkaufen und nach Preisen fragen. | You can go shopping and ask about prices. | شما می‌توانید خرید کنید و قیمت‌ها را بپرسید.
+grammar: accusative
+== sentences
+Ich kaufe einen Apfel. | I am buying an apple. | من یک سیب می‌خرم.
+Wie viel kostet das Brot? | How much is the bread? | قیمت این نان چقدر است؟
+Wir brauchen noch ein Kilo Reis. | We still need a kilo of rice. | ما هنوز یک کیلو برنج لازم داریم.
+Die Bäckerei verkauft frische Brötchen. | The bakery sells fresh rolls. | نانوایی نان گرد تازه می‌فروشد.
+Ich bezahle den Saft hier. | I'll pay for the juice here. | من پول آبمیوه را اینجا می‌دهم.
+Der Käse ist sehr teuer. | The cheese is very expensive. | این پنیر خیلی گران است.
+== words
+kaufen | verb | to buy | خریدن | Er kauft einen Salat. | He is buying a salad. | او یک سالاد می‌خرد.
+Supermarkt | m | supermarket | سوپرمارکت | Der Supermarkt ist sehr groß. | The supermarket is very big. | این سوپرمارکت خیلی بزرگ است.
+kosten | verb | to cost | قیمت داشتن | Was kostet der Wein? | What does the wine cost? | قیمت این شراب چقدر است؟
+Euro | m | euro | یورو | Das kostet fünf Euro. | That costs five euros. | قیمتش پنج یورو است.
+brauchen | verb | to need | لازم داشتن, نیاز داشتن | Wir brauchen Milch und Eier. | We need milk and eggs. | ما شیر و تخم‌مرغ لازم داریم.
+Kilo | n | kilo | کیلو | Ein Kilo Tomaten, bitte. | A kilo of tomatoes, please. | لطفاً یک کیلو گوجه‌فرنگی.
+teuer | adj | expensive | گران | Das Fleisch ist teuer. | The meat is expensive. | گوشت گران است.
+dreizehn | num | thirteen | سیزده | Der Fisch kostet dreizehn Euro. | The fish costs thirteen euros. | این ماهی سیزده یورو است.
+Geschäft | n | shop, store | مغازه, فروشگاه | Das Geschäft ist neu. | The shop is new. | این مغازه جدید است.
+bezahlen | verb | to pay | پرداختن, پول دادن | Ich bezahle den Kaffee. | I will pay for the coffee. | من پول قهوه را می‌دهم.
+Flasche | f | bottle | بطری | Ich nehme eine Flasche Wasser. | I'll take a bottle of water. | من یک بطری آب برمی‌دارم.
+billig | adj | cheap | ارزان | Die Kartoffeln sind billig. | The potatoes are cheap. | سیب‌زمینی‌ها ارزان‌اند.
+suchen | verb | to look for | دنبال چیزی گشتن, جستجو کردن | Ich suche den Käse. | I am looking for the cheese. | من دنبال پنیر می‌گردم.
+Bäckerei | f | bakery | نانوایی | Die Bäckerei ist sehr gut. | The bakery is very good. | این نانوایی خیلی خوب است.
+Preis | m | price | قیمت | Der Preis ist gut. | The price is good. | قیمتش خوب است.
+finden | verb | to find | پیدا کردن | Ich finde die Butter nicht. | I can't find the butter. | من کره را پیدا نمی‌کنم.
+Gramm | n | gram | گرم | Ich möchte zehn Gramm Salz. | I would like ten grams of salt. | من ده گرم نمک می‌خواهم.
+etwas | pron | something | چیزی | Möchten Sie noch etwas? | Would you like anything else? | چیز دیگری هم میل دارید؟
+nehmen | verb | to take | برداشتن, گرفتن | Ich nehme den Fisch. | I'll take the fish. | من ماهی را برمی‌دارم.
+Markt | m | market | بازار | Der Markt ist sehr schön. | The market is very nice. | این بازار خیلی قشنگ است.
+Cent | m | cent | سنت | Ein Ei kostet zwanzig Cent. | An egg costs twenty cents. | یک تخم‌مرغ بیست سنت است.
+Packung | f | packet, pack | بسته | Wir brauchen eine Packung Nudeln. | We need a packet of pasta. | ما یک بسته ماکارونی لازم داریم.
+geben | verb | to give | دادن | Geben Sie mir bitte zwei Äpfel. | Please give me two apples. | لطفاً دو تا سیب به من بدهید.
+nichts | pron | nothing | هیچ‌چیز | Danke, ich brauche nichts. | Thanks, I don't need anything. | ممنون، من چیزی لازم ندارم.
+Kasse | f | till, checkout | صندوق | Wo ist die Kasse? | Where is the checkout? | صندوق کجاست؟
+verkaufen | verb | to sell | فروختن | Der Mann verkauft Obst. | The man sells fruit. | آن مرد میوه می‌فروشد.
+Liter | m | litre | لیتر | Ich kaufe einen Liter Milch. | I am buying a litre of milk. | من یک لیتر شیر می‌خرم.
+Geld | n | money | پول | Ich habe kein Geld. | I have no money. | من پول ندارم.
+Angebot | n | special offer, offer | پیشنهاد ویژه, حراج | Der Saft ist im Angebot. | The juice is on offer. | این آبمیوه در حراج است.
+alles | pron | everything, all | همه‌چیز | Danke, das ist alles. | Thank you, that's all. | ممنون، همین کافی است.
+Dose | f | can, tin | قوطی | Eine Dose Bier, bitte. | A can of beer, please. | لطفاً یک قوطی آبجو.
+noch | adv | still, else | هنوز, دیگر | Haben Sie noch Brot? | Do you still have bread? | هنوز نان دارید؟
+einkaufen | verb | to shop, to go shopping | خرید کردن | Wir kaufen zusammen ein. | We go shopping together. | ما با هم خرید می‌کنیم.
+Stück | n | piece | تکه, عدد | Ein Stück Käse, bitte. | A piece of cheese, please. | لطفاً یک تکه پنیر.
+viel | det | much, a lot | زیاد, خیلی | Das kostet viel Geld. | That costs a lot of money. | این خیلی پول می‌خواهد.
+Tüte | f | bag | پاکت, کیسه | Brauchen Sie eine Tüte? | Do you need a bag? | کیسه لازم دارید؟
+schon | adv | already | دیگر, قبلاً | Ich habe schon eine Tüte. | I already have a bag. | من خودم کیسه دارم.
+wenig | det | little, not much | کم | Ich habe wenig Geld. | I have little money. | من پول کمی دارم.
+nur | adv | only | فقط | Das kostet nur zwei Euro. | That only costs two euros. | قیمتش فقط دو یورو است.
+zwanzig | num | twenty | بیست | Der Wein kostet zwanzig Euro. | The wine costs twenty euros. | این شراب بیست یورو است.

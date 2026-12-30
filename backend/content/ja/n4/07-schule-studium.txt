@@ -1,0 +1,51 @@
+title: Schule, Studium und Prüfungen | School, university and exams | مدرسه، دانشگاه و امتحان
+description: Du kannst über Schule und Studium, Unterricht und Prüfungen sprechen. | You can talk about school and university, classes and exams. | شما می‌توانید دربارهٔ مدرسه و دانشگاه، کلاس و امتحان صحبت کنید.
+grammar: nakatta
+== sentences
+予習しなかったので、講義がよく分かりませんでした。 | Ich hatte nicht vorbereitet, deshalb habe ich die Vorlesung nicht gut verstanden. | I hadn't prepared, so I didn't understand the lecture well.
+高校生のとき、数学は好きではなかったです。 | Als Oberschüler mochte ich Mathematik nicht. | When I was a high school student, I didn't like math.
+試験の答は正しくなかったです。 | Die Antwort in der Prüfung war nicht richtig. | The answer on the exam wasn't correct.
+辞典で調べなかったので、翻訳を間違えました。 | Weil ich nicht im Wörterbuch nachgeschlagen habe, war meine Übersetzung falsch. | I didn't check the dictionary, so I got the translation wrong.
+先輩は研究室でレポートを書いています。 | Ein höheres Semester schreibt im Forschungslabor an einem Bericht. | An older student is writing a report in the lab.
+卒業した後で、大学に入学して文学を勉強しました。 | Nach dem Abschluss habe ich mich an der Universität eingeschrieben und Literatur studiert. | After graduating, I entered university and studied literature.
+== words
+小学校 | しょうがっこう | noun | Grundschule | elementary school | دبستان | 弟は小学校の二年生です。 | Mein Bruder ist in der zweiten Klasse der Grundschule. | My brother is in second grade at elementary school.
+講義 | こうぎ | noun | Vorlesung | lecture | سخنرانی درسی | 今日の講義は十時からです。 | Die heutige Vorlesung beginnt um zehn. | Today's lecture starts at ten.
+写す | うつす | verb | abschreiben, fotografieren | to copy, to photograph | رونویسی کردن، عکس گرفتن | 友だちのノートを写しました。 | Ich habe das Heft meines Freundes abgeschrieben. | I copied my friend's notebook.
+数学 | すうがく | noun | Mathematik | mathematics | ریاضیات | 兄は数学の先生です。 | Mein Bruder ist Mathematiklehrer. | My brother is a math teacher.
+字 | じ | noun | Schriftzeichen, Handschrift | character, handwriting | حرف، دست‌خط | 田中さんは字がきれいです。 | Herr Tanaka hat eine schöne Handschrift. | Mr. Tanaka has nice handwriting.
+卒業 | そつぎょう | noun | Abschluss (Schule, Uni) | graduation | فارغ‌التحصیلی | 姉は来年、大学を卒業します。 | Meine Schwester schließt nächstes Jahr die Universität ab. | My sister will graduate from university next year.
+調べる | しらべる | verb | nachschlagen, untersuchen | to look up, to investigate | بررسی کردن، جست‌وجو کردن | 知らない言葉を辞書で調べます。 | Unbekannte Wörter schlage ich im Wörterbuch nach. | I look up unknown words in the dictionary.
+高校 | こうこう | noun | Oberschule | high school | دبیرستان | 高校で英語を勉強しました。 | An der Oberschule habe ich Englisch gelernt. | I studied English in high school.
+文法 | ぶんぽう | noun | Grammatik | grammar | دستور زبان | 日本語の文法はむずかしいです。 | Die japanische Grammatik ist schwierig. | Japanese grammar is difficult.
+出席 | しゅっせき | noun | Teilnahme, Anwesenheit | attendance | حضور | 授業に毎回出席しています。 | Ich nehme an jeder Unterrichtsstunde teil. | I attend every class.
+歴史 | れきし | noun | Geschichte | history | تاریخ | 私は日本の歴史が好きです。 | Ich mag japanische Geschichte. | I like Japanese history.
+消しゴム | けしゴム | noun | Radiergummi | eraser | پاک‌کن | 消しゴムを貸してください。 | Leihen Sie mir bitte einen Radiergummi. | Please lend me an eraser.
+校長 | こうちょう | noun | Schulleiter | principal | مدیر مدرسه | 校長先生の話は長かったです。 | Die Rede des Schulleiters war lang. | The principal's speech was long.
+会話 | かいわ | noun | Gespräch, Konversation | conversation | مکالمه | もっと日本語の会話を練習したいです。 | Ich möchte japanische Konversation mehr üben. | I want to practice Japanese conversation more.
+試験 | しけん | noun | Prüfung | examination | آزمون | 来週、大事な試験があります。 | Nächste Woche habe ich eine wichtige Prüfung. | I have an important exam next week.
+文学 | ぶんがく | noun | Literatur | literature | ادبیات | 大学でフランス文学を勉強しています。 | Ich studiere französische Literatur an der Universität. | I study French literature at university.
+大学生 | だいがくせい | noun | Student | university student | دانشجو | 兄は大学生です。 | Mein Bruder ist Student. | My brother is a university student.
+予習 | よしゅう | noun | Unterrichtsvorbereitung | preparation for a lesson | پیش‌مطالعه | 授業の前に予習をします。 | Vor dem Unterricht bereite ich mich vor. | I prepare before class.
+正しい | ただしい | adj | richtig, korrekt | correct | درست | 正しい答をえらんでください。 | Bitte wählen Sie die richtige Antwort. | Please choose the correct answer.
+研究室 | けんきゅうしつ | noun | Forschungsraum, Dozentenbüro | lab, professor's office | اتاق پژوهش، آزمایشگاه | 先生は研究室にいます。 | Der Professor ist in seinem Büro. | The professor is in his office.
+訳 | わけ | noun | Grund, Bedeutung | reason, meaning | دلیل، معنی | おくれた訳を話してください。 | Bitte erklären Sie den Grund für die Verspätung. | Please explain why you were late.
+地理 | ちり | noun | Geografie | geography | جغرافیا | 地理の授業で世界の地図を見ました。 | Im Geografieunterricht haben wir eine Weltkarte angesehen. | In geography class we looked at a world map.
+高等学校 | こうとうがっこう | noun | Oberschule (amtlich) | senior high school | دبیرستان (رسمی) | 父は高等学校の先生です。 | Mein Vater ist Lehrer an einer Oberschule. | My father is a senior high school teacher.
+受ける | うける | verb | (Prüfung) ablegen, (Unterricht) nehmen | to take (an exam, a class) | دادن (امتحان)، گرفتن | 来月、日本語の試験を受けます。 | Nächsten Monat mache ich eine Japanischprüfung. | I will take a Japanese exam next month.
+小説 | しょうせつ | noun | Roman | novel | رمان | 夏休みに長い小説を読みました。 | In den Sommerferien habe ich einen langen Roman gelesen. | I read a long novel during the summer holidays.
+レポート | レポート | noun | Bericht, Hausarbeit | report, paper | گزارش | 金曜日までにレポートを出してください。 | Bitte geben Sie den Bericht bis Freitag ab. | Please hand in the report by Friday.
+入学 | にゅうがく | noun | Einschulung, Studienbeginn | admission to school | ورود به مدرسه یا دانشگاه | 娘は四月に小学校に入学します。 | Meine Tochter wird im April eingeschult. | My daughter will start elementary school in April.
+発音 | はつおん | noun | Aussprache | pronunciation | تلفظ | 先生は私の発音を直してくれました。 | Der Lehrer hat meine Aussprache korrigiert. | The teacher corrected my pronunciation.
+科学 | かがく | noun | Wissenschaft, Naturwissenschaft | science | علوم | 子どもの時から科学が好きです。 | Seit meiner Kindheit mag ich Naturwissenschaften. | I have liked science since I was a child.
+中学校 | ちゅうがっこう | noun | Mittelschule | junior high school | مدرسهٔ راهنمایی | 中学校は家から近いです。 | Die Mittelschule ist nah an unserem Haus. | The junior high school is close to our house.
+間違える | まちがえる | verb | sich irren, verwechseln | to make a mistake | اشتباه کردن | 漢字を一つ間違えました。 | Ich habe ein Kanji falsch geschrieben. | I got one kanji wrong.
+翻訳 | ほんやく | noun | Übersetzung | translation | ترجمه | この本の翻訳はとてもいいです。 | Die Übersetzung dieses Buches ist sehr gut. | The translation of this book is very good.
+先輩 | せんぱい | noun | Ältere(r) in Schule oder Firma | senior | سال‌بالایی، پیشکسوت | 先輩が勉強を手伝ってくれました。 | Ein älterer Mitschüler hat mir beim Lernen geholfen. | An older student helped me study.
+テキスト | テキスト | noun | Lehrbuch, Text | textbook, text | کتاب درسی، متن | テキストの十ページを開いてください。 | Bitte schlagen Sie im Lehrbuch Seite zehn auf. | Please open your textbook to page ten.
+研究 | けんきゅう | noun | Forschung | research | پژوهش | 父は海の研究をしています。 | Mein Vater erforscht das Meer. | My father does research on the sea.
+答 | こたえ | noun | Antwort, Lösung | answer | پاسخ | この問題の答は何ですか。 | Was ist die Lösung dieser Aufgabe? | What is the answer to this question?
+高校生 | こうこうせい | noun | Oberschüler | high school student | دانش‌آموز دبیرستان | 妹は高校生です。 | Meine Schwester ist Oberschülerin. | My sister is a high school student.
+復習 | ふくしゅう | noun | Wiederholung | review | مرور درس | 毎晩、漢字の復習をしています。 | Jeden Abend wiederhole ich Kanji. | I review kanji every evening.
+辞典 | じてん | noun | Wörterbuch, Nachschlagewerk | dictionary | فرهنگ لغت | 図書館で大きい辞典を借りました。 | Ich habe in der Bibliothek ein großes Wörterbuch ausgeliehen. | I borrowed a large dictionary from the library.
+講堂 | こうどう | noun | Aula | auditorium | تالار | 学生は講堂に集まりました。 | Die Studenten haben sich in der Aula versammelt. | The students gathered in the auditorium.

@@ -1,0 +1,50 @@
+title: Menschen und Familie | People and family | آدم‌ها و خانواده
+description: Du kannst über Verwandte, Lebensalter und persönliche Angaben sprechen. | You can talk about relatives, ages and personal details. | شما می‌توانید درباره‌ی خویشاوندان، سن و مشخصات فردی حرف بزنید.
+== sentences
+長男は中年で、長女はまだ学生です。 | Der älteste Sohn ist mittleren Alters, die älteste Tochter studiert noch. | The eldest son is middle-aged, the eldest daughter is still a student.
+叔母さんは育児でいそがしいです。 | Meine Tante ist mit der Kindererziehung beschäftigt. | My aunt is busy raising children.
+ここに氏名と生年月日を書いてください。 | Schreiben Sie hier bitte Ihren Namen und Ihr Geburtsdatum. | Please write your name and date of birth here.
+親類が集まって、花嫁を祝いました。 | Die Verwandten kamen zusammen und feierten die Braut. | The relatives gathered and celebrated the bride.
+末っ子は姪と仲良しです。 | Das jüngste Kind ist gut mit meiner Nichte befreundet. | The youngest child is good friends with my niece.
+知人の坊やはまだ幼児です。 | Der Junge meines Bekannten ist noch ein Kleinkind. | My acquaintance's little boy is still a toddler.
+== words
+あかんぼう | あかんぼう | noun | Baby | baby | نوزاد | あかんぼうがよく眠っています。 | Das Baby schläft tief. | The baby is sleeping soundly.
+伯父さん | おじさん | noun | Onkel (älter als die Eltern) | uncle (older than one's parent) | عمو، دایی (بزرگ‌تر) | 伯父さんは父の兄です。 | Mein Onkel ist der ältere Bruder meines Vaters. | My uncle is my father's older brother.
+孝行 | こうこう | noun | Fürsorge für die Eltern | filial piety | نیکی به پدر و مادر | 休みには親に孝行したいです。 | In den Ferien möchte ich mich um meine Eltern kümmern. | During the holidays I want to do something good for my parents.
+ウーマン | ウーマン | noun | Frau (in Wortverbindungen) | woman | زن | 彼女はキャリアウーマンです。 | Sie ist eine Karrierefrau. | She is a career woman.
+先祖 | せんぞ | noun | Vorfahren | ancestors | نیاکان | 先祖のお墓に花をあげます。 | Ich bringe Blumen an das Grab der Ahnen. | I offer flowers at the ancestors' grave.
+長女 | ちょうじょ | noun | älteste Tochter | eldest daughter | دختر بزرگ | 長女は来年大学に入ります。 | Die älteste Tochter beginnt nächstes Jahr ihr Studium. | The eldest daughter will enter university next year.
+坊っちゃん | ぼっちゃん | noun | junger Herr, Ihr Sohn | young master, your son | آقازاده | お宅の坊っちゃんは元気ですね。 | Ihr Sohn ist aber munter. | Your son is very lively.
+氏名 | しめい | noun | Vor- und Nachname | full name | نام و نام خانوادگی | 氏名を大きく書いてください。 | Schreiben Sie Ihren Namen bitte groß. | Please write your name in large letters.
+仲直り | なかなおり | noun | Versöhnung | reconciliation | آشتی | けんかの後、弟と仲直りしました。 | Nach dem Streit habe ich mich mit meinem Bruder versöhnt. | After the fight I made up with my brother.
+おくさん | おくさん | noun | Ehefrau (eines anderen) | wife (someone else's) | همسر (دیگران) | 田中さんのおくさんは親切です。 | Frau Tanaka ist sehr freundlich. | Mr. Tanaka's wife is kind.
+児童 | じどう | noun | Schulkind, Kind | child, pupil | کودک دبستانی | 児童が道をわたっています。 | Kinder überqueren die Straße. | Children are crossing the street.
+姓 | せい | noun | Familienname | surname | نام خانوادگی | 結婚して姓が変わりました。 | Durch die Heirat hat sich mein Familienname geändert. | My surname changed when I married.
+従姉妹 | いとこ | noun | Cousine | female cousin | دخترعمو، دخترخاله | 従姉妹と一緒に旅行しました。 | Ich bin mit meiner Cousine verreist. | I traveled with my cousin.
+失恋 | しつれん | noun | Liebeskummer, unerwiderte Liebe | heartbreak, lost love | شکست عشقی | 友達は失恋して泣きました。 | Meine Freundin hatte Liebeskummer und weinte. | My friend was heartbroken and cried.
+子孫 | しそん | noun | Nachkommen | descendants | نوادگان | この家は子孫に残します。 | Dieses Haus hinterlasse ich den Nachkommen. | I will leave this house to my descendants.
+女の人 | おんなのひと | noun | Frau | woman | خانم، زن | あの女の人はだれですか。 | Wer ist die Frau dort? | Who is that woman?
+中年 | ちゅうねん | noun | mittleres Alter | middle age | میان‌سالی | 中年の男性が道を聞きました。 | Ein Mann mittleren Alters fragte nach dem Weg. | A middle-aged man asked the way.
+小父さん | おじさん | noun | Onkel, älterer Mann | middle-aged man, mister | عمو، آقا (مرد مسن) | 近所の小父さんがお菓子をくれました。 | Der Mann aus der Nachbarschaft gab mir Süßigkeiten. | The man next door gave me sweets.
+名字 | みょうじ | noun | Nachname | family name | فامیلی | あなたの名字は何ですか。 | Wie ist Ihr Nachname? | What is your family name?
+幼児 | ようじ | noun | Kleinkind | toddler, infant | خردسال | 幼児はこの席に無料で座れます。 | Kleinkinder sitzen auf diesem Platz kostenlos. | Toddlers can sit in this seat for free.
+長男 | ちょうなん | noun | ältester Sohn | eldest son | پسر بزرگ | 長男が父の店を手伝います。 | Der älteste Sohn hilft im Laden des Vaters. | The eldest son helps at his father's shop.
+知合い | しりあい | noun | Bekannter | acquaintance | آشنا | 駅で知合いに会いました。 | Am Bahnhof habe ich einen Bekannten getroffen. | I met an acquaintance at the station.
+父母 | ふぼ | noun | Vater und Mutter, Eltern | father and mother | پدر و مادر | 学校で父母の会があります。 | In der Schule gibt es ein Elterntreffen. | There is a parents' meeting at school.
+青少年 | せいしょうねん | noun | Jugendliche | young people, youth | نوجوانان | この本は青少年に人気があります。 | Dieses Buch ist bei Jugendlichen beliebt. | This book is popular with young people.
+女房 | にょうぼう | noun | meine Frau (salopp) | wife (informal) | زن، عیال | 女房は今、買い物に行っています。 | Meine Frau ist gerade einkaufen. | My wife is out shopping right now.
+性別 | せいべつ | noun | Geschlecht | sex, gender | جنسیت | ここで性別を選んでください。 | Wählen Sie hier bitte das Geschlecht. | Please select your gender here.
+叔父さん | おじさん | noun | Onkel (jünger als die Eltern) | uncle (younger than one's parent) | عمو، دایی (کوچک‌تر) | 叔父さんは母の弟です。 | Mein Onkel ist der jüngere Bruder meiner Mutter. | My uncle is my mother's younger brother.
+幼稚 | ようち | adj | kindisch, unreif | childish, immature | بچگانه | 彼の考えは少し幼稚です。 | Seine Ansicht ist etwas kindisch. | His way of thinking is a bit childish.
+夫妻 | ふさい | noun | Ehepaar | husband and wife | زن و شوهر | 山田夫妻をパーティーに招きます。 | Ich lade das Ehepaar Yamada zur Feier ein. | I will invite Mr. and Mrs. Yamada to the party.
+末っ子 | すえっこ | noun | jüngstes Kind | youngest child | ته‌تغاری | 私は三人兄弟の末っ子です。 | Ich bin das jüngste von drei Geschwistern. | I am the youngest of three siblings.
+育児 | いくじ | noun | Kindererziehung | childcare | بچه‌داری | 父も育児を手伝います。 | Auch der Vater hilft bei der Kinderbetreuung. | The father also helps with childcare.
+叔母さん | おばさん | noun | Tante (jünger als die Eltern) | aunt (younger than one's parent) | خاله، عمه | 叔母さんから手紙が来ました。 | Von meiner Tante kam ein Brief. | A letter came from my aunt.
+知人 | ちじん | noun | Bekannter | acquaintance | آشنا، شناس | 知人の紹介でこの仕事を始めました。 | Durch einen Bekannten kam ich zu dieser Arbeit. | I started this job through an acquaintance.
+姪 | めい | noun | Nichte | niece | دختر برادر یا خواهر | 姪は今年五歳になります。 | Meine Nichte wird dieses Jahr fünf. | My niece will turn five this year.
+坊や | ぼうや | noun | kleiner Junge | little boy | پسربچه | 坊や、お名前は。 | Kleiner, wie heißt du? | What's your name, little boy?
+祖先 | そせん | noun | Ahnen, Urahn | ancestor | اجداد | 人間の祖先について勉強します。 | Ich lerne etwas über die Vorfahren des Menschen. | I study about human ancestors.
+仲良し | なかよし | noun | gute Freunde | close friends | دوست صمیمی | 二人は子どもの時から仲良しです。 | Die beiden sind seit ihrer Kindheit befreundet. | The two have been close since childhood.
+親類 | しんるい | noun | Verwandte | relatives | خویشاوندان | 正月には親類が集まります。 | Zu Neujahr kommen die Verwandten zusammen. | Relatives gather at New Year.
+花嫁 | はなよめ | noun | Braut | bride | عروس | 花嫁は白いドレスを着ています。 | Die Braut trägt ein weißes Kleid. | The bride is wearing a white dress.
+生年月日 | せいねんがっぴ | noun | Geburtsdatum | date of birth | تاریخ تولد | 生年月日を教えてください。 | Nennen Sie mir bitte Ihr Geburtsdatum. | Please tell me your date of birth.

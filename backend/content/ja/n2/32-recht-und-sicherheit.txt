@@ -1,0 +1,46 @@
+title: Recht, Gefahr und Schutz | Law, danger and protection | قانون، خطر و حفاظت
+description: Du kannst über Verbrechen, Sicherheit, Beschwerden und Schutzmaßnahmen sprechen. | You can talk about crime, safety, complaints and protective measures. | شما می‌توانید دربارهٔ جرم، امنیت، شکایت و اقدام‌های حفاظتی صحبت کنید.
+== sentences
+怪しい男が庭に侵入しました。 | Ein verdächtiger Mann ist in den Garten eingedrungen. | A suspicious man broke into the garden.
+巡査がスリを捕えました。 | Der Polizist hat den Taschendieb gefasst. | The police officer caught the pickpocket.
+盗難を防止するために、警備を厳重にしました。 | Um Diebstahl zu verhindern, haben wir die Bewachung verschärft. | To prevent theft, we tightened security.
+彼は自分の過失を深く反省しています。 | Er bereut seine Fahrlässigkeit zutiefst. | He deeply regrets his negligence.
+この辺は物騒なので、防犯対策が必要です。 | Die Gegend ist unsicher, deshalb braucht es Schutzmaßnahmen gegen Verbrechen. | This area is unsafe, so crime prevention measures are needed.
+判事は二人の利害を公正に考えました。 | Der Richter wog die Interessen beider Seiten fair ab. | The judge fairly weighed the interests of both parties.
+== words
+判事 | はんじ | noun | Richter | judge | قاضی | 判事は静かに話を聞きました。 | Der Richter hörte ruhig zu. | The judge listened quietly.
+消防署 | しょうぼうしょ | noun | Feuerwache | fire station | ایستگاه آتش‌نشانی | 消防署は学校の隣にあります。 | Die Feuerwache liegt neben der Schule. | The fire station is next to the school.
+だます | だます | verb | betrügen, täuschen | to deceive, to trick | فریب دادن | 電話で老人をだます事件が増えています。 | Es häufen sich Fälle, in denen alte Menschen am Telefon betrogen werden. | Cases of tricking elderly people by phone are increasing.
+盗難 | とうなん | noun | Diebstahl | theft | سرقت | 自転車が盗難にあいました。 | Mein Fahrrad wurde gestohlen. | My bicycle was stolen.
+縛る | しばる | verb | binden, fesseln | to tie, to bind | بستن | 古い新聞をひもで縛ってください。 | Bitte verschnüren Sie die alten Zeitungen. | Please tie up the old newspapers with string.
+心当たり | こころあたり | noun | Ahnung, Anhaltspunkt | idea, clue (that comes to mind) | حدس یا سرنخ | 犯人に心当たりはありません。 | Ich habe keine Ahnung, wer der Täter sein könnte. | I have no idea who the culprit might be.
+ピストル | ピストル | noun | Pistole | pistol | تپانچه | 警官はピストルを持っています。 | Der Polizist trägt eine Pistole. | The police officer carries a pistol.
+妨げる | さまたげる | verb | behindern, stören | to obstruct, to hinder | مانع شدن | 大きな音が睡眠を妨げます。 | Lärm stört den Schlaf. | Loud noise disturbs sleep.
+領収 | りょうしゅう | noun | Empfang von Geld, Quittierung | receipt of money | دریافت وجه | 代金を領収したら、紙を渡します。 | Wenn wir das Geld erhalten haben, geben wir einen Beleg. | Once we receive the payment, we hand over a slip.
+危うい | あやうい | adj | gefährlich, bedroht | dangerous, in peril | در معرض خطر | 子供の命が危ういところでした。 | Das Leben des Kindes war in Gefahr. | The child's life was in danger.
+刺す | さす | verb | stechen | to stab, to sting | نیش زدن | 蚊が私の腕を刺しました。 | Eine Mücke hat mich in den Arm gestochen. | A mosquito bit me on the arm.
+苦情 | くじょう | noun | Beschwerde | complaint | شکایت | 近所の人から苦情が来ました。 | Von den Nachbarn kam eine Beschwerde. | A complaint came from the neighbours.
+過失 | かしつ | noun | Fahrlässigkeit, Versehen | negligence, error | سهل‌انگاری | 事故は運転手の過失でした。 | Der Unfall war die Schuld des Fahrers. | The accident was due to the driver's negligence.
+侵入 | しんにゅう | noun | Eindringen | intrusion, break-in | ورود غیرمجاز | どろぼうは窓から侵入しました。 | Der Einbrecher kam durchs Fenster. | The thief got in through the window.
+なぐる | なぐる | verb | schlagen | to hit, to punch | کتک زدن | 人をなぐることは許されません。 | Menschen zu schlagen ist nicht erlaubt. | Hitting people is not acceptable.
+規律 | きりつ | noun | Disziplin, Regeln | discipline, order | انضباط | この学校は規律が厳しいです。 | An dieser Schule herrscht strenge Disziplin. | Discipline is strict at this school.
+足跡 | あしあと | noun | Fußspur | footprint | رد پا | 雪の上に足跡が残っていました。 | Im Schnee waren Fußspuren zurückgeblieben. | Footprints were left in the snow.
+ギャング | ギャング | noun | Gangster, Bande | gangster, gang | گانگستر | 映画にはギャングが出てきます。 | In dem Film kommen Gangster vor. | There are gangsters in the film.
+捕る | とる | verb | fangen | to catch (animals) | شکار کردن | 猫がねずみを捕りました。 | Die Katze hat eine Maus gefangen. | The cat caught a mouse.
+対策 | たいさく | noun | Gegenmaßnahme | countermeasure | چاره‌اندیشی | 地震の対策を考えておきましょう。 | Überlegen wir uns Vorkehrungen für Erdbeben. | Let's think about earthquake precautions.
+スリ | すり | noun | Taschendieb | pickpocket | جیب‌بر | 混んだ電車ではスリに気をつけてください。 | Achten Sie in vollen Zügen auf Taschendiebe. | Watch out for pickpockets on crowded trains.
+斬る | きる | verb | mit dem Schwert niederhauen | to cut down with a sword | با شمشیر زدن | 侍が刀で敵を斬りました。 | Der Samurai schlug den Feind mit dem Schwert nieder. | The samurai cut down the enemy with his sword.
+防犯 | ぼうはん | noun | Verbrechensvorbeugung | crime prevention | پیشگیری از جرم | 防犯のためにカメラをつけました。 | Zum Schutz vor Verbrechen haben wir eine Kamera angebracht. | We installed a camera to prevent crime.
+命ずる | めいずる | verb | befehlen | to order, to command | دستور دادن | 王は兵に帰ることを命じました。 | Der König befahl den Soldaten die Rückkehr. | The king ordered the soldiers to return.
+怪しい | あやしい | adj | verdächtig | suspicious | مشکوک | 家の前に怪しい車が止まっています。 | Vor dem Haus steht ein verdächtiges Auto. | A suspicious car is parked in front of the house.
+やっつける | やっつける | verb | besiegen, fertigmachen | to beat, to finish off | شکست دادن | 主人公は悪者をやっつけました。 | Der Held hat den Bösewicht besiegt. | The hero beat the bad guy.
+厳重 | げんじゅう | adj | streng, scharf | strict, tight | سخت‌گیرانه | 会場では厳重な検査がありました。 | Am Veranstaltungsort gab es strenge Kontrollen. | There were strict checks at the venue.
+巡査 | じゅんさ | noun | Streifenpolizist | police officer | پاسبان | 巡査が夜の町を回っています。 | Ein Polizist macht nachts seine Runde durch die Stadt. | A police officer patrols the town at night.
+刺さる | ささる | verb | stecken bleiben, sich hineinbohren | to get stuck in, to pierce | فرو رفتن | 指にとげが刺さりました。 | Ich habe mir einen Splitter in den Finger gezogen. | I got a splinter in my finger.
+防止 | ぼうし | noun | Verhinderung, Vorbeugung | prevention | جلوگیری | 事故の防止に努めています。 | Wir bemühen uns, Unfälle zu verhindern. | We strive to prevent accidents.
+捕える | とらえる | verb | fassen, ergreifen | to capture, to seize | دستگیر کردن | 警察はついに犯人を捕えました。 | Die Polizei hat den Täter endlich gefasst. | The police finally caught the culprit.
+警備 | けいび | noun | Bewachung, Sicherheitsdienst | security, guard | نگهبانی | 建物の警備をしています。 | Ich bewache das Gebäude. | I work as a guard for the building.
+反省 | はんせい | noun | Selbstkritik, Reue | reflection, remorse | تأمل در خطای خود | 自分の行動を反省しています。 | Ich denke kritisch über mein Verhalten nach. | I'm reflecting on my actions.
+利害 | りがい | noun | Interessen, Vor- und Nachteile | interests | منافع و زیان | 二つの会社の利害は一致しています。 | Die Interessen der beiden Firmen decken sich. | The interests of the two companies coincide.
+物騒 | ぶっそう | adj | unsicher, gefährlich | unsafe, troubled | ناامن | 最近、世の中が物騒になりました。 | In letzter Zeit ist die Welt unsicher geworden. | The world has become unsafe lately.
+対照 | たいしょう | noun | Gegenüberstellung, Vergleich | contrast, comparison | مقایسه و تطبیق | 二つの書類を対照して確認します。 | Wir prüfen die beiden Unterlagen durch Abgleich. | We check the two documents by comparing them.

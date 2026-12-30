@@ -1,0 +1,47 @@
+title: Industrie, Handwerk und Material | Industry, craft and materials | صنعت، پیشه و مواد
+description: Du kannst über Handwerk, Bauen und Werkstoffe sprechen. | You can talk about crafts, construction and materials. | شما می‌توانید درباره‌ی صنایع دستی، ساختمان‌سازی و مواد صحبت کنید.
+== sentences
+大工が材木を削って家を建てます。 | Der Zimmermann hobelt das Holz und baut ein Haus. | The carpenter planes the lumber and builds a house.
+この工事にはセメントと煉瓦を使います。 | Für diese Bauarbeiten werden Zement und Ziegel verwendet. | Cement and bricks are used for this construction work.
+倉庫に原料を貯蔵しています。 | Im Lagerhaus werden die Rohstoffe aufbewahrt. | The raw materials are stored in the warehouse.
+職人の工夫で製品の性能が上がりました。 | Durch den Einfallsreichtum der Handwerker wurde das Produkt leistungsfähiger. | The craftsmen's ingenuity improved the product's performance.
+錆びた部分を削ると艶が出ます。 | Schleift man die rostigen Stellen ab, entsteht Glanz. | If you scrape off the rusty parts, it becomes shiny.
+落ちて砕けた破片はゴムの手袋で拾います。 | Die Splitter des heruntergefallenen Stücks hebe ich mit Gummihandschuhen auf. | I pick up the broken pieces with rubber gloves.
+== words
+工芸 | こうげい | noun | Kunsthandwerk | craft | صنایع دستی | この町は伝統の工芸で有名です。 | Diese Stadt ist für ihr traditionelles Kunsthandwerk bekannt. | This town is famous for its traditional crafts.
+錆 | さび | noun | Rost | rust | زنگ | 自転車に錆が出てきました。 | Am Fahrrad zeigt sich Rost. | Rust has appeared on the bicycle.
+大工 | だいく | noun | Zimmermann, Schreiner | carpenter | نجار | 大工さんに棚を直してもらいました。 | Ich habe mir vom Schreiner das Regal reparieren lassen. | I had a carpenter repair the shelf.
+性能 | せいのう | noun | Leistung (eines Geräts) | performance | کارایی | 新しいカメラは性能がいいです。 | Die neue Kamera ist leistungsstark. | The new camera performs well.
+材木 | ざいもく | noun | Bauholz | lumber, timber | الوار | トラックが材木を運んでいます。 | Ein Lastwagen transportiert Bauholz. | A truck is carrying lumber.
+ゴム | ゴム | noun | Gummi | rubber | لاستیک | ゴムの手袋をして掃除します。 | Ich putze mit Gummihandschuhen. | I clean wearing rubber gloves.
+建つ | たつ | verb | (Gebäude) errichtet werden | to be built | ساخته شدن | 駅の前に高いビルが建ちました。 | Vor dem Bahnhof ist ein Hochhaus entstanden. | A tall building has gone up in front of the station.
+工事 | こうじ | noun | Bauarbeiten | construction work | عملیات ساختمانی | 家の前で道路の工事をしています。 | Vor dem Haus wird die Straße gebaut. | There is roadwork in front of the house.
+プラスチック | プラスチック | noun | Kunststoff | plastic | پلاستیک | プラスチックの容器を洗って出します。 | Ich spüle Plastikbehälter aus, bevor ich sie entsorge. | I rinse plastic containers before putting them out.
+貯蔵 | ちょぞう | noun | Lagerung, Vorratshaltung | storage | ذخیره‌سازی | この地下室はワインの貯蔵に使います。 | Dieser Keller dient zur Lagerung von Wein. | This cellar is used for storing wine.
+削る | けずる | verb | schaben, abschleifen | to shave, to scrape | تراشیدن | ナイフで鉛筆を削ります。 | Ich spitze den Bleistift mit einem Messer. | I sharpen the pencil with a knife.
+原料 | げんりょう | noun | Rohstoff | raw material | ماده‌ی اولیه | 紙の原料は木です。 | Der Rohstoff für Papier ist Holz. | The raw material of paper is wood.
+工員 | こういん | noun | Fabrikarbeiter | factory worker | کارگر کارخانه | 父は自動車の工場の工員でした。 | Mein Vater war Arbeiter in einer Autofabrik. | My father was a worker in a car factory.
+煉瓦 | れんが | noun | Ziegelstein, Backstein | brick | آجر | 駅の建物は赤い煉瓦でできています。 | Das Bahnhofsgebäude ist aus rotem Backstein. | The station building is made of red brick.
+艶 | つや | noun | Glanz | gloss, lustre | جلا | 磨くと靴に艶が出ます。 | Beim Polieren bekommen die Schuhe Glanz. | Shoes get a shine when you polish them.
+造船 | ぞうせん | noun | Schiffbau | shipbuilding | کشتی‌سازی | この港は造船が盛んでした。 | In diesem Hafen blühte früher der Schiffbau. | Shipbuilding used to thrive at this port.
+破片 | はへん | noun | Splitter, Bruchstück | fragment, broken piece | تکه‌ی شکسته | ガラスの破片に気をつけてください。 | Vorsicht vor den Glassplittern. | Watch out for the broken glass.
+オートメーション | オートメーション | noun | Automatisierung | automation | خودکارسازی | 工場はオートメーションで仕事が速くなりました。 | Durch die Automatisierung arbeitet die Fabrik schneller. | Automation made work at the factory faster.
+砕く | くだく | verb | zerstoßen, zerschlagen | to crush | خرد کردن | 氷を細かく砕きます。 | Ich zerstoße das Eis fein. | I crush the ice finely.
+製作 | せいさく | noun | Herstellung, Anfertigung | manufacture, production | ساخت | この会社は家具を製作しています。 | Diese Firma fertigt Möbel an. | This company makes furniture.
+木材 | もくざい | noun | Holz (Werkstoff) | wood, timber | چوب | 日本は木材を輸入しています。 | Japan importiert Holz. | Japan imports timber.
+倉庫 | そうこ | noun | Lagerhaus | warehouse | انبار | 荷物は倉庫に入れてあります。 | Die Waren liegen im Lagerhaus. | The goods are in the warehouse.
+灯油 | とうゆ | noun | Heizöl, Petroleum | kerosene | نفت سفید | 冬は灯油のストーブを使います。 | Im Winter benutzen wir einen Petroleumofen. | In winter we use a kerosene heater.
+構造 | こうぞう | noun | Aufbau, Struktur | structure | ساختار | この建物は構造がしっかりしています。 | Dieses Gebäude hat eine solide Bauweise. | This building has a solid structure.
+コンクリート | コンクリート | noun | Beton | concrete | بتن | 壁はコンクリートでできています。 | Die Wand ist aus Beton. | The wall is made of concrete.
+芯 | しん | noun | Kern, Mine, Docht | core, lead, wick | مغزی | 鉛筆の芯が折れました。 | Die Bleistiftmine ist abgebrochen. | The pencil lead broke.
+職人 | しょくにん | noun | Handwerker, Meister | craftsman, artisan | استادکار | 職人が一つずつ手で作っています。 | Die Handwerker fertigen jedes Stück von Hand. | Craftsmen make each one by hand.
+人造 | じんぞう | noun | künstlich hergestellt | artificial, man-made | مصنوعی | これは人造の石です。 | Das ist ein Kunststein. | This is an artificial stone.
+錆びる | さびる | verb | rosten | to rust | زنگ زدن | 雨にぬれると鉄は錆びます。 | Wird Eisen nass, rostet es. | Iron rusts when it gets wet in the rain.
+能率 | のうりつ | noun | Effizienz, Leistungsfähigkeit | efficiency | بازدهی | 休むと仕事の能率が上がります。 | Pausen steigern die Arbeitseffizienz. | Taking breaks raises work efficiency.
+炭鉱 | たんこう | noun | Kohlebergwerk | coal mine | معدن زغال‌سنگ | この町には昔、炭鉱がありました。 | In dieser Stadt gab es früher ein Kohlebergwerk. | There used to be a coal mine in this town.
+セメント | セメント | noun | Zement | cement | سیمان | セメントに水と砂を混ぜます。 | Man mischt Zement mit Wasser und Sand. | You mix cement with water and sand.
+作製 | さくせい | noun | Anfertigung (eines Gegenstands) | fabrication, making | ساختن نمونه | 研究のために模型を作製しました。 | Für die Forschung habe ich ein Modell angefertigt. | I made a model for the research.
+工夫 | くふう | noun | Einfallsreichtum, Kniff | ingenuity, device | ابتکار، چاره‌اندیشی | 部屋を広く使う工夫をしました。 | Ich habe mir etwas einfallen lassen, um den Raum besser zu nutzen. | I found ways to make better use of the room.
+ビニール | ビニール | noun | Vinyl, Plastikfolie | vinyl | نایلون | ぬれた傘をビニールの袋に入れます。 | Ich stecke den nassen Schirm in eine Plastiktüte. | I put the wet umbrella in a plastic bag.
+砕ける | くだける | verb | zerbrechen, zersplittern | to break into pieces | خرد شدن | 皿が落ちて砕けました。 | Der Teller fiel herunter und zersprang. | The plate fell and shattered.
+本部 | ほんぶ | noun | Zentrale, Hauptstelle | headquarters | دفتر مرکزی | 会社の本部は大阪にあります。 | Die Firmenzentrale ist in Osaka. | The company headquarters is in Osaka.

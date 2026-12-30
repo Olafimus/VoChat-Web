@@ -1,0 +1,31 @@
+{"id":"tara-nara","topic":"syntax",
+"title":{"de":"Bedingungen mit たら und なら","en":"Conditions with たら and なら"},
+"summary":{"de":"Du kannst „wenn, dann“ sagen und auf das eingehen, was jemand gerade erwähnt hat.","en":"You can say “if, then” and respond to what someone has just mentioned."},
+"blocks":[
+{"type":"text","text":{"de":"**～たら** ist die vielseitigste Bedingung: „wenn“ oder „sobald“. Du bildest sie aus der た-Form und ら. Der Hauptsatz darf eine Bitte, ein Vorschlag oder ein Wunsch sein.","en":"**～たら** is the most versatile condition: “if” or “when/after”. Build it from the た form plus ら. The main clause may be a request, a suggestion or a wish."}},
+{"type":"table","head":[{"de":"Wort","en":"Word"},"～たら","～なら"],"rows":[
+[{"de":"Verb","en":"Verb"},"行ったら","行くなら"],
+[{"de":"い-Adjektiv","en":"i-adjective"},"高かったら","高いなら"],
+[{"de":"な-Adjektiv","en":"na-adjective"},"ひまだったら","ひまなら"],
+[{"de":"Nomen","en":"Noun"},"雨だったら","雨なら"],
+[{"de":"verneint","en":"negative"},"行かなかったら","行かないなら"]]},
+{"type":"examples","items":[
+{"text":"駅に**着いたら**、電話してください。","reading":"えきについたら、でんわしてください。","de":"Ruf an, sobald du am Bahnhof bist.","en":"Call me when you get to the station."},
+{"text":"雨**だったら**、行きません。","reading":"あめだったら、いきません。","de":"Wenn es regnet, gehe ich nicht.","en":"If it rains, I won't go."},
+{"text":"安**かったら**、買います。","reading":"やすかったら、かいます。","de":"Wenn es billig ist, kaufe ich es.","en":"If it's cheap, I'll buy it."},
+{"text":"京都へ**行くなら**、秋がいいですよ。","reading":"きょうとへいくなら、あきがいいですよ。","de":"Wenn du nach Kyoto fährst, dann im Herbst.","en":"If you're going to Kyoto, autumn is good."},
+{"text":"すしが**好きなら**、あの店へ行きましょう。","reading":"すしがすきなら、あのみせへいきましょう。","de":"Wenn du Sushi magst, gehen wir in das Lokal.","en":"If you like sushi, let's go to that place."}]},
+{"type":"text","text":{"de":"**～なら** greift auf, was du gehört hast oder annimmst: „Wenn das so ist …“. Es folgt oft ein Tipp. Der Rat kann sogar zeitlich **vor** der Handlung liegen: 行くなら、切符を買ったほうがいい (vor der Reise).","en":"**～なら** picks up what you heard or assume: “If that's so …”. Advice often follows. The advice may even happen **before** the action: 行くなら、切符を買ったほうがいい (before the trip)."}},
+{"type":"tip","text":{"de":"Bei „sobald ich angekommen bin“ brauchst du たら, nicht なら: 着いたら電話する.","en":"For “once I arrive” use たら, not なら: 着いたら電話する."}}],
+"exercises":[
+{"type":"choice","q":"いえに ___、てを あらいます。","options":["かえるなら","かえったら","かえって なら","かえりたら"],"answer":1,"tr":{"de":"Wenn ich nach Hause komme, wasche ich mir die Hände.","en":"When I get home, I wash my hands."},"why":{"de":"„Sobald“: た-Form + ら.","en":"“Once”: た form + ら."}},
+{"type":"choice","q":"A: パソコンを かいたいです。 B: パソコン___、あの 店が いいですよ。","options":["なら","たら","だったから","ので"],"answer":0,"tr":{"de":"A: Ich will einen Computer kaufen. B: Wenn's ein Computer sein soll, ist der Laden gut.","en":"A: I want to buy a computer. B: If it's a computer, that shop is good."},"why":{"de":"Aufgreifen des Themas: なら.","en":"Picking up the topic: なら."}},
+{"type":"choice","q":"あした ___、うみへ 行きましょう。","options":["はれだら","はれたなら","はれたら","はれて"],"answer":2,"tr":{"de":"Wenn es morgen sonnig ist, gehen wir ans Meer.","en":"If it's sunny tomorrow, let's go to the sea."},"why":{"de":"はれる → はれたら.","en":"はれる → はれたら."}},
+{"type":"choice","q":"お金が たくさん ___、せかいを りょこうしたい。","options":["あるたら","あったら","ありたら","あてら"],"answer":1,"tr":{"de":"Wenn ich viel Geld hätte, würde ich um die Welt reisen.","en":"If I had lots of money, I'd travel the world."}},
+{"type":"choice","q":"___、手伝いますよ。","options":["ひまだら","ひまかったら","ひまなたら","ひまだったら"],"answer":3,"tr":{"de":"Wenn ich Zeit habe, helfe ich dir.","en":"If I'm free, I'll help you."},"why":{"de":"な-Adjektiv: だったら.","en":"na-adjective: だったら."}},
+{"type":"choice","q":"日本へ ___、この 本を よんだほうがいいですよ。","options":["行くなら","行くたら","行かなかったら","行くと"],"answer":0,"tr":{"de":"Wenn du nach Japan fahren willst, lies vorher dieses Buch.","en":"If you're going to Japan, you should read this book first."},"why":{"de":"Der Rat gilt vor der Reise: なら.","en":"The advice applies before the trip: なら."}},
+{"type":"type","q":"さむ___、まどを しめてください。（さむい）","answers":["かったら"],"tr":{"de":"Wenn dir kalt ist, mach bitte das Fenster zu.","en":"If you're cold, please close the window."}},
+{"type":"type","q":"しごとが ___ら、のみに 行きませんか。（終わる）","answers":["終わった","おわった"],"tr":{"de":"Wenn die Arbeit fertig ist, gehen wir was trinken?","en":"When work is over, shall we go for a drink?"}},
+{"type":"type","q":"あした 雨___、うちに います。（雨 = Regen / rain）","answers":["だったら","なら"],"tr":{"de":"Wenn es morgen regnet, bleibe ich zu Hause.","en":"If it rains tomorrow, I'll stay home."}},
+{"type":"order","parts":["駅に","着いたら、","私に","電話してください。"],"tr":{"de":"Ruf mich an, wenn du am Bahnhof bist.","en":"Call me when you reach the station."}},
+{"type":"order","parts":["ラーメンなら、","駅前の","店が","おいしいです。"],"tr":{"de":"Wenn es um Ramen geht: Der Laden vor dem Bahnhof ist gut.","en":"As for ramen, the shop in front of the station is good."}}]}

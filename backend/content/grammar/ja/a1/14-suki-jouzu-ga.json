@@ -1,0 +1,32 @@
+{"id":"suki-jouzu-ga","topic":"particle",
+"title":{"de":"好き, 上手, 分かる mit が","en":"好き, 上手, 分かる with が"},
+"summary":{"de":"Du kannst sagen, was du magst, gut kannst und verstehst.","en":"You can say what you like, are good at and understand."},
+"blocks":[
+{"type":"text","text":{"de":"Bei **好き** (mögen), **きらい** (nicht mögen), **上手** (gut darin), **下手** (schlecht darin) und **分かる** (verstehen) bekommt die Sache **が**, nicht を. Die Person steht mit は davor.","en":"With **好き** (like), **きらい** (dislike), **上手** (good at), **下手** (bad at) and **分かる** (understand), the thing takes **が**, not を. The person comes first with は."}},
+{"type":"table","head":[{"de":"Wort","en":"Word"},{"de":"Lesung","en":"Reading"},{"de":"Muster","en":"Pattern"}],"rows":[
+["好き","すき","X が好きです"],
+["きらい","きらい","X がきらいです"],
+["上手","じょうず","X が上手です"],
+["下手","へた","X が下手です"],
+["分かる","わかる","X が分かります"]]},
+{"type":"examples","items":[
+{"text":"私は音楽**が**好きです。","reading":"わたしはおんがくがすきです。","de":"Ich mag Musik.","en":"I like music."},
+{"text":"兄はサッカー**が**上手です。","reading":"あにはサッカーがじょうずです。","de":"Mein Bruder spielt gut Fußball.","en":"My brother is good at football."},
+{"text":"私は料理**が**下手です。","reading":"わたしはりょうりがへたです。","de":"Ich koche schlecht.","en":"I'm bad at cooking."},
+{"text":"日本語**が**少し分かります。","reading":"にほんごがすこしわかります。","de":"Ich verstehe etwas Japanisch.","en":"I understand a little Japanese."},
+{"text":"どんな食べ物**が**好きですか。","reading":"どんなたべものがすきですか。","de":"Welches Essen magst du?","en":"What kind of food do you like?"}]},
+{"type":"tip","text":{"de":"好き, 上手 sind **な-Adjektive**: 好きな映画 (Lieblingsfilm). Lobe dich nicht selbst mit 上手; über eigene Stärken sagt man eher **得意 (とくい)**.","en":"好き and 上手 are **な-adjectives**: 好きな映画 (favourite film). Don't praise yourself with 上手; for your own strengths use **得意 (とくい)**."}},
+{"type":"text","text":{"de":"In der Verneinung wird が oft zu **は**, um den Gegensatz zu betonen: 肉は好きじゃありません.","en":"In negatives が often becomes **は** to stress contrast: 肉は好きじゃありません."}}
+],
+"exercises":[
+{"type":"choice","q":"わたしはいぬ___すきです。","options":["を","が","で"],"answer":1,"tr":{"de":"Ich mag Hunde.","en":"I like dogs."}},
+{"type":"choice","q":"あねはうた___じょうずです。","options":["が","を","に"],"answer":0,"tr":{"de":"Meine Schwester singt gut.","en":"My sister sings well."}},
+{"type":"choice","q":"えいごが___。","options":["わかるです","わかりです","わかります"],"answer":2,"tr":{"de":"Ich verstehe Englisch.","en":"I understand English."}},
+{"type":"choice","q":"___えいがはなんですか。","options":["すきの","すき","すきな"],"answer":2,"tr":{"de":"Was ist dein Lieblingsfilm?","en":"What is your favourite film?"}},
+{"type":"choice","q":"わたしはりょうりが___です。いつもしっぱいします。","options":["へた","じょうず","すき"],"answer":0,"tr":{"de":"Ich koche schlecht. Es geht immer schief.","en":"I'm bad at cooking. It always goes wrong."}},
+{"type":"choice","q":"A：すしがすきですか。 B：いいえ、___じゃありません。","options":["すきな","すき","すきい"],"answer":1},
+{"type":"type","q":"にほんご___すこしわかります。","answers":["が"],"tr":{"de":"Ich verstehe etwas Japanisch.","en":"I understand a little Japanese."}},
+{"type":"type","q":"ちちはやさいが___です。","answers":["きらい","嫌い"],"tr":{"de":"Mein Vater mag kein Gemüse.","en":"My father dislikes vegetables."}},
+{"type":"order","parts":["わたし","は","ねこ","が","すきです"],"tr":{"de":"Ich mag Katzen.","en":"I like cats."}},
+{"type":"order","parts":["あに","は","テニス","が","じょうずです"],"tr":{"de":"Mein Bruder spielt gut Tennis.","en":"My brother is good at tennis."}}
+]}

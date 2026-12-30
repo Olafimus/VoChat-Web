@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 import { IconPause, IconPlay } from "../icons";
+import { num, t, uiLocale } from "../../lib/i18n";
 
 const fmt = (ms: number) => {
   const s = Math.max(0, Math.round(ms / 1000));
-  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+  return `${num(Math.floor(s / 60))}:${new Intl.NumberFormat(uiLocale(), { minimumIntegerDigits: 2 }).format(s % 60)}`;
 };
 
 /** Kompakter Player für Sprachnachrichten: Play/Pause, Fortschritt (klickbar), Dauer, Tempo 1×/1,5×. */
@@ -40,14 +41,14 @@ export function VoicePlayer({ src, durationMs }: { src: string; durationMs?: num
   };
   const pct = dur ? Math.min(100, (pos / dur) * 100) : 0;
   return (
-    <div className="voice">
-      <button type="button" className="voice-play" onClick={toggle} aria-label={playing ? "Pause" : "Sprachnachricht abspielen"}>
+    <div className="voice" dir="ltr">
+      <button type="button" className="voice-play" onClick={toggle} aria-label={playing ? t("Pause") : t("Sprachnachricht abspielen")}>
         {playing ? <IconPause size={16} fill="currentColor" /> : <IconPlay size={16} fill="currentColor" />}
       </button>
       <div
         className="voice-track"
         role="slider"
-        aria-label="Position"
+        aria-label={t("Position")}
         aria-valuemin={0}
         aria-valuemax={Math.round(dur / 1000)}
         aria-valuenow={Math.round(pos / 1000)}
@@ -69,9 +70,9 @@ export function VoicePlayer({ src, durationMs }: { src: string; durationMs?: num
           setRate(next);
           if (audio.current) audio.current.playbackRate = next;
         }}
-        aria-label="Wiedergabetempo"
+        aria-label={t("Wiedergabetempo")}
       >
-        {String(rate).replace(".", ",")}×
+        {num(rate)}×
       </button>
     </div>
   );

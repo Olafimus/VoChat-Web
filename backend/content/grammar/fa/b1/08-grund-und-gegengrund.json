@@ -1,0 +1,30 @@
+{
+"id":"grund-und-gegengrund","topic":"syntax",
+"title":{"de":"Weil und obwohl","en":"Because and although"},
+"summary":{"de":"Du kannst Gründe nennen und Einschränkungen ausdrücken.","en":"You can give reasons and express concessions."},
+"blocks":[
+{"type":"text","text":{"de":"Einen Grund leitet man mit **چون** (čon, weil) ein. **زیرا** (zirā) bedeutet dasselbe, klingt aber schriftlich und steht nach dem Hauptsatz. Für „obwohl“ nimmt man **با اینکه** (bā inke), **اگرچه** oder **هرچند**.","en":"A reason is introduced by **چون** (čon, because). **زیرا** (zirā) means the same but sounds written and follows the main clause. For “although” use **با اینکه** (bā inke), **اگرچه** or **هرچند**."}},
+{"type":"table","head":[{"de":"vor einem Satz","en":"before a clause"},{"de":"vor einem Nomen","en":"before a noun"},{"de":"Bedeutung","en":"meaning"}],"rows":[["چون / زیرا","به خاطرِ",{"de":"weil / wegen","en":"because / because of"}],["برای اینکه","به دلیلِ",{"de":"weil / aufgrund","en":"because / due to"}],["با اینکه","با وجودِ",{"de":"obwohl / trotz","en":"although / despite"}]]},
+{"type":"examples","items":[
+{"text":"**چون** مریض بودم، سر کار نرفتم.","reading":"čon mariz budam, sar-e kār naraftam","de":"Weil ich krank war, bin ich nicht zur Arbeit gegangen.","en":"Because I was ill, I didn't go to work."},
+{"text":"ما در خانه ماندیم، **زیرا** هوا بسیار سرد بود.","reading":"mā dar xāne māndim, zirā havā besyār sard bud","de":"Wir blieben zu Hause, denn es war sehr kalt.","en":"We stayed at home, for it was very cold."},
+{"text":"**با اینکه** خسته بود، به کارش ادامه داد.","reading":"bā inke xaste bud, be kāraš edāme dād","de":"Obwohl er müde war, arbeitete er weiter.","en":"Although he was tired, he carried on working."},
+{"text":"**به خاطرِ** ترافیک دیر رسیدم.","reading":"be xāter-e terāfik dir residam","de":"Wegen des Verkehrs kam ich zu spät.","en":"I was late because of the traffic."},
+{"text":"**با وجودِ** باران، به کوه رفتیم.","reading":"bā vojud-e bārān, be kuh raftim","de":"Trotz des Regens sind wir in die Berge gegangen.","en":"Despite the rain, we went to the mountains."}
+]},
+{"type":"text","text":{"de":"Nach einem Satz mit با اینکه darf im Hauptsatz zusätzlich **ولی** oder **اما** stehen. Das ist im Persischen normal, im Deutschen lässt man es weg.","en":"After a با اینکه clause, the main clause may also contain **ولی** or **اما** (but). This is normal in Persian, although English leaves it out."}},
+{"type":"tip","text":{"de":"Frage: **چرا؟** (warum?). Antwort: **چون** … Verwechsle چرا nicht mit چون. Vor einem bloßen Nomen steht به خاطرِ (mit Ezafe), nie چون.","en":"Question: **چرا؟** (why?). Answer: **چون** … Don't confuse چرا with چون. Before a bare noun use به خاطرِ (with ezafe), never چون."}}
+],
+"exercises":[
+{"type":"choice","q":"___ گرسنه بودم، یک ساندویچ خوردم.","options":["چرا","چون","با اینکه","به خاطرِ"],"answer":1,"tr":{"de":"Weil ich Hunger hatte, aß ich ein Sandwich.","en":"Because I was hungry, I ate a sandwich."}},
+{"type":"choice","q":"___ زیاد درس خواند، قبول نشد.","options":["با اینکه","چون","به خاطرِ","با وجودِ"],"answer":0,"tr":{"de":"Obwohl er viel gelernt hat, hat er nicht bestanden.","en":"Although he studied a lot, he didn't pass."}},
+{"type":"choice","q":"___ برف، مدرسه‌ها تعطیل شدند.","options":["چون","زیرا","به خاطرِ","اگرچه"],"answer":2,"tr":{"de":"Wegen des Schnees blieben die Schulen geschlossen.","en":"Because of the snow, the schools were closed."},"why":{"de":"Vor einem Nomen: به خاطرِ.","en":"Before a noun: به خاطرِ."}},
+{"type":"choice","q":"___ سرما، پنجره را باز گذاشت.","options":["با اینکه","چون","هرچند","با وجودِ"],"answer":3,"tr":{"de":"Trotz der Kälte ließ er das Fenster offen.","en":"Despite the cold, he left the window open."}},
+{"type":"choice","q":"___ دیر آمدی؟","options":["چون","چرا","زیرا"],"answer":1,"tr":{"de":"Warum bist du zu spät gekommen?","en":"Why were you late?"}},
+{"type":"choice","q":"هرچند خانه کوچک است، ___ خیلی راحت است.","options":["ولی","زیرا","چون"],"answer":0,"tr":{"de":"Das Haus ist zwar klein, aber sehr gemütlich.","en":"Although the house is small, it is very comfortable."}},
+{"type":"type","q":"امروز نمی‌آیم، ___ سرما خورده‌ام.","answers":["چون","زیرا","چونکه","چون که"],"tr":{"de":"Ich komme heute nicht, weil ich erkältet bin.","en":"I'm not coming today because I have a cold."}},
+{"type":"type","q":"با ___ باران، مسابقه برگزار شد.","answers":["وجود"],"tr":{"de":"Trotz des Regens fand das Spiel statt.","en":"Despite the rain, the match took place."}},
+{"type":"order","parts":["چون","ماشین","خراب","بود","با","اتوبوس","آمدم"],"tr":{"de":"Weil das Auto kaputt war, bin ich mit dem Bus gekommen.","en":"Because the car was broken, I came by bus."}},
+{"type":"order","parts":["با","اینکه","فارسی","سخت","است","آن","را","دوست","دارم"],"tr":{"de":"Obwohl Persisch schwer ist, mag ich es.","en":"Although Persian is difficult, I like it."}}
+]
+}

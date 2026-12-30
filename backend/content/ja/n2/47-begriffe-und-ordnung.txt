@@ -1,0 +1,48 @@
+title: Abstrakta: Aufbau und Ablauf | Abstract words: structure and process | واژه‌های انتزاعی: ساختار و روند
+description: Du kannst über Aufbau, Regeln und Abläufe sachlich sprechen. | You can talk factually about structures, rules and processes. | شما می‌توانید دربارهٔ ساختارها، قاعده‌ها و روندها دقیق و رسمی صحبت کنید.
+== sentences
+何でも基礎をしっかり学ぶことが大切です。 | Bei allem ist es wichtig, die Grundlagen gründlich zu lernen. | In everything it is important to learn the basics well.
+結果だけでなく、過程も見てください。 | Schauen Sie bitte nicht nur auf das Ergebnis, sondern auch auf den Weg dorthin. | Please look at the process, not just the result.
+店の前に長い行列ができています。 | Vor dem Laden hat sich eine lange Schlange gebildet. | A long queue has formed in front of the shop.
+皆の意見を一つに纏めるのは大変です。 | Alle Meinungen auf einen Nenner zu bringen ist mühsam. | Bringing everyone's opinions together is hard work.
+予約は電話で取り消すことができます。 | Die Reservierung kann man telefonisch stornieren. | You can cancel the reservation by phone.
+国の方針に対して、意見が対立しています。 | Über den Kurs des Staates gehen die Meinungen gegeneinander. | Opinions clash over the national policy.
+== words
+基礎 | きそ | noun | Grundlage, Grundkenntnisse | basics, foundation | پایه | 日本語の基礎から勉強し直します。 | Ich lerne Japanisch noch einmal von den Grundlagen an. | I will study Japanese again from the basics.
+行列 | ぎょうれつ | noun | Warteschlange, Zug | queue, procession | صف | 人気の店には毎日行列ができます。 | Vor beliebten Lokalen steht jeden Tag eine Schlange. | There is a queue every day at popular restaurants.
+追加 | ついか | noun | Nachtrag, zusätzliche Bestellung | addition | افزودن | ビールを二本追加してください。 | Bringen Sie bitte noch zwei Bier dazu. | Please add two more bottles of beer.
+姿勢 | しせい | noun | Haltung | posture, attitude | حالت بدن، موضع | 正しい姿勢で座ってください。 | Setzen Sie sich bitte in richtiger Haltung hin. | Please sit with correct posture.
+中身 | なかみ | noun | Inhalt | contents | محتوا | 箱の中身は何ですか。 | Was ist in der Schachtel? | What is in the box?
+差し支え | さしつかえ | noun | Hindernis, Einwand | hindrance, inconvenience | مانع | 差し支えがなければ、お名前を教えてください。 | Wenn nichts dagegenspricht, nennen Sie mir bitte Ihren Namen. | If you don't mind, please tell me your name.
+架空 | かくう | noun | Erfundenheit, Fiktion | fiction, imaginary | خیالی | この話に出る町は架空の町です。 | Die Stadt in dieser Geschichte ist erfunden. | The town in this story is fictional.
+纏まる | まとまる | verb | zustande kommen, sich ordnen | to be settled, to come together | به نتیجه رسیدن | 長い話し合いの末、意見が纏まりました。 | Nach langer Beratung kam man zu einer gemeinsamen Meinung. | After long discussion, an agreement took shape.
+境界 | きょうかい | noun | Grenze | boundary | مرز | この川が二つの市の境界になっています。 | Dieser Fluss bildet die Grenze zwischen zwei Städten. | This river forms the boundary between the two cities.
+一流 | いちりゅう | noun | erste Klasse | first-class | درجه‌یک | 彼は一流のホテルで料理を学びました。 | Er hat in einem erstklassigen Hotel kochen gelernt. | He learned to cook at a first-class hotel.
+属する | ぞくする | verb | angehören | to belong to | تعلق داشتن | くじらは哺乳類に属します。 | Der Wal gehört zu den Säugetieren. | The whale belongs to the mammals.
+分量 | ぶんりょう | noun | Menge, Dosis | quantity, amount | مقدار | 砂糖の分量を間違えました。 | Ich habe mich bei der Zuckermenge vertan. | I got the amount of sugar wrong.
+反映 | はんえい | noun | Widerspiegelung | reflection | بازتاب | 市民の声を政治に反映させるべきです。 | Die Stimmen der Bürger sollten sich in der Politik niederschlagen. | Citizens' voices should be reflected in politics.
+勘違い | かんちがい | noun | Irrtum, Missverständnis | misunderstanding, mistake | اشتباه برداشت | 曜日を勘違いしていました。 | Ich hatte mich im Wochentag geirrt. | I had mistaken the day of the week.
+塊 | かたまり | noun | Klumpen, Brocken | lump, chunk | تکه، توده | 大きな肉の塊を買いました。 | Ich habe ein großes Stück Fleisch gekauft. | I bought a large chunk of meat.
+回転 | かいてん | noun | Drehung | rotation | چرخش | この台はゆっくり回転しています。 | Diese Platte dreht sich langsam. | This platform is rotating slowly.
+取り入れる | とりいれる | verb | übernehmen, einführen | to adopt, to incorporate | به کار گرفتن | 学生の意見を授業に取り入れています。 | Wir nehmen die Vorschläge der Studierenden in den Unterricht auf. | We incorporate students' ideas into the classes.
+項目 | こうもく | noun | Punkt, Rubrik | item | مورد | 次の項目に丸を付けてください。 | Kreisen Sie bitte die folgenden Punkte ein. | Please circle the following items.
+過剰 | かじょう | noun | Übermaß, Überschuss | excess | مازاد | 米の生産が過剰になっています。 | Es wird zu viel Reis produziert. | There is overproduction of rice.
+次ぐ | つぐ | verb | unmittelbar folgen auf | to rank next to | پس از چیزی قرار داشتن | 大阪は東京に次ぐ大都市です。 | Osaka ist die wichtigste Großstadt nach Tokio. | Osaka is a major city second to Tokyo.
+附属 | ふぞく | noun | Angegliedertsein | being attached, affiliated | وابسته | 彼女は大学の附属病院で働いています。 | Sie arbeitet in der Universitätsklinik. | She works at the university's affiliated hospital.
+片寄る | かたよる | verb | einseitig sein, sich auf eine Seite neigen | to be biased, to be one-sided | یک‌طرفه شدن | 栄養が片寄らないように気を付けています。 | Ich achte darauf, mich nicht einseitig zu ernähren. | I take care that my diet is not unbalanced.
+指定 | してい | noun | Festlegung, Reservierung | designation | تعیین | 指定された席に座ってください。 | Setzen Sie sich bitte auf den zugewiesenen Platz. | Please sit in your assigned seat.
+中性 | ちゅうせい | noun | neutral (chemisch, Geschlecht) | neutral, neuter | خنثی | この洗剤は中性です。 | Dieses Waschmittel ist pH-neutral. | This detergent is neutral.
+間接 | かんせつ | noun | Indirektheit | indirect | غیرمستقیم | その話は友人から間接に聞きました。 | Das habe ich indirekt über einen Freund gehört. | I heard that story indirectly from a friend.
+組合せ | くみあわせ | noun | Kombination, Auslosung | combination | ترکیب | この色の組合せはきれいです。 | Diese Farbkombination ist schön. | This colour combination is beautiful.
+区分 | くぶん | noun | Einteilung, Abgrenzung | division, classification | دسته‌بندی | ごみは種類によって区分してください。 | Trennen Sie den Müll bitte nach Arten. | Please sort the rubbish by type.
+無限 | むげん | adj | unendlich, grenzenlos | infinite | بی‌نهایت | 子供には無限の可能性があります。 | Kinder haben unbegrenzte Möglichkeiten. | Children have infinite potential.
+動作 | どうさ | noun | Bewegung, Tätigkeit | movement, action | حرکت | 年を取って、動作が遅くなりました。 | Im Alter sind die Bewegungen langsamer geworden. | With age, my movements have become slower.
+統一 | とういつ | noun | Vereinheitlichung | unification | یکسان‌سازی | 書類の形式を統一しましょう。 | Vereinheitlichen wir das Format der Unterlagen. | Let's standardize the format of the documents.
+対立 | たいりつ | noun | Gegensatz, Konflikt | opposition, conflict | تقابل | 二つのグループの対立が深まっています。 | Der Konflikt zwischen den beiden Gruppen verschärft sich. | The conflict between the two groups is deepening.
+基盤 | きばん | noun | Basis, Fundament | base, infrastructure | زیربنا | 生活の基盤を整えることが必要です。 | Man muss eine Existenzgrundlage schaffen. | It is necessary to build a base for one's life.
+巡る | めぐる | verb | die Runde machen, sich drehen um | to go around, to concern | گشتن، بر سر چیزی بودن | 夏休みに京都の寺を巡りました。 | In den Sommerferien bin ich durch die Tempel Kyotos gezogen. | During summer vacation I toured the temples of Kyoto.
+個体 | こたい | noun | Individuum, Exemplar | individual (organism) | فرد (موجود زنده) | 同じ種類でも、個体によって色が違います。 | Selbst innerhalb einer Art ist die Farbe je nach Tier verschieden. | Even within a species, colour varies between individuals.
+取り消す | とりけす | verb | widerrufen, stornieren | to cancel, to retract | لغو کردن | 前の発言を取り消します。 | Ich nehme meine frühere Äußerung zurück. | I retract my previous statement.
+過程 | かてい | noun | Prozess, Verlauf | process | روند | 製品ができるまでの過程を見学しました。 | Wir haben besichtigt, wie das Produkt entsteht. | We toured the process by which the product is made.
+纏める | まとめる | verb | zusammenfassen, bündeln | to put together, to summarize | جمع‌بندی کردن | 旅行の前に荷物を纏めました。 | Vor der Reise habe ich meine Sachen gepackt. | I packed my things together before the trip.
+方針 | ほうしん | noun | Kurs, Richtlinie | policy | خط‌مشی | 会社の方針が大きく変わりました。 | Die Linie der Firma hat sich stark geändert. | The company's policy has changed greatly.

@@ -1,0 +1,29 @@
+{"id":"plural-ha","topic":"noun",
+"title":{"de":"Plural mit ها und Zahlen","en":"Plural with ها and numbers"},
+"summary":{"de":"Du bildest die Mehrzahl und zählst richtig.","en":"You form plurals and count correctly."},
+"blocks":[
+{"type":"text","text":{"de":"Die Mehrzahl bildet man mit **‌ها** (hā), das mit Halbabstand an das Wort kommt. Bei Menschen gibt es in gehobener Sprache auch **ـان** (مردان). Ein grammatisches Geschlecht gibt es nicht.","en":"The plural is formed with **‌ها** (hā), joined to the word with a half space. For people there is also **ـان** in formal language (مردان). There is no grammatical gender."}},
+{"type":"table","head":[{"de":"Einzahl","en":"Singular"},{"de":"Mehrzahl","en":"Plural"},{"de":"Umschrift","en":"Romanization"},{"de":"Bedeutung","en":"Meaning"}],"rows":[["کتاب","کتاب‌ها","ketābhā",{"de":"Bücher","en":"books"}],["خانه","خانه‌ها","xānehā",{"de":"Häuser","en":"houses"}],["بچه","بچه‌ها","baččehā",{"de":"Kinder","en":"children"}],["درخت","درخت‌ها","deraxthā",{"de":"Bäume","en":"trees"}],["زن","زنان","zanān",{"de":"Frauen (gehoben)","en":"women (formal)"}]]},
+{"type":"text","text":{"de":"Nach einer **Zahl** steht das Nomen in der **Einzahl**: سه کتاب (drei Bücher). Oft steht noch das Zählwort **تا** dazwischen: سه تا کتاب.","en":"After a **number** the noun stays **singular**: سه کتاب (three books). Often the counter **تا** is added: سه تا کتاب."}},
+{"type":"table","head":[{"de":"Zahl","en":"Number"},{"de":"Persisch","en":"Persian"},{"de":"Umschrift","en":"Romanization"}],"rows":[["۱","یک","yek"],["۲","دو","do"],["۳","سه","se"],["۴","چهار","čahār"],["۵","پنج","panj"],["۱۰","ده","dah"]]},
+{"type":"examples","items":[
+{"text":"**کتاب‌ها** روی میز هستند.","reading":"ketābhā ru-ye miz hastand","de":"Die Bücher sind auf dem Tisch.","en":"The books are on the table."},
+{"text":"من **دو برادر** دارم.","reading":"man do barādar dāram","de":"Ich habe zwei Brüder.","en":"I have two brothers."},
+{"text":"**بچه‌ها** بازی می‌کنند.","reading":"baččehā bāzi mikonand","de":"Die Kinder spielen.","en":"The children are playing."},
+{"text":"**سه تا سیب** می‌خواهم.","reading":"se tā sib mixāham","de":"Ich möchte drei Äpfel.","en":"I want three apples."},
+{"text":"**چند ماشین** آنجا است؟","reading":"čand māšin ānjā ast?","de":"Wie viele Autos sind dort?","en":"How many cars are there?"}]},
+{"type":"tip","text":{"de":"Nicht سه کتاب‌ها sagen. Zahl und ها zusammen ist falsch.","en":"Do not say سه کتاب‌ها. A number and ها together is wrong."}}
+],
+"exercises":[
+{"type":"choice","q":"من سه ___ دارم.","options":["کتاب‌های","کتاب‌ها","کتاب","کتابان"],"answer":2,"tr":{"de":"Ich habe drei Bücher.","en":"I have three books."},"why":{"de":"Nach Zahlen bleibt das Nomen in der Einzahl.","en":"After numbers the noun stays singular."}},
+{"type":"choice","q":"___ بازی می‌کنند.","options":["بچه‌ای","بچه","سه بچه‌ها","بچه‌ها"],"answer":3,"tr":{"de":"Die Kinder spielen.","en":"The children are playing."}},
+{"type":"choice","q":{"de":"Die Mehrzahl von خانه ist ___.","en":"The plural of خانه is ___."},"options":["خانه تا","خانه‌ها","خانه‌ان","خانه‌ی"],"answer":1,"tr":{"de":"Häuser","en":"houses"}},
+{"type":"choice","q":"من دو ___ چای می‌خواهم.","options":["تا","ها","ان","ی"],"answer":0,"tr":{"de":"Ich möchte zwei (Gläser) Tee.","en":"I would like two teas."},"why":{"de":"تا ist das Zählwort zwischen Zahl und Nomen.","en":"تا is the counter between number and noun."}},
+{"type":"choice","q":{"de":"«fünf» heißt ___.","en":"«five» is ___."},"options":["پنج","چهار","دو","سه"],"answer":0,"tr":{"de":"Zahl 5","en":"Number 5"}},
+{"type":"choice","q":"___ روی میز هستند.","options":["کتاب‌ها","یک کتاب","کتاب","چهار کتاب‌ها"],"answer":0,"tr":{"de":"Die Bücher sind auf dem Tisch.","en":"The books are on the table."},"why":{"de":"هستند ist Mehrzahl, ohne Zahl steht ها.","en":"هستند is plural; without a number use ها."}},
+{"type":"choice","q":"چند ___ داری؟","options":["برادر","برادرها","برادران","برادری‌ها"],"answer":0,"tr":{"de":"Wie viele Brüder hast du?","en":"How many brothers do you have?"}},
+{"type":"type","q":{"de":"Mehrzahl von «درخت»: ___","en":"Plural of «درخت»: ___"},"answers":["درخت‌ها","درختها","درخت ها","درختان"],"tr":{"de":"Bäume","en":"trees"}},
+{"type":"type","q":"من ___ برادر دارم. (2)","answers":["دو","۲","2"],"tr":{"de":"Ich habe zwei Brüder.","en":"I have two brothers."}},
+{"type":"order","parts":["من","سه","سیب","دارم"],"tr":{"de":"Ich habe drei Äpfel.","en":"I have three apples."}},
+{"type":"order","parts":["کتاب‌ها","روی","میز","هستند"],"tr":{"de":"Die Bücher sind auf dem Tisch.","en":"The books are on the table."}}
+]}

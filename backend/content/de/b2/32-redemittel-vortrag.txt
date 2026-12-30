@@ -1,0 +1,50 @@
+title: Redemittel für Vortrag und Prüfung | Phrases for presentations and exams | عبارت‌های ارائه و امتحان
+description: Du kannst einen Vortrag gliedern, durch ihn führen und auf Fragen reagieren. | You can structure a talk, guide listeners through it and respond to questions. | می‌توانید ارائه‌ای را ساختاربندی و پیش ببرید و به پرسش‌ها واکنش نشان دهید.
+== sentences
+In der Einleitung gebe ich Ihnen zunächst einen kurzen Überblick. | In the introduction I'll first give you a brief overview. | در مقدمه ابتدا مروری کوتاه برایتان می‌کنم.
+Des Weiteren möchte ich auf die Ursachen des Problems eingehen. | Furthermore, I'd like to address the causes of the problem. | همچنین می‌خواهم به علت‌های مشکل بپردازم.
+Wie bereits erwähnt, liegt der Schwerpunkt auf der Zusammenfassung der Ergebnisse. | As already mentioned, the focus is on the summary of the results. | همان‌طور که گفته شد، تمرکز اصلی روی جمع‌بندی نتایج است.
+Die Vortragende konnte jede Zwischenfrage der Zuhörerschaft ruhig beantworten. | The speaker was able to answer every question from the audience calmly. | سخنران توانست به هر پرسش میان‌کلام حاضران با آرامش پاسخ دهد.
+Zum Schlussteil leite ich mit einem Beispiel über. | I'll move on to the conclusion with an example. | با یک مثال به بخش پایانی می‌روم.
+Abschließend fasse ich die Kernaussage noch einmal kurz zusammen. | Finally, I'll briefly summarise the key message once more. | در پایان پیام اصلی را یک بار دیگر خلاصه می‌کنم.
+== words
+Einleitung | f | introduction | مقدمه | Die Einleitung sollte nicht länger als eine Minute dauern. | The introduction shouldn't last longer than a minute. | مقدمه نباید بیشتر از یک دقیقه طول بکشد.
+zunächst | adv | first of all, initially | ابتدا, نخست | Zunächst erkläre ich, warum das Thema wichtig ist. | First of all I'll explain why the topic is important. | ابتدا توضیح می‌دهم که چرا این موضوع مهم است.
+Gliederungspunkt | m | outline point | بند فهرست مطالب | Kommen wir nun zum dritten Gliederungspunkt. | Let's now turn to the third point of the outline. | حالا به بند سوم فهرست می‌رسیم.
+überleiten | verb | to move on, to make a transition | انتقال دادن, گذر کردن | Mit dieser Frage möchte ich zum nächsten Teil überleiten. | With this question I'd like to move on to the next part. | با این پرسش می‌خواهم به بخش بعدی بروم.
+Handout | n | handout | جزوه | Das Handout verteile ich nach dem Vortrag. | I'll hand out the handout after the talk. | جزوه را بعد از ارائه پخش می‌کنم.
+anführen | verb | to cite, to give (examples) | ذکر کردن, مثال آوردن | Dazu kann ich mehrere Beispiele anführen. | I can give several examples of this. | در این باره می‌توانم چند مثال بیاورم.
+insbesondere | adv | in particular | به‌ویژه | Das betrifft insbesondere junge Familien in großen Städten. | This particularly affects young families in big cities. | این به‌ویژه به خانواده‌های جوان در شهرهای بزرگ مربوط است.
+Hauptteil | m | main part | بخش اصلی | Im Hauptteil vergleiche ich zwei verschiedene Lösungen. | In the main part I compare two different solutions. | در بخش اصلی دو راه‌حل مختلف را مقایسه می‌کنم.
+eingehen auf | expr | to address, to go into | پرداختن به | Auf diesen Punkt werde ich später noch eingehen. | I'll come back to this point in more detail later. | بعداً بیشتر به این نکته می‌پردازم.
+Veranschaulichung | f | illustration, visualisation | نمایش برای روشن‌سازی | Zur Veranschaulichung zeige ich Ihnen eine Grafik. | As an illustration I'll show you a chart. | برای روشن‌تر شدن موضوع، نموداری نشانتان می‌دهم.
+letztendlich | adv | ultimately | در نهایت | Letztendlich muss jeder selbst entscheiden, was besser ist. | Ultimately everyone has to decide for themselves what's better. | در نهایت هر کس باید خودش تصمیم بگیرد چه چیزی بهتر است.
+Stichwort | n | keyword, cue | کلیدواژه | Auf der Karte stehen nur ein paar Stichwörter. | There are only a few keywords on the card. | روی کارت فقط چند کلیدواژه نوشته شده است.
+zu sprechen kommen auf | expr | to come to speak about | رسیدن به موضوعی در سخن | Nun möchte ich auf die Nachteile zu sprechen kommen. | Now I'd like to come to the disadvantages. | حالا می‌خواهم به معایب بپردازم.
+Überblick | m | overview | نمای کلی, مرور | Hier sehen Sie einen Überblick über die Zahlen. | Here you can see an overview of the figures. | اینجا نمای کلی ارقام را می‌بینید.
+Folie | f | slide | اسلاید | Auf der nächsten Folie sehen Sie die Ergebnisse. | On the next slide you can see the results. | در اسلاید بعدی نتایج را می‌بینید.
+erläutern | verb | to explain | توضیح دادن | Können Sie Ihren Vorschlag kurz erläutern? | Could you briefly explain your proposal? | می‌توانید پیشنهادتان را کوتاه توضیح دهید؟
+kurz gesagt | expr | in short | خلاصه اینکه | Kurz gesagt, die Vorteile überwiegen deutlich. | In short, the advantages clearly outweigh. | خلاصه اینکه مزایا به‌روشنی بیشتر است.
+Zuhörerschaft | f | audience | حضار, شنوندگان | Die Zuhörerschaft bestand vor allem aus Studierenden. | The audience consisted mainly of students. | حاضران بیشتر دانشجو بودند.
+sich widmen | verb | to devote oneself to, to turn to | پرداختن به | Im zweiten Teil widme ich mich den Folgen. | In the second part I'll turn to the consequences. | در بخش دوم به پیامدها می‌پردازم.
+Ausgangspunkt | m | starting point | نقطه شروع | Ausgangspunkt meiner Überlegungen ist eine aktuelle Umfrage. | The starting point for my thoughts is a recent survey. | نقطه شروع بحث من یک نظرسنجی تازه است.
+meiner Einschätzung nach | expr | in my estimation | به ارزیابی من | Meiner Einschätzung nach wird sich die Lage verbessern. | In my estimation the situation will improve. | به ارزیابی من وضع بهتر خواهد شد.
+Körpersprache | f | body language | زبان بدن | Eine offene Körpersprache wirkt sehr sympathisch. | Open body language comes across as very likeable. | زبان بدن باز تأثیر بسیار دوستانه‌ای دارد.
+abschließen mit | expr | to conclude with | پایان دادن با | Ich möchte mit einem Zitat abschließen. | I'd like to conclude with a quotation. | می‌خواهم سخنم را با یک نقل‌قول تمام کنم.
+zusammenfassend | adj | in summary, summarising | به‌طور خلاصه | Zusammenfassend lässt sich sagen, dass beide Modelle funktionieren. | In summary, it can be said that both models work. | به‌طور خلاصه می‌توان گفت که هر دو الگو کارآمدند.
+Schwerpunkt | m | focus | محور اصلی, تمرکز | Der Schwerpunkt meines Vortrags liegt auf der Bildung. | The focus of my talk is on education. | محور اصلی سخنرانی من آموزش است.
+aufzeigen | verb | to show, to point out | نشان دادن, مشخص کردن | Die Studie soll mögliche Auswege aufzeigen. | The study is meant to point out possible ways out. | قرار است این پژوهش راه‌های ممکن برون‌رفت را نشان دهد.
+im Folgenden | expr | in what follows | در ادامه | Im Folgenden stelle ich drei Thesen vor. | In what follows I'll present three theses. | در ادامه سه فرضیه را مطرح می‌کنم.
+Diskussionsrunde | f | discussion round, panel | دور گفت‌وگو | Nach der Pause beginnt die Diskussionsrunde. | The discussion round begins after the break. | بعد از استراحت دور گفت‌وگو شروع می‌شود.
+näher erläutern | expr | to explain in more detail | مفصل‌تر توضیح دادن | Diesen Begriff möchte ich näher erläutern. | I'd like to explain this term in more detail. | می‌خواهم این اصطلاح را مفصل‌تر توضیح دهم.
+des Weiteren | expr | furthermore | افزون بر این | Des Weiteren sind die Kosten erheblich gestiegen. | Furthermore, costs have risen considerably. | افزون بر این، هزینه‌ها به‌شدت بالا رفته است.
+roter Faden | expr | central thread | خط سیر منسجم | Ein roter Faden hilft dem Publikum beim Zuhören. | A central thread helps the audience to follow. | داشتن خط سیر منسجم به شنوندگان کمک می‌کند.
+einleiten | verb | to introduce, to open | آغاز کردن | Sie leitet ihre Rede mit einer Frage ein. | She opens her speech with a question. | او سخنرانی‌اش را با یک پرسش آغاز می‌کند.
+Kernaussage | f | key message | پیام اصلی | Was ist die Kernaussage dieses Textes? | What is the key message of this text? | پیام اصلی این متن چیست؟
+wie bereits erwähnt | expr | as already mentioned | همان‌طور که گفته شد | Wie bereits erwähnt, gibt es dafür mehrere Gründe. | As already mentioned, there are several reasons for this. | همان‌طور که گفته شد، این چند دلیل دارد.
+Schlussteil | m | concluding section | بخش پایانی | Im Schlussteil nenne ich meine eigene Meinung. | In the concluding section I give my own opinion. | در بخش پایانی نظر خودم را می‌گویم.
+nachhaken | verb | to probe, to ask follow-up questions | پیگیرانه پرسیدن | Der Prüfer hat bei diesem Punkt nachgehakt. | The examiner probed further on this point. | ممتحن درباره این نکته بیشتر پرسید.
+Zwischenfrage | f | interjected question | پرسش میان سخنرانی | Darf ich kurz eine Zwischenfrage stellen? | May I quickly ask a question? | اجازه می‌دهید وسط صحبت یک سؤال کوتاه بپرسم؟
+Zusammenfassung | f | summary | جمع‌بندی, خلاصه | Am Ende folgt eine kurze Zusammenfassung. | A short summary follows at the end. | در پایان جمع‌بندی کوتاهی می‌آید.
+abschließend | adj | final, in conclusion | پایانی, در پایان | Abschließend möchte ich mich für Ihre Aufmerksamkeit bedanken. | In conclusion, I'd like to thank you for your attention. | در پایان می‌خواهم از توجه شما تشکر کنم.
+Vortragende | f | speaker, presenter (female) | سخنران | Die Vortragende sprach völlig frei und sehr deutlich. | The speaker talked entirely without notes and very clearly. | سخنران کاملاً بدون متن و بسیار شمرده صحبت کرد.

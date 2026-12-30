@@ -1,0 +1,50 @@
+title: Computer, Medien und Nachrichten | Computers, Media and News | رایانه، رسانه و خبر
+description: Du kannst über Computer, Sendungen, Hobbys und Sport sprechen. | You can talk about computers, broadcasts, hobbies and sports. | می‌توانید دربارهٔ رایانه، برنامه‌ها، سرگرمی‌ها و ورزش صحبت کنید.
+grammar: volitional
+== sentences
+パソコンで天気予報を見ようと思います。 | Ich will mir am PC den Wetterbericht ansehen. | I think I'll check the weather forecast on the computer.
+私の趣味はピアノと水泳です。 | Meine Hobbys sind Klavier und Schwimmen. | My hobbies are piano and swimming.
+日曜日にテニスの試合を見に行こうと思っています。 | Ich habe vor, am Sonntag ein Tennisspiel anzusehen. | I'm thinking of going to see a tennis match on Sunday.
+美術館の展覧会はすばらしかったです。 | Die Ausstellung im Kunstmuseum war wunderbar. | The exhibition at the art museum was wonderful.
+漫画に興味があるので、新しい番組を見ます。 | Ich interessiere mich für Manga, deshalb sehe ich die neue Sendung. | I'm interested in manga, so I'll watch the new program.
+今夜のコンサートを楽しみにしています。 | Ich freue mich auf das Konzert heute Abend. | I'm looking forward to tonight's concert.
+== words
+コンピュータ | コンピュータ | noun | Computer | computer | رایانه | 大学でコンピュータを勉強しています。 | An der Universität lerne ich etwas über Computer. | I study computers at university.
+趣味 | しゅみ | noun | Hobby | hobby | سرگرمی | 趣味は写真をとることです。 | Mein Hobby ist Fotografieren. | My hobby is taking photos.
+テニス | テニス | noun | Tennis | tennis | تنیس | 週末は友だちとテニスをします。 | Am Wochenende spiele ich mit Freunden Tennis. | On weekends I play tennis with friends.
+放送 | ほうそう | noun | Sendung, Übertragung | broadcast | پخش برنامه | その試合の放送は八時からです。 | Die Übertragung des Spiels beginnt um acht Uhr. | The broadcast of that match starts at eight.
+美しい | うつくしい | adj | schön | beautiful | زیبا | この山の景色はとても美しいです。 | Die Aussicht von diesem Berg ist sehr schön. | The view of this mountain is very beautiful.
+ソフト | ソフト | noun | Software, Programm | software | نرم‌افزار | 新しいソフトを使ってみました。 | Ich habe die neue Software ausprobiert. | I tried out the new software.
+踊る | おどる | verb | tanzen | to dance | رقصیدن | みんなで音楽に合わせて踊ります。 | Alle tanzen gemeinsam zur Musik. | Everyone dances together to the music.
+新聞社 | しんぶんしゃ | noun | Zeitungsverlag, Zeitungsredaktion | newspaper company | دفتر روزنامه | 兄は新聞社で働いています。 | Mein älterer Bruder arbeitet bei einer Zeitung. | My older brother works for a newspaper.
+勝つ | かつ | verb | gewinnen, siegen | to win | برنده شدن | 次の試合は勝ちたいです。 | Das nächste Spiel möchte ich gewinnen. | I want to win the next match.
+ファックス | ファックス | noun | Fax | fax | فکس | 地図をファックスで送ってください。 | Bitte schicken Sie mir die Karte per Fax. | Please send me the map by fax.
+ピアノ | ピアノ | noun | Klavier | piano | پیانو | 妹は毎日ピアノをひいています。 | Meine kleine Schwester spielt jeden Tag Klavier. | My little sister plays the piano every day.
+漫画 | まんが | noun | Manga, Comic | comic, manga | کتاب مصور | 電車で漫画を読んでいます。 | Im Zug lese ich Manga. | I read manga on the train.
+打つ | うつ | verb | schlagen, tippen | to hit, to type | ضربه زدن | ラケットでボールを打ちます。 | Man schlägt den Ball mit dem Schläger. | You hit the ball with a racket.
+展覧会 | てんらんかい | noun | Ausstellung | exhibition | نمایشگاه | 来月、絵の展覧会があります。 | Nächsten Monat gibt es eine Gemäldeausstellung. | There is a painting exhibition next month.
+パソコン | パソコン | noun | PC, Computer | personal computer | کامپیوتر شخصی | 夜はパソコンで仕事をします。 | Abends arbeite ich am PC. | In the evening I work on my computer.
+運動 | うんどう | noun | Sport, Bewegung | exercise | ورزش، تحرک | 体のために毎朝運動しています。 | Für meine Gesundheit bewege ich mich jeden Morgen. | I exercise every morning for my health.
+アナウンサー | アナウンサー | noun | Ansager, Nachrichtensprecher | announcer | گوینده | アナウンサーがニュースを読んでいます。 | Der Sprecher liest die Nachrichten vor. | The announcer is reading the news.
+遊び | あそび | noun | Spiel, Spielen | play, game | بازی | 子どもは遊びが大好きです。 | Kinder spielen sehr gern. | Children love playing.
+電報 | でんぽう | noun | Telegramm | telegram | تلگرام (پیام تلگرافی) | 友だちの結婚式に電報を送りました。 | Zur Hochzeit meines Freundes habe ich ein Telegramm geschickt. | I sent a telegram to my friend's wedding.
+音 | おと | noun | Geräusch, Klang, Ton | sound | صدا | となりの部屋から変な音がします。 | Aus dem Nebenzimmer kommt ein seltsames Geräusch. | There's a strange sound from the next room.
+柔道 | じゅうどう | noun | Judo | judo | جودو | 高校のとき、柔道を習っていました。 | In der Oberschule habe ich Judo gelernt. | I learned judo in high school.
+スクリーン | スクリーン | noun | Leinwand, Bildschirm | screen | پردهٔ نمایش | 映画館のスクリーンはとても大きいです。 | Die Leinwand im Kino ist sehr groß. | The cinema screen is very big.
+釣る | つる | verb | angeln, fischen | to fish, to catch fish | ماهی گرفتن | 父は川で大きい魚を釣りました。 | Mein Vater hat im Fluss einen großen Fisch geangelt. | My father caught a big fish in the river.
+番組 | ばんぐみ | noun | Sendung, Programm | program, show | برنامهٔ تلویزیونی | 子ども向けの番組が始まりました。 | Die Kindersendung hat angefangen. | The children's program has started.
+すばらしい | すばらしい | adj | wunderbar, großartig | wonderful | عالی | 彼の歌は本当にすばらしいです。 | Sein Gesang ist wirklich wunderbar. | His singing is really wonderful.
+ワープロ | ワープロ | noun | Textverarbeitungsgerät | word processor | ماشین واژه‌پرداز | 昔はワープロで手紙を書きました。 | Früher schrieb man Briefe mit dem Textverarbeitungsgerät. | In the past, people wrote letters on a word processor.
+泳ぎ方 | およぎかた | noun | Schwimmstil, Art zu schwimmen | way of swimming | روش شنا کردن | 先生に泳ぎ方を教えてもらいました。 | Der Lehrer hat mir gezeigt, wie man schwimmt. | The teacher taught me how to swim.
+コンサート | コンサート | noun | Konzert | concert | کنسرت | 土曜日のコンサートに行きませんか。 | Wollen wir am Samstag ins Konzert gehen? | Would you like to go to the concert on Saturday?
+負ける | まける | verb | verlieren | to lose | باختن | 私たちのチームは一点の差で負けました。 | Unsere Mannschaft hat mit einem Punkt Unterschied verloren. | Our team lost by one point.
+タイプ | タイプ | noun | Typ, Art | type, style | نوع | このタイプのかばんは便利です。 | Diese Art von Tasche ist praktisch. | This type of bag is convenient.
+天気予報 | てんきよほう | noun | Wetterbericht | weather forecast | پیش‌بینی هوا | 天気予報によると、明日は雨です。 | Laut Wetterbericht regnet es morgen. | According to the weather forecast, it will rain tomorrow.
+楽しみ | たのしみ | noun | Vorfreude, Vergnügen | joy, something to look forward to | لذت، دلخوشی | 夏休みの旅行が楽しみです。 | Ich freue mich auf die Reise in den Sommerferien. | I'm looking forward to the summer vacation trip.
+踊り | おどり | noun | Tanz | dance | رقص | 祭りで日本の踊りを見ました。 | Beim Fest habe ich japanische Tänze gesehen. | I saw Japanese dancing at the festival.
+美術館 | びじゅつかん | noun | Kunstmuseum | art museum | موزهٔ هنر | 美術館の前で会いましょう。 | Treffen wir uns vor dem Kunstmuseum. | Let's meet in front of the art museum.
+投げる | なげる | verb | werfen | to throw | پرتاب کردن | 犬にボールを投げてやりました。 | Ich habe dem Hund den Ball geworfen. | I threw the ball for the dog.
+水泳 | すいえい | noun | Schwimmen, Schwimmsport | swimming | شنا | 夏は水泳の練習をします。 | Im Sommer trainiere ich Schwimmen. | In summer I practice swimming.
+興味 | きょうみ | noun | Interesse | interest | علاقه | 日本の歴史に興味があります。 | Ich interessiere mich für japanische Geschichte. | I am interested in Japanese history.
+試合 | しあい | noun | Spiel, Wettkampf | match, game | مسابقه | 今日のサッカーの試合は何時からですか。 | Ab wann ist heute das Fußballspiel? | What time does today's soccer match start?
+楽しむ | たのしむ | verb | genießen, Spaß haben | to enjoy | لذت بردن | 週末は映画や音楽を楽しみます。 | Am Wochenende genieße ich Filme und Musik. | On weekends I enjoy films and music.

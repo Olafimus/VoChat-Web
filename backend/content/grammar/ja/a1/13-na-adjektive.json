@@ -1,0 +1,31 @@
+{"id":"na-adjektive","topic":"adjective",
+"title":{"de":"な-Adjektive","en":"な-adjectives"},
+"summary":{"de":"Du kannst な-Adjektive vor Nomen und am Satzende richtig verwenden.","en":"You can use な-adjectives correctly before nouns and at the end of a sentence."},
+"blocks":[
+{"type":"text","text":{"de":"**な-Adjektive** wie しずか (ruhig) oder べんり (praktisch) verhalten sich fast wie Nomen. Vor einem Nomen brauchen sie **な**. Am Satzende steht nur です.","en":"**な-adjectives** such as しずか (quiet) or べんり (convenient) behave almost like nouns. Before a noun they need **な**. At the end of a sentence only です is used."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Beispiel","en":"Example"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+[{"de":"vor Nomen","en":"before a noun"},"静かな町",{"de":"eine ruhige Stadt","en":"a quiet town"}],
+[{"de":"Gegenwart","en":"present"},"静かです",{"de":"ist ruhig","en":"is quiet"}],
+[{"de":"verneint","en":"negative"},"静かじゃありません",{"de":"ist nicht ruhig","en":"is not quiet"}],
+[{"de":"Vergangenheit","en":"past"},"静かでした",{"de":"war ruhig","en":"was quiet"}],
+[{"de":"verneinte Vergangenheit","en":"negative past"},"静かじゃありませんでした",{"de":"war nicht ruhig","en":"was not quiet"}]]},
+{"type":"examples","items":[
+{"text":"ここは**静かな**町です。","reading":"ここはしずかなまちです。","de":"Das ist eine ruhige Stadt.","en":"This is a quiet town."},
+{"text":"電車は**便利です**。","reading":"でんしゃはべんりです。","de":"Die Bahn ist praktisch.","en":"The train is convenient."},
+{"text":"**きれいな**花ですね。","reading":"きれいなはなですね。","de":"Was für eine schöne Blume.","en":"What a pretty flower."},
+{"text":"きのうは**暇でした**。","reading":"きのうはひまでした。","de":"Gestern hatte ich frei.","en":"I was free yesterday."},
+{"text":"彼は**有名じゃありません**。","reading":"かれはゆうめいじゃありません。","de":"Er ist nicht berühmt.","en":"He is not famous."}]},
+{"type":"tip","text":{"de":"**きれい**, **ゆうめい** und **きらい** enden auf い, sind aber な-Adjektive: きれいな へや, nicht きれい へや, und きれいじゃありません.","en":"**きれい**, **ゆうめい** and **きらい** end in い but are な-adjectives: きれいな へや, not きれい へや, and きれいじゃありません."}}
+],
+"exercises":[
+{"type":"choice","q":"しずか___まちです。","options":["い","な","の"],"answer":1,"tr":{"de":"Es ist eine ruhige Stadt.","en":"It is a quiet town."}},
+{"type":"choice","q":"このまちはしずか___。","options":["です","なです","いです"],"answer":0,"why":{"de":"Am Satzende kein な.","en":"No な at the end."}},
+{"type":"choice","q":"___へやですね。","options":["きれい","きれいの","きれいな"],"answer":2,"tr":{"de":"Was für ein sauberes Zimmer.","en":"What a clean room."}},
+{"type":"choice","q":"このまちはべんり___。","options":["くないです","いじゃありません","じゃありません"],"answer":2,"tr":{"de":"Diese Stadt ist nicht praktisch.","en":"This town is not convenient."}},
+{"type":"choice","q":"せんしゅうはひま___。","options":["でした","かったです","なでした"],"answer":0,"tr":{"de":"Letzte Woche hatte ich Zeit.","en":"I was free last week."}},
+{"type":"choice","q":"ゆうめい___ひとですね。","options":["い","な","の"],"answer":1,"tr":{"de":"Das ist ja eine berühmte Person.","en":"What a famous person."}},
+{"type":"type","q":"げんき___こどもですね。","answers":["な"],"tr":{"de":"Was für ein munteres Kind.","en":"What a lively child."}},
+{"type":"type","q":"テストはかんたん___。","answers":["でした","だった"],"tr":{"de":"Der Test war leicht.","en":"The test was easy."}},
+{"type":"order","parts":["これは","ゆうめい","な","おてら","です"],"tr":{"de":"Das ist ein berühmter Tempel.","en":"This is a famous temple."}},
+{"type":"order","parts":["あの","ひと","は","しんせつ","です"],"tr":{"de":"Die Person dort ist freundlich.","en":"That person is kind."}}
+]}

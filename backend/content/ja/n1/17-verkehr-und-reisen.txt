@@ -1,0 +1,49 @@
+title: Verkehr und Reisen | Transport and travel | حمل‌ونقل و سفر
+description: Du kannst über Verkehr, Schifffahrt und Reisen auch in gehobener Sprache sprechen. | You can talk about transport, shipping and travel, also in formal language. | شما می‌توانید دربارهٔ حمل‌ونقل، کشتیرانی و سفر به زبان رسمی هم صحبت کنید.
+== sentences
+大雪の影響で、始発の電車から徐行しています。 | Wegen des starken Schneefalls fahren die Züge seit dem ersten Zug langsamer. | Because of the heavy snow, trains have been running slowly since the first one.
+帰省の道中、見晴らしのいい民宿に立ち寄りました。 | Auf der Heimreise haben wir in einer Pension mit schöner Aussicht Halt gemacht. | On the way home we stopped at a guest house with a fine view.
+航海中の汽船が、漁船を助けました。 | Ein Dampfer auf See rettete ein Fischerboot. | A steamer on a voyage rescued a fishing boat.
+時刻表で経路を調べて、乗り換えの駅を確認します。 | Ich suche im Fahrplan die Route heraus und prüfe den Umsteigebahnhof. | I look up the route in the timetable and check the transfer station.
+旅客は旅券を見せてから、飛行機に乗り込みます。 | Die Fluggäste zeigen den Pass und steigen dann ins Flugzeug. | Passengers show their passports and then board the plane.
+道が舗装されて、街道沿いの運送が便利になりました。 | Seit die Straße befestigt ist, ist der Transport entlang der Fernstraße bequemer. | With the road paved, transport along the highway has become convenient.
+== words
+運賃 | うんちん | noun | Fahrpreis, Frachtgebühr | fare | کرایه | 来月からバスの運賃が上がります。 | Ab nächstem Monat steigen die Busfahrpreise. | Bus fares go up next month.
+航海 | こうかい | noun | Seereise, Seefahrt | voyage, navigation | سفر دریایی | 船は長い航海から帰りました。 | Das Schiff kehrte von langer Fahrt zurück. | The ship returned from a long voyage.
+赴く | おもむく | verb | sich begeben | to proceed to, to go to | رهسپار شدن | 医師団は被災地へ赴きました。 | Das Ärzteteam begab sich ins Katastrophengebiet. | The medical team went to the disaster area.
+始発 | しはつ | noun | erster Zug oder Bus | first train or bus | اولین سرویس | 明日は始発で空港に行きます。 | Morgen fahre ich mit dem ersten Zug zum Flughafen. | Tomorrow I'll take the first train to the airport.
+海運 | かいうん | noun | Seetransport, Schifffahrt | marine transport | حمل‌ونقل دریایی | この町は海運で栄えました。 | Diese Stadt ist durch die Schifffahrt aufgeblüht. | This town prospered through shipping.
+徒歩 | とほ | noun | Gehen zu Fuß | walking | پیاده | 駅から学校まで徒歩で10分です。 | Vom Bahnhof zur Schule sind es zu Fuß zehn Minuten. | The school is ten minutes' walk from the station.
+軍艦 | ぐんかん | noun | Kriegsschiff | warship | ناو جنگی | 港に外国の軍艦が入りました。 | Ein ausländisches Kriegsschiff lief in den Hafen ein. | A foreign warship entered the harbour.
+着陸 | ちゃくりく | noun | Landung | landing | فرود | 飛行機は無事に着陸しました。 | Das Flugzeug ist sicher gelandet. | The plane landed safely.
+保養 | ほよう | noun | Erholung, Kur | recuperation | استراحت و تجدید قوا | 祖母は温泉へ保養に行きました。 | Meine Großmutter ist zur Kur ins Thermalbad gefahren. | My grandmother went to a hot spring to recuperate.
+運搬 | うんぱん | noun | Beförderung (von Lasten) | carrying, hauling | جابه‌جایی بار | 荷物の運搬にトラックを使います。 | Zum Transport der Lasten benutzen wir einen Lastwagen. | We use a truck to carry the loads.
+幹線 | かんせん | noun | Hauptstrecke, Hauptverkehrsader | trunk line, main line | خط اصلی | この幹線道路はいつも混んでいます。 | Diese Hauptverkehrsstraße ist immer überfüllt. | This main road is always congested.
+乗り換え | のりかえ | noun | Umsteigen | transfer, changing trains | عوض کردن وسیلهٔ نقلیه | 次の駅で乗り換えがあります。 | Am nächsten Bahnhof müssen wir umsteigen. | We have to change at the next station.
+船舶 | せんぱく | noun | Schiffe, Wasserfahrzeuge | vessels, shipping | کشتی‌ها | 台風で船舶の航行が禁止されました。 | Wegen des Taifuns wurde der Schiffsverkehr untersagt. | Vessels were banned from sailing because of the typhoon.
+遠回り | とおまわり | noun | Umweg | detour | راه دورتر | 工事のため、遠回りして帰りました。 | Wegen der Bauarbeiten bin ich auf einem Umweg heimgegangen. | Because of the roadworks, I went home the long way.
+操縦 | そうじゅう | noun | Steuern, Führen (Flugzeug) | piloting, steering | هدایت | 兄は飛行機の操縦を習っています。 | Mein Bruder lernt, ein Flugzeug zu fliegen. | My brother is learning to fly a plane.
+民宿 | みんしゅく | noun | familiäre Pension | guest house | مهمان‌سرای خانگی | 海の近くの民宿に泊まりました。 | Wir haben in einer Pension am Meer übernachtet. | We stayed at a guest house near the sea.
+航路 | こうろ | noun | Schifffahrtslinie, Seeroute | sea route | مسیر کشتیرانی | この島への航路は一日一便です。 | Die Schiffslinie zur Insel verkehrt einmal am Tag. | There is one sailing a day on the route to this island.
+舗装 | ほそう | noun | Straßenbelag, Pflasterung | paving | آسفالت | 村の道はまだ舗装されていません。 | Die Dorfstraße ist noch nicht befestigt. | The village road isn't paved yet.
+帰省 | きせい | noun | Heimreise zur Familie | homecoming, visit home | بازگشت به زادگاه | 正月は帰省する人で混みます。 | Zu Neujahr ist es voll von Heimreisenden. | At New Year it's crowded with people going home.
+旅客 | りょかく | noun | Reisende, Passagiere | passengers, travellers | مسافران | この空港の旅客は年々増えています。 | Die Zahl der Fluggäste hier wächst jährlich. | Passenger numbers at this airport grow every year.
+走行 | そうこう | noun | Fahren (eines Fahrzeugs) | running, driving | حرکت خودرو | この車の走行距離は三万キロです。 | Der Wagen hat dreißigtausend Kilometer gefahren. | This car has a mileage of thirty thousand kilometres.
+時刻表 | じこくひょう | noun | Fahrplan | timetable | جدول زمانی | 駅の時刻表を写真に撮りました。 | Ich habe den Fahrplan am Bahnhof fotografiert. | I took a photo of the timetable at the station.
+海路 | かいろ | noun | Seeweg | sea route, by sea | راه دریایی | 荷物は海路で日本に送られます。 | Die Fracht wird auf dem Seeweg nach Japan geschickt. | The cargo is sent to Japan by sea.
+経路 | けいろ | noun | Route, Weg | route | مسیر | 駅までの経路を地図で調べました。 | Ich habe den Weg zum Bahnhof auf der Karte nachgesehen. | I checked the route to the station on a map.
+乗り込む | のりこむ | verb | einsteigen, an Bord gehen | to board, to get into | سوار شدن | 客が次々とバスに乗り込みました。 | Die Fahrgäste stiegen nacheinander in den Bus. | Passengers got onto the bus one after another.
+旅券 | りょけん | noun | Reisepass | passport | گذرنامه | 旅券の期限が切れていました。 | Mein Reisepass war abgelaufen. | My passport had expired.
+沿線 | えんせん | noun | Gebiet entlang einer Bahnlinie | area along a railway line | حاشیهٔ خط راه‌آهن | この沿線には大学がたくさんあります。 | An dieser Bahnlinie liegen viele Universitäten. | There are many universities along this line.
+墜落 | ついらく | noun | Absturz | crash, fall | سقوط | 山の中にヘリコプターが墜落しました。 | Ein Hubschrauber stürzte in den Bergen ab. | A helicopter crashed in the mountains.
+汽船 | きせん | noun | Dampfschiff | steamship | کشتی بخار | 昔は汽船で海を渡りました。 | Früher überquerte man das Meer mit dem Dampfer. | In the old days people crossed the sea by steamship.
+帰京 | ききょう | noun | Rückkehr nach Tokio | return to Tokyo | بازگشت به توکیو | 部長は明日の夜、帰京する予定です。 | Der Abteilungsleiter kehrt morgen Abend nach Tokio zurück. | The manager is due back in Tokyo tomorrow evening.
+道中 | どうちゅう | noun | Reiseweg, unterwegs | on the way, during the journey | بین راه | 道中、お気をつけてください。 | Passen Sie unterwegs gut auf sich auf. | Please take care on your way.
+準急 | じゅんきゅう | noun | Eilzug | semi-express train | قطار نیمه‌سریع‌السیر | この駅には準急も止まります。 | An diesem Bahnhof hält auch der Eilzug. | The semi-express also stops at this station.
+徐行 | じょこう | noun | Langsamfahren | going slowly | حرکت آهسته | 学校の前では車を徐行させてください。 | Vor der Schule fahren Sie bitte langsam. | Please drive slowly in front of the school.
+見晴らし | みはらし | noun | Aussicht, Fernblick | view | چشم‌انداز | この部屋は見晴らしがとてもいいです。 | Von diesem Zimmer hat man eine sehr schöne Aussicht. | This room has a very good view.
+漁船 | ぎょせん | noun | Fischerboot | fishing boat | قایق ماهیگیری | 朝早く漁船が港を出ます。 | Früh am Morgen laufen die Fischerboote aus. | Fishing boats leave the harbour early in the morning.
+街道 | かいどう | noun | Landstraße, alte Fernstraße | highway, old main road | شاهراه | 古い街道に松の木が並んでいます。 | An der alten Fernstraße stehen Kiefern in einer Reihe. | Pine trees line the old highway.
+運輸 | うんゆ | noun | Transportwesen | transportation | حمل‌ونقل | 兄は運輸の会社に勤めています。 | Mein Bruder arbeitet bei einer Transportfirma. | My brother works for a transport company.
+立ち寄る | たちよる | verb | kurz vorbeischauen, Halt machen | to drop in, to stop by | سر زدن | 帰りに本屋に立ち寄りました。 | Auf dem Heimweg habe ich bei der Buchhandlung vorbeigeschaut. | I stopped by a bookshop on the way home.
+運送 | うんそう | noun | Spedition, Gütertransport | shipping, freight | باربری | 引っ越しは運送会社に頼みました。 | Den Umzug habe ich einer Spedition übertragen. | I hired a shipping company for the move.

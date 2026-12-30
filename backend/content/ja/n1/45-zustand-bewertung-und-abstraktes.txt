@@ -1,0 +1,50 @@
+title: Zustände, Verhältnisse und Bewertungen | States, relations and assessments | وضعیت‌ها، نسبت‌ها و ارزیابی‌ها
+description: Du kannst Lagen und Entwicklungen einschätzen und bewerten. | You can assess and evaluate situations and developments. | شما می‌توانید وضعیت‌ها و روندها را ارزیابی و داوری کنید.
+== sentences
+景気は停滞していますが、回復の兆しも見えます。 | Die Konjunktur stagniert, doch es gibt auch Anzeichen der Erholung. | The economy is stagnant, but there are signs of recovery.
+交渉は膠着し、情勢への懸念が高まっています。 | Die Verhandlungen stecken fest, und die Sorge um die Lage wächst. | Talks are deadlocked, and concern about the situation is growing.
+これまでの経緯と最近の動向を確認しましょう。 | Sehen wir uns die Vorgeschichte und die jüngsten Entwicklungen an. | Let's check the background and the latest trends.
+健全な経営には、収入と支出の均衡が不可欠です。 | Für eine gesunde Geschäftsführung ist ein Gleichgewicht von Einnahmen und Ausgaben unerlässlich. | Sound management requires a balance between income and spending.
+現地を自分の足で歩くのが、旅の醍醐味です。 | Einen Ort selbst zu Fuß zu erkunden, ist das Schönste am Reisen. | Walking a place on your own feet is the real joy of travel.
+この制度には弊害も多く、改善の余地があります。 | Dieses System hat viele Nachteile und lässt Raum für Verbesserungen. | This system has many drawbacks and leaves room for improvement.
+== words
+様相 | ようそう | noun | Erscheinungsbild, Gestalt | aspect, phase | سیما و حالت | 事態は新しい様相を見せています。 | Die Lage zeigt ein neues Gesicht. | The situation is taking on a new aspect.
+兆し | きざし | noun | Anzeichen | sign, omen | نشانه | 庭の花に春の兆しが感じられます。 | An den Blumen im Garten spürt man erste Vorboten des Frühlings. | The flowers in the garden show signs of spring.
+匹敵 | ひってき | noun | Ebenbürtigkeit | being a match for | برابری | 彼の実力はプロに匹敵します。 | Sein Können reicht an das eines Profis heran. | His ability rivals that of a professional.
+制約 | せいやく | noun | Einschränkung | restriction, constraint | محدودیت | 予算の制約で、計画を小さくしました。 | Wegen des knappen Budgets haben wir den Plan verkleinert. | Budget constraints made us scale the plan down.
+情勢 | じょうせい | noun | (politische) Lage | situation, state of affairs | اوضاع | 国際情勢は日々変化しています。 | Die internationale Lage ändert sich täglich. | The international situation changes daily.
+漠然 | ばくぜん | adj | vage, verschwommen | vague | مبهم | 将来に漠然とした不安を感じます。 | Ich habe eine vage Angst vor der Zukunft. | I feel a vague anxiety about the future.
+推移 | すいい | noun | Verlauf, Entwicklung | change over time, transition | سیر تغییرات | この表は人口の推移を示しています。 | Diese Tabelle zeigt die Entwicklung der Einwohnerzahl. | This table shows changes in the population.
+優勢 | ゆうせい | noun | Überlegenheit, Vorsprung | superiority, upper hand | دست بالا | 試合は前半から赤組が優勢です。 | Seit der ersten Halbzeit liegt die rote Mannschaft vorn. | The red team has had the upper hand since the first half.
+支障 | ししょう | noun | Beeinträchtigung | hindrance, obstacle | خلل | 大雪で交通に支障が出ています。 | Der starke Schneefall behindert den Verkehr. | Heavy snow is disrupting traffic.
+堅実 | けんじつ | adj | solide, verlässlich | steady, sound | متین و مطمئن | 彼は堅実な生き方を選びました。 | Er hat sich für ein solides Leben entschieden. | He chose a steady way of life.
+形勢 | けいせい | noun | Kräfteverhältnis, Spielstand | state of play, situation | وضع رقابت | 後半になって形勢が逆転しました。 | In der zweiten Halbzeit wendete sich das Blatt. | In the second half the tables were turned.
+必然 | ひつぜん | noun | Notwendigkeit, Zwangsläufigkeit | inevitability | ضرورت و ناگزیری | この結果は必然だったと言えます。 | Man kann sagen, dieses Ergebnis war zwangsläufig. | You could say this result was inevitable.
+弊害 | へいがい | noun | nachteilige Folge, Übelstand | harmful effect, evil | پیامد زیان‌بار | 長時間労働の弊害が指摘されています。 | Man weist auf die schädlichen Folgen langer Arbeitszeiten hin. | The ill effects of long working hours have been pointed out.
+円滑 | えんかつ | adj | reibungslos | smooth | روان و بی‌دردسر | 会議は円滑に進みました。 | Die Sitzung verlief reibungslos. | The meeting went smoothly.
+経緯 | けいい | noun | Hergang, Vorgeschichte | circumstances, how things happened | چگونگی ماجرا | 担当者が事故の経緯を説明しました。 | Der Zuständige erläuterte den Hergang des Unfalls. | The person in charge explained how the accident happened.
+威力 | いりょく | noun | Wucht, Macht | power, might | قدرت و تأثیر | 台風の威力は想像以上でした。 | Die Wucht des Taifuns übertraf alle Vorstellungen. | The typhoon was more powerful than imagined.
+兼ね合い | かねあい | noun | Abwägung, ausgewogenes Verhältnis | balance, trade-off | موازنه | 値段と品質の兼ね合いが難しいです。 | Preis und Qualität gegeneinander abzuwägen, ist schwierig. | It is hard to balance price against quality.
+趨勢 | すうせい | noun | allgemeiner Trend | trend, tendency | گرایش کلی | 高齢化は世界の趨勢です。 | Die Alterung der Gesellschaft ist ein weltweiter Trend. | Population ageing is a worldwide trend.
+歴然 | れきぜん | adj | offenkundig, unverkennbar | obvious, unmistakable | مسلم و آشکار | 二人の実力の差は歴然としています。 | Der Leistungsunterschied zwischen den beiden ist unverkennbar. | The difference in ability between the two is obvious.
+優位 | ゆうい | noun | Vorrangstellung, Vorteil | advantage, superiority | برتری | この会社は価格の面で優位に立っています。 | Diese Firma ist beim Preis im Vorteil. | This company has the advantage on price.
+束縛 | そくばく | noun | Fessel, Einengung | restraint, binding | قید و بند | 彼は時間に束縛されるのが嫌いです。 | Er lässt sich ungern zeitlich festlegen. | He hates being tied down by time.
+顕著 | けんちょ | adj | markant, deutlich | remarkable, pronounced | بارز | 気温の上昇は都市で顕著です。 | Der Temperaturanstieg ist in den Städten besonders deutlich. | The rise in temperature is most pronounced in cities.
+契機 | けいき | noun | Anlass, Wendepunkt | opportunity, turning point | نقطهٔ عطف | 入院を契機に、たばこをやめました。 | Der Krankenhausaufenthalt war für mich der Anlass, mit dem Rauchen aufzuhören. | My hospital stay prompted me to quit smoking.
+所以 | ゆえん | noun | Grund, warum etwas so ist | reason why | وجه و سبب | これが、この本が名作と呼ばれる所以です。 | Darum gilt dieses Buch als Meisterwerk. | This is why the book is called a masterpiece.
+度合い | どあい | noun | Grad, Ausmaß | degree, extent | میزان | 緊張の度合いは人によって違います。 | Wie stark man aufgeregt ist, ist von Mensch zu Mensch verschieden. | The degree of nervousness varies between people.
+均衡 | きんこう | noun | Gleichgewicht | equilibrium, balance | تعادل | 両チームの力は均衡しています。 | Die beiden Mannschaften sind gleich stark. | The two teams are evenly matched.
+憂慮 | ゆうりょ | noun | ernste Besorgnis | grave concern | نگرانی جدی | 政府はこの事態を憂慮しています。 | Die Regierung betrachtet die Lage mit großer Sorge. | The government is gravely concerned about the situation.
+劣勢 | れっせい | noun | Unterlegenheit, Rückstand | inferiority, disadvantage | وضعیت ضعیف‌تر | 味方は数の上で劣勢でした。 | Unsere Seite war zahlenmäßig unterlegen. | Our side was outnumbered.
+健全 | けんぜん | adj | gesund, solide | healthy, sound | سالم | 子供の健全な成長を願っています。 | Wir wünschen uns, dass die Kinder gesund heranwachsen. | We hope for the children's healthy development.
+余地 | よち | noun | Spielraum | room, scope | جای (تردید یا بهبود) | この事実は疑う余地がありません。 | An dieser Tatsache gibt es nichts zu rütteln. | There is no room for doubt about this fact.
+動向 | どうこう | noun | Entwicklung, Tendenz | trend, movement | روند | 市場の動向を注意して見ています。 | Wir beobachten die Marktentwicklung aufmerksam. | We are watching market trends carefully.
+懸念 | けねん | noun | Befürchtung | concern, apprehension | دغدغه | 水不足が起こる懸念があります。 | Es ist zu befürchten, dass das Wasser knapp wird. | There is concern that water may run short.
+膠着 | こうちゃく | noun | Stillstand, Patt | deadlock | بن‌بست | 両者の話し合いは膠着状態です。 | Die Gespräche der beiden Seiten sind festgefahren. | Talks between the two sides are at a standstill.
+威信 | いしん | noun | Ansehen, Prestige | prestige, dignity | اعتبار و آبرو | この大会には国の威信がかかっています。 | Bei diesem Turnier steht das Ansehen des Landes auf dem Spiel. | National prestige is at stake in this tournament.
+変遷 | へんせん | noun | Wandel im Lauf der Zeit | changes, evolution | تحولات | 博物館で服装の変遷を学びました。 | Im Museum habe ich gelernt, wie sich die Kleidung gewandelt hat. | At the museum I learned how clothing has changed.
+妥当性 | だとうせい | noun | Angemessenheit, Gültigkeit | validity, appropriateness | موجه بودن | この判断の妥当性を検討します。 | Wir prüfen, ob diese Entscheidung angemessen ist. | We will examine whether this judgment is appropriate.
+停滞 | ていたい | noun | Stagnation | stagnation | رکود | 景気の停滞が長く続いています。 | Die wirtschaftliche Flaute dauert schon lange an. | The economic stagnation has lasted a long time.
+宿命 | しゅくめい | noun | Schicksal, Los | fate, destiny | سرنوشت | 別れは人の宿命かもしれません。 | Abschied ist vielleicht das Los des Menschen. | Parting may be our human fate.
+不可欠 | ふかけつ | adj | unerlässlich | indispensable | ضروری و حیاتی | 水は生活に不可欠です。 | Wasser ist zum Leben unverzichtbar. | Water is indispensable to life.
+醍醐味 | だいごみ | noun | das eigentliche Vergnügen, Reiz | real pleasure, true charm | لذت اصلی | 釣りの醍醐味は待つ時間にあります。 | Der wahre Reiz des Angelns liegt im Warten. | The real joy of fishing lies in the waiting.

@@ -1,0 +1,34 @@
+{"id":"artikel-genus","topic":"article",
+"title":{"de":"der, die, das: Artikel und Genus","en":"der, die, das: articles and gender","fa":"der، die، das: حرف تعریف و جنس دستوری"},
+"summary":{"de":"Du kannst Artikel richtig lernen und oft am Wortende erkennen.","en":"You can learn articles properly and often guess them from the ending.","fa":"می‌توانید حرف تعریف‌ها را درست یاد بگیرید و اغلب از پایان واژه حدس بزنید."},
+"blocks":[
+{"type":"text","text":{"de":"Jedes deutsche Nomen hat ein **Genus**, ein grammatisches Geschlecht: maskulin (**der**), feminin (**die**) oder neutral (**das**). Das hat oft nichts mit dem Sinn zu tun. Lerne jedes Nomen **immer mit Artikel**.","en":"Every German noun has a grammatical **gender**: masculine (**der**), feminine (**die**) or neuter (**das**). It often has nothing to do with meaning. Always learn a noun **with its article**.","fa":"فارسی نه جنس دستوری دارد و نه حرف تعریفی مثل این‌ها. در آلمانی هر اسم یک **جنس دستوری** دارد: مذکر (**der**)، مؤنث (**die**) یا خنثی (**das**). این جنس اغلب ربطی به معنی ندارد. پس هر اسم را **همیشه همراه حرف تعریفش** یاد بگیرید."}},
+{"type":"table","head":["der","die","das"],"rows":[["der Tisch","die Lampe","das Buch"],["der Stuhl","die Tür","das Fenster"],["der Mann","die Frau","das Kind"]]},
+{"type":"table","caption":{"de":"Hilfen nach der Endung und Bedeutung","en":"Clues from ending and meaning","fa":"راهنما بر اساس پایان واژه و معنی"},"head":[{"de":"Artikel","en":"Article","fa":"حرف تعریف"},{"de":"Merkmal","en":"Clue","fa":"نشانه"},{"de":"Beispiel","en":"Example","fa":"مثال"}],"rows":[
+["die","-ung, -heit, -keit","die Wohnung, die Freiheit"],
+["die","-schaft, -ion, -tät","die Mannschaft, die Station"],
+["die",{"de":"viele Wörter auf -e","en":"many words in -e","fa":"بیشتر واژه‌های پایان‌یافته به e"},"die Tasche, die Schule"],
+["das","-chen, -lein","das Mädchen, das Brötchen"],
+["der",{"de":"Tage, Monate, Jahreszeiten","en":"days, months, seasons","fa":"روزها، ماه‌ها، فصل‌ها"},"der Montag, der Mai, der Sommer"],
+["der","-ling, -ismus","der Frühling, der Tourismus"]]},
+{"type":"examples","items":[
+{"text":"**Die** Wohnung ist klein.","en":"The flat is small.","fa":"آپارتمان کوچک است."},
+{"text":"**Das** Mädchen liest.","en":"The girl is reading.","fa":"دختر دارد می‌خواند."},
+{"text":"**Der** Sommer ist heiß.","en":"The summer is hot.","fa":"تابستان گرم است."},
+{"text":"**Die** Zeitung liegt auf dem Tisch.","en":"The newspaper is on the table.","fa":"روزنامه روی میز است."},
+{"text":"Wo ist **das** Brötchen?","en":"Where is the bread roll?","fa":"نان کوچک کجاست؟"}]},
+{"type":"tip","text":{"de":"Die Hilfen für **-e** haben Ausnahmen: **der Name, der Käse, das Auge**. Bei zusammengesetzten Wörtern zählt das **letzte** Wort: die Haus**tür**, der Küchen**tisch**.","en":"The **-e** clue has exceptions: **der Name, der Käse, das Auge**. In compound words the **last** part decides: die Haus**tür**, der Küchen**tisch**.","fa":"قاعدهٔ **-e** استثنا دارد: **der Name** (نام)، **der Käse** (پنیر)، **das Auge** (چشم). در واژه‌های مرکب، **آخرین** جزء جنس را تعیین می‌کند: die Haus**tür**، der Küchen**tisch**."}}
+],
+"exercises":[
+{"type":"choice","q":"___ Wohnung ist schön.","options":["Der","Die","Das"],"answer":1,"why":{"de":"-ung ist immer die.","en":"-ung is always die.","fa":"پسوند ung همیشه die می‌گیرد."}},
+{"type":"choice","q":"___ Mädchen spielt im Park.","options":["Die","Der","Das"],"answer":2,"why":{"de":"-chen ist immer das.","en":"-chen is always das.","fa":"پسوند chen همیشه das می‌گیرد."}},
+{"type":"choice","q":"___ Montag ist mein erster Arbeitstag.","options":["Der","Die","Das"],"answer":0,"why":{"de":"Wochentage sind maskulin.","en":"Days are masculine.","fa":"روزهای هفته مذکرند."}},
+{"type":"choice","q":"___ Buch ist interessant.","options":["Der","Das","Die"],"answer":1},
+{"type":"choice","q":"___ Lampe ist neu.","options":["Das","Der","Die"],"answer":2},
+{"type":"choice","q":"___ Name ist sehr schön.","options":["Der","Die","Das"],"answer":0,"why":{"de":"Ausnahme: der Name.","en":"Exception: der Name.","fa":"استثنا: der Name."}},
+{"type":"choice","q":"___ Haustür ist offen.","options":["Das","Die","Der"],"answer":1,"why":{"de":"die Tür entscheidet.","en":"die Tür decides.","fa":"جزء آخر یعنی die Tür تعیین‌کننده است."}},
+{"type":"type","q":"___ Kind schläft.","answers":["Das"],"tr":{"de":"Das Kind schläft.","en":"The child is sleeping.","fa":"بچه خواب است."}},
+{"type":"type","q":"___ Freiheit ist wichtig.","answers":["Die"],"tr":{"de":"Die Freiheit ist wichtig.","en":"Freedom is important.","fa":"آزادی مهم است."},"why":{"de":"-heit ist die.","en":"-heit takes die.","fa":"پسوند heit با die می‌آید."}},
+{"type":"order","parts":["Der","Tisch","ist","sehr","groß"],"tr":{"de":"Der Tisch ist sehr groß.","en":"The table is very big.","fa":"میز خیلی بزرگ است."}},
+{"type":"order","parts":["Wo","ist","das","Fenster"],"tr":{"de":"Wo ist das Fenster?","en":"Where is the window?","fa":"پنجره کجاست؟"}}
+]}

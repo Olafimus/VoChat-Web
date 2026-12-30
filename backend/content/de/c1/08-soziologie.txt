@@ -1,0 +1,50 @@
+title: Soziale Strukturen | Social structures | ساختارهای اجتماعی
+description: Du kannst über Ungleichheit, Zusammenhalt und gesellschaftlichen Wandel sprechen. | You can talk about inequality, social cohesion and social change. | می‌توانید دربارهٔ نابرابری، همبستگی و دگرگونی اجتماعی صحبت کنید.
+== sentences
+Die Kluft zwischen Wohlhabenden und Mittellosen wächst. | The gap between the wealthy and the destitute is growing. | شکاف میان مرفهان و تهیدستان بیشتر می‌شود.
+Die Landflucht und die Verstädterung verändern das soziale Gefüge. | Rural exodus and urbanization are changing the social fabric. | مهاجرت از روستا و شهرنشینی بافت اجتماعی را دگرگون می‌کند.
+Ohne Grundsicherung würden viele Bedürftige verelenden. | Without basic social security, many people in need would sink into misery. | بدون حداقل تأمین معیشت، بسیاری از نیازمندان به فلاکت می‌افتادند.
+Stigmatisierung führt oft zur Ausgrenzung von Randgruppen. | Stigmatization often leads to the exclusion of marginalized groups. | انگ‌زنی اغلب به طرد گروه‌های حاشیه‌ای می‌انجامد.
+Solidarität und Eigenverantwortung schließen sich nicht aus. | Solidarity and personal responsibility are not mutually exclusive. | همبستگی و مسئولیت فردی منافاتی با هم ندارند.
+Ein Gefühl der Zugehörigkeit ist für die Identitätsfindung wichtig. | A sense of belonging is important for finding one's identity. | احساس تعلق برای یافتن هویت مهم است.
+== words
+Gefüge | n | structure, fabric | بافت، ساختار | Die Krise hat das soziale Gefüge erschüttert. | The crisis shook the social fabric. | بحران بافت اجتماعی را تکان داد.
+Sozialleistung | f | social benefit | مزایای اجتماعی | Viele Familien sind auf Sozialleistungen angewiesen. | Many families depend on social benefits. | بسیاری از خانواده‌ها به مزایای اجتماعی وابسته‌اند.
+ausgrenzen | verb | to exclude | طرد کردن | Niemand sollte wegen seiner Herkunft ausgegrenzt werden. | Nobody should be excluded because of their origin. | هیچ‌کس نباید به دلیل اصل‌ونسبش طرد شود.
+Milieu | n | social milieu | محیط اجتماعی | Er stammt aus einem bürgerlichen Milieu. | He comes from a middle-class milieu. | او از محیطی طبقهٔ متوسطی برخاسته است.
+wohlhabend | adj | wealthy | مرفه | Sie wuchs in einer wohlhabenden Familie auf. | She grew up in a wealthy family. | او در خانواده‌ای مرفه بزرگ شد.
+Verstädterung | f | urbanization | شهرنشینی گسترده | Die Verstädterung schreitet in vielen Ländern rasch voran. | Urbanization is advancing rapidly in many countries. | در بسیاری از کشورها شهرنشینی به‌سرعت پیش می‌رود.
+Statussymbol | n | status symbol | نماد جایگاه اجتماعی | Für manche ist ein großes Auto ein Statussymbol. | For some, a big car is a status symbol. | برای بعضی‌ها ماشین بزرگ نماد جایگاه اجتماعی است.
+Kluft | f | gap, divide | شکاف عمیق | Zwischen Arm und Reich klafft eine tiefe Kluft. | There is a deep divide between rich and poor. | میان فقیر و غنی شکاف عمیقی دهان باز کرده است.
+stigmatisieren | verb | to stigmatize | انگ زدن | Psychisch Kranke werden oft stigmatisiert. | People with mental illness are often stigmatized. | به بیماران روانی اغلب انگ می‌زنند.
+Elite | f | elite | نخبگان | Die wirtschaftliche Elite hat großen Einfluss. | The economic elite has great influence. | نخبگان اقتصادی نفوذ زیادی دارند.
+Gemeinwohl | n | common good | خیر همگانی | Politik sollte dem Gemeinwohl dienen. | Politics should serve the common good. | سیاست باید در خدمت خیر همگانی باشد.
+prekär | adj | precarious | بی‌ثبات و دشوار | Viele arbeiten unter prekären Bedingungen. | Many work under precarious conditions. | بسیاری در شرایطی بی‌ثبات و دشوار کار می‌کنند.
+Unterschicht | f | lower class | طبقهٔ پایین | Der Begriff Unterschicht gilt oft als abwertend. | The term underclass is often considered derogatory. | اصطلاح «طبقهٔ پایین» اغلب تحقیرآمیز شمرده می‌شود.
+Vereinsamung | f | social isolation, loneliness | تنها و منزوی شدن | Die Vereinsamung alter Menschen ist ein ernstes Problem. | The isolation of old people is a serious problem. | تنها ماندن سالمندان مشکلی جدی است.
+umverteilen | verb | to redistribute | بازتوزیع کردن | Durch Steuern wird Vermögen umverteilt. | Wealth is redistributed through taxes. | ثروت از راه مالیات بازتوزیع می‌شود.
+Mittelschicht | f | middle class | طبقهٔ متوسط | Die Mittelschicht fühlt sich zunehmend unter Druck. | The middle class increasingly feels under pressure. | طبقهٔ متوسط بیش از پیش احساس فشار می‌کند.
+Verelendung | f | impoverishment, immiseration | فلاکت | Die Verelendung ganzer Viertel wurde lange übersehen. | The impoverishment of whole neighbourhoods was long overlooked. | به فلاکت افتادن محله‌هایی کامل مدت‌ها نادیده ماند.
+solidarisch | adj | showing solidarity | همبسته | Die Kollegen zeigten sich solidarisch mit ihr. | Her colleagues showed solidarity with her. | همکارانش با او همبستگی نشان دادند.
+Randgruppe | f | marginalized group | گروه حاشیه‌ای | Randgruppen werden in der Debatte oft vergessen. | Marginalized groups are often forgotten in the debate. | در این بحث اغلب گروه‌های حاشیه‌ای فراموش می‌شوند.
+Gefälle | n | disparity, gradient | اختلاف سطح | Zwischen Stadt und Land besteht ein starkes Gefälle. | There is a strong disparity between town and country. | میان شهر و روستا اختلاف شدیدی وجود دارد.
+Individualisierung | f | individualization | فردگرا شدن | Die Individualisierung prägt moderne Gesellschaften. | Individualization shapes modern societies. | فردگرایی فزاینده ویژگی جوامع مدرن است.
+verarmen | verb | to become impoverished | فقیر شدن | Viele Rentner drohen zu verarmen. | Many pensioners are at risk of becoming poor. | بسیاری از بازنشستگان در خطر فقیر شدن‌اند.
+Bedürftige | pl | people in need | نیازمندان | Die Spenden kommen Bedürftigen zugute. | The donations benefit people in need. | کمک‌های اهدایی به نیازمندان می‌رسد.
+Landflucht | f | rural exodus | مهاجرت از روستا به شهر | Die Landflucht lässt viele Dörfer veröden. | The rural exodus leaves many villages deserted. | مهاجرت به شهر بسیاری از روستاها را خالی می‌کند.
+privilegiert | adj | privileged | برخوردار از امتیاز | Er hatte eine privilegierte Kindheit. | He had a privileged childhood. | او کودکی پرامتیازی داشت.
+Ausgrenzung | f | exclusion | طرد | Armut führt häufig zu sozialer Ausgrenzung. | Poverty frequently leads to social exclusion. | فقر اغلب به طرد اجتماعی می‌انجامد.
+Sozialisation | f | socialization | اجتماعی‌شدن | Die Familie spielt bei der Sozialisation eine zentrale Rolle. | The family plays a central role in socialization. | خانواده در اجتماعی‌شدن نقشی محوری دارد.
+verwahrlosen | verb | to become neglected | به حال خود رها و خراب شدن | Ohne Pflege verwahrlosen die alten Häuser. | Without care, the old houses fall into neglect. | خانه‌های قدیمی بدون رسیدگی ویرانه می‌شوند.
+Prekariat | n | precariat | قشر دارای اشتغال ناپایدار | Zum Prekariat zählen oft befristet Beschäftigte. | Temporary workers are often counted among the precariat. | کارکنان موقت اغلب جزو قشر دارای شغل ناپایدار شمرده می‌شوند.
+mittellos | adj | destitute, penniless | تهیدست | Nach der Flucht stand die Familie mittellos da. | After fleeing, the family was left destitute. | خانواده پس از فرار دست‌خالی مانده بود.
+Umverteilung | f | redistribution | بازتوزیع | Die Umverteilung von Einkommen ist umstritten. | The redistribution of income is controversial. | بازتوزیع درآمد محل اختلاف است.
+Zugehörigkeit | f | belonging | تعلق | Ein Verein schafft ein Gefühl der Zugehörigkeit. | A club creates a sense of belonging. | انجمن احساس تعلق ایجاد می‌کند.
+abdriften | verb | to drift (into) | کشیده شدن به | Manche Jugendliche driften in die Kriminalität ab. | Some young people drift into crime. | برخی نوجوانان به سوی بزهکاری کشیده می‌شوند.
+Stigmatisierung | f | stigmatization | انگ‌زنی | Die Stigmatisierung von Arbeitslosen muss aufhören. | The stigmatization of the unemployed must stop. | انگ‌زدن به بیکاران باید متوقف شود.
+Eigenverantwortung | f | personal responsibility | مسئولیت فردی | Das Programm setzt auf mehr Eigenverantwortung. | The programme relies on more personal responsibility. | این برنامه بر مسئولیت فردی بیشتر تکیه دارد.
+Solidarität | f | solidarity | همبستگی | Nach dem Hochwasser war die Solidarität groß. | Solidarity was great after the flood. | پس از سیل همبستگی زیادی دیده شد.
+Sittenverfall | m | moral decline | انحطاط اخلاقی | Schon immer haben Ältere den Sittenverfall beklagt. | Older people have always lamented moral decline. | بزرگ‌ترها همیشه از انحطاط اخلاقی گله کرده‌اند.
+Grundsicherung | f | basic social security | حداقل تأمین معیشت | Im Alter reicht die Rente nicht, er bekommt Grundsicherung. | His pension is not enough in old age, so he receives basic security. | در پیری حقوق بازنشستگی‌اش کافی نیست و کمک‌هزینهٔ حداقلی می‌گیرد.
+Identitätsfindung | f | search for identity | هویت‌یابی | Die Jugend ist eine Zeit der Identitätsfindung. | Youth is a time of searching for identity. | نوجوانی دوران هویت‌یابی است.
+am Rande der Gesellschaft | expr | on the margins of society | در حاشیهٔ جامعه | Viele Obdachlose leben am Rande der Gesellschaft. | Many homeless people live on the margins of society. | بسیاری از بی‌خانمان‌ها در حاشیهٔ جامعه زندگی می‌کنند.

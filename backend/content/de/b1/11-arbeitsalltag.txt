@@ -1,0 +1,50 @@
+title: Arbeitsalltag | Everyday working life | زندگی روزمره‌ی کاری
+description: Du kannst über Aufgaben, Sitzungen und Zuständigkeiten in deiner Firma sprechen. | You can talk about tasks, meetings and responsibilities at your company. | شما می‌توانید درباره‌ی کارها، جلسه‌ها و مسئولیت‌ها در شرکت خود صحبت کنید.
+== sentences
+Unser Unternehmen produziert Möbel für Büros. | Our company produces furniture for offices. | شرکت ما مبلمان اداری تولید می‌کند.
+Die Sitzung wird auf Freitag verschoben. | The meeting is being postponed to Friday. | جلسه به جمعه موکول می‌شود.
+Für Fragen zum Gehalt ist die Personalabteilung zuständig. | The HR department is responsible for questions about pay. | مسئول پرسش‌های مربوط به حقوق، بخش کارگزینی است.
+Wer leitet heute die Präsentation für den Lieferanten? | Who is leading the presentation for the supplier today? | امروز چه کسی ارائه برای تأمین‌کننده را هدایت می‌کند؟
+Ich vertrete meine Kollegin, weil sie sich krankgemeldet hat. | I am covering for my colleague because she has called in sick. | من جای همکارم کار می‌کنم چون خبر داده که بیمار است.
+Die Gewerkschaft und der Geschäftsführer haben eine Vereinbarung getroffen. | The union and the managing director have reached an agreement. | اتحادیه و مدیرعامل به توافق رسیده‌اند.
+== words
+Unternehmen | n | company, business | شرکت, بنگاه | Das Unternehmen sucht neue Mitarbeiter. | The company is looking for new employees. | شرکت دنبال کارمندان جدید است.
+Streik | m | strike | اعتصاب | Wegen des Streiks fahren heute keine Busse. | No buses are running today because of the strike. | امروز به‌خاطر اعتصاب هیچ اتوبوسی حرکت نمی‌کند.
+Sitzung | f | meeting, session | جلسه | Die Sitzung dauert ungefähr zwei Stunden. | The meeting lasts about two hours. | جلسه حدود دو ساعت طول می‌کشد.
+herstellen | verb | to manufacture, to make | تولید کردن, ساختن | Diese Firma stellt Schuhe aus Leder her. | This company manufactures leather shoes. | این شرکت کفش چرمی تولید می‌کند.
+zuständig | adj | responsible, in charge | مسئول | Wer ist für die neuen Computer zuständig? | Who is in charge of the new computers? | چه کسی مسئول رایانه‌های جدید است؟
+Bericht | m | report | گزارش | Der Bericht muss bis Montag fertig sein. | The report has to be finished by Monday. | گزارش باید تا دوشنبه آماده شود.
+Betriebsrat | m | works council | شورای کارکنان | Der Betriebsrat vertritt die Interessen der Mitarbeiter. | The works council represents the interests of the employees. | شورای کارکنان از منافع کارمندان دفاع می‌کند.
+organisieren | verb | to organize | سازماندهی کردن, ترتیب دادن | Sie organisiert das Sommerfest für die Abteilung. | She is organizing the summer party for the department. | او جشن تابستانی بخش را ترتیب می‌دهد.
+Rechnungswesen | n | accounting | امور مالی و حسابداری | Er arbeitet seit drei Jahren im Rechnungswesen. | He has worked in accounting for three years. | او سه سال است که در امور مالی کار می‌کند.
+vereinbaren | verb | to agree, to arrange | قرار گذاشتن, توافق کردن | Wir sollten einen neuen Termin vereinbaren. | We should arrange a new appointment. | بهتر است قرار جدیدی بگذاریم.
+Tagesordnung | f | agenda | دستور جلسه | Was steht heute auf der Tagesordnung? | What is on the agenda today? | امروز چه چیزی در دستور جلسه است؟
+Gewerkschaft | f | trade union | اتحادیه‌ی کارگری, سندیکا | Viele Kollegen sind Mitglied in der Gewerkschaft. | Many colleagues are members of the union. | خیلی از همکاران عضو اتحادیه هستند.
+Produktion | f | production | تولید | Die Produktion beginnt morgens um sechs Uhr. | Production starts at six in the morning. | تولید ساعت شش صبح شروع می‌شود.
+verschieben | verb | to postpone, to move | به تعویق انداختن | Können wir das Gespräch auf morgen verschieben? | Can we postpone the talk until tomorrow? | می‌توانیم گفت‌وگو را به فردا موکول کنیم؟
+Geschäftsführer | m | managing director | مدیرعامل | Der Geschäftsführer begrüßt die neuen Kollegen persönlich. | The managing director welcomes the new colleagues personally. | مدیرعامل شخصاً به همکاران جدید خوشامد می‌گوید.
+Protokoll | n | minutes (of a meeting) | صورت‌جلسه | Wer schreibt heute das Protokoll? | Who is taking the minutes today? | امروز چه کسی صورت‌جلسه را می‌نویسد؟
+Arbeitsklima | n | working atmosphere | فضای کاری, جو کاری | Das Arbeitsklima in unserem Team ist sehr gut. | The working atmosphere in our team is very good. | فضای کاری در تیم ما خیلی خوب است.
+Verantwortung | f | responsibility | مسئولیت | In dieser Stelle trägt man viel Verantwortung. | This position carries a lot of responsibility. | در این شغل آدم مسئولیت زیادی دارد.
+Sekretariat | n | secretary's office | دبیرخانه, دفتر منشی | Bitte geben Sie das Formular im Sekretariat ab. | Please hand in the form at the secretary's office. | لطفاً فرم را به دبیرخانه تحویل دهید.
+leiten | verb | to manage, to head | مدیریت کردن, رهبری کردن | Frau Becker leitet unsere Abteilung seit Januar. | Ms Becker has headed our department since January. | خانم بکر از ژانویه بخش ما را مدیریت می‌کند.
+Lieferant | m | supplier | تأمین‌کننده | Der Lieferant bringt die Ware am Dienstag. | The supplier brings the goods on Tuesday. | تأمین‌کننده کالا را سه‌شنبه می‌آورد.
+streiken | verb | to strike, to be on strike | اعتصاب کردن | Die Fahrer streiken für mehr Lohn. | The drivers are striking for higher wages. | رانندگان برای دستمزد بیشتر اعتصاب کرده‌اند.
+Verwaltung | f | administration | اداره, بخش اداری | Meine Mutter arbeitet in der Verwaltung der Klinik. | My mother works in the clinic's administration. | مادرم در بخش اداری درمانگاه کار می‌کند.
+Präsentation | f | presentation | ارائه | Seine Präsentation war kurz und sehr klar. | His presentation was short and very clear. | ارائه‌ی او کوتاه و خیلی روشن بود.
+verantwortlich | adj | responsible | مسئول, پاسخگو | Er ist für die Sicherheit verantwortlich. | He is responsible for safety. | او مسئول ایمنی است.
+Buchhaltung | f | bookkeeping, accounts department | حسابداری | Die Rechnung geht direkt an die Buchhaltung. | The invoice goes straight to the accounts department. | صورت‌حساب مستقیم به حسابداری می‌رود.
+zusammenarbeiten | verb | to work together, to cooperate | همکاری کردن | Die beiden Abteilungen arbeiten eng zusammen. | The two departments work closely together. | این دو بخش از نزدیک با هم همکاری می‌کنند.
+Auftrag | m | order, contract | سفارش, مأموریت | Wir haben einen großen Auftrag aus Österreich bekommen. | We have received a big order from Austria. | سفارش بزرگی از اتریش گرفته‌ایم.
+Leitung | f | management, leadership | مدیریت, سرپرستی | Ab März übernimmt er die Leitung des Projekts. | From March he will take over the management of the project. | او از مارس مدیریت پروژه را به عهده می‌گیرد.
+vortragen | verb | to present (orally) | ارائه دادن, بیان کردن | Morgen darf ich unsere Ergebnisse vortragen. | Tomorrow I get to present our results. | فردا من نتایج‌مان را ارائه می‌دهم.
+Vorgesetzte | m | superior, boss | مافوق, رئیس | Sprich zuerst mit deinem Vorgesetzten darüber. | Talk to your superior about it first. | اول در این باره با مافوقت صحبت کن.
+Herstellung | f | manufacture, making | ساخت, تولید | Die Herstellung der Teile ist sehr teuer. | Manufacturing the parts is very expensive. | ساخت این قطعات خیلی پرهزینه است.
+vertreten | verb | to stand in for, to represent | جای کسی کار کردن, نمایندگی کردن | Nächste Woche vertrete ich meinen Chef. | Next week I am standing in for my boss. | هفته‌ی بعد من جای رئیسم کار می‌کنم.
+Vereinbarung | f | agreement | توافق, قرار | Wir halten uns an unsere Vereinbarung. | We are sticking to our agreement. | ما به توافق‌مان پایبندیم.
+berichten | verb | to report | گزارش دادن | Er berichtet dem Team über die Messe. | He reports to the team about the trade fair. | او درباره‌ی نمایشگاه به تیم گزارش می‌دهد.
+Personalabteilung | f | HR department | بخش منابع انسانی, کارگزینی | Schicken Sie die Unterlagen an die Personalabteilung. | Send the documents to the HR department. | مدارک را به بخش منابع انسانی بفرستید.
+krankmelden | verb | to call in sick | خبر بیماری دادن | Wenn du Fieber hast, musst du dich krankmelden. | If you have a fever, you have to call in sick. | اگر تب داری، باید خبر بدهی که بیماری.
+produzieren | verb | to produce | تولید کردن | Das Werk produziert täglich tausend Fahrräder. | The plant produces a thousand bicycles a day. | این کارخانه روزی هزار دوچرخه تولید می‌کند.
+Organisation | f | organization | سازماندهی, سازمان | Die Organisation der Reise war wirklich gut. | The organization of the trip was really good. | سازماندهی سفر واقعاً خوب بود.
+Vertretung | f | cover, deputy | جانشینی, جانشین | Während meines Urlaubs übernimmt Herr Klein die Vertretung. | During my holiday Mr Klein will cover for me. | در مدت مرخصی‌ام آقای کلاین جانشین من است.

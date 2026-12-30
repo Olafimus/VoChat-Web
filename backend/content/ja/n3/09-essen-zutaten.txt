@@ -1,0 +1,52 @@
+title: Lebensmittel und Küche | Food and kitchen | خوراکی‌ها و آشپزخانه
+description: Du kannst über Zutaten, Gerichte, Geschirr und Geschmack sprechen. | You can talk about ingredients, dishes, tableware and taste. | می‌توانید دربارهٔ مواد غذایی، خوراک‌ها، ظرف‌ها و طعم صحبت کنید.
+== sentences
+昼食は弁当と温かいスープです。 | Zum Mittagessen gibt es eine Lunchbox und heiße Suppe. | For lunch there is a boxed meal and hot soup.
+鍋に油を入れて、豆をいためます。 | Ich gebe Öl in den Topf und brate die Bohnen an. | I put oil in the pot and fry the beans.
+小麦の粉で菓子を作りました。 | Ich habe aus Weizenmehl Süßigkeiten gemacht. | I made sweets from wheat flour.
+新鮮な魚はあまり臭いがしません。 | Frischer Fisch riecht kaum. | Fresh fish hardly smells.
+食卓にワインのグラスと皿を並べました。 | Ich habe Weingläser und Teller auf den Esstisch gestellt. | I set wine glasses and plates on the dining table.
+夏は冷たいビールやジュースがおいしいです。 | Im Sommer schmecken kaltes Bier und Saft. | Cold beer and juice taste good in summer.
+== words
+食品 | しょくひん | noun | Lebensmittel | food product | مواد غذایی | この店は食品が安いです。 | In diesem Laden sind Lebensmittel billig. | Food is cheap at this shop.
+豆 | まめ | noun | Bohne, Hülsenfrucht | bean | حبوبات | 豆は体にいい食べ物です。 | Bohnen sind gesunde Nahrung. | Beans are healthy food.
+皿 | さら | noun | Teller | plate | بشقاب | 大きい皿にサラダを盛ります。 | Ich richte den Salat auf einem großen Teller an. | I serve the salad on a large plate.
+匂い | におい | noun | Geruch | smell | بو | 台所からいい匂いがします。 | Aus der Küche duftet es gut. | A nice smell is coming from the kitchen.
+チーズ | チーズ | noun | Käse | cheese | پنیر | パンにチーズをのせて焼きます。 | Ich überbacke das Brot mit Käse. | I put cheese on the bread and toast it.
+酒 | さけ | noun | Alkohol, Sake | alcohol, sake | مشروب | 父は酒を飲みません。 | Mein Vater trinkt keinen Alkohol. | My father doesn't drink alcohol.
+腐る | くさる | verb | verderben, faulen | to go bad, to rot | فاسد شدن | 夏は食べ物がすぐ腐ります。 | Im Sommer verdirbt Essen schnell. | Food goes bad quickly in summer.
+小麦 | こむぎ | noun | Weizen | wheat | گندم | パンは小麦から作られます。 | Brot wird aus Weizen gemacht. | Bread is made from wheat.
+弁当 | べんとう | noun | Lunchbox, Essen zum Mitnehmen | boxed lunch | غذای بسته‌ای | 毎朝、子供の弁当を作ります。 | Jeden Morgen mache ich dem Kind eine Lunchbox. | Every morning I make my child's boxed lunch.
+ミルク | ミルク | noun | Milch | milk | شیر | コーヒーにミルクを入れます。 | Ich gebe Milch in den Kaffee. | I put milk in my coffee.
+瓶 | びん | noun | Flasche, Glas | bottle, jar | شیشه | 空いた瓶は洗って出します。 | Leere Flaschen spült man, bevor man sie entsorgt. | Wash empty bottles before putting them out.
+食う | くう | verb | essen (derb), fressen | to eat (rough) | خوردن (خودمانی) | 腹が減ったから、何か食おう。 | Ich hab Hunger, lass uns was essen. | I'm starving, let's grab something to eat.
+油 | あぶら | noun | Öl | oil | روغن | この料理は油が少ないです。 | Dieses Gericht hat wenig Öl. | This dish uses little oil.
+菓子 | かし | noun | Süßigkeiten, Gebäck | sweets, confectionery | شیرینی | お茶と一緒に菓子を出します。 | Zum Tee reiche ich Gebäck. | I serve sweets with the tea.
+濃い | こい | adj | stark, kräftig | strong, thick | غلیظ، پررنگ | このお茶は味が濃いです。 | Dieser Tee schmeckt kräftig. | This tea has a strong taste.
+食物 | しょくもつ | noun | Nahrung | food | خوراک | 食物は体を作ります。 | Nahrung baut den Körper auf. | Food builds the body.
+鍋 | なべ | noun | Topf, Eintopf | pot, hot pot | قابلمه | 冬は皆で鍋を食べます。 | Im Winter essen wir alle zusammen Eintopf. | In winter we all eat hot pot together.
+梅 | うめ | noun | japanische Pflaume | Japanese plum | آلوی ژاپنی | 庭の梅の実で酒を作ります。 | Aus den Pflaumen im Garten mache ich Likör. | I make liqueur from the plums in the garden.
+缶 | かん | noun | Dose | can | قوطی | 魚の缶を開けました。 | Ich habe eine Fischdose geöffnet. | I opened a can of fish.
+昼食 | ちゅうしょく | noun | Mittagessen | lunch | ناهار | 昼食は十二時からです。 | Mittagessen gibt es ab zwölf Uhr. | Lunch starts at twelve.
+稲 | いね | noun | Reispflanze | rice plant | بوتهٔ برنج | 秋になると稲が黄色くなります。 | Im Herbst wird der Reis auf den Feldern gelb. | In autumn the rice plants turn yellow.
+クリーム | クリーム | noun | Sahne, Creme | cream | خامه | ケーキに白いクリームをぬります。 | Ich bestreiche den Kuchen mit weißer Sahne. | I spread white cream on the cake.
+グラス | グラス | noun | Glas (Trinkglas) | drinking glass | لیوان | グラスに水を入れてください。 | Gießen Sie bitte Wasser ins Glas. | Please put some water in the glass.
+香り | かおり | noun | Duft, Aroma | fragrance, aroma | عطر | コーヒーの香りが好きです。 | Ich mag den Duft von Kaffee. | I like the aroma of coffee.
+飯 | めし | noun | Reis, Mahlzeit (derb) | cooked rice, meal (rough) | غذا، پلو (خودمانی) | 兄は朝から飯を三杯食べます。 | Mein Bruder isst schon morgens drei Schalen Reis. | My brother eats three bowls of rice in the morning.
+アイスクリーム | アイスクリーム | noun | Eis, Eiscreme | ice cream | بستنی | 食事の後にアイスクリームを食べます。 | Nach dem Essen gibt es Eis. | I eat ice cream after the meal.
+注ぐ | そそぐ | verb | eingießen | to pour | ریختن (مایع) | カップにお湯を注ぎます。 | Ich gieße heißes Wasser in die Tasse. | I pour hot water into the cup.
+食料 | しょくりょう | noun | Lebensmittel, Proviant | provisions, food | آذوقه | 地震に備えて食料を用意します。 | Für den Erdbebenfall lege ich Vorräte an. | I store food in case of an earthquake.
+スープ | スープ | noun | Suppe | soup | سوپ | 野菜のスープを温めます。 | Ich wärme die Gemüsesuppe auf. | I warm up the vegetable soup.
+ウイスキー | ウイスキー | noun | Whisky | whisky | ویسکی | 彼はウイスキーを水で割ります。 | Er verdünnt den Whisky mit Wasser. | He mixes his whisky with water.
+臭い | くさい | adj | übel riechend | smelly | بدبو | このごみは臭いです。 | Dieser Müll stinkt. | This garbage smells bad.
+粉 | こな | noun | Pulver, Mehl | powder, flour | پودر، آرد | 粉に水を少しずつ入れます。 | Ich gebe nach und nach Wasser zum Mehl. | I add water to the flour little by little.
+お昼 | おひる | noun | Mittag, Mittagessen | noon, lunch | ظهر، ناهار | お昼は何を食べましょうか。 | Was wollen wir zu Mittag essen? | What shall we have for lunch?
+ジュース | ジュース | noun | Saft | juice | آبمیوه | 朝はりんごのジュースを飲みます。 | Morgens trinke ich Apfelsaft. | I drink apple juice in the morning.
+食糧 | しょくりょう | noun | Grundnahrungsmittel | staple food supplies | ارزاق | 世界には食糧が足りない国があります。 | Es gibt Länder, in denen Nahrung knapp ist. | Some countries in the world lack food.
+たっぷり | たっぷり | adv | reichlich | plenty | فراوان | 野菜をたっぷり入れてください。 | Geben Sie bitte reichlich Gemüse hinein. | Please add plenty of vegetables.
+茶 | ちゃ | noun | Tee | tea | چای | 客に熱い茶を出しました。 | Ich habe den Gästen heißen Tee serviert. | I served the guests hot tea.
+穀物 | こくもつ | noun | Getreide | grain, cereal | غلات | 米や麦は大切な穀物です。 | Reis und Weizen sind wichtige Getreide. | Rice and wheat are important grains.
+ワイン | ワイン | noun | Wein | wine | شراب | このワインは少し甘いです。 | Dieser Wein ist leicht süß. | This wine is slightly sweet.
+食卓 | しょくたく | noun | Esstisch | dining table | سفره | 家族が食卓を囲みます。 | Die Familie sitzt rund um den Esstisch. | The family gathers around the dining table.
+新鮮 | しんせん | adj | frisch | fresh | تازه | 市場で新鮮な野菜を買います。 | Auf dem Markt kaufe ich frisches Gemüse. | I buy fresh vegetables at the market.
+ビール | ビール | noun | Bier | beer | آبجو | 仕事の後のビールはおいしいです。 | Ein Bier nach der Arbeit schmeckt gut. | A beer after work tastes great.

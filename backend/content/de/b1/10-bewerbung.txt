@@ -1,0 +1,51 @@
+title: Stellensuche und Bewerbung | Job hunting and applying | جست‌وجوی کار و درخواست شغل
+description: Du kannst dich bewerben und im Vorstellungsgespräch über dich sprechen. | You can apply for a job and talk about yourself at an interview. | شما می‌توانید برای کار درخواست بدهید و در مصاحبهٔ شغلی دربارهٔ خودتان صحبت کنید.
+grammar: subjunctive2.3s
+== sentences
+Mit mehr Berufserfahrung bekäme er leichter eine Zusage. | With more work experience he would get an offer more easily. | اگر سابقهٔ کار بیشتری داشت، راحت‌تر جواب مثبت می‌گرفت.
+Sie könnte sich beim Jobcenter beraten lassen. | She could get advice at the job centre. | او می‌تواند در ادارهٔ کاریابی مشاوره بگیرد.
+Ein gutes Anschreiben wäre für diese Stelle wichtig. | A good cover letter would be important for this job. | یک نامهٔ همراه خوب برای این شغل مهم است.
+Der Arbeitgeber würde sie nach der Probezeit unbefristet einstellen. | The employer would hire her permanently after the trial period. | کارفرما بعد از دورهٔ آزمایشی او را دائمی استخدام می‌کند.
+An seiner Stelle wäre ein Minijob eine gute Lösung. | In his position a mini-job would be a good solution. | برای کسی در موقعیت او، کار پاره‌وقت کوچک راه‌حل خوبی است.
+Der Bewerber hätte gern mehr Kenntnisse in Englisch. | The applicant would like to have a better command of English. | متقاضی دوست داشت انگلیسی بیشتری بلد باشد.
+== words
+Stellenanzeige | f | job advertisement | آگهی استخدام | Die Stellenanzeige habe ich online gefunden. | I found the job advertisement online. | آگهی استخدام را در اینترنت پیدا کردم.
+Arbeitgeber | m | employer | کارفرما | Mein Arbeitgeber zahlt die Fortbildung. | My employer pays for the training. | کارفرمایم هزینهٔ دورهٔ آموزشی را می‌دهد.
+Zusage | f | acceptance, offer | جواب مثبت | Gestern kam endlich die Zusage. | The offer finally came yesterday. | دیروز بالاخره جواب مثبت رسید.
+Fähigkeit | f | ability, skill | توانایی | Zuhören ist eine wichtige Fähigkeit. | Listening is an important skill. | گوش دادن توانایی مهمی است.
+entlassen | verb | to dismiss, to lay off | اخراج کردن | Die Firma will keine Mitarbeiter entlassen. | The company does not want to lay off staff. | شرکت نمی‌خواهد کارکنان را اخراج کند.
+befristet | adj | temporary, fixed-term | موقت, مدت‌دار | Mein Vertrag ist auf ein Jahr befristet. | My contract is limited to one year. | قراردادم یک‌ساله و موقت است.
+Lehre | f | apprenticeship | کارآموزی | Er macht eine Lehre als Schreiner. | He is doing an apprenticeship as a joiner. | او دارد دورهٔ کارآموزی نجاری می‌گذراند.
+Bewerber | m | applicant | متقاضی | Für die Stelle gibt es viele Bewerber. | There are many applicants for the job. | برای این شغل متقاضیان زیادی هست.
+Ehrenamt | n | voluntary position | کار داوطلبانه | Im Ehrenamt lernt man viele Menschen kennen. | In voluntary work you meet many people. | در کار داوطلبانه با آدم‌های زیادی آشنا می‌شوی.
+Qualifikation | f | qualification | صلاحیت, مدرک | Für die Stelle fehlt mir eine Qualifikation. | I lack a qualification for the job. | برای این شغل یک مدرک کم دارم.
+Absage | f | rejection | جواب منفی | Trotz der Absage gibt sie nicht auf. | Despite the rejection she does not give up. | او با وجود جواب منفی تسلیم نمی‌شود.
+Karriere | f | career | پیشرفت شغلی | Er will Karriere in einer Bank machen. | He wants to make a career in a bank. | او می‌خواهد در بانک پیشرفت شغلی کند.
+einstellen | verb | to hire | استخدام کردن | Der Betrieb stellt zwei neue Leute ein. | The company is hiring two new people. | آن کارگاه دو نفر جدید استخدام می‌کند.
+Arbeitslosengeld | n | unemployment benefit | مقرری بیکاری | Er bekommt seit März Arbeitslosengeld. | He has been getting unemployment benefit since March. | او از ماه مارس مقرری بیکاری می‌گیرد.
+Auszubildende | f | apprentice, trainee | کارآموز | Die neue Auszubildende lernt sehr schnell. | The new trainee learns very fast. | کارآموز جدید خیلی زود یاد می‌گیرد.
+Anschreiben | n | cover letter | نامهٔ همراه | Das Anschreiben sollte nicht zu lang sein. | The cover letter should not be too long. | نامهٔ همراه نباید خیلی طولانی باشد.
+Probezeit | f | probation period | دورهٔ آزمایشی | Die Probezeit dauert sechs Monate. | The probation period lasts six months. | دورهٔ آزمایشی شش ماه است.
+ehrenamtlich | adj | voluntary, unpaid | داوطلبانه | Sie arbeitet ehrenamtlich im Tierheim. | She works voluntarily at the animal shelter. | او داوطلبانه در پناهگاه حیوانات کار می‌کند.
+Voraussetzung | f | requirement, prerequisite | پیش‌نیاز | Gute Sprachkenntnisse sind eine Voraussetzung. | Good language skills are a prerequisite. | دانستن خوب زبان یک پیش‌نیاز است.
+Agentur für Arbeit | f | Federal Employment Agency | ادارهٔ کار | Melde dich rechtzeitig bei der Agentur für Arbeit. | Register with the employment agency in good time. | به‌موقع در ادارهٔ کار ثبت‌نام کن.
+absagen | verb | to cancel, to decline | لغو کردن, رد کردن | Leider muss ich den Termin absagen. | Unfortunately I have to cancel the appointment. | متأسفانه باید قرار را لغو کنم.
+Kenntnisse | pl | knowledge, skills | دانش, مهارت‌ها | Meine Kenntnisse in Informatik sind gut. | My knowledge of computing is good. | دانش کامپیوترم خوب است.
+Meister | m | master craftsman | استادکار | Der Meister erklärt uns die Maschine. | The master craftsman explains the machine to us. | استادکار دستگاه را برایمان توضیح می‌دهد.
+Vorstellungsgespräch | n | job interview | مصاحبهٔ شغلی | Morgen habe ich ein Vorstellungsgespräch. | I have a job interview tomorrow. | فردا مصاحبهٔ شغلی دارم.
+unbefristet | adj | permanent | دائمی, بدون محدودیت زمانی | Endlich habe ich einen unbefristeten Vertrag. | At last I have a permanent contract. | بالاخره قرارداد دائمی دارم.
+Nebenjob | m | side job | کار دوم, کار جنبی | Neben dem Studium hat sie einen Nebenjob. | She has a side job alongside her studies. | او در کنار درس یک کار جنبی دارد.
+Jobcenter | n | job centre | مرکز کاریابی | Das Jobcenter bietet einen Kurs an. | The job centre offers a course. | مرکز کاریابی یک دوره برگزار می‌کند.
+Aufstieg | m | promotion, advancement | ارتقا, پیشرفت | In dieser Firma ist ein Aufstieg möglich. | Promotion is possible in this company. | در این شرکت امکان ارتقا وجود دارد.
+Entlassung | f | dismissal | اخراج | Die Entlassung kam völlig unerwartet. | The dismissal came completely unexpectedly. | آن اخراج کاملاً غیرمنتظره بود.
+zusagen | verb | to accept, to say yes | جواب مثبت دادن | Ich habe sofort zugesagt. | I said yes straight away. | من فوراً جواب مثبت دادم.
+Anforderung | f | requirement, demand | الزام, شرط | Die Anforderungen an die Bewerber sind hoch. | The demands on applicants are high. | شرایط لازم برای متقاضیان سخت است.
+sich beraten lassen | verb | to get advice | مشاوره گرفتن | Vor der Berufswahl sollte man sich beraten lassen. | You should get advice before choosing a career. | قبل از انتخاب شغل باید مشاوره گرفت.
+Minijob | m | mini-job (marginal employment) | کار پاره‌وقت کم‌درآمد | Mit einem Minijob verdient man wenig. | You earn little with a mini-job. | با کار پاره‌وقت کم‌درآمد پول کمی درمی‌آید.
+Arbeitslosigkeit | f | unemployment | بیکاری | Die Arbeitslosigkeit ist leicht gesunken. | Unemployment has fallen slightly. | بیکاری کمی کم شده است.
+geeignet | adj | suitable | مناسب, واجد شرایط | Er ist für diese Aufgabe gut geeignet. | He is well suited to this task. | او برای این وظیفه کاملاً مناسب است.
+Befristung | f | fixed term, time limit | مدت‌دار بودن قرارداد | Die Befristung endet im nächsten Sommer. | The fixed term ends next summer. | مدت قرارداد تابستان آینده تمام می‌شود.
+Arbeitnehmer | m | employee | کارمند, مزدبگیر | Arbeitnehmer haben Anspruch auf Urlaub. | Employees are entitled to holiday. | کارمندان حق مرخصی دارند.
+Bewerbungsschreiben | n | letter of application | درخواست‌نامهٔ شغلی | Ich schicke mein Bewerbungsschreiben per E-Mail. | I am sending my letter of application by email. | درخواست‌نامهٔ شغلی‌ام را با ایمیل می‌فرستم.
+Berufserfahrung | f | work experience | سابقهٔ کار | Sie hat fünf Jahre Berufserfahrung. | She has five years of work experience. | او پنج سال سابقهٔ کار دارد.
+Berufsausbildung | f | vocational training | آموزش حرفه‌ای | Eine Berufsausbildung dauert meist drei Jahre. | Vocational training usually takes three years. | آموزش حرفه‌ای معمولاً سه سال طول می‌کشد.

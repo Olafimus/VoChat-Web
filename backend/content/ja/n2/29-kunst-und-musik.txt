@@ -1,0 +1,45 @@
+title: Kunst, Musik und Bühne | Art, music and stage | هنر، موسیقی و نمایش
+description: Du kannst über Musik, Theater und Kunstwerke sprechen. | You can talk about music, theatre and works of art. | شما می‌توانید دربارهٔ موسیقی، تئاتر و آثار هنری صحبت کنید.
+== sentences
+オーケストラのいろいろな楽器の響きが美しいです。 | Der Klang der verschiedenen Orchesterinstrumente ist schön. | The sound of the orchestra's various instruments is beautiful.
+彼はバンドで太鼓をたたいています。 | Er trommelt in einer Band. | He plays the drums in a band.
+この役者は演劇で主役を務めます。 | Dieser Schauspieler spielt im Stück die Hauptrolle. | This actor plays the lead in the play.
+母は生け花と書道を習っています。 | Meine Mutter lernt Ikebana und Kalligrafie. | My mother is learning flower arranging and calligraphy.
+美術館で彫刻をゆっくり鑑賞しました。 | Im Museum haben wir in Ruhe die Skulpturen betrachtet. | We took our time appreciating the sculptures at the museum.
+ステージの色は紫と紺でまとめました。 | Die Bühne war in Violett und Dunkelblau gehalten. | The stage was done in purple and navy.
+== words
+楽器 | がっき | noun | Musikinstrument | musical instrument | ساز | 何か楽器が弾けますか。 | Spielen Sie ein Instrument? | Can you play an instrument?
+灰色 | はいいろ | noun | Grau | grey | خاکستری | 空が灰色になってきました。 | Der Himmel wird grau. | The sky has turned grey.
+民謡 | みんよう | noun | Volkslied | folk song | ترانهٔ محلی | 祖母は地方の民謡をよく歌います。 | Meine Großmutter singt oft Volkslieder aus der Region. | My grandmother often sings local folk songs.
+主役 | しゅやく | noun | Hauptrolle | leading role | نقش اصلی | 映画の主役は若い女性です。 | Die Hauptrolle im Film spielt eine junge Frau. | The lead in the film is a young woman.
+テンポ | テンポ | noun | Tempo | tempo | سرعت ضرب‌آهنگ | この曲はテンポが速いです。 | Dieses Stück hat ein schnelles Tempo. | This piece has a fast tempo.
+彫刻 | ちょうこく | noun | Skulptur, Bildhauerei | sculpture | مجسمه‌سازی | 公園に大きな彫刻があります。 | Im Park steht eine große Skulptur. | There is a large sculpture in the park.
+コーラス | コーラス | noun | Chor, Chorgesang | chorus | گروه کر | 土曜日はコーラスの練習があります。 | Samstags ist Chorprobe. | There is chorus practice on Saturdays.
+見本 | みほん | noun | Muster, Vorlage | sample, model | نمونه | 見本を見ながら字を書きました。 | Ich habe nach einer Vorlage geschrieben. | I wrote the characters while looking at a sample.
+響く | ひびく | verb | hallen, klingen | to resound | طنین انداختن | 彼の声がホールに響きました。 | Seine Stimme hallte durch den Saal. | His voice rang through the hall.
+芸能 | げいのう | noun | Unterhaltungskunst, darstellende Kunst | performing arts, entertainment | هنرهای نمایشی | 彼女は芸能の世界にあこがれています。 | Sie träumt von der Welt des Showgeschäfts. | She longs for the world of entertainment.
+紫 | むらさき | noun | Violett | purple | بنفش | 紫の花がきれいに咲いています。 | Die violetten Blumen blühen schön. | The purple flowers are blooming beautifully.
+カセット | カセット | noun | Kassette | cassette | نوار کاست | 父は古いカセットをまだ持っています。 | Mein Vater hat noch alte Kassetten. | My father still has old cassettes.
+リズム | リズム | noun | Rhythmus | rhythm | ریتم | 音楽のリズムに合わせて踊ります。 | Wir tanzen im Rhythmus der Musik. | We dance to the rhythm of the music.
+役者 | やくしゃ | noun | Schauspieler | actor | بازیگر | あの役者は歌も上手です。 | Dieser Schauspieler kann auch gut singen. | That actor is also a good singer.
+生け花 | いけばな | noun | Ikebana, Blumensteckkunst | flower arranging | ایکبانا، هنر گل‌آرایی | 生け花の教室に通っています。 | Ich besuche einen Ikebana-Kurs. | I attend a flower arranging class.
+琴 | こと | noun | Koto, japanische Wölbbrettzither | koto, Japanese zither | کوتو، ساز زهی ژاپنی | お正月には琴の音楽をよく聞きます。 | An Neujahr hört man oft Koto-Musik. | You often hear koto music at New Year.
+展開 | てんかい | noun | Entwicklung, Verlauf der Handlung | development, unfolding | روند داستان | この物語は展開が早いです。 | Die Handlung dieser Geschichte entwickelt sich schnell. | The plot of this story moves fast.
+オルガン | オルガン | noun | Orgel, Harmonium | organ | ارگ | 教会でオルガンの演奏を聞きました。 | In der Kirche haben wir Orgelspiel gehört. | We listened to organ music at the church.
+紺 | こん | noun | Dunkelblau, Marineblau | navy blue | سرمه‌ای | 彼は紺の上着を着ています。 | Er trägt eine dunkelblaue Jacke. | He is wearing a navy jacket.
+創作 | そうさく | noun | schöpferisches Schaffen | creative work, creation | آفرینش هنری | 作家は静かな部屋で創作を続けています。 | Der Schriftsteller arbeitet in einem ruhigen Zimmer an seinen Werken. | The writer continues creating in a quiet room.
+鳴らす | ならす | verb | erklingen lassen, läuten | to sound, to ring | به صدا درآوردن | 彼はギターを鳴らして歌い始めました。 | Er schlug die Gitarre an und begann zu singen. | He strummed the guitar and started singing.
+登場 | とうじょう | noun | Auftritt | appearance on stage | ورود به صحنه | 主役が登場すると、拍手が起きました。 | Als die Hauptfigur auftrat, gab es Applaus. | There was applause when the lead appeared.
+ピンク | ピンク | noun | Rosa, Pink | pink | صورتی | 妹はピンクのドレスを選びました。 | Meine Schwester hat ein rosa Kleid ausgesucht. | My sister chose a pink dress.
+歌謡 | かよう | noun | Lied, Schlager | song, popular song | ترانه | この番組では古い歌謡を紹介します。 | Diese Sendung stellt alte Schlager vor. | This programme features old popular songs.
+彫る | ほる | verb | schnitzen, meißeln | to carve | کنده‌کاری کردن | 木を彫って人形を作りました。 | Ich habe aus Holz eine Puppe geschnitzt. | I carved a doll out of wood.
+演劇 | えんげき | noun | Theater, Schauspiel | theatre, drama | تئاتر | 大学で演劇を勉強しています。 | Ich studiere Theater an der Universität. | I study drama at university.
+スライド | スライド | noun | Folie, Dia | slide | اسلاید | 先生はスライドで絵を見せました。 | Der Lehrer zeigte die Bilder auf Folien. | The teacher showed the pictures on slides.
+響き | ひびき | noun | Klang, Widerhall | sound, echo | طنین | このお寺の鐘は響きがいいです。 | Die Glocke dieses Tempels hat einen schönen Klang. | This temple's bell has a lovely sound.
+書道 | しょどう | noun | Kalligrafie | calligraphy | خوشنویسی | 書道は心を落ち着かせてくれます。 | Kalligrafie beruhigt den Geist. | Calligraphy calms the mind.
+モデル | モデル | noun | Modell | model | مدل | 画家はモデルを見て絵をかきます。 | Der Maler zeichnet nach einem Modell. | The painter draws from a model.
+オーケストラ | オーケストラ | noun | Orchester | orchestra | ارکستر | 兄はオーケストラでバイオリンを弾いています。 | Mein Bruder spielt Geige in einem Orchester. | My brother plays the violin in an orchestra.
+制作 | せいさく | noun | Herstellung eines Werks, Produktion | production of a work | تولید اثر | 映画の制作には二年かかりました。 | Die Produktion des Films hat zwei Jahre gedauert. | Making the film took two years.
+太鼓 | たいこ | noun | Trommel | drum | طبل | お祭りで太鼓の音が聞こえます。 | Beim Fest hört man Trommeln. | You can hear drums at the festival.
+鑑賞 | かんしょう | noun | Betrachten, Kunstgenuss | appreciation of art | تماشا و لذت بردن از اثر | 私の趣味は音楽鑑賞です。 | Mein Hobby ist Musikhören. | My hobby is listening to music.
+バンド | バンド | noun | Band | band | گروه موسیقی | 友達とバンドを作りました。 | Ich habe mit Freunden eine Band gegründet. | I formed a band with friends.

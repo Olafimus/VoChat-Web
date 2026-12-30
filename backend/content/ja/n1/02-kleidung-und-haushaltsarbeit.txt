@@ -1,0 +1,50 @@
+title: Kleidung und Handarbeit | Clothing and needlework | لباس و کارهای دستی
+description: Du kannst Kleidung, Stoffe, Wäsche und Näharbeiten beschreiben. | You can describe clothes, fabrics, laundry and needlework. | شما می‌توانید لباس، پارچه، شست‌وشو و خیاطی را توصیف کنید.
+== sentences
+麻の織物は、涼しくて丈夫です。 | Leinengewebe ist kühl und haltbar. | Linen fabric is cool and durable.
+ほころびた裾を、母が丁寧に繕ってくれました。 | Meine Mutter hat den aufgegangenen Saum sorgfältig geflickt. | My mother carefully mended the frayed hem.
+洗濯物を乾燥機に入れる前に、しわを伸ばします。 | Bevor ich die Wäsche in den Trockner gebe, streiche ich die Falten glatt. | Before putting the laundry in the dryer, I smooth out the creases.
+だぶだぶの服でも、彼はうまく着こなします。 | Selbst weite Kleidung trägt er mit Stil. | He carries off even baggy clothes well.
+祭りの衣装に着飾った人たちが集まりました。 | Menschen in Festtrachten haben sich versammelt. | People dressed up in festival costumes gathered.
+出かける前の身支度に、時間がかかります。 | Das Fertigmachen vor dem Weggehen dauert. | Getting ready before going out takes time.
+== words
+衣類 | いるい | noun | Kleidungsstücke | clothing | پوشاک | 冬の衣類を箱にしまいました。 | Ich habe die Wintersachen in Kisten verstaut. | I put the winter clothing away in boxes.
+裾 | すそ | noun | Saum | hem | لبهٔ پایین لباس | ズボンの裾を少し短くしてください。 | Kürzen Sie bitte den Hosensaum ein wenig. | Please shorten the trouser hems a little.
+刺繍 | ししゅう | noun | Stickerei | embroidery | گلدوزی | ハンカチに花の刺繍をしました。 | Ich habe Blumen auf das Taschentuch gestickt. | I embroidered flowers on the handkerchief.
+すすぐ | すすぐ | verb | spülen | to rinse | آب کشیدن | 洗剤が残らないように、よくすすぎます。 | Ich spüle gründlich, damit kein Waschmittel zurückbleibt. | I rinse well so that no detergent remains.
+光沢 | こうたく | noun | Glanz | gloss, luster | براقی | この布には美しい光沢があります。 | Dieser Stoff hat einen schönen Glanz. | This cloth has a beautiful sheen.
+羽織る | はおる | verb | überziehen, überwerfen | to throw on (a coat) | روی شانه انداختن | 寒いので、上着を羽織りました。 | Weil es kalt war, warf ich eine Jacke über. | It was cold, so I threw on a jacket.
+身なり | みなり | noun | äußere Aufmachung | appearance, attire | سر و وضع | 面接には身なりを整えて行きます。 | Zum Vorstellungsgespräch gehe ich gepflegt gekleidet. | I go to the interview neatly dressed.
+襟 | えり | noun | Kragen | collar | یقه | シャツの襟が汚れています。 | Der Hemdkragen ist schmutzig. | The shirt collar is dirty.
+織る | おる | verb | weben | to weave | بافتن (پارچه) | この村では今も手で布を織っています。 | In diesem Dorf webt man Stoff noch von Hand. | In this village they still weave cloth by hand.
+洗濯物 | せんたくもの | noun | Wäsche | laundry | لباس‌های شستنی | 雨が降る前に洗濯物を取り込みました。 | Ich habe die Wäsche vor dem Regen hereingeholt. | I brought in the laundry before it rained.
+首飾り | くびかざり | noun | Halskette | necklace | گردن‌بند | 彼女は真珠の首飾りをつけています。 | Sie trägt eine Perlenkette. | She is wearing a pearl necklace.
+ぶかぶか | ぶかぶか | adj | viel zu groß | too big, loose | خیلی گشاد | この靴は私にはぶかぶかです。 | Diese Schuhe sind mir viel zu groß. | These shoes are much too big for me.
+仕立てる | したてる | verb | schneidern | to tailor, to make up | دوختن | 祖母の着物をワンピースに仕立てました。 | Ich habe aus Omas Kimono ein Kleid nähen lassen. | I had my grandmother's kimono made into a dress.
+繊維 | せんい | noun | Faser | fiber | الیاف | この繊維は熱に強いです。 | Diese Faser ist hitzebeständig. | This fiber is heat-resistant.
+色あせる | いろあせる | verb | verblassen | to fade | رنگ‌پریده شدن | 日に当たって、カーテンが色あせました。 | Durch die Sonne ist der Vorhang verblasst. | The curtain has faded in the sun.
+雨具 | あまぐ | noun | Regenkleidung, Regenschutz | rain gear | وسایل بارانی | 山に登るときは雨具を持って行きます。 | Beim Bergsteigen nehme ich Regenzeug mit. | I take rain gear when I climb mountains.
+まとう | まとう | verb | sich hüllen in | to wear, to wrap oneself in | به تن کردن | 花嫁は白い衣装をまとっていました。 | Die Braut war in ein weißes Gewand gehüllt. | The bride was clad in a white robe.
+継ぎ目 | つぎめ | noun | Naht, Fuge | seam, joint | درز | 袋の継ぎ目が破れています。 | Die Naht der Tasche ist gerissen. | The seam of the bag is torn.
+漂白 | ひょうはく | noun | Bleichen | bleaching | سفید کردن | 黄ばんだシャツを漂白しました。 | Ich habe das vergilbte Hemd gebleicht. | I bleached the yellowed shirt.
+衣装 | いしょう | noun | Kostüm, Gewand | costume | لباس نمایش و مراسم | 舞台の衣装はとても華やかです。 | Die Bühnenkostüme sind sehr prächtig. | The stage costumes are very gorgeous.
+麻 | あさ | noun | Leinen, Hanf | linen, hemp | کتان | 夏は麻のシャツをよく着ます。 | Im Sommer trage ich oft Leinenhemden. | In summer I often wear linen shirts.
+浸す | ひたす | verb | einweichen, eintauchen | to soak | خیساندن | 汚れた布巾を水に浸します。 | Ich weiche das schmutzige Küchentuch in Wasser ein. | I soak the dirty dishcloth in water.
+首輪 | くびわ | noun | Halsband | collar (for pets) | قلاده | 犬に新しい首輪をつけました。 | Ich habe dem Hund ein neues Halsband angelegt. | I put a new collar on the dog.
+手芸 | しゅげい | noun | Handarbeit | handicraft, needlework | کاردستی خیاطی | 母の趣味は手芸です。 | Das Hobby meiner Mutter ist Handarbeit. | My mother's hobby is handicrafts.
+丈 | たけ | noun | Länge (eines Kleidungsstücks) | length (of clothing) | قد لباس | このコートは丈が長すぎます。 | Dieser Mantel ist zu lang. | This coat is too long.
+だぶだぶ | だぶだぶ | adj | schlabberig, sehr weit | baggy | گل‌وگشاد | 弟は兄のだぶだぶのシャツを着ています。 | Der jüngere Bruder trägt das schlabberige Hemd des großen. | The younger brother is wearing his big brother's baggy shirt.
+化繊 | かせん | noun | Chemiefaser | synthetic fiber | الیاف مصنوعی | 化繊の服はすぐに乾きます。 | Kleidung aus Chemiefaser trocknet schnell. | Synthetic clothes dry quickly.
+繕う | つくろう | verb | flicken, ausbessern | to mend | وصله کردن | 破れた靴下を繕いました。 | Ich habe die kaputten Socken gestopft. | I mended the torn socks.
+しわ | しわ | noun | Falte, Knitter | wrinkle, crease | چروک | アイロンでしわを伸ばします。 | Mit dem Bügeleisen glätte ich die Falten. | I iron out the creases.
+盛装 | せいそう | noun | Festkleidung | full dress | لباس رسمی و مجلل | 客は盛装して式に出席しました。 | Die Gäste erschienen in Festkleidung zur Feier. | The guests attended the ceremony in full dress.
+ほころびる | ほころびる | verb | aufgehen (Naht), aufbrechen | to come apart at the seams | شکافته شدن | 袖の下がほころびています。 | Unter dem Ärmel ist die Naht aufgegangen. | The seam under the sleeve has come apart.
+片付け | かたづけ | noun | Aufräumen | tidying up | مرتب کردن | 食事の後の片付けを手伝います。 | Ich helfe beim Aufräumen nach dem Essen. | I help clear up after meals.
+着飾る | きかざる | verb | sich herausputzen | to dress up | خود را آراستن | 娘は着飾ってパーティーに行きました。 | Die Tochter ging herausgeputzt zur Party. | My daughter went to the party all dressed up.
+乾燥機 | かんそうき | noun | Wäschetrockner | dryer | خشک‌کن | 雨の日は乾燥機を使います。 | An Regentagen benutze ich den Trockner. | I use the dryer on rainy days.
+織物 | おりもの | noun | Gewebe, Webwaren | woven fabric, textile | منسوجات | この地方は絹の織物で有名です。 | Diese Gegend ist für Seidengewebe berühmt. | This region is famous for silk textiles.
+たたずまい | たたずまい | noun | Erscheinungsbild, Ausstrahlung | appearance, air | ظاهر و حال‌وهوا | 着物を着た彼女のたたずまいは上品です。 | Im Kimono strahlt sie Vornehmheit aus. | In a kimono she has an elegant air.
+はげる | はげる | verb | abblättern, abgehen | to peel off, to wear off | ور آمدن (رنگ) | 爪のマニキュアがはげてきました。 | Der Nagellack blättert langsam ab. | My nail polish is starting to chip.
+衣料 | いりょう | noun | Bekleidung (als Ware) | clothing (goods) | کالای پوشاک | 二階は衣料品の売り場です。 | Im ersten Stock ist die Bekleidungsabteilung. | The clothing department is on the second floor.
+身支度 | みじたく | noun | Sich-Fertigmachen | getting dressed, preparing oneself | آماده شدن (لباس پوشیدن) | 急いで身支度をして家を出ました。 | Ich machte mich rasch fertig und verließ das Haus. | I got ready quickly and left home.
+着こなす | きこなす | verb | etwas gekonnt tragen | to wear stylishly | خوش‌پوشیدن | 彼女はどんな色でも上手に着こなします。 | Sie kann jede Farbe gekonnt tragen. | She can wear any color with style.

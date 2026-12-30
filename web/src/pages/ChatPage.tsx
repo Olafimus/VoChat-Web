@@ -3,9 +3,11 @@ import { Link } from "react-router-dom";
 import { useVirtualizer } from "@tanstack/react-virtual";
 import { useLiveQuery } from "@tanstack/react-db";
 import { LANGUAGES, type ExtractResult, type LangCode, type LexemeSummary } from "@vochat/shared";
-import { api, ApiError, extract } from "../api/client";
+import { ApiError, extract } from "../api/client";
 import { useSession, useSyncStatus } from "../session";
+import { langName, msg, t, translateMessage, tx } from "../lib/i18n";
 import { useActiveLang } from "../lib/lang";
+import { dict, usePacks } from "../lib/dict";
 import { addCardFromLexeme, addOwnWord, hasCardFor, hasCardWord } from "../lib/cards";
 import { newId } from "../lib/ids";
 import { LexemeInfo } from "../components/LexemeInfo";
@@ -16,13 +18,21 @@ import { IconBack, IconCheck, IconDictionary } from "../components/icons";
 interface LookupPayload {
   query: string;
   results: LexemeSummary[];
+  /** Sprache der Suche; fehlt bei älteren Nachrichten. */
+  lang?: LangCode;
 }
+
+/** Gespeichert wird immer der deutsche Text; übersetzt wird erst bei der Anzeige. */
+const FOUND = msg("Treffer für „{query}“ ({language})");
+const NOT_FOUND = msg("Kein Eintrag für „{query}“ in {language} gefunden.");
+const germanText = (template: string, values: Record<string, string>) => template.replace(/\{(\w+)\}/g, (all, key: string) => values[key] ?? all);
 
 /** Chat: Wort oder Wendung nachschlagen, eigene Nachrichten korrigieren, Vokabeln aus Text extrahieren. */
 export function ChatPage() {
   const { token, collections, user } = useSession();
   const status = useSyncStatus();
   const [lang, , learning] = useActiveLang();
+  const onDevice = !!usePacks().metas[`${lang}:${user.nativeLang}`]?.done.includes(0);
   const messages = (useLiveQuery((q) => collections.messages).data ?? []) as MessageRow[];
   const cards = (useLiveQuery((q) => collections.cards).data ?? []) as CardRow[];
   const [text, setText] = useState("");
@@ -43,11 +53,11 @@ export function ChatPage() {
   useLayoutEffect(() => {
     if (sorted.length === 0) return;
     virtualizer.scrollToIndex(sorted.length - 1, { align: "end" });
-    const t = requestAnimationFrame(() => {
+    const frame = requestAnimationFrame(() => {
       const el = scrollRef.current;
       if (el) el.scrollTop = el.scrollHeight;
     });
-    return () => cancelAnimationFrame(t);
+    return () => cancelAnimationFrame(frame);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [sorted.length]);
 
@@ -64,25 +74,25 @@ export function ChatPage() {
   };
 
   const offlineHint = () =>
-    post({ role: "assistant", kind: "system", body: "Du bist offline. Nachschlagen braucht eine Verbindung – deine Wortliste funktioniert trotzdem.", payload: null });
+    post({ role: "assistant", kind: "system", body: msg("Du bist offline. Nachschlagen braucht eine Verbindung – deine Wortliste funktioniert trotzdem."), payload: null });
 
   const lookup = async (query: string, targetLang: LangCode) => {
-    if (!status.online) return offlineHint();
+    if (!status.online && !onDevice) return offlineHint();
     setBusy(true);
     try {
-      const results = await api.search(targetLang, query, user.nativeLang);
-      const payload: LookupPayload = { query, results: results.slice(0, 8) };
+      const results = await dict.search(targetLang, query, user.nativeLang);
+      const payload: LookupPayload = { query, results: results.slice(0, 8), lang: targetLang };
       post({
         role: "assistant",
         kind: "lookup",
-        body: results.length ? `Treffer für „${query}“ (${LANGUAGES[targetLang].name})` : `Kein Eintrag für „${query}“ in ${LANGUAGES[targetLang].name} gefunden.`,
+        body: germanText(results.length ? FOUND : NOT_FOUND, { query, language: LANGUAGES[targetLang].name }),
         payload,
       });
     } catch (err) {
       post({
         role: "assistant",
         kind: "system",
-        body: err instanceof ApiError && err.status === 0 ? "Keine Verbindung – versuch es gleich nochmal." : "Die Suche ist fehlgeschlagen.",
+        body: err instanceof ApiError && err.status === 0 ? msg("Keine Verbindung – versuch es gleich nochmal.") : msg("Die Suche ist fehlgeschlagen."),
         payload: null,
       });
     } finally {
@@ -112,7 +122,7 @@ export function ChatPage() {
       d.editedAt = now;
       d.updatedAt = now;
     });
-    post({ role: "assistant", kind: "system", body: `Korrigiert: „${newBody}“ – neu nachgeschlagen.`, payload: null });
+    post({ role: "assistant", kind: "system", body: germanText(msg("Korrigiert: „{text}“ – neu nachgeschlagen."), { text: newBody }), payload: null });
     await lookup(newBody, lang);
   };
 
@@ -122,9 +132,9 @@ export function ChatPage() {
     setBusy(true);
     try {
       const result: ExtractResult = await extract(lang, m.body, user.nativeLang);
-      post({ role: "assistant", kind: "extract", body: `Wörter aus „${m.body.slice(0, 60)}“`, payload: result });
+      post({ role: "assistant", kind: "extract", body: germanText(msg("Wörter aus „{text}“"), { text: m.body.slice(0, 60) }), payload: result });
     } catch {
-      post({ role: "assistant", kind: "system", body: "Die Wortextraktion ist fehlgeschlagen.", payload: null });
+      post({ role: "assistant", kind: "system", body: msg("Die Wortextraktion ist fehlgeschlagen."), payload: null });
     } finally {
       setBusy(false);
     }
@@ -133,8 +143,8 @@ export function ChatPage() {
   if (learning.length === 0) {
     return (
       <div className="card">
-        <h2>Noch keine Lernsprache</h2>
-        <p className="muted">Wähle unter <b>Profil</b> mindestens eine Sprache, die du lernen möchtest.</p>
+        <h2>{t("Noch keine Lernsprache")}</h2>
+        <p className="muted">{tx("Wähle unter {profile} mindestens eine Sprache, die du lernen möchtest.", { profile: <b>{t("Profil")}</b> })}</p>
       </div>
     );
   }
@@ -142,24 +152,24 @@ export function ChatPage() {
   return (
     <div className="chat">
       <div className="chat-head">
-        <Link to="/chat" className="conv-back" aria-label="Zurück zu den Chats"><IconBack size={20} /></Link>
-        <b className="icon-line"><IconDictionary size={18} aria-hidden /> Assistent</b>
+        <Link to="/chat" className="conv-back" aria-label={t("Zurück zu den Chats")}><IconBack size={20} className="flip-rtl" /></Link>
+        <b className="icon-line"><IconDictionary size={18} aria-hidden /> {t("Assistent")}</b>
         <span className="spacer" />
-        <span className="badge">{LANGUAGES[lang].name}</span>
-        <span className="muted small">Muttersprache: {user.nativeLang.toUpperCase()}</span>
+        <span className="badge">{langName(lang)}</span>
+        <span className="muted small">{t("Muttersprache: {code}", { code: user.nativeLang.toUpperCase() })}</span>
       </div>
 
       <div className="messages" aria-live="polite" ref={scrollRef}>
         {sorted.length === 0 && (
           <div className="bubble assistant">
-            Hallo {user.name}! Schreib ein Wort oder eine Wendung auf {LANGUAGES[lang].name} – ich zeige dir Bedeutungen, Beispiele und das Niveau. Ganze Sätze kannst du mit „Wörter extrahieren“ durchsuchen.
+            {t("Hallo {name}! Schreib ein Wort oder eine Wendung auf {language} – ich zeige dir Bedeutungen, Beispiele und das Niveau. Ganze Sätze kannst du mit „Wörter extrahieren“ durchsuchen.", { name: user.name, language: langName(lang) })}
           </div>
         )}
         <div style={{ height: virtualizer.getTotalSize(), position: "relative", width: "100%" }}>
         {virtualizer.getVirtualItems().map((v) => {
           const m = sorted[v.index];
           return (
-          <div key={v.key} data-index={v.index} ref={virtualizer.measureElement} className="vrow" style={{ position: "absolute", top: 0, left: 0, width: "100%", transform: `translateY(${v.start}px)` }}>
+          <div key={v.key} data-index={v.index} ref={virtualizer.measureElement} className="vrow" style={{ position: "absolute", top: 0, insetInlineStart: 0, width: "100%", transform: `translateY(${v.start}px)` }}>
           <div className={`bubble ${m.role} kind-${m.kind}`}>
             {m.kind === "lookup" && (
               <LookupMessage
@@ -181,27 +191,27 @@ export function ChatPage() {
                 onAdd={(lexeme) => addCardFromLexeme(collections, lexeme, lang, "chat", user.nativeLang)}
               />
             )}
-            {(m.kind === "text" || m.kind === "system") && editing?.id !== m.id && <span>{m.body}</span>}
+            {(m.kind === "text" || m.kind === "system") && editing?.id !== m.id && <span dir="auto">{m.kind === "system" ? translateMessage(m.body) : m.body}</span>}
             {m.kind === "text" && m.role === "user" && editing?.id === m.id && (
               <div className="stack" style={{ gap: "0.4rem" }}>
                 <input
                   value={editing.text}
                   onChange={(e) => setEditing({ id: m.id, text: e.target.value })}
-                  aria-label="Nachricht korrigieren"
+                  aria-label={t("Nachricht korrigieren")}
                   onKeyDown={(e) => e.key === "Enter" && void saveEdit()}
                   dir={lang === "fa" ? "rtl" : "ltr"}
                 />
                 <div className="row">
-                  <button className="small-btn primary" onClick={() => void saveEdit()}>Speichern</button>
-                  <button className="small-btn" onClick={() => setEditing(null)}>Abbrechen</button>
+                  <button className="small-btn primary" onClick={() => void saveEdit()}>{t("Speichern")}</button>
+                  <button className="small-btn" onClick={() => setEditing(null)}>{t("Abbrechen")}</button>
                 </div>
               </div>
             )}
             {m.role === "user" && m.kind === "text" && editing?.id !== m.id && (
               <div className="msg-actions">
-                {m.editedAt && <span className="muted small">bearbeitet · </span>}
-                <button className="link small" onClick={() => setEditing({ id: m.id, text: m.body })}>Korrigieren</button>
-                <button className="link small" onClick={() => void extractFrom(m)} disabled={busy}>Wörter extrahieren</button>
+                {m.editedAt && <span className="muted small">{t("bearbeitet")} · </span>}
+                <button className="link small" onClick={() => setEditing({ id: m.id, text: m.body })}>{t("Korrigieren")}</button>
+                <button className="link small" onClick={() => void extractFrom(m)} disabled={busy}>{t("Wörter extrahieren")}</button>
               </div>
             )}
           </div>
@@ -216,11 +226,11 @@ export function ChatPage() {
         <input
           value={text}
           onChange={(e) => setText(e.target.value)}
-          placeholder={`Wort oder Satz auf ${LANGUAGES[lang].name} …`}
-          aria-label="Nachricht"
+          placeholder={t("Wort oder Satz auf {language} …", { language: langName(lang) })}
+          aria-label={t("Nachricht")}
           dir={lang === "fa" ? "rtl" : "ltr"}
         />
-        <button className="primary" disabled={!text.trim() || busy}>Senden</button>
+        <button className="primary" disabled={!text.trim() || busy}>{t("Senden")}</button>
       </form>
     </div>
   );
@@ -246,15 +256,19 @@ function LookupMessage({
   const [open, setOpen] = useState<number | null>(payload.results.length === 1 ? payload.results[0].id : null);
   return (
     <div>
-      <div className="small muted">{body}</div>
+      <div className="small muted">
+        {payload.lang
+          ? t(payload.results.length ? FOUND : NOT_FOUND, { query: payload.query, language: langName(payload.lang) })
+          : translateMessage(body)}
+      </div>
       {payload.results.length === 0 && (
         <div className="row" style={{ marginTop: "0.4rem" }}>
           {ownExists ? (
-            <span className="muted small icon-line"><IconCheck size={14} /> als eigenes Wort gespeichert</span>
+            <span className="muted small icon-line"><IconCheck size={14} /> {t("als eigenes Wort gespeichert")}</span>
           ) : (
-            <button className="small-btn" onClick={() => onAddOwn(payload.query)}>Als eigenes Wort speichern</button>
+            <button className="small-btn" onClick={() => onAddOwn(payload.query)}>{t("Als eigenes Wort speichern")}</button>
           )}
-          <span className="muted small">Bedeutung kannst du im Wortschatz ergänzen.</span>
+          <span className="muted small">{t("Bedeutung kannst du im Wortschatz ergänzen.")}</span>
         </div>
       )}
       {payload.results.map((r) => (
@@ -265,9 +279,9 @@ function LookupMessage({
             </button>
             <span className="spacer" />
             {isAdded(r.id) ? (
-              <span className="muted small icon-line"><IconCheck size={14} /> in Liste</span>
+              <span className="muted small icon-line"><IconCheck size={14} /> {t("in Liste")}</span>
             ) : (
-              <button className="small-btn" onClick={() => onAdd(r)}>+ Lernen</button>
+              <button className="small-btn" onClick={() => onAdd(r)}>{t("+ Lernen")}</button>
             )}
           </div>
           {open === r.id && <LexemeInfo lexemeId={r.id} lang={lang} />}
@@ -293,24 +307,24 @@ function ExtractMessage({
   const fresh = payload.matches.filter((m) => !hasCardFor(cards, m.id) && !hasCardWord(cards, lang, m.lemma, m.id));
   return (
     <div className="stack" style={{ gap: "0.4rem" }}>
-      <div className="small muted">{body}</div>
-      {payload.matches.length === 0 && <div>Keine bekannten Wörter gefunden.</div>}
+      <div className="small muted">{translateMessage(body)}</div>
+      {payload.matches.length === 0 && <div>{t("Keine bekannten Wörter gefunden.")}</div>}
       {payload.matches.map((m) => (
         <div key={m.id} className="row">
           <WordView lexemeId={m.id} lemma={m.lemma} lang={lang} pronunciation={m.romanization} gloss={m.gloss} glossLang={m.glossLang} cefr={m.cefr} />
           <span className="spacer" />
           {fresh.some((f) => f.id === m.id) ? (
-            <button className="small-btn" onClick={() => onAdd(m)}>+ Lernen</button>
+            <button className="small-btn" onClick={() => onAdd(m)}>{t("+ Lernen")}</button>
           ) : (
-            <span className="muted small"><IconCheck size={14} aria-label="gespeichert" /></span>
+            <span className="muted small"><IconCheck size={14} aria-label={t("gespeichert")} /></span>
           )}
         </div>
       ))}
       {fresh.length > 1 && (
-        <button className="small-btn primary" onClick={() => fresh.forEach(onAdd)}>Alle {fresh.length} neuen lernen</button>
+        <button className="small-btn primary" onClick={() => fresh.forEach(onAdd)}>{t("Alle {n} neuen lernen", { n: fresh.length })}</button>
       )}
       {payload.unknown.length > 0 && (
-        <div className="muted small">Ohne Eintrag: {payload.unknown.slice(0, 30).join(", ")}{payload.unknown.length > 30 ? " …" : ""}</div>
+        <div className="muted small">{t("Ohne Eintrag: {words}", { words: `${payload.unknown.slice(0, 30).join(", ")}${payload.unknown.length > 30 ? " …" : ""}` })}</div>
       )}
     </div>
   );

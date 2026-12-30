@@ -1,0 +1,51 @@
+title: Gefühle und Persönlichkeit | Feelings and personality | احساسات و شخصیت
+description: Du kannst Gefühle und Charaktereigenschaften fein unterschieden beschreiben. | You can describe feelings and character traits in a nuanced way. | شما می‌توانید احساسات و ویژگی‌های شخصیتی را با ظرافت توصیف کنید.
+== sentences
+Nach der Prüfung empfand ich große Erleichterung. | After the exam I felt great relief. | بعد از امتحان احساس سبکی زیادی کردم.
+Sie verliert selten die Gelassenheit, ihr Bruder ist dagegen aufbrausend. | She rarely loses her composure, whereas her brother is hot-tempered. | او به‌ندرت آرامشش را از دست می‌دهد، ولی برادرش زودجوش است.
+Er konnte sich kaum beherrschen und war völlig aufgewühlt. | He could hardly control himself and was completely agitated. | به‌سختی می‌توانست خودش را کنترل کند و کاملاً آشفته بود.
+Mit etwas Zuversicht kann man viele Rückschläge verkraften. | With a little confidence you can cope with many setbacks. | با کمی امید می‌شود شکست‌های زیادی را تاب آورد.
+Aus Mitgefühl hörte sie ihm geduldig zu. | Out of compassion she listened to him patiently. | از روی دلسوزی با صبر به حرف‌هایش گوش داد.
+Wer nicht nachtragend ist, lebt meistens ausgeglichener. | People who don't hold grudges usually live a more balanced life. | آدمی که کینه‌ای نیست معمولاً متعادل‌تر زندگی می‌کند.
+== words
+Gelassenheit | f | composure, calmness | آرامش, متانت | Ich bewundere die Gelassenheit, mit der er Kritik aufnimmt. | I admire the composure with which he takes criticism. | متانتی را که با آن انتقاد را می‌پذیرد تحسین می‌کنم.
+Verzweiflung | f | despair | ناامیدی, استیصال | In ihrer Verzweiflung rief sie mitten in der Nacht an. | In her despair she phoned in the middle of the night. | از سر استیصال نصف‌شب زنگ زد.
+bereuen | verb | to regret | پشیمان شدن | Den Umzug haben wir keine Sekunde bereut. | We haven't regretted the move for a second. | حتی یک لحظه هم از اسباب‌کشی پشیمان نشدیم.
+verlegen | adj | embarrassed, sheepish | خجالت‌زده, دستپاچه | Bei dem Lob wurde er ganz verlegen. | The praise made him quite embarrassed. | با آن تعریف حسابی خجالت کشید.
+Sehnsucht | f | longing, yearning | دلتنگی, اشتیاق | Am Abend packt mich oft die Sehnsucht nach zu Hause. | In the evenings I am often seized by a longing for home. | عصرها اغلب دلتنگی خانه سراغم می‌آید.
+Selbstbewusstsein | n | self-confidence | اعتمادبه‌نفس | Der Erfolg hat ihr Selbstbewusstsein deutlich gestärkt. | The success has noticeably boosted her self-confidence. | آن موفقیت اعتمادبه‌نفس او را آشکارا بیشتر کرد.
+aufatmen | verb | to breathe a sigh of relief | نفس راحت کشیدن | Als alle heil ankamen, konnten wir endlich aufatmen. | When everyone arrived safely, we could finally breathe a sigh of relief. | وقتی همه سالم رسیدند، بالاخره توانستیم نفس راحتی بکشیم.
+Groll | m | grudge, resentment | کینه, دلخوری | Trotz allem hegt er keinen Groll gegen seine Schwester. | Despite everything he bears no grudge against his sister. | با همه‌ی این‌ها از خواهرش کینه‌ای به دل ندارد.
+zuversichtlich | adj | confident, optimistic | امیدوار, خوش‌بین | Die Ärztin ist zuversichtlich, dass er bald gesund wird. | The doctor is confident that he will be well soon. | دکتر امیدوار است که او زود خوب شود.
+Empörung | f | outrage, indignation | خشم, اعتراض شدید | Die Entscheidung löste bei den Anwohnern große Empörung aus. | The decision caused great outrage among the residents. | این تصمیم خشم زیادی در میان اهالی برانگیخت.
+überwinden | verb | to overcome | غلبه کردن بر | Schritt für Schritt hat sie ihre Angst überwunden. | Step by step she has overcome her fear. | قدم‌به‌قدم بر ترسش غلبه کرده است.
+Hemmung | f | inhibition | خجالت, تردید | Am Anfang hatte ich Hemmungen, Deutsch zu sprechen. | At first I felt inhibited about speaking German. | اوایل از حرف زدن به آلمانی خجالت می‌کشیدم.
+niedergeschlagen | adj | dejected, downcast | دلمرده, افسرده‌خاطر | Seit der Absage wirkt er sehr niedergeschlagen. | Since the rejection he has seemed very dejected. | از وقتی جواب رد گرفته خیلی دلمرده به نظر می‌رسد.
+Einfühlungsvermögen | n | empathy | توانایی همدلی | In der Pflege braucht man viel Geduld und Einfühlungsvermögen. | In nursing you need a lot of patience and empathy. | در پرستاری صبر و همدلی زیادی لازم است.
+Wehmut | f | wistfulness, melancholy | حسرت, دلتنگی شیرین | Mit etwas Wehmut blätterte sie im alten Fotoalbum. | Somewhat wistfully she leafed through the old photo album. | با کمی حسرت آلبوم عکس قدیمی را ورق می‌زد.
+Anspannung | f | tension, strain | تنش, فشار عصبی | Vor dem Gespräch war die Anspannung deutlich zu spüren. | Before the interview the tension could clearly be felt. | پیش از گفت‌وگو تنش کاملاً حس می‌شد.
+empfinden | verb | to feel, to perceive | احساس کردن | Viele empfinden den ständigen Lärm als Belastung. | Many people perceive the constant noise as a burden. | خیلی‌ها سروصدای دائمی را آزاردهنده احساس می‌کنند.
+nachtragend | adj | holding grudges, unforgiving | کینه‌ای | Sei nicht so nachtragend, er hat sich doch entschuldigt. | Don't bear a grudge like that, he has apologized after all. | این‌قدر کینه‌ای نباش، او که عذرخواهی کرده.
+Zufriedenheit | f | satisfaction, contentment | رضایت, خرسندی | Die Zufriedenheit der Mitarbeiter ist deutlich gestiegen. | Employee satisfaction has risen markedly. | رضایت کارکنان به شکل محسوسی بالا رفته است.
+unbehaglich | adj | uneasy, uncomfortable | معذب, ناراحت | In dem dunklen Treppenhaus wurde mir unbehaglich. | I felt uneasy in the dark stairwell. | در آن راه‌پله‌ی تاریک حس ناخوشایندی به من دست داد.
+Fassungslosigkeit | f | bewilderment, stunned disbelief | بهت, ناباوری | Die Nachricht sorgte im Dorf für Fassungslosigkeit. | The news caused stunned disbelief in the village. | آن خبر اهالی روستا را بهت‌زده کرد.
+verdrängen | verb | to repress, to suppress | سرکوب کردن, از ذهن راندن | Lange hat er die schlimmen Erinnerungen verdrängt. | For a long time he repressed the bad memories. | مدت‌ها خاطرات بد را از ذهنش دور می‌کرد.
+Gemüt | n | disposition, temperament | طبع, روحیه | Sie hat ein sonniges Gemüt und lacht gern. | She has a sunny disposition and likes to laugh. | او روحیه‌ی شادی دارد و زیاد می‌خندد.
+überfordert | adj | overwhelmed, out of one's depth | درمانده, زیر فشار بیش از توان | Mit drei kleinen Kindern fühlt er sich manchmal überfordert. | With three small children he sometimes feels overwhelmed. | با سه بچه‌ی کوچک گاهی احساس می‌کند از پسش برنمی‌آید.
+Unbehagen | n | discomfort, unease | ناراحتی, دلشوره | Der Gedanke an die Zukunft bereitet vielen Unbehagen. | The thought of the future makes many people uneasy. | فکر آینده در خیلی‌ها دلشوره ایجاد می‌کند.
+beneiden | verb | to envy | غبطه خوردن, رشک بردن | Um deine Ruhe beneide ich dich wirklich. | I really envy you your calm. | واقعاً به آرامشت غبطه می‌خورم.
+Rührung | f | emotion, being moved | احساساتی شدن, تأثر | Vor Rührung konnte die Mutter kaum sprechen. | The mother was so moved she could hardly speak. | مادر از شدت تأثر به‌سختی می‌توانست حرف بزند.
+aufbrausend | adj | hot-tempered | تندمزاج, زودجوش | Früher war er aufbrausend, heute bleibt er ruhig. | He used to be hot-tempered; today he stays calm. | قبلاً تندمزاج بود، ولی حالا آرام می‌ماند.
+Niedergeschlagenheit | f | dejection, despondency | دلمردگی, افسردگی خاطر | Gegen die Niedergeschlagenheit im Winter hilft mir Bewegung. | Exercise helps me against feeling down in winter. | تحرک به من کمک می‌کند با دلمردگی زمستان کنار بیایم.
+verkraften | verb | to cope with, to get over | تاب آوردن, کنار آمدن با | Den Verlust seines Hundes hat er schwer verkraftet. | He found it hard to get over the loss of his dog. | با از دست دادن سگش به‌سختی کنار آمد.
+Unruhe | f | restlessness, unrest | بی‌قراری, ناآرامی | Eine innere Unruhe ließ mich nicht einschlafen. | An inner restlessness kept me from falling asleep. | یک بی‌قراری درونی نمی‌گذاشت خوابم ببرد.
+ausgeglichen | adj | balanced, even-tempered | متعادل, آرام | Seit sie regelmäßig schläft, ist sie viel ausgeglichener. | Since she has been sleeping regularly she is much more balanced. | از وقتی منظم می‌خوابد خیلی متعادل‌تر شده است.
+Erleichterung | f | relief | آسودگی خاطر, راحتی | Zur Erleichterung aller wurde niemand verletzt. | To everyone's relief nobody was hurt. | مایه‌ی آسودگی همه بود که کسی آسیب ندید.
+empört | adj | outraged, indignant | خشمگین, برآشفته | Die Kundin war empört über die unfreundliche Antwort. | The customer was outraged at the unfriendly reply. | مشتری از آن جواب نامهربان خشمگین شد.
+Zuversicht | f | confidence, optimism | امید, خوش‌بینی | Trotz der Krise blickt sie voller Zuversicht nach vorn. | Despite the crisis she looks ahead full of optimism. | با وجود بحران، با امید فراوان به آینده نگاه می‌کند.
+sich beherrschen | verb | to control oneself | خود را کنترل کردن, خویشتن‌داری کردن | Ich musste mich beherrschen, um nicht laut zu lachen. | I had to control myself so as not to laugh out loud. | مجبور شدم خودم را کنترل کنم تا بلند نخندم.
+Mitgefühl | n | compassion, sympathy | دلسوزی, همدردی | Die Nachbarn zeigten viel Mitgefühl nach dem Brand. | The neighbours showed great compassion after the fire. | همسایه‌ها بعد از آتش‌سوزی همدردی زیادی نشان دادند.
+aufgewühlt | adj | agitated, stirred up | آشفته, منقلب | Nach dem Film war ich noch lange aufgewühlt. | I was still stirred up long after the film. | تا مدتی بعد از فیلم هنوز منقلب بودم.
+Ausgeglichenheit | f | balance, equanimity | تعادل روحی | Yoga gibt mir Kraft und innere Ausgeglichenheit. | Yoga gives me strength and inner balance. | یوگا به من نیرو و تعادل درونی می‌دهد.
+bekümmert | adj | troubled, worried | غمگین, نگران | Mit bekümmerter Miene erzählte er von seinen Sorgen. | With a troubled look he told of his worries. | با چهره‌ای غمگین از نگرانی‌هایش گفت.
+Überraschungsmoment | m | element of surprise | عنصر غافلگیری | Die Mannschaft nutzte den Überraschungsmoment geschickt aus. | The team cleverly exploited the element of surprise. | تیم با زیرکی از عنصر غافلگیری استفاده کرد.

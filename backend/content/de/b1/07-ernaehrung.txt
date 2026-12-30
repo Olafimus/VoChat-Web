@@ -1,0 +1,51 @@
+title: Ernährung und Lebensmittel | Nutrition and food | تغذیه و مواد غذایی
+description: Du kannst über gesunde Ernährung, Zutaten und Kochen sprechen. | You can talk about healthy eating, ingredients and cooking. | شما می‌توانید دربارهٔ تغذیهٔ سالم، مواد اولیه و آشپزی صحبت کنید.
+grammar: genitive
+== sentences
+Die Haltbarkeit der Sahne ist ziemlich kurz. | The shelf life of cream is rather short. | ماندگاری خامه نسبتاً کوتاه است.
+Die Zubereitung des Teigs dauert nur zehn Minuten. | Preparing the dough takes only ten minutes. | آماده کردن خمیر فقط ده دقیقه طول می‌کشد.
+Trotz meiner Diät esse ich abends manchmal Schinken. | Despite my diet I sometimes eat ham in the evening. | با وجود رژیمم گاهی شب‌ها ژامبون می‌خورم.
+Wegen seiner Allergie verzichtet er auf Quark. | Because of his allergy he avoids quark. | او به‌خاطر حساسیتش از خوردن کوارک پرهیز می‌کند.
+Zum Würzen der Brühe nehme ich frische Kräuter. | I use fresh herbs to season the broth. | برای مزه‌دار کردن آب گوشت از سبزی‌های معطر تازه استفاده می‌کنم.
+Linsen und Bohnen liefern viel Eiweiß und Ballaststoffe. | Lentils and beans provide lots of protein and fibre. | عدس و لوبیا پروتئین و فیبر زیادی دارند.
+== words
+Ernährung | f | nutrition, diet | تغذیه | Eine gesunde Ernährung ist mir wichtig. | A healthy diet is important to me. | تغذیهٔ سالم برایم مهم است.
+Pilz | m | mushroom | قارچ | Im Wald haben wir Pilze gesammelt. | We collected mushrooms in the forest. | در جنگل قارچ چیدیم.
+Vitamin | n | vitamin | ویتامین | Obst enthält viele Vitamine. | Fruit contains many vitamins. | میوه ویتامین زیادی دارد.
+umrühren | verb | to stir | هم زدن | Du musst die Soße ständig umrühren. | You have to stir the sauce constantly. | باید سس را مدام هم بزنی.
+Sahne | f | cream | خامه | Möchtest du Sahne zum Kuchen? | Would you like cream with your cake? | با کیک خامه می‌خواهی؟
+haltbar | adj | long-lasting, keeps | ماندگار | Die Milch ist bis Freitag haltbar. | The milk keeps until Friday. | این شیر تا جمعه قابل مصرف است.
+Linse | f | lentil | عدس | Heute gibt es eine Suppe mit Linsen. | Today there is soup with lentils. | امروز سوپ عدس داریم.
+Kohlenhydrat | n | carbohydrate | کربوهیدرات | Brot enthält viele Kohlenhydrate. | Bread contains many carbohydrates. | نان کربوهیدرات زیادی دارد.
+grillen | verb | to grill, to barbecue | کباب کردن, گریل کردن | Am Sonntag grillen wir im Garten. | On Sunday we are having a barbecue in the garden. | یکشنبه در باغ کباب می‌کنیم.
+Zusatzstoff | m | additive | افزودنی | Dieses Brot hat keine Zusatzstoffe. | This bread has no additives. | این نان هیچ افزودنی‌ای ندارد.
+Petersilie | f | parsley | جعفری | Streu etwas Petersilie über die Kartoffeln. | Sprinkle some parsley over the potatoes. | کمی جعفری روی سیب‌زمینی‌ها بپاش.
+vegan | adj | vegan | وگان, بدون فرآورده‌های حیوانی | Meine Schwester lebt seit einem Jahr vegan. | My sister has been vegan for a year. | خواهرم یک سال است که وگان است.
+Teig | m | dough | خمیر | Der Teig muss eine Stunde ruhen. | The dough has to rest for an hour. | خمیر باید یک ساعت استراحت کند.
+Lebensmittel | n | food, groceries | مواد غذایی | Lebensmittel sind in letzter Zeit teurer geworden. | Food has become more expensive lately. | مواد غذایی این اواخر گران‌تر شده است.
+dünsten | verb | to steam, to sauté gently | بخارپز کردن, تفت ملایم دادن | Dünste die Zwiebeln in etwas Butter. | Sweat the onions in a little butter. | پیازها را در کمی کره ملایم تفت بده.
+Kalorie | f | calorie | کالری | Ein Apfel hat wenig Kalorien. | An apple has few calories. | سیب کالری کمی دارد.
+Hackfleisch | n | minced meat | گوشت چرخ‌کرده | Für die Soße brate ich Hackfleisch an. | For the sauce I brown some mince. | برای سس گوشت چرخ‌کرده را تفت می‌دهم.
+Erbse | f | pea | نخود فرنگی | Die Kinder essen gern Erbsen. | The children like eating peas. | بچه‌ها نخود فرنگی دوست دارند.
+sich ernähren | verb | to eat, to feed oneself | تغذیه کردن | Er ernährt sich sehr einseitig. | He has a very unbalanced diet. | تغذیهٔ او خیلی یک‌جانبه است.
+Zimt | m | cinnamon | دارچین | Auf den Milchreis kommt Zimt. | Cinnamon goes on the rice pudding. | روی شیربرنج دارچین می‌ریزند.
+verderben | verb | to spoil, to go off | فاسد شدن | Bei Hitze verdirbt Fleisch schnell. | Meat spoils quickly in the heat. | گوشت در گرما زود فاسد می‌شود.
+Bohne | f | bean | لوبیا | Die Bohnen müssen lange kochen. | The beans have to cook for a long time. | لوبیا باید مدت زیادی بپزد.
+Fett | n | fat | چربی | Wurst enthält viel Fett. | Sausage contains a lot of fat. | سوسیس چربی زیادی دارد.
+Rezeptbuch | n | recipe book | کتاب آشپزی | Dieses Rezeptbuch gehörte meiner Mutter. | This recipe book belonged to my mother. | این کتاب آشپزی مال مادرم بود.
+Kraut | n | sauerkraut, cabbage | کلم ترش | Zur Wurst gibt es warmes Kraut. | There is warm sauerkraut with the sausage. | همراه سوسیس کلم ترش گرم سرو می‌شود.
+Bio | adj | organic | ارگانیک | Die Eier hier sind alle bio. | The eggs here are all organic. | تخم‌مرغ‌های اینجا همه ارگانیک‌اند.
+garen | verb | to cook (gently) | پختن (آرام) | Lass das Gemüse langsam garen. | Let the vegetables cook slowly. | بگذار سبزیجات آرام بپزند.
+Schinken | m | ham | ژامبون | Ich hätte gern zwei Scheiben Schinken. | I would like two slices of ham. | دو برش ژامبون می‌خواهم.
+Nahrung | f | food, nourishment | غذا, خوراک | Im Winter finden Vögel wenig Nahrung. | In winter birds find little food. | زمستان پرندگان غذای کمی پیدا می‌کنند.
+Diät | f | diet (to lose weight) | رژیم | Sie macht gerade eine strenge Diät. | She is on a strict diet at the moment. | او فعلاً رژیم سختی گرفته است.
+Kräuter | pl | herbs | سبزی‌های معطر | Auf dem Balkon wachsen meine Kräuter. | My herbs grow on the balcony. | سبزی‌های معطرم در بالکن رشد می‌کنند.
+Brühe | f | broth, stock | آبگوشت رقیق, عصاره | Gieß die Brühe über den Reis. | Pour the broth over the rice. | عصارهٔ گوشت را روی برنج بریز.
+Ballaststoff | m | dietary fibre | فیبر غذایی | Vollkornbrot liefert wichtige Ballaststoffe. | Wholemeal bread provides important fibre. | نان سبوس‌دار فیبر مهمی دارد.
+Haltbarkeit | f | shelf life | ماندگاری | Kühlen verlängert die Haltbarkeit. | Refrigeration extends shelf life. | سرد نگه داشتن ماندگاری را بیشتر می‌کند.
+Kohl | m | cabbage | کلم | Im Herbst gibt es frischen Kohl. | There is fresh cabbage in autumn. | پاییز کلم تازه پیدا می‌شود.
+unverträglich | adj | not tolerated, indigestible | ناسازگار با بدن | Für manche ist Milch unverträglich. | Some people cannot tolerate milk. | شیر برای بعضی‌ها ناسازگار است.
+Eiweiß | n | protein, egg white | پروتئین | Eier haben viel Eiweiß. | Eggs have a lot of protein. | تخم‌مرغ پروتئین زیادی دارد.
+würzen | verb | to season | ادویه زدن | Zum Schluss würze ich die Suppe. | Finally I season the soup. | آخر کار سوپ را ادویه می‌زنم.
+Quark | m | quark, curd cheese | کوارک (نوعی پنیر تازه) | Ich esse morgens Quark mit Beeren. | I eat quark with berries in the morning. | صبح‌ها کوارک با توت می‌خورم.
+Spinat | m | spinach | اسفناج | Frischer Spinat schmeckt besser als gefrorener. | Fresh spinach tastes better than frozen. | اسفناج تازه از یخ‌زده خوشمزه‌تر است.

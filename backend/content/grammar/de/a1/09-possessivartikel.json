@@ -1,0 +1,32 @@
+{"id":"possessivartikel","topic":"pronoun",
+"title":{"de":"Possessivartikel: mein, dein, sein, ihr","en":"Possessive articles: mein, dein, sein, ihr","fa":"حرف‌های تعریف ملکی: mein، dein، sein، ihr"},
+"summary":{"de":"Du kannst sagen, wem etwas gehört.","en":"You can say who something belongs to.","fa":"می‌توانید بگویید چیزی مال چه کسی است."},
+"blocks":[
+{"type":"text","text":{"de":"Mit einem **Possessivartikel** sagt man, wem etwas gehört. Er steht **vor** dem Nomen: **mein Buch**. Die Endung richtet sich nach dem **Nomen**, nicht nach dem Besitzer.","en":"A **possessive article** says who something belongs to. It stands **before** the noun: **mein Buch**. The ending follows the **noun**, not the owner.","fa":"در فارسی مالکیت با پسوند یا ضمیر بعد از اسم بیان می‌شود (کتابم، کتابِ من). در آلمانی **حرف تعریف ملکی** **پیش از** اسم می‌آید: **mein Buch**. پایان آن به **اسم** بستگی دارد، نه به مالک."}},
+{"type":"table","head":[{"de":"Person","en":"Person","fa":"شخص"},{"de":"Possessiv","en":"Possessive","fa":"ملکی"}],"rows":[
+["ich","mein"],["du","dein"],["er / es","sein"],["sie","ihr"],["wir","unser"],["ihr","euer"],["sie / Sie","ihr / Ihr"]]},
+{"type":"table","caption":{"de":"Endungen wie bei ein / kein","en":"Endings like ein / kein","fa":"پایان‌ها مانند ein و kein"},"head":["",{"de":"maskulin","en":"masculine","fa":"مذکر"},{"de":"neutral","en":"neuter","fa":"خنثی"},{"de":"feminin","en":"feminine","fa":"مؤنث"},{"de":"Plural","en":"plural","fa":"جمع"}],"rows":[
+[{"de":"Nominativ","en":"nominative","fa":"فاعلی"},"mein","mein","meine","meine"],
+[{"de":"Akkusativ","en":"accusative","fa":"مفعولی"},"meinen","mein","meine","meine"]]},
+{"type":"examples","items":[
+{"text":"**Mein** Vater kocht gern.","en":"My father likes cooking.","fa":"پدرم آشپزی دوست دارد."},
+{"text":"**Meine** Mutter ist Ärztin.","en":"My mother is a doctor.","fa":"مادرم پزشک است."},
+{"text":"Wo ist **dein** Handy?","en":"Where is your phone?","fa":"گوشی‌ات کجاست؟"},
+{"text":"Anna sucht **ihren** Schlüssel.","en":"Anna is looking for her key.","fa":"آنا دنبال کلیدش می‌گردد."},
+{"text":"Tom liebt **seine** Schwester.","en":"Tom loves his sister.","fa":"تام خواهرش را دوست دارد."}]},
+{"type":"text","text":{"de":"**sein** gehört zu einem Mann (er), **ihr** zu einer Frau (sie) oder zu mehreren (sie). Bei **euer** fällt ein e weg: **eure** Wohnung.","en":"**sein** refers to a man (his), **ihr** to a woman (her) or to several people (their). **euer** loses an e before an ending: **eure** Wohnung.","fa":"**sein** مال مرد (او)، **ihr** مال زن (او) یا مال چند نفر (آن‌ها) است. **euer** هنگام گرفتن پایان یک e را از دست می‌دهد: **eure** Wohnung."}},
+{"type":"tip","text":{"de":"**Ihr** (groß) ist höflich: **Wie ist Ihr Name?** Achtung: Bei **er** und **sie** muss man **sein** und **ihr** unterscheiden.","en":"**Ihr** (capital) is polite “your”: **Wie ist Ihr Name?** With **er** and **sie** you must choose between **sein** and **ihr**.","fa":"**Ihr** با حرف بزرگ محترمانه است: **Wie ist Ihr Name?** فارسی برای «او» تفاوتی ندارد، اما در آلمانی مالِ مرد **sein** و مالِ زن **ihr** است."}}
+],
+"exercises":[
+{"type":"choice","q":"Ich habe einen Hund. ___ Hund heißt Rex.","options":["Meine","Mein","Meinen"],"answer":1},
+{"type":"choice","q":"Du bist hier. Ist das ___ Tasche?","options":["dein","deinen","deine"],"answer":2,"why":{"de":"die Tasche: deine.","en":"die Tasche: deine.","fa":"die Tasche → deine."}},
+{"type":"choice","q":"Peter wohnt hier. Das ist ___ Haus.","options":["sein","ihr","seine"],"answer":0,"why":{"de":"Besitzer Mann, das Haus: sein.","en":"Male owner, neuter noun: sein.","fa":"مالک مرد و اسم خنثی: sein."}},
+{"type":"choice","q":"Maria hat eine Katze. ___ Katze ist schwarz.","options":["Seine","Ihr","Ihre"],"answer":2},
+{"type":"choice","q":"Wir besuchen ___ Onkel.","options":["unser","unseren","unsere"],"answer":1,"why":{"de":"Akkusativ maskulin: unseren.","en":"Masculine accusative: unseren.","fa":"مفعولی مذکر: unseren."}},
+{"type":"choice","q":"Kinder, wo ist ___ Lehrerin?","options":["eure","euer","euren"],"answer":0},
+{"type":"choice","q":"Frau Klein, wo ist ___ Auto?","options":["Ihre","Ihr","dein"],"answer":1,"why":{"de":"Höflich: Ihr (groß).","en":"Polite: Ihr.","fa":"خطاب محترمانه: Ihr."}},
+{"type":"type","q":"Ich rufe ___ Mutter an. (ich)","answers":["meine"],"tr":{"de":"Ich rufe meine Mutter an.","en":"I am calling my mother.","fa":"به مادرم زنگ می‌زنم."}},
+{"type":"type","q":"Er sucht ___ Ball. (er)","answers":["seinen"],"tr":{"de":"Er sucht seinen Ball.","en":"He is looking for his ball.","fa":"او دنبال توپش می‌گردد."},"why":{"de":"der Ball, Akkusativ.","en":"Masculine accusative.","fa":"مفعولی مذکر."}},
+{"type":"order","parts":["Das","ist","meine","Familie"],"tr":{"de":"Das ist meine Familie.","en":"This is my family.","fa":"این خانوادهٔ من است."}},
+{"type":"order","parts":["Wie","ist","dein","Name"],"tr":{"de":"Wie ist dein Name?","en":"What is your name?","fa":"اسمت چیست؟"}}
+]}

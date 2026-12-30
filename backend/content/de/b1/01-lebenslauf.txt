@@ -1,0 +1,51 @@
+title: Lebensweg und Biografie | Life story and biography | مسیر زندگی و زندگی‌نامه
+description: Du kannst von deinem Leben erzählen, auch von Umzügen, Neuanfängen und Entscheidungen. | You can talk about your life, including moves, fresh starts and decisions. | شما می‌توانید از زندگی خود، جابه‌جایی‌ها، شروع‌های دوباره و تصمیم‌هایتان تعریف کنید.
+grammar: past.1s, past.3s
+== sentences
+Meine Vorfahren wanderten vor langer Zeit ein. | My ancestors immigrated a long time ago. | اجداد من مدت‌ها پیش مهاجرت کردند.
+Während der Flucht vermisste er seine Familie sehr. | During the escape he missed his family very much. | او هنگام فرار دلش برای خانواده‌اش خیلی تنگ می‌شد.
+Ich musste mich erst an das neue Leben gewöhnen. | First I had to get used to the new life. | من اول باید به زندگی جدید عادت می‌کردم.
+Diese Entscheidung hat meine Zukunft verändert. | This decision changed my future. | این تصمیم آیندهٔ من را تغییر داد.
+Sie blickt gern auf ihre Kindheit zurück. | She likes looking back on her childhood. | او دوست دارد به دوران کودکی‌اش نگاهی بیندازد.
+Mittlerweile gelingt ihm der Neuanfang ganz gut. | By now he is managing the fresh start quite well. | شروع دوباره حالا دیگر برایش خیلی خوب پیش می‌رود.
+== words
+Lebensweg | m | path in life, life story | مسیر زندگی | Jeder Mensch hat seinen eigenen Lebensweg. | Every person has their own path in life. | هر انسانی مسیر زندگی خودش را دارد.
+Herkunft | f | origin, background | اصالت, خاستگاه | Über ihre Herkunft spricht sie nicht oft. | She does not often talk about her origins. | او زیاد دربارهٔ اصالت خود صحبت نمی‌کند.
+während | prep | during | هنگام, در طول | Während des Krieges lebte er im Ausland. | During the war he lived abroad. | او در طول جنگ در خارج از کشور زندگی می‌کرد.
+aufziehen | verb | to bring up, to raise | بزرگ کردن | Meine Großmutter hat mich allein aufgezogen. | My grandmother raised me on her own. | مادربزرگم من را به‌تنهایی بزرگ کرد.
+Erinnerung | f | memory | خاطره | Ich habe schöne Erinnerungen an diese Zeit. | I have lovely memories of that time. | من خاطرات خوبی از آن دوران دارم.
+fliehen | verb | to flee | فرار کردن | Die Familie musste aus ihrer Heimat fliehen. | The family had to flee their homeland. | آن خانواده مجبور شد از وطنش فرار کند.
+schaffen | verb | to manage, to succeed | از پسِ چیزی برآمدن, موفق شدن | Sie hat die Prüfung endlich geschafft. | She has finally passed the exam. | او بالاخره از پس امتحان برآمد.
+Gegenwart | f | present | زمان حال | Er lebt lieber in der Gegenwart. | He prefers to live in the present. | او ترجیح می‌دهد در زمان حال زندگی کند.
+Vorfahre | m | ancestor | جد, نیا | Ein Vorfahre von mir war Fischer. | One of my ancestors was a fisherman. | یکی از اجداد من ماهیگیر بود.
+sich entscheiden | verb | to decide | تصمیم گرفتن | Wir müssen uns bis morgen entscheiden. | We have to decide by tomorrow. | ما باید تا فردا تصمیم بگیریم.
+Biografie | f | biography | زندگی‌نامه | Ich lese gerade die Biografie einer Forscherin. | I am currently reading a researcher's biography. | من دارم زندگی‌نامهٔ یک پژوهشگر زن را می‌خوانم.
+Migrant | m | migrant | مهاجر | Viele Migranten lernen abends Deutsch. | Many migrants learn German in the evenings. | بسیاری از مهاجران عصرها آلمانی یاد می‌گیرند.
+jemals | adv | ever | تا به حال, هرگز | Warst du jemals in deiner Geburtsstadt? | Have you ever been to your birth town? | تو تا به حال به شهر زادگاهت رفته‌ای؟
+Erziehung | f | upbringing, education | تربیت | Die Erziehung der Kinder kostet viel Kraft. | Bringing up children takes a lot of energy. | تربیت بچه‌ها انرژی زیادی می‌برد.
+Heimweh | n | homesickness | دلتنگی برای وطن | Am Anfang hatte ich starkes Heimweh. | At the beginning I was very homesick. | اوایل خیلی دلتنگ وطنم بودم.
+Ereignis | n | event | رویداد, واقعه | Die Geburt war ein wichtiges Ereignis. | The birth was an important event. | آن تولد رویداد مهمی بود.
+auswandern | verb | to emigrate | مهاجرت کردن (به خارج) | Sein Bruder will nach Kanada auswandern. | His brother wants to emigrate to Canada. | برادرش می‌خواهد به کانادا مهاجرت کند.
+als ob | conj | as if | انگار که | Er tut so, als ob nichts wäre. | He acts as if nothing were wrong. | او طوری رفتار می‌کند انگار که چیزی نیست.
+Zukunft | f | future | آینده | Was wünschst du dir für die Zukunft? | What do you wish for the future? | برای آینده چه آرزویی داری؟
+Veränderung | f | change | تغییر | Diese Veränderung hat mir gutgetan. | This change did me good. | این تغییر برایم خوب بود.
+Generation | f | generation | نسل | Jede Generation denkt ein bisschen anders. | Every generation thinks a little differently. | هر نسلی کمی متفاوت فکر می‌کند.
+scheitern | verb | to fail | شکست خوردن | Der erste Versuch ist leider gescheitert. | Unfortunately the first attempt failed. | متأسفانه اولین تلاش شکست خورد.
+Lebensjahr | n | year of life | سال زندگی | Er starb im achtzigsten Lebensjahr. | He died in his eightieth year. | او در هشتادمین سال زندگی‌اش درگذشت.
+Einwanderung | f | immigration | مهاجرت (به داخل کشور) | Die Einwanderung hat das Land geprägt. | Immigration has shaped the country. | مهاجرت بر این کشور تأثیر گذاشته است.
+erziehen | verb | to raise, to educate | تربیت کردن | Sie erziehen ihre Kinder zweisprachig. | They raise their children bilingually. | آن‌ها فرزندانشان را دوزبانه تربیت می‌کنند.
+ursprünglich | adv | originally | در اصل, در ابتدا | Ursprünglich wollte ich Medizin studieren. | Originally I wanted to study medicine. | در اصل می‌خواستم پزشکی بخوانم.
+Erlebnis | n | experience | تجربه, ماجرا | Die Reise war ein tolles Erlebnis. | The trip was a great experience. | آن سفر تجربهٔ فوق‌العاده‌ای بود.
+sich verändern | verb | to change | تغییر کردن | Unsere Stadt hat sich stark verändert. | Our town has changed a lot. | شهر ما خیلی تغییر کرده است.
+Flüchtling | m | refugee | پناهنده | Als Flüchtling kam er ohne Papiere an. | He arrived as a refugee without papers. | او به‌عنوان پناهنده بدون مدارک از راه رسید.
+einmal | adv | once | یک بار, روزی | Ich habe einmal in Berlin gewohnt. | I once lived in Berlin. | من یک بار در برلین زندگی کرده‌ام.
+vermissen | verb | to miss | دلتنگ کسی بودن | Ich vermisse meine Freunde von früher. | I miss my old friends. | من دلتنگ دوستان قدیمی‌ام هستم.
+Vergangenheit | f | past | گذشته | Über die Vergangenheit redet er selten. | He rarely talks about the past. | او به‌ندرت دربارهٔ گذشته حرف می‌زند.
+Neuanfang | m | fresh start | شروع دوباره | Nach der Trennung wagte sie einen Neuanfang. | After the separation she dared a fresh start. | او پس از جدایی جرئت کرد دوباره شروع کند.
+gelingen | verb | to succeed | موفق شدن | Der Kuchen ist mir gut gelungen. | My cake turned out well. | کیکم خوب از آب درآمد.
+einwandern | verb | to immigrate | مهاجرت کردن (به کشوری) | Meine Eltern sind vor Jahren eingewandert. | My parents immigrated years ago. | پدر و مادرم سال‌ها پیش مهاجرت کرده‌اند.
+Entscheidung | f | decision | تصمیم | Das war keine leichte Entscheidung. | That was not an easy decision. | آن تصمیم آسانی نبود.
+zurückblicken | verb | to look back | به گذشته نگاه کردن | Wenn ich zurückblicke, bin ich zufrieden. | When I look back, I am content. | وقتی به گذشته نگاه می‌کنم، راضی‌ام.
+Flucht | f | escape, flight | فرار | Die Flucht dauerte mehrere Monate. | The escape lasted several months. | فرار چند ماه طول کشید.
+mittlerweile | adv | by now, meanwhile | حالا دیگر, تا الان | Mittlerweile fühle ich mich hier zu Hause. | By now I feel at home here. | حالا دیگر اینجا احساس می‌کنم در خانهٔ خودم هستم.
+sich gewöhnen | verb | to get used to | عادت کردن | Man gewöhnt sich schnell an das Wetter. | You quickly get used to the weather. | آدم زود به این آب‌وهوا عادت می‌کند.

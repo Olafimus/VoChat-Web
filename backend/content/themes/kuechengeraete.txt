@@ -1,0 +1,41 @@
+group: haushalt
+title: Küchengeräte | Kitchen equipment | وسایل آشپزخانه
+description: Geschirr, Geräte und die Handgriffe, die man beim Kochen braucht. | Utensils, appliances and the actions you need while cooking. | ظرف‌ها، دستگاه‌ها و کارهایی که هنگام آشپزی لازم است.
+langs: de, en, fa, ja
+== words
+Herd | m | A2 | stove | A2 | اجاق گاز | ojāq-e gāz | A2 | コンロ | コンロ | N2
+Backofen | m | A2 | oven | A2 | فر | fer | A2 | オーブン | オーブン | N3
+Kühlschrank | m | A1 | fridge | A1 | یخچال | yaxčāl | A1 | 冷蔵庫 | れいぞうこ | N5
+Gefrierschrank | m | B1 | freezer | B1 | فریزر | ferizer | A2 | 冷凍庫 | れいとうこ | N2
+Spülmaschine | f | A2 | dishwasher | B1 | ماشین ظرفشویی | māšin-e zarfšuyi | B1 | 食洗機 | しょくせんき | N2
+Mikrowelle | f | A2 | microwave | A2 | مایکروویو | māykroveyv | A2 | 電子レンジ | でんしレンジ | N3
+Wasserkocher | m | B1 | kettle | B1 | کتری برقی | ketri-ye barqi | B1 | 電気ケトル | でんきケトル | N2
+Kaffeemaschine | f | A2 | coffee maker | B1 | قهوه‌ساز | qahvesāz | B1 | コーヒーメーカー | コーヒーメーカー | N3
+Mixer | m | B1 | blender | B2 | مخلوط‌کن | maxlutkon | B1 | ミキサー | ミキサー | N2
+Topf | m | A2 | pot | A2 | قابلمه | qāblame | A2 | 鍋 | なべ | N3
+Pfanne | f | A2 | frying pan | B1 | ماهیتابه | māhitābe | A2 | フライパン | フライパン | N3
+Deckel | m | B1 | lid | B1 | در قابلمه | dar-e qāblame | B1 | 蓋 | ふた | N2
+Sieb | n | B2 | strainer | C1 | آبکش | ābkeš | B2 | ざる | ざる | N1
+Schneidebrett | n | B2 | cutting board | B2 | تخته گوشت | taxte-ye gušt | B1 | まな板 | まないた | N1
+Messer | n | A1 | knife | A2 | چاقو | čāqu | A1 | 包丁 | ほうちょう | N2
+Löffel | m | A1 | spoon | A2 | قاشق | qāšoq | A1 | スプーン | スプーン | N5
+Gabel | f | A1 | fork | A2 | چنگال | čangāl | A1 | フォーク | フォーク | N5
+Schöpfkelle | f | C1 | ladle | C1 | ملاقه | malāqe | B2 | おたま | おたま | N1
+Pfannenwender | m | C1 | spatula | C1 | کفگیر | kafgir | B2 | フライ返し | フライがえし | N1
+Schneebesen | m | C1 | whisk | C1 | همزن دستی | hamzan-e dasti | B2 | 泡立て器 | あわだてき | N1
+Reibe | f | C1 | grater | C1 | رنده | rande | B2 | おろし金 | おろしがね | N1
+Schäler | m | C1 | peeler | B2 | پوست‌کن | pustkon | B2 | ピーラー | ピーラー | N1
+Dosenöffner | m | B2 | can opener | B2 | دربازکن | darbāzkon | B2 | 缶切り | かんきり | N2
+Backblech | n | C1 | baking tray | B2 | سینی فر | sini-ye fer | B2 | 天板 | てんぱん | N1
+Schüssel | f | B1 | bowl | A2 | کاسه | kāse | A2 | ボウル | ボウル | N2
+Teller | m | A1 | plate | A1 | بشقاب | bošqāb | A1 | 皿 | さら | N4
+Geschirr | n | B1 | dishes | B1 | ظرف | zarf | A2 | 食器 | しょっき | N3
+schneiden | verb | A2 | cut | A2 | بریدن | boridan | A2 | 切る | きる | N5
+hacken | verb | B2 | chop | B2 | خرد کردن | xord kardan | B1 | 刻む | きざむ | N2
+schälen | verb | B1 | peel | B2 | پوست کندن | pust kandan | B1 | 皮をむく | かわをむく | N2
+umrühren | verb | B1 | stir | B1 | هم زدن | ham zadan | B1 | かき混ぜる | かきまぜる | N2
+braten | verb | A2 | fry | B1 | سرخ کردن | sorx kardan | A2 | 焼く | やく | N4
+kochen | verb | A1 | boil | B1 | جوشاندن | jušāndan | B1 | 茹でる | ゆでる | N2
+backen | verb | A2 | bake | A2 | پختن | poxtan | A2 | オーブンで焼く | オーブンでやく | N4
+aufwärmen | verb | B1 | reheat | B2 | گرم کردن | garm kardan | A2 | 温める | あたためる | N3
+einfrieren | verb | B2 | freeze | B1 | منجمد کردن | monjamed kardan | B2 | 冷凍する | れいとうする | N2

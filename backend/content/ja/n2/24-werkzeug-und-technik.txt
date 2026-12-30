@@ -1,0 +1,48 @@
+title: Werkzeug, Geräte und Strom | Tools, devices and electricity | ابزار، وسایل و برق
+description: Du kannst Werkzeuge und Geräte benennen und über Reparaturen und Strom sprechen. | You can name tools and devices and talk about repairs and electricity. | شما می‌توانید ابزارها و وسایل را نام ببرید و درباره‌ی تعمیر و برق صحبت کنید.
+== sentences
+のこぎりで板を切って、釘を打ちます。 | Ich säge das Brett zu und schlage Nägel ein. | I saw the board and hammer in nails.
+停電に備えて蝋燭と水筒を用意します。 | Für einen Stromausfall lege ich Kerzen und eine Wasserflasche bereit. | I prepare candles and a water bottle in case of a power cut.
+この器械は部品を組み立てて作ります。 | Dieses Gerät wird aus Einzelteilen zusammengebaut. | This machine is made by assembling parts.
+目覚ましの鈴の音を調節しました。 | Ich habe den Klingelton des Weckers eingestellt. | I adjusted the ringing sound of the alarm clock.
+蛍光灯のカバーを外して拭きます。 | Ich nehme die Abdeckung der Leuchtstoffröhre ab und wische sie. | I take off the fluorescent light's cover and wipe it.
+容器の蓋と栓をしっかり閉めてください。 | Verschließen Sie Deckel und Stöpsel der Behälter bitte fest. | Please close the lids and stoppers of the containers tightly.
+== words
+のこぎり | のこぎり | noun | Säge | saw | اره | のこぎりで木の枝を切りました。 | Ich habe den Ast mit der Säge abgeschnitten. | I cut off the branch with a saw.
+停電 | ていでん | noun | Stromausfall | power cut | قطع برق | 昨夜は一時間も停電しました。 | Gestern Abend war eine ganze Stunde lang der Strom weg. | Last night the power was out for a whole hour.
+ねじ | ねじ | noun | Schraube | screw | پیچ | 椅子のねじがゆるんでいます。 | Am Stuhl ist eine Schraube locker. | A screw on the chair is loose.
+扇子 | せんす | noun | Faltfächer | folding fan | بادبزن تاشو | 暑いので扇子を使います。 | Weil es heiß ist, benutze ich einen Fächer. | It is hot, so I use a folding fan.
+組み立てる | くみたてる | verb | zusammenbauen | to assemble | سرهم کردن | 説明を読んで本棚を組み立てました。 | Ich habe die Anleitung gelesen und das Bücherregal zusammengebaut. | I read the instructions and assembled the bookshelf.
+コンセント | コンセント | noun | Steckdose | electrical outlet | پریز برق | この部屋はコンセントが少ないです。 | In diesem Zimmer gibt es wenige Steckdosen. | There are few outlets in this room.
+歯車 | はぐるま | noun | Zahnrad | gear | چرخ‌دنده | 時計の中で歯車が回っています。 | In der Uhr drehen sich Zahnräder. | Gears are turning inside the clock.
+蝋燭 | ろうそく | noun | Kerze | candle | شمع | 蝋燭に火をつけました。 | Ich habe die Kerze angezündet. | I lit the candle.
+針金 | はりがね | noun | Draht | wire | سیم فلزی | 針金で二本の棒を固定します。 | Ich befestige die zwei Stäbe mit Draht. | I fasten the two rods with wire.
+入れ物 | いれもの | noun | Gefäß, Behälter | container, receptacle | ظرف | 何か入れ物はありませんか。 | Haben Sie irgendein Gefäß? | Do you have some kind of container?
+調整 | ちょうせい | noun | Abstimmung, Anpassung | adjustment, coordination | تنظیم، هماهنگی | 会議の日を調整しています。 | Ich stimme gerade den Sitzungstermin ab. | I am coordinating the meeting date.
+電球 | でんきゅう | noun | Glühbirne | light bulb | لامپ | 切れた電球を替えてください。 | Wechseln Sie bitte die kaputte Glühbirne. | Please change the burnt-out bulb.
+綱 | つな | noun | dickes Seil, Tau | rope | طناب | 子供たちが綱を引いて遊んでいます。 | Die Kinder spielen Tauziehen. | The children are playing tug-of-war.
+器具 | きぐ | noun | Gerät, Vorrichtung | appliance, utensil | وسیله، ابزار | 使った器具はきれいに洗ってください。 | Spülen Sie die benutzten Geräte bitte sauber. | Please wash the used utensils clean.
+シャッター | シャッター | noun | Rollladen, Auslöser | shutter | کرکره، شاتر | 店はもうシャッターを閉めています。 | Der Laden hat den Rollladen schon heruntergelassen. | The shop has already pulled down its shutter.
+ばね | ばね | noun | Sprungfeder | spring (coil) | فنر | このおもちゃはばねで動きます。 | Dieses Spielzeug wird durch eine Feder bewegt. | This toy works with a spring.
+サイレン | サイレン | noun | Sirene | siren | آژیر | 遠くでサイレンが鳴っています。 | In der Ferne heult eine Sirene. | A siren is sounding in the distance.
+釘 | くぎ | noun | Nagel | nail | میخ | 壁に釘を打って絵をかけます。 | Ich schlage einen Nagel in die Wand und hänge das Bild auf. | I drive a nail into the wall and hang the picture.
+ダイヤル | ダイヤル | noun | Wählscheibe, Drehknopf | dial | صفحه‌ی شماره‌گیر | ダイヤルを回して音を大きくします。 | Ich drehe am Knopf und stelle den Ton lauter. | I turn the dial to make the sound louder.
+車輪 | しゃりん | noun | Rad | wheel | چرخ | 電車の車輪は鉄でできています。 | Die Räder des Zuges sind aus Eisen. | Train wheels are made of iron.
+水筒 | すいとう | noun | Trinkflasche, Feldflasche | water flask | قمقمه | 水筒にお茶を入れて持っていきます。 | Ich nehme Tee in der Trinkflasche mit. | I take tea along in my flask.
+電柱 | でんちゅう | noun | Strommast | utility pole | تیر برق | 車が電柱にぶつかりました。 | Ein Auto ist gegen den Strommast gefahren. | A car crashed into the utility pole.
+蓋 | ふた | noun | Deckel | lid | در (ظرف) | なべに蓋をして十分煮ます。 | Ich lege den Deckel auf den Topf und koche alles zehn Minuten. | I put the lid on the pot and simmer for ten minutes.
+ハンドル | ハンドル | noun | Lenkrad, Lenker | steering wheel, handlebar | فرمان | 運転中はハンドルから手を離さないでください。 | Nehmen Sie beim Fahren die Hände nicht vom Lenkrad. | Do not take your hands off the wheel while driving.
+部品 | ぶひん | noun | Bauteil, Ersatzteil | part, component | قطعه | 古い車の部品はなかなかありません。 | Ersatzteile für alte Autos sind schwer zu bekommen. | Parts for old cars are hard to find.
+鐘 | かね | noun | Glocke | bell | ناقوس | お寺の鐘が聞こえます。 | Die Tempelglocke ist zu hören. | I can hear the temple bell.
+調節 | ちょうせつ | noun | Regulierung, Einstellen | regulation, adjustment | تنظیم میزان | エアコンで温度を調節します。 | Mit der Klimaanlage reguliere ich die Temperatur. | I regulate the temperature with the air conditioner.
+モーター | モーター | noun | Motor (elektrisch) | motor | موتور | このモーターは音が静かです。 | Dieser Motor läuft leise. | This motor runs quietly.
+容器 | ようき | noun | Behälter | container | مخزن، ظرف | 残った料理を容器に入れます。 | Ich fülle das übrige Essen in einen Behälter. | I put the leftovers into a container.
+蛍光灯 | けいこうとう | noun | Leuchtstoffröhre | fluorescent light | مهتابی | 台所の蛍光灯が暗くなりました。 | Die Leuchtstoffröhre in der Küche ist schwach geworden. | The fluorescent light in the kitchen has grown dim.
+鉄砲 | てっぽう | noun | Gewehr | gun | تفنگ | 昔の鉄砲が博物館にあります。 | Im Museum gibt es alte Gewehre. | There are old guns in the museum.
+整備 | せいび | noun | Wartung, Instandhaltung | maintenance | سرویس و نگهداری | 飛行機は毎日整備されます。 | Flugzeuge werden täglich gewartet. | Aircraft are serviced every day.
+鈴 | すず | noun | Glöckchen, Schelle | small bell | زنگوله | 猫の首に鈴をつけました。 | Ich habe der Katze ein Glöckchen umgehängt. | I put a little bell on the cat's collar.
+カバー | カバー | noun | Abdeckung, Bezug | cover | روکش | ソファのカバーを洗いました。 | Ich habe den Sofabezug gewaschen. | I washed the sofa cover.
+器械 | きかい | noun | Instrument, Apparat | instrument, apparatus | دستگاه | 病院には色々な器械があります。 | Im Krankenhaus gibt es verschiedene Apparate. | A hospital has various instruments.
+栓 | せん | noun | Stöpsel, Hahn, Verschluss | stopper, plug | درپوش، شیر | 寝る前にガスの栓を閉めます。 | Vor dem Schlafen drehe ich den Gashahn zu. | I turn off the gas tap before bed.
+目覚まし | めざまし | noun | Wecker | alarm clock | ساعت زنگ‌دار | 目覚ましを六時にかけました。 | Ich habe den Wecker auf sechs Uhr gestellt. | I set the alarm for six.
+スピーカー | スピーカー | noun | Lautsprecher | speaker, loudspeaker | بلندگو | このスピーカーは音がいいです。 | Dieser Lautsprecher klingt gut. | This speaker sounds good.

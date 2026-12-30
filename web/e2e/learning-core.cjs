@@ -1,7 +1,8 @@
 const { chromium } = require("playwright");
+const introduced = require("./introduced.cjs");
 // Startseite, Lernplaner („warum?“, Intervall-Vorschau), Statistik, Lernverlauf einer Karte und
 // eigene Aufnahme (simuliertes Mikrofon). Voraussetzung: Backend mit MEDIA_DRIVER=local und Web laufen.
-const BASE = process.env.BASE_URL || "http://localhost:417400";
+const BASE = process.env.BASE_URL || "http://localhost:41730";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
 const VIEWPORTS = [
   { name: "mobile", width: 375, height: 812, isMobile: true, hasTouch: true },
@@ -15,10 +16,12 @@ const overflow = (page) =>
   });
 
 (async () => {
-  const browser = await chromium.launch({ args: ["--use-fake-ui-for-media-stream", "--use-fake-device-for-media-stream"] });
+  const browser = await chromium.launch({ channel: "chrome", args: ["--use-fake-ui-for-media-stream", "--use-fake-device-for-media-stream"] });
   for (const vp of VIEWPORTS) {
-    const ctx = await browser.newContext({ viewport: { width: vp.width, height: vp.height }, isMobile: !!vp.isMobile, hasTouch: !!vp.hasTouch, permissions: ["microphone"] });
+    const ctx = await browser.newContext({ locale: "de-DE", viewport: { width: vp.width, height: vp.height }, isMobile: !!vp.isMobile, hasTouch: !!vp.hasTouch, permissions: ["microphone"] });
     const page = await ctx.newPage();
+    // Angebot, die Sprache aufs Gerät zu laden, überspringen (geprüft in packs.cjs).
+    await page.addInitScript(() => ["es", "fa", "en", "de", "ja"].forEach((l) => localStorage.setItem("vochat.packLater." + l, "1")));
     const errs = [];
     page.on("pageerror", (e) => errs.push(e.message.slice(0, 160)));
     const shot = (n) => page.screenshot({ path: `${SHOTS}/${vp.name}-${n}.png`, fullPage: true });
@@ -28,7 +31,7 @@ const overflow = (page) =>
       await page.goto(BASE + "/profile", { waitUntil: "load" });
       await page.getByRole("checkbox", { name: "Spanisch", exact: true }).check();
       await page.getByRole("button", { name: "Speichern" }).first().click();
-      const konto = page.locator("section.card");
+      const konto = page.locator("section.card").filter({ has: page.getByRole("heading", { name: "Konto & Sync" }) });
       await konto.locator(".segmented button").nth(1).click();
       await konto.getByLabel("Name", { exact: true }).fill(`Lerner ${vp.name}`);
       await konto.getByLabel("E-Mail").fill(`learn${Date.now()}${vp.name}@example.com`);
@@ -38,8 +41,9 @@ const overflow = (page) =>
 
       // Wörter aus dem Top-500-Pfad
       await page.goto(BASE + "/paths?open=builtin:es:top500", { waitUntil: "load" });
-      await page.getByRole("button", { name: /Fehlende Wörter lernen|lernen \(/ }).first().click();
+      await page.getByRole("button", { name: /Zur Lernliste \(/ }).first().click();
       await page.waitForTimeout(800);
+      await introduced(page);
 
       // Startseite
       await page.goto(BASE + "/", { waitUntil: "load" });
@@ -74,7 +78,7 @@ const overflow = (page) =>
       await page.getByRole("button", { name: /Bearbeiten/ }).first().click();
       await page.getByText("Lernstand").waitFor();
       await page.locator("summary", { hasText: "Verlauf" }).first().click().catch(() => {});
-      const rec = page.getByRole("button", { name: /einsprechen|Neu aufnehmen/ });
+      const rec = page.getByRole("button", { name: /einsprechen|Neu aufnehmen/ }).first();
       await rec.waitFor({ timeout: 8000 });
       await rec.click();
       await page.getByRole("button", { name: /Stopp/ }).waitFor();

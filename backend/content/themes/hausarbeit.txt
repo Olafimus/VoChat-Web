@@ -1,0 +1,41 @@
+group: haushalt
+title: Hausarbeit | Housework | کارهای خانه
+description: Putzen, saugen, wischen, lüften und alles, was sonst im Haushalt anfällt. | Cleaning, vacuuming, mopping, airing out and all the other chores. | نظافت، جارو کشیدن، تی کشیدن، تهویه و بقیه کارهای خانه.
+langs: de, en, fa, ja
+== words
+putzen | verb | A1 | clean | A1 | تمیز کردن | tamiz kardan | A1 | 掃除する | そうじする | N5
+aufräumen | verb | A2 | tidy up | A2 | مرتب کردن | morattab kardan | A2 | 片付ける | かたづける | N4
+staubsaugen | verb | A2 | vacuum | B1 | جارو برقی کشیدن | jāru barqi kešidan | A2 | 掃除機をかける | そうじきをかける | N4
+fegen | verb | B1 | sweep | B1 | جارو کردن | jāru kardan | A2 | 掃く | はく | N2
+wischen | verb | B1 | mop | B2 | تی کشیدن | ti kešidan | B1 | モップをかける | モップをかける | N2
+abwischen | verb | B1 | wipe | B1 | پاک کردن | pāk kardan | A2 | 拭く | ふく | N3
+schrubben | verb | B2 | scrub | B2 | سابیدن | sābidan | B2 | ごしごし洗う | ごしごしあらう | N2
+polieren | verb | B2 | polish | B2 | برق انداختن | barq andāxtan | B2 | 磨く | みがく | N4
+Staub wischen | expr | B1 | do the dusting | B2 | گردگیری کردن | gardgiri kardan | B1 | ほこりを払う | ほこりをはらう | N2
+abspülen | verb | A2 | do the dishes | A2 | ظرف شستن | zarf šostan | A1 | 皿洗いをする | さらあらいをする | N4
+abtrocknen | verb | B1 | dry off | B1 | خشک کردن | xošk kardan | A2 | 乾かす | かわかす | N3
+einräumen | verb | B1 | put away | B1 | جا دادن | jā dādan | B2 | しまう | しまう | N4
+ausräumen | verb | B1 | unload | B2 | خالی کردن | xāli kardan | A2 | 取り出す | とりだす | N3
+lüften | verb | B1 | air out | B2 | هوا دادن | havā dādan | B2 | 換気する | かんきする | N2
+den Müll rausbringen | expr | A2 | take out the trash | B1 | آشغال بیرون بردن | āšqāl birun bordan | A2 | ゴミを出す | ゴミをだす | N4
+das Bett machen | expr | A2 | make the bed | A2 | تخت را مرتب کردن | taxt rā morattab kardan | B1 | ベッドを整える | ベッドをととのえる | N2
+das Bett beziehen | expr | B2 | change the sheets | B2 | ملحفه عوض کردن | malhafe avaz kardan | B1 | シーツを替える | シーツをかえる | N3
+die Blumen gießen | expr | A2 | water the flowers | B1 | به گل‌ها آب دادن | be golhā āb dādan | A2 | 花に水をやる | はなにみずをやる | N4
+entkalken | verb | C1 | descale | C1 | جرم‌گیری کردن | jermgiri kardan | C1 | 水垢を取る | みずあかをとる | N1
+desinfizieren | verb | B2 | disinfect | B2 | ضدعفونی کردن | zedd-e ofuni kardan | B2 | 消毒する | しょうどくする | N2
+Haushalt | m | B1 | housework | B1 | خانه‌داری | xānedāri | B2 | 家事 | かじ | N3
+Staub | m | B1 | dust | B1 | گرد و خاک | gard o xāk | B1 | ほこり | ほこり | N2
+Schmutz | m | B1 | dirt | B1 | کثیفی | kasifi | B1 | 汚れ | よごれ | N3
+Fleck | m | B1 | stain | B1 | لکه | lakke | B1 | 染み | しみ | N2
+Besen | m | B1 | broom | B1 | جارو | jāru | A2 | ほうき | ほうき | N1
+Kehrschaufel | f | C1 | dustpan | C1 | خاک‌انداز | xākandāz | B2 | ちりとり | ちりとり | N1
+Lappen | m | B1 | cloth | A2 | دستمال | dastmāl | A2 | 雑巾 | ぞうきん | N1
+Schwamm | m | B1 | sponge | B1 | اسفنج | esfanj | B1 | スポンジ | スポンジ | N2
+Eimer | m | B1 | bucket | B1 | سطل | satl | A2 | バケツ | バケツ | N2
+Putzmittel | n | B1 | cleaning product | B2 | مواد شوینده | mavādd-e šuyande | B1 | 洗剤 | せんざい | N2
+Spülmittel | n | B1 | dish soap | B2 | مایع ظرفشویی | māye'-e zarfšuyi | A2 | 食器用洗剤 | しょっきようせんざい | N2
+Staubsauger | m | A2 | vacuum cleaner | B1 | جارو برقی | jāru barqi | A2 | 掃除機 | そうじき | N4
+Gummihandschuhe | pl | B2 | rubber gloves | B1 | دستکش لاستیکی | dastkeš-e lāstiki | B1 | ゴム手袋 | ゴムてぶくろ | N2
+ordentlich | adj | B1 | tidy | B1 | مرتب | morattab | A2 | きちんとした | きちんとした | N3
+schmutzig | adj | A2 | dirty | A1 | کثیف | kasif | A2 | 汚い | きたない | N5
+sauber | adj | A1 | spotless | B2 | تمیز | tamiz | A1 | きれい | きれい | N5

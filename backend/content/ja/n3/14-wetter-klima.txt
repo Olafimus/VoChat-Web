@@ -1,0 +1,50 @@
+title: Wetter, Klima und Naturereignisse | Weather, climate and natural phenomena | هوا، اقلیم و پدیده‌های طبیعی
+description: Du kannst über Wetter, Klima, Himmel und Erde sprechen. | You can talk about weather, climate, the sky and the earth. | شما می‌توانید درباره‌ی هوا، اقلیم، آسمان و زمین صحبت کنید.
+== sentences
+梅雨の間は雨や曇の日が続きます。 | In der Regenzeit folgt ein regnerischer oder bewölkter Tag auf den anderen. | During the rainy season, rainy and cloudy days go on.
+温暖な気候のおかげで果物がよく育ちます。 | Dank des milden Klimas gedeiht Obst gut. | Thanks to the mild climate, fruit grows well.
+夜明け前は霧で何も見えませんでした。 | Vor Tagesanbruch konnte man vor Nebel nichts sehen. | Before dawn we could see nothing for the fog.
+気温が下がると、河の水が凍ります。 | Wenn die Temperatur sinkt, gefriert das Flusswasser. | When the temperature drops, the river water freezes.
+地球の衛星は月です。 | Der Satellit der Erde ist der Mond. | The earth's satellite is the moon.
+この砂漠では日中はとても暑いです。 | In dieser Wüste ist es tagsüber sehr heiß. | In this desert it is very hot during the day.
+== words
+気候 | きこう | noun | Klima | climate | اقلیم, آب‌وهوا | この国は一年中気候がいいです。 | Dieses Land hat das ganze Jahr über ein angenehmes Klima. | This country has a nice climate all year.
+岩 | いわ | noun | Fels | rock | صخره | 大きい岩の上に座って休みました。 | Ich habe mich auf einen großen Felsen gesetzt und ausgeruht. | I sat on a big rock and rested.
+霧 | きり | noun | Nebel | fog | مه | 今朝は霧が深くて危ないです。 | Heute Morgen ist der Nebel dicht und gefährlich. | The fog is thick and dangerous this morning.
+宝石 | ほうせき | noun | Edelstein, Juwel | gem, jewel | جواهر | 母は宝石にあまり興味がありません。 | Meine Mutter interessiert sich kaum für Edelsteine. | My mother is not very interested in jewels.
+雷 | かみなり | noun | Donner, Gewitter | thunder, lightning | رعدوبرق | 夜中に大きい雷が鳴りました。 | Mitten in der Nacht donnerte es laut. | There was loud thunder in the middle of the night.
+大陸 | たいりく | noun | Kontinent | continent | قاره | アフリカは大きい大陸です。 | Afrika ist ein großer Kontinent. | Africa is a large continent.
+温度 | おんど | noun | Temperatur | temperature | دما | 部屋の温度を少し下げてください。 | Stellen Sie bitte die Raumtemperatur etwas niedriger. | Please lower the room temperature a little.
+玉 | たま | noun | Kugel, Perle | ball, bead | گوی, مهره | 草の上で水の玉が光っています。 | Auf dem Gras glänzen Wassertropfen. | Drops of water are shining on the grass.
+太陽 | たいよう | noun | Sonne | sun | خورشید | 太陽は東から上ります。 | Die Sonne geht im Osten auf. | The sun rises in the east.
+燃える | もえる | verb | brennen | to burn | سوختن | 乾いた木はよく燃えます。 | Trockenes Holz brennt gut. | Dry wood burns well.
+梅雨 | つゆ | noun | Regenzeit | rainy season | فصل باران | 六月は梅雨で洗濯物が乾きません。 | Im Juni ist Regenzeit, und die Wäsche trocknet nicht. | June is the rainy season and laundry will not dry.
+宇宙 | うちゅう | noun | Weltall | universe, space | فضا, کیهان | いつか宇宙へ行ってみたいです。 | Ich möchte irgendwann einmal ins All fliegen. | I want to go to space someday.
+氷 | こおり | noun | Eis | ice | یخ | 飲み物に氷を入れますか。 | Möchten Sie Eis ins Getränk? | Would you like ice in your drink?
+石炭 | せきたん | noun | Kohle | coal | زغال‌سنگ | 昔は石炭で部屋を暖めました。 | Früher hat man Zimmer mit Kohle geheizt. | In the past rooms were heated with coal.
+波 | なみ | noun | Welle | wave | موج | 今日は波が高いから、泳げません。 | Heute sind die Wellen hoch, man kann nicht schwimmen. | The waves are high today, so we cannot swim.
+夜明け | よあけ | noun | Tagesanbruch | dawn | سپیده‌دم | 夜明けと同時に鳥が鳴き始めます。 | Bei Tagesanbruch beginnen die Vögel zu singen. | The birds start singing at dawn.
+天然 | てんねん | noun | natürlich, Natur- | natural | طبیعی | この水は天然の水です。 | Dieses Wasser ist natürliches Quellwasser. | This water is natural water.
+地平線 | ちへいせん | noun | Horizont | horizon | افق | 太陽が地平線に沈みます。 | Die Sonne sinkt hinter den Horizont. | The sun sinks below the horizon.
+霜 | しも | noun | Reif, Frost | frost | یخ‌زدگی, شبنم یخ‌زده | 寒い朝は畑に霜が降ります。 | An kalten Morgen liegt Reif auf dem Acker. | On cold mornings there is frost on the fields.
+石油 | せきゆ | noun | Erdöl | oil, petroleum | نفت | イランは石油の多い国です。 | Iran ist ein ölreiches Land. | Iran is a country rich in oil.
+陸 | りく | noun | Land, Festland | land | خشکی | 長い船の旅の後で陸が見えました。 | Nach der langen Schiffsreise kam Land in Sicht. | After the long voyage, land came into view.
+嵐 | あらし | noun | Sturm | storm | طوفان | 嵐で木がたくさん倒れました。 | Durch den Sturm sind viele Bäume umgefallen. | Many trees fell in the storm.
+月 | つき | noun | Mond | moon | ماه | 今夜は月がとてもきれいです。 | Heute Nacht ist der Mond sehr schön. | The moon is very beautiful tonight.
+丸 | まる | noun | Kreis | circle | دایره | 正しい答えに丸を付けてください。 | Kreisen Sie bitte die richtige Antwort ein. | Please circle the correct answer.
+熱帯 | ねったい | noun | Tropen | tropics | منطقه‌ی استوایی | 熱帯には珍しい鳥がたくさんいます。 | In den Tropen gibt es viele seltene Vögel. | There are many rare birds in the tropics.
+自然 | しぜん | noun | Natur | nature | طبیعت | この町は自然が豊かです。 | Diese Stadt hat viel Natur. | This town is rich in nature.
+凍る | こおる | verb | gefrieren | to freeze | یخ زدن | 寒さで道が凍っています。 | Durch die Kälte ist die Straße vereist. | The road is frozen because of the cold.
+球 | きゅう | noun | Kugel | sphere | کره | 地球は完全な球ではありません。 | Die Erde ist keine perfekte Kugel. | The earth is not a perfect sphere.
+日光 | にっこう | noun | Sonnenlicht | sunlight | نور خورشید | この花には日光が必要です。 | Diese Blume braucht Sonnenlicht. | This flower needs sunlight.
+河 | かわ | noun | großer Fluss | large river | رود | この大きい河は海まで流れます。 | Dieser große Fluss fließt bis zum Meer. | This great river flows to the sea.
+天候 | てんこう | noun | Witterung, Wetterlage | weather conditions | وضع هوا | 悪い天候のため、試合は中止です。 | Wegen schlechter Witterung fällt das Spiel aus. | The match is cancelled due to bad weather.
+宝 | たから | noun | Schatz | treasure | گنج | この写真は私の大切な宝です。 | Dieses Foto ist mein kostbarer Schatz. | This photo is my precious treasure.
+地球 | ちきゅう | noun | Erde | the earth | کره‌ی زمین | 地球は少しずつ暖かくなっています。 | Die Erde wird nach und nach wärmer. | The earth is gradually getting warmer.
+日中 | にっちゅう | noun | tagsüber | daytime | طول روز | 春でも日中は暑い日があります。 | Auch im Frühling ist es manchmal tagsüber heiß. | Even in spring some days are hot during the daytime.
+曇 | くもり | noun | Bewölkung | cloudy weather | هوای ابری | 明日の天気は曇です。 | Morgen ist es bewölkt. | Tomorrow will be cloudy.
+衛星 | えいせい | noun | Satellit | satellite | ماهواره | 衛星の写真で台風の位置が分かります。 | Auf Satellitenbildern erkennt man die Lage des Taifuns. | Satellite pictures show the position of the typhoon.
+温暖 | おんだん | adj | mild, warm | mild, warm | معتدل | この島は冬も温暖です。 | Diese Insel ist auch im Winter mild. | This island is mild even in winter.
+砂漠 | さばく | noun | Wüste | desert | بیابان, کویر | 砂漠には水がほとんどありません。 | In der Wüste gibt es kaum Wasser. | There is hardly any water in the desert.
+気温 | きおん | noun | Lufttemperatur | air temperature | دمای هوا | 今日の気温は三十度です。 | Heute sind es dreißig Grad. | Today's temperature is thirty degrees.
+夜中 | よなか | noun | mitten in der Nacht | middle of the night | نیمه‌شب | 夜中に目が覚めてしまいました。 | Ich bin mitten in der Nacht aufgewacht. | I woke up in the middle of the night.

@@ -1,0 +1,50 @@
+title: Architektur und Raum | Architecture and space | معماری و فضا
+description: Du kannst Gebäude und Stadtbilder beschreiben und über Stadtplanung sprechen. | You can describe buildings and townscapes and talk about urban planning. | شما می‌توانید ساختمان‌ها و سیمای شهر را توصیف کنید و دربارهٔ شهرسازی صحبت کنید.
+== sentences
+Die restaurierte Fassade prägt das Stadtbild im Ortskern. | The restored facade shapes the townscape in the centre. | نمای مرمت‌شده سیمای مرکز شهر را شکل می‌دهد.
+Inmitten weitläufiger Gärten erhebt sich ein altes Anwesen. | An old estate rises amid extensive gardens. | در میان باغ‌های پهناور ملکی کهن قد برافراشته است.
+Wo Wolkenkratzer emporragen, sind Baukunst und eine Baugenehmigung gefragt. | Where skyscrapers soar, architectural skill and a building permit are called for. | جایی که آسمان‌خراش‌ها سر برمی‌آورند، هنر معماری و پروانهٔ ساخت لازم است.
+Trotz Leerstand will die Stadt die alten Häuser instand setzen. | Despite the vacancy the city wants to repair the old houses. | شهرداری می‌خواهد خانه‌های قدیمی را با وجود خالی ماندنشان تعمیر کند.
+Verwinkelte Gassen mit Fachwerk säumen den malerischen Marktplatz. | Winding lanes with half-timbered houses border the picturesque market square. | کوچه‌های پرپیچ‌وخم با خانه‌های تیرچوبی میدان دیدنی بازار را در بر گرفته‌اند.
+Der Denkmalschutz verbietet, die Bausubstanz leichtfertig zu verändern. | Monument protection forbids careless changes to the building fabric. | قانون حفاظت از آثار تاریخی تغییر بی‌ملاحظهٔ کالبد بنا را ممنوع می‌کند.
+== words
+Bauwerk | n | structure, building | بنا, سازه | Die Brücke ist ein beeindruckendes Bauwerk. | The bridge is an impressive structure. | این پل سازه‌ای چشمگیر است.
+malerisch | adj | picturesque | خوش‌منظره, دیدنی | Das Dorf liegt malerisch zwischen zwei Hügeln. | The village is picturesquely situated between two hills. | روستا در چشم‌اندازی دیدنی میان دو تپه قرار دارد.
+Gentrifizierung | f | gentrification | اعیان‌سازی محله | Durch die Gentrifizierung steigen die Mieten im Viertel. | Gentrification is driving up rents in the neighbourhood. | اعیان‌سازی محله اجاره‌ها را بالا می‌برد.
+Gewölbe | n | vault | طاق, سقف قوسی | Unter dem Gewölbe des Kellers lagern Weinfässer. | Wine barrels are stored beneath the vault of the cellar. | زیر طاق سرداب بشکه‌های شراب نگهداری می‌شود.
+restaurieren | verb | to restore | مرمت کردن | Fachleute restaurieren die Malereien an der Decke. | Specialists are restoring the paintings on the ceiling. | متخصصان نقاشی‌های سقف را مرمت می‌کنند.
+Bleibe | f | place to stay | سرپناه, جای ماندن | Für die ersten Wochen suchte er eine Bleibe. | He looked for somewhere to stay for the first few weeks. | برای هفته‌های اول دنبال سرپناهی بود.
+Giebel | m | gable | سنتوری, پیشانی شیروانی | Am Giebel des Hauses steht das Baujahr. | The year of construction is written on the gable. | سال ساخت روی پیشانی شیروانی خانه نوشته شده است.
+emporragen | verb | to tower, to rise up | سر به آسمان کشیدن | Zwischen den Dächern sieht man den Turm emporragen. | You can see the tower rising up between the roofs. | برج را می‌توان دید که از میان بام‌ها سر برافراشته است.
+Zersiedelung | f | urban sprawl | پراکنده‌رویی شهری | Die Zersiedelung frisst immer mehr Ackerland. | Urban sprawl is eating up more and more farmland. | پراکنده‌رویی شهری زمین‌های کشاورزی بیشتری را می‌بلعد.
+trostlos | adj | bleak, desolate | دلگیر, ملال‌آور | Der Parkplatz wirkt im Regen völlig trostlos. | The car park looks utterly bleak in the rain. | پارکینگ زیر باران کاملاً دلگیر به نظر می‌رسد.
+Richtfest | n | topping-out ceremony | جشن اتمام اسکلت ساختمان | Zum Richtfest wurden alle Handwerker eingeladen. | All the workers were invited to the topping-out ceremony. | همهٔ کارگران به جشن اتمام اسکلت دعوت شدند.
+Säulengang | m | colonnade | رواق ستون‌دار | Im Säulengang fanden wir Schatten vor der Mittagssonne. | In the colonnade we found shade from the midday sun. | در رواق ستون‌دار از آفتاب ظهر به سایه پناه بردیم.
+umwidmen | verb | to rezone, to repurpose | تغییر کاربری دادن | Die Kaserne wurde in Wohnraum umgewidmet. | The barracks were converted into housing. | پادگان به مسکن تغییر کاربری داده شد.
+Baukunst | f | architecture, art of building | هنر معماری | Der Dom ist ein Zeugnis gotischer Baukunst. | The cathedral is a testimony to Gothic architecture. | این کلیسای جامع گواهی بر هنر معماری گوتیک است.
+Ortskern | m | village or town centre | مرکز و بافت اصلی شهر | Der Ortskern ist für Autos gesperrt. | The town centre is closed to cars. | مرکز شهر به روی خودروها بسته است.
+Gemäuer | n | old walls, old masonry | دیوارهای کهن, بنای قدیمی | In dem alten Gemäuer ist es selbst im Sommer kühl. | Inside the old walls it is cool even in summer. | درون این بنای کهن حتی تابستان هم خنک است.
+weitläufig | adj | extensive, spacious | پهناور, وسیع | Das Schloss hat einen weitläufigen Park. | The palace has an extensive park. | کاخ پارک پهناوری دارد.
+Baugenehmigung | f | building permit | پروانهٔ ساخت | Ohne Baugenehmigung darf hier niemand bauen. | Nobody may build here without a building permit. | بدون پروانهٔ ساخت کسی اجازه ندارد اینجا بسازد.
+Gehöft | n | farmstead | مزرعه با ساختمان‌ها | Das abgelegene Gehöft ist nur über einen Feldweg erreichbar. | The remote farmstead can only be reached by a dirt track. | به این مزرعهٔ دورافتاده فقط از راه خاکی می‌توان رسید.
+säumen | verb | to line, to border | دو سوی چیزی را پوشاندن | Alte Linden säumen die Allee zum Gutshaus. | Old lime trees line the avenue to the manor house. | زیرفون‌های کهن دو سوی خیابان منتهی به عمارت را پوشانده‌اند.
+Trabantenstadt | f | satellite town | شهرک اقماری | In den Siebzigern entstand am Rand eine Trabantenstadt. | In the seventies a satellite town was built on the outskirts. | در دههٔ هفتاد شهرکی اقماری در حاشیه ساخته شد.
+Fachwerk | n | half-timbering | سازهٔ چوبی نمایان | Das Fachwerk wurde sorgfältig freigelegt. | The half-timbering was carefully exposed. | تیرهای چوبی نما با دقت نمایان شدند.
+sich erstrecken | verb | to stretch, to extend | امتداد داشتن, گسترده بودن | Das Gewerbegebiet erstreckt sich bis zum Fluss. | The industrial estate stretches as far as the river. | شهرک صنعتی تا رودخانه امتداد دارد.
+Behausung | f | dwelling | مسکن, سرپناه | Die Höhle diente den Menschen als Behausung. | The cave served people as a dwelling. | غار برای انسان‌ها حکم مسکن را داشت.
+Stadtbild | n | townscape, cityscape | سیمای شهر | Die Türme prägen seit Jahrhunderten das Stadtbild. | The towers have shaped the cityscape for centuries. | برج‌ها قرن‌هاست سیمای شهر را ساخته‌اند.
+bezugsfertig | adj | ready for occupancy | آمادهٔ سکونت | Die neue Wohnung ist erst im Mai bezugsfertig. | The new flat will not be ready to move into until May. | آپارتمان نوساز تازه در ماه مه آمادهٔ سکونت می‌شود.
+Elendsviertel | n | slum | زاغه‌نشین, حلبی‌آباد | Am Stadtrand wachsen die Elendsviertel. | The slums are growing on the edge of the city. | زاغه‌ها در حاشیهٔ شهر گسترش می‌یابند.
+Fassade | f | facade | نمای ساختمان | Die Fassade bekommt einen neuen Anstrich. | The facade is getting a new coat of paint. | نمای ساختمان رنگ تازه می‌خورد.
+instand setzen | expr | to repair, to restore to working order | تعمیر اساسی کردن, به‌راه انداختن | Das undichte Dach muss man dringend instand setzen. | The leaking roof urgently needs to be repaired. | سقف چکه‌کننده را باید فوری تعمیر کرد.
+Leerstand | m | vacancy (of buildings) | خالی ماندن ساختمان‌ها | Der Leerstand in der Innenstadt macht Händlern Sorgen. | Empty buildings in the city centre worry traders. | خالی ماندن مغازه‌ها در مرکز شهر کاسبان را نگران می‌کند.
+zweckentfremdet | adj | misappropriated, used for another purpose | تغییرکاربری‌داده, استفاده‌شده برای مقصود دیگر | Viele Wohnungen werden zweckentfremdet und an Touristen vermietet. | Many flats are misused and rented to tourists. | بسیاری از آپارتمان‌ها از کاربری اصلی خارج و به گردشگران اجاره داده می‌شوند.
+Wolkenkratzer | m | skyscraper | آسمان‌خراش | Vom Wolkenkratzer aus wirkt alles winzig. | From the skyscraper everything looks tiny. | از بالای آسمان‌خراش همه‌چیز ریز به نظر می‌رسد.
+Anwesen | n | estate, property | ملک اعیانی | Das Anwesen gehört seit Generationen derselben Familie. | The estate has belonged to the same family for generations. | این ملک نسل‌هاست از آنِ یک خانواده است.
+Einzugsgebiet | n | catchment area | حوزهٔ نفوذ, محدودهٔ پوشش | Zum Einzugsgebiet der Stadt gehören zahlreiche Dörfer. | Numerous villages belong to the city's catchment area. | روستاهای زیادی در حوزهٔ نفوذ شهر قرار دارند.
+verwinkelt | adj | winding, full of nooks | پرپیچ‌وخم | Die verwinkelten Gänge des Hauses verwirren jeden Besucher. | The winding corridors of the house confuse every visitor. | راهروهای پرپیچ‌وخم خانه هر مهمانی را سردرگم می‌کند.
+Denkmalschutz | m | monument protection, listed status | حفاظت از آثار تاریخی | Das ganze Gebäude steht unter Denkmalschutz. | The whole building is a listed monument. | کل ساختمان تحت حفاظت آثار تاریخی است.
+inmitten | prep | amid, in the middle of | در میان | Die Kapelle steht inmitten blühender Wiesen. | The chapel stands amid flowering meadows. | نمازخانه در میان چمنزارهای پرگل ایستاده است.
+Bebauungsplan | m | development plan, zoning plan | طرح تفصیلی ساخت‌وساز | Der Bebauungsplan erlaubt höchstens drei Stockwerke. | The development plan allows three storeys at most. | طرح تفصیلی حداکثر سه طبقه را مجاز می‌داند.
+Bausubstanz | f | building fabric | کالبد و استخوان‌بندی بنا | Die Bausubstanz ist trotz des Alters noch gut. | The building fabric is still sound despite its age. | استخوان‌بندی بنا با وجود قدمت هنوز سالم است.
+Grundsteinlegung | f | laying of the foundation stone | مراسم کلنگ‌زنی | Zur Grundsteinlegung kam auch die Bürgermeisterin. | The mayor also came to the foundation stone ceremony. | شهردار هم در مراسم کلنگ‌زنی حاضر شد.

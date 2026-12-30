@@ -1,0 +1,50 @@
+title: Schule, Studium und Weiterbildung | School, university and further training | مدرسه، دانشگاه و آموزش تکمیلی
+description: Du kannst über deinen Bildungsweg, Kurse und Prüfungen sprechen. | You can talk about your education, courses and exams. | شما می‌توانید درباره‌ی تحصیلات، دوره‌ها و امتحان‌های خود صحبت کنید.
+== sentences
+Nach dem Abitur möchte sie an einer Hochschule studieren. | After her school-leaving exam she wants to study at a college. | او می‌خواهد پس از دیپلم در یک مدرسه‌ی عالی تحصیل کند.
+In der Bibliothek kann ich mich gut konzentrieren. | I can concentrate well in the library. | در کتابخانه خوب می‌توانم تمرکز کنم.
+Der Professor hält am Montag eine Vorlesung. | The professor gives a lecture on Monday. | استاد دوشنبه درس‌گفتاری ارائه می‌دهد.
+Nach dem Integrationskurs habe ich ein Zertifikat bekommen. | After the integration course I received a certificate. | پس از دوره‌ی ادغام، گواهی‌نامه گرفتم.
+Vor der Prüfung wiederholen wir den ganzen Lernstoff. | Before the exam we revise all the material. | پیش از امتحان همه‌ی مطالب درسی را مرور می‌کنیم.
+Die Volkshochschule bietet günstige Weiterbildung für Erwachsene an. | The adult education centre offers affordable further training for adults. | آموزشگاه بزرگسالان آموزش تکمیلی ارزانی برای بزرگسالان دارد.
+== words
+Bildung | f | education | آموزش, تحصیلات | Gute Bildung ist für alle Kinder wichtig. | Good education is important for all children. | آموزش خوب برای همه‌ی کودکان مهم است.
+Gymnasium | n | grammar school, high school | دبیرستان نظری | Mein Bruder geht in die achte Klasse Gymnasium. | My brother is in the eighth year of grammar school. | برادرم کلاس هشتم دبیرستان است.
+Vorlesung | f | lecture | درس دانشگاهی, سخنرانی | Die Vorlesung beginnt um neun Uhr. | The lecture starts at nine o'clock. | کلاس درس ساعت نه شروع می‌شود.
+forschen | verb | to do research | پژوهش کردن | Sie forscht seit Jahren über das Klima. | She has been doing research on the climate for years. | او سال‌هاست درباره‌ی اقلیم پژوهش می‌کند.
+Zertifikat | n | certificate | گواهی‌نامه | Für die Stelle brauchst du ein Zertifikat. | You need a certificate for the job. | برای این شغل به گواهی‌نامه نیاز داری.
+auswendig | adv | by heart | از بر, حفظی | Ich habe das Gedicht auswendig gelernt. | I learned the poem by heart. | من شعر را از بر کرده‌ام.
+Kindergarten | m | kindergarten | مهدکودک | Unsere Tochter geht gern in den Kindergarten. | Our daughter likes going to kindergarten. | دخترمان دوست دارد به مهدکودک برود.
+Dozent | m | lecturer | مدرس | Der Dozent erklärt alles sehr verständlich. | The lecturer explains everything very clearly. | مدرس همه چیز را خیلی قابل‌فهم توضیح می‌دهد.
+sich einschreiben | verb | to enrol | ثبت‌نام کردن | Bis September musst du dich an der Uni einschreiben. | You have to enrol at university by September. | باید تا سپتامبر در دانشگاه ثبت‌نام کنی.
+Seminar | n | seminar | سمینار | Im Seminar diskutieren wir in kleinen Gruppen. | In the seminar we discuss in small groups. | در سمینار در گروه‌های کوچک بحث می‌کنیم.
+Berufsschule | f | vocational school | مدرسه‌ی فنی و حرفه‌ای | Zweimal pro Woche geht er zur Berufsschule. | He goes to vocational school twice a week. | او هفته‌ای دو بار به مدرسه‌ی حرفه‌ای می‌رود.
+Kompetenz | f | competence, skill | مهارت, توانمندی | Im Kurs erweitern Sie Ihre digitale Kompetenz. | In the course you broaden your digital skills. | در این دوره مهارت دیجیتال خود را گسترش می‌دهید.
+Wissenschaft | f | science, scholarship | علم, دانش | Die Wissenschaft sucht nach neuen Lösungen. | Science is looking for new solutions. | علم در پی راه‌حل‌های تازه است.
+Referat | n | presentation, talk (at school) | کنفرانس کلاسی | Morgen halte ich ein Referat über Berlin. | Tomorrow I am giving a talk about Berlin. | فردا درباره‌ی برلین کنفرانس می‌دهم.
+Kita | f | day-care centre | مهدکودک, مهد | Die Kita ist von sieben bis fünf geöffnet. | The day-care centre is open from seven to five. | مهد از هفت تا پنج باز است.
+Stipendium | n | scholarship | بورسیه | Er hat ein Stipendium für sein Studium bekommen. | He got a scholarship for his studies. | او برای تحصیلش بورسیه گرفته است.
+nachschlagen | verb | to look up | جست‌وجو کردن در فرهنگ | Ich muss das Wort im Wörterbuch nachschlagen. | I have to look the word up in the dictionary. | باید این واژه را در فرهنگ لغت پیدا کنم.
+Semester | n | semester, term | نیم‌سال, ترم | Im nächsten Semester lerne ich Spanisch. | Next semester I will learn Spanish. | ترم بعد اسپانیایی یاد می‌گیرم.
+Weiterbildung | f | further training | آموزش تکمیلی | Die Firma bezahlt meine Weiterbildung. | The company pays for my further training. | شرکت هزینه‌ی آموزش تکمیلی‌ام را می‌پردازد.
+begreifen | verb | to grasp, to understand | فهمیدن, درک کردن | Jetzt habe ich die Regel endlich begriffen. | Now I have finally grasped the rule. | حالا بالاخره قاعده را فهمیدم.
+Grundschule | f | primary school | دبستان | Die Grundschule liegt gleich neben dem Park. | The primary school is right next to the park. | دبستان درست کنار پارک است.
+Forschung | f | research | پژوهش, تحقیق | Die Universität gibt viel Geld für Forschung aus. | The university spends a lot of money on research. | دانشگاه پول زیادی صرف پژوهش می‌کند.
+Studiengebühr | f | tuition fee | شهریه | An vielen Unis gibt es keine Studiengebühr. | Many universities have no tuition fee. | خیلی از دانشگاه‌ها شهریه ندارند.
+Konzentration | f | concentration | تمرکز | Bei Lärm lässt meine Konzentration schnell nach. | When it is noisy, my concentration drops quickly. | وقتی سروصدا باشد، تمرکزم زود کم می‌شود.
+Hochschule | f | university, college | مدرسه‌ی عالی, دانشکده | Sie unterrichtet an einer Hochschule in Köln. | She teaches at a college in Cologne. | او در یک مدرسه‌ی عالی در کلن درس می‌دهد.
+Prüfer | m | examiner | ممتحن | Der Prüfer stellt mir einige Fragen. | The examiner asks me a few questions. | ممتحن چند پرسش از من می‌کند.
+Volkshochschule | f | adult education centre | آموزشگاه بزرگسالان | Abends lerne ich an der Volkshochschule Französisch. | In the evenings I learn French at the adult education centre. | عصرها در آموزشگاه بزرگسالان فرانسوی یاد می‌گیرم.
+erwerben | verb | to acquire | کسب کردن, به دست آوردن | Im Praktikum kann man wichtige Kenntnisse erwerben. | In an internship you can acquire important knowledge. | در کارآموزی می‌توان دانش مهمی به دست آورد.
+Professor | m | professor | استاد دانشگاه | Der Professor hat viele Bücher geschrieben. | The professor has written many books. | استاد کتاب‌های زیادی نوشته است.
+Hausarbeit | f | term paper | مقاله‌ی پایان ترم | Ich schreibe gerade eine Hausarbeit über Sprache. | I am writing a term paper about language. | دارم مقاله‌ی پایان ترمی درباره‌ی زبان می‌نویسم.
+Gesamtschule | f | comprehensive school | مدرسه‌ی جامع | An der Gesamtschule lernen alle Kinder zusammen. | At the comprehensive school all children learn together. | در مدرسه‌ی جامع همه‌ی بچه‌ها با هم درس می‌خوانند.
+wiederholt | adv | repeatedly | بارها, مکرراً | Er ist wiederholt zu spät zum Unterricht gekommen. | He has repeatedly arrived late for class. | او بارها دیر سر کلاس آمده است.
+Fakultät | f | faculty | دانشکده | Die juristische Fakultät hat einen guten Ruf. | The law faculty has a good reputation. | دانشکده‌ی حقوق شهرت خوبی دارد.
+Lernstoff | m | study material | مطالب درسی | Der Lernstoff für diese Prüfung ist sehr umfangreich. | The study material for this exam is very extensive. | مطالب درسی این امتحان خیلی زیاد است.
+Integrationskurs | m | integration course | دوره‌ی ادغام | Im Integrationskurs lernen wir Deutsch und Geschichte. | In the integration course we learn German and history. | در دوره‌ی ادغام آلمانی و تاریخ یاد می‌گیریم.
+Wissenschaftler | m | scientist, scholar | دانشمند, پژوهشگر | Ein Wissenschaftler erklärt das Experiment im Fernsehen. | A scientist explains the experiment on television. | دانشمندی در تلویزیون آزمایش را توضیح می‌دهد.
+sich konzentrieren | verb | to concentrate | تمرکز کردن | Ich kann mich heute nicht gut konzentrieren. | I can't concentrate well today. | امروز نمی‌توانم خوب تمرکز کنم.
+Abitur | n | school-leaving exam (A-levels) | دیپلم دبیرستان | Sie hat ihr Abitur mit guten Noten gemacht. | She passed her school-leaving exam with good marks. | او دیپلمش را با نمره‌های خوب گرفت.
+Fortbildung | f | advanced training | دوره‌ی بازآموزی | Nächste Woche besuche ich eine Fortbildung in Hamburg. | Next week I am attending a training course in Hamburg. | هفته‌ی بعد در یک دوره‌ی بازآموزی در هامبورگ شرکت می‌کنم.
+Bibliothek | f | library | کتابخانه | Die Bücher kann man in der Bibliothek ausleihen. | You can borrow the books from the library. | کتاب‌ها را می‌توان از کتابخانه امانت گرفت.

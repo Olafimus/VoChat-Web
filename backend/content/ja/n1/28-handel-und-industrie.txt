@@ -1,0 +1,52 @@
+title: Handel und Industrie | Trade and industry | بازرگانی و صنعت
+description: Du kannst über Warenfluss, Konjunktur, Firmenübernahmen und Wirtschaftszweige sprechen. | You can talk about the flow of goods, the economy, company takeovers and branches of industry. | شما می‌توانید دربارهٔ جریان کالا، وضعیت اقتصاد، ادغام شرکت‌ها و شاخه‌های صنعت صحبت کنید.
+== sentences
+不況の影響で、多くの業者が在庫を抱えています。 | Wegen der Rezession sitzen viele Händler auf ihren Lagerbeständen. | Because of the recession, many dealers are sitting on stock.
+問屋から仕入れた商品を小売りしています。 | Wir verkaufen Waren, die wir vom Großhändler beziehen, im Einzelhandel. | We retail goods that we buy from a wholesaler.
+両社は合併ではなく、提携を選びました。 | Die beiden Firmen haben sich für eine Kooperation statt einer Fusion entschieden. | The two companies chose a partnership rather than a merger.
+見積りを確認してから発注します。 | Wir bestellen, nachdem wir den Kostenvoranschlag geprüft haben. | We will place the order after checking the estimate.
+消費者の購買意欲が低迷しています。 | Die Kauflust der Verbraucher bleibt schwach. | Consumers' willingness to buy remains sluggish.
+かつてこの町は鉱業と製鉄で繁盛しました。 | Früher florierte diese Stadt dank Bergbau und Eisenverhüttung. | This town once prospered through mining and ironmaking.
+== words
+流通 | りゅうつう | noun | Warenverkehr, Distribution | distribution, circulation | توزیع | 台風で商品の流通が止まりました。 | Wegen des Taifuns kam der Warenverkehr zum Erliegen. | The typhoon brought the distribution of goods to a halt.
+消費者 | しょうひしゃ | noun | Verbraucher | consumer | مصرف‌کننده | 消費者の声を商品に生かします。 | Wir lassen die Meinungen der Verbraucher in die Produkte einfließen. | We put consumers' opinions to use in our products.
+鉱山 | こうざん | noun | Bergwerk, Mine | mine | معدن | この鉱山は十年前に閉じられました。 | Dieses Bergwerk wurde vor zehn Jahren geschlossen. | This mine was closed ten years ago.
+鉱業 | こうぎょう | noun | Bergbau, Montanindustrie | mining industry | صنعت معدن | かつて鉱業はこの国の経済を支えていました。 | Früher trug der Bergbau die Wirtschaft dieses Landes. | The mining industry once supported this country's economy.
+仕入れる | しいれる | verb | einkaufen (Waren), beschaffen | to stock up on, to procure | جنس خریدن | 毎朝市場で新鮮な魚を仕入れます。 | Jeden Morgen kaufen wir auf dem Markt frischen Fisch ein. | Every morning we buy in fresh fish at the market.
+不況 | ふきょう | noun | Rezession, Wirtschaftsflaute | recession, slump | رکود اقتصادی | 長い不況で仕事を失う人が増えました。 | Durch die lange Rezession verloren immer mehr Menschen ihre Arbeit. | The long recession cost more and more people their jobs.
+見積り | みつもり | noun | Kostenvoranschlag, Angebot | estimate, quotation | برآورد هزینه | 工事の見積りをお願いしたいのですが。 | Ich hätte gern einen Kostenvoranschlag für die Bauarbeiten. | I would like an estimate for the construction work.
+合併 | がっぺい | noun | Fusion | merger | ادغام | 二つの銀行の合併が決まりました。 | Die Fusion der beiden Banken ist beschlossen. | The merger of the two banks has been decided.
+豊作 | ほうさく | noun | gute Ernte | good harvest | محصول فراوان | 今年は天気がよくて、米が豊作です。 | Dieses Jahr war das Wetter gut, und die Reisernte ist reich. | The weather was good this year, and the rice harvest is plentiful.
+在庫 | ざいこ | noun | Lagerbestand, Vorrat | stock, inventory | موجودی انبار | その色は在庫がありません。 | Diese Farbe ist nicht vorrätig. | That colour is out of stock.
+値引き | ねびき | noun | Preisnachlass, Rabatt | discount | تخفیف | これ以上の値引きは難しいです。 | Ein weiterer Preisnachlass ist schwierig. | A further discount is difficult.
+倒産 | とうさん | noun | Insolvenz, Firmenpleite | bankruptcy | ورشکستگی | 取引先の会社が倒産しました。 | Eine Firma, mit der wir Geschäfte machen, ist pleitegegangen. | One of our business partners has gone bankrupt.
+紡績 | ぼうせき | noun | Spinnerei, Garnherstellung | spinning (textile industry) | ریسندگی | 祖母は若いころ紡績工場で働いていました。 | Meine Großmutter arbeitete in jungen Jahren in einer Spinnerei. | My grandmother worked in a spinning mill when she was young.
+出荷 | しゅっか | noun | Auslieferung, Versand | shipment | ارسال کالا | 注文の品は明日出荷します。 | Die bestellte Ware wird morgen versandt. | The ordered items will be shipped tomorrow.
+相場 | そうば | noun | Marktpreis, Kurs | market price, going rate | نرخ بازار | この辺りの家賃の相場はいくらですか。 | Wie hoch ist die übliche Miete in dieser Gegend? | What is the going rate for rent around here?
+卸売り | おろしうり | noun | Großhandel | wholesale | عمده‌فروشی | この市場では野菜の卸売りをしています。 | Auf diesem Markt wird Gemüse im Großhandel verkauft. | Vegetables are sold wholesale at this market.
+不振 | ふしん | noun | Flaute, schlechter Lauf | slump, poor performance | وضعیت ضعیف | 売上の不振が続いています。 | Die Umsatzschwäche hält an. | The slump in sales continues.
+受注 | じゅちゅう | noun | Auftragseingang, Auftragsannahme | receiving an order | دریافت سفارش | 大型の受注があり、工場は忙しいです。 | Nach einem Großauftrag hat die Fabrik viel zu tun. | A large order has come in, and the factory is busy.
+畜産 | ちくさん | noun | Viehzucht | livestock farming | دامپروری | この地方は畜産が盛んです。 | In dieser Region wird viel Viehzucht betrieben. | Livestock farming thrives in this region.
+売れ行き | うれゆき | noun | Absatz, Verkaufserfolg | sales, demand | میزان فروش | 新しい車の売れ行きは好調です。 | Der neue Wagen verkauft sich gut. | The new car is selling well.
+買収 | ばいしゅう | noun | Übernahme, Aufkauf | acquisition, buyout | خرید و تصاحب | 外国の企業による買収が発表されました。 | Die Übernahme durch ein ausländisches Unternehmen wurde bekannt gegeben. | The acquisition by a foreign company was announced.
+採掘 | さいくつ | noun | Abbau, Förderung (Bergbau) | mining, extraction | استخراج | この山では石炭の採掘が行われていました。 | In diesem Berg wurde früher Kohle abgebaut. | Coal used to be mined in this mountain.
+問屋 | とんや | noun | Großhändler | wholesaler | بنکدار | 店主は問屋へ品物を買いに行きました。 | Der Ladenbesitzer ging zum Großhändler, um Ware zu kaufen. | The shop owner went to the wholesaler to buy goods.
+好況 | こうきょう | noun | Hochkonjunktur, Aufschwung | boom, prosperity | رونق اقتصادی | 好況で求人が増えています。 | Dank des Aufschwungs gibt es mehr offene Stellen. | Thanks to the boom, there are more job openings.
+納入 | のうにゅう | noun | Lieferung, Abgabe | delivery, supply | تحویل | 部品の納入が一週間遅れています。 | Die Lieferung der Bauteile hat eine Woche Verspätung. | Delivery of the parts is a week late.
+耕作 | こうさく | noun | Ackerbau, Bestellen des Bodens | cultivation, farming | کشت‌وکار | 耕作されていない土地が増えています。 | Immer mehr Land liegt unbestellt. | More and more land is left uncultivated.
+独占 | どくせん | noun | Monopol, Alleinbesitz | monopoly | انحصار | 一社が市場を独占しています。 | Ein einziges Unternehmen beherrscht den Markt als Monopol. | A single company has a monopoly on the market.
+小売り | こうり | noun | Einzelhandel | retail | خرده‌فروشی | 小売りの価格が少し上がりました。 | Die Einzelhandelspreise sind leicht gestiegen. | Retail prices have risen slightly.
+市況 | しきょう | noun | Marktlage | market conditions | وضعیت بازار | 株の市況は午後から回復しました。 | Die Lage am Aktienmarkt erholte sich am Nachmittag. | The stock market recovered in the afternoon.
+林業 | りんぎょう | noun | Forstwirtschaft | forestry | جنگلداری | 林業で働く若者が減っています。 | Immer weniger junge Leute arbeiten in der Forstwirtschaft. | Fewer young people are working in forestry.
+発注 | はっちゅう | noun | Bestellung, Auftragsvergabe | placing an order | ثبت سفارش | 数を間違えて発注してしまいました。 | Ich habe versehentlich die falsche Menge bestellt. | I accidentally ordered the wrong quantity.
+繁盛 | はんじょう | noun | florierendes Geschäft, Gedeihen | prosperity, thriving business | رونق کسب‌وکار | 駅前のラーメン屋はとても繁盛しています。 | Der Ramen-Laden am Bahnhof läuft glänzend. | The ramen shop by the station is doing a roaring trade.
+鉄鋼 | てっこう | noun | Eisen und Stahl | iron and steel | آهن و فولاد | 鉄鋼の生産量が去年より減りました。 | Die Stahlproduktion ist gegenüber dem Vorjahr gesunken. | Iron and steel output fell compared with last year.
+提携 | ていけい | noun | Kooperation, Partnerschaft | partnership, tie-up | همکاری تجاری | 当社は海外の会社と提携しています。 | Unsere Firma kooperiert mit einem Unternehmen im Ausland. | Our company has a partnership with an overseas firm.
+不景気 | ふけいき | noun | schlechte Konjunktur, Flaute | hard times, depression | کسادی | 不景気で外食する人が減りました。 | Weil die Zeiten schlecht sind, gehen weniger Leute essen. | With times being hard, fewer people eat out.
+売り出し | うりだし | noun | Sonderverkauf, Verkaufsstart | sale, bargain sale | حراج فروش | 駅前の店で冬物の売り出しが始まりました。 | Im Geschäft am Bahnhof hat der Winterschlussverkauf begonnen. | The winter sale has started at the shop by the station.
+業者 | ぎょうしゃ | noun | Firma, Händler, Dienstleister | trader, contractor | پیمانکار، کاسب | 引っ越しは業者に頼むつもりです。 | Für den Umzug will ich eine Firma beauftragen. | I plan to hire a company for the move.
+凶作 | きょうさく | noun | Missernte | crop failure, bad harvest | محصول بد، کم‌محصولی | 冷たい夏のせいで凶作になりました。 | Wegen des kühlen Sommers gab es eine Missernte. | The cold summer led to a crop failure.
+購買 | こうばい | noun | Einkauf, Kauf | purchasing | خرید | 値上げで人々の購買力が下がりました。 | Durch die Preiserhöhungen ist die Kaufkraft der Menschen gesunken. | The price rises have reduced people's purchasing power.
+低迷 | ていめい | noun | anhaltende Schwäche, Stagnation | stagnation, slump | رکود | 景気の低迷はいつまで続くのでしょうか。 | Wie lange wird die Konjunkturschwäche noch andauern? | How long will the economic stagnation last?
+製鉄 | せいてつ | noun | Eisenherstellung, Verhüttung | iron manufacturing | آهن‌سازی | 港の近くに大きな製鉄所があります。 | In der Nähe des Hafens steht ein großes Eisenhüttenwerk. | There is a large ironworks near the harbour.
+開拓 | かいたく | noun | Erschließung, Urbarmachung | development, opening up | گشودن بازار یا زمین تازه | 新しい市場の開拓が今の課題です。 | Die Erschließung neuer Märkte ist derzeit unsere Aufgabe. | Opening up new markets is our current challenge.

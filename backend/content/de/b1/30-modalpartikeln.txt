@@ -1,0 +1,50 @@
+title: Nuancen und Redewendungen | Nuances and set phrases | ظرافت‌ها و اصطلاحات
+description: Du kannst mit Partikeln und festen Wendungen natürlich klingen und Stimmungen ausdrücken. | You can sound natural and express attitudes with particles and set phrases. | شما می‌توانید با ادات و عبارت‌های رایج طبیعی حرف بزنید و حس و لحن خود را برسانید.
+== sentences
+Keine Ahnung, das ist halt so. | No idea, that's just how it is. | نمی‌دانم، خب همین است که هست.
+Du weißt übrigens sowieso schon Bescheid, oder? | By the way, you already know about it anyway, right? | راستی تو که به‌هرحال خبر داری، نه؟
+Es kommt darauf an, ob du Lust hast. | It depends on whether you feel like it. | بستگی دارد که حوصله‌اش را داشته باشی یا نه.
+Immerhin hat er sich wirklich Mühe gegeben. | At least he really made an effort. | دست‌کم واقعاً زحمت کشید.
+Hoffentlich ist bei euch alles in Ordnung. | I hope everything is all right with you. | امیدوارم همه‌چیز پیش شما روبه‌راه باشد.
+Das macht nichts, wir fangen anschließend einfach neu an. | It doesn't matter, we'll just start again afterwards. | اشکالی ندارد، بعدش راحت از نو شروع می‌کنیم.
+== words
+eben | part | just, simply | دیگر, خب | Dann gehen wir eben zu Fuß, was soll's. | Then we'll just walk, never mind. | خب پس پیاده می‌رویم دیگر، چه می‌شود کرد.
+plötzlich | adv | suddenly | ناگهان | Plötzlich ging das Licht aus. | Suddenly the light went out. | ناگهان چراغ خاموش شد.
+Bescheid wissen | expr | to know, to be informed | در جریان بودن | Du brauchst nichts zu erklären, ich weiß schon Bescheid. | You needn't explain anything, I already know. | لازم نیست چیزی توضیح بدهی، در جریانم.
+halt | part | just (that's how it is) | خب, دیگر | Er ist halt ein Morgenmuffel, da kann man nichts machen. | He's just not a morning person, nothing to be done. | خب صبح‌ها بدعنق است دیگر، کاریش نمی‌شود کرد.
+tatsächlich | adv | actually, really | واقعاً | Er ist tatsächlich pünktlich gekommen, unglaublich! | He actually came on time, unbelievable! | واقعاً سر وقت آمد، باورنکردنی است!
+Lust haben | expr | to feel like | حوصله داشتن, دل ... خواستن | Hast du Lust, ins Kino zu gehen? | Do you feel like going to the cinema? | حوصله داری برویم سینما؟
+wohl | part | probably, I suppose | لابد, احتمالاً | Er ist nicht da, er hat wohl verschlafen. | He isn't here, I suppose he has overslept. | نیامده، لابد خواب مانده است.
+ohnehin | adv | anyway, in any case | به‌هرحال, در هر صورت | Du musst nicht kochen, ich habe ohnehin keinen Hunger. | You don't need to cook, I'm not hungry anyway. | لازم نیست آشپزی کنی، من به‌هرحال گرسنه نیستم.
+Keine Ahnung | expr | no idea | نمی‌دانم, هیچ خبر ندارم | Wo der Schlüssel ist? Keine Ahnung! | Where the key is? No idea! | کلید کجاست؟ هیچ خبر ندارم!
+bloß | part | only, on earth (urging) | مبادا, آخر | Fass das bloß nicht an, es ist heiß! | Don't you dare touch that, it's hot! | مبادا به آن دست بزنی، داغ است!
+allmählich | adv | gradually | کم‌کم | Allmählich wird es wirklich Zeit zu gehen. | It's gradually really getting time to go. | کم‌کم دیگر واقعاً وقت رفتن است.
+Angst haben | expr | to be afraid | ترسیدن | Vor dem Hund brauchst du keine Angst zu haben. | You needn't be afraid of the dog. | لازم نیست از سگ بترسی.
+gefälligst | part | kindly (annoyed command) | لطف کن و (با دلخوری) | Mach gefälligst die Tür zu, es zieht! | Shut the door, will you, there's a draught! | لطف کن و آن در را ببند، باد می‌آید!
+unbedingt | adv | absolutely, definitely | حتماً | Diesen Film musst du unbedingt sehen! | You absolutely must see this film! | این فیلم را حتماً باید ببینی!
+Das macht nichts | expr | it doesn't matter | اشکالی ندارد | Du bist zu spät? Das macht nichts. | You're late? It doesn't matter. | دیر رسیدی؟ اشکالی ندارد.
+immerhin | adv | at least, after all | دست‌کم, باز هم خوب است که | Er hat nicht gewonnen, aber immerhin mitgemacht. | He didn't win, but at least he took part. | برنده نشد، اما دست‌کم شرکت کرد.
+kaum | adv | hardly | به‌سختی, تقریباً نه | Es ist so laut, ich verstehe dich kaum. | It's so loud I can hardly understand you. | آن‌قدر سروصداست که صدایت را به‌سختی می‌فهمم.
+auf jeden Fall | expr | definitely, in any case | حتماً, در هر صورت | Ich komme auf jeden Fall, verlass dich drauf. | I'm definitely coming, you can count on it. | حتماً می‌آیم، خیالت راحت.
+nämlich | adv | you see, namely | آخر, چون | Ich muss los, mein Bus kommt nämlich gleich. | I have to go, you see my bus is coming soon. | باید بروم، آخر اتوبوسم الان می‌رسد.
+offenbar | adv | evidently, apparently | پیداست که, ظاهراً | Das Licht ist aus, sie sind offenbar schon weg. | The light is off, evidently they've already left. | چراغ خاموش است، پیداست که رفته‌اند.
+Meinetwegen | expr | fine by me | از نظر من باشد | Du willst das Fenster öffnen? Meinetwegen. | You want to open the window? Fine by me. | می‌خواهی پنجره را باز کنی؟ از نظر من اشکالی ندارد.
+übrigens | adv | by the way | راستی | Übrigens, morgen habe ich Geburtstag. | By the way, tomorrow is my birthday. | راستی، فردا تولدم است.
+gerade | adv | just now, right now | همین الان, در حالِ | Stör mich nicht, ich telefoniere gerade. | Don't disturb me, I'm on the phone right now. | مزاحمم نشو، دارم تلفنی حرف می‌زنم.
+im Gegenteil | expr | on the contrary | برعکس | Du störst nicht, im Gegenteil, ich freue mich. | You're not disturbing me; on the contrary, I'm glad. | مزاحم نیستی، برعکس، خوشحال هم می‌شوم.
+jedenfalls | adv | anyway, at any rate | به‌هرحال | Vielleicht irre ich mich, ich jedenfalls bleibe hier. | Maybe I'm wrong; I for one am staying here. | شاید اشتباه می‌کنم، به‌هرحال من همین‌جا می‌مانم.
+anscheinend | adv | apparently, seemingly | انگار, ظاهراً | Er antwortet nicht, anscheinend schläft er schon. | He isn't answering, apparently he's already asleep. | جواب نمی‌دهد، انگار خوابیده است.
+sich Mühe geben | expr | to make an effort | زحمت کشیدن, تلاش کردن | Du musst dir beim Schreiben mehr Mühe geben. | You have to make more of an effort when writing. | باید موقع نوشتن بیشتر دقت و تلاش کنی.
+sowieso | adv | anyway | که به‌هرحال | Ich nehme dich mit, ich fahre sowieso dorthin. | I'll give you a lift, I'm driving there anyway. | تو را هم می‌برم، من که به‌هرحال آنجا می‌روم.
+soeben | adv | just (a moment ago) | همین حالا, هم‌اکنون | Der Zug ist soeben abgefahren, wir haben ihn verpasst. | The train has just left, we've missed it. | قطار همین حالا رفت، از دستش دادیم.
+beispielsweise | adv | for example | برای مثال | Man kann viel sparen, beispielsweise beim Strom. | You can save a lot, for example on electricity. | می‌شود خیلی صرفه‌جویی کرد، برای مثال در برق.
+keinesfalls | adv | under no circumstances | به هیچ وجه | Die Tür darf keinesfalls offen bleiben. | The door must under no circumstances be left open. | در به هیچ وجه نباید باز بماند.
+Es kommt darauf an | expr | it depends | بستگی دارد | Kommst du mit? Es kommt darauf an. | Are you coming? It depends. | همراه می‌آیی؟ بستگی دارد.
+eher | adv | rather, more | بیشتر | Ich bin eher müde als hungrig. | I'm more tired than hungry. | من بیشتر خسته‌ام تا گرسنه.
+selbstverständlich | adv | of course, naturally | البته, صد البته | Darf ich mitkommen? Selbstverständlich! | May I come along? Of course! | می‌توانم همراهتان بیایم؟ البته که می‌توانی!
+im Großen und Ganzen | expr | by and large | روی‌هم‌رفته | Im Großen und Ganzen war der Urlaub schön. | By and large the holiday was lovely. | روی‌هم‌رفته تعطیلات خوبی بود.
+anschließend | adv | afterwards | بعدش, سپس | Wir essen und gehen anschließend spazieren. | We'll eat and go for a walk afterwards. | غذا می‌خوریم و بعدش می‌رویم قدم بزنیم.
+in Ordnung | expr | all right, okay | باشد, روبه‌راه | Um acht Uhr? Ja, das ist in Ordnung. | At eight o'clock? Yes, that's all right. | ساعت هشت؟ بله، خوب است.
+hoffentlich | adv | hopefully | امیدوارم, ان‌شاءالله | Hoffentlich regnet es morgen nicht! | Hopefully it won't rain tomorrow! | امیدوارم فردا باران نیاید!
+auf keinen Fall | expr | no way, definitely not | اصلاً, به هیچ عنوان | Allein gehe ich da auf keinen Fall rein. | There's no way I'm going in there alone. | تنها اصلاً آنجا نمی‌روم.
+Mach's gut | expr | take care, bye | مواظب خودت باش, خداحافظ | Bis nächste Woche, mach's gut! | See you next week, take care! | تا هفتهٔ بعد، مواظب خودت باش!

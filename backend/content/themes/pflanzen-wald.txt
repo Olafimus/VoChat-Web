@@ -1,0 +1,39 @@
+group: natur
+title: Pflanzen und Wald | Plants and forest | گیاهان و جنگل
+description: Bäume, Blumen und was man im Wald tut. | Trees, flowers and what you do in the woods. | درخت‌ها، گل‌ها و کارهایی که در جنگل می‌کنیم.
+langs: de, en, fa, ja
+== words
+Wald | m | A2 | forest | A2 | جنگل | jangal | A2 | 森 | もり | N4
+Baum | m | A1 | tree | A1 | درخت | deraxt | A1 | 木 | き | N5
+Blume | f | A1 | flower | A1 | گل | gol | A1 | 花 | はな | N5
+Pflanze | f | A2 | plant | A2 | گیاه | giyāh | B1 | 植物 | しょくぶつ | N3
+Gras | n | A2 | grass | A2 | چمن | čaman | B1 | 草 | くさ | N3
+Blatt | n | A2 | leaf | B1 | برگ | barg | B1 | 葉 | は | N3
+Ast | m | B2 | branch | B1 | شاخه | šāxe | B2 | 枝 | えだ | N2
+Baumstamm | m | B2 | tree trunk | B2 | تنه درخت | tane-ye deraxt | B2 | 幹 | みき | N1
+Wurzel | f | B2 | root | B2 | ریشه | riše | B1 | 根 | ね | N2
+Rinde | f | C1 | bark | C1 | پوست درخت | pust-e deraxt | B2 | 樹皮 | じゅひ | N1
+Knospe | f | C1 | bud | C1 | غنچه | ğonče | B2 | つぼみ | つぼみ | N1
+blühen | verb | B1 | bloom | B2 | شکوفه دادن | šokufe dādan | B2 | 咲く | さく | N4
+verwelken | verb | C1 | wither | C1 | پژمردن | pažmordan | C1 | 枯れる | かれる | N2
+wachsen | verb | A2 | grow | B1 | رشد کردن | rošd kardan | B1 | 生える | はえる | N2
+umtopfen | verb | B2 | repot | C1 | گلدان عوض کردن | goldān avaz kardan | B2 | 植え替える | うえかえる | N1
+gießen | verb | B1 | water | B1 | آب دادن | āb dādan | A2 | 水をやる | みずをやる | N4
+pflücken | verb | B2 | pick flowers | B2 | چیدن | čidan | B1 | 摘む | つむ | N1
+Pilze sammeln | expr | B2 | gather mushrooms | B2 | قارچ جمع کردن | qārč jam' kardan | B1 | きのこ狩りをする | きのこがりをする | N1
+im Wald spazieren gehen | expr | A2 | go for a walk in the woods | B1 | در جنگل قدم زدن | dar jangal qadam zadan | B1 | 森を散歩する | もりをさんぽする | N4
+Eiche | f | B2 | oak | B2 | بلوط | balut | B2 | 樫 | かし | N1
+Kiefer | f | B2 | pine | B2 | کاج | kāj | B1 | 松 | まつ | N1
+Birke | f | C1 | birch | C1 | توس | tus | C1 | 白樺 | しらかば | N1
+Trauerweide | f | C1 | weeping willow | C1 | بید مجنون | bid-e majnun | B2 | 柳 | やなぎ | N1
+Rose | f | A2 | rose | A2 | گل سرخ | gol-e sorx | B1 | 薔薇 | ばら | N1
+Tulpe | f | B1 | tulip | B2 | لاله | lāle | B1 | チューリップ | チューリップ | N2
+Sonnenblume | f | B1 | sunflower | B1 | آفتابگردان | āftābgardān | B1 | ひまわり | ひまわり | N2
+Unkraut | n | B2 | weed | B2 | علف هرز | alaf-e harz | B2 | 雑草 | ざっそう | N1
+Moos | n | C1 | moss | C1 | خزه | xaze | C1 | 苔 | こけ | N1
+Farn | m | C1 | fern | C1 | سرخس | saraxs | C1 | シダ | シダ | N1
+Kaktus | m | B1 | cactus | B1 | کاکتوس | kāktus | B1 | サボテン | サボテン | N2
+Dorn | m | B2 | thorn | B2 | خار | xār | B2 | とげ | とげ | N1
+Samen | m | B2 | seed | B2 | دانه | dāne | B1 | 種 | たね | N3
+Lichtung | f | C1 | clearing | C1 | محوطه باز جنگل | mohavvate-ye bāz-e jangal | C1 | 森の空き地 | もりのあきち | N1
+duften | verb | B2 | smell nice | B2 | بوی خوش دادن | bu-ye xoš dādan | B2 | 香る | かおる | N1

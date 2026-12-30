@@ -1,0 +1,36 @@
+{"id":"wa-und-ga","topic":"particle",
+"title":{"de":"Die Partikeln は und が","en":"The particles は and が"},
+"summary":{"de":"Du weißt, wann du mit は über ein Thema sprichst und wann が das Gesuchte oder Neue markiert.","en":"You know when to talk about a topic with は and when が marks the new or asked-for information."},
+"blocks":[
+{"type":"text","text":{"de":"Partikeln sind kleine Wörter hinter einem Nomen, die seine Rolle zeigen. **は** (gesprochen wa) heißt etwa: „Was … angeht“. Danach kommt die wichtige Information. **が** zeigt genau, **wer oder was** es ist.","en":"Particles are small words after a noun that show its role. **は** (pronounced wa) means roughly “as for …”; the important information follows. **が** points out exactly **who or what** it is."}},
+{"type":"table","head":[{"de":"Situation","en":"Situation"},{"de":"Partikel","en":"Particle"},{"de":"Beispiel","en":"Example"}],"rows":[
+[{"de":"bekanntes Thema","en":"known topic"},"は","私は学生です"],
+[{"de":"Fragewort als Subjekt","en":"question word as subject"},"が","だれが来ますか"],
+[{"de":"Antwort darauf","en":"answer to it"},"が","田中さんが来ます"],
+[{"de":"etwas wahrnehmen, neu","en":"noticing something new"},"が","雨が降っています"],
+[{"de":"Gegensatz","en":"contrast"},"は","肉は食べますが、魚は食べません"]]},
+{"type":"examples","items":[
+{"text":"東京**は**大きいです。","reading":"とうきょうはおおきいです。","de":"Tokio ist groß.","en":"Tokyo is big."},
+{"text":"だれ**が**学生ですか。","reading":"だれががくせいですか。","de":"Wer ist Student?","en":"Who is a student?"},
+{"text":"私**が**学生です。","reading":"わたしががくせいです。","de":"ICH bin der Student.","en":"I am the student."},
+{"text":"あ、雪**が**降っています。","reading":"あ、ゆきがふっています。","de":"Oh, es schneit.","en":"Oh, it is snowing."},
+{"text":"象**は**鼻**が**長いです。","reading":"ぞうははながながいです。","de":"Elefanten haben eine lange Nase.","en":"Elephants have a long nose."}]},
+{"type":"tip","text":{"de":"Fragewörter wie だれ, なに, どれ bekommen **nie は**, wenn sie Subjekt sind. Frage mit が, antworte auch mit が.","en":"Question words like だれ, なに, どれ **never take は** when they are the subject. Ask with が and answer with が."}},
+{"type":"text","text":{"de":"Das Muster **A は B が …** beschreibt eine Eigenschaft: Zuerst nennst du das Ganze (A は), dann den Teil (B が) und was darüber gilt.","en":"The pattern **A は B が …** describes a feature: first the whole (A は), then the part (B が) and what is true about it."}},
+{"type":"examples","items":[
+{"text":"姉は髪**が**長いです。","reading":"あねはかみがながいです。","de":"Meine Schwester hat lange Haare.","en":"My sister has long hair."},
+{"text":"今日は天気**が**いいです。","reading":"きょうはてんきがいいです。","de":"Heute ist schönes Wetter.","en":"The weather is nice today."}]}
+],
+"exercises":[
+{"type":"choice","q":"A：だれ___いきますか。 B：わたしがいきます。","options":["は","が","を"],"answer":1,"why":{"de":"Fragewort als Subjekt: immer が.","en":"Question word as subject: always が."}},
+{"type":"choice","q":"A：どれがあなたのかさですか。 B：これ___わたしのかさです。","options":["が","を","に"],"answer":0,"tr":{"de":"Dieser hier ist mein Schirm.","en":"This one is my umbrella."},"why":{"de":"Die Antwort auf どれが wird mit が gegeben.","en":"The answer to どれが uses が."}},
+{"type":"choice","q":"はじめまして。わたし___リナです。","options":["が","を","は"],"answer":2,"why":{"de":"Vorstellung: Thema ist „ich“.","en":"Introducing yourself: the topic is “I”."}},
+{"type":"choice","q":"ぞうははな___ながいです。","options":["は","が","を"],"answer":1,"tr":{"de":"Der Elefant hat eine lange Nase.","en":"The elephant has a long nose."}},
+{"type":"choice","q":"あ、あめ___ふっています。","options":["が","を","で"],"answer":0,"tr":{"de":"Oh, es regnet.","en":"Oh, it is raining."}},
+{"type":"choice","q":"にくはたべますが、さかな___たべません。","options":["に","で","は"],"answer":2,"tr":{"de":"Fleisch esse ich, Fisch aber nicht.","en":"I eat meat, but not fish."},"why":{"de":"は zeigt den Gegensatz.","en":"は shows the contrast."}},
+{"type":"choice","q":"A：なに___おいしいですか。 B：すしがおいしいです。","options":["は","が","へ"],"answer":1},
+{"type":"type","q":"きょうはてんき___いいです。","answers":["が"],"tr":{"de":"Heute ist schönes Wetter.","en":"The weather is nice today."}},
+{"type":"type","q":"A：どのひと___せんせいですか。 B：あのひとです。","answers":["が"],"tr":{"de":"Welche Person ist der Lehrer?","en":"Which person is the teacher?"}},
+{"type":"order","parts":["あね","は","かみ","が","ながいです"],"tr":{"de":"Meine Schwester hat lange Haare.","en":"My sister has long hair."}},
+{"type":"order","parts":["だれ","が","せんせい","ですか"],"tr":{"de":"Wer ist der Lehrer?","en":"Who is the teacher?"}}
+]}

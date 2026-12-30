@@ -1,0 +1,48 @@
+title: Konsum und Werbung | Consumption and advertising | مصرف و تبلیغات
+description: Du kannst über Einkaufen, Werbung und deine Rechte als Kunde sprechen. | You can talk about shopping, advertising and your rights as a customer. | شما می‌توانید درباره‌ی خرید، تبلیغات و حقوق خود به‌عنوان مشتری صحبت کنید.
+== sentences
+Die Werbeanzeige preist ein hochwertiges Gerät zum kleinen Preis an. | The advertisement touts a high-quality device at a low price. | آگهی دستگاهی باکیفیت را با قیمت کم تبلیغ می‌کند.
+Im Onlinehandel gilt meistens ein Widerrufsrecht von vierzehn Tagen. | In online retail there is usually a fourteen-day right of withdrawal. | در خرید اینترنتی معمولاً چهارده روز حق انصراف وجود دارد.
+Bei Vorkasse ärgert mich ein Lieferverzug besonders. | When I pay in advance, a delivery delay annoys me especially. | وقتی پول را پیشاپیش داده‌ام، تأخیر در ارسال بیشتر کلافه‌ام می‌کند.
+Ab dem Mindestbestellwert entfallen die Versandkosten. | Above the minimum order value there are no shipping costs. | بالاتر از حداقل مبلغ سفارش، هزینه‌ی ارسال حذف می‌شود.
+Das Auslaufmodell ist preisgünstig, aber schnell vergriffen. | The discontinued model is inexpensive but soon sold out. | مدل رو به توقف ارزان است، ولی زود تمام می‌شود.
+Der Kundendienst bietet mir unverbindlich eine Treuekarte an. | Customer service offers me a loyalty card with no obligation. | خدمات مشتریان بدون هیچ تعهدی کارت وفاداری به من پیشنهاد می‌کند.
+== words
+Konsumverhalten | n | consumer behaviour | رفتار مصرفی | Das Internet hat unser Konsumverhalten stark verändert. | The internet has greatly changed our consumer behaviour. | اینترنت رفتار مصرفی ما را بسیار تغییر داده است.
+feilschen | verb | to haggle | چانه زدن | Auf dem Flohmarkt kann man um jeden Preis feilschen. | At the flea market you can haggle over every price. | در بازار دست‌دوم‌فروشی می‌شود سر هر قیمتی چانه زد.
+Sortiment | n | product range | مجموعه‌ی کالاها | Der Laden hat sein Sortiment um Bioprodukte erweitert. | The shop has added organic products to its range. | فروشگاه محصولات ارگانیک را به کالاهایش اضافه کرده است.
+Werbebotschaft | f | advertising message | پیام تبلیغاتی | Jeden Tag prasseln unzählige Werbebotschaften auf uns ein. | Countless advertising messages bombard us every day. | هر روز پیام‌های تبلیغاتی بی‌شماری بر سرمان می‌بارد.
+überteuert | adj | overpriced | بیش از حد گران | Die Getränke im Kino sind völlig überteuert. | The drinks at the cinema are completely overpriced. | نوشیدنی‌های سینما به‌شدت گران‌فروشی می‌شود.
+Einzelhandel | m | retail trade | خرده‌فروشی | Der Einzelhandel leidet unter den hohen Mieten. | Retailers are suffering from high rents. | خرده‌فروشی از اجاره‌های بالا آسیب می‌بیند.
+Gewährleistung | f | statutory warranty | ضمانت قانونی | Auf neue Waren gibt es zwei Jahre Gewährleistung. | New goods come with a two-year statutory warranty. | کالای نو دو سال ضمانت قانونی دارد.
+beliefern | verb | to supply, to deliver to | کالا رساندن به, تأمین کردن | Der Bäcker beliefert mehrere Cafés in der Stadt. | The baker supplies several cafés in town. | نانوا به چند کافه‌ی شهر جنس می‌رساند.
+Werbespot | m | commercial, advert | تیزر تبلیغاتی | Während des Films nerven die ständigen Werbespots. | The constant commercials during the film are annoying. | تیزرهای پشت‌سرهم وسط فیلم اعصاب آدم را خرد می‌کنند.
+Versandkosten | pl | shipping costs | هزینه‌ی ارسال | Die Versandkosten werden erst am Ende angezeigt. | The shipping costs are only shown at the end. | هزینه‌ی ارسال تازه در آخر نشان داده می‌شود.
+minderwertig | adj | inferior, low-quality | بی‌کیفیت, نامرغوب | Die Jacke war aus minderwertigem Stoff. | The jacket was made of inferior fabric. | آن کاپشن از پارچه‌ی نامرغوب بود.
+Kaufsucht | f | compulsive shopping | اعتیاد به خرید | Kaufsucht wird oft lange nicht bemerkt. | Compulsive shopping often goes unnoticed for a long time. | اعتیاد به خرید اغلب مدت‌ها دیده نمی‌شود.
+Preisnachlass | m | discount, price reduction | تخفیف | Wegen des Kratzers bekam ich einen Preisnachlass. | I got a discount because of the scratch. | به خاطر خط‌افتادگی تخفیف گرفتم.
+Schleichwerbung | f | surreptitious advertising | تبلیغ پنهان | Dem Sender wird Schleichwerbung vorgeworfen. | The station is accused of surreptitious advertising. | آن شبکه به تبلیغ پنهان متهم شده است.
+preiswert | adj | good value, inexpensive | به‌صرفه, ارزان | In der Mensa kann man preiswert essen. | You can eat cheaply in the university canteen. | در غذاخوری دانشگاه می‌شود ارزان غذا خورد.
+Treuekarte | f | loyalty card | کارت وفاداری مشتری | Mit der Treuekarte ist der zehnte Kaffee gratis. | With the loyalty card the tenth coffee is free. | با کارت وفاداری دهمین قهوه رایگان است.
+Ladenhüter | m | slow seller, shelf warmer | کالای بادکرده | Die grünen Vasen erwiesen sich als echte Ladenhüter. | The green vases turned out to be real shelf warmers. | آن گلدان‌های سبز حسابی روی دست فروشنده ماندند.
+unverbindlich | adj | non-binding, without obligation | بدون تعهد | Sie können sich unverbindlich beraten lassen. | You can get advice without any obligation. | می‌توانید بدون هیچ تعهدی مشاوره بگیرید.
+Markenbewusstsein | n | brand awareness | توجه به برند | Bei Jugendlichen ist das Markenbewusstsein oft ausgeprägt. | Brand awareness is often strong among teenagers. | توجه به برند در نوجوانان اغلب پررنگ است.
+Vorkasse | f | payment in advance | پیش‌پرداخت کامل | Der Händler liefert nur gegen Vorkasse. | The dealer only delivers against payment in advance. | فروشنده فقط با دریافت پیشاپیش پول ارسال می‌کند.
+verlocken | verb | to tempt, to entice | وسوسه کردن | Die niedrigen Preise verlocken zum Kaufen. | The low prices tempt people to buy. | قیمت‌های پایین آدم را به خرید وسوسه می‌کند.
+Originalverpackung | f | original packaging | بسته‌بندی اصلی | Bitte schicken Sie das Gerät in der Originalverpackung zurück. | Please return the device in its original packaging. | لطفاً دستگاه را در بسته‌بندی اصلی پس بفرستید.
+Großhandel | m | wholesale trade | عمده‌فروشی | Unser Restaurant kauft das Gemüse im Großhandel. | Our restaurant buys its vegetables wholesale. | رستوران ما سبزیجات را عمده می‌خرد.
+vergriffen | adj | sold out, out of print | تمام‌شده, نایاب | Das Buch ist leider seit Jahren vergriffen. | Unfortunately the book has been out of print for years. | متأسفانه این کتاب سال‌هاست نایاب است.
+Kaufanreiz | m | incentive to buy | انگیزه‌ی خرید | Gratisproben sollen einen Kaufanreiz schaffen. | Free samples are meant to create an incentive to buy. | نمونه‌ی رایگان قرار است انگیزه‌ی خرید ایجاد کند.
+hochwertig | adj | high-quality | باکیفیت, مرغوب | Wir verwenden nur hochwertige Zutaten. | We only use high-quality ingredients. | ما فقط از مواد اولیه‌ی مرغوب استفاده می‌کنیم.
+Rückgabefrist | f | return period | مهلت پس دادن کالا | Die Rückgabefrist ist gestern abgelaufen. | The return period expired yesterday. | مهلت پس دادن دیروز تمام شد.
+Überfluss | m | abundance, excess | فراوانی, وفور | Wir leben in einer Gesellschaft des Überflusses. | We live in a society of abundance. | ما در جامعه‌ای پر از وفور زندگی می‌کنیم.
+Kundendienst | m | customer service | خدمات پس از فروش, خدمات مشتریان | Der Kundendienst war freundlich und half sofort. | Customer service was friendly and helped immediately. | خدمات مشتریان خوش‌برخورد بود و فوراً کمک کرد.
+preisgünstig | adj | inexpensive, reasonably priced | مناسب از نظر قیمت | Wir suchen ein preisgünstiges Hotel am Stadtrand. | We are looking for an inexpensive hotel on the outskirts. | دنبال هتلی با قیمت مناسب در حاشیه‌ی شهر هستیم.
+Lieferverzug | m | delivery delay | تأخیر در تحویل | Wegen Materialmangels kam es zu einem Lieferverzug. | A shortage of materials led to a delivery delay. | کمبود مواد باعث تأخیر در تحویل شد.
+Onlinehandel | m | online retail | تجارت اینترنتی | Der Onlinehandel wächst von Jahr zu Jahr. | Online retail is growing from year to year. | فروش اینترنتی سال به سال بیشتر می‌شود.
+anpreisen | verb | to praise, to tout | تبلیغ کردن, تعریف کردن از | Der Händler preist sein Obst lautstark an. | The trader loudly praises his fruit. | فروشنده با صدای بلند از میوه‌اش تعریف می‌کند.
+Widerrufsrecht | n | right of withdrawal | حق انصراف از خرید | Für maßgefertigte Waren gilt kein Widerrufsrecht. | There is no right of withdrawal for custom-made goods. | کالای سفارشی حق انصراف ندارد.
+Kundenbindung | f | customer loyalty | وفادار نگه داشتن مشتری | Rabattaktionen sollen die Kundenbindung stärken. | Discount campaigns are meant to strengthen customer loyalty. | طرح‌های تخفیف قرار است وفاداری مشتری را بیشتر کند.
+Mindestbestellwert | m | minimum order value | حداقل مبلغ سفارش | Der Lieferdienst hat einen Mindestbestellwert von zwanzig Euro. | The delivery service has a minimum order value of twenty euros. | پیک غذا حداقل سفارشی بیست یورویی دارد.
+Auslaufmodell | n | discontinued model | مدل از رده خارج‌شونده | Den Fernseher gab es billig, weil er ein Auslaufmodell ist. | The TV was cheap because it is a discontinued model. | تلویزیون ارزان بود، چون تولید این مدل دارد متوقف می‌شود.
+Werbeanzeige | f | advertisement | آگهی تبلیغاتی | In der Zeitung stand eine große Werbeanzeige. | There was a large advertisement in the newspaper. | در روزنامه آگهی تبلیغاتی بزرگی چاپ شده بود.

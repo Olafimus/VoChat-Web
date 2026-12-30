@@ -1,0 +1,29 @@
+{"id":"je-nach-ob","topic":"form",
+"title":{"de":"Es kommt darauf an: ～いかんでは und ～いかんによらず","en":"It depends: ～いかんでは and ～いかんによらず"},
+"summary":{"de":"Du kannst förmlich sagen, dass etwas von einem Umstand abhängt oder gerade nicht davon abhängt.","en":"You can formally say that something depends, or does not depend, on a circumstance."},
+"blocks":[
+{"type":"text","text":{"de":"**いかん** bedeutet „wie es ist, wie es ausfällt“. **～いかんで(は)** heißt „je nachdem, wie …“; mit では oder によっては nennt der Satz eine mögliche Folge in einem bestimmten Fall.","en":"**いかん** means 'how it is, how it turns out'. **～いかんで(は)** means 'depending on …'; with では or によっては the sentence names a possible outcome in one particular case."}},
+{"type":"text","text":{"de":"**～いかんによらず / ～いかんにかかわらず / ～いかんを問わず** heißt „ganz gleich, wie …“. Man liest es in Verträgen, Regeln und Ausschreibungen.","en":"**～いかんによらず / ～いかんにかかわらず / ～いかんを問わず** means 'regardless of …'. It appears in contracts, rules and notices."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Bedeutung","en":"Meaning"},{"de":"Beispiel","en":"Example"}],"rows":[
+["N(の)いかんで",{"de":"je nach","en":"depending on"},"結果いかんで"],
+["N(の)いかんでは",{"de":"je nachdem womöglich","en":"depending on …, possibly"},"出方いかんでは"],
+["N(の)いかんによらず",{"de":"ungeachtet","en":"regardless of"},"理由のいかんによらず"],
+["N + は N いかんだ",{"de":"hängt ab von","en":"depends on"},"成功は努力いかんだ"]]},
+{"type":"examples","items":[
+{"text":"試験の結果**いかんでは**、卒業できないかもしれない。","reading":"しけんのけっかいかんでは、そつぎょうできないかもしれない。","de":"Je nach Prüfungsergebnis kann ich womöglich nicht abschließen.","en":"Depending on the exam result, I may not be able to graduate."},
+{"text":"相手の出方**いかんでは**、交渉を打ち切る。","reading":"あいてのでかたいかんでは、こうしょうをうちきる。","de":"Je nachdem, wie die Gegenseite reagiert, brechen wir die Verhandlungen ab.","en":"Depending on how the other side acts, we will break off talks."},
+{"text":"理由の**いかんによらず**、返金はいたしません。","reading":"りゆうのいかんによらず、へんきんはいたしません。","de":"Ungeachtet der Gründe wird nichts erstattet.","en":"No refunds will be given, whatever the reason."},
+{"text":"天候の**いかんにかかわらず**、式は行われる。","reading":"てんこうのいかんにかかわらず、しきはおこなわれる。","de":"Die Feier findet bei jedem Wetter statt.","en":"The ceremony will be held whatever the weather."},
+{"text":"会社の将来は社員の努力**いかんだ**。","reading":"かいしゃのしょうらいはしゃいんのどりょくいかんだ。","de":"Die Zukunft der Firma hängt vom Einsatz der Belegschaft ab.","en":"The company's future depends on the staff's efforts."}]},
+{"type":"tip","text":{"de":"Vor いかん steht nur ein Nomen, mit oder ohne の. Verb oder Adjektiv erst zum Nomen machen: nicht 高いいかんで, sondern 価格いかんで.","en":"Only a noun comes before いかん, with or without の. Turn verbs or adjectives into nouns first: not 高いいかんで but 価格いかんで."}}],
+"exercises":[
+{"type":"choice","q":"今後の景気___では、工場を閉めることもありうる。","options":["ゆえ","なり","いかん","がてら"],"answer":2,"tr":{"de":"Je nach Konjunkturlage kann es sein, dass das Werk geschlossen wird.","en":"Depending on the economy, the factory may be closed."}},
+{"type":"choice","q":"国籍のいかんに___、だれでも参加できます。","options":["よらず","よれば","よって","より"],"answer":0,"tr":{"de":"Unabhängig von der Staatsangehörigkeit kann jeder teilnehmen.","en":"Anyone may take part regardless of nationality."}},
+{"type":"choice","q":"お申し込み後のキャンセルは、理由のいかんを___できません。","options":["かぎらず","問わず","よそに","おかず"],"answer":1,"tr":{"de":"Nach der Anmeldung ist ein Rücktritt ungeachtet der Gründe nicht möglich.","en":"After applying, cancellation is not possible for any reason."}},
+{"type":"choice","q":"このプロジェクトが成功するかどうかは、チームの協力___だ。","options":["ずくめ","きらい","とばかり","いかん"],"answer":3,"tr":{"de":"Ob das Projekt gelingt, hängt von der Zusammenarbeit im Team ab.","en":"Whether the project succeeds depends on the team's cooperation."}},
+{"type":"choice","q":"検査の結果___、すぐに手術することになる。","options":["いかんによらず","いかんでは","を問わず","にかかわらず"],"answer":1,"tr":{"de":"Je nach Untersuchungsergebnis wird sofort operiert.","en":"Depending on the test result, surgery may follow at once."}},
+{"type":"choice","q":"成績___、全員に同じ記念品が贈られます。","options":["いかんでは","いかんで","のいかんにかかわらず","いかんだと"],"answer":2,"tr":{"de":"Unabhängig von der Leistung erhalten alle dasselbe Andenken.","en":"Everyone receives the same memento regardless of their results."}},
+{"type":"type","q":"出席者の人数___んでは、会場を変更します。","answers":["いか","如何"],"tr":{"de":"Je nach Teilnehmerzahl wird der Veranstaltungsort geändert.","en":"Depending on the number of attendees, we will change the venue."}},
+{"type":"type","q":"事情のいかんに___らず、遅刻は認められません。","answers":["よ","拠","依"],"tr":{"de":"Ganz gleich aus welchem Grund, Zuspätkommen wird nicht geduldet.","en":"Lateness is not permitted, whatever the circumstances."}},
+{"type":"order","parts":["社長の","判断","いかんでは、","計画が","中止になる。"],"tr":{"de":"Je nach Entscheidung des Chefs wird der Plan gestoppt.","en":"Depending on the president's decision, the plan may be cancelled."}},
+{"type":"order","parts":["年齢の","いかんを","問わず、","応募を","受け付けます。"],"tr":{"de":"Wir nehmen Bewerbungen ungeachtet des Alters an.","en":"We accept applications regardless of age."}}]}

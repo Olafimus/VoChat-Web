@@ -1,0 +1,49 @@
+title: Zeit und Kalender | Time and calendar | زمان و تقویم
+description: Du kannst Termine, Fristen und Zeiträume genau angeben. | You can state dates, deadlines and periods precisely. | شما می‌توانید تاریخ‌ها، مهلت‌ها و بازه‌های زمانی را دقیق بیان کنید.
+== sentences
+再来週の水曜は都合がいいですか。 | Passt es Ihnen übernächsten Mittwoch? | Is the Wednesday after next convenient for you?
+提出の期限は今月の月末です。 | Abgabefrist ist das Ende dieses Monats. | The submission deadline is the end of this month.
+会議が長引いて、終了が九時になりました。 | Die Sitzung zog sich hin und endete erst um neun. | The meeting dragged on and ended at nine.
+平日の日時を二つ教えてください。 | Nennen Sie mir bitte zwei Termine an Werktagen. | Please give me two dates and times on weekdays.
+工事の延長で、来年度も継続します。 | Die Bauarbeiten werden verlängert und auch im nächsten Geschäftsjahr fortgesetzt. | The construction has been extended and will continue into the next fiscal year.
+当日の直前ではなく、早めに予約してください。 | Bitte reservieren Sie frühzeitig und nicht erst kurz vor dem Tag selbst. | Please book early, not just before the day itself.
+== words
+おととい | おととい | noun | vorgestern | the day before yesterday | پریروز | おととい、友達に会いました。 | Vorgestern habe ich einen Freund getroffen. | I met a friend the day before yesterday.
+期限 | きげん | noun | Frist | deadline | مهلت | 宿題の期限は金曜日です。 | Die Hausaufgabe muss bis Freitag abgegeben werden. | The homework is due on Friday.
+上旬 | じょうじゅん | noun | erstes Monatsdrittel | first ten days of a month | دههٔ اول ماه | 四月の上旬に桜が咲きます。 | Anfang April blühen die Kirschbäume. | The cherry blossoms bloom in early April.
+延びる | のびる | verb | sich verlängern, verschoben werden | to be extended, to be postponed | به تعویق افتادن | 雨で試合の日が延びました。 | Wegen Regens wurde das Spiel verschoben. | The match was postponed because of rain.
+再来週 | さらいしゅう | noun | übernächste Woche | the week after next | دو هفتهٔ دیگر | 再来週から夏休みです。 | Ab übernächster Woche sind Sommerferien. | The summer holidays start the week after next.
+平日 | へいじつ | noun | Werktag | weekday | روز کاری | 平日は図書館が空いています。 | An Werktagen ist die Bibliothek leer. | The library is uncrowded on weekdays.
+こないだ | こないだ | noun | neulich | the other day | چند روز پیش | こないだはありがとうございました。 | Vielen Dank für neulich. | Thank you for the other day.
+直後 | ちょくご | noun | unmittelbar danach | immediately after | بلافاصله بعد | 食事の直後に運動してはいけません。 | Direkt nach dem Essen soll man keinen Sport treiben. | You shouldn't exercise right after a meal.
+さきおととい | さきおととい | noun | vorvorgestern | three days ago | سه روز پیش | さきおととい、国から荷物が届きました。 | Vorvorgestern kam ein Paket aus der Heimat an. | Three days ago a parcel arrived from home.
+年度 | ねんど | noun | Geschäftsjahr, Schuljahr | fiscal year, school year | سال مالی یا تحصیلی | 新しい年度は四月に始まります。 | Das neue Geschäftsjahr beginnt im April. | The new fiscal year begins in April.
+臨時 | りんじ | noun | außerplanmäßig, vorübergehend | temporary, special | فوق‌العاده و موقت | 今日は臨時の休みです。 | Heute ist außer der Reihe geschlossen. | Today is a special closure.
+長引く | ながびく | verb | sich in die Länge ziehen | to drag on | طولانی شدن | 風邪が長引いて困っています。 | Meine Erkältung zieht sich hin, das ist lästig. | My cold is dragging on and it's a nuisance.
+再来月 | さらいげつ | noun | übernächster Monat | the month after next | دو ماه دیگر | 再来月に引っ越す予定です。 | Ich ziehe voraussichtlich übernächsten Monat um. | I plan to move the month after next.
+日にち | ひにち | noun | Datum, Anzahl der Tage | date, number of days | تاریخ و روز برگزاری | 旅行の日にちを決めましょう。 | Legen wir den Termin für die Reise fest. | Let's fix the date for the trip.
+予備 | よび | noun | Reserve | spare, reserve | یدکی | 予備の電池を持っていきます。 | Ich nehme Ersatzbatterien mit. | I'll take spare batteries with me.
+中旬 | ちゅうじゅん | noun | mittleres Monatsdrittel | middle ten days of a month | دههٔ میانی ماه | 来月の中旬に試験があります。 | Mitte nächsten Monats ist die Prüfung. | There is an exam in the middle of next month.
+しあさって | しあさって | noun | überübermorgen | three days from now | سه روز دیگر | しあさってまでに返事をください。 | Bitte antworten Sie bis überübermorgen. | Please reply within three days.
+短期 | たんき | noun | kurzer Zeitraum | short term | کوتاه‌مدت | 夏に短期の留学をしました。 | Im Sommer habe ich kurz im Ausland studiert. | I did a short study abroad in the summer.
+月末 | げつまつ | noun | Monatsende | end of the month | آخر ماه | 月末はいつも忙しいです。 | Am Monatsende ist immer viel zu tun. | The end of the month is always busy.
+毎度 | まいど | noun | jedes Mal | every time | هر بار | 毎度ご利用ありがとうございます。 | Danke, dass Sie uns jedes Mal wieder nutzen. | Thank you for your continued custom.
+延ばす | のばす | verb | verlängern, aufschieben | to extend, to postpone | به تعویق انداختن | 出発を一日延ばしました。 | Ich habe die Abreise um einen Tag verschoben. | I postponed my departure by a day.
+下旬 | げじゅん | noun | letztes Monatsdrittel | last ten days of a month | دههٔ آخر ماه | 三月の下旬に卒業します。 | Ende März mache ich meinen Abschluss. | I graduate in late March.
+以後 | いご | noun | von jetzt an, danach | from now on, after | از این پس | 以後、気をつけます。 | Von nun an passe ich auf. | I'll be careful from now on.
+先々月 | せんせんげつ | noun | vorletzter Monat | the month before last | دو ماه پیش | 先々月から日本語を習っています。 | Seit dem vorletzten Monat lerne ich Japanisch. | I've been learning Japanese since the month before last.
+中途 | ちゅうと | noun | mittendrin, auf halbem Weg | midway | نیمه‌کاره | 仕事を中途でやめないでください。 | Brechen Sie die Arbeit bitte nicht mittendrin ab. | Please don't stop the work halfway.
+日時 | にちじ | noun | Datum und Uhrzeit | date and time | تاریخ و ساعت | 会議の日時を知らせます。 | Ich teile Datum und Uhrzeit der Sitzung mit. | I will let you know the date and time of the meeting.
+水曜 | すいよう | noun | Mittwoch | Wednesday | چهارشنبه | 水曜の夜は空いています。 | Am Mittwochabend habe ich Zeit. | I'm free on Wednesday evening.
+直前 | ちょくぜん | noun | unmittelbar davor | just before | درست پیش از | 試験の直前にもう一度読みます。 | Kurz vor der Prüfung lese ich es noch einmal. | I'll read it once more just before the exam.
+目下 | もっか | noun | zurzeit, momentan | at present | در حال حاضر | 原因は目下調査中です。 | Die Ursache wird zurzeit untersucht. | The cause is currently under investigation.
+おととし | おととし | noun | vorletztes Jahr | the year before last | پیرارسال | おととし、北海道へ行きました。 | Vorletztes Jahr war ich in Hokkaido. | I went to Hokkaido the year before last.
+当日 | とうじつ | noun | der betreffende Tag | the day itself | همان روز | 切符は当日も買えます。 | Karten gibt es auch noch am Tag selbst. | Tickets can also be bought on the day.
+継続 | けいぞく | noun | Fortsetzung | continuation | ادامه | 練習は継続することが大切です。 | Beim Üben kommt es auf Kontinuität an. | With practice, keeping it up is what matters.
+初旬 | しょじゅん | noun | Monatsanfang | beginning of a month | اوایل ماه | 六月の初旬から雨が多くなります。 | Ab Anfang Juni regnet es häufiger. | It rains more from early June.
+永い | ながい | adj | sehr lange während, ewig | long-lasting, everlasting | دیرپا | 二人は永い間、友達でした。 | Die beiden waren sehr lange befreundet. | The two were friends for a very long time.
+月日 | つきひ | noun | Zeit, die Jahre | time, days and months | روزگار | 月日がたつのは早いものです。 | Die Zeit vergeht wirklich schnell. | Time really does fly.
+再来年 | さらいねん | noun | übernächstes Jahr | the year after next | دو سال دیگر | 弟は再来年、大学に入ります。 | Mein Bruder kommt übernächstes Jahr an die Universität. | My brother starts university the year after next.
+終了 | しゅうりょう | noun | Ende, Abschluss | end, completion | پایان | 本日の営業は終了しました。 | Für heute haben wir geschlossen. | We are closed for today.
+以降 | いこう | noun | ab (Zeitpunkt), danach | from then on, onwards | به بعد | 五時以降は電話に出られません。 | Ab fünf Uhr kann ich nicht ans Telefon gehen. | I can't answer the phone from five o'clock onwards.
+延長 | えんちょう | noun | Verlängerung | extension | تمدید | 試合は延長になりました。 | Das Spiel ging in die Verlängerung. | The match went into extra time.

@@ -1,0 +1,51 @@
+title: Unterwegs in der Stadt | Out and about in town | رفت‌وآمد در شهر
+description: Du kannst nach dem Weg fragen und Bus und Bahn benutzen. | You can ask for directions and use buses and trains. | شما می‌توانید مسیر را بپرسید و از اتوبوس و قطار استفاده کنید.
+grammar: present.2p
+== sentences
+Fahrt ihr mit dem Bus? | Are you going by bus? | شما با اتوبوس می‌روید؟
+Wo ist die nächste Haltestelle? | Where is the next stop? | ایستگاه بعدی کجاست؟
+Geht an der Ampel nach links. | Turn left at the traffic lights. | سر چراغ راهنما به سمت چپ بروید.
+Ihr steigt am Bahnhof um. | You change at the station. | شما در ایستگاه راه‌آهن قطار عوض می‌کنید.
+Die Apotheke ist neben der Bank. | The pharmacy is next to the bank. | داروخانه کنار بانک است.
+Zu Fuß ist es nicht weit. | It is not far on foot. | پیاده راه دوری نیست.
+== words
+fahren | verb | to drive, to go | رفتن, راندن | Wir fahren morgen nach Berlin. | We are going to Berlin tomorrow. | ما فردا به برلین می‌رویم.
+Bahnhof | m | railway station | ایستگاه راه‌آهن | Der Bahnhof ist im Zentrum. | The station is in the centre. | ایستگاه راه‌آهن در مرکز شهر است.
+links | adv | left | چپ | Die Post ist links. | The post office is on the left. | ادارهٔ پست سمت چپ است.
+neben | prep | next to | کنار | Ich sitze neben meiner Freundin. | I am sitting next to my friend. | من کنار دوستم نشسته‌ام.
+Bus | m | bus | اتوبوس | Der Bus kommt in fünf Minuten. | The bus comes in five minutes. | اتوبوس پنج دقیقهٔ دیگر می‌آید.
+einsteigen | verb | to get on | سوار شدن | Bitte steigen Sie jetzt ein. | Please get on now. | لطفاً الان سوار شوید.
+Ecke | f | corner | نبش, گوشه | Der Supermarkt ist an der Ecke. | The supermarket is on the corner. | سوپرمارکت سر نبش است.
+weit | adj | far | دور | Ist es bis zum Park weit? | Is it far to the park? | تا پارک خیلی راه است؟
+Zug | m | train | قطار | Der Zug hat zehn Minuten Verspätung. | The train is ten minutes late. | قطار ده دقیقه تأخیر دارد.
+Apotheke | f | pharmacy | داروخانه | Die Apotheke schließt um sieben. | The pharmacy closes at seven. | داروخانه ساعت هفت تعطیل می‌شود.
+vor | prep | in front of | جلوی | Das Auto steht vor dem Haus. | The car is in front of the house. | ماشین جلوی خانه است.
+abfahren | verb | to depart | حرکت کردن | Der Zug fährt um neun ab. | The train departs at nine. | قطار ساعت نه حرکت می‌کند.
+U-Bahn | f | underground, subway | مترو | Ich nehme heute die U-Bahn. | I am taking the underground today. | امروز با مترو می‌روم.
+rechts | adv | right | راست | Gehen Sie hier nach rechts. | Turn right here. | اینجا به سمت راست بروید.
+Fahrkarte | f | ticket | بلیت | Wo kaufe ich eine Fahrkarte? | Where do I buy a ticket? | از کجا بلیت بخرم؟
+an | prep | at, on | کنار, سرِ | Wir warten an der Haltestelle. | We are waiting at the stop. | ما در ایستگاه منتظریم.
+Auto | n | car | ماشین | Habt ihr ein Auto? | Do you have a car? | شما ماشین دارید؟
+Platz | m | square, seat | میدان, جا | Der Platz vor der Kirche ist schön. | The square in front of the church is beautiful. | میدان جلوی کلیسا قشنگ است.
+aussteigen | verb | to get off | پیاده شدن | Wir steigen am Zentrum aus. | We get off at the centre. | ما در مرکز شهر پیاده می‌شویم.
+zwischen | prep | between | بینِ | Die Bank ist zwischen zwei Häusern. | The bank is between two houses. | بانک بین دو خانه است.
+S-Bahn | f | suburban train | قطار شهری | Die S-Bahn fährt alle zehn Minuten. | The suburban train runs every ten minutes. | قطار شهری هر ده دقیقه حرکت می‌کند.
+Ampel | f | traffic light | چراغ راهنما | Die Ampel ist noch rot. | The traffic light is still red. | چراغ راهنما هنوز قرمز است.
+zu Fuß | adv | on foot | پیاده | Ich gehe zu Fuß zur Arbeit. | I walk to work. | من پیاده سر کار می‌روم.
+Post | f | post office | پست | Ich bringe das Paket zur Post. | I am taking the parcel to the post office. | بسته را به ادارهٔ پست می‌برم.
+Flughafen | m | airport | فرودگاه | Wie komme ich zum Flughafen? | How do I get to the airport? | چطور به فرودگاه بروم؟
+hinter | prep | behind | پشتِ | Der Garten ist hinter dem Haus. | The garden is behind the house. | باغ پشت خانه است.
+Taxi | n | taxi | تاکسی | Wir nehmen am Abend ein Taxi. | We take a taxi in the evening. | شب تاکسی می‌گیریم.
+geradeaus | adv | straight ahead | مستقیم | Fahren Sie immer geradeaus. | Keep driving straight ahead. | همین‌طور مستقیم بروید.
+umsteigen | verb | to change (trains) | خط عوض کردن | Muss ich in Köln umsteigen? | Do I have to change in Cologne? | باید در کلن قطار عوض کنم؟
+Bank | f | bank | بانک | Ich gehe heute zur Bank. | I am going to the bank today. | امروز به بانک می‌روم.
+nah | adj | near | نزدیک | Die Schule ist ganz nah. | The school is very near. | مدرسه خیلی نزدیک است.
+Fahrrad | n | bicycle | دوچرخه | Kommt ihr mit dem Fahrrad? | Are you coming by bike? | شما با دوچرخه می‌آیید؟
+Kreuzung | f | junction, crossing | چهارراه | An der Kreuzung fährst du links. | At the junction you turn left. | سر چهارراه به چپ می‌پیچی.
+auf | prep | on | رویِ | Die Kinder spielen auf der Straße. | The children are playing on the street. | بچه‌ها توی خیابان بازی می‌کنند.
+ankommen | verb | to arrive | رسیدن | Wann kommt ihr in Hamburg an? | When do you arrive in Hamburg? | کی به هامبورگ می‌رسید؟
+Zentrum | n | centre | مرکز شهر | Wir wohnen nah am Zentrum. | We live near the centre. | ما نزدیک مرکز شهر زندگی می‌کنیم.
+Weg | m | way, route | راه, مسیر | Kennt ihr den Weg zum Park? | Do you know the way to the park? | شما راه پارک را بلدید؟
+bei | prep | near, at | نزدیکِ, پیشِ | Das Hotel ist beim Bahnhof. | The hotel is near the station. | هتل نزدیک ایستگاه راه‌آهن است.
+Haltestelle | f | stop | ایستگاه | Die Haltestelle ist gleich dort. | The stop is just over there. | ایستگاه همان‌جاست.
+Bahn | f | train, railway | قطار, راه‌آهن | Ich fahre gern mit der Bahn. | I like travelling by train. | من دوست دارم با قطار سفر کنم.

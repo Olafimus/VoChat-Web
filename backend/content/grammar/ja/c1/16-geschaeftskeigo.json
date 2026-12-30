@@ -1,0 +1,29 @@
+{"id":"geschaeftskeigo","topic":"politeness",
+"title":{"de":"Geschäftsstil: ～いただけますと幸いです, ご査収ください, ～させていただく","en":"Business style: ～いただけますと幸いです, ご査収ください, ～させていただく"},
+"summary":{"de":"Du kannst in E-Mails höflich bitten, Anhänge ankündigen und させていただく richtig verwenden.","en":"You can make polite requests in e-mails, announce attachments and use させていただく correctly."},
+"blocks":[
+{"type":"text","text":{"de":"Statt ～してください bittet man in E-Mails weicher: **～いただけますと幸いです** („ich wäre dankbar, wenn …“). **ご査収ください** heißt „bitte nehmen Sie es entgegen und prüfen Sie es“ und steht bei Anhängen und Unterlagen.","en":"Instead of ～してください, e-mails make softer requests: **～いただけますと幸いです** ('I would be grateful if …'). **ご査収ください** means 'please receive and check' and is used with attachments and documents."}},
+{"type":"table","head":[{"de":"Alltäglich","en":"Everyday"},{"de":"Geschäftlich","en":"Business"},{"de":"Gebrauch","en":"Use"}],"rows":[
+["返事してください","ご返信いただけますと幸いです",{"de":"um Antwort bitten","en":"ask for a reply"}],
+["見てください（添付）","ご査収ください",{"de":"Anhang prüfen","en":"check an attachment"}],
+["受け取りました","拝受いたしました",{"de":"Empfang bestätigen","en":"confirm receipt"}],
+["すみませんが","恐れ入りますが",{"de":"Bitte einleiten","en":"introduce a request"}]]},
+{"type":"text","text":{"de":"**～させていただく** bedeutet „ich darf … tun“. Es passt, wenn man eine Erlaubnis braucht oder von ihr ausgehen kann und davon profitiert: 休ませていただきます. Ohne diesen Bezug genügt **～いたします**.","en":"**～させていただく** means 'I am allowed to …'. It fits when permission is needed or can be assumed and you benefit from it: 休ませていただきます. Without that link, **～いたします** is enough."}},
+{"type":"examples","items":[
+{"text":"金曜日までにご返信**いただけますと幸いです**。","reading":"きんようびまでにごへんしんいただけますとさいわいです。","de":"Über eine Antwort bis Freitag würde ich mich freuen.","en":"I would be grateful for a reply by Friday."},
+{"text":"資料を添付しましたので、**ご査収ください**。","reading":"しりょうをてんぷしましたので、ごさしゅうください。","de":"Die Unterlagen hängen an; bitte prüfen Sie sie.","en":"I have attached the documents; please find and check them."},
+{"text":"恐れ入りますが、明日は休ま**せていただきます**。","reading":"おそれいりますが、あしたはやすませていただきます。","de":"Verzeihen Sie, ich möchte mir morgen freinehmen.","en":"Excuse me, but I will be taking tomorrow off."},
+{"text":"それでは、ご説明**いたします**。","reading":"それでは、ごせつめいいたします。","de":"Dann erkläre ich es Ihnen nun.","en":"Let me now explain."},
+{"text":"ご都合をお聞かせ**いただけますでしょうか**。","reading":"ごつごうをおきかせいただけますでしょうか。","de":"Dürfte ich erfahren, wann es Ihnen passt?","en":"Could you let me know when would suit you?"}]},
+{"type":"tip","text":{"de":"Typische Fehler: **さ** zu viel (読まさせていただく → 読ませていただく, weil 読む ein う-Verb ist) und ご査収**して**ください (richtig: ご査収ください).","en":"Typical mistakes: an extra **さ** (読まさせていただく → 読ませていただく, since 読む is a う-verb) and ご査収**して**ください (correct: ご査収ください)."}}],
+"exercises":[
+{"type":"choice","q":"お見積書をお送りいたします。___。","options":["ご査収してください","拝見ください","ご査収ください","お査収します"],"answer":2,"tr":{"de":"Ich sende Ihnen den Kostenvoranschlag. Bitte prüfen Sie ihn.","en":"I am sending you the estimate. Please find it and check it."}},
+{"type":"choice","q":"ご確認いただけますと___です。","options":["幸い","幸せ","嬉し","楽しみ"],"answer":0,"tr":{"de":"Ich wäre dankbar, wenn Sie das prüfen könnten.","en":"I would be grateful if you could check this."},"why":{"de":"Feste Formel: いただけますと幸いです.","en":"Set formula: いただけますと幸いです."}},
+{"type":"choice","q":"体調が悪いので、今日は早退___いただけますか。","options":["して","させて","されて","さして"],"answer":1,"tr":{"de":"Mir geht es nicht gut. Dürfte ich heute früher gehen?","en":"I am unwell. Might I leave early today?"},"why":{"de":"Ich bitte um Erlaubnis für mein eigenes Tun: させて.","en":"Asking permission for my own action: させて."}},
+{"type":"choice","q":"では、資料を___いただきます。","options":["読まさせて","読みさせて","読まれて","読ませて"],"answer":3,"tr":{"de":"Dann lese ich die Unterlagen nun vor.","en":"I will now read out the document."},"why":{"de":"読む (う-Verb) → 読ませる, ohne さ.","en":"読む (う-verb) → 読ませる, no さ."}},
+{"type":"choice","q":"メールを確かに___いたしました。","options":["ご覧","拝受","ご査収","お受け取りになり"],"answer":1,"tr":{"de":"Ich habe Ihre E-Mail sicher erhalten.","en":"I have duly received your e-mail."},"why":{"de":"拝受 ist bescheiden, für das eigene Empfangen.","en":"拝受 is humble, for one's own receiving."}},
+{"type":"choice","q":"詳しくは、添付のファイルを___ください。","options":["拝見して","拝読して","ご覧","お目にかけて"],"answer":2,"tr":{"de":"Näheres entnehmen Sie bitte der angehängten Datei.","en":"For details, please see the attached file."},"why":{"de":"拝見 ist bescheiden; für den Leser nimmt man ご覧.","en":"拝見 is humble; for the reader use ご覧."}},
+{"type":"type","q":"お返事をいただけますと___です。","answers":["幸い","さいわい","幸甚","こうじん","ありがたい","有り難い","有難い"],"tr":{"de":"Über Ihre Antwort würde ich mich freuen.","en":"I would appreciate your reply."}},
+{"type":"type","q":"請求書を同封いたしますので、ご___のほどお願いいたします。","answers":["査収","さしゅう"],"tr":{"de":"Die Rechnung liegt bei; bitte nehmen Sie sie entgegen und prüfen Sie sie.","en":"The invoice is enclosed; please receive and check it."}},
+{"type":"order","parts":["ご都合の","よい日時を","お知らせ","いただけますと","幸いです。"],"tr":{"de":"Bitte nennen Sie mir einen Termin, der Ihnen passt; darüber würde ich mich freuen.","en":"I would be grateful if you could tell me a date and time that suits you."}},
+{"type":"order","parts":["本日は","これで","失礼","させて","いただきます。"],"also":[[1,0,2,3,4]],"tr":{"de":"Für heute verabschiede ich mich hiermit.","en":"With that, I will take my leave for today."}}]}

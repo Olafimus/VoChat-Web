@@ -1,0 +1,51 @@
+title: Bildung und Lernen | Education and learning | آموزش و یادگیری
+description: Du kannst über Schule, Lernen und deine eigenen Fähigkeiten sprechen. | You can talk about school, learning and your own abilities. | شما می‌توانید دربارهٔ مدرسه، یادگیری و توانایی‌های خودتان صحبت کنید.
+== sentences
+Unser Bildungssystem sollte Kinder unabhängig vom Elternhaus fördern. | Our education system should support children regardless of their family background. | نظام آموزشی ما باید از کودکان، فارغ از وضعیت خانواده، حمایت کند.
+Wer seine Wissenslücken kennt, kann gezielt Nachhilfe nehmen. | If you know your gaps in knowledge, you can take targeted private lessons. | کسی که کمبودهای دانشش را بشناسد، می‌تواند هدفمند کلاس تقویتی بگیرد.
+Mit einer guten Lernmethode kann man sich Wörter leichter einprägen. | With a good learning method it is easier to memorise words. | با یک روش یادگیری خوب، آسان‌تر می‌توان واژه‌ها را به خاطر سپرد.
+Meine Tochter ist wissbegierig und lernt neue Dinge fast mühelos. | My daughter is eager to learn and picks up new things almost effortlessly. | دخترم کنجکاو است و چیزهای تازه را تقریباً بدون زحمت یاد می‌گیرد.
+Für die Umschulung muss er sein Sprachniveau noch verbessern. | For the retraining he still needs to improve his language level. | برای بازآموزی شغلی هنوز باید سطح زبانش را بهتر کند.
+Zu viel Leistungsdruck führt bei manchen Schülern zu Prüfungsangst. | Too much pressure to perform leads to exam anxiety in some pupils. | فشار زیاد برای موفقیت در بعضی دانش‌آموزان به اضطراب امتحان می‌انجامد.
+== words
+Bildungssystem | n | education system | نظام آموزشی | Jedes Bundesland gestaltet sein Bildungssystem selbst. | Each federal state shapes its own education system. | هر ایالت نظام آموزشی خود را خودش تعیین می‌کند.
+fördern | verb | to support, to encourage | حمایت کردن، تقویت کردن | Die Schule will begabte Kinder besonders fördern. | The school wants to give gifted children special support. | مدرسه می‌خواهد از کودکان بااستعداد حمایت ویژه کند.
+Gedächtnis | n | memory | حافظه | Meine Großmutter hat noch ein hervorragendes Gedächtnis. | My grandmother still has an excellent memory. | مادربزرگم هنوز حافظهٔ فوق‌العاده‌ای دارد.
+mühsam | adj | laborious, arduous | پرزحمت، طاقت‌فرسا | Vokabeln zu lernen ist manchmal ganz schön mühsam. | Learning vocabulary can be quite laborious at times. | یاد گرفتن واژه‌ها گاهی واقعاً پرزحمت است.
+Schulabschluss | m | school-leaving qualification | مدرک پایان تحصیلات مدرسه | Ohne Schulabschluss findet man schwer eine Lehrstelle. | Without a school-leaving qualification it is hard to find an apprenticeship. | بدون مدرک پایان مدرسه پیدا کردن کارآموزی سخت است.
+büffeln | verb | to cram, to swot | خرخوانی کردن | Vor der Prüfung büffelt er bis spät in die Nacht. | Before the exam he crams late into the night. | قبل از امتحان تا دیروقت شب درس می‌خواند.
+Allgemeinbildung | f | general knowledge | اطلاعات عمومی | Regelmäßiges Lesen erweitert die Allgemeinbildung. | Regular reading broadens your general knowledge. | مطالعهٔ منظم اطلاعات عمومی را گسترش می‌دهد.
+Begabung | f | talent, gift | استعداد | Sie hat eine große Begabung für Sprachen. | She has a great talent for languages. | او استعداد زیادی در زبان‌ها دارد.
+beherrschen | verb | to master, to have a command of | تسلط داشتن بر | Er beherrscht drei Sprachen fließend. | He has a fluent command of three languages. | او به سه زبان تسلط کامل دارد.
+Lehrplan | m | curriculum | برنامهٔ درسی | Informatik steht jetzt fest im Lehrplan. | Computer science is now a fixed part of the curriculum. | علوم رایانه حالا بخش ثابت برنامهٔ درسی است.
+Kenntnis | f | knowledge | دانش، آشنایی | Gute Kenntnisse in Englisch sind für die Stelle erforderlich. | Good knowledge of English is required for the position. | دانش خوب انگلیسی برای این شغل لازم است.
+schwänzen | verb | to skip (school), to play truant | از کلاس جیم شدن | Gestern hat er den Sportunterricht geschwänzt. | Yesterday he skipped PE class. | دیروز از زنگ ورزش جیم شد.
+Unterrichtsfach | n | school subject | درس (مدرسه) | Geschichte war mein liebstes Unterrichtsfach. | History was my favourite school subject. | تاریخ درس مورد علاقهٔ من بود.
+begabt | adj | talented, gifted | بااستعداد | Der Junge ist musikalisch sehr begabt. | The boy is very musically talented. | این پسر در موسیقی خیلی بااستعداد است.
+Erzieher | m | nursery school teacher, educator | مربی کودک | Der Erzieher liest den Kindern eine Geschichte vor. | The educator reads the children a story. | مربی برای بچه‌ها داستان می‌خواند.
+sich einprägen | verb | to memorise | به خاطر سپردن | Ich kann mir Zahlen schlecht einprägen. | I am bad at memorising numbers. | به خاطر سپردن عددها برایم سخت است.
+Lernerfolg | m | learning success | موفقیت در یادگیری | Wiederholung ist für den Lernerfolg entscheidend. | Repetition is crucial for learning success. | تکرار برای موفقیت در یادگیری تعیین‌کننده است.
+Schulpflicht | f | compulsory schooling | آموزش اجباری | In Deutschland gilt die Schulpflicht ab sechs Jahren. | In Germany, compulsory schooling applies from the age of six. | در آلمان آموزش اجباری از شش‌سالگی آغاز می‌شود.
+vermitteln | verb | to convey, to impart | انتقال دادن، آموختن به دیگران | Gute Lehrer vermitteln Wissen auf lebendige Weise. | Good teachers impart knowledge in a lively way. | معلمان خوب دانش را به شیوه‌ای زنده منتقل می‌کنند.
+Wissenslücke | f | gap in knowledge | کمبود دانش | In Mathematik habe ich noch einige Wissenslücken. | I still have a few gaps in my knowledge of maths. | هنوز در ریاضی چند جای ضعف دارم.
+gründlich | adj | thorough | دقیق، کامل | Sie hat sich gründlich auf die Prüfung vorbereitet. | She prepared thoroughly for the exam. | او خودش را کامل برای امتحان آماده کرده است.
+Ganztagsschule | f | all-day school | مدرسهٔ تمام‌وقت | An der Ganztagsschule gibt es auch Mittagessen. | The all-day school also provides lunch. | در مدرسهٔ تمام‌وقت ناهار هم داده می‌شود.
+Fertigkeit | f | skill | مهارت | Kochen ist eine nützliche Fertigkeit. | Cooking is a useful skill. | آشپزی مهارت مفیدی است.
+nachholen | verb | to catch up on, to make up | جبران کردن | Sie holt den Abschluss an der Abendschule nach. | She is making up for the qualification at night school. | او مدرکش را در کلاس‌های شبانه جبران می‌کند.
+Auffassungsgabe | f | ability to grasp things | قدرت درک | Dank seiner schnellen Auffassungsgabe versteht er alles sofort. | Thanks to his quick grasp he understands everything immediately. | به لطف درک سریعش همه‌چیز را فوراً می‌فهمد.
+aneignen | verb | to acquire (knowledge, skills) | فرا گرفتن | Die Grundlagen kann man sich selbst aneignen. | You can acquire the basics on your own. | مبانی را می‌توان خودآموز فرا گرفت.
+Nachhilfe | f | private lessons, tutoring | کلاس تقویتی | Zweimal pro Woche gebe ich Nachhilfe in Physik. | Twice a week I give private lessons in physics. | هفته‌ای دو بار فیزیک خصوصی درس می‌دهم.
+lernfähig | adj | able to learn | قادر به یادگیری | Auch ältere Menschen sind durchaus lernfähig. | Older people are certainly able to learn too. | افراد مسن هم کاملاً توانایی یادگیری دارند.
+vertiefen | verb | to deepen | عمیق‌تر کردن | Im Kurs vertiefen wir die Grammatik. | In the course we deepen our grammar. | در دوره دستور زبان را عمیق‌تر یاد می‌گیریم.
+Leistungsdruck | m | pressure to perform | فشار برای موفقیت | Viele Jugendliche leiden unter Leistungsdruck. | Many young people suffer from pressure to perform. | خیلی از نوجوانان زیر فشار موفقیت رنج می‌برند.
+Lernziel | n | learning objective | هدف آموزشی | Schreiben Sie Ihr Lernziel für diese Woche auf. | Write down your learning objective for this week. | هدف آموزشی این هفته‌تان را بنویسید.
+wissbegierig | adj | eager to learn | مشتاق دانستن | Die wissbegierigen Schüler stellen viele Fragen. | The eager pupils ask lots of questions. | دانش‌آموزان مشتاق سؤال‌های زیادی می‌پرسند.
+Bildungsweg | m | educational path | مسیر تحصیلی | Ihr Bildungsweg war nicht ganz gewöhnlich. | Her educational path was rather unusual. | مسیر تحصیلی او چندان معمولی نبود.
+sich Kenntnisse aneignen | expr | to acquire knowledge | دانش کسب کردن | Er will sich Kenntnisse in Buchhaltung aneignen. | He wants to acquire knowledge of bookkeeping. | او می‌خواهد دانش حسابداری کسب کند.
+Förderunterricht | m | remedial classes, support lessons | کلاس جبرانی | Der Förderunterricht hilft Kindern beim Lesen. | The support lessons help children with reading. | کلاس جبرانی در خواندن به بچه‌ها کمک می‌کند.
+mühelos | adj | effortless | بی‌زحمت، آسان | Sie löst die schwierigsten Aufgaben mühelos. | She solves the hardest tasks effortlessly. | او سخت‌ترین تمرین‌ها را بی‌زحمت حل می‌کند.
+Lernmethode | f | learning method | روش یادگیری | Jeder muss seine eigene Lernmethode finden. | Everyone has to find their own learning method. | هر کس باید روش یادگیری خودش را پیدا کند.
+Klassenarbeit | f | class test | امتحان کلاسی | Morgen schreiben wir eine Klassenarbeit in Deutsch. | Tomorrow we have a class test in German. | فردا امتحان کلاسی آلمانی داریم.
+Sprachniveau | n | language level | سطح زبان | Für das Studium braucht man ein hohes Sprachniveau. | You need a high language level to study at university. | برای تحصیل دانشگاهی سطح زبان بالایی لازم است.
+Prüfungsangst | f | exam anxiety | اضطراب امتحان | Gegen Prüfungsangst hilft eine gute Vorbereitung. | Good preparation helps against exam anxiety. | آمادگی خوب به کاهش اضطراب امتحان کمک می‌کند.
+Umschulung | f | retraining | بازآموزی شغلی | Nach der Kündigung macht er eine Umschulung. | After being laid off, he is retraining. | او بعد از اخراج دورهٔ بازآموزی شغلی می‌گذراند.

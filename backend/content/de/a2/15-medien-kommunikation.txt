@@ -1,0 +1,51 @@
+title: Telefon und Medien | Phone and media | تلفن و رسانه‌ها
+description: Du kannst telefonieren, Nachrichten schicken und über Geräte und Medien sprechen. | You can make calls, send messages and talk about devices and media. | شما می‌توانید تلفن بزنید، پیام بفرستید و درباره‌ی دستگاه‌ها و رسانه‌ها صحبت کنید.
+grammar: dative
+== sentences
+Ich schicke meiner Freundin eine Nachricht. | I am sending my friend a message. | من برای دوستم پیام می‌فرستم.
+Mein Akku ist leer, ich muss das Handy aufladen. | My battery is empty, I have to charge my phone. | باتری‌ام خالی است، باید گوشی را شارژ کنم.
+Du kannst mir das Paket ins Büro senden. | You can send me the parcel to the office. | می‌توانی بسته را به اداره‌ام بفرستی.
+Ohne Passwort kann man die App nicht öffnen. | You cannot open the app without a password. | بدون رمز عبور نمی‌شود برنامه را باز کرد.
+Er sagt dem Kunden, dass er zurückruft. | He tells the customer that he will call back. | او به مشتری می‌گوید که دوباره زنگ می‌زند.
+Am Abend sehen wir zusammen die Nachrichten. | In the evening we watch the news together. | شب‌ها با هم اخبار تماشا می‌کنیم.
+== words
+telefonieren | verb | to phone, to talk on the phone | تلفنی صحبت کردن | Ich telefoniere jeden Sonntag mit meinen Eltern. | I talk to my parents on the phone every Sunday. | هر یکشنبه با پدر و مادرم تلفنی صحبت می‌کنم.
+Umschlag | m | envelope | پاکت | Stecken Sie das Foto in einen Umschlag. | Put the photo in an envelope. | عکس را داخل پاکت بگذارید.
+speichern | verb | to save | ذخیره کردن | Vergiss nicht, die Datei zu speichern. | Don't forget to save the file. | یادت نرود فایل را ذخیره کنی.
+Anruf | m | phone call | تماس تلفنی | Ich warte auf einen wichtigen Anruf. | I am waiting for an important call. | منتظر یک تماس مهم هستم.
+Akku | m | battery | باتری | Der Akku hält nur noch wenige Stunden. | The battery now only lasts a few hours. | باتری فقط چند ساعت دوام می‌آورد.
+Briefkasten | m | letterbox, postbox | صندوق پست | Der Briefkasten ist neben der Haustür. | The letterbox is next to the front door. | صندوق پست کنار در خانه است.
+herunterladen | verb | to download | دانلود کردن | Du kannst die App kostenlos herunterladen. | You can download the app for free. | می‌توانی برنامه را رایگان دانلود کنی.
+Sendung | f | broadcast, show | برنامه (تلویزیونی) | Diese Sendung läuft jeden Freitagabend. | This show is on every Friday evening. | این برنامه هر جمعه شب پخش می‌شود.
+Tastatur | f | keyboard | صفحه‌کلید | Auf meiner Tastatur fehlen persische Buchstaben. | Persian letters are missing on my keyboard. | صفحه‌کلیدم حروف فارسی ندارد.
+bekommen | verb | to get, to receive | دریافت کردن, گرفتن | Hast du meine Nachricht bekommen? | Did you get my message? | پیامم را گرفتی؟
+Werbung | f | advertising, commercial | تبلیغات | Während des Films kommt viel Werbung. | There are lots of commercials during the film. | وسط فیلم تبلیغات زیادی پخش می‌شود.
+Passwort | n | password | رمز عبور | Ich habe mein Passwort schon wieder vergessen. | I have forgotten my password again. | باز هم رمز عبورم را فراموش کرده‌ام.
+Absender | m | sender | فرستنده | Auf dem Brief steht kein Absender. | There is no sender on the letter. | روی نامه اسم فرستنده نیست.
+einschalten | verb | to switch on | روشن کردن | Kannst du bitte den Fernseher einschalten? | Can you switch on the television, please? | می‌توانی لطفاً تلویزیون را روشن کنی؟
+SMS | f | text message | پیامک | Die Praxis schickt mir eine SMS. | The doctor's office sends me a text message. | مطب برایم پیامک می‌فرستد.
+Zeitschrift | f | magazine | مجله | Im Wartezimmer lese ich eine Zeitschrift. | I read a magazine in the waiting room. | در اتاق انتظار مجله می‌خوانم.
+zurückrufen | verb | to call back | دوباره زنگ زدن | Kann ich Sie in zehn Minuten zurückrufen? | Can I call you back in ten minutes? | می‌توانم ده دقیقه‌ی دیگر به شما زنگ بزنم؟
+Bildschirm | m | screen | صفحه‌ی نمایش | Der Bildschirm von meinem Handy ist kaputt. | The screen of my phone is broken. | صفحه‌ی گوشی‌ام خراب شده است.
+schicken | verb | to send | فرستادن | Schick mir bitte die Fotos vom Urlaub. | Please send me the holiday photos. | لطفاً عکس‌های تعطیلات را برایم بفرست.
+Serie | f | series | سریال | Die neue Serie ist sehr spannend. | The new series is very exciting. | سریال جدید خیلی هیجان‌انگیز است.
+Anrufbeantworter | m | answering machine | پیام‌گیر تلفن | Er hat auf den Anrufbeantworter gesprochen. | He left a message on the answering machine. | او روی پیام‌گیر پیام گذاشت.
+Netz | n | network, internet | شبکه, آنتن | Hier im Keller habe ich kein Netz. | I have no signal down here in the cellar. | اینجا در زیرزمین آنتن ندارم.
+Briefmarke | f | stamp | تمبر | Für die Karte brauchen Sie eine Briefmarke. | You need a stamp for the card. | برای کارت پستال به تمبر نیاز دارید.
+löschen | verb | to delete | پاک کردن, حذف کردن | Ich habe das Foto aus Versehen gelöscht. | I deleted the photo by mistake. | اشتباهی عکس را پاک کردم.
+online | adv | online | آنلاین | Die Fahrkarte kann man auch online kaufen. | You can also buy the ticket online. | بلیت را می‌شود آنلاین هم خرید.
+Empfänger | m | recipient | گیرنده | Die Adresse vom Empfänger ist falsch. | The recipient's address is wrong. | نشانی گیرنده اشتباه است.
+App | f | app | برنامه‌ی موبایل, اپلیکیشن | Mit dieser App lerne ich jeden Tag Wörter. | I learn words every day with this app. | با این برنامه هر روز کلمه یاد می‌گیرم.
+aufladen | verb | to charge | شارژ کردن | Darf ich hier mein Handy aufladen? | May I charge my phone here? | می‌توانم گوشی‌ام را اینجا شارژ کنم؟
+Nachricht | f | message | پیام | Sie schreibt ihrem Bruder eine kurze Nachricht. | She writes her brother a short message. | او برای برادرش پیام کوتاهی می‌نویسد.
+Programm | n | programme, channel | برنامه | Was kommt heute im Programm? | What is on today's programme? | امروز چه برنامه‌ای پخش می‌شود؟
+erreichen | verb | to reach, to get hold of | دسترسی پیدا کردن, رسیدن | Ich konnte dich gestern nicht erreichen. | I couldn't get hold of you yesterday. | دیروز نتوانستم با تو تماس بگیرم.
+Maus | f | mouse | موس | Die Maus liegt links neben der Tastatur. | The mouse is to the left of the keyboard. | موس سمت چپ صفحه‌کلید است.
+erhalten | verb | to receive | دریافت کردن | Sie erhalten die Rechnung per Post. | You will receive the bill by post. | صورت‌حساب را با پست دریافت می‌کنید.
+ausschalten | verb | to switch off | خاموش کردن | Bitte schalten Sie im Kino das Handy aus. | Please switch off your phone in the cinema. | لطفاً در سینما گوشی خود را خاموش کنید.
+Nachrichten | pl | news | اخبار | Mein Vater hört morgens die Nachrichten. | My father listens to the news in the morning. | پدرم صبح‌ها اخبار گوش می‌دهد.
+hochladen | verb | to upload | آپلود کردن | Sie müssen hier ein Foto hochladen. | You have to upload a photo here. | باید اینجا یک عکس آپلود کنید.
+Brief | m | letter | نامه | Gestern kam ein Brief vom Amt. | A letter from the authorities came yesterday. | دیروز نامه‌ای از اداره آمد.
+WLAN | n | wifi | وای‌فای | Gibt es im Hotel kostenloses WLAN? | Is there free wifi in the hotel? | آیا هتل وای‌فای رایگان دارد؟
+senden | verb | to send | ارسال کردن | Wir senden Ihnen die Unterlagen morgen. | We will send you the documents tomorrow. | مدارک را فردا برایتان ارسال می‌کنیم.
+Paket | n | parcel, package | بسته | Der Nachbar hat mein Paket angenommen. | The neighbour accepted my parcel. | همسایه بسته‌ام را تحویل گرفت.

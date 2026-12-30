@@ -1,0 +1,51 @@
+title: Im Haushalt: Dinge und Aufgaben | Around the house: objects and chores | در خانه: وسایل و کارها
+description: Du kannst Möbel, Haushaltsgegenstände und Arbeiten im Haus benennen. | You can name furniture, household items and chores. | می‌توانید اثاثیه، وسایل خانه و کارهای منزل را نام ببرید.
+== sentences
+居間のソファーに毛布があります。 | Auf dem Sofa im Wohnzimmer liegt eine Decke. | There is a blanket on the sofa in the living room.
+はさみで紐を切って、袋を閉じました。 | Ich habe die Schnur mit der Schere durchgeschnitten und den Beutel verschlossen. | I cut the string with scissors and closed the bag.
+タオルを干した後、アイロンをかけます。 | Nach dem Aufhängen der Handtücher bügle ich. | After hanging out the towels, I do the ironing.
+屋根の修理は業者に頼みます。 | Die Dachreparatur überlasse ich einer Firma. | I ask a company to repair the roof.
+床の埃を取るのも家事の一つです。 | Den Staub vom Boden zu wischen gehört auch zur Hausarbeit. | Removing dust from the floor is also a household chore.
+書斎には古い家具と椅子があります。 | Im Arbeitszimmer stehen alte Möbel und ein Stuhl. | In the study there is old furniture and a chair.
+== words
+家事 | かじ | noun | Hausarbeit | housework | کار خانه | 夫も家事を手伝います。 | Mein Mann hilft auch im Haushalt. | My husband helps with the housework too.
+毛布 | もうふ | noun | Wolldecke | blanket | پتو | 寒いので毛布をかけました。 | Weil es kalt war, habe ich mich zugedeckt. | It was cold, so I put a blanket on.
+鍵 | かぎ | noun | Schlüssel, Schloss | key, lock | کلید، قفل | 出かける時は鍵をかけます。 | Beim Weggehen schließe ich ab. | I lock up when I go out.
+針 | はり | noun | Nadel | needle | سوزن | 針に糸を通します。 | Ich fädle den Faden in die Nadel. | I thread the needle.
+屋根 | やね | noun | Dach | roof | بام | 屋根の上に雪が積もりました。 | Auf dem Dach liegt Schnee. | Snow has piled up on the roof.
+タオル | タオル | noun | Handtuch | towel | حوله | きれいなタオルを使ってください。 | Nehmen Sie bitte ein sauberes Handtuch. | Please use a clean towel.
+灰 | はい | noun | Asche | ash | خاکستر | ストーブの灰を捨てます。 | Ich entsorge die Asche aus dem Ofen. | I throw out the ash from the stove.
+居間 | いま | noun | Wohnzimmer | living room | اتاق نشیمن | 家族は居間でテレビを見ます。 | Die Familie sieht im Wohnzimmer fern. | The family watches TV in the living room.
+塵 | ちり | noun | Staubkorn, Schmutzteilchen | dust, particle | ذرهٔ گردوغبار | 机の上の塵を払いました。 | Ich habe den Staub vom Schreibtisch gewischt. | I brushed the dust off the desk.
+はさみ | はさみ | noun | Schere | scissors | قیچی | はさみで紙を切ります。 | Ich schneide das Papier mit der Schere. | I cut the paper with scissors.
+塀 | へい | noun | Mauer, Zaun | wall, fence | دیوار حیاط | 家の周りに高い塀があります。 | Um das Haus läuft eine hohe Mauer. | There is a high wall around the house.
+布 | ぬの | noun | Stoff, Tuch | cloth, fabric | پارچه | 柔らかい布で窓をふきます。 | Ich wische das Fenster mit einem weichen Tuch. | I wipe the window with a soft cloth.
+装置 | そうち | noun | Vorrichtung, Gerät | device, equipment | دستگاه | 火事を知らせる装置をつけました。 | Wir haben einen Feuermelder angebracht. | We installed a fire alarm device.
+椅子 | いす | noun | Stuhl | chair | صندلی | 椅子に座って本を読みます。 | Ich sitze auf dem Stuhl und lese. | I sit on a chair and read a book.
+縄 | なわ | noun | Seil, Strick | rope | طناب | 古い新聞を縄でしばります。 | Ich binde die alten Zeitungen mit einem Strick zusammen. | I tie up the old newspapers with rope.
+煙 | けむり | noun | Rauch | smoke | دود | 台所から煙が出ています。 | Aus der Küche kommt Rauch. | Smoke is coming from the kitchen.
+閉じる | とじる | verb | schließen, zumachen | to close | بستن | 本を閉じて、電気を消しました。 | Ich habe das Buch zugeklappt und das Licht ausgemacht. | I closed the book and turned off the light.
+包み | つつみ | noun | Paket, Bündel | package, bundle | بسته | 玄関に大きな包みが届きました。 | An der Haustür ist ein großes Paket angekommen. | A large package arrived at the door.
+ソファー | ソファー | noun | Sofa | sofa | مبل | ソファーで昼寝をします。 | Ich mache ein Nickerchen auf dem Sofa. | I take a nap on the sofa.
+埃 | ほこり | noun | Staub | dust | گردوخاک | 棚の上に埃がたまっています。 | Auf dem Regal hat sich Staub angesammelt. | Dust has gathered on the shelf.
+板 | いた | noun | Brett, Platte | board, plank | تخته | 板で棚を作りました。 | Ich habe aus Brettern ein Regal gebaut. | I made a shelf out of boards.
+アイロン | アイロン | noun | Bügeleisen | iron | اتو | シャツにアイロンをかけます。 | Ich bügle das Hemd. | I iron the shirt.
+炎 | ほのお | noun | Flamme | flame | شعله | ろうそくの炎が揺れています。 | Die Kerzenflamme flackert. | The candle flame is flickering.
+保存 | ほぞん | noun | Aufbewahrung, Speicherung | preservation, storage | نگهداری | 肉は冷蔵庫で保存してください。 | Bewahren Sie Fleisch bitte im Kühlschrank auf. | Please store the meat in the fridge.
+籠 | かご | noun | Korb | basket | سبد | 洗う服は籠に入れます。 | Schmutzwäsche kommt in den Korb. | Dirty clothes go into the basket.
+穴 | あな | noun | Loch | hole | سوراخ | 靴下に穴が開きました。 | Die Socke hat ein Loch. | There is a hole in my sock.
+家具 | かぐ | noun | Möbel | furniture | اثاثیه | 引っ越して新しい家具を買いました。 | Nach dem Umzug habe ich neue Möbel gekauft. | After moving, I bought new furniture.
+綿 | わた | noun | Watte, Baumwolle | cotton | پنبه | 布団には綿が入っています。 | Im Futon ist Baumwollfüllung. | The futon is filled with cotton.
+灯 | ひ | noun | Licht, Lampe | light, lamp | چراغ | 夜道に家の灯が見えました。 | Auf dem nächtlichen Weg sah man das Licht eines Hauses. | On the dark road we could see the light of a house.
+紐 | ひも | noun | Schnur, Band | string, cord | بند | 靴の紐をしっかり結びます。 | Ich binde die Schnürsenkel fest. | I tie my shoelaces tightly.
+風呂 | ふろ | noun | Bad, Badewanne | bath | حمام | 寝る前に風呂に入ります。 | Vor dem Schlafen nehme ich ein Bad. | I take a bath before going to bed.
+修理 | しゅうり | noun | Reparatur | repair | تعمیر | 壊れた時計を修理に出しました。 | Ich habe die kaputte Uhr zur Reparatur gegeben. | I took the broken clock in for repair.
+鎖 | くさり | noun | Kette | chain | زنجیر | 犬は鎖につながれています。 | Der Hund ist angekettet. | The dog is on a chain.
+書斎 | しょさい | noun | Arbeitszimmer | study | اتاق مطالعه | 父は書斎で仕事をしています。 | Mein Vater arbeitet im Arbeitszimmer. | My father is working in the study.
+覆う | おおう | verb | bedecken, abdecken | to cover | پوشاندن | 使わない机を布で覆います。 | Ich decke den unbenutzten Tisch mit einem Tuch ab. | I cover the unused desk with a cloth.
+棒 | ぼう | noun | Stange, Stock | stick, pole | میله، چوب | 長い棒に洗濯物を干します。 | Ich hänge die Wäsche an eine lange Stange. | I hang the laundry on a long pole.
+泥 | どろ | noun | Schlamm | mud | گل | 靴の泥を落としてから入ります。 | Ich mache den Schlamm von den Schuhen, bevor ich hineingehe. | I clean the mud off my shoes before going in.
+床 | ゆか | noun | Fußboden | floor | کف اتاق | 子供が床で遊んでいます。 | Das Kind spielt auf dem Fußboden. | The child is playing on the floor.
+袋 | ふくろ | noun | Beutel, Tüte | bag, sack | کیسه | ごみは袋に入れて出します。 | Den Müll stellt man in Beuteln raus. | Put the garbage in bags before taking it out.
+設備 | せつび | noun | Ausstattung, Anlage | facilities, equipment | تأسیسات | このアパートは台所の設備が新しいです。 | Diese Wohnung hat eine neue Küchenausstattung. | This apartment has new kitchen facilities.
+縦 | たて | noun | Länge, Senkrechte | height, vertical | طول، عمودی | この机は縦が六十センチです。 | Dieser Tisch ist sechzig Zentimeter tief. | This desk is sixty centimeters deep.

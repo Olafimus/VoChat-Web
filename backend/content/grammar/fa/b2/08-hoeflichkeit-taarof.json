@@ -1,0 +1,31 @@
+{
+"id":"hoeflichkeit-taarof","topic":"politeness",
+"title":{"de":"Höflichkeit und Taarof in der Grammatik","en":"Politeness and taarof in grammar"},
+"summary":{"de":"Du kannst höflich sprechen: andere erhöhen, dich selbst zurücknehmen.","en":"You can speak politely: raising others and lowering yourself."},
+"blocks":[
+{"type":"text","text":{"de":"Höflich sagt man **شما** mit Verb in der 2. Person Mehrzahl. Über eine geehrte dritte Person spricht man mit **ایشان** und Verb in der 3. Mehrzahl: ایشان تشریف دارند. **Taarof** ist die iranische Höflichkeitskunst: anbieten, erst ablehnen, sich selbst zurücknehmen.","en":"Politely one says **شما** with a 2nd person plural verb. An honoured third person is **ایشان** with a 3rd person plural verb: ایشان تشریف دارند. **Taarof** is the Iranian art of courtesy: offering, declining at first, and playing oneself down."}},
+{"type":"table","head":[{"de":"neutral","en":"neutral"},{"de":"über andere (ehrend)","en":"about others (honouring)"},{"de":"über sich selbst (bescheiden)","en":"about yourself (humble)"}],"rows":[["گفتن","فرمودن","عرض کردن"],["آمدن","تشریف آوردن","خدمت رسیدن"],["رفتن","تشریف بردن","رفع زحمت کردن"],["بودن","تشریف داشتن","در خدمت بودن"],["خوردن","میل کردن","صرف کردن"],["دادن","لطف کردن","تقدیم کردن"]]},
+{"type":"examples","items":[
+{"text":"**بفرمایید** تو!","reading":"befarmāyid tu!","de":"Bitte kommen Sie herein!","en":"Please come in!"},
+{"text":"آقای دکتر **تشریف دارند**؟","reading":"āqā-ye doktor tašrif dārand?","de":"Ist der Herr Doktor da?","en":"Is the doctor in?"},
+{"text":"چه **فرمودید**؟","reading":"če farmudid?","de":"Wie bitte? Was sagten Sie?","en":"Pardon? What did you say?"},
+{"text":"می‌خواستم موضوعی را **عرض کنم**.","reading":"mixāstam mowzu'i rā arz konam","de":"Ich wollte Ihnen etwas sagen.","en":"I wanted to mention something to you."},
+{"text":"چای **میل دارید**؟","reading":"čāy meyl dārid?","de":"Möchten Sie einen Tee?","en":"Would you like some tea?"}
+]},
+{"type":"text","text":{"de":"**بفرمایید** ist ein Alleskönner: „bitte sehr, treten Sie ein, nehmen Sie, sprechen Sie“. Beim Bezahlen hört man oft **قابلی ندارد** („das ist nicht der Rede wert“). Das ist Taarof: Man bezahlt trotzdem.","en":"**بفرمایید** does it all: “here you are, come in, help yourself, go ahead”. When paying you often hear **قابلی ندارد** (“it's nothing”). That is taarof: you pay anyway."}},
+{"type":"tip","text":{"de":"Ehrende Formen **nie für sich selbst** benutzen: nicht من تشریف آوردم oder من فرمودم, sondern خدمت رسیدم und عرض کردم.","en":"**Never** use honouring forms for yourself: not من تشریف آوردم or من فرمودم, but خدمت رسیدم and عرض کردم."}}
+],
+"exercises":[
+{"type":"choice","q":"(مهمان دمِ در است.) ___ تو!","options":["عرض کنید","بفرمایید","تقدیم کنید"],"answer":1,"tr":{"de":"Bitte kommen Sie herein!","en":"Please come in!"}},
+{"type":"choice","q":"استاد، شما کی ___ می‌آورید؟","options":["تشریف","خدمت","عرض","زحمت"],"answer":0,"tr":{"de":"Herr Professor, wann beehren Sie uns?","en":"Professor, when will you be coming?"}},
+{"type":"choice","q":"ببخشید، من یک سؤال ___ داشتم.","options":["تشریف","میل","خدمتتان","فرمایش"],"answer":2,"tr":{"de":"Verzeihen Sie, ich hätte eine Frage an Sie.","en":"Excuse me, I have a question for you."}},
+{"type":"choice","q":"خانمِ احمدی گفتند: «من فردا ___.»","options":["تشریف می‌آورم","می‌فرمایم","تشریف دارم","خدمت می‌رسم"],"answer":3,"tr":{"de":"Frau Ahmadi sagte: „Ich komme morgen zu Ihnen.“","en":"Ms Ahmadi said: “I will come to see you tomorrow.”"},"why":{"de":"Über sich selbst spricht man bescheiden.","en":"Speak humbly about yourself."}},
+{"type":"choice","q":"ایشان الان در دفتر تشریف ___.","options":["دارد","دارند","دارم"],"answer":1,"tr":{"de":"Er ist gerade im Büro. (ehrend)","en":"He is in the office right now. (respectful)"}},
+{"type":"choice","q":"فروشنده می‌گوید «قابلی ندارد». شما ___.","options":["بدون پول می‌روید","کالا را پس می‌دهید","باز هم پول می‌دهید"],"answer":2,"tr":{"de":"Der Verkäufer sagt „nicht der Rede wert“. Sie ___.","en":"The seller says “it's nothing”. You ___."}},
+{"type":"type","q":"ببخشید، چی ___؟ (فرمودن، شما، گذشته)","answers":["فرمودید"],"tr":{"de":"Entschuldigung, was sagten Sie?","en":"Sorry, what did you say?"}},
+{"type":"type","q":"خدمتتان ___ کنم که جلسه لغو شد.","answers":["عرض"],"tr":{"de":"Ich darf Ihnen mitteilen, dass die Sitzung abgesagt wurde.","en":"Let me inform you that the meeting was cancelled."}},
+{"type":"type","q":"غذا حاضر است، لطفاً ___ کنید. (خوردن، مؤدبانه)","answers":["میل"],"tr":{"de":"Das Essen ist fertig, bitte greifen Sie zu.","en":"The food is ready, please help yourself."}},
+{"type":"order","parts":["لطفاً","چند","لحظه","تشریف","داشته","باشید"],"tr":{"de":"Bitte bleiben Sie noch einen Moment.","en":"Please stay a moment."}},
+{"type":"order","parts":["خیلی","خوش","آمدید","صفا","آوردید"],"tr":{"de":"Herzlich willkommen, schön, dass Sie da sind.","en":"Very welcome, how nice to have you."}}
+]
+}

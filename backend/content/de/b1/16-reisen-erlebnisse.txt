@@ -1,0 +1,50 @@
+title: Reisen und Erlebnisse | Travel and experiences | سفر و تجربه‌ها
+description: Du kannst von Reisen, Sehenswürdigkeiten und kleinen Pannen erzählen. | You can talk about trips, sights and small mishaps. | شما می‌توانید از سفر، دیدنی‌ها و دردسرهای کوچک تعریف کنید.
+== sentences
+Unser Reiseziel war eine kleine Hafenstadt mit Altstadt. | Our destination was a small harbour town with an old town. | مقصد سفرمان یک شهر بندری کوچک با بافت قدیمی بود.
+Vom Palast aus hatten wir eine tolle Aussicht. | From the palace we had a great view. | از کاخ منظره‌ی فوق‌العاده‌ای داشتیم.
+Wir haben uns beim Bummeln völlig verlaufen. | We got completely lost while strolling. | هنگام گشت‌وگذار کاملاً گم شدیم.
+Ein Einheimischer zeigte uns den Weg zur Kathedrale. | A local showed us the way to the cathedral. | یکی از اهالی راه کلیسای جامع را به ما نشان داد.
+Studenten bekommen beim Eintritt eine Ermäßigung. | Students get a discount on admission. | دانشجویان برای ورود تخفیف می‌گیرند.
+Der Diebstahl des Rucksacks hat uns den Urlaub verdorben. | The theft of the backpack spoiled our holiday. | دزدیده شدن کوله‌پشتی سفرمان را خراب کرد.
+== words
+Reiseziel | n | travel destination | مقصد سفر | Italien ist ein sehr beliebtes Reiseziel. | Italy is a very popular travel destination. | ایتالیا مقصد سفر خیلی محبوبی است.
+Aussicht | f | view | منظره, چشم‌انداز | Von hier hat man eine schöne Aussicht. | From here you have a lovely view. | از اینجا منظره‌ی زیبایی دیده می‌شود.
+Eintritt | m | admission, entrance fee | ورود, ورودی | Der Eintritt ins Museum ist heute frei. | Admission to the museum is free today. | امروز ورود به موزه رایگان است.
+Badeanzug | m | swimsuit | مایو زنانه | Sie packt ihren Badeanzug in den Koffer. | She packs her swimsuit in the suitcase. | او مایویش را در چمدان می‌گذارد.
+Abenteuer | n | adventure | ماجراجویی, ماجرا | Die Wanderung durch die Berge war ein Abenteuer. | The hike through the mountains was an adventure. | کوه‌پیمایی یک ماجرای واقعی بود.
+stehlen | verb | to steal | دزدیدن | Jemand hat mir im Bus das Handy gestohlen. | Someone stole my phone on the bus. | کسی گوشی‌ام را در اتوبوس دزدید.
+Urlaubsort | m | holiday resort | محل گذراندن تعطیلات | Unser Urlaubsort liegt direkt am Meer. | Our holiday resort is right by the sea. | محل تعطیلات ما درست کنار دریاست.
+Ruine | f | ruin | ویرانه, خرابه | Die alte Ruine steht oben auf dem Hügel. | The old ruin stands on top of the hill. | آن ویرانه‌ی قدیمی بالای تپه است.
+Gastfreundschaft | f | hospitality | مهمان‌نوازی | Die Gastfreundschaft der Leute war wunderbar. | The people's hospitality was wonderful. | مهمان‌نوازی مردم فوق‌العاده بود.
+Sonnencreme | f | sunscreen | کرم ضدآفتاب | Vergiss die Sonnencreme nicht, die Sonne ist stark. | Don't forget the sunscreen, the sun is strong. | کرم ضدآفتاب را فراموش نکن، آفتاب تند است.
+Pauschalreise | f | package holiday | تور مسافرتی | Eine Pauschalreise ist oft billiger. | A package holiday is often cheaper. | تور مسافرتی اغلب ارزان‌تر است.
+Kathedrale | f | cathedral | کلیسای جامع | Die Kathedrale wurde im Mittelalter gebaut. | The cathedral was built in the Middle Ages. | این کلیسای جامع در قرون وسطی ساخته شد.
+Fundbüro | n | lost property office | دفتر اشیای گم‌شده | Frag im Fundbüro nach deiner Tasche. | Ask for your bag at the lost property office. | برای کیفت در دفتر اشیای گم‌شده پرس‌وجو کن.
+sich verlaufen | verb | to get lost (on foot) | گم شدن | In der fremden Stadt habe ich mich verlaufen. | I got lost in the unfamiliar city. | در آن شهر غریب گم شدم.
+Ausstellung | f | exhibition | نمایشگاه | Im Schloss gibt es eine neue Ausstellung. | There is a new exhibition in the castle. | در قلعه نمایشگاه تازه‌ای برپاست.
+Reiseversicherung | f | travel insurance | بیمه‌ی مسافرتی | Wir haben vor dem Flug eine Reiseversicherung gekauft. | We bought travel insurance before the flight. | پیش از پرواز بیمه‌ی مسافرتی خریدیم.
+Sonnenuntergang | m | sunset | غروب آفتاب | Am Strand genießen wir den Sonnenuntergang. | On the beach we enjoy the sunset. | در ساحل از غروب آفتاب لذت می‌بریم.
+Dieb | m | thief | دزد | Die Polizei hat den Dieb schnell gefunden. | The police quickly found the thief. | پلیس زود دزد را پیدا کرد.
+Kreuzfahrt | f | cruise | سفر دریایی تفریحی | Meine Großeltern machen eine Kreuzfahrt nach Norwegen. | My grandparents are going on a cruise to Norway. | پدربزرگ و مادربزرگم به سفر دریایی به نروژ می‌روند.
+Schlafsack | m | sleeping bag | کیسه‌خواب | Zum Zelten brauchst du einen warmen Schlafsack. | For camping you need a warm sleeping bag. | برای چادر زدن به یک کیسه‌خواب گرم نیاز داری.
+Stadtrundfahrt | f | city tour (by bus) | گشت شهری | Die Stadtrundfahrt beginnt am Hauptbahnhof. | The city tour starts at the main station. | گشت شهری از ایستگاه مرکزی شروع می‌شود.
+Einheimische | pl | locals | مردم محلی, بومیان | Die Einheimischen sind sehr freundlich zu Touristen. | The locals are very friendly to tourists. | مردم محلی با گردشگران خیلی مهربان‌اند.
+Eintrittskarte | f | admission ticket | بلیت ورودی | Die Eintrittskarte kostet für Kinder sechs Euro. | The admission ticket costs six euros for children. | بلیت ورودی برای بچه‌ها شش یورو است.
+Städtereise | f | city break | سفر شهرگردی | Im Herbst planen wir eine Städtereise nach Wien. | In autumn we are planning a city break to Vienna. | پاییز قصد داریم برای شهرگردی به وین برویم.
+Altstadt | f | old town | بافت قدیمی شهر | Die Altstadt hat viele schmale Gassen. | The old town has many narrow alleys. | بافت قدیمی شهر کوچه‌های باریک زیادی دارد.
+unvergesslich | adj | unforgettable | فراموش‌نشدنی | Die Reise nach Japan war unvergesslich. | The trip to Japan was unforgettable. | سفر به ژاپن فراموش‌نشدنی بود.
+Trinkwasser | n | drinking water | آب آشامیدنی | Ist das Wasser hier Trinkwasser? | Is the water here drinking water? | آب اینجا آشامیدنی است؟
+Ausblick | m | outlook, view | چشم‌انداز | Unser Zimmer hat einen Ausblick auf den See. | Our room has a view of the lake. | اتاق ما رو به دریاچه است.
+bummeln | verb | to stroll | پرسه زدن, قدم زدن | Am Nachmittag bummeln wir durch die Geschäfte. | In the afternoon we stroll around the shops. | بعدازظهر در فروشگاه‌ها قدم می‌زنیم.
+Reiseführer | m | guidebook, tour guide | راهنمای سفر | Im Reiseführer stehen viele Tipps. | There are many tips in the guidebook. | در کتاب راهنمای سفر نکته‌های زیادی هست.
+Denkmal | n | monument | بنای یادبود | Vor dem Rathaus steht ein altes Denkmal. | There is an old monument in front of the town hall. | جلوی شهرداری یک بنای یادبود قدیمی است.
+Badehose | f | swimming trunks | مایو مردانه | Er hat seine Badehose zu Hause vergessen. | He forgot his swimming trunks at home. | او مایویش را در خانه جا گذاشته است.
+Diebstahl | m | theft | دزدی, سرقت | Wir haben den Diebstahl bei der Polizei gemeldet. | We reported the theft to the police. | دزدی را به پلیس گزارش دادیم.
+Rundreise | f | round trip, tour | سفر دوره‌ای, تور گردشی | Auf der Rundreise sehen wir fünf Städte. | On the tour we see five cities. | در این تور پنج شهر را می‌بینیم.
+sich verirren | verb | to lose one's way | راه را گم کردن | Die Kinder haben sich im Wald verirrt. | The children lost their way in the forest. | بچه‌ها در جنگل راه را گم کردند.
+Palast | m | palace | کاخ | Der Palast ist montags geschlossen. | The palace is closed on Mondays. | کاخ دوشنبه‌ها تعطیل است.
+Rucksack | m | backpack | کوله‌پشتی | Mein Rucksack ist für die Wanderung zu schwer. | My backpack is too heavy for the hike. | کوله‌پشتی‌ام برای پیاده‌روی خیلی سنگین است.
+Hafen | m | harbour, port | بندر | Im Hafen liegen viele große Schiffe. | There are many large ships in the harbour. | کشتی‌های بزرگ زیادی در بندر هستند.
+Beschwerde | f | complaint | شکایت | Wir haben beim Hotel eine Beschwerde eingereicht. | We lodged a complaint with the hotel. | از هتل شکایت ثبت کردیم.
+Ermäßigung | f | discount | تخفیف | Gibt es eine Ermäßigung für Rentner? | Is there a discount for pensioners? | برای بازنشستگان تخفیف هست؟

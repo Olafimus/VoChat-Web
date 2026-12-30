@@ -1,0 +1,51 @@
+title: Beziehungen und Umgang | Relationships and manners | روابط و رفتار اجتماعی
+description: Du kannst über Familie, Freundschaft, Konflikte und gutes Benehmen sprechen. | You can talk about family, friendship, conflicts and good manners. | شما می‌توانید درباره‌ی خانواده، دوستی، اختلاف و رفتار درست صحبت کنید.
+== sentences
+Nach dem Missverständnis haben sie sich lange ausgesprochen. | After the misunderstanding they had a long talk to clear the air. | بعد از سوءتفاهم مدت زیادی با هم حرف زدند تا دلخوری رفع شود.
+Er hat sich mit seinem Jugendfreund zerstritten und sehnt sich nach Versöhnung. | He has fallen out with his childhood friend and longs for reconciliation. | با دوست دوران جوانی‌اش قهر کرده و دلش آشتی می‌خواهد.
+In unserer Patchworkfamilie halten auch die Halbgeschwister fest zusammen. | In our blended family even the half-siblings stick closely together. | در خانواده‌ی ترکیبی ما حتی خواهر و برادرهای ناتنی هم سخت پشت هم هستند.
+Auf meine Angehörigen kann ich mich immer verlassen. | I can always rely on my relatives. | همیشه می‌توانم روی نزدیکانم حساب کنم.
+Sie haben sich auseinandergelebt und streiten jetzt über das Sorgerecht. | They have grown apart and are now arguing about custody. | از هم دور شده‌اند و حالا سر حضانت دعوا دارند.
+Höflichkeit und Rücksichtnahme machen den Alltag im Haus angenehmer. | Politeness and consideration make everyday life in the building more pleasant. | ادب و ملاحظه زندگی روزمره در ساختمان را دلپذیرتر می‌کند.
+== words
+Lebensgefährte | m | partner, life companion | شریک زندگی | Sie kommt mit ihrem Lebensgefährten zur Feier. | She is coming to the party with her partner. | او با شریک زندگی‌اش به جشن می‌آید.
+Vorwurf | m | accusation, reproach | سرزنش, اتهام | Den Vorwurf, er sei unzuverlässig, wies er zurück. | He rejected the accusation that he was unreliable. | او این اتهام را که غیرقابل‌اعتماد است رد کرد.
+taktvoll | adj | tactful | مؤدب و باملاحظه | Sie hat das heikle Thema sehr taktvoll angesprochen. | She raised the delicate subject very tactfully. | او آن موضوع حساس را خیلی باملاحظه مطرح کرد.
+Sorgerecht | n | custody | حق حضانت | Die Eltern teilen sich nach der Trennung das Sorgerecht. | The parents share custody after the separation. | پدر و مادر بعد از جدایی حضانت را با هم دارند.
+kränken | verb | to hurt, to offend | رنجاندن | Deine Bemerkung hat ihn tief gekränkt. | Your remark hurt him deeply. | حرف تو او را عمیقاً رنجاند.
+Bekanntenkreis | m | circle of acquaintances | حلقه‌ی آشنایان | In meinem Bekanntenkreis haben viele einen Hund. | Many people in my circle of acquaintances have a dog. | خیلی از آشنایان من سگ دارند.
+Geborgenheit | f | sense of security, warmth | حس امنیت و آرامش | Kinder brauchen vor allem Liebe und Geborgenheit. | Above all, children need love and security. | بچه‌ها بیش از هر چیز به محبت و حس امنیت نیاز دارند.
+sich anfreunden | verb | to make friends | دوست شدن | Im Sprachkurs habe ich mich schnell mit ihr angefreundet. | I quickly made friends with her in the language course. | در کلاس زبان زود با او دوست شدم.
+Unterhalt | m | maintenance, alimony | نفقه, خرجی | Nach der Scheidung muss er Unterhalt für die Kinder zahlen. | After the divorce he has to pay maintenance for the children. | بعد از طلاق باید خرجی بچه‌ها را بدهد.
+aufdringlich | adj | pushy, intrusive | سمج, مزاحم | Der Verkäufer war so aufdringlich, dass wir gegangen sind. | The salesman was so pushy that we left. | فروشنده آن‌قدر سمج بود که رفتیم.
+Versöhnung | f | reconciliation | آشتی | Zur Versöhnung hat er sie zum Essen eingeladen. | To make up he invited her out for dinner. | برای آشتی او را به شام دعوت کرد.
+Verwandtschaft | f | relatives, kinship | فامیل, خویشاوندان | Zur Hochzeit kommt die ganze Verwandtschaft. | All the relatives are coming to the wedding. | همه‌ی فامیل به عروسی می‌آیند.
+anvertrauen | verb | to confide, to entrust | در میان گذاشتن, سپردن | Ihm würde ich jedes Geheimnis anvertrauen. | I would confide any secret to him. | هر رازی را با او در میان می‌گذارم.
+rücksichtslos | adj | inconsiderate, ruthless | بی‌ملاحظه | Es ist rücksichtslos, nachts so laut Musik zu hören. | It is inconsiderate to play music so loudly at night. | بی‌ملاحظگی است که آدم شب این‌قدر بلند موسیقی گوش بدهد.
+Stiefmutter | f | stepmother | نامادری | Mit meiner Stiefmutter verstehe ich mich ausgesprochen gut. | I get on extremely well with my stepmother. | رابطه‌ام با نامادری‌ام بسیار خوب است.
+Missverständnis | n | misunderstanding | سوءتفاهم | Das Ganze war nur ein dummes Missverständnis. | The whole thing was just a silly misunderstanding. | همه‌اش فقط یک سوءتفاهم احمقانه بود.
+zusammenhalten | verb | to stick together | پشت هم بودن, متحد ماندن | In schweren Zeiten muss eine Familie zusammenhalten. | In hard times a family has to stick together. | در روزهای سخت خانواده باید پشت هم باشد.
+Umgangsformen | pl | manners | آداب معاشرت | Gute Umgangsformen lernt man schon als Kind. | Good manners are learned as a child. | آداب معاشرت خوب را آدم از کودکی یاد می‌گیرد.
+innig | adj | close, heartfelt | صمیمانه, عمیق | Zwischen den beiden Schwestern besteht eine innige Beziehung. | There is a very close relationship between the two sisters. | میان آن دو خواهر رابطه‌ای بسیار صمیمانه هست.
+Ehevertrag | m | marriage contract, prenup | قرارداد ازدواج | Vor der Hochzeit haben sie einen Ehevertrag geschlossen. | Before the wedding they signed a marriage contract. | پیش از عروسی قرارداد ازدواج بستند.
+sich verlassen auf | verb | to rely on | تکیه کردن به, روی کسی حساب کردن | Du kannst dich auf mich verlassen, ich komme pünktlich. | You can rely on me, I'll be on time. | می‌توانی روی من حساب کنی، سر وقت می‌آیم.
+Seelenverwandte | f | soulmate | همدل, روح آشنا | In ihr habe ich eine echte Seelenverwandte gefunden. | In her I have found a true soulmate. | در او یک همدل واقعی پیدا کرده‌ام.
+Zuverlässigkeit | f | reliability | قابل‌اعتماد بودن | An ihm schätze ich vor allem seine Zuverlässigkeit. | What I value most in him is his reliability. | بیش از هر چیز قابل‌اعتماد بودنش را ارزشمند می‌دانم.
+fremdgehen | verb | to cheat on one's partner | خیانت کردن | Sie hat erfahren, dass ihr Freund fremdgegangen ist. | She found out that her boyfriend had cheated on her. | فهمید که دوست‌پسرش به او خیانت کرده است.
+Stiefvater | m | stepfather | ناپدری | Mein Stiefvater hat mir das Schwimmen beigebracht. | My stepfather taught me to swim. | ناپدری‌ام شنا کردن را به من یاد داد.
+Vertrauensverhältnis | n | relationship of trust | رابطه‌ی مبتنی بر اعتماد | Zwischen Arzt und Patient braucht es ein Vertrauensverhältnis. | Doctor and patient need a relationship of trust. | میان پزشک و بیمار رابطه‌ای مبتنی بر اعتماد لازم است.
+sich auseinanderleben | verb | to grow apart | از هم دور شدن | Nach Jahren merkten sie, dass sie sich auseinandergelebt hatten. | After years they realized that they had grown apart. | بعد از سال‌ها فهمیدند که از هم دور شده‌اند.
+rücksichtsvoll | adj | considerate | باملاحظه | Unsere neuen Nachbarn sind ruhig und rücksichtsvoll. | Our new neighbours are quiet and considerate. | همسایه‌های جدیدمان آرام و باملاحظه‌اند.
+Zerrüttung | f | breakdown, disruption | فروپاشی رابطه, ازهم‌گسیختگی | Das Gericht stellte die Zerrüttung der Ehe fest. | The court established the breakdown of the marriage. | دادگاه فروپاشی زندگی زناشویی را تأیید کرد.
+Angehörige | pl | relatives, next of kin | بستگان, نزدیکان | Nur enge Angehörige dürfen den Patienten besuchen. | Only close relatives may visit the patient. | فقط بستگان نزدیک می‌توانند به ملاقات بیمار بروند.
+vorwerfen | verb | to accuse of, to reproach with | متهم کردن, سرزنش کردن | Man kann ihm nicht vorwerfen, er habe nichts versucht. | You cannot accuse him of not having tried. | نمی‌شود سرزنشش کرد که هیچ تلاشی نکرده.
+Vertrautheit | f | familiarity, intimacy | صمیمیت, انس | Nach zwanzig Jahren herrscht zwischen uns große Vertrautheit. | After twenty years there is great familiarity between us. | بعد از بیست سال صمیمیت زیادی میان ماست.
+sich zerstreiten | verb | to fall out | قهر کردن, دعوا کردن | Wegen des Erbes haben sich die Brüder zerstritten. | The brothers have fallen out over the inheritance. | برادرها سر ارثیه با هم قهر کرده‌اند.
+Patchworkfamilie | f | blended family | خانواده‌ی ترکیبی | In einer Patchworkfamilie braucht jeder viel Geduld. | In a blended family everyone needs a lot of patience. | در خانواده‌ی ترکیبی همه به صبر زیادی نیاز دارند.
+distanziert | adj | distant, reserved | سرد, بافاصله | Am Anfang wirkte der neue Kollege eher distanziert. | At first the new colleague seemed rather reserved. | همکار جدید اوایل کمی سرد به نظر می‌رسید.
+Höflichkeit | f | politeness, courtesy | ادب, نزاکت | Aus Höflichkeit hat sie das Geschenk angenommen. | She accepted the present out of politeness. | از روی ادب هدیه را پذیرفت.
+Lebensgemeinschaft | f | domestic partnership | زندگی مشترک | Sie leben seit Jahren in einer Lebensgemeinschaft ohne Trauschein. | They have lived together for years without being married. | سال‌هاست بدون عقدنامه زندگی مشترک دارند.
+Halbgeschwister | pl | half-siblings | خواهر و برادر ناتنی | Meine Halbgeschwister wohnen bei ihrem Vater. | My half-siblings live with their father. | خواهر و برادرهای ناتنی‌ام پیش پدرشان زندگی می‌کنند.
+Jugendfreund | m | friend from one's youth | دوست دوران جوانی | Zufällig habe ich einen alten Jugendfreund wiedergetroffen. | By chance I met an old friend from my youth again. | اتفاقی یک دوست قدیمی دوران جوانی را دوباره دیدم.
+Rücksichtnahme | f | consideration | ملاحظه, رعایت حال دیگران | Im Straßenverkehr ist gegenseitige Rücksichtnahme wichtig. | Mutual consideration is important in traffic. | در رفت‌وآمد خیابان رعایت حال یکدیگر مهم است.
+sich aussprechen mit | verb | to have it out with, to talk things through | صحبت و رفع دلخوری کردن با | Du solltest dich endlich mit deinem Bruder aussprechen. | You should finally talk things through with your brother. | بالاخره باید با برادرت حرف بزنی و دلخوری را رفع کنی.

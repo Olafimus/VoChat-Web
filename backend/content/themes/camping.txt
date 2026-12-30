@@ -1,0 +1,38 @@
+group: reisen
+title: Camping | Camping | کمپینگ
+description: Zelt aufbauen, Feuer machen und draußen schlafen. | Pitch the tent, light a fire and sleep outdoors. | برپا کردن چادر، روشن کردن آتش و خوابیدن در فضای باز.
+langs: de, en, fa, ja
+== words
+zelten | verb | A2 | camp | B1 | چادر زدن | čādor zadan | B1 | キャンプする | キャンプする | N4
+aufbauen | verb | B1 | pitch | B2 | برپا کردن | barpā kardan | B2 | テントを張る | テントをはる | N2
+abbauen | verb | B2 | take down | B2 | جمع کردن | jam' kardan | A2 | テントを片付ける | テントをかたづける | N3
+grillen | verb | A2 | barbecue | B1 | کباب کردن | kabāb kardan | A2 | バーベキューをする | バーベキューをする | N3
+Feuer machen | expr | B1 | light a fire | B1 | آتش روشن کردن | ātaš rowšan kardan | B1 | 火を起こす | ひをおこす | N2
+löschen | verb | B2 | put out | B2 | خاموش کردن | xāmuš kardan | A2 | 火を消す | ひをけす | N4
+im Freien schlafen | expr | B1 | sleep outdoors | B1 | در فضای باز خوابیدن | dar fazā-ye bāz xābidan | B1 | 野宿する | のじゅくする | N1
+frieren | verb | B1 | feel freezing | B2 | یخ زدن | yax zadan | B1 | 凍える | こごえる | N1
+auslüften | verb | C1 | air out | C1 | هوا دادن | havā dādan | C1 | 風を通す | かぜをとおす | N2
+Zelt | n | A2 | tent | B1 | چادر | čādor | B1 | テント | テント | N3
+Hering | m | C1 | tent peg | C1 | میخ چادر | mix-e čādor | C1 | ペグ | ペグ | N1
+Zeltstange | f | C1 | tent pole | C1 | تیرک چادر | tirak-e čādor | C2 | ポール | ポール | N1
+Schlafsack | m | B1 | sleeping bag | B1 | کیسه‌خواب | kisexāb | B1 | 寝袋 | ねぶくろ | N1
+Isomatte | f | C1 | sleeping mat | C1 | زیرانداز | zirandāz | B2 | 寝袋用マット | ねぶくろようマット | N1
+Luftmatratze | f | B2 | air mattress | B2 | تشک بادی | tošak-e bādi | B1 | エアマット | エアマット | N1
+Luftpumpe | f | B2 | air pump | B2 | تلمبه | tolombe | B2 | 空気入れ | くうきいれ | N2
+Taschenlampe | f | B1 | torch | B1 | چراغ‌قوه | čerāq-qovve | B1 | 懐中電灯 | かいちゅうでんとう | N2
+Stirnlampe | f | C1 | headlamp | C1 | چراغ پیشانی | čerāq-e pišāni | B2 | ヘッドライト | ヘッドライト | N1
+Lagerfeuer | n | B2 | campfire | B2 | آتش اردو | ātaš-e ordu | B2 | たき火 | たきび | N1
+Gaskocher | m | C1 | camping stove | C1 | گاز پیک‌نیکی | gāz-e piknik | B2 | カセットコンロ | カセットコンロ | N1
+Grillkohle | f | B2 | charcoal | B2 | زغال | zoqāl | B1 | 炭 | すみ | N1
+Streichholz | n | B2 | match | B1 | کبریت | kebrit | B1 | マッチ | マッチ | N2
+Feuerzeug | n | B1 | lighter | B1 | فندک | fandak | B1 | ライター | ライター | N2
+Taschenmesser | n | B2 | pocket knife | B2 | چاقوی جیبی | čāqu-ye jibi | B1 | ポケットナイフ | ポケットナイフ | N1
+Kühlbox | f | B2 | cool box | C1 | یخدان | yaxdān | C1 | クーラーボックス | クーラーボックス | N1
+Wohnwagen | m | B1 | caravan | B2 | کاروان | kāravān | B1 | キャンピングトレーラー | キャンピングトレーラー | N1
+Wohnmobil | n | B2 | motorhome | B2 | خانه‌ی سیار | xāne-ye sayyār | B2 | キャンピングカー | キャンピングカー | N2
+Campingplatz | m | A2 | campsite | B1 | اردوگاه | ordugāh | B2 | キャンプ場 | キャンプじょう | N3
+Mückenstich | m | B2 | mosquito bite | B2 | نیش پشه | niš-e paše | B1 | 虫刺され | むしさされ | N1
+Mückenspray | n | B2 | insect repellent | C1 | اسپری ضد پشه | esprey-e zedd-e paše | B2 | 虫よけスプレー | むしよけスプレー | N2
+Zecke | f | B2 | tick | B2 | کنه | kane | C1 | まダニ | まダニ | N1
+Sternenhimmel | m | B2 | starry sky | B2 | آسمان پرستاره | āsemān-e porsetāre | B1 | 星空 | ほしぞら | N2
+feucht | adj | B1 | damp | B2 | نمناک | namnāk | B2 | 湿った | しめった | N2

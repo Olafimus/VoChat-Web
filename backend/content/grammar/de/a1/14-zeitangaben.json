@@ -1,0 +1,35 @@
+{"id":"zeitangaben","topic":"preposition",
+"title":{"de":"Zeitangaben: um, am, im, von … bis","en":"Time expressions: um, am, im, von … bis","fa":"قیدهای زمان: um، am، im، von … bis"},
+"summary":{"de":"Du kannst Uhrzeit, Tag, Monat und Zeitraum nennen.","en":"You can give times, days, months and periods.","fa":"می‌توانید ساعت، روز، ماه و بازهٔ زمانی را بگویید."},
+"blocks":[
+{"type":"text","text":{"de":"Für die Uhrzeit nimmt man **um**, für Tage und Tageszeiten **am**, für Monate und Jahreszeiten **im**. Für Zeiträume nimmt man **von … bis**.","en":"Use **um** for clock times, **am** for days and parts of the day, **im** for months and seasons. Use **von … bis** for periods.","fa":"برای ساعت از **um**، برای روزها و بخش‌های روز از **am**، برای ماه‌ها و فصل‌ها از **im** و برای بازهٔ زمانی از **von … bis** استفاده می‌شود."}},
+{"type":"table","head":[{"de":"Präposition","en":"Preposition","fa":"حرف اضافه"},{"de":"für","en":"used for","fa":"کاربرد"},{"de":"Beispiel","en":"Example","fa":"مثال"}],"rows":[
+["um",{"de":"Uhrzeit","en":"clock time","fa":"ساعت"},"um 8 Uhr"],
+["am",{"de":"Tag, Datum","en":"day, date","fa":"روز و تاریخ"},"am Montag, am 3. Mai"],
+["am",{"de":"Tageszeit","en":"part of the day","fa":"بخش روز"},"am Morgen, am Abend"],
+["in der",{"de":"Ausnahme: Nacht","en":"exception: night","fa":"استثنا: شب"},"in der Nacht"],
+["im",{"de":"Monat, Jahreszeit","en":"month, season","fa":"ماه و فصل"},"im Juli, im Winter"],
+["von … bis",{"de":"Zeitraum","en":"period","fa":"بازه"},"von Montag bis Freitag"]]},
+{"type":"table","head":[{"de":"Tageszeit","en":"Time of day","fa":"بخش روز"},{"de":"Wort","en":"Word","fa":"واژه"}],"rows":[
+[{"de":"früh","en":"morning","fa":"صبح"},"der Morgen"],[{"de":"Vormittag","en":"late morning","fa":"پیش از ظهر"},"der Vormittag"],[{"de":"Mittag","en":"noon","fa":"ظهر"},"der Mittag"],[{"de":"Nachmittag","en":"afternoon","fa":"بعدازظهر"},"der Nachmittag"],[{"de":"Abend","en":"evening","fa":"عصر و سر شب"},"der Abend"],[{"de":"Nacht","en":"night","fa":"شب"},"die Nacht"]]},
+{"type":"examples","items":[
+{"text":"Der Kurs beginnt **um** neun Uhr.","en":"The course starts at nine.","fa":"کلاس ساعت نه شروع می‌شود."},
+{"text":"**Am** Samstag habe ich frei.","en":"I am off on Saturday.","fa":"شنبه تعطیلم."},
+{"text":"**Im** Winter ist es kalt.","en":"It is cold in winter.","fa":"زمستان هوا سرد است."},
+{"text":"Ich arbeite **von** 8 **bis** 16 Uhr.","en":"I work from 8 to 4 pm.","fa":"از ساعت هشت تا شانزده کار می‌کنم."},
+{"text":"Er schläft **in der** Nacht schlecht.","en":"He sleeps badly at night.","fa":"او شب‌ها بد می‌خوابد."}]},
+{"type":"tip","text":{"de":"**Morgen** (groß) ist die Tageszeit, **morgen** (klein) der nächste Tag. **Heute Abend** und **morgen früh** brauchen keine Präposition.","en":"**der Morgen** is the morning, **morgen** means tomorrow. **heute Abend** and **morgen früh** need no preposition.","fa":"**Morgen** (با حرف بزرگ) یعنی صبح، و **morgen** (با حرف کوچک) یعنی فردا. عبارت‌های **heute Abend** (امشب) و **morgen früh** (فردا صبح) حرف اضافه نمی‌خواهند."}}
+],
+"exercises":[
+{"type":"choice","q":"Der Film beginnt ___ 20 Uhr.","options":["am","um","im"],"answer":1},
+{"type":"choice","q":"___ Sonntag besuche ich meine Eltern.","options":["Um","Im","Am"],"answer":2},
+{"type":"choice","q":"___ August fahren wir ans Meer.","options":["Im","Am","Um"],"answer":0},
+{"type":"choice","q":"___ Nacht ist es sehr still.","options":["Am","In der","Im"],"answer":1,"why":{"de":"Nacht: in der Nacht.","en":"night: in der Nacht.","fa":"برای شب: in der Nacht."}},
+{"type":"choice","q":"Die Bank ist von neun ___ vier Uhr geöffnet.","options":["um","am","bis"],"answer":2},
+{"type":"choice","q":"___ Morgen trinke ich Tee.","options":["Am","Um","Im"],"answer":0},
+{"type":"choice","q":"___ Frühling blühen die Bäume.","options":["Am","Im","Um"],"answer":1},
+{"type":"type","q":"Wir treffen uns ___ Freitag.","answers":["am"],"tr":{"de":"Wir treffen uns am Freitag.","en":"We are meeting on Friday.","fa":"جمعه همدیگر را می‌بینیم."}},
+{"type":"type","q":"Ich habe ___ Montag bis Freitag Unterricht.","answers":["von"],"tr":{"de":"Ich habe von Montag bis Freitag Unterricht.","en":"I have classes from Monday to Friday.","fa":"از دوشنبه تا جمعه کلاس دارم."}},
+{"type":"order","parts":["Am","Abend","sehe","ich","fern"],"also":[[3,2,0,1,4]],"tr":{"de":"Am Abend sehe ich fern.","en":"In the evening I watch TV.","fa":"عصر تلویزیون تماشا می‌کنم."}},
+{"type":"order","parts":["Wann","hast","du","Geburtstag"],"tr":{"de":"Wann hast du Geburtstag?","en":"When is your birthday?","fa":"تولدت کِی است؟"}}
+]}

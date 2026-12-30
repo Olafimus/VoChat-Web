@@ -1,0 +1,40 @@
+group: natur
+title: Meerestiere | Sea creatures | جانوران دریایی
+description: Fische, Wale, Krebse und das Leben unter Wasser. | Fish, whales, crabs and life under water. | ماهی‌ها، نهنگ‌ها، خرچنگ‌ها و زندگی زیر آب.
+langs: de, en, fa, ja
+== words
+Fisch | m | A1 | fish | A1 | ماهی | māhi | A1 | 魚 | さかな | N5
+Meer | n | A1 | sea | A1 | دریا | daryā | A1 | 海 | うみ | N5
+Ozean | m | B1 | ocean | B1 | اقیانوس | oqyānus | B1 | 大洋 | たいよう | N1
+schwimmen | verb | A1 | swim | A1 | شنا کردن | šenā kardan | A1 | 泳ぐ | およぐ | N5
+tauchen | verb | B1 | dive | B1 | غواصی کردن | qavvāsi kardan | B2 | 潜る | もぐる | N2
+Wal | m | B1 | whale | B1 | نهنگ | nahang | B1 | クジラ | クジラ | N1
+Delfin | m | A2 | dolphin | B1 | دلفین | dolfin | A2 | イルカ | イルカ | N2
+Hai | m | B1 | shark | B1 | کوسه | kuse | B1 | サメ | サメ | N1
+Robbe | f | B2 | seal | B2 | فُک | fok | B2 | アザラシ | アザラシ | N1
+Pinguin | m | A2 | penguin | B1 | پنگوئن | pangu'an | B1 | ペンギン | ペンギン | N3
+Krake | m | C1 | octopus | B2 | اختاپوس | oxtāpus | B2 | タコ | タコ | N2
+Tintenfisch | m | B2 | squid | C1 | ماهی مرکب | māhi-ye morakkab | B2 | イカ | イカ | N2
+Qualle | f | B2 | jellyfish | B2 | عروس دریایی | arus-e daryāyi | B2 | クラゲ | クラゲ | N1
+Krabbe | f | B2 | crab | B1 | خرچنگ | xarčang | B1 | カニ | カニ | N2
+Garnele | f | B2 | shrimp | B1 | میگو | meygu | A2 | エビ | エビ | N2
+Muschel | f | B1 | mussel | B2 | صدف | sadaf | B1 | 貝 | かい | N2
+Auster | f | C1 | oyster | C1 | صدف خوراکی | sadaf-e xorāki | C1 | 牡蠣 | かき | N1
+Seestern | m | B2 | starfish | B2 | ستاره دریایی | setāre-ye daryāyi | B2 | ヒトデ | ヒトデ | N1
+Seepferdchen | n | B2 | seahorse | C1 | اسب دریایی | asb-e daryāyi | C1 | タツノオトシゴ | タツノオトシゴ | N1
+Meeresschildkröte | f | B2 | sea turtle | B2 | لاک‌پشت دریایی | lākpošt-e daryāyi | B2 | ウミガメ | ウミガメ | N1
+Lachs | m | B1 | salmon | B1 | ماهی قزل‌آلا | māhi-ye qezel-ālā | B1 | 鮭 | さけ | N1
+Thunfisch | m | B1 | tuna | B1 | ماهی تن | māhi-ye ton | B1 | マグロ | マグロ | N1
+Hering | m | C1 | herring | C1 | شاه‌ماهی | šāh-māhi | C2 | ニシン | ニシン | N1
+Aal | m | C1 | eel | C1 | مارماهی | mārmāhi | B2 | ウナギ | ウナギ | N2
+Koralle | f | B2 | coral | B2 | مرجان | marjān | B2 | サンゴ | サンゴ | N1
+Riff | n | C1 | reef | C1 | آب‌سنگ | ābsang | C2 | サンゴ礁 | サンゴしょう | N1
+Alge | f | C1 | seaweed | B2 | جلبک | jolbak | B2 | 海藻 | かいそう | N1
+Flosse | f | C1 | fin | C1 | باله | bāle | C1 | ひれ | ひれ | N1
+Kieme | f | C2 | gill | C2 | آبشش | ābšoš | C1 | えら | えら | N1
+Schuppe | f | C1 | scale | B2 | پولک | pulak | B2 | うろこ | うろこ | N1
+Schwarm | m | C1 | shoal | C2 | دسته ماهی | daste-ye māhi | C1 | 群れ | むれ | N1
+angeln | verb | A2 | go fishing | B1 | ماهیگیری کردن | māhigiri kardan | B1 | 釣る | つる | N2
+Köder | m | C1 | bait | C1 | طعمه | to'me | B2 | 餌 | えさ | N1
+Netz | n | B1 | net | B2 | تور ماهیگیری | tur-e māhigiri | B2 | 網 | あみ | N2
+Überfischung | f | C1 | overfishing | C1 | صید بی‌رویه | seyd-e bi-ravie | C1 | 乱獲 | らんかく | N1

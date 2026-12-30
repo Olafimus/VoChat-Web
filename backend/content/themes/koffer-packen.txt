@@ -1,0 +1,39 @@
+group: reisen
+title: Koffer packen | Packing your suitcase | بستن چمدان
+description: Was mitkommt, was man vergisst und wie alles hineinpasst. | What comes along, what you forget and how it all fits in. | چه چیزی ببریم، چه چیزی جا می‌ماند و چطور همه‌چیز جا می‌شود.
+langs: de, en, fa, ja
+== words
+packen | verb | A2 | pack | B1 | چمدان بستن | čamedān bastan | B1 | 荷造りする | にづくりする | N1
+einpacken | verb | B1 | put in your bag | B2 | در کیف گذاشتن | dar kif gozāštan | A2 | かばんに入れる | かばんにいれる | N4
+falten | verb | B1 | fold | B1 | تا کردن | tā kardan | B1 | 畳む | たたむ | N2
+rollen | verb | B1 | roll up | B1 | لوله کردن | lule kardan | B2 | 丸める | まるめる | N1
+hineinpassen | verb | B2 | fit in | B1 | جا شدن | jā šodan | A2 | 入りきる | はいりきる | N2
+vergessen | verb | A1 | forget | A2 | فراموش کردن | farāmuš kardan | A2 | 忘れる | わすれる | N5
+mitnehmen | verb | A2 | take with you | A2 | با خود بردن | bā xod bordan | A2 | 持っていく | もっていく | N5
+ausleihen | verb | B1 | borrow | A2 | قرض گرفتن | qarz gereftan | B1 | 借りる | かりる | N5
+wiegen | verb | B1 | weigh | B1 | وزن کردن | vazn kardan | A2 | 重さを量る | おもさをはかる | N2
+quetschen | verb | C1 | squeeze in | B2 | به زور جا دادن | be zur jā dādan | B2 | 詰め込む | つめこむ | N2
+verreisen | verb | B1 | go on a trip | A2 | مسافرت رفتن | mosāferat raftan | A2 | 旅行に出かける | りょこうにでかける | N4
+Koffer | m | A2 | suitcase | A2 | چمدان | čamedān | A2 | スーツケース | スーツケース | N3
+Reisetasche | f | B1 | travel bag | B1 | ساک سفری | sāk-e safari | B1 | 旅行かばん | りょこうかばん | N3
+Gepäck | n | A2 | luggage | B1 | بار سفر | bār-e safar | B1 | 荷物 | にもつ | N4
+Kulturbeutel | m | C1 | toiletry bag | C1 | کیف لوازم بهداشتی | kif-e lavāzem-e behdāšti | C1 | 洗面用具入れ | せんめんようぐいれ | N1
+Zahnbürste | f | A2 | toothbrush | A2 | مسواک | mesvāk | A2 | 歯ブラシ | はブラシ | N3
+Zahnpasta | f | A2 | toothpaste | A2 | خمیردندان | xamirdandān | A2 | 歯磨き粉 | はみがきこ | N2
+Rasierer | m | B2 | razor | B1 | تیغ ریش‌تراشی | tiq-e rištarāši | B2 | かみそり | かみそり | N1
+Ladekabel | n | B1 | charging cable | B1 | کابل شارژ | kābl-e šārž | B1 | 充電ケーブル | じゅうでんケーブル | N2
+Adapter | m | B2 | plug adapter | B2 | تبدیل برق | tabdil-e barq | B2 | 変換プラグ | へんかんプラグ | N1
+Powerbank | f | B1 | power bank | B2 | پاوربانک | pāverbānk | B1 | モバイルバッテリー | モバイルバッテリー | N2
+Sonnenbrille | f | A2 | sunglasses | A2 | عینک آفتابی | eynak-e āftābi | A2 | サングラス | サングラス | N3
+Regenschirm | m | A2 | umbrella | A2 | چتر | čatr | A2 | 傘 | かさ | N5
+Unterwäsche | f | B1 | underwear | B1 | لباس زیر | lebās-e zir | B1 | 下着 | したぎ | N3
+Schlafanzug | m | B1 | pyjamas | A2 | پیژامه | pižāme | B1 | パジャマ | パジャマ | N3
+Wanderstiefel | pl | B2 | walking boots | B2 | پوتین | putin | B2 | トレッキングシューズ | トレッキングシューズ | N1
+Regenjacke | f | B1 | raincoat | B1 | بارانی | bārāni | B1 | レインコート | レインコート | N3
+Reiseapotheke | f | C1 | travel first-aid kit | C1 | داروهای سفر | dāruhā-ye safar | B2 | 常備薬 | じょうびやく | N1
+Pflaster | n | B1 | plaster | B1 | چسب زخم | časb-e zaxm | B1 | ばんそうこう | ばんそうこう | N1
+Ohrstöpsel | pl | C1 | earplugs | C1 | گوش‌گیر | gušgir | C1 | 耳栓 | みみせん | N1
+Nackenkissen | n | C1 | neck pillow | C1 | بالش گردنی | bāleš-e gardani | C1 | ネックピロー | ネックピロー | N1
+Packliste | f | B2 | packing list | B2 | فهرست وسایل | fehrest-e vasāyel | B2 | 持ち物リスト | もちものリスト | N3
+Gewicht | n | B1 | weight | B1 | وزن | vazn | B1 | 重量 | じゅうりょう | N2
+zerknittert | adj | C1 | creased | C1 | چروک | čoruk | B2 | しわくちゃ | しわくちゃ | N1

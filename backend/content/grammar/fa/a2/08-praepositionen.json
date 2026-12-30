@@ -1,0 +1,28 @@
+{"id":"praepositionen","topic":"preposition",
+"title":{"de":"Präpositionen: به، از، در، با، برای، روی","en":"Prepositions: به، از، در، با، برای، روی"},
+"summary":{"de":"Du gibst Richtung, Herkunft, Ort, Begleitung und Zweck an.","en":"You express direction, origin, place, company and purpose."},
+"blocks":[
+{"type":"text","text":{"de":"Präpositionen stehen **vor** dem Nomen. Anders als im Deutschen ändert sich das Nomen danach nicht. Manche verlangen die Ezafe, etwa **برایِ** und **رویِ**.","en":"Prepositions stand **before** the noun. The noun does not change after them. Some take the ezafe, such as **برایِ** and **رویِ**."}},
+{"type":"table","head":[{"de":"Persisch","en":"Persian"},{"de":"Umschrift","en":"Romanization"},{"de":"Bedeutung","en":"Meaning"},{"de":"Beispiel","en":"Example"}],"rows":[["به","be",{"de":"zu, nach, an","en":"to"},"به مدرسه"],["از","az",{"de":"aus, von","en":"from"},"از برلین"],["در","dar",{"de":"in","en":"in"},"در خانه"],["با","bā",{"de":"mit","en":"with"},"با دوستم"],["برای","barāye",{"de":"für","en":"for"},"برای تو"],["روی","ruye",{"de":"auf","en":"on"},"روی میز"],["زیر","zir-e",{"de":"unter","en":"under"},"زیر میز"]]},
+{"type":"text","text":{"de":"**بدون** (bedun-e) heißt ohne. Zum Telefonieren und Schreiben nimmt man oft **به**: به مادرم زنگ زدم. Bei „wohnen in“ sagt man در, bei „nach Teheran fahren“ به.","en":"**بدون** (bedun-e) means without. For calling and writing **به** is common: به مادرم زنگ زدم. “Live in” uses در, “go to” uses به."}},
+{"type":"examples","items":[
+{"text":"من **به** تهران می‌روم.","reading":"man be tehrān miravam","de":"Ich fahre nach Teheran.","en":"I am going to Tehran."},
+{"text":"او **از** اصفهان است.","reading":"u az esfahān ast","de":"Sie ist aus Isfahan.","en":"She is from Isfahan."},
+{"text":"ما **در** آلمان زندگی می‌کنیم.","reading":"mā dar ālmān zendegi mikonim","de":"Wir leben in Deutschland.","en":"We live in Germany."},
+{"text":"این هدیه **برای** تو است.","reading":"in hedye barāye to ast","de":"Das Geschenk ist für dich.","en":"This present is for you."},
+{"text":"کلیدها **روی** میز هستند.","reading":"kelidhā ru-ye miz hastand","de":"Die Schlüssel liegen auf dem Tisch.","en":"The keys are on the table."}]},
+{"type":"tip","text":{"de":"با تلفن heißt „am Telefon“. „Mit dem Bus“ heißt با اتوبوس. „Für mich“ ist برایم oder برای من.","en":"با تلفن means on the phone. “By bus” is با اتوبوس. “For me” is برایم or برای من."}}
+],
+"exercises":[
+{"type":"choice","q":"من ___ مدرسه می‌روم.","options":["به","با","برای","از"],"answer":0,"tr":{"de":"Ich gehe zur Schule.","en":"I go to school."}},
+{"type":"choice","q":"او ___ برلین آمده است.","options":["با","در","از","روی"],"answer":2,"tr":{"de":"Er ist aus Berlin gekommen.","en":"He has come from Berlin."}},
+{"type":"choice","q":"من ___ اتوبوس می‌روم.","options":["از","به","در","با"],"answer":3,"tr":{"de":"Ich fahre mit dem Bus.","en":"I go by bus."}},
+{"type":"choice","q":"کتاب ___ میز است.","options":["با","از","برای","روی"],"answer":3,"tr":{"de":"Das Buch liegt auf dem Tisch.","en":"The book is on the table."}},
+{"type":"choice","q":"این چای ___ تو است.","options":["به","با","از","برای"],"answer":3,"tr":{"de":"Dieser Tee ist für dich.","en":"This tea is for you."}},
+{"type":"choice","q":"ما ___ شیراز زندگی می‌کنیم.","options":["به","در","برای","از"],"answer":1,"tr":{"de":"Wir leben in Schiras.","en":"We live in Shiraz."}},
+{"type":"choice","q":"من ___ مادرم زنگ زدم.","options":["در","روی","به","از"],"answer":2,"tr":{"de":"Ich habe meine Mutter angerufen.","en":"I called my mother."},"why":{"de":"زنگ زدن به kommt mit به.","en":"زنگ زدن takes به."}},
+{"type":"type","q":"من ___ دوستم سینما رفتم.","answers":["با"],"tr":{"de":"Ich bin mit meinem Freund ins Kino gegangen.","en":"I went to the cinema with my friend."}},
+{"type":"type","q":"گربه ___ میز است.","answers":["زیر"],"tr":{"de":"Die Katze ist unter dem Tisch.","en":"The cat is under the table."}},
+{"type":"order","parts":["این","هدیه","برای","تو","است"],"tr":{"de":"Das Geschenk ist für dich.","en":"This present is for you."}},
+{"type":"order","parts":["من","از","آلمان","هستم"],"tr":{"de":"Ich komme aus Deutschland.","en":"I am from Germany."}}
+]}

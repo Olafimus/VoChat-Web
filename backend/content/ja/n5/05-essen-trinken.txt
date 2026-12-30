@@ -1,0 +1,47 @@
+title: Essen und Trinken | Food and drink | خوردنی و نوشیدنی
+description: Du kannst sagen, was du isst und trinkst und wie es schmeckt. | You can say what you eat and drink and how it tastes. | شما می‌توانید بگویید چه می‌خورید و می‌نوشید و چه مزه‌ای دارد.
+== sentences
+朝はパンと牛乳です。 | Morgens gibt es Brot und Milch. | In the morning it's bread and milk.
+私は肉を食べません。 | Ich esse kein Fleisch. | I don't eat meat.
+母のカレーはとてもおいしいです。 | Das Curry meiner Mutter ist sehr lecker. | My mother's curry is very tasty.
+お茶とコーヒー、どちらがいいですか。 | Tee oder Kaffee, was möchten Sie? | Tea or coffee, which would you like?
+昼御飯はお弁当です。 | Zum Mittagessen gibt es eine Lunchbox. | Lunch is a boxed meal.
+おなかがすきましたから、晩御飯を食べます。 | Ich habe Hunger, deshalb esse ich zu Abend. | I'm hungry, so I'll have dinner.
+== words
+食べる | たべる | verb | essen | to eat | خوردن | 毎日、野菜を食べます。 | Ich esse jeden Tag Gemüse. | I eat vegetables every day.
+水 | みず | noun | Wasser | water | آب | 冷たい水をください。 | Kaltes Wasser, bitte. | Cold water, please.
+パン | パン | noun | Brot | bread | نان | この店のパンは有名です。 | Das Brot dieses Ladens ist bekannt. | This shop's bread is famous.
+おいしい | おいしい | adj | lecker | delicious, tasty | خوشمزه | このりんごはおいしいです。 | Dieser Apfel ist lecker. | This apple is delicious.
+飲む | のむ | verb | trinken | to drink | نوشیدن | 父はコーヒーを飲みます。 | Mein Vater trinkt Kaffee. | My father drinks coffee.
+魚 | さかな | noun | Fisch | fish | ماهی | 日本人は魚をよく食べます。 | Japaner essen oft Fisch. | Japanese people often eat fish.
+朝御飯 | あさごはん | noun | Frühstück | breakfast | صبحانه | 七時に朝御飯を食べます。 | Ich frühstücke um sieben. | I eat breakfast at seven.
+塩 | しお | noun | Salz | salt | نمک | スープに塩を入れます。 | Ich gebe Salz in die Suppe. | I put salt in the soup.
+お茶 | おちゃ | noun | Tee (grüner) | tea (green) | چای (سبز) | 熱いお茶はいかがですか。 | Wie wäre es mit heißem Tee? | How about some hot tea?
+肉 | にく | noun | Fleisch | meat | گوشت | 今日は肉の料理です。 | Heute gibt es ein Fleischgericht. | Today it's a meat dish.
+甘い | あまい | adj | süß | sweet | شیرین | このケーキは甘いです。 | Dieser Kuchen ist süß. | This cake is sweet.
+食べ物 | たべもの | noun | Essen, Lebensmittel | food | غذا، خوراکی | 好きな食べ物は何ですか。 | Was ist dein Lieblingsessen? | What is your favorite food?
+果物 | くだもの | noun | Obst | fruit | میوه | 果物は体にいいです。 | Obst ist gut für den Körper. | Fruit is good for your health.
+御飯 | ごはん | noun | Reis (gekocht), Mahlzeit | cooked rice, meal | برنج پخته، غذا | 御飯をもう少しください。 | Noch ein wenig Reis, bitte. | A little more rice, please.
+牛乳 | ぎゅうにゅう | noun | Milch | milk | شیر | 冷蔵庫に牛乳があります。 | Im Kühlschrank ist Milch. | There is milk in the fridge.
+しょうゆ | しょうゆ | noun | Sojasoße | soy sauce | سس سویا | 魚にしょうゆをかけます。 | Ich gebe Sojasoße über den Fisch. | I pour soy sauce on the fish.
+飲み物 | のみもの | noun | Getränk | drink | نوشیدنی | 飲み物は何がいいですか。 | Was möchten Sie trinken? | What would you like to drink?
+卵 | たまご | noun | Ei | egg | تخم‌مرغ | 朝は卵を二つ食べます。 | Morgens esse ich zwei Eier. | I eat two eggs in the morning.
+昼御飯 | ひるごはん | noun | Mittagessen | lunch | ناهار | 昼御飯は食堂で食べます。 | Mittags esse ich in der Mensa. | I eat lunch in the cafeteria.
+辛い | からい | adj | scharf | spicy, hot | تند | このカレーは少し辛いです。 | Dieses Curry ist etwas scharf. | This curry is a bit spicy.
+牛肉 | ぎゅうにく | noun | Rindfleisch | beef | گوشت گاو | 牛肉は少し高いです。 | Rindfleisch ist etwas teuer. | Beef is a bit expensive.
+紅茶 | こうちゃ | noun | Schwarztee | black tea | چای سیاه | 紅茶に砂糖を入れます。 | Ich gebe Zucker in den Schwarztee. | I put sugar in my black tea.
+砂糖 | さとう | noun | Zucker | sugar | شکر | 砂糖は入れません。 | Ich nehme keinen Zucker. | I don't add sugar.
+お菓子 | おかし | noun | Süßigkeiten, Gebäck | sweets, snacks | شیرینی، تنقلات | 子供はお菓子が大好きです。 | Kinder lieben Süßigkeiten. | Children love sweets.
+晩御飯 | ばんごはん | noun | Abendessen | dinner, supper | شام | 晩御飯は何ですか。 | Was gibt es zum Abendessen? | What is for dinner?
+野菜 | やさい | noun | Gemüse | vegetables | سبزیجات | 弟は野菜が嫌いです。 | Mein kleiner Bruder mag kein Gemüse. | My little brother dislikes vegetables.
+コーヒー | コーヒー | noun | Kaffee | coffee | قهوه | 朝、コーヒーを一杯飲みます。 | Morgens trinke ich eine Tasse Kaffee. | I drink a cup of coffee in the morning.
+まずい | まずい | adj | nicht lecker, schlecht | bad-tasting | بدمزه | この薬はまずいです。 | Diese Medizin schmeckt scheußlich. | This medicine tastes awful.
+豚肉 | ぶたにく | noun | Schweinefleisch | pork | گوشت خوک | 私は豚肉を食べません。 | Ich esse kein Schweinefleisch. | I don't eat pork.
+バター | バター | noun | Butter | butter | کره | パンにバターをぬります。 | Ich streiche Butter aufs Brot. | I spread butter on the bread.
+お酒 | おさけ | noun | Alkohol, Sake | alcohol, sake | مشروب الکلی | 母はお酒を飲みません。 | Meine Mutter trinkt keinen Alkohol. | My mother doesn't drink alcohol.
+夕飯 | ゆうはん | noun | Abendessen | evening meal | شام | 夕飯は家で食べます。 | Ich esse zu Hause zu Abend. | I eat my evening meal at home.
+飴 | あめ | noun | Bonbon | candy | آب‌نبات | 子供に飴をあげます。 | Ich gebe dem Kind ein Bonbon. | I give the child a candy.
+とり肉 | とりにく | noun | Hühnerfleisch | chicken (meat) | گوشت مرغ | とり肉と野菜を買います。 | Ich kaufe Hühnerfleisch und Gemüse. | I buy chicken and vegetables.
+カレー | カレー | noun | Curry | curry | خورش کاری | 今晩はカレーを作ります。 | Heute Abend koche ich Curry. | I'll make curry tonight.
+お弁当 | おべんとう | noun | Lunchbox, Lunchpaket | boxed lunch | غذای بسته‌بندی، ناهار همراه | 会社にお弁当を持っていきます。 | Ich nehme eine Lunchbox mit zur Arbeit. | I take a boxed lunch to work.
+おなか | おなか | noun | Bauch | stomach, belly | شکم | おなかがすきました。 | Ich habe Hunger. | I'm hungry.

@@ -1,0 +1,56 @@
+## kennenlernen-vertiefen | Über sich erzählen
+erzählen; geboren; aufwachsen; Heimat; Ausland; Ausländer; Kindheit; Jugend; Erwachsene; Jugendliche; Nachbar; Nachbarin; Bekannte; Gast; Muttersprache; Fremdsprache; Staatsangehörigkeit; Religion; Grund; früher; damals; vor allem; eigentlich; inzwischen; seitdem; zuerst; danach; schließlich; letzter; nächster; werden; bleiben; passieren; erleben; vergessen; sich erinnern; sich vorstellen; kennenlernen; mir; dir
+
+## familie-feste | Familie und Feste
+Verwandte; Cousin; Cousine; Enkel; Enkelin; Neffe; Nichte; Schwiegermutter; Schwiegervater; Hochzeit; heiraten; Ehe; Paar; Geburt; sterben; Tod; Fest; Feier; feiern; Weihnachten; Ostern; Silvester; Neujahr; Geschenk; schenken; Kuchen; Torte; Kerze; gratulieren; wünschen; sich freuen; glücklich; traurig; ihm; ihnen; uns; euch; jeder; alle; zusammenleben
+
+## tagesablauf-haushalt | Haushalt und Alltagspflichten
+Haushalt; staubsaugen; Staubsauger; bügeln; Bügeleisen; Wäsche; aufhängen; abtrocknen; abwaschen; Spülmaschine; einräumen; ausräumen; Müll; Mülltonne; wegwerfen; trennen; sammeln; Besen; kehren; wischen; Lappen; Putzmittel; sich waschen; sich anziehen; sich kämmen; Zahnbürste; Zahnpasta; Shampoo; Föhn; Spiegel; wecken; Wecker; aufwachen; einschlafen; sich beeilen; regelmäßig; meistens; selten; schon wieder; erledigen
+
+## kochen | Kochen und Rezepte
+Zutat; Mehl; Öl; Essig; Pfeffer; Gewürz; Soße; Suppe; Hähnchen; Rindfleisch; Schweinefleisch; Gurke; Karotte; Paprika; Knoblauch; Zitrone; Erdbeere; Traube; Nuss; Honig; Marmelade; Topf; Pfanne; Schüssel; Backofen; backen; braten; schneiden; schälen; mischen; hinzufügen; probieren; schmecken; scharf; sauer; bitter; salzig; roh; zuletzt; Esslöffel
+
+## restaurant | Im Restaurant
+Speisekarte; Gericht; Vorspeise; Hauptgericht; Nachtisch; Beilage; Getränk; Kellner; Kellnerin; bestellen; Bestellung; reservieren; Reservierung; Rechnung; Trinkgeld; bar; Kreditkarte; getrennt; Guten Appetit; Prost; Imbiss; Kantine; Mensa; Pizza; Pommes; Eis; Schokolade; Mineralwasser; vegetarisch; satt; hungrig; durstig; empfehlen; Empfehlung; sich beschweren; ausgezeichnet; genug; lieber nicht; Serviette; Becher
+
+## einkaufen-service | Einkaufen und Reklamieren
+Kaufhaus; Abteilung; Kunde; Kundin; Kassenbon; Quittung; Sonderangebot; Rabatt; umtauschen; zurückgeben; Garantie; reklamieren; Qualität; Menge; Sandale; Schmuck; Ring; Kette; Gürtel; Handschuh; Anzug; Regenschirm; Geldbörse; eng; modern; altmodisch; praktisch; hübsch; hässlich; günstig; kostenlos; ausgeben; sparen; anbieten; liefern; Lieferung; wählen; vergleichen; gleich; anders
+
+## wohnen | Wohnen und Umziehen
+umziehen; Umzug; einziehen; Nachmieter; Wohnort; Gebäude; Hochhaus; Stock; Erdgeschoss; Dach; Garage; Hof; Heizung; Strom; Gas; Nebenkosten; Kaution; Mietvertrag; kündigen; Anzeige; besichtigen; Quadratmeter; möbliert; gemütlich; ruhig; Lärm; Teppich; Vorhang; Kissen; Decke; Schreibtisch; Sessel; Steckdose; Schalter; Licht; anmachen; ausmachen; stellen; legen; hängen
+
+## lage-richtung | Orte und Wege
+über; unter; durch; gegen; in der Mitte; gegenüber; entlang; bis zu; vorbei; oben; unten; vorne; hinten; in der Nähe; überall; irgendwo; nirgends; hierher; dorthin; Stadtplan; Brücke; Fluss; Kirche; Moschee; Rathaus; Schloss; Turm; Zoo; Spielplatz; Parkplatz; Fußgängerzone; Dorf; Gegend; Umgebung; Stadtteil; Richtung; Entfernung; abbiegen; überqueren; zurückgehen
+
+## verkehr | Verkehr und Mobilität
+Verkehr; Verkehrsmittel; Straßenbahn; Netzplan; Fahrplan; Linie; Gleis; Bahnsteig; Verspätung; Anschluss; verpassen; Fahrgast; Führerschein; Fahrschule; parken; tanken; Tankstelle; Benzin; Autobahn; Stau; Unfall; Werkstatt; reparieren; Reifen; Motorrad; Lkw; Roller; Fahrt; Rückfahrt; Einzelfahrkarte; Monatskarte; Schaffner; entwerten; einfach; hin und zurück; schnell; gefährlich; sicher; aufpassen; anhalten
+
+## reisen-urlaub | Urlaub planen
+Ferien; Reisebüro; buchen; Buchung; planen; Plan; Flug; fliegen; landen; Landung; Abflug; Ankunft; Visum; Grenze; Zoll; Unterkunft; Ferienwohnung; Jugendherberge; Campingplatz; Zelt; Einzelzimmer; Doppelzimmer; Übernachtung; übernachten; Rezeption; Aufenthalt; Sehenswürdigkeit; Führung; Tourist; Postkarte; Souvenir; Insel; Wüste; packen; einpacken; auspacken; mitnehmen; verreisen; zurückkommen; Gute Reise
+
+## gesundheit | Beim Arzt
+Sprechstunde; Wartezimmer; Krankenkasse; Versicherung; Zahnarzt; Patient; Patientin; untersuchen; Untersuchung; Spritze; Salbe; Tropfen; Verband; Pflaster; Erkältung; Grippe; Kopfschmerzen; Halsschmerzen; Allergie; Wunde; verletzt; sich verletzen; bluten; brechen; fallen; husten; niesen; schwach; stark; sich fühlen; sich ausruhen; sich erholen; Krankschreibung; verschreiben; einnehmen; Haut; Knie; Schulter; Blut; Notfall
+
+## koerperpflege-sport | Sport und Fitness
+trainieren; Training; Sportplatz; Turnhalle; Fitnessstudio; joggen; wandern; klettern; Ski fahren; reiten; Tennis; Basketball; Volleyball; Ball; Tor; Spieler; Trainer; gewinnen; verlieren; Sieg; Niederlage; unentschieden; Wettkampf; Meisterschaft; Fan; Stadion; anstrengend; fit; sich bewegen; Bewegung; abnehmen; zunehmen; Gewicht; rauchen; aufhören; mitmachen; Mitglied; anmelden; Anmeldung; Spaziergang
+
+## schule-lernen | Schule und Weiterbildung
+Unterricht; Klasse; Lehrbuch; Heft; Stift; Kugelschreiber; Bleistift; Tafel; Papier; Zettel; Wörterbuch; Übung; Hausaufgabe; Test; Note; bestehen; durchfallen; Zeugnis; Abschluss; Ausbildung; Studium; Fach; Mathematik; Geschichte; Biologie; üben; merken; korrigieren; Fehler; Lösung; lösen; schwierig; leicht; Grammatik; Aussprache; Bedeutung; übersetzen; Thema; Text; Teilnehmer
+
+## arbeitswelt | Am Arbeitsplatz
+Arbeitsplatz; Arbeitszeit; Feierabend; Schicht; Überstunde; Vertrag; Gehalt; Lohn; Bewerbung; sich bewerben; Lebenslauf; Erfahrung; Mitarbeiter; Mitarbeiterin; Team; Besprechung; Aufgabengebiet; Projekt; Kopierer; Drucker; drucken; kopieren; Handwerker; Mechaniker; Elektriker; Maler; Bäcker; Metzger; Polizist; Polizistin; Kaufmann; Kauffrau; Rentner; Hausfrau; Hausmann; Fabrik; Werk; Teilzeit; Vollzeit; Betrieb
+
+## medien-kommunikation | Telefon und Medien
+telefonieren; Anruf; Anrufbeantworter; Nachricht; SMS; App; Bildschirm; Tastatur; Maus; Passwort; herunterladen; hochladen; speichern; löschen; schicken; senden; bekommen; erhalten; Brief; Briefkasten; Briefmarke; Umschlag; Paket; Absender; Empfänger; Sendung; Programm; Serie; Nachrichten; Werbung; Zeitschrift; online; Netz; WLAN; aufladen; Akku; einschalten; ausschalten; erreichen; zurückrufen
+
+## aemter | Ämter und Papiere
+Amt; Behörde; Bürgeramt; Ausländerbehörde; Antrag; beantragen; Unterlagen; Kopie; Original; Bescheinigung; Meldebescheinigung; Aufenthaltstitel; Erlaubnis; erlauben; verboten; verbieten; gültig; verlängern; abgeben; abholen; ankreuzen; Öffnungszeiten; Sachbearbeiter; Warteschlange; Wartenummer; Konto; überweisen; Überweisung; Geldautomat; abheben; Gebühr; Strafe; Regel; Gesetz; Pflicht; Vorschrift; Dokument; Passfoto; Beratung; sich anmelden
+
+## gefuehle-charakter | Gefühle und Charakter
+Gefühl; Angst; Freude; Ärger; Sorge; Liebe; Glück; nervös; wütend; böse; zufrieden; unzufrieden; überrascht; aufgeregt; neugierig; nett; freundlich; unfreundlich; höflich; lustig; ernst; fleißig; faul; klug; dumm; ehrlich; gelassen; geduldig; sympathisch; lachen; weinen; lächeln; sich ärgern; sich sorgen; hoffen; sich entschuldigen; danken; trösten; vertrauen; fühlen
+
+## natur-umwelt | Natur und Wetter
+Umwelt; Landschaft; Feld; Wiese; Gras; Blatt; Pflanze; pflanzen; gießen; Erde; Luft; Feuer; Stein; Sand; Welle; Küste; Gebirge; Hügel; Tal; Gewitter; Blitz; Donner; Nebel; Frost; Sturm; sonnig; bewölkt; windig; nass; trocken; Vogel; Pferd; Kuh; Schaf; Schwein; Huhn; Fliege; Insekt; Temperatur; Wettervorhersage
+
+## meinungen-verbinden | Meinungen und Sätze verbinden
+meinen; Meinung; glauben; denken; der Meinung sein; stimmen; recht haben; zustimmen; dagegen; dafür; deshalb; deswegen; trotzdem; also; dass; wenn; ob; bevor; nachdem; obwohl; sondern; außerdem; zum Beispiel; wirklich; bestimmt; wahrscheinlich; sicherlich; überhaupt; ziemlich; etwa; fast; sogar; einige; mehrere; manche; jemand; niemand; wenigstens; ungefähr; genau

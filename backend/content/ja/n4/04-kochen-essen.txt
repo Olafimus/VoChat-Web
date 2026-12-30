@@ -1,0 +1,49 @@
+title: Kochen und Essen gehen | Cooking and eating out | آشپزی و غذا خوردن بیرون
+description: Du kannst Speisen beschreiben, übers Kochen sprechen und Lebensmittel einkaufen. | You can describe food, talk about cooking and shop for groceries. | شما می‌توانید غذاها را توصیف کنید، دربارهٔ آشپزی حرف بزنید و مواد غذایی بخرید.
+== sentences
+米と味噌は日本の食事に大切なものです。 | Reis und Miso sind wichtig für japanische Mahlzeiten. | Rice and miso are important in Japanese meals.
+母は肉を柔らかくなるまで焼きました。 | Meine Mutter hat das Fleisch gebraten, bis es zart war. | My mother grilled the meat until it was tender.
+おなかがすいたので、サンドイッチとサラダを食べました。 | Weil ich Hunger hatte, habe ich ein Sandwich und Salat gegessen. | I was hungry, so I ate a sandwich and salad.
+店員はケーキを箱に包んでくれました。 | Die Verkäuferin hat mir den Kuchen in eine Schachtel gepackt. | The shop assistant wrapped the cake in a box for me.
+食料品売り場でぶどうのねだんを見ました。 | In der Lebensmittelabteilung habe ich mir den Preis der Trauben angesehen. | I looked at the price of the grapes in the food department.
+甘いものを食べすぎると太りますよ。 | Wenn du zu viel Süßes isst, nimmst du zu. | If you eat too many sweets, you will gain weight.
+== words
+味 | あじ | noun | Geschmack | taste, flavor | مزه | このスープは味がいいです。 | Diese Suppe schmeckt gut. | This soup tastes good.
+ケーキ | ケーキ | noun | Kuchen, Torte | cake | کیک | たんじょうびにケーキを作りました。 | Zum Geburtstag habe ich einen Kuchen gebacken. | I made a cake for the birthday.
+噛む | かむ | verb | kauen, beißen | to chew, to bite | جویدن، گاز گرفتن | 食べ物はよく噛んでください。 | Bitte kauen Sie das Essen gut. | Please chew your food well.
+レジ | レジ | noun | Kasse | cash register, checkout | صندوق فروشگاه | お金はレジではらってください。 | Bitte bezahlen Sie an der Kasse. | Please pay at the checkout.
+米 | こめ | noun | Reis (ungekocht) | rice (uncooked) | برنج (خام) | この町の米はとてもおいしいです。 | Der Reis aus dieser Stadt ist sehr lecker. | The rice from this town is very tasty.
+苦い | にがい | adj | bitter | bitter | تلخ | この薬は苦いです。 | Diese Medizin ist bitter. | This medicine is bitter.
+足りる | たりる | verb | reichen, genügen | to be enough | کافی بودن | 千円あれば足ります。 | Tausend Yen reichen. | A thousand yen is enough.
+サラダ | サラダ | noun | Salat | salad | سالاد | 毎朝、サラダを食べます。 | Ich esse jeden Morgen Salat. | I eat salad every morning.
+焼く | やく | verb | backen, braten, grillen | to bake, to grill | پختن روی آتش، کباب کردن | 今夜は魚を焼きます。 | Heute Abend grille ich Fisch. | I will grill fish tonight.
+店員 | てんいん | noun | Verkäufer, Angestellter im Laden | shop assistant | فروشنده | 店員に飲み物をたのみました。 | Ich habe bei der Bedienung ein Getränk bestellt. | I ordered a drink from the staff.
+のど | のど | noun | Kehle, Hals | throat | گلو | のどがかわいたので、水をください。 | Ich habe Durst, bitte geben Sie mir Wasser. | I am thirsty, please give me some water.
+漬ける | つける | verb | einlegen, einweichen | to pickle, to soak | ترشی انداختن، خیساندن | 祖母は毎年、野菜を漬けます。 | Meine Großmutter legt jedes Jahr Gemüse ein. | My grandmother pickles vegetables every year.
+ジャム | ジャム | noun | Marmelade | jam | مربا | パンにジャムをぬります。 | Ich streiche Marmelade aufs Brot. | I spread jam on my bread.
+冷える | ひえる | verb | kalt werden | to get cold | سرد شدن، خنک شدن | ビールはよく冷えています。 | Das Bier ist gut gekühlt. | The beer is nicely chilled.
+品物 | しなもの | noun | Ware, Artikel | goods, article | کالا، جنس | この店の品物は安いです。 | Die Waren in diesem Laden sind billig. | The goods in this shop are cheap.
+味噌 | みそ | noun | Miso (Bohnenpaste) | miso (soybean paste) | میسو (خمیر سویا) | スープに味噌を入れました。 | Ich habe Miso in die Suppe gegeben. | I added miso to the soup.
+いっぱい | いっぱい | adv | viel, voll | a lot, full | پر، خیلی زیاد | おなかがいっぱいになりました。 | Ich bin satt geworden. | I am full now.
+ステーキ | ステーキ | noun | Steak | steak | استیک | 兄は大きいステーキを注文しました。 | Mein Bruder hat ein großes Steak bestellt. | My brother ordered a big steak.
+柔らかい | やわらかい | adj | weich, zart | soft, tender | نرم | このパンは柔らかいです。 | Dieses Brot ist weich. | This bread is soft.
+売り場 | うりば | noun | Verkaufsabteilung | sales area, counter | قسمت فروش | くつの売り場は三階です。 | Die Schuhabteilung ist im dritten Stock. | The shoe department is on the third floor.
+食事 | しょくじ | noun | Mahlzeit, Essen | meal | وعدهٔ غذا | 今晩、いっしょに食事をしませんか。 | Wollen wir heute Abend zusammen essen gehen? | Shall we have a meal together tonight?
+焼ける | やける | verb | gar werden (Braten, Backen) | to be baked, to be grilled | پخته شدن روی آتش | 肉がよく焼けました。 | Das Fleisch ist gut durchgebraten. | The meat is well done.
+うまい | うまい | adj | lecker, gut | tasty, good | خوشمزه | このラーメンは本当にうまいです。 | Diese Ramen schmecken wirklich gut. | This ramen is really tasty.
+おつり | おつり | noun | Wechselgeld | change | پول خرد برگشتی | おつりは三百円です。 | Sie bekommen dreihundert Yen zurück. | Your change is three hundred yen.
+痩せる | やせる | verb | abnehmen, dünn werden | to lose weight | لاغر شدن | 毎日歩いて、少し痩せました。 | Durch tägliches Gehen habe ich etwas abgenommen. | I lost a little weight by walking every day.
+アルコール | アルコール | noun | Alkohol | alcohol | الکل | 私はアルコールを飲みません。 | Ich trinke keinen Alkohol. | I don't drink alcohol.
+堅い | かたい | adj | hart, fest | hard, firm | سفت، سخت | このせんべいは堅いです。 | Dieser Reiscracker ist hart. | This rice cracker is hard.
+ごちそう | ごちそう | noun | Festessen, Leckerbissen | feast, treat | غذای مفصل | お正月にはごちそうを食べます。 | Zu Neujahr gibt es ein Festessen. | We have a feast at New Year.
+足す | たす | verb | hinzufügen, addieren | to add | اضافه کردن | 味がうすいので、しおを少し足します。 | Es schmeckt fad, ich gebe etwas Salz dazu. | It is bland, so I add a little salt.
+すく | すく | verb | leer werden (Magen), Hunger bekommen | to become empty, to get hungry | خالی شدن (گرسنه شدن) | 朝から何も食べていないので、おなかがすきました。 | Ich habe seit morgens nichts gegessen und habe Hunger. | I have eaten nothing since morning and I'm hungry.
+ねだん | ねだん | noun | Preis | price | قیمت | このワインのねだんは高いです。 | Der Preis dieses Weins ist hoch. | The price of this wine is high.
+包む | つつむ | verb | einpacken, einwickeln | to wrap | پیچیدن، بسته‌بندی کردن | この皿を紙で包んでください。 | Bitte wickeln Sie diesen Teller in Papier ein. | Please wrap this plate in paper.
+ぶどう | ぶどう | noun | Weintrauben | grapes | انگور | 秋はぶどうがおいしいです。 | Im Herbst sind die Trauben lecker. | Grapes are delicious in autumn.
+乾く | かわく | verb | trocknen, trocken werden | to get dry | خشک شدن | パンが乾いて堅くなりました。 | Das Brot ist trocken und hart geworden. | The bread has dried out and become hard.
+食料品 | しょくりょうひん | noun | Lebensmittel | groceries | مواد غذایی | 駅前の店で食料品を買います。 | Ich kaufe Lebensmittel im Laden vor dem Bahnhof. | I buy groceries at the shop in front of the station.
+細かい | こまかい | adj | fein, klein | fine, small | ریز | 野菜を細かく切ってください。 | Bitte schneiden Sie das Gemüse fein. | Please cut the vegetables finely.
+におい | におい | noun | Geruch | smell | بو | 台所からいいにおいがします。 | Aus der Küche riecht es gut. | A nice smell is coming from the kitchen.
+太る | ふとる | verb | zunehmen, dick werden | to gain weight | چاق شدن | 冬休みに二キロ太りました。 | In den Winterferien habe ich zwei Kilo zugenommen. | I gained two kilos over the winter break.
+サンドイッチ | サンドイッチ | noun | Sandwich | sandwich | ساندویچ | 昼ご飯にサンドイッチを作りました。 | Zum Mittagessen habe ich Sandwiches gemacht. | I made sandwiches for lunch.

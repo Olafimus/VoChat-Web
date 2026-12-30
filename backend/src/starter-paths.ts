@@ -1,24 +1,85 @@
-import type { LangCode } from "@vochat/shared";
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { levelLabel, type Cefr, type LangCode, type LocalText, type GlyphScript } from "@vochat/shared";
+import { loadThemes, themeId, themeLevel, type ThemeLang } from "./themes.js";
 
 /**
- * Kuratierte Einstiegspfade: kleine, aufeinander aufbauende Schritte (~100 Wörter), so gewählt,
- * dass sich schon nach Schritt 1 einfache Sätze bilden lassen – Pronomen, „sein/haben“,
- * Fragewörter, Partikeln bzw. Präpositionen, Grundverben, ein paar Nomen und Adjektive.
- *
- * Wortformat: "Lemma|Lesung|Bedeutung". Lesung = Kana (Japanisch) bzw. Umschrift (Persisch);
- * leer, wenn sie dem Lemma entspricht. Bedeutungen sind deutsch; für andere Muttersprachen
- * kommt die Bedeutung aus dem Wörterbuch. Bitte von Muttersprachlern gegenprüfen lassen.
+ * Lernpfade: kleine, aufeinander aufbauende Einheiten, so gewählt, dass sich schon nach Einheit 1 einfache Sätze bilden
+ * lassen. Sprachen mit Stufen-Dateien (`reference/paths/<sprache>/a1.json` …) decken ganze Niveaus ab; die japanischen
+ * Schritte unten sind nur der Rückfall, solange `reference/paths/ja` fehlt. Bitte von Muttersprachlern gegenprüfen lassen.
  */
-export interface StarterStep {
-  title: string;
-  description: string;
-  level: "A1" | "A2" | "B1" | "B2";
-  /** Beispielsatz im Original mit Übersetzungen (Deutsch, Englisch); andere Muttersprachen bekommen Englisch. */
-  sentences: [text: string, de: string, en: string][];
-  words: string[];
+export type PathLevel = Cefr;
+type GlossLang = "de" | "en" | "fa";
+
+export interface StarterWord {
+  lemma: string;
+  /** Kana (Japanisch) bzw. Umschrift (Persisch); leer, wenn sie dem Lemma entspricht. */
+  reading?: string | null;
+  pos?: string;
+  gender?: string;
+  /** Kuratierte Bedeutungen; fehlt die der Muttersprache, kommt sie aus dem Wörterbuch. */
+  gloss: Partial<Record<GlossLang, string>>;
+  example?: { text: string; de?: string; en?: string; fa?: string };
 }
 
-const JA: StarterStep[] = [
+/** Wort einer Einheit: als Objekt oder im alten Format "Lemma|Lesung|Deutsch" (siehe `parseStarterWord`). */
+export type StarterEntry = string | StarterWord;
+
+/** Beispielsatz im Original mit Übersetzungen. */
+export type StarterSentence = { text: string } & Partial<Record<GlossLang, string>>;
+
+export interface StarterStep {
+  title: LocalText;
+  description: LocalText;
+  level: PathLevel;
+  sentences: StarterSentence[];
+  words: StarterEntry[];
+  /** Geübte Formen (Slot-IDs des Grammatik-Katalogs). */
+  grammar?: string[];
+}
+
+/** Eine Einheit, wie sie in Dateien und Code steht: im alten Format mit deutschen Texten und Sätzen [Original, Deutsch, Englisch]. */
+interface RawStep {
+  id?: string;
+  title: string | LocalText;
+  description: string | LocalText;
+  level?: PathLevel;
+  sentences: ([text: string, de: string, en: string] | StarterSentence)[];
+  words: StarterEntry[];
+  grammar?: string[];
+}
+
+export function parseStarterWord(raw: StarterEntry): { lemma: string; reading: string | null; de: string; pos?: string; glosses: Partial<Record<GlossLang, string>> } {
+  if (typeof raw === "string") {
+    const [lemma, reading, de] = raw.split("|");
+    const meaning = (de ?? "").trim();
+    return { lemma: lemma.trim(), reading: reading?.trim() || null, de: meaning, glosses: meaning ? { de: meaning } : {} };
+  }
+  return { lemma: raw.lemma, reading: raw.reading || null, de: raw.gloss.de ?? "", ...(raw.pos ? { pos: raw.pos } : {}), glosses: raw.gloss };
+}
+
+/** Übersetzungen der Titel und Beschreibungen für Dateien im alten Format (`texts.json`, je Einheiten-ID). */
+type Texts = Record<string, { title?: Omit<LocalText, "de">; description?: Omit<LocalText, "de"> }>;
+
+function toStep(raw: RawStep, level: PathLevel, texts: Texts = {}): StarterStep {
+  const extra = raw.id ? texts[raw.id] : undefined;
+  return {
+    title: typeof raw.title === "string" ? { ...extra?.title, de: raw.title } : raw.title,
+    description: typeof raw.description === "string" ? { ...extra?.description, de: raw.description } : raw.description,
+    level,
+    sentences: raw.sentences.map((s) => (Array.isArray(s) ? { text: s[0], de: s[1], en: s[2] } : s)),
+    words: raw.words.map((w) => (typeof w === "string" ? fromLine(w) : w)),
+    ...(raw.grammar ? { grammar: raw.grammar } : {}),
+  };
+}
+
+function fromLine(line: string): StarterWord {
+  const { lemma, reading, glosses } = parseStarterWord(line);
+  return { lemma, reading, gloss: glosses };
+}
+
+const JA_FALLBACK: (RawStep & { level: PathLevel })[] = [
   {
     title: "Erste Sätze",
     description: "Ich, du, das hier – sagen, wer du bist, was du magst und Fragen stellen.",
@@ -135,303 +196,146 @@ const JA: StarterStep[] = [
   },
 ];
 
-const FA: StarterStep[] = [
-  {
-    title: "Erste Sätze",
-    description: "Ich, du, das hier – sagen, wer du bist, was du magst und Fragen stellen.",
-    level: "A1",
-    sentences: [
-      ["من دانشجو هستم.", "Ich bin Student(in).", "I'm a student."],
-      ["این چیست؟", "Was ist das?", "What is this?"],
-      ["اسم من … است.", "Mein Name ist …", "My name is …"],
-      ["من چای می‌خواهم.", "Ich möchte Tee.", "I'd like some tea."],
-      ["فارسی می‌فهمی؟", "Verstehst du Persisch?", "Do you understand Persian?"],
-      ["فردا به مدرسه می‌روم.", "Morgen gehe ich zur Schule.", "I'm going to school tomorrow."],
-    ],
-    words: [
-      "من|man|ich", "تو|to|du", "او|u|er, sie, es", "ما|mā|wir", "شما|šomā|ihr, Sie", "آنها|ānhā|sie (Plural)",
-      "این|in|dies, das (hier)", "آن|ān|das, jenes", "اینجا|injā|hier", "آنجا|ānjā|dort",
-      "چه|če|was", "چی|či|was (umgangssprachlich)", "کی|ki|wer; wann (umgangssprachlich)", "کجا|kojā|wo",
-      "چرا|čerā|warum", "چطور|četor|wie", "چند|čand|wie viele, wie viel",
-      "بله|bale|ja", "نه|na|nein", "است|ast|ist", "هستم|hastam|ich bin",
-      "بودن|budan|sein", "داشتن|dāštan|haben, besitzen", "رفتن|raftan|gehen", "آمدن|āmadan|kommen", "کردن|kardan|machen, tun",
-      "خوردن|xordan|essen; trinken", "نوشیدن|nušidan|trinken", "دیدن|didan|sehen", "گفتن|goftan|sagen",
-      "شنیدن|šenidan|hören", "خواندن|xāndan|lesen; singen", "نوشتن|neveštan|schreiben", "خریدن|xaridan|kaufen",
-      "خواستن|xāstan|wollen, möchten", "دانستن|dānestan|wissen", "فهمیدن|fahmidan|verstehen, begreifen", "دوست داشتن|dust dāštan|mögen, lieben",
-      "صحبت کردن|sohbat kardan|sprechen, reden",
-      "و|va|und", "یا|yā|oder", "اما|ammā|aber", "هم|ham|auch", "را|rā|Objektmarker (bestimmtes Objekt)",
-      "در|dar|in", "به|be|zu, nach", "از|az|von, aus", "با|bā|mit", "برای|barāye|für",
-      "سلام|salām|Hallo, Guten Tag", "خداحافظ|xodāhāfez|Auf Wiedersehen, Tschüss", "ممنون|mamnun|danke, vielen Dank", "مرسی|mersi|danke (umgangssprachlich)",
-      "لطفاً|lotfan|bitte", "ببخشید|bebaxšid|Entschuldigung, Verzeihung",
-      "خوب|xub|gut", "بد|bad|schlecht, schlimm", "بزرگ|bozorg|groß", "کوچک|kučak|klein", "نو|now|neu", "قدیمی|qadimi|alt (Dinge)",
-      "گران|gerān|teuer", "ارزان|arzān|billig, günstig", "خوشمزه|xošmaze|lecker, schmackhaft", "خیلی|xeyli|sehr", "کمی|kami|ein bisschen, ein wenig",
-      "یک|yek|eins", "دو|do|zwei", "سه|se|drei", "چهار|čahār|vier", "پنج|panj|fünf", "شش|šeš|sechs", "هفت|haft|sieben",
-      "هشت|hašt|acht", "ده|dah|zehn",
-      "آدم|ādam|Mensch", "اسم|esm|Name", "ایران|irān|Iran", "فارسی|fārsi|Persisch", "آلمان|ālmān|Deutschland",
-      "آلمانی|ālmāni|Deutsch, deutsch", "دانشجو|dānešju|Student(in)", "معلم|moallem|Lehrer(in)", "دوست|dust|Freund(in)",
-      "خانه|xāne|Haus, Zuhause", "مدرسه|madrese|Schule", "آب|āb|Wasser", "چای|čāy|Tee", "غذا|qazā|Essen", "نان|nān|Brot",
-      "کتاب|ketāb|Buch", "مرد|mard|Mann", "زن|zan|Frau", "بچه|bačče|Kind", "گربه|gorbe|Katze", "سگ|sag|Hund",
-      "حالا|hālā|jetzt", "امروز|emruz|heute", "فردا|fardā|morgen", "دیروز|diruz|gestern",
-    ],
-  },
-  {
-    title: "Alltag",
-    description: "Tagesablauf, Familie, Essen und Orte – erzählen, was du jeden Tag machst.",
-    level: "A1",
-    sentences: [
-      ["هر روز صبح قهوه می‌خورم.", "Jeden Morgen trinke ich Kaffee.", "I drink coffee every morning."],
-      ["ایستگاه کجاست؟", "Wo ist die Haltestelle?", "Where is the station?"],
-      ["امروز هوا خیلی گرم است.", "Heute ist es sehr heiß.", "It's very hot today."],
-      ["با مادرم شام درست می‌کنم.", "Ich mache mit meiner Mutter Abendessen.", "I'm making dinner with my mother."],
-      ["هنوز کار دارم.", "Ich habe noch Arbeit.", "I still have work to do."],
-    ],
-    words: [
-      "صبح|sobh|Morgen (Tageszeit)", "ظهر|zohr|Mittag", "شب|šab|Abend, Nacht", "روز|ruz|Tag", "هر|har|jeder",
-      "وقت|vaqt|Zeit", "ساعت|sā'at|Stunde, Uhr", "هفته|hafte|Woche", "ماه|māh|Monat, Mond", "سال|sāl|Jahr",
-      "خانواده|xānevāde|Familie", "پدر|pedar|Vater", "مادر|mādar|Mutter", "برادر|barādar|Bruder", "خواهر|xāhar|Schwester",
-      "پسر|pesar|Sohn, Junge", "دختر|doxtar|Tochter, Mädchen",
-      "گوشت|gušt|Fleisch", "ماهی|māhi|Fisch", "برنج|berenj|Reis", "سبزی|sabzi|Kräuter, Gemüse", "میوه|mive|Obst, Frucht",
-      "تخم‌مرغ|toxm-e morq|Ei", "قهوه|qahve|Kaffee", "شیر|šir|Milch, Löwe", "صبحانه|sobhāne|Frühstück",
-      "ناهار|nāhār|Mittagessen", "شام|šām|Abendessen",
-      "ایستگاه|istgāh|Haltestelle, Bahnhof", "مغازه|maqāze|Laden, Geschäft", "شرکت|šerkat|Firma", "اتاق|otāq|Zimmer",
-      "شهر|šahr|Stadt", "کشور|kešvar|Land", "بیمارستان|bimārestān|Krankenhaus", "بانک|bānk|Bank",
-      "دستشویی|dastšuyi|Toilette", "رستوران|resturān|Restaurant",
-      "تلفن|telefon|Telefon", "ماشین|māšin|Auto, Wagen", "پول|pul|Geld", "کار|kār|Arbeit", "هوا|havā|Wetter, Luft",
-      "باران|bārān|Regen", "لباس|lebās|Kleidung", "میز|miz|Tisch", "فیلم|film|Film", "موسیقی|musiqi|Musik",
-      "کلمه|kalame|Wort", "زبان|zabān|Sprache, Zunge",
-      "بیدار شدن|bidār šodan|aufwachen", "خوابیدن|xābidan|schlafen", "کار کردن|kār kardan|arbeiten",
-      "زندگی کردن|zendegi kardan|leben, wohnen", "منتظر ماندن|montazer māndan|warten", "برگشتن|bargaštan|zurückkehren, zurückkommen",
-      "وارد شدن|vāred šodan|hineingehen, eintreten", "بیرون رفتن|birun raftan|hinausgehen", "ملاقات کردن|molāqāt kardan|treffen",
-      "درست کردن|dorost kardan|machen, zubereiten", "استفاده کردن|estefāde kardan|benutzen, verwenden, gebrauchen", "شناختن|šenāxtan|kennen",
-      "فکر کردن|fekr kardan|denken", "یاد گرفتن|yād gereftan|lernen", "استراحت کردن|esterāhat kardan|sich ausruhen",
-      "بازی کردن|bāzi kardan|spielen", "پیاده رفتن|piyāde raftan|zu Fuß gehen", "شستن|šostan|waschen",
-      "باز کردن|bāz kardan|öffnen, aufmachen", "بستن|bastan|schließen, zumachen", "شدن|šodan|werden",
-      "گرم|garm|warm, heiß", "سرد|sard|kalt", "خسته|xaste|müde", "شاد|šād|fröhlich, froh", "سخت|saxt|schwierig, hart, schwer",
-      "آسان|āsān|einfach, leicht", "زود|zud|früh", "دیر|dir|spät", "زیاد|ziyād|viel", "بلند|boland|lang; hoch; laut",
-      "خوشحال|xošhāl|froh, glücklich, fröhlich", "آرام|ārām|ruhig", "معروف|ma'ruf|berühmt, bekannt", "مشغول|mašqul|beschäftigt",
-      "همیشه|hamiše|immer", "اغلب|aqlab|oft", "گاهی|gāhi|manchmal", "هنوز|hanuz|noch", "دیگر|digar|anderer, nicht mehr",
-      "با هم|bā ham|zusammen", "تا|tā|bis", "همه|hame|alle, alles", "چیز|čiz|Ding, Sache", "جا|jā|Ort, Platz",
-    ],
-  },
-  {
-    title: "Unterwegs & Gespräche",
-    description: "Wege, Fahrkarten, Einkaufen, Körper und Nachfragen – zurechtkommen auf Reisen.",
-    level: "A2",
-    sentences: [
-      ["ببخشید، ایستگاه مترو کجاست؟", "Entschuldigung, wo ist die U-Bahn-Station?", "Excuse me, where is the metro station?"],
-      ["مستقیم بروید، بعد به راست بپیچید.", "Gehen Sie geradeaus, dann biegen Sie rechts ab.", "Go straight, then turn right."],
-      ["این بلیت چقدر است؟", "Wie viel kostet dieses Ticket?", "How much is this ticket?"],
-      ["سرم درد می‌کند.", "Ich habe Kopfschmerzen.", "I have a headache."],
-      ["می‌توانم کمی فارسی صحبت کنم.", "Ich kann ein bisschen Persisch sprechen.", "I can speak a little Persian."],
-    ],
-    words: [
-      "کدام|kodām|welcher, welche, welches", "چقدر|čeqadr|wie viel", "اگر|agar|wenn, falls", "چون|čun|weil, da", "ولی|vali|aber",
-      "بعد|ba'd|danach, später", "قبل|qabl|vorher, früher", "شاید|šāyad|vielleicht", "واقعاً|vāqean|wirklich, tatsächlich",
-      "مثلاً|masalan|zum Beispiel", "برای همین|barāye hamin|deshalb, deswegen", "باید|bāyad|müssen, man muss",
-      "راست|rāst|rechts, wahr", "چپ|čap|links", "مستقیم|mostaqim|geradeaus, direkt", "جلو|jelow|vorne, vor", "عقب|aqab|hinten",
-      "بالا|bālā|oben", "پایین|pāyin|unten", "داخل|dāxel|innen, drinnen", "بیرون|birun|draußen", "نزدیک|nazdik|nah",
-      "دور|dur|weit, fern", "راه|rāh|Weg", "خیابان|xiyābān|Straße", "چهارراه|čahārrāh|Kreuzung", "سمت|samt|Richtung, Seite",
-      "نقشه|naqše|Karte, Plan", "آدرس|ādres|Adresse",
-      "قطار|qatār|Zug", "اتوبوس|otobus|Bus", "مترو|metro|U-Bahn", "هواپیما|havāpeymā|Flugzeug", "تاکسی|tāksi|Taxi",
-      "بلیت|belit|Fahrkarte, Ticket", "هتل|hotel|Hotel", "فرودگاه|forudgāh|Flughafen", "سفر|safar|Reise",
-      "صد|sad|hundert", "هزار|hezār|tausend", "تومان|tomān|Toman (Währung)", "ریال|riyāl|Rial", "نیم|nim|halb",
-      "دقیقه|daqiqe|Minute", "خرید|xarid|Einkauf, Einkaufen", "قیمت|qeymat|Preis", "باز|bāz|offen, geöffnet", "تعطیل|ta'til|geschlossen, Feiertag",
-      "ناراحت|nārāhat|traurig, betrübt, verärgert", "درد|dard|Schmerz, Schmerzen", "سر|sar|Kopf", "چشم|češm|Auge", "دست|dast|Hand",
-      "پا|pā|Fuß, Bein", "بدن|badan|Körper", "مریض|mariz|krank", "دارو|dāru|Medikament, Arznei", "دکتر|doktor|Arzt, Ärztin, Doktor",
-      "کمک|komak|Hilfe",
-      "معنی|ma'ni|Bedeutung, Sinn", "سؤال|so'āl|Frage", "جواب|javāb|Antwort", "داستان|dāstān|Geschichte, Erzählung",
-      "سوار شدن|savār šodan|einsteigen", "پیاده شدن|piyāde šodan|aussteigen", "پیچیدن|pičidan|abbiegen",
-      "رسیدن|residan|ankommen, erreichen", "گشتن|gaštan|suchen; herumlaufen", "پیدا کردن|peydā kardan|finden",
-      "یاد دادن|yād dādan|beibringen, lehren", "به یاد آوردن|be yād āvardan|sich erinnern", "فراموش کردن|farāmuš kardan|vergessen",
-      "شروع شدن|šoru šodan|beginnen, anfangen", "تمام شدن|tamām šodan|enden, zu Ende gehen", "پرداختن|pardāxtan|bezahlen",
-      "فرستادن|ferestādan|schicken, senden", "نگه داشتن|negah dāštan|halten, behalten", "صدا کردن|sedā kardan|rufen",
-      "کمک کردن|komak kardan|helfen", "توانستن|tavānestan|können", "لازم داشتن|lāzem dāštan|brauchen, benötigen",
-      "دادن|dādan|geben", "گرفتن|gereftan|nehmen, bekommen", "نشستن|nešastan|sich setzen, sitzen", "ایستادن|istādan|stehen",
-      "عجله کردن|ajale kardan|sich beeilen", "خطرناک|xatarnāk|gefährlich", "مهم|mohem|wichtig", "راحت|rāhat|bequem, leicht",
-    ],
-  },
-  {
-    title: "Essen, Einkaufen & Zahlen",
-    description: "Lebensmittel, Restaurant, Preise und größere Zahlen – bestellen, einkaufen und bezahlen.",
-    level: "A2",
-    sentences: [
-      ["یک کیلو سیب و دو لیتر شیر می‌خواهم.", "Ich möchte ein Kilo Äpfel und zwei Liter Milch.", "I'd like a kilo of apples and two liters of milk."],
-      ["لطفاً صورتحساب را بیاورید.", "Bitte bringen Sie die Rechnung.", "Please bring the bill."],
-      ["این پیراهن بیست و پنج هزار تومان است.", "Dieses Hemd kostet 25.000 Toman.", "This shirt costs 25,000 tomans."],
-      ["من گرسنه‌ام؛ سوپ و سالاد سفارش می‌دهم.", "Ich habe Hunger; ich bestelle Suppe und Salat.", "I'm hungry; I'll order soup and salad."],
-      ["تخفیف دارید؟", "Haben Sie Rabatt?", "Do you have a discount?"],
-      ["چای بدون شکر را دوست دارم.", "Ich mag Tee ohne Zucker.", "I like tea without sugar."],
-    ],
-    words: [
-      "پنیر|panir|Käse", "کره|kare|Butter", "ماست|māst|Joghurt", "مرغ|morq|Huhn", "عسل|asal|Honig", "مربا|morabbā|Marmelade",
-      "شکر|šekar|Zucker", "نمک|namak|Salz", "فلفل|felfel|Pfeffer", "روغن|rowqan|Öl", "سیب|sib|Apfel", "پرتقال|porteqāl|Orange",
-      "موز|moz|Banane", "انگور|angur|Weintrauben", "هندوانه|hendevāne|Wassermelone", "سیب‌زمینی|sibzamini|Kartoffel",
-      "گوجه‌فرنگی|gowje-farangi|Tomate", "پیاز|piyāz|Zwiebel", "سالاد|sālād|Salat", "سوپ|sup|Suppe", "کیک|keyk|Kuchen, Torte",
-      "شیرینی|širini|Süßigkeit, Gebäck", "شکلات|šokolāt|Schokolade", "آبمیوه|ābmive|Fruchtsaft", "نوشابه|nušābe|Softdrink, Limonade",
-      "دوغ|dowq|Joghurtgetränk (Dugh)", "گرسنه|gorosne|hungrig", "تشنه|tešne|durstig", "سیر|ser|satt", "شیرین|širin|süß",
-      "تلخ|talx|bitter", "شور|šur|salzig", "ترش|torš|sauer", "تازه|tāze|frisch", "داغ|dāq|heiß (Speisen, Getränke)",
-      "لیوان|livān|Glas (zum Trinken)", "فنجان|fenjān|Tasse", "بشقاب|bošqāb|Teller", "قاشق|qāšoq|Löffel", "چنگال|čangāl|Gabel",
-      "چاقو|čāqu|Messer", "بازار|bāzār|Markt, Basar", "فروشگاه|forušgāh|Geschäft, Laden", "فروشنده|forušande|Verkäufer(in)",
-      "مشتری|moštari|Kunde, Kundin", "کیسه|kise|Tüte, Beutel", "سبد|sabad|Korb", "تخفیف|taxfif|Rabatt, Ermäßigung",
-      "کارت|kārt|Karte", "نقد|naqd|bar (Bargeld)", "منو|menu|Speisekarte", "صورتحساب|surathesāb|Rechnung",
-      "سفارش|sefāreš|Bestellung", "سفارش دادن|sefāreš dādan|bestellen", "حساب کردن|hesāb kardan|bezahlen, abrechnen",
-      "فروختن|foruxtan|verkaufen", "بسته|baste|Packung, Paket", "کیلو|kilo|Kilo", "لیتر|litr|Liter", "تکه|tekke|Stück, Scheibe",
-      "بدون|bedun|ohne",
-      "یازده|yāzdah|elf", "دوازده|davāzdah|zwölf", "بیست|bist|zwanzig", "سی|si|dreißig", "چهل|čehel|vierzig",
-      "پنجاه|panjāh|fünfzig", "دویست|devist|zweihundert", "پانصد|pānsad|fünfhundert", "میلیون|milyun|Million",
-      "اول|avval|erste(r)", "دوم|dovvom|zweite(r)", "سوم|sevvom|dritte(r)", "نصف|nesf|Hälfte",
-      "بیشتر|bištar|mehr", "کمتر|kamtar|weniger", "کافی|kāfi|genug, ausreichend", "چندتا|čandtā|wie viele (Stück)",
-    ],
-  },
-  {
-    title: "Zeit, Pläne & Vergangenheit",
-    description: "Zeitangaben, Häufigkeit, Verabredungen und Verben für Erzählungen über Vergangenes.",
-    level: "A2",
-    sentences: [
-      ["دیروز با دوستانم به سینما رفتم.", "Gestern bin ich mit meinen Freunden ins Kino gegangen.", "Yesterday I went to the cinema with my friends."],
-      ["بعد از کار، معمولاً کمی ورزش می‌کنم.", "Nach der Arbeit mache ich normalerweise ein bisschen Sport.", "After work I usually do a bit of exercise."],
-      ["چون خسته بودم، زود خوابیدم.", "Weil ich müde war, bin ich früh schlafen gegangen.", "Because I was tired, I went to sleep early."],
-      ["آخر هفته می‌خواهم به شمال سفر کنم.", "Am Wochenende möchte ich in den Norden reisen.", "This weekend I want to travel to the north."],
-      ["قبل از شام به او زنگ زدم.", "Vor dem Abendessen habe ich ihn/sie angerufen.", "I called him/her before dinner."],
-      ["هیچ‌وقت ماهی نخورده‌ام.", "Ich habe noch nie Fisch gegessen.", "I have never eaten fish."],
-    ],
-    words: [
-      "ثانیه|sāniye|Sekunde", "لحظه|lahze|Augenblick, Moment", "امشب|emšab|heute Abend, heute Nacht", "دیشب|dišab|gestern Abend, letzte Nacht",
-      "امسال|emsāl|dieses Jahr", "پارسال|pārsāl|letztes Jahr", "آینده|āyande|Zukunft; kommend", "گذشته|gozašte|Vergangenheit; vergangen",
-      "تعطیلات|ta'tilāt|Ferien, Urlaub", "آخر هفته|āxar-e hafte|Wochenende", "شمال|šomāl|Norden", "جنوب|janub|Süden",
-      "سینما|sinemā|Kino", "برنامه|barnāme|Plan, Programm, Sendung", "قرار|qarār|Verabredung, Termin", "مهمانی|mehmāni|Party, Feier, Einladung",
-      "تولد|tavallod|Geburt, Geburtstag", "مهمان|mehmān|Gast", "هدیه|hadiye|Geschenk", "امتحان|emtehān|Prüfung, Test",
-      "معمولاً|ma'mulan|normalerweise, gewöhnlich", "هیچ‌وقت|hičvaqt|nie, niemals", "هرگز|hargez|niemals, nie", "بعضی|ba'zi|manche, einige",
-      "تقریباً|taqriban|ungefähr, fast", "ناگهان|nāgahān|plötzlich", "سپس|sepas|dann, danach", "ابتدا|ebtedā|zunächst, anfangs",
-      "آخر|āxar|Ende; letzte(r)", "بعداً|ba'dan|später, nachher", "قبلاً|qablan|früher, vorher", "به‌تازگی|betāzegi|neulich, kürzlich",
-      "وقتی|vaqti|als, wenn", "بعد از|ba'd az|nach", "قبل از|qabl az|vor (zeitlich)", "بنابراین|banābarin|also, folglich",
-      "حتی|hatti|sogar", "فقط|faqat|nur, bloß", "هیچ|hič|kein, nichts, gar nicht", "همین‌طور|hamintowr|genauso, ebenso",
-      "ماندن|māndan|bleiben", "پختن|poxtan|kochen, backen", "خندیدن|xandidan|lachen", "گریه کردن|gerye kardan|weinen",
-      "دویدن|davidan|rennen, laufen", "افتادن|oftādan|fallen", "آوردن|āvardan|bringen, mitbringen", "بردن|bordan|wegbringen, mitnehmen",
-      "گذاشتن|gozāštan|legen, stellen, lassen", "پوشیدن|pušidan|anziehen, tragen (Kleidung)", "زنگ زدن|zang zadan|anrufen",
-      "دعوت کردن|da'vat kardan|einladen", "تصمیم گرفتن|tasmim gereftan|sich entscheiden, beschließen",
-      "برنامه‌ریزی کردن|barnāmerizi kardan|planen", "قرار گذاشتن|qarār gozāštan|sich verabreden", "خوش گذشتن|xoš gozaštan|Spaß haben, sich gut amüsieren",
-      "سفر کردن|safar kardan|reisen", "پرسیدن|porsidan|fragen", "جواب دادن|javāb dādan|antworten", "تمام کردن|tamām kardan|beenden, fertig machen",
-      "امتحان کردن|emtehān kardan|ausprobieren, testen", "تماشا کردن|tamāšā kardan|ansehen, zuschauen", "گوش دادن|guš dādan|zuhören, anhören",
-      "ورزش کردن|varzeš kardan|Sport treiben", "دوش گرفتن|duš gereftan|duschen", "تمیز کردن|tamiz kardan|putzen, säubern",
-      "اتفاق افتادن|ettefāq oftādan|geschehen, passieren", "اتفاق|ettefāq|Ereignis, Zufall", "خواب|xāb|Schlaf, Traum", "ورزش|varzeš|Sport",
-    ],
-  },
-  {
-    title: "Gefühle, Meinungen & Beziehungen",
-    description: "Über Gefühle sprechen, Meinungen äußern, Familie und Beziehungen – dazu viele zusammengesetzte Verben.",
-    level: "B1",
-    sentences: [
-      ["به نظر من این فیلم خیلی جالب است.", "Meiner Meinung nach ist dieser Film sehr interessant.", "In my opinion this film is very interesting."],
-      ["وقتی تنها هستم، دلم برای خانواده‌ام تنگ می‌شود.", "Wenn ich allein bin, vermisse ich meine Familie.", "When I'm alone, I miss my family."],
-      ["با تو موافقم، اما کمی نگرانم.", "Ich stimme dir zu, aber ich bin ein wenig besorgt.", "I agree with you, but I'm a little worried."],
-      ["برادرم و همسرش سال گذشته ازدواج کردند.", "Mein Bruder und seine Frau haben letztes Jahr geheiratet.", "My brother and his wife got married last year."],
-      ["ببخشید، اشتباه از من بود.", "Entschuldige, der Fehler lag bei mir.", "Sorry, it was my mistake."],
-      ["همسایه‌ی ما آدم بسیار مهربانی است.", "Unser Nachbar ist ein sehr freundlicher Mensch.", "Our neighbor is a very kind person."],
-    ],
-    words: [
-      "احساس|ehsās|Gefühl, Empfindung", "احساس کردن|ehsās kardan|fühlen, empfinden", "عصبانی|asabāni|wütend, gereizt", "نگران|negarān|besorgt, beunruhigt",
-      "ترس|tars|Angst, Furcht", "ترسیدن|tarsidan|sich fürchten, Angst haben", "عشق|ešq|Liebe", "عاشق|āšeq|verliebt; Liebhaber(in)",
-      "خوشبخت|xošbaxt|glücklich (vom Schicksal)", "تنها|tanhā|allein, einsam", "امید|omid|Hoffnung", "امیدوار|omidvār|hoffnungsvoll, zuversichtlich",
-      "خجالت|xejālat|Scham, Verlegenheit", "حسود|hasud|neidisch, eifersüchtig", "مغرور|maqrur|stolz, eingebildet", "مهربان|mehrabān|freundlich, lieb, nett",
-      "صبور|sabur|geduldig", "صادق|sādeq|ehrlich, aufrichtig", "دروغ|doruq|Lüge", "جالب|jāleb|interessant", "دلتنگ|deltang|wehmütig, voller Sehnsucht",
-      "نظر|nazar|Meinung, Ansicht", "عقیده|aqide|Überzeugung, Glaube", "موافق|movāfeq|einverstanden, dafür", "مخالف|moxālef|dagegen; Gegner(in)",
-      "حق|haqq|Recht; Wahrheit", "اشتباه|eštebāh|Fehler, Irrtum", "درست|dorost|richtig, korrekt", "بهتر|behtar|besser", "بدتر|badtar|schlimmer, schlechter",
-      "ترجیح دادن|tarjih dādan|vorziehen, bevorzugen", "به نظر رسیدن|be nazar residan|scheinen, vorkommen", "قبول کردن|qabul kardan|akzeptieren, annehmen",
-      "بحث کردن|bahs kardan|diskutieren", "دعوا کردن|da'vā kardan|sich streiten", "آشتی کردن|āšti kardan|sich versöhnen",
-      "عذرخواهی کردن|ozrxāhi kardan|sich entschuldigen", "بخشیدن|baxšidan|verzeihen, vergeben", "ازدواج|ezdevāj|Heirat, Ehe",
-      "ازدواج کردن|ezdevāj kardan|heiraten", "همسر|hamsar|Ehepartner(in), Ehefrau, Ehemann", "شوهر|šowhar|Ehemann", "عمو|amu|Onkel (Bruder des Vaters)",
-      "خاله|xāle|Tante (Schwester der Mutter)", "عمه|amme|Tante (Schwester des Vaters)", "دایی|dāyi|Onkel (Bruder der Mutter)",
-      "پدربزرگ|pedarbozorg|Großvater", "مادربزرگ|mādarbozorg|Großmutter", "نوه|nave|Enkelkind", "همسایه|hamsāye|Nachbar(in)",
-      "رابطه|rābete|Beziehung, Verhältnis", "اعتماد|e'temād|Vertrauen", "اعتماد کردن|e'temād kardan|vertrauen", "شبیه|šabih|ähnlich",
-      "فرق|farq|Unterschied", "عادت|ādat|Gewohnheit", "عادت کردن|ādat kardan|sich gewöhnen", "دلیل|dalil|Grund, Ursache",
-      "مشکل|moškel|Problem, Schwierigkeit", "لذت بردن|lezzat bordan|genießen", "تعجب کردن|ta'ajjob kardan|sich wundern, erstaunt sein",
-      "قول دادن|qowl dādan|versprechen", "شک کردن|šak kardan|zweifeln", "حدس زدن|hads zadan|vermuten, raten", "باور کردن|bāvar kardan|glauben (für wahr halten)",
-      "شرمنده|šarmande|beschämt; (höflich) Entschuldigung", "بی‌حوصله|bihowsele|lustlos, ungeduldig",
-    ],
-  },
-  {
-    title: "Arbeit, Stadt & Gesellschaft",
-    description: "Beruf, Studium, Behörden, Stadtleben, Medien und abstrakte Begriffe – über Alltag und Gesellschaft sprechen.",
-    level: "B1",
-    sentences: [
-      ["من هفته‌ی گذشته برای یک شغل جدید مصاحبه داشتم.", "Letzte Woche hatte ich ein Vorstellungsgespräch für einen neuen Job.", "Last week I had an interview for a new job."],
-      ["برای گرفتن ویزا باید این فرم را پر کنید و امضا کنید.", "Um ein Visum zu bekommen, müssen Sie dieses Formular ausfüllen und unterschreiben.", "To get a visa, you must fill out and sign this form."],
-      ["ترافیک شهر هر روز بدتر می‌شود.", "Der Verkehr in der Stadt wird jeden Tag schlimmer.", "The city's traffic gets worse every day."],
-      ["دولت قانون جدیدی درباره‌ی محیط زیست اعلام کرد.", "Die Regierung gab ein neues Gesetz zum Umweltschutz bekannt.", "The government announced a new law on the environment."],
-      ["او در دانشگاه تهران در رشته‌ی مهندسی درس می‌خواند.", "Er/Sie studiert an der Universität Teheran Ingenieurwesen.", "He/She studies engineering at the University of Tehran."],
-      ["مردم این شهر به فرهنگ و تاریخ خود افتخار می‌کنند.", "Die Menschen dieser Stadt sind stolz auf ihre Kultur und Geschichte.", "The people of this city are proud of their culture and history."],
-    ],
-    words: [
-      "شغل|šoql|Beruf, Job", "استخدام|estexdām|Anstellung, Einstellung", "حقوق|hoquq|Gehalt; Rechte", "مدیر|modir|Leiter(in), Manager(in), Direktor(in)",
-      "همکار|hamkār|Kollege, Kollegin", "جلسه|jalase|Sitzung, Besprechung", "پروژه|porože|Projekt", "رزومه|rezume|Lebenslauf",
-      "مصاحبه|mosāhebe|Interview, Vorstellungsgespräch", "تجربه|tajrobe|Erfahrung", "مهارت|mahārat|Fähigkeit, Fertigkeit", "هدف|hadaf|Ziel",
-      "موفقیت|movaffaqiyat|Erfolg", "ایمیل|imeyl|E-Mail", "قرارداد|qarārdād|Vertrag", "بیکار|bikār|arbeitslos", "کارمند|kārmand|Angestellte(r)",
-      "کارخانه|kārxāne|Fabrik", "اداره|edāre|Amt, Behörde, Büro", "دانشگاه|dānešgāh|Universität", "رشته|rešte|Studienfach, Fachrichtung",
-      "مهندسی|mohandesi|Ingenieurwesen", "درس|dars|Lektion, Unterricht, Fach", "درس خواندن|dars xāndan|lernen, studieren", "کلاس|kelās|Klasse, Kurs",
-      "استاد|ostād|Professor(in), Meister(in)", "تحقیق|tahqiq|Forschung, Untersuchung", "مقاله|maqāle|Artikel, Aufsatz", "کتابخانه|ketābxāne|Bibliothek",
-      "مدرک|madrak|Abschluss, Zeugnis, Dokument", "ثبت‌نام کردن|sabtnām kardan|sich anmelden, sich einschreiben",
-      "شهرداری|šahrdāri|Stadtverwaltung, Rathaus", "ترافیک|terāfik|Verkehr, Stau", "پل|pol|Brücke", "میدان|meydān|Platz", "پارک|pārk|Park",
-      "موزه|muze|Museum", "مسجد|masjed|Moschee", "پست|post|Post", "سفارت|sefārat|Botschaft", "گذرنامه|gozarnāme|Reisepass", "ویزا|vizā|Visum",
-      "فرم|form|Formular", "امضا|emzā|Unterschrift", "امضا کردن|emzā kardan|unterschreiben", "پر کردن|por kardan|ausfüllen, füllen",
-      "اجازه|ejāze|Erlaubnis, Genehmigung", "درخواست کردن|darxāst kardan|beantragen, bitten um",
-      "قانون|qānun|Gesetz", "دولت|dowlat|Regierung, Staat", "مردم|mardom|Leute, Volk", "جامعه|jāme'e|Gesellschaft", "فرهنگ|farhang|Kultur",
-      "تاریخ|tārix|Geschichte; Datum", "سیاست|siyāsat|Politik", "اقتصاد|eqtesād|Wirtschaft", "آموزش|āmuzeš|Bildung, Unterricht",
-      "سلامت|salāmat|Gesundheit", "محیط زیست|mohit-e zist|Umwelt", "درباره|darbāre|über, bezüglich",
-      "خبر|xabar|Nachricht, Neuigkeit", "روزنامه|ruzname|Zeitung", "اینترنت|internet|Internet", "رسانه|resāne|Medien", "تلویزیون|televizyon|Fernseher, Fernsehen",
-      "شبکه|šabake|Netz, Kanal", "اطلاعات|ettelā'āt|Informationen",
-      "آزادی|āzādi|Freiheit", "صلح|solh|Frieden", "امنیت|amniyat|Sicherheit", "حقیقت|haqiqat|Wahrheit", "فرصت|forsat|Gelegenheit, Chance",
-      "تغییر|taqyir|Veränderung", "پیشرفت|pišraft|Fortschritt", "مسئولیت|mas'uliyat|Verantwortung", "نیاز|niyāz|Bedarf, Bedürfnis",
-      "ضروری|zaruri|notwendig, unerlässlich", "ممکن|momken|möglich", "اجتماعی|ejtemā'i|sozial, gesellschaftlich",
-      "اعلام کردن|e'lām kardan|bekanntgeben, verkünden", "شرکت کردن|šerkat kardan|teilnehmen", "انتخاب کردن|entexāb kardan|auswählen, wählen",
-      "توضیح دادن|towzih dādan|erklären", "پیشنهاد کردن|pišnahād kardan|vorschlagen", "تغییر دادن|taqyir dādan|ändern, verändern",
-      "افتخار کردن|eftexār kardan|stolz sein, sich rühmen", "ساختن|sāxtan|bauen, herstellen",
-    ],
-  },
-];
+/**
+ * Niveau-Pfade: eine Datei je Stufe (`reference/paths/<sprache>/a1.json` …), aufgeteilt in thematische Einheiten.
+ * Zusammen decken die Einheiten einer Stufe deren ganze Wortliste ab. Prüfen: `node scripts/check-level-paths.mjs <sprache>`.
+ */
+function levelSteps(lang: LangCode): StarterStep[] {
+  const dir = fileURLToPath(new URL(`../reference/paths/${lang}/`, import.meta.url));
+  const textsFile = join(dir, "texts.json");
+  const texts = existsSync(textsFile) ? (JSON.parse(readFileSync(textsFile, "utf8")) as Texts) : {};
+  return (["A1", "A2", "B1", "B2", "C1", "C2"] as const).flatMap((level) => {
+    const file = join(dir, `${level.toLowerCase()}.json`);
+    if (!existsSync(file)) return [];
+    const { units } = JSON.parse(readFileSync(file, "utf8")) as { units: RawStep[] };
+    return units.map((u) => toStep(u, level, texts));
+  });
+}
 
-export const STARTER_PATHS: Partial<Record<LangCode, StarterStep[]>> = { ja: JA, fa: FA };
+const FILE_PATHS = (["fa", "de", "ja"] as const).map((lang) => [lang, levelSteps(lang)] as const).filter(([, steps]) => steps.length);
+
+/** Sprachen, deren Schritte ganze Niveaus abdecken: Pfad nach Stufen, und die Niveau-Prüfung nutzt dieselben Wörter. */
+export const LEVEL_PATHS: ReadonlySet<LangCode> = new Set<LangCode>(FILE_PATHS.map(([lang]) => lang));
+
+export const STARTER_PATHS: Partial<Record<LangCode, StarterStep[]>> = {
+  ja: JA_FALLBACK.map((s) => toStep(s, s.level)),
+  ...Object.fromEntries(FILE_PATHS),
+};
+
+/** Titel mit vorangestellter Stufe („A1 · Erste Sätze“, Japanisch „N5 · …“) in allen Sprachen. */
+export function levelTitle(lang: LangCode, step: StarterStep): LocalText {
+  const label = levelLabel(lang, step.level);
+  const { de, en, fa } = step.title;
+  return { de: `${label} · ${de}`, ...(en ? { en: `${label} · ${en}` } : {}), ...(fa ? { fa: `${label} · ${fa}` } : {}) };
+}
 
 /**
  * Empfohlene Reihenfolge: Schrift, Wort-Schritte (Nummer aus STARTER_PATHS) und Sammlungen (Lied,
  * Thema; per ID, fehlt sie in der Datenbank, wird die Station übersprungen).
  */
-export type StationSpec = { glyphs: "hiragana" | "katakana" | "kanji" } | { words: number } | { collection: string; note: string };
+export type StationSpec =
+  | { glyphs: GlyphScript }
+  | { words: number }
+  | { collection: string; note: string; noteText?: LocalText };
+
+/** Lied oder Thema nach der n-ten Einheit einer Stufe (weniger Einheiten: am Ende der Stufe). */
+type Extra = { level: PathLevel; after: number; collection: string; note: LocalText };
+const extra = (level: PathLevel, after: number, collection: string, de: string, en: string, fa: string): Extra => ({ level, after, collection, note: { de, en, fa } });
+const song = (level: PathLevel, after: number, id: string, name: string): Extra =>
+  extra(level, after, id, `Lied zum Zuhören: ${name}`, `A song to listen to: ${name}`, `آهنگی برای شنیدن: ${name}`);
+
+const FA_EXTRAS: Extra[] = [
+  extra("A1", 3, "theme-fa-opposites", "Gegensatzpaare – groß und klein, heiß und kalt", "Pairs of opposites – big and small, hot and cold", "جفت‌های متضاد – بزرگ و کوچک، گرم و سرد"),
+  extra("A1", 8, "theme-fa-colors", "Kleines Thema zum Auflockern", "A small topic for a change of pace", "یک موضوع کوتاه برای تنوع"),
+  extra("A1", 12, "theme-fa-small-words", "Fragewörter, Präpositionen und Bindewörter im Überblick", "Question words, prepositions and conjunctions at a glance", "مروری بر کلمه‌های پرسشی، حروف اضافه و حروف ربط"),
+  extra("A1", 99, "seed-fa-behet-qol-midam", "Ein erstes Lied – langsam und gut verständlich", "A first song – slow and easy to follow", "اولین آهنگ – آرام و قابل‌فهم"),
+  extra("A2", 6, "theme-fa-fruit-vegetables", "Obst und Gemüse für Markt und Küche", "Fruit and vegetables for market and kitchen", "میوه و سبزی برای بازار و آشپزخانه"),
+  extra("A2", 12, "seed-fa-sobhet-bekheyr-azizam", "Zweites Lied (Moein) – etwas anspruchsvoller", "Second song (Moein) – a bit more demanding", "آهنگ دوم (معین) – کمی سخت‌تر"),
+  extra("A2", 19, "theme-fa-colloquial", "So klingt Persisch im Alltag", "How Persian sounds in everyday life", "فارسی در زندگی روزمره این‌طور شنیده می‌شود"),
+  extra("A2", 99, "theme-fa-politeness", "Höfliche Wendungen und Ta'arof – damit klingst du im Gespräch natürlich", "Polite phrases and ta'arof – sound natural in conversation", "عبارت‌های مؤدبانه و تعارف – برای اینکه در گفتگو طبیعی باشید"),
+  extra("B1", 5, "theme-fa-storytelling", "Wörter, mit denen Geschichten zusammenhängen", "Words that hold stories together", "کلمه‌هایی که داستان را به هم پیوند می‌دهند"),
+  extra("B1", 14, "seed-fa-koochooloo", "Lied von Aref – Alltagssprache aus einem Popsong", "A song by Aref – everyday language from a pop song", "آهنگی از عارف – زبان روزمره در یک ترانهٔ پاپ"),
+  extra("B1", 99, "theme-fa-festivals", "Nouruz, Yalda und andere Feste", "Nowruz, Yalda and other festivals", "نوروز، یلدا و جشن‌های دیگر"),
+  extra("B2", 10, "theme-fa-literature", "Wortschatz für Romane und Märchen", "Vocabulary for novels and fairy tales", "واژگان برای رمان و افسانه"),
+  extra("B2", 20, "theme-fa-idioms", "Redewendungen, die man nicht wörtlich nehmen darf", "Idioms you must not take literally", "اصطلاح‌هایی که نباید تحت‌اللفظی فهمید"),
+  extra("B2", 99, "seed-fa-gole-yakh", "Anspruchsvolles Lied von Kourosh Yaghmaei – zum Abschluss", "A demanding song by Kourosh Yaghmaei to finish with", "آهنگی دشوار از کوروش یغمایی برای پایان"),
+];
+
+const JA_EXTRAS: Extra[] = [
+  extra("A1", 3, "seed-ja-chouchou", "Ein einfaches Kinderlied – zum ersten Mal echte Sprache verstehen", "A simple children's song – understand real language for the first time", "یک ترانهٔ کودکانهٔ ساده – برای اولین بار زبان واقعی را بفهمید"),
+  extra("A1", 6, "theme-ja-colors", "Kleines Thema zum Auflockern", "A small topic for a change of pace", "یک موضوع کوتاه برای تنوع"),
+  extra("A1", 9, "theme-ja-weekdays", "Wochentage und Monate – dabei die ersten Kanji wiedererkennen", "Weekdays and months – spot your first kanji along the way", "روزهای هفته و ماه‌ها – اولین کانجی‌ها را بشناسید"),
+  extra("A1", 14, "theme-ja-animals", "Haus- und Wildtiere", "Pets and wild animals", "حیوانات خانگی و وحشی"),
+  song("A1", 99, "seed-ja-sakura", "さくら さくら"),
+  extra("A2", 3, "theme-ja-weather", "Jahreszeiten und Wetter – Smalltalk-Klassiker", "Seasons and weather – classic small talk", "فصل‌ها و آب‌وهوا – موضوع همیشگی گپ‌زدن"),
+  extra("A2", 8, "theme-ja-clothes", "Kleidung zum Einkaufen und Beschreiben", "Clothes for shopping and describing", "لباس برای خرید و توصیف"),
+  extra("A2", 13, "theme-ja-jobs", "Berufe – sagen, was du und andere machen", "Jobs – say what you and others do", "شغل‌ها – بگویید خودتان و دیگران چه‌کاره‌اید"),
+  song("A2", 99, "seed-ja-secret-base", "secret base"),
+  song("B1", 6, "seed-ja-suzume", "すずめ"),
+  song("B1", 99, "seed-ja-lemon", "Lemon"),
+  song("B2", 10, "seed-ja-idol", "アイドル"),
+  song("B2", 99, "seed-ja-gurenge", "紅蓮華"),
+];
+
+/**
+ * Alle Einheiten in ihrer Reihenfolge, die festen Extras dazwischen; dazu nach jeder vierten Einheit einer Stufe das
+ * nächste noch nicht verwendete Thema, dessen Wörter überwiegend zu dieser Stufe gehören (Reihenfolge wie in themes.json).
+ */
+function levelRoadmap(lang: ThemeLang, extras: Extra[]): StationSpec[] {
+  const steps = STARTER_PATHS[lang] ?? [];
+  const used = new Set(extras.map((e) => e.collection));
+  const themes = loadThemes().filter((t) => t.langs.includes(lang));
+  const station = (collection: string, note: LocalText): StationSpec => ({ collection, note: note.de, noteText: note });
+  return steps.flatMap((step, i): StationSpec[] => {
+    const inLevel = steps.slice(0, i + 1).filter((s) => s.level === step.level).length;
+    const last = steps[i + 1]?.level !== step.level;
+    const out: StationSpec[] = [{ words: i + 1 }];
+    for (const e of extras) if (e.level === step.level && (e.after === inLevel || (last && e.after > inLevel))) out.push(station(e.collection, e.note));
+    const theme = inLevel % 4 === 0 ? themes.find((t) => !used.has(themeId(t, lang)) && themeLevel(t, lang) === step.level) : undefined;
+    if (theme) {
+      used.add(themeId(theme, lang));
+      out.push(station(themeId(theme, lang), theme.description));
+    }
+    return out;
+  });
+}
+
+/** Japanisch: erst Hiragana, nach der zweiten Einheit Katakana, nach der vierten die ersten Kanji. */
+function japaneseRoadmap(): StationSpec[] {
+  const out: StationSpec[] = [{ glyphs: "hiragana" }, ...levelRoadmap("ja", JA_EXTRAS)];
+  const after = (n: number, glyphs: "katakana" | "kanji") => {
+    const at = out.findIndex((s) => "words" in s && s.words === n);
+    out.splice(at < 0 ? out.length : at + 1, 0, { glyphs });
+  };
+  after(2, "katakana");
+  after(4, "kanji");
+  return out;
+}
+
+/** Persisch: erst das Alphabet, dann die verbundenen Formen; die Ziffern nach der zweiten Einheit. */
+function persianRoadmap(): StationSpec[] {
+  const out: StationSpec[] = [{ glyphs: "farsi" }, { glyphs: "farsi_forms" }, ...levelRoadmap("fa", FA_EXTRAS)];
+  const at = out.findIndex((s) => "words" in s && s.words === 2);
+  out.splice(at < 0 ? out.length : at + 1, 0, { glyphs: "farsi_digits" });
+  return out;
+}
+
+/** Solange es keine japanischen Stufen-Dateien gibt. */
+const JA_FALLBACK_ROADMAP: StationSpec[] = [
+  { glyphs: "hiragana" },
+  { words: 1 },
+  { glyphs: "katakana" },
+  { collection: "seed-ja-chouchou", note: "Ein einfaches Kinderlied – zum ersten Mal echte Sprache verstehen" },
+  { collection: "theme-ja-colors", note: "Kleines Thema zum Auflockern" },
+  { words: 2 },
+  { glyphs: "kanji" },
+  { collection: "theme-ja-weekdays", note: "Wochentage und Jahreszeiten – dabei gleich die ersten Kanji wiedererkennen" },
+  { words: 3 },
+  { collection: "seed-ja-sakura", note: "Zweites Lied, etwas anspruchsvoller" },
+];
 
 export const ROADMAPS: Partial<Record<LangCode, StationSpec[]>> = {
-  ja: [
-    { glyphs: "hiragana" },
-    { words: 1 },
-    { glyphs: "katakana" },
-    { collection: "seed-ja-chouchou", note: "Ein einfaches Kinderlied – zum ersten Mal echte Sprache verstehen" },
-    { collection: "theme-ja-colors", note: "Kleines Thema zum Auflockern" },
-    { words: 2 },
-    { glyphs: "kanji" },
-    { collection: "theme-ja-weekdays", note: "Wochentage und Jahreszeiten – dabei gleich die ersten Kanji wiedererkennen" },
-    { words: 3 },
-    { collection: "seed-ja-sakura", note: "Zweites Lied, etwas anspruchsvoller" },
-  ],
-  fa: [
-    { words: 1 },
-    { collection: "theme-fa-colors", note: "Kleines Thema zum Auflockern" },
-    { collection: "theme-fa-family", note: "Familienmitglieder – die ersten Wörter, mit denen man sich vorstellt" },
-    { words: 2 },
-    { collection: "theme-fa-food", note: "Essen und Trinken – Wortschatz für Küche, Restaurant und Gäste" },
-    { collection: "theme-fa-weekdays", note: "Wochentage und Monate" },
-    { words: 3 },
-    { collection: "seed-fa-behet-qol-midam", note: "Ein erstes Lied – langsam und gut verständlich" },
-    { words: 4 },
-    { collection: "theme-fa-politeness", note: "Höfliche Wendungen und Ta'arof – damit klingst du im Gespräch natürlich" },
-    { words: 5 },
-    { collection: "seed-fa-sobhet-bekheyr-azizam", note: "Zweites Lied (Moein) – etwas anspruchsvoller" },
-    { words: 6 },
-    { collection: "seed-fa-koochooloo", note: "Lied von Aref – Alltagssprache aus einem Popsong" },
-    { words: 7 },
-    { collection: "seed-fa-gole-yakh", note: "Anspruchsvolles Lied von Kourosh Yaghmaei – zum Abschluss" },
-  ],
+  ja: LEVEL_PATHS.has("ja") ? japaneseRoadmap() : JA_FALLBACK_ROADMAP,
+  ...(LEVEL_PATHS.has("fa") ? { fa: persianRoadmap() } : {}),
+  ...(LEVEL_PATHS.has("de") ? { de: levelRoadmap("de", []) } : {}),
 };
-
-export function parseStarterWord(raw: string): { lemma: string; reading: string | null; de: string } {
-  const [lemma, reading, de] = raw.split("|");
-  return { lemma: lemma.trim(), reading: reading?.trim() || null, de: (de ?? "").trim() };
-}

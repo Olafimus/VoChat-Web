@@ -1,0 +1,40 @@
+group: grundlagen
+title: Länder und Sprachen | Countries and languages | کشورها و زبان‌ها
+description: Sagen, woher man kommt und welche Sprachen man spricht. | Saying where you are from and which languages you speak. | گفتن اینکه اهل کجا هستید و چه زبان‌هایی بلدید.
+langs: de, en, fa, ja
+== words
+Land | n | A1 | country | A1 | کشور | kešvar | A2 | 国 | くに | N5
+Sprache | f | A1 | language | A1 | زبان | zabān | A1 | 言葉 | ことば | N5
+Deutschland | n | A1 | Germany | A1 | آلمان | ālmān | A1 | ドイツ | ドイツ | N5
+Deutsch | n | A1 | German | A1 | آلمانی | ālmāni | A1 | ドイツ語 | ドイツご | N5
+Iran | m | A1 | Iran | A2 | ایران | irān | A1 | イラン | イラン | N3
+Persisch | n | A2 | Persian | B1 | فارسی | fārsi | A1 | ペルシア語 | ペルシアご | N1
+Japan | n | A1 | Japan | A1 | ژاپن | žāpon | A2 | 日本 | にほん | N5
+Japanisch | n | A1 | Japanese | A1 | ژاپنی | žāponi | A2 | 日本語 | にほんご | N5
+England | n | A1 | England | A1 | انگلستان | engelestān | A2 | イギリス | イギリス | N5
+Englisch | n | A1 | English | A1 | انگلیسی | engelisi | A1 | 英語 | えいご | N5
+Frankreich | n | A1 | France | A2 | فرانسه | farānse | A2 | フランス | フランス | N5
+Österreich | n | A2 | Austria | A2 | اتریش | otriš | B1 | オーストリア | オーストリア | N3
+Schweiz | f | A2 | Switzerland | A2 | سوئیس | su'is | A2 | スイス | スイス | N3
+Türkei | f | A2 | Turkey | A2 | ترکیه | torkiye | A2 | トルコ | トルコ | N3
+Afghanistan | n | B1 | Afghanistan | B1 | افغانستان | afqānestān | A2 | アフガニスタン | アフガニスタン | N1
+China | n | A1 | China | A2 | چین | čin | A2 | 中国 | ちゅうごく | N5
+Spanien | n | A2 | Spain | A2 | اسپانیا | espāniyā | B1 | スペイン | スペイン | N4
+Arabisch | n | A2 | Arabic | B1 | عربی | arabi | A2 | アラビア語 | アラビアご | N2
+Ausland | n | B1 | foreign countries | B1 | خارج | xārej | B1 | 外国 | がいこく | N5
+Heimat | f | B1 | homeland | B2 | وطن | vatan | B1 | 故郷 | こきょう | N2
+Muttersprache | f | B1 | mother tongue | B2 | زبان مادری | zabān-e mādari | B1 | 母語 | ぼご | N1
+Fremdsprache | f | B1 | foreign language | B1 | زبان خارجی | zabān-e xāreji | B1 | 外国語 | がいこくご | N4
+Staatsangehörigkeit | f | B2 | nationality | B2 | تابعیت | tābe'iyat | C1 | 国籍 | こくせき | N2
+Grenze | f | B1 | border | B1 | مرز | marz | B1 | 国境 | こっきょう | N2
+Hauptstadt | f | A2 | capital city | A2 | پایتخت | pāytaxt | B1 | 首都 | しゅと | N2
+Akzent | m | B2 | accent | B1 | لهجه | lahje | B1 | 訛り | なまり | N1
+Aussprache | f | B1 | pronunciation | B2 | تلفظ | talaffoz | B1 | 発音 | はつおん | N3
+stammen aus | verb | B2 | originate from | C1 | اهل جایی بودن | ahl-e jāyi budan | B1 | 出身である | しゅっしんである | N3
+auswandern | verb | B2 | emigrate | B2 | مهاجرت کردن | mohājerat kardan | B2 | 移住する | いじゅうする | N1
+sich einleben | verb | B2 | settle in | B2 | جا افتادن | jā oftādan | C1 | 慣れる | なれる | N4
+übersetzen | verb | B1 | translate | B1 | ترجمه کردن | tarjome kardan | B1 | 翻訳する | ほんやくする | N2
+dolmetschen | verb | C1 | interpret | C1 | ترجمه شفاهی کردن | tarjome-ye šafāhi kardan | C1 | 通訳する | つうやくする | N2
+fließend | adj | B2 | fluent | B2 | روان | ravān | B2 | ぺらぺら | ぺらぺら | N2
+buchstabieren | verb | A2 | spell | B1 | هجی کردن | heji kardan | B2 | つづる | つづる | N1
+beherrschen | verb | C1 | master | B2 | تسلط داشتن | tasallot dāštan | C1 | 身につける | みにつける | N2

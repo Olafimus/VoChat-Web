@@ -1,0 +1,51 @@
+title: Verkehr und Auto | Traffic and Cars | رفت‌وآمد و خودرو
+description: Du kannst Wege, Verkehrsmittel und Verspätungen beschreiben. | You can describe routes, means of transport and delays. | می‌توانید دربارهٔ مسیر، وسایل نقلیه و تأخیر صحبت کنید.
+== sentences
+急行に乗り換えれば、空港まで早く着きます。 | Wenn man in den Eilzug umsteigt, ist man schnell am Flughafen. | If you change to the express, you get to the airport quickly.
+駅へ向かう途中で、ガソリンスタンドに寄りました。 | Auf dem Weg zum Bahnhof bin ich an der Tankstelle vorbeigefahren. | On the way to the station, I stopped by the gas station.
+道が込んでいて、出発の時間に遅れました。 | Die Straße war voll, und ich habe die Abfahrtszeit verpasst. | The road was crowded, and I was late for the departure time.
+毎朝、この坂を上って学校へ通っています。 | Jeden Morgen gehe ich diesen Hang hinauf zur Schule. | Every morning I walk up this slope to school.
+運転手さん、急いでください。間に合いますか。 | Herr Fahrer, bitte beeilen Sie sich. Schaffen wir es noch? | Driver, please hurry. Will we make it in time?
+港に舟が戻ってきました。 | Das Boot ist in den Hafen zurückgekehrt. | The boat has come back to the harbor.
+== words
+運転 | うんてん | noun | Fahren, Steuern | driving | رانندگی | 雨の日は運転に気をつけます。 | Bei Regen fahre ich vorsichtig. | On rainy days I drive carefully.
+急行 | きゅうこう | noun | Eilzug | express train | قطار سریع‌السیر | 次の急行は九時に来ます。 | Der nächste Eilzug kommt um neun Uhr. | The next express comes at nine.
+動く | うごく | verb | sich bewegen, in Gang sein | to move | حرکت کردن | 雪で電車が動きません。 | Wegen des Schnees fahren die Züge nicht. | The trains aren't moving because of the snow.
+坂 | さか | noun | Hang, Steigung | slope, hill | سربالایی، شیب | 家の前に長い坂があります。 | Vor meinem Haus ist ein langer Hang. | There is a long slope in front of my house.
+間に合う | まにあう | verb | rechtzeitig kommen, es schaffen | to be in time | به‌موقع رسیدن | 走ったので、電車に間に合いました。 | Weil ich gerannt bin, habe ich den Zug noch erreicht. | I ran, so I made it to the train.
+ガソリン | ガソリン | noun | Benzin | gasoline | بنزین | 車のガソリンがもうありません。 | Im Auto ist kein Benzin mehr. | The car is out of gas.
+運ぶ | はこぶ | verb | transportieren, tragen | to carry, to transport | حمل کردن | トラックで荷物を運びます。 | Mit dem Lastwagen wird das Gepäck transportiert. | The luggage is transported by truck.
+乗り物 | のりもの | noun | Fahrzeug, Verkehrsmittel | vehicle | وسیلهٔ نقلیه | 私は乗り物に弱いです。 | Mir wird in Fahrzeugen leicht übel. | I get motion sickness easily.
+戻る | もどる | verb | zurückkehren | to return, to go back | برگشتن | 忘れ物をして、家に戻りました。 | Ich hatte etwas vergessen und bin nach Hause zurückgegangen. | I forgot something and went back home.
+飛行場 | ひこうじょう | noun | Flugplatz | airfield, airport | فرودگاه (میدان هوایی) | この町の近くに小さい飛行場があります。 | In der Nähe dieser Stadt gibt es einen kleinen Flugplatz. | There is a small airfield near this town.
+急ぐ | いそぐ | verb | sich beeilen | to hurry | عجله کردن | 時間がないので、急ぎましょう。 | Wir haben keine Zeit, also beeilen wir uns. | We don't have time, so let's hurry.
+オートバイ | オートバイ | noun | Motorrad | motorcycle | موتورسیکلت | 兄はオートバイで大学へ行きます。 | Mein älterer Bruder fährt mit dem Motorrad zur Universität. | My older brother goes to university by motorcycle.
+下りる | おりる | verb | hinuntergehen, herunterkommen | to go down, to get off | پایین آمدن | 階段を下りると、改札があります。 | Wenn man die Treppe hinuntergeht, kommt die Sperre. | If you go down the stairs, there's the ticket gate.
+途中 | とちゅう | noun | unterwegs, auf halbem Weg | on the way, midway | بین راه | 会社へ行く途中で、友だちに会いました。 | Auf dem Weg zur Arbeit habe ich einen Freund getroffen. | On the way to work, I met a friend.
+汽車 | きしゃ | noun | Dampfzug, Eisenbahn | steam train | قطار بخار | 祖父は子どものとき、汽車で旅行しました。 | Als Kind ist mein Großvater mit dem Dampfzug gereist. | As a child, my grandfather traveled by steam train.
+寄る | よる | verb | kurz vorbeigehen | to drop by | سر زدن | 帰りに本屋に寄ります。 | Auf dem Heimweg schaue ich in der Buchhandlung vorbei. | On the way home I drop by the bookstore.
+駐車場 | ちゅうしゃじょう | noun | Parkplatz | parking lot | پارکینگ | 駐車場は建物のうしろにあります。 | Der Parkplatz ist hinter dem Gebäude. | The parking lot is behind the building.
+進む | すすむ | verb | vorwärtsgehen, vorankommen | to advance, to move forward | پیش رفتن | 車が少しずつ前へ進みます。 | Die Autos rücken nach und nach vor. | The cars move forward little by little.
+急 | きゅう | adj | steil, plötzlich, dringend | steep, sudden, urgent | تند، ناگهانی | この道は急な坂になっています。 | Diese Straße wird zu einem steilen Hang. | This road turns into a steep slope.
+特急 | とっきゅう | noun | Schnellzug (Express) | limited express train | قطار تندرو ویژه | 京都まで特急で一時間かかります。 | Bis Kyoto dauert es mit dem Express eine Stunde. | It takes an hour to Kyoto by limited express.
+下げる | さげる | verb | senken, hinunterlassen | to lower | پایین آوردن | 町の中では車の速さを下げます。 | In der Stadt drosselt man die Geschwindigkeit. | In town you lower your speed.
+舟 | ふね | noun | Boot, Kahn | boat | قایق | 小さい舟で川を渡りました。 | Wir haben den Fluss mit einem kleinen Boot überquert. | We crossed the river in a small boat.
+通る | とおる | verb | durchfahren, vorbeikommen | to pass, to go through | رد شدن | このバスは病院の前を通ります。 | Dieser Bus fährt am Krankenhaus vorbei. | This bus passes in front of the hospital.
+帰り | かえり | noun | Rückweg, Heimkehr | return, way home | برگشت | 帰りはタクシーにしましょう。 | Auf dem Rückweg nehmen wir ein Taxi. | Let's take a taxi on the way back.
+遅れる | おくれる | verb | sich verspäten | to be late | دیر کردن | バスが十分遅れています。 | Der Bus hat zehn Minuten Verspätung. | The bus is ten minutes late.
+ガソリンスタンド | ガソリンスタンド | noun | Tankstelle | gas station | پمپ بنزین | 次のガソリンスタンドで止まりましょう。 | Halten wir an der nächsten Tankstelle. | Let's stop at the next gas station.
+乗り換える | のりかえる | verb | umsteigen | to change trains, to transfer | عوض کردن وسیلهٔ نقلیه | 次の駅で地下鉄に乗り換えます。 | An der nächsten Station steige ich in die U-Bahn um. | At the next station I change to the subway.
+届ける | とどける | verb | liefern, bringen | to deliver | رساندن | この荷物を事務所に届けてください。 | Bitte bringen Sie dieses Paket ins Büro. | Please deliver this package to the office.
+上る | のぼる | verb | hinaufgehen, steigen | to go up, to climb | بالا رفتن | 坂を上ると、海が見えます。 | Wenn man den Hang hinaufgeht, sieht man das Meer. | If you go up the slope, you can see the sea.
+交通 | こうつう | noun | Verkehr | traffic, transportation | رفت‌وآمد، ترافیک | この町は交通がとても便利です。 | Diese Stadt hat eine sehr gute Verkehrsanbindung. | This town has very convenient transportation.
+空港 | くうこう | noun | Flughafen | airport | فرودگاه | 空港まで両親を迎えに行きます。 | Ich hole meine Eltern am Flughafen ab. | I'm going to the airport to pick up my parents.
+回る | まわる | verb | sich drehen, herumfahren | to turn, to go around | چرخیدن | 車はゆっくり公園の周りを回りました。 | Das Auto fuhr langsam um den Park herum. | The car slowly drove around the park.
+運転手 | うんてんしゅ | noun | Fahrer | driver | راننده | 父はバスの運転手です。 | Mein Vater ist Busfahrer. | My father is a bus driver.
+出発 | しゅっぱつ | noun | Abfahrt, Aufbruch | departure | حرکت، عزیمت | 出発は朝七時です。 | Die Abfahrt ist um sieben Uhr morgens. | Departure is at seven in the morning.
+込む | こむ | verb | voll sein, überfüllt sein | to be crowded | شلوغ بودن | 朝の電車はいつも込んでいます。 | Die Züge sind morgens immer voll. | The morning trains are always crowded.
+通う | かよう | verb | regelmäßig hingehen, pendeln | to commute, to attend | رفت‌وآمد کردن | 週に二回、水泳の教室に通っています。 | Zweimal pro Woche gehe ich zum Schwimmkurs. | I attend a swimming class twice a week.
+港 | みなと | noun | Hafen | harbor, port | بندر | 港の近くにホテルがあります。 | In der Nähe des Hafens gibt es ein Hotel. | There is a hotel near the harbor.
+間 | あいだ | noun | Zwischenraum, Zwischenzeit | space between, interval | میان، فاصله | 銀行と郵便局の間にバス停があります。 | Die Haltestelle ist zwischen der Bank und der Post. | The bus stop is between the bank and the post office.
+下る | くだる | verb | hinabfahren, hinuntergehen | to go down, to descend | سرازیر شدن | 舟はゆっくり川を下りました。 | Das Boot fuhr langsam den Fluss hinab. | The boat slowly went down the river.
+向かう | むかう | verb | sich begeben nach, zusteuern auf | to head toward | رهسپار شدن | バスは今、駅に向かっています。 | Der Bus ist jetzt auf dem Weg zum Bahnhof. | The bus is now heading to the station.
+移る | うつる | verb | umziehen, wechseln | to move, to transfer | جابه‌جا شدن | 静かな席に移りませんか。 | Wollen wir auf einen ruhigeren Platz wechseln? | Shall we move to a quieter seat?

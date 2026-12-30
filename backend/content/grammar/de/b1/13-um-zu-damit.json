@@ -1,0 +1,25 @@
+{"id":"um-zu-damit","topic":"syntax",
+"title":{"de":"Zweck ausdrücken: um … zu und damit","en":"Expressing purpose: um … zu and damit","fa":"بیان هدف: um … zu و damit"},
+"summary":{"de":"Du kannst sagen, wozu man etwas tut.","en":"You can say what something is done for.","fa":"می‌توانید بگویید کاری برای چه انجام می‌شود."},
+"blocks":[
+{"type":"text","text":{"de":"**um … zu** und **damit** sagen den Zweck (Wozu?). Bei **demselben Subjekt** in beiden Teilen benutzt man um … zu + Infinitiv.","en":"**um … zu** and **damit** express purpose (in order to / so that). With the **same subject** in both parts you use um … zu + infinitive.","fa":"**um … zu** و **damit** هدف را بیان می‌کنند («برای این‌که»). اگر **فاعل** هر دو بخش **یکی** باشد، um … zu + مصدر به کار می‌رود."}},
+{"type":"text","text":{"de":"Sind die **Subjekte verschieden**, braucht man **damit** mit Nebensatz: „Ich spreche langsam, **damit du** mich verstehst.“ Auch mit gleichem Subjekt ist damit möglich, aber um … zu ist üblicher.","en":"If the **subjects differ**, you need **damit** with a subordinate clause: “Ich spreche langsam, **damit du** mich verstehst.” damit is possible with the same subject too, but um … zu is more common.","fa":"اگر **فاعل‌ها فرق** کنند، **damit** با جملهٔ پیرو لازم است: «Ich spreche langsam, **damit du** mich verstehst.» با فاعل یکسان هم damit ممکن است، اما um … zu رایج‌تر است."}},
+{"type":"table","head":[{"de":"Subjekt","en":"Subject","fa":"فاعل"},{"de":"Form","en":"Form","fa":"شکل"},{"de":"Beispiel","en":"Example","fa":"نمونه"}],"rows":[[{"de":"gleich","en":"same","fa":"یکسان"},"um ... zu","Ich spare, um zu reisen."],[{"de":"verschieden","en":"different","fa":"متفاوت"},"damit","Ich spare, damit meine Tochter studieren kann."]]},
+{"type":"examples","items":[
+{"text":"Sie lernt Deutsch, **um** in Deutschland **zu arbeiten**.","en":"She is learning German to work in Germany.","fa":"آلمانی یاد می‌گیرد تا در آلمان کار کند."},
+{"text":"Er steht früh auf, **um** Sport **zu machen**.","en":"He gets up early to exercise.","fa":"زود بیدار می‌شود تا ورزش کند."},
+{"text":"Ich schreibe es auf, **damit** ich es nicht vergesse.","en":"I write it down so that I don't forget it.","fa":"یادداشتش می‌کنم تا یادم نرود."},
+{"text":"Mach das Fenster zu, **damit** das Baby schlafen kann.","en":"Close the window so the baby can sleep.","fa":"پنجره را ببند تا بچه بتواند بخوابد."},
+{"text":"Ich gehe ins Geschäft, **um** Brot **zu kaufen**.","en":"I go to the shop to buy bread.","fa":"به مغازه می‌روم تا نان بخرم."}]},
+{"type":"tip","text":{"de":"Bei trennbaren Verben: um … an**zu**rufen. Nie „für zu“: nicht „Ich gehe für zu kaufen“, sondern „Ich gehe, **um** zu kaufen“.","en":"With separable verbs: um … an**zu**rufen. Never “für zu”: not “Ich gehe für zu kaufen” but “**um** zu kaufen”.","fa":"در فعل‌های جداشدنی: um … an**zu**rufen. هرگز «für zu» نگویید: «Ich gehe, **um** zu kaufen» درست است، نه «für zu kaufen»."}}],
+"exercises":[
+{"type":"choice","q":"Er spart Geld, ___ ein Auto zu kaufen.","options":["damit","um","für","dass"],"answer":1,"why":{"de":"Gleiches Subjekt, mit zu: um.","en":"Same subject, with zu: um.","fa":"فاعل یکسان و zu در جمله: um."}},
+{"type":"choice","q":"Ich rede laut, ___ alle mich hören.","options":["damit","um","ohne","für"],"answer":0,"why":{"de":"Verschiedene Subjekte: damit.","en":"Different subjects: damit.","fa":"فاعل‌ها متفاوت‌اند: damit."}},
+{"type":"choice","q":"Sie fährt nach Köln, um ihre Freundin ___.","options":["besuchen","besucht","zu besuchen","zum Besuchen"],"answer":2,"why":{"de":"um … zu + Infinitiv.","en":"um … zu + infinitive.","fa":"um … zu + مصدر."}},
+{"type":"choice","q":"Ich gebe dir meine Nummer, damit du mich anrufen ___.","options":["kann","können","zu können","kannst"],"answer":3,"why":{"de":"damit + du + Verb am Ende.","en":"damit + du + verb last.","fa":"damit + du + فعل در آخر."}},
+{"type":"choice","q":"Er trinkt Kaffee, um wach ___.","options":["bleiben","zu bleiben","bleibt","geblieben"],"answer":1,"why":{"de":"um … zu bleiben.","en":"um … zu bleiben.","fa":"um … zu bleiben."}},
+{"type":"type","q":"Ich stehe früh auf, ___ joggen zu gehen.","answers":["um"],"why":{"de":"Gleiches Subjekt: um … zu.","en":"Same subject: um … zu.","fa":"فاعل یکسان: um … zu."}},
+{"type":"type","q":"Die Mutter macht das Licht aus, ___ das Kind schläft.","answers":["damit"],"why":{"de":"Verschiedene Subjekte: damit.","en":"Different subjects: damit.","fa":"فاعل متفاوت: damit."}},
+{"type":"order","parts":["Er","geht","zum Arzt,","um","sich","untersuchen","zu lassen."],"tr":{"de":"Ein Termin wegen der Gesundheit.","en":"He goes to the doctor to get examined.","fa":"پیش پزشک می‌رود تا معاینه شود."}},
+{"type":"order","parts":["Ich","übe","jeden Tag,","damit","ich","besser","werde."],"tr":{"de":"Ein fleißiger Plan.","en":"I practise every day so that I get better.","fa":"هر روز تمرین می‌کنم تا بهتر شوم."}},
+{"type":"order","parts":["Sie","braucht","ein","Wörterbuch,","um","den Text","zu verstehen."],"tr":{"de":"Ohne Hilfe geht es nicht.","en":"She needs a dictionary to understand the text.","fa":"برای فهمیدن متن به فرهنگ لغت نیاز دارد."}}]}

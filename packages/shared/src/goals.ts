@@ -5,6 +5,7 @@
  */
 import { z } from "zod";
 import { coverage, type CoverageCard, type CoverageItem } from "./coverage.js";
+import { msg, t } from "./i18n.js";
 import { lemmaKey } from "./keys.js";
 import { LANG_CODES } from "./languages.js";
 
@@ -125,22 +126,22 @@ function currentValue(goal: Goal, ctx: GoalContext): { value: number; target: nu
   const lang = goal.lang;
   switch (goal.kind) {
     case "words_new":
-      return { value: Math.max(0, knownWords(ctx.cards, lang) - goal.baseline), target: goal.target, unit: "Wörter" };
+      return { value: Math.max(0, knownWords(ctx.cards, lang) - goal.baseline), target: goal.target, unit: msg("Wörter") };
     case "words_total":
-      return { value: knownWords(ctx.cards, lang), target: goal.target, unit: "Wörter" };
+      return { value: knownWords(ctx.cards, lang), target: goal.target, unit: msg("Wörter") };
     case "words_added":
-      return { value: uniqueWords(ctx.cards, (c) => c.createdAt >= goal.startAt && (!lang || c.lang === lang)), target: goal.target, unit: "Wörter" };
+      return { value: uniqueWords(ctx.cards, (c) => c.createdAt >= goal.startAt && (!lang || c.lang === lang)), target: goal.target, unit: msg("Wörter") };
     case "reviews":
-      return { value: ctx.reviews.filter((r) => !r.deleted && !r.manual && r.at >= goal.startAt).length, target: goal.target, unit: "Antworten" };
+      return { value: ctx.reviews.filter((r) => !r.deleted && !r.manual && r.at >= goal.startAt).length, target: goal.target, unit: msg("Antworten") };
     case "streak":
-      return { value: streakDays(ctx.reviews, ctx.now, ctx.dayStart), target: goal.target, unit: "Tage" };
+      return { value: streakDays(ctx.reviews, ctx.now, ctx.dayStart), target: goal.target, unit: msg("Tage") };
     case "collection": {
       const c = ctx.collections.find((x) => x.id === goal.collectionId && !x.deleted);
       if (!c) return { value: 0, target: goal.target, unit: "%", missingCollection: true };
       return { value: Math.floor(coverage(c.items, ctx.cards).ratio * 100), target: Math.min(100, goal.target), unit: "%" };
     }
     case "checklist":
-      return { value: goal.items.filter((i) => i.done).length, target: Math.max(1, goal.items.length), unit: "erledigt" };
+      return { value: goal.items.filter((i) => i.done).length, target: Math.max(1, goal.items.length), unit: msg("erledigt") };
   }
 }
 
@@ -172,10 +173,10 @@ export function goalProgress(goal: Goal, ctx: GoalContext): GoalProgress {
 
 /** Wie anspruchsvoll ist ein Wortziel? Neue Wörter pro Tag bis zur Frist. */
 export function wordsPerDayHint(perDay: number): { level: GoalDifficulty; text: string } {
-  if (perDay <= 3) return { level: "leicht", text: "entspannt – wenige Minuten am Tag" };
-  if (perDay <= 8) return { level: "mittel", text: "machbar mit täglichem Lernen" };
-  if (perDay <= 20) return { level: "ambitioniert", text: "ambitioniert – plane täglich feste Lernzeit ein" };
-  return { level: "ambitioniert", text: "sehr viel – mehr als 20 neue Wörter am Tag behält kaum jemand dauerhaft" };
+  if (perDay <= 3) return { level: "leicht", text: t("entspannt – wenige Minuten am Tag") };
+  if (perDay <= 8) return { level: "mittel", text: t("machbar mit täglichem Lernen") };
+  if (perDay <= 20) return { level: "ambitioniert", text: t("ambitioniert – plane täglich feste Lernzeit ein") };
+  return { level: "ambitioniert", text: t("sehr viel – mehr als 20 neue Wörter am Tag behält kaum jemand dauerhaft") };
 }
 
 // ---- Vorlagen ----------------------------------------------------------------
@@ -194,47 +195,47 @@ export interface GoalTemplate {
 
 export const GOAL_TEMPLATES: GoalTemplate[] = [
   // leicht
-  { id: "words-50-30", difficulty: "leicht", kind: "words_new", target: 50, days: 30, title: "50 neue Wörter in 30 Tagen", description: "Knapp 2 Wörter am Tag – ideal zum Einstieg." },
-  { id: "streak-7", difficulty: "leicht", kind: "streak", target: 7, days: 10, title: "7 Tage am Stück lernen", description: "Eine Woche lang jeden Tag eine kleine Runde." },
-  { id: "reviews-200-14", difficulty: "leicht", kind: "reviews", target: 200, days: 14, title: "200 Antworten in 2 Wochen", description: "Rund 15 Karten am Tag festigen den Wortschatz." },
+  { id: "words-50-30", difficulty: "leicht", kind: "words_new", target: 50, days: 30, title: msg("50 neue Wörter in 30 Tagen"), description: msg("Knapp 2 Wörter am Tag – ideal zum Einstieg.") },
+  { id: "streak-7", difficulty: "leicht", kind: "streak", target: 7, days: 10, title: msg("7 Tage am Stück lernen"), description: msg("Eine Woche lang jeden Tag eine kleine Runde.") },
+  { id: "reviews-200-14", difficulty: "leicht", kind: "reviews", target: 200, days: 14, title: msg("200 Antworten in 2 Wochen"), description: msg("Rund 15 Karten am Tag festigen den Wortschatz.") },
   {
     id: "first-chat",
     difficulty: "leicht",
     kind: "checklist",
     target: 1,
     days: 21,
-    title: "Mein erstes Gespräch",
-    description: "Die Grundlagen, um jemandem in der Lernsprache zu schreiben.",
-    items: ["Begrüßung und Verabschiedung lernen", "Mich vorstellen (Name, Herkunft, Beruf)", "Zahlen 1–20 lernen", "20 Alltagswörter lernen", "Eine Nachricht an einen Freund schreiben", "Eine Korrektur annehmen"],
+    title: msg("Mein erstes Gespräch"),
+    description: msg("Die Grundlagen, um jemandem in der Lernsprache zu schreiben."),
+    items: [msg("Begrüßung und Verabschiedung lernen"), msg("Mich vorstellen (Name, Herkunft, Beruf)"), msg("Zahlen 1–20 lernen"), msg("20 Alltagswörter lernen"), msg("Eine Nachricht an einen Freund schreiben"), msg("Eine Korrektur annehmen")],
   },
   // mittel
-  { id: "words-300-90", difficulty: "mittel", kind: "words_new", target: 300, days: 90, title: "300 neue Wörter in 3 Monaten", description: "Gut 3 Wörter am Tag – genug für einfache Gespräche." },
-  { id: "collection-80-42", difficulty: "mittel", kind: "collection", target: 80, days: 42, title: "Eine Sammlung zu 80 % kennen", description: "Lied, Buch oder Lernpfad: in 6 Wochen 80 % der Wörter sicher." },
-  { id: "streak-30", difficulty: "mittel", kind: "streak", target: 30, days: 35, title: "30-Tage-Serie", description: "Einen Monat lang jeden Tag lernen." },
-  { id: "reviews-1500-30", difficulty: "mittel", kind: "reviews", target: 1500, days: 30, title: "1500 Antworten in 30 Tagen", description: "Etwa 50 Karten am Tag." },
+  { id: "words-300-90", difficulty: "mittel", kind: "words_new", target: 300, days: 90, title: msg("300 neue Wörter in 3 Monaten"), description: msg("Gut 3 Wörter am Tag – genug für einfache Gespräche.") },
+  { id: "collection-80-42", difficulty: "mittel", kind: "collection", target: 80, days: 42, title: msg("Eine Sammlung zu 80 % kennen"), description: msg("Lied, Buch oder Lernpfad: in 6 Wochen 80 % der Wörter sicher.") },
+  { id: "streak-30", difficulty: "mittel", kind: "streak", target: 30, days: 35, title: msg("30-Tage-Serie"), description: msg("Einen Monat lang jeden Tag lernen.") },
+  { id: "reviews-1500-30", difficulty: "mittel", kind: "reviews", target: 1500, days: 30, title: msg("1500 Antworten in 30 Tagen"), description: msg("Etwa 50 Karten am Tag.") },
   {
     id: "a1-basics",
     difficulty: "mittel",
     kind: "checklist",
     target: 1,
     days: 60,
-    title: "A1-Grundlagen",
-    description: "Die Themen der ersten Stufe abhaken.",
-    items: ["Familie und Freunde", "Essen und Trinken", "Uhrzeit und Wochentage", "Wegbeschreibung", "Einkaufen", "Wetter", "Hobbys", "Ein kurzer Text über mich"],
+    title: msg("A1-Grundlagen"),
+    description: msg("Die Themen der ersten Stufe abhaken."),
+    items: [msg("Familie und Freunde"), msg("Essen und Trinken"), msg("Uhrzeit und Wochentage"), msg("Wegbeschreibung"), msg("Einkaufen"), msg("Wetter"), msg("Hobbys"), msg("Ein kurzer Text über mich")],
   },
   // ambitioniert
-  { id: "words-1000-180", difficulty: "ambitioniert", kind: "words_new", target: 1000, days: 180, title: "1000 neue Wörter in 6 Monaten", description: "Rund 5–6 Wörter am Tag – die häufigsten 1000 decken den Großteil von Alltagstexten ab." },
-  { id: "words-total-2000-365", difficulty: "ambitioniert", kind: "words_total", target: 2000, days: 365, title: "Wortschatz von 2000 Wörtern", description: "Grundlage für B1 – in einem Jahr." },
-  { id: "collection-100-30", difficulty: "ambitioniert", kind: "collection", target: 100, days: 30, title: "Eine Sammlung komplett", description: "Jedes Wort einer Sammlung in 30 Tagen sicher können." },
-  { id: "streak-100", difficulty: "ambitioniert", kind: "streak", target: 100, days: 110, title: "100-Tage-Serie", description: "Hundert Tage ohne Pause." },
+  { id: "words-1000-180", difficulty: "ambitioniert", kind: "words_new", target: 1000, days: 180, title: msg("1000 neue Wörter in 6 Monaten"), description: msg("Rund 5–6 Wörter am Tag – die häufigsten 1000 decken den Großteil von Alltagstexten ab.") },
+  { id: "words-total-2000-365", difficulty: "ambitioniert", kind: "words_total", target: 2000, days: 365, title: msg("Wortschatz von 2000 Wörtern"), description: msg("Grundlage für B1 – in einem Jahr.") },
+  { id: "collection-100-30", difficulty: "ambitioniert", kind: "collection", target: 100, days: 30, title: msg("Eine Sammlung komplett"), description: msg("Jedes Wort einer Sammlung in 30 Tagen sicher können.") },
+  { id: "streak-100", difficulty: "ambitioniert", kind: "streak", target: 100, days: 110, title: msg("100-Tage-Serie"), description: msg("Hundert Tage ohne Pause.") },
 ];
 
 export const GOAL_KIND_LABEL: Record<GoalKind, string> = {
-  words_new: "Neue Wörter sicher lernen",
-  words_total: "Wortschatz-Größe erreichen",
-  words_added: "Wörter hinzufügen",
-  collection: "Sammlung/Lernpfad kennen",
-  reviews: "Antworten (Wiederholungen)",
-  streak: "Lernserie (Tage am Stück)",
-  checklist: "Checkliste",
+  words_new: msg("Neue Wörter sicher lernen"),
+  words_total: msg("Wortschatz-Größe erreichen"),
+  words_added: msg("Wörter hinzufügen"),
+  collection: msg("Sammlung/Lernpfad kennen"),
+  reviews: msg("Antworten (Wiederholungen)"),
+  streak: msg("Lernserie (Tage am Stück)"),
+  checklist: msg("Checkliste"),
 };

@@ -1,0 +1,51 @@
+title: Meinungen und Sätze verbinden | Opinions and linking sentences | نظر دادن و پیوند جمله‌ها
+description: Du kannst deine Meinung sagen, begründen und Sätze miteinander verbinden. | You can give your opinion, justify it and link sentences together. | شما می‌توانید نظر خود را بگویید، برایش دلیل بیاورید و جمله‌ها را به هم پیوند دهید.
+grammar: past.3p
+== sentences
+Ich glaube, dass du recht hast. | I think that you are right. | فکر می‌کنم حق با توست.
+Alle waren dafür, nur mein Bruder war dagegen. | Everyone was in favour, only my brother was against. | همه موافق بودند، فقط برادرم مخالف بود.
+Sie gingen spazieren, obwohl es regnete. | They went for a walk although it was raining. | آنها با اینکه باران می‌آمد به پیاده‌روی رفتند.
+Die Gäste kamen nicht, deshalb aßen wir allein. | The guests did not come, so we ate alone. | مهمان‌ها نیامدند، به همین دلیل تنها غذا خوردیم.
+Meiner Meinung nach ist der Plan ziemlich gut. | In my opinion the plan is quite good. | به نظر من این برنامه نسبتاً خوب است.
+Niemand wusste genau, wann der Bus kommt. | Nobody knew exactly when the bus was coming. | هیچ‌کس دقیقاً نمی‌دانست اتوبوس کی می‌آید.
+== words
+meinen | verb | to mean, to think | منظور داشتن, فکر کردن | Was meinst du mit diesem Satz? | What do you mean by this sentence? | منظورت از این جمله چیست؟
+deshalb | adv | therefore, that is why | به همین دلیل | Ich bin krank, deshalb bleibe ich zu Hause. | I am ill, that is why I am staying at home. | مریضم، به همین دلیل در خانه می‌مانم.
+wirklich | adv | really | واقعاً | Das Essen war wirklich sehr lecker. | The food was really very tasty. | غذا واقعاً خیلی خوشمزه بود.
+dass | conj | that | که | Ich freue mich, dass ihr gekommen seid. | I am glad that you came. | خوشحالم که آمدید.
+jemand | pron | someone | کسی | Jemand hat für dich angerufen. | Someone phoned for you. | کسی برای تو زنگ زد.
+Meinung | f | opinion | نظر, عقیده | Deine Meinung ist mir sehr wichtig. | Your opinion is very important to me. | نظر تو برایم خیلی مهم است.
+obwohl | conj | although | با اینکه, اگرچه | Er arbeitet, obwohl er sehr müde ist. | He is working although he is very tired. | او با اینکه خیلی خسته است کار می‌کند.
+etwa | adv | about, approximately | تقریباً, حدود | Die Fahrt dauert etwa zwei Stunden. | The journey takes about two hours. | سفر حدود دو ساعت طول می‌کشد.
+glauben | verb | to believe, to think | باور کردن, فکر کردن | Ich glaube, sie kommt erst morgen. | I think she is only coming tomorrow. | فکر می‌کنم او فردا می‌آید.
+trotzdem | adv | nevertheless, anyway | با این حال | Es war kalt, trotzdem gingen sie schwimmen. | It was cold, but they went swimming anyway. | هوا سرد بود، با این حال آنها به شنا رفتند.
+wenn | conj | if, when | اگر, وقتی | Wenn du Zeit hast, ruf mich an. | If you have time, call me. | اگر وقت داشتی به من زنگ بزن.
+manche | pron | some | بعضی | Manche Leute trinken keinen Kaffee. | Some people do not drink coffee. | بعضی‌ها قهوه نمی‌خورند.
+zustimmen | verb | to agree | موافقت کردن | In diesem Punkt kann ich dir zustimmen. | I can agree with you on this point. | در این مورد می‌توانم با تو موافق باشم.
+bestimmt | adv | definitely, surely | حتماً | Du schaffst die Prüfung bestimmt. | You will definitely pass the exam. | تو حتماً در امتحان قبول می‌شوی.
+der Meinung sein | expr | to be of the opinion | بر این عقیده بودن | Ich bin der Meinung, dass er recht hat. | I am of the opinion that he is right. | من بر این عقیده‌ام که حق با اوست.
+sondern | conj | but (rather) | بلکه | Wir fahren nicht heute, sondern morgen. | We are not going today but tomorrow. | ما امروز نمی‌رویم، بلکه فردا می‌رویم.
+überhaupt | adv | at all, anyway | اصلاً | Das habe ich überhaupt nicht verstanden. | I did not understand that at all. | این را اصلاً نفهمیدم.
+stimmen | verb | to be correct | درست بودن | Die Rechnung kann nicht stimmen. | The bill cannot be correct. | این صورت‌حساب نمی‌تواند درست باشد.
+bevor | conj | before | قبل از اینکه | Wasch dir die Hände, bevor du isst. | Wash your hands before you eat. | قبل از اینکه غذا بخوری دست‌هایت را بشور.
+also | adv | so, therefore | پس | Du bist also morgen nicht da? | So you are not here tomorrow? | پس تو فردا اینجا نیستی؟
+mehrere | pron | several | چندین | Sie haben mehrere Stunden gewartet. | They waited for several hours. | آنها چندین ساعت منتظر ماندند.
+dafür | adv | in favour of it, for it | موافق (آن) | Die meisten Nachbarn waren sofort dafür. | Most neighbours were immediately in favour. | بیشتر همسایه‌ها فوراً موافق بودند.
+denken | verb | to think | فکر کردن | Die Kinder dachten, die Schule fällt aus. | The children thought school was cancelled. | بچه‌ها فکر کردند مدرسه تعطیل است.
+wahrscheinlich | adv | probably | احتمالاً | Er kommt wahrscheinlich etwas später. | He will probably come a bit later. | او احتمالاً کمی دیرتر می‌آید.
+ob | conj | whether, if | که آیا | Ich weiß nicht, ob der Laden offen ist. | I do not know whether the shop is open. | نمی‌دانم که آیا مغازه باز است.
+wenigstens | adv | at least | دست‌کم | Ruf wenigstens deine Mutter an. | At least call your mother. | دست‌کم به مادرت زنگ بزن.
+recht haben | expr | to be right | حق داشتن | Meine Eltern wollten immer recht haben. | My parents always wanted to be right. | پدر و مادرم همیشه می‌خواستند حق با آنها باشد.
+außerdem | adv | besides, also | علاوه بر این | Die Wohnung ist klein und außerdem teuer. | The flat is small and expensive besides. | این خانه کوچک است و علاوه بر این گران است.
+sicherlich | adv | certainly | بی‌شک, مسلماً | Das war sicherlich keine leichte Entscheidung. | That was certainly not an easy decision. | این بی‌شک تصمیم آسانی نبود.
+fast | adv | almost | تقریباً | Die Flasche ist fast leer. | The bottle is almost empty. | بطری تقریباً خالی است.
+deswegen | adv | for that reason | برای همین | Der Zug fiel aus, deswegen kamen wir spät. | The train was cancelled, so we arrived late. | قطار لغو شد، برای همین دیر رسیدیم.
+zum Beispiel | expr | for example | مثلاً | Ich mag Obst, zum Beispiel Äpfel. | I like fruit, apples for example. | من میوه دوست دارم، مثلاً سیب.
+niemand | pron | nobody | هیچ‌کس | Am Sonntag war niemand im Büro. | Nobody was in the office on Sunday. | یکشنبه هیچ‌کس در اداره نبود.
+dagegen | adv | against it | مخالف (آن) | Hast du etwas dagegen, wenn ich rauche? | Do you mind if I smoke? | اشکالی دارد اگر سیگار بکشم؟
+nachdem | conj | after | بعد از اینکه | Nachdem sie gegessen hatten, gingen sie schlafen. | After they had eaten, they went to bed. | بعد از اینکه غذا خوردند، خوابیدند.
+ziemlich | adv | quite, rather | نسبتاً | Heute ist es ziemlich heiß. | It is quite hot today. | امروز هوا نسبتاً گرم است.
+sogar | adv | even | حتی | Er kann sogar Japanisch lesen. | He can even read Japanese. | او حتی می‌تواند ژاپنی بخواند.
+einige | pron | a few, some | چند, چندتا | Einige Schüler hatten die Aufgabe vergessen. | A few pupils had forgotten the task. | چند دانش‌آموز تکلیف را فراموش کرده بودند.
+ungefähr | adv | roughly, about | تقریباً, حدوداً | Ungefähr zwanzig Leute waren da. | About twenty people were there. | تقریباً بیست نفر آنجا بودند.
+genau | adv | exactly | دقیقاً | Genau das wollte ich auch sagen. | That is exactly what I wanted to say too. | دقیقاً همین را می‌خواستم بگویم.

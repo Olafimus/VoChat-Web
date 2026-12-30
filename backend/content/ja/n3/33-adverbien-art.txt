@@ -1,0 +1,55 @@
+title: Wie? Art und Weise | How? Manner | چگونه؟ شیوه و حالت
+description: Du kannst beschreiben, auf welche Weise etwas geschieht und wie sicher du dir bist. | You can describe how something happens and how sure you are. | شما می‌توانید بگویید کاری چگونه انجام می‌شود و چقدر مطمئن هستید.
+== sentences
+部屋をきちんと片づけてから、ゆっくり休みます。 | Nachdem ich das Zimmer ordentlich aufgeräumt habe, ruhe ich mich in Ruhe aus. | After tidying the room properly, I will take a leisurely rest.
+本当はとにかく早く帰りたいです。 | Eigentlich will ich einfach nur schnell nach Hause. | Actually, I just want to go home early anyway.
+偶然、駅で昔の友達に会いました。 | Zufällig habe ich am Bahnhof einen alten Freund getroffen. | By chance I met an old friend at the station.
+是非、普段の生活について聞かせてください。 | Erzählen Sie mir unbedingt von Ihrem Alltag. | Please do tell me about your everyday life.
+多分、彼はもちろん来ると言うでしょう。 | Wahrscheinlich wird er sagen, dass er selbstverständlich kommt. | He will probably say that of course he is coming.
+このまま真っ直ぐ行くと、おそらく五分で着きます。 | Wenn Sie so geradeaus gehen, sind Sie wahrscheinlich in fünf Minuten da. | If you keep going straight, you will probably arrive in five minutes.
+== words
+きちんと | きちんと | adv | ordentlich, genau | properly, neatly | مرتب, دقیق | 毎朝、きちんと朝ご飯を食べます。 | Jeden Morgen frühstücke ich ordentlich. | Every morning I eat a proper breakfast.
+実 | じつ | noun | Wahrheit, Wirklichkeit | truth, reality | حقیقت, واقعیت | 実を言うと、料理は苦手です。 | Ehrlich gesagt, kann ich nicht gut kochen. | To tell the truth, I am bad at cooking.
+ざっと | ざっと | adv | grob, flüchtig | roughly, briefly | سرسری, تقریبی | 出かける前に新聞をざっと読みます。 | Vor dem Weggehen überfliege ich die Zeitung. | Before going out I skim the newspaper.
+偶 | たま | adj | gelegentlich, selten | occasional, rare | گاه‌به‌گاه, نادر | 偶には外で食事をしましょう。 | Lass uns ab und zu auswärts essen. | Let us eat out once in a while.
+正確 | せいかく | adj | genau, korrekt | accurate, precise | دقیق, صحیح | この時計はとても正確です。 | Diese Uhr geht sehr genau. | This watch is very accurate.
+どうしても | どうしても | adv | unbedingt, um jeden Preis, einfach nicht | no matter what, by all means | هر طور شده, هرچه می‌کنم | どうしてもその人の名前が思い出せません。 | Ich kann mich einfach nicht an den Namen erinnern. | I just cannot remember that person's name.
+そっと | そっと | adv | leise, behutsam | softly, gently | آهسته, به‌آرامی | 赤ちゃんが寝ているので、そっとドアを閉めました。 | Weil das Baby schläft, habe ich die Tür leise geschlossen. | The baby is asleep, so I closed the door softly.
+正午 | しょうご | noun | Mittag, zwölf Uhr | noon | ظهر | 受付は正午までです。 | Die Anmeldung ist bis zwölf Uhr mittags geöffnet. | The reception is open until noon.
+勿論 | もちろん | adv | natürlich, selbstverständlich | of course | البته | 勿論、手伝います。 | Natürlich helfe ich. | Of course I will help.
+ぼんやり | ぼんやり | adv | verschwommen, geistesabwesend | vaguely, absent-mindedly | مبهم, حواس‌پرت | 窓の外をぼんやり見ていました。 | Ich habe gedankenverloren aus dem Fenster geschaut. | I was gazing absent-mindedly out of the window.
+別に | べつに | adv | nicht besonders | not particularly | چندان نه, خاصی نیست | 今日は別に予定はありません。 | Heute habe ich nichts Besonderes vor. | I have no particular plans today.
+そっくり | そっくり | adj | zum Verwechseln ähnlich | just like, identical | عیناً شبیه | 彼は声がお父さんにそっくりです。 | Seine Stimme ist genau wie die seines Vaters. | His voice is just like his father's.
+本物 | ほんもの | noun | das Echte, Original | the real thing, genuine article | اصل | この花は本物に見えません。 | Diese Blume sieht nicht echt aus. | This flower does not look real.
+ちゃんと | ちゃんと | adv | richtig, wie es sich gehört | properly, duly | درست و حسابی | 出かける時はちゃんと鍵をかけてください。 | Schließen Sie beim Weggehen richtig ab. | Please lock up properly when you go out.
+実に | じつに | adv | wirklich, wahrhaftig | truly, really | واقعاً, به‌راستی | 山の上からの景色は実にきれいでした。 | Die Aussicht vom Berg war wirklich schön. | The view from the mountain was truly beautiful.
+偶然 | ぐうぜん | adv | zufällig | by chance | تصادفاً | 偶然、同じ電車に乗りました。 | Zufällig sind wir in denselben Zug gestiegen. | By chance we got on the same train.
+まるで | まるで | adv | geradezu, wie, als ob | just like, as if | انگار, درست مثل | 今日はまるで春のように暖かいです。 | Heute ist es so warm, als wäre Frühling. | Today is as warm as if it were spring.
+必死 | ひっし | adj | verzweifelt, mit aller Kraft | desperate, frantic | با تمام توان, سراسیمه | 試験に合格するために必死で勉強しました。 | Um die Prüfung zu bestehen, habe ich wie verrückt gelernt. | I studied desperately to pass the exam.
+じっと | じっと | adv | still, reglos, unverwandt | still, fixedly | بی‌حرکت, خیره | 子供はじっと座っていられません。 | Kinder können nicht still sitzen. | Children cannot sit still.
+実は | じつは | adv | eigentlich, um ehrlich zu sein | actually, in fact | راستش | 実は、来月引っ越します。 | Eigentlich ziehe ich nächsten Monat um. | Actually, I am moving next month.
+むしろ | むしろ | adv | eher, lieber | rather, if anything | بلکه, ترجیحاً | 休みの日はむしろ家にいたいです。 | An freien Tagen bleibe ich lieber zu Hause. | On days off I would rather stay at home.
+ぴったり | ぴったり | adv | genau passend | exactly, perfectly | دقیقاً اندازه | この服は私にぴったりです。 | Diese Kleidung passt mir genau. | These clothes fit me perfectly.
+正式 | せいしき | adj | offiziell, förmlich | official, formal | رسمی | 結果は来週、正式に発表されます。 | Das Ergebnis wird nächste Woche offiziell bekannt gegeben. | The result will be officially announced next week.
+とにかく | とにかく | adv | jedenfalls, erst einmal | anyway, at any rate | به هر حال, فعلاً | とにかく一度やってみましょう。 | Probieren wir es erst einmal aus. | Anyway, let us try it once.
+必ずしも | かならずしも | adv | nicht unbedingt, nicht immer | not necessarily | لزوماً (در نفی) | 高い物が必ずしもいいとは限りません。 | Teure Dinge sind nicht unbedingt gut. | Expensive things are not necessarily good.
+ゆっくり | ゆっくり | adv | langsam, in Ruhe | slowly, leisurely | آهسته, سر فرصت | もう少しゆっくり話してください。 | Bitte sprechen Sie etwas langsamer. | Please speak a little more slowly.
+実際 | じっさい | adv | tatsächlich, in der Praxis | actually, in practice | در عمل, واقعاً | 実際に使ってみると、とても便利です。 | Wenn man es tatsächlich benutzt, ist es sehr praktisch. | When you actually use it, it is very handy.
+是非 | ぜひ | adv | unbedingt, sehr gern | by all means | حتماً | 是非、うちに遊びに来てください。 | Besuchen Sie uns unbedingt einmal. | Please do come and visit us.
+そのまま | そのまま | adv | so wie es ist | as it is | همان‌طور | 靴をはいたまま入らず、そのまま待ってください。 | Kommen Sie nicht in Schuhen herein, sondern warten Sie so dort. | Do not come in with your shoes on; wait just as you are.
+かもしれない | かもしれない | expr | vielleicht, möglicherweise | may, might | شاید, ممکن است | 午後は雨が降るかもしれない。 | Am Nachmittag regnet es vielleicht. | It might rain in the afternoon.
+一致 | いっち | noun | Übereinstimmung | agreement, coincidence | تطابق, هم‌نظری | みんなの意見が一致しました。 | Die Meinungen aller stimmten überein. | Everyone's opinions agreed.
+まさに | まさに | adv | genau, wirklich | exactly, truly | دقیقاً, به‌راستی | それはまさに私が欲しかった物です。 | Das ist genau das, was ich haben wollte. | That is exactly what I wanted.
+尤も | もっとも | adj | einleuchtend, berechtigt | reasonable, natural | منطقی, به‌جا | あなたが怒るのは尤もです。 | Dass Sie sich ärgern, ist verständlich. | It is only natural that you are angry.
+本当 | ほんとう | noun | Wahrheit, wirklich | truth, really | واقعیت, راست | その話は本当ですか。 | Ist diese Geschichte wahr? | Is that story true?
+何とか | なんとか | adv | irgendwie | somehow | یک‌جوری | 何とか締め切りに間に合いました。 | Irgendwie habe ich die Frist geschafft. | Somehow I made the deadline.
+出来るだけ | できるだけ | adv | möglichst, so gut wie möglich | as much as possible | تا حد امکان | 出来るだけ野菜を食べるようにしています。 | Ich versuche, möglichst viel Gemüse zu essen. | I try to eat vegetables as much as possible.
+普段 | ふだん | adv | normalerweise, im Alltag | usually, ordinarily | معمولاً | 普段は六時に起きます。 | Normalerweise stehe ich um sechs auf. | I usually get up at six.
+滅多に | めったに | adv | selten, kaum | rarely, seldom | به‌ندرت | 私は滅多に映画館に行きません。 | Ich gehe selten ins Kino. | I rarely go to the cinema.
+多分 | たぶん | adv | wahrscheinlich, vielleicht | probably | احتمالاً | 明日は多分晴れるでしょう。 | Morgen wird es wahrscheinlich sonnig. | It will probably be sunny tomorrow.
+真っ直ぐ | まっすぐ | adv | geradeaus, direkt | straight, directly | مستقیم | 仕事が終わったら、真っ直ぐ家に帰ります。 | Nach der Arbeit gehe ich direkt nach Hause. | After work I go straight home.
+偶々 | たまたま | adv | zufällig, gerade mal | by chance, happen to | اتفاقی | 偶々その店の前を通りました。 | Ich kam zufällig an dem Geschäft vorbei. | I happened to pass by that shop.
+新た | あらた | adj | neu | new, fresh | تازه, نو | 四月から新たな生活が始まります。 | Ab April beginnt ein neues Leben. | A new life starts in April.
+おそらく | おそらく | adv | wohl, vermutlich | probably, likely | به احتمال زیاد | この道はおそらく駅に続いています。 | Dieser Weg führt wohl zum Bahnhof. | This road probably leads to the station.
+思わず | おもわず | adv | unwillkürlich | involuntarily, instinctively | ناخودآگاه | その知らせを聞いて、思わず大きな声を出しました。 | Als ich die Nachricht hörte, schrie ich unwillkürlich auf. | Hearing the news, I cried out without thinking.
+真っ赤 | まっか | adj | knallrot | bright red | سرخ سرخ | 恥ずかしくて顔が真っ赤になりました。 | Vor Scham wurde mein Gesicht knallrot. | I was so embarrassed that my face turned bright red.

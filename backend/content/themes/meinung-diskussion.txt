@@ -1,0 +1,39 @@
+group: gefuehle
+title: Meinung und Diskussion | Opinions and discussion | نظر و بحث
+description: Die eigene Meinung sagen, zustimmen und widersprechen. | Giving your view, agreeing and disagreeing. | بیان نظر، موافقت و مخالفت.
+langs: de, en, ja
+== words
+Meinung | f | A2 | opinion | B1 | نظر | nazar | B1 | 意見 | いけん | N4
+meinen | verb | A2 | mean | A2 | منظور داشتن | manzur dāštan | B1 | 言いたい | いいたい | N4
+denken | verb | A1 | think | A1 | فکر کردن | fekr kardan | A2 | 思う | おもう | N4
+finden | verb | A1 | consider | B2 | دانستن | dānestan | B1 | 考える | かんがえる | N4
+Ich glaube, dass | expr | A2 | I believe that | B1 | به نظر من | be nazar-e man | A2 | と思います | とおもいます | N4
+diskutieren | verb | B1 | discuss | B1 | بحث کردن | bahs kardan | B1 | 議論する | ぎろんする | N1
+Diskussion | f | B1 | discussion | B1 | بحث | bahs | B1 | 討論 | とうろん | N1
+zustimmen | verb | B1 | agree | A2 | موافقت کردن | movāfeqat kardan | B2 | 賛成する | さんせいする | N3
+widersprechen | verb | B2 | contradict | B2 | مخالفت کردن | moxālefat kardan | B2 | 反論する | はんろんする | N1
+ablehnen | verb | B2 | reject | B2 | رد کردن | rad kardan | B1 | 反対する | はんたいする | N3
+Recht haben | expr | A2 | be right | A2 | حق داشتن | haq dāštan | B1 | 正しい | ただしい | N4
+sich irren | verb | B2 | be mistaken | B2 | اشتباه کردن | eštebāh kardan | A2 | 間違える | まちがえる | N4
+überzeugen | verb | B2 | convince | B2 | قانع کردن | qāne' kardan | B2 | 納得させる | なっとくさせる | N1
+behaupten | verb | B2 | claim | B2 | ادعا کردن | edde'ā kardan | B2 | 主張する | しゅちょうする | N1
+begründen | verb | B2 | justify | B2 | دلیل آوردن | dalil āvardan | B2 | 理由を述べる | りゆうをのべる | N2
+Argument | n | B2 | argument | B2 | استدلال | estedlāl | C1 | 論拠 | ろんきょ | N1
+Grund | m | B1 | reason | A2 | دلیل | dalil | B1 | 理由 | りゆう | N4
+Beispiel | n | A1 | example | A1 | مثال | mesāl | B1 | 例 | れい | N3
+Vorteil | m | B1 | advantage | B1 | مزیت | maziyat | B2 | 長所 | ちょうしょ | N2
+Nachteil | m | B1 | disadvantage | B1 | عیب | eyb | B1 | 短所 | たんしょ | N2
+Vorschlag | m | B1 | suggestion | B1 | پیشنهاد | pišnahād | B1 | 提案 | ていあん | N2
+vorschlagen | verb | B1 | suggest | B1 | پیشنهاد دادن | pišnahād dādan | B1 | 提案する | ていあんする | N2
+bezweifeln | verb | C1 | doubt | B2 | تردید داشتن | tardid dāštan | B2 | 疑う | うたがう | N2
+betonen | verb | B2 | emphasize | B2 | تأکید کردن | ta'kid kardan | B2 | 強調する | きょうちょうする | N1
+einwenden | verb | C1 | object | C1 | ایراد گرفتن | irād gereftan | B2 | 異議を唱える | いぎをとなえる | N1
+zugeben | verb | B2 | admit | B2 | اعتراف کردن | e'terāf kardan | B2 | 認める | みとめる | N2
+unterbrechen | verb | B2 | interrupt | B2 | حرف کسی را قطع کردن | harf-e kasi rā qat' kardan | B2 | 話をさえぎる | はなしをさえぎる | N1
+einerseits | adv | B2 | on the one hand | B2 | از یک طرف | az yek taraf | B2 | 一方では | いっぽうでは | N2
+andererseits | adv | B2 | on the other hand | B2 | از طرف دیگر | az taraf-e digar | B2 | 他方では | たほうでは | N1
+trotzdem | adv | B1 | nevertheless | B2 | با این حال | bā in hāl | B2 | それでも | それでも | N3
+auf jeden Fall | expr | B1 | definitely | B1 | حتماً | hatman | A2 | 絶対に | ぜったいに | N3
+Es kommt darauf an | expr | B1 | it depends | B1 | بستگی دارد | bastegi dārad | B1 | 場合によります | ばあいによります | N3
+Standpunkt | m | C1 | point of view | B2 | دیدگاه | didgāh | B2 | 立場 | たちば | N2
+Kritik | f | B2 | criticism | B2 | انتقاد | enteqād | B2 | 批判 | ひはん | N1

@@ -1,0 +1,33 @@
+{"id":"keigo-sonkei","topic":"politeness",
+"title":{"de":"Keigo I: Respektsprache (尊敬語)","en":"Keigo I: respectful language (尊敬語)"},
+"summary":{"de":"Du kannst Handlungen von Vorgesetzten und Kunden respektvoll ausdrücken.","en":"You can respectfully describe what superiors and customers do."},
+"blocks":[
+{"type":"text","text":{"de":"**尊敬語** (そんけいご) hebt die Person, **die handelt**. Man benutzt es für Lehrer, Vorgesetzte oder Kunden, **nie für sich selbst**.","en":"**尊敬語** (そんけいご) raises the person **who acts**. It is used for teachers, superiors or customers, **never for yourself**."}},
+{"type":"text","text":{"de":"Es gibt drei Wege: **お + Verbstamm + になる** (お読みになる), die Passivform als leichte Höflichkeit (読まれる) und eigene Verben für häufige Handlungen. Bitten: **お + Stamm + ください**.","en":"There are three ways: **お + verb stem + になる** (お読みになる), the passive form as mild politeness (読まれる), and special verbs for common actions. Requests: **お + stem + ください**."}},
+{"type":"table","head":[{"de":"Normal","en":"Plain"},{"de":"Respektform","en":"Respectful"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+["行く・来る・いる","いらっしゃる",{"de":"gehen, kommen, da sein","en":"go, come, be"}],
+["する","なさる",{"de":"tun","en":"do"}],
+["言う","おっしゃる",{"de":"sagen","en":"say"}],
+["食べる・飲む","召し上がる",{"de":"essen, trinken","en":"eat, drink"}],
+["見る","ご覧になる",{"de":"sehen","en":"see"}],
+["知っている","ご存じだ",{"de":"wissen","en":"know"}],
+["くれる","くださる",{"de":"mir geben","en":"give me"}]]},
+{"type":"examples","items":[
+{"text":"先生はもう**お帰りになりました**。","reading":"せんせいはもうおかえりになりました。","de":"Der Lehrer ist schon nach Hause gegangen.","en":"The teacher has already gone home."},
+{"text":"社長は会議室に**いらっしゃいます**。","reading":"しゃちょうはかいぎしつにいらっしゃいます。","de":"Der Direktor ist im Sitzungsraum.","en":"The president is in the meeting room."},
+{"text":"お客様は何を**召し上がります**か。","reading":"おきゃくさまはなにをめしあがりますか。","de":"Was möchten Sie essen?","en":"What would you like to eat?"},
+{"text":"部長が**おっしゃった**とおりです。","reading":"ぶちょうがおっしゃったとおりです。","de":"Es ist genau, wie Sie sagten.","en":"It is just as you said."},
+{"text":"こちらで少々**お待ちください**。","reading":"こちらでしょうしょうおまちください。","de":"Bitte warten Sie hier einen Moment.","en":"Please wait here for a moment."}]},
+{"type":"tip","text":{"de":"Unregelmäßig: いらっしゃる, なさる, おっしゃる, くださる bilden die ます-Form mit **います**: いらっしゃいます, nicht いらっしゃります.","en":"Irregular: いらっしゃる, なさる, おっしゃる, くださる form the ます-form with **います**: いらっしゃいます, not いらっしゃります."}}],
+"exercises":[
+{"type":"choice","q":"先生はこの本を___になりましたか。","options":["お読む","お読み","ご読み","お読んで"],"answer":1,"why":{"de":"お + Verbstamm + になる.","en":"お + verb stem + になる."}},
+{"type":"choice","q":"社長は明日、大阪へ___。","options":["いらっしゃいます","まいります","うかがいます","おります"],"answer":0,"why":{"de":"Die anderen sind Bescheidenheitsformen.","en":"The others are humble forms."}},
+{"type":"choice","q":"お客様、お飲み物は何を___か。","options":["いただきます","拝見します","召し上がります","申します"],"answer":2,"why":{"de":"Gast trinkt: 召し上がる.","en":"The guest drinks: 召し上がる."}},
+{"type":"choice","q":"田中様のことを___ですか。","options":["お知り","お知っている","拝見","ご存じ"],"answer":3,"why":{"de":"知っている → ご存じだ.","en":"知っている → ご存じだ."}},
+{"type":"choice","q":"どうぞ、こちらの写真を___ください。","options":["ご覧","拝見して","お見","見られて"],"answer":0},
+{"type":"choice","q":"先生がそう___。","options":["申しました","おりました","おっしゃいました","いたしました"],"answer":2,"why":{"de":"言う → おっしゃる.","en":"言う → おっしゃる."}},
+{"type":"type","q":"どうぞ、こちらにお座り___。","answers":["ください","下さい"],"tr":{"de":"Bitte nehmen Sie hier Platz.","en":"Please have a seat here."}},
+{"type":"type","q":"部長は何時に戻ら___ますか。","answers":["れ"],"tr":{"de":"Wann kommt der Abteilungsleiter zurück?","en":"What time will the manager be back?"},"why":{"de":"Passivform als Respektform: 戻られる.","en":"Passive as a respectful form: 戻られる."}},
+{"type":"order","parts":["先生は","いつ","日本へ","いらっしゃいましたか"],"also":[[1,0,2,3],[0,2,1,3]],"tr":{"de":"Wann sind Sie (Herr Lehrer) nach Japan gekommen?","en":"When did you come to Japan, professor?"}},
+{"type":"order","parts":["こちらの","書類に","お名前を","お書きください"],"also":[[2,0,1,3]],"tr":{"de":"Bitte schreiben Sie Ihren Namen auf dieses Formular.","en":"Please write your name on this form."}}
+]}

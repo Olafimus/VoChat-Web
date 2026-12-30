@@ -1,0 +1,50 @@
+title: Körper und Gesundheit | Body and health | بدن و سلامتی
+description: Du kannst beim Arzt sagen, was dir wehtut. | You can tell the doctor what hurts. | شما می‌توانید به پزشک بگویید کجایتان درد می‌کند.
+== sentences
+Mein Kopf tut heute weh. | My head hurts today. | امروز سرم درد می‌کند.
+Ich bin krank und habe Fieber. | I am ill and have a fever. | من مریضم و تب دارم.
+Der Arzt gibt mir ein Rezept. | The doctor gives me a prescription. | پزشک به من نسخه می‌دهد.
+Seit gestern habe ich Husten. | I have had a cough since yesterday. | از دیروز سرفه دارم.
+Du sollst viel Wasser trinken. | You should drink a lot of water. | باید زیاد آب بنوشی.
+Warum bist du so müde? | Why are you so tired? | چرا این‌قدر خسته‌ای؟
+== words
+Körper | m | body | بدن | Sport ist gut für den Körper. | Sport is good for the body. | ورزش برای بدن خوب است.
+Arzt | m | doctor | پزشک | Ich gehe morgen zum Arzt. | I am going to the doctor tomorrow. | فردا پیش دکتر می‌روم.
+Auge | n | eye | چشم | Mein linkes Auge ist rot. | My left eye is red. | چشم چپم قرمز است.
+krank | adj | ill, sick | بیمار, مریض | Meine Tochter ist heute krank. | My daughter is ill today. | دخترم امروز مریض است.
+Hand | f | hand | دست | Gib mir bitte deine Hand. | Please give me your hand. | لطفاً دستت را به من بده.
+sollen | verb | should, to be supposed to | باید | Ich soll im Bett bleiben. | I am supposed to stay in bed. | من باید در رختخواب بمانم.
+Zahn | m | tooth | دندان | Dieser Zahn tut sehr weh. | This tooth hurts a lot. | این دندان خیلی درد می‌کند.
+Fieber | n | fever | تب | Das Kind hat hohes Fieber. | The child has a high fever. | بچه تب بالایی دارد.
+Bein | n | leg | پا | Mein Bein ist gebrochen. | My leg is broken. | پایم شکسته است.
+Praxis | f | doctor's practice | مطب | Die Praxis ist mittwochs geschlossen. | The practice is closed on Wednesdays. | مطب چهارشنبه‌ها تعطیل است.
+Kopf | m | head | سر | Er hat eine Mütze auf dem Kopf. | He has a cap on his head. | او کلاهی روی سرش دارد.
+weil | conj | because | چون | Ich bleibe hier, weil ich krank bin. | I am staying here because I am ill. | اینجا می‌مانم چون مریضم.
+Herz | n | heart | قلب | Sein Herz ist ganz gesund. | His heart is completely healthy. | قلب او کاملاً سالم است.
+Tablette | f | tablet, pill | قرص | Nehmen Sie morgens eine Tablette. | Take one tablet in the morning. | صبح‌ها یک قرص بخورید.
+Nase | f | nose | بینی | Meine Nase ist ganz rot. | My nose is very red. | بینی‌ام کاملاً قرمز شده است.
+Versichertenkarte | f | health insurance card | کارت بیمهٔ درمانی | Haben Sie Ihre Versichertenkarte dabei? | Do you have your insurance card with you? | کارت بیمه‌تان همراهتان است؟
+Finger | m | finger | انگشت | Ich habe mir den Finger verletzt. | I have hurt my finger. | انگشتم زخمی شده است.
+wehtun | verb | to hurt | درد کردن | Wo tut es Ihnen weh? | Where does it hurt? | کجایتان درد می‌کند؟
+Rücken | m | back | کمر, پشت | Vom Sitzen tut mein Rücken weh. | My back hurts from sitting. | از نشستن کمرم درد می‌کند.
+dürfen | verb | may, to be allowed to | اجازه داشتن | Darf ich heute Sport machen? | May I do sport today? | اجازه دارم امروز ورزش کنم؟
+Ohr | n | ear | گوش | Mein rechtes Ohr tut weh. | My right ear hurts. | گوش راستم درد می‌کند.
+Schnupfen | m | runny nose, cold | آبریزش بینی | Im Winter habe ich oft Schnupfen. | In winter I often have a runny nose. | زمستان اغلب آبریزش بینی دارم.
+Fuß | m | foot | پا | Mein Fuß ist ein bisschen dick. | My foot is a bit swollen. | پایم کمی ورم کرده است.
+Krankenhaus | n | hospital | بیمارستان | Meine Oma liegt im Krankenhaus. | My grandma is in hospital. | مادربزرگم در بیمارستان بستری است.
+Mund | m | mouth | دهان | Öffnen Sie bitte den Mund. | Please open your mouth. | لطفاً دهانتان را باز کنید.
+gesund | adj | healthy | سالم | Obst und Gemüse sind gesund. | Fruit and vegetables are healthy. | میوه و سبزی سالم است.
+seit | prep | since, for | از | Er wohnt seit einem Jahr hier. | He has lived here for a year. | او یک سال است که اینجا زندگی می‌کند.
+Hals | m | throat, neck | گلو, گردن | Mein Hals tut beim Schlucken weh. | My throat hurts when I swallow. | موقع قورت دادن گلویم درد می‌کند.
+Ärztin | f | doctor (female) | پزشک (زن) | Die Ärztin ist sehr freundlich. | The doctor is very friendly. | خانم دکتر خیلی مهربان است.
+Schmerz | m | pain | درد | Der Schmerz ist jetzt weg. | The pain is gone now. | درد الان رفع شده است.
+Haar | n | hair | مو | Sie hat ein Haar im Auge. | She has a hair in her eye. | یک تار مو توی چشمش رفته است.
+fünfzig | num | fifty | پنجاه | Die Tabletten kosten fünfzig Euro. | The tablets cost fifty euros. | قرص‌ها پنجاه یورو قیمت دارند.
+Bauch | m | stomach, belly | شکم | Mir tut der Bauch weh. | My stomach hurts. | شکمم درد می‌کند.
+Medikament | n | medicine | دارو | Dieses Medikament hilft gut. | This medicine works well. | این دارو خوب اثر می‌کند.
+Gute Besserung | expr | get well soon | امیدوارم زود خوب شوید | Du bist krank? Gute Besserung! | You are ill? Get well soon! | مریضی؟ امیدوارم زود خوب شوی!
+Arm | m | arm | بازو, دست | Er trägt das Kind im Arm. | He is carrying the child in his arm. | او بچه را در بغل گرفته است.
+Husten | m | cough | سرفه | Der Husten ist in der Nacht stark. | The cough is bad at night. | سرفه در شب شدید است.
+müde | adj | tired | خسته | Nach der Arbeit bin ich müde. | After work I am tired. | بعد از کار خسته‌ام.
+Rezept | n | prescription | نسخه | Mit dem Rezept gehst du zur Apotheke. | You take the prescription to the pharmacy. | با نسخه به داروخانه می‌روی.
+warum | adv | why | چرا | Warum kommst du nicht mit? | Why are you not coming along? | چرا با ما نمی‌آیی؟

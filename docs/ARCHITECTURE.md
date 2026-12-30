@@ -99,6 +99,40 @@ damit nicht alles auf denselben Tag fällt.
 - Je Karte (Wortschatz → Bearbeiten): Erinnerung jetzt, Stabilität, Schwierigkeit, nächste Wiederholung und eine Tabelle
   aller Antworten mit Pause, Erinnerung vorher und Wirkung (S vorher → nachher, Faktor).
 
+### Stufen und „sitzt sicher“ (`srs.ts`)
+
+Die Stufe einer Karte folgt aus der Historie, nicht aus einer einzelnen Antwort. Als **Nachweis** zählt eine richtige Antwort mit
+mindestens 12 Stunden Abstand zum vorigen; nach einem Fehler beginnt das Zählen neu.
+
+- **gekonnt** (`review`): zwei Nachweise, davon einer selbst abgerufen (Muttersprache → Lernsprache oder getippt in der Lernsprache).
+  Wer ein Wort nur erkennt, braucht vier Nachweise und 21 Tage Stabilität.
+- **gemeistert** (`mastered`): zusätzlich 60 Tage Stabilität und zwei eigene Abrufe.
+- **sitzt sicher** in der Statistik: mindestens 21 Tage Stabilität (`isSafe`). „Kenne ich schon“ zählt als Nachweis.
+- Bestehende Karten stuft `useScheduleMigration.ts` einmal neu ein; geändert wird nur die Stufe, keine Antwort.
+
+### Andere passende Wörter
+
+Passt ein getipptes Wort auch zur gezeigten Bedeutung („danke“: ممنون, مرسی, متشکرم), meldet `web/src/lib/synonyms.ts` „richtig, aber
+anderes Wort gesucht“: neuer Versuch, keine Wertung. Verglichen wird mit den eigenen Karten und dem geladenen Wörterbuch-Paket.
+
+### Kennenlernen
+
+Neue Wörter werden vor der ersten Abfrage vorgestellt (`IntroTask.tsx`): Wort, Beispiele, Formen, einmal selbst schreiben. Das setzt nur
+`introducedAt` und gibt keine Lernpunkte; „Schon bekannt“ überspringt das Wort. Abfragen werden gemischt, nie in Listenfolge.
+Jede Lernkarte hat einen Optionen-Knopf (`WordOptions.tsx`). Wer ihn vor der Antwort öffnet, sieht die Lösung; das Wort kommt dann
+ohne Wertung später noch einmal.
+
+### Schriften (`/glyphs`)
+
+Japanisch: Hiragana, Katakana, Kanji. Persisch: Buchstaben, verbundene Formen (nur lesen) und Ziffern. Modi: Kennenlernen (ohne
+Lernpunkte), Erkennen, Nachzeichnen, Masterclass. Persische Punkte dürfen in beliebiger Folge gesetzt werden (`looseDots`). Im Lernpfad
+und bei der Einrichtung steht die Schrift für Einsteiger an erster Stelle.
+
+### Grammatik (`/grammar`)
+
+Lektionen je Sprache als statische Dateien, dazu der Artikel-Trainer (der/die/das) und Lückenaufgaben für Deutsch. Der Übungsstand
+(`practice`) nutzt Leitner-Fächer; vor der Wiedervorlage steigt kein Fach.
+
 ### Eigene Entscheidungen
 
 Ignorieren (nie abfragen), „kenne ich schon“ (als manuelle Antwort protokolliert, zählt nicht in die Behaltensquote),
@@ -231,8 +265,16 @@ Nutzer (synchronisiert bzw. serverseitig):
 Lernkarte (`cards`): Lemma, Sprache, optional Verweis auf das Lexem, Bedeutung, Notiz, Niveau, Status und
 SRS-Werte (Ease, Intervall, Fälligkeit). Die SRS-Logik (`packages/shared/src/srs.ts`) läuft identisch auf Client und Server.
 
+## Neuigkeiten und Updates
+
+- Die Startseite zeigt unter „Neuigkeiten“ neue Funktionen (`web/src/lib/appNews.ts`, gefiltert nach Lernsprachen), verfügbare
+  Sprachpaket-Aktualisierungen und Meldungen der Community. Der erste Teil geht auch ohne Konto. Neue Meldung = neuer Eintrag in der Liste.
+- Die installierte App sucht beim Zurückholen und stündlich nach einer neuen Version („Neue Version verfügbar“).
+
 ## Mehrsprachigkeit
 
+- Die **Oberfläche** gibt es auf Deutsch, Englisch und Persisch (rechts nach links). Der deutsche Text ist der Schlüssel, Übersetzungen
+  liegen in `web/src/i18n/{en,fa}`; `node scripts/check-i18n.mjs` findet Lücken.
 - Jeder Nutzer hat eine **Muttersprache** (`nativeLang`) und beliebig viele **Lernsprachen** mit Ziel-Niveau.
 - Die Wörterbuch-Antworten liefern Bedeutungen bevorzugt in der Muttersprache (`senses.gloss_lang`), sonst auf Englisch.
   Die Sprache der Kurzbedeutung steht ausdrücklich in `glossLang` (kein Textpräfix); die Oberfläche zeigt bei Abweichung
@@ -308,6 +350,27 @@ Knopf an/aus, Stimme (automatisch / nur Gerät / nur erzeugt), Autoplay beim Ler
 - Pro Sitzung nur fällige/ausgewählte Karten im Speicher; Persistenz schreibt gebündelt (150 ms) und zeilenweise.
 - Offene Punkte: Code-Splitting der Web-App (Bundle ca. 650 kB unkomprimiert), virtuelle Liste im Wortschatz ab
   einigen tausend Karten, Caching der Wörterbuchabfragen im Client.
+
+## Wörterbuch-Pakete und schnelle Wörterliste
+
+Vertrag: `packages/shared/src/packs.ts`, Server: `backend/src/packs.ts` (`/packs`, `/packs/:lang/parts/:n`,
+`/changes`, `/catalog`).
+
+- Jede Sprache hat eine Version (`dict_versions`), jedes Stammwort die Version seiner letzten Änderung
+  (`lexeme_versions`, Vergleich über einen Hash). Die Wortreihenfolge wird je Version festgehalten, damit die Teile
+  (je 5.000 Wörter, häufigste zuerst) lückenlos zusammenpassen. Teile entstehen beim ersten Abruf und liegen gzip-gepackt
+  unter `PACK_CACHE_DIR` (Standard `backend/data/cache/packs`, leer = nur im Speicher).
+- Veröffentlicht wird nach Seed-Jobs und den Skripten, nach Experten-/Community-Entscheidungen (30 s entprellt) und beim
+  Serverstart für alles Unfertige: nie veröffentlichte Sprachen und Vormerkungen (`app_settings`, `pack_pending:*`).
+- Liste und Suche filtern auf `lexemes.listed` (sichtbar, keine reine Wortform) und `lexemes.glossed`. Beide pflegen
+  Datenbank-Trigger (Migration 0015), sie stimmen also auch ohne Veröffentlichung. Für jede Sortierung gibt es einen
+  Teil-Index; auf Postgres beschleunigt `pg_trgm` (falls verfügbar) die Teilstring-Suche in Bedeutungen.
+- Lernpfade, Niveaus und VoChat-Sammlungen ändern sich auch ohne neue Wörter: `catalogVersion` (Hash über ihren Inhalt)
+  steht in `/packs` und im Katalog. Weicht sie ab, lädt das Gerät nur den Katalog neu. Die Pfad- und Niveau-Dateien
+  werden beim Serverstart gelesen; nach Änderungen also neu starten. Reine Änderungen am Code, der den Katalog baut,
+  ändern die Kennung nicht.
+- Persische Einträge ohne Wortart werden beim Import, bei „Wortformen zuordnen“ und nach dem Einspielen eines Snapshots
+  mit dem eindeutig passenden Eintrag zusammengeführt (`importers/merge-bare.ts`) und ausgeblendet.
 
 ## Community & Rollen
 

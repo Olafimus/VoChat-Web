@@ -1,0 +1,41 @@
+group: grundlagen
+title: Zahlen und Rechnen | Numbers and maths | عددها و حساب
+description: Zahlen, Ordnungszahlen, Brüche und alles rund ums Rechnen. | Numbers, ordinals, fractions and everything about calculating. | عددها، عددهای ترتیبی، کسرها و هر چه به حساب مربوط است.
+langs: de, en, ja
+== words
+null | num | A1 | zero | A1 | صفر | sefr | A1 | ゼロ | ゼロ | N5
+sieben | num | A1 | seven | A1 | هفت | haft | A1 | 七つ | ななつ | N5
+zwölf | num | A1 | twelve | A1 | دوازده | davāzdah | A1 | 十二 | じゅうに | N5
+siebzehn | num | A1 | seventeen | A1 | هفده | hefdah | A1 | 十七 | じゅうなな | N5
+siebzig | num | A1 | seventy | A1 | هفتاد | haftād | A1 | 七十 | ななじゅう | N5
+hundert | num | A1 | hundred | A1 | صد | sad | A1 | 百 | ひゃく | N5
+tausend | num | A1 | thousand | A1 | هزار | hezār | A1 | 千 | せん | N5
+Million | f | A2 | million | A2 | میلیون | milyun | A2 | 百万 | ひゃくまん | N4
+Milliarde | f | B1 | billion | B1 | میلیارد | milyārd | B1 | 十億 | じゅうおく | N2
+erste | adj | A1 | first | A1 | اول | avval | A1 | 最初 | さいしょ | N4
+dritte | adj | A2 | third | A2 | سوم | sevvom | A2 | 三番目 | さんばんめ | N5
+letzte | adj | A2 | last | A1 | آخر | āxar | A2 | 最後 | さいご | N4
+Hälfte | f | A2 | half | A1 | نصف | nesf | A2 | 半分 | はんぶん | N5
+Drittel | n | B1 | one third | B1 | یک‌سوم | yek sevvom | B1 | 三分の一 | さんぶんのいち | N3
+Viertel | n | A2 | quarter | A2 | یک‌چهارم | yek čahārom | B1 | 四分の一 | よんぶんのいち | N3
+anderthalb | num | B1 | one and a half | B1 | یک و نیم | yek-o nim | A2 | 一個半 | いっこはん | N4
+Prozent | n | A2 | percent | A2 | درصد | darsad | B1 | パーセント | パーセント | N3
+doppelt | adj | B1 | double | B1 | دو برابر | do barābar | B1 | 二倍 | にばい | N3
+Dutzend | n | B2 | dozen | B1 | دوجین | dojin | C1 | ダース | ダース | N1
+gerade Zahl | f | B2 | even number | B2 | عدد زوج | adad-e zowj | B2 | 偶数 | ぐうすう | N1
+ungerade Zahl | f | B2 | odd number | B2 | عدد فرد | adad-e fard | B2 | 奇数 | きすう | N1
+Komma | n | B1 | decimal point | B2 | ممیز | momayyez | B2 | 小数点 | しょうすうてん | N1
+zählen | verb | A1 | count | A1 | شمردن | šemordan | A2 | 数える | かぞえる | N3
+rechnen | verb | A2 | calculate | B1 | حساب کردن | hesāb kardan | A2 | 計算する | けいさんする | N3
+addieren | verb | B1 | add | A2 | جمع کردن | jam' kardan | B1 | 足す | たす | N3
+subtrahieren | verb | B2 | subtract | B2 | تفریق کردن | tafriq kardan | B2 | 引く | ひく | N4
+multiplizieren | verb | B2 | multiply | B2 | ضرب کردن | zarb kardan | B2 | 掛ける | かける | N3
+teilen | verb | A2 | divide | B1 | تقسیم کردن | taqsim kardan | B1 | 割る | わる | N3
+schätzen | verb | B1 | estimate | B2 | تخمین زدن | taxmin zadan | B2 | 見積もる | みつもる | N1
+aufrunden | verb | B2 | round up | B2 | رو به بالا گرد کردن | ru be bālā gerd kardan | C1 | 切り上げる | きりあげる | N1
+Summe | f | B1 | total | B1 | مجموع | majmu' | B2 | 合計 | ごうけい | N2
+Durchschnitt | m | B1 | average | B1 | میانگین | miyāngin | B2 | 平均 | へいきん | N3
+ungefähr | adv | A2 | approximately | B1 | تقریباً | taqriban | A2 | 約 | やく | N3
+mindestens | adv | A2 | at least | A2 | حداقل | haddeaqal | B1 | 少なくとも | すくなくとも | N3
+höchstens | adv | B1 | at most | B1 | حداکثر | haddeaksar | B1 | 多くても | おおくても | N2
+Telefonnummer | f | A1 | phone number | A1 | شماره تلفن | šomāre telefon | A1 | 電話番号 | でんわばんごう | N5

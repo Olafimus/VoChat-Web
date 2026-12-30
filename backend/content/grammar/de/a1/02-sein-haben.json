@@ -1,0 +1,31 @@
+{"id":"sein-haben","topic":"pronoun",
+"title":{"de":"Personalpronomen, sein und haben","en":"Personal pronouns, sein and haben","fa":"ضمیرهای شخصی، sein و haben"},
+"summary":{"de":"Du kannst dich und andere vorstellen und sagen, was jemand ist und hat.","en":"You can introduce yourself and others and say what someone is and has.","fa":"می‌توانید خودتان و دیگران را معرفی کنید و بگویید کسی چه هست و چه دارد."},
+"blocks":[
+{"type":"text","text":{"de":"Im Deutschen braucht jeder Satz ein Subjekt, meist ein Nomen oder ein Pronomen: **ich, du, er, sie, es, wir, ihr, sie, Sie**. Man lässt es nicht weg, auch wenn die Verbform schon klar ist.","en":"Every German sentence needs a subject, usually a noun or a pronoun: **ich, du, er, sie, es, wir, ihr, sie, Sie**. You do not leave it out, even if the verb form is already clear.","fa":"در آلمانی هر جمله فاعل لازم دارد، معمولاً یک اسم یا ضمیر: **ich, du, er, sie, es, wir, ihr, sie, Sie**. برخلاف فارسی، ضمیر را نمی‌توان حذف کرد، حتی اگر شناسهٔ فعل شخص را نشان دهد."}},
+{"type":"table","head":[{"de":"Pronomen","en":"Pronoun","fa":"ضمیر"},"sein","haben"],"rows":[
+["ich","bin","habe"],["du","bist","hast"],["er / sie / es","ist","hat"],["wir","sind","haben"],["ihr","seid","habt"],["sie / Sie","sind","haben"]]},
+{"type":"text","text":{"de":"**er** steht für Männer, **sie** für Frauen, und auch Dinge sind er, sie oder es, je nach Artikel. **Sie** (groß) ist die höfliche Anrede für eine oder mehrere Personen.","en":"**er** is used for men, **sie** for women, and things are also er, sie or es, depending on their article. **Sie** (capital S) is the polite form of “you” for one or several people.","fa":"فارسی برای همه «او» دارد، اما آلمانی **er** (مرد) و **sie** (زن) را جدا می‌کند. اشیا هم بسته به حرف تعریفشان er، sie یا es هستند. **Sie** با حرف بزرگ یعنی «شما»ی محترمانه، برای یک یا چند نفر."}},
+{"type":"examples","items":[
+{"text":"**Ich bin** neu hier.","en":"I am new here.","fa":"من اینجا تازه‌واردم."},
+{"text":"Das ist mein Bruder. **Er ist** Arzt.","en":"This is my brother. He is a doctor.","fa":"این برادرم است. او پزشک است."},
+{"text":"Das ist Frau Weber. **Sie ist** sehr nett.","en":"This is Ms Weber. She is very nice.","fa":"این خانم وبر است. او خیلی مهربان است."},
+{"text":"**Du hast** ein schönes Zimmer.","en":"You have a nice room.","fa":"اتاق قشنگی داری."},
+{"text":"**Sind Sie** Herr Ahmadi?","en":"Are you Mr Ahmadi?","fa":"شما آقای احمدی هستید؟"},
+{"text":"Der Tisch ist neu. **Er ist** groß.","en":"The table is new. It is big.","fa":"میز نو است. بزرگ است."}]},
+{"type":"tip","text":{"de":"Alter sagt man mit **sein**: Ich **bin** 20 Jahre alt. Hunger, Durst und Zeit sagt man mit **haben**: Ich **habe** Hunger.","en":"Age takes **sein**: Ich **bin** 20 Jahre alt. Hunger, thirst and time take **haben**: Ich **habe** Hunger (I am hungry).","fa":"برای سن از **sein** استفاده می‌شود: Ich **bin** 20 Jahre alt. اما برای گرسنگی، تشنگی و وقت از **haben**: Ich **habe** Hunger (گرسنه‌ام). در آلمانی گرسنگی را «دارند»."}}
+],
+"exercises":[
+{"type":"choice","q":"Ich ___ aus dem Iran.","options":["bist","bin","ist"],"answer":1,"tr":{"de":"Ich bin aus dem Iran.","en":"I am from Iran.","fa":"من اهل ایرانم."}},
+{"type":"choice","q":"Du ___ heute sehr müde.","options":["bin","ist","bist","seid"],"answer":2},
+{"type":"choice","q":"Meine Schwester ist Studentin. ___ ist 22.","options":["Sie","Er","Es"],"answer":0,"why":{"de":"Schwester ist weiblich: sie.","en":"A sister is female: sie.","fa":"خواهر مؤنث است: sie."}},
+{"type":"choice","q":"Wir ___ zwei Kinder.","options":["sind","habt","hat","haben"],"answer":3,"tr":{"de":"Wir haben zwei Kinder.","en":"We have two children.","fa":"ما دو بچه داریم."}},
+{"type":"choice","q":"Ihr ___ eine schöne Wohnung.","options":["haben","habt","hast"],"answer":1},
+{"type":"choice","q":"Der Film ist neu. ___ ist sehr gut.","options":["Es","Sie","Er"],"answer":2,"why":{"de":"der Film: er.","en":"der Film is masculine: er.","fa":"der Film مذکر است: er."}},
+{"type":"choice","q":"Herr Schulz, ___ Sie Zeit?","options":["haben","habt","hast","hat"],"answer":0,"why":{"de":"Höfliche Anrede: Sie haben.","en":"Polite form: Sie haben.","fa":"صورت محترمانه: Sie haben."}},
+{"type":"type","q":"Ich ___ Hunger.","answers":["habe","hab'","hab"],"tr":{"de":"Ich habe Hunger.","en":"I am hungry.","fa":"من گرسنه‌ام."},"why":{"de":"Hunger steht mit haben.","en":"Hunger takes haben.","fa":"گرسنگی با haben می‌آید."}},
+{"type":"type","q":"Ihr ___ sehr nett.","answers":["seid"],"tr":{"de":"Ihr seid sehr nett.","en":"You (all) are very nice.","fa":"شماها خیلی مهربانید."}},
+{"type":"order","parts":["Ich","bin","25","Jahre","alt"],"tr":{"de":"Ich bin 25 Jahre alt.","en":"I am 25 years old.","fa":"من بیست و پنج سالم است."}},
+{"type":"order","parts":["Er","hat","einen","Hund"],"tr":{"de":"Er hat einen Hund.","en":"He has a dog.","fa":"او یک سگ دارد."}},
+{"type":"order","parts":["Bist","du","auch","Student"],"tr":{"de":"Bist du auch Student?","en":"Are you a student too?","fa":"تو هم دانشجو هستی؟"}}
+]}

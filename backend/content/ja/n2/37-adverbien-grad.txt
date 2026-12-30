@@ -1,0 +1,48 @@
+title: Adverbien: Grad und Menge | Adverbs: degree and amount | قیدها: اندازه و مقدار
+description: Du kannst ausdrücken, wie stark, wie viel und mit welcher Haltung etwas geschieht. | You can express how strongly, how much and with what attitude something happens. | شما می‌توانید بگویید چیزی با چه شدت، چه مقدار و با چه نگرشی انجام می‌شود.
+== sentences
+今日のテストは案外やさしかったです。 | Der Test heute war erstaunlich leicht. | Today's test was surprisingly easy.
+せめて一日だけでも、ゆっくり休みたいです。 | Ich möchte mich wenigstens einen Tag lang richtig ausruhen. | I want to have a good rest for at least one day.
+冷蔵庫には食べ物がぎっしり入っています。 | Der Kühlschrank ist bis oben hin voll mit Essen. | The fridge is packed tight with food.
+折角来たのに、店は閉まっていました。 | Ich bin extra gekommen, aber der Laden war zu. | I came all the way, but the shop was closed.
+薬を飲んだら、幾分楽になりました。 | Nach der Tablette ging es mir etwas besser. | After taking the medicine, I felt somewhat better.
+雪で、町中が真っ白になりました。 | Durch den Schnee wurde die ganze Stadt schneeweiß. | The snow turned the whole town pure white.
+== words
+うんと | うんと | adv | tüchtig, sehr viel | a lot, very much | خیلی زیاد | 若いうちに、うんと勉強してください。 | Lernen Sie tüchtig, solange Sie jung sind. | Study a lot while you are young.
+大して | たいして | adv | (nicht) besonders, (nicht) sehr | (not) very, (not) much | چندان | 今年の冬は大して寒くありません。 | Dieser Winter ist nicht besonders kalt. | This winter is not very cold.
+すくなくとも | すくなくとも | adv | mindestens, wenigstens | at least | دست‌کم | 駅まで歩くと、すくなくとも二十分かかります。 | Zu Fuß braucht man mindestens zwanzig Minuten zum Bahnhof. | It takes at least twenty minutes to walk to the station.
+真っ黒 | まっくろ | adj | pechschwarz | pitch black | کاملاً سیاه | 魚が焼けすぎて、真っ黒になりました。 | Der Fisch war zu lange auf dem Grill und wurde kohlschwarz. | The fish was grilled too long and turned pitch black.
+ぜひとも | ぜひとも | adv | unbedingt | by all means | حتماً | 次の会議にはぜひとも出席してください。 | Nehmen Sie bitte unbedingt an der nächsten Besprechung teil. | Please be sure to attend the next meeting.
+比較的 | ひかくてき | adv | vergleichsweise, relativ | relatively, comparatively | نسبتاً | この辺りは比較的静かな町です。 | Diese Gegend ist eine vergleichsweise ruhige Stadt. | This area is a relatively quiet town.
+一段と | いちだんと | adv | noch mehr, deutlich | even more, considerably | بیش از پیش | 十二月に入って、一段と寒くなりました。 | Seit Dezember ist es noch einmal deutlich kälter geworden. | Since December began, it has become even colder.
+めちゃくちゃ | めちゃくちゃ | adj | völlig durcheinander, chaotisch | messy, a total mess | به‌هم‌ریخته | 地震で部屋の中がめちゃくちゃになりました。 | Durch das Erdbeben wurde das Zimmer völlig verwüstet. | The earthquake left the room in a total mess.
+何分 | なにぶん | adv | nun einmal, in jedem Fall | after all, anyway | به هر حال | 何分初めてなので、よろしくお願いします。 | Es ist nun einmal mein erstes Mal, haben Sie bitte Nachsicht. | It is my first time, after all, so please bear with me.
+真っ先 | まっさき | noun | allererste Stelle, als Erstes | very first | اول از همه | 合格したことを、真っ先に母に知らせました。 | Als Erstes habe ich meiner Mutter gesagt, dass ich bestanden habe. | I told my mother first of all that I had passed.
+大層 | たいそう | adv | sehr, außerordentlich | very, greatly | بسیار | お客様は大層喜んでいました。 | Der Gast hat sich außerordentlich gefreut. | The guest was very pleased.
+残らず | のこらず | adv | restlos, ohne Ausnahme | without exception, all | تا آخرین دانه | 子供はお菓子を残らず食べてしまいました。 | Das Kind hat die Süßigkeiten restlos aufgegessen. | The child ate up every last one of the sweets.
+なんとなく | なんとなく | adv | irgendwie, ohne besonderen Grund | somehow, for no particular reason | نمی‌دانم چرا | 今日はなんとなく外へ出たくありません。 | Heute habe ich irgendwie keine Lust rauszugehen. | Somehow I don't feel like going out today.
+甚だしい | はなはだしい | adj | gravierend, extrem | extreme, serious | شدید | それは甚だしい誤解だと思います。 | Ich halte das für ein gravierendes Missverständnis. | I think that is a serious misunderstanding.
+割と | わりと | adv | ziemlich, recht | fairly, quite | نسبتاً | この料理は割と簡単に作れます。 | Dieses Gericht lässt sich recht leicht kochen. | This dish is fairly easy to make.
+全般 | ぜんぱん | noun | Gesamtheit, allgemein | the whole, in general | عموم | 彼は音楽全般に詳しいです。 | Er kennt sich allgemein gut mit Musik aus. | He knows a lot about music in general.
+余計 | よけい | adv | umso mehr, noch mehr | all the more, even more | بیشتر | 見るなと言われると、余計見たくなります。 | Wenn man mir sagt, ich soll nicht hinsehen, will ich es umso mehr. | When told not to look, I want to look all the more.
+真っ青 | まっさお | adj | tiefblau, leichenblass | deep blue, deathly pale | رنگ‌پریده | その知らせを聞いて、彼は真っ青になりました。 | Als er die Nachricht hörte, wurde er leichenblass. | He turned deathly pale when he heard the news.
+くれぐれも | くれぐれも | adv | ja recht, ganz besonders | by all means, sincerely | حتماً | くれぐれもお体に気をつけてください。 | Passen Sie ja gut auf Ihre Gesundheit auf. | Please do take good care of yourself.
+大凡 | おおよそ | adv | ungefähr, in etwa | roughly, approximately | تقریباً | 工事は大凡三か月で終わる予定です。 | Die Bauarbeiten sollen in etwa drei Monaten fertig sein. | The construction is expected to finish in roughly three months.
+ともかく | ともかく | adv | jedenfalls, erst einmal | anyway, in any case | به هر حال | ともかく一度、病院へ行ってください。 | Gehen Sie jedenfalls erst einmal ins Krankenhaus. | In any case, please go to the hospital once.
+稀 | まれ | adj | selten, rar | rare | نادر | この地方で雪が降るのは稀です。 | In dieser Gegend schneit es selten. | It is rare for it to snow in this region.
+わりあいに | わりあいに | adv | verhältnismäßig | comparatively | به نسبت | 今朝の電車はわりあいにすいていました。 | Die Bahn war heute Morgen verhältnismäßig leer. | The train was comparatively empty this morning.
+一応 | いちおう | adv | vorsichtshalber, mehr oder weniger | just in case, more or less | محض احتیاط | 晴れていますが、一応傘を持って行きます。 | Es ist sonnig, aber ich nehme vorsichtshalber einen Schirm mit. | It is sunny, but I will take an umbrella just in case.
+なにしろ | なにしろ | adv | schließlich, nun mal | after all, at any rate | آخر | なにしろ人が多くて、前が見えませんでした。 | Es waren schließlich so viele Leute, dass ich nichts sehen konnte. | There were just so many people that I couldn't see ahead.
+格別 | かくべつ | adj | ganz besonders, außergewöhnlich | exceptional, special | فوق‌العاده | 仕事の後のお茶は格別です。 | Ein Tee nach der Arbeit ist etwas ganz Besonderes. | Tea after work is something special.
+飽くまで | あくまで | adv | lediglich, bis zuletzt | strictly, to the end | صرفاً | これは飽くまで私の個人的な意見です。 | Das ist lediglich meine persönliche Meinung. | This is strictly my personal opinion.
+膨大 | ぼうだい | adj | riesig, gewaltig | enormous, vast | عظیم | この研究には膨大な時間がかかりました。 | Diese Forschung hat enorm viel Zeit gekostet. | This research took an enormous amount of time.
+なんとも | なんとも | adv | überhaupt (nicht), wirklich | (not) at all, really | اصلاً | 転びましたが、体はなんともありません。 | Ich bin hingefallen, aber mir fehlt überhaupt nichts. | I fell, but I am not hurt at all.
+一通り | ひととおり | adv | einmal grob, im Großen und Ganzen | roughly, once through | یک دور | 資料には一通り目を通しました。 | Ich habe die Unterlagen einmal durchgesehen. | I have looked through the materials once.
+却って | かえって | adv | im Gegenteil, erst recht | on the contrary, rather | برعکس | タクシーに乗ったら、却って遅くなりました。 | Mit dem Taxi hat es im Gegenteil länger gedauert. | Taking a taxi actually made me later.
+やたらに | やたらに | adv | wahllos, übermäßig | indiscriminately, excessively | بی‌حساب | 知らない人にやたらに住所を教えてはいけません。 | Man sollte Fremden nicht wahllos die Adresse geben. | You shouldn't give your address to strangers indiscriminately.
+せめて | せめて | adv | wenigstens | at least | لااقل | せめて電話ぐらいしてください。 | Rufen Sie doch wenigstens an. | Please at least give me a call.
+真っ白 | まっしろ | adj | schneeweiß | pure white | کاملاً سفید | 洗ったシャツは真っ白になりました。 | Das gewaschene Hemd ist schneeweiß geworden. | The washed shirt turned pure white.
+幾分 | いくぶん | adv | etwas, ein wenig | somewhat | تا حدی | 朝より風は幾分弱くなりました。 | Der Wind ist etwas schwächer als am Morgen. | The wind is somewhat weaker than in the morning.
+ぎっしり | ぎっしり | adv | dicht gepackt, randvoll | packed tightly | کیپ تا کیپ | 本棚には本がぎっしり並んでいます。 | Im Regal stehen die Bücher dicht an dicht. | The bookshelf is packed tightly with books.
+折角 | せっかく | adv | extra, eigens | with much trouble, specially | با این همه زحمت | 折角作った料理が冷めてしまいました。 | Das mit viel Mühe gekochte Essen ist kalt geworden. | The meal I took the trouble to cook has gone cold.
+案外 | あんがい | adv | unerwartet, erstaunlich | unexpectedly, surprisingly | برخلاف انتظار | 駅は案外近くにありました。 | Der Bahnhof war überraschend nah. | The station was surprisingly close.

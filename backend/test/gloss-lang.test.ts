@@ -5,6 +5,7 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { cardSchema } from "@vochat/shared";
 import { createApp } from "../src/app.js";
 import type { Db } from "../src/db/index.js";
+import { parseStarterWord, STARTER_PATHS } from "../src/starter-paths.js";
 import { seedPublicCollections } from "../src/seeds/publicCollections.js";
 import { addGloss, addLexeme, testDb } from "./helpers.js";
 
@@ -121,19 +122,22 @@ describe("collection glosses per native language", () => {
   });
 
   it("serves starter steps likewise", async () => {
-    await addLexeme(db, { id: 811, lang: "ja", lemma: "私", pos: "pronoun", rank: 10 });
-    await addGloss(db, 811, "en", "I");
+    // Stufen-Dateien oder Rückfall im Code: die Erwartungen kommen aus dem ersten Wort der ersten Einheit.
+    const word = parseStarterWord(STARTER_PATHS.ja![0].words[0]);
+    await addLexeme(db, { id: 811, lang: "ja", lemma: word.lemma, pos: word.pos ?? "noun", rank: 10, romanization: word.reading });
+    await addGloss(db, 811, "en", "dictionary meaning");
     const find = async (native: string) => {
       const step = await (await app.request(`/catalog/paths/builtin:ja:start1?native=${native}`)).json();
       return { step, byLemma: Object.fromEntries((step.items as Item[]).map((i) => [i.lemma, i])) as Record<string, Item> };
     };
     const de = await find("de");
     expect(de.step.glossLang).toBe("de");
-    expect(de.byLemma["私"]).toMatchObject({ gloss: "ich", glossLang: "de" });
+    expect(de.byLemma[word.lemma]).toMatchObject(word.de ? { gloss: word.de, glossLang: "de" } : { gloss: word.glosses.en, glossLang: "en" });
     const en = await find("en");
-    expect(en.byLemma["私"]).toMatchObject({ gloss: "I", glossLang: "en" });
+    expect(en.byLemma[word.lemma]).toMatchObject({ gloss: word.glosses.en ?? "dictionary meaning", glossLang: "en" });
     const other = en.step.items.find((i: Item) => i.lexemeId === null && i.gloss);
-    expect(other).toMatchObject({ glossLang: "de" }); // ohne Wörterbuch-Eintrag bleibt die deutsche Bedeutung, gekennzeichnet
+    // Ohne Wörterbuch-Eintrag bleibt die kuratierte Bedeutung, gekennzeichnet (Englisch, wenn kuratiert).
+    expect(other).toMatchObject({ glossLang: word.glosses.en ? "en" : "de" });
   });
 
   it("round-trips glossLang for a user-published collection", async () => {

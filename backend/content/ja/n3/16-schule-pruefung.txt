@@ -1,0 +1,52 @@
+title: Schule und Prüfungen | School and exams | مدرسه و امتحان‌ها
+description: Du kannst über Unterricht, Studium und Prüfungen sprechen und strenge Aufforderungen verstehen. | You can talk about classes, studies and exams and understand blunt commands. | شما می‌توانید درباره‌ی کلاس، تحصیل و امتحان صحبت کنید و دستورهای تند را بفهمید.
+grammar: imperative
+== sentences
+教師は「黒板の字を早く写せ」と言いました。 | Der Lehrer sagte: „Schreib schnell ab, was an der Tafel steht!“ | The teacher said, "Copy the writing on the board quickly!"
+「合格したいなら、もっと勉強しろ」と兄に言われました。 | Mein Bruder sagte zu mir: „Wenn du bestehen willst, lern mehr!“ | My brother told me, "If you want to pass, study more!"
+単語を暗記する時はメモを使います。 | Beim Auswendiglernen von Vokabeln benutze ich Notizzettel. | I use notes when memorising words.
+教授は哲学の論文を書いています。 | Der Professor schreibt eine Abhandlung über Philosophie. | The professor is writing a paper on philosophy.
+留学するために奨学金をもらいました。 | Für das Auslandsstudium habe ich ein Stipendium bekommen. | I received a scholarship to study abroad.
+来学期は専攻の科目が増えます。 | Im nächsten Semester kommen mehr Fächer aus dem Hauptfach dazu. | Next term there will be more subjects in my major.
+== words
+学ぶ | まなぶ | verb | lernen, studieren | to learn, to study | آموختن | 大学で日本の歴史を学んでいます。 | Ich studiere an der Universität japanische Geschichte. | I am studying Japanese history at university.
+黒板 | こくばん | noun | Tafel | blackboard | تخته‌سیاه | 先生は黒板に大きく名前を書きました。 | Der Lehrer schrieb den Namen groß an die Tafel. | The teacher wrote the name in big letters on the board.
+数 | かず | noun | Zahl, Anzahl | number, amount | تعداد, عدد | クラスの学生の数は三十人です。 | Die Klasse hat dreißig Studierende. | The number of students in the class is thirty.
+博士 | はかせ | noun | Doktor, Promovierter | doctor (PhD) | دکتر (دارای دکترا) | 兄は大学院で博士になりました。 | Mein Bruder hat an der Graduiertenschule promoviert. | My brother got a doctorate at graduate school.
+欠席 | けっせき | noun | Fehlen, Abwesenheit | absence | غیبت | 熱があるので、今日は欠席します。 | Ich habe Fieber und fehle heute. | I have a fever, so I will be absent today.
+こんなに | こんなに | adv | so sehr, so viel | this much, so | این‌قدر | こんなに難しい問題は初めてです。 | So eine schwere Aufgabe hatte ich noch nie. | This is the first time I have had such a hard question.
+学期 | がっき | noun | Semester, Schulhalbjahr | term, semester | ترم, نیم‌سال | 新しい学期は四月に始まります。 | Das neue Semester beginnt im April. | The new term starts in April.
+暗記 | あんき | noun | Auswendiglernen | memorization | حفظ کردن | 私は漢字の暗記が苦手です。 | Kanji auswendig zu lernen fällt mir schwer. | I am bad at memorising kanji.
+哲学 | てつがく | noun | Philosophie | philosophy | فلسفه | 哲学の本は読むのに時間がかかります。 | Philosophiebücher zu lesen dauert lange. | Philosophy books take a long time to read.
+当てる | あてる | verb | aufrufen, erraten | to call on, to guess | صدا زدن شاگرد, حدس زدن | 授業で先生に当てられました。 | Im Unterricht hat mich der Lehrer aufgerufen. | The teacher called on me in class.
+訓練 | くんれん | noun | Training, Übung | training, drill | آموزش, تمرین | 学校で地震の訓練がありました。 | In der Schule gab es eine Erdbebenübung. | There was an earthquake drill at school.
+語学 | ごがく | noun | Sprachenlernen, Sprachstudium | language study | یادگیری زبان | 語学には毎日の練習が大切です。 | Beim Sprachenlernen ist tägliches Üben wichtig. | Daily practice is important in language study.
+科目 | かもく | noun | Schulfach | subject | درس | 一番得意な科目は何ですか。 | In welchem Fach bist du am besten? | What subject are you best at?
+数える | かぞえる | verb | zählen | to count | شمردن | 子供が指で数えています。 | Das Kind zählt an den Fingern. | The child is counting on its fingers.
+学者 | がくしゃ | noun | Gelehrter, Wissenschaftler | scholar | دانشمند, پژوهشگر | 彼女は有名な経済の学者です。 | Sie ist eine bekannte Wirtschaftswissenschaftlerin. | She is a well-known economics scholar.
+一種 | いっしゅ | noun | eine Art | a kind, a sort | نوعی | この花はばらの一種です。 | Diese Blume ist eine Art Rose. | This flower is a kind of rose.
+成績 | せいせき | noun | Noten, Leistung | grades, results | نمره | 今学期は成績が上がりました。 | Dieses Semester sind meine Noten besser geworden. | My grades went up this term.
+あんなに | あんなに | adv | so sehr (wie damals) | that much, so | آن‌قدر | あんなに勉強したのに、点が悪かったです。 | Obwohl ich so viel gelernt hatte, war die Punktzahl schlecht. | Although I studied that much, my score was bad.
+教科書 | きょうかしょ | noun | Lehrbuch | textbook | کتاب درسی | 教科書の十ページを開いてください。 | Schlagt bitte im Lehrbuch Seite zehn auf. | Please open the textbook to page ten.
+進学 | しんがく | noun | Übertritt an eine höhere Schule | going on to higher education | ادامه‌ی تحصیل | 高校を出たら大学に進学します。 | Nach der Oberschule gehe ich auf die Universität. | After high school I will go on to university.
+読書 | どくしょ | noun | Lesen (von Büchern) | reading books | کتاب‌خوانی, مطالعه | 寝る前の読書が楽しみです。 | Ich freue mich auf das Lesen vor dem Schlafen. | I look forward to reading before bed.
+計算 | けいさん | noun | Rechnen, Berechnung | calculation | محاسبه | 弟は計算がとても速いです。 | Mein kleiner Bruder rechnet sehr schnell. | My little brother calculates very fast.
+学問 | がくもん | noun | Wissenschaft, Studium | learning, scholarship | علم, دانش | 学問に年は関係ありません。 | Für die Wissenschaft spielt das Alter keine Rolle. | Age does not matter in learning.
+答案 | とうあん | noun | Prüfungsbogen | answer sheet | برگه‌ی امتحانی | 名前を書いてから答案を出してください。 | Schreiben Sie Ihren Namen auf den Bogen und geben Sie ihn dann ab. | Write your name, then hand in your answer sheet.
+単語 | たんご | noun | Vokabel, Wort | word, vocabulary | واژه, لغت | 毎日、新しい単語を十個覚えます。 | Jeden Tag lerne ich zehn neue Wörter. | I learn ten new words every day.
+どんなに | どんなに | adv | wie sehr auch | however much | هرچقدر | どんなに忙しくても、宿題は忘れません。 | Egal wie beschäftigt ich bin, die Hausaufgaben vergesse ich nicht. | However busy I am, I never forget my homework.
+学習 | がくしゅう | noun | Lernen | learning, study | یادگیری | 毎日の学習が力になります。 | Tägliches Lernen zahlt sich aus. | Daily study makes you stronger.
+数字 | すうじ | noun | Ziffer, Zahl | figure, digit | رقم | この数字は読みにくいです。 | Diese Ziffer ist schwer zu lesen. | This figure is hard to read.
+奨学金 | しょうがくきん | noun | Stipendium | scholarship | بورس تحصیلی | 奨学金があれば、大学に行けます。 | Mit einem Stipendium kann ich studieren. | With a scholarship I can go to university.
+訓 | くん | noun | Kun-Lesung (japanische Lesung) | kun reading (Japanese reading) | خوانش ژاپنی کانجی | 漢字には音と訓の読み方があります。 | Kanji haben On- und Kun-Lesungen. | Kanji have on and kun readings.
+合格 | ごうかく | noun | Bestehen (einer Prüfung) | passing an exam | قبولی | 試験に合格して、とてもうれしいです。 | Ich habe die Prüfung bestanden und freue mich sehr. | I passed the exam and am very happy.
+論じる | ろんじる | verb | erörtern | to discuss, to argue | بحث کردن | この本は教育の問題を論じています。 | Dieses Buch erörtert Fragen der Bildung. | This book discusses problems in education.
+教授 | きょうじゅ | noun | Professor | professor | استاد دانشگاه | 教授に研究の相談をしました。 | Ich habe mich beim Professor zu meiner Forschung beraten lassen. | I consulted the professor about my research.
+読み | よみ | noun | Lesung, Lesart | reading | خوانش, تلفظ | この漢字の読みを教えてください。 | Sagen Sie mir bitte die Lesung dieses Kanji. | Please tell me the reading of this kanji.
+計る | はかる | verb | messen | to measure | اندازه گرفتن | 走る時間を時計で計ります。 | Ich messe die Laufzeit mit der Uhr. | I time the run with a watch.
+専攻 | せんこう | noun | Hauptfach, Studienrichtung | major | رشته‌ی تخصصی | 大学の専攻は経済でした。 | Mein Hauptfach an der Universität war Wirtschaft. | My major at university was economics.
+学 | がく | noun | Gelehrsamkeit, Bildung | learning, education | دانش, سواد | 祖父は学のある人でした。 | Mein Großvater war ein gebildeter Mann. | My grandfather was a learned man.
+留学 | りゅうがく | noun | Auslandsstudium | studying abroad | تحصیل در خارج | 一年間、ドイツに留学しました。 | Ich habe ein Jahr in Deutschland studiert. | I studied in Germany for a year.
+メモ | メモ | noun | Notiz | memo, note | یادداشت | 大事なことはメモしてください。 | Notieren Sie sich bitte Wichtiges. | Please make a note of important things.
+論文 | ろんぶん | noun | wissenschaftliche Arbeit | thesis, paper | مقاله, پایان‌نامه | 卒業の論文を英語で書きました。 | Ich habe meine Abschlussarbeit auf Englisch geschrieben. | I wrote my graduation thesis in English.
+教師 | きょうし | noun | Lehrkraft | teacher | معلم | 母は中学校の教師です。 | Meine Mutter ist Lehrerin an einer Mittelschule. | My mother is a middle school teacher.

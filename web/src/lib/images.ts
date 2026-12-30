@@ -1,3 +1,5 @@
+import { t } from "./i18n";
+
 /**
  * Bilder vor dem Hochladen verkleinern (max. 1600 px, WebP bzw. JPEG ~82 %): typische Handyfotos
  * schrumpfen von 3–8 MB auf 150–400 KB. GIFs bleiben unverändert (Animation).
@@ -10,7 +12,7 @@ export async function prepareImage(file: Blob): Promise<{ blob: Blob; width: num
   const { width: w0, height: h0 } = bitmap;
   if (file.type === "image/gif") {
     bitmap.close();
-    if (file.size > MAX_IMAGE_BYTES) throw new Error("GIF zu groß (max. 5 MB)");
+    if (file.size > MAX_IMAGE_BYTES) throw new Error(t("GIF zu groß (max. 5 MB)"));
     return { blob: file, width: w0, height: h0 };
   }
   const scale = Math.min(1, MAX_IMAGE_SIDE / Math.max(w0, h0));
@@ -27,6 +29,6 @@ export async function prepareImage(file: Blob): Promise<{ blob: Blob; width: num
   const encode = (type: string) => new Promise<Blob | null>((r) => canvas.toBlob(r, type, 0.82));
   let blob = await encode("image/webp");
   if (!blob || blob.type !== "image/webp") blob = await encode("image/jpeg"); // Safari kann kein WebP kodieren
-  if (!blob) throw new Error("Bild konnte nicht verarbeitet werden");
+  if (!blob) throw new Error(t("Bild konnte nicht verarbeitet werden"));
   return { blob, width, height };
 }

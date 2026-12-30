@@ -1,0 +1,52 @@
+title: Geld, Kosten und Bezahlen | Money, costs and paying | پول، هزینه و پرداخت
+description: Du kannst über Preise, Gehalt, Sparen und Bezahlen sprechen. | You can talk about prices, salary, saving and paying. | شما می‌توانید دربارهٔ قیمت‌ها، حقوق، پس‌انداز و پرداخت صحبت کنید.
+== sentences
+給料が入ったら、まず税金を支払います。 | Wenn das Gehalt kommt, bezahle ich zuerst die Steuern. | When my salary comes in, I pay the taxes first.
+今月は費用がかかったので、節約しています。 | Diesen Monat hatte ich viele Ausgaben, deshalb spare ich. | I had a lot of expenses this month, so I am saving.
+現金がないので、カードで支払います。 | Ich habe kein Bargeld, daher zahle ich mit Karte. | I have no cash, so I will pay by card.
+注文した料理の合計金額を確認してください。 | Bitte prüfen Sie den Gesamtbetrag der bestellten Gerichte. | Please check the total amount of the dishes you ordered.
+大切な書類とお金は金庫に入れておきます。 | Wichtige Unterlagen und Geld lege ich in den Tresor. | I keep important documents and money in the safe.
+あの金持ちは豪華な家に住んでいます。 | Dieser reiche Mann wohnt in einem prächtigen Haus. | That rich man lives in a splendid house.
+== words
+金 | かね | noun | Geld | money | پول | 旅行にはお金がかかります。 | Reisen kostet Geld. | Traveling costs money.
+現金 | げんきん | noun | Bargeld | cash | پول نقد | この店は現金しか使えません。 | In diesem Laden kann man nur bar bezahlen. | This shop only accepts cash.
+支払う | しはらう | verb | bezahlen | to pay | پرداختن | 家賃は毎月末に支払います。 | Die Miete zahle ich jeden Monatsende. | I pay the rent at the end of every month.
+豊富 | ほうふ | adj | reichhaltig, umfangreich | abundant, rich | فراوان | この店は品物が豊富です。 | Dieser Laden hat ein großes Warenangebot. | This shop has a rich selection of goods.
+税金 | ぜいきん | noun | Steuer | tax | مالیات | 給料から税金が引かれます。 | Vom Gehalt werden Steuern abgezogen. | Tax is deducted from the salary.
+券 | けん | noun | Ticket, Gutschein | ticket, coupon | بلیت, کوپن | この券があれば無料で入れます。 | Mit diesem Ticket kommt man kostenlos rein. | With this ticket you can get in for free.
+節約 | せつやく | noun | Sparen, Einsparen | saving, economizing | صرفه‌جویی | 電気代を節約するために電気を消します。 | Um Stromkosten zu sparen, mache ich das Licht aus. | To save on electricity bills, I turn off the lights.
+金額 | きんがく | noun | Betrag | amount of money | مبلغ | 正しい金額を入力してください。 | Bitte geben Sie den richtigen Betrag ein. | Please enter the correct amount.
+割る | わる | verb | teilen, zerbrechen | to divide, to break | تقسیم کردن, شکستن | 食事の代金を四人で割りました。 | Wir haben die Kosten für das Essen durch vier geteilt. | We split the cost of the meal four ways.
+寄付 | きふ | noun | Spende | donation | کمک مالی, اهدا | 町の図書館に本を寄付しました。 | Ich habe der Stadtbibliothek Bücher gespendet. | I donated books to the town library.
+代金 | だいきん | noun | Kaufpreis, Zahlung | price, payment | بهای کالا | 商品の代金は先に払います。 | Den Preis der Ware bezahlt man im Voraus. | You pay for the goods in advance.
+余分 | よぶん | adj | extra, überschüssig | extra, spare | اضافی | 念のため、余分にお金を持っていきます。 | Zur Sicherheit nehme ich extra Geld mit. | Just in case, I will take some extra money.
+財産 | ざいさん | noun | Vermögen, Besitz | property, fortune | دارایی, ثروت | 健康は大切な財産です。 | Gesundheit ist ein wertvolles Gut. | Health is a precious asset.
+計 | けい | noun | Summe, insgesamt | total | جمع | 参加者は計三十人でした。 | Es waren insgesamt dreißig Teilnehmer. | There were thirty participants in total.
+請求 | せいきゅう | noun | Forderung, Rechnungsstellung | claim, billing | مطالبه, درخواست پرداخت | 電話会社から請求が来ました。 | Von der Telefongesellschaft ist eine Rechnung gekommen. | A bill came from the phone company.
+カード | カード | noun | Karte | card | کارت | ホテルの代金はカードで払いました。 | Das Hotel habe ich mit Karte bezahlt. | I paid for the hotel by card.
+稼ぐ | かせぐ | verb | verdienen | to earn | درآمد کسب کردن | 彼はアルバイトで学費を稼いでいます。 | Er verdient mit einem Nebenjob sein Studiengeld. | He earns his tuition with a part-time job.
+勘定 | かんじょう | noun | Rechnung, Berechnung | bill, calculation | صورت‌حساب, محاسبه | すみません、お勘定をお願いします。 | Entschuldigung, die Rechnung bitte. | Excuse me, the bill, please.
+不足 | ふそく | noun | Mangel, Fehlbetrag | shortage, lack | کمبود | 今月はお金が少し不足しています。 | Diesen Monat fehlt ein bisschen Geld. | I am a bit short of money this month.
+硬貨 | こうか | noun | Münze | coin | سکه | この機械は百円硬貨しか使えません。 | Dieses Gerät nimmt nur 100-Yen-Münzen. | This machine only takes 100-yen coins.
+豪華 | ごうか | adj | prächtig, luxuriös | gorgeous, luxurious | مجلل | 駅前のホテルで豪華な食事をしました。 | Im Hotel am Bahnhof haben wir prächtig gegessen. | We had a lavish meal at the hotel by the station.
+支給 | しきゅう | noun | Auszahlung, Zuschuss | payment, allowance | پرداخت, مقرری | 会社から交通費が支給されます。 | Die Firma erstattet die Fahrtkosten. | The company pays a travel allowance.
+プラス | プラス | noun | Plus, Zugewinn | plus | مثبت, سود | 今月の収入はプラスになりました。 | Die Einnahmen dieses Monats sind im Plus. | This month's income ended up positive.
+貸し | かし | noun | Leihgabe, offene Gefälligkeit | loan, favor owed | قرض, طلب | 彼には一万円の貸しがあります。 | Er schuldet mir noch zehntausend Yen. | He owes me ten thousand yen.
+注文 | ちゅうもん | noun | Bestellung | order | سفارش | インターネットで本を注文しました。 | Ich habe ein Buch im Internet bestellt. | I ordered a book online.
+率 | りつ | noun | Rate, Anteil | rate, ratio | نرخ, درصد | 消費税の率が上がりました。 | Der Mehrwertsteuersatz ist gestiegen. | The consumption tax rate went up.
+料金 | りょうきん | noun | Gebühr, Tarif | fee, charge | هزینه, کرایه | バスの料金は二百円です。 | Die Busfahrt kostet 200 Yen. | The bus fare is 200 yen.
+贅沢 | ぜいたく | adj | luxuriös, verschwenderisch | luxurious, extravagant | تجملی | たまには贅沢な旅行がしたいです。 | Ab und zu möchte ich eine luxuriöse Reise machen. | Now and then I want to take a luxurious trip.
+余り | あまり | noun | Rest | remainder, leftover | باقی‌مانده | 材料の余りでスープを作りました。 | Aus den Resten der Zutaten habe ich Suppe gemacht. | I made soup from the leftover ingredients.
+給料 | きゅうりょう | noun | Gehalt, Lohn | salary, wages | حقوق | 毎月二十五日に給料が出ます。 | Das Gehalt kommt jeden Monat am 25. | My salary is paid on the 25th of each month.
+相続 | そうぞく | noun | Erbschaft | inheritance | ارث | 父の家を兄が相続しました。 | Mein Bruder hat das Haus meines Vaters geerbt. | My older brother inherited my father's house.
+預ける | あずける | verb | deponieren, anvertrauen | to deposit, to leave in care | سپردن | 毎月、銀行にお金を預けています。 | Ich zahle jeden Monat Geld bei der Bank ein. | I deposit money at the bank every month.
+オーバー | オーバー | noun | Überschreiten | going over, exceeding | بیشتر شدن از حد | 旅行の費用が予算をオーバーしました。 | Die Reisekosten haben das Budget überschritten. | The travel costs went over budget.
+費用 | ひよう | noun | Kosten | cost, expense | هزینه | 引っ越しの費用は高かったです。 | Der Umzug war teuer. | The cost of moving was high.
+パーセント | パーセント | counter | Prozent | percent | درصد | 今日は全品十パーセント安いです。 | Heute ist alles zehn Prozent billiger. | Everything is ten percent off today.
+金銭 | きんせん | noun | Geld, Geldangelegenheit | money | پول, امور مالی | 友達との金銭の貸し借りは避けます。 | Ich vermeide Geldverleih unter Freunden. | I avoid lending and borrowing money with friends.
+合計 | ごうけい | noun | Gesamtsumme | total | مجموع | 合計は三千円になります。 | Das macht zusammen 3000 Yen. | The total comes to 3000 yen.
+サービス | サービス | noun | Service, Gratisleistung | service | خدمات | この店はサービスがとてもいいです。 | Der Service in diesem Laden ist sehr gut. | The service at this shop is very good.
+支払い | しはらい | noun | Bezahlung | payment | پرداخت | 支払いは来月の十日までです。 | Die Zahlung ist bis zum Zehnten nächsten Monats fällig. | Payment is due by the tenth of next month.
+勘 | かん | noun | Gespür, Intuition | intuition, hunch | شم, حس ششم | 勘で選んだ番号が当たりました。 | Die nach Gefühl gewählte Nummer hat gewonnen. | The number I picked on a hunch won.
+金持ち | かねもち | noun | reicher Mensch | rich person | آدم ثروتمند | いつか金持ちになりたいです。 | Irgendwann möchte ich reich werden. | Someday I want to become rich.
+金庫 | きんこ | noun | Tresor | safe | گاوصندوق | 部屋の金庫にパスポートを入れました。 | Ich habe den Pass in den Zimmersafe gelegt. | I put my passport in the room safe.

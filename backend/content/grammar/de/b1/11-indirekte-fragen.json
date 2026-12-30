@@ -1,0 +1,24 @@
+{"id":"indirekte-fragen","topic":"syntax",
+"title":{"de":"Indirekte Fragen: ob und W-Wörter","en":"Indirect questions: ob and W-words","fa":"پرسش غیرمستقیم: ob و کلمه‌های W"},
+"summary":{"de":"Du kannst höflich fragen und berichten, was jemand wissen möchte.","en":"You can ask politely and report what someone wants to know.","fa":"می‌توانید مؤدبانه بپرسید و بگویید کسی می‌خواهد چه بداند."},
+"blocks":[
+{"type":"text","text":{"de":"Eine indirekte Frage ist eine Frage **im Nebensatz**: „Wann kommt er?“ → „Ich weiß nicht, **wann er kommt**.“ Das Verb steht am Ende.","en":"An indirect question is a question **inside a subordinate clause**: “Wann kommt er?” → “Ich weiß nicht, **wann er kommt**.” The verb goes to the end.","fa":"پرسش غیرمستقیم یعنی سؤال در **جملهٔ پیرو**: «Wann kommt er?» ← «Ich weiß nicht, **wann er kommt**.» فعل به آخر جمله می‌رود."}},
+{"type":"text","text":{"de":"Ja/Nein-Fragen beginnen mit **ob** (ja oder nein?). W-Fragen behalten ihr Fragewort: wann, wo, warum, wie, wer, was.","en":"Yes/no questions start with **ob** (whether). W-questions keep their question word: wann, wo, warum, wie, wer, was.","fa":"پرسش‌های بله/نه با **ob** (آیا) شروع می‌شوند. پرسش‌های دارای کلمهٔ پرسشی همان کلمه را نگه می‌دارند: wann, wo, warum, wie, wer, was."}},
+{"type":"table","head":[{"de":"Direkte Frage","en":"Direct question","fa":"پرسش مستقیم"},{"de":"Indirekte Frage","en":"Indirect question","fa":"پرسش غیرمستقیم"}],"rows":[["Kommst du?","Er fragt, ob du kommst."],["Wann beginnt der Kurs?","Weißt du, wann der Kurs beginnt?"],["Wo wohnt sie?","Ich frage mich, wo sie wohnt."],["Was hat er gesagt?","Sag mir, was er gesagt hat."],["Hast du Zeit?","Sie will wissen, ob du Zeit hast."]]},
+{"type":"examples","items":[
+{"text":"Können Sie mir sagen, **wo** der Bahnhof **ist**?","en":"Can you tell me where the station is?","fa":"می‌توانید بگویید ایستگاه کجاست؟"},
+{"text":"Ich weiß nicht, **ob** er heute **arbeitet**.","en":"I don't know whether he works today.","fa":"نمی‌دانم امروز کار می‌کند یا نه."},
+{"text":"Weißt du, **warum** sie so früh **gegangen ist**?","en":"Do you know why she left so early?","fa":"می‌دانی چرا این‌قدر زود رفت؟"},
+{"text":"Er fragt, **wie viel** das Ticket **kostet**.","en":"He asks how much the ticket costs.","fa":"می‌پرسد بلیت چقدر است."}]},
+{"type":"tip","text":{"de":"**ob** nie durch „wenn“ ersetzen: „Ich weiß nicht, **ob** er kommt.“ Punkt oder Fragezeichen hängt vom Hauptsatz ab.","en":"Do not replace **ob** with “wenn”: “Ich weiß nicht, **ob** er kommt.” Full stop or question mark depends on the main clause.","fa":"به جای **ob** از «wenn» استفاده نکنید: «Ich weiß nicht, **ob** er kommt.» نقطه یا علامت سؤال به جملهٔ اصلی بستگی دارد. «آیا» یا «... یا نه» در آلمانی **ob** است."}}],
+"exercises":[
+{"type":"choice","q":"Ich weiß nicht, ___ er heute kommt.","options":["wenn","ob","dass ob","weil ob"],"answer":1,"why":{"de":"Ja/Nein-Frage: ob.","en":"Yes/no question: ob.","fa":"پرسش بله/نه: ob."}},
+{"type":"choice","q":"Weißt du, wann der Film ___?","options":["beginnt","beginnt er","er beginnt","beginnen"],"answer":0,"why":{"de":"Verb am Ende, das Subjekt steht schon davor.","en":"Verb last; the subject is already before.","fa":"فعل در آخر؛ فاعل پیش‌تر آمده."}},
+{"type":"choice","q":"Er fragt, ___ .","options":["wo wohnst du","du wo wohnst","wo du wohnst","wohnst du wo"],"answer":2,"why":{"de":"Fragewort + Subjekt + … + Verb.","en":"Question word + subject + … + verb.","fa":"کلمهٔ پرسشی + فاعل + … + فعل."}},
+{"type":"choice","q":"Sie möchte wissen, ___ du schon gegessen hast.","options":["wann ob","wie","wer","ob"],"answer":3,"why":{"de":"Ja/Nein: ob.","en":"Yes/no: ob.","fa":"بله/نه: ob."}},
+{"type":"choice","q":"Ich frage mich, ___ das Buch gehört.","options":["wer","wem","wen","wessen"],"answer":1,"why":{"de":"gehören + Dativ: wem.","en":"gehören takes dative: wem.","fa":"gehören با Dativ: wem."}},
+{"type":"type","q":"Können Sie mir sagen, wie spät es ___? (sein)","answers":["ist"],"why":{"de":"Verb am Ende.","en":"Verb at the end.","fa":"فعل در آخر."}},
+{"type":"type","q":"Ich weiß nicht, ___ sie so traurig ist. (Frage nach dem Grund)","answers":["warum","weshalb","wieso"],"why":{"de":"Grund: warum.","en":"Reason: warum.","fa":"دلیل: warum."}},
+{"type":"order","parts":["Ich","weiß","nicht,","wo","mein Schlüssel","ist."],"tr":{"de":"Verzweifelte Suche.","en":"I don't know where my key is.","fa":"نمی‌دانم کلیدم کجاست."}},
+{"type":"order","parts":["Kannst","du","mir","sagen,","ob","der Laden","offen ist?"],"tr":{"de":"Eine Frage vor dem Einkauf.","en":"Can you tell me whether the shop is open?","fa":"می‌توانی بگویی مغازه باز است یا نه؟"}},
+{"type":"order","parts":["Er","will","wissen,","was","du","gestern","gemacht","hast."],"tr":{"de":"Neugier über deinen Tag.","en":"He wants to know what you did yesterday.","fa":"می‌خواهد بداند دیروز چه کار کردی."}}]}

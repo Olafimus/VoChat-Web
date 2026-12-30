@@ -1,0 +1,50 @@
+title: Gehobene Verben | Formal verbs | فعل‌های ادبی و رسمی
+description: Du kannst gehobene Verben in Texten und förmlicher Rede verstehen und einsetzen. | You can understand and use elevated verbs in texts and formal speech. | می‌توانید فعل‌های ادبی را در متن‌ها و گفتار رسمی بفهمید و به کار ببرید.
+== sentences
+Der Vorsitzende will für Freitag eine Sitzung anberaumen. | The chairman wants to schedule a meeting for Friday. | رئیس می‌خواهد برای جمعه جلسه‌ای تعیین کند.
+Wir erachten es als notwendig, die Regeln zu ändern. | We consider it necessary to change the rules. | ما تغییر مقررات را لازم می‌دانیم.
+Niemand vermag zu sagen, was die Zukunft bringt. | No one can say what the future will bring. | هیچ‌کس نمی‌تواند بگوید آینده چه می‌آورد.
+Zum Jahrestag gedenken wir der Opfer. | On the anniversary we commemorate the victims. | در سالگرد، یاد قربانیان را گرامی می‌داریم.
+Er konnte seine Enttäuschung kaum verhehlen. | He could hardly conceal his disappointment. | به‌سختی می‌توانست ناامیدی‌اش را پنهان کند.
+Die Arbeiten sollen die Anwohner nicht beeinträchtigen. | The work is not supposed to disturb the residents. | قرار نیست کارها مزاحم ساکنان محله شود.
+== words
+anberaumen | verb | to schedule, to convene | تعیین کردن (وقت), مقرر کردن | Das Gericht hat einen neuen Termin anberaumt. | The court has scheduled a new date. | دادگاه وقت جدیدی تعیین کرده است.
+beabsichtigen | verb | to intend | قصد داشتن | Wir beabsichtigen, das Haus zu verkaufen. | We intend to sell the house. | ما قصد داریم خانه را بفروشیم.
+frönen | verb | to indulge in | دل سپردن به, غرق شدن در | Am Abend frönt er seiner Leidenschaft für alte Uhren. | In the evening he indulges his passion for old clocks. | شب‌ها به عشقش، ساعت‌های قدیمی، دل می‌سپارد.
+befähigen | verb | to enable, to qualify | توانا ساختن | Die Ausbildung befähigt sie, ein Team zu leiten. | The training qualifies her to lead a team. | این آموزش او را توانا می‌سازد که گروهی را رهبری کند.
+entbehren | verb | to lack, to do without | فاقد بودن, محروم بودن از | Der Vorwurf entbehrt jeder Grundlage. | The accusation lacks any basis. | این اتهام فاقد هرگونه پایه و اساس است.
+anmuten | verb | to seem, to give the impression | به نظر آمدن | Die alte Gasse mutet fast südländisch an. | The old lane feels almost Mediterranean. | این کوچهٔ قدیمی تقریباً حال و هوای جنوبی دارد.
+begünstigen | verb | to favour, to encourage | مساعد کردن, کمک کردن به | Die feuchte Luft begünstigt die Bildung von Schimmel. | The damp air encourages mould growth. | هوای مرطوب به پیدایش کپک کمک می‌کند.
+erheischen | verb | to demand, to require | طلبیدن, اقتضا کردن | Diese ernste Lage erheischt unsere volle Aufmerksamkeit. | This serious situation demands our full attention. | این وضع جدی توجه کامل ما را می‌طلبد.
+bedürfen | verb | to require, to need | نیازمند بودن, احتیاج داشتن | Diese Änderung bedarf der Zustimmung aller Mitglieder. | This change requires the consent of all members. | این تغییر نیازمند موافقت همهٔ اعضا است.
+hegen | verb | to harbour, to cherish | در دل داشتن, پروراندن | Sie hegt seit Langem den Wunsch, nach Japan zu reisen. | She has long cherished the wish to travel to Japan. | او مدت‌هاست آرزوی سفر به ژاپن را در دل دارد.
+beeinträchtigen | verb | to impair, to affect | مختل کردن, لطمه زدن | Schlechter Schlaf kann die Konzentration beeinträchtigen. | Poor sleep can impair concentration. | بدخوابی می‌تواند تمرکز را مختل کند.
+obsiegen | verb | to prevail | پیروز شدن, چیره شدن | Am Ende wird die Vernunft obsiegen. | In the end reason will prevail. | سرانجام عقل پیروز خواهد شد.
+dartun | verb | to demonstrate, to set out | بیان کردن, روشن ساختن | Der Kläger muss die Gründe ausführlich dartun. | The plaintiff must set out the reasons in detail. | خواهان باید دلایل را به تفصیل بیان کند.
+bewahren | verb | to preserve, to keep | حفظ کردن, نگه داشتن | Trotz der Aufregung bewahrte sie die Ruhe. | Despite the excitement she kept calm. | با وجود آن هیاهو آرامشش را حفظ کرد.
+entfachen | verb | to kindle, to spark | برافروختن, دامن زدن | Der Vorschlag hat eine heftige Debatte entfacht. | The proposal sparked a fierce debate. | این پیشنهاد بحث تندی برانگیخت.
+bekunden | verb | to express, to show | ابراز کردن | Viele Bürger bekundeten ihr Interesse an dem Projekt. | Many citizens expressed their interest in the project. | بسیاری از شهروندان به پروژه ابراز علاقه کردند.
+huldigen | verb | to pay homage to | ارج نهادن, ستایش کردن | Mit dem Konzert huldigt das Orchester dem großen Komponisten. | With the concert the orchestra pays homage to the great composer. | ارکستر با این کنسرت آهنگساز بزرگ را ارج می‌نهد.
+erachten | verb | to consider, to deem | دانستن, تلقی کردن | Die Kommission erachtet den Antrag als sinnvoll. | The commission considers the application reasonable. | کمیسیون این درخواست را معقول می‌داند.
+preisgeben | verb | to reveal, to give away | فاش کردن, لو دادن | Man sollte am Telefon keine Passwörter preisgeben. | You should not reveal passwords on the phone. | نباید پشت تلفن رمز عبور را فاش کرد.
+bemängeln | verb | to criticise, to find fault with | ایراد گرفتن | Die Prüfer bemängelten den fehlenden Brandschutz. | The inspectors criticised the lack of fire protection. | بازرسان به نبود ایمنی در برابر آتش ایراد گرفتند.
+gebühren | verb | to be due to | سزاوار بودن | Den freiwilligen Helfern gebührt unser Dank. | Our thanks are due to the volunteers. | داوطلبان سزاوار سپاس ما هستند.
+innehalten | verb | to pause | درنگ کردن, مکث کردن | Mitten im Satz hielt er plötzlich inne. | In mid-sentence he suddenly paused. | وسط جمله ناگهان مکث کرد.
+bemessen | verb | to calculate, to measure out | محاسبه کردن, تعیین کردن | Die Gebühr wird nach der Wohnfläche bemessen. | The fee is calculated according to living space. | عوارض بر اساس متراژ خانه محاسبه می‌شود.
+trachten | verb | to strive for, to aspire to | در پی بودن, کوشیدن | Manche Menschen trachten nur nach Macht und Geld. | Some people strive only for power and money. | بعضی آدم‌ها فقط در پی قدرت و پول هستند.
+bezichtigen | verb | to accuse | متهم کردن | Man kann niemanden ohne Beweise des Diebstahls bezichtigen. | You cannot accuse anyone of theft without evidence. | نمی‌شود کسی را بدون مدرک به دزدی متهم کرد.
+entsagen | verb | to renounce | چشم پوشیدن از, ترک کردن | Der König musste dem Thron entsagen. | The king had to renounce the throne. | پادشاه ناچار شد از تاج و تخت چشم بپوشد.
+weilen | verb | to stay, to sojourn | اقامت داشتن, به سر بردن | Die Präsidentin weilt zurzeit im Ausland. | The president is currently abroad. | رئیس‌جمهور در حال حاضر در خارج به سر می‌برد.
+darbringen | verb | to offer, to present | تقدیم کردن, پیشکش کردن | Die Gläubigen bringen am Altar Gaben dar. | The faithful offer gifts at the altar. | مؤمنان در محراب هدایایی پیشکش می‌کنند.
+gewahren | verb | to perceive, to catch sight of | چشم کسی افتادن به, متوجه شدن | In der Ferne gewahrte der Wanderer ein Licht. | In the distance the hiker caught sight of a light. | رهگذر در دوردست چشمش به نوری افتاد.
+erwägen | verb | to consider, to weigh up | سبک‌سنگین کردن, در نظر داشتن | Die Firma erwägt, den Standort zu verlegen. | The company is considering moving the site. | شرکت در نظر دارد محل کارش را جابه‌جا کند.
+schmälern | verb | to diminish, to detract from | کاستن, کم‌ارزش کردن | Dieser Fehler schmälert ihre Leistung nicht. | This mistake does not diminish her achievement. | این اشتباه از ارزش کار او نمی‌کاهد.
+einbüßen | verb | to lose, to forfeit | از دست دادن | Die Partei hat viel Vertrauen eingebüßt. | The party has lost a great deal of trust. | حزب بخش زیادی از اعتماد مردم را از دست داده است.
+verhehlen | verb | to conceal | پنهان کردن | Ich will nicht verhehlen, dass ich Zweifel habe. | I will not conceal that I have doubts. | پنهان نمی‌کنم که تردید دارم.
+ermangeln | verb | to lack | فاقد بودن, بی‌بهره بودن | Seine Rede ermangelte jeder Begeisterung. | His speech lacked any enthusiasm. | سخنرانی او از هرگونه شور و شوق بی‌بهره بود.
+vermögen | verb | to be able to | توانستن | Kein Wort vermag diese Freude zu beschreiben. | No word can describe this joy. | هیچ کلمه‌ای نمی‌تواند این شادی را توصیف کند.
+unterbinden | verb | to prevent, to put a stop to | جلوگیری کردن | Die Schule will das Rauchen auf dem Hof unterbinden. | The school wants to put a stop to smoking in the yard. | مدرسه می‌خواهد از سیگار کشیدن در حیاط جلوگیری کند.
+walten | verb | to prevail, to be exercised | حاکم بودن, اعمال شدن | Die Richterin ließ diesmal Milde walten. | This time the judge showed leniency. | قاضی این بار نرمش نشان داد.
+verzagen | verb | to lose heart | دلسرد شدن, خود را باختن | Auch in schweren Zeiten darf man nicht verzagen. | Even in hard times one must not lose heart. | حتی در روزهای سخت هم نباید دلسرد شد.
+widerfahren | verb | to happen to, to befall | پیش آمدن برای, بر سر کسی آمدن | Ihm ist großes Unrecht widerfahren. | A great injustice has befallen him. | ظلم بزرگی در حق او شده است.
+gedenken | verb | to commemorate | یاد کردن, گرامی داشتن | Die Stadt gedenkt heute der Toten des Krieges. | Today the city commemorates the war dead. | شهر امروز یاد کشته‌شدگان جنگ را گرامی می‌دارد.

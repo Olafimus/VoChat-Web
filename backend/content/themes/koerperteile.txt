@@ -1,0 +1,40 @@
+group: grundlagen
+title: Körper und Körperteile | Body and body parts | بدن و اندام‌ها
+description: Körperteile und was der Körper den ganzen Tag macht. | Parts of the body and the things it does all day. | اندام‌ها و کارهایی که بدن در طول روز انجام می‌دهد.
+langs: de, en, ja
+== words
+Körper | m | A2 | body | A2 | بدن | badan | A2 | 体 | からだ | N5
+Kopf | m | A1 | head | A1 | سر | sar | A1 | 頭 | あたま | N5
+Gesicht | n | A2 | face | A1 | صورت | surat | A2 | 顔 | かお | N5
+Auge | n | A1 | eye | A1 | چشم | češm | A1 | 目 | め | N5
+Nase | f | A1 | nose | A1 | بینی | bini | A2 | 鼻 | はな | N5
+Mund | m | A1 | mouth | A1 | دهان | dahān | A2 | 口 | くち | N5
+Ohr | n | A1 | ear | A1 | گوش | guš | A1 | 耳 | みみ | N5
+Stirn | f | B2 | forehead | B2 | پیشانی | pišāni | B1 | 額 | ひたい | N1
+Wange | f | B2 | cheek | B2 | گونه | gune | B2 | 頬 | ほお | N1
+Kinn | n | B2 | chin | B2 | چانه | čāne | B2 | あご | あご | N1
+Augenbraue | f | B2 | eyebrow | B2 | ابرو | abru | B1 | 眉毛 | まゆげ | N1
+Wimper | f | C1 | eyelash | C1 | مژه | može | B2 | まつ毛 | まつげ | N1
+Zahn | m | A2 | tooth | A2 | دندان | dandān | A2 | 歯 | は | N5
+Hals | m | A2 | neck | A2 | گردن | gardan | A2 | 首 | くび | N4
+Schulter | f | B1 | shoulder | B1 | شانه | šāne | B1 | 肩 | かた | N3
+Rücken | m | A2 | back | A2 | پشت | pošt | A2 | 背中 | せなか | N4
+Bauch | m | A2 | belly | B1 | شکم | šekam | B1 | お腹 | おなか | N5
+Ellbogen | m | B2 | elbow | B2 | آرنج | ārenj | B2 | ひじ | ひじ | N2
+Handgelenk | n | C1 | wrist | B2 | مچ دست | moč-e dast | B2 | 手首 | てくび | N2
+Finger | m | A2 | finger | A2 | انگشت | angošt | A2 | 指 | ゆび | N4
+Knie | n | B1 | knee | B1 | زانو | zānu | B1 | ひざ | ひざ | N2
+Knöchel | m | C1 | ankle | B2 | مچ پا | moč-e pā | B2 | 足首 | あしくび | N2
+Ferse | f | C1 | heel | B2 | پاشنه | pāšne | C1 | かかと | かかと | N1
+Haut | f | B1 | skin | B1 | پوست | pust | A2 | 肌 | はだ | N3
+Herz | n | A2 | heart | A2 | قلب | qalb | A2 | 心臓 | しんぞう | N2
+Lunge | f | B2 | lung | B2 | ریه | riye | B2 | 肺 | はい | N1
+atmen | verb | B1 | breathe | B1 | نفس کشیدن | nafas kešidan | B1 | 呼吸する | こきゅうする | N2
+niesen | verb | B2 | sneeze | B2 | عطسه کردن | atse kardan | B2 | くしゃみをする | くしゃみをする | N1
+husten | verb | B1 | cough | B1 | سرفه کردن | sorfe kardan | B1 | 咳をする | せきをする | N2
+gähnen | verb | B2 | yawn | B2 | خمیازه کشیدن | xamyāze kešidan | C1 | あくびをする | あくびをする | N1
+blinzeln | verb | C1 | blink | C1 | پلک زدن | pelk zadan | C1 | まばたきする | まばたきする | N1
+nicken | verb | C1 | nod | B2 | سر تکان دادن | sar takān dādan | B2 | うなずく | うなずく | N1
+winken | verb | B2 | wave | B1 | دست تکان دادن | dast takān dādan | B1 | 手を振る | てをふる | N3
+sich kratzen | verb | B2 | scratch yourself | B2 | خود را خاراندن | xod rā xārāndan | C1 | かく | かく | N2
+sich bücken | verb | B2 | bend down | B2 | خم شدن | xam šodan | B2 | かがむ | かがむ | N1

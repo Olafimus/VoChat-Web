@@ -1,7 +1,8 @@
 const { chromium } = require("playwright");
+const introduced = require("./introduced.cjs");
 // Start: npm i -D playwright && npx playwright install chromium (oder PLAYWRIGHT_CHROMIUM_EXECUTABLE nutzen)
 // Voraussetzung: Backend und Web laufen. Ausgabe: SHOTS_DIR (Standard ./e2e-shots)
-const BASE = process.env.BASE_URL || "http://localhost:417400";
+const BASE = process.env.BASE_URL || "http://localhost:41730";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
 const VIEWPORTS = [
   { name: "mobile", width: 375, height: 812, isMobile: true, hasTouch: true },
@@ -22,10 +23,12 @@ const overflow = (page) => page.evaluate(() => {
 });
 
 (async () => {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ channel: "chrome" });
   for (const vp of VIEWPORTS) {
-    const ctx = await browser.newContext({ viewport: { width: vp.width, height: vp.height }, isMobile: !!vp.isMobile, hasTouch: !!vp.hasTouch });
+    const ctx = await browser.newContext({ locale: "de-DE", viewport: { width: vp.width, height: vp.height }, isMobile: !!vp.isMobile, hasTouch: !!vp.hasTouch });
     const page = await ctx.newPage();
+    // Angebot, die Sprache aufs Gerät zu laden, überspringen (geprüft in packs.cjs).
+    await page.addInitScript(() => ["es", "fa", "en", "de", "ja"].forEach((l) => localStorage.setItem("vochat.packLater." + l, "1")));
     const errs = [];
     page.on("pageerror", (e) => errs.push(e.message.slice(0, 120)));
     const shot = async (n) => page.screenshot({ path: `${SHOTS}/${vp.name}-${n}.png`, fullPage: true });
@@ -42,7 +45,7 @@ const overflow = (page) => page.evaluate(() => {
       await page.getByRole("button", { name: "+ Lernen" }).first().waitFor({ timeout: 15000 });
       await shot("chat-lookup");
       await page.getByRole("button", { name: "+ Lernen" }).first().click();
-      await page.waitForTimeout(500);
+      await introduced(page);
       // Lernen: erst Tippen mit falscher Antwort (Karte bleibt in der Runde), dann Karteikarte
       await page.goto(base + "/learn", { waitUntil: "load" });
       await page.locator("button.learn-summary").click(); // Einstellungen sind eingeklappt
@@ -74,7 +77,7 @@ const overflow = (page) => page.evaluate(() => {
       report.push("gated:" + (await overflow(page)).join(","));
       // Konto anlegen (Profil), danach die gesperrten Bereiche
       await page.goto(base + "/profile", { waitUntil: "load" });
-      const konto = page.locator("section.card");
+      const konto = page.locator("section.card").filter({ has: page.getByRole("heading", { name: "Konto & Sync" }) });
       await konto.locator(".segmented button").nth(1).click();
       await konto.getByLabel("Name", { exact: true }).fill("Layout Tester");
       await konto.getByLabel("E-Mail").fill(`layout${Date.now()}${vp.name}@example.com`);

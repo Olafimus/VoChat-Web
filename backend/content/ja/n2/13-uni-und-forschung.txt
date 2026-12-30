@@ -1,0 +1,48 @@
+title: Universität und Forschung | University and research | دانشگاه و پژوهش
+description: Du kannst über Studium, Seminare und wissenschaftliches Arbeiten sprechen. | You can talk about studying, seminars and academic work. | شما می‌توانید درباره‌ی تحصیل، سمینارها و کار علمی صحبت کنید.
+== sentences
+大学院でゼミの資料を準備しています。 | An der Graduiertenschule bereite ich Unterlagen für das Seminar vor. | I am preparing materials for the seminar at graduate school.
+今日の概論は休講だそうです。 | Die Einführungsvorlesung fällt heute offenbar aus. | I hear today's introductory lecture is cancelled.
+顕微鏡で標本をよく観察してください。 | Bitte beobachten Sie das Präparat genau unter dem Mikroskop. | Please observe the specimen carefully under the microscope.
+この文献の要旨を短くまとめました。 | Ich habe die Kernaussage dieser Fachliteratur kurz zusammengefasst. | I briefly summarized the gist of this literature.
+観測の結果を統計で分析します。 | Wir analysieren die Beobachtungsergebnisse statistisch. | We analyze the observation results statistically.
+図鑑で調べてから、学会で発表しました。 | Nachdem ich im Bildlexikon nachgeschlagen hatte, habe ich auf der Fachtagung vorgetragen. | After looking it up in an illustrated reference book, I presented at the conference.
+== words
+大学院 | だいがくいん | noun | Graduiertenschule, Masterstudium | graduate school | تحصیلات تکمیلی | 卒業したら大学院に進むつもりです。 | Nach dem Abschluss will ich an die Graduiertenschule gehen. | I plan to go on to graduate school after graduating.
+顕微鏡 | けんびきょう | noun | Mikroskop | microscope | میکروسکوپ | 顕微鏡で細胞を見ました。 | Ich habe die Zellen durch das Mikroskop betrachtet. | I looked at the cells under a microscope.
+原理 | げんり | noun | Prinzip | principle | اصل | この機械の原理は簡単です。 | Das Prinzip dieser Maschine ist einfach. | The principle of this machine is simple.
+学部 | がくぶ | noun | Fakultät | faculty, department | دانشکده | 兄は経済学部の学生です。 | Mein älterer Bruder studiert an der wirtschaftswissenschaftlichen Fakultät. | My older brother is a student in the economics faculty.
+解答 | かいとう | noun | Lösung, Antwort | answer, solution | پاسخ | 解答は最後のページにあります。 | Die Lösungen stehen auf der letzten Seite. | The answers are on the last page.
+ゼミ | ゼミ | noun | Seminar | seminar | سمینار | 金曜日はゼミで発表します。 | Am Freitag halte ich im Seminar ein Referat. | I am giving a presentation in the seminar on Friday.
+自然科学 | しぜんかがく | noun | Naturwissenschaften | natural sciences | علوم طبیعی | 彼女は自然科学に興味があります。 | Sie interessiert sich für die Naturwissenschaften. | She is interested in the natural sciences.
+索引 | さくいん | noun | Register, Index | index | نمایه | 言葉は索引で探すと早いです。 | Ein Wort findet man schnell über das Register. | It is quick to look up a word in the index.
+望遠鏡 | ぼうえんきょう | noun | Fernrohr, Teleskop | telescope | تلسکوپ | 望遠鏡で月を見ました。 | Ich habe den Mond durch das Teleskop betrachtet. | I looked at the moon through a telescope.
+助教授 | じょきょうじゅ | noun | außerordentlicher Professor | associate professor | دانشیار | 助教授の研究室はこの階にあります。 | Das Büro des außerordentlichen Professors ist auf dieser Etage. | The associate professor's office is on this floor.
+分類 | ぶんるい | noun | Einteilung, Klassifikation | classification | طبقه‌بندی | 本を種類ごとに分類します。 | Ich teile die Bücher nach Sorten ein. | I classify the books by type.
+古典 | こてん | noun | Klassiker | classics | آثار کلاسیک | 大学で日本の古典を読んでいます。 | An der Uni lese ich japanische Klassiker. | I am reading Japanese classics at university.
+研修 | けんしゅう | noun | Fortbildung, Schulung | training | دوره‌ی آموزشی | 新しい社員は一週間の研修を受けます。 | Neue Mitarbeiter nehmen an einer einwöchigen Schulung teil. | New employees take a week of training.
+和英 | わえい | noun | Japanisch-Englisch | Japanese-English | ژاپنی به انگلیسی | 和英の辞書で単語を引きました。 | Ich habe das Wort im japanisch-englischen Wörterbuch nachgeschlagen. | I looked up the word in a Japanese-English dictionary.
+社会科学 | しゃかいかがく | noun | Sozialwissenschaften | social sciences | علوم اجتماعی | 経済学は社会科学の一つです。 | Die Wirtschaftswissenschaft gehört zu den Sozialwissenschaften. | Economics is one of the social sciences.
+標本 | ひょうほん | noun | Präparat, Sammlungsstück | specimen | نمونه | 博物館で虫の標本を見ました。 | Im Museum habe ich Insektenpräparate gesehen. | I saw insect specimens at the museum.
+資料 | しりょう | noun | Unterlagen, Material | materials, documents | مدارک، منابع | 会議の資料を配ってください。 | Verteilen Sie bitte die Sitzungsunterlagen. | Please hand out the meeting materials.
+休講 | きゅうこう | noun | Ausfall der Vorlesung | cancelled lecture | لغو کلاس | 台風で今日の授業は休講です。 | Wegen des Taifuns fällt die Vorlesung heute aus. | Today's class is cancelled because of the typhoon.
+論ずる | ろんずる | verb | erörtern, diskutieren | to discuss, to argue | بحث کردن | この本は教育の問題を論じています。 | Dieses Buch erörtert Fragen der Bildung. | This book discusses problems of education.
+法則 | ほうそく | noun | Gesetz, Gesetzmäßigkeit | law, rule | قانون | 自然には様々な法則があります。 | In der Natur gibt es verschiedene Gesetze. | There are various laws in nature.
+キャンパス | キャンパス | noun | Campus | campus | محوطه‌ی دانشگاه | この大学のキャンパスは広いです。 | Der Campus dieser Universität ist weitläufig. | This university's campus is large.
+全集 | ぜんしゅう | noun | Gesamtausgabe | complete works | مجموعه‌ی آثار | 図書館で作家の全集を借りました。 | Ich habe in der Bibliothek die Gesamtausgabe eines Autors ausgeliehen. | I borrowed an author's complete works from the library.
+測定 | そくてい | noun | Messung | measurement | اندازه‌گیری | 毎朝、気温を測定しています。 | Jeden Morgen messe ich die Lufttemperatur. | I measure the air temperature every morning.
+人文科学 | じんぶんかがく | noun | Geisteswissenschaften | humanities | علوم انسانی | 歴史は人文科学に含まれます。 | Geschichte zählt zu den Geisteswissenschaften. | History is included in the humanities.
+要領 | ようりょう | noun | Kniff, das Wesentliche | knack, main point | قلق کار | 彼は仕事の要領がいいです。 | Er hat den Dreh bei der Arbeit raus. | He has a good knack for his work.
+図鑑 | ずかん | noun | Bildlexikon, Bestimmungsbuch | illustrated reference book | دانشنامه‌ی مصور | 花の名前を図鑑で調べました。 | Ich habe den Namen der Blume im Bestimmungsbuch nachgeschlagen. | I looked up the flower's name in an illustrated reference book.
+学術 | がくじゅつ | noun | Wissenschaft, Gelehrsamkeit | scholarship, academia | دانش، علم | これは学術の雑誌に載った研究です。 | Diese Studie erschien in einer wissenschaftlichen Zeitschrift. | This study appeared in an academic journal.
+統計 | とうけい | noun | Statistik | statistics | آمار | 統計によると人口は減っています。 | Laut Statistik nimmt die Bevölkerung ab. | According to statistics, the population is declining.
+英和 | えいわ | noun | Englisch-Japanisch | English-Japanese | انگلیسی به ژاپنی | 知らない英語は英和の辞書で調べます。 | Unbekannte englische Wörter schlage ich im englisch-japanischen Wörterbuch nach. | I look up unknown English words in an English-Japanese dictionary.
+観測 | かんそく | noun | Beobachtung (wissenschaftlich) | observation | رصد | 山の上で星を観測しました。 | Auf dem Berg haben wir die Sterne beobachtet. | We observed the stars on top of the mountain.
+要旨 | ようし | noun | Zusammenfassung, Kernaussage | summary, gist | چکیده | 論文の要旨を四百字で書いてください。 | Schreiben Sie die Zusammenfassung der Arbeit in vierhundert Zeichen. | Write the summary of the paper in four hundred characters.
+学会 | がっかい | noun | Fachtagung, Fachgesellschaft | academic conference, society | همایش علمی | 先生は学会のために京都へ行きました。 | Der Professor ist für die Fachtagung nach Kyoto gefahren. | The professor went to Kyoto for the conference.
+百科事典 | ひゃっかじてん | noun | Enzyklopädie | encyclopedia | دانشنامه | 分からないことは百科事典で調べます。 | Was ich nicht weiß, schlage ich in der Enzyklopädie nach. | I look up what I don't know in an encyclopedia.
+分布 | ぶんぷ | noun | Verbreitung, Verteilung | distribution | پراکندگی | この地図は人口の分布を示しています。 | Diese Karte zeigt die Verteilung der Bevölkerung. | This map shows the distribution of the population.
+文献 | ぶんけん | noun | Fachliteratur, Quellen | literature, sources | منابع مکتوب | 論文を書くために文献を集めています。 | Für meine Arbeit sammle ich Fachliteratur. | I am collecting literature to write my paper.
+解説 | かいせつ | noun | Erläuterung, Kommentar | explanation, commentary | توضیح | ニュースの解説は分かりやすかったです。 | Die Erläuterung zu den Nachrichten war gut verständlich. | The news commentary was easy to understand.
+漢和 | かんわ | noun | Zeichenwörterbuch (Chinesisch-Japanisch) | Chinese-Japanese (kanji) | چینی به ژاپنی | 難しい漢字は漢和の辞書で調べます。 | Schwierige Kanji schlage ich im Zeichenwörterbuch nach. | I look up difficult kanji in a kanji dictionary.
+概論 | がいろん | noun | Einführung, Überblick | introduction, outline | کلیات | 一年生は経済の概論を勉強します。 | Im ersten Studienjahr lernt man die Einführung in die Wirtschaft. | First-year students study an introduction to economics.

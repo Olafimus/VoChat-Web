@@ -42,6 +42,8 @@ export const STRICTNESS: Record<Strictness, { shape: number; position: number; l
 };
 
 const RESAMPLE = 32;
+/** Sollstriche bis zu dieser Länge gelten als Punkt. */
+const DOT_LENGTH = 5;
 
 // ---------- SVG-Pfad → Punktfolge ----------
 
@@ -310,6 +312,8 @@ export interface JudgeOptions {
   checkDirection?: boolean;
   /** Reihenfolge erzwingen (Standard: ja). Ohne: jeder offene Strich darf als nächster kommen. */
   enforceOrder?: boolean;
+  /** Punkte untereinander in beliebiger Folge (Persisch: ت, پ, ش …); der Rest behält seine Reihenfolge. */
+  looseDots?: boolean;
   drift?: Point;
 }
 
@@ -331,6 +335,10 @@ export function judgeStroke(input: Point[], glyph: RefStroke[], remaining: numbe
   if (!enforceOrder && fits(best) && best.idx !== expected) {
     const ok = !best.cmp.reversed || !checkDirection;
     return { verdict: ok ? "ok" : "reversed", expected: best.idx, matched: best.idx, comparison: best.cmp, message: ok ? "Gut!" : "Richtung andersherum" };
+  }
+  const isDot = (idx: number) => glyph[idx]!.length <= DOT_LENGTH;
+  if (options.looseDots && best.idx !== expected && fits(best) && isDot(expected) && isDot(best.idx)) {
+    return { verdict: "ok", expected: best.idx, matched: best.idx, comparison: best.cmp, message: "Gut!" };
   }
   // Ein anderer offener Strich passt klar besser → Reihenfolge falsch.
   // Passt der erwartete Strich gerade noch, zählt er – außer ein anderer passt fast perfekt und er selbst nur knapp.

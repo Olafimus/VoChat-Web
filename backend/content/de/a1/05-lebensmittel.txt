@@ -1,0 +1,51 @@
+title: Essen und Trinken | Food and drink | خوردن و نوشیدن
+description: Du kannst sagen, was du gern isst und trinkst. | You can say what you like to eat and drink. | شما می‌توانید بگویید چه چیزی را دوست دارید بخورید و بنوشید.
+grammar: plural
+== sentences
+Ich esse gern Brot und Käse. | I like eating bread and cheese. | من نان و پنیر را دوست دارم.
+Möchtest du Kaffee oder Tee? | Would you like coffee or tea? | قهوه می‌خواهی یا چای؟
+Die Äpfel sind sehr frisch. | The apples are very fresh. | این سیب‌ها خیلی تازه‌اند.
+Wir haben Hunger und Durst. | We are hungry and thirsty. | ما گرسنه و تشنه‌ایم.
+Mein Sohn mag keine Zwiebeln. | My son doesn't like onions. | پسرم پیاز دوست ندارد.
+Der Salat ist sehr lecker. | The salad is very tasty. | سالاد خیلی خوشمزه است.
+== words
+essen | verb | to eat | خوردن | Was essen wir? | What are we eating? | ما چه می‌خوریم؟
+Brot | n | bread | نان | Das Brot ist sehr gut. | The bread is very good. | این نان خیلی خوب است.
+trinken | verb | to drink | نوشیدن, خوردن | Ich trinke gern Wasser. | I like drinking water. | من دوست دارم آب بنوشم.
+Apfel | m | apple | سیب | Der Apfel ist sehr süß. | The apple is very sweet. | این سیب خیلی شیرین است.
+Käse | m | cheese | پنیر | Der Käse ist aus Deutschland. | The cheese is from Germany. | این پنیر از آلمان است.
+Wasser | n | water | آب | Bitte ein Wasser! | A water, please! | لطفاً یک آب!
+Hunger | m | hunger | گرسنگی | Hast du Hunger? | Are you hungry? | گرسنه‌ای؟
+Ei | n | egg | تخم‌مرغ | Ich esse zwei Eier. | I am eating two eggs. | من دو تا تخم‌مرغ می‌خورم.
+Gemüse | n | vegetables | سبزیجات | Das Gemüse ist frisch. | The vegetables are fresh. | سبزیجات تازه‌اند.
+Milch | f | milk | شیر | Die Kinder trinken Milch. | The children drink milk. | بچه‌ها شیر می‌نوشند.
+Brötchen | n | bread roll | نان گرد کوچک | Ich möchte zwei Brötchen. | I would like two rolls. | من دو تا نان گرد کوچک می‌خواهم.
+Tomate | f | tomato | گوجه‌فرنگی | Die Tomaten sind sehr lecker. | The tomatoes are very tasty. | این گوجه‌فرنگی‌ها خیلی خوشمزه‌اند.
+lecker | adj | tasty, delicious | خوشمزه | Der Fisch ist lecker. | The fish is tasty. | ماهی خوشمزه است.
+Kaffee | m | coffee | قهوه | Trinken Sie Kaffee? | Do you drink coffee? | شما قهوه می‌خورید؟
+Fleisch | n | meat | گوشت | Ich esse kein Fleisch. | I don't eat meat. | من گوشت نمی‌خورم.
+Banane | f | banana | موز | Das Kind isst eine Banane. | The child is eating a banana. | بچه یک موز می‌خورد.
+Butter | f | butter | کره | Hier ist die Butter. | Here is the butter. | این هم کره.
+gern | adv | gladly, with pleasure | با کمال میل, از روی علاقه | Er trinkt gern Saft. | He likes drinking juice. | او آبمیوه دوست دارد.
+Saft | m | juice | آبمیوه | Der Saft ist sehr süß. | The juice is very sweet. | این آبمیوه خیلی شیرین است.
+Reis | m | rice | برنج | Wir essen gern Reis. | We like eating rice. | ما برنج دوست داریم.
+mögen | verb | to like | دوست داشتن | Magst du Fisch? | Do you like fish? | ماهی دوست داری؟
+Fisch | m | fish | ماهی | Der Fisch ist sehr frisch. | The fish is very fresh. | این ماهی خیلی تازه است.
+Orange | f | orange | پرتقال | Die Orangen sind aus dem Iran. | The oranges are from Iran. | این پرتقال‌ها از ایران هستند.
+Zucker | m | sugar | شکر, قند | Ist hier auch Zucker? | Is there sugar here too? | اینجا شکر هم هست؟
+Tee | m | tea | چای | Meine Oma trinkt gern Tee. | My grandma likes drinking tea. | مادربزرگم چای دوست دارد.
+Kartoffel | f | potato | سیب‌زمینی | Ich mag Kartoffeln. | I like potatoes. | من سیب‌زمینی دوست دارم.
+möchten | verb | would like | خواستن, میل داشتن | Was möchten Sie trinken? | What would you like to drink? | چه نوشیدنی‌ای میل دارید؟
+Zwiebel | f | onion | پیاز | Die Zwiebel ist sehr groß. | The onion is very big. | این پیاز خیلی بزرگ است.
+lieber | adv | rather, preferably | ترجیحاً, بیشتر | Ich trinke lieber Tee. | I prefer drinking tea. | من ترجیح می‌دهم چای بنوشم.
+Bier | n | beer | آبجو | Er trinkt kein Bier. | He doesn't drink beer. | او آبجو نمی‌خورد.
+Salat | m | salad, lettuce | سالاد, کاهو | Sie isst gern Salat. | She likes eating salad. | او سالاد دوست دارد.
+Salz | n | salt | نمک | Hier ist auch Salz. | Here is salt too. | نمک هم اینجاست.
+Obst | n | fruit | میوه | Die Kinder essen gern Obst. | The children like eating fruit. | بچه‌ها میوه دوست دارند.
+Wein | m | wine | شراب | Trinkst du Wein? | Do you drink wine? | تو شراب می‌خوری؟
+Nudel | f | noodle, pasta | ماکارونی, رشته | Unser Kind mag Nudeln. | Our child likes pasta. | بچه ما ماکارونی دوست دارد.
+Wurst | f | sausage | سوسیس, کالباس | Ich esse keine Wurst. | I don't eat sausage. | من سوسیس و کالباس نمی‌خورم.
+Durst | m | thirst | تشنگی | Ich habe großen Durst. | I am very thirsty. | من خیلی تشنه‌ام.
+frisch | adj | fresh | تازه | Die Milch ist frisch. | The milk is fresh. | این شیر تازه است.
+süß | adj | sweet | شیرین | Die Orange ist süß. | The orange is sweet. | این پرتقال شیرین است.
+Joghurt | m | yoghurt | ماست | Der Joghurt ist aus Milch. | The yoghurt is made of milk. | ماست از شیر درست می‌شود.

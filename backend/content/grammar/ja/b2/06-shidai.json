@@ -1,0 +1,29 @@
+{"id":"shidai","topic":"form",
+"title":{"de":"Drei Mal 次第: sobald, je nach, so ist es","en":"Three uses of 次第: as soon as, depending on, that is why"},
+"summary":{"de":"Du kannst ～次第, ～次第で und ～次第だ sicher unterscheiden.","en":"You can reliably tell ～次第, ～次第で and ～次第だ apart."},
+"blocks":[
+{"type":"text","text":{"de":"**ます-Stamm + 次第** heißt „sobald“ und kündigt an, was man dann tut. **Nomen + 次第で / 次第だ** heißt „je nach / hängt ab von“. **Satz + 次第です** erklärt förmlich, wie es zu etwas kam.","en":"**masu-stem + 次第** means 'as soon as' and announces what will be done then. **Noun + 次第で / 次第だ** means 'depending on'. **Sentence + 次第です** formally explains how something came about."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Beispiel","en":"Example"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+["V-ます + 次第","着き次第",{"de":"sobald ich ankomme","en":"as soon as I arrive"}],
+["N + 次第","終了次第",{"de":"sobald es endet","en":"as soon as it ends"}],
+["N + 次第で","努力次第で",{"de":"je nach Einsatz","en":"depending on effort"}],
+["N + 次第だ","天気次第だ",{"de":"hängt vom Wetter ab","en":"depends on the weather"}],
+["V る・た + 次第です","お願いする次第です",{"de":"darum (bitte ich)","en":"and so (I ask)"}]]},
+{"type":"examples","items":[
+{"text":"詳しいことがわかり**次第**、ご連絡します。","reading":"くわしいことがわかりしだい、ごれんらくします。","de":"Sobald Einzelheiten bekannt sind, melde ich mich.","en":"I will contact you as soon as the details are known."},
+{"text":"雨がやみ**次第**、出発しましょう。","reading":"あめがやみしだい、しゅっぱつしましょう。","de":"Brechen wir auf, sobald der Regen aufhört.","en":"Let's leave as soon as the rain stops."},
+{"text":"考え方**次第で**、毎日は楽しくなる。","reading":"かんがえかたしだいで、まいにちはたのしくなる。","de":"Je nach Einstellung wird der Alltag schön.","en":"Depending on how you look at it, every day can be fun."},
+{"text":"行けるかどうかは仕事**次第だ**。","reading":"いけるかどうかはしごとしだいだ。","de":"Ob ich kommen kann, hängt von der Arbeit ab.","en":"Whether I can go depends on work."},
+{"text":"ぜひご協力いただきたく、お願いする**次第です**。","reading":"ぜひごきょうりょくいただきたく、おねがいするしだいです。","de":"Daher bitte ich Sie herzlich um Ihre Unterstützung.","en":"We therefore sincerely request your cooperation."}]},
+{"type":"tip","text":{"de":"Nach **次第** (sobald) folgt ein Vorhaben oder eine Bitte, keine Vergangenheit. Für Vergangenes nimmt man とすぐに oder たとたん.","en":"After **次第** (as soon as) comes a plan or request, not a past event. For the past use とすぐに or たとたん."}}],
+"exercises":[
+{"type":"choice","q":"会議が___次第、お電話いたします。","options":["終わる","終わり","終わった","終われ"],"answer":1,"tr":{"de":"Sobald die Sitzung endet, rufe ich Sie an.","en":"I will call you as soon as the meeting ends."},"why":{"de":"ます-Stamm + 次第.","en":"masu-stem + 次第."}},
+{"type":"choice","q":"成功するかどうかは、あなたの努力___だ。","options":["次第","とおり","ばかり","かぎり"],"answer":0,"tr":{"de":"Ob es gelingt, hängt von deinem Einsatz ab.","en":"Success depends on your effort."}},
+{"type":"choice","q":"値段___では、買ってもいい。","options":["きり","ごと","次第","ずつ"],"answer":2,"tr":{"de":"Je nach Preis würde ich es kaufen.","en":"Depending on the price, I might buy it."}},
+{"type":"choice","q":"以上のような事情で、ご報告する___です。","options":["ところ","あまり","ばかり","次第"],"answer":3,"tr":{"de":"Aus den genannten Gründen erstatte ich hiermit Bericht.","en":"For the reasons above, I am reporting to you."}},
+{"type":"choice","q":"準備が___次第、始めます。","options":["でき","できる","できた","できて"],"answer":0,"tr":{"de":"Sobald alles vorbereitet ist, fangen wir an.","en":"We will start as soon as everything is ready."}},
+{"type":"choice","q":"この花は世話の仕方___、長く咲きます。","options":["次第に","次第で","次第の","次第だ"],"answer":1,"tr":{"de":"Je nach Pflege blüht diese Blume lange.","en":"Depending on how you care for it, this flower blooms for a long time."},"why":{"de":"次第に heißt „allmählich“ und passt hier nicht.","en":"次第に means 'gradually' and does not fit."}},
+{"type":"type","q":"商品が届き___、確認のメールをお送りします。","answers":["次第","しだい"],"tr":{"de":"Sobald die Ware eintrifft, sende ich eine Bestätigung.","en":"As soon as the goods arrive, I will send a confirmation."}},
+{"type":"type","q":"試合ができるかは天気___です。","answers":["次第","しだい"],"tr":{"de":"Ob gespielt werden kann, hängt vom Wetter ab.","en":"Whether we can play depends on the weather."}},
+{"type":"order","parts":["空港に","着き","次第、","ご連絡","ください。"],"tr":{"de":"Melden Sie sich bitte, sobald Sie am Flughafen sind.","en":"Please contact us as soon as you reach the airport."}},
+{"type":"order","parts":["住む","場所","次第で、","生活費は","大きく","変わる。"],"tr":{"de":"Je nach Wohnort unterscheiden sich die Lebenshaltungskosten stark.","en":"Living costs vary greatly depending on where you live."}}]}

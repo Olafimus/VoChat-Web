@@ -1,0 +1,38 @@
+group: gesundheit
+title: Schlaf, Stress und Psyche | Sleep, stress and mental health | خواب، استرس و روان
+description: Über Schlaf, Anspannung und seelisches Befinden sprechen. | Talk about sleep, tension and mental well-being. | صحبت درباره خواب، فشار عصبی و حال روحی.
+langs: de, en, fa, ja
+== words
+schlafen | verb | A1 | sleep | A1 | خوابیدن | xābidan | A1 | 寝る | ねる | N5
+einschlafen | verb | A2 | fall asleep | B1 | خواب رفتن | xāb raftan | B1 | 寝付く | ねつく | N1
+aufwachen | verb | A2 | wake up | A2 | بیدار شدن | bidār šodan | A1 | 目が覚める | めがさめる | N3
+durchschlafen | verb | B2 | sleep through | B2 | یک‌سره خوابیدن | yeksare xābidan | B2 | 熟睡する | じゅくすいする | N1
+verschlafen | verb | B1 | oversleep | B2 | خواب ماندن | xāb māndan | B1 | 寝坊する | ねぼうする | N3
+ein Nickerchen machen | expr | B2 | take a nap | B1 | چرت زدن | čort zadan | B2 | 昼寝する | ひるねする | N3
+schnarchen | verb | B2 | snore | B2 | خروپف کردن | xorropof kardan | B2 | いびきをかく | いびきをかく | N1
+träumen | verb | A2 | dream | B1 | خواب دیدن | xāb didan | A2 | 夢を見る | ゆめをみる | N4
+Albtraum | m | B2 | nightmare | B2 | کابوس | kābus | B2 | 悪夢 | あくむ | N1
+Schlaflosigkeit | f | C1 | insomnia | C1 | بی‌خوابی | bixābi | B2 | 不眠症 | ふみんしょう | N1
+gähnen | verb | B2 | yawn | B2 | خمیازه کشیدن | xamyāze kešidan | B2 | あくびをする | あくびをする | N1
+müde | adj | A1 | tired | A1 | خسته | xaste | A1 | 眠い | ねむい | N5
+erschöpft | adj | B2 | exhausted | B2 | ازپادرآمده | az pā darāmade | C1 | へとへと | へとへと | N1
+Stress | m | B1 | stress | B1 | استرس | esteres | B1 | ストレス | ストレス | N3
+gestresst sein | expr | B1 | be stressed out | B1 | استرس داشتن | esteres dāštan | B1 | ストレスがたまる | ストレスがたまる | N2
+sich entspannen | verb | B1 | relax | B1 | آرام شدن | ārām šodan | B1 | リラックスする | リラックスする | N2
+abschalten | verb | C1 | switch off | C1 | فکر را آزاد کردن | fekr rā āzād kardan | C1 | 気分転換する | きぶんてんかんする | N1
+sich Sorgen machen | expr | B1 | worry | B1 | نگران بودن | negarān budan | B1 | 心配する | しんぱいする | N4
+grübeln | verb | C1 | brood | C1 | فکر و خیال کردن | fekr-o xiyāl kardan | C1 | 思い悩む | おもいなやむ | N1
+Angst | f | A2 | fear | B1 | ترس | tars | B1 | 不安 | ふあん | N3
+Panikattacke | f | C1 | panic attack | C1 | حمله عصبی | hamle-ye asabi | C1 | パニック発作 | パニックほっさ | N1
+niedergeschlagen | adj | C1 | downhearted | C1 | دل‌گرفته | delgerefte | C1 | 落ち込んでいる | おちこんでいる | N2
+Depression | f | B2 | depression | B2 | افسردگی | afsordegi | B2 | うつ病 | うつびょう | N1
+überfordert | adj | C1 | overwhelmed | C1 | درمانده | darmānde | C1 | 手に負えない | てにおえない | N1
+Burnout | n | C1 | burnout | C1 | فرسودگی شغلی | farsudegi-ye šoğli | C1 | 燃え尽き症候群 | もえつきしょうこうぐん | N1
+Therapie | f | B2 | therapy | B2 | رواندرمانی | ravāndarmāni | C1 | 心理療法 | しんりりょうほう | N1
+Psychologe | m | B2 | psychologist | B2 | روان‌شناس | ravānšenās | B1 | 心理士 | しんりし | N1
+sich jemandem anvertrauen | expr | C1 | confide in someone | C1 | درد دل کردن | dard-e del kardan | B2 | 打ち明ける | うちあける | N1
+Ruhe | f | B1 | calm | B1 | آرامش | ārāmeš | B1 | 静けさ | しずけさ | N2
+meditieren | verb | B2 | meditate | B2 | مدیتیشن کردن | meditešen kardan | B2 | 瞑想する | めいそうする | N1
+tief durchatmen | expr | B2 | take a deep breath | B2 | نفس عمیق کشیدن | nafas-e amiq kešidan | B1 | 深呼吸する | しんこきゅうする | N1
+Schlaftablette | f | B2 | sleeping pill | B2 | قرص خواب | qors-e xāb | B1 | 睡眠薬 | すいみんやく | N1
+ausgeschlafen | adj | C1 | well-rested | C1 | سرحال | sarhāl | B2 | すっきりしている | すっきりしている | N2

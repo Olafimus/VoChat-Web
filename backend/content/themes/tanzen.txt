@@ -1,0 +1,38 @@
+group: hobbys
+title: Tanzen | Dancing | رقص
+description: Auffordern, führen, drehen und die Tanzfläche erobern. | Asking someone to dance, leading, turning and taking over the floor. | دعوت به رقص، هدایت هم‌رقص، چرخیدن و تسخیر پیست.
+langs: de, en, fa, ja
+== words
+tanzen | verb | A1 | dance | A1 | رقصیدن | raqsidan | A2 | 踊る | おどる | N4
+Paartanz | m | B2 | ballroom dance | B2 | رقص دونفره | raqs-e do-nafare | B1 | 社交ダンス | しゃこうダンス | N1
+auffordern | verb | B2 | ask to dance | B2 | به رقص دعوت کردن | be raqs da'vat kardan | B2 | ダンスに誘う | ダンスにさそう | N3
+führen | verb | B1 | lead | B1 | هدایت کردن | hedāyat kardan | B2 | リードする | リードする | N2
+folgen | verb | A2 | follow | A2 | دنبال کردن | donbāl kardan | B1 | ついていく | ついていく | N4
+sich drehen | verb | B1 | turn | B1 | چرخیدن | čarxidan | B1 | 回る | まわる | N4
+schunkeln | verb | C1 | sway | C1 | تاب خوردن | tāb xordan | B2 | 体を揺らす | からだをゆらす | N1
+hüpfen | verb | B1 | hop | B2 | بالا و پایین پریدن | bālā va pāyin paridan | B1 | 跳ねる | はねる | N1
+wippen | verb | C1 | bob | C1 | ضرب گرفتن | zarb gereftan | C1 | 体でリズムを取る | からだでリズムをとる | N1
+klatschen | verb | B1 | clap | B1 | دست زدن | dast zadan | A2 | 手をたたく | てをたたく | N3
+schnipsen | verb | C1 | snap one's fingers | B2 | بشکن زدن | beškan zadan | B2 | 指を鳴らす | ゆびをならす | N1
+stolpern | verb | B2 | stumble | B2 | سکندری خوردن | sekandari xordan | C1 | つまずく | つまずく | N2
+Tanzfläche | f | B2 | dance floor | B2 | پیست رقص | pist-e raqs | B1 | ダンスフロア | ダンスフロア | N1
+Tanzkurs | m | B1 | dance class | B1 | کلاس رقص | kelās-e raqs | A2 | ダンス教室 | ダンスきょうしつ | N3
+Tanzpartner | m | B1 | dance partner | B1 | هم‌رقص | ham-raqs | C1 | ダンスの相手 | ダンスのあいて | N3
+Tanzschritt | m | B2 | dance step | B1 | گام رقص | gām-e raqs | B2 | ステップ | ステップ | N2
+Haltung | f | B2 | posture | B2 | حالت بدن | hālat-e badan | B2 | 姿勢 | しせい | N2
+Drehung | f | B2 | spin | B2 | چرخش | čarxeš | B2 | ターン | ターン | N1
+Hüfte | f | B2 | hip | B2 | کمر | kamar | A2 | 腰 | こし | N2
+Choreografie | f | C1 | choreography | C1 | طراحی رقص | tarrāhi-ye raqs | C1 | 振り付け | ふりつけ | N1
+Walzer | m | B2 | waltz | B2 | والس | vāls | B2 | ワルツ | ワルツ | N1
+Tango | m | B1 | tango | B2 | تانگو | tāngo | B2 | タンゴ | タンゴ | N1
+Salsa | f | B1 | salsa | B1 | سالسا | sālsā | B2 | サルサ | サルサ | N1
+Ballett | n | B1 | ballet | B1 | باله | bāle | B1 | バレエ | バレエ | N2
+Volkstanz | m | B2 | folk dance | B2 | رقص محلی | raqs-e mahalli | B1 | 民族舞踊 | みんぞくぶよう | N1
+Tänzer | m | A2 | dancer | A2 | رقصنده | raqsande | B1 | ダンサー | ダンサー | N2
+Aufführung | f | B2 | performance | B1 | نمایش | namāyeš | B1 | 発表会 | はっぴょうかい | N2
+Probe | f | B1 | rehearsal | B2 | تمرین گروهی | tamrin-e goruhi | B1 | 稽古 | けいこ | N1
+Feier | f | B1 | party | A1 | جشن | jašn | A2 | パーティー | パーティー | N5
+Tanzschuh | m | B1 | dance shoe | B1 | کفش رقص | kafš-e raqs | A2 | ダンスシューズ | ダンスシューズ | N2
+im Takt | adv | B2 | in time | B2 | با ریتم | bā ritm | B1 | リズムに合わせて | リズムにあわせて | N2
+anmutig | adj | C1 | graceful | C1 | دلربا | delrobā | C1 | 優雅な | ゆうがな | N1
+ungeschickt | adj | B2 | clumsy | B2 | دست‌وپاچلفتی | dast-o-pā-čolofti | C1 | 不器用な | ぶきような | N2

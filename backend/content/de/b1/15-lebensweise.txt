@@ -1,0 +1,51 @@
+title: Gesund leben | Healthy living | زندگی سالم
+description: Du kannst über Gewohnheiten, Erholung und Wohlbefinden sprechen. | You can talk about habits, rest and well-being. | شما می‌توانید درباره‌ی عادت‌ها، استراحت و حال خوب صحبت کنید.
+grammar: genitive
+== sentences
+Die Ursache meines Stresses ist die viele Arbeit. | The cause of my stress is all the work. | علت استرس من کار زیاد است.
+Die Qualität des Schlafes ist für die Gesundheit wichtig. | The quality of sleep is important for health. | کیفیت خواب برای سلامتی مهم است.
+Wegen der Sucht seines Bruders suchte er Hilfe. | Because of his brother's addiction he sought help. | به‌خاطر اعتیاد برادرش کمک خواست.
+Regelmäßige Bewegung hilft, Krankheiten vorzubeugen. | Regular exercise helps to prevent illnesses. | ورزش منظم به پیشگیری از بیماری‌ها کمک می‌کند.
+Er will sich das Rauchen endlich abgewöhnen. | He finally wants to give up smoking. | او می‌خواهد بالاخره سیگار را ترک کند.
+Ein Spaziergang ist nützlich für Körper und Seele. | A walk is good for body and soul. | پیاده‌روی برای جسم و روح مفید است.
+== words
+Gesundheit | f | health | سلامتی | Sport ist gut für die Gesundheit. | Sport is good for your health. | ورزش برای سلامتی خوب است.
+erschöpft | adj | exhausted | خسته و ازپاافتاده | Nach der Nachtschicht war er völlig erschöpft. | After the night shift he was completely exhausted. | پس از شیفت شب کاملاً از پا افتاده بود.
+Droge | f | drug | مواد مخدر | Die Gefahren der Droge werden oft unterschätzt. | The dangers of the drug are often underestimated. | خطرهای این ماده‌ی مخدر اغلب دست‌کم گرفته می‌شود.
+Rollstuhl | m | wheelchair | ویلچر, صندلی چرخ‌دار | Seit dem Unfall sitzt sie im Rollstuhl. | She has been in a wheelchair since the accident. | او از زمان تصادف روی ویلچر است.
+entspannen | verb | to relax | آرام شدن, استراحت کردن | Am Abend entspanne ich mich beim Lesen. | In the evening I relax by reading. | عصرها با کتاب خواندن آرام می‌شوم.
+schädlich | adj | harmful | مضر | Zu viel Zucker ist schädlich für die Zähne. | Too much sugar is harmful to the teeth. | قند زیاد برای دندان‌ها مضر است.
+Ausdauer | f | stamina, endurance | استقامت | Beim Laufen verbessert man die Ausdauer. | Running improves your stamina. | با دویدن استقامت بهتر می‌شود.
+Seele | f | soul | روح, روان | Musik tut meiner Seele gut. | Music does my soul good. | موسیقی برای روحم خوب است.
+Stress | m | stress | استرس, فشار روانی | Im Moment habe ich viel Stress im Büro. | At the moment I have a lot of stress at the office. | این روزها در اداره استرس زیادی دارم.
+Gewohnheit | f | habit | عادت | Früh aufzustehen ist eine gute Gewohnheit. | Getting up early is a good habit. | زود بیدار شدن عادت خوبی است.
+blind | adj | blind | نابینا | Mein Nachbar ist seit seiner Kindheit blind. | My neighbour has been blind since childhood. | همسایه‌ام از کودکی نابیناست.
+Alkohol | m | alcohol | الکل | Während der Fahrt ist Alkohol verboten. | Alcohol is forbidden while driving. | هنگام رانندگی الکل ممنوع است.
+vorbeugen | verb | to prevent | پیشگیری کردن | Frisches Obst hilft, einer Erkältung vorzubeugen. | Fresh fruit helps to prevent a cold. | میوه‌ی تازه به پیشگیری از سرماخوردگی کمک می‌کند.
+Kraft | f | strength, power | نیرو, قدرت | Mir fehlt heute die Kraft zum Kochen. | I don't have the energy to cook today. | امروز توان آشپزی کردن ندارم.
+Erholung | f | recovery, rest | بازیابی, استراحت | Nach dem Stress der Woche brauche ich Erholung. | After the stress of the week I need some rest. | پس از فشار کاری هفته به استراحت نیاز دارم.
+behindert | adj | disabled | معلول | Der Aufzug ist für behinderte Menschen wichtig. | The lift is important for disabled people. | آسانسور برای افراد معلول مهم است.
+Vorsorge | f | preventive care | مراقبت پیشگیرانه | Die Kosten der Vorsorge übernimmt die Kasse. | The insurance covers the cost of preventive care. | هزینه‌ی مراقبت پیشگیرانه را بیمه می‌پردازد.
+schaden | verb | to harm | آسیب زدن, ضرر داشتن | Lärm kann dem Gehör schaden. | Noise can damage your hearing. | سروصدا می‌تواند به شنوایی آسیب بزند.
+Zigarette | f | cigarette | سیگار | Er raucht nur noch eine Zigarette am Tag. | He only smokes one cigarette a day now. | او دیگر فقط روزی یک سیگار می‌کشد.
+seelisch | adj | mental, emotional | روحی, روانی | Der Verlust war für sie seelisch schwer. | The loss was emotionally hard for her. | آن فقدان از نظر روحی برایش سنگین بود.
+Müdigkeit | f | tiredness | خستگی | Gegen die Müdigkeit hilft frische Luft. | Fresh air helps against tiredness. | هوای تازه در برابر خستگی کمک می‌کند.
+verzichten | verb | to do without, to give up | صرف‌نظر کردن, پرهیز کردن | Im März verzichte ich auf Süßigkeiten. | In March I am giving up sweets. | در ماه مارس از شیرینی پرهیز می‌کنم.
+taub | adj | deaf | ناشنوا | Die taube Frau kommuniziert mit Gebärden. | The deaf woman communicates using sign language. | آن زن ناشنوا با زبان اشاره ارتباط برقرار می‌کند.
+Entspannung | f | relaxation | آرامش, تمدد اعصاب | Yoga ist für mich eine Art Entspannung. | Yoga is a kind of relaxation for me. | یوگا برای من نوعی آرامش است.
+wirksam | adj | effective | مؤثر | Dieses Mittel ist gegen Husten sehr wirksam. | This remedy is very effective against coughs. | این دارو برای سرفه خیلی مؤثر است.
+Haltung | f | posture, attitude | حالت بدن, نگرش | Eine schlechte Haltung führt zu Rückenschmerzen. | Bad posture leads to back pain. | حالت بد بدن باعث کمردرد می‌شود.
+Sucht | f | addiction | اعتیاد | Die Sucht nach dem Handy nimmt zu. | Addiction to mobile phones is increasing. | اعتیاد به تلفن همراه رو به افزایش است.
+angewöhnen | verb | to get into the habit of | عادت کردن | Ich habe mir angewöhnt, Wasser zu trinken. | I have got into the habit of drinking water. | عادت کرده‌ام آب بنوشم.
+körperlich | adj | physical | جسمی, بدنی | Die körperliche Arbeit macht ihn müde. | The physical work makes him tired. | کار بدنی او را خسته می‌کند.
+Schlaf | m | sleep | خواب | Acht Stunden Schlaf sind genug. | Eight hours of sleep are enough. | هشت ساعت خواب کافی است.
+Risiko | n | risk | خطر, ریسک | Das Risiko eines Herzinfarkts steigt mit dem Alter. | The risk of a heart attack rises with age. | خطر سکته‌ی قلبی با بالا رفتن سن بیشتر می‌شود.
+kräftig | adj | strong, hearty | نیرومند, قوی | Er ist groß und sehr kräftig gebaut. | He is tall and very strongly built. | او قدبلند و خیلی قوی‌هیکل است.
+Behinderung | f | disability | معلولیت | Trotz seiner Behinderung treibt er viel Sport. | Despite his disability he does a lot of sport. | با وجود معلولیتش زیاد ورزش می‌کند.
+gestresst | adj | stressed | پراسترس, تحت فشار | Vor den Prüfungen sind viele Schüler gestresst. | Before exams many pupils are stressed. | پیش از امتحان‌ها خیلی از دانش‌آموزان استرس دارند.
+nützlich | adj | useful | مفید | Die App ist beim Sport sehr nützlich. | The app is very useful for sport. | این برنامه هنگام ورزش خیلی مفید است.
+süchtig | adj | addicted | معتاد | Manche Leute werden schnell süchtig nach Kaffee. | Some people quickly get addicted to coffee. | بعضی‌ها زود به قهوه معتاد می‌شوند.
+Wohlbefinden | n | well-being | حال خوب, تندرستی | Gutes Essen steigert das Wohlbefinden. | Good food increases your well-being. | غذای خوب حال آدم را بهتر می‌کند.
+abgewöhnen | verb | to give up (a habit) | ترک کردن عادت | Ich versuche, mir das Nägelkauen abzugewöhnen. | I am trying to stop biting my nails. | سعی می‌کنم عادت جویدن ناخن را ترک کنم.
+nützen | verb | to be of use, to benefit | فایده داشتن, سود رساندن | Die besten Tipps nützen nichts ohne Übung. | The best tips are useless without practice. | بهترین راهنمایی‌ها بدون تمرین فایده‌ای ندارند.
+Erschöpfung | f | exhaustion | ازپاافتادگی, خستگی مفرط | Die Zeichen der Erschöpfung sollte man ernst nehmen. | You should take the signs of exhaustion seriously. | باید نشانه‌های خستگی مفرط را جدی گرفت.

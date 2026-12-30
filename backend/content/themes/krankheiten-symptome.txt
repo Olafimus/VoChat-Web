@@ -1,0 +1,39 @@
+group: gesundheit
+title: Krankheiten und Symptome | Illnesses and symptoms | بیماری‌ها و علائم
+description: Sagen, was weh tut und wie man sich fühlt. | Say what hurts and how you feel. | گفتن اینکه کجا درد می‌کند و حالتان چطور است.
+langs: de, en, fa, ja
+== words
+Schmerz | m | A2 | pain | B1 | درد | dard | A2 | 痛み | いたみ | N3
+wehtun | verb | A2 | hurt | A2 | درد کردن | dard kardan | A2 | 痛む | いたむ | N3
+Erkältung | f | A2 | cold | A2 | سرماخوردگی | sarmāxordegi | A2 | 風邪 | かぜ | N5
+sich erkälten | verb | B1 | catch a cold | B1 | سرما خوردن | sarmā xordan | A2 | 風邪をひく | かぜをひく | N5
+Fieber | n | A2 | fever | B1 | تب | tab | A2 | 熱 | ねつ | N4
+husten | verb | A2 | cough | B1 | سرفه کردن | sorfe kardan | B1 | 咳をする | せきをする | N3
+niesen | verb | B1 | sneeze | B2 | عطسه کردن | atse kardan | B1 | くしゃみをする | くしゃみをする | N2
+Schnupfen | m | B1 | runny nose | B2 | آبریزش بینی | ābrizeš-e bini | B1 | 鼻水 | はなみず | N2
+Halsschmerzen | pl | A2 | sore throat | B1 | گلودرد | galudard | A2 | 喉の痛み | のどのいたみ | N3
+Kopfschmerzen | pl | A2 | headache | A2 | سردرد | sardard | A2 | 頭痛 | ずつう | N3
+Bauchschmerzen | pl | A2 | stomachache | A2 | دل‌درد | deldard | A2 | 腹痛 | ふくつう | N1
+Rückenschmerzen | pl | B1 | backache | B1 | کمردرد | kamardard | A2 | 腰痛 | ようつう | N1
+Übelkeit | f | B2 | nausea | B2 | حالت تهوع | hālat-e tahavvo' | B2 | 吐き気 | はきけ | N2
+sich übergeben | verb | B2 | vomit | B2 | بالا آوردن | bālā āvardan | B1 | 吐く | はく | N3
+Durchfall | m | B1 | diarrhea | B2 | اسهال | eshāl | B1 | 下痢 | げり | N1
+Verstopfung | f | B2 | constipation | C1 | یبوست | yobusat | B2 | 便秘 | べんぴ | N1
+Schwindel | m | B2 | dizziness | B2 | سرگیجه | sargije | B1 | めまい | めまい | N1
+ohnmächtig werden | expr | B2 | faint | B2 | غش کردن | ğaš kardan | B2 | 気を失う | きをうしなう | N2
+Grippe | f | A2 | flu | B1 | آنفولانزا | ānfulānzā | B1 | インフルエンザ | インフルエンザ | N2
+Allergie | f | B1 | allergy | B1 | آلرژی | ālerži | B1 | アレルギー | アレルギー | N2
+Ausschlag | m | B2 | rash | B2 | جوش پوستی | juš-e pusti | B2 | 湿疹 | しっしん | N1
+jucken | verb | B1 | itch | B2 | خاریدن | xāridan | B2 | かゆい | かゆい | N2
+Entzündung | f | B2 | inflammation | C1 | التهاب | eltehāb | B2 | 炎症 | えんしょう | N1
+Infektion | f | B2 | infection | B2 | عفونت | ofunat | B2 | 感染症 | かんせんしょう | N1
+ansteckend | adj | B2 | contagious | C1 | واگیردار | vāgirdār | B2 | うつりやすい | うつりやすい | N1
+chronisch | adj | C1 | chronic | C1 | مزمن | mozmen | C1 | 慢性の | まんせいの | N1
+Zuckerkrankheit | f | B2 | diabetes | B2 | دیابت | diyābet | B1 | 糖尿病 | とうにょうびょう | N1
+Bluthochdruck | m | C1 | high blood pressure | B2 | فشار خون بالا | fešār-e xun-e bālā | B1 | 高血圧 | こうけつあつ | N1
+Schwellung | f | B2 | swelling | C1 | ورم | varam | B2 | 腫れ | はれ | N1
+anschwellen | verb | B2 | swell | B2 | ورم کردن | varam kardan | B2 | 腫れる | はれる | N1
+bluten | verb | B1 | bleed | B2 | خون آمدن | xun āmadan | B1 | 出血する | しゅっけつする | N1
+sich erholen | verb | B1 | recover | B2 | بهبود یافتن | behbud yāftan | B2 | 回復する | かいふくする | N2
+gesund werden | expr | A2 | get well | A2 | خوب شدن | xub šodan | A2 | 治る | なおる | N4
+Gute Besserung | expr | A2 | get well soon | A2 | بلا دور باشد | balā dur bāšad | B2 | お大事に | おだいじに | N4

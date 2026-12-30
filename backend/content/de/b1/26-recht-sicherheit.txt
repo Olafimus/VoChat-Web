@@ -1,0 +1,50 @@
+title: Recht und Sicherheit | Law and safety | قانون و ایمنی
+description: Du kannst über Straftaten, Gerichte und Notfälle berichten. | You can report on crimes, courts and emergencies. | شما می‌توانید دربارهٔ جرم‌ها، دادگاه و موقعیت‌های اضطراری گزارش دهید.
+== sentences
+Das Opfer hat bei der Polizei Anzeige erstattet. | The victim reported the matter to the police. | قربانی نزد پلیس شکایت ثبت کرد.
+Der Richter hat den Täter zu zwei Jahren Gefängnis verurteilt. | The judge sentenced the offender to two years in prison. | قاضی مجرم را به دو سال زندان محکوم کرد.
+Ohne Beweise kann man niemanden schuldig sprechen. | Without evidence you cannot find anyone guilty. | بدون مدرک نمی‌شود کسی را مجرم شناخت.
+Die Feuerwehr rettet Menschen aus großer Gefahr. | The fire brigade rescues people from great danger. | آتش‌نشانی مردم را از خطر بزرگ نجات می‌دهد.
+Meine Anwältin will gegen das Urteil klagen. | My lawyer wants to take legal action against the ruling. | وکیلم می‌خواهد علیه این حکم شکایت کند.
+Die Polizei warnt vor Betrug am Telefon. | The police warn about telephone fraud. | پلیس دربارهٔ کلاهبرداری تلفنی هشدار می‌دهد.
+== words
+Recht | n | law, right | حق, قانون | Jeder hat das Recht auf einen Anwalt. | Everyone has the right to a lawyer. | هر کسی حق داشتن وکیل دارد.
+Verbrecher | m | criminal | تبهکار, جنایتکار | Die Polizei sucht den Verbrecher noch. | The police are still looking for the criminal. | پلیس هنوز دنبال آن تبهکار است.
+beweisen | verb | to prove | ثابت کردن | Er konnte seine Unschuld beweisen. | He was able to prove his innocence. | او توانست بی‌گناهی‌اش را ثابت کند.
+Gefahr | f | danger | خطر | Die Kinder waren nicht in Gefahr. | The children were not in danger. | بچه‌ها در خطر نبودند.
+Richter | m | judge | قاضی | Der Richter hört beide Seiten an. | The judge hears both sides. | قاضی حرف هر دو طرف را می‌شنود.
+Einbruch | m | burglary, break-in | دزدی با ورود غیرقانونی | Gestern gab es einen Einbruch im Nachbarhaus. | Yesterday there was a break-in next door. | دیروز به خانهٔ همسایه دزد زد.
+unschuldig | adj | innocent | بی‌گناه | Der Mann behauptet, er sei unschuldig. | The man claims he is innocent. | مرد ادعا می‌کند که بی‌گناه است.
+Feuerwehr | f | fire brigade | آتش‌نشانی | Ruf sofort die Feuerwehr an! | Call the fire brigade immediately! | فوراً به آتش‌نشانی زنگ بزن!
+Zeuge | m | witness | شاهد | Ein Zeuge hat den Unfall gesehen. | A witness saw the accident. | یک شاهد تصادف را دیده است.
+drohen | verb | to threaten | تهدید کردن | Der Mann hat seinem Nachbarn gedroht. | The man threatened his neighbour. | مرد همسایه‌اش را تهدید کرد.
+Urteil | n | verdict, judgement | حکم دادگاه | Das Urteil wird nächste Woche erwartet. | The verdict is expected next week. | انتظار می‌رود حکم هفتهٔ آینده صادر شود.
+illegal | adj | illegal | غیرقانونی | Das Herunterladen dieses Films ist illegal. | Downloading this film is illegal. | دانلود این فیلم غیرقانونی است.
+Betrug | m | fraud | کلاهبرداری | Er sitzt wegen Betrugs vor Gericht. | He is on trial for fraud. | او به اتهام کلاهبرداری محاکمه می‌شود.
+Rettung | f | rescue | نجات | Die Rettung kam in letzter Minute. | The rescue came at the last minute. | نجات در آخرین لحظه رسید.
+Anwalt | m | lawyer | وکیل | Du solltest mit einem Anwalt sprechen. | You should speak to a lawyer. | بهتر است با یک وکیل صحبت کنی.
+Schuld | f | guilt, fault | تقصیر, گناه | Es war nicht meine Schuld. | It wasn't my fault. | تقصیر من نبود.
+verhaften | verb | to arrest | بازداشت کردن | Die Polizei hat den Dieb verhaftet. | The police arrested the thief. | پلیس دزد را بازداشت کرد.
+Warnung | f | warning | هشدار | Er hat die Warnung nicht ernst genommen. | He didn't take the warning seriously. | او هشدار را جدی نگرفت.
+Gerichtsverhandlung | f | court hearing, trial | جلسهٔ دادگاه | Die Gerichtsverhandlung beginnt um neun Uhr. | The court hearing begins at nine o'clock. | جلسهٔ دادگاه ساعت نه شروع می‌شود.
+Überfall | m | raid, robbery | حمله, سرقت مسلحانه | Beim Überfall auf die Bank wurde niemand verletzt. | No one was injured in the bank robbery. | در سرقت از بانک کسی آسیب ندید.
+beachten | verb | to observe, to pay attention to | رعایت کردن, توجه کردن | Bitte beachten Sie die Regeln im Schwimmbad. | Please observe the rules in the swimming pool. | لطفاً مقررات استخر را رعایت کنید.
+Täter | m | offender, culprit | مجرم, عامل جرم | Der Täter ist durch das Fenster geflohen. | The culprit fled through the window. | مجرم از پنجره فرار کرد.
+Klage | f | lawsuit, complaint | شکایت, دادخواست | Die Mieter reichen Klage gegen die Firma ein. | The tenants are filing a lawsuit against the company. | مستأجران علیه شرکت دادخواست می‌دهند.
+Gefängnis | n | prison | زندان | Er muss zwei Jahre ins Gefängnis. | He has to go to prison for two years. | او باید دو سال به زندان برود.
+retten | verb | to save, to rescue | نجات دادن | Sie hat ein Kind vor dem Ertrinken gerettet. | She saved a child from drowning. | او کودکی را از غرق شدن نجات داد.
+Verbrechen | n | crime | جنایت, جرم | Die Polizei will das Verbrechen aufklären. | The police want to solve the crime. | پلیس می‌خواهد پردهٔ این جنایت را بردارد.
+Beweis | m | proof, evidence | مدرک, دلیل | Für diese Behauptung gibt es keinen Beweis. | There is no proof for this claim. | برای این ادعا هیچ مدرکی وجود ندارد.
+Zeugenaussage | f | witness statement | شهادت شاهد | Die Zeugenaussage widerspricht dem ersten Bericht. | The witness statement contradicts the first report. | شهادت شاهد با گزارش اول تناقض دارد.
+warnen | verb | to warn | هشدار دادن | Ich habe dich vor dem Hund gewarnt. | I warned you about the dog. | من دربارهٔ سگ به تو هشدار دادم.
+Opfer | n | victim | قربانی | Die Opfer bekommen Hilfe und Beratung. | The victims receive help and advice. | به قربانیان کمک و مشاوره می‌دهند.
+betrügen | verb | to cheat, to defraud | کلاهبرداری کردن, فریب دادن | Der Händler hat viele Kunden betrogen. | The dealer cheated many customers. | آن فروشنده از خیلی از مشتریان کلاهبرداری کرد.
+gesetzlich | adj | legal, statutory | قانونی | Der Urlaub ist gesetzlich geregelt. | Holiday entitlement is regulated by law. | مرخصی طبق قانون تنظیم شده است.
+Anwältin | f | female lawyer | وکیل (زن) | Meine Anwältin prüft den Vertrag. | My lawyer is checking the contract. | وکیلم قرارداد را بررسی می‌کند.
+Gewalt | f | violence, force | خشونت | Gewalt ist niemals eine Lösung. | Violence is never a solution. | خشونت هرگز راه‌حل نیست.
+klagen | verb | to sue, to take legal action | شکایت کردن | Sie will gegen die Kündigung klagen. | She wants to take legal action against the dismissal. | او می‌خواهد علیه اخراجش شکایت کند.
+schuldig | adj | guilty | مقصر, مجرم | Der Fahrer war an dem Unfall schuldig. | The driver was guilty of causing the accident. | راننده در تصادف مقصر بود.
+Anzeige erstatten | expr | to report to the police | شکایت ثبت کردن | Nach dem Diebstahl wollte er Anzeige erstatten. | After the theft he wanted to report it to the police. | بعد از دزدی می‌خواست نزد پلیس شکایت ثبت کند.
+einbrechen | verb | to break in, to burgle | دزدانه وارد شدن | Jemand ist letzte Nacht bei uns eingebrochen. | Someone broke into our place last night. | دیشب کسی دزدانه وارد خانهٔ ما شده است.
+verurteilen | verb | to convict, to sentence | محکوم کردن | Das Gericht wird ihn wohl verurteilen. | The court will probably convict him. | احتمالاً دادگاه او را محکوم می‌کند.
+Drohung | f | threat | تهدید | Sie hat die Drohung der Polizei gemeldet. | She reported the threat to the police. | او تهدید را به پلیس گزارش داد.

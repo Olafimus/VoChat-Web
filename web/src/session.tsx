@@ -1,12 +1,13 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { LangCode, UserProfile } from "@vochat/shared";
+import { t, uiLang } from "./lib/i18n";
 import { api, ApiError } from "./api/client";
 import { clearChats } from "./lib/chatStore";
 import { openLocalKv } from "./local/kv";
 import { LocalStore } from "./local/localStore";
 import { SyncEngine, type SyncStatus } from "./local/syncEngine";
 import { createDeviceCollections, type Collections } from "./local/collections";
-import { prefs } from "./lib/prefs";
+import { ONBOARDED_KEY, prefs } from "./lib/prefs";
 import { newId } from "./lib/ids";
 
 export type ProfilePatch = {
@@ -37,10 +38,12 @@ export interface Session {
 const SessionContext = createContext<Session | null>(null);
 const TOKEN_KEY = "vochat.token";
 const LOCAL_PROFILE_KEY = "vochat.localProfile";
+/** Gesetzt, sobald die Muttersprache ausdrücklich gewählt wurde. */
+const NATIVE_CHOSEN_KEY = "vochat.nativeChosen";
 
 export function useSession(): Session {
   const s = useContext(SessionContext);
-  if (!s) throw new Error("useSession außerhalb der Session");
+  if (!s) throw new Error("useSession außerhalb der Session"); // i18n-ok
   return s;
 }
 
@@ -54,17 +57,25 @@ export function useSyncStatus(): SyncStatus {
 function readLocalProfile(): UserProfile {
   try {
     const raw = prefs.get(LOCAL_PROFILE_KEY);
-    if (raw) return JSON.parse(raw) as UserProfile;
+    if (raw) {
+      const stored = JSON.parse(raw) as UserProfile;
+      // Neue Nutzer ohne eigene Wahl: die Muttersprache folgt der Oberflächensprache.
+      const untouched = !prefs.get(ONBOARDED_KEY) && !prefs.get(NATIVE_CHOSEN_KEY) && stored.learnLangs.length === 0;
+      if (!untouched || stored.nativeLang === uiLang()) return stored;
+      const next: UserProfile = { ...stored, nativeLang: uiLang() };
+      prefs.set(LOCAL_PROFILE_KEY, JSON.stringify(next));
+      return next;
+    }
   } catch {
     // beschädigt: neu anlegen
   }
   const fresh: UserProfile = {
     id: `local-${newId()}`,
     email: "",
-    name: "Ich",
+    name: "Ich", // i18n-ok: gespeicherter Vorgabename
     bio: "",
     avatarUrl: null,
-    nativeLang: "de",
+    nativeLang: uiLang(),
     learnLangs: [],
     profilePublic: true,
     showProgress: false,
@@ -214,6 +225,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
 
   const updateProfile = useCallback(
     async (patch: ProfilePatch) => {
+      if (patch.nativeLang && patch.nativeLang !== profile.nativeLang) prefs.set(NATIVE_CHOSEN_KEY, "1");
       if (token) {
         const next = await api.updateProfile(token, patch);
         prefs.set("vochat.accountProfile", JSON.stringify(next));
@@ -237,6 +249,6 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     return { user: profile, token, collections, engine, updateProfile, replaceProfile, connect, disconnect };
   }, [collections, engine, profile, token, updateProfile, replaceProfile, connect, disconnect]);
 
-  if (!ready || !value) return <div className="center muted">Lade …</div>;
+  if (!ready || !value) return <div className="center muted">{t("Lade …")}</div>;
   return <SessionContext.Provider value={value}>{children}</SessionContext.Provider>;
 }

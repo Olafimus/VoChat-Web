@@ -1,0 +1,50 @@
+title: Medienkritik und Kommunikation | Media criticism and communication | نقد رسانه و ارتباطات
+description: Du kannst Medienberichte kritisch prüfen und über Meinungsbildung diskutieren. | You can examine media reports critically and discuss how opinions are formed. | می‌توانید گزارش‌های رسانه‌ای را نقادانه بررسی کنید و دربارهٔ شکل‌گیری افکار بحث کنید.
+== sentences
+Die Informationsflut erschwert die Meinungsbildung. | The flood of information makes it harder to form an opinion. | سیل اطلاعات شکل‌دادن به نظر را دشوار می‌کند.
+Reißerische Schlagzeilen befriedigen vor allem die Sensationsgier. | Sensationalist headlines mainly satisfy the thirst for sensation. | تیترهای جنجالی بیش از همه عطش هیجان را سیراب می‌کنند.
+In Filterblasen und Echokammern verbreitet sich Desinformation schnell. | Disinformation spreads quickly in filter bubbles and echo chambers. | اطلاعات نادرست در حباب‌های فیلتر و اتاق‌های پژواک به‌سرعت پخش می‌شود.
+Das Ministerium dementierte die Gerüchte in einer Pressemitteilung. | The ministry denied the rumours in a press release. | وزارتخانه در بیانیه‌ای مطبوعاتی شایعه‌ها را تکذیب کرد.
+Eine differenzierte Berichterstattung verzichtet auf pauschale Unterstellungen. | Nuanced reporting avoids sweeping insinuations. | گزارشگری سنجیده از تهمت‌های کلی پرهیز می‌کند.
+Die Faktenprüfung beleuchtet, woher die Behauptung stammt. | The fact check sheds light on where the claim comes from. | راستی‌آزمایی روشن می‌کند این ادعا از کجا آمده است.
+== words
+Deutungshoheit | f | authority to interpret | انحصار تعیین تفسیر | Beide Parteien kämpfen um die Deutungshoheit. | Both parties are fighting over who gets to interpret events. | دو حزب بر سر اینکه تفسیر چه کسی غالب شود می‌جنگند.
+Boulevardblatt | n | tabloid | روزنامهٔ زرد | Das Boulevardblatt druckte ein großes Foto. | The tabloid printed a large photo. | آن روزنامهٔ زرد عکس بزرگی چاپ کرد.
+zensieren | verb | to censor | سانسور کردن | In manchen Staaten wird das Internet zensiert. | In some countries the internet is censored. | در برخی کشورها اینترنت سانسور می‌شود.
+Meinungsbildung | f | formation of opinion | شکل‌گیری افکار عمومی | Medien tragen zur Meinungsbildung bei. | The media contribute to the formation of opinion. | رسانه‌ها در شکل‌گیری افکار نقش دارند.
+tendenziös | adj | tendentious, slanted | جهت‌دار | Der Bericht wirkt tendenziös. | The report seems slanted. | گزارش جهت‌دار به نظر می‌رسد.
+Glosse | f | satirical column | یادداشت طنزآمیز | In der Glosse spottet er über den Modewahn. | In his column he mocks fashion mania. | او در یادداشت طنزش مدزدگی را دست می‌اندازد.
+verharmlosen | verb | to play down | کم‌اهمیت جلوه دادن | Man darf die Gefahr nicht verharmlosen. | The danger must not be played down. | نباید خطر را کم‌اهمیت جلوه داد.
+Zensur | f | censorship | سانسور | Die Zeitung litt jahrelang unter der Zensur. | The newspaper suffered under censorship for years. | روزنامه سال‌ها زیر سانسور رنج برد.
+Feuilleton | n | arts section | بخش فرهنگی روزنامه | Das Buch wurde im Feuilleton ausführlich besprochen. | The book was reviewed at length in the arts section. | کتاب در بخش فرهنگی به‌تفصیل نقد شد.
+Unterstellung | f | insinuation | تهمت، نسبت ناروا | Diese Unterstellung weise ich entschieden zurück. | I firmly reject this insinuation. | این نسبت ناروا را قاطعانه رد می‌کنم.
+kolportieren | verb | to spread (rumours) | دهان‌به‌دهان پخش کردن | Die Zahl wird seit Jahren ungeprüft kolportiert. | The figure has been passed around unchecked for years. | این رقم سال‌هاست بی‌بررسی دهان‌به‌دهان می‌شود.
+Sprachrohr | n | mouthpiece | بلندگو، زبان گویا | Der Sender gilt als Sprachrohr der Regierung. | The broadcaster is seen as the government's mouthpiece. | آن فرستنده بلندگوی دولت شناخته می‌شود.
+Schlagzeilen machen | expr | to make headlines | سر و صدا به پا کردن در خبرها | Die kleine Firma machte plötzlich Schlagzeilen. | The small company suddenly made headlines. | آن شرکت کوچک ناگهان خبرساز شد.
+Filterblase | f | filter bubble | حباب فیلتر | Wer nur Gleichgesinnte liest, lebt in einer Filterblase. | Those who only read like-minded people live in a filter bubble. | کسی که فقط نوشتهٔ هم‌فکرانش را می‌خواند، در حباب فیلتر زندگی می‌کند.
+Rezension | f | review | نقد و بررسی | Die Rezension fiel überraschend freundlich aus. | The review turned out surprisingly favourable. | نقد به شکلی غیرمنتظره مثبت بود.
+dementieren | verb | to deny officially | تکذیب کردن | Der Sprecher dementierte den Rücktritt. | The spokesman denied the resignation. | سخنگو استعفا را تکذیب کرد.
+Informationsflut | f | flood of information | سیل اطلاعات | In der Informationsflut geht vieles unter. | A lot gets lost in the flood of information. | در سیل اطلاعات بسیاری چیزها گم می‌شود.
+reißerisch | adj | sensationalist, lurid | جنجالی | Der reißerische Titel verspricht mehr, als der Text hält. | The lurid headline promises more than the text delivers. | تیتر جنجالی بیش از آنچه متن ارائه می‌دهد وعده می‌کند.
+Desinformation | f | disinformation | اطلاعات نادرست عمدی | Gezielte Desinformation verunsichert die Wähler. | Targeted disinformation unsettles voters. | اطلاعات نادرست هدفمند رأی‌دهندگان را سردرگم می‌کند.
+Aufmacher | m | lead story | خبر اصلی صفحهٔ اول | Der Aufmacher berichtet heute über die Wahl. | Today the lead story reports on the election. | خبر اصلی امروز دربارهٔ انتخابات است.
+beleuchten | verb | to examine, to shed light on | بررسی و روشن کردن | Die Sendung beleuchtet die Hintergründe des Falls. | The programme examines the background of the case. | برنامه پیشینهٔ ماجرا را روشن می‌کند.
+Meinungsmache | f | opinion manipulation | افکارسازی مغرضانه | Der Artikel ist reine Meinungsmache. | The article is pure opinion manipulation. | مقاله صرفاً افکارسازی مغرضانه است.
+Werbefinanzierung | f | advertising funding | تأمین مالی از تبلیغات | Viele Portale sind von der Werbefinanzierung abhängig. | Many portals depend on advertising revenue. | بسیاری از وب‌گاه‌ها به درآمد تبلیغات وابسته‌اند.
+pauschal | adj | sweeping, generalized | کلی و بی‌تفکیک | So pauschal kann man das nicht sagen. | You can't say that in such sweeping terms. | نمی‌توان این‌قدر کلی چنین گفت.
+verleumden | verb | to slander | افترا زدن | Sie wurde öffentlich verleumdet. | She was publicly slandered. | علناً به او افترا زدند.
+Echokammer | f | echo chamber | اتاق پژواک | Das Forum ist zu einer Echokammer geworden. | The forum has become an echo chamber. | این انجمن گفت‌وگو به اتاق پژواک تبدیل شده است.
+Kurzlebigkeit | f | short-lived nature | زودگذر بودن | Die Kurzlebigkeit der Nachrichten ist auffällig. | The short-lived nature of news is striking. | زودگذر بودن خبرها چشمگیر است.
+differenziert | adj | nuanced | سنجیده و همه‌جانبه | Er urteilt sehr differenziert. | He judges in a very nuanced way. | او بسیار سنجیده و همه‌جانبه داوری می‌کند.
+an die Öffentlichkeit gelangen | expr | to become public | علنی شدن | Die vertraulichen Daten gelangten an die Öffentlichkeit. | The confidential data became public. | داده‌های محرمانه علنی شد.
+Verleumdung | f | slander, libel | افترا | Er klagte wegen Verleumdung gegen die Zeitung. | He sued the newspaper for libel. | او به دلیل افترا از روزنامه شکایت کرد.
+Faktenprüfung | f | fact check | راستی‌آزمایی | Vor der Veröffentlichung erfolgt eine Faktenprüfung. | A fact check takes place before publication. | پیش از انتشار راستی‌آزمایی انجام می‌شود.
+aufbauschen | verb | to blow up, to exaggerate | بزرگ‌نمایی کردن | Die Medien haben den Vorfall unnötig aufgebauscht. | The media blew the incident up unnecessarily. | رسانه‌ها آن رویداد را بی‌دلیل بزرگ کردند.
+Diskurs | m | discourse | گفتمان | Der öffentliche Diskurs ist schärfer geworden. | Public discourse has become sharper. | گفتمان عمومی تندتر شده است.
+Selbstzensur | f | self-censorship | خودسانسوری | Aus Angst üben viele Journalisten Selbstzensur. | Out of fear, many journalists practise self-censorship. | بسیاری از روزنامه‌نگاران از ترس خودسانسوری می‌کنند.
+unvoreingenommen | adj | unbiased | بی‌طرف و بی‌پیش‌داوری | Man sollte die Argumente unvoreingenommen prüfen. | One should examine the arguments without bias. | باید استدلال‌ها را بدون پیش‌داوری بررسی کرد.
+Deutung | f | interpretation | تفسیر | Seine Deutung der Ereignisse ist umstritten. | His interpretation of the events is disputed. | تفسیر او از رویدادها محل اختلاف است.
+Sensationsgier | f | thirst for sensation | عطش هیجان و جنجال | Die Sensationsgier mancher Leser kennt keine Grenzen. | The thirst for sensation of some readers knows no bounds. | عطش جنجال برخی خوانندگان حد و مرزی ندارد.
+unterstellen | verb | to insinuate, to impute | نسبت ناروا دادن | Man kann ihm keine böse Absicht unterstellen. | One cannot impute bad intentions to him. | نمی‌توان نیت بدی به او نسبت داد.
+Pressemitteilung | f | press release | بیانیهٔ مطبوعاتی | Das Unternehmen veröffentlichte eine Pressemitteilung. | The company published a press release. | شرکت بیانیه‌ای مطبوعاتی منتشر کرد.
+Gegendarstellung | f | counterstatement, right of reply | جوابیه | Die Zeitung musste eine Gegendarstellung drucken. | The newspaper had to print a counterstatement. | روزنامه ناچار شد جوابیه چاپ کند.

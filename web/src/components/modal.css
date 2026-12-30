@@ -1,0 +1,84 @@
+/* Dialoge: Kopf, Navigation und Fuß stehen fest, nur .modal-body scrollt (sonst schneidet der Balken die runden Ecken ab). */
+.sheet {
+  position: fixed; inset: 0; z-index: 40; display: grid; place-items: end center;
+  background: rgb(8 6 16 / 0.55); backdrop-filter: blur(3px); animation: fade-in 0.15s ease-out;
+}
+.modal {
+  display: flex; flex-direction: column; min-height: 0; width: 100%; max-height: 90dvh; overflow: hidden; text-align: start;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 24px 24px 0 0; border-bottom: 0;
+  box-shadow: var(--shadow-lift); outline: none; animation: modal-in 0.2s ease-out;
+}
+@keyframes modal-in { from { transform: translateY(16px); opacity: 0; } }
+.modal-head { display: flex; align-items: flex-start; gap: 0.6rem; padding: 1rem 1rem 0.8rem; border-bottom: 1px solid var(--border); flex: none; }
+.modal-title { flex: 1; min-width: 0; align-self: center; }
+.modal-title h2 { margin: 0; }
+.modal-subtitle { margin-top: 0.15rem; font-size: 0.98rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.modal-close { width: 44px; height: 44px; }
+.modal-main { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+.modal-body {
+  flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 1rem;
+  scrollbar-width: thin; scrollbar-color: var(--border) transparent;
+}
+.modal-foot { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0.8rem 1rem calc(0.8rem + env(safe-area-inset-bottom)); border-top: 1px solid var(--border); flex: none; }
+.modal-foot > button { flex: 1 1 auto; min-height: 44px; }
+.modal:not(:has(.modal-foot)) .modal-body { padding-bottom: calc(1rem + env(safe-area-inset-bottom)); }
+
+/* Handy: große Dialoge füllen den Bildschirm, alle Abschnitte passen als gleich breite Reiter nebeneinander. */
+.modal-lg { height: 100dvh; max-height: none; border: 0; border-radius: 0; }
+.modal-lg .modal-head { padding-top: calc(1rem + env(safe-area-inset-top)); }
+.modal-nav { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 2px; padding: 0.35rem 0.4rem; border-bottom: 1px solid var(--border); flex: none; }
+.modal-nav button {
+  position: relative; flex-direction: column; gap: 0.15rem; min-width: 0; min-height: 52px; padding: 0.3rem 0; border-radius: 14px;
+  background: transparent; color: var(--muted); font-size: 0.72rem; overflow-wrap: normal;
+}
+.modal-nav button:hover:not(:disabled) { background: var(--surface-2); color: var(--text); }
+.modal-nav button[aria-selected="true"], .modal-nav button[aria-selected="true"]:hover:not(:disabled) { background: var(--accent-soft); color: var(--accent); font-weight: 750; }
+.modal-nav-count { display: none; }
+
+@media (min-width: 720px) {
+  .sheet { place-items: center; padding: 1.5rem; }
+  .modal { width: min(600px, 100%); max-height: min(820px, 100%); border: 1px solid var(--border); border-radius: 24px; }
+  .modal-sm { width: min(460px, 100%); }
+  .modal-lg { width: min(860px, 100%); height: auto; }
+  .modal.has-nav { width: min(1040px, 100%); height: min(720px, 100%); }
+  .modal-head, .modal-lg .modal-head { padding-block: 1.25rem 1rem; padding-inline: 1.6rem 1.25rem; }
+  .modal-body, .modal:not(:has(.modal-foot)) .modal-body { padding: 1.4rem 1.6rem; }
+  .modal-foot { padding: 0.9rem 1.6rem; justify-content: flex-end; }
+  .modal-foot > button { flex: none; }
+  .has-nav .modal-main { flex-direction: row; }
+  .modal-nav {
+    display: flex; flex-direction: column; gap: 0.2rem; width: 208px; padding: 1rem 0.8rem; border-bottom: 0; border-inline-end: 1px solid var(--border);
+    background: color-mix(in srgb, var(--surface-2) 45%, transparent); overflow-y: auto;
+  }
+  .modal-nav button { flex-direction: row; justify-content: flex-start; gap: 0.65rem; min-height: 44px; padding: 0.5rem 0.8rem; font-size: 0.95rem; }
+  .modal-nav-count { display: inline; margin-inline-start: auto; font-size: 0.8rem; font-weight: 600; opacity: 0.75; font-variant-numeric: tabular-nums; }
+}
+@media (prefers-reduced-motion: reduce) { .sheet, .modal { animation: none; } }
+
+/* Details zum Wort */
+.word-modal .modal-title h2 { font-family: inherit; letter-spacing: 0; font-weight: 700; }
+.word-modal .word-view.word-large .lemma { font-size: 1.7rem; line-height: 1.3; }
+.word-back { margin-bottom: 0.2rem; }
+.wm-block { display: grid; gap: 0.5rem; align-content: start; min-width: 0; }
+.wm-block > h3 { margin: 0; font-size: 0.8rem; font-family: var(--font-body); letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+.wm-grid { display: grid; gap: 1.4rem; }
+.wm-senses { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 0.1rem; }
+.wm-senses li { counter-increment: s; display: grid; grid-template-columns: 1.5rem minmax(0, 1fr); padding: 0.25rem 0; }
+.wm-senses li::before { content: counter(s); color: var(--muted); font-size: 0.85rem; line-height: 1.75; font-variant-numeric: tabular-nums; }
+.wm-main .wm-senses li { font-size: 1.08rem; }
+.wm-main .wm-senses li:first-child { font-weight: 700; }
+.wm-examples { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.wm-examples li { background: var(--surface-2); border-radius: 16px; padding: 0.7rem 0.9rem; display: grid; gap: 0.2rem; align-content: start; justify-items: start; min-width: 0; }
+.wm-examples .lemma { font-size: 1.12rem; font-weight: 600; }
+.wm-block .recordings > .row > b { display: none; }
+.wm-empty:not(:only-child) { display: none; }
+.word-modal details.forms { background: transparent; border: 0; padding: 0; }
+.word-modal details.forms ul.form-lexemes { gap: 0.5rem; margin: 0.7rem 0 1.4rem; }
+.word-modal details.forms ul.form-lexemes li { background: var(--surface-2); border-radius: 14px; padding: 0.45rem 0.8rem; display: grid; align-content: start; min-width: 0; }
+.word-modal .form-lexemes .small { font-size: 0.8rem; line-height: 1.35; }
+.word-modal .card-learning { border-top: 0; padding-top: 0; }
+@media (min-width: 720px) {
+  .wm-grid { grid-template-columns: minmax(0, 1fr) minmax(220px, 280px); gap: 2rem; }
+  .wm-examples { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+}
+.word-modal .form-dash { display: none; }

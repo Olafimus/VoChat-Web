@@ -1,0 +1,30 @@
+{"id":"modalpartikeln","topic":"particle",
+"title":{"de":"Modalpartikeln: doch, ja, mal und Co.","en":"Modal particles: doch, ja, mal and others","fa":"ادات وجهی: doch، ja، mal و دیگران"},
+"summary":{"de":"Du kannst die Stimmung hinter doch, ja, mal, halt, eben, wohl und schon verstehen und sie passend einsetzen.","en":"You can understand the tone of doch, ja, mal, halt, eben, wohl and schon and use them well.","fa":"می‌توانید لحن پشت doch، ja، mal، halt، eben، wohl و schon را بفهمید و درست به کار ببرید."},
+"blocks":[
+{"type":"text","text":{"de":"Modalpartikeln sind kleine Wörter, die die **Haltung** des Sprechers zeigen. Sie ändern den Inhalt nicht, aber den Ton. Sie sind unbetont, stehen meist nach dem Verb und den Pronomen und kommen vor allem beim Sprechen vor.","en":"Modal particles are small words that show the speaker's **attitude**. They change the tone, not the content. They are unstressed, stand mid-sentence and are typical of speech.","fa":"ادات وجهی واژه‌های کوچکی‌اند که **نگرش** گوینده را نشان می‌دهند؛ محتوا را تغییر نمی‌دهند بلکه لحن را. بی‌تکیه‌اند، معمولاً در میان جمله می‌آیند و بیشتر گفتاری‌اند."}},
+{"type":"table","head":[{"de":"Partikel","en":"Particle","fa":"ادات"},{"de":"Wirkung","en":"Effect","fa":"اثر"},{"de":"Beispiel","en":"Example","fa":"مثال"}],
+"rows":[["doch",{"de":"Erinnerung, leiser Widerspruch, drängende Bitte","en":"reminder, mild protest, urging","fa":"یادآوری، اعتراض ملایم، اصرار"},"Du weißt das doch."],["ja",{"de":"bekannt oder Überraschung","en":"shared knowledge or surprise","fa":"امر دانسته یا تعجب"},"Du bist ja ganz nass!"],["mal",{"de":"macht Bitten locker","en":"softens requests","fa":"درخواست را نرم می‌کند"},"Schau mal!"],["halt / eben",{"de":"nicht zu ändern","en":"that's just how it is","fa":"همین است که هست"},"So ist es eben."],["wohl",{"de":"Vermutung","en":"assumption","fa":"حدس"},"Er schläft wohl."],["schon",{"de":"Beruhigung oder Zustimmung mit „aber“","en":"reassurance or „yes, but“","fa":"دلگرمی یا «بله، اما»"},"Das wird schon."]]},
+{"type":"examples","items":[
+{"text":"Komm **doch** rein, es ist kalt draußen.","en":"Do come in, it's cold outside.","fa":"بیا تو دیگر، بیرون سرد است."},
+{"text":"Ich habe es dir **ja** gesagt.","en":"I did tell you, you know.","fa":"من که بهت گفته بودم."},
+{"text":"Kannst du mir **mal** helfen?","en":"Could you give me a hand?","fa":"می‌شود یک لحظه کمکم کنی؟"},
+{"text":"Der Bus ist weg, dann gehen wir **halt** zu Fuß.","en":"The bus has gone, so we'll just walk.","fa":"اتوبوس رفت، پس پیاده می‌رویم دیگر."},
+{"text":"Sie hat **wohl** den Termin vergessen.","en":"She has probably forgotten the appointment.","fa":"لابد قرار را فراموش کرده."},
+{"text":"Das ist **schon** richtig, aber zu teuer.","en":"That's true enough, but too expensive.","fa":"درست است، ولی زیادی گران است."}]},
+{"type":"text","text":{"de":"Partikeln lassen sich kombinieren: **doch mal** (freundliche Aufforderung), **ja wohl**, **halt eben**. Im Aussagesatz heißt betontes **DOCH** dagegen etwas anderes: „trotzdem“ oder Widerspruch auf eine Verneinung.","en":"Particles can be combined, e.g. **doch mal**. A stressed **DOCH** means something else: „after all“ or contradicting a negative.","fa":"ادات را می‌توان ترکیب کرد، مانند **doch mal**. اما **DOCH** با تکیه معنای دیگری دارد: «با این حال» یا رد یک نفی."}},
+{"type":"tip","text":{"de":"Befehle ohne Partikel klingen schnell hart. „Gib mir das Salz“ → **Gib mir mal bitte das Salz.** In formellen Texten lässt man Partikeln weg.","en":"Commands without particles can sound harsh. In formal writing leave particles out.","fa":"فرمان بدون ادات ممکن است تند به نظر برسد. در متن رسمی ادات را حذف کنید."}}
+],
+"exercises":[
+{"type":"choice","q":"Du kennst ihn ___, er kommt immer zu spät.","options":["doch","mal","wohl mal","halt mal"],"answer":0,"tr":{"de":"Erinnerung: Das weißt du schließlich.","en":"You know him, after all.","fa":"تو که می‌شناسیش."}},
+{"type":"choice","q":"Oh, du hast ___ eine neue Frisur!","options":["mal","ja","halt","schon mal"],"answer":1,"why":{"de":"Überraschung: „ja“.","en":"Surprise: „ja“.","fa":"تعجب: «ja»."}},
+{"type":"choice","q":"Kannst du ___ kurz das Fenster öffnen?","options":["eben nicht","ja","mal","wohl nie"],"answer":2,"tr":{"de":"lockere, freundliche Bitte","en":"a casual, friendly request","fa":"درخواستی خودمانی و دوستانه"}},
+{"type":"choice","q":"Keine Sorge, das wird ___ klappen.","options":["mal","halt","schon"],"answer":2,"why":{"de":"Beruhigung: „Das wird schon.“","en":"Reassurance.","fa":"دلگرمی دادن."}},
+{"type":"choice","q":"Das Geschäft ist zu. Dann kaufen wir ___ morgen ein.","options":["halt","ja","doch mal","schon mal"],"answer":0,"tr":{"de":"Daran kann man nichts ändern.","en":"Then we'll just shop tomorrow.","fa":"چاره‌ای نیست، فردا خرید می‌کنیم."}},
+{"type":"choice","q":"Er antwortet nicht. Er ist ___ noch bei der Arbeit.","options":["mal","wohl","doch mal","halt mal"],"answer":1,"tr":{"de":"Vermutung","en":"He is probably still at work.","fa":"لابد هنوز سر کار است."}},
+{"type":"choice","q":"Am freundlichsten klingt: ___","options":["Setz dich hin!","Du sollst dich setzen.","Setz dich doch!","Hinsetzen!"],"answer":2},
+{"type":"type","q":"Vermutung: Sie hat den Bus ___ verpasst. (Partikel mit w)","answers":["wohl"]},
+{"type":"type","q":"Nicht zu ändern: So sind Kinder nun ___. (Partikel mit e)","answers":["eben","einmal","mal"],"why":{"de":"„nun eben“ und „nun einmal“ drücken Unabänderlichkeit aus.","en":"„nun eben / nun einmal“: that's just how it is.","fa":"«nun eben / nun einmal»: همین است که هست."}},
+{"type":"order","parts":["Ruf","mich","doch","mal","an!"],"tr":{"de":"freundliche Aufforderung","en":"Why don't you give me a call!","fa":"یه زنگ بهم بزن دیگه!"}},
+{"type":"order","parts":["Ich","habe","es","dir","ja","gesagt."],"tr":{"de":"Du weißt, dass ich dich gewarnt habe.","en":"I did tell you.","fa":"من که بهت گفته بودم."}}
+]}

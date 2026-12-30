@@ -1,0 +1,33 @@
+{"id":"potential","topic":"verb",
+"title":{"de":"Potentialform: etwas können","en":"Potential form: being able to"},
+"summary":{"de":"Du kannst sagen, was du kannst, darfst oder was möglich ist.","en":"You can say what you can do and what is possible."},
+"blocks":[
+{"type":"text","text":{"de":"Die **Potentialform** bedeutet „können“: 読める = lesen können. Sie ersetzt das umständliche ことができる. Höflich wird sie wie jedes ru-Verb: 読めます, verneint 読めません.","en":"The **potential form** means “can”: 読める = can read. It replaces the longer ことができる. It becomes polite like any ru-verb: 読めます, negative 読めません."}},
+{"type":"table","head":[{"de":"Gruppe","en":"Group"},{"de":"Wörterbuch","en":"Dictionary"},{"de":"können","en":"can"}],"rows":[
+[{"de":"u-Verb (u → e + る)","en":"u-verb (u → e + る)"},"書く","書ける"],
+[{"de":"u-Verb","en":"u-verb"},"飲む","飲める"],
+[{"de":"u-Verb","en":"u-verb"},"話す","話せる"],
+[{"de":"ru-Verb (る → られる)","en":"ru-verb (る → られる)"},"食べる","食べられる"],
+[{"de":"unregelmäßig","en":"irregular"},"する","できる"],
+[{"de":"unregelmäßig","en":"irregular"},"来る (くる)","来られる (こられる)"]]},
+{"type":"text","text":{"de":"Das, was man kann, bekommt meist **が** statt を: 日本語が話せます. Bei ru-Verben hört man im Alltag oft die Kurzform ohne ら (食べれる); in Schrift und Prüfung gilt 食べられる.","en":"The thing you can do usually takes **が** instead of を: 日本語が話せます. With ru-verbs people often say the short form without ら (食べれる); in writing and exams use 食べられる."}},
+{"type":"examples","items":[
+{"text":"私は漢字が**少し読めます**。","reading":"わたしはかんじがすこしよめます。","de":"Ich kann ein bisschen Kanji lesen.","en":"I can read a little kanji."},
+{"text":"朝早く**起きられません**。","reading":"あさはやくおきられません。","de":"Ich kann morgens nicht früh aufstehen.","en":"I can't get up early in the morning."},
+{"text":"この川では**泳げます**か。","reading":"このかわではおよげますか。","de":"Kann man in diesem Fluss schwimmen?","en":"Can you swim in this river?"},
+{"text":"車の運転が**できます**。","reading":"くるまのうんてんができます。","de":"Ich kann Auto fahren.","en":"I can drive a car."},
+{"text":"窓から海が**見えます**。","reading":"まどからうみがみえます。","de":"Vom Fenster aus sieht man das Meer.","en":"You can see the sea from the window."}]},
+{"type":"text","text":{"de":"**見える** und **聞こえる** bedeuten: etwas ist von selbst zu sehen oder zu hören. 見られる und 聞ける sagt man, wenn man die Gelegenheit dazu hat, zum Beispiel im Kino einen Film sehen kann.","en":"**見える** and **聞こえる** mean something is visible or audible by itself. 見られる and 聞ける are used when you get the chance, for example to see a film at the cinema."}},
+{"type":"tip","text":{"de":"Verwechsle nicht: 読める (kann lesen) hat keine weitere られる-Endung. Nie 読められる.","en":"Don't double it: 読める already means “can read”. Never 読められる."}}],
+"exercises":[
+{"type":"choice","q":"わたしは ピアノが ___。","options":["ひけます","ひかれます","ひきれます","ひくれます"],"answer":0,"tr":{"de":"Ich kann Klavier spielen.","en":"I can play the piano."},"why":{"de":"ひく → ひける.","en":"ひく → ひける."}},
+{"type":"choice","q":"からいものは ___か。","options":["たべれれます","たべられます","たべえます","たべらせます"],"answer":1,"tr":{"de":"Können Sie scharfes Essen essen?","en":"Can you eat spicy food?"},"why":{"de":"ru-Verb: る → られる.","en":"ru-verb: る → られる."}},
+{"type":"choice","q":"日本語___ はなせますか。","options":["を","に","が","で"],"answer":2,"tr":{"de":"Können Sie Japanisch sprechen?","en":"Can you speak Japanese?"},"why":{"de":"In der Potentialform meist が.","en":"The potential usually takes が."}},
+{"type":"choice","q":"あした、八時に ___ か。","options":["こえます","くられます","きられます","こられます"],"answer":3,"tr":{"de":"Können Sie morgen um acht kommen?","en":"Can you come tomorrow at eight?"},"why":{"de":"来る → こられる.","en":"来る → こられる."}},
+{"type":"choice","q":"へやから ふじさんが ___。","options":["見えます","見せます","見ます","見します"],"answer":0,"tr":{"de":"Vom Zimmer aus sieht man den Fuji.","en":"You can see Mt. Fuji from the room."},"why":{"de":"Von selbst sichtbar: 見える.","en":"Visible by itself: 見える."}},
+{"type":"choice","q":"わたしは りょうりが ___。","options":["しられません","できません","すれません","しれません"],"answer":1,"tr":{"de":"Ich kann nicht kochen.","en":"I can't cook."},"why":{"de":"する → できる.","en":"する → できる."}},
+{"type":"type","q":"わたしは 一キロ ___。（およぐ・können / can）","answers":["およげます","泳げます","およげる","泳げる"],"tr":{"de":"Ich kann einen Kilometer schwimmen.","en":"I can swim one kilometre."}},
+{"type":"type","q":"ここでは しゃしんが ___ません。（とる・können / can）","answers":["とれ","撮れ"],"tr":{"de":"Hier kann man nicht fotografieren.","en":"You can't take photos here."}},
+{"type":"type","q":"あの 店で きれいな はなが ___ます。（買う・können / can）","answers":["買え","かえ"],"tr":{"de":"In dem Laden kann man schöne Blumen kaufen.","en":"You can buy beautiful flowers at that shop."}},
+{"type":"order","parts":["私は","自転車に","乗ることが","できません。"],"tr":{"de":"Ich kann nicht Rad fahren.","en":"I can't ride a bicycle."}},
+{"type":"order","parts":["明日は","九時まで","寝られます。"],"also":[[1,0,2]],"tr":{"de":"Morgen kann ich bis neun schlafen.","en":"Tomorrow I can sleep until nine."}}]}

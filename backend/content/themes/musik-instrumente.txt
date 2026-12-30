@@ -1,0 +1,38 @@
+group: hobbys
+title: Musik & Instrumente | Music and instruments | موسیقی و سازها
+description: Ein Instrument spielen, üben, singen und auf Konzerte gehen. | Playing an instrument, practising, singing and going to concerts. | ساز زدن، تمرین کردن، آواز خواندن و کنسرت رفتن.
+langs: de, en, fa, ja
+== words
+Musik | f | A1 | music | A1 | موسیقی | musiqi | A1 | 音楽 | おんがく | N5
+Lied | n | A1 | song | A1 | ترانه | tarāne | A2 | 歌 | うた | N5
+singen | verb | A1 | sing | A1 | آواز خواندن | āvāz xāndan | A2 | 歌う | うたう | N5
+summen | verb | C1 | hum | B2 | زمزمه کردن | zemzeme kardan | B2 | 鼻歌を歌う | はなうたをうたう | N1
+Instrument | n | B1 | instrument | B1 | ساز | sāz | A2 | 楽器 | がっき | N3
+Gitarre | f | A2 | guitar | A2 | گیتار | gitār | A2 | ギター | ギター | N5
+Klavier | n | A2 | piano | A2 | پیانو | piyāno | A2 | ピアノ | ピアノ | N5
+Geige | f | A2 | violin | B1 | ویولن | viyolon | B1 | バイオリン | バイオリン | N3
+Schlagzeug | n | B1 | drums | B1 | درامز | derāmz | B2 | ドラム | ドラム | N2
+Flöte | f | B1 | flute | B1 | فلوت | folut | B1 | フルート | フルート | N2
+Trommel | f | B1 | drum | B1 | طبل | tabl | B2 | 太鼓 | たいこ | N2
+spielen | verb | A1 | play | A1 | نواختن | navāxtan | B2 | 演奏する | えんそうする | N2
+üben | verb | A2 | practise | A2 | تمرین کردن | tamrin kardan | A2 | 練習する | れんしゅうする | N4
+stimmen | verb | B2 | tune | C1 | کوک کردن | kuk kardan | B2 | 調律する | ちょうりつする | N1
+zupfen | verb | C1 | pluck | C1 | مضراب زدن | mezrāb zadan | C1 | 弦をはじく | げんをはじく | N1
+dirigieren | verb | C1 | conduct | C1 | رهبری کردن ارکستر | rahbari kardan-e orkestr | C1 | 指揮する | しきする | N1
+komponieren | verb | B2 | compose | B2 | آهنگ ساختن | āhang sāxtan | B1 | 作曲する | さっきょくする | N2
+auftreten | verb | B2 | perform | B2 | اجرا کردن | ejrā kardan | B2 | 出演する | しゅつえんする | N2
+Melodie | f | B1 | melody | B2 | ملودی | melodi | B1 | メロディー | メロディー | N2
+Rhythmus | m | B1 | rhythm | B2 | ریتم | ritm | B1 | リズム | リズム | N2
+Takt | m | B2 | beat | B1 | ضرب | zarb | B2 | 拍子 | ひょうし | N1
+Note | f | B1 | note | B1 | نت | not | B1 | 音符 | おんぷ | N1
+Text | m | A2 | lyrics | B1 | متن آهنگ | matn-e āhang | B1 | 歌詞 | かし | N2
+Konzert | n | A2 | concert | A2 | کنسرت | konsert | A2 | コンサート | コンサート | N4
+Band | f | A2 | band | A2 | گروه موسیقی | goruh-e musiqi | B1 | バンド | バンド | N3
+Chor | m | B1 | choir | B1 | گروه کر | goruh-e kor | B2 | 合唱団 | がっしょうだん | N1
+Bühne | f | B1 | stage | B1 | صحنه | sahne | B1 | 舞台 | ぶたい | N2
+Zugabe | f | C1 | encore | C1 | اجرای اضافه | ejrā-ye ezāfe | C1 | アンコール | アンコール | N1
+Ohrwurm | m | C1 | earworm | C1 | آهنگی که در سر می‌ماند | āhangi ke dar sar mimānad | C1 | 耳に残る曲 | みみにのこるきょく | N2
+laut | adj | A1 | loud | A2 | بلند | boland | A1 | うるさい | うるさい | N5
+leise | adj | A2 | quiet | A2 | آرام | ārām | A2 | 静かな | しずかな | N5
+falsch singen | verb | B1 | sing out of tune | B2 | فالش خواندن | fāleš xāndan | B2 | 音痴だ | おんちだ | N1
+Wiedergabeliste | f | B2 | playlist | B1 | لیست پخش | list-e paxš | B1 | プレイリスト | プレイリスト | N2

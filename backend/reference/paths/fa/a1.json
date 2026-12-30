@@ -1,0 +1,340 @@
+{
+  "level": "A1",
+  "estimated": true,
+  "units": [
+    {
+      "id": "erste-saetze",
+      "title": "Erste Sätze",
+      "description": "Du kannst sagen, wer du bist, was du hast und möchtest, und erste Fragen stellen.",
+      "grammar": ["present.1s", "present.3s"],
+      "sentences": [
+        ["اسم من مریم است.", "Ich heiße Maryam.", "My name is Maryam."],
+        ["من از آلمان هستم.", "Ich komme aus Deutschland.", "I am from Germany."],
+        ["این چیست؟ این یک کتاب است.", "Was ist das? Das ist ein Buch.", "What is this? This is a book."],
+        ["من چای می‌خواهم، او آب می‌خواهد.", "Ich möchte Tee, er/sie möchte Wasser.", "I want tea, he/she wants water."],
+        ["او در ایران یک خانه دارد.", "Er/Sie hat ein Haus im Iran.", "He/She has a house in Iran."],
+        ["شما معلم هستید یا دانشجو؟", "Sind Sie Lehrer(in) oder Student(in)?", "Are you a teacher or a student?"]
+      ],
+      "words": [
+        "من|man|ich", "تو|to|du", "او|u|er, sie", "ما|mā|wir", "شما|šomā|ihr, Sie", "آنها|ānhā|sie (Mehrzahl)",
+        "این|in|dies, das (hier)", "آن|ān|das (dort), jenes", "اینجا|injā|hier", "آنجا|ānjā|dort",
+        "چه|če|was, welch", "چی|či|was (gesprochen)", "کی|ki|wer; wann (dann „key“ gesprochen)", "کجا|kojā|wo, wohin", "چطور|četor|wie",
+        "است|ast|ist", "هستم|hastam|ich bin", "بودن|budan|sein", "داشتن|dāštan|haben", "خواستن|xāstan|wollen, möchten",
+        "و|va|und", "یا|yā|oder", "اما|ammā|aber", "هم|ham|auch", "را|rā|Objektzeichen (bestimmtes Objekt)", "از|az|von, aus", "در|dar|in; Tür",
+        "بله|bale|ja", "نه|na|nein; neun (dann „noh“ gesprochen)", "یک|yek|eins, ein(e)",
+        "اسم|esm|Name", "آدم|ādam|Mensch", "مرد|mard|Mann", "زن|zan|Frau", "بچه|bačče|Kind", "دوست|dust|Freund(in)",
+        "معلم|mo'allem|Lehrer(in)", "دانشجو|dānešju|Student(in)", "خانه|xāne|Haus, Zuhause", "کتاب|ketāb|Buch", "آب|āb|Wasser", "چای|čāy|Tee", "نان|nān|Brot",
+        "خوب|xub|gut", "بد|bad|schlecht", "ایران|irān|Iran", "فارسی|fārsi|Persisch", "آلمان|ālmān|Deutschland", "آلمانی|ālmāni|deutsch; Deutsch; Deutsche(r)"
+      ]
+    },
+    {
+      "id": "begruessung",
+      "title": "Begrüßung & Verständigung",
+      "description": "Du kannst grüßen, dich bedanken, nach dem Befinden fragen und sagen, was du verstehst.",
+      "grammar": ["present.2s", "present.2p"],
+      "sentences": [
+        ["سلام، حال شما چطور است؟", "Guten Tag, wie geht es Ihnen?", "Hello, how are you?"],
+        ["خوبم، ممنون. تو چطوری؟", "Gut, danke. Wie geht es dir?", "I'm fine, thanks. How are you?"],
+        ["فارسی می‌فهمی؟", "Verstehst du Persisch?", "Do you understand Persian?"],
+        ["کمی فارسی صحبت می‌کنم.", "Ich spreche ein bisschen Persisch.", "I speak a little Persian."],
+        ["معنی این کلمه را می‌دانید؟", "Kennen Sie die Bedeutung dieses Wortes?", "Do you know the meaning of this word?"],
+        ["ببخشید، یک سؤال دارم.", "Entschuldigung, ich habe eine Frage.", "Excuse me, I have a question."]
+      ],
+      "words": [
+        "سلام|salām|Hallo, Guten Tag", "خداحافظ|xodāhāfez|Auf Wiedersehen, Tschüss", "خدانگهدار|xodā negahdār|Auf Wiedersehen (förmlich)",
+        "صبح بخیر|sobh bexeyr|Guten Morgen", "روز بخیر|ruz bexeyr|Guten Tag", "شب بخیر|šab bexeyr|Gute Nacht; Guten Abend",
+        "ممنون|mamnun|danke; dankbar", "مرسی|mersi|danke (locker)", "متشکرم|motešakkeram|ich danke Ihnen", "لطفاً|lotfan|bitte (bei Bitten)",
+        "ببخشید|bebaxšid|Entschuldigung, Verzeihung", "خواهش می‌کنم|xāheš mikonam|bitte sehr, gern geschehen", "بفرمایید|befarmāyid|bitte sehr (beim Anbieten)",
+        "خوش آمدید|xoš āmadid|willkommen", "حال شما چطور است|hāl-e šomā četor ast|Wie geht es Ihnen?", "خوبم، ممنون|xubam, mamnun|Mir geht es gut, danke",
+        "حال|hāl|Befinden, Zustand", "آقا|āqā|Herr", "خانم|xānom|Frau (Anrede), Dame", "فامیل|fāmil|Familienname; Verwandtschaft", "شماره|šomāre|Nummer", "تلفن|telefon|Telefon",
+        "خیلی|xeyli|sehr, viel", "کمی|kami|ein bisschen", "به|be|zu, nach", "با|bā|mit", "برای|barāye|für", "چرا|čerā|warum",
+        "زبان|zabān|Sprache; Zunge", "انگلیسی|engelisi|englisch; Englisch", "ایرانی|irāni|iranisch; Iraner(in)", "کلمه|kalame|Wort", "معنی|ma'ni|Bedeutung", "یعنی|ya'ni|das heißt, bedeutet",
+        "سؤال|so'āl|Frage", "جواب|javāb|Antwort", "آره|āre|ja (locker)", "خب|xob|also, na gut", "البته|albatte|natürlich", "حتماً|hatman|bestimmt, unbedingt", "دوباره|dobāre|noch einmal, wieder",
+        "گفتن|goftan|sagen", "دانستن|dānestan|wissen", "فهمیدن|fahmidan|verstehen", "صحبت کردن|sohbat kardan|sprechen", "خوشحال|xošhāl|froh, glücklich"
+      ]
+    },
+    {
+      "id": "zahlen-alter",
+      "title": "Zahlen & Alter",
+      "description": "Du kannst zählen, dein Alter nennen, Telefonnummern austauschen und Mengen angeben.",
+      "grammar": ["present.1p", "present.2s"],
+      "sentences": [
+        ["چند سال داری؟", "Wie alt bist du?", "How old are you?"],
+        ["من بیست و پنج سال دارم.", "Ich bin fünfundzwanzig Jahre alt.", "I am twenty-five years old."],
+        ["شماره‌ی تلفن شما چند است؟", "Wie ist Ihre Telefonnummer?", "What is your phone number?"],
+        ["ما پنج نفر هستیم.", "Wir sind fünf Personen.", "There are five of us."],
+        ["سه چای و دو آب می‌خواهیم، لطفاً.", "Wir möchten bitte drei Tee und zwei Wasser.", "We'd like three teas and two waters, please."],
+        ["فقط یک کتاب فارسی دارم.", "Ich habe nur ein persisches Buch.", "I only have one Persian book."]
+      ],
+      "words": [
+        "صفر|sefr|null", "دو|do|zwei", "سه|se|drei", "چهار|čahār|vier", "پنج|panj|fünf", "شش|šeš|sechs", "هفت|haft|sieben", "هشت|hašt|acht", "ده|dah|zehn",
+        "یازده|yāzdah|elf", "دوازده|davāzdah|zwölf", "سیزده|sizdah|dreizehn", "چهارده|čahārdah|vierzehn", "پانزده|pānzdah|fünfzehn", "شانزده|šānzdah|sechzehn", "هفده|hefdah|siebzehn", "هجده|hejdah|achtzehn", "نوزده|nuzdah|neunzehn",
+        "بیست|bist|zwanzig", "سی|si|dreißig", "چهل|čehel|vierzig", "پنجاه|panjāh|fünfzig", "شصت|šast|sechzig", "هفتاد|haftād|siebzig", "هشتاد|haštād|achtzig", "نود|navad|neunzig",
+        "صد|sad|hundert", "دویست|devist|zweihundert", "پانصد|pānsad|fünfhundert", "هزار|hezār|tausend", "میلیون|milyun|Million",
+        "اول|avval|erste(r); zuerst", "دوم|dovvom|zweite(r)", "سوم|sevvom|dritte(r)", "نیم|nim|halb", "نصف|nesf|Hälfte",
+        "چند|čand|wie viele; einige", "چندتا|čandtā|wie viele (Stück)", "چقدر|čeqadr|wie viel, wie sehr", "عدد|adad|Zahl; Stück", "نفر|nafar|Person (beim Zählen)", "سن|senn|Alter", "سال|sāl|Jahr",
+        "کم|kam|wenig", "بیشتر|bištar|mehr", "کمتر|kamtar|weniger", "کافی|kāfi|genug", "فقط|faqat|nur"
+      ]
+    },
+    {
+      "id": "familie",
+      "title": "Familie & Menschen",
+      "description": "Du kannst deine Familie vorstellen und Menschen in deiner Umgebung beschreiben.",
+      "grammar": ["ezafe", "plural", "present.3p"],
+      "sentences": [
+        ["خانواده‌ی من بزرگ است.", "Meine Familie ist groß.", "My family is big."],
+        ["دو برادر و یک خواهر دارم.", "Ich habe zwei Brüder und eine Schwester.", "I have two brothers and one sister."],
+        ["پدربزرگ و مادربزرگ من در ایران زندگی می‌کنند.", "Meine Großeltern leben im Iran.", "My grandparents live in Iran."],
+        ["بچه‌ها گربه را خیلی دوست دارند.", "Die Kinder mögen die Katze sehr.", "The children like the cat a lot."],
+        ["دختر خاله‌ی من خیلی مهربان است.", "Die Tochter meiner Tante ist sehr nett.", "My aunt's daughter is very kind."],
+        ["این آقا را می‌شناسی؟", "Kennst du diesen Herrn?", "Do you know this gentleman?"]
+      ],
+      "words": [
+        "خانواده|xānevāde|Familie", "پدر|pedar|Vater", "مادر|mādar|Mutter", "بابا|bābā|Papa", "مامان|māmān|Mama", "برادر|barādar|Bruder", "خواهر|xāhar|Schwester",
+        "پسر|pesar|Sohn, Junge", "دختر|doxtar|Tochter, Mädchen", "همسر|hamsar|Ehepartner(in)", "شوهر|šowhar|Ehemann", "فرزند|farzand|Kind (von jemandem)", "والدین|vāledeyn|Eltern",
+        "پدربزرگ|pedarbozorg|Großvater", "مادربزرگ|mādarbozorg|Großmutter", "نوه|nave|Enkelkind",
+        "عمو|amu|Onkel (Bruder des Vaters)", "عمه|amme|Tante (Schwester des Vaters)", "دایی|dāyi|Onkel (Bruder der Mutter)", "خاله|xāle|Tante (Schwester der Mutter)",
+        "پسرعمو|pesar-amu|Cousin (Sohn des amu)", "دخترعمو|doxtar-amu|Cousine (Tochter des amu)", "پسرخاله|pesar-xāle|Cousin (Sohn der xāle)", "دخترخاله|doxtar-xāle|Cousine (Tochter der xāle)",
+        "همسایه|hamsāye|Nachbar(in)", "کودک|kudak|Kind, Kleinkind",
+        "بزرگ|bozorg|groß", "کوچک|kučak|klein", "جوان|javān|jung", "پیر|pir|alt (Menschen, Tiere)", "مهربان|mehrabān|nett, freundlich, lieb", "زیبا|zibā|schön", "تنها|tanhā|allein; einsam",
+        "با هم|bā ham|zusammen", "همه|hame|alle, alles", "کسی|kasi|jemand",
+        "زندگی کردن|zendegi kardan|leben, wohnen", "دوست داشتن|dust dāštan|mögen, lieben", "دیدن|didan|sehen", "شناختن|šenāxtan|kennen", "سگ|sag|Hund", "گربه|gorbe|Katze"
+      ]
+    },
+    {
+      "id": "mein-tag",
+      "title": "Mein Tag",
+      "description": "Du kannst deinen Tagesablauf beschreiben und sagen, wie oft du etwas tust.",
+      "grammar": ["present.1s", "present.3s", "present.1p"],
+      "sentences": [
+        ["هر روز صبح زود بیدار می‌شوم.", "Ich wache jeden Morgen früh auf.", "I wake up early every morning."],
+        ["بعد صبحانه می‌خورم و به مدرسه می‌روم.", "Danach frühstücke ich und gehe zur Schule.", "Then I have breakfast and go to school."],
+        ["خواهر من در آلمان کار می‌کند.", "Meine Schwester arbeitet in Deutschland.", "My sister works in Germany."],
+        ["شب‌ها با هم شام می‌خوریم.", "Abends essen wir zusammen zu Abend.", "In the evenings we have dinner together."],
+        ["ظهر معمولاً کجا ناهار می‌خورید؟", "Wo essen Sie normalerweise zu Mittag?", "Where do you usually have lunch?"],
+        ["خیلی خسته‌ام؛ کمی استراحت می‌کنم.", "Ich bin sehr müde; ich ruhe mich ein wenig aus.", "I'm very tired; I'm going to rest a little."]
+      ],
+      "words": [
+        "روز|ruz|Tag", "صبح|sobh|Morgen (Tageszeit)", "ظهر|zohr|Mittag", "عصر|asr|später Nachmittag; Zeitalter", "شب|šab|Abend, Nacht", "هر|har|jede(r)",
+        "زندگی|zendegi|Leben", "کار|kār|Arbeit; Sache", "مدرسه|madrese|Schule", "صبحانه|sobhāne|Frühstück", "ناهار|nāhār|Mittagessen", "شام|šām|Abendessen",
+        "رفتن|raftan|gehen, fahren", "آمدن|āmadan|kommen", "برگشتن|bargaštan|zurückkommen", "بیرون رفتن|birun raftan|hinausgehen, ausgehen", "کردن|kardan|machen, tun",
+        "خوردن|xordan|essen; trinken", "نوشیدن|nušidan|trinken", "خواندن|xāndan|lesen; singen", "نوشتن|neveštan|schreiben", "شنیدن|šenidan|hören", "خوابیدن|xābidan|schlafen", "بیدار شدن|bidār šodan|aufwachen",
+        "دوش گرفتن|duš gereftan|duschen", "شستن|šostan|waschen", "کار کردن|kār kardan|arbeiten", "درس خواندن|dars xāndan|lernen, studieren", "یاد گرفتن|yād gereftan|lernen (sich aneignen)",
+        "بازی کردن|bāzi kardan|spielen", "استراحت کردن|esterāhat kardan|sich ausruhen", "فکر کردن|fekr kardan|denken",
+        "زود|zud|früh; schnell", "دیر|dir|spät", "بعد|ba'd|danach, dann", "قبل|qabl|vorher", "سپس|sepas|danach (gehoben)", "همیشه|hamiše|immer", "اغلب|aqlab|oft, meistens", "گاهی|gāhi|manchmal", "معمولاً|ma'mulan|normalerweise",
+        "خسته|xaste|müde", "مشغول|mašqul|beschäftigt"
+      ]
+    },
+    {
+      "id": "uhrzeit-kalender",
+      "title": "Uhrzeit, Woche & Monate",
+      "description": "Du kannst nach der Uhrzeit fragen, Wochentage und Monate nennen und Zeiten verabreden.",
+      "grammar": ["present.neg.3s", "present.neg.1s"],
+      "sentences": [
+        ["ساعت چند است؟", "Wie spät ist es?", "What time is it?"],
+        ["کلاس فارسی ساعت ده شروع می‌شود.", "Der Persischkurs beginnt um zehn Uhr.", "The Persian class starts at ten o'clock."],
+        ["امروز دوشنبه است و فردا سه‌شنبه.", "Heute ist Montag und morgen Dienstag.", "Today is Monday and tomorrow is Tuesday."],
+        ["جمعه‌ها کار نمی‌کنم.", "Freitags arbeite ich nicht.", "I don't work on Fridays."],
+        ["او هیچ‌وقت صبحانه نمی‌خورد.", "Er/Sie frühstückt nie.", "He/She never has breakfast."],
+        ["امشب وقت داری؟", "Hast du heute Abend Zeit?", "Do you have time tonight?"]
+      ],
+      "words": [
+        "وقت|vaqt|Zeit", "ساعت|sā'at|Stunde, Uhr", "دقیقه|daqiqe|Minute", "لحظه|lahze|Moment, Augenblick", "هفته|hafte|Woche", "ماه|māh|Monat; Mond",
+        "امروز|emruz|heute", "دیروز|diruz|gestern", "فردا|fardā|morgen", "امشب|emšab|heute Abend, heute Nacht", "دیشب|dišab|gestern Abend, letzte Nacht", "امسال|emsāl|dieses Jahr", "پارسال|pārsāl|letztes Jahr",
+        "حالا|hālā|jetzt", "الان|al'ān|jetzt gerade", "هنوز|hanuz|noch, immer noch", "وقتی|vaqti|wenn, als", "هیچ‌وقت|hičvaqt|nie", "تا|tā|bis",
+        "شنبه|šanbe|Samstag", "یکشنبه|yekšanbe|Sonntag", "دوشنبه|došanbe|Montag", "سه‌شنبه|sešanbe|Dienstag", "چهارشنبه|čahāršanbe|Mittwoch", "پنجشنبه|panjšanbe|Donnerstag", "جمعه|jom'e|Freitag",
+        "آخر هفته|āxar-e hafte|Wochenende", "آخر|āxar|Ende; letzte(r)", "تعطیل|ta'til|geschlossen, frei (Feiertag)", "تاریخ|tārix|Datum; Geschichte",
+        "ژانویه|žānviye|Januar", "فوریه|fevriye|Februar", "مارس|mārs|März", "آوریل|āvril|April", "مه|me|Mai; Nebel (dann „meh“)", "ژوئن|žu'an|Juni", "ژوئیه|žu'iye|Juli", "اوت|ut|August", "سپتامبر|septāmbr|September", "اکتبر|oktobr|Oktober", "نوامبر|novāmbr|November", "دسامبر|desāmbr|Dezember",
+        "کلاس|kelās|Kurs, Klasse", "برنامه|barnāme|Programm, Plan; Sendung", "شروع شدن|šoru' šodan|anfangen, beginnen", "تمام شدن|tamām šodan|enden, zu Ende gehen"
+      ]
+    },
+    {
+      "id": "essen-trinken",
+      "title": "Essen & Trinken",
+      "description": "Du kannst sagen, was du isst und trinkst, was dir schmeckt und was du nicht magst.",
+      "grammar": ["present.neg.1s", "present.neg.2s", "present.1p"],
+      "sentences": [
+        ["من گوشت نمی‌خورم.", "Ich esse kein Fleisch.", "I don't eat meat."],
+        ["قهوه را با شیر می‌خواهید؟", "Möchten Sie den Kaffee mit Milch?", "Would you like the coffee with milk?"],
+        ["گرسنه نیستم، اما خیلی تشنه‌ام.", "Ich habe keinen Hunger, aber großen Durst.", "I'm not hungry, but I'm very thirsty."],
+        ["برای شام برنج و مرغ درست می‌کنیم.", "Zum Abendessen machen wir Reis und Hähnchen.", "We're making rice and chicken for dinner."],
+        ["چرا سالاد نمی‌خوری؟", "Warum isst du keinen Salat?", "Why aren't you eating any salad?"],
+        ["این سوپ خیلی خوشمزه است.", "Diese Suppe ist sehr lecker.", "This soup is very tasty."]
+      ],
+      "words": [
+        "غذا|qazā|Essen, Gericht", "برنج|berenj|Reis", "گوشت|gušt|Fleisch", "مرغ|morq|Huhn, Hähnchen", "ماهی|māhi|Fisch", "تخم‌مرغ|toxm-e morq|Ei", "پنیر|panir|Käse", "کره|kare|Butter", "ماست|māst|Joghurt",
+        "عسل|asal|Honig", "مربا|morabbā|Marmelade", "شکر|šekar|Zucker", "نمک|namak|Salz", "فلفل|felfel|Pfeffer; Paprika", "روغن|rowqan|Öl, Fett",
+        "سبزی|sabzi|Gemüse, Kräuter", "سیب‌زمینی|sibzamini|Kartoffel", "گوجه‌فرنگی|gowje-farangi|Tomate", "پیاز|piyāz|Zwiebel", "خیار|xiyār|Gurke", "هویج|havij|Karotte", "سالاد|sālād|Salat", "سوپ|sup|Suppe",
+        "میوه|mive|Obst, Frucht", "سیب|sib|Apfel", "پرتقال|porteqāl|Orange", "موز|mowz|Banane", "انگور|angur|Weintrauben", "هندوانه|hendevāne|Wassermelone",
+        "کیک|keyk|Kuchen", "شیرینی|širini|Gebäck, Süßigkeit", "شکلات|šokolāt|Schokolade", "بستنی|bastani|Eis (Speiseeis)",
+        "شیر|šir|Milch; Löwe", "قهوه|qahve|Kaffee", "آبمیوه|ābmive|Fruchtsaft", "نوشابه|nušābe|Limonade, Softdrink", "دوغ|duq|Joghurtgetränk",
+        "گرسنه|gorosne|hungrig", "تشنه|tešne|durstig", "خوشمزه|xošmaze|lecker", "شیرین|širin|süß", "پختن|poxtan|kochen, backen", "درست کردن|dorost kardan|machen, zubereiten; reparieren"
+      ]
+    },
+    {
+      "id": "zuhause",
+      "title": "Zuhause",
+      "description": "Du kannst deine Wohnung beschreiben und sagen, wo etwas steht oder liegt.",
+      "grammar": ["ezafe", "plural"],
+      "sentences": [
+        ["آپارتمان ما سه اتاق دارد.", "Unsere Wohnung hat drei Zimmer.", "Our flat has three rooms."],
+        ["کلید خانه کجاست؟", "Wo ist der Hausschlüssel?", "Where is the house key?"],
+        ["گربه زیر میز می‌خوابد.", "Die Katze schläft unter dem Tisch.", "The cat sleeps under the table."],
+        ["پنجره‌ی آشپزخانه باز است.", "Das Küchenfenster ist offen.", "The kitchen window is open."],
+        ["جمعه‌ها اتاق‌ها را تمیز می‌کنیم.", "Freitags putzen wir die Zimmer.", "We clean the rooms on Fridays."],
+        ["اتاق خواب بالا و آشپزخانه پایین است.", "Das Schlafzimmer ist oben und die Küche unten.", "The bedroom is upstairs and the kitchen is downstairs."]
+      ],
+      "words": [
+        "آپارتمان|āpārtemān|Wohnung", "اتاق|otāq|Zimmer", "آشپزخانه|āšpazxāne|Küche", "اتاق خواب|otāq-e xāb|Schlafzimmer", "اتاق نشیمن|otāq-e nešiman|Wohnzimmer", "حمام|hammām|Bad, Badezimmer", "دستشویی|dastšuyi|Toilette; Waschbecken", "حیاط|hayāt|Hof",
+        "پنجره|panjere|Fenster", "دیوار|divār|Wand, Mauer", "سقف|saqf|Zimmerdecke, Dach", "پله|pelle|Stufe, Treppe", "آسانسور|āsānsor|Aufzug", "کلید|kelid|Schlüssel",
+        "میز|miz|Tisch", "صندلی|sandali|Stuhl", "تخت|taxt|Bett", "مبل|mobl|Sofa, Sessel", "کمد|komod|Schrank", "فرش|farš|Teppich", "پرده|parde|Vorhang", "چراغ|čerāq|Lampe, Licht", "آینه|āyene|Spiegel", "یخچال|yaxčāl|Kühlschrank", "ظرف|zarf|Geschirr, Gefäß", "تلویزیون|televizyon|Fernseher, Fernsehen",
+        "چیز|čiz|Ding, Sache", "جا|jā|Platz, Ort", "بالا|bālā|oben", "پایین|pāyin|unten", "داخل|dāxel|drinnen, innen", "بیرون|birun|draußen", "زیر|zir|unter", "کنار|kenār|neben; Rand", "پشت|pošt|hinter; Rücken",
+        "باز|bāz|offen; wieder", "باز کردن|bāz kardan|öffnen, aufmachen", "بستن|bastan|schließen, zumachen", "تمیز|tamiz|sauber", "کثیف|kasif|schmutzig", "تمیز کردن|tamiz kardan|putzen", "نو|now|neu", "قدیمی|qadimi|alt (Dinge)"
+      ]
+    },
+    {
+      "id": "farben-kleidung",
+      "title": "Farben, Kleidung & Eigenschaften",
+      "description": "Du kannst Kleidung und Dinge beschreiben und sagen, was dir gefällt.",
+      "grammar": ["ezafe", "plural", "present.neg.2p"],
+      "sentences": [
+        ["رنگ این پیراهن خیلی قشنگ است.", "Die Farbe dieses Hemdes ist sehr schön.", "The colour of this shirt is very beautiful."],
+        ["کفش‌های سیاه من کجاست؟", "Wo sind meine schwarzen Schuhe?", "Where are my black shoes?"],
+        ["مادر من لباس‌های سبز را دوست دارد.", "Meine Mutter mag grüne Kleidung.", "My mother likes green clothes."],
+        ["این کیف سبک است، اما آن کیف سنگین است.", "Diese Tasche ist leicht, aber jene Tasche ist schwer.", "This bag is light, but that bag is heavy."],
+        ["چرا پالتو نمی‌پوشید؟", "Warum ziehen Sie keinen Mantel an?", "Why aren't you putting on a coat?"],
+        ["این شلوار راحت نیست.", "Diese Hose ist nicht bequem.", "These trousers aren't comfortable."]
+      ],
+      "words": [
+        "رنگ|rang|Farbe", "سیاه|siyāh|schwarz", "سفید|sefid|weiß", "قرمز|qermez|rot", "آبی|ābi|blau", "سبز|sabz|grün", "زرد|zard|gelb", "قهوه‌ای|qahve'i|braun", "خاکستری|xākestari|grau", "نارنجی|nārenji|orange", "صورتی|surati|rosa", "بنفش|banafš|lila, violett", "مشکی|meški|schwarz (Kleidung, Haare)", "روشن|rowšan|hell; an (eingeschaltet)",
+        "لباس|lebās|Kleidung, Kleid", "پیراهن|pirāhan|Hemd; Kleid", "شلوار|šalvār|Hose", "دامن|dāman|Rock", "کفش|kafš|Schuh(e)", "جوراب|jurāb|Socke(n), Strumpf", "کت|kot|Jackett, Sakko", "پالتو|pālto|Mantel", "کاپشن|kāpšen|Jacke, Anorak", "تی‌شرت|tišert|T-Shirt", "کلاه|kolāh|Hut, Mütze", "عینک|eynak|Brille", "کیف|kif|Tasche", "پوشیدن|pušidan|anziehen, tragen (Kleidung)",
+        "بلند|boland|lang; hoch; laut", "کوتاه|kutāh|kurz; niedrig", "سبک|sabok|leicht (Gewicht)", "سنگین|sangin|schwer (Gewicht)", "آسان|āsān|leicht, einfach", "سخت|saxt|schwierig; hart", "راحت|rāhat|bequem; leicht", "قشنگ|qašang|schön, hübsch", "جالب|jāleb|interessant", "شاد|šād|fröhlich", "مثل|mesl|wie, ähnlich wie"
+      ]
+    },
+    {
+      "id": "stadt-weg",
+      "title": "Stadt & Weg",
+      "description": "Du kannst nach dem Weg fragen, Wegbeschreibungen verstehen und Bus, Bahn und Taxi benutzen.",
+      "grammar": ["present.2p", "present.neg.1p"],
+      "sentences": [
+        ["ببخشید، ایستگاه مترو کجاست؟", "Entschuldigung, wo ist die U-Bahn-Station?", "Excuse me, where is the metro station?"],
+        ["بانک سمت راست خیابان است.", "Die Bank ist auf der rechten Straßenseite.", "The bank is on the right side of the street."],
+        ["شما به فرودگاه می‌روید؟", "Fahren Sie zum Flughafen?", "Are you going to the airport?"],
+        ["سوار تاکسی نمی‌شویم؛ پیاده می‌رویم.", "Wir nehmen kein Taxi; wir gehen zu Fuß.", "We're not taking a taxi; we're walking."],
+        ["کدام قطار به شیراز می‌رود؟", "Welcher Zug fährt nach Schiras?", "Which train goes to Shiraz?"],
+        ["موزه خیلی دور نیست.", "Das Museum ist nicht sehr weit.", "The museum isn't very far."]
+      ],
+      "words": [
+        "شهر|šahr|Stadt", "کشور|kešvar|Land", "خیابان|xiyābān|Straße", "چهارراه|čahārrāh|Kreuzung", "میدان|meydān|Platz", "پل|pol|Brücke", "پارک|pārk|Park", "موزه|muze|Museum", "مسجد|masjed|Moschee", "سینما|sinemā|Kino", "بانک|bānk|Bank", "پست|post|Post", "بیمارستان|bimārestān|Krankenhaus", "رستوران|resturān|Restaurant", "هتل|hotel|Hotel",
+        "راه|rāh|Weg", "سمت|samt|Richtung, Seite", "نقشه|naqše|Karte, Plan", "آدرس|ādres|Adresse", "راست|rāst|rechts; wahr", "چپ|čap|links", "مستقیم|mostaqim|geradeaus; direkt", "جلو|jelow|vorne, vor", "عقب|aqab|hinten, zurück", "نزدیک|nazdik|nah", "دور|dur|weit, fern", "کدام|kodām|welche(r)",
+        "ایستگاه|istgāh|Haltestelle, Bahnhof", "قطار|qatār|Zug", "اتوبوس|otobus|Bus", "مترو|metro|U-Bahn", "تاکسی|tāksi|Taxi", "ماشین|māšin|Auto; Maschine", "دوچرخه|dočarxe|Fahrrad", "هواپیما|havāpeymā|Flugzeug", "فرودگاه|forudgāh|Flughafen", "بلیت|belit|Fahrkarte, Ticket", "سفر|safar|Reise",
+        "سوار شدن|savār šodan|einsteigen", "پیاده شدن|piyāde šodan|aussteigen", "پیاده رفتن|piyāde raftan|zu Fuß gehen", "پیچیدن|pičidan|abbiegen", "رسیدن|residan|ankommen, erreichen", "ایستادن|istādan|stehen; anhalten", "پیدا کردن|peydā kardan|finden"
+      ]
+    },
+    {
+      "id": "einkaufen-restaurant",
+      "title": "Einkaufen & Restaurant",
+      "description": "Du kannst nach Preisen fragen, einkaufen, im Restaurant bestellen und bezahlen.",
+      "grammar": ["present.2p", "present.neg.2p"],
+      "sentences": [
+        ["این کیف چقدر است؟", "Wie viel kostet diese Tasche?", "How much is this bag?"],
+        ["پانصد هزار تومان؟ خیلی گران است!", "Fünfhunderttausend Toman? Das ist sehr teuer!", "Five hundred thousand tomans? That's very expensive!"],
+        ["یک کیلو سیب و دو لیتر شیر می‌خرم.", "Ich kaufe ein Kilo Äpfel und zwei Liter Milch.", "I'm buying a kilo of apples and two litres of milk."],
+        ["نان تازه نمی‌فروشید؟", "Verkaufen Sie kein frisches Brot?", "Don't you sell fresh bread?"],
+        ["با کارت حساب می‌کنید یا نقد؟", "Zahlen Sie mit Karte oder bar?", "Are you paying by card or in cash?"],
+        ["صورتحساب را می‌خواهیم، لطفاً.", "Wir hätten gern die Rechnung, bitte.", "We'd like the bill, please."]
+      ],
+      "words": [
+        "خرید|xarid|Einkauf", "خریدن|xaridan|kaufen", "فروختن|foruxtan|verkaufen", "مغازه|maqāze|Laden, Geschäft", "فروشگاه|forušgāh|Geschäft, Kaufhaus", "بازار|bāzār|Markt, Basar", "فروشنده|forušande|Verkäufer(in)", "مشتری|moštari|Kunde, Kundin",
+        "پول|pul|Geld", "تومان|tomān|Toman (Währung)", "ریال|riyāl|Rial (Währung)", "کارت|kārt|Karte", "نقد|naqd|bar (Geld)", "قیمت|qeymat|Preis", "گران|gerān|teuer", "ارزان|arzān|billig, günstig", "تخفیف|taxfif|Rabatt", "کیسه|kise|Tüte, Beutel", "کیلو|kilo|Kilo", "لیتر|litr|Liter", "تکه|tekke|Stück",
+        "منو|menu|Speisekarte", "سفارش|sefāreš|Bestellung", "سفارش دادن|sefāreš dādan|bestellen", "صورتحساب|surathesāb|Rechnung", "حساب کردن|hesāb kardan|bezahlen, abrechnen", "پرداختن|pardāxtan|bezahlen; sich widmen",
+        "لیوان|livān|Glas (zum Trinken)", "فنجان|fenjān|Tasse", "بشقاب|bošqāb|Teller", "قاشق|qāšoq|Löffel", "چنگال|čangāl|Gabel", "چاقو|čāqu|Messer",
+        "بدون|bedun|ohne", "تازه|tāze|frisch; neu", "داغ|dāq|heiß", "ترش|torš|sauer", "تلخ|talx|bitter", "شور|šur|salzig", "سیر|sir|satt; Knoblauch",
+        "دادن|dādan|geben", "گرفتن|gereftan|nehmen, bekommen", "آوردن|āvardan|bringen, mitbringen", "چیزی|čizi|etwas"
+      ]
+    },
+    {
+      "id": "wetter-natur",
+      "title": "Wetter, Natur & Tiere",
+      "description": "Du kannst über Wetter und Jahreszeiten sprechen und Tiere und Landschaften benennen.",
+      "grammar": ["present.3p", "present.neg.3p", "past.3s"],
+      "sentences": [
+        ["امروز هوا خیلی سرد است.", "Heute ist es sehr kalt.", "It's very cold today."],
+        ["دیشب برف آمد.", "Letzte Nacht hat es geschneit.", "It snowed last night."],
+        ["دیروز آسمان آبی بود و باد نبود.", "Gestern war der Himmel blau und es war kein Wind.", "Yesterday the sky was blue and there was no wind."],
+        ["این پرنده‌ها در زمستان به جنوب می‌روند.", "Diese Vögel ziehen im Winter in den Süden.", "These birds go south in winter."],
+        ["گاوها گوشت نمی‌خورند.", "Kühe fressen kein Fleisch.", "Cows don't eat meat."],
+        ["چون هوا گرم است، به دریا می‌رویم.", "Weil es warm ist, fahren wir ans Meer.", "Because it's warm, we're going to the sea."]
+      ],
+      "words": [
+        "هوا|havā|Wetter; Luft", "باران|bārān|Regen", "برف|barf|Schnee", "باد|bād|Wind", "ابر|abr|Wolke", "آفتاب|āftāb|Sonnenschein", "خورشید|xoršid|Sonne", "طوفان|tufān|Sturm", "یخ|yax|Eis", "ابری|abri|bewölkt", "آفتابی|āftābi|sonnig", "بارانی|bārāni|regnerisch", "گرم|garm|warm, heiß", "سرد|sard|kalt", "خنک|xonak|kühl",
+        "فصل|fasl|Jahreszeit", "بهار|bahār|Frühling", "تابستان|tābestān|Sommer", "پاییز|pāyiz|Herbst", "زمستان|zemestān|Winter",
+        "دریا|daryā|Meer", "کوه|kuh|Berg", "جنگل|jangal|Wald", "رودخانه|rudxāne|Fluss", "درخت|deraxt|Baum", "گل|gol|Blume", "باغ|bāq|Garten", "آسمان|āsemān|Himmel", "ستاره|setāre|Stern",
+        "حیوان|heyvān|Tier", "پرنده|parande|Vogel", "اسب|asb|Pferd", "گاو|gāv|Kuh, Rind", "گوسفند|gusfand|Schaf",
+        "شمال|šomāl|Norden", "جنوب|jonub|Süden", "شرق|šarq|Osten", "غرب|qarb|Westen", "شاید|šāyad|vielleicht", "اگر|agar|wenn, falls", "چون|čun|weil", "زیاد|ziyād|viel, zu viel"
+      ]
+    },
+    {
+      "id": "koerper-arzt",
+      "title": "Körper & Arztbesuch",
+      "description": "Du kannst sagen, was dir wehtut, und beim Arzt und in der Apotheke um Hilfe bitten.",
+      "grammar": ["past.1s", "present.neg.3s"],
+      "sentences": [
+        ["سرم درد می‌کند.", "Ich habe Kopfschmerzen.", "My head hurts."],
+        ["دیروز مریض بودم و به دکتر رفتم.", "Gestern war ich krank und bin zum Arzt gegangen.", "Yesterday I was ill and went to the doctor."],
+        ["یک قرص خوردم و خوابیدم.", "Ich habe eine Tablette genommen und geschlafen.", "I took a tablet and slept."],
+        ["تب و سرفه دارد و غذا نمی‌خورد.", "Er/Sie hat Fieber und Husten und isst nichts.", "He/She has a fever and a cough and isn't eating."],
+        ["می‌توانید به من کمک کنید؟", "Können Sie mir helfen?", "Can you help me?"],
+        ["امروز باید استراحت کنید.", "Sie müssen sich heute ausruhen.", "You must rest today."]
+      ],
+      "words": [
+        "بدن|badan|Körper", "سر|sar|Kopf", "صورت|surat|Gesicht", "چشم|češm|Auge", "گوش|guš|Ohr", "بینی|bini|Nase", "دهان|dahān|Mund", "دندان|dandān|Zahn", "مو|mu|Haar, Haare", "گردن|gardan|Hals, Nacken", "دست|dast|Hand, Arm", "انگشت|angošt|Finger", "شکم|šekam|Bauch", "پا|pā|Fuß, Bein", "زانو|zānu|Knie", "قلب|qalb|Herz",
+        "درد|dard|Schmerz", "سردرد|sardard|Kopfschmerzen", "دل‌درد|deldard|Bauchschmerzen", "تب|tab|Fieber", "سرفه|sorfe|Husten", "سرماخوردگی|sarmāxordegi|Erkältung", "بیماری|bimāri|Krankheit", "مریض|mariz|krank; Patient(in)", "سالم|sālem|gesund",
+        "دکتر|doktor|Arzt, Ärztin; Doktor", "پرستار|parastār|Krankenpfleger(in)", "دندان‌پزشک|dandānpezešk|Zahnarzt, Zahnärztin", "داروخانه|dāruxāne|Apotheke", "دارو|dāru|Medikament", "قرص|qors|Tablette",
+        "کمک|komak|Hilfe", "کمک کردن|komak kardan|helfen", "باید|bāyad|müssen, sollen", "توانستن|tavānestan|können", "لازم داشتن|lāzem dāštan|brauchen", "نشستن|nešastan|sitzen, sich setzen", "مهم|mohem|wichtig", "خطرناک|xatarnāk|gefährlich", "آرام|ārām|ruhig, leise; langsam"
+      ]
+    },
+    {
+      "id": "beruf-freizeit",
+      "title": "Beruf & Freizeit",
+      "description": "Du kannst über Berufe und Hobbys sprechen und erzählen, was du gestern gemacht hast.",
+      "grammar": ["past.1s", "past.3s", "past.3p"],
+      "sentences": [
+        ["شغل شما چیست؟", "Was sind Sie von Beruf?", "What do you do for a living?"],
+        ["پدر من راننده‌ی اتوبوس بود.", "Mein Vater war Busfahrer.", "My father was a bus driver."],
+        ["دیشب یک فیلم جالب دیدم.", "Gestern Abend habe ich einen interessanten Film gesehen.", "I watched an interesting film last night."],
+        ["بچه‌ها در پارک فوتبال بازی کردند.", "Die Kinder haben im Park Fußball gespielt.", "The children played football in the park."],
+        ["او درباره‌ی کار جدید پرسید.", "Er/Sie hat nach der neuen Arbeit gefragt.", "He/She asked about the new job."],
+        ["بعد از کار به موسیقی ایرانی گوش می‌دهم.", "Nach der Arbeit höre ich iranische Musik.", "After work I listen to Iranian music."]
+      ],
+      "words": [
+        "شغل|šoql|Beruf", "شرکت|šerkat|Firma", "اداره|edāre|Amt, Büro", "کارمند|kārmand|Angestellte(r)", "کارگر|kārgar|Arbeiter(in)", "مهندس|mohandes|Ingenieur(in)", "راننده|rānande|Fahrer(in)", "آشپز|āšpaz|Koch, Köchin", "پلیس|polis|Polizei, Polizist(in)", "خواننده|xānande|Sänger(in); Leser(in)", "بازیگر|bāzigar|Schauspieler(in)", "دانش‌آموز|dānešāmuz|Schüler(in)",
+        "فیلم|film|Film", "موسیقی|musiqi|Musik", "آهنگ|āhang|Lied; Melodie", "عکس|aks|Foto, Bild", "داستان|dāstān|Geschichte, Erzählung", "روزنامه|ruznāme|Zeitung", "اینترنت|internet|Internet", "کامپیوتر|kāmpiyuter|Computer",
+        "ورزش|varzeš|Sport", "ورزش کردن|varzeš kardan|Sport treiben", "فوتبال|futbāl|Fußball", "بازی|bāzi|Spiel", "تیم|tim|Team, Mannschaft", "شنا|šenā|Schwimmen", "توپ|tup|Ball",
+        "گوش دادن|guš dādan|zuhören, anhören", "تماشا کردن|tamāšā kardan|ansehen, zuschauen", "رقصیدن|raqsidan|tanzen", "زنگ زدن|zang zadan|anrufen; klingeln", "پرسیدن|porsidan|fragen", "خوش گذشتن|xoš gozaštan|Spaß machen, schön sein",
+        "معروف|ma'ruf|berühmt, bekannt", "جدید|jadid|neu", "مردم|mardom|Leute, Volk", "درباره|darbāre|über (ein Thema)"
+      ]
+    },
+    {
+      "id": "feiern-erlebnisse",
+      "title": "Einladung & Erlebnisse",
+      "description": "Du kannst Freunde einladen, gratulieren und einfache Erlebnisse aus der Vergangenheit erzählen.",
+      "grammar": ["past.1p", "past.2s", "past.2p"],
+      "sentences": [
+        ["دیشب به مهمانی رفتیم و خیلی خندیدیم.", "Gestern Abend waren wir auf einer Party und haben viel gelacht.", "Last night we went to a party and laughed a lot."],
+        ["چرا دیر آمدی؟", "Warum bist du zu spät gekommen?", "Why did you come late?"],
+        ["کلید را کجا گذاشتید؟", "Wo haben Sie den Schlüssel hingelegt?", "Where did you put the key?"],
+        ["یک ساعت منتظر ماندیم.", "Wir haben eine Stunde gewartet.", "We waited for an hour."],
+        ["اسم او را فراموش کردم.", "Ich habe seinen/ihren Namen vergessen.", "I forgot his/her name."],
+        ["تولدت مبارک! این هدیه برای توست.", "Alles Gute zum Geburtstag! Dieses Geschenk ist für dich.", "Happy birthday! This present is for you."]
+      ],
+      "words": [
+        "مهمان|mehmān|Gast", "مهمانی|mehmāni|Party, Einladung", "جشن|jašn|Fest, Feier", "تولد|tavallod|Geburtstag; Geburt", "تولدت مبارک|tavallodat mobārak|Alles Gute zum Geburtstag", "هدیه|hediye|Geschenk", "قرار|qarār|Verabredung, Termin",
+        "دعوت کردن|da'vat kardan|einladen", "ملاقات کردن|molāqāt kardan|treffen, besuchen", "منتظر ماندن|montazer māndan|warten", "ماندن|māndan|bleiben", "شدن|šodan|werden", "افتادن|oftādan|fallen", "بردن|bordan|mitnehmen, wegbringen; gewinnen", "گذاشتن|gozāštan|legen, stellen; lassen", "فرستادن|ferestādan|schicken, senden", "جواب دادن|javāb dādan|antworten",
+        "خندیدن|xandidan|lachen", "گریه کردن|gerye kardan|weinen", "ترسیدن|tarsidan|Angst haben", "گم شدن|gom šodan|sich verirren, verloren gehen", "فراموش کردن|farāmuš kardan|vergessen",
+        "ناراحت|nārāhat|traurig, verärgert", "عصبانی|asabāni|wütend", "نگران|negarān|besorgt", "مشکل|moškel|Problem; schwierig", "خبر|xabar|Nachricht, Neuigkeit", "گذشته|gozašte|Vergangenheit; vergangen",
+        "ولی|vali|aber", "واقعاً|vāqe'an|wirklich", "تقریباً|taqriban|fast, ungefähr", "قبلاً|qablan|früher, vorher", "بعداً|ba'dan|später", "بعضی|ba'zi|manche, einige", "هیچ|hič|kein; nichts", "هیچ‌کس|hičkas|niemand", "دیگر|digar|andere(r); nicht mehr", "مثلاً|masalan|zum Beispiel", "برای همین|barāye hamin|deshalb"
+      ]
+    }
+  ]
+}

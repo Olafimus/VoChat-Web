@@ -1,0 +1,50 @@
+title: Verkehr und Mobilität | Traffic and mobility | ترافیک و جابه‌جایی
+description: Du kannst über Staus, Störungen, Regeln im Straßenverkehr und Zugreisen sprechen. | You can talk about traffic jams, disruptions, road rules and train travel. | می‌توانید درباره راه‌بندان، اختلال‌ها، قوانین رانندگی و سفر با قطار صحبت کنید.
+== sentences
+Wegen Glatteis ist die Autobahn streckenweise gesperrt. | Because of black ice, the motorway is closed in places. | به‌خاطر یخ‌زدگی، بخش‌هایی از آزادراه بسته است.
+Unser Zug verspätet sich, deshalb verpassen wir den Anschlusszug. | Our train is running late, so we'll miss the connecting train. | قطار ما تأخیر دارد، برای همین قطار بعدی را از دست می‌دهیم.
+Bei geringer Sichtweite muss man den Sicherheitsabstand vergrößern. | In poor visibility you have to increase the safety distance. | وقتی دید کم است باید فاصله ایمنی را بیشتر کرد.
+Nach dem Aufprall mussten sie das Auto abschleppen lassen. | After the impact they had to have the car towed. | بعد از برخورد مجبور شدند ماشین را یدک بکشند.
+Am Kreisverkehr hat ein ungeduldiger Fahrer ständig gehupt. | At the roundabout an impatient driver kept honking. | در میدان یک راننده بی‌صبر مدام بوق می‌زد.
+Im Schienenersatzverkehr waren die Busse völlig überfüllt. | On the rail replacement service the buses were completely overcrowded. | در سرویس جایگزین قطار، اتوبوس‌ها کاملاً شلوغ بودند.
+== words
+Mobilität | f | mobility | جابه‌جایی, تحرک | Ohne Auto ist die Mobilität auf dem Land eingeschränkt. | Without a car, mobility in the countryside is limited. | بدون ماشین، جابه‌جایی در روستا محدود است.
+Überholverbot | n | no-overtaking rule | ممنوعیت سبقت | Auf dieser Strecke gilt ein striktes Überholverbot. | There is a strict no-overtaking rule on this stretch. | در این مسیر سبقت کاملاً ممنوع است.
+Anschlusszug | m | connecting train | قطار بعدی | Der Anschlusszug nach Köln wartet leider nicht auf uns. | Unfortunately the connecting train to Cologne won't wait for us. | متأسفانه قطار بعدی به کلن منتظر ما نمی‌ماند.
+ausweichen | verb | to swerve, to avoid | جاخالی دادن, منحرف شدن | Sie konnte dem Reh gerade noch ausweichen. | She just managed to swerve around the deer. | او به‌سختی توانست از برخورد با گوزن دوری کند.
+überfüllt | adj | overcrowded | خیلی شلوغ, پر از جمعیت | Am Freitagnachmittag sind die Züge meistens überfüllt. | On Friday afternoons the trains are usually overcrowded. | عصر جمعه‌ها قطارها معمولاً خیلی شلوغ‌اند.
+Fahrzeugschein | m | vehicle registration document | کارت خودرو | Bei der Kontrolle wollte die Polizei den Fahrzeugschein sehen. | At the check the police wanted to see the vehicle registration. | هنگام بازرسی پلیس می‌خواست کارت خودرو را ببیند.
+Kreisverkehr | m | roundabout | میدان | Im Kreisverkehr nehmen Sie bitte die zweite Ausfahrt. | At the roundabout please take the second exit. | لطفاً در میدان از خروجی دوم بروید.
+Verspätungsmeldung | f | delay announcement | اعلام تأخیر | Am Bahnsteig kam schon wieder eine Verspätungsmeldung. | Another delay announcement came on at the platform. | روی سکو دوباره تأخیر اعلام شد.
+befahrbar | adj | passable, open to traffic | قابل عبور | Nach dem Sturm ist die Straße wieder befahrbar. | After the storm the road is passable again. | بعد از طوفان، جاده دوباره قابل عبور است.
+Ladesäule | f | charging station | ایستگاه شارژ | Vor dem Supermarkt gibt es zwei neue Ladesäulen. | There are two new charging stations in front of the supermarket. | جلوی سوپرمارکت دو ایستگاه شارژ جدید وجود دارد.
+Geschwindigkeitsbegrenzung | f | speed limit | محدودیت سرعت | In der Stadt gilt meist eine Geschwindigkeitsbegrenzung von fünfzig Kilometern. | In town there is usually a speed limit of fifty kilometres. | در شهر معمولاً سرعت به پنجاه کیلومتر محدود است.
+abschleppen | verb | to tow away | یدک کشیدن | Falsch geparkte Autos werden hier sofort abgeschleppt. | Wrongly parked cars are towed away here immediately. | اینجا ماشین‌هایی که بد پارک شده‌اند فوراً با جرثقیل برده می‌شوند.
+Gepäckaufbewahrung | f | left-luggage office | انبار امانت چمدان | Bis zum Abflug lassen wir die Koffer in der Gepäckaufbewahrung. | Until departure we'll leave the suitcases at the left-luggage office. | تا زمان پرواز چمدان‌ها را در امانت‌داری می‌گذاریم.
+Glatteis | n | black ice | یخ لغزنده | Vorsicht, heute Morgen ist überall Glatteis. | Careful, there's black ice everywhere this morning. | مراقب باشید، امروز صبح همه‌جا یخ زده و لغزنده است.
+entgegenkommen | verb | to come the other way | از روبه‌رو آمدن | Auf der schmalen Straße kam uns ein Traktor entgegen. | On the narrow road a tractor came towards us. | در جاده باریک یک تراکتور از روبه‌رو آمد.
+Hauptuntersuchung | f | general vehicle inspection | معاینه فنی | Mein Auto muss nächsten Monat zur Hauptuntersuchung. | My car is due for its general inspection next month. | ماشینم ماه آینده باید معاینه فنی شود.
+Seitenstreifen | m | hard shoulder | شانه جاده | Bei einer Panne halten Sie auf dem Seitenstreifen. | In a breakdown, stop on the hard shoulder. | در صورت خرابی ماشین، در شانه جاده توقف کنید.
+Verkehrsaufkommen | n | volume of traffic | حجم ترافیک | Zu Ferienbeginn ist das Verkehrsaufkommen besonders hoch. | At the start of the holidays the traffic volume is especially high. | در آغاز تعطیلات حجم ترافیک به‌ویژه زیاد است.
+Zollkontrolle | f | customs check | بازرسی گمرک | An der Grenze gab es eine kurze Zollkontrolle. | There was a brief customs check at the border. | در مرز بازرسی کوتاه گمرکی انجام شد.
+verkehren | verb | to run (service) | تردد کردن, رفت‌وآمد کردن | Am Wochenende verkehrt die Linie nur jede Stunde. | At weekends the line runs only once an hour. | آخر هفته‌ها این خط فقط ساعتی یک بار حرکت می‌کند.
+Geisterfahrer | m | wrong-way driver | راننده خلاف‌جهت | Im Radio wurde vor einem Geisterfahrer auf der Autobahn gewarnt. | The radio warned of a wrong-way driver on the motorway. | رادیو درباره راننده‌ای که در آزادراه خلاف جهت می‌رفت هشدار داد.
+Tankfüllung | f | tankful | یک باک بنزین | Mit einer Tankfüllung kommen wir bis nach Italien. | On one tankful we'll get all the way to Italy. | با یک باک بنزین تا ایتالیا می‌رسیم.
+Sitzplatzreservierung | f | seat reservation | رزرو صندلی | Für die lange Fahrt lohnt sich eine Sitzplatzreservierung. | For the long journey a seat reservation is worthwhile. | برای سفر طولانی رزرو صندلی می‌ارزد.
+vorschriftsmäßig | adj | in accordance with regulations | مطابق مقررات | Das Fahrrad muss vorschriftsmäßig beleuchtet sein. | The bicycle must be lit in accordance with the regulations. | دوچرخه باید طبق مقررات چراغ داشته باشد.
+Kennzeichen | n | number plate | پلاک | Der Zeuge hat sich das Kennzeichen gemerkt. | The witness memorised the number plate. | شاهد شماره پلاک را به خاطر سپرد.
+einfädeln | verb | to merge (into traffic) | وارد خط شدن | Auf der Auffahrt muss man sich rechtzeitig einfädeln. | On the slip road you have to merge in good time. | در رمپ ورودی باید به‌موقع وارد خط شد.
+Umsteigebahnhof | m | interchange station | ایستگاه تعویض قطار | Hannover ist für uns ein wichtiger Umsteigebahnhof. | Hanover is an important interchange station for us. | هانوفر برای ما ایستگاه مهمی برای تعویض قطار است.
+flächendeckend | adj | comprehensive, nationwide | سراسری | Ein flächendeckendes Netz an Radwegen fehlt noch. | A comprehensive network of cycle paths is still lacking. | هنوز شبکه سراسری مسیر دوچرخه وجود ندارد.
+Fahrverbot | n | driving ban | محرومیت از رانندگی | Wer viel zu schnell fährt, bekommt ein Fahrverbot. | Anyone who drives far too fast gets a driving ban. | کسی که خیلی تند براند از رانندگی محروم می‌شود.
+sich verspäten | verb | to be late | تأخیر کردن, دیر کردن | Ich verspäte mich um etwa zwanzig Minuten. | I'm going to be about twenty minutes late. | من حدود بیست دقیقه دیر می‌کنم.
+Auffahrunfall | m | rear-end collision | تصادف از پشت | Im Stau kam es zu einem Auffahrunfall. | There was a rear-end collision in the traffic jam. | در راه‌بندان یک تصادف از پشت رخ داد.
+gesperrt | adj | closed, blocked | بسته, مسدود | Die Brücke bleibt wegen Bauarbeiten gesperrt. | The bridge remains closed due to construction work. | پل به‌خاطر کارهای ساختمانی همچنان بسته است.
+Sichtweite | f | visibility | میدان دید | Bei dichtem Nebel beträgt die Sichtweite nur wenige Meter. | In thick fog the visibility is only a few metres. | در مه غلیظ میدان دید فقط چند متر است.
+Punktekonto | n | penalty points record | نمره منفی گواهینامه | Er hat schon einige Punkte auf seinem Punktekonto. | He already has a few points on his record. | او تا الان چند نمره منفی در پرونده رانندگی‌اش دارد.
+Fahrplanänderung | f | timetable change | تغییر برنامه حرکت | Bitte beachten Sie die Fahrplanänderung ab Montag. | Please note the timetable change from Monday. | لطفاً به تغییر برنامه حرکت از دوشنبه توجه کنید.
+hupen | verb | to honk | بوق زدن | Hinter uns hat jemand ungeduldig gehupt. | Someone behind us honked impatiently. | یک نفر پشت سر ما با بی‌صبری بوق زد.
+streckenweise | adv | in places, along some stretches | در بعضی قسمت‌ها | Die Fahrbahn ist streckenweise in sehr schlechtem Zustand. | The road surface is in very poor condition in places. | وضع سطح جاده در بعضی قسمت‌ها بسیار بد است.
+Schienenersatzverkehr | m | rail replacement service | سرویس جایگزین قطار | Zwischen den beiden Stationen gibt es Schienenersatzverkehr mit Bussen. | Between the two stations there is a rail replacement bus service. | بین این دو ایستگاه اتوبوس‌ها جایگزین قطار هستند.
+Sicherheitsabstand | m | safe distance | فاصله ایمنی | Halten Sie auf der Autobahn genügend Sicherheitsabstand. | Keep a sufficient safe distance on the motorway. | در آزادراه فاصله ایمنی کافی را رعایت کنید.
+Aufprall | m | impact | برخورد, ضربه | Der Airbag hat den Aufprall deutlich abgefangen. | The airbag considerably cushioned the impact. | کیسه هوا ضربه برخورد را به‌خوبی گرفت.

@@ -1,0 +1,38 @@
+group: alltag
+title: Kleidung kaufen | Clothes shopping | خرید لباس
+description: Größe, Anprobe und Umtausch – was man im Modegeschäft hört und sagt. | Sizes, fitting rooms and exchanges, what you hear and say in a clothes shop. | سایز، پرو و تعویض، آنچه در فروشگاه لباس می‌شنوید و می‌گویید.
+langs: de, en, fa, ja
+== words
+anprobieren | verb | A2 | try on | B1 | پرو کردن | porow kardan | B1 | 試着する | しちゃくする | N2
+umtauschen | verb | B1 | exchange | B1 | عوض کردن | avaz kardan | A2 | 交換する | こうかんする | N3
+zurückgeben | verb | B1 | return | B1 | پس دادن | pas dādan | B1 | 返品する | へんぴんする | N2
+passen | verb | A2 | fit | B1 | اندازه بودن | andāze budan | B1 | サイズが合う | サイズがあう | N3
+stehen | verb | A2 | look good on | B1 | به کسی آمدن | be kasi āmadan | B1 | 似合う | にあう | N3
+anziehen | verb | A1 | put on | A2 | پوشیدن | pušidan | A2 | 着る | きる | N5
+ausziehen | verb | A2 | take off | A2 | درآوردن | dar āvardan | B1 | 脱ぐ | ぬぐ | N4
+kürzen | verb | B2 | shorten | B2 | کوتاه کردن | kutāh kardan | A2 | 丈を詰める | たけをつめる | N1
+stöbern | verb | C1 | browse | B2 | گشت زدن | gašt zadan | B2 | 見て回る | みてまわる | N2
+reklamieren | verb | B2 | complain about | B2 | شکایت کردن | šekāyat kardan | B1 | クレームを言う | クレームをいう | N2
+Größe | f | A2 | size | A2 | سایز | sāyz | A2 | サイズ | サイズ | N4
+Umkleidekabine | f | B1 | fitting room | B1 | اتاق پرو | otāq-e porow | B1 | 試着室 | しちゃくしつ | N2
+Verkäufer | m | A2 | shop assistant | B1 | فروشنده | forušande | A2 | 店員 | てんいん | N4
+Schaufenster | n | B1 | shop window | B1 | ویترین | vitrin | B1 | ショーウィンドー | ショーウィンドー | N2
+Kleiderbügel | m | B2 | hanger | B2 | چوب‌لباسی | čub-lebāsi | B2 | ハンガー | ハンガー | N3
+Schlussverkauf | m | B2 | clearance sale | C1 | حراج | harāj | B1 | バーゲンセール | バーゲンセール | N3
+Rabatt | m | B1 | discount | B1 | تخفیف | taxfif | A2 | 割引 | わりびき | N2
+Gutschein | m | B1 | voucher | B2 | کارت هدیه | kārt-e hediye | B1 | 商品券 | しょうひんけん | N1
+Quittung | f | B1 | receipt | B1 | رسید | resid | B1 | 領収書 | りょうしゅうしょ | N2
+Ärmel | m | B1 | sleeve | B2 | آستین | āstin | B2 | 袖 | そで | N2
+Kragen | m | B2 | collar | B2 | یقه | yaqe | B2 | 襟 | えり | N1
+Tasche | f | A2 | pocket | A2 | جیب | jib | A2 | ポケット | ポケット | N5
+Etikett | n | B2 | label | B2 | برچسب | barčasb | B2 | タグ | タグ | N2
+Baumwolle | f | B1 | cotton | B1 | پنبه | panbe | B2 | 綿 | めん | N2
+Leder | n | B1 | leather | B2 | چرم | čarm | B1 | 革 | かわ | N2
+Unterwäsche | f | B1 | underwear | B1 | لباس زیر | lebās-e zir | B1 | 下着 | したぎ | N3
+Anzug | m | A2 | suit | B1 | کت‌وشلوار | kot-o-šalvār | A2 | スーツ | スーツ | N4
+Gürtel | m | B1 | belt | B1 | کمربند | kamarband | B1 | ベルト | ベルト | N3
+eng | adj | A2 | tight | B1 | تنگ | tang | B1 | きつい | きつい | N4
+weit | adj | A2 | loose | B1 | گشاد | gošād | B1 | ゆるい | ゆるい | N2
+bequem | adj | A2 | comfortable | A2 | راحت | rāhat | A2 | 着心地がいい | きごこちがいい | N1
+reduziert | adj | B1 | reduced | B2 | تخفیف‌خورده | taxfif-xorde | B2 | 値下げされた | ねさげされた | N2
+Das steht dir gut | expr | A2 | That looks good on you | B1 | خیلی به تو می‌آید | xeyli be to mi-āyad | B1 | よく似合っています | よくにあっています | N3

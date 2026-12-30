@@ -1,0 +1,51 @@
+title: Politik und Staat | Politics and the state | سیاست و دولت
+description: Du kannst über Wahlen, Staat und politische Forderungen diskutieren. | You can discuss elections, the state and political demands. | شما می‌توانید دربارهٔ انتخابات، دولت و مطالبات سیاسی بحث کنید.
+grammar: subjunctive2.3s
+== sentences
+Ohne freie Wahlen wäre ein Staat keine Demokratie. | Without free elections a state would not be a democracy. | بدون انتخابات آزاد، یک دولت دموکراسی نمی‌بود.
+Die Opposition fordert eine Reform der Regierung. | The opposition demands a reform from the government. | اپوزیسیون از دولت خواستار اصلاحات است.
+Wenn er Kanzler wäre, hätte das Land andere Gesetze. | If he were chancellor, the country would have different laws. | اگر او صدراعظم بود، کشور قوانین دیگری داشت.
+Im Bundestag diskutieren die Parteien über den Krieg. | In the Bundestag the parties are discussing the war. | در بوندستاگ احزاب دربارهٔ جنگ بحث می‌کنند.
+Die Ministerin könnte morgen vor dem Parlament sprechen. | The minister could speak before parliament tomorrow. | وزیر می‌تواند فردا در برابر مجلس صحبت کند.
+Viele Menschen demonstrieren für Frieden und Freiheit. | Many people are demonstrating for peace and freedom. | مردم زیادی برای صلح و آزادی تظاهرات می‌کنند.
+== words
+Politik | f | politics, policy | سیاست | Mein Vater redet gern über Politik. | My father likes talking about politics. | پدرم دوست دارد دربارهٔ سیاست حرف بزند.
+Wahl | f | election, choice | انتخابات | Die nächste Wahl ist im Herbst. | The next election is in autumn. | انتخابات بعدی در پاییز است.
+Freiheit | f | freedom | آزادی | Ohne Freiheit wäre das Leben traurig. | Without freedom life would be sad. | بدون آزادی زندگی غم‌انگیز می‌بود.
+Präsident | m | president | رئیس‌جمهور | Der Präsident hält heute eine Rede. | The president is giving a speech today. | رئیس‌جمهور امروز سخنرانی می‌کند.
+Partei | f | political party | حزب | Diese Partei will die Steuern senken. | This party wants to lower taxes. | این حزب می‌خواهد مالیات‌ها را کم کند.
+abstimmen | verb | to vote | رأی‌گیری کردن, رأی دادن | Das Parlament wird morgen darüber abstimmen. | Parliament will vote on it tomorrow. | مجلس فردا دربارهٔ آن رأی‌گیری می‌کند.
+Krieg | m | war | جنگ | Niemand möchte einen Krieg erleben. | Nobody wants to experience a war. | هیچ‌کس نمی‌خواهد جنگ را تجربه کند.
+Regierung | f | government | دولت | Die neue Regierung hat viele Pläne. | The new government has many plans. | دولت جدید برنامه‌های زیادی دارد.
+Minister | m | minister | وزیر | Der Minister besucht eine Schule. | The minister is visiting a school. | وزیر از یک مدرسه بازدید می‌کند.
+demokratisch | adj | democratic | دموکراتیک | Die Entscheidung wurde demokratisch getroffen. | The decision was made democratically. | این تصمیم به‌شکل دموکراتیک گرفته شد.
+Bundestag | m | Bundestag, German parliament | مجلس فدرال آلمان | Der Bundestag sitzt in Berlin. | The Bundestag is based in Berlin. | مجلس فدرال آلمان در برلین است.
+Konflikt | m | conflict | درگیری, مناقشه | Der Konflikt dauert schon viele Jahre. | The conflict has been going on for many years. | این درگیری سال‌هاست که ادامه دارد.
+Wähler | m | voter | رأی‌دهنده | Viele Wähler sind noch unentschlossen. | Many voters are still undecided. | خیلی از رأی‌دهندگان هنوز مردد هستند.
+fordern | verb | to demand | مطالبه کردن, خواستن | Die Lehrer fordern kleinere Klassen. | The teachers are demanding smaller classes. | معلم‌ها خواستار کلاس‌های کوچک‌تر هستند.
+Bundeskanzler | m | federal chancellor | صدراعظم | Der Bundeskanzler reist heute nach Paris. | The chancellor is travelling to Paris today. | صدراعظم امروز به پاریس سفر می‌کند.
+Grundgesetz | n | Basic Law | قانون اساسی آلمان | Das Grundgesetz schützt die Würde des Menschen. | The Basic Law protects human dignity. | قانون اساسی آلمان از کرامت انسان محافظت می‌کند.
+Staat | m | state | کشور, دولت | Der Staat zahlt einen Teil der Kosten. | The state pays part of the costs. | دولت بخشی از هزینه‌ها را می‌پردازد.
+Demonstration | f | demonstration | تظاهرات | Die Demonstration verlief friedlich. | The demonstration went off peacefully. | تظاهرات مسالمت‌آمیز برگزار شد.
+Ministerium | n | ministry | وزارتخانه | Er arbeitet in einem Ministerium. | He works in a ministry. | او در یک وزارتخانه کار می‌کند.
+Menschenrecht | n | human right | حقوق بشر | Bildung ist ein Menschenrecht. | Education is a human right. | آموزش یکی از حقوق بشر است.
+Koalition | f | coalition | ائتلاف | Zwei Parteien bilden eine Koalition. | Two parties are forming a coalition. | دو حزب یک ائتلاف تشکیل می‌دهند.
+Debatte | f | debate | مناظره, بحث | Die Debatte über Klimaschutz war lang. | The debate about climate protection was long. | بحث دربارهٔ حفاظت از اقلیم طولانی بود.
+Politiker | m | politician | سیاستمدار | Ein guter Politiker hört den Bürgern zu. | A good politician listens to the citizens. | سیاستمدار خوب به حرف شهروندان گوش می‌دهد.
+Stimme | f | vote, voice | رأی, صدا | Jede Stimme zählt bei der Wahl. | Every vote counts in the election. | در انتخابات هر رأیی اهمیت دارد.
+Diktatur | f | dictatorship | دیکتاتوری | In einer Diktatur gibt es keine freie Presse. | In a dictatorship there is no free press. | در دیکتاتوری مطبوعات آزاد وجود ندارد.
+Bundeskanzlerin | f | female federal chancellor | صدراعظم (زن) | Die Bundeskanzlerin beantwortet die Fragen der Journalisten. | The chancellor answers the journalists' questions. | خانم صدراعظم به پرسش‌های خبرنگاران پاسخ می‌دهد.
+diskutieren | verb | to discuss | بحث کردن | Wir diskutieren oft über die Schulpolitik. | We often discuss school policy. | ما اغلب دربارهٔ سیاست آموزشی بحث می‌کنیم.
+Europäische Union | f | European Union | اتحادیهٔ اروپا | Die Europäische Union hat viele Mitglieder. | The European Union has many members. | اتحادیهٔ اروپا اعضای زیادی دارد.
+Frieden | m | peace | صلح | Alle hoffen auf einen dauerhaften Frieden. | Everyone hopes for a lasting peace. | همه به صلحی پایدار امید دارند.
+Verfassung | f | constitution | قانون اساسی | Das Recht steht in der Verfassung. | The right is written in the constitution. | این حق در قانون اساسی آمده است.
+Wahlrecht | n | right to vote | حق رأی | Mit achtzehn bekommt man das Wahlrecht. | At eighteen you get the right to vote. | آدم در هجده‌سالگی حق رأی پیدا می‌کند.
+regieren | verb | to govern | حکومت کردن | Diese Partei regiert seit vier Jahren. | This party has been governing for four years. | این حزب چهار سال است که حکومت می‌کند.
+Reform | f | reform | اصلاحات | Die Reform würde viel Geld kosten. | The reform would cost a lot of money. | این اصلاحات پول زیادی خرج برمی‌دارد.
+Opposition | f | opposition | اپوزیسیون, مخالفان دولت | Die Opposition kritisiert den Plan scharf. | The opposition sharply criticises the plan. | اپوزیسیون به‌شدت از این طرح انتقاد می‌کند.
+Parlament | n | parliament | مجلس, پارلمان | Das Parlament beschließt neue Gesetze. | Parliament passes new laws. | مجلس قوانین جدید تصویب می‌کند.
+Diskussion | f | discussion | بحث, گفت‌وگو | Nach dem Film gab es eine Diskussion. | After the film there was a discussion. | بعد از فیلم بحثی درگرفت.
+demonstrieren | verb | to demonstrate, to protest | تظاهرات کردن | Die Studenten demonstrieren gegen hohe Mieten. | The students are protesting against high rents. | دانشجویان علیه اجاره‌های بالا تظاهرات می‌کنند.
+Demokratie | f | democracy | دموکراسی | In einer Demokratie darf jeder mitreden. | In a democracy everyone may have a say. | در دموکراسی همه حق اظهارنظر دارند.
+Bundesland | n | federal state | ایالت | Bayern ist das größte Bundesland. | Bavaria is the largest federal state. | بایرن بزرگ‌ترین ایالت آلمان است.
+Forderung | f | demand | مطالبه, خواسته | Die Regierung sollte diese Forderung ernst nehmen. | The government should take this demand seriously. | دولت باید این خواسته را جدی بگیرد.

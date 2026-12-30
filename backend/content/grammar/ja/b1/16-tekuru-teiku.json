@@ -1,0 +1,30 @@
+{"id":"tekuru-teiku","topic":"verb",
+"title":{"de":"Richtung und Verlauf: ～てくる und ～ていく","en":"Direction and development: ～てくる and ～ていく"},
+"summary":{"de":"Du kannst Bewegungen und Veränderungen zum Sprecher hin oder von ihm weg ausdrücken.","en":"You can express movement and change towards or away from the speaker."},
+"blocks":[
+{"type":"text","text":{"de":"Bei Bewegungen zeigt **てくる** die Richtung **zu mir her**, **ていく** **von mir weg**. Auch: etwas erledigen und zurückkommen (買ってくる).","en":"With movement, **てくる** points **towards me**, **ていく** **away from me**. It can also mean: do something and come back (買ってくる)."}},
+{"type":"table","head":[{"de":"Verwendung","en":"Use"},"～てくる","～ていく"],"rows":[
+[{"de":"Richtung","en":"direction"},{"de":"her: 走ってくる","en":"here: 走ってくる"},{"de":"fort: 走っていく","en":"away: 走っていく"}],
+[{"de":"Veränderung","en":"change"},{"de":"bis jetzt: 増えてきた","en":"up to now: 増えてきた"},{"de":"ab jetzt: 増えていく","en":"from now on: 増えていく"}],
+[{"de":"Fortdauer","en":"continuation"},{"de":"bisher: 勉強してきた","en":"so far: 勉強してきた"},{"de":"weiterhin: 勉強していく","en":"from now on: 勉強していく"}],
+[{"de":"Beginn","en":"onset"},{"de":"雨が降ってきた","en":"雨が降ってきた"},"—"]]},
+{"type":"text","text":{"de":"Bei Veränderungen blickt **てきた** von früher **bis jetzt**, **ていく** von jetzt **in die Zukunft**. てきた kann auch bedeuten, dass etwas gerade anfängt: Es fängt an zu regnen.","en":"For change, **てきた** looks from the past **up to now**, **ていく** from now **into the future**. てきた can also mean something is just starting: it has started to rain."}},
+{"type":"examples","items":[
+{"text":"ちょっと飲み物を買っ**てきます**。","reading":"ちょっとのみものをかってきます。","de":"Ich hole kurz etwas zu trinken.","en":"I'll just go and get a drink."},
+{"text":"鳥が南へ飛ん**でいきました**。","reading":"とりがみなみへとんでいきました。","de":"Die Vögel sind nach Süden davongeflogen.","en":"The birds flew away to the south."},
+{"text":"最近、外国人が増え**てきました**。","reading":"さいきん、がいこくじんがふえてきました。","de":"In letzter Zeit sind es immer mehr Ausländer geworden.","en":"Recently the number of foreigners has been rising."},
+{"text":"これからも日本語を勉強し**ていきます**。","reading":"これからもにほんごをべんきょうしていきます。","de":"Ich werde auch weiterhin Japanisch lernen.","en":"I will keep studying Japanese."},
+{"text":"急に雨が降っ**てきました**。","reading":"きゅうにあめがふってきました。","de":"Plötzlich fing es an zu regnen.","en":"It suddenly started to rain."}]},
+{"type":"tip","text":{"de":"Signalwörter helfen: **最近、だんだん (bis jetzt)** passt zu てきた, **これから** zu ていく.","en":"Signal words help: **最近** goes with てきた, **これから** with ていく."}}],
+"exercises":[
+{"type":"choice","q":"これから日本の人口は減って___でしょう。","options":["きた","いく","ある","おく"],"answer":1,"why":{"de":"これから: in die Zukunft.","en":"これから: into the future."}},
+{"type":"choice","q":"この一年で、体重が少しずつ増えて___。","options":["きました","いきます","おきます","あります"],"answer":0,"why":{"de":"Entwicklung bis jetzt.","en":"Development up to now."}},
+{"type":"choice","q":"A：お弁当は？ B：コンビニで買って___。","options":["いけません","みえます","きます","なります"],"answer":2,"why":{"de":"Holen und zurückkommen.","en":"Get it and come back."}},
+{"type":"choice","q":"空が暗くなって、雪が降って___。","options":["おきました","みました","あげました","きました"],"answer":3},
+{"type":"choice","q":"あ、向こうから犬が走って___。","options":["くる","いく","おく","ある"],"answer":0,"why":{"de":"Von dort auf mich zu.","en":"From over there towards me."}},
+{"type":"choice","q":"十年間ずっとこの会社で働いて___。","options":["おきました","ありました","きました","みました"],"answer":2,"why":{"de":"Fortdauer bis jetzt.","en":"Continuation up to now."}},
+{"type":"type","q":"だんだん日本の生活に慣れて___ました。","answers":["き"],"tr":{"de":"Ich habe mich allmählich an das Leben in Japan gewöhnt.","en":"I have gradually got used to life in Japan."}},
+{"type":"type","q":"友達は手を振って、帰って___ました。","answers":["いき","行き"],"tr":{"de":"Mein Freund winkte und ging nach Hause (von mir fort).","en":"My friend waved and went off home."}},
+{"type":"order","parts":["駅まで","走って","いきました"],"tr":{"de":"Er lief (von hier weg) zum Bahnhof.","en":"He ran off to the station."}},
+{"type":"order","parts":["最近","だんだん","暖かく","なってきました"],"also":[[1,0,2,3]],"tr":{"de":"In letzter Zeit wird es allmählich wärmer.","en":"It has been getting gradually warmer lately."}}
+]}

@@ -1,0 +1,39 @@
+group: haushalt
+title: Möbel und Einrichtung | Furniture and furnishing | مبلمان و دکوراسیون
+description: Die Wohnung einrichten, umstellen und gemütlich machen. | Furnishing, rearranging and making a flat cosy. | چیدن خانه، جابه‌جا کردن وسایل و دنج کردن آن.
+langs: de, en, fa, ja
+== words
+Sofa | n | A1 | sofa | A1 | مبل | mobl | A2 | ソファー | ソファー | N3
+Sessel | m | B1 | armchair | B1 | مبل تک‌نفره | mobl-e taknafare | B1 | 肘掛け椅子 | ひじかけいす | N1
+Tisch | m | A1 | table | A1 | میز | miz | A1 | テーブル | テーブル | N5
+Stuhl | m | A1 | chair | A1 | صندلی | sandali | A1 | 椅子 | いす | N5
+Schreibtisch | m | A2 | desk | A2 | میز تحریر | miz-e tahrir | A2 | 机 | つくえ | N5
+Bett | n | A1 | bed | A1 | تخت | taxt | A1 | ベッド | ベッド | N5
+Matratze | f | B1 | mattress | B2 | تشک | tošak | B1 | マットレス | マットレス | N2
+Kissen | n | B1 | pillow | B1 | بالش | bāleš | A2 | 枕 | まくら | N2
+Bettdecke | f | B1 | duvet | B2 | لحاف | lahāf | B1 | 掛け布団 | かけぶとん | N2
+Schrank | m | A2 | wardrobe | B1 | کمد | komod | A2 | たんす | たんす | N1
+Regal | n | A2 | shelf | A2 | قفسه | qafase | B1 | 棚 | たな | N3
+Kommode | f | B2 | chest of drawers | B2 | دراور | derāver | B2 | チェスト | チェスト | N1
+Schublade | f | B1 | drawer | B1 | کشو | kešo | B1 | 引き出し | ひきだし | N3
+Teppich | m | B1 | carpet | B1 | فرش | farš | A2 | じゅうたん | じゅうたん | N2
+Vorhang | m | B1 | curtain | B1 | پرده | parde | A2 | カーテン | カーテン | N4
+Jalousie | f | C1 | blinds | B2 | کرکره | kerkere | B2 | ブラインド | ブラインド | N2
+Lampe | f | A1 | lamp | A1 | چراغ | čerāq | A2 | 照明 | しょうめい | N2
+Spiegel | m | A2 | mirror | A2 | آینه | āyne | A2 | 鏡 | かがみ | N4
+Bild | n | A1 | picture | A1 | تابلو | tāblo | A2 | 絵 | え | N5
+Bilderrahmen | m | B2 | picture frame | B2 | قاب عکس | qāb-e aks | B1 | 額縁 | がくぶち | N1
+Zimmerpflanze | f | B2 | houseplant | B2 | گیاه آپارتمانی | giyāh-e āpārtemāni | B2 | 観葉植物 | かんようしょくぶつ | N1
+Garderobe | f | B2 | coat rack | B2 | جالباسی | jālebāsi | B1 | コート掛け | コートかけ | N2
+Möbel | pl | A2 | furniture | A2 | اثاثیه | asāsiye | B2 | 家具 | かぐ | N3
+Einrichtung | f | B2 | furnishings | C1 | دکوراسیون | dekorāsiyon | B1 | インテリア | インテリア | N2
+einrichten | verb | B1 | furnish | B2 | چیدن | čidan | B1 | 家具を配置する | かぐをはいちする | N2
+umstellen | verb | B2 | rearrange | B2 | جابه‌جا کردن | jābejā kardan | B1 | 模様替えをする | もようがえをする | N1
+aufbauen | verb | B1 | assemble | B2 | سر هم کردن | sar-e ham kardan | B2 | 組み立てる | くみたてる | N2
+zerlegen | verb | C1 | take apart | B2 | از هم باز کردن | az ham bāz kardan | B2 | 分解する | ぶんかいする | N1
+aufstellen | verb | B1 | set up | B1 | گذاشتن | gozāštan | A2 | 置く | おく | N5
+anbringen | verb | B2 | mount | C1 | نصب کردن | nasb kardan | B1 | 取り付ける | とりつける | N2
+schmücken | verb | B2 | decorate | B1 | تزیین کردن | tazyin kardan | B2 | 飾る | かざる | N3
+gemütlich | adj | B1 | cosy | B2 | دنج | denj | B2 | 居心地がいい | いごこちがいい | N1
+geräumig | adj | C1 | spacious | B2 | جادار | jādār | B2 | 広々とした | ひろびろとした | N2
+möbliert | adj | B2 | furnished | B2 | مبله | moble | B2 | 家具付き | かぐつき | N2

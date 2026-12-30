@@ -1,0 +1,16 @@
+/* Alle Lernkarten gleich hoch und oben ausgerichtet, damit beim Wechsel zwischen Wort und Form nichts springt. */
+.learn .flashcard { min-height: 28rem; align-content: start; }
+.flashcard.form-card::before { background: var(--coral); }
+.form-badge { background: color-mix(in srgb, var(--coral) 18%, var(--surface)); color: var(--text); font-weight: 700; }
+.form-word { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem; max-width: 100%; }
+.form-text { font-family: var(--font-display); font-size: clamp(2rem, 8vw, 2.8rem); overflow-wrap: anywhere; }
+.form-text[dir="rtl"] { font-family: "Vazirmatn Variable", var(--font-body); }
+.form-reading { flex-basis: 100%; }
+.form-label { font-size: 1.25rem; font-weight: 700; }
+.form-base, .form-base-prompt { max-width: 100%; overflow-wrap: anywhere; }
+.form-base-prompt .form-base { font-size: 1.5rem; }
+.form-hint { margin: 0; max-width: 34rem; font-size: 0.9rem; color: var(--muted); }
+.form-solution { display: grid; gap: 0.5rem; justify-items: center; max-width: 100%; }
+
+.form-status ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(14rem, 100%), 1fr)); gap: 0.25rem 1rem; }
+.form-status li { display: flex; gap: 0.5rem; justify-content: space-between; align-items: baseline; min-width: 0; overflow-wrap: anywhere; }

@@ -1,0 +1,50 @@
+title: Digitale Welt | Digital world | دنیای دیجیتال
+description: Du kannst über Computer, Datensicherheit und digitale Probleme sprechen. | You can talk about computers, data security and digital problems. | شما می‌توانید دربارهٔ رایانه، امنیت داده‌ها و مشکلات دیجیتال صحبت کنید.
+== sentences
+Durch die Digitalisierung wächst die Datenmenge in allen Betrieben. | Because of digitalisation, the amount of data is growing in all companies. | به‌خاطر دیجیتالی‌سازی، حجم داده‌ها در همهٔ شرکت‌ها زیاد می‌شود.
+Bevor Sie das Betriebssystem aktualisieren, sollten Sie eine Datensicherung machen. | Before you update the operating system, you should make a backup. | قبل از به‌روزرسانی سیستم‌عامل، بهتر است از داده‌ها پشتیبان بگیرید.
+Wegen eines Serverausfalls kann ich mich seit heute Morgen nicht einloggen. | Because of a server failure, I have not been able to log in since this morning. | به‌خاطر قطعی سرور، از امروز صبح نمی‌توانم وارد سیستم شوم.
+Die neue Anwendung ist benutzerfreundlich, aber leider noch etwas störanfällig. | The new application is user-friendly but unfortunately still somewhat prone to faults. | برنامهٔ جدید کاربرپسند است، اما متأسفانه هنوز کمی مستعد خطاست.
+Bei der Videokonferenz hat die Bildschirmfreigabe zuerst nicht funktioniert. | During the video conference, screen sharing did not work at first. | در ویدئوکنفرانس، اشتراک‌گذاری صفحه در ابتدا کار نکرد.
+Ein guter Passwortschutz hilft, unbefugten Zugriff auf das Netzwerk zu verhindern. | Good password protection helps prevent unauthorised access to the network. | محافظت خوب با گذرواژه به جلوگیری از دسترسی غیرمجاز به شبکه کمک می‌کند.
+== words
+Digitalisierung | f | digitalisation | دیجیتالی‌سازی | Die Digitalisierung verändert viele Berufe. | Digitalisation is changing many professions. | دیجیتالی‌سازی بسیاری از شغل‌ها را تغییر می‌دهد.
+Benutzeroberfläche | f | user interface | رابط کاربری | Die neue Benutzeroberfläche wirkt sehr übersichtlich. | The new user interface looks very clear. | رابط کاربری جدید خیلی مرتب به نظر می‌رسد.
+einrichten | verb | to set up, to configure | راه‌اندازی کردن، تنظیم کردن | Mein Bruder hilft mir, den Drucker einzurichten. | My brother is helping me set up the printer. | برادرم کمکم می‌کند چاپگر را راه‌اندازی کنم.
+Datenmenge | f | amount of data | حجم داده | Diese Datenmenge passt nicht auf meinen Stick. | This amount of data does not fit on my stick. | این حجم داده روی فلش من جا نمی‌شود.
+Sicherheitslücke | f | security vulnerability | رخنهٔ امنیتی | Die Firma hat die Sicherheitslücke schnell geschlossen. | The company quickly closed the security vulnerability. | شرکت رخنهٔ امنیتی را سریع برطرف کرد.
+kabellos | adj | wireless | بی‌سیم | Die kabellosen Kopfhörer halten lange durch. | The wireless headphones last a long time. | هدفون‌های بی‌سیم مدت زیادی کار می‌کنند.
+Anwendung | f | application, app | برنامه، کاربرد | Für diese Anwendung braucht man ein Konto. | You need an account for this application. | برای این برنامه به یک حساب کاربری نیاز است.
+abstürzen | verb | to crash | از کار افتادن، هنگ کردن | Mein Laptop ist beim Speichern abgestürzt. | My laptop crashed while saving. | لپ‌تاپم هنگام ذخیره کردن هنگ کرد.
+Verschlüsselung | f | encryption | رمزگذاری | Dank der Verschlüsselung kann niemand mitlesen. | Thanks to encryption, nobody can read along. | به لطف رمزگذاری، کسی نمی‌تواند پیام‌ها را بخواند.
+Endgerät | n | device, end device | دستگاه کاربر | Die Seite funktioniert auf jedem Endgerät. | The page works on every device. | این صفحه روی هر دستگاهی کار می‌کند.
+zugreifen auf | verb | to access | دسترسی داشتن به | Von zu Hause kann ich auf die Dateien zugreifen. | I can access the files from home. | از خانه می‌توانم به فایل‌ها دسترسی داشته باشم.
+Speicherplatz | m | storage space | فضای ذخیره‌سازی | Auf meinem Handy ist kaum noch Speicherplatz frei. | There is hardly any storage space left on my phone. | روی گوشی‌ام تقریباً فضای خالی نمانده است.
+Betriebssystem | n | operating system | سیستم‌عامل | Welches Betriebssystem läuft auf deinem Rechner? | Which operating system runs on your computer? | چه سیستم‌عاملی روی رایانه‌ات اجرا می‌شود؟
+virtuell | adj | virtual | مجازی | Das Museum bietet eine virtuelle Führung an. | The museum offers a virtual tour. | موزه یک تور مجازی ارائه می‌دهد.
+Nutzerprofil | n | user profile | پروفایل کاربری | Im Nutzerprofil kann man das Foto ändern. | You can change the photo in the user profile. | در پروفایل کاربری می‌توان عکس را تغییر داد.
+verschlüsseln | verb | to encrypt | رمزگذاری کردن | Wichtige E-Mails sollte man verschlüsseln. | Important emails should be encrypted. | ایمیل‌های مهم را باید رمزگذاری کرد.
+Netzwerk | n | network | شبکه | Der Drucker ist nicht mit dem Netzwerk verbunden. | The printer is not connected to the network. | چاپگر به شبکه وصل نیست.
+Datensicherung | f | data backup | پشتیبان‌گیری از داده‌ها | Die Datensicherung läuft jede Nacht automatisch. | The data backup runs automatically every night. | پشتیبان‌گیری از داده‌ها هر شب به‌طور خودکار انجام می‌شود.
+hochfahren | verb | to boot up, to start up | روشن شدن، بالا آمدن | Der alte Computer braucht ewig zum Hochfahren. | The old computer takes forever to boot up. | رایانهٔ قدیمی خیلی طول می‌کشد تا بالا بیاید.
+Algorithmus | m | algorithm | الگوریتم | Ein Algorithmus entscheidet, welche Videos man sieht. | An algorithm decides which videos you see. | یک الگوریتم تعیین می‌کند چه ویدئوهایی ببینید.
+Zugriff | m | access | دسترسی | Nur die Verwaltung hat Zugriff auf diese Daten. | Only the administration has access to this data. | فقط بخش اداری به این داده‌ها دسترسی دارد.
+auf dem neuesten Stand sein | expr | to be up to date | به‌روز بودن | Ihr Virenschutz sollte immer auf dem neuesten Stand sein. | Your virus protection should always be up to date. | آنتی‌ویروس شما باید همیشه به‌روز باشد.
+Schnittstelle | f | interface | رابط | Über eine Schnittstelle tauschen beide Programme Daten aus. | The two programs exchange data via an interface. | دو برنامه از طریق یک رابط داده تبادل می‌کنند.
+Privatsphäre | f | privacy | حریم خصوصی | Viele Menschen sorgen sich um ihre Privatsphäre. | Many people are worried about their privacy. | خیلی از مردم نگران حریم خصوصی خود هستند.
+verknüpfen | verb | to link, to connect | پیوند دادن، متصل کردن | Du kannst dein Konto mit der App verknüpfen. | You can link your account to the app. | می‌توانی حسابت را به برنامه متصل کنی.
+Automatisierung | f | automation | خودکارسازی | Die Automatisierung spart im Lager viel Zeit. | Automation saves a lot of time in the warehouse. | خودکارسازی در انبار وقت زیادی صرفه‌جویی می‌کند.
+störanfällig | adj | prone to faults | مستعد خرابی | Die alte Anlage ist leider sehr störanfällig. | Unfortunately, the old system is very prone to faults. | متأسفانه سیستم قدیمی خیلی زود خراب می‌شود.
+Datenbank | f | database | پایگاه داده | Alle Kunden sind in einer Datenbank gespeichert. | All customers are stored in a database. | همهٔ مشتریان در یک پایگاه داده ذخیره شده‌اند.
+Cyberangriff | m | cyberattack | حملهٔ سایبری | Nach dem Cyberangriff war die Webseite tagelang offline. | After the cyberattack, the website was offline for days. | بعد از حملهٔ سایبری، وب‌سایت چند روز از دسترس خارج بود.
+aktualisieren | verb | to update | به‌روزرسانی کردن | Bitte aktualisieren Sie die App vor dem Start. | Please update the app before starting. | لطفاً قبل از شروع، برنامه را به‌روزرسانی کنید.
+Zwischenablage | f | clipboard | کلیپ‌بورد، حافظهٔ موقت | Der kopierte Text liegt noch in der Zwischenablage. | The copied text is still in the clipboard. | متن کپی‌شده هنوز در کلیپ‌بورد است.
+sich einloggen | verb | to log in | وارد حساب شدن | Ich kann mich mit dem alten Passwort nicht einloggen. | I cannot log in with the old password. | با گذرواژهٔ قدیمی نمی‌توانم وارد حسابم شوم.
+Passwortschutz | m | password protection | محافظت با گذرواژه | Der Ordner hat keinen Passwortschutz. | The folder has no password protection. | این پوشه با گذرواژه محافظت نشده است.
+benutzerfreundlich | adj | user-friendly | کاربرپسند | Die Webseite der Stadt ist nicht besonders benutzerfreundlich. | The city's website is not particularly user-friendly. | وب‌سایت شهرداری چندان کاربرپسند نیست.
+Videokonferenz | f | video conference | ویدئوکنفرانس | Um zehn Uhr habe ich eine Videokonferenz. | I have a video conference at ten o'clock. | ساعت ده یک ویدئوکنفرانس دارم.
+Voreinstellung | f | default setting | تنظیم پیش‌فرض | In der Voreinstellung ist der Ton ausgeschaltet. | In the default setting, the sound is switched off. | در تنظیم پیش‌فرض، صدا خاموش است.
+wiederherstellen | verb | to restore, to recover | بازیابی کردن | Gelöschte Fotos lassen sich oft wiederherstellen. | Deleted photos can often be restored. | عکس‌های پاک‌شده را اغلب می‌توان بازیابی کرد.
+Aktualisierung | f | update | به‌روزرسانی | Die letzte Aktualisierung hat mehrere Fehler behoben. | The latest update fixed several errors. | آخرین به‌روزرسانی چند خطا را برطرف کرد.
+Serverausfall | m | server failure | قطعی سرور | Der Serverausfall hat den ganzen Vormittag gedauert. | The server failure lasted all morning. | قطعی سرور تمام پیش از ظهر طول کشید.
+Bildschirmfreigabe | f | screen sharing | اشتراک‌گذاری صفحه | Starten Sie bitte die Bildschirmfreigabe, damit wir alles sehen. | Please start screen sharing so that we can see everything. | لطفاً اشتراک‌گذاری صفحه را فعال کنید تا همه‌چیز را ببینیم.

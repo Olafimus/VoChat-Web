@@ -1,0 +1,50 @@
+title: Kochen und Rezepte | Cooking and recipes | آشپزی و دستور غذا
+description: Du kannst Zutaten benennen und ein einfaches Rezept verstehen und erklären. | You can name ingredients and understand and explain a simple recipe. | می‌توانید مواد غذایی را نام ببرید و یک دستور غذای ساده را بفهمید و توضیح دهید.
+== sentences
+Für die Suppe brauche ich Karotten, Knoblauch und etwas Pfeffer. | For the soup I need carrots, garlic and some pepper. | برای سوپ به هویج، سیر و کمی فلفل نیاز دارم.
+Zuerst schäle ich die Gurke, dann schneide ich sie. | First I peel the cucumber, then I cut it. | اول خیار را پوست می‌کنم، بعد آن را خرد می‌کنم.
+Das Hähnchen wird in der Pfanne mit Öl gebraten. | The chicken is fried in the pan with oil. | مرغ در ماهیتابه با روغن سرخ می‌شود.
+Mische Mehl und Honig in einer Schüssel. | Mix flour and honey in a bowl. | آرد و عسل را در یک کاسه مخلوط کن.
+Probier mal die Soße, ist sie zu salzig? | Try the sauce, is it too salty? | سس را بچش، زیادی شور است؟
+Zum Schluss fügst du noch einen Esslöffel Zitronensaft hinzu. | Finally you add a tablespoon of lemon juice. | آخر سر یک قاشق غذاخوری آب لیمو اضافه می‌کنی.
+== words
+Zutat | f | ingredient | مادهٔ لازم, ماده | Für dieses Rezept braucht man nur vier Zutaten. | You only need four ingredients for this recipe. | برای این دستور فقط چهار ماده لازم است.
+Topf | m | pot, saucepan | قابلمه | Stell den Topf auf den Herd. | Put the pot on the cooker. | قابلمه را روی اجاق بگذار.
+schneiden | verb | to cut | بریدن, خرد کردن | Ich schneide die Zwiebeln ganz klein. | I cut the onions very small. | پیازها را خیلی ریز خرد می‌کنم.
+Mehl | n | flour | آرد | Wir haben noch ein Kilo Mehl. | We still have a kilo of flour. | هنوز یک کیلو آرد داریم.
+Erdbeere | f | strawberry | توت‌فرنگی | Im Juni sind Erdbeeren besonders süß. | Strawberries are especially sweet in June. | در ماه ژوئن توت‌فرنگی‌ها خیلی شیرین‌اند.
+scharf | adj | hot, spicy | تند | Das Essen ist mir zu scharf. | The food is too spicy for me. | این غذا برایم زیادی تند است.
+Hähnchen | n | chicken | مرغ | Heute gibt es Hähnchen mit Reis. | Today there is chicken with rice. | امروز غذا مرغ با برنج است.
+Pfanne | f | frying pan | ماهیتابه | Die Pfanne ist noch sehr heiß. | The pan is still very hot. | ماهیتابه هنوز خیلی داغ است.
+Nuss | f | nut | آجیل, مغز (گردو و فندق) | Im Kuchen sind viele Nüsse. | There are lots of nuts in the cake. | در کیک مغز زیادی هست.
+schälen | verb | to peel | پوست کندن | Kannst du die Kartoffeln schälen? | Can you peel the potatoes? | می‌توانی سیب‌زمینی‌ها را پوست بکنی؟
+Essig | m | vinegar | سرکه | An den Salat kommt etwas Essig. | A little vinegar goes on the salad. | روی سالاد کمی سرکه می‌ریزند.
+Zitrone | f | lemon | لیمو ترش | Ich trinke Tee mit Zitrone. | I drink tea with lemon. | چای را با لیمو می‌خورم.
+backen | verb | to bake | پختن (در فر) | Wir backen am Sonntag ein Brot. | We are baking a loaf on Sunday. | یکشنبه نان می‌پزیم.
+Knoblauch | m | garlic | سیر | Ich koche gern mit Knoblauch. | I like cooking with garlic. | دوست دارم با سیر آشپزی کنم.
+Rindfleisch | n | beef | گوشت گاو | Für den Eintopf nehme ich Rindfleisch. | I use beef for the stew. | برای خورش گوشت گاو استفاده می‌کنم.
+sauer | adj | sour | ترش | Die Äpfel sind noch sauer. | The apples are still sour. | سیب‌ها هنوز ترش‌اند.
+Soße | f | sauce | سس | Zu den Nudeln gibt es eine rote Soße. | There is a red sauce with the pasta. | همراه ماکارونی یک سس قرمز هست.
+Backofen | m | oven | فر | Der Kuchen ist noch im Backofen. | The cake is still in the oven. | کیک هنوز در فر است.
+mischen | verb | to mix | مخلوط کردن | Du musst die Eier mit der Milch mischen. | You have to mix the eggs with the milk. | باید تخم‌مرغ‌ها را با شیر مخلوط کنی.
+Gurke | f | cucumber | خیار | Die Gurke kommt in den Salat. | The cucumber goes into the salad. | خیار را در سالاد می‌ریزند.
+Gewürz | n | spice | ادویه | Safran ist ein teures Gewürz. | Saffron is an expensive spice. | زعفران ادویهٔ گرانی است.
+roh | adj | raw | خام | Diese Möhre kann man roh essen. | You can eat this carrot raw. | این هویج را می‌شود خام خورد.
+Traube | f | grape | انگور | Die Trauben sind ohne Kerne. | The grapes are seedless. | این انگورها بی‌هسته‌اند.
+braten | verb | to fry, to roast | سرخ کردن, کباب کردن | Ich brate die Eier in Butter. | I fry the eggs in butter. | تخم‌مرغ‌ها را در کره سرخ می‌کنم.
+Öl | n | oil | روغن | Gib etwas Öl in die Pfanne. | Put some oil in the pan. | کمی روغن در ماهیتابه بریز.
+Marmelade | f | jam | مربا | Ich esse Brot mit Marmelade. | I eat bread with jam. | نان و مربا می‌خورم.
+probieren | verb | to try, to taste | چشیدن, امتحان کردن | Willst du den Kuchen probieren? | Do you want to try the cake? | می‌خواهی کیک را امتحان کنی؟
+Schweinefleisch | n | pork | گوشت خوک | Er isst kein Schweinefleisch. | He doesn't eat pork. | او گوشت خوک نمی‌خورد.
+salzig | adj | salty | شور | Der Käse ist sehr salzig. | The cheese is very salty. | این پنیر خیلی شور است.
+Schüssel | f | bowl | کاسه | Das Obst liegt in einer Schüssel. | The fruit is in a bowl. | میوه‌ها در یک کاسه‌اند.
+Paprika | f | pepper (vegetable) | فلفل دلمه‌ای | Eine rote Paprika ist süßer als eine grüne. | A red pepper is sweeter than a green one. | فلفل دلمه‌ای قرمز از سبز شیرین‌تر است.
+hinzufügen | verb | to add | اضافه کردن | Jetzt kannst du das Salz hinzufügen. | Now you can add the salt. | حالا می‌توانی نمک را اضافه کنی.
+Honig | m | honey | عسل | Ich nehme Honig in meinen Tee. | I put honey in my tea. | در چایم عسل می‌ریزم.
+bitter | adj | bitter | تلخ | Der Kaffee schmeckt bitter. | The coffee tastes bitter. | این قهوه تلخ است.
+Suppe | f | soup | سوپ | Die Suppe ist noch zu heiß. | The soup is still too hot. | سوپ هنوز زیادی داغ است.
+zuletzt | adv | finally, last | در آخر, آخر سر | Zuletzt kommt der Käse auf die Pizza. | The cheese goes on the pizza last. | در آخر پنیر را روی پیتزا می‌ریزند.
+Karotte | f | carrot | هویج | Kinder essen gern Karotten. | Children like eating carrots. | بچه‌ها دوست دارند هویج بخورند.
+schmecken | verb | to taste | مزه دادن | Wie schmeckt dir das Essen? | How do you like the food? | غذا چطور است؟
+Pfeffer | m | pepper (spice) | فلفل | Es fehlt noch etwas Pfeffer. | It still needs a bit of pepper. | هنوز کمی فلفل کم دارد.
+Esslöffel | m | tablespoon | قاشق غذاخوری | Nimm zwei Esslöffel Zucker. | Take two tablespoons of sugar. | دو قاشق غذاخوری شکر بردار.

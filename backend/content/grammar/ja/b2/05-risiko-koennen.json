@@ -1,0 +1,27 @@
+{"id":"risiko-koennen","topic":"mood",
+"title":{"de":"Gefahr und Unmöglichkeit: ～おそれがある, ～かねない, ～かねる","en":"Risk and reluctance: ～おそれがある, ～かねない, ～かねる"},
+"summary":{"de":"Du kannst vor schlechten Folgen warnen und höflich ablehnen.","en":"You can warn about bad outcomes and decline politely."},
+"blocks":[
+{"type":"text","text":{"de":"**～おそれがある** heißt „es besteht die Gefahr, dass …“ und ist typisch für Nachrichten. **～かねない** heißt „könnte (schlimmerweise) passieren“. **～かねる** heißt „kann ich (leider) nicht“ und ist höfliche Geschäftssprache.","en":"**～おそれがある** means 'there is a danger that …' and is typical of news. **～かねない** means 'might well (unfortunately) happen'. **～かねる** means 'I am unable to' and is polite business language."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Anschluss","en":"Attaches to"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+["～おそれがある","V る / N の",{"de":"Gefahr, dass …","en":"risk that …"}],
+["～かねない",{"de":"ます-Stamm","en":"masu-stem"},{"de":"kann durchaus passieren","en":"could well happen"}],
+["～かねる",{"de":"ます-Stamm","en":"masu-stem"},{"de":"nicht möglich (höflich)","en":"cannot (polite)"}]]},
+{"type":"examples","items":[
+{"text":"大雨で川があふれる**おそれがあります**。","reading":"おおあめでかわがあふれるおそれがあります。","de":"Wegen des starken Regens droht der Fluss überzulaufen.","en":"The river may overflow due to heavy rain."},
+{"text":"この地域は津波の**おそれはありません**。","reading":"このちいきはつなみのおそれはありません。","de":"In dieser Gegend besteht keine Tsunami-Gefahr.","en":"There is no danger of a tsunami in this area."},
+{"text":"そんな運転をしていると、事故を起こし**かねない**。","reading":"そんなうんてんをしていると、じこをおこしかねない。","de":"Bei so einer Fahrweise kann leicht ein Unfall passieren.","en":"Driving like that, you could easily cause an accident."},
+{"text":"申し訳ございませんが、お受けいたし**かねます**。","reading":"もうしわけございませんが、おうけいたしかねます。","de":"Es tut uns leid, aber das können wir nicht annehmen.","en":"We are very sorry, but we are unable to accept it."},
+{"text":"その意見には賛成し**かねる**。","reading":"そのいけんにはさんせいしかねる。","de":"Dieser Meinung kann ich schwerlich zustimmen.","en":"I find it hard to agree with that opinion."}]},
+{"type":"tip","text":{"de":"Achtung, verkehrt herum: **かねる** ist verneinend (geht nicht), **かねない** ist bejahend (kann passieren). Beide Male nur für Ungutes bzw. Ablehnung.","en":"Careful, it looks reversed: **かねる** is negative (cannot), **かねない** is positive (could happen). かねない is used only for bad outcomes."}}],
+"exercises":[
+{"type":"choice","q":"お客様の個人情報については、お答えし___。","options":["かねます","かねません","おそれです","がちです"],"answer":0,"tr":{"de":"Zu persönlichen Daten von Kunden können wir leider keine Auskunft geben.","en":"We are unable to answer questions about customers' personal data."}},
+{"type":"choice","q":"睡眠不足が続くと、病気になり___。","options":["かねる","かねない","がたい","きれない"],"answer":1,"tr":{"de":"Anhaltender Schlafmangel kann krank machen.","en":"Ongoing lack of sleep could well make you ill."}},
+{"type":"choice","q":"台風は今夜、九州に上陸する___があります。","options":["つもり","まま","おそれ","わけ"],"answer":2,"tr":{"de":"Der Taifun könnte heute Nacht auf Kyushu treffen.","en":"The typhoon may make landfall on Kyushu tonight."}},
+{"type":"choice","q":"このままでは、会社は倒産___かねない。","options":["する","した","すれ","し"],"answer":3,"tr":{"de":"Wenn das so weitergeht, könnte die Firma pleitegehen.","en":"At this rate the company could go bankrupt."},"why":{"de":"ます-Stamm + かねない.","en":"masu-stem + かねない."}},
+{"type":"choice","q":"この薬は副作用___おそれがある。","options":["な","の","に","を"],"answer":1,"tr":{"de":"Bei diesem Medikament sind Nebenwirkungen möglich.","en":"This medicine may cause side effects."},"why":{"de":"Nomen + の + おそれ.","en":"Noun + の + おそれ."}},
+{"type":"choice","q":"私一人では決め___ので、上の者に相談します。","options":["かねない","かねます","かけます","きります"],"answer":1,"tr":{"de":"Allein kann ich das nicht entscheiden, ich frage meine Vorgesetzten.","en":"I cannot decide this alone, so I will consult my superior."}},
+{"type":"type","q":"地震の後は、土砂崩れが起きる___があります。","answers":["おそれ","恐れ","虞"],"tr":{"de":"Nach dem Beben besteht die Gefahr von Erdrutschen.","en":"After the quake there is a risk of landslides."}},
+{"type":"type","q":"彼なら、そんな無茶もやり___。","answers":["かねない","かねません"],"tr":{"de":"Ihm wäre sogar so etwas Verrücktes zuzutrauen.","en":"He is quite capable of doing something that reckless."}},
+{"type":"order","parts":["誤解を","招く","おそれが","あるので、","注意してください。"],"tr":{"de":"Das könnte Missverständnisse hervorrufen, bitte seien Sie vorsichtig.","en":"It may cause misunderstanding, so please be careful."}},
+{"type":"order","parts":["その","ご要望には","応じ","かねます。"],"tr":{"de":"Diesem Wunsch können wir leider nicht nachkommen.","en":"We are unable to meet that request."}}]}

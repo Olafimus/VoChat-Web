@@ -1,0 +1,48 @@
+title: Verben: Handgriffe | Verbs: working with your hands | فعل‌ها: کار با دست
+description: Du kannst genau sagen, was man mit den Händen tut. | You can say precisely what people do with their hands. | شما می‌توانید دقیق بگویید که با دست‌ها چه کاری انجام می‌شود.
+== sentences
+庭に穴を掘って、球根を埋めました。 | Ich habe im Garten ein Loch gegraben und Blumenzwiebeln eingepflanzt. | I dug a hole in the garden and buried some bulbs.
+寒いので、首にマフラーを巻きました。 | Weil es kalt ist, habe ich mir einen Schal um den Hals gewickelt. | It was cold, so I wrapped a scarf around my neck.
+ドアに指を挟まないように気を付けてください。 | Passen Sie auf, dass Sie sich nicht die Finger in der Tür einklemmen. | Be careful not to catch your fingers in the door.
+布団を敷いてから、電気を点けました。 | Ich habe das Bettzeug ausgebreitet und dann das Licht angemacht. | I laid out the futon and then turned on the light.
+かばんから財布を取り出しました。 | Ich habe das Portemonnaie aus der Tasche geholt. | I took my wallet out of the bag.
+肩が痛いので、少し揉んでください。 | Meine Schultern tun weh, massieren Sie sie bitte etwas. | My shoulders hurt, so please massage them a little.
+== words
+くっつく | くっつく | verb | haften, kleben bleiben | to stick to | چسبیدن | 靴の底にガムがくっつきました。 | An meiner Schuhsohle klebt ein Kaugummi. | Chewing gum stuck to the sole of my shoe.
+掘る | ほる | verb | graben | to dig | کندن | 犬が庭に穴を掘っています。 | Der Hund gräbt im Garten ein Loch. | The dog is digging a hole in the garden.
+撫でる | なでる | verb | streicheln | to stroke, to pat | نوازش کردن | 母は子供の頭を優しく撫でました。 | Die Mutter strich dem Kind sanft über den Kopf. | The mother gently patted the child's head.
+吊る | つる | verb | aufhängen (an Schnüren) | to hang, to suspend | آویزان کردن | 夏は部屋に蚊帳を吊りました。 | Im Sommer haben wir im Zimmer ein Moskitonetz aufgehängt. | In summer we hung a mosquito net in the room.
+燃やす | もやす | verb | verbrennen | to burn | سوزاندن | 庭で枯れた葉を燃やしてはいけません。 | Im Garten darf man kein Laub verbrennen. | You must not burn dead leaves in the garden.
+くるむ | くるむ | verb | einwickeln | to wrap up | پیچیدن در | 赤ちゃんを毛布でくるみました。 | Ich habe das Baby in eine Decke gewickelt. | I wrapped the baby in a blanket.
+挟まる | はさまる | verb | eingeklemmt sein | to get caught between | لای چیزی ماندن | 歯の間に何か挟まっています。 | Mir steckt etwas zwischen den Zähnen. | Something is stuck between my teeth.
+撒く | まく | verb | streuen, sprengen | to sprinkle, to scatter | پاشیدن | 暑いので、道に水を撒きました。 | Weil es heiß war, habe ich die Straße mit Wasser gesprengt. | It was hot, so I sprinkled water on the street.
+被せる | かぶせる | verb | darüberdecken | to cover with | کشیدن روی | 自転車に雨よけのカバーを被せます。 | Ich decke eine Regenplane über das Fahrrad. | I put a rain cover over the bicycle.
+ほどく | ほどく | verb | aufknoten, lösen | to untie, to undo | باز کردن گره | 固いひもの結び目をほどきました。 | Ich habe den festen Knoten in der Schnur gelöst. | I untied the tight knot in the string.
+点ける | つける | verb | anzünden, anschalten | to light, to turn on | روشن کردن | 暗くなったので、ライトを点けました。 | Weil es dunkel wurde, habe ich das Licht angemacht. | It got dark, so I turned on the light.
+捻る | ひねる | verb | verdrehen, aufdrehen | to twist, to turn | پیچاندن | 転んで足首を捻りました。 | Ich bin gestürzt und habe mir den Knöchel verdreht. | I fell and twisted my ankle.
+ずらす | ずらす | verb | verschieben | to shift, to stagger | جابه‌جا کردن | 込まないように、昼休みの時間をずらしています。 | Damit es nicht voll ist, verschiebe ich meine Mittagspause. | I stagger my lunch break to avoid the crowds.
+敷く | しく | verb | ausbreiten, unterlegen | to spread, to lay | پهن کردن | 公園の芝生にシートを敷きました。 | Ich habe im Park eine Plane auf dem Rasen ausgebreitet. | I spread a sheet on the grass in the park.
+汲む | くむ | verb | schöpfen | to draw, to scoop | کشیدن آب | 昔はこの井戸から水を汲んでいました。 | Früher hat man aus diesem Brunnen Wasser geschöpft. | People used to draw water from this well.
+扇ぐ | あおぐ | verb | fächeln | to fan | باد زدن | 暑いので、うちわで扇いでいます。 | Weil es heiß ist, fächle ich mir mit einem Fächer Luft zu. | It's hot, so I am fanning myself.
+挿す | さす | verb | hineinstecken | to insert, to put in | فرو کردن | 花瓶に赤いばらを挿しました。 | Ich habe eine rote Rose in die Vase gesteckt. | I put a red rose in the vase.
+ちぎる | ちぎる | verb | zerpflücken, abreißen | to tear into pieces | تکه کردن | パンをちぎって鳥にやりました。 | Ich habe Brot zerpflückt und den Vögeln gegeben. | I tore up some bread and fed it to the birds.
+散らす | ちらす | verb | verstreuen, herabwehen | to scatter | پراکنده کردن | 強い風が桜の花を散らしました。 | Der starke Wind hat die Kirschblüten verweht. | The strong wind scattered the cherry blossoms.
+押さえる | おさえる | verb | festhalten, niederdrücken | to hold down, to press | فشار دادن | 風で飛ばないように、紙を手で押さえました。 | Damit das Papier nicht wegfliegt, habe ich es mit der Hand festgehalten. | I held the paper down with my hand so it wouldn't blow away.
+点く | つく | verb | angehen (Licht, Feuer) | to come on, to light up | روشن شدن | 夕方になると、街の明かりが点きます。 | Am Abend gehen die Lichter der Stadt an. | The town lights come on in the evening.
+捩る | ねじる | verb | winden, wringen | to wring, to twist | تاب دادن | 体を左右に捩る運動をしましょう。 | Machen wir eine Übung, bei der man den Oberkörper nach links und rechts dreht. | Let's do an exercise twisting the body left and right.
+載せる | のせる | verb | darauflegen | to put on, to load | گذاشتن روی | ご飯の上に卵を載せました。 | Ich habe ein Ei auf den Reis gelegt. | I put an egg on top of the rice.
+掻く | かく | verb | kratzen | to scratch | خاراندن | かゆくても、あまり掻かないでください。 | Kratzen Sie nicht zu viel, auch wenn es juckt. | Don't scratch too much even if it itches.
+焚く | たく | verb | (Feuer, Ofen) heizen | to burn (fuel), to light a fire | افروختن | キャンプで火を焚きました。 | Beim Zelten haben wir ein Feuer gemacht. | We made a fire while camping.
+ぶらさげる | ぶらさげる | verb | baumeln lassen, anhängen | to hang, to dangle | آویختن | 彼はかばんに小さい鈴をぶらさげています。 | Er hat ein kleines Glöckchen an seiner Tasche hängen. | He has a little bell dangling from his bag.
+剥がす | はがす | verb | abziehen, ablösen | to peel off | کندن برچسب | 壁の古いポスターを剥がしました。 | Ich habe das alte Plakat von der Wand abgezogen. | I peeled the old poster off the wall.
+巻く | まく | verb | wickeln, rollen | to wind, to roll | پیچیدن | けがをした指に包帯を巻きました。 | Ich habe einen Verband um den verletzten Finger gewickelt. | I wrapped a bandage around the injured finger.
+載る | のる | verb | darauf liegen, abgedruckt sein | to be on, to appear in print | چاپ شدن | 友達の写真が新聞に載りました。 | Das Foto meines Freundes stand in der Zeitung. | My friend's photo appeared in the newspaper.
+擦る | こする | verb | reiben | to rub | مالیدن | 目を手で擦らないほうがいいです。 | Man sollte sich nicht mit der Hand die Augen reiben. | You'd better not rub your eyes with your hands.
+くっつける | くっつける | verb | aneinanderkleben, zusammenrücken | to stick together, to join | چسباندن | 机を二つくっつけて使いましょう。 | Rücken wir zwei Tische zusammen. | Let's push two desks together and use them.
+吊す | つるす | verb | (zum Trocknen) aufhängen | to hang up | آویزان کردن | 洗ったコートをハンガーに吊しました。 | Ich habe den gewaschenen Mantel auf den Bügel gehängt. | I hung the washed coat on a hanger.
+埋める | うめる | verb | vergraben, füllen | to bury, to fill | دفن کردن | 生ごみを土の中に埋めています。 | Wir vergraben die Küchenabfälle in der Erde. | We bury our kitchen waste in the soil.
+着ける | つける | verb | anlegen, tragen | to put on, to wear | بستن، پوشیدن | 調理するときはエプロンを着けます。 | Beim Kochen binde ich eine Schürze um. | I put on an apron when I cook.
+開放 | かいほう | noun | Offenhalten, Öffnung für alle | opening, leaving open | باز گذاشتن | 夏休みは学校のプールを開放します。 | In den Sommerferien wird das Schulbecken für alle geöffnet. | The school pool is open to the public during summer vacation.
+挟む | はさむ | verb | dazwischenklemmen | to put between, to pinch | لای چیزی گذاشتن | 読みかけのページにしおりを挟みました。 | Ich habe ein Lesezeichen in die angefangene Seite gelegt. | I put a bookmark in the page I was reading.
+揉む | もむ | verb | kneten, massieren | to massage, to rub | ماساژ دادن | きゅうりに塩をかけて、よく揉みます。 | Man salzt die Gurke und knetet sie gut durch. | Sprinkle salt on the cucumber and rub it in well.
+取り出す | とりだす | verb | herausnehmen | to take out | بیرون آوردن | 冷蔵庫から牛乳を取り出しました。 | Ich habe die Milch aus dem Kühlschrank genommen. | I took the milk out of the refrigerator.

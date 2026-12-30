@@ -1,0 +1,51 @@
+title: Urlaub planen | Planning a holiday | برنامه‌ریزی برای سفر
+description: Du kannst eine Reise planen, eine Unterkunft buchen und von deinem Urlaub erzählen. | You can plan a trip, book accommodation and talk about your holiday. | می‌توانید سفر برنامه‌ریزی کنید، محل اقامت رزرو کنید و از تعطیلاتتان تعریف کنید.
+grammar: past.1s, past.3s
+== sentences
+In den Ferien war ich auf einer kleinen Insel. | During the holidays I was on a small island. | در تعطیلات در یک جزیرهٔ کوچک بودم.
+Der Flug hatte Verspätung, und die Landung war erst um Mitternacht. | The flight was delayed and the landing was not until midnight. | پرواز تأخیر داشت و تازه نیمه‌شب فرود آمدیم.
+Ich buchte ein Einzelzimmer und gab an der Rezeption meinen Pass ab. | I booked a single room and handed in my passport at reception. | یک اتاق یک‌نفره رزرو کردم و پاسپورتم را در پذیرش تحویل دادم.
+Er packte seinen Koffer und flog am Morgen ab. | He packed his suitcase and flew off in the morning. | او چمدانش را بست و صبح پرواز کرد.
+Mein Bruder hatte kein Visum und kam an der Grenze nicht weiter. | My brother had no visa and couldn't get past the border. | برادرم ویزا نداشت و پشت مرز ماند.
+Als Souvenir brachte ich eine Postkarte aus der Wüste mit. | As a souvenir I brought back a postcard from the desert. | به‌عنوان سوغاتی یک کارت‌پستال از کویر آوردم.
+== words
+Ferien | pl | holidays | تعطیلات | Die Ferien beginnen im Juli. | The holidays start in July. | تعطیلات در ماه ژوئیه شروع می‌شود.
+Zelt | n | tent | چادر | Wir schlafen im Zelt. | We sleep in a tent. | در چادر می‌خوابیم.
+buchen | verb | to book | رزرو کردن | Ich möchte eine Reise nach Spanien buchen. | I want to book a trip to Spain. | می‌خواهم یک سفر به اسپانیا رزرو کنم.
+Abflug | m | departure (of a flight) | زمان پرواز, برخاستن هواپیما | Der Abflug ist um zehn Uhr. | The flight departs at ten o'clock. | پرواز ساعت ده است.
+Insel | f | island | جزیره | Auf der Insel gibt es keine Autos. | There are no cars on the island. | در این جزیره ماشین نیست.
+packen | verb | to pack | بستن (چمدان) | Ich muss noch meinen Koffer packen. | I still have to pack my suitcase. | هنوز باید چمدانم را ببندم.
+Reisebüro | n | travel agency | آژانس مسافرتی | Wir fragen im Reisebüro nach Angeboten. | We ask about offers at the travel agency. | در آژانس مسافرتی دربارهٔ تورها می‌پرسیم.
+Unterkunft | f | accommodation | محل اقامت | Die Unterkunft ist nah am Meer. | The accommodation is close to the sea. | محل اقامت نزدیک دریاست.
+fliegen | verb | to fly | پرواز کردن | Morgen fliegen wir nach Istanbul. | We're flying to Istanbul tomorrow. | فردا به استانبول پرواز می‌کنیم.
+Doppelzimmer | n | double room | اتاق دونفره | Ein Doppelzimmer kostet achtzig Euro. | A double room costs eighty euros. | اتاق دونفره هشتاد یورو است.
+Visum | n | visa | ویزا | Für diese Reise braucht man ein Visum. | You need a visa for this trip. | برای این سفر ویزا لازم است.
+Sehenswürdigkeit | f | sight | جاذبهٔ دیدنی, دیدنی‌ها | Rom hat viele Sehenswürdigkeiten. | Rome has many sights. | رم دیدنی‌های زیادی دارد.
+planen | verb | to plan | برنامه‌ریزی کردن | Wir planen eine Reise im Herbst. | We are planning a trip in autumn. | برای پاییز سفری برنامه‌ریزی می‌کنیم.
+Wüste | f | desert | کویر, بیابان | In der Wüste ist es nachts kalt. | It is cold in the desert at night. | کویر شب‌ها سرد است.
+Ankunft | f | arrival | ورود, رسیدن | Bitte rufen Sie nach der Ankunft an. | Please call after you arrive. | لطفاً بعد از رسیدن تماس بگیرید.
+Campingplatz | m | campsite | کمپینگ | Der Campingplatz liegt an einem See. | The campsite is by a lake. | محوطهٔ کمپینگ کنار یک دریاچه است.
+einpacken | verb | to pack (in), to wrap | در چمدان گذاشتن, بسته‌بندی کردن | Vergiss nicht, die Sonnencreme einzupacken. | Don't forget to pack the sun cream. | یادت نرود کرم ضدآفتاب را در چمدان بگذاری.
+Führung | f | guided tour | تور با راهنما | Die Führung durch das Schloss beginnt gleich. | The guided tour of the castle is about to start. | بازدید با راهنما از قصر الان شروع می‌شود.
+landen | verb | to land | فرود آمدن | Das Flugzeug landet pünktlich. | The plane lands on time. | هواپیما سر وقت فرود می‌آید.
+Jugendherberge | f | youth hostel | مهمان‌سرای جوانان | In der Jugendherberge ist es billig. | It's cheap at the youth hostel. | مهمان‌سرای جوانان ارزان است.
+Zoll | m | customs | گمرک | Am Zoll mussten wir die Koffer öffnen. | We had to open the suitcases at customs. | در گمرک مجبور شدیم چمدان‌ها را باز کنیم.
+Postkarte | f | postcard | کارت‌پستال | Ich schicke dir eine Postkarte. | I'll send you a postcard. | برایت کارت‌پستال می‌فرستم.
+übernachten | verb | to stay overnight | شب ماندن | Wir übernachten bei Freunden. | We're staying overnight with friends. | شب را پیش دوستان می‌مانیم.
+Plan | m | plan | برنامه, نقشه | Hast du schon einen Plan für den Sommer? | Do you have a plan for the summer yet? | برای تابستان برنامه‌ای داری؟
+Flug | m | flight | پرواز | Der Flug dauert vier Stunden. | The flight takes four hours. | پرواز چهار ساعت طول می‌کشد.
+Tourist | m | tourist | گردشگر, توریست | Im Sommer kommen viele Touristen. | Many tourists come in summer. | تابستان‌ها گردشگران زیادی می‌آیند.
+auspacken | verb | to unpack | باز کردن (چمدان) | Zu Hause packe ich sofort den Koffer aus. | At home I unpack my suitcase right away. | در خانه فوراً چمدانم را باز می‌کنم.
+Einzelzimmer | n | single room | اتاق یک‌نفره | Ist noch ein Einzelzimmer frei? | Is there still a single room free? | هنوز اتاق یک‌نفرهٔ خالی دارید؟
+Landung | f | landing | فرود | Bitte bleiben Sie bis nach der Landung sitzen. | Please remain seated until after landing. | لطفاً تا بعد از فرود بنشینید.
+Souvenir | n | souvenir | سوغاتی, یادگاری | Er kauft ein Souvenir für seine Mutter. | He buys a souvenir for his mother. | او برای مادرش سوغاتی می‌خرد.
+Buchung | f | booking | رزرو | Die Buchung kam per E-Mail. | The booking came by email. | تأیید رزرو با ایمیل آمد.
+mitnehmen | verb | to take along | با خود بردن | Soll ich Handtücher mitnehmen? | Should I take towels with me? | حوله با خودم ببرم؟
+Aufenthalt | m | stay | اقامت | Wir wünschen Ihnen einen schönen Aufenthalt. | We wish you a pleasant stay. | اقامت خوشی برایتان آرزو می‌کنیم.
+Grenze | f | border | مرز | An der Grenze wird der Pass kontrolliert. | Passports are checked at the border. | در مرز گذرنامه را کنترل می‌کنند.
+verreisen | verb | to go away (on a trip) | به سفر رفتن | Dieses Jahr verreisen wir nicht. | We're not going away this year. | امسال سفر نمی‌رویم.
+Rezeption | f | reception | پذیرش (هتل) | Den Schlüssel bekommen Sie an der Rezeption. | You get the key at reception. | کلید را از پذیرش می‌گیرید.
+Ferienwohnung | f | holiday flat | آپارتمان اجاره‌ای برای تعطیلات | Wir haben eine Ferienwohnung gemietet. | We have rented a holiday flat. | یک آپارتمان برای تعطیلات اجاره کرده‌ایم.
+zurückkommen | verb | to come back | برگشتن | Wann kommt ihr aus dem Urlaub zurück? | When are you coming back from holiday? | کی از سفر برمی‌گردید؟
+Gute Reise | expr | have a good trip | سفر بخیر | Gute Reise und bis bald! | Have a good trip and see you soon! | سفر بخیر و به امید دیدار!
+Übernachtung | f | overnight stay | اقامت شبانه | Die Übernachtung kostet mit Frühstück fünfzig Euro. | An overnight stay with breakfast costs fifty euros. | هر شب اقامت با صبحانه پنجاه یورو است.

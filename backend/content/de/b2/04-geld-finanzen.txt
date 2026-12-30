@@ -1,0 +1,51 @@
+title: Geld, Steuern und Versicherung | Money, taxes and insurance | پول، مالیات و بیمه
+description: Du kannst über Sparen, Kredite, Steuern und Versicherungen sprechen. | You can talk about saving, loans, taxes and insurance. | شما می‌توانید دربارهٔ پس‌انداز، وام، مالیات و بیمه صحبت کنید.
+== sentences
+Vom Bruttolohn werden Lohnsteuer und Sozialabgaben abgezogen. | Income tax and social security contributions are deducted from the gross wage. | مالیات بر حقوق و حق بیمهٔ اجتماعی از حقوق ناخالص کسر می‌شود.
+Wir legen jeden Monat eine kleine Rücklage für Reparaturen an. | Every month we set aside a small reserve for repairs. | ما هر ماه مبلغ کمی برای تعمیرات ذخیره می‌کنیم.
+Bei diesem Zinssatz lässt sich das Darlehen schneller tilgen. | At this interest rate the loan can be repaid faster. | با این نرخ بهره می‌توان وام را زودتر تسویه کرد.
+Arbeitskosten für Handwerker können Sie von der Steuer absetzen. | You can deduct tradespeople's labour costs from your taxes. | می‌توانید دستمزد تعمیرکاران را از مالیات کم کنید.
+Die Versicherung haftet nur, wenn der Versicherungsbeitrag bezahlt wurde. | The insurance only pays if the premium has been paid. | بیمه فقط در صورتی مسئول است که حق بیمه پرداخت شده باشد.
+Wer gut haushalten kann, muss sich seltener verschulden. | People who manage their money well rarely need to get into debt. | کسی که خرج خود را خوب مدیریت کند کمتر بدهکار می‌شود.
+== words
+Haushaltsplan | m | budget, household budget | برنامهٔ بودجه | Mit einem Haushaltsplan sieht man, wohin das Geld fließt. | A budget shows you where the money goes. | با برنامهٔ بودجه معلوم می‌شود پول کجا خرج می‌شود.
+anlegen | verb | to invest | سرمایه‌گذاری کردن | Sie möchte ihr Erspartes langfristig anlegen. | She wants to invest her savings for the long term. | او می‌خواهد پس‌اندازش را بلندمدت سرمایه‌گذاری کند.
+Darlehen | n | loan | وام | Die Eltern gewährten ihm ein zinsloses Darlehen. | His parents gave him an interest-free loan. | پدر و مادرش به او وام بدون بهره دادند.
+finanziell | adj | financial | مالی | Seit der neuen Stelle geht es uns finanziell besser. | Since the new job we have been better off financially. | از وقتی شغل جدید را گرفته‌ایم وضع مالی‌مان بهتر شده است.
+Rücklage | f | reserve, savings reserve | ذخیرهٔ مالی | Für Notfälle sollte man eine Rücklage haben. | You should have a reserve for emergencies. | آدم باید برای روز مبادا ذخیرهٔ مالی داشته باشد.
+Zuschuss | m | subsidy, grant | کمک‌هزینه | Die Stadt zahlt einen Zuschuss zur Solaranlage. | The city pays a subsidy towards the solar system. | شهرداری برای پنل خورشیدی کمک‌هزینه می‌دهد.
+abbuchen | verb | to debit | برداشت کردن از حساب | Die Miete wird am Monatsanfang automatisch abgebucht. | The rent is debited automatically at the start of the month. | اجاره اول هر ماه خودکار از حساب برداشت می‌شود.
+Freibetrag | m | tax-free allowance | سقف معافیت | Zinsen bis zum Freibetrag bleiben steuerfrei. | Interest up to the tax-free allowance remains untaxed. | سود تا سقف معافیت از مالیات معاف است.
+Nettolohn | m | net wage, take-home pay | حقوق خالص | Vom Nettolohn bleibt nach der Miete wenig übrig. | Little of the take-home pay is left after rent. | بعد از اجاره چیز زیادی از حقوق خالص نمی‌ماند.
+Ersparnis | f | savings | پس‌انداز | Für das Auto hat er seine ganzen Ersparnisse ausgegeben. | He spent all his savings on the car. | او همهٔ پس‌اندازش را خرج ماشین کرد.
+haften | verb | to be liable | مسئول بودن (جبران خسارت) | Eltern haften nicht in jedem Fall für ihre Kinder. | Parents are not liable for their children in every case. | والدین در همهٔ موارد مسئول خسارت فرزندانشان نیستند.
+Zinssatz | m | interest rate | نرخ بهره | Der Zinssatz für Baukredite ist wieder gestiegen. | The interest rate for construction loans has risen again. | نرخ بهرهٔ وام مسکن دوباره بالا رفته است.
+erschwinglich | adj | affordable | قابل خرید، مقرون‌به‌صرفه | Eine Wohnung in der Innenstadt ist kaum noch erschwinglich. | A flat in the city centre is hardly affordable any more. | آپارتمان در مرکز شهر دیگر تقریباً از توان خرید خارج است.
+Versicherungspolice | f | insurance policy | بیمه‌نامه | Die Versicherungspolice sollte man gut aufbewahren. | You should keep the insurance policy safe. | بیمه‌نامه را باید خوب نگه داشت.
+Schuldenberg | m | mountain of debt | کوه بدهی | Nach der Pleite saß er auf einem Schuldenberg. | After going bust he was left with a mountain of debt. | بعد از ورشکستگی زیر کوهی از بدهی ماند.
+absetzen | verb | to deduct (from tax) | از مالیات کسر کردن | Fortbildungskosten kann man von der Steuer absetzen. | Further training costs can be deducted from tax. | هزینهٔ دوره‌های آموزشی را می‌توان از مالیات کم کرد.
+Guthaben | n | credit balance | موجودی (بستانکار) | Auf der Karte ist noch ein Guthaben von zehn Euro. | There is still a balance of ten euros on the card. | هنوز ده یورو موجودی در کارت هست.
+Bruttolohn | m | gross wage | حقوق ناخالص | Der Bruttolohn steht ganz oben auf der Abrechnung. | The gross wage is shown at the top of the pay slip. | حقوق ناخالص بالای فیش حقوقی نوشته شده است.
+Tilgung | f | repayment | بازپرداخت اصل وام | Die monatliche Tilgung beträgt dreihundert Euro. | The monthly repayment is three hundred euros. | بازپرداخت ماهانهٔ وام سیصد یورو است.
+sich verschulden | verb | to get into debt | بدهکار شدن | Viele junge Leute verschulden sich für teure Geräte. | Many young people get into debt for expensive devices. | خیلی از جوان‌ها برای وسایل گران بدهکار می‌شوند.
+Kaufkraft | f | purchasing power | قدرت خرید | Durch die Inflation sinkt die Kaufkraft. | Purchasing power falls because of inflation. | تورم قدرت خرید را پایین می‌آورد.
+Lohnsteuer | f | income tax on wages | مالیات بر حقوق | Der Arbeitgeber führt die Lohnsteuer direkt ab. | The employer pays the income tax directly. | کارفرما مالیات بر حقوق را مستقیم پرداخت می‌کند.
+kostspielig | adj | costly | پرهزینه | Die Sanierung des Daches war eine kostspielige Sache. | Renovating the roof was a costly business. | بازسازی سقف کار پرهزینه‌ای بود.
+Abgabe | f | levy, contribution | عوارض | Für Plastikverpackungen wird eine neue Abgabe eingeführt. | A new levy is being introduced on plastic packaging. | برای بسته‌بندی پلاستیکی عوارض جدیدی وضع می‌شود.
+Altersvorsorge | f | retirement provision, pension planning | تأمین دوران بازنشستگی | Mit der privaten Altersvorsorge kann man nicht früh genug beginnen. | You cannot start private pension planning early enough. | هرچه زودتر به فکر تأمین دوران بازنشستگی باشید بهتر است.
+kalkulieren | verb | to calculate, to budget | حساب و برآورد کردن | Bei der Reise haben wir die Kosten zu knapp kalkuliert. | We budgeted the costs of the trip too tightly. | هزینه‌های سفر را خیلی کم برآورد کرده بودیم.
+Leistung | f | benefit | خدمات، مزایا | Diese Leistung übernimmt die Krankenkasse nicht. | The health insurer does not cover this benefit. | بیمهٔ درمانی این خدمت را پوشش نمی‌دهد.
+Kartenzahlung | f | card payment | پرداخت با کارت | In diesem Kiosk ist Kartenzahlung erst ab fünf Euro möglich. | At this kiosk card payment is only possible from five euros. | در این دکه پرداخت با کارت فقط از پنج یورو به بالا ممکن است.
+Mehrwertsteuer | f | value added tax | مالیات بر ارزش افزوده | Im Preis ist die Mehrwertsteuer schon enthalten. | Value added tax is already included in the price. | مالیات بر ارزش افزوده در قیمت حساب شده است.
+Sparbuch | n | savings book | دفترچهٔ پس‌انداز | Meine Oma hat noch ein altes Sparbuch. | My grandma still has an old savings book. | مادربزرگم هنوز یک دفترچهٔ پس‌انداز قدیمی دارد.
+tilgen | verb | to pay off, to repay | (بدهی) تسویه کردن | In fünf Jahren wollen wir den Kredit vollständig tilgen. | We want to pay off the loan completely in five years. | می‌خواهیم ظرف پنج سال وام را کامل تسویه کنیم.
+Versicherungsbeitrag | m | insurance premium | حق بیمه | Nach dem Unfall erhöhte sich sein Versicherungsbeitrag. | After the accident his insurance premium went up. | بعد از تصادف حق بیمه‌اش بالا رفت.
+Förderung | f | funding, financial support | حمایت مالی | Für den Heizungstausch gibt es eine staatliche Förderung. | There is state funding for replacing the heating system. | برای تعویض سیستم گرمایش حمایت مالی دولتی وجود دارد.
+steuerpflichtig | adj | taxable | مشمول مالیات | Auch Nebeneinkünfte sind in der Regel steuerpflichtig. | Additional income is usually taxable too. | درآمدهای جانبی هم معمولاً مشمول مالیات است.
+Zinsertrag | m | interest income | درآمد حاصل از سود بانکی | Der Zinsertrag auf dem Konto ist sehr gering. | The interest income on the account is very low. | سودی که به این حساب تعلق می‌گیرد خیلی کم است.
+Selbstbeteiligung | f | excess, deductible | فرانشیز (سهم بیمه‌گذار) | Bei der Kaskoversicherung beträgt die Selbstbeteiligung 300 Euro. | The excess on the comprehensive car insurance is 300 euros. | فرانشیز بیمهٔ بدنه ۳۰۰ یورو است.
+Kreditwürdigkeit | f | creditworthiness | اعتبار مالی | Vor dem Vertrag prüft die Bank Ihre Kreditwürdigkeit. | Before the contract the bank checks your creditworthiness. | بانک پیش از قرارداد اعتبار مالی شما را بررسی می‌کند.
+Sozialabgabe | f | social security contribution | حق بیمهٔ اجتماعی | Die Sozialabgaben machen einen großen Teil des Lohns aus. | Social security contributions make up a large part of wages. | حق بیمهٔ اجتماعی بخش بزرگی از حقوق را تشکیل می‌دهد.
+verrechnen | verb | to offset, to set against | تهاتر کردن، از حساب کم کردن | Die Nachzahlung wird mit der nächsten Rate verrechnet. | The back payment is offset against the next instalment. | مبلغ معوق در قسط بعدی حساب می‌شود.
+haushalten | verb | to budget, to manage one's money | با صرفه‌جویی خرج کردن | Als Student musste er mit wenig Geld haushalten. | As a student he had to manage on little money. | در دوران دانشجویی مجبور بود با پول کم سر کند.
+Rentenbeitrag | m | pension contribution | حق بیمهٔ بازنشستگی | Der Rentenbeitrag wird je zur Hälfte bezahlt. | The pension contribution is split half and half. | حق بیمهٔ بازنشستگی نصف‌نصف پرداخت می‌شود.

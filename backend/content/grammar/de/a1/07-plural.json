@@ -1,0 +1,30 @@
+{"id":"plural","topic":"noun",
+"title":{"de":"Der Plural","en":"The plural","fa":"جمع اسم‌ها"},
+"summary":{"de":"Du kannst die häufigsten Pluralformen erkennen und bilden.","en":"You can recognise and form the most common plurals.","fa":"می‌توانید رایج‌ترین شکل‌های جمع را بشناسید و بسازید."},
+"blocks":[
+{"type":"text","text":{"de":"Deutsch hat mehrere Pluralendungen. Der Artikel im Plural ist immer **die**. Lerne zu jedem Nomen den Plural mit, zum Beispiel: **der Stuhl, die Stühle**.","en":"German has several plural endings. The plural article is always **die**. Learn the plural with each noun, for example **der Stuhl, die Stühle**.","fa":"آلمانی چند پسوند جمع دارد و مثل «ها»ی فارسی یک قاعدهٔ همیشگی ندارد. حرف تعریف جمع همیشه **die** است. جمع هر اسم را همراه خودش یاد بگیرید: **der Stuhl, die Stühle**."}},
+{"type":"table","head":[{"de":"Endung","en":"Ending","fa":"پسوند"},{"de":"Singular","en":"Singular","fa":"مفرد"},{"de":"Plural","en":"Plural","fa":"جمع"}],"rows":[
+["-e","der Tag","die Tage"],["¨-e","der Stuhl","die Stühle"],["-er / ¨-er","das Kind, das Buch","die Kinder, die Bücher"],["-n / -en","die Lampe, die Frau","die Lampen, die Frauen"],["-s","das Auto","die Autos"],["– / ¨-","das Fenster, der Vater","die Fenster, die Väter"],["-nen","die Lehrerin","die Lehrerinnen"]]},
+{"type":"examples","items":[
+{"text":"Die **Kinder** spielen.","en":"The children are playing.","fa":"بچه‌ها بازی می‌کنند."},
+{"text":"Ich habe zwei **Brüder**.","en":"I have two brothers.","fa":"من دو برادر دارم."},
+{"text":"Die **Blumen** sind schön.","en":"The flowers are beautiful.","fa":"گل‌ها قشنگ‌اند."},
+{"text":"Hier gibt es viele **Hotels**.","en":"There are many hotels here.","fa":"اینجا هتل‌های زیادی هست."},
+{"text":"Er liest drei **Bücher**.","en":"He is reading three books.","fa":"او سه کتاب می‌خواند."}]},
+{"type":"text","text":{"de":"Nützliche Hilfen: Nomen auf **-e** bekommen meist **-n**, Nomen auf **-ung, -heit, -keit** bekommen **-en**, Wörter aus anderen Sprachen oft **-s**.","en":"Useful clues: nouns in **-e** usually add **-n**, nouns in **-ung, -heit, -keit** add **-en**, loan words often add **-s**.","fa":"راهنمای کاربردی: اسم‌های پایان‌یافته به **-e** معمولاً **-n** می‌گیرند، اسم‌های **-ung, -heit, -keit** پسوند **-en**، و واژه‌های بیگانه اغلب **-s**."}},
+{"type":"tip","text":{"de":"Nach einer Zahl steht im Deutschen der **Plural**: **drei Bücher**, nicht „drei Buch“.","en":"After a number German uses the **plural**: **drei Bücher**, not “drei Buch”.","fa":"در فارسی می‌گوییم «سه کتاب» (مفرد)، اما در آلمانی بعد از عدد **جمع** می‌آید: **drei Bücher**، نه «drei Buch»."}}
+],
+"exercises":[
+{"type":"choice","q":"Ich habe drei ___ .","options":["Buch","Bücher","Buchen"],"answer":1,"why":{"de":"das Buch, die Bücher.","en":"das Buch, die Bücher.","fa":"جمع das Buch می‌شود die Bücher."}},
+{"type":"choice","q":"Wir brauchen vier ___ .","options":["Stuhls","Stuhlen","Stühle"],"answer":2},
+{"type":"choice","q":"Die ___ sind im Garten.","options":["Kinder","Kinds","Kinde"],"answer":0},
+{"type":"choice","q":"In der Straße stehen viele ___ .","options":["Auto","Auten","Autos"],"answer":2},
+{"type":"choice","q":"Er hat zwei ___ .","options":["Schwesters","Schwestern","Schwestere"],"answer":1},
+{"type":"choice","q":"Die ___ sind offen.","options":["Fenster","Fensters","Fenstern"],"answer":0,"why":{"de":"das Fenster: Plural ohne Endung.","en":"No ending in the plural.","fa":"جمع das Fenster بدون پسوند است."}},
+{"type":"choice","q":"___ Lampen sind neu.","options":["Der","Das","Die"],"answer":2,"why":{"de":"Plural immer die.","en":"Plural always die.","fa":"جمع همیشه die دارد."}},
+{"type":"type","q":"eine Frau – zwei ___","answers":["Frauen"],"tr":{"de":"zwei Frauen","en":"two women","fa":"دو زن"}},
+{"type":"type","q":"ein Tag – sieben ___","answers":["Tage"],"tr":{"de":"sieben Tage","en":"seven days","fa":"هفت روز"}},
+{"type":"type","q":"ein Apfel – fünf ___","answers":["Äpfel"],"tr":{"de":"fünf Äpfel","en":"five apples","fa":"پنج سیب"},"why":{"de":"Nur Umlaut, keine Endung.","en":"Umlaut only, no ending.","fa":"فقط اوملاوت می‌گیرد، بدون پسوند."}},
+{"type":"order","parts":["Die","Blumen","sind","sehr","schön"],"tr":{"de":"Die Blumen sind sehr schön.","en":"The flowers are very beautiful.","fa":"گل‌ها خیلی قشنگ‌اند."}},
+{"type":"order","parts":["Ich","habe","zwei","Brüder"],"tr":{"de":"Ich habe zwei Brüder.","en":"I have two brothers.","fa":"من دو برادر دارم."}}
+]}

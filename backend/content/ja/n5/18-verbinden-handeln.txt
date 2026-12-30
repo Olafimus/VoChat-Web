@@ -1,0 +1,47 @@
+title: Abstufen, Verbinden und Handeln | Degrees, linking and actions | درجه‌بندی، ربط دادن و کنش‌ها
+description: Du kannst Sätze verbinden, etwas abstufen und höflich vorschlagen oder nachfragen. | You can link sentences, express degrees and politely suggest or ask. | شما می‌توانید جمله‌ها را به هم ربط دهید، شدت چیزی را بیان کنید و مؤدبانه پیشنهاد دهید یا بپرسید.
+== sentences
+映画はもう始まりましたが、まだ座っていません。 | Der Film hat schon angefangen, aber ich sitze noch nicht. | The film has already started, but I have not sat down yet.
+ドアを押してください。それから、引いてください。 | Drücken Sie bitte die Tür. Danach ziehen Sie. | Please push the door. Then pull it.
+では、ここに並んでください。 | Dann stellen Sie sich bitte hier an. | Well then, please line up here.
+授業が終った後で、ちょっとお茶でもいかがですか。 | Wie wäre es nach dem Unterricht mit einem Tee oder so? | How about some tea or something after class?
+どうして立っているのですか。どうぞ座ってください。 | Warum stehen Sie denn? Bitte setzen Sie sich. | Why are you standing? Please sit down.
+日本語はだんだんおもしろくなりました。 | Japanisch ist nach und nach interessanter geworden. | Japanese has gradually become more interesting.
+== words
+とても | とても | adv | sehr | very | خیلی | このケーキはとてもおいしいです。 | Dieser Kuchen ist sehr lecker. | This cake is very tasty.
+立つ | たつ | verb | stehen, aufstehen | to stand | ایستادن | 先生は教室の前に立っています。 | Der Lehrer steht vorne im Klassenzimmer. | The teacher is standing at the front of the classroom.
+しかし | しかし | conj | jedoch, aber | however, but | اما، ولی | 雨でした。しかし、出かけました。 | Es regnete. Ich bin jedoch ausgegangen. | It rained. However, I went out.
+また | また | adv | wieder, außerdem | again, also | دوباره، همچنین | また来てください。 | Kommen Sie bitte wieder. | Please come again.
+始まる | はじまる | verb | anfangen (es beginnt) | to begin | شروع شدن | 会は三時に始まります。 | Das Treffen beginnt um drei Uhr. | The meeting begins at three.
+どう | どう | adv | wie | how | چطور | 日本の生活はどうですか。 | Wie ist das Leben in Japan? | How is life in Japan?
+後 | あと | noun | danach, nachher | after, later | بعد | 仕事の後で、かいものをします。 | Nach der Arbeit kaufe ich ein. | I go shopping after work.
+押す | おす | verb | drücken, schieben | to push | فشار دادن، هل دادن | このボタンを押してください。 | Drücken Sie bitte diesen Knopf. | Please press this button.
+たぶん | たぶん | adv | wahrscheinlich, vielleicht | probably, maybe | احتمالاً | あしたはたぶん雨です。 | Morgen regnet es wahrscheinlich. | It will probably rain tomorrow.
+じゃ | じゃ | conj | dann, also (locker) | well then (casual) | خب، پس | じゃ、またあした。 | Also dann, bis morgen. | Well then, see you tomorrow.
+いろいろ | いろいろ | adj | verschieden, allerlei | various | گوناگون، جورواجور | 店にはいろいろな物があります。 | Im Laden gibt es allerlei Dinge. | The shop has all sorts of things.
+より | より | part | als (Vergleich) | than | از (در مقایسه) | バスより電車のほうが速いです。 | Die Bahn ist schneller als der Bus. | The train is faster than the bus.
+並ぶ | ならぶ | verb | sich anstellen, in einer Reihe stehen | to line up | صف کشیدن | 店の前に人が並んでいます。 | Vor dem Laden stehen die Leute Schlange. | People are lining up in front of the shop.
+まだ | まだ | adv | noch, noch nicht | still, not yet | هنوز | まだ昼ごはんを食べていません。 | Ich habe noch nicht zu Mittag gegessen. | I have not eaten lunch yet.
+引く | ひく | verb | ziehen | to pull | کشیدن | このドアは引いてください。 | Ziehen Sie bitte an dieser Tür. | Please pull this door.
+結構 | けっこう | adj | gut so, nein danke | fine, no thank you | خوب است، نه متشکرم | お茶はもう結構です。 | Danke, ich möchte keinen Tee mehr. | No more tea for me, thank you.
+それから | それから | conj | danach, außerdem | after that, and then | بعدش | 本を読んで、それからねます。 | Ich lese ein Buch und gehe danach schlafen. | I read a book and then go to bed.
+あまり | あまり | adv | (mit Verneinung) nicht so sehr | not very, not much | (با فعل منفی) چندان | 魚はあまり好きではありません。 | Ich mag Fisch nicht so sehr. | I don't like fish very much.
+座る | すわる | verb | sich setzen | to sit down | نشستن | いすに座ってください。 | Setzen Sie sich bitte auf den Stuhl. | Please sit on the chair.
+なぜ | なぜ | adv | warum | why | چرا | なぜ日本語を勉強していますか。 | Warum lernen Sie Japanisch? | Why are you studying Japanese?
+では | では | conj | nun, dann (förmlich) | well then (formal) | خب، بنابراین | では、授業を始めましょう。 | Nun, fangen wir mit dem Unterricht an. | Well then, let's start the class.
+もう | もう | adv | schon, nicht mehr | already, no longer | دیگر، تا حالا | 宿題はもう終りました。 | Die Hausaufgabe ist schon fertig. | My homework is already finished.
+やる | やる | verb | machen, tun (locker) | to do (casual) | کردن، انجام دادن | 宿題を早くやります。 | Ich erledige die Hausaufgabe früh. | I will do my homework early.
+いちばん | いちばん | adv | am meisten, der beste | most, number one | بیشتر از همه | 夏がいちばん好きです。 | Den Sommer mag ich am liebsten. | I like summer best.
+さあ | さあ | intj | los, na also | come on, well | خب دیگه، یالا | さあ、行きましょう。 | Los, gehen wir. | Come on, let's go.
+ほんとう | ほんとう | noun | Wahrheit, wirklich | truth, real | حقیقت، راست | その話はほんとうですか。 | Ist diese Geschichte wahr? | Is that story true?
+並べる | ならべる | verb | aufreihen, aufstellen | to line up, to arrange | چیدن | テーブルにおさらを並べます。 | Ich stelle die Teller auf den Tisch. | I set out the plates on the table.
+でも | でも | conj | aber | but | ولی | 高いです。でも、買いたいです。 | Es ist teuer. Aber ich möchte es kaufen. | It is expensive. But I want to buy it.
+ちょっと | ちょっと | adv | ein wenig, kurz | a little, a moment | کمی، یک لحظه | ちょっと待ってください。 | Warten Sie bitte einen Moment. | Please wait a moment.
+終る | おわる | verb | enden, zu Ende sein | to end | تمام شدن | 仕事は五時に終ります。 | Die Arbeit endet um fünf Uhr. | Work ends at five.
+そうして | そうして | conj | und dann, auf diese Weise | and then | و سپس | 手をあらいました。そうして、食べました。 | Ich habe mir die Hände gewaschen. Und dann habe ich gegessen. | I washed my hands. And then I ate.
+いかが | いかが | adv | wie wäre es (höflich) | how about (polite) | چطور است (مؤدبانه) | コーヒーをもう一ぱいいかがですか。 | Möchten Sie noch eine Tasse Kaffee? | Would you like another cup of coffee?
+たいへん | たいへん | adv | äußerst, sehr | extremely, very | بسیار | 今日はたいへん暑いです。 | Heute ist es äußerst heiß. | It is extremely hot today.
+など | など | part | und so weiter, zum Beispiel | and so on, such as | و غیره | 本やペンなどを買いました。 | Ich habe Bücher, Stifte und so weiter gekauft. | I bought books, pens and so on.
+どうして | どうして | adv | wieso, warum | why, how come | برای چه | きのうはどうして休みましたか。 | Wieso haben Sie gestern gefehlt? | Why were you absent yesterday?
+だんだん | だんだん | adv | nach und nach | gradually | کم‌کم | これからだんだん寒くなります。 | Von jetzt an wird es nach und nach kälter. | It will gradually get colder from now.
+それでは | それでは | conj | also dann | in that case, well then | پس در این صورت | それでは、失礼します。 | Also dann, ich verabschiede mich. | Well then, I will take my leave.

@@ -1,0 +1,39 @@
+group: grundlagen
+title: Familie und Verwandte | Family and relatives | خانواده و فامیل
+description: Verwandte, Lebensstationen und was in Familien passiert. | Relatives, life events and what happens in families. | خویشاوندان، رویدادهای زندگی و آنچه در خانواده می‌گذرد.
+langs: de, en, ja
+== words
+Familie | f | A1 | family | A1 | خانواده | xānevāde | A1 | 家族 | かぞく | N5
+Eltern | pl | A1 | parents | A1 | پدر و مادر | pedar-o mādar | A1 | 両親 | りょうしん | N5
+Mutter | f | A1 | mother | A1 | مادر | mādar | A1 | お母さん | おかあさん | N5
+Vater | m | A1 | father | A1 | پدر | pedar | A1 | お父さん | おとうさん | N5
+Geschwister | pl | A2 | siblings | B1 | خواهر و برادر | xāhar-o barādar | A2 | 兄弟 | きょうだい | N5
+ältere Schwester | f | A2 | older sister | A2 | خواهر بزرگ‌تر | xāhar-e bozorgtar | A2 | お姉さん | おねえさん | N5
+jüngerer Bruder | m | A2 | younger brother | A2 | برادر کوچک‌تر | barādar-e kučektar | A2 | 弟 | おとうと | N5
+Großeltern | pl | A1 | grandparents | A2 | پدربزرگ و مادربزرگ | pedarbozorg-o mādarbozorg | A2 | 祖父母 | そふぼ | N2
+Enkelkind | n | A2 | grandchild | B1 | نوه | nave | A2 | 孫 | まご | N3
+Onkel | m | A1 | uncle | A2 | عمو | amu | A2 | おじさん | おじさん | N5
+Tante | f | A1 | aunt | A2 | خاله | xāle | A2 | おばさん | おばさん | N5
+Cousin | m | A2 | cousin | A2 | پسرعمو | pesar-amu | A2 | いとこ | いとこ | N3
+Neffe | m | B1 | nephew | B1 | برادرزاده | barādarzāde | B1 | 甥 | おい | N1
+Nichte | f | B1 | niece | B1 | خواهرزاده | xāharzāde | B1 | 姪 | めい | N1
+Schwiegermutter | f | B1 | mother-in-law | B2 | مادرشوهر | mādaršowhar | B2 | 義母 | ぎぼ | N1
+Schwager | m | B2 | brother-in-law | B2 | شوهرخواهر | šowhar-xāhar | B2 | 義理の兄 | ぎりのあに | N1
+Verwandte | pl | B1 | relatives | B1 | فامیل | fāmil | A2 | 親戚 | しんせき | N3
+Ehepaar | n | B1 | married couple | B1 | زن و شوهر | zan-o šowhar | A2 | 夫婦 | ふうふ | N3
+Zwillinge | pl | B1 | twins | B1 | دوقلو | doqolu | B1 | 双子 | ふたご | N2
+Einzelkind | n | B1 | only child | B2 | تک‌فرزند | tak-farzand | B2 | 一人っ子 | ひとりっこ | N2
+Stiefvater | m | B2 | stepfather | B2 | ناپدری | nāpedari | B2 | 継父 | けいふ | N1
+heiraten | verb | A2 | marry | B1 | ازدواج کردن | ezdevāj kardan | A2 | 結婚する | けっこんする | N5
+sich verloben | verb | B1 | get engaged | B2 | نامزد کردن | nāmzad kardan | B1 | 婚約する | こんやくする | N2
+sich scheiden lassen | verb | B1 | get divorced | B2 | طلاق گرفتن | talāq gereftan | B1 | 離婚する | りこんする | N3
+schwanger sein | verb | B1 | be pregnant | B1 | باردار بودن | bārdār budan | B1 | 妊娠している | にんしんしている | N2
+gebären | verb | B2 | give birth | B2 | به دنیا آوردن | be donyā āvardan | B1 | 産む | うむ | N2
+aufwachsen | verb | B1 | grow up | B1 | بزرگ شدن | bozorg šodan | A2 | 育つ | そだつ | N3
+großziehen | verb | B2 | raise | B2 | بزرگ کردن | bozorg kardan | B1 | 育てる | そだてる | N3
+erben | verb | B2 | inherit | B2 | به ارث بردن | be ers bordan | C1 | 相続する | そうぞくする | N1
+sich kümmern um | verb | B1 | look after | B1 | مراقبت کردن از | morāqebat kardan az | B1 | 世話をする | せわをする | N3
+ähneln | verb | B2 | resemble | C1 | شباهت داشتن | šabāhat dāštan | B2 | 似る | にる | N3
+verwöhnen | verb | B2 | spoil | B2 | لوس کردن | lus kardan | B2 | 甘やかす | あまやかす | N1
+sich versöhnen | verb | B2 | make up | B2 | آشتی کردن | āšti kardan | B1 | 仲直りする | なかなおりする | N2
+Vorfahr | m | C1 | ancestor | B2 | اجداد | ajdād | C1 | 先祖 | せんぞ | N1

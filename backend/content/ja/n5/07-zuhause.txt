@@ -1,0 +1,46 @@
+title: Zuhause: Zimmer und Haushalt | At home: rooms and housework | در خانه: اتاق‌ها و کارهای خانه
+description: Du kannst dein Zuhause beschreiben und über Hausarbeit sprechen. | You can describe your home and talk about housework. | شما می‌توانید خانهٔ خود را توصیف کنید و دربارهٔ کارهای خانه صحبت کنید.
+== sentences
+私の家には部屋が四つあります。 | In meinem Haus gibt es vier Zimmer. | There are four rooms in my house.
+暑いですから、窓を開けます。 | Es ist heiß, deshalb öffne ich das Fenster. | It's hot, so I'll open the window.
+日曜日に掃除と洗濯をしました。 | Am Sonntag habe ich geputzt und Wäsche gewaschen. | I did the cleaning and laundry on Sunday.
+机の上の電気を消しました。 | Ich habe das Licht auf dem Schreibtisch ausgemacht. | I turned off the light on the desk.
+お手洗いは階段の横にあります。 | Die Toilette ist neben der Treppe. | The restroom is beside the stairs.
+出かけますから、ドアのかぎを閉めます。 | Ich gehe aus, deshalb schließe ich die Tür ab. | I'm going out, so I'll lock the door.
+== words
+家 | いえ | noun | Haus | house | خانه | あの白い家は先生の家です。 | Das weiße Haus dort gehört dem Lehrer. | That white house is the teacher's.
+窓 | まど | noun | Fenster | window | پنجره | 部屋に大きい窓があります。 | Das Zimmer hat ein großes Fenster. | The room has a big window.
+洗う | あらう | verb | waschen, spülen | to wash | شستن | 食べる前に手を洗います。 | Vor dem Essen wasche ich mir die Hände. | I wash my hands before eating.
+部屋 | へや | noun | Zimmer | room | اتاق | 私の部屋は小さいです。 | Mein Zimmer ist klein. | My room is small.
+机 | つくえ | noun | Schreibtisch | desk | میز تحریر | 机の上にかぎがあります。 | Auf dem Schreibtisch liegt der Schlüssel. | The key is on the desk.
+開ける | あける | verb | öffnen | to open | باز کردن | ドアを開けました。 | Ich habe die Tür geöffnet. | I opened the door.
+お風呂 | おふろ | noun | Bad, Badewanne | bath | حمام | 毎晩お風呂に入ります。 | Ich nehme jeden Abend ein Bad. | I take a bath every night.
+電気 | でんき | noun | Licht, Strom | electric light, electricity | چراغ، برق | 台所の電気は明るいです。 | Das Licht in der Küche ist hell. | The kitchen light is bright.
+玄関 | げんかん | noun | Eingangsbereich | entrance hall | ورودی خانه | 玄関に靴があります。 | Im Eingang stehen Schuhe. | There are shoes in the entrance.
+ドア | ドア | noun | Tür | door | در | このドアは重いです。 | Diese Tür ist schwer. | This door is heavy.
+つける | つける | verb | einschalten | to turn on | روشن کردن | 暗いですから、電気をつけます。 | Es ist dunkel, deshalb mache ich das Licht an. | It's dark, so I turn on the light.
+いす | いす | noun | Stuhl | chair | صندلی | このいすはいいですね。 | Dieser Stuhl ist gut, nicht wahr? | This chair is nice, isn't it?
+掃除 | そうじ | noun | Putzen | cleaning | نظافت | 毎朝、部屋を掃除します。 | Ich putze jeden Morgen das Zimmer. | I clean the room every morning.
+庭 | にわ | noun | Garten | garden, yard | حیاط، باغچه | 庭に花がたくさんあります。 | Im Garten gibt es viele Blumen. | There are many flowers in the garden.
+トイレ | トイレ | noun | Toilette | toilet | توالت | トイレは二階にもあります。 | Auch im ersten Stock gibt es eine Toilette. | There is a toilet upstairs too.
+閉める | しめる | verb | schließen | to close (something) | بستن | 寒いですから、窓を閉めます。 | Es ist kalt, deshalb schließe ich das Fenster. | It's cold, so I close the window.
+ベッド | ベッド | noun | Bett | bed | تخت | ベッドの下に猫がいます。 | Unter dem Bett ist eine Katze. | There is a cat under the bed.
+シャワー | シャワー | noun | Dusche | shower | دوش | この部屋にはシャワーがありません。 | Dieses Zimmer hat keine Dusche. | This room has no shower.
+階段 | かいだん | noun | Treppe | stairs | پله | この階段は長いです。 | Diese Treppe ist lang. | These stairs are long.
+消す | けす | verb | ausschalten, löschen | to turn off, to erase | خاموش کردن، پاک کردن | 寝る前にテレビを消します。 | Vor dem Schlafen mache ich den Fernseher aus. | I turn off the TV before bed.
+あびる | あびる | verb | (sich) duschen, baden | to shower, to bathe in | دوش گرفتن | 毎朝シャワーをあびます。 | Ich dusche jeden Morgen. | I take a shower every morning.
+本棚 | ほんだな | noun | Bücherregal | bookshelf | قفسهٔ کتاب | 本棚に本がたくさんあります。 | Im Regal stehen viele Bücher. | There are many books on the shelf.
+戸 | と | noun | Tür (Schiebetür) | door (sliding) | در (کشویی) | 戸を静かに閉めました。 | Ich habe die Tür leise geschlossen. | I closed the door quietly.
+開く | あく | verb | aufgehen, sich öffnen | to open (by itself) | باز شدن | 風で窓が開きました。 | Der Wind hat das Fenster aufgestoßen. | The window opened with the wind.
+お手洗い | おてあらい | noun | Toilette (höflich) | restroom | دستشویی | すみません、お手洗いはどこですか。 | Entschuldigung, wo ist die Toilette? | Excuse me, where is the restroom?
+せっけん | せっけん | noun | Seife | soap | صابون | せっけんで手を洗います。 | Ich wasche mir die Hände mit Seife. | I wash my hands with soap.
+洗濯 | せんたく | noun | Wäschewaschen | laundry | شستن لباس | 今日は洗濯をします。 | Heute wasche ich Wäsche. | I'll do the laundry today.
+廊下 | ろうか | noun | Flur | corridor, hallway | راهرو | 廊下は少し暗いです。 | Der Flur ist etwas dunkel. | The hallway is a bit dark.
+花瓶 | かびん | noun | Vase | vase | گلدان | 花瓶に花を入れました。 | Ich habe Blumen in die Vase gestellt. | I put flowers in the vase.
+閉まる | しまる | verb | zugehen, sich schließen | to close, be closed | بسته شدن | 門は九時に閉まります。 | Das Tor schließt um neun. | The gate closes at nine.
+ストーブ | ストーブ | noun | Heizofen | heater, stove | بخاری | 冬はストーブをつけます。 | Im Winter mache ich den Ofen an. | In winter I turn on the heater.
+ふろ | ふろ | noun | Bad | bath | حمام | ふろの掃除をしました。 | Ich habe das Bad geputzt. | I cleaned the bath.
+かぎ | かぎ | noun | Schlüssel, Schloss | key, lock | کلید | 家のかぎがありません。 | Ich finde den Hausschlüssel nicht. | I can't find the house key.
+家庭 | かてい | noun | Familie, Haushalt | home, household | خانواده، کانون خانواده | 明るい家庭が欲しいです。 | Ich wünsche mir ein fröhliches Zuhause. | I want a cheerful home.
+消える | きえる | verb | ausgehen, verschwinden | to go out, to disappear | خاموش شدن، ناپدید شدن | 急に電気が消えました。 | Plötzlich ging das Licht aus. | The light suddenly went out.
+門 | もん | noun | Tor | gate | دروازه | 学校の門は大きいです。 | Das Schultor ist groß. | The school gate is big.

@@ -6,6 +6,10 @@ import { kanaReading } from "../lib/kana";
 import { useSession } from "../session";
 import { CefrBadge, GlossLangTag, Lemma } from "./ui";
 import { SpeakButton } from "./SpeakButton";
+import { t } from "../lib/i18n";
+import "./article.css";
+
+const ARTICLE: Record<string, string> = { m: "der", f: "die", n: "das" }; // i18n-ok: Lernsprache
 
 /**
  * Einheitliche Darstellung eines Wortes: Lemma, Aussprache, Bedeutung, Niveau, Wortart, Genus.
@@ -54,30 +58,40 @@ export function WordView({
       live = false;
     };
   }, [missingPron, lang, lemma]);
+  // Deutsche Nomen mit Artikel, außer er steht schon im Wort selbst.
+  const article = lang === "de" && gender && (!pos || pos === "noun") && !/^(der|die|das)\s/i.test(lemma) ? ARTICLE[gender] : undefined;
+  const word = onOpen ? (
+    <button type="button" className="lemma-link" onClick={onOpen} title={t("Details zum Wort")}>
+      <Lemma lang={lang}>{lemma}</Lemma>
+    </button>
+  ) : (
+    <Lemma lang={lang}>{lemma}</Lemma>
+  );
   const cls = `word-view ${large || d.size === "large" ? "word-large" : ""} ${d.pronunciationInline ? "" : "word-stacked"}`;
   return (
     <span className={cls}>
-      {onOpen ? (
-        <button type="button" className="lemma-link" onClick={onOpen} title="Details zum Wort">
-          <Lemma lang={lang}>{lemma}</Lemma>
-        </button>
+      {article ? (
+        <span className="word-head">
+          <span className={`article art-${gender}`} lang="de" dir="ltr">{article}</span> {word}
+        </span>
       ) : (
-        <Lemma lang={lang}>{lemma}</Lemma>
+        word
       )}
       <SpeakButton lang={lang} text={lemma} lexemeId={lexemeId} />
       {(pron || missingPron) && (
-        <span className="pron" lang="und" aria-label="Aussprache">
+        // i18n-ok
+        <span className="pron" lang="und" aria-label={t("Aussprache")}>
           {pron ? (
             `[${pron}]`
           ) : ipa ? (
-            <span className="muted" title="Automatisch erzeugte Lautschrift (eSpeak NG) – noch nicht geprüft">/{ipa}/*</span>
+            <span className="muted" title={t("Automatisch erzeugte Lautschrift (eSpeak NG) – noch nicht geprüft")}>/{ipa}/*</span>
           ) : (
-            <span className="muted">[Aussprache fehlt]</span>
+            <span className="muted">{t("[Aussprache fehlt]")}</span>
           )}
         </span>
       )}
       {d.pos && pos && <span className="muted small">{pos}</span>}
-      {d.gender && gender && <span className="muted small">{gender}</span>}
+      {d.gender && gender && !article && <span className="muted small">{gender}</span>}
       {d.cefr && <CefrBadge level={cefr} lang={lang} />}
       {d.gloss && gloss && (
         <span className="gloss">

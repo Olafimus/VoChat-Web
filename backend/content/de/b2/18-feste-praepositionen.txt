@@ -1,0 +1,50 @@
+title: Verben mit festen Präpositionen | Verbs with fixed prepositions | فعل‌ها با حرف اضافهٔ ثابت
+description: Du kannst Verben sicher mit der richtigen Präposition verwenden. | You can use verbs confidently with the correct preposition. | شما می‌توانید فعل‌ها را با حرف اضافهٔ درست و با اطمینان به کار ببرید.
+== sentences
+Der Vortrag befasst sich mit der Frage, wovon unser Wohlbefinden abhängt. | The talk deals with the question of what our well-being depends on. | سخنرانی به این پرسش می‌پردازد که سلامت و آسایش ما به چه بستگی دارد.
+Wer viel Stress hat, neigt zu Kopfschmerzen und leidet oft an Schlafmangel. | People under a lot of stress tend to get headaches and often suffer from lack of sleep. | کسی که استرس زیادی دارد مستعد سردرد است و اغلب از کم‌خوابی رنج می‌برد.
+Die Gemeinde verfügt über wenig Geld und muss deshalb auf das neue Bad verzichten. | The municipality has little money and therefore has to do without the new pool. | دهداری پول کمی دارد و به همین دلیل باید از استخر جدید صرف‌نظر کند.
+Die Ärztin rät von der Reise ab und appelliert an seine Vernunft. | The doctor advises against the trip and appeals to his common sense. | پزشک او را از این سفر برحذر می‌دارد و از او می‌خواهد عاقلانه رفتار کند.
+Ich rechne mit Problemen, wenn wir nicht besser mit der Zeit umgehen. | I expect problems if we do not manage our time better. | اگر از وقت بهتر استفاده نکنیم، انتظار مشکلاتی را دارم.
+Das Team besteht aus fünf Personen, die alle nach demselben Ziel streben. | The team consists of five people who are all striving for the same goal. | گروه از پنج نفر تشکیل شده که همگی در پی یک هدف‌اند.
+== words
+sich auseinandersetzen mit | verb | to engage with, to grapple with | به‌طور جدی پرداختن به | In dem Roman setzt sie sich mit ihrer Kindheit auseinander. | In the novel she grapples with her childhood. | او در این رمان به کودکی خود می‌پردازد.
+beruhen auf | verb | to be based on | استوار بودن بر | Die ganze Geschichte beruht auf einem Missverständnis. | The whole story is based on a misunderstanding. | تمام ماجرا بر یک سوءتفاهم استوار است.
+führen zu | verb | to lead to | منجر شدن به | Zu wenig Bewegung kann zu Rückenschmerzen führen. | Too little exercise can lead to back pain. | تحرک کم می‌تواند به کمردرد منجر شود.
+verzichten auf | verb | to do without, to forgo | صرف‌نظر کردن از | Im Alltag verzichte ich oft auf das Auto. | In everyday life I often do without the car. | در زندگی روزمره اغلب از خودرو صرف‌نظر می‌کنم.
+sich sehnen nach | verb | to long for | در آرزوی چیزی بودن | Im Winter sehne ich mich nach der Sonne. | In winter I long for the sun. | زمستان‌ها دلم برای آفتاب تنگ می‌شود.
+sich befassen mit | verb | to deal with, to be concerned with | پرداختن به | Der Ausschuss befasst sich nächste Woche mit dem Antrag. | The committee will deal with the application next week. | کمیته هفتهٔ آینده به این درخواست می‌پردازد.
+gelten als | verb | to be considered | به‌شمار آمدن | Sie gilt als sehr zuverlässig. | She is considered very reliable. | او آدم بسیار قابل‌اعتمادی به‌شمار می‌آید.
+abraten von | verb | to advise against | منصرف کردن از، برحذر داشتن از | Der Berater rät mir von diesem Vertrag ab. | The adviser advises me against this contract. | مشاور مرا از این قرارداد برحذر می‌دارد.
+beitragen zu | verb | to contribute to | کمک کردن به | Gute Pausen tragen zu besserer Konzentration bei. | Good breaks contribute to better concentration. | استراحت خوب به تمرکز بهتر کمک می‌کند.
+sich wehren gegen | verb | to defend oneself against, to resist | مقابله کردن با | Die Mieter wehren sich gegen die Erhöhung. | The tenants are fighting the increase. | مستأجران با افزایش اجاره مقابله می‌کنند.
+angewiesen sein auf | expr | to be dependent on | وابسته بودن به، نیازمند بودن | Auf dem Land ist man auf ein Auto angewiesen. | In the countryside you depend on a car. | در روستا آدم به خودرو نیاز مبرم دارد.
+sich beschränken auf | verb | to restrict oneself to | محدود شدن به | Ich möchte mich auf zwei Punkte beschränken. | I would like to restrict myself to two points. | می‌خواهم به دو نکته بسنده کنم.
+absehen von | verb | to refrain from, to disregard | چشم‌پوشی کردن از | Die Behörde will diesmal von einer Strafe absehen. | This time the authority will refrain from imposing a penalty. | اداره این بار از جریمه کردن چشم‌پوشی می‌کند.
+neigen zu | verb | to tend to | گرایش داشتن به | Er neigt zu vorschnellen Urteilen. | He tends to make hasty judgements. | او معمولاً زود قضاوت می‌کند.
+streben nach | verb | to strive for | در پیِ چیزی بودن | Viele Menschen streben nach Anerkennung. | Many people strive for recognition. | خیلی از مردم در پی قدردانی‌اند.
+sich beziehen auf | verb | to refer to | اشاره داشتن به | Meine Frage bezieht sich auf den letzten Absatz. | My question refers to the last paragraph. | پرسش من به بند آخر مربوط می‌شود.
+verfügen über | verb | to have at one's disposal | برخوردار بودن از | Das Hotel verfügt über einen großen Garten. | The hotel has a large garden. | هتل از باغ بزرگی برخوردار است.
+ausgehen von | verb | to assume | فرض کردن، تصور کردن | Ich gehe davon aus, dass alle pünktlich kommen. | I assume that everyone will arrive on time. | فرضم این است که همه سر وقت می‌آیند.
+eintreten für | verb | to stand up for, to champion | دفاع کردن از | Die Organisation tritt für die Rechte von Kindern ein. | The organisation stands up for children's rights. | این سازمان از حقوق کودکان دفاع می‌کند.
+mangeln an | verb | to lack | کمبود داشتن | In vielen Schulen mangelt es an Lehrern. | Many schools lack teachers. | بسیاری از مدرسه‌ها کمبود معلم دارند.
+bestehen aus | verb | to consist of | تشکیل شدن از | Die Prüfung besteht aus zwei Teilen. | The exam consists of two parts. | امتحان از دو بخش تشکیل شده است.
+dienen zu | verb | to serve to, to be used for | به کارِ چیزی آمدن | Diese Übung dient zur Entspannung der Schultern. | This exercise serves to relax the shoulders. | این تمرین برای آرام کردن شانه‌هاست.
+sich klammern an | verb | to cling to | چنگ زدن به، چسبیدن به | Er klammert sich an die letzte Hoffnung. | He is clinging to the last hope. | او به آخرین امید چنگ زده است.
+hinauslaufen auf | verb | to amount to, to come down to | سرانجام به چیزی رسیدن | Alles läuft auf einen Kompromiss hinaus. | It all comes down to a compromise. | همه‌چیز به یک مصالحه ختم می‌شود.
+abhängen von | verb | to depend on | بستگی داشتن به | Ob wir wandern, hängt vom Wetter ab. | Whether we go hiking depends on the weather. | اینکه پیاده‌روی برویم به هوا بستگی دارد.
+einhergehen mit | verb | to be accompanied by | همراه بودن با | Die Grippe geht oft mit Fieber einher. | Flu is often accompanied by fever. | آنفلوانزا اغلب با تب همراه است.
+sich eignen für | verb | to be suitable for | مناسب بودن برای | Der Raum eignet sich gut für Seminare. | The room is well suited for seminars. | این اتاق برای سمینار خیلی مناسب است.
+appellieren an | verb | to appeal to | درخواست کردن از | Der Bürgermeister appelliert an alle, Wasser zu sparen. | The mayor appeals to everyone to save water. | شهردار از همه می‌خواهد در مصرف آب صرفه‌جویی کنند.
+schließen aus | verb | to conclude from | نتیجه گرفتن از | Aus seinem Schweigen schließe ich, dass er zustimmt. | From his silence I conclude that he agrees. | از سکوتش نتیجه می‌گیرم که موافق است.
+bestehen in | verb | to consist in | عبارت بودن از | Die Schwierigkeit besteht in der fehlenden Zeit. | The difficulty lies in the lack of time. | دشواری در کمبود وقت است.
+sich berufen auf | verb | to invoke, to cite | استناد کردن به | Der Zeuge beruft sich auf sein Recht zu schweigen. | The witness invokes his right to remain silent. | شاهد به حق سکوت خود استناد می‌کند.
+rechnen mit | verb | to expect, to reckon with | انتظار داشتن | Mit so vielen Gästen haben wir nicht gerechnet. | We did not expect so many guests. | انتظار این‌همه مهمان را نداشتیم.
+herrühren von | verb | to stem from | ناشی شدن از | Die Schmerzen rühren von einem alten Sturz her. | The pain stems from an old fall. | این درد ناشی از یک زمین خوردن قدیمی است.
+plädieren für | verb | to argue for, to advocate | طرفداری کردن از | Die Expertin plädiert für eine längere Testphase. | The expert argues for a longer test phase. | کارشناس خواستار دورهٔ آزمایشی طولانی‌تری است.
+sich erweisen als | verb | to turn out to be | از آب درآمدن | Der Tipp erwies sich als sehr nützlich. | The tip turned out to be very useful. | آن راهنمایی خیلی مفید از آب درآمد.
+umgehen mit | verb | to deal with, to handle | برخورد کردن با | Sie kann gut mit Kritik umgehen. | She can handle criticism well. | او خوب با انتقاد کنار می‌آید.
+sich hinwegsetzen über | verb | to disregard, to override | زیر پا گذاشتن، نادیده گرفتن | Er hat sich einfach über das Verbot hinweggesetzt. | He simply disregarded the ban. | او به‌سادگی ممنوعیت را زیر پا گذاشت.
+fragen nach | verb | to ask about, to ask after | سراغ گرفتن | Am Telefon hat jemand nach dir gefragt. | Someone on the phone asked for you. | کسی پشت تلفن سراغ تو را گرفت.
+leiden an | verb | to suffer from (an illness) | مبتلا بودن به | Seit Jahren leidet er an einer Allergie. | He has suffered from an allergy for years. | او سال‌هاست که به آلرژی مبتلاست.
+sich begnügen mit | verb | to content oneself with | بسنده کردن به | Heute begnüge ich mich mit einem kleinen Salat. | Today I will content myself with a small salad. | امروز به یک سالاد کوچک بسنده می‌کنم.

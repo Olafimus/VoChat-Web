@@ -3,18 +3,23 @@ import { Link, useNavigate } from "react-router-dom";
 import { useEffect } from "react";
 import { chat, social, type PersonRef } from "../api/client";
 import { useSession } from "../session";
+import { msg, num, t, tx, uiLocale } from "../lib/i18n";
 import { useConversations } from "../lib/useChats";
 import { Avatar } from "../components/Avatar";
 import { PageHeader } from "../components/PageHeader";
 import { IconChats, IconGroup, IconPlus } from "../components/icons";
 import { IconClose, IconDictionary } from "../components/icons";
 
-const when = (t: number) => {
-  const d = new Date(t);
+/** Vorschautexte, die der Server selbst erzeugt; alles andere ist Text der Schreibenden. */
+const SERVER_PREVIEWS = new Set<string>([msg("Nachricht gelöscht"), msg("📷 Bild"), msg("🎤 Sprachnachricht")]);
+const preview = (text: string) => (SERVER_PREVIEWS.has(text) ? t(text) : text);
+
+const when = (at: number) => {
+  const d = new Date(at);
   const today = new Date();
-  if (d.toDateString() === today.toDateString()) return d.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
-  if (Date.now() - t < 6 * 86_400_000) return d.toLocaleDateString("de-DE", { weekday: "short" });
-  return d.toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit" });
+  if (d.toDateString() === today.toDateString()) return d.toLocaleTimeString(uiLocale(), { hour: "2-digit", minute: "2-digit" });
+  if (Date.now() - at < 6 * 86_400_000) return d.toLocaleDateString(uiLocale(), { weekday: "short" });
+  return d.toLocaleDateString(uiLocale(), { day: "2-digit", month: "2-digit" });
 };
 
 /** Chats: Wörterbuch-Assistent (lokal) und Unterhaltungen mit Freunden und Gruppen. */
@@ -27,13 +32,13 @@ export function ChatsPage() {
     <div className="stack chats">
       <PageHeader
         icon={<IconChats size={22} />}
-        title="Chats"
-        subtitle="Mit Freunden schreiben, korrigieren, Wörter sammeln"
+        title={t("Chats")}
+        subtitle={t("Mit Freunden schreiben, korrigieren, Wörter sammeln")}
         actions={
           token && (
             <>
-              <button className="small-btn" onClick={() => setCreating(creating === "dm" ? null : "dm")}><IconPlus size={15} aria-hidden /> Chat</button>
-              <button className="small-btn" onClick={() => setCreating(creating === "group" ? null : "group")}><IconGroup size={15} aria-hidden /> Gruppe</button>
+              <button className="small-btn" onClick={() => setCreating(creating === "dm" ? null : "dm")}><IconPlus size={15} aria-hidden /> {t("Chat")}</button>
+              <button className="small-btn" onClick={() => setCreating(creating === "group" ? null : "group")}><IconGroup size={15} aria-hidden /> {t("Gruppe")}</button>
             </>
           )
         }
@@ -45,8 +50,8 @@ export function ChatsPage() {
           <Link to="/chat/assistant" className="conv-item">
             <span className="avatar assistant" aria-hidden><IconDictionary size={22} /></span>
             <span className="conv-main">
-              <b>Wörterbuch-Assistent</b>
-              <span className="muted small">Nachschlagen, Texte auswerten, eigene Sätze korrigieren</span>
+              <b>{t("Wörterbuch-Assistent")}</b>
+              <span className="muted small">{t("Nachschlagen, Texte auswerten, eigene Sätze korrigieren")}</span>
             </span>
           </Link>
         </li>
@@ -65,10 +70,14 @@ export function ChatsPage() {
                   </span>
                   <span className="row conv-top">
                     <span className="conv-preview muted small">
-                      {c.lastMessage ? `${mineLast ? "Du: " : c.kind === "group" ? `${c.members.find((m) => m.id === c.lastMessage!.authorId)?.name ?? "?"}: ` : ""}${c.lastMessage.preview}` : "Noch keine Nachrichten"}
+                      {c.lastMessage
+                        ? mineLast
+                          ? t("Du: {text}", { text: preview(c.lastMessage.preview) })
+                          : `${c.kind === "group" ? `${c.members.find((m) => m.id === c.lastMessage!.authorId)?.name ?? "?"}: ` : ""}${preview(c.lastMessage.preview)}`
+                        : t("Noch keine Nachrichten")}
                     </span>
                     <span className="spacer" />
-                    {c.unread > 0 && <span className="unread-badge" aria-label={`${c.unread} ungelesen`}>{c.unread > 99 ? "99+" : c.unread}</span>}
+                    {c.unread > 0 && <span className="unread-badge" aria-label={t("{n} ungelesen", { n: c.unread })}>{c.unread > 99 ? `${num(99)}+` : num(c.unread)}</span>}
                   </span>
                 </span>
               </Link>
@@ -78,11 +87,11 @@ export function ChatsPage() {
       </ul>
       {!token && (
         <div className="card small">
-          Chats mit Freunden brauchen ein <Link to="/profile">Konto</Link>. Der Wörterbuch-Assistent funktioniert auch ohne.
+          {tx("Chats mit Freunden brauchen ein {account}. Der Wörterbuch-Assistent funktioniert auch ohne.", { account: <Link to="/profile">{t("Konto")}</Link> })}
         </div>
       )}
-      {error && <div className="muted small">Offline – die Chat-Liste wird geladen, sobald du verbunden bist.</div>}
-      {list?.length === 0 && token && <div className="muted small">Noch keine Chats. Starte einen mit einem Freund.</div>}
+      {error && <div className="muted small">{t("Offline – die Chat-Liste wird geladen, sobald du verbunden bist.")}</div>}
+      {list?.length === 0 && token && <div className="muted small">{t("Noch keine Chats. Starte einen mit einem Freund.")}</div>}
     </div>
   );
 }
@@ -103,7 +112,7 @@ function NewChat({ kind, onClose }: { kind: "dm" | "group"; onClose: () => void 
       const { id } = await chat.openDm(token, userId);
       navigate(`/chat/${id}`);
     } catch {
-      setError("Chat konnte nicht geöffnet werden.");
+      setError(t("Chat konnte nicht geöffnet werden."));
     }
   };
   const createGroup = async () => {
@@ -111,20 +120,20 @@ function NewChat({ kind, onClose }: { kind: "dm" | "group"; onClose: () => void 
       const { id } = await chat.createGroup(token, title.trim(), [...picked]);
       navigate(`/chat/${id}`);
     } catch {
-      setError("Gruppe konnte nicht erstellt werden.");
+      setError(t("Gruppe konnte nicht erstellt werden."));
     }
   };
   return (
     <div className="card stack">
       <div className="row">
-        <b>{kind === "dm" ? "Chat mit …" : "Neue Gruppe"}</b>
+        <b>{kind === "dm" ? t("Chat mit …") : t("Neue Gruppe")}</b>
         <span className="spacer" />
-        <button className="link small" onClick={onClose} aria-label="Schließen"><IconClose size={16} /></button>
+        <button className="link small" onClick={onClose} aria-label={t("Schließen")}><IconClose size={16} /></button>
       </div>
-      {kind === "group" && <input value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Name der Gruppe" maxLength={80} aria-label="Name der Gruppe" />}
+      {kind === "group" && <input value={title} onChange={(e) => setTitle(e.target.value)} placeholder={t("Name der Gruppe")} maxLength={80} aria-label={t("Name der Gruppe")} />}
       {friends?.length === 0 && (
         <div className="muted small">
-          Du hast noch keine Freunde. <Link to="/community?tab=freunde">Freunde finden</Link>
+          {t("Du hast noch keine Freunde.")} <Link to="/community?tab=freunde">{t("Freunde finden")}</Link>
         </div>
       )}
       <ul className="list compact">
@@ -151,7 +160,7 @@ function NewChat({ kind, onClose }: { kind: "dm" | "group"; onClose: () => void 
       </ul>
       {kind === "group" && (
         <button className="primary" disabled={!title.trim() || picked.size === 0} onClick={() => void createGroup()}>
-          Gruppe erstellen ({picked.size})
+          {t("Gruppe erstellen ({n})", { n: picked.size })}
         </button>
       )}
       {error && <div className="error small">{error}</div>}

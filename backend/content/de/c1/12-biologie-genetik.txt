@@ -1,0 +1,50 @@
+title: Biologie und Genetik | Biology and genetics | زیست‌شناسی و ژنتیک
+description: Du kannst über Vererbung, Körpervorgänge und Gentechnik sprechen. | You can talk about heredity, bodily processes and genetic engineering. | می‌توانید درباره‌ی وراثت، فرایندهای بدن و مهندسی ژنتیک صحبت کنید.
+== sentences
+Im Zellkern jedes Organismus ist das Erbgut gespeichert. | The genetic material is stored in the cell nucleus of every organism. | ماده‌ی ژنتیکی در هسته‌ی سلولِ هر موجود زنده ذخیره شده است.
+Durch Mutation und Auslese entsteht im Laufe der Zeit Artenvielfalt. | Mutation and selection produce biodiversity over time. | از راه جهش و انتخاب، به‌مرور تنوع گونه‌ای پدید می‌آید.
+Manche Erreger können sich an neue Medikamente anpassen. | Some pathogens can adapt to new medicines. | برخی عوامل بیماری‌زا می‌توانند خود را با داروهای جدید سازگار کنند.
+Die Immunabwehr erkennt fremde Bakterien und bekämpft sie. | The immune system recognizes foreign bacteria and fights them. | دستگاه ایمنی باکتری‌های بیگانه را می‌شناسد و با آن‌ها می‌جنگد.
+Viele Menschen lehnen Tierversuche aus ethischen Gründen ab. | Many people reject animal testing for ethical reasons. | بسیاری از مردم آزمایش روی حیوانات را به دلایل اخلاقی رد می‌کنند.
+Ob dieses Talent angeboren oder erworben ist, bleibt offen. | Whether this talent is innate or acquired remains open. | این‌که این استعداد ذاتی است یا اکتسابی، نامشخص مانده است.
+== words
+Organismus | m | organism | موجود زنده, ارگانیسم | Jeder Organismus braucht Energie zum Überleben. | Every organism needs energy to survive. | هر موجود زنده‌ای برای زنده ماندن به انرژی نیاز دارد.
+genetisch | adj | genetic | ژنتیکی | Die Krankheit hat eine genetische Ursache. | The disease has a genetic cause. | این بیماری علت ژنتیکی دارد.
+befruchten | verb | to fertilize | بارور کردن | Bienen befruchten die Blüten beim Sammeln von Nektar. | Bees fertilize the blossoms while collecting nectar. | زنبورها هنگام جمع کردن شهد گل‌ها را بارور می‌کنند.
+Parasit | m | parasite | انگل | Dieser Parasit lebt im Darm seines Wirtes. | This parasite lives in the intestine of its host. | این انگل در روده‌ی میزبانش زندگی می‌کند.
+Hormon | n | hormone | هورمون | Dieses Hormon regelt den Zucker im Blut. | This hormone regulates the sugar in the blood. | این هورمون قند خون را تنظیم می‌کند.
+verdauen | verb | to digest | هضم کردن | Fettes Essen kann man nur schwer verdauen. | Fatty food is hard to digest. | غذای چرب را به‌سختی می‌توان هضم کرد.
+Evolution | f | evolution | تکامل | Die Evolution verläuft über sehr lange Zeiträume. | Evolution takes place over very long periods. | تکامل در بازه‌های زمانی بسیار طولانی رخ می‌دهد.
+Stammzelle | f | stem cell | سلول بنیادی | Aus einer Stammzelle können verschiedene Zelltypen entstehen. | Various cell types can develop from a stem cell. | از یک سلول بنیادی انواع مختلف سلول می‌تواند پدید آید.
+angeboren | adj | innate, congenital | مادرزادی, ذاتی | Das Kind hat einen angeborenen Herzfehler. | The child has a congenital heart defect. | این کودک نقص مادرزادی قلب دارد.
+Erbgut | n | genetic material, genome | ماده‌ی ژنتیکی, ژنوم | Forscher haben das Erbgut dieser Pflanze entschlüsselt. | Researchers have decoded the genome of this plant. | پژوهشگران ژنوم این گیاه را رمزگشایی کرده‌اند.
+ausscheiden | verb | to excrete | دفع کردن | Die Nieren scheiden Giftstoffe aus dem Körper aus. | The kidneys excrete toxins from the body. | کلیه‌ها سموم را از بدن دفع می‌کنند.
+Symbiose | f | symbiosis | هم‌زیستی | Pilze und Bäume leben oft in einer Symbiose. | Fungi and trees often live in symbiosis. | قارچ‌ها و درختان اغلب در هم‌زیستی به سر می‌برند.
+Gewebe | n | tissue | بافت | Das verletzte Gewebe heilt nur langsam. | The injured tissue heals only slowly. | بافت آسیب‌دیده فقط به‌آرامی ترمیم می‌شود.
+Vererbung | f | heredity, inheritance | وراثت | Die Regeln der Vererbung entdeckte man zuerst bei Erbsen. | The laws of heredity were first discovered in peas. | قوانین وراثت ابتدا در نخودفرنگی کشف شد.
+lebensfähig | adj | viable | قادر به زنده ماندن, زیست‌پذیر | Ein so früh geborenes Kalb ist kaum lebensfähig. | A calf born that early is barely viable. | گوساله‌ای که این‌قدر زود به دنیا آمده بعید است زنده بماند.
+Erreger | m | pathogen | عامل بیماری‌زا | Der Erreger wird durch Tröpfchen übertragen. | The pathogen is transmitted by droplets. | این عامل بیماری‌زا از راه قطرات منتقل می‌شود.
+Versuchskaninchen | n | guinea pig (test subject) | موش آزمایشگاهی | Ich will nicht das Versuchskaninchen für dein neues Rezept sein. | I don't want to be the guinea pig for your new recipe. | نمی‌خواهم موش آزمایشگاهیِ دستور غذای جدیدت باشم.
+sich anpassen an | expr | to adapt to | سازگار شدن با | Tiere müssen sich an ihre Umgebung anpassen. | Animals have to adapt to their environment. | حیوانات باید با محیط خود سازگار شوند.
+Organspende | f | organ donation | اهدای عضو | Er hat sich nach langem Überlegen für die Organspende entschieden. | After much thought he decided in favour of organ donation. | او پس از فکر زیاد تصمیم به اهدای عضو گرفت.
+Botenstoff | m | messenger substance | ماده‌ی پیام‌رسان | Dopamin ist ein wichtiger Botenstoff im Gehirn. | Dopamine is an important messenger substance in the brain. | دوپامین یک ماده‌ی پیام‌رسان مهم در مغز است.
+organisch | adj | organic | آلی | Aus organischen Abfällen lässt sich Biogas gewinnen. | Biogas can be obtained from organic waste. | از زباله‌های آلی می‌توان بیوگاز به دست آورد.
+Zellkern | m | cell nucleus | هسته‌ی سلول | Unter dem Mikroskop erkennt man den Zellkern deutlich. | Under the microscope you can clearly see the cell nucleus. | زیر میکروسکوپ هسته‌ی سلول به‌وضوح دیده می‌شود.
+Nervenbahn | f | nerve pathway | مسیر عصبی | Das Signal läuft über eine Nervenbahn zum Gehirn. | The signal travels to the brain via a nerve pathway. | سیگنال از طریق یک مسیر عصبی به مغز می‌رسد.
+absterben | verb | to die off | مردن, از بین رفتن | Ohne Sauerstoff sterben die Zellen schnell ab. | Without oxygen the cells die off quickly. | سلول‌ها بدون اکسیژن زود از بین می‌روند.
+Gentechnik | f | genetic engineering | مهندسی ژنتیک | Über den Einsatz der Gentechnik wird heftig gestritten. | The use of genetic engineering is hotly debated. | درباره‌ی استفاده از مهندسی ژنتیک بحث داغی وجود دارد.
+Mutation | f | mutation | جهش | Eine einzige Mutation kann große Folgen haben. | A single mutation can have major consequences. | یک جهش واحد می‌تواند پیامدهای بزرگی داشته باشد.
+erworben | adj | acquired | اکتسابی | Diese Fähigkeit ist nicht angeboren, sondern erworben. | This ability is not innate but acquired. | این توانایی ذاتی نیست، بلکه اکتسابی است.
+Befruchtung | f | fertilization | باروری, لقاح | Bei manchen Paaren hilft nur eine künstliche Befruchtung. | For some couples only artificial fertilization helps. | برای برخی زوج‌ها فقط لقاح مصنوعی کمک می‌کند.
+von Natur aus | expr | by nature | ذاتاً | Katzen sind von Natur aus sehr neugierig. | Cats are very curious by nature. | گربه‌ها ذاتاً خیلی کنجکاوند.
+Erbanlage | f | hereditary disposition | استعداد ارثی | Eine Erbanlage allein führt noch nicht zur Krankheit. | A hereditary disposition alone does not yet cause the disease. | استعداد ارثی به‌تنهایی هنوز باعث بیماری نمی‌شود.
+Bakterium | n | bacterium | باکتری | Dieses Bakterium vermehrt sich bei Wärme sehr schnell. | This bacterium multiplies very quickly in warmth. | این باکتری در گرما خیلی سریع تکثیر می‌شود.
+artgerecht | adj | species-appropriate | مناسبِ گونه‌ی حیوان | Die Hühner werden hier artgerecht gehalten. | The chickens here are kept in a species-appropriate way. | مرغ‌ها اینجا در شرایطی مناسبِ طبیعتشان نگهداری می‌شوند.
+Schwangerschaftsverlauf | m | course of pregnancy | روند بارداری | Die Ärztin ist mit dem Schwangerschaftsverlauf sehr zufrieden. | The doctor is very satisfied with the course of the pregnancy. | پزشک از روند بارداری بسیار راضی است.
+Artenvielfalt | f | biodiversity | تنوع گونه‌ای | Blühende Wiesen fördern die Artenvielfalt. | Flowering meadows promote biodiversity. | چمنزارهای پرگل به تنوع گونه‌ای کمک می‌کنند.
+mutieren | verb | to mutate | جهش یافتن | Viren können innerhalb kurzer Zeit mutieren. | Viruses can mutate within a short time. | ویروس‌ها می‌توانند در زمان کوتاهی جهش پیدا کنند.
+Immunabwehr | f | immune defence | دستگاه ایمنی | Schlafmangel schwächt die Immunabwehr. | Lack of sleep weakens the immune defence. | کم‌خوابی دستگاه ایمنی را ضعیف می‌کند.
+vererben | verb | to pass on (genetically) | به ارث گذاشتن | Die Augenfarbe wird von den Eltern an die Kinder vererbt. | Eye colour is passed on from parents to children. | رنگ چشم از والدین به فرزندان به ارث می‌رسد.
+Auslese | f | selection | انتخاب, گزینش | Die natürliche Auslese begünstigt gut angepasste Arten. | Natural selection favours well-adapted species. | انتخاب طبیعی به سود گونه‌های سازگار عمل می‌کند.
+Alterungsprozess | m | ageing process | روند پیری | Viel Bewegung verlangsamt den Alterungsprozess. | Plenty of exercise slows down the ageing process. | تحرک زیاد روند پیری را کند می‌کند.
+Tierversuch | m | animal testing | آزمایش روی حیوانات | Das neue Verfahren macht den Tierversuch überflüssig. | The new method makes animal testing unnecessary. | روش جدید آزمایش روی حیوانات را غیرضروری می‌کند.

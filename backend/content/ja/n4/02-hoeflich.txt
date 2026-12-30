@@ -1,0 +1,47 @@
+title: Höflich sprechen (Keigo) | Speaking politely (keigo) | مؤدبانه سخن گفتن (کِیگو)
+description: Du kannst höfliche und bescheidene Formen erkennen und bei Besuchen und Geschenken verwenden. | You can understand honorific and humble forms and use them for visits and gifts. | شما می‌توانید شکل‌های محترمانه و فروتنانه را بفهمید و هنگام دیدار و هدیه دادن به کار ببرید.
+== sentences
+社長はもうお土産を召し上がりましたか。 | Hat der Chef schon von dem Mitbringsel gegessen? | Has the president already tried the souvenir food?
+先生のお宅にうかがって、お礼を申し上げました。 | Ich habe den Lehrer zu Hause besucht und ihm gedankt. | I visited my teacher's home and expressed my thanks.
+友だちを花見に招待して、家族を紹介しました。 | Ich habe einen Freund zur Kirschblütenschau eingeladen und ihm meine Familie vorgestellt. | I invited a friend to the cherry blossom viewing and introduced my family.
+お祝いの贈り物をもらって、とても喜びました。 | Ich habe ein Geschenk zum Glückwunsch bekommen und mich sehr gefreut. | I received a congratulatory gift and was very happy.
+部長がおっしゃったことは、承知しました。 | Was der Abteilungsleiter gesagt hat, habe ich verstanden. | I have understood what the department head said.
+遠慮しないで、いつでも訪ねてください。 | Kommen Sie ruhig jederzeit vorbei. | Please don't hesitate to visit any time.
+== words
+いらっしゃる | いらっしゃる | verb | sein, kommen, gehen (ehrerbietig) | to be, to come, to go (honorific) | تشریف داشتن، تشریف آوردن | 先生は今、研究室にいらっしゃいます。 | Der Professor ist gerade in seinem Büro. | The professor is in his office right now.
+お土産 | おみやげ | noun | Mitbringsel, Souvenir | souvenir | سوغاتی | 京都のお土産を買いました。 | Ich habe ein Mitbringsel aus Kyoto gekauft. | I bought a souvenir from Kyoto.
+喜ぶ | よろこぶ | verb | sich freuen | to be glad | خوشحال شدن | 母は花をもらって喜びました。 | Meine Mutter hat sich über die Blumen gefreut. | My mother was glad to get the flowers.
+申し上げる | もうしあげる | verb | sagen (bescheiden) | to say (humble) | عرض کردن | お客様に一つお願いを申し上げます。 | Wir haben eine Bitte an unsere Kunden. | We have a request to make of our customers.
+お祭り | おまつり | noun | Fest, Volksfest | festival | جشن، فستیوال | 夏に町でお祭りがあります。 | Im Sommer gibt es ein Fest in der Stadt. | There is a festival in town in summer.
+くれる | くれる | verb | (mir) geben | to give (me) | دادن (به من) | 兄が私に時計をくれました。 | Mein älterer Bruder hat mir eine Uhr geschenkt. | My older brother gave me a watch.
+拝見 | はいけん | noun | Ansehen (bescheiden) | looking at (humble) | دیدن (فروتنانه) | お手紙を拝見しました。 | Ich habe Ihren Brief gelesen. | I have read your letter.
+召し上がる | めしあがる | verb | essen, trinken (ehrerbietig) | to eat, to drink (honorific) | میل کردن | どうぞ、あたたかいうちに召し上がってください。 | Bitte essen Sie, solange es warm ist. | Please eat while it is still warm.
+招待 | しょうたい | noun | Einladung | invitation | دعوت | パーティーの招待をもらいました。 | Ich habe eine Einladung zur Party bekommen. | I received an invitation to the party.
+ご存じ | ごぞんじ | expr | Sie wissen, Sie kennen (ehrerbietig) | you know (honorific) | مطلع بودن (محترمانه) | この店をご存じですか。 | Kennen Sie dieses Geschäft? | Do you know this shop?
+いただく | いただく | verb | bekommen, essen (bescheiden) | to receive, to eat (humble) | دریافت کردن (فروتنانه) | 先生に辞書をいただきました。 | Ich habe vom Lehrer ein Wörterbuch bekommen. | I received a dictionary from my teacher.
+お礼 | おれい | noun | Dank, Dankeschön | thanks, token of gratitude | تشکر | 手伝ってくれた人にお礼を言いました。 | Ich habe mich bei den Helfern bedankt. | I thanked the people who had helped.
+尋ねる | たずねる | verb | fragen, sich erkundigen | to ask, to inquire | پرسیدن | 駅員に道を尋ねました。 | Ich habe einen Bahnangestellten nach dem Weg gefragt. | I asked a station employee for directions.
+参る | まいる | verb | kommen, gehen (bescheiden) | to come, to go (humble) | خدمت رسیدن | 明日の十時に参ります。 | Ich komme morgen um zehn Uhr. | I will come at ten tomorrow.
+プレゼント | プレゼント | noun | Geschenk | present | کادو | 子どもにプレゼントを買いました。 | Ich habe ein Geschenk für das Kind gekauft. | I bought a present for the child.
+おっしゃる | おっしゃる | verb | sagen (ehrerbietig) | to say (honorific) | فرمودن | お名前は何とおっしゃいますか。 | Wie ist Ihr werter Name? | May I ask your name?
+あげる | あげる | verb | geben, schenken | to give | دادن (به دیگری) | 妹にかわいい人形をあげました。 | Ich habe meiner Schwester eine niedliche Puppe geschenkt. | I gave my sister a cute doll.
+花見 | はなみ | noun | Kirschblütenschau | cherry blossom viewing | تماشای شکوفه‌های گیلاس | 週末、公園で花見をします。 | Am Wochenende schauen wir im Park die Kirschblüten an. | This weekend we will view the cherry blossoms in the park.
+致す | いたす | verb | tun (bescheiden) | to do (humble) | انجام دادن (فروتنانه) | よろしくお願い致します。 | Ich bitte um Ihr Wohlwollen. | I look forward to your kind cooperation.
+ごらんになる | ごらんになる | verb | ansehen (ehrerbietig) | to look, to see (honorific) | ملاحظه فرمودن | この写真をごらんになりますか。 | Möchten Sie sich dieses Foto ansehen? | Would you like to look at this photo?
+あいさつする | あいさつする | verb | grüßen | to greet | سلام و احوال‌پرسی کردن | となりの人にあいさつしました。 | Ich habe den Nachbarn gegrüßt. | I greeted my neighbor.
+お見舞い | おみまい | noun | Krankenbesuch, Genesungsgruß | visit to a sick person, get-well wishes | عیادت | 病院へ友だちのお見舞いに行きます。 | Ich besuche einen Freund im Krankenhaus. | I am going to visit a friend in the hospital.
+もらう | もらう | verb | bekommen | to receive, to get | گرفتن، دریافت کردن | 父から古いカメラをもらいました。 | Ich habe von meinem Vater eine alte Kamera bekommen. | I got an old camera from my father.
+申す | もうす | verb | heißen, sagen (bescheiden) | to be called, to say (humble) | نامیده شدن، عرض کردن | 私は田中と申します。 | Mein Name ist Tanaka. | My name is Tanaka.
+贈り物 | おくりもの | noun | Geschenk, Gabe | gift | هدیه | きれいな箱に入った贈り物がとどきました。 | Ein Geschenk in einer schönen Schachtel ist angekommen. | A gift in a pretty box has arrived.
+迎える | むかえる | verb | abholen, empfangen | to welcome, to meet | استقبال کردن | 駅へお客さんを迎えに行きます。 | Ich hole den Gast vom Bahnhof ab. | I am going to the station to meet the guest.
+よろしい | よろしい | adj | in Ordnung, recht (höflich) | all right, fine (polite) | خوب، مناسب (محترمانه) | こちらの席でよろしいですか。 | Ist Ihnen dieser Platz recht? | Is this seat all right for you?
+なさる | なさる | verb | tun (ehrerbietig) | to do (honorific) | انجام دادن (محترمانه) | 週末は何をなさいますか。 | Was machen Sie am Wochenende? | What will you do at the weekend?
+紹介 | しょうかい | noun | Vorstellung, Bekanntmachung | introduction | معرفی | はじめに自分の紹介をしてください。 | Bitte stellen Sie sich zuerst vor. | Please introduce yourself first.
+くださる | くださる | verb | (mir) geben (ehrerbietig) | to give (me) (honorific) | لطف کردن و دادن | 社長の奥さんがお茶をくださいました。 | Die Frau des Chefs hat mir Tee gegeben. | The president's wife kindly gave me tea.
+お祝い | おいわい | noun | Glückwunsch, Feier | congratulation, celebration | تبریک، جشن | 入学のお祝いに本をもらいました。 | Zur Einschulung habe ich ein Buch bekommen. | I got a book to celebrate starting school.
+訪ねる | たずねる | verb | besuchen | to visit | سر زدن، دیدار کردن | 休みに古い友だちを訪ねました。 | In den Ferien habe ich einen alten Freund besucht. | During the holidays I visited an old friend.
+おいでになる | おいでになる | verb | kommen, da sein (ehrerbietig) | to come, to be (honorific) | تشریف آوردن | お客様は三時においでになります。 | Der Kunde kommt um drei Uhr. | The customer will arrive at three.
+承知 | しょうち | noun | Zustimmung, Kenntnisnahme | consent, acknowledgment | موافقت، اطلاع | 部長はその話を承知しています。 | Der Abteilungsleiter weiß über die Sache Bescheid. | The department head is aware of the matter.
+うかがう | うかがう | verb | besuchen, fragen (bescheiden) | to visit, to ask (humble) | خدمت رسیدن، پرسیدن | 来週、そちらにうかがいます。 | Nächste Woche komme ich bei Ihnen vorbei. | I will call on you next week.
+差し上げる | さしあげる | verb | geben, überreichen (bescheiden) | to give, to offer (humble) | تقدیم کردن | 後でこちらからお電話を差し上げます。 | Wir rufen Sie später an. | We will call you later.
+遠慮 | えんりょ | noun | Zurückhaltung | restraint, holding back | ملاحظه، تعارف | どうぞ遠慮しないで食べてください。 | Bitte greifen Sie ungeniert zu. | Please don't hold back and eat.

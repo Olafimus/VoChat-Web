@@ -1,0 +1,40 @@
+group: kultur
+title: Kunst und Museum | Art and museums | هنر و موزه
+description: Malen, ausstellen, betrachten und über Werke sprechen. | Painting, exhibiting, looking and talking about works. | نقاشی، نمایشگاه، تماشا و گفتگو درباره آثار.
+langs: de, en, fa, ja
+== words
+Kunst | f | A2 | art | A2 | هنر | honar | A2 | 芸術 | げいじゅつ | N3
+Museum | n | A1 | museum | A1 | موزه | muze | A2 | 博物館 | はくぶつかん | N2
+Künstler | m | B1 | artist | B1 | هنرمند | honarmand | B1 | 芸術家 | げいじゅつか | N2
+Gemälde | n | B2 | painting | B1 | تابلوی نقاشی | tāblo-ye naqqāši | B1 | 絵画 | かいが | N1
+Bild | n | A1 | picture | A1 | تصویر | tasvir | B1 | 絵 | え | N5
+malen | verb | A1 | paint | A2 | نقاشی کردن | naqqāši kardan | A2 | 描く | かく | N4
+zeichnen | verb | A2 | draw | A2 | طراحی کردن | tarrāhi kardan | B1 | スケッチする | スケッチする | N2
+Skizze | f | B2 | sketch | B2 | طرح اولیه | tarh-e avvaliye | B2 | 下書き | したがき | N1
+Pinsel | m | B2 | brush | B1 | قلم‌مو | qalam-mu | B1 | 筆 | ふで | N2
+Leinwand | f | C1 | canvas | C1 | بوم | bum | B2 | キャンバス | キャンバス | N1
+Farbe | f | A1 | artist's paint | A2 | رنگ | rang | A1 | 絵の具 | えのぐ | N2
+Rahmen | m | B2 | frame | B1 | قاب | qāb | B1 | 額縁 | がくぶち | N1
+Skulptur | f | B2 | sculpture | B2 | مجسمه | mojassame | B1 | 彫刻 | ちょうこく | N1
+schnitzen | verb | C1 | carve | C1 | کنده‌کاری کردن | kandekāri kardan | C1 | 彫る | ほる | N1
+töpfern | verb | C1 | make pottery | C1 | سفالگری کردن | sofālgari kardan | C1 | 陶芸をする | とうげいをする | N1
+Keramik | f | C1 | ceramics | C1 | سرامیک | serāmik | B1 | 陶器 | とうき | N1
+Ausstellung | f | B1 | exhibition | B1 | نمایشگاه | namāyešgāh | B1 | 展覧会 | てんらんかい | N2
+ausstellen | verb | B2 | exhibit | B2 | به نمایش گذاشتن | be namāyeš gozāštan | B2 | 展示する | てんじする | N1
+Galerie | f | B2 | gallery | B2 | نگارخانه | negārxāne | C1 | 画廊 | がろう | N1
+Eintritt | m | A2 | admission | B1 | ورودی | vorudi | B1 | 入場料 | にゅうじょうりょう | N2
+Führung | f | B1 | guided tour | B1 | بازدید با راهنما | bāzdid bā rāhnamā | B2 | ガイドツアー | ガイドツアー | N2
+besichtigen | verb | B1 | visit | A2 | بازدید کردن | bāzdid kardan | B1 | 見学する | けんがくする | N3
+betrachten | verb | B2 | look at | A1 | تماشا کردن | tamāšā kardan | A1 | 鑑賞する | かんしょうする | N1
+Werk | n | B2 | work | B1 | اثر | asar | B1 | 作品 | さくひん | N3
+Meisterwerk | n | B2 | masterpiece | B2 | شاهکار | šāhkār | B2 | 傑作 | けっさく | N1
+Original | n | B2 | original | B1 | نسخه اصلی | nosxe-ye asli | B1 | 原作 | げんさく | N1
+Fälschung | f | C1 | forgery | C1 | اثر جعلی | asar-e ja'li | C1 | 偽物 | にせもの | N1
+Porträt | n | B2 | portrait | B2 | پرتره | portre | B2 | 肖像画 | しょうぞうが | N1
+Stillleben | n | C1 | still life | C2 | طبیعت بی‌جان | tabi'at-e bijān | C1 | 静物画 | せいぶつが | N1
+Epoche | f | C1 | era | C1 | دوره | dowre | B1 | 時代 | じだい | N3
+abstrakt | adj | B2 | abstract | B2 | انتزاعی | entezā'i | C1 | 抽象的 | ちゅうしょうてき | N1
+darstellen | verb | B2 | depict | C1 | به تصویر کشیدن | be tasvir kešidan | B2 | 表現する | ひょうげんする | N2
+beeindruckend | adj | B2 | impressive | B2 | چشمگیر | češmgir | B2 | 見事 | みごと | N2
+Geschmackssache | f | C1 | matter of taste | C1 | سلیقه‌ای | saliqe'i | B2 | 好みの問題 | このみのもんだい | N1
+Kalligrafie | f | C1 | calligraphy | C1 | خوشنویسی | xošnevisi | B2 | 書道 | しょどう | N2

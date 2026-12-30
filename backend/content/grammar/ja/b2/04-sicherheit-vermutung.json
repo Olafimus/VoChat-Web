@@ -1,0 +1,28 @@
+{"id":"sicherheit-vermutung","topic":"mood",
+"title":{"de":"Wie sicher? ～に違いない, ～に決まっている, ～とは限らない","en":"How sure? ～に違いない, ～に決まっている, ～とは限らない"},
+"summary":{"de":"Du kannst feste Überzeugungen äußern und Verallgemeinerungen einschränken.","en":"You can voice strong convictions and limit generalisations."},
+"blocks":[
+{"type":"text","text":{"de":"**～に違いない** heißt „bestimmt, ich bin überzeugt“ und beruht meist auf Hinweisen. **～に決まっている** heißt „das ist doch klar“: sehr subjektiv und umgangssprachlich. **～とは限らない** heißt „muss nicht unbedingt so sein“.","en":"**～に違いない** means 'surely, I am convinced' and usually rests on clues. **～に決まっている** means 'obviously': very subjective and colloquial. **～とは限らない** means 'not necessarily'."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Anschluss","en":"Attaches to"},{"de":"Ton","en":"Tone"}],"rows":[
+["～に違いない",{"de":"Grundform, Nomen und な-Adjektiv ohne だ","en":"plain form; noun and na-adj without だ"},{"de":"auch schriftlich","en":"also written"}],
+["～に決まっている",{"de":"wie oben","en":"same as above"},{"de":"gesprochen, bestimmt","en":"spoken, blunt"}],
+["～に相違ない",{"de":"wie oben","en":"same as above"},{"de":"sehr formell","en":"very formal"}],
+["～とは限らない",{"de":"Grundform, Nomen oft mit だ","en":"plain form; noun often with だ"},{"de":"oft mit いつも, 必ずしも","en":"often with いつも, 必ずしも"}]]},
+{"type":"examples","items":[
+{"text":"電気がついているから、彼は家にいる**に違いない**。","reading":"でんきがついているから、かれはいえにいるにちがいない。","de":"Das Licht brennt, er ist bestimmt zu Hause.","en":"The light is on, so he must be at home."},
+{"text":"あの人は医者**に違いない**。","reading":"あのひとはいしゃにちがいない。","de":"Diese Person ist sicher Arzt.","en":"That person must be a doctor."},
+{"text":"そんな話、うそ**に決まっている**。","reading":"そんなはなし、うそにきまっている。","de":"So eine Geschichte ist doch garantiert gelogen.","en":"A story like that is obviously a lie."},
+{"text":"高い物がいい物だ**とは限らない**。","reading":"たかいものがいいものだとはかぎらない。","de":"Teures ist nicht unbedingt gut.","en":"Expensive things are not necessarily good."},
+{"text":"日本人なら誰でも漢字が得意だ**とは限らない**。","reading":"にほんじんならだれでもかんじがとくいだとはかぎらない。","de":"Nicht jeder Japaner ist zwangsläufig gut in Kanji.","en":"Not every Japanese person is necessarily good at kanji."}]},
+{"type":"tip","text":{"de":"Vor **に違いない** und **に決まっている** steht kein だ: 学生に違いない, nicht 学生だに違いない. Gegenüber Höhergestellten wirkt に決まっている schroff.","en":"No だ before **に違いない** or **に決まっている**: 学生に違いない, not 学生だに違いない. に決まっている sounds rude towards superiors."}}],
+"exercises":[
+{"type":"choice","q":"こんなに勉強したのだから、合格する___。","options":["とは限らない","に違いない","わけがない","おそれがない"],"answer":1,"tr":{"de":"Er hat so viel gelernt, er besteht bestimmt.","en":"He studied so much that he is sure to pass."}},
+{"type":"choice","q":"有名な店が必ずしもおいしい___。","options":["とは限らない","に決まっている","に違いない","にほかならない"],"answer":0,"tr":{"de":"Ein berühmtes Restaurant ist nicht unbedingt gut.","en":"A famous restaurant is not necessarily tasty."},"why":{"de":"必ずしも verlangt eine Verneinung wie とは限らない.","en":"必ずしも calls for a negation such as とは限らない."}},
+{"type":"choice","q":"足跡がある。だれかがここに来た___違いない。","options":["を","で","に","と"],"answer":2,"tr":{"de":"Da sind Fußspuren. Jemand muss hier gewesen sein.","en":"There are footprints. Someone must have been here."}},
+{"type":"choice","q":"こんな時間に電話してくるのは、田中さんに___いる。","options":["限って","違って","かぎらず","決まって"],"answer":3,"tr":{"de":"Wer um diese Zeit anruft, das ist garantiert Tanaka.","en":"Calling at this hour? It has to be Tanaka."}},
+{"type":"choice","q":"彼の話し方から見て、___に違いない。","options":["関西の出身だ","関西の出身","関西の出身な","関西の出身の"],"answer":1,"tr":{"de":"So wie er redet, stammt er sicher aus Kansai.","en":"Judging by his speech, he must be from Kansai."},"why":{"de":"Nomen ohne だ vor に違いない.","en":"Noun without だ before に違いない."}},
+{"type":"choice","q":"いつも元気な人が、悩みがない___。","options":["に決まっている","に違いない","とは限らない","にすぎない"],"answer":2,"tr":{"de":"Wer immer fröhlich ist, muss nicht sorgenfrei sein.","en":"Someone who is always cheerful is not necessarily free of worries."}},
+{"type":"type","q":"お金持ちが幸せだとは___ない。","answers":["限ら","かぎら"],"tr":{"de":"Reiche sind nicht zwangsläufig glücklich.","en":"Rich people are not necessarily happy."}},
+{"type":"type","q":"あんな練習不足では、勝てないに___いる。","answers":["決まって","きまって"],"tr":{"de":"Ohne Training verliert man doch garantiert.","en":"Without practising, of course you cannot win."}},
+{"type":"order","parts":["あのかばんは","山田さんの","ものに","違い","ない。"],"tr":{"de":"Die Tasche dort gehört sicher Yamada.","en":"That bag must be Yamada's."}},
+{"type":"order","parts":["天気予報が","いつも","当たる","とは","限らない。"],"tr":{"de":"Der Wetterbericht trifft nicht immer zu.","en":"The forecast is not always right."}}]}

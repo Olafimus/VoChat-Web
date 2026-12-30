@@ -1,0 +1,50 @@
+title: Konnektoren und Präpositionen, gehoben | Advanced connectors and prepositions | حروف ربط و اضافه‌ی پیشرفته
+description: Du kannst Gedanken in gehobener Schriftsprache präzise verknüpfen. | You can link ideas precisely in formal written German. | می‌توانید اندیشه‌ها را در زبان نوشتاری رسمی دقیق به هم پیوند دهید.
+== sentences
+Die Lage ist ernst, wenngleich nicht aussichtslos. | The situation is serious, though not hopeless. | وضعیت جدی است، هرچند ناامیدکننده نیست.
+Ungeachtet der Kritik hält der Vorstand an dem Plan fest. | Regardless of the criticism, the board is sticking to the plan. | هیئت‌مدیره به‌رغم انتقادها بر طرح خود پافشاری می‌کند.
+Er kann kaum gehen, geschweige denn Treppen steigen. | He can barely walk, let alone climb stairs. | او به‌سختی راه می‌رود، چه رسد به بالا رفتن از پله.
+Der Norden boomt, wohingegen der Süden Arbeitsplätze verliert. | The north is booming, whereas the south is losing jobs. | شمال رونق دارد، حال آن‌که جنوب شغل از دست می‌دهد.
+Infolge des Sturms fiel seitens der Bahn jeder zweite Zug aus. | As a result of the storm, the railway cancelled every second train. | در پی توفان، راه‌آهن یکی از هر دو قطار را لغو کرد.
+Wie dem auch sei, wir müssen heute noch eine Lösung finden. | Be that as it may, we have to find a solution today. | به هر حال باید همین امروز راه‌حلی پیدا کنیم.
+== words
+nichtsdestoweniger | adv | nevertheless | با این همه | Die Aufgabe ist schwer, nichtsdestoweniger lösbar. | The task is difficult, nevertheless solvable. | کار دشوار است، با این همه شدنی است.
+kraft | prep | by virtue of | به موجبِ | Er handelte kraft seines Amtes. | He acted by virtue of his office. | او به موجب مقامش عمل کرد.
+obgleich | conj | although | اگرچه | Obgleich er krank war, erschien er zur Sitzung. | Although he was ill, he appeared at the meeting. | اگرچه بیمار بود، در جلسه حاضر شد.
+zumal | conj | especially as | به‌ویژه که | Wir bleiben zu Hause, zumal es regnet. | We are staying at home, especially as it is raining. | خانه می‌مانیم، به‌ویژه که باران می‌آید.
+demgegenüber | adv | in contrast | در مقابل | Die Mieten steigen, demgegenüber stagnieren die Löhne. | Rents are rising; wages, in contrast, are stagnating. | اجاره‌ها بالا می‌رود؛ در مقابل، دستمزدها ثابت مانده است.
+indes | adv | however | اما | Die Hoffnung erwies sich indes als trügerisch. | The hope, however, proved deceptive. | اما آن امید فریبنده از آب درآمد.
+zulasten | prep | at the expense of | به زیانِ, به حسابِ | Die Sparmaßnahmen gehen zulasten der Familien. | The austerity measures are at the expense of families. | صرفه‌جویی‌ها به زیان خانواده‌ها تمام می‌شود.
+anlässlich | prep | on the occasion of | به مناسبتِ | Anlässlich des Jubiläums findet ein Empfang statt. | A reception is being held on the occasion of the anniversary. | به مناسبت سالگرد، مراسم پذیرایی برگزار می‌شود.
+inwiefern | adv | in what way, to what extent | از چه نظر, تا چه حد | Inwiefern betrifft uns diese Änderung? | In what way does this change affect us? | این تغییر از چه نظر به ما مربوط می‌شود؟
+ergo | adv | therefore, ergo | پس, ازاین‌رو | Er war nicht dort, ergo kann er nichts wissen. | He was not there, ergo he cannot know anything. | آنجا نبوده، پس نمی‌تواند چیزی بداند.
+um … willen | expr | for the sake of | به‌خاطرِ | Um des lieben Friedens willen gab sie nach. | For the sake of peace and quiet she gave in. | به‌خاطر حفظ آرامش کوتاه آمد.
+obschon | conj | although | هرچند که | Obschon die Zeit knapp war, blieb sie ruhig. | Although time was short, she remained calm. | هرچند که وقت تنگ بود، آرام ماند.
+in Bezug darauf | expr | in that regard | در این باره | In Bezug darauf sind wir völlig einer Meinung. | In that regard we completely agree. | در این باره کاملاً هم‌نظریم.
+seitens | prep | on the part of | از سویِ | Seitens der Verwaltung gab es keine Einwände. | There were no objections on the part of the administration. | از سوی اداره هیچ اعتراضی نشد.
+wenngleich | conj | even though | هرچند | Der Film ist sehenswert, wenngleich etwas lang. | The film is worth seeing, even though somewhat long. | فیلم دیدنی است، هرچند کمی طولانی.
+mangels | prep | for lack of | به‌دلیلِ نبودِ | Das Verfahren wurde mangels Beweisen eingestellt. | The proceedings were dropped for lack of evidence. | پرونده به‌دلیل نبود مدرک مختومه شد.
+dahingehend | adv | to that effect | بدین معنا, در آن جهت | Er äußerte sich dahingehend, dass er zurücktreten wolle. | He stated to the effect that he wanted to resign. | او چنین اظهار کرد که می‌خواهد کناره‌گیری کند.
+je nachdem | conj | depending on | بسته به این‌که | Wir kommen früher oder später, je nachdem, wie der Verkehr ist. | We will come earlier or later, depending on the traffic. | زودتر یا دیرتر می‌رسیم، بسته به این‌که ترافیک چطور باشد.
+infolge | prep | as a result of | در اثرِ, در پیِ | Infolge des Unfalls kam es zu langen Staus. | As a result of the accident there were long traffic jams. | در اثر تصادف راه‌بندان‌های طولانی پیش آمد.
+indessen | adv | meanwhile | در این میان | Er kochte, sie deckte indessen den Tisch. | He cooked; meanwhile she laid the table. | او آشپزی می‌کرد و در این میان آن زن میز را می‌چید.
+halber | prep | for the sake of | محضِ, برایِ | Der Vollständigkeit halber nenne ich auch die Kosten. | For the sake of completeness I will also mention the costs. | برای کامل بودن مطلب، هزینه‌ها را هم می‌گویم.
+als dass | conj | (too …) for … to | تر از آن‌که | Das Angebot ist zu gut, als dass wir ablehnen könnten. | The offer is too good for us to refuse. | پیشنهاد بهتر از آن است که بتوانیم ردش کنیم.
+unbeschadet | prep | without prejudice to | بدون خدشه به | Unbeschadet seiner Rechte kann der Mieter ausziehen. | Without prejudice to his rights, the tenant may move out. | مستأجر می‌تواند بدون خدشه به حقوقش نقل‌مکان کند.
+folgerichtig | adj | logical, consistent | منطقی | Nach dem Skandal war sein Rücktritt nur folgerichtig. | After the scandal his resignation was only logical. | پس از آن رسوایی، استعفایش کاملاً منطقی بود.
+in diesem Zusammenhang | expr | in this context | در همین رابطه | In diesem Zusammenhang möchte ich eine Studie erwähnen. | In this context I would like to mention a study. | در همین رابطه می‌خواهم به پژوهشی اشاره کنم.
+vonseiten | prep | from, on the part of | از طرفِ | Vonseiten der Eltern kam heftige Kritik. | There was fierce criticism from the parents. | از طرف والدین انتقاد تندی مطرح شد.
+geschweige denn | conj | let alone | چه رسد به | Ich habe nicht mal Zeit zum Essen, geschweige denn zum Kochen. | I do not even have time to eat, let alone to cook. | حتی وقت غذا خوردن ندارم، چه رسد به آشپزی.
+insoweit | adv | to that extent, in this respect | از این حیث, تا این اندازه | Insoweit ist dem Gericht zuzustimmen. | In this respect one has to agree with the court. | از این حیث باید با دادگاه موافق بود.
+in Anbetracht | expr | in view of | با توجه به | In Anbetracht der Umstände haben wir viel erreicht. | In view of the circumstances we have achieved a lot. | با توجه به شرایط دستاورد زیادی داشته‌ایم.
+zwecks | prep | for the purpose of | به‌منظورِ | Er wurde zwecks Befragung aufs Revier gebracht. | He was taken to the police station for questioning. | او را به‌منظور بازجویی به کلانتری بردند.
+umso weniger | expr | all the less | به همان اندازه کمتر | Je länger er redet, umso weniger glaube ich ihm. | The longer he talks, the less I believe him. | هرچه بیشتر حرف می‌زند، کمتر باورش می‌کنم.
+wohingegen | conj | whereas | حال آن‌که, در حالی که | Sie liebt die Stadt, wohingegen er das Land bevorzugt. | She loves the city, whereas he prefers the countryside. | او عاشق شهر است، حال آن‌که آن مرد روستا را ترجیح می‌دهد.
+mithin | adv | consequently, thus | بنابراین | Die Frist ist abgelaufen, der Anspruch mithin verfallen. | The deadline has passed, and the claim has thus lapsed. | مهلت تمام شده و بنابراین حق ادعا از بین رفته است.
+nicht zuletzt | expr | not least | به‌ویژه | Er blieb, nicht zuletzt wegen seiner Kinder. | He stayed, not least because of his children. | او ماند، به‌ویژه به‌خاطر بچه‌هایش.
+zuungunsten | prep | to the disadvantage of | به ضررِ | Das Gericht entschied zuungunsten des Klägers. | The court ruled against the plaintiff. | دادگاه به ضرر شاکی رأی داد.
+gleichviel | adv | no matter, all the same | فرقی نمی‌کند | Gleichviel, ob er zustimmt, wir beginnen morgen. | No matter whether he agrees, we start tomorrow. | فرقی نمی‌کند موافق باشد یا نه، فردا شروع می‌کنیم.
+ungeachtet | prep | regardless of | صرف‌نظر از | Ungeachtet des Wetters fand das Fest statt. | Regardless of the weather, the party took place. | صرف‌نظر از هوا جشن برگزار شد.
+wie dem auch sei | expr | be that as it may | به هر حال | Wie dem auch sei, die Entscheidung steht fest. | Be that as it may, the decision is final. | به هر حال تصمیم قطعی است.
+anstatt dass | conj | instead of | به جای این‌که | Anstatt dass er hilft, schaut er nur zu. | Instead of helping, he just watches. | به جای این‌که کمک کند، فقط تماشا می‌کند.
+dessen ungeachtet | expr | notwithstanding this | با وجود این | Dessen ungeachtet wollen wir das Projekt fortsetzen. | Notwithstanding this, we want to continue the project. | با وجود این می‌خواهیم پروژه را ادامه دهیم.

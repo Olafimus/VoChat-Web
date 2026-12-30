@@ -1,0 +1,39 @@
+group: haushalt
+title: Wäsche und Bügeln | Laundry and ironing | لباسشویی و اتوکشی
+description: Vom Sortieren der Schmutzwäsche bis zum gefalteten Hemd. | From sorting dirty laundry to a neatly folded shirt. | از جدا کردن رخت‌چرک‌ها تا تا کردن پیراهن.
+langs: de, en, fa, ja
+== words
+Wäsche waschen | expr | A2 | do the laundry | A2 | لباس شستن | lebās šostan | A1 | 洗濯する | せんたくする | N5
+bügeln | verb | B1 | iron | B1 | اتو کشیدن | otu kešidan | B1 | アイロンをかける | アイロンをかける | N3
+zusammenlegen | verb | B1 | fold | B1 | تا کردن | tā kardan | B1 | 畳む | たたむ | N2
+aufhängen | verb | B1 | hang up | B1 | پهن کردن | pahn kardan | B1 | 干す | ほす | N3
+abnehmen | verb | B1 | take down | B1 | جمع کردن | jam' kardan | A2 | 取り込む | とりこむ | N2
+sortieren | verb | B1 | sort | B1 | جدا کردن | jodā kardan | A2 | 分ける | わける | N4
+einweichen | verb | C1 | soak | B2 | خیساندن | xisāndan | B2 | つけ置きする | つけおきする | N1
+ausspülen | verb | B2 | rinse | B2 | آب کشیدن | āb kešidan | B1 | すすぐ | すすぐ | N1
+schleudern | verb | C1 | spin-dry | C1 | آب لباس را گرفتن | āb-e lebās rā gereftan | C1 | 脱水する | だっすいする | N1
+auswringen | verb | C1 | wring out | C1 | چلاندن | čelāndan | C1 | 絞る | しぼる | N2
+einlaufen | verb | B2 | shrink | B2 | آب رفتن | āb raftan | B2 | 縮む | ちぢむ | N2
+abfärben | verb | C1 | bleed colour | C2 | رنگ پس دادن | rang pas dādan | B2 | 色落ちする | いろおちする | N1
+bleichen | verb | C1 | bleach | B2 | سفید کردن | sefid kardan | B1 | 漂白する | ひょうはくする | N1
+stopfen | verb | C1 | darn | C2 | رفو کردن | rofu kardan | C1 | 繕う | つくろう | N1
+nähen | verb | B1 | sew | B1 | دوختن | duxtan | B1 | 縫う | ぬう | N2
+zerknittert | adj | C1 | wrinkled | B2 | چروک | čoruk | B2 | しわくちゃ | しわくちゃ | N1
+feucht | adj | B1 | damp | B2 | نمناک | namnāk | B2 | 湿った | しめった | N2
+trocken | adj | A2 | dry | A2 | خشک | xošk | A2 | 乾いた | かわいた | N3
+Wäsche | f | A2 | laundry | B1 | رخت | raxt | B1 | 洗濯物 | せんたくもの | N3
+Waschmaschine | f | A2 | washing machine | A2 | ماشین لباسشویی | māšin-e lebāsšuyi | A2 | 洗濯機 | せんたくき | N4
+Wäschetrockner | m | B1 | tumble dryer | B2 | خشک‌کن | xoškkon | B1 | 乾燥機 | かんそうき | N2
+Waschmittel | n | B1 | detergent | B2 | پودر لباسشویی | pudr-e lebāsšuyi | B1 | 洗濯洗剤 | せんたくせんざい | N2
+Weichspüler | m | C1 | fabric softener | C1 | نرم‌کننده لباس | narmkonande-ye lebās | B2 | 柔軟剤 | じゅうなんざい | N1
+Bügeleisen | n | B1 | clothes iron | B2 | اتو | otu | A2 | アイロン | アイロン | N3
+Bügelbrett | n | B2 | ironing board | B2 | میز اتو | miz-e otu | B1 | アイロン台 | アイロンだい | N2
+Wäscheklammer | f | C1 | clothes peg | C1 | گیره لباس | gire-ye lebās | B2 | 洗濯ばさみ | せんたくばさみ | N1
+Wäscheständer | m | B2 | drying rack | C1 | بند رخت | band-e raxt | B2 | 物干し | ものほし | N1
+Wäschekorb | m | B2 | laundry basket | B2 | سبد رخت | sabad-e raxt | B2 | 洗濯かご | せんたくかご | N2
+Kleiderbügel | m | B1 | hanger | B1 | چوب‌لباسی | čublebāsi | B1 | ハンガー | ハンガー | N3
+Knopf | m | A2 | button | A2 | دکمه | dokme | A2 | ボタン | ボタン | N5
+Reißverschluss | m | B1 | zipper | B1 | زیپ | zip | B1 | ファスナー | ファスナー | N2
+Nadel | f | B1 | needle | B1 | سوزن | suzan | B1 | 針 | はり | N2
+Faden | m | B2 | thread | B2 | نخ | nax | B1 | 糸 | いと | N2
+chemische Reinigung | f | B2 | dry cleaner's | B2 | خشکشویی | xoškšuyi | B1 | クリーニング屋 | クリーニングや | N3

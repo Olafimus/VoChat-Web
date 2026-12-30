@@ -1,22 +1,18 @@
 import { useEffect, useMemo, useState } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
 import { Link, useSearchParams } from "react-router-dom";
-import { LANGUAGES, type CatalogCollection, type GlyphScript, type LangCode, type RoadmapStation } from "@vochat/shared";
-import { useGlyphProgress } from "../lib/glyphs";
-import { api } from "../api/client";
+import { type CatalogCollection, type GlyphScript, type LangCode, type RoadmapStation } from "@vochat/shared";
+import { SCRIPT_STEP, glyphSeen as wasSeen, useGlyphProgress } from "../lib/glyphs";
+import { dict, usePacks } from "../lib/dict";
 import { useSession, useSyncStatus } from "../session";
 import { setActiveLang, useActiveLang } from "../lib/lang";
+import { langName, localText, num, t, tn, tx } from "../lib/i18n";
 import type { CardRow } from "../local/collections";
 import { CefrBadge, Empty } from "../components/ui";
 import { CatalogDetail, MEDIA_LABEL } from "../components/WordList";
 import { PageHeader } from "../components/PageHeader";
 import { IconPaths } from "../components/icons";
-
-const GLYPH_STEP: Record<GlyphScript, { title: string; description: string; total: number }> = {
-  hiragana: { title: "Hiragana – die Grundschrift", description: "46 Zeichen, mit denen sich jedes japanische Wort schreiben lässt. Lerne sie zuerst – dann kannst du alle Lesungen lesen.", total: 46 },
-  katakana: { title: "Katakana – Lehnwörter", description: "Die zweite Silbenschrift, z. B. für コーヒー (Kaffee) oder ドイツ (Deutschland).", total: 46 },
-  kanji: { title: "Erste Kanji", description: "Die 79 Kanji der Stufe N5 – mit Bedeutung, Lesungen und Strichreihenfolge.", total: 79 },
-};
+import { LevelPath } from "../components/LevelPath";
 
 /**
  * Lernpfade: eine Empfehlung, in welcher Reihenfolge man vorgeht – Schrift, kleine Wort-Schritte,
@@ -28,64 +24,71 @@ export function PathsPage() {
   const [stations, setStations] = useState<RoadmapStation[] | null>(null);
   const [open, setOpen] = useState<CatalogCollection | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [level, setLevel] = useState<string | null>(null);
   const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
   const status = useSyncStatus();
+  const onDevice = !!usePacks().metas[`${lang}:${user.nativeLang}`]?.catalog;
   const [params, setParams] = useSearchParams();
   const openParam = params.get("open");
 
   useEffect(() => {
     setStations(null);
+    setLevel(null);
     setOpen(null);
     setError(null);
-    api.roadmap(lang).then(setStations).catch(() => setError("Lernpfad konnte nicht geladen werden."));
+    dict.roadmap(lang, user.nativeLang).then(setStations).catch(() => setError(t("Lernpfad konnte nicht geladen werden.")));
     // Direktlink (/paths?open=<id>), z. B. aus der Einführung
-    if (openParam) api.pathDetail(openParam, user.nativeLang).then(setOpen).catch(() => setError("Schritt nicht verfügbar."));
+    if (openParam) dict.pathDetail(lang, openParam, user.nativeLang).then(setOpen).catch(() => setError(t("Schritt nicht verfügbar.")));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [lang, openParam]);
 
   const glyphRows = useGlyphProgress(lang);
   const glyphSeen = useMemo(() => {
-    const seen: Record<GlyphScript, number> = { hiragana: 0, katakana: 0, kanji: 0 };
-    for (const r of glyphRows.values()) if (r.read || r.write || r.traces > 0) seen[r.script as GlyphScript]++;
+    const seen: Partial<Record<GlyphScript, number>> = {};
+    for (const r of glyphRows.values()) if (wasSeen(r)) seen[r.script as GlyphScript] = (seen[r.script as GlyphScript] ?? 0) + 1;
     return seen;
   }, [glyphRows]);
 
-  const openPath = (p: CatalogCollection) => api.pathDetail(p.id, user.nativeLang).then(setOpen).catch(() => setError("Schritt nicht verfügbar."));
+  const openPath = (p: CatalogCollection) => dict.pathDetail(lang, p.id, user.nativeLang).then(setOpen).catch(() => setError(t("Schritt nicht verfügbar.")));
 
-  if (learning.length === 0) return <Empty>Wähle unter Profil eine Lernsprache.</Empty>;
+  if (learning.length === 0) return <Empty>{t("Wähle unter Profil eine Lernsprache.")}</Empty>;
   if (open) return <CatalogDetail id={open.id} lang={lang} native={user.nativeLang} onBack={() => { setOpen(null); if (openParam) setParams({}, { replace: true }); }} cards={cards} />;
+
+  // Persisch, Deutsch, Japanisch: Pfad nach Niveaus, die Einheiten bringen ihre Wörter mit.
+  const byLevel = !!stations?.some((s) => s.kind === "words" && s.lemmas);
 
   return (
     <div className="stack">
-      <PageHeader icon={<IconPaths size={22} />} tone="qt-lime" title={learning.length > 1 ? `Lernpfad · ${LANGUAGES[lang].name}` : "Lernpfad"} subtitle="Unsere Empfehlung, in welcher Reihenfolge du vorgehst" />
-      {!status.online && <div className="warn-box">Offline – der Lernpfad wird erst geladen, wenn du wieder online bist.</div>}
+      <PageHeader icon={<IconPaths size={22} />} tone="qt-lime" title={learning.length > 1 ? t("Lernpfad · {lang}", { lang: langName(lang) }) : t("Lernpfad")} subtitle={t("Unsere Empfehlung, in welcher Reihenfolge du vorgehst")} />
+      {!status.online && !onDevice && <div className="warn-box">{t("Offline – der Lernpfad wird erst geladen, wenn du wieder online bist.")}</div>}
       {error && <div className="error">{error}</div>}
-      {stations === null && !error && <div className="muted">Lade …</div>}
-      {stations && stations.length > 0 && (
+      {stations === null && !error && <div className="muted">{t("Lade …")}</div>}
+      {stations && byLevel && <LevelPath stations={stations} lang={lang} cards={cards} level={level} onLevel={setLevel} onOpen={openPath} />}
+      {stations && stations.length > 0 && !byLevel && (
         <ol className="roadmap">
           {stations.map((s, i) => (
             <li key={s.kind === "glyphs" ? s.script : s.kind === "words" ? s.path.id : s.collection.id} className="card roadmap-step">
-              <span className="roadmap-no" aria-hidden>{i + 1}</span>
+              <span className="roadmap-no" aria-hidden>{num(i + 1)}</span>
               {s.kind === "glyphs" && (
                 <div className="stack-tight">
-                  <Link to={`/glyphs?script=${s.script}`} onClick={() => setActiveLang(lang)}><b>{GLYPH_STEP[s.script].title}</b></Link>
-                  <div className="muted small">{GLYPH_STEP[s.script].description}</div>
-                  <div className="small">{glyphSeen[s.script]} von {GLYPH_STEP[s.script].total} Zeichen geübt</div>
+                  <Link to={`/glyphs?script=${s.script}`} onClick={() => setActiveLang(lang)}><b>{SCRIPT_STEP[s.script].title}</b></Link>
+                  <div className="muted small">{SCRIPT_STEP[s.script].description}</div>
+                  <div className="small">{t("{seen} von {total} Zeichen geübt", { seen: glyphSeen[s.script] ?? 0, total: SCRIPT_STEP[s.script].total })}</div>
                 </div>
               )}
               {s.kind === "words" && (
                 <div className="stack-tight">
-                  <button className="link" onClick={() => openPath(s.path)}><b>{s.path.title.replace(/^Schritt \d+: /, "Wörter: ")}</b></button>
-                  <div className="muted small">{s.path.description} · {s.path.itemCount} Wörter</div>
+                  <button className="link" onClick={() => openPath(s.path)}><b>{t("Wörter: {title}", { title: localText(s.path.titleText ?? s.path.title).replace(/^(?:Schritt|Step|گام) [\d۰-۹]+: /, "") })}</b></button>
+                  <div className="muted small">{localText(s.path.descriptionText ?? s.path.description)} · {tn(s.path.itemCount, "{n} Wort", "{n} Wörter")}</div>
                   {s.path.level && <CefrBadge level={s.path.level} lang={lang} />}
                 </div>
               )}
               {s.kind === "collection" && (
                 <div className="stack-tight">
                   <Link to={`/collections?open=${encodeURIComponent(s.collection.id)}`} onClick={() => setActiveLang(lang)}>
-                    <b>{s.collection.mediaType ? `${MEDIA_LABEL[s.collection.mediaType as keyof typeof MEDIA_LABEL] ?? ""}: ` : ""}{s.collection.title}</b>
+                    <b>{s.collection.mediaType ? `${MEDIA_LABEL[s.collection.mediaType as keyof typeof MEDIA_LABEL] ?? ""}: ` : ""}{localText(s.collection.titleText ?? s.collection.title)}</b>
                   </Link>
-                  <div className="muted small">{s.note} · {s.collection.itemCount} Wörter</div>
+                  <div className="muted small">{localText(s.noteText ?? s.note)} · {tn(s.collection.itemCount, "{n} Wort", "{n} Wörter")}</div>
                   {s.collection.level && <CefrBadge level={s.collection.level} lang={lang} />}
                 </div>
               )}
@@ -95,11 +98,11 @@ export function PathsPage() {
       )}
       {stations?.length === 0 && (
         <Empty>
-          Für {LANGUAGES[lang].name} gibt es noch keinen empfohlenen Einstieg. Unter <Link to="/collections">Sammlungen</Link> findest du Grundwortschatz, Themen und Medien.
+          {tx("Für {lang} gibt es noch keinen empfohlenen Einstieg. Unter {link} findest du Grundwortschatz, Themen und Medien.", { lang: langName(lang), link: <Link to="/collections">{t("Sammlungen")}</Link> })}
         </Empty>
       )}
       <div className="muted small">
-        Danach: <Link to="/collections">Sammlungen</Link> mit Themen (Farben, Tiere …), Liedern und Grundwortschatz – und dort unter „Lernstand“ prüfen, wie viel du von einem Niveau schon kannst.
+        {tx("Danach: {link} mit Themen (Farben, Tiere …), Liedern und Grundwortschatz – und dort unter „Lernstand“ prüfen, wie viel du von einem Niveau schon kannst.", { link: <Link to="/collections">{t("Sammlungen")}</Link> })}
       </div>
     </div>
   );

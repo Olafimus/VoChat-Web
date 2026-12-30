@@ -1,0 +1,48 @@
+title: Beim Einkaufen | Shopping | خرید کردن
+description: Du kannst nach Preisen fragen, Mengen nennen und etwas kaufen. | You can ask for prices, say how many and buy things. | شما می‌توانید قیمت بپرسید، تعداد را بگویید و خرید کنید.
+grammar: masen
+== sentences
+すみません、これはいくらですか。 | Entschuldigung, wie viel kostet das? | Excuse me, how much is this?
+そのかばんを一つください。 | Eine von den Taschen da, bitte. | One of those bags, please.
+この店の果物は安いです。 | Das Obst in diesem Laden ist billig. | The fruit in this shop is cheap.
+高いですから、買いません。 | Es ist teuer, deshalb kaufe ich es nicht. | It is expensive, so I won't buy it.
+もっと小さい箱はありませんか。 | Haben Sie keine kleinere Schachtel? | Don't you have a smaller box?
+デパートで母と買い物をします。 | Ich kaufe mit meiner Mutter im Kaufhaus ein. | I go shopping with my mother at the department store.
+== words
+店 | みせ | noun | Laden, Geschäft | shop, store | مغازه | この店は八時に開きます。 | Dieser Laden öffnet um acht. | This shop opens at eight.
+一 | いち | num | eins | one | یک | 電話番号の最後は一です。 | Die Telefonnummer endet auf eins. | The phone number ends in one.
+いくら | いくら | adv | wie viel (Preis) | how much | چقدر، چند | この時計はいくらですか。 | Wie viel kostet diese Uhr? | How much is this watch?
+お金 | おかね | noun | Geld | money | پول | 今日はお金がありません。 | Heute habe ich kein Geld. | I have no money today.
+買う | かう | verb | kaufen | to buy | خریدن | 私は新しいかばんを買います。 | Ich kaufe eine neue Tasche. | I will buy a new bag.
+一つ | ひとつ | num | ein Stück | one thing | یکی، یک عدد | りんごを一つください。 | Einen Apfel, bitte. | One apple, please.
+高い | たかい | adj | teuer, hoch | expensive, high | گران، بلند | このコートは高いです。 | Dieser Mantel ist teuer. | This coat is expensive.
+かばん | かばん | noun | Tasche | bag | کیف | 黒いかばんが欲しいです。 | Ich hätte gern eine schwarze Tasche. | I want a black bag.
+二 | に | num | zwei | two | دو | 部屋は二階にあります。 | Das Zimmer ist im ersten Stock. | The room is on the second floor.
+デパート | デパート | noun | Kaufhaus | department store | فروشگاه بزرگ | デパートは駅の前にあります。 | Das Kaufhaus ist vor dem Bahnhof. | The department store is in front of the station.
+ください | ください | expr | bitte geben Sie mir | please give me | لطفاً بدهید | 切手を五まいください。 | Fünf Briefmarken, bitte. | Five stamps, please.
+百 | ひゃく | num | hundert | hundred | صد | これは百円です。 | Das kostet hundert Yen. | This is one hundred yen.
+売る | うる | verb | verkaufen | to sell | فروختن | あの店はパンを売ります。 | Der Laden dort verkauft Brot. | That shop sells bread.
+二つ | ふたつ | num | zwei Stück | two things | دو تا | ケーキを二つ買います。 | Ich kaufe zwei Stück Kuchen. | I will buy two cakes.
+安い | やすい | adj | billig, günstig | cheap | ارزان | その靴は安いです。 | Die Schuhe da sind billig. | Those shoes are cheap.
+財布 | さいふ | noun | Geldbörse | wallet | کیف پول | 財布はかばんの中にあります。 | Die Geldbörse ist in der Tasche. | The wallet is in the bag.
+三 | さん | num | drei | three | سه | 今、三時です。 | Es ist jetzt drei Uhr. | It is three o'clock now.
+たくさん | たくさん | adv | viel, viele | a lot, many | زیاد، خیلی | 本をたくさん買います。 | Ich kaufe viele Bücher. | I buy lots of books.
+買い物 | かいもの | noun | Einkauf | shopping | خرید | 土曜日に買い物をします。 | Am Samstag gehe ich einkaufen. | I go shopping on Saturday.
+千 | せん | num | tausend | thousand | هزار | このシャツは千円です。 | Dieses Hemd kostet tausend Yen. | This shirt is one thousand yen.
+いくつ | いくつ | adv | wie viele, wie alt | how many, how old | چند تا، چند سال | 卵はいくつありますか。 | Wie viele Eier gibt es? | How many eggs are there?
+三つ | みっつ | num | drei Stück | three things | سه تا | 箱が三つあります。 | Es sind drei Schachteln da. | There are three boxes.
+箱 | はこ | noun | Schachtel, Kiste | box | جعبه | 箱の中にお菓子があります。 | In der Schachtel sind Süßigkeiten. | There are sweets in the box.
+少し | すこし | adv | ein wenig | a little | کمی | 砂糖を少しください。 | Ein wenig Zucker, bitte. | A little sugar, please.
+八百屋 | やおや | noun | Gemüsehändler | greengrocer | سبزی‌فروشی | 八百屋で野菜を買います。 | Ich kaufe Gemüse beim Gemüsehändler. | I buy vegetables at the greengrocer's.
+四 | よん | num | vier | four | چهار | 私の部屋は四番です。 | Mein Zimmer hat die Nummer vier. | My room is number four.
+欲しい | ほしい | adj | haben wollen | wanted, to want | خواستن | 新しい靴が欲しいです。 | Ich möchte neue Schuhe haben. | I want new shoes.
+物 | もの | noun | Sache, Ding | thing | چیز | いろいろな物を売ります。 | Sie verkaufen allerlei Dinge. | They sell all sorts of things.
+多い | おおい | adj | viel, zahlreich | many, much | زیاد، پرشمار | この町は店が多いです。 | In dieser Stadt gibt es viele Läden. | This town has many shops.
+四つ | よっつ | num | vier Stück | four things | چهار تا | みかんを四つください。 | Vier Mandarinen, bitte. | Four mandarins, please.
+もっと | もっと | adv | mehr, noch mehr | more | بیشتر | もっと安いのはありますか。 | Gibt es etwas Billigeres? | Is there a cheaper one?
+全部 | ぜんぶ | noun | alles | all, everything | همه، کل | 全部でいくらですか。 | Wie viel kostet alles zusammen? | How much is it altogether?
+五 | ご | num | fünf | five | پنج | 店は五時に閉まります。 | Der Laden schließt um fünf. | The shop closes at five.
+少ない | すくない | adj | wenig | few, little | کم | 今日は客が少ないです。 | Heute sind wenige Kunden da. | There are few customers today.
+要る | いる | verb | brauchen | to need | لازم داشتن | 袋は要りません。 | Ich brauche keine Tüte. | I don't need a bag.
+五つ | いつつ | num | fünf Stück | five things | پنج تا | いすが五つあります。 | Es gibt fünf Stühle. | There are five chairs.
+半分 | はんぶん | noun | Hälfte | half | نصف | このパンを半分ください。 | Die Hälfte von diesem Brot, bitte. | Half of this bread, please.

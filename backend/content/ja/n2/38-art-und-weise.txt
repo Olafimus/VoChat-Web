@@ -1,0 +1,45 @@
+title: Adverbien: Art, Klang und Eindruck | Adverbs: manner, sound and impression | قیدها: حالت، صدا و برداشت
+description: Du kannst anschaulich beschreiben, wie etwas geschieht, klingt und wirkt. | You can vividly describe how something happens, sounds and feels. | شما می‌توانید به‌طور ملموس توصیف کنید که چیزی چگونه اتفاق می‌افتد، چه صدایی دارد و چه حسی می‌دهد.
+== sentences
+うっかりして、傘を電車に忘れました。 | Aus Unachtsamkeit habe ich den Schirm in der Bahn vergessen. | I carelessly left my umbrella on the train.
+掃除をしたら、気分がすっきりしました。 | Nach dem Putzen fühlte ich mich wie befreit. | After cleaning, I felt refreshed.
+各自でお弁当を持って来てください。 | Bringen Sie bitte jeder selbst eine Lunchbox mit. | Please each bring your own lunch box.
+広々とした公園で、子供たちが生き生きと遊んでいます。 | In dem weitläufigen Park spielen die Kinder voller Leben. | Children are playing full of life in the spacious park.
+彼は何かぶつぶつ独り言を言っていました。 | Er murmelte irgendetwas vor sich hin. | He was muttering something to himself.
+全員が揃うまで、ここで待ちましょう。 | Warten wir hier, bis alle da sind. | Let's wait here until everyone is here.
+== words
+いちいち | いちいち | adv | jedes Mal einzeln | one by one, every single time | یکی‌یکی | 小さいことをいちいち気にしないでください。 | Nehmen Sie sich nicht jede Kleinigkeit zu Herzen. | Please don't worry about every little thing.
+ぴかぴか | ぴかぴか | adv | blitzblank, glänzend | shiny, sparkling | برّاق | 靴をぴかぴかに磨きました。 | Ich habe die Schuhe blitzblank geputzt. | I polished my shoes until they shone.
+各々 | おのおの | noun | jeder für sich | each one | هر کدام | 考え方は人各々違います。 | Jeder Mensch denkt für sich anders. | Each person thinks differently.
+こっそり | こっそり | adv | heimlich | secretly, stealthily | یواشکی | 弟はこっそりケーキを食べました。 | Mein Bruder hat heimlich den Kuchen gegessen. | My younger brother secretly ate the cake.
+不規則 | ふきそく | adj | unregelmäßig | irregular | نامنظم | 不規則な生活は体によくありません。 | Ein unregelmäßiger Lebensrhythmus ist ungesund. | An irregular lifestyle is bad for your health.
+囁く | ささやく | verb | flüstern | to whisper | پچ‌پچ کردن | 彼女は私の耳元で囁きました。 | Sie flüsterte mir ins Ohr. | She whispered in my ear.
+まあまあ | まあまあ | adv | so einigermaßen | so-so, passable | بد نبودن | 今度の試験はまあまあできました。 | Die Prüfung diesmal lief so einigermaßen. | I did reasonably well on this exam.
+並行 | へいこう | noun | Parallelität, gleichzeitiger Verlauf | parallel, side by side | موازی | 線路は道路と並行して走っています。 | Die Gleise verlaufen parallel zur Straße. | The tracks run parallel to the road.
+ふわふわ | ふわふわ | adv | weich und luftig | fluffy, soft | پف‌دار | この布団はふわふわで気持ちがいいです。 | Diese Decke ist herrlich weich und luftig. | This futon is fluffy and feels nice.
+別々 | べつべつ | adj | getrennt, einzeln | separate | جداگانه | お会計は別々にお願いします。 | Wir möchten bitte getrennt bezahlen. | Separate bills, please.
+現に | げんに | adv | tatsächlich, wirklich | actually, as a matter of fact | عملاً | 現に私はこの目でそれを見ました。 | Ich habe das tatsächlich mit eigenen Augen gesehen. | I actually saw it with my own eyes.
+うろうろ | うろうろ | adv | ziellos hin und her | loitering, wandering about | سرگردان | 変な男が家の前をうろうろしています。 | Ein seltsamer Mann streicht vor dem Haus herum. | A strange man is loitering in front of the house.
+はきはき | はきはき | adv | klar und munter | briskly, clearly | شمرده و سرحال | 質問にはきはきと答えてください。 | Beantworten Sie die Fragen bitte klar und deutlich. | Please answer the questions clearly and briskly.
+点々 | てんてん | adv | hier und da verstreut | scattered here and there | پراکنده | 床に水が点々と落ちています。 | Auf dem Boden sind hier und da Wassertropfen. | There are drops of water here and there on the floor.
+揃える | そろえる | verb | ordentlich hinstellen, zusammenstellen | to arrange, to line up | مرتب کردن | 玄関で靴を揃えてください。 | Stellen Sie bitte im Eingang die Schuhe ordentlich hin. | Please line up your shoes at the entrance.
+何々 | なになに | pron | das und das, so und so | such and such | فلان و بهمان | 欠席するときは、理由は何々と書いてください。 | Wenn Sie fehlen, schreiben Sie, dass der Grund der und der ist. | When you are absent, write that the reason is such and such.
+おおざっぱ | おおざっぱ | adj | grob, ungenau | rough, broad | سرسری | 費用をおおざっぱに計算してみました。 | Ich habe die Kosten einmal grob überschlagen. | I made a rough calculation of the costs.
+相互 | そうご | noun | Gegenseitigkeit | mutual, each other | متقابل | 両国は相互の理解を深めています。 | Die beiden Länder vertiefen das gegenseitige Verständnis. | The two countries are deepening mutual understanding.
+もたれる | もたれる | verb | sich anlehnen | to lean against | تکیه دادن | 壁にもたれて、本を読んでいました。 | Ich lehnte an der Wand und las ein Buch. | I was leaning against the wall reading a book.
+すっきり | すっきり | adv | erfrischt, befreit | refreshed, clear | سرحال | よく寝たので、頭がすっきりしました。 | Ich habe gut geschlafen und bin jetzt wieder klar im Kopf. | I slept well, so my head feels clear.
+銘々 | めいめい | noun | jeder Einzelne | each individual | هر یک | 料理は銘々の皿に分けて出します。 | Das Essen wird für jeden auf einem eigenen Teller serviert. | The food is served on individual plates.
+ひとりでに | ひとりでに | adv | von selbst | by itself | خودبه‌خود | このドアはひとりでに閉まります。 | Diese Tür schließt sich von selbst. | This door closes by itself.
+あれこれ | あれこれ | adv | dies und das, hin und her | this and that | این و آن | 旅行の前にあれこれ考えて、眠れませんでした。 | Vor der Reise ging mir so vieles durch den Kopf, dass ich nicht schlafen konnte. | I thought about this and that before the trip and couldn't sleep.
+悠々 | ゆうゆう | adv | gemächlich, mit Leichtigkeit | leisurely, easily | با خیال راحت | 早く出たので、悠々間に合いました。 | Ich bin früh los und kam locker rechtzeitig an. | I left early, so I made it with time to spare.
+ぶつぶつ | ぶつぶつ | adv | murrend, vor sich hin brummend | muttering, grumbling | غرغرکنان | 父はぶつぶつ文句を言っています。 | Mein Vater brummt seine Beschwerden vor sich hin. | My father is grumbling and complaining.
+所々 | ところどころ | adv | stellenweise | here and there | جابه‌جا | この本は所々難しい言葉があります。 | In diesem Buch gibt es stellenweise schwere Wörter. | There are difficult words here and there in this book.
+生き生き | いきいき | adv | lebhaft, voller Leben | lively, vividly | سرزنده | 雨の後、花が生き生きしています。 | Nach dem Regen sehen die Blumen wieder frisch aus. | After the rain, the flowers look full of life.
+各自 | かくじ | noun | jeder selbst | each person | هر کس خودش | ごみは各自で持ち帰ってください。 | Bitte nimmt jeder seinen Müll selbst wieder mit. | Please each take your own rubbish home.
+しいんと | しいんと | adv | totenstill | in dead silence | در سکوت مطلق | 教室は急にしいんとなりました。 | Im Klassenzimmer wurde es plötzlich totenstill. | The classroom suddenly fell completely silent.
+一定 | いってい | noun | Festgelegtsein, Gleichbleiben | fixed, constant | ثابت | 部屋の温度は一定に保たれています。 | Die Zimmertemperatur wird konstant gehalten. | The room temperature is kept constant.
+うっかり | うっかり | adv | aus Unachtsamkeit, versehentlich | carelessly, inadvertently | از روی حواس‌پرتی | うっかり約束を忘れてしまいました。 | Ich habe die Verabredung aus Versehen vergessen. | I carelessly forgot the appointment.
+広々 | ひろびろ | adv | weitläufig, geräumig | spacious, wide open | دلباز | 新しい部屋は広々としています。 | Das neue Zimmer ist schön geräumig. | The new room is spacious.
+独り言 | ひとりごと | noun | Selbstgespräch | talking to oneself | حرف زدن با خود | 祖父はよく独り言を言います。 | Mein Großvater führt oft Selbstgespräche. | My grandfather often talks to himself.
+揃う | そろう | verb | vollzählig sein, zusammenkommen | to be all present, to be complete | جمع شدن | 家族がみんな揃いました。 | Die ganze Familie ist jetzt beisammen. | The whole family is here now.
+へる | へる | verb | abnehmen, weniger werden | to decrease | کم شدن | この村の人口は年々へっています。 | Die Einwohnerzahl des Dorfes nimmt jedes Jahr ab. | The population of this village is decreasing every year.

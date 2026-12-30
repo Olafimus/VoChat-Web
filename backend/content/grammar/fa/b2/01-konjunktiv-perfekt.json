@@ -1,0 +1,31 @@
+{
+"id":"konjunktiv-perfekt","topic":"mood",
+"title":{"de":"Vermutungen: باید رفته باشد","en":"Guessing about the past: باید رفته باشد"},
+"summary":{"de":"Du kannst über Vergangenes vermuten, hoffen und zweifeln.","en":"You can guess, hope and doubt about the past."},
+"blocks":[
+{"type":"text","text":{"de":"Der **Konjunktiv Perfekt** besteht aus dem Partizip und **باشم** (Konjunktiv von بودن): رفته باشم. Man benutzt ihn für Vergangenes, das nicht sicher ist: شاید رفته باشد „vielleicht ist er gegangen“.","en":"The **perfect subjunctive** is the past participle plus **باشم** (subjunctive of بودن): رفته باشم. It is used for past events that are not certain: شاید رفته باشد “he may have gone”."}},
+{"type":"table","head":[{"de":"Person","en":"Person"},{"de":"Form","en":"Form"},{"de":"verneint","en":"negative"}],"rows":[["من","دیده باشم","ندیده باشم"],["تو","دیده باشی","ندیده باشی"],["او","دیده باشد","ندیده باشد"],["ما","دیده باشیم","ندیده باشیم"],["شما","دیده باشید","ندیده باشید"],["آن‌ها","دیده باشند","ندیده باشند"]]},
+{"type":"examples","items":[
+{"text":"چراغ‌ها خاموش است؛ **باید خوابیده باشند**.","reading":"čerāqhā xāmuš ast; bāyad xābide bāšand","de":"Die Lichter sind aus; sie müssen eingeschlafen sein.","en":"The lights are off; they must have gone to sleep."},
+{"text":"**شاید** پیام مرا **ندیده باشد**.","reading":"šāyad payām-e marā nadide bāšad","de":"Vielleicht hat er meine Nachricht nicht gesehen.","en":"Maybe he hasn't seen my message."},
+{"text":"امیدوارم سالم **رسیده باشید**.","reading":"omidvāram sālem reside bāšid","de":"Ich hoffe, Sie sind gut angekommen.","en":"I hope you arrived safely."},
+{"text":"**ممکن است** کلیدم را در ماشین **جا گذاشته باشم**.","reading":"momken ast kelidam rā dar māšin jā gozāšte bāšam","de":"Kann sein, dass ich meinen Schlüssel im Auto gelassen habe.","en":"I may have left my key in the car."},
+{"text":"فکر نمی‌کنم او این را **گفته باشد**.","reading":"fekr nemikonam u in rā gofte bāšad","de":"Ich glaube nicht, dass er das gesagt hat.","en":"I don't think he said that."}
+]},
+{"type":"text","text":{"de":"**باید** + Konjunktiv Perfekt ist eine starke **Vermutung**: باید رفته باشد „er muss gegangen sein“. **باید** + می-Vergangenheit ist dagegen eine versäumte **Pflicht**: باید می‌رفت „er hätte gehen sollen“.","en":"**باید** + perfect subjunctive is a strong **assumption**: باید رفته باشد “he must have gone”. **باید** + می-past, however, is a missed **duty**: باید می‌رفت “he should have gone”."}},
+{"type":"tip","text":{"de":"Nur باشـ wird gebeugt, das Partizip bleibt gleich. Die Verneinung steht am Partizip: **ن**رفته باشد, bei zusammengesetzten Verben: تمام **ن**کرده باشد.","en":"Only باشـ is conjugated; the participle stays the same. The negative goes on the participle: **ن**رفته باشد, in compounds: تمام **ن**کرده باشد."}}
+],
+"exercises":[
+{"type":"choice","q":"زمین خیس است؛ دیشب باید باران ___.","options":["آمده باشد","بیاید","می‌آمد که","خواهد آمد"],"answer":0,"tr":{"de":"Der Boden ist nass; letzte Nacht muss es geregnet haben.","en":"The ground is wet; it must have rained last night."}},
+{"type":"choice","q":"امیدوارم امتحانت را خوب ___.","options":["داده بودی","می‌دادی","داده باشی","دادن"],"answer":2,"tr":{"de":"Ich hoffe, du hast deine Prüfung gut geschrieben.","en":"I hope you did well in your exam."}},
+{"type":"choice","q":"تو باید دیروز به من زنگ ___! چرا نزدی؟","options":["زده باشی","می‌زدی","بزنی"],"answer":1,"tr":{"de":"Du hättest mich gestern anrufen sollen! Warum hast du es nicht getan?","en":"You should have called me yesterday! Why didn't you?"},"why":{"de":"Versäumte Pflicht: باید + می-Vergangenheit.","en":"Missed duty: باید + می-past."}},
+{"type":"choice","q":"جواب نمی‌دهد. شاید گوشی‌اش خاموش ___.","options":["شدن","بشده","شود باشد","شده باشد"],"answer":3,"tr":{"de":"Er antwortet nicht. Vielleicht ist sein Handy ausgegangen.","en":"He isn't answering. His phone may have switched off."}},
+{"type":"choice","q":"ممکن است ما راه را اشتباه ___.","options":["آمده باشد","آمده باشیم","آمده باشند"],"answer":1,"tr":{"de":"Vielleicht sind wir falsch gefahren.","en":"We may have come the wrong way."}},
+{"type":"choice","q":"فکر نمی‌کنم آن‌ها هنوز شام ___.","options":["خورده باشند","خورده باشد","خورده باشم"],"answer":0,"tr":{"de":"Ich glaube nicht, dass sie schon gegessen haben.","en":"I don't think they have had dinner yet."}},
+{"type":"type","q":"شاید او قبلاً این فیلم را دیده ___. (بودن)","answers":["باشد"],"tr":{"de":"Vielleicht hat er diesen Film schon gesehen.","en":"He may have seen this film before."}},
+{"type":"type","q":"امیدوارم ناراحت ___ باشی. (نشدن)","answers":["نشده"],"tr":{"de":"Ich hoffe, du bist nicht gekränkt.","en":"I hope you weren't upset."}},
+{"type":"order","parts":["باید","قطار","را","از","دست","داده","باشند"],"tr":{"de":"Sie müssen den Zug verpasst haben.","en":"They must have missed the train."}},
+{"type":"order","parts":["ممکن","است","آدرس","را","فراموش","کرده","باشد"],"tr":{"de":"Vielleicht hat er die Adresse vergessen.","en":"He may have forgotten the address."}},
+{"type":"order","parts":["شاید","هنوز","از","سر","کار","برنگشته","باشد"],"tr":{"de":"Vielleicht ist sie noch nicht von der Arbeit zurück.","en":"Maybe she isn't back from work yet."}}
+]
+}

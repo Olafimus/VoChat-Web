@@ -1,0 +1,51 @@
+title: Erste Sätze | First sentences | جمله‌های اول
+description: Du kannst dich vorstellen und erste Fragen stellen. | You can introduce yourself and ask first questions. | شما می‌توانید خودتان را معرفی کنید و اولین سؤال‌ها را بپرسید.
+grammar: present.1s, present.3s
+== sentences
+Hallo, ich heiße Sara. | Hello, my name is Sara. | سلام، اسم من سارا است.
+Woher kommst du? | Where are you from? | تو اهل کجایی؟
+Ich komme aus Deutschland. | I come from Germany. | من اهل آلمان هستم.
+Er wohnt in Berlin. | He lives in Berlin. | او در برلین زندگی می‌کند.
+Sprichst du Deutsch? | Do you speak German? | تو آلمانی صحبت می‌کنی؟
+Ja, aber nicht gut. | Yes, but not well. | بله، ولی نه خیلی خوب.
+== words
+hallo | intj | hello, hi | سلام | Hallo, wie heißt du? | Hello, what is your name? | سلام، اسم تو چیست؟
+ich | pron | I | من | Ich heiße Ali. | My name is Ali. | اسم من علی است.
+heißen | verb | to be called | نام داشتن | Sie heißt Mina. | Her name is Mina. | اسم او مینا است.
+du | pron | you | تو | Du sprichst gut Deutsch. | You speak German well. | تو آلمانی را خوب صحبت می‌کنی.
+woher | adv | from where | اهل کجا, از کجا | Woher kommt er? | Where does he come from? | او اهل کجاست؟
+kommen | verb | to come | آمدن | Ich komme aus Hamburg. | I come from Hamburg. | من اهل هامبورگ هستم.
+aus | prep | from, out of | از, اهل | Er ist aus Berlin. | He is from Berlin. | او اهل برلین است.
+der | det | the (masculine) | حرف تعریف مذکر | Der Name ist gut. | The name is good. | این اسم خوب است.
+Name | m | name | اسم, نام | Der Name ist Reza. | The name is Reza. | اسم رضا است.
+wo | adv | where | کجا | Wo wohnst du? | Where do you live? | تو کجا زندگی می‌کنی؟
+wohnen | verb | to live | زندگی کردن, سکونت داشتن | Ich wohne in Köln. | I live in Cologne. | من در کلن زندگی می‌کنم.
+in | prep | in | در, توی | Sie wohnt in Deutschland. | She lives in Germany. | او در آلمان زندگی می‌کند.
+er | pron | he | او (مرد) | Er heißt Jonas. | His name is Jonas. | اسم او یوناس است.
+die | det | the (feminine, plural) | حرف تعریف مؤنث | Die Stadt ist gut. | The city is good. | این شهر خوب است.
+Stadt | f | city, town | شهر | Wie heißt die Stadt? | What is the city called? | اسم این شهر چیست؟
+das | det | the (neuter), that | حرف تعریف خنثی, این | Das ist hier. | That is here. | آن اینجاست.
+Land | n | country | کشور | Das Land heißt Deutschland. | The country is called Germany. | اسم این کشور آلمان است.
+sein | verb | to be | بودن | Ich bin in Berlin. | I am in Berlin. | من در برلین هستم.
+sie | pron | she, they | او (زن), آن‌ها | Sie kommt aus Bonn. | She comes from Bonn. | او اهل بن است.
+haben | verb | to have | داشتن | Die Stadt hat einen Namen. | The city has a name. | این شهر اسم دارد.
+ein | det | a, an, one | یک | Das ist ein Land. | That is a country. | این یک کشور است.
+wer | pron | who | چه کسی, کی | Wer ist das? | Who is that? | آن کیست؟
+was | pron | what | چه, چی | Was ist das? | What is that? | این چیست؟
+kein | det | no, not a | هیچ, نه یک | Das ist kein Name. | That is not a name. | این اسم نیست.
+nein | part | no | نه, خیر | Nein, ich bin nicht Anna. | No, I am not Anna. | نه، من آنا نیستم.
+nicht | part | not | نه (نفی) | Er ist nicht hier. | He is not here. | او اینجا نیست.
+hier | adv | here | اینجا | Ich wohne hier. | I live here. | من اینجا زندگی می‌کنم.
+Deutschland | n | Germany | آلمان | Deutschland ist ein Land. | Germany is a country. | آلمان یک کشور است.
+wie | adv | how, what | چطور, چه | Wie heißt das hier? | What is this called here? | به این اینجا چه می‌گویند؟
+sprechen | verb | to speak | صحبت کردن, حرف زدن | Er spricht gut Deutsch. | He speaks German well. | او آلمانی را خوب صحبت می‌کند.
+Deutsch | n | German (language) | آلمانی (زبان) | Deutsch ist gut. | German is good. | آلمانی خوب است.
+gut | adj | good, well | خوب | Die Stadt ist auch gut. | The city is good too. | این شهر هم خوب است.
+auch | adv | also, too | هم, نیز | Ich komme auch aus Berlin. | I also come from Berlin. | من هم اهل برلین هستم.
+und | conj | and | و | Er und ich wohnen hier. | He and I live here. | من و او اینجا زندگی می‌کنیم.
+oder | conj | or | یا | Bist du Ali oder Reza? | Are you Ali or Reza? | تو علی هستی یا رضا؟
+aber | conj | but | ولی, اما | Ja, aber nicht hier. | Yes, but not here. | بله، ولی نه اینجا.
+ja | part | yes | بله, آره | Ja, ich bin Sara. | Yes, I am Sara. | بله، من سارا هستم.
+bitte | intj | please, you're welcome | لطفاً, خواهش می‌کنم | Wie ist der Name, bitte? | What is the name, please? | اسمتان چیست، لطفاً؟
+danke | intj | thank you, thanks | ممنون, مرسی | Danke, das ist gut. | Thank you, that is good. | ممنون، خوب است.
+tschüss | intj | bye | خداحافظ | Tschüss und danke! | Bye and thank you! | خداحافظ و ممنون!

@@ -1,0 +1,51 @@
+title: Zusammengesetzte Verben | Compound verbs | فعل‌های مرکب
+description: Du kannst mit zusammengesetzten Verben Vorgänge im Beruf und Alltag genau ausdrücken. | You can use compound verbs to describe processes at work and in daily life precisely. | شما می‌توانید با فعل‌های مرکب، روندهای کاری و روزمره را دقیق بیان کنید.
+== sentences
+売れ行きが悪いので、会社は値段を引き下げることに取り組んでいます。 | Weil sich die Ware schlecht verkauft, arbeitet die Firma daran, den Preis zu senken. | Because sales are poor, the company is working on cutting the price.
+雨で試合を見合わせたので、予定を切り替えました。 | Da das Spiel wegen Regens verschoben wurde, haben wir umgeplant. | As the match was put off for rain, we changed our plans.
+久しぶりに町で先生に出くわして、呼び止めました。 | Ich lief in der Stadt zufällig meinem Lehrer über den Weg und hielt ihn an. | I ran into my old teacher in town and called him to a stop.
+山の上から町を見渡して、昔を振り返りました。 | Vom Berg aus überblickte ich die Stadt und dachte an früher zurück. | Looking out over the town from the mountain, I thought back on the past.
+二人の話が食い違っているので、計画を立て直しましょう。 | Die Angaben der beiden stimmen nicht überein, also überarbeiten wir den Plan. | Their accounts don't match, so let's rework the plan.
+皆でやり遂げた後、会場はとても盛り上がりました。 | Nachdem wir es gemeinsam geschafft hatten, war die Stimmung im Saal großartig. | After we all saw it through, the hall was buzzing.
+== words
+引き下げる | ひきさげる | verb | senken, herabsetzen | to lower, to reduce | پایین آوردن | 銀行は金利を引き下げました。 | Die Bank hat den Zinssatz gesenkt. | The bank lowered the interest rate.
+取り寄せる | とりよせる | verb | bestellen, kommen lassen | to order in | سفارش دادن (از راه دور) | 北海道から魚を取り寄せました。 | Ich habe Fisch aus Hokkaido kommen lassen. | I ordered fish from Hokkaido.
+差し出す | さしだす | verb | hinhalten, reichen | to hold out, to offer | جلو آوردن | 彼は黙って右手を差し出しました。 | Er streckte schweigend die rechte Hand aus. | He held out his right hand without a word.
+見落とす | みおとす | verb | übersehen | to overlook | از نظر انداختن | 大事な点を見落としていました。 | Ich hatte einen wichtigen Punkt übersehen. | I had overlooked an important point.
+打ち込む | うちこむ | verb | sich widmen, eintippen | to devote oneself to, to type in | غرق کاری شدن | 彼女は研究に打ち込んでいます。 | Sie widmet sich ganz ihrer Forschung. | She is devoting herself to her research.
+引き起こす | ひきおこす | verb | verursachen, auslösen | to cause, to trigger | باعث شدن | 小さな間違いが大きな事故を引き起こしました。 | Ein kleiner Fehler hat einen großen Unfall verursacht. | A small mistake caused a serious accident.
+使いこなす | つかいこなす | verb | beherrschen, souverän nutzen | to master the use of | به‌خوبی به کار بردن | 彼は三つの言語を使いこなします。 | Er beherrscht drei Sprachen sicher. | He has a full command of three languages.
+結び付ける | むすびつける | verb | verknüpfen, festbinden | to link, to tie to | ربط دادن | この二つの事件を結び付ける証拠はありません。 | Es gibt keinen Beweis, der die beiden Vorfälle verbindet. | There is no evidence linking the two incidents.
+取り戻す | とりもどす | verb | zurückgewinnen | to regain, to recover | بازپس گرفتن | 休んで、ようやく元気を取り戻しました。 | Durch die Erholung habe ich endlich wieder Kraft. | After a rest I finally got my energy back.
+乗っ取る | のっとる | verb | an sich reißen, kapern | to take over, to hijack | غصب کردن | 他社に会社を乗っ取られそうになりました。 | Beinahe hätte ein Konkurrent unsere Firma übernommen. | Another company almost took over ours.
+見せびらかす | みせびらかす | verb | zur Schau stellen, angeben mit | to show off | به رخ کشیدن | 彼は新しい時計を皆に見せびらかしています。 | Er protzt vor allen mit seiner neuen Uhr. | He is showing off his new watch to everyone.
+差し引く | さしひく | verb | abziehen | to deduct | کسر کردن | 給料から税金が差し引かれます。 | Vom Gehalt werden die Steuern abgezogen. | Tax is deducted from your pay.
+打ち切る | うちきる | verb | abbrechen, einstellen | to discontinue, to call off | متوقف کردن | 夜になったので、捜索は打ち切られました。 | Da es Nacht wurde, wurde die Suche abgebrochen. | With nightfall the search was called off.
+取り次ぐ | とりつぐ | verb | weiterleiten, durchstellen | to relay, to put through | وصل کردن (پیام یا تلفن) | 電話を担当の者に取り次ぎます。 | Ich verbinde Sie mit dem zuständigen Kollegen. | I will put you through to the person in charge.
+食い違う | くいちがう | verb | nicht übereinstimmen | to conflict, to differ | با هم نخواندن | 二人の証言は大きく食い違っています。 | Die beiden Aussagen widersprechen sich stark. | The two testimonies differ widely.
+引きずる | ひきずる | verb | schleifen, nachschleppen | to drag | کشیدن روی زمین | 重い荷物を引きずって歩きました。 | Ich schleifte das schwere Gepäck hinter mir her. | I walked along dragging the heavy luggage.
+見渡す | みわたす | verb | überblicken | to look out over | چشم‌انداز داشتن بر | 丘の上から海が見渡せます。 | Vom Hügel aus überblickt man das Meer. | You can see across the sea from the hilltop.
+持ち込む | もちこむ | verb | mitbringen, hineinbringen | to bring in | با خود داخل بردن | 会場に飲み物を持ち込まないでください。 | Bitte bringen Sie keine Getränke in den Saal mit. | Please don't bring drinks into the venue.
+仕切る | しきる | verb | die Leitung übernehmen, abteilen | to run, to partition | مدیریت کردن | 今日の宴会は彼が仕切っています。 | Beim heutigen Festessen führt er Regie. | He is running tonight's party.
+取り混ぜる | とりまぜる | verb | durchmischen, zusammenstellen | to mix together | با هم آمیختن | 大小の果物を取り混ぜて箱に入れました。 | Ich habe große und kleine Früchte gemischt in die Kiste gelegt. | I put a mix of large and small fruit in the box.
+思い詰める | おもいつめる | verb | sich in Grübeln verrennen | to brood over | سخت در فکر فرو رفتن | あまり思い詰めないで、相談してください。 | Grübeln Sie nicht so sehr, sondern reden Sie mit jemandem. | Don't brood over it so much; talk to someone.
+見逃す | みのがす | verb | verpassen, durchgehen lassen | to miss, to let slide | از دست دادن | 昨日のドラマを見逃してしまいました。 | Ich habe die Serie gestern verpasst. | I missed yesterday's drama.
+引き取る | ひきとる | verb | abholen, bei sich aufnehmen | to take back, to take in | تحویل گرفتن | 古い家具は店が引き取ってくれます。 | Die alten Möbel nimmt das Geschäft zurück. | The shop will take the old furniture away.
+切り替える | きりかえる | verb | umschalten, umstellen | to switch | عوض کردن (حالت) | 気持ちを切り替えて、もう一度やりましょう。 | Schalten wir um und versuchen es noch einmal. | Let's clear our heads and try again.
+取り立てる | とりたてる | verb | eintreiben, besonders hervorheben | to collect (debts), to single out | وصول کردن | 借りた金を厳しく取り立てられました。 | Das geliehene Geld wurde hart bei mir eingetrieben. | I was harshly pressed to repay the loan.
+組み込む | くみこむ | verb | einbauen, einplanen | to build into, to incorporate | گنجاندن | 旅行の予定に温泉を組み込みました。 | Ich habe ein Thermalbad in den Reiseplan eingebaut. | I worked a hot spring into the itinerary.
+差し支える | さしつかえる | verb | hinderlich sein, beeinträchtigen | to interfere with | لطمه زدن | 夜更かしは明日の仕事に差し支えます。 | Spätes Aufbleiben beeinträchtigt die Arbeit am nächsten Tag. | Staying up late will affect your work tomorrow.
+出くわす | でくわす | verb | zufällig begegnen | to run into | برخوردن | 山道で熊に出くわしました。 | Auf dem Bergpfad stand ich plötzlich vor einem Bären. | I came face to face with a bear on the mountain path.
+成り立つ | なりたつ | verb | bestehen aus, zustande kommen | to consist of, to hold | استوار بودن بر | この社会は人々の信頼で成り立っています。 | Diese Gesellschaft beruht auf gegenseitigem Vertrauen. | This society rests on people's trust.
+引き上げる | ひきあげる | verb | anheben, hochziehen | to raise, to pull up | بالا بردن | 政府は税率を引き上げる予定です。 | Die Regierung will den Steuersatz anheben. | The government plans to raise the tax rate.
+呼び止める | よびとめる | verb | anhalten (durch Zurufen) | to call to a stop | صدا زدن و نگه داشتن | 駅前で警官に呼び止められました。 | Vor dem Bahnhof hat mich ein Polizist angehalten. | A police officer stopped me in front of the station.
+やり通す | やりとおす | verb | durchziehen, zu Ende führen | to carry through | تا آخر ادامه دادن | 一度始めたことは最後までやり通します。 | Was ich angefangen habe, ziehe ich bis zum Ende durch. | Once I start something, I stick with it to the end.
+取り巻く | とりまく | verb | umgeben | to surround | احاطه کردن | 町を取り巻く環境は大きく変わりました。 | Die Lage rund um die Stadt hat sich stark verändert. | The circumstances surrounding the town have changed greatly.
+立て直す | たてなおす | verb | neu aufstellen, sanieren | to rebuild, to reorganize | از نو سامان دادن | 新しい社長は経営を立て直しました。 | Der neue Chef hat das Unternehmen saniert. | The new president turned the business around.
+付け加える | つけくわえる | verb | hinzufügen | to add | افزودن | 最後に一言付け加えたいと思います。 | Zum Schluss möchte ich noch etwas hinzufügen. | Finally, I would like to add a word.
+仕掛ける | しかける | verb | anbringen, anzetteln | to set, to initiate | کار گذاشتن | 台所にねずみのわなを仕掛けました。 | Ich habe in der Küche eine Mausefalle aufgestellt. | I set a mousetrap in the kitchen.
+見合わせる | みあわせる | verb | aufschieben, sich ansehen | to put off, to exchange glances | به تعویق انداختن | 台風のため、出発を見合わせました。 | Wegen des Taifuns haben wir die Abreise aufgeschoben. | We put off our departure because of the typhoon.
+盛り上がる | もりあがる | verb | in Stimmung kommen | to get lively | گرم شدن (مجلس) | 昨日の飲み会は大いに盛り上がりました。 | Bei der gestrigen Runde war die Stimmung ausgezeichnet. | Yesterday's drinks party was really lively.
+振り返る | ふりかえる | verb | sich umdrehen, zurückblicken | to look back | به عقب نگاه کردن | 名前を呼ばれて、後ろを振り返りました。 | Als jemand meinen Namen rief, drehte ich mich um. | Hearing my name, I looked back.
+やり遂げる | やりとげる | verb | vollbringen | to accomplish | به انجام رساندن | 彼は難しい仕事を見事にやり遂げました。 | Er hat die schwierige Aufgabe glänzend bewältigt. | He accomplished the difficult task splendidly.
+取り組む | とりくむ | verb | angehen, sich befassen mit | to tackle | پرداختن به | 市はごみ問題に取り組んでいます。 | Die Stadt geht das Müllproblem an. | The city is tackling the waste problem.

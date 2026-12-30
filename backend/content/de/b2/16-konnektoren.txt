@@ -1,0 +1,53 @@
+title: Konnektoren und Satzverbinder | Connectors and linking words | حروف ربط و پیونددهنده‌ها
+description: Du kannst Sätze und Gedanken logisch und elegant miteinander verbinden. | You can link sentences and ideas logically and elegantly. | شما می‌توانید جمله‌ها و اندیشه‌ها را منطقی و روان به هم پیوند دهید.
+== sentences
+Angesichts der hohen Kosten haben wir uns stattdessen für die kleinere Wohnung entschieden. | In view of the high costs, we chose the smaller flat instead. | با توجه به هزینه‌های بالا، در عوض آپارتمان کوچک‌تر را انتخاب کردیم.
+Sofern nichts dazwischenkommt, treffen wir uns am Freitag; ansonsten rufe ich an. | Provided nothing comes up, we will meet on Friday; otherwise I will call. | اگر کاری پیش نیاید، جمعه همدیگر را می‌بینیم؛ وگرنه زنگ می‌زنم.
+Die Miete ist gestiegen, und zudem sind auch die Nebenkosten höher geworden. | The rent has gone up, and in addition the utilities have become more expensive. | اجاره بالا رفته و افزون بر آن هزینه‌های جانبی هم بیشتر شده است.
+Trotz allem bleibt das Projekt sowohl sinnvoll als auch machbar. | In spite of everything, the project remains both worthwhile and feasible. | با همهٔ این‌ها، طرح هم معقول و هم اجراشدنی باقی می‌ماند.
+Er hat nicht gelogen, vielmehr hat er einiges verschwiegen. | He did not lie; rather, he kept a number of things quiet. | او دروغ نگفته، بلکه چیزهایی را پنهان کرده است.
+Im Hinblick auf die Umwelt ist die Bahn weder teuer noch nutzlos. | With regard to the environment, the train is neither expensive nor useless. | از نظر محیط زیست، قطار نه گران است و نه بی‌فایده.
+== words
+infolgedessen | adv | as a result, consequently | در نتیجه | Der Zug fiel aus, infolgedessen kam ich zu spät. | The train was cancelled; as a result I was late. | قطار لغو شد، در نتیجه دیر رسیدم.
+sofern | conj | provided that, if | مشروط بر اینکه، اگر | Sofern das Wetter mitspielt, grillen wir im Garten. | Provided the weather plays along, we will have a barbecue in the garden. | اگر هوا یاری کند، در حیاط کباب می‌کنیم.
+angesichts | prep | in view of | با توجه به | Angesichts der Lage müssen wir schnell handeln. | In view of the situation we have to act quickly. | با توجه به وضعیت باید سریع اقدام کنیم.
+zudem | adv | moreover, in addition | افزون بر این | Das Gerät ist leise und zudem sehr sparsam. | The device is quiet and also very economical. | این دستگاه بی‌صدا و افزون بر آن بسیار کم‌مصرف است.
+je desto | expr | the … the … | هر چه … بیشتر، … | Je früher wir losfahren, desto eher sind wir da. | The earlier we set off, the sooner we will be there. | هر چه زودتر راه بیفتیم، زودتر می‌رسیم.
+somit | adv | thus, therefore | بنابراین، به این ترتیب | Alle haben zugestimmt, somit ist der Antrag angenommen. | Everyone agreed, so the motion is carried. | همه موافقت کردند، بنابراین درخواست پذیرفته شد.
+hingegen | adv | on the other hand, whereas | در مقابل، اما | Ich liebe Kaffee, mein Mann hingegen trinkt nur Tee. | I love coffee; my husband, on the other hand, only drinks tea. | من عاشق قهوه‌ام، شوهرم در مقابل فقط چای می‌نوشد.
+mithilfe | prep | with the help of | به کمک | Mithilfe einer Karte haben wir das Dorf gefunden. | With the help of a map we found the village. | به کمک نقشه روستا را پیدا کردیم.
+darüber hinaus | adv | furthermore, beyond that | علاوه بر آن | Darüber hinaus bieten wir kostenlose Beratung an. | Furthermore, we offer free advice. | علاوه بر آن مشاورهٔ رایگان هم ارائه می‌دهیم.
+es sei denn | expr | unless | مگر اینکه | Wir gehen spazieren, es sei denn, es regnet. | We are going for a walk, unless it rains. | برای پیاده‌روی می‌رویم، مگر اینکه باران ببارد.
+demnach | adv | accordingly, so | بر این اساس | Das Licht brennt, demnach ist jemand zu Hause. | The light is on, so someone must be at home. | چراغ روشن است، پس کسی در خانه است.
+weder noch | conj | neither … nor | نه … نه | Ich habe weder Zeit noch Lust dazu. | I have neither the time nor the inclination for it. | نه وقتش را دارم و نه حوصله‌اش را.
+zugunsten | prep | in favour of | به نفع | Sie verzichtete zugunsten ihrer Schwester auf das Erbe. | She gave up the inheritance in favour of her sister. | او به نفع خواهرش از ارث گذشت.
+ebenso wie | conj | just like, as well as | همانند، و نیز | Mein Vater kocht gern, ebenso wie meine Mutter. | My father likes cooking, just like my mother. | پدرم هم مثل مادرم آشپزی را دوست دارد.
+trotz allem | expr | in spite of everything | با وجود همهٔ این‌ها | Trotz allem sind wir Freunde geblieben. | In spite of everything we have remained friends. | با همهٔ این‌ها دوست مانده‌ایم.
+vielmehr | adv | rather | بلکه | Das ist kein Zufall, vielmehr steckt ein Plan dahinter. | That is no coincidence; rather, there is a plan behind it. | این تصادفی نیست، بلکه نقشه‌ای پشت آن است.
+sowohl als auch | conj | both … and | هم … هم | Sie spricht sowohl Arabisch als auch Türkisch. | She speaks both Arabic and Turkish. | او هم عربی و هم ترکی صحبت می‌کند.
+vorausgesetzt | conj | provided that | به شرط آنکه | Ich komme mit, vorausgesetzt, ich bekomme frei. | I will come along, provided I get time off. | من هم می‌آیم، به شرط آنکه مرخصی بگیرم.
+stattdessen | adv | instead | به جای آن | Das Konzert fiel aus, stattdessen gingen wir ins Kino. | The concert was cancelled; instead we went to the cinema. | کنسرت لغو شد، به جایش سینما رفتیم.
+hinsichtlich | prep | with regard to | از لحاظ | Hinsichtlich der Kosten gibt es noch Fragen. | There are still questions regarding the costs. | دربارهٔ هزینه‌ها هنوز پرسش‌هایی هست.
+ansonsten | adv | otherwise | وگرنه، در غیر این صورت | Zieh dich warm an, ansonsten erkältest du dich. | Dress warmly, otherwise you will catch a cold. | لباس گرم بپوش، وگرنه سرما می‌خوری.
+gleichwohl | adv | nevertheless | با این حال | Die Aufgabe ist schwer, gleichwohl lösbar. | The task is difficult but nevertheless solvable. | تکلیف سخت است، با این حال حل‌شدنی است.
+insofern | adv | in that respect | از این نظر | Er hat insofern recht, als die Zeit knapp ist. | He is right in that time is short. | از این نظر که وقت کم است، حق با اوست.
+im Übrigen | expr | by the way, incidentally | وانگهی، ضمناً | Im Übrigen war ich gar nicht eingeladen. | Incidentally, I was not even invited. | ضمناً من اصلاً دعوت نشده بودم.
+demzufolge | adv | consequently | در نتیجه، پس | Die Straße ist gesperrt, demzufolge fährt kein Bus. | The road is closed; consequently no bus is running. | خیابان بسته است، در نتیجه اتوبوسی رفت‌وآمد نمی‌کند.
+währenddessen | adv | meanwhile | در این میان | Ich koche, du kannst währenddessen den Tisch decken. | I will cook; meanwhile you can set the table. | من آشپزی می‌کنم، تو هم در این فاصله میز را بچین.
+im Hinblick auf | expr | with a view to, with regard to | با توجه به، با نظر به | Im Hinblick auf die Prüfung lerne ich täglich. | With the exam in mind, I study every day. | با توجه به امتحان هر روز درس می‌خوانم.
+nichtsdestotrotz | adv | nonetheless | با وجود این | Es war anstrengend, nichtsdestotrotz hat es Spaß gemacht. | It was exhausting; nonetheless it was fun. | خسته‌کننده بود، با وجود این خوش گذشت.
+in Bezug auf | expr | in relation to, regarding | در رابطه با | In Bezug auf Technik bin ich völlig ahnungslos. | When it comes to technology I am completely clueless. | در مورد فناوری کاملاً بی‌اطلاعم.
+damit einhergehend | expr | along with this | همراه با آن | Die Arbeit wird digital, damit einhergehend ändern sich die Berufe. | Work is becoming digital, and along with this professions are changing. | کار دیجیتال می‌شود و همراه با آن شغل‌ها تغییر می‌کنند.
+abgesehen von | expr | apart from | صرف‌نظر از | Abgesehen von dem Lärm ist die Wohnung perfekt. | Apart from the noise, the flat is perfect. | صرف‌نظر از سروصدا، آپارتمان بی‌نقص است.
+beziehungsweise | conj | or rather, respectively | یا، یا به عبارت دقیق‌تر | Ich komme am Montag beziehungsweise am Dienstag. | I am coming on Monday or rather Tuesday. | دوشنبه یا سه‌شنبه می‌آیم.
+ausgehend von | expr | starting from, based on | با شروع از، بر پایهٔ | Ausgehend von diesen Zahlen planen wir das Budget. | Based on these figures we plan the budget. | بر پایهٔ این عددها بودجه را برنامه‌ریزی می‌کنیم.
+wiederum | adv | in turn, again | به نوبهٔ خود، باز | Mehr Verkehr bedeutet Lärm, und der wiederum macht krank. | More traffic means noise, and that in turn makes people ill. | ترافیک بیشتر یعنی سروصدا، و آن هم به نوبهٔ خود بیمار می‌کند.
+im Falle | expr | in the event of | در صورتِ | Im Falle eines Brandes benutzen Sie die Treppe. | In the event of a fire, use the stairs. | در صورت آتش‌سوزی از پله‌ها استفاده کنید.
+ebenfalls | adv | likewise, also | همچنین، هم | Meine Kollegin war ebenfalls überrascht. | My colleague was also surprised. | همکارم هم غافلگیر شده بود.
+dadurch dass | conj | by the fact that, because | به‌سبب اینکه | Dadurch dass er täglich übt, spielt er immer besser. | Because he practises every day, he plays better and better. | به‌سبب اینکه هر روز تمرین می‌کند، بهتر و بهتر می‌نوازد.
+respektive | conj | or, respectively | یا، به ترتیب | Die Gebühr zahlt der Mieter respektive der Käufer. | The fee is paid by the tenant or the buyer respectively. | هزینه را حسب مورد مستأجر یا خریدار می‌پردازد.
+gleichfalls | adv | likewise, the same to you | همچنین، متقابلاً | „Schönes Wochenende!“ – „Danke, gleichfalls!“ | "Have a nice weekend!" "Thanks, you too!" | «آخر هفتهٔ خوبی داشته باشید!» «ممنون، شما هم همین‌طور!»
+unter der Bedingung | expr | on condition | به این شرط | Er sagte zu, unter der Bedingung, dass alle mithelfen. | He agreed on condition that everyone helps. | او پذیرفت، به این شرط که همه کمک کنند.
+kaum dass | conj | hardly … when, no sooner than | هنوز … که | Kaum dass wir saßen, begann es zu regnen. | We had hardly sat down when it began to rain. | هنوز ننشسته بودیم که باران گرفت.
+hierdurch | adv | through this, thereby | از این طریق، بدین‌وسیله | Hierdurch entstehen für Sie keine zusätzlichen Kosten. | This does not create any additional costs for you. | از این بابت هزینهٔ اضافه‌ای برای شما ایجاد نمی‌شود.
+bevor nicht | conj | not until, unless first | تا وقتی … نشده | Bevor nicht alles geklärt ist, unterschreibe ich nichts. | I will not sign anything until everything has been clarified. | تا همه‌چیز روشن نشده، چیزی را امضا نمی‌کنم.

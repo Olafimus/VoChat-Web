@@ -1,0 +1,34 @@
+{"id":"masu-form","topic":"verb",
+"title":{"de":"Verbgruppen und die ます-Form","en":"Verb groups and the ます form"},
+"summary":{"de":"Du kannst aus der Wörterbuchform die höfliche ます-Form bilden.","en":"You can turn the dictionary form into the polite ます form."},
+"blocks":[
+{"type":"text","text":{"de":"Verben stehen am Satzende. Die höfliche Form endet auf **ます** und gilt für Gegenwart und Zukunft. Wie du sie bildest, hängt von der **Gruppe** des Verbs ab.","en":"Verbs come at the end of the sentence. The polite form ends in **ます** and covers present and future. How you form it depends on the verb's **group**."}},
+{"type":"table","head":[{"de":"Gruppe","en":"Group"},{"de":"Regel","en":"Rule"},{"de":"Beispiel","en":"Example"}],"rows":[
+[{"de":"1 (u-Verben)","en":"1 (u verbs)"},{"de":"u-Laut wird i-Laut + ます","en":"u sound becomes i sound + ます"},"のむ → のみます"],
+[{"de":"1","en":"1"},"く → き","かく → かきます"],
+[{"de":"1","en":"1"},"す → し","はなす → はなします"],
+[{"de":"2 (ru-Verben)","en":"2 (ru verbs)"},{"de":"る weg + ます","en":"drop る + ます"},"たべる → たべます"],
+[{"de":"3 (unregelmäßig)","en":"3 (irregular)"},"する → し","べんきょうする → べんきょうします"],
+[{"de":"3 (unregelmäßig)","en":"3 (irregular)"},"くる → き","くる → きます"]]},
+{"type":"examples","items":[
+{"text":"毎朝コーヒーを**飲みます**。","reading":"まいあさコーヒーをのみます。","de":"Jeden Morgen trinke ich Kaffee.","en":"I drink coffee every morning."},
+{"text":"七時に**起きます**。","reading":"しちじにおきます。","de":"Ich stehe um sieben auf.","en":"I get up at seven."},
+{"text":"あした友だちが**来ます**。","reading":"あしたともだちがきます。","de":"Morgen kommt ein Freund.","en":"A friend is coming tomorrow."},
+{"text":"日本語を**勉強します**。","reading":"にほんごをべんきょうします。","de":"Ich lerne Japanisch.","en":"I study Japanese."},
+{"text":"八時に**帰ります**。","reading":"はちじにかえります。","de":"Um acht gehe ich nach Hause.","en":"I go home at eight."}]},
+{"type":"tip","text":{"de":"Gruppe 2 endet auf -いる oder -える (たべる, みる, おきる). Aber einige so klingende Verben gehören zu Gruppe 1: **帰る (かえります), 入る (はいります), 知る (しります), 切る (きります)**.","en":"Group 2 ends in -いる or -える (たべる, みる, おきる). But some verbs that sound like that belong to group 1: **帰る (かえります), 入る (はいります), 知る (しります), 切る (きります)**."}}
+],
+"exercises":[
+{"type":"choice","q":"のむ → ___","options":["のます","のみます","のむます"],"answer":1,"why":{"de":"Gruppe 1: む wird み.","en":"Group 1: む becomes み."}},
+{"type":"choice","q":"たべる → ___","options":["たべます","たべります","たべるます"],"answer":0,"why":{"de":"Gruppe 2: る fällt weg.","en":"Group 2: drop る."}},
+{"type":"choice","q":"帰る（かえる） → ___","tr":{"de":"heimgehen","en":"to go home"},"options":["かえます","かえるます","かえります"],"answer":2,"why":{"de":"帰る gehört trotz -える zu Gruppe 1.","en":"帰る is group 1 despite -える."}},
+{"type":"choice","q":"くる → ___","tr":{"de":"kommen","en":"to come"},"options":["くります","くます","きます"],"answer":2},
+{"type":"choice","q":"いく → ___","options":["いきます","いくます","いけます"],"answer":0,"tr":{"de":"gehen (höflich)","en":"to go (polite)"}},
+{"type":"choice","q":"まつ → ___","tr":{"de":"warten","en":"to wait"},"options":["まつます","まちます","まてます"],"answer":1,"why":{"de":"つ wird ち.","en":"つ becomes ち."}},
+{"type":"choice","q":"まいにちテレビを___。","options":["みります","みるます","みます"],"answer":2,"tr":{"de":"Ich sehe jeden Tag fern.","en":"I watch TV every day."},"why":{"de":"みる ist Gruppe 2.","en":"みる is group 2."}},
+{"type":"type","q":"てがみを___。(かく)","answers":["かきます","書きます"],"tr":{"de":"Ich schreibe einen Brief.","en":"I write a letter."}},
+{"type":"type","q":"えいごを___。(はなす)","answers":["はなします","話します"],"tr":{"de":"Ich spreche Englisch.","en":"I speak English."}},
+{"type":"type","q":"あしたテニスを___。(する)","answers":["します"],"tr":{"de":"Morgen spiele ich Tennis.","en":"I will play tennis tomorrow."}},
+{"type":"order","parts":["まいあさ","パンを","たべます"],"also":[[1,0,2]],"tr":{"de":"Jeden Morgen esse ich Brot.","en":"I eat bread every morning."}},
+{"type":"order","parts":["わたし","は","ろくじ","に","おきます"],"also":[[2,3,0,1,4]],"tr":{"de":"Ich stehe um sechs auf.","en":"I get up at six."}}
+]}

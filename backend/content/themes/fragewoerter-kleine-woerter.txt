@@ -1,0 +1,40 @@
+group: grundlagen
+title: Fragewörter und kleine Wörter | Question words and little words | کلمه‌های پرسشی و واژه‌های کوچک
+description: Die Bausteine, mit denen man fragt, verbindet und abschwächt. | The building blocks for asking, linking and softening. | واژه‌هایی برای پرسیدن، وصل کردن جمله‌ها و نرم‌تر گفتن.
+langs: de, en, ja
+== words
+wer | pron | A1 | who | A1 | چه کسی | če kasi | A2 | 誰 | だれ | N5
+was | pron | A1 | what | A1 | چه | če | A1 | 何 | なに | N5
+wo | adv | A1 | where | A1 | کجا | kojā | A1 | どこ | どこ | N5
+wann | adv | A1 | when | A1 | کی | key | A1 | いつ | いつ | N5
+warum | adv | A1 | why | A1 | چرا | čerā | A1 | なぜ | なぜ | N4
+wie | adv | A1 | how | A1 | چطور | četowr | A1 | どう | どう | N5
+wie viel | pron | A1 | how much | A1 | چقدر | čeqadr | A1 | いくら | いくら | N5
+welche | pron | A1 | which | A1 | کدام | kodām | A2 | どの | どの | N5
+woher | adv | A1 | where from | A1 | اهل کجا | ahl-e kojā | A1 | どこから | どこから | N5
+und | conj | A1 | and | A1 | و | va | A1 | そして | そして | N5
+aber | conj | A1 | but | A1 | ولی | vali | A1 | でも | でも | N5
+oder | conj | A1 | or | A1 | یا | yā | A1 | または | または | N3
+weil | conj | A2 | because | A1 | چون | čon | A2 | なぜなら | なぜなら | N2
+wenn | conj | A2 | if | A2 | اگر | agar | A2 | もし | もし | N4
+obwohl | conj | B1 | although | B1 | با اینکه | bā inke | B1 | けれども | けれども | N3
+trotzdem | adv | B1 | nevertheless | B2 | با این حال | bā in hāl | B1 | それでも | それでも | N3
+deshalb | adv | A2 | therefore | B1 | برای همین | barā-ye hamin | A2 | だから | だから | N4
+sondern | conj | B1 | but rather | B2 | بلکه | balke | B2 | ではなく | ではなく | N3
+auch | adv | A1 | also | A1 | هم | ham | A1 | また | また | N4
+nur | adv | A1 | only | A1 | فقط | faqat | A1 | だけ | だけ | N5
+schon | adv | A1 | already | A2 | قبلاً | qablan | B1 | もう | もう | N5
+noch | adv | A1 | still | A2 | هنوز | hanuz | A2 | まだ | まだ | N5
+vielleicht | adv | A2 | maybe | A2 | شاید | šāyad | A2 | 多分 | たぶん | N5
+sowieso | adv | B2 | anyway | B1 | به هر حال | be har hāl | B2 | どうせ | どうせ | N2
+eigentlich | adv | B1 | actually | B1 | در واقع | dar vāqe' | B1 | 実は | じつは | N3
+sogar | adv | B1 | even | B1 | حتی | hattā | B1 | さえ | さえ | N3
+ziemlich | adv | B1 | quite | B1 | نسبتاً | nesbatan | B2 | かなり | かなり | N3
+kaum | adv | B2 | hardly | B2 | به‌سختی | be saxti | B2 | ほとんど | ほとんど | N4
+überhaupt nicht | adv | B1 | not at all | B1 | اصلاً | aslan | B1 | 全然 | ぜんぜん | N4
+nämlich | adv | B2 | you see | C1 | آخر | āxar | C1 | というのも | というのも | N1
+übrigens | adv | B1 | by the way | B1 | راستی | rāsti | B1 | ところで | ところで | N4
+zwar | adv | B2 | admittedly | C1 | هرچند | harčand | B2 | 確かに | たしかに | N3
+jedoch | adv | B2 | however | B1 | اما | ammā | A2 | しかし | しかし | N4
+zum Beispiel | expr | A2 | for example | A2 | مثلاً | masalan | A2 | 例えば | たとえば | N4
+allerdings | adv | B2 | though | B2 | البته | albatte | B1 | ただし | ただし | N2

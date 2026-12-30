@@ -1,0 +1,31 @@
+{
+"id":"bedingungssaetze","topic":"mood",
+"title":{"de":"Bedingungssätze mit اگر","en":"Conditional sentences with اگر"},
+"summary":{"de":"Du kannst echte und nur vorgestellte Bedingungen ausdrücken.","en":"You can express real and imaginary conditions."},
+"blocks":[
+{"type":"text","text":{"de":"**اگر** (agar) heißt „wenn, falls“. Ist die Bedingung **möglich**, steht nach اگر meist der Konjunktiv und im Hauptsatz Präsens oder Befehlsform: اگر وقت داشته باشم، می‌آیم.","en":"**اگر** (agar) means “if”. If the condition is **possible**, اگر is usually followed by the subjunctive, with the present or imperative in the main clause: اگر وقت داشته باشم، می‌آیم."}},
+{"type":"text","text":{"de":"Ist die Bedingung **nur vorgestellt** (irreal), stehen in beiden Teilen Vergangenheitsformen: اگر وقت داشتم، می‌آمدم „wenn ich Zeit hätte, käme ich“. Für die Vergangenheit nimmt man im اگر-Satz das Plusquamperfekt.","en":"If the condition is **imaginary** (unreal), both halves use past forms: اگر وقت داشتم، می‌آمدم “if I had time, I would come”. For the past, the اگر clause takes the past perfect."}},
+{"type":"table","head":[{"de":"Art","en":"Type"},{"de":"اگر-Satz","en":"اگر clause"},{"de":"Hauptsatz","en":"main clause"}],"rows":[[{"de":"möglich","en":"possible"},"ببینم","می‌گویم"],[{"de":"irreal, jetzt","en":"unreal, now"},"می‌دیدم","می‌گفتم"],[{"de":"irreal, früher","en":"unreal, past"},"دیده بودم","می‌گفتم"]]},
+{"type":"examples","items":[
+{"text":"اگر فردا هوا خوب **باشد**، به پارک **می‌رویم**.","reading":"agar fardā havā xub bāšad, be pārk miravim","de":"Wenn morgen schönes Wetter ist, gehen wir in den Park.","en":"If the weather is nice tomorrow, we'll go to the park."},
+{"text":"اگر خسته **هستی**، کمی **بخواب**.","reading":"agar xaste hasti, kami bexāb","de":"Wenn du müde bist, schlaf ein bisschen.","en":"If you are tired, sleep a little."},
+{"text":"اگر پول **داشتم**، این خانه را **می‌خریدم**.","reading":"agar pul dāštam, in xāne rā mixaridam","de":"Wenn ich Geld hätte, würde ich dieses Haus kaufen.","en":"If I had money, I would buy this house."},
+{"text":"اگر جای تو **بودم**، **نمی‌رفتم**.","reading":"agar jā-ye to budam, nemiraftam","de":"An deiner Stelle würde ich nicht gehen.","en":"If I were you, I wouldn't go."},
+{"text":"اگر زودتر **گفته بودی**، کمکت **می‌کردم**.","reading":"agar zudtar gofte budi, komakat mikardam","de":"Hättest du es früher gesagt, hätte ich dir geholfen.","en":"If you had told me earlier, I would have helped you."}
+]},
+{"type":"tip","text":{"de":"بودن und داشتن stehen in irrealen Sätzen ohne می: اگر بودم, اگر داشتم. Alle anderen Verben bekommen می: اگر می‌دانستم.","en":"In unreal sentences بودن and داشتن take no می: اگر بودم, اگر داشتم. All other verbs take می: اگر می‌دانستم."}},
+{"type":"tip","text":{"de":"Bei möglichen Bedingungen hört man oft auch die Vergangenheitsform: اگر او را دیدی، سلام برسان „wenn du ihn siehst, grüß ihn“.","en":"For possible conditions you also often hear the past form: اگر او را دیدی، سلام برسان “if you see him, say hello”."}}
+],
+"exercises":[
+{"type":"choice","q":"اگر باران ___، در خانه می‌مانیم.","options":["باریدن","ببارد","می‌باریده","بباریم"],"answer":1,"tr":{"de":"Wenn es regnet, bleiben wir zu Hause.","en":"If it rains, we'll stay at home."}},
+{"type":"choice","q":"اگر پرنده بودم، ___.","options":["پرواز می‌کنم","پرواز کنم","پرواز خواهم کرد","پرواز می‌کردم"],"answer":3,"tr":{"de":"Wenn ich ein Vogel wäre, würde ich fliegen.","en":"If I were a bird, I would fly."}},
+{"type":"choice","q":"اگر جواب را ___، به تو می‌گفتم. (ولی نمی‌دانم.)","options":["می‌دانستم","بدانم","می‌دانم","دانسته"],"answer":0,"tr":{"de":"Wenn ich die Antwort wüsste, würde ich sie dir sagen. (Aber ich weiß sie nicht.)","en":"If I knew the answer, I would tell you. (But I don't.)"}},
+{"type":"choice","q":"اگر دیروز آمده بودی، علی را ___.","options":["می‌بینی","ببینی","می‌دیدی"],"answer":2,"tr":{"de":"Wenn du gestern gekommen wärst, hättest du Ali gesehen.","en":"If you had come yesterday, you would have seen Ali."}},
+{"type":"choice","q":"اگر سؤالی دارید، ___.","options":["می‌پرسیدید","بپرسید","پرسیده بودید"],"answer":1,"tr":{"de":"Wenn Sie Fragen haben, fragen Sie.","en":"If you have any questions, ask."}},
+{"type":"choice","q":"اگر ماشین ___، با ماشین می‌آمدم. (ولی ندارم.)","options":["دارم","داشته باشم","داشتم","می‌دارم"],"answer":2,"tr":{"de":"Wenn ich ein Auto hätte, käme ich mit dem Auto. (Aber ich habe keins.)","en":"If I had a car, I would come by car. (But I don't.)"},"why":{"de":"داشتن im irrealen Satz ohne می.","en":"داشتن takes no می in unreal sentences."}},
+{"type":"type","q":"اگر وقت داشته ___، فردا زنگ می‌زنم. (بودن، من)","answers":["باشم"],"tr":{"de":"Wenn ich Zeit habe, rufe ich morgen an.","en":"If I have time, I'll call tomorrow."}},
+{"type":"type","q":"اگر بلیت ارزان‌تر بود، من هم ___. (آمدن)","answers":["می‌آمدم","میآمدم"],"tr":{"de":"Wenn die Karte billiger wäre, käme ich auch.","en":"If the ticket were cheaper, I would come too."}},
+{"type":"order","parts":["اگر","بخواهی","با","تو","می‌آیم"],"tr":{"de":"Wenn du willst, komme ich mit dir.","en":"If you like, I'll come with you."}},
+{"type":"order","parts":["اگر","پولدار","بودم","دور","دنیا","سفر","می‌کردم"],"tr":{"de":"Wenn ich reich wäre, würde ich um die Welt reisen.","en":"If I were rich, I would travel around the world."}}
+]
+}

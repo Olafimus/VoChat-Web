@@ -1,0 +1,50 @@
+title: Verben: Sehen, Suchen, Ansprechen | Verbs: seeing, searching, addressing people | فعل‌ها: دیدن، جستن و صحبت کردن با دیگران
+description: Du kannst erzählen, was du siehst und suchst, wie du Leute ansprichst und in Verbindung bleibst. | You can say what you see and look for, how you address people and stay connected. | شما می‌توانید بگویید چه می‌بینید و دنبال چه می‌گردید، چگونه با دیگران صحبت می‌کنید و در ارتباط می‌مانید.
+== sentences
+駅で友達を見送ってから、帰りました。 | Ich habe meinen Freund am Bahnhof verabschiedet und bin dann heimgegangen. | I saw my friend off at the station and then went home.
+なくした鍵がやっと見付かりました。 | Der verlorene Schlüssel hat sich endlich gefunden. | The lost key has finally turned up.
+知らない人に英語で話し掛けられました。 | Ein Unbekannter hat mich auf Englisch angesprochen. | A stranger spoke to me in English.
+料金については、電話で問い合わせてください。 | Erkundigen Sie sich wegen der Gebühren bitte telefonisch. | Please inquire about the fee by phone.
+台風が日本に接近しています。 | Ein Taifun nähert sich Japan. | A typhoon is approaching Japan.
+子供は親の行動を真似るものです。 | Kinder ahmen nun einmal das Verhalten der Eltern nach. | Children naturally imitate what their parents do.
+== words
+覗く | のぞく | verb | hineinspähen | to peek | سرک کشیدن | 窓から部屋の中を覗きました。 | Ich habe durchs Fenster ins Zimmer gespäht. | I peeked into the room through the window.
+言い出す | いいだす | verb | (etwas) vorbringen, anfangen zu sagen | to bring up, to suggest | مطرح کردن | 旅行に行こうと言い出したのは妹です。 | Die Idee zu verreisen kam von meiner Schwester. | It was my sister who first suggested going on a trip.
+接続 | せつぞく | noun | Verbindung, Anschluss | connection | اتصال | インターネットの接続がよくありません。 | Die Internetverbindung ist schlecht. | The internet connection is poor.
+皮肉 | ひにく | noun | Ironie, spitze Bemerkung | irony, sarcasm | طعنه | 彼はいつも皮肉ばかり言います。 | Er macht ständig nur spitze Bemerkungen. | He is always making sarcastic remarks.
+捜す | さがす | verb | suchen (Vermisste) | to search for | جست‌وجو کردن | 警察はいなくなった子供を捜しています。 | Die Polizei sucht das vermisste Kind. | The police are searching for the missing child.
+分る | わかる | verb | verstehen | to understand | فهمیدن | 先生の説明はよく分りました。 | Die Erklärung des Lehrers habe ich gut verstanden. | I understood the teacher's explanation well.
+呼び出す | よびだす | verb | herbeirufen, ausrufen | to call out, to summon | فرا خواندن | デパートで迷子の親を呼び出しました。 | Im Kaufhaus wurden die Eltern des verirrten Kindes ausgerufen. | The lost child's parents were paged at the department store.
+見慣れる | みなれる | verb | an den Anblick gewöhnt sein | to be used to seeing | به دیدن عادت داشتن | この町の景色はもう見慣れました。 | An das Stadtbild habe ich mich schon gewöhnt. | I am already used to the scenery of this town.
+繋がる | つながる | verb | verbunden sein, durchkommen | to be connected | وصل شدن | 何度電話しても繋がりません。 | Sooft ich auch anrufe, ich komme nicht durch. | I keep calling but can't get through.
+催促 | さいそく | noun | Mahnung, Drängen | pressing, reminder | پیگیری مصرانه | 図書館から本を返すように催促が来ました。 | Die Bibliothek hat gemahnt, das Buch zurückzugeben. | The library sent a reminder to return the book.
+近寄る | ちかよる | verb | sich nähern | to go near | نزدیک شدن | 危ないですから、火に近寄らないでください。 | Bitte nicht ans Feuer gehen, das ist gefährlich. | It's dangerous, so don't go near the fire.
+出合い | であい | noun | Begegnung | encounter | برخورد، آشنایی | 旅ではすてきな出合いがありました。 | Auf der Reise gab es eine schöne Begegnung. | I had a wonderful encounter on my trip.
+言付ける | ことづける | verb | ausrichten lassen | to send word through someone | پیغام سپردن | 母に用件を言付けて帰りました。 | Ich habe der Mutter mein Anliegen zum Ausrichten hinterlassen und bin gegangen. | I left my message with the mother and went home.
+見掛け | みかけ | noun | äußerer Anschein | outward appearance | ظاهر | この店は見掛けは古いですが、料理はおいしいです。 | Das Lokal sieht alt aus, aber das Essen ist gut. | The restaurant looks old, but the food is good.
+隔てる | へだてる | verb | trennen | to separate | جدا کردن | 川を隔てて、二つの町があります。 | Durch den Fluss getrennt liegen zwei Städte. | There are two towns separated by the river.
+問答 | もんどう | noun | Frage und Antwort, Wortwechsel | questions and answers, dialogue | پرسش و پاسخ | 長い問答の後で、ようやく許してもらいました。 | Nach langem Hin und Her wurde es mir endlich erlaubt. | After a long exchange, I was finally given permission.
+見直す | みなおす | verb | noch einmal durchsehen | to look over again, to review | بازبینی کردن | 出す前に答えをもう一度見直してください。 | Sehen Sie die Antworten vor der Abgabe noch einmal durch. | Check your answers once more before handing them in.
+付合う | つきあう | verb | Umgang haben, begleiten | to keep company with | معاشرت کردن | 彼とは長く付合っています。 | Mit ihm verkehre ich schon lange. | I have been keeping company with him for a long time.
+寄せる | よせる | verb | heranrücken | to move closer | نزدیک آوردن | いすを壁のほうへ寄せてください。 | Rücken Sie den Stuhl bitte an die Wand. | Please move the chair over to the wall.
+口実 | こうじつ | noun | Vorwand, Ausrede | excuse, pretext | بهانه | 病気を口実にして、会を休みました。 | Unter dem Vorwand, krank zu sein, bin ich dem Treffen ferngeblieben. | I skipped the meeting using illness as an excuse.
+探る | さぐる | verb | tastend suchen, ausforschen | to feel for, to probe | کاویدن | ポケットを探って、切符を出しました。 | Ich habe in der Tasche gekramt und die Fahrkarte herausgeholt. | I felt around in my pocket and took out the ticket.
+呼び掛ける | よびかける | verb | aufrufen, ansprechen | to call on, to appeal | فراخوان دادن | 市は節水を呼び掛けています。 | Die Stadt ruft zum Wassersparen auf. | The city is calling on people to save water.
+係わる | かかわる | verb | zu tun haben mit | to be involved in | دخیل بودن | 私は子供の教育に係わる仕事をしています。 | Ich habe beruflich mit der Erziehung von Kindern zu tun. | My job is related to children's education.
+よこす | よこす | verb | (hierher) schicken | to send (to me) | فرستادن (برای من) | 息子はたまにしか手紙をよこしません。 | Mein Sohn schickt nur selten einen Brief. | My son only rarely sends me a letter.
+見付ける | みつける | verb | finden, entdecken | to find | پیدا کردن | 古本屋でいい辞書を見付けました。 | Ich habe im Antiquariat ein gutes Wörterbuch gefunden. | I found a good dictionary in a second-hand bookshop.
+引き止める | ひきとめる | verb | zurückhalten, zum Bleiben drängen | to hold back, to detain | نگه داشتن کسی | 帰ろうとすると、祖母に引き止められました。 | Als ich gehen wollte, hat mich meine Großmutter zurückgehalten. | When I was about to leave, my grandmother made me stay.
+回答 | かいとう | noun | Antwort (auf Anfrage) | reply, answer | پاسخ | アンケートの回答は明日までです。 | Die Antworten zur Umfrage werden bis morgen angenommen. | Replies to the survey are due by tomorrow.
+分かれる | わかれる | verb | sich teilen, sich gabeln | to divide, to fork | دو شاخه شدن | この道は先で二つに分かれます。 | Dieser Weg gabelt sich weiter vorn. | This road splits in two further ahead.
+言い付ける | いいつける | verb | auftragen, befehlen | to order, to tell to do | دستور دادن | 母は弟に部屋の掃除を言い付けました。 | Die Mutter trug meinem Bruder auf, das Zimmer zu putzen. | Mother told my brother to clean the room.
+出入り | でいり | noun | Kommen und Gehen | coming and going | رفت‌وآمد | このビルは人の出入りが多いです。 | In diesem Gebäude herrscht ein ständiges Kommen und Gehen. | Many people go in and out of this building.
+問い合わせ | といあわせ | noun | Anfrage, Erkundigung | inquiry | استعلام | 問い合わせはメールでお願いします。 | Anfragen bitte per E-Mail. | Please send inquiries by email.
+近付ける | ちかづける | verb | näher heranbringen | to bring close | نزدیک بردن | 紙を火に近付けないでください。 | Halten Sie kein Papier ans Feuer. | Don't bring paper close to the fire.
+見送る | みおくる | verb | verabschieden, nachschauen | to see off | بدرقه کردن | 空港まで両親を見送りに行きます。 | Ich begleite meine Eltern zum Abschied zum Flughafen. | I am going to the airport to see my parents off.
+真似る | まねる | verb | nachahmen | to imitate | تقلید کردن | 妹は姉の話し方を真似ています。 | Die jüngere Schwester ahmt die Sprechweise der älteren nach. | The younger sister imitates the way her older sister talks.
+繋がり | つながり | noun | Zusammenhang, Verbindung | connection, link | پیوند | この二つの事件には繋がりがあります。 | Zwischen diesen beiden Fällen gibt es einen Zusammenhang. | There is a link between these two incidents.
+接する | せっする | verb | umgehen mit, angrenzen | to treat, to come into contact | رفتار کردن | 店員はいつも親切に客に接します。 | Die Verkäufer gehen immer freundlich mit den Kunden um. | The shop staff always treat customers kindly.
+話し掛ける | はなしかける | verb | ansprechen | to speak to | سر صحبت را باز کردن | 忙しそうで、話し掛けにくかったです。 | Er sah so beschäftigt aus, dass man ihn schwer ansprechen konnte. | He looked busy, so it was hard to speak to him.
+接近 | せっきん | noun | Annäherung | approach | نزدیک شدن | 台風の接近で、風が強くなりました。 | Mit dem Näherrücken des Taifuns wurde der Wind stärker. | The wind grew stronger as the typhoon approached.
+繋げる | つなげる | verb | verbinden, verknüpfen | to connect, to join | وصل کردن | ひもとひもを繋げて長くしました。 | Ich habe zwei Schnüre verknüpft, um sie zu verlängern. | I joined two strings to make a longer one.
+見付かる | みつかる | verb | gefunden werden | to be found | پیدا شدن | 新しい仕事がなかなか見付かりません。 | Eine neue Stelle findet sich nicht so leicht. | I'm having trouble finding a new job.

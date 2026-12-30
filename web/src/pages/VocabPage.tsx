@@ -2,37 +2,32 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
 import { useWindowVirtualizer } from "@tanstack/react-virtual";
-import { cefrIndex, LANGUAGES, lemmaKey, levelLabel, levelOptions, type LangCode } from "@vochat/shared";
-import { ApiError, community } from "../api/client";
+import { cefrIndex, lemmaKey, levelLabel, levelOptions, type LangCode } from "@vochat/shared";
 import { useSession, useSyncStatus } from "../session";
+import { langName, num, t, tn } from "../lib/i18n";
 import type { CardRow, MediaCollectionRow } from "../local/collections";
-import { addOwnWord, cardGlossLang, cardSearchKey, editCard, resetField, resolveCardLink, uniqueByKey, type EditableField } from "../lib/cards";
+import { addOwnWord, cardSearchKey, resolveCardLink } from "../lib/cards";
 import { LexemeInfo } from "../components/LexemeInfo";
 import { useActiveLang } from "../lib/lang";
 import { linkWithDictionary } from "../lib/linker";
 import { Empty } from "../components/ui";
 import { WordView } from "../components/WordView";
+import { CardEditor } from "../components/CardEditor";
 import { CardLearning } from "../components/CardLearning";
 import { CardUpdates } from "../components/CardUpdates";
 import { PageHeader } from "../components/PageHeader";
 import { CardExtras } from "../components/CardExtras";
-import { IconDictionary, IconNotes, IconPlus, IconTrash, IconVocab } from "../components/icons";
+import { IconDictionary, IconNotes, IconPlus, IconVocab } from "../components/icons";
 import { DictionaryBrowser, firstLetter } from "../components/DictionaryBrowser";
 import { WordDetails } from "../components/WordDetails";
 
 const STATUS_LABEL: Record<CardRow["status"], string> = {
-  new: "neu",
-  learning: "lernend",
-  review: "wiederholen",
-  mastered: "gemeistert",
+  new: t("neu"),
+  learning: t("lernend"),
+  review: t("wiederholen"),
+  mastered: t("gemeistert"),
 };
 
-const FIELD_LABEL: Record<EditableField, string> = {
-  lemma: "Wort",
-  gloss: "Bedeutung",
-  pronunciation: "Aussprache",
-  cefr: "Niveau",
-};
 
 const STATUS_ORDER: CardRow["status"][] = ["new", "learning", "review", "mastered"];
 
@@ -40,13 +35,13 @@ type Sort = "alpha" | "alpha_desc" | "level" | "status" | "due" | "added" | "ran
 type Group = "none" | "level" | "status" | "letter";
 
 const SORT_LABEL: Record<Sort, string> = {
-  alpha: "Alphabetisch A–Z",
-  alpha_desc: "Alphabetisch Z–A",
-  level: "Nach Niveau",
-  status: "Nach Status",
-  due: "Als Nächstes fällig",
-  added: "Zuletzt hinzugefügt",
-  rank: "Häufigste zuerst",
+  alpha: t("Alphabetisch A–Z"),
+  alpha_desc: t("Alphabetisch Z–A"),
+  level: t("Nach Niveau"),
+  status: t("Nach Status"),
+  due: t("Als Nächstes fällig"),
+  added: t("Zuletzt hinzugefügt"),
+  rank: t("Häufigste zuerst"),
 };
 
 /** Niveau-Index zum Sortieren; ohne Niveau ans Ende. */
@@ -77,7 +72,7 @@ function comparator(sort: Sort, lang: string): (a: CardRow, b: CardRow) => numbe
 function groupOf(group: Group, c: CardRow, lang: string): { order: number | string; label: string } {
   switch (group) {
     case "level":
-      return { order: levelRank(c), label: c.cefr ? levelLabel(lang, c.cefr) : "ohne Niveau" };
+      return { order: levelRank(c), label: c.cefr ? levelLabel(lang, c.cefr) : t("ohne Niveau") };
     case "status":
       return { order: STATUS_ORDER.indexOf(c.status), label: STATUS_LABEL[c.status] };
     case "letter": {
@@ -102,13 +97,13 @@ export function VocabPage() {
 
   return (
     <div className="stack">
-      <PageHeader icon={<IconVocab size={22} />} title="Wortschatz" subtitle={`${langCount} Wörter in ${LANGUAGES[lang].name}`}
-        actions={<Link to="/notes" className="button small-btn"><IconNotes size={16} aria-hidden /> Notizen</Link>}
+      <PageHeader icon={<IconVocab size={22} />} title={t("Wortschatz")} subtitle={tn(langCount, "{n} Wörter in {lang}", "{n} Wörter in {lang}", { lang: langName(lang) })}
+        actions={<Link to="/notes" className="button small-btn"><IconNotes size={16} aria-hidden /> {t("Notizen")}</Link>}
       />
-      <div className="segmented" role="tablist" aria-label="Ansicht">
-        <button role="tab" aria-selected={tab === "mine"} className={tab === "mine" ? "on" : ""} onClick={() => setParams({})}>Mein Wortschatz</button>
+      <div className="segmented" role="tablist" aria-label={t("Ansicht")}>
+        <button role="tab" aria-selected={tab === "mine"} className={tab === "mine" ? "on" : ""} onClick={() => setParams({})}>{t("Mein Wortschatz")}</button>
         <button role="tab" aria-selected={tab === "dict"} className={tab === "dict" ? "on" : ""} onClick={() => setParams({ tab: "dict" })}>
-          <IconDictionary size={16} aria-hidden /> Wörterbuch
+          <IconDictionary size={16} aria-hidden /> {t("Wörterbuch")}
         </button>
       </div>
       {tab === "dict" ? <DictionaryBrowser lang={lang} /> : <MyWords cards={cards} />}
@@ -178,12 +173,12 @@ function MyWords({ cards }: { cards: CardRow[] }) {
   const unlinkedCount = cards.filter((c) => !c.deleted && c.lang === lang && !c.lexemeId).length;
 
   const linkNow = async () => {
-    setSyncMsg("Gleiche mit dem Wörterbuch ab …");
+    setSyncMsg(t("Gleiche mit dem Wörterbuch ab …"));
     try {
       const r = await linkWithDictionary(collections, cards, own, user.nativeLang, { force: true });
-      setSyncMsg(`${r.linked} neu verknüpft · ${r.refreshed} aktualisiert${r.items ? ` · ${r.items} Sammlungswörter verknüpft` : ""}`);
+      setSyncMsg(`${t("{n} neu verknüpft", { n: r.linked })} · ${t("{n} aktualisiert", { n: r.refreshed })}${r.items ? ` · ${t("{n} Sammlungswörter verknüpft", { n: r.items })}` : ""}`);
     } catch {
-      setSyncMsg("Abgleich nicht möglich (offline?).");
+      setSyncMsg(t("Abgleich nicht möglich (offline?)."));
     }
   };
 
@@ -203,51 +198,51 @@ function MyWords({ cards }: { cards: CardRow[] }) {
 
   return (
     <>
-      {only && <div className="row"><button className="small-btn" onClick={() => setParams({})}>Alle Wörter anzeigen</button></div>}
+      {only && <div className="row"><button className="small-btn" onClick={() => setParams({})}>{t("Alle Wörter anzeigen")}</button></div>}
       <CardUpdates cards={cards} />
       <div className="review-toolbar">
-        <input type="search" className="review-search" placeholder="Wort, Übersetzung, Beispiel, Notiz …" value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Wortliste durchsuchen" />
-        <select value={status_} onChange={(e) => setStatus(e.target.value as CardRow["status"] | "all")} aria-label="Status">
-          <option value="all">Alle Status</option>
+        <input type="search" className="review-search" placeholder={t("Wort, Übersetzung, Beispiel, Notiz …")} value={query} onChange={(e) => setQuery(e.target.value)} aria-label={t("Wortliste durchsuchen")} />
+        <select value={status_} onChange={(e) => setStatus(e.target.value as CardRow["status"] | "all")} aria-label={t("Status")}>
+          <option value="all">{t("Alle Status")}</option>
           {STATUS_ORDER.map((k) => (
             <option key={k} value={k}>{STATUS_LABEL[k]}</option>
           ))}
         </select>
-        <select value={level} onChange={(e) => setLevel(e.target.value)} aria-label="Niveau">
-          <option value="">Alle Niveaus</option>
+        <select value={level} onChange={(e) => setLevel(e.target.value)} aria-label={t("Niveau")}>
+          <option value="">{t("Alle Niveaus")}</option>
           {levelOptions(lang).map((o) => (
             <option key={o.value} value={o.value}>{o.label}</option>
           ))}
-          <option value="none">ohne Niveau</option>
+          <option value="none">{t("ohne Niveau")}</option>
         </select>
-        <select value={sort} onChange={(e) => setSort(e.target.value as Sort)} aria-label="Sortierung">
+        <select value={sort} onChange={(e) => setSort(e.target.value as Sort)} aria-label={t("Sortierung")}>
           {(Object.keys(SORT_LABEL) as Sort[]).map((k) => (
             <option key={k} value={k}>{SORT_LABEL[k]}</option>
           ))}
         </select>
-        <select value={group} onChange={(e) => setGroup(e.target.value as Group)} aria-label="Gruppieren">
-          <option value="none">Nicht gruppieren</option>
-          <option value="level">Nach Niveau gruppieren</option>
-          <option value="status">Nach Status gruppieren</option>
-          <option value="letter">Nach Anfangsbuchstabe</option>
+        <select value={group} onChange={(e) => setGroup(e.target.value as Group)} aria-label={t("Gruppieren")}>
+          <option value="none">{t("Nicht gruppieren")}</option>
+          <option value="level">{t("Nach Niveau gruppieren")}</option>
+          <option value="status">{t("Nach Status gruppieren")}</option>
+          <option value="letter">{t("Nach Anfangsbuchstabe")}</option>
         </select>
       </div>
       <div className="row">
         <div className="chips">
-          <button className={`chip ${link === "all" ? "on" : ""}`} onClick={() => setLink("all")}>Alle</button>
-          <button className={`chip ${link === "linked" ? "on" : ""}`} onClick={() => setLink("linked")}>Im Wörterbuch</button>
+          <button className={`chip ${link === "all" ? "on" : ""}`} onClick={() => setLink("all")}>{t("Alle")}</button>
+          <button className={`chip ${link === "linked" ? "on" : ""}`} onClick={() => setLink("linked")}>{t("Im Wörterbuch")}</button>
           <button className={`chip ${link === "unlinked" ? "on" : ""}`} onClick={() => setLink("unlinked")}>
-            Nur eigene{unlinkedCount ? ` (${unlinkedCount})` : ""}
+            {t("Nur eigene")}{unlinkedCount ? ` (${num(unlinkedCount)})` : ""}
           </button>
         </div>
         <span className="spacer" />
-        <button className="small-btn" onClick={() => setAdding((v) => !v)} aria-expanded={adding}>+ Eigenes Wort</button>
-        <button className="small-btn" onClick={linkNow} disabled={!status.online}>Mit Wörterbuch abgleichen</button>
+        <button className="small-btn" onClick={() => setAdding((v) => !v)} aria-expanded={adding}>{t("+ Eigenes Wort")}</button>
+        <button className="small-btn" onClick={linkNow} disabled={!status.online}>{t("Mit Wörterbuch abgleichen")}</button>
       </div>
       {adding && <OwnWordForm onDone={() => setAdding(false)} />}
       {syncMsg && <div className="muted small" role="status">{syncMsg}</div>}
-      <div className="muted small">{visible.length} Vokabeln</div>
-      {visible.length === 0 && <Empty>Noch nichts hier. Schreib im Chat ein Wort und tippe „+ Lernen“ – oder stöbere im Wörterbuch.</Empty>}
+      <div className="muted small">{tn(visible.length, "{n} Vokabeln", "{n} Vokabeln")}</div>
+      {visible.length === 0 && <Empty>{t("Noch nichts hier. Schreib im Chat ein Wort und tippe „+ Lernen“ – oder stöbere im Wörterbuch.")}</Empty>}
       <div ref={listRef} className="virtual-list" style={{ height: virtualizer.getTotalSize() }}>
         {virtualizer.getVirtualItems().map((v) => {
           const r = rows[v.index];
@@ -260,7 +255,7 @@ function MyWords({ cards }: { cards: CardRow[] }) {
               style={{ transform: `translateY(${v.start - virtualizer.options.scrollMargin}px)` }}
             >
               {r.kind === "head" ? (
-                <div className="list-group-head">{r.label} <span className="muted small">{r.count}</span></div>
+                <div className="list-group-head">{r.label} <span className="muted small">{num(r.count)}</span></div>
               ) : (
                 <CardItem
                   card={r.card}
@@ -285,12 +280,12 @@ function CardItem({ card: c, editing, onToggleEdit, onOpen }: { card: CardRow; e
       <div className="row">
         <WordView lexemeId={c.lexemeId} lemma={c.lemma} lang={c.lang as LangCode} pronunciation={c.pronunciation} gloss={c.gloss} glossLang={c.glossLang} cefr={c.cefr} onOpen={onOpen} />
         <span className="badge subtle">{STATUS_LABEL[c.status]}</span>
-        <span className={`badge ${c.lexemeId ? "linked" : "subtle"}`} title={c.lexemeId ? "Mit dem Wörterbuch verknüpft" : "Nur in deinem Wortschatz"}>
-          {c.lexemeId ? "🔗 Wörterbuch" : "eigenes Wort"}
+        <span className={`badge ${c.lexemeId ? "linked" : "subtle"}`} title={c.lexemeId ? t("Mit dem Wörterbuch verknüpft") : t("Nur in deinem Wortschatz")}>
+          {c.lexemeId ? t("🔗 Wörterbuch") : t("eigenes Wort")}
         </span>
         <span className="spacer" />
         <button className="small-btn" onClick={onToggleEdit} aria-expanded={editing}>
-          {editing ? "Schließen" : "Bearbeiten"}
+          {editing ? t("Schließen") : t("Bearbeiten")}
         </button>
         <button
           className="small-btn danger"
@@ -300,9 +295,9 @@ function CardItem({ card: c, editing, onToggleEdit, onOpen }: { card: CardRow; e
               d.updatedAt = Date.now();
             })
           }
-          aria-label={`${c.lemma} entfernen`}
+          aria-label={t("{word} entfernen", { word: c.lemma })}
         >
-          Entfernen
+          {t("Entfernen")}
         </button>
       </div>
       {!editing && <CardExtras card={c} />}
@@ -311,171 +306,13 @@ function CardItem({ card: c, editing, onToggleEdit, onOpen }: { card: CardRow; e
           <CardEditor card={c} onDone={onToggleEdit} />
           {c.lexemeId && (
             <section className="stack">
-              <b>Aus dem Wörterbuch</b>
+              <b>{t("Aus dem Wörterbuch")}</b>
               <LexemeInfo lexemeId={c.lexemeId} lang={c.lang as LangCode} />
             </section>
           )}
           <CardLearning card={c} />
         </>
       )}
-    </div>
-  );
-}
-
-function CardEditor({ card, onDone }: { card: CardRow; onDone: () => void }) {
-  const { collections, token, user } = useSession();
-  const status = useSyncStatus();
-  const [form, setForm] = useState({
-    lemma: card.lemma,
-    gloss: card.gloss ?? "",
-    pronunciation: card.pronunciation ?? "",
-    note: card.note,
-  });
-  const [glosses, setGlosses] = useState<string[]>(card.glosses ?? []);
-  const [examples, setExamples] = useState<{ text: string; translation: string }[]>(
-    (card.examples ?? []).map((e) => ({ text: e.text, translation: e.translation ?? "" })),
-  );
-  const [msg, setMsg] = useState<string | null>(null);
-  const custom = new Set(card.custom ?? []);
-
-  const save = () => {
-    editCard(collections, card, {
-      lemma: form.lemma.trim() || card.lemma,
-      gloss: form.gloss.trim() || null,
-      pronunciation: form.pronunciation.trim() || null,
-      note: form.note,
-      // gleiche Übersetzung („Haus“/„haus“) nur einmal, und nicht noch einmal neben der Hauptbedeutung
-      glosses: uniqueByKey([form.gloss, ...glosses]).filter((g) => lemmaKey(g) !== lemmaKey(form.gloss)),
-      examples: examples
-        .map((e) => ({ text: e.text.trim(), translation: e.translation.trim() || null }))
-        .filter((e) => e.text),
-    }, user.nativeLang);
-    onDone();
-  };
-
-  const suggest = async (payload: Record<string, unknown>, label: string) => {
-    if (!token) return setMsg("Für Vorschläge bitte unter Profil ein Konto anlegen.");
-    try {
-      await community.submit(token, payload);
-      setMsg(`${label} vorgeschlagen. Nach der Prüfung erscheint es im Wörterbuch und verknüpft sich automatisch.`);
-    } catch (err) {
-      setMsg(err instanceof ApiError && err.status === 0 ? "Offline – Vorschlag nicht gesendet." : "Vorschlag fehlgeschlagen.");
-    }
-  };
-
-  const field = (key: "lemma" | "gloss" | "pronunciation", label: string) => {
-    const inputId = `edit-${card.id}-${key}`;
-    return (
-      <div className="field">
-        <div className="row field-head">
-          <label htmlFor={inputId}>{label}</label>
-          {custom.has(key) && card.lexemeId && (
-            <>
-              <span className="badge subtle">eigener Wert</span>
-              <button
-                type="button"
-                className="link small"
-                onClick={() => {
-                  resetField(collections, card, key);
-                  setMsg(`${FIELD_LABEL[key]} folgt wieder dem Wörterbuch (beim nächsten Abgleich).`);
-                }}
-              >
-                ↺ Wörterbuchwert
-              </button>
-            </>
-          )}
-        </div>
-        <input
-          id={inputId}
-          value={form[key]}
-          onChange={(e) => setForm({ ...form, [key]: e.target.value })}
-          dir={key === "lemma" && card.lang === "fa" ? "rtl" : "ltr"}
-        />
-      </div>
-    );
-  };
-
-  return (
-    <div className="stack card-editor">
-      {field("lemma", "Wort")}
-      {field("gloss", "Bedeutung")}
-      {field("pronunciation", "Aussprache")}
-      <div className="field">
-        <div className="row field-head"><label>Weitere Übersetzungen</label></div>
-        {glosses.map((g, i) => (
-          <div className="row nowrap" key={i}>
-            <input value={g} aria-label={`Übersetzung ${i + 2}`} onChange={(e) => setGlosses(glosses.map((x, j) => (j === i ? e.target.value : x)))} />
-            <button type="button" className="small-btn danger" aria-label="Übersetzung entfernen" onClick={() => setGlosses(glosses.filter((_, j) => j !== i))}><IconTrash size={15} /></button>
-          </div>
-        ))}
-        <button type="button" className="small-btn" onClick={() => setGlosses([...glosses, ""])} disabled={glosses.length >= 20}><IconPlus size={15} aria-hidden /> Übersetzung</button>
-      </div>
-      <div className="field">
-        <div className="row field-head"><label>Beispielsätze</label></div>
-        {examples.map((e, i) => (
-          <div className="stack example-edit" key={i}>
-            <div className="row nowrap">
-              <input
-                value={e.text}
-                aria-label={`Beispielsatz ${i + 1}`}
-                placeholder="Satz in der Lernsprache"
-                dir={card.lang === "fa" ? "rtl" : "ltr"}
-                onChange={(ev) => setExamples(examples.map((x, j) => (j === i ? { ...x, text: ev.target.value } : x)))}
-              />
-              <button type="button" className="small-btn danger" aria-label="Beispielsatz entfernen" onClick={() => setExamples(examples.filter((_, j) => j !== i))}><IconTrash size={15} /></button>
-            </div>
-            <input
-              value={e.translation}
-              aria-label={`Übersetzung Beispielsatz ${i + 1}`}
-              placeholder="Übersetzung (optional)"
-              onChange={(ev) => setExamples(examples.map((x, j) => (j === i ? { ...x, translation: ev.target.value } : x)))}
-            />
-          </div>
-        ))}
-        <button type="button" className="small-btn" onClick={() => setExamples([...examples, { text: "", translation: "" }])} disabled={examples.length >= 20}><IconPlus size={15} aria-hidden /> Beispielsatz</button>
-      </div>
-      <label>
-        Persönliche Notiz
-        <textarea className="note" value={form.note} onChange={(e) => setForm({ ...form, note: e.target.value })} maxLength={2000} placeholder="Eselsbrücke, Kontext, woher du das Wort kennst …" />
-      </label>
-      <CardExtrasNotes card={card} />
-      <div className="row">
-        <button className="primary small-btn" onClick={save}>Speichern</button>
-        <button className="small-btn" onClick={onDone}>Abbrechen</button>
-      </div>
-      <div className="muted small">
-        {card.lexemeId
-          ? "Verknüpft mit dem Wörterbuch. Deine Änderungen gelten nur für dich; nicht geänderte Felder übernehmen neue Wörterbuchwerte."
-          : "Dieses Wort fehlt im Wörterbuch. Sobald es dort auftaucht, wird es automatisch verknüpft."}
-      </div>
-      <div className="row">
-        {!card.lexemeId && (
-          <button
-            className="small-btn"
-            disabled={!status.online || !card.gloss}
-            title={!card.gloss ? "Zuerst eine Bedeutung eintragen" : undefined}
-            onClick={() =>
-              suggest(
-                { kind: "lexeme", lang: card.lang, lemma: card.lemma, pos: "", glossLang: cardGlossLang(card, user.nativeLang), gloss: card.gloss, romanization: card.pronunciation },
-                "Wort",
-              )
-            }
-          >
-            Ins Wörterbuch vorschlagen
-          </button>
-        )}
-        {card.lexemeId && custom.has("gloss") && card.gloss && (
-          <button className="small-btn" disabled={!status.online} onClick={() => suggest({ kind: "sense", lexemeId: card.lexemeId, glossLang: cardGlossLang(card, user.nativeLang), gloss: card.gloss }, "Bedeutung")}>
-            Bedeutung fürs Wörterbuch vorschlagen
-          </button>
-        )}
-        {card.lexemeId && custom.has("pronunciation") && card.pronunciation && (
-          <button className="small-btn" disabled={!status.online} onClick={() => suggest({ kind: "pronunciation", lexemeId: card.lexemeId, romanization: card.pronunciation }, "Aussprache")}>
-            Aussprache vorschlagen
-          </button>
-        )}
-      </div>
-      {msg && <div className="muted small" role="status">{msg}</div>}
     </div>
   );
 }
@@ -495,34 +332,25 @@ function OwnWordForm({ onDone }: { onDone: () => void }) {
     <form className="card stack" onSubmit={submit}>
       <div className="row">
         <label style={{ flex: 2 }}>
-          Wort ({LANGUAGES[lang].name})
+          {t("Wort ({lang})", { lang: langName(lang) })}
           <input required value={form.lemma} onChange={(e) => setForm({ ...form, lemma: e.target.value })} dir={lang === "fa" ? "rtl" : "ltr"} />
         </label>
       </div>
       <div className="row">
         <label style={{ flex: 2 }}>
-          Bedeutung
+          {t("Bedeutung")}
           <input value={form.gloss} onChange={(e) => setForm({ ...form, gloss: e.target.value })} />
         </label>
         <label style={{ flex: 1 }}>
-          Aussprache
+          {t("Aussprache")}
           <input value={form.pronunciation} onChange={(e) => setForm({ ...form, pronunciation: e.target.value })} />
         </label>
       </div>
-      <div className="muted small">Steht das Wort im Wörterbuch, wird es automatisch verknüpft. Deine Angaben bleiben dabei erhalten.</div>
+      <div className="muted small">{t("Steht das Wort im Wörterbuch, wird es automatisch verknüpft. Deine Angaben bleiben dabei erhalten.")}</div>
       <div className="row">
-        <button className="primary small-btn">Hinzufügen</button>
-        <button type="button" className="small-btn" onClick={onDone}>Abbrechen</button>
+        <button className="primary small-btn">{t("Hinzufügen")}</button>
+        <button type="button" className="small-btn" onClick={onDone}>{t("Abbrechen")}</button>
       </div>
     </form>
-  );
-}
-
-/** Im Editor: verlinkte Notizen der Karte (Anlegen/Verknüpfen geschieht auf der Notizen-Seite). */
-function CardExtrasNotes({ card }: { card: CardRow }) {
-  return (
-    <div className="muted small">
-      <Link to={`/notes/new?card=${card.id}`}>Allgemeine Notiz zu diesem Wort anlegen</Link>
-    </div>
   );
 }

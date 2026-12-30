@@ -1,0 +1,31 @@
+{"id":"satzbau","topic":"syntax",
+"title":{"de":"Satzbau: Verb an Position 2 und Fragen","en":"Word order: verb in second position and questions","fa":"ترتیب جمله: فعل در جایگاه دوم و پرسش‌ها"},
+"summary":{"de":"Du kannst Aussagesätze, Ja/Nein-Fragen und W-Fragen richtig bauen.","en":"You can build statements, yes/no questions and W-questions correctly.","fa":"می‌توانید جملهٔ خبری، پرسش بله/خیر و پرسش با کلمهٔ پرسشی را درست بسازید."},
+"blocks":[
+{"type":"text","text":{"de":"Im Aussagesatz steht das konjugierte Verb immer an **Position 2**. Position 1 kann das Subjekt sein, aber auch eine Zeit oder ein Ort. Dann kommt das Subjekt **nach** dem Verb.","en":"In a statement the conjugated verb is always in **position 2**. Position 1 can be the subject, but also a time or a place. In that case the subject comes **after** the verb.","fa":"در فارسی فعل آخر جمله می‌آید، اما در جملهٔ خبری آلمانی فعل صرف‌شده همیشه در **جایگاه دوم** است. جایگاه اول می‌تواند فاعل، زمان یا مکان باشد؛ در دو حالت آخر، فاعل **بعد از** فعل می‌آید."}},
+{"type":"table","head":[{"de":"Position 1","en":"Position 1","fa":"جایگاه اول"},{"de":"Verb","en":"Verb","fa":"فعل"},{"de":"Rest","en":"Rest","fa":"بقیه"}],"rows":[
+["Ich","lerne","heute Deutsch."],["Heute","lerne","ich Deutsch."],["In Teheran","wohnt","meine Familie."],["Wann","beginnt","der Kurs?"],["—","Kommst","du morgen?"]]},
+{"type":"examples","items":[
+{"text":"Morgen **fahre** ich nach Hamburg.","en":"Tomorrow I am going to Hamburg.","fa":"فردا به هامبورگ می‌روم."},
+{"text":"Am Abend **trinkt** er Tee.","en":"In the evening he drinks tea.","fa":"او عصر چای می‌نوشد."},
+{"text":"**Sprichst** du Englisch?","en":"Do you speak English?","fa":"انگلیسی صحبت می‌کنی؟"},
+{"text":"**Haben** Sie Kinder?","en":"Do you have children?","fa":"شما بچه دارید؟"},
+{"text":"Wo **ist** der Bahnhof?","en":"Where is the station?","fa":"ایستگاه قطار کجاست؟"}]},
+{"type":"text","text":{"de":"**Ja/Nein-Fragen** beginnen mit dem Verb. **W-Fragen** beginnen mit einem Fragewort, danach folgt sofort das Verb.","en":"**Yes/no questions** start with the verb. **W-questions** start with a question word, followed immediately by the verb.","fa":"**پرسش بله/خیر** با فعل شروع می‌شود (مثل «آیا» بدون خود این کلمه). **پرسش با کلمهٔ پرسشی** با آن کلمه آغاز می‌شود و بلافاصله فعل می‌آید."}},
+{"type":"table","head":[{"de":"Fragewort","en":"Question word","fa":"کلمهٔ پرسشی"},{"de":"Bedeutung","en":"Meaning","fa":"معنی"}],"rows":[
+["wer",{"de":"Person","en":"who","fa":"چه کسی"}],["was",{"de":"Sache","en":"what","fa":"چه چیزی"}],["wo",{"de":"Ort","en":"where","fa":"کجا"}],["woher",{"de":"Herkunft","en":"where from","fa":"از کجا"}],["wohin",{"de":"Richtung","en":"where to","fa":"به کجا"}],["wann",{"de":"Zeit","en":"when","fa":"کِی"}],["wie",{"de":"Art und Weise","en":"how","fa":"چطور"}],["warum",{"de":"Grund","en":"why","fa":"چرا"}]]},
+{"type":"tip","text":{"de":"Typischer Fehler: „Heute ich lerne.“ Richtig ist **Heute lerne ich.** Auch **und, aber, oder** stehen vor Position 1 und zählen nicht mit.","en":"Common mistake: “Heute ich lerne.” Correct: **Heute lerne ich.** **und, aber, oder** stand before position 1 and do not count.","fa":"اشتباه رایج: «Heute ich lerne». شکل درست: **Heute lerne ich.** کلمه‌های **und, aber, oder** (و، اما، یا) پیش از جایگاه اول می‌آیند و شمرده نمی‌شوند."}}
+],
+"exercises":[
+{"type":"choice","q":"Heute ___ ich zu Hause.","options":["ich bleibe","bleibe","bleiben"],"answer":1,"why":{"de":"Verb an Position 2, ich steht danach.","en":"Verb second; ich follows.","fa":"فعل دوم است و ich بعد از آن می‌آید."}},
+{"type":"choice","q":"___ kommst du? – Aus Iran.","options":["Wo","Wohin","Woher"],"answer":2},
+{"type":"choice","q":"___ wohnst du? – In Köln.","options":["Wo","Wer","Wohin","Wann"],"answer":0},
+{"type":"choice","q":"___ ist das? – Das ist mein Lehrer.","options":["Was","Wo","Wann","Wer"],"answer":3,"why":{"de":"Für Personen: wer.","en":"For people: wer.","fa":"برای آدم‌ها: wer."}},
+{"type":"choice","q":"___ du Kaffee? – Ja, gern.","options":["Du trinkst","Trinkst","Trinken"],"answer":1},
+{"type":"choice","q":"___ beginnt der Film? – Um acht.","options":["Wo","Wie","Wann"],"answer":2},
+{"type":"choice","q":"Am Samstag ___ .","options":["spielen wir Fußball","wir spielen Fußball","wir Fußball spielen"],"answer":0,"tr":{"de":"Am Samstag spielen wir Fußball.","en":"On Saturday we play football.","fa":"شنبه فوتبال بازی می‌کنیم."}},
+{"type":"type","q":"___ heißen Sie? – Maria Berger.","answers":["Wie"],"tr":{"de":"Wie heißen Sie?","en":"What is your name?","fa":"اسم شما چیست؟"}},
+{"type":"order","parts":["Morgen","besuche","ich","meine","Oma"],"also":[[2,1,0,3,4],[2,1,3,4,0],[3,4,1,2,0]],"tr":{"de":"Morgen besuche ich meine Oma.","en":"Tomorrow I am visiting my grandma.","fa":"فردا به دیدن مادربزرگم می‌روم."}},
+{"type":"order","parts":["Wann","kommst","du","nach","Hause"],"tr":{"de":"Wann kommst du nach Hause?","en":"When are you coming home?","fa":"کِی به خانه می‌آیی؟"}},
+{"type":"order","parts":["Lernst","du","auch","Deutsch"],"tr":{"de":"Lernst du auch Deutsch?","en":"Are you learning German too?","fa":"تو هم آلمانی یاد می‌گیری؟"}}
+]}

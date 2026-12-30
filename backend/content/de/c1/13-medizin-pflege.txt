@@ -1,0 +1,50 @@
+title: Medizin, Pflege und Ethik | Medicine, care and ethics | پزشکی، مراقبت و اخلاق
+description: Du kannst über Behandlung, Pflege und ethische Fragen am Lebensende sprechen. | You can talk about treatment, care and ethical questions at the end of life. | می‌توانید درباره‌ی درمان، پرستاری و مسائل اخلاقی پایان زندگی صحبت کنید.
+== sentences
+Nach dem Schlaganfall lag er zwei Wochen auf der Intensivstation. | After the stroke he spent two weeks in intensive care. | پس از سکته‌ی مغزی دو هفته در بخش مراقبت‌های ویژه بستری بود.
+Mit einer Patientenverfügung legt man fest, welche Behandlung man wünscht. | A living will specifies which treatment you want. | با وصیت‌نامه‌ی درمانی مشخص می‌کنید چه درمانی می‌خواهید.
+Die Reha hat ihm geholfen, sich von dem Herzinfarkt zu erholen. | Rehab helped him recover from the heart attack. | بازتوانی به او کمک کرد تا از سکته‌ی قلبی بهبود یابد.
+Unsere Großmutter ist inzwischen gebrechlich und braucht viel Pflege. | Our grandmother is now frail and needs a lot of care. | مادربزرگ ما حالا نحیف شده و به مراقبت زیادی نیاز دارد.
+Die Ärztin unterliegt der Schweigepflicht und darf nichts verraten. | The doctor is bound by confidentiality and may not reveal anything. | پزشک ملزم به رازداری است و نباید چیزی فاش کند.
+Die Palliativpflege soll unheilbar Kranken ein würdiges Leben ermöglichen. | Palliative care is meant to give the terminally ill a dignified life. | مراقبت تسکینی باید زندگی باکرامتی برای بیماران لاعلاج فراهم کند.
+== words
+Gesundheitswesen | n | health care system | نظام سلامت | Das Gesundheitswesen braucht dringend mehr Fachkräfte. | The health care system urgently needs more skilled workers. | نظام سلامت فوراً به نیروی متخصص بیشتری نیاز دارد.
+ambulant | adj | outpatient | سرپایی | Der Eingriff wird ambulant durchgeführt. | The procedure is carried out on an outpatient basis. | این عمل به‌صورت سرپایی انجام می‌شود.
+Demenz | f | dementia | زوال عقل | Seine Mutter leidet seit Jahren an Demenz. | His mother has suffered from dementia for years. | مادرش سال‌هاست که دچار زوال عقل است.
+verabreichen | verb | to administer | دارو دادن, تزریق کردن | Die Pflegerin verabreicht dem Patienten das Medikament. | The nurse administers the medication to the patient. | پرستار دارو را به بیمار می‌دهد.
+Zuzahlung | f | co-payment | پرداخت سهم بیمار | Für dieses Medikament ist eine Zuzahlung nötig. | A co-payment is required for this medicine. | برای این دارو باید بخشی از هزینه را خودتان بپردازید.
+Rückfall | m | relapse | عود, بازگشت بیماری | Nach einem Jahr ohne Alkohol hatte er einen Rückfall. | After a year without alcohol he had a relapse. | پس از یک سال بدون الکل، دوباره عود کرد.
+Tumor | m | tumour | تومور | Zum Glück ist der Tumor gutartig. | Fortunately the tumour is benign. | خوشبختانه تومور خوش‌خیم است.
+bettlägerig | adj | bedridden | زمین‌گیر, بستری | Seit dem Sturz ist der alte Mann bettlägerig. | Since the fall the old man has been bedridden. | پیرمرد از وقتی افتاده زمین‌گیر شده است.
+Krankenkassenbeitrag | m | health insurance contribution | حق بیمه‌ی درمانی | Der Krankenkassenbeitrag steigt im nächsten Jahr erneut. | The health insurance contribution is going up again next year. | حق بیمه‌ی درمانی سال آینده دوباره بالا می‌رود.
+Leiden | n | ailment, suffering | رنج, بیماری مزمن | Sie erträgt ihr langes Leiden mit großer Geduld. | She bears her long suffering with great patience. | او بیماری طولانی‌اش را با صبر بسیار تحمل می‌کند.
+diagnostizieren | verb | to diagnose | تشخیص دادن | Die Ärzte diagnostizierten eine seltene Stoffwechselkrankheit. | The doctors diagnosed a rare metabolic disorder. | پزشکان یک بیماری متابولیک نادر تشخیص دادند.
+Kunstfehler | m | medical error | خطای پزشکی | Der Patient verklagt die Klinik wegen eines Kunstfehlers. | The patient is suing the clinic over a medical error. | بیمار به‌خاطر خطای پزشکی از کلینیک شکایت کرده است.
+heilsam | adj | healing, salutary | شفابخش, سودمند | Die Ruhe auf dem Land war sehr heilsam. | The quiet of the countryside was very healing. | آرامش روستا بسیار شفابخش بود.
+Ambulanz | f | outpatient department | درمانگاه سرپایی | Mit der Verletzung sollten Sie direkt in die Ambulanz gehen. | With that injury you should go straight to the outpatient department. | با این آسیب باید مستقیم به درمانگاه سرپایی بروید.
+Entzug | m | withdrawal, detox | ترک اعتیاد | Er macht gerade in einer Klinik einen Entzug. | He is currently going through detox at a clinic. | او الان در یک کلینیک در حال ترک اعتیاد است.
+querschnittsgelähmt | adj | paraplegic | قطع نخاع, فلج از کمر | Seit dem Unfall ist sie querschnittsgelähmt. | Since the accident she has been paraplegic. | از زمان تصادف او قطع نخاع شده است.
+Anamnese | f | medical history | شرح حال بیمار | Bei der Anamnese fragt der Arzt nach früheren Krankheiten. | When taking the history, the doctor asks about earlier illnesses. | هنگام گرفتن شرح حال، پزشک درباره‌ی بیماری‌های قبلی می‌پرسد.
+Sterbehilfe | f | assisted dying, euthanasia | کمک به مرگ, اتانازی | Über die Sterbehilfe wird seit Jahren gestritten. | Assisted dying has been debated for years. | سال‌هاست که بر سر اتانازی بحث می‌شود.
+wohltuend | adj | soothing, pleasant | دلپذیر, آرامش‌بخش | Das warme Bad war nach der Schicht sehr wohltuend. | The warm bath was very soothing after the shift. | حمام گرم بعد از شیفت بسیار آرامش‌بخش بود.
+Gebrechen | n | infirmity | ناتوانی, نقص جسمی | Trotz der Gebrechen des Alters bleibt er fröhlich. | Despite the infirmities of old age he stays cheerful. | با وجود ناتوانی‌های پیری، او همچنان شاد است.
+Prothese | f | prosthesis | پروتز, عضو مصنوعی | Mit der neuen Prothese kann er wieder laufen. | With the new prosthesis he can walk again. | با پروتز جدید دوباره می‌تواند راه برود.
+stationär | adj | inpatient | بستری | Sie muss für drei Tage stationär aufgenommen werden. | She has to be admitted as an inpatient for three days. | او باید سه روز بستری شود.
+Pflegegrad | m | care level | درجه‌ی نیاز به مراقبت | Der Pflegegrad bestimmt, wie viel Geld man bekommt. | The care level determines how much money you receive. | درجه‌ی نیاز به مراقبت تعیین می‌کند چقدر پول می‌گیرید.
+dahinsiechen | verb | to waste away | آرام‌آرام از پا درآمدن | Niemand will jahrelang im Heim dahinsiechen. | Nobody wants to waste away in a care home for years. | هیچ‌کس نمی‌خواهد سال‌ها در آسایشگاه آرام‌آرام از پا درآید.
+Schlaganfall | m | stroke | سکته‌ی مغزی | Bei einem Schlaganfall zählt jede Minute. | With a stroke every minute counts. | در سکته‌ی مغزی هر دقیقه مهم است.
+unheilbar | adj | incurable | لاعلاج | Die Krankheit ist leider noch unheilbar. | Unfortunately the disease is still incurable. | متأسفانه این بیماری هنوز لاعلاج است.
+Krebsvorsorge | f | cancer screening | غربالگری سرطان | Gehen Sie regelmäßig zur Krebsvorsorge. | Go for cancer screening regularly. | به‌طور منظم برای غربالگری سرطان مراجعه کنید.
+sich erholen von | expr | to recover from | بهبود یافتن از | Er hat sich von der Operation gut erholt. | He has recovered well from the operation. | او از عمل جراحی به‌خوبی بهبود یافته است.
+Pflegebedürftigkeit | f | need for care | نیاز به مراقبت | Die Versicherung zahlt erst bei festgestellter Pflegebedürftigkeit. | The insurance only pays once a need for care has been confirmed. | بیمه فقط پس از تأیید نیاز به مراقبت پرداخت می‌کند.
+nebenwirkungsfrei | adj | free of side effects | بدون عوارض جانبی | Kaum ein wirksames Medikament ist völlig nebenwirkungsfrei. | Hardly any effective medicine is completely free of side effects. | کمتر داروی مؤثری کاملاً بدون عوارض جانبی است.
+Suchterkrankung | f | addiction disorder | بیماری اعتیاد | Eine Suchterkrankung betrifft auch die Angehörigen. | An addiction disorder also affects the relatives. | بیماری اعتیاد بر نزدیکان هم اثر می‌گذارد.
+entwöhnen | verb | to wean | از عادت درآوردن, ترک دادن | Man muss den Patienten langsam vom Beatmungsgerät entwöhnen. | The patient has to be weaned off the ventilator slowly. | بیمار را باید به‌تدریج از دستگاه تنفس جدا کرد.
+Herzinfarkt | m | heart attack | سکته‌ی قلبی | Starkes Rauchen erhöht das Risiko für einen Herzinfarkt. | Heavy smoking increases the risk of a heart attack. | سیگار کشیدنِ زیاد خطر سکته‌ی قلبی را بالا می‌برد.
+auf dem Weg der Besserung | expr | on the road to recovery | رو به بهبود | Nach der schweren Grippe ist sie auf dem Weg der Besserung. | After the bad flu she is on the road to recovery. | پس از آنفلوانزای شدید، او رو به بهبود است.
+gebrechlich | adj | frail, infirm | نحیف, ناتوان | Der gebrechliche Herr braucht beim Aufstehen Hilfe. | The frail gentleman needs help getting up. | آن آقای نحیف برای بلند شدن به کمک نیاز دارد.
+Intensivstation | f | intensive care unit | بخش مراقبت‌های ویژه | Besuche auf der Intensivstation sind nur kurz möglich. | Only short visits are possible in the intensive care unit. | ملاقات در بخش مراقبت‌های ویژه فقط کوتاه امکان دارد.
+Patientenverfügung | f | living will | وصیت‌نامه‌ی درمانی | Ohne Patientenverfügung müssen die Angehörigen entscheiden. | Without a living will the relatives have to decide. | بدون وصیت‌نامه‌ی درمانی، بستگان باید تصمیم بگیرند.
+Palliativpflege | f | palliative care | مراقبت تسکینی | Die Palliativpflege lindert vor allem die Schmerzen. | Palliative care mainly relieves the pain. | مراقبت تسکینی بیش از همه درد را کم می‌کند.
+Schweigepflicht | f | duty of confidentiality | رازداری پزشکی | Die Schweigepflicht gilt auch gegenüber der Familie. | The duty of confidentiality also applies towards the family. | رازداری پزشکی در برابر خانواده هم برقرار است.
+Reha | f | rehabilitation | بازتوانی | Nach der Hüftoperation geht er zur Reha. | After the hip operation he is going to rehab. | بعد از عمل لگن به بازتوانی می‌رود.

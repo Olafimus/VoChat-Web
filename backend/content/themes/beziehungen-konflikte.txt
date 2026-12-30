@@ -1,0 +1,39 @@
+group: gefuehle
+title: Beziehungen und Streit | Relationships and conflict | روابط و دعوا
+description: Sich verlieben, streiten, sich trennen und sich versöhnen. | Falling in love, arguing, breaking up and making up. | عاشق شدن، دعوا، جدایی و آشتی.
+langs: de, en, fa, ja
+== words
+Beziehung | f | B1 | relationship | B1 | رابطه | rābete | B1 | 関係 | かんけい | N3
+Freundschaft | f | B1 | friendship | B1 | دوستی | dusti | B1 | 友情 | ゆうじょう | N1
+kennenlernen | verb | A2 | get to know | B1 | آشنا شدن | āšnā šodan | A2 | 知り合う | しりあう | N2
+sich verabreden | verb | B1 | arrange to meet | B1 | قرار گذاشتن | qarār gozāštan | B1 | 待ち合わせる | まちあわせる | N3
+sich verlieben | verb | B1 | fall in love | B1 | عاشق شدن | āšeq šodan | B1 | 恋に落ちる | こいにおちる | N1
+lieben | verb | A1 | love | A1 | دوست داشتن | dust dāštan | A1 | 愛する | あいする | N2
+flirten | verb | B2 | flirt | B2 | لاس زدن | lās zadan | C1 | いちゃつく | いちゃつく | N1
+heiraten | verb | A2 | marry | B1 | ازدواج کردن | ezdevāj kardan | B1 | 結婚する | けっこんする | N5
+Verlobung | f | B2 | engagement | B2 | نامزدی | nāmzadi | B1 | 婚約 | こんやく | N1
+Partner | m | A2 | partner | B1 | شریک زندگی | šarik-e zendegi | B2 | パートナー | パートナー | N2
+vertrauen | verb | B1 | trust | B1 | اعتماد کردن | e'temād kardan | B1 | 信頼する | しんらいする | N2
+sich verstehen | verb | B1 | get along | B1 | با هم کنار آمدن | bā ham kenār āmadan | B2 | 気が合う | きがあう | N2
+sich streiten | verb | B1 | argue | B1 | دعوا کردن | da'vā kardan | A2 | けんかする | けんかする | N4
+Streit | m | B1 | quarrel | B2 | دعوا | da'vā | A2 | 口げんか | くちげんか | N1
+Konflikt | m | B2 | conflict | B2 | اختلاف | extelāf | B2 | 対立 | たいりつ | N1
+Missverständnis | n | B2 | misunderstanding | B1 | سوءتفاهم | su'-e tafāhom | B2 | 誤解 | ごかい | N2
+beleidigen | verb | B2 | insult | B2 | توهین کردن | towhin kardan | B2 | 侮辱する | ぶじょくする | N1
+schimpfen | verb | B1 | scold | C1 | سرزنش کردن | sarzaneš kardan | B2 | 叱る | しかる | N3
+anschreien | verb | B2 | yell at | B2 | سر کسی داد زدن | sar-e kasi dād zadan | B1 | 怒鳴る | どなる | N1
+lügen | verb | B1 | lie | B1 | دروغ گفتن | doruq goftan | A2 | 嘘をつく | うそをつく | N3
+betrügen | verb | B2 | cheat | B1 | خیانت کردن | xiyānat kardan | B2 | 浮気する | うわきする | N1
+sich trennen | verb | B1 | break up | B1 | جدا شدن | jodā šodan | B1 | 別れる | わかれる | N3
+Trennung | f | B2 | separation | B2 | جدایی | jodāyi | B1 | 別れ | わかれ | N2
+Scheidung | f | B2 | divorce | B2 | طلاق | talāq | B1 | 離婚 | りこん | N1
+sich entschuldigen | verb | A2 | apologize | B1 | عذرخواهی کردن | ozrxāhi kardan | B1 | 謝る | あやまる | N3
+verzeihen | verb | B1 | forgive | B1 | بخشیدن | baxšidan | B1 | 許す | ゆるす | N2
+sich versöhnen | verb | B2 | make up | B2 | آشتی کردن | āšti kardan | B1 | 仲直りする | なかなおりする | N1
+nachgeben | verb | C1 | give in | B2 | کوتاه آمدن | kutāh āmadan | C1 | 譲歩する | じょうほする | N1
+Kompromiss | m | B2 | compromise | B2 | سازش | sāzeš | C1 | 妥協 | だきょう | N1
+sich einmischen | verb | C1 | interfere | C1 | دخالت کردن | dexālat kardan | B2 | 口を出す | くちをだす | N1
+im Stich lassen | expr | C1 | let down | B2 | تنها گذاشتن | tanhā gozāštan | B1 | 見捨てる | みすてる | N1
+Vorwurf | m | C1 | accusation | C1 | سرزنش | sarzaneš | C1 | 非難 | ひなん | N1
+unterstützen | verb | B1 | support | B1 | حمایت کردن | hemāyat kardan | B2 | 支える | ささえる | N2
+Eifersucht | f | C1 | jealousy | B2 | حسادت | hesādat | B2 | 嫉妬 | しっと | N1

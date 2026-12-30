@@ -1,0 +1,49 @@
+title: Gefühle und Stimmungen | Feelings and moods | احساسات و حال‌وهوا
+description: Du kannst ausdrücken, was dich bewegt, ärgert, rührt oder nervös macht. | You can express what moves, annoys, touches or unnerves you. | شما می‌توانید بگویید چه چیزی احساساتی، عصبانی یا دلواپستان می‌کند.
+== sentences
+発表の前はどきどきして、何度も溜息をつきました。 | Vor dem Vortrag hatte ich Herzklopfen und seufzte immer wieder. | Before the presentation my heart was pounding and I kept sighing.
+子どもの時の町が懐かしいです。 | Ich denke wehmütig an die Stadt meiner Kindheit zurück. | I feel nostalgic for the town of my childhood.
+試合に負けて、本当に悔しいです。 | Ich ärgere mich sehr, das Spiel verloren zu haben. | I am really frustrated that we lost the game.
+憎らしいことを言われても、怒りをこらえました。 | Auch bei gehässigen Worten habe ich meinen Ärger unterdrückt. | Even when told hateful things, I held back my anger.
+映画の感想を話して、感激を伝えました。 | Ich sprach über meine Eindrücke vom Film und wie bewegt ich war. | I talked about my impressions of the film and how moved I was.
+あわてないで、まず落着くことが大切です。 | Wichtig ist, nicht in Panik zu geraten, sondern erst ruhig zu werden. | It is important not to panic but to calm down first.
+== words
+あきれる | あきれる | verb | fassungslos sein | to be amazed, to be appalled | مات و مبهوت شدن | 彼の遅刻にはあきれました。 | Sein Zuspätkommen hat mich fassungslos gemacht. | I was appalled at his lateness.
+恋しい | こいしい | adj | sich sehnen nach | longed for, missed | دلتنگ | 寒くなると夏が恋しいです。 | Wenn es kalt wird, sehne ich mich nach dem Sommer. | When it gets cold I miss summer.
+恨む | うらむ | verb | grollen, verübeln | to resent, to bear a grudge | کینه به دل گرفتن | 失敗しても人を恨まないでください。 | Auch bei Misserfolg solltest du niemandem grollen. | Even if you fail, don't blame others bitterly.
+平気 | へいき | adj | unbekümmert, es macht nichts aus | unconcerned, fine | بی‌خیال، عین خیالش نبودن | 私は暑さは平気です。 | Hitze macht mir nichts aus. | The heat doesn't bother me.
+憧れる | あこがれる | verb | schwärmen, sich sehnen | to admire, to long for | آرزومند بودن، شیفته بودن | 子どもの時、歌手に憧れました。 | Als Kind wollte ich unbedingt Sänger werden. | As a child I longed to be a singer.
+慰める | なぐさめる | verb | trösten | to comfort | دلداری دادن | 泣いている友達を慰めました。 | Ich habe meine weinende Freundin getröstet. | I comforted my crying friend.
+まごまご | まごまご | adv | ratlos, planlos | flustered, confused | دست‌پاچه | 駅が広くて、まごまごしました。 | Der Bahnhof war so groß, dass ich ratlos herumirrte. | The station was so big that I got flustered.
+惜しい | おしい | adj | schade, bedauerlich knapp | regrettable, close | حیف | あと一点だったのに、惜しいですね。 | Es fehlte nur ein Punkt, wie schade. | Only one point short, what a shame.
+嫌がる | いやがる | verb | sich sträuben, nicht mögen | to dislike, to be unwilling | اکراه داشتن | 子どもは薬を嫌がります。 | Kinder sträuben sich gegen Medizin. | Children dislike medicine.
+しみじみ | しみじみ | adv | tief empfunden | deeply, keenly | از ته دل | 親のありがたさをしみじみ感じます。 | Ich spüre zutiefst, was ich an meinen Eltern habe. | I deeply feel how much I owe my parents.
+憎む | にくむ | verb | hassen | to hate | متنفر بودن | だれもが戦争を憎みます。 | Jeder hasst den Krieg. | Everyone hates war.
+実感 | じっかん | noun | wirkliches Empfinden | real feeling, realization | احساس واقعی | 合格した実感がまだありません。 | Ich kann noch nicht wirklich glauben, dass ich bestanden habe. | It still doesn't feel real that I passed.
+驚かす | おどろかす | verb | überraschen, erschrecken | to surprise | غافلگیر کردن | 大きな声でみんなを驚かしました。 | Mit lauter Stimme habe ich alle erschreckt. | I startled everyone with a loud voice.
+どきどき | どきどき | adv | mit Herzklopfen | with a pounding heart | تاپ‌تاپ، با دلهره | 面接の前は胸がどきどきします。 | Vor dem Gespräch klopft mir das Herz. | My heart pounds before an interview.
+好き嫌い | すききらい | noun | Vorlieben und Abneigungen | likes and dislikes | خوش‌آمدن و بدآمدن | 弟は食べ物の好き嫌いが多いです。 | Mein Bruder ist beim Essen sehr wählerisch. | My brother is very picky about food.
+羨ましい | うらやましい | adj | beneidenswert | envious, enviable | غبطه‌برانگیز | 長い休みがある人が羨ましいです。 | Ich beneide Leute mit langen Ferien. | I envy people with long holidays.
+ためらう | ためらう | verb | zögern | to hesitate | تردید کردن | 彼女は返事をためらいました。 | Sie zögerte mit der Antwort. | She hesitated to reply.
+悔やむ | くやむ | verb | bereuen | to regret | افسوس خوردن | 今さら悔やんでも仕方がありません。 | Jetzt zu bereuen hilft auch nichts. | There is no use regretting it now.
+感ずる | かんずる | verb | fühlen, empfinden | to feel | احساس کردن | 春の風を感ずる季節です。 | Es ist die Zeit, in der man den Frühlingswind spürt. | It is the season when you feel the spring breeze.
+おどかす | おどかす | verb | drohen, erschrecken | to threaten, to scare | ترساندن | 弟をおどかしてはいけません。 | Du darfst deinen Bruder nicht erschrecken. | You must not scare your brother.
+みじめ | みじめ | adj | elend, erbärmlich | miserable | فلاکت‌بار، حقیر | 雨にぬれて、みじめな気持ちでした。 | Vom Regen durchnässt fühlte ich mich elend. | Soaked by rain, I felt miserable.
+苦心 | くしん | noun | Mühe, Anstrengung | pains, hard effort | زحمت، مشقت | 彼は苦心してこの本を書きました。 | Er hat dieses Buch mit großer Mühe geschrieben. | He wrote this book with great pains.
+好き好き | すきずき | noun | Geschmackssache | a matter of taste | سلیقه‌ای | どんな服を着るかは好き好きです。 | Welche Kleidung man trägt, ist Geschmackssache. | What clothes you wear is a matter of taste.
+憎い | にくい | adj | verhasst | hateful | نفرت‌انگیز | 私を裏切った人が憎いです。 | Ich hasse den Menschen, der mich verraten hat. | I hate the person who betrayed me.
+張り切る | はりきる | verb | voller Eifer sein | to be full of energy | پرشور بودن | 新しい仕事に張り切っています。 | Ich stürze mich voller Eifer in die neue Arbeit. | I am full of energy for the new job.
+面倒臭い | めんどうくさい | adj | lästig, keine Lust | bothersome, a hassle | حوصله‌سربر | 料理するのが面倒臭いです。 | Ich habe keine Lust zu kochen. | Cooking is such a bother.
+悔しい | くやしい | adj | ärgerlich, frustrierend | frustrating, mortifying | حرص‌آور | 負けて悔しくて、泣きました。 | Ich ärgerte mich über die Niederlage und weinte. | I was so frustrated at losing that I cried.
+溜息 | ためいき | noun | Seufzer | sigh | آه | 母は深い溜息をつきました。 | Meine Mutter seufzte tief. | My mother gave a deep sigh.
+恨み | うらみ | noun | Groll | grudge, resentment | کینه | 私は彼に恨みはありません。 | Ich hege keinen Groll gegen ihn. | I bear him no grudge.
+感激 | かんげき | noun | tiefe Rührung | being deeply moved | شور و هیجان قلبی | 温かい言葉に感激しました。 | Die herzlichen Worte haben mich tief gerührt. | I was deeply moved by the warm words.
+落着く | おちつく | verb | sich beruhigen | to calm down | آرام گرفتن | お茶を飲むと気持ちが落着きます。 | Wenn ich Tee trinke, werde ich ruhig. | Drinking tea calms me down.
+憎らしい | にくらしい | adj | gehässig, ärgerlich | hateful, provoking | حرص‌درآور | 彼の笑い方は憎らしいです。 | Seine Art zu lachen ist zum Ärgern. | The way he laughs is infuriating.
+あわてる | あわてる | verb | in Hektik geraten | to panic, to be in a hurry | هول شدن | 寝坊して、あわてて家を出ました。 | Ich habe verschlafen und bin hastig aus dem Haus gelaufen. | I overslept and left the house in a rush.
+羨む | うらやむ | verb | beneiden | to envy | رشک بردن | 人の成功を羨むことはありません。 | Man braucht andere nicht um ihren Erfolg zu beneiden. | There is no need to envy others' success.
+こらえる | こらえる | verb | unterdrücken, aushalten | to endure, to hold back | تاب آوردن، جلوی خود را گرفتن | 痛みをこらえて歩きました。 | Ich biss die Zähne zusammen und ging weiter. | I endured the pain and walked.
+感想 | かんそう | noun | Eindruck, Meinung | impressions, thoughts | برداشت، نظر | この本の感想を聞かせてください。 | Erzählen Sie mir, wie Sie das Buch finden. | Tell me what you thought of this book.
+懐かしい | なつかしい | adj | wehmütig vertraut | nostalgic, dear | خاطره‌انگیز | この歌は本当に懐かしいです。 | Dieses Lied weckt wirklich Erinnerungen. | This song really brings back memories.
+どなる | どなる | verb | brüllen, anschreien | to shout, to yell | داد زدن | 父は大きな声でどなりました。 | Mein Vater brüllte laut. | My father yelled loudly.
+睨む | にらむ | verb | finster anstarren | to glare | چپ‌چپ نگاه کردن | 知らない男が私を睨みました。 | Ein fremder Mann starrte mich finster an. | A strange man glared at me.

@@ -1,0 +1,45 @@
+title: Reisen und Freizeit | Travel and leisure | سفر و اوقات فراغت
+description: Du kannst Ausflüge planen und von Reisen und Freizeitaktivitäten erzählen. | You can plan trips and talk about travel and leisure activities. | شما می‌توانید برای گردش برنامه‌ریزی کنید و از سفر و سرگرمی‌ها بگویید.
+== sentences
+今度の週末は日帰りで温泉へ行きます。 | Am Wochenende mache ich einen Tagesausflug zu einer heißen Quelle. | This weekend I'm going on a day trip to a hot spring.
+日程とコースを友達と相談しました。 | Ich habe mit einem Freund den Zeitplan und die Route besprochen. | I discussed the schedule and the route with a friend.
+空港のロビーで友達を出迎えました。 | Ich habe meinen Freund in der Flughafenhalle abgeholt. | I met my friend in the airport lobby.
+灯台から海を見下ろすことができます。 | Vom Leuchtturm kann man auf das Meer hinabschauen. | You can look down on the sea from the lighthouse.
+夏の行事では花火が見られます。 | Bei den Sommerveranstaltungen sieht man Feuerwerk. | You can see fireworks at the summer events.
+待合室で集合して、往復の切符を買います。 | Wir treffen uns im Warteraum und kaufen Hin- und Rückfahrkarten. | We'll gather in the waiting room and buy return tickets.
+== words
+名所 | めいしょ | noun | Sehenswürdigkeit | famous place, sight | جای دیدنی | 京都には有名な名所が多いです。 | In Kyoto gibt es viele berühmte Sehenswürdigkeiten. | Kyoto has many famous sights.
+出掛ける | でかける | verb | ausgehen, losgehen | to go out | بیرون رفتن | 朝早く家族で出掛けました。 | Wir sind früh morgens mit der Familie losgefahren. | We went out early in the morning as a family.
+税関 | ぜいかん | noun | Zoll | customs | گمرک | 税関で荷物を調べられました。 | Beim Zoll wurde mein Gepäck kontrolliert. | My luggage was checked at customs.
+花火 | はなび | noun | Feuerwerk | fireworks | آتش‌بازی | 夜、川の近くで花火をしました。 | Abends haben wir am Fluss Feuerwerk gemacht. | In the evening we set off fireworks near the river.
+客席 | きゃくせき | noun | Zuschauerplätze | audience seats | جایگاه تماشاگران | 客席は子供でいっぱいでした。 | Die Zuschauerplätze waren voller Kinder. | The seats were full of children.
+日帰り | ひがえり | noun | Tagesausflug | day trip | سفر یک‌روزه | 日帰りの旅行は疲れません。 | Ein Tagesausflug ist nicht anstrengend. | A day trip isn't tiring.
+来日 | らいにち | noun | Besuch in Japan, Ankunft in Japan | visit to Japan | آمدن به ژاپن | 彼は初めて来日しました。 | Er ist zum ersten Mal nach Japan gekommen. | He came to Japan for the first time.
+風船 | ふうせん | noun | Luftballon | balloon | بادکنک | 子供が赤い風船を持っています。 | Das Kind hält einen roten Luftballon. | The child is holding a red balloon.
+名物 | めいぶつ | noun | Spezialität einer Region | local speciality | سوغاتی و خوراک محلی معروف | この町の名物はそばです。 | Die Spezialität dieser Stadt sind Soba-Nudeln. | This town's speciality is soba.
+涼む | すずむ | verb | sich abkühlen | to cool off | خنک شدن | 川のそばで涼みましょう。 | Lass uns am Fluss Abkühlung suchen. | Let's cool off by the river.
+領事 | りょうじ | noun | Konsul | consul | کنسول | 領事がビザについて説明しました。 | Der Konsul erklärte die Visabestimmungen. | The consul explained the visa rules.
+コース | コース | noun | Route, Kurs | course, route | مسیر | 初心者向けのコースを選びました。 | Ich habe die Route für Anfänger gewählt. | I chose the route for beginners.
+落し物 | おとしもの | noun | Fundsache, verlorene Sache | lost article | شیء گمشده | 駅で落し物を探してもらいました。 | Am Bahnhof hat man für mich nach dem verlorenen Gegenstand gesucht. | At the station they looked for my lost item.
+遊園地 | ゆうえんち | noun | Freizeitpark | amusement park | شهربازی | 日曜日は遊園地に行きたいです。 | Am Sonntag möchte ich in den Freizeitpark. | I want to go to the amusement park on Sunday.
+免税 | めんぜい | noun | Steuerfreiheit, zollfrei | tax exemption, duty-free | معافیت مالیاتی | この店ではパスポートがあれば免税になります。 | In diesem Laden kauft man mit Reisepass steuerfrei. | With a passport you can shop tax-free here.
+日程 | にってい | noun | Zeitplan, Programm | schedule, itinerary | برنامهٔ زمانی | 旅行の日程がまだ決まりません。 | Der Zeitplan der Reise steht noch nicht fest. | The travel schedule isn't fixed yet.
+温泉 | おんせん | noun | heiße Quelle, Thermalbad | hot spring | چشمهٔ آب گرم | 温泉に入ると、体が温まります。 | Ein Bad in der heißen Quelle wärmt den Körper. | Bathing in a hot spring warms you up.
+出迎え | でむかえ | noun | Abholen, Empfang | meeting on arrival | استقبال | 駅まで出迎えに来てくれました。 | Er ist zum Bahnhof gekommen, um mich abzuholen. | He came to the station to meet me.
+ロッカー | ロッカー | noun | Schließfach | locker | کمد قفل‌دار | 荷物は駅のロッカーに入れます。 | Das Gepäck kommt ins Schließfach am Bahnhof. | I'll put the luggage in a station locker.
+催し | もよおし | noun | Veranstaltung | event | برنامه و مراسم | 公園で春の催しがあります。 | Im Park findet eine Frühlingsveranstaltung statt. | There is a spring event in the park.
+海水浴 | かいすいよく | noun | Baden im Meer | sea bathing | شنا در دریا | 子供のころ、毎年海水浴に行きました。 | Als Kind war ich jedes Jahr im Meer baden. | As a child I went sea bathing every year.
+受取 | うけとり | noun | Entgegennahme, Abholung | receipt, collection | دریافت | 荷物の受取にはサインが必要です。 | Zur Abholung des Pakets ist eine Unterschrift nötig. | A signature is needed to receive the parcel.
+国籍 | こくせき | noun | Staatsangehörigkeit | nationality | تابعیت | ここに名前と国籍を書いてください。 | Schreiben Sie hier bitte Name und Staatsangehörigkeit hin. | Please write your name and nationality here.
+娯楽 | ごらく | noun | Unterhaltung, Zeitvertreib | entertainment | سرگرمی | この村には娯楽があまりありません。 | In diesem Dorf gibt es wenig Unterhaltung. | There isn't much entertainment in this village.
+発つ | たつ | verb | abreisen, aufbrechen | to depart | راهی شدن | 明日の朝、東京を発ちます。 | Morgen früh reise ich aus Tokio ab. | I leave Tokyo tomorrow morning.
+灯台 | とうだい | noun | Leuchtturm | lighthouse | فانوس دریایی | 岬に白い灯台があります。 | Am Kap steht ein weißer Leuchtturm. | There is a white lighthouse on the cape.
+待ち合わせる | まちあわせる | verb | sich verabreden, sich treffen | to arrange to meet | قرار ملاقات گذاشتن | 三時に駅の前で待ち合わせましょう。 | Treffen wir uns um drei vor dem Bahnhof. | Let's meet in front of the station at three.
+往復 | おうふく | noun | Hin- und Rückweg | round trip | رفت‌وبرگشت | 往復で五時間かかります。 | Hin und zurück dauert es fünf Stunden. | The round trip takes five hours.
+泊める | とめる | verb | übernachten lassen, beherbergen | to put someone up | شب نگه داشتن | 友達が一晩泊めてくれました。 | Ein Freund ließ mich eine Nacht bei sich schlafen. | A friend put me up for one night.
+ロビー | ロビー | noun | Lobby, Eingangshalle | lobby | لابی | ホテルのロビーで待っています。 | Ich warte in der Hotellobby. | I'm waiting in the hotel lobby.
+行事 | ぎょうじ | noun | Veranstaltung, Brauch im Jahreslauf | event, annual observance | مراسم سالانه | 学校の行事に親も参加します。 | Auch die Eltern nehmen an den Schulveranstaltungen teil. | Parents also take part in school events.
+見下ろす | みおろす | verb | hinabschauen | to look down on | از بالا نگاه کردن | 山の上から町を見下ろしました。 | Vom Berg haben wir auf die Stadt hinabgeschaut. | We looked down on the town from the mountain.
+出迎える | でむかえる | verb | abholen, empfangen | to go to meet, to greet | به استقبال رفتن | 家族が空港で彼を出迎えました。 | Die Familie empfing ihn am Flughafen. | His family greeted him at the airport.
+集合 | しゅうごう | noun | Treffen, Versammeln | gathering, meeting up | جمع شدن | 九時にバスの前に集合してください。 | Treffen Sie sich bitte um neun vor dem Bus. | Please gather in front of the bus at nine.
+待合室 | まちあいしつ | noun | Wartezimmer, Warteraum | waiting room | اتاق انتظار | 待合室で一時間待ちました。 | Ich habe eine Stunde im Warteraum gewartet. | I waited an hour in the waiting room.

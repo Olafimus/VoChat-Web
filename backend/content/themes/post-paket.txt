@@ -1,0 +1,38 @@
+group: alltag
+title: Post und Paket | Mail and parcels | پست و بسته
+description: Verschicken, abholen, nachverfolgen und zurücksenden. | Sending, picking up, tracking and returning parcels. | ارسال، تحویل گرفتن، پیگیری و مرجوع کردن بسته.
+langs: de, en, fa, ja
+== words
+schicken | verb | A2 | send | A2 | فرستادن | ferestādan | A2 | 送る | おくる | N4
+abholen | verb | A2 | pick up | A2 | تحویل گرفتن | tahvil gereftan | B1 | 受け取る | うけとる | N3
+zustellen | verb | B2 | deliver | B1 | تحویل دادن | tahvil dādan | B1 | 配達する | はいたつする | N2
+frankieren | verb | C1 | put a stamp on | C1 | تمبر زدن | tambr zadan | C1 | 切手を貼る | きってをはる | N4
+verpacken | verb | B1 | pack | B1 | بسته‌بندی کردن | baste-bandi kardan | B1 | 梱包する | こんぽうする | N1
+zukleben | verb | B2 | seal | B2 | در را چسب زدن | dar rā časb zadan | C1 | 封をする | ふうをする | N1
+unterschreiben | verb | A2 | sign | B1 | امضا کردن | emzā kardan | B1 | サインする | サインする | N4
+ausfüllen | verb | A2 | fill in | B1 | پر کردن | por kardan | A2 | 記入する | きにゅうする | N2
+nachverfolgen | verb | B2 | track | B2 | پیگیری کردن | peygiri kardan | B2 | 追跡する | ついせきする | N1
+zurückschicken | verb | B1 | send back | B1 | پس فرستادن | pas ferestādan | B1 | 返送する | へんそうする | N1
+verzollen | verb | C1 | clear through customs | C1 | ترخیص کردن | tarxis kardan | C1 | 通関する | つうかんする | N1
+klingeln | verb | A2 | ring the bell | B1 | زنگ زدن | zang zadan | A2 | チャイムを鳴らす | チャイムをならす | N3
+Post | f | A2 | post office | A2 | اداره‌ی پست | edāre-ye post | A2 | 郵便局 | ゆうびんきょく | N5
+Paket | n | A2 | parcel | B1 | بسته‌ی پستی | baste-ye posti | A2 | 小包 | こづつみ | N2
+Päckchen | n | B1 | small package | B1 | بسته‌ی کوچک | baste-ye kučak | A2 | 小荷物 | こにもつ | N1
+Brief | m | A1 | letter | A2 | نامه | nāme | A1 | 手紙 | てがみ | N5
+Briefumschlag | m | B1 | envelope | B1 | پاکت نامه | pākat-e nāme | B1 | 封筒 | ふうとう | N3
+Briefmarke | f | A2 | stamp | A2 | تمبر | tambr | B1 | 切手 | きって | N5
+Briefkasten | m | A2 | mailbox | B1 | صندوق پست | sanduq-e post | B1 | ポスト | ポスト | N5
+Postkarte | f | A2 | postcard | A2 | کارت پستال | kārt-e postāl | A2 | はがき | はがき | N4
+Absender | m | B1 | sender | B2 | فرستنده | ferestande | B1 | 差出人 | さしだしにん | N1
+Empfänger | m | B1 | recipient | B2 | گیرنده | girande | B1 | 受取人 | うけとりにん | N1
+Postleitzahl | f | A2 | postcode | B1 | کد پستی | kod-e posti | A2 | 郵便番号 | ゆうびんばんごう | N4
+Sendungsnummer | f | B2 | tracking number | B2 | کد رهگیری | kod-e rahgiri | B2 | 追跡番号 | ついせきばんごう | N1
+Porto | n | B2 | postage | C1 | هزینه‌ی پست | hazine-ye post | B1 | 郵便料金 | ゆうびんりょうきん | N2
+Schalter | m | B1 | counter | B1 | باجه | bāje | B2 | 窓口 | まどぐち | N2
+Paketbote | m | B1 | courier | B2 | پستچی | postči | B1 | 配達員 | はいたついん | N2
+Abholstation | f | B2 | parcel locker | C1 | کمد تحویل بسته | komod-e tahvil-e baste | C1 | 宅配ロッカー | たくはいロッカー | N1
+Benachrichtigung | f | B2 | delivery notice | C1 | اطلاعیه | ettelā'iye | B2 | 不在票 | ふざいひょう | N1
+Einschreiben | n | B2 | registered mail | C1 | پست سفارشی | post-e sefāreši | B2 | 書留 | かきとめ | N1
+Luftpost | f | B2 | airmail | B2 | پست هوایی | post-e havāyi | B1 | 航空便 | こうくうびん | N2
+Zoll | m | B1 | customs | B2 | گمرک | gomrok | B1 | 税関 | ぜいかん | N1
+zerbrechlich | adj | B2 | fragile | B2 | شکستنی | šekastani | B1 | 割れやすい | われやすい | N2

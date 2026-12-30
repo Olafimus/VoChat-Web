@@ -1,0 +1,30 @@
+{"id":"ppoi-gachi-rashii","topic":"word",
+"title":{"de":"Neigung und Eindruck: ～っぽい, ～がち, ～らしい, ～気味","en":"Tendency and impression: ～っぽい, ～がち, ～らしい, ～気味"},
+"summary":{"de":"Du kannst sagen, wie etwas wirkt, wozu jemand neigt und was typisch ist.","en":"You can say how something comes across, what someone tends to do and what is typical."},
+"blocks":[
+{"type":"text","text":{"de":"**っぽい** = wirkt wie, mit viel davon; oft leicht negativ (子供っぽい: kindisch). **らしい** = **typisch** für, so wie es sein soll (子供らしい: kindlich), meist positiv.","en":"**っぽい** = seems like, has a lot of; often slightly negative (子供っぽい: childish). **らしい** = **typical** of, as it should be (子供らしい: childlike), mostly positive."}},
+{"type":"text","text":{"de":"**がち** = **passiert häufig**, eine unerwünschte Neigung (忘れがち). **気味** (ぎみ) = **ein bisschen**, erste Anzeichen im Moment (風邪気味). Nach dem Satzende heißt らしい dagegen „anscheinend“.","en":"**がち** = **happens often**, an unwanted tendency (忘れがち). **気味** (ぎみ) = **a touch of**, first signs right now (風邪気味). At the end of a sentence, らしい instead means „apparently“."}},
+{"type":"table","head":[{"de":"Endung","en":"Ending"},{"de":"Davor steht","en":"Attaches to"},{"de":"Beispiele","en":"Examples"}],"rows":[
+["～っぽい",{"de":"Nomen, い-Stamm, Verbstamm","en":"noun, い-stem, verb stem"},"水っぽい・忘れっぽい"],
+["～がち",{"de":"Nomen, Verbstamm","en":"noun, verb stem"},"病気がち・休みがち"],
+["～らしい",{"de":"Nomen","en":"noun"},"春らしい"],
+["～気味",{"de":"Nomen, Verbstamm","en":"noun, verb stem"},"疲れ気味・太り気味"]]},
+{"type":"examples","items":[
+{"text":"私は忘れ**っぽい**です。","reading":"わたしはわすれっぽいです。","de":"Ich bin vergesslich.","en":"I am forgetful."},
+{"text":"このカレーは水**っぽい**です。","reading":"このカレーはみずっぽいです。","de":"Dieses Curry ist wässrig.","en":"This curry is watery."},
+{"text":"冬は運動不足になり**がち**です。","reading":"ふゆはうんどうぶそくになりがちです。","de":"Im Winter bewegt man sich leicht zu wenig.","en":"In winter people tend not to get enough exercise."},
+{"text":"今日は春**らしい**天気ですね。","reading":"きょうははるらしいてんきですね。","de":"Heute ist richtiges Frühlingswetter.","en":"It's real spring weather today."},
+{"text":"ちょっと風邪**気味**なので、早く帰ります。","reading":"ちょっとかぜぎみなので、はやくかえります。","de":"Ich bin etwas erkältet und gehe früh heim.","en":"I have a slight cold, so I'm going home early."}]},
+{"type":"tip","text":{"de":"**子供っぽい** über einen Erwachsenen ist Kritik. **子供らしい** über ein Kind ist ein Lob. **男らしい** heißt „so, wie man es von einem Mann erwartet“.","en":"Calling an adult **子供っぽい** is criticism. Calling a child **子供らしい** is praise. **男らしい** means „manly, as expected of a man“."}}],
+"exercises":[
+{"type":"choice","q":"もう大人なのに、すぐ泣くなんて子供___ですね。","options":["らしい","っぽい","がち","気味"],"answer":1,"why":{"de":"Kritik: kindisch.","en":"Criticism: childish."}},
+{"type":"choice","q":"最近、仕事が多くて少し疲れ___です。","options":["気味","らしい","ぶり","しか"],"answer":0,"why":{"de":"Leichtes Anzeichen im Moment.","en":"A slight sign right now."}},
+{"type":"choice","q":"一人暮らしは、野菜が不足し___です。","options":["らしい","ごと","がち","ばかり"],"answer":2,"why":{"de":"Unerwünschte Neigung.","en":"Unwanted tendency."}},
+{"type":"choice","q":"秋___涼しい風が吹いています。","options":["がちな","気味の","っぱなしの","らしい"],"answer":3,"why":{"de":"Typisch für den Herbst.","en":"Typical of autumn."}},
+{"type":"choice","q":"父は怒り___ので、すぐ大きい声を出します。","options":["っぽい","らしい","ような","ほどの"],"answer":0,"why":{"de":"怒りっぽい = reizbar.","en":"怒りっぽい = short-tempered."}},
+{"type":"choice","q":"最近、少し太り___なので、歩いています。","options":["らしい","らしく","気味","ごと"],"answer":2},
+{"type":"type","q":"この子は小さいころ、病気___でした。","answers":["がち"],"tr":{"de":"Als Kind war es oft krank.","en":"As a small child, this child was often ill."}},
+{"type":"type","q":"学生___服を着てください。","answers":["らしい"],"tr":{"de":"Ziehen Sie sich so an, wie es sich für Studenten gehört.","en":"Please dress as befits a student."}},
+{"type":"order","parts":["雨の日は","家に","こもり","がちです"],"tr":{"de":"An Regentagen hockt man gern zu Hause.","en":"On rainy days people tend to stay indoors."}},
+{"type":"order","parts":["今日は","少し","風邪気味","なんです"],"also":[[1,0,2,3]],"tr":{"de":"Heute bin ich ein wenig erkältet.","en":"I have a bit of a cold today."}}
+]}

@@ -86,8 +86,8 @@ export async function createUser(
 }
 
 export function findUserByEmail(db: Db, email: string) {
-  return db.get<{ id: string; name: string; password_hash: string; disabled_at: number | null }>(
-    "SELECT id, name, password_hash, disabled_at FROM users WHERE email = ?",
+  return db.get<{ id: string; name: string; native_lang: string; password_hash: string; disabled_at: number | null }>(
+    "SELECT id, name, native_lang, password_hash, disabled_at FROM users WHERE email = ?",
     [email],
   );
 }

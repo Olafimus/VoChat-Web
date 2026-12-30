@@ -1,0 +1,49 @@
+title: Recht und Justiz | Law and justice | قانون و دادگستری
+description: Du kannst Gerichtsberichten folgen und über Rechte, Verstöße und Strafen sprechen. | You can follow court reports and talk about rights, offences and penalties. | شما می‌توانید گزارش‌های دادگاه را دنبال کنید و دربارهٔ حقوق، تخلف و مجازات صحبت کنید.
+== sentences
+Der Staatsanwalt will den Verdächtigen wegen Körperverletzung anklagen. | The prosecutor wants to charge the suspect with assault. | دادستان می‌خواهد مظنون را به جرم ضرب‌وجرح متهم کند.
+Die Polizei ermittelt noch, weil der Tathergang unklar ist. | The police are still investigating because the course of events is unclear. | پلیس هنوز تحقیق می‌کند، چون چگونگی وقوع جرم روشن نیست.
+Der Angeklagte war nicht vorbestraft und bekam nur eine Geldstrafe. | The defendant had no previous convictions and only received a fine. | متهم سابقهٔ کیفری نداشت و فقط جریمهٔ نقدی شد.
+Wer gegen das Urheberrecht verstößt, kann verklagt werden. | Anyone who infringes copyright can be sued. | کسی که حق مؤلف را نقض کند ممکن است تحت پیگرد قرار بگیرد.
+Ihre Rechtsanwältin rät ihr, in Berufung zu gehen. | Her lawyer advises her to appeal. | وکیلش به او توصیه می‌کند درخواست تجدیدنظر بدهد.
+Das Gericht hat ihn aus Mangel an Beweisen freigesprochen. | The court acquitted him for lack of evidence. | دادگاه او را به دلیل نبود مدرک تبرئه کرد.
+== words
+Gesetzgebung | f | legislation | قانون‌گذاری | Die Gesetzgebung hinkt der technischen Entwicklung oft hinterher. | Legislation often lags behind technical developments. | قانون‌گذاری اغلب از پیشرفت فناوری عقب می‌ماند.
+verklagen | verb | to sue | شکایت کردن (علیه کسی) | Der Mieter will seinen Vermieter verklagen. | The tenant wants to sue his landlord. | مستأجر می‌خواهد از صاحبخانه‌اش شکایت کند.
+Rechtsanspruch | m | legal entitlement, legal claim | حق قانونی | Eltern haben einen Rechtsanspruch auf einen Kitaplatz. | Parents have a legal entitlement to a daycare place. | والدین حق قانونی برای دریافت جا در مهدکودک دارند.
+strafbar | adj | punishable, criminal | قابل مجازات، جرم | Das Fotografieren ohne Erlaubnis kann strafbar sein. | Taking photos without permission can be a criminal offence. | عکس گرفتن بدون اجازه ممکن است جرم باشد.
+Staatsanwalt | m | public prosecutor | دادستان | Der Staatsanwalt forderte zwei Jahre Haft. | The prosecutor demanded two years in prison. | دادستان دو سال حبس درخواست کرد.
+verhängen | verb | to impose (a penalty) | (مجازات) صادر کردن | Der Richter verhängte eine Strafe von 500 Euro. | The judge imposed a penalty of 500 euros. | قاضی جریمه‌ای پانصد یورویی صادر کرد.
+Rechtsanwalt | m | lawyer, attorney | وکیل | Ohne Rechtsanwalt sollten Sie nichts unterschreiben. | You should not sign anything without a lawyer. | بدون وکیل چیزی را امضا نکنید.
+Verdacht | m | suspicion | سوءظن، مظنون بودن | Gegen den Kassierer besteht der Verdacht des Betrugs. | The cashier is under suspicion of fraud. | صندوق‌دار مظنون به کلاهبرداری است.
+ermitteln | verb | to investigate | تحقیق و بازجویی کردن | Die Behörden ermitteln gegen mehrere Firmen. | The authorities are investigating several companies. | مقام‌ها دربارهٔ چند شرکت تحقیق می‌کنند.
+Angeklagte | m | defendant, accused | متهم | Zum Schluss durfte der Angeklagte noch etwas sagen. | At the end the defendant was allowed to say something. | در پایان به متهم اجازه داده شد حرفی بزند.
+rechtmäßig | adj | lawful, legitimate | قانونی، برحق | Sie ist die rechtmäßige Besitzerin des Grundstücks. | She is the lawful owner of the plot. | او مالک قانونی آن زمین است.
+Straftat | f | criminal offence, crime | جرم | Schwarzfahren kann im Wiederholungsfall als Straftat gelten. | Repeated fare dodging can count as a criminal offence. | تکرار سوار شدن بدون بلیت ممکن است جرم حساب شود.
+gestehen | verb | to confess | اعتراف کردن | Nach stundenlangem Verhör hat er die Tat gestanden. | After hours of questioning he confessed to the deed. | او پس از ساعت‌ها بازجویی به جرم اعتراف کرد.
+Verstoß | m | violation, breach | تخلف، نقض | Jeder Verstoß gegen die Hausordnung wird gemeldet. | Every breach of the house rules is reported. | هر تخلف از مقررات ساختمان گزارش می‌شود.
+Anwaltskanzlei | f | law firm | دفتر وکالت | Sie macht ein Praktikum in einer Anwaltskanzlei. | She is doing an internship at a law firm. | او در یک دفتر وکالت کارآموزی می‌کند.
+Verfahren | n | proceedings, case | روند دادرسی، پرونده | Das Verfahren wurde nach wenigen Wochen eingestellt. | The proceedings were dropped after a few weeks. | پرونده بعد از چند هفته مختومه شد.
+Geschworene | pl | jurors, jury | اعضای هیئت منصفه | In den USA entscheiden oft Geschworene über die Schuld. | In the USA jurors often decide on guilt. | در آمریکا اغلب هیئت منصفه دربارهٔ گناهکار بودن تصمیم می‌گیرد.
+nachweisen | verb | to prove, to establish | اثبات کردن | Man konnte ihm den Diebstahl nicht nachweisen. | They could not prove that he committed the theft. | نتوانستند دزدی او را اثبات کنند.
+Berufung | f | appeal | تجدیدنظر | Die Verteidigung legte sofort Berufung gegen das Urteil ein. | The defence immediately lodged an appeal against the verdict. | وکیل مدافع بی‌درنگ به حکم درخواست تجدیدنظر داد.
+Haftstrafe | f | prison sentence | مجازات حبس | Er verbüßt zurzeit eine Haftstrafe von drei Jahren. | He is currently serving a three-year prison sentence. | او اکنون سه سال حبس می‌گذراند.
+Rechtsstaat | m | constitutional state, state under the rule of law | دولت قانون‌مدار | In einem Rechtsstaat sind auch die Mächtigen an Gesetze gebunden. | In a state under the rule of law even the powerful are bound by law. | در دولت قانون‌مدار قدرتمندان هم تابع قانون‌اند.
+freisprechen | verb | to acquit | تبرئه کردن | Die Richterin musste die beiden Männer freisprechen. | The judge had to acquit both men. | قاضی ناچار شد هر دو مرد را تبرئه کند.
+Schöffe | m | lay judge | قاضی مردمی، عضو غیرحرفه‌ای دادگاه | Als Schöffe urteilt er gemeinsam mit den Berufsrichtern. | As a lay judge he reaches verdicts together with the professional judges. | او به‌عنوان قاضی مردمی همراه قضات حرفه‌ای رأی می‌دهد.
+Sachbeschädigung | f | damage to property | تخریب اموال | Graffiti an fremden Wänden gilt als Sachbeschädigung. | Graffiti on other people's walls counts as damage to property. | دیوارنویسی روی دیوار دیگران تخریب اموال به شمار می‌رود.
+Urheberrecht | n | copyright | حق مؤلف | Das Urheberrecht schützt auch Fotos im Internet. | Copyright also protects photos on the internet. | حق مؤلف از عکس‌های اینترنتی هم محافظت می‌کند.
+vor Gericht stehen | expr | to stand trial | محاکمه شدن | Drei ehemalige Manager stehen derzeit vor Gericht. | Three former managers are currently standing trial. | سه مدیر سابق در حال محاکمه‌اند.
+Notlage | f | plight, emergency situation | وضعیت اضطراری | Er hat in einer finanziellen Notlage gehandelt. | He acted in a financial emergency. | او در تنگنای مالی دست به این کار زد.
+anklagen | verb | to charge, to indict | متهم کردن (در دادگاه) | Man will sie wegen Steuerhinterziehung anklagen. | They want to charge her with tax evasion. | می‌خواهند او را به جرم فرار مالیاتی متهم کنند.
+Rechtsschutz | m | legal protection, legal expenses insurance | حمایت حقوقی، بیمهٔ هزینهٔ دادرسی | Dank Rechtsschutz musste er den Anwalt nicht selbst bezahlen. | Thanks to legal expenses insurance he did not have to pay the lawyer himself. | به لطف بیمهٔ حقوقی مجبور نشد دستمزد وکیل را خودش بدهد.
+Tatverdächtige | m | suspect | مظنون به جرم | Der Tatverdächtige wurde noch am selben Abend festgenommen. | The suspect was arrested that same evening. | مظنون همان شب بازداشت شد.
+verstoßen gegen | expr | to violate, to breach | نقض کردن، زیر پا گذاشتن | Diese Klausel verstößt gegen geltendes Recht. | This clause violates current law. | این بند قانون جاری را نقض می‌کند.
+Geldstrafe | f | fine | جریمهٔ نقدی | Wegen Beleidigung musste er eine Geldstrafe zahlen. | He had to pay a fine for insulting someone. | او به خاطر توهین مجبور شد جریمهٔ نقدی بپردازد.
+gerichtlich | adj | judicial, through the courts | قضایی، از راه دادگاه | Der Streit muss jetzt gerichtlich geklärt werden. | The dispute now has to be settled in court. | این اختلاف حالا باید از راه دادگاه حل شود.
+Ermittlung | f | investigation | تحقیقات | Die Ermittlungen der Polizei dauern noch an. | The police investigations are still ongoing. | تحقیقات پلیس هنوز ادامه دارد.
+vorbestraft | adj | having a criminal record | دارای سابقهٔ کیفری | Wer vorbestraft ist, bekommt manche Stellen nicht. | People with a criminal record cannot get certain jobs. | کسی که سابقهٔ کیفری دارد بعضی شغل‌ها را به دست نمی‌آورد.
+Körperverletzung | f | assault, bodily harm | ضرب‌وجرح | Er wurde wegen gefährlicher Körperverletzung verurteilt. | He was convicted of grievous bodily harm. | او به جرم ضرب‌وجرح شدید محکوم شد.
+freikommen | verb | to be released | آزاد شدن | Gegen eine hohe Kaution konnte sie vorläufig freikommen. | She was able to be released for the time being on high bail. | او با وثیقه‌ای سنگین موقتاً آزاد شد.
+Tathergang | m | course of events (of a crime) | چگونگی وقوع جرم | Die Zeugin beschrieb den Tathergang sehr genau. | The witness described the course of events very precisely. | شاهد چگونگی وقوع جرم را دقیق شرح داد.
+einsperren | verb | to lock up | زندانی کردن، حبس کردن | Niemand darf ohne richterlichen Beschluss lange eingesperrt werden. | Nobody may be locked up for long without a court order. | هیچ‌کس را نمی‌توان بدون حکم قاضی مدت طولانی حبس کرد.

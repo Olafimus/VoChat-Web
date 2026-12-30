@@ -1,0 +1,50 @@
+title: Vermögen, Verträge und Geschäfte | Assets, contracts and business dealings | دارایی، قرارداد و معامله
+description: Du kannst über Erbschaften, Schulden, Verträge und Geldsorgen sprechen. | You can talk about inheritances, debts, contracts and money worries. | شما می‌توانید دربارهٔ ارث، بدهی، قرارداد و گرفتاری‌های مالی صحبت کنید.
+== sentences
+Im Testament kann man jemanden enterben, doch der Pflichtteil bleibt. | In a will you can disinherit someone, but the compulsory share remains. | در وصیت‌نامه می‌توان کسی را از ارث محروم کرد، اما سهم قانونی باقی می‌ماند.
+Bei Zahlungsverzug schaltet der Gläubiger oft ein Inkasso ein. | In the event of late payment, the creditor often brings in a debt collection agency. | در صورت تأخیر در پرداخت، طلبکار اغلب شرکت وصول مطالبات را وارد می‌کند.
+Die Hypothek wird als Sicherheit ins Grundbuch eingetragen. | The mortgage is entered in the land register as security. | رهن به‌عنوان وثیقه در دفتر املاک ثبت می‌شود.
+Ohne Liquidität gerät auch eine gute Firma in die roten Zahlen. | Without liquidity even a good company slides into the red. | بدون نقدینگی حتی شرکت خوب هم دچار زیان می‌شود.
+Trotz der Teuerung kommt die Familie gerade so über die Runden. | Despite the rising prices the family just about gets by. | خانواده با وجود گرانی به‌سختی روزگار می‌گذراند.
+Wer für einen Schuldner bürgt, muss notfalls für ihn aufkommen. | Anyone who stands surety for a debtor must pay for him if necessary. | هر کس ضامن بدهکاری شود، در صورت لزوم باید به‌جای او بپردازد.
+== words
+Erbschaft | f | inheritance | ارثیه, میراث | Mit der Erbschaft konnte sie ihre Schulden begleichen. | With the inheritance she was able to settle her debts. | با ارثیه توانست بدهی‌هایش را تسویه کند.
+pfänden | verb | to seize, to attach (by court order) | توقیف کردن | Der Gerichtsvollzieher darf nicht alles pfänden. | The bailiff is not allowed to seize everything. | مأمور اجرا اجازه ندارد همه‌چیز را توقیف کند.
+Hypothek | f | mortgage | رهن, وام رهنی | Auf dem Haus lastet noch eine hohe Hypothek. | There is still a large mortgage on the house. | هنوز رهن سنگینی روی خانه است.
+liquide | adj | solvent, having cash | دارای نقدینگی | Am Monatsende bin ich selten liquide. | At the end of the month I rarely have cash to spare. | آخر ماه کمتر پول نقد در دستم هست.
+Schuldner | m | debtor | بدهکار | Der Schuldner bat um eine längere Frist. | The debtor asked for a longer period. | بدهکار مهلت بیشتری خواست.
+vermachen | verb | to bequeath | وصیت کردن (به نفع کسی), بخشیدن | Sie will ihre Bücher der Stadtbibliothek vermachen. | She wants to bequeath her books to the city library. | او می‌خواهد کتاب‌هایش را به کتابخانهٔ شهر وصیت کند.
+Pacht | f | lease, rent for land | اجارهٔ زمین, اجاره‌بها | Die Pacht für den Garten ist erstaunlich niedrig. | The rent for the garden plot is surprisingly low. | اجارهٔ باغچه به‌طرز عجیبی پایین است.
+Treuhänder | m | trustee | امین, متولی | Ein Treuhänder verwaltet das Geld bis zur Übergabe. | A trustee manages the money until the handover. | تا زمان تحویل، امینی پول را نگه می‌دارد.
+Erbe | m | heir | وارث | Sein Neffe ist der einzige Erbe. | His nephew is the sole heir. | برادرزاده‌اش تنها وارث است.
+Umschuldung | f | debt restructuring | تغییر ساختار بدهی | Eine Umschuldung senkte die monatlichen Raten. | A debt restructuring lowered the monthly instalments. | تغییر ساختار بدهی قسط‌های ماهانه را کم کرد.
+stunden | verb | to defer (payment) | مهلت دادن برای پرداخت | Das Finanzamt kann die Zahlung stunden. | The tax office can defer the payment. | ادارهٔ مالیات می‌تواند برای پرداخت مهلت بدهد.
+Grundbuch | n | land register | دفتر ثبت املاک | Der neue Eigentümer steht schon im Grundbuch. | The new owner is already in the land register. | نام مالک جدید دیگر در دفتر املاک ثبت شده است.
+zur Kasse bitten | expr | to ask to pay up, to make pay | پول طلب کردن, وادار به پرداخت کردن | Die Stadt will nun auch die Anwohner zur Kasse bitten. | The city now wants to make residents pay too. | شهرداری حالا می‌خواهد از اهالی هم پول بگیرد.
+Forderungsausfall | m | bad debt loss | سوخت شدن مطالبات | Ein großer Forderungsausfall brachte den Betrieb ins Wanken. | A large bad debt put the business in jeopardy. | سوخت شدن مطالبهٔ بزرگی شرکت را متزلزل کرد.
+unentgeltlich | adj | free of charge, unpaid | رایگان, بدون مزد | Der Anwalt hat uns unentgeltlich beraten. | The lawyer advised us free of charge. | وکیل رایگان به ما مشاوره داد.
+Schenkung | f | gift, donation (legal) | هبه, بخشش مال | Auch eine Schenkung muss dem Finanzamt gemeldet werden. | A gift also has to be reported to the tax office. | هبه را هم باید به ادارهٔ مالیات اعلام کرد.
+Steuerhinterziehung | f | tax evasion | فرار مالیاتی | Wegen Steuerhinterziehung erhielt er eine hohe Geldstrafe. | He received a heavy fine for tax evasion. | او به‌دلیل فرار مالیاتی جریمهٔ سنگینی شد.
+verpachten | verb | to lease out | اجاره دادن (زمین) | Der Bauer will einen Teil seiner Felder verpachten. | The farmer wants to lease out some of his fields. | کشاورز می‌خواهد بخشی از زمین‌هایش را اجاره بدهد.
+Verbindlichkeit | f | liability, debt | تعهد مالی, بدهی | Die Verbindlichkeiten der Firma sind stark gestiegen. | The company's liabilities have risen sharply. | بدهی‌های شرکت به‌شدت افزایش یافته است.
+über die Runden kommen | expr | to make ends meet | از پس مخارج برآمدن | Als Student kam er nur mit Nebenjobs über die Runden. | As a student he only made ends meet with side jobs. | در دوران دانشجویی فقط با کارهای جانبی از پس مخارج برمی‌آمد.
+Nachlassverwaltung | f | estate administration | ادارهٔ ترکه | Das Gericht ordnete eine Nachlassverwaltung an. | The court ordered the estate to be placed under administration. | دادگاه دستور ادارهٔ ترکه را صادر کرد.
+kreditwürdig | adj | creditworthy | واجد صلاحیت دریافت وام | Ohne festes Einkommen gilt man kaum als kreditwürdig. | Without a steady income you are hardly considered creditworthy. | بدون درآمد ثابت، آدم را سخت واجد دریافت وام می‌دانند.
+Zahlungsverzug | m | late payment, default | تأخیر در پرداخت | Bei Zahlungsverzug fallen zusätzliche Zinsen an. | Late payment incurs additional interest. | در صورت تأخیر در پرداخت، سود اضافه تعلق می‌گیرد.
+veräußern | verb | to sell, to dispose of | واگذار کردن, فروختن | Die Erben mussten das Grundstück veräußern. | The heirs had to sell the plot of land. | وارثان ناچار شدند زمین را بفروشند.
+Testament | n | will | وصیت‌نامه | Ohne Testament gilt die gesetzliche Erbfolge. | Without a will the statutory order of succession applies. | بدون وصیت‌نامه ترتیب قانونی ارث اجرا می‌شود.
+Teuerung | f | price rise, rising cost of living | گرانی | Die Teuerung trifft ärmere Haushalte besonders hart. | The rising cost of living hits poorer households particularly hard. | گرانی خانوارهای کم‌درآمد را بیشتر زیر فشار می‌گذارد.
+in die roten Zahlen geraten | expr | to go into the red | ضررده شدن | Der Verein ist letztes Jahr in die roten Zahlen geraten. | The club went into the red last year. | باشگاه پارسال ضررده شد.
+Gläubiger | m | creditor | طلبکار | Die Gläubiger verzichten auf einen Teil ihres Geldes. | The creditors are waiving part of their money. | طلبکاران از بخشی از پولشان می‌گذرند.
+enterben | verb | to disinherit | از ارث محروم کردن | Aus Zorn wollte er seinen Sohn enterben. | In his anger he wanted to disinherit his son. | از سر خشم می‌خواست پسرش را از ارث محروم کند.
+Provision | f | commission | حق‌العمل, پورسانت | Der Makler verlangt eine Provision für die Vermittlung. | The estate agent charges a commission for arranging the deal. | بنگاه‌دار برای واسطه‌گری حق کمیسیون می‌گیرد.
+Sicherheitsleistung | f | security deposit, collateral | وثیقه, ضمانت مالی | Der Angeklagte kam gegen Sicherheitsleistung frei. | The defendant was released on bail. | متهم با سپردن وثیقه آزاد شد.
+zahlungskräftig | adj | well-off, able to pay | پولدار, دارای توان پرداخت | Das Hotel wirbt um zahlungskräftige Gäste. | The hotel courts well-off guests. | هتل در پی جذب مهمانان پولدار است.
+Pflichtteil | m | compulsory share (of an estate) | سهم‌الارث قانونی | Die Tochter verlangt ihren Pflichtteil. | The daughter is demanding her compulsory share. | دختر سهم قانونی خود را مطالبه می‌کند.
+Liquidität | f | liquidity | نقدینگی | Der Kredit sichert die Liquidität des Unternehmens. | The loan secures the company's liquidity. | وام نقدینگی شرکت را تأمین می‌کند.
+Inkasso | n | debt collection | وصول مطالبات | Die offene Rechnung ging ans Inkasso. | The unpaid bill was passed on to debt collection. | صورت‌حساب پرداخت‌نشده به واحد وصول مطالبات رفت.
+bürgen | verb | to stand surety, to guarantee | ضمانت کردن, ضامن شدن | Die Eltern bürgen für den Kredit ihrer Tochter. | The parents are guarantors for their daughter's loan. | پدر و مادر ضامن وام دخترشان هستند.
+Schwarzarbeit | f | undeclared work | کار غیررسمی بدون مالیات | Bei Schwarzarbeit hat man keinerlei Versicherungsschutz. | With undeclared work you have no insurance cover at all. | در کار غیررسمی آدم هیچ پوشش بیمه‌ای ندارد.
+Pfändung | f | seizure, attachment | توقیف اموال | Ihm droht die Pfändung seines Gehalts. | He faces having his salary seized. | خطر توقیف حقوقش او را تهدید می‌کند.
+aufkommen für | expr | to pay for, to cover | تقبل کردن هزینه, پرداختن خسارت | Die Versicherung will für den Schaden nicht aufkommen. | The insurer does not want to pay for the damage. | شرکت بیمه نمی‌خواهد خسارت را بپردازد.
+Bürgschaft | f | surety, guarantee | ضمانت, کفالت | Die Bank verlangt eine Bürgschaft von den Eltern. | The bank requires a guarantee from the parents. | بانک از والدین ضمانت می‌خواهد.

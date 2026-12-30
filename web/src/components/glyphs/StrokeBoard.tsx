@@ -10,6 +10,7 @@ import {
   type Strictness,
   type StrokeResult,
 } from "@vochat/shared";
+import { num, t, tn, translateMessage } from "../../lib/i18n";
 
 export interface StrokeBoardHandle {
   /** Nächsten Strich vorführen (zählt als Hilfe). */
@@ -30,6 +31,8 @@ export interface StrokeBoardProps {
   strictness?: Strictness;
   enforceOrder?: boolean;
   checkDirection?: boolean;
+  /** Punkte in beliebiger Folge (Persisch). */
+  looseDots?: boolean;
   /** Nach so vielen Fehlversuchen am selben Strich wird er automatisch gezeigt (0 = nie). */
   autoHintAfter?: number;
   /** Anfangspunkt des nächsten Strichs markieren (Standard: im Nachzeichnen-Modus). */
@@ -72,6 +75,7 @@ export function StrokeBoard({
   strictness = "normal",
   enforceOrder = true,
   checkDirection = true,
+  looseDots = false,
   autoHintAfter = 2,
   showStart,
   showNumbers = false,
@@ -133,7 +137,7 @@ export function StrokeBoard({
     if (expected === undefined) return;
     // Versehentliches Antippen bei langen Strichen ignorieren
     if (strokeLength(pts) < 1.5 && glyph[expected]!.length > 22) return;
-    const result = judgeStroke(pts, glyph, remaining, { strictness, enforceOrder, checkDirection, drift });
+    const result = judgeStroke(pts, glyph, remaining, { strictness, enforceOrder, checkDirection, looseDots, drift });
     onStroke?.(result);
     if (result.verdict === "ok") {
       const idx = result.expected;
@@ -144,7 +148,7 @@ export function StrokeBoard({
       setResults(nextResults);
       setMissesHere(0);
       setHinting(null);
-      setMessage({ text: result.message, tone: "ok" });
+      setMessage({ text: translateMessage(result.message), tone: "ok" });
       if (nextDone.length === glyph.length) {
         const accuracy = nextResults.reduce((s, r) => s + r.comparison.score, 0) / nextResults.length;
         onComplete?.({ strokes: glyph.length, mistakes, hints, accuracy, responseMs: Date.now() - startedAt.current, results: nextResults });
@@ -153,7 +157,7 @@ export function StrokeBoard({
     }
     setMistakes((m) => m + 1);
     setFlash({ id: Date.now(), points: pts, tone: result.verdict === "order" ? "order" : result.verdict === "reversed" ? "reversed" : "miss" });
-    setMessage({ text: result.message, tone: "bad" });
+    setMessage({ text: translateMessage(result.message), tone: "bad" });
     const misses = missesHere + 1;
     setMissesHere(misses);
     if (autoHintAfter > 0 && misses >= autoHintAfter) {
@@ -191,7 +195,7 @@ export function StrokeBoard({
         viewBox={`0 0 ${GLYPH_SIZE} ${GLYPH_SIZE}`}
         className="sb-canvas"
         role="img"
-        aria-label={label ?? "Schreibfläche"}
+        aria-label={label ?? t("Schreibfläche")}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={onPointerUp}
@@ -220,9 +224,9 @@ export function StrokeBoard({
       </svg>
       <div className="sb-status small" aria-live="polite">
         <span>
-          Strich {Math.min(done.length + 1, glyph.length)}/{glyph.length}
-          {mistakes > 0 && <> · {mistakes} Fehler</>}
-          {hints > 0 && <> · {hints} {hints === 1 ? "Hilfe" : "Hilfen"}</>}
+          {t("Strich {n}", { n: Math.min(done.length + 1, glyph.length) })}/{num(glyph.length)}
+          {mistakes > 0 && <> · {t("{n} Fehler", { n: mistakes })}</>}
+          {hints > 0 && <> · {tn(hints, "{n} Hilfe", "{n} Hilfen")}</>}
         </span>
         {message && <span className={`sb-msg sb-msg-${message.tone}`}>{message.text}</span>}
       </div>

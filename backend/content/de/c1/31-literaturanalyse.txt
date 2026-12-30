@@ -1,0 +1,50 @@
+title: Literatur deuten | Interpreting literature | تفسیر ادبیات
+description: Du kannst literarische Texte einordnen und ihre Mittel und Bedeutungen deuten. | You can classify literary texts and interpret their devices and meanings. | شما می‌توانید متن‌های ادبی را دسته‌بندی کنید و شگردها و معناهای آن‌ها را تفسیر کنید.
+== sentences
+Die Ballade erzählt eine Sage in knappen, spannenden Versen. | The ballad tells a legend in concise, gripping verses. | این تصنیف روایی افسانه‌ای را در بیت‌هایی کوتاه و پرهیجان بازمی‌گوید.
+Im Vorwort deutet die Autorin das zentrale Leitmotiv an. | In the preface the author hints at the central leitmotif. | نویسنده در پیش‌گفتار به بن‌مایهٔ اصلی اشاره می‌کند.
+Der Wendepunkt steigert den Spannungsbogen noch einmal deutlich. | The turning point raises the dramatic arc markedly once more. | نقطهٔ عطف داستان تعلیق را بار دیگر آشکارا بالا می‌برد.
+Wer zwischen den Zeilen liest, erkennt die bittere Ironie. | Anyone who reads between the lines recognises the bitter irony. | هر کس بین سطرها را بخواند، کنایهٔ تلخ را درمی‌یابد.
+Die Satire spielt geschickt auf politische Skandale an. | The satire cleverly alludes to political scandals. | این هجو با مهارت به رسوایی‌های سیاسی اشاره می‌کند.
+Seine vielschichtige Prosa lässt sich ganz unterschiedlich interpretieren. | His multilayered prose can be interpreted in very different ways. | نثر چندلایهٔ او را می‌توان به شکل‌های کاملاً متفاوتی تفسیر کرد.
+== words
+Dichtung | f | poetry, literary work | شعر, ادبیات منظوم | Die persische Dichtung wird auf der ganzen Welt geschätzt. | Persian poetry is appreciated all over the world. | شعر فارسی در سراسر جهان ارج نهاده می‌شود.
+andeuten | verb | to hint at, to suggest | اشاره کردن, تلویحاً رساندن | Der Erzähler deutet das traurige Ende früh an. | The narrator hints at the sad ending early on. | راوی از همان ابتدا پایان غم‌انگیز را تلویحاً می‌رساند.
+Fabel | f | fable | حکایت تمثیلی حیوانات, افسانهٔ پندآموز | In der Fabel überlistet der Fuchs den Raben. | In the fable the fox outwits the raven. | در این حکایت روباه کلاغ را فریب می‌دهد.
+Leitmotiv | n | leitmotif | بن‌مایه | Das Wasser ist das Leitmotiv des ganzen Romans. | Water is the leitmotif of the whole novel. | آب بن‌مایهٔ سراسر رمان است.
+Trauerspiel | n | tragedy (drama) | تراژدی, نمایش سوگ‌ناک | Das Trauerspiel endet mit dem Tod der Liebenden. | The tragedy ends with the death of the lovers. | این تراژدی با مرگ دو دلداده پایان می‌یابد.
+vielschichtig | adj | multilayered, complex | چندلایه | Die Hauptfigur ist überraschend vielschichtig gezeichnet. | The main character is portrayed in a surprisingly complex way. | شخصیت اصلی به‌شکلی شگفت‌انگیز چندلایه پرداخته شده است.
+Aphorismus | m | aphorism | گزین‌گویه, کلمهٔ قصار | Ein guter Aphorismus sagt viel in wenigen Worten. | A good aphorism says a lot in few words. | گزین‌گویهٔ خوب با چند کلمه حرف زیادی می‌زند.
+Anspielung | f | allusion | تلمیح, اشارهٔ ضمنی | Der Titel ist eine Anspielung auf ein altes Märchen. | The title is an allusion to an old fairy tale. | عنوان تلمیحی به یک قصهٔ کهن است.
+überhöhen | verb | to exaggerate, to idealise | آرمانی جلوه دادن, بیش از واقع بزرگ کردن | Der Autor überhöht das Landleben zu einem Paradies. | The author idealises rural life into a paradise. | نویسنده زندگی روستایی را تا حد بهشت بزرگ جلوه می‌دهد.
+Vorwort | n | preface, foreword | پیش‌گفتار | Im Vorwort dankt der Verfasser seiner Familie. | In the preface the author thanks his family. | مؤلف در پیش‌گفتار از خانواده‌اش تشکر می‌کند.
+Ironie | f | irony | طعنه, کنایهٔ وارونه | Er lobte den Plan mit feiner Ironie. | He praised the plan with subtle irony. | او با طعنه‌ای ظریف از طرح تعریف کرد.
+hintergründig | adj | subtle, with hidden depth | پرمعنا, با معنای پنهان | Ihr hintergründiger Humor gefällt nicht jedem. | Not everyone likes her subtle humour. | طنز پرمعنای او به مذاق همه خوش نمی‌آید.
+Essay | m | essay | جستار | Sie schrieb einen Essay über die Rolle der Sprache. | She wrote an essay about the role of language. | او جستاری دربارهٔ نقش زبان نوشت.
+Wortspiel | n | pun, play on words | بازی با کلمات | Das Wortspiel lässt sich kaum übersetzen. | The pun is almost impossible to translate. | این بازی با کلمات را به‌سختی می‌توان ترجمه کرد.
+verdichten | verb | to condense | فشرده کردن, متراکم ساختن | Im Gedicht verdichtet sich ein ganzes Leben in Bildern. | In the poem a whole life is condensed into images. | در این شعر یک عمر در تصویرها فشرده می‌شود.
+Sage | f | legend, saga | افسانهٔ کهن, اسطوره | Um die alte Ruine rankt sich eine Sage. | A legend surrounds the old ruin. | پیرامون آن ویرانهٔ کهن افسانه‌ای نقل می‌شود.
+Erzählperspektive | f | narrative perspective | زاویهٔ دید روایت | Im zweiten Kapitel wechselt die Erzählperspektive. | In the second chapter the narrative perspective changes. | در فصل دوم زاویهٔ دید روایت تغییر می‌کند.
+Beschönigung | f | euphemism, whitewashing | حسن تعبیر, ماست‌مالی | Das Wort „Freisetzung“ ist eine Beschönigung für Entlassung. | The word "release" is a euphemism for dismissal. | واژهٔ «آزادسازی» حسن تعبیری برای اخراج است.
+nachempfinden | verb | to empathise with, to relate to | حس کردن, درک عاطفی کردن | Ihre Einsamkeit kann jeder Leser nachempfinden. | Every reader can empathise with her loneliness. | هر خواننده‌ای می‌تواند تنهایی او را حس کند.
+Prosa | f | prose | نثر | Nach vielen Gedichten wandte er sich der Prosa zu. | After many poems he turned to prose. | پس از شعرهای بسیار، به نثر روی آورد.
+Spannungsbogen | m | dramatic arc | منحنی تعلیق, کشش داستان | Der Roman hält den Spannungsbogen bis zur letzten Seite. | The novel sustains its dramatic arc to the last page. | رمان کشش داستان را تا صفحهٔ آخر حفظ می‌کند.
+Doppeldeutigkeit | f | ambiguity, double meaning | دوپهلویی, ایهام | Die Doppeldeutigkeit des Schlusssatzes ist sicher gewollt. | The ambiguity of the last sentence is surely intentional. | دوپهلویی جملهٔ پایانی بی‌تردید عمدی است.
+anspielen auf | expr | to allude to | اشارهٔ ضمنی کردن به, تلمیح داشتن به | Mit diesem Bild will der Dichter auf den Krieg anspielen. | With this image the poet means to allude to the war. | شاعر با این تصویر می‌خواهد به جنگ اشاره کند.
+Lustspiel | n | comedy (drama) | نمایش کمدی | Das Lustspiel lebt von ständigen Verwechslungen. | The comedy thrives on constant mix-ups. | این نمایش کمدی بر اشتباه‌گرفتن‌های پی‌درپی استوار است.
+tiefsinnig | adj | profound, deep | ژرف, عمیق | Nach dem Theater führten sie ein tiefsinniges Gespräch. | After the theatre they had a profound conversation. | بعد از تئاتر گفت‌وگویی ژرف داشتند.
+Rahmenhandlung | f | frame story | داستان قاب | In der Rahmenhandlung erzählt ein alter Mann seine Jugend. | In the frame story an old man recounts his youth. | در داستان قاب پیرمردی از جوانی‌اش می‌گوید.
+Übertreibung | f | exaggeration, hyperbole | اغراق | Die Übertreibung dient hier der Komik. | The exaggeration serves a comic purpose here. | اغراق در اینجا به کار طنز می‌آید.
+Widmung | f | dedication | تقدیم‌نامه | Die Widmung lautet schlicht: Für meine Mutter. | The dedication simply reads: For my mother. | تقدیم‌نامه فقط می‌گوید: برای مادرم.
+interpretieren | verb | to interpret | تفسیر کردن | Jede Generation interpretiert das Drama auf ihre Weise. | Every generation interprets the drama in its own way. | هر نسلی این نمایشنامه را به شیوهٔ خود تفسیر می‌کند.
+Dramatik | f | drama (literary genre) | ادبیات نمایشی | Neben Lyrik und Epik gehört die Dramatik zu den Gattungen. | Alongside poetry and narrative, drama is one of the genres. | ادبیات نمایشی در کنار شعر و داستان یکی از گونه‌های ادبی است.
+Sinnebene | f | level of meaning | لایهٔ معنایی | Unter der Liebesgeschichte liegt eine zweite Sinnebene. | Beneath the love story lies a second level of meaning. | زیر داستان عاشقانه لایهٔ معنایی دیگری نهفته است.
+ironisieren | verb | to treat ironically | به طعنه گرفتن, با کنایه دست انداختن | Die Erzählerin ironisiert die Eitelkeit ihrer Figuren. | The narrator treats the vanity of her characters ironically. | راوی خودشیفتگی شخصیت‌هایش را به طعنه می‌گیرد.
+Ballade | f | ballad | تصنیف روایی, بالاد | Früher mussten viele Kinder eine lange Ballade auswendig lernen. | Many children used to have to learn a long ballad by heart. | در گذشته بسیاری از بچه‌ها باید شعر روایی بلندی از بر می‌کردند.
+Verfremdung | f | alienation effect, defamiliarisation | آشنایی‌زدایی, بیگانه‌سازی | Durch Verfremdung soll das Publikum kritisch mitdenken. | Alienation is meant to make the audience think critically. | هدف از بیگانه‌سازی این است که تماشاگر نقادانه بیندیشد.
+zwischen den Zeilen lesen | expr | to read between the lines | بین سطرها را خواندن | Bei diesem Brief muss man zwischen den Zeilen lesen. | With this letter you have to read between the lines. | در این نامه باید بین سطرها را خواند.
+Nachwort | n | afterword | پس‌گفتار | Das Nachwort erklärt, unter welchen Umständen das Buch entstand. | The afterword explains the circumstances in which the book was written. | پس‌گفتار توضیح می‌دهد کتاب در چه شرایطی نوشته شد.
+Satire | f | satire | هجو, طنز انتقادی | Die Satire macht sich über die Bürokratie lustig. | The satire makes fun of bureaucracy. | این هجو بوروکراسی را دست می‌اندازد.
+doppelbödig | adj | having a double meaning, subtle | دولایه, ایهام‌آمیز | Die scheinbar harmlose Erzählung ist äußerst doppelbödig. | The seemingly harmless story has a distinct double meaning. | این داستان به‌ظاهر بی‌آزار به‌شدت دولایه است.
+Wendepunkt | m | turning point | نقطه عطف | Der Brief bildet den Wendepunkt der Novelle. | The letter forms the turning point of the novella. | آن نامه نقطه عطف داستان بلند است.
+Kanon | m | canon | فهرست آثار معیار | Dieses Werk gehört längst zum Kanon der Weltliteratur. | This work has long belonged to the canon of world literature. | این اثر از دیرباز جزو آثار معیار ادبیات جهان است.

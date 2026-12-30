@@ -1,0 +1,49 @@
+title: Kochen und Genießen | Cooking and enjoying food | آشپزی و لذت غذا
+description: Du kannst über Geschmack, Zubereitung und Lebensmittel genau sprechen. | You can talk precisely about taste, preparation and food. | شما می‌توانید دقیق دربارهٔ مزه، طرز پخت و مواد غذایی صحبت کنید.
+== sentences
+旬の野菜を炒めて、香辛料で味付けします。 | Ich brate Gemüse der Saison an und würze es. | I stir-fry seasonal vegetables and season them with spices.
+風邪のときは、お粥と梅干しがいちばんです。 | Bei einer Erkältung sind Reisbrei und Umeboshi das Beste. | When you have a cold, rice porridge and pickled plums are best.
+このカレーは長く煮込んだので、コクがあります。 | Dieses Curry hat lange geschmort und schmeckt deshalb vollmundig. | This curry was simmered for a long time, so it has a rich flavor.
+加工食品は、添加物と賞味期限を確かめて買います。 | Bei verarbeiteten Lebensmitteln prüfe ich Zusatzstoffe und Haltbarkeit. | When buying processed food, I check the additives and the best-before date.
+客を手料理でもてなすのが好きです。 | Ich bewirte Gäste gern mit Selbstgekochtem. | I like to entertain guests with home cooking.
+子どもは給食を平らげて、満腹だと言いました。 | Das Kind aß das Schulessen ganz auf und sagte, es sei satt. | The child finished the school lunch and said he was full.
+== words
+自炊 | じすい | noun | Selbstkochen | cooking for oneself | خودآشپزی | 一人暮らしを始めてから自炊しています。 | Seit ich allein lebe, koche ich selbst. | I have been cooking for myself since I started living alone.
+甘口 | あまくち | noun | mild, süßlich | mild, sweet | ملایم و شیرین‌مزه | 子どもには甘口のカレーを作ります。 | Für die Kinder mache ich mildes Curry. | I make mild curry for the children.
+梅干し | うめぼし | noun | eingelegte Salzpflaume | pickled plum | آلوی ترشی ژاپنی | おにぎりの中に梅干しを入れました。 | Ich habe Umeboshi in den Reisball gefüllt. | I put a pickled plum inside the rice ball.
+すする | すする | verb | schlürfen | to slurp, to sip | هورت کشیدن | 日本ではそばを音を立ててすすります。 | In Japan schlürft man Soba hörbar. | In Japan people slurp soba noisily.
+添加物 | てんかぶつ | noun | Zusatzstoff | additive | مادهٔ افزودنی | この食品には添加物が入っていません。 | Dieses Lebensmittel enthält keine Zusatzstoffe. | This food contains no additives.
+嗜好 | しこう | noun | Geschmacksvorliebe | taste, preference | ذائقه، سلیقه | 食べ物の嗜好は年齢とともに変わります。 | Vorlieben beim Essen ändern sich mit dem Alter. | Food preferences change with age.
+特産 | とくさん | noun | regionale Spezialität | local specialty product | محصول ویژهٔ منطقه | りんごはこの町の特産です。 | Äpfel sind die Spezialität dieser Stadt. | Apples are a specialty of this town.
+炒める | いためる | verb | pfannenrühren, anbraten | to stir-fry | تفت دادن | まず玉ねぎを弱火で炒めます。 | Zuerst brate ich die Zwiebeln bei schwacher Hitze an. | First I fry the onions over low heat.
+晩酌 | ばんしゃく | noun | Gläschen zum Abendessen | an evening drink at home | نوشیدنی همراه شام | 父は毎晩ビールで晩酌をします。 | Mein Vater trinkt jeden Abend ein Bier zum Essen. | My father has a beer with dinner every evening.
+風味 | ふうみ | noun | Aroma, Geschmacksnote | flavor | طعم و عطر | 最後にごま油で風味をつけます。 | Zum Schluss gebe ich mit Sesamöl Aroma hinzu. | At the end I add flavor with sesame oil.
+定食 | ていしょく | noun | Menü (Gedeck) | set meal | غذای سرو کامل | 昼は焼き魚の定食を頼みました。 | Mittags habe ich das Menü mit gegrilltem Fisch bestellt. | For lunch I ordered the grilled fish set meal.
+飲み込む | のみこむ | verb | hinunterschlucken | to swallow | قورت دادن | よくかんでから飲み込んでください。 | Kauen Sie gut, bevor Sie schlucken. | Chew well before you swallow.
+香辛料 | こうしんりょう | noun | Gewürz | spice | ادویه | この料理には香辛料がたくさん入っています。 | In diesem Gericht sind viele Gewürze. | This dish contains lots of spices.
+乳製品 | にゅうせいひん | noun | Milchprodukt | dairy product | لبنیات | 私は乳製品をあまり食べません。 | Ich esse kaum Milchprodukte. | I do not eat many dairy products.
+味覚 | みかく | noun | Geschmackssinn | sense of taste | حس چشایی | 秋は味覚の季節です。 | Der Herbst ist die Zeit der Gaumenfreuden. | Autumn is the season for good food.
+献立表 | こんだてひょう | noun | Speiseplan | menu plan | برنامهٔ غذایی | 学校から今月の献立表が届きました。 | Die Schule hat den Speiseplan für diesen Monat geschickt. | The school sent this month's menu.
+頬張る | ほおばる | verb | den Mund vollstopfen | to stuff one's mouth | لپ‌ها را پر از غذا کردن | 弟はおにぎりを口いっぱいに頬張りました。 | Mein Bruder stopfte sich den Mund mit Reisball voll. | My brother stuffed his mouth full of rice ball.
+蜂蜜 | はちみつ | noun | Honig | honey | عسل | パンに蜂蜜を塗って食べます。 | Ich esse Brot mit Honig. | I eat bread with honey on it.
+吟味 | ぎんみ | noun | sorgfältige Auswahl | careful selection | بررسی و گزینش دقیق | 料理人は材料をよく吟味します。 | Der Koch wählt die Zutaten sorgfältig aus. | The chef selects the ingredients carefully.
+煮込む | にこむ | verb | schmoren | to stew, to simmer | آرام پختن | 肉が柔らかくなるまで煮込みます。 | Ich schmore das Fleisch, bis es zart ist. | I simmer the meat until it is tender.
+名産 | めいさん | noun | berühmtes Erzeugnis | famous product | سوغات معروف | お茶はこの地方の名産です。 | Tee ist ein berühmtes Erzeugnis dieser Gegend. | Tea is a famous product of this region.
+満腹 | まんぷく | noun | Sattsein | full stomach | سیری | もう満腹で、何も食べられません。 | Ich bin pappsatt und kann nichts mehr essen. | I am so full that I cannot eat anything.
+コク | こく | noun | Vollmundigkeit | richness, body (of taste) | غلظت و پرمایگی طعم | 味噌を少し入れるとコクが出ます。 | Etwas Miso macht den Geschmack vollmundig. | A little miso adds richness.
+調理 | ちょうり | noun | Zubereitung | cooking, preparation | طبخ | 魚を調理する前に手を洗います。 | Vor der Zubereitung von Fisch wasche ich die Hände. | I wash my hands before preparing fish.
+鮮度 | せんど | noun | Frische | freshness | تازگی | 刺身は鮮度が大切です。 | Bei Sashimi kommt es auf die Frische an. | Freshness is essential for sashimi.
+味わい | あじわい | noun | Geschmack, Reiz | taste, charm | مزه و لطف | このお酒は深い味わいがあります。 | Dieser Sake hat einen tiefen Geschmack. | This sake has a deep flavor.
+酪農 | らくのう | noun | Milchwirtschaft | dairy farming | دامداری شیری | 北海道は酪農が盛んです。 | In Hokkaido ist die Milchwirtschaft bedeutend. | Dairy farming thrives in Hokkaido.
+かみ切る | かみきる | verb | durchbeißen | to bite off, to bite through | با دندان بریدن | この肉は固くて、かみ切れません。 | Dieses Fleisch ist so zäh, dass ich es nicht durchbeißen kann. | This meat is so tough that I cannot bite through it.
+給食 | きゅうしょく | noun | Schulessen, Kantinenessen | school lunch | ناهار مدرسه | 今日の給食はカレーでした。 | Heute gab es in der Schule Curry. | Today's school lunch was curry.
+辛口 | からくち | noun | trocken, scharf | dry, spicy | تند یا غیرشیرین | 父は辛口の日本酒が好きです。 | Mein Vater mag trockenen Sake. | My father likes dry sake.
+主食 | しゅしょく | noun | Grundnahrungsmittel | staple food | غذای اصلی | 多くのアジアの国では米が主食です。 | In vielen Ländern Asiens ist Reis das Grundnahrungsmittel. | Rice is the staple food in many Asian countries.
+味付け | あじつけ | noun | Würzen, Abschmecken | seasoning | چاشنی زدن | 母の味付けは少し薄めです。 | Meine Mutter würzt eher mild. | My mother seasons food rather lightly.
+杯 | さかずき | noun | Sake-Schälchen, Becher | sake cup | پیالهٔ نوشیدنی | 新郎と新婦は杯を交わしました。 | Braut und Bräutigam tauschten die Sake-Schalen. | The bride and groom exchanged cups of sake.
+賞味期限 | しょうみきげん | noun | Mindesthaltbarkeitsdatum | best-before date | تاریخ مصرف | この牛乳は賞味期限が切れています。 | Das Haltbarkeitsdatum dieser Milch ist abgelaufen. | This milk is past its best-before date.
+もてなす | もてなす | verb | bewirten | to entertain, to treat | پذیرایی کردن | 旅館の人は心を込めて客をもてなします。 | Die Leute im Ryokan bewirten die Gäste von Herzen. | The inn staff welcome guests wholeheartedly.
+粥 | かゆ | noun | Reisbrei | rice porridge | شله برنج | 病気の娘に粥を作りました。 | Ich habe meiner kranken Tochter Reisbrei gekocht. | I made rice porridge for my sick daughter.
+加工食品 | かこうしょくひん | noun | verarbeitete Lebensmittel | processed food | غذای فراوری‌شده | 加工食品は塩分が多いことがあります。 | Verarbeitete Lebensmittel enthalten oft viel Salz. | Processed food can be high in salt.
+旬 | しゅん | noun | Saison, beste Zeit | season (of food) | فصل (میوه و غذا) | いちごは今が旬です。 | Jetzt haben Erdbeeren Saison. | Strawberries are in season now.
+平らげる | たいらげる | verb | restlos aufessen | to eat up, to polish off | تا ته خوردن | 彼は大盛りのご飯を平らげました。 | Er hat die große Portion Reis restlos verputzt. | He polished off the large helping of rice.

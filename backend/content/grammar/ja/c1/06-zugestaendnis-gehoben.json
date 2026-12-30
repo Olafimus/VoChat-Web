@@ -1,0 +1,29 @@
+{"id":"zugestaendnis-gehoben","topic":"syntax",
+"title":{"de":"Obwohl, gehoben: ～といえども, ～とはいえ, ～ものを, ～ところを","en":"Although, elevated: ～といえども, ～とはいえ, ～ものを, ～ところを"},
+"summary":{"de":"Du kannst Zugeständnisse, Bedauern und höfliche Rücksicht gehoben ausdrücken.","en":"You can express concession, regret and polite consideration in an elevated style."},
+"blocks":[
+{"type":"text","text":{"de":"**～といえども** heißt „selbst …“: Sogar in einem extremen Fall gilt die Regel. Oft steht たとえ oder いかに davor. **～とはいえ** heißt „zwar …, aber“: Man räumt eine Tatsache ein und schränkt dann ein, was man daraus erwarten würde.","en":"**～といえども** means 'even …': the rule holds even in an extreme case. たとえ or いかに often precede it. **～とはいえ** means 'that said': you admit a fact and then qualify what one would expect from it."}},
+{"type":"text","text":{"de":"**～ものを** drückt Ärger oder Bedauern aus: „dabei hätte man doch nur …“. **～ところを** heißt „obwohl Sie gerade …“ und steht in höflichen Dankes- und Entschuldigungsformeln.","en":"**～ものを** expresses annoyance or regret: 'if only …, but'. **～ところを** means 'although you are …' and appears in polite thanks and apologies."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Anschluss","en":"Attaches to"},{"de":"Ton","en":"Tone"}],"rows":[
+["～といえども",{"de":"Nomen, schlichte Form","en":"noun, plain form"},{"de":"selbst im Extremfall","en":"even in the extreme case"}],
+["～とはいえ",{"de":"Nomen, schlichte Form, Satzanfang","en":"noun, plain form, sentence-initial"},{"de":"zwar, aber","en":"admittedly, but"}],
+["～ものを",{"de":"schlichte Form (oft ～ば…ものを)","en":"plain form (often ～ば…ものを)"},{"de":"Vorwurf, Bedauern","en":"reproach, regret"}],
+["～ところを",{"de":"い-Adj., Nomen + の, ます-Stamm (お…中)","en":"i-adjective, noun + の"},{"de":"höfliche Floskel","en":"polite formula"}]]},
+{"type":"examples","items":[
+{"text":"たとえ親**といえども**、子どもの日記を読んではいけない。","reading":"たとえおやといえども、こどものにっきをよんではいけない。","de":"Selbst Eltern dürfen das Tagebuch ihres Kindes nicht lesen.","en":"Even parents must not read their child's diary."},
+{"text":"春**とはいえ**、朝はまだ寒い。","reading":"はるとはいえ、あさはまださむい。","de":"Zwar ist Frühling, aber morgens ist es noch kalt.","en":"It may be spring, but the mornings are still cold."},
+{"text":"一言言ってくれれば手伝った**ものを**。","reading":"ひとこといってくれればてつだったものを。","de":"Hättest du doch ein Wort gesagt, ich hätte geholfen!","en":"If only you had said something, I would have helped."},
+{"text":"お忙しい**ところを**、ありがとうございます。","reading":"おいそがしいところを、ありがとうございます。","de":"Danke, dass Sie sich trotz Ihrer vielen Arbeit die Zeit nehmen.","en":"Thank you for making time although you are busy."},
+{"text":"お休みの**ところを**、申し訳ありません。","reading":"おやすみのところを、もうしわけありません。","de":"Verzeihen Sie die Störung in Ihrer Ruhezeit.","en":"I am sorry to disturb you while you are resting."}]},
+{"type":"tip","text":{"de":"Abgrenzung: **といえども** spricht über einen gedachten Grenzfall (一円といえども無駄にしない), **とはいえ** über etwas Wirkliches, das man gerade zugibt (安くなったとはいえ、まだ高い).","en":"The difference: **といえども** speaks of a limiting case (一円といえども無駄にしない, not even one yen), **とはいえ** of a real fact you are conceding (安くなったとはいえ、まだ高い)."}}],
+"exercises":[
+{"type":"choice","q":"いかに名医___、すべての病気は治せない。","options":["ばかりに","ところを","といえども","ものを"],"answer":2,"tr":{"de":"Selbst ein noch so guter Arzt kann nicht jede Krankheit heilen.","en":"Even the finest doctor cannot cure every illness."},"why":{"de":"いかに … といえども = selbst ein noch so …","en":"いかに … といえども = however … one may be."}},
+{"type":"choice","q":"日本の生活に慣れた。___、困ることがないわけではない。","options":["とはいえ","といえども","ものを","ところを"],"answer":0,"tr":{"de":"Ich habe mich an das Leben in Japan gewöhnt. Dennoch gibt es durchaus Schwierigkeiten.","en":"I have got used to life in Japan. That said, I do still run into difficulties."},"why":{"de":"Nur とはいえ kann einen Satz eröffnen.","en":"Only とはいえ can open a sentence."}},
+{"type":"choice","q":"早く病院へ行けばよかった___、我慢するから悪化したのだ。","options":["ところを","ものを","といえども","とあって"],"answer":1,"tr":{"de":"Wäre er doch früher zum Arzt gegangen! Weil er durchhielt, wurde es schlimmer.","en":"If only he had gone to hospital earlier; because he put up with it, it got worse."}},
+{"type":"choice","q":"お急ぎの___、お呼び止めしてすみません。","options":["ものを","とはいえ","ことで","ところを"],"answer":3,"tr":{"de":"Entschuldigen Sie, dass ich Sie aufhalte, obwohl Sie es eilig haben.","en":"Sorry to stop you when you are in a hurry."}},
+{"type":"choice","q":"一円___、会社のお金を無駄にしてはならない。","options":["ものを","といえども","ところを","ばかりに"],"answer":1,"tr":{"de":"Nicht einmal ein einziger Yen Firmengeld darf verschwendet werden.","en":"Not even a single yen of company money may be wasted."}},
+{"type":"choice","q":"素直に謝れば許してもらえた___。","options":["ところを","といえども","ものを","ものの"],"answer":2,"tr":{"de":"Hätte er sich einfach entschuldigt, wäre ihm verziehen worden (schade).","en":"If he had just apologised, he would have been forgiven (what a pity)."},"why":{"de":"Am Satzende mit Bedauern steht ものを.","en":"At the end of a sentence with regret: ものを."}},
+{"type":"type","q":"仕事が終わった___いえ、まだ安心はできない。","answers":["とは"],"tr":{"de":"Zwar ist die Arbeit erledigt, doch beruhigt sein kann man noch nicht.","en":"The work may be finished, but we cannot relax yet."}},
+{"type":"type","q":"お疲れの___を、わざわざお越しいただきありがとうございます。","answers":["ところ"],"tr":{"de":"Vielen Dank, dass Sie trotz Ihrer Erschöpfung eigens gekommen sind.","en":"Thank you for coming all this way although you are tired."}},
+{"type":"order","parts":["たとえ","子ども","といえども、","ルールは","守るべきだ。"],"tr":{"de":"Selbst Kinder sollten die Regeln einhalten.","en":"Even children should follow the rules."}},
+{"type":"order","parts":["電話して","くれれば","迎えに","行った","ものを。"],"tr":{"de":"Hättest du doch angerufen, ich hätte dich abgeholt.","en":"If only you had called, I would have picked you up."}}]}

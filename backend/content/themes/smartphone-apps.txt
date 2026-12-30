@@ -1,0 +1,39 @@
+group: alltag
+title: Smartphone und Apps | Smartphone and apps | گوشی هوشمند و برنامه‌ها
+description: Laden, tippen, wischen und installieren – rund ums Handy. | Charging, tapping, swiping and installing, all about your phone. | شارژ کردن، لمس کردن، کشیدن انگشت و نصب کردن، همه چیز درباره‌ی گوشی.
+langs: de, en, fa, ja
+== words
+aufladen | verb | B1 | charge | B1 | شارژ کردن | šārž kardan | A2 | 充電する | じゅうでんする | N2
+tippen | verb | B1 | type | B1 | تایپ کردن | tāyp kardan | B1 | 入力する | にゅうりょくする | N2
+antippen | verb | B2 | tap | B2 | لمس کردن | lams kardan | B1 | タップする | タップする | N3
+wischen | verb | B1 | swipe | B2 | انگشت کشیدن | angošt kešidan | B2 | スワイプする | スワイプする | N2
+herunterladen | verb | B1 | download | B1 | دانلود کردن | dānlod kardan | A2 | ダウンロードする | ダウンロードする | N3
+installieren | verb | B1 | install | B1 | نصب کردن | nasb kardan | B1 | インストールする | インストールする | N3
+löschen | verb | B1 | delete | B1 | پاک کردن | pāk kardan | B1 | 削除する | さくじょする | N2
+speichern | verb | A2 | save | B1 | ذخیره کردن | zaxire kardan | B1 | 保存する | ほぞんする | N2
+aktualisieren | verb | B2 | update | B2 | به‌روزرسانی کردن | be-ruz-resāni kardan | B2 | 更新する | こうしんする | N2
+sperren | verb | B1 | lock | B1 | قفل کردن | qofl kardan | B1 | ロックする | ロックする | N3
+entsperren | verb | B2 | unlock | B2 | باز کردن قفل | bāz kardan-e qofl | B1 | ロックを解除する | ロックをかいじょする | N2
+anrufen | verb | A1 | call | A2 | تلفن زدن | telefon zadan | A1 | 電話をかける | でんわをかける | N5
+auflegen | verb | B1 | hang up | B1 | قطع کردن | qat' kardan | B1 | 電話を切る | でんわをきる | N4
+stummschalten | verb | B2 | mute | B2 | بی‌صدا کردن | bi-sedā kardan | B2 | ミュートにする | ミュートにする | N2
+Akku | m | B1 | battery | B1 | باتری | bātri | B1 | バッテリー | バッテリー | N3
+Ladekabel | n | B1 | charging cable | B2 | کابل شارژ | kābl-e šārž | B1 | 充電ケーブル | じゅうでんケーブル | N2
+Ladegerät | n | B1 | charger | B1 | شارژر | šāržer | B1 | 充電器 | じゅうでんき | N2
+Bildschirm | m | B1 | screen | B1 | صفحه‌نمایش | safhe-namāyeš | B1 | 画面 | がめん | N3
+Displayschutz | m | C1 | screen protector | C1 | محافظ صفحه | mohāfez-e safhe | B2 | 画面保護フィルム | がめんほごフィルム | N1
+Hülle | f | B1 | phone case | B2 | قاب گوشی | qāb-e guši | B1 | スマホケース | スマホケース | N3
+App | f | A1 | app | A2 | برنامه | barnāme | A2 | アプリ | アプリ | N3
+Einstellungen | pl | B1 | settings | B1 | تنظیمات | tanzimāt | B1 | 設定 | せってい | N3
+Benachrichtigung | f | B1 | notification | B2 | اعلان | e'lān | B2 | 通知 | つうち | N2
+Passwort | n | A2 | password | B1 | رمز عبور | ramz-e obur | B1 | パスワード | パスワード | N3
+Empfang | m | B2 | signal | B1 | آنتن | ānten | B1 | 電波 | でんぱ | N2
+WLAN | n | A2 | Wi-Fi | A2 | وای‌فای | vāy-fāy | A2 | 無線接続 | むせんせつぞく | N2
+Datenvolumen | n | B2 | data allowance | C1 | حجم اینترنت | hajm-e internet | B1 | ギガ | ギガ | N2
+Speicherplatz | m | B2 | storage space | B2 | فضای ذخیره | fazā-ye zaxire | B2 | 空き容量 | あきようりょう | N1
+Sicherungskopie | f | C1 | backup | B2 | نسخه‌ی پشتیبان | nosxe-ye poštibān | C1 | バックアップ | バックアップ | N2
+Flugmodus | m | B2 | airplane mode | B2 | حالت پرواز | hālat-e parvāz | B1 | 機内モード | きないモード | N2
+Bildschirmfoto | n | B2 | screenshot | B2 | عکس از صفحه | aks az safhe | B1 | スクリーンショット | スクリーンショット | N2
+Taschenlampe | f | A2 | torch | B1 | چراغ‌قوه | čerāq-qovve | B1 | 懐中電灯 | かいちゅうでんとう | N2
+leer | adj | A2 | dead | B2 | خالی | xāli | A2 | 切れた | きれた | N3
+abstürzen | verb | B2 | crash | B2 | هنگ کردن | hang kardan | B1 | フリーズする | フリーズする | N1

@@ -1,0 +1,25 @@
+{"id":"infinitiv-mit-zu","topic":"verb",
+"title":{"de":"Der Infinitiv mit zu","en":"The infinitive with zu","fa":"مصدر با zu"},
+"summary":{"de":"Du weißt, wann man zu + Infinitiv benutzt und wo zu steht.","en":"You know when to use zu + infinitive and where zu goes.","fa":"می‌دانید کی zu + مصدر به کار می‌رود و zu کجا قرار می‌گیرد."},
+"blocks":[
+{"type":"text","text":{"de":"Nach vielen Verben, Adjektiven und Nomen folgt **zu + Infinitiv** am Satzende: „Ich versuche **zu schlafen**.“","en":"After many verbs, adjectives and nouns comes **zu + infinitive** at the end of the sentence: “Ich versuche **zu schlafen**.”","fa":"بعد از بسیاری از فعل‌ها، صفت‌ها و اسم‌ها **zu + مصدر** در آخر جمله می‌آید. فارسی معمولاً التزامی به کار می‌برد («سعی می‌کنم بخوابم»)، اما آلمانی مصدر می‌آورد: «Ich versuche **zu schlafen**»."}},
+{"type":"table","head":[{"de":"Auslöser","en":"Trigger","fa":"شروع‌کننده"},{"de":"Beispiele","en":"Examples","fa":"نمونه‌ها"}],"rows":[[{"de":"Verben","en":"Verbs","fa":"فعل‌ها"},"versuchen, anfangen, aufhören, vergessen, hoffen, planen"],[{"de":"Adjektive","en":"Adjectives","fa":"صفت‌ها"},"Es ist schwer / leicht / wichtig / schön ..."],[{"de":"Nomen","en":"Nouns","fa":"اسم‌ها"},"Ich habe Lust / Zeit / Angst / die Idee ..."]]},
+{"type":"text","text":{"de":"Bei **trennbaren Verben** steht zu **zwischen** Vorsilbe und Verb: an**zu**rufen, auf**zu**stehen. Nach **Modalverben** (können, müssen, wollen …) und nach gehen, hören, sehen, lassen steht **kein** zu.","en":"With **separable verbs**, zu goes **between** prefix and verb: an**zu**rufen, auf**zu**stehen. After **modal verbs** and after gehen, hören, sehen, lassen there is **no** zu.","fa":"در **فعل‌های جداشدنی** zu **بین** پیشوند و فعل می‌آید: an**zu**rufen, auf**zu**stehen. بعد از **فعل‌های وجهی** (können, müssen, wollen …) و بعد از gehen، hören، sehen و lassen از zu استفاده **نمی‌شود**."}},
+{"type":"examples","items":[
+{"text":"Ich habe vergessen, dich an**zu**rufen.","en":"I forgot to call you.","fa":"یادم رفت به تو زنگ بزنم."},
+{"text":"Es ist wichtig, früh auf**zu**stehen.","en":"It is important to get up early.","fa":"زود بیدار شدن مهم است."},
+{"text":"Er hat keine Lust, **zu kochen**.","en":"He doesn't feel like cooking.","fa":"حوصلهٔ آشپزی ندارد."},
+{"text":"Wir hoffen, bald um**zu**ziehen.","en":"We hope to move soon.","fa":"امیدواریم زود اسباب‌کشی کنیم."},
+{"text":"Ich muss jetzt **gehen**.","en":"I have to go now.","fa":"حالا باید بروم."}]},
+{"type":"tip","text":{"de":"Vor dem Infinitivsatz darf ein Komma stehen und macht den Satz klarer. Typischer Fehler: „Ich kann zu kommen“ – nach Modalverben nur „Ich kann kommen“.","en":"A comma before the infinitive clause is allowed and makes it clearer. Common mistake: “Ich kann zu kommen” – after modals just “Ich kann kommen”.","fa":"پیش از عبارت مصدری می‌توان ویرگول گذاشت و جمله روشن‌تر می‌شود. اشتباه رایج: «Ich kann zu kommen»؛ بعد از فعل وجهی فقط «Ich kann kommen»."}}],
+"exercises":[
+{"type":"choice","q":"Ich versuche, mehr Sport ___.","options":["treiben","zu treiben","getrieben","treibe"],"answer":1,"why":{"de":"versuchen + zu + Infinitiv.","en":"versuchen + zu + infinitive.","fa":"versuchen + zu + مصدر."}},
+{"type":"choice","q":"Du musst heute länger ___.","options":["arbeiten","zu arbeiten","gearbeitet","arbeitest"],"answer":0,"why":{"de":"Nach Modalverben ohne zu.","en":"No zu after modals.","fa":"بعد از فعل وجهی zu نمی‌آید."}},
+{"type":"choice","q":"Vergiss nicht, das Licht ___.","options":["zu ausmachen","ausmachen","auszumachen","ausgemacht"],"answer":2,"why":{"de":"trennbar: aus-zu-machen.","en":"separable: aus-zu-machen.","fa":"جداشدنی: aus-zu-machen."}},
+{"type":"choice","q":"Es ist schön, dich wieder ___.","options":["sehen","siehst","gesehen","zu sehen"],"answer":3,"why":{"de":"Es ist schön + zu + Infinitiv.","en":"Es ist schön + zu + infinitive.","fa":"Es ist schön + zu + مصدر."}},
+{"type":"choice","q":"Wir gehen am Sonntag ___.","options":["zu wandern","wandern","gewandert","wandert"],"answer":1,"why":{"de":"gehen + Infinitiv ohne zu.","en":"gehen + infinitive without zu.","fa":"gehen + مصدر بدون zu."}},
+{"type":"type","q":"Er hat keine Zeit, sie ___. (anrufen)","answers":["anzurufen"],"why":{"de":"trennbar: an-zu-rufen.","en":"separable: an-zu-rufen.","fa":"جداشدنی: an-zu-rufen."}},
+{"type":"type","q":"Sie fängt an, Deutsch ___. (lernen)","answers":["zu lernen"],"why":{"de":"anfangen + zu + Infinitiv.","en":"anfangen + zu + infinitive.","fa":"anfangen + zu + مصدر."}},
+{"type":"order","parts":["Ich","habe","Lust,","heute","Pizza","zu essen."],"tr":{"de":"Appetit am Abend.","en":"I feel like eating pizza today.","fa":"امروز دلم پیتزا می‌خواهد."}},
+{"type":"order","parts":["Es","ist","nicht","leicht,","früh","aufzustehen."],"tr":{"de":"Morgens ist der Anfang schwer.","en":"It isn't easy to get up early.","fa":"زود بیدار شدن آسان نیست."}},
+{"type":"order","parts":["Er","hat","aufgehört","zu rauchen."],"tr":{"de":"Gute Nachricht für die Gesundheit.","en":"He has stopped smoking.","fa":"سیگار کشیدن را ترک کرده است."}}]}

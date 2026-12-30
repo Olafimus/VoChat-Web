@@ -1,0 +1,50 @@
+title: Kleidung, Stoffe und Aussehen | Clothing, fabrics and appearance | لباس، پارچه و ظاهر
+description: Du kannst Kleidung, Körper und Formen beschreiben und sagen, was man damit machen kann. | You can describe clothes, the body and shapes and say what you can do with them. | شما می‌توانید لباس، بدن و شکل‌ها را توصیف کنید و بگویید با آنها چه کاری می‌شود کرد.
+grammar: potential
+== sentences
+この着物は絹ですが、うちで洗えます。 | Dieser Kimono ist aus Seide, aber man kann ihn zu Hause waschen. | This kimono is silk, but it can be washed at home.
+サイズが合わないときは、スーツを取り替えられます。 | Wenn die Größe nicht passt, kann man den Anzug umtauschen. | If the size doesn't fit, you can exchange the suit.
+手袋をしたままでは、小さい指輪を拾えません。 | Mit Handschuhen kann man einen kleinen Ring nicht aufheben. | You can't pick up a small ring with gloves on.
+この指輪は細いので、力を入れると折れます。 | Dieser Ring ist dünn und bricht, wenn man Kraft anwendet. | This ring is thin and breaks if you use force.
+長い髪のかわりに、首にアクセサリーを付けました。 | Statt langer Haare trage ich jetzt Schmuck am Hals. | Instead of long hair, I now wear an accessory around my neck.
+ぬれた道で滑って、背中と腕をうちました。 | Ich bin auf der nassen Straße ausgerutscht und habe mir Rücken und Arm gestoßen. | I slipped on the wet road and hit my back and arm.
+== words
+スーツ | スーツ | noun | Anzug, Kostüm | suit | کت‌وشلوار | 会社へはスーツを着て行きます。 | Zur Firma gehe ich im Anzug. | I wear a suit to the office.
+指 | ゆび | noun | Finger | finger | انگشت | ドアで指を切りました。 | Ich habe mir an der Tür in den Finger geschnitten. | I cut my finger on the door.
+木綿 | もめん | noun | Baumwolle | cotton | پنبه، نخی | 木綿のシャツは気持ちがいいです。 | Baumwollhemden sind angenehm zu tragen. | Cotton shirts feel nice.
+拾う | ひろう | verb | aufheben, auflesen | to pick up | برداشتن از زمین | 道でさいふを拾いました。 | Ich habe auf der Straße eine Geldbörse gefunden. | I picked up a wallet on the street.
+アクセサリー | アクセサリー | noun | Accessoire, Modeschmuck | accessory | زیورآلات بدلی | 姉はアクセサリーをたくさん持っています。 | Meine ältere Schwester hat viel Modeschmuck. | My older sister has a lot of accessories.
+血 | ち | noun | Blut | blood | خون | ひざから血が出ています。 | Das Knie blutet. | My knee is bleeding.
+塗る | ぬる | verb | streichen, auftragen | to paint, to apply | مالیدن، رنگ زدن | 手にクリームを塗ります。 | Ich creme mir die Hände ein. | I put cream on my hands.
+ひげ | ひげ | noun | Bart | beard, mustache | ریش و سبیل | 父は毎朝ひげをそります。 | Mein Vater rasiert sich jeden Morgen. | My father shaves every morning.
+着物 | きもの | noun | Kimono | kimono | کیمونو | お正月に着物を着ました。 | An Neujahr habe ich einen Kimono getragen. | I wore a kimono at New Year.
+線 | せん | noun | Linie | line | خط | 大事な言葉の下に線を引きます。 | Ich unterstreiche wichtige Wörter. | I draw a line under important words.
+折れる | おれる | verb | abbrechen, knicken | to break, to snap | شکستن (چیز باریک) | 風で木のえだが折れました。 | Durch den Wind ist ein Ast abgebrochen. | A tree branch broke in the wind.
+下着 | したぎ | noun | Unterwäsche | underwear | لباس زیر | 旅行に下着を三まい持って行きます。 | Auf die Reise nehme ich drei Garnituren Unterwäsche mit. | I am taking three sets of underwear on the trip.
+力 | ちから | noun | Kraft | strength, power | نیرو، زور | 兄は力が強いです。 | Mein älterer Bruder ist kräftig. | My older brother is strong.
+代わり | かわり | noun | Ersatz, anstelle | substitute, replacement | جایگزین | 父の代わりに私が行きます。 | Ich gehe anstelle meines Vaters. | I will go in my father's place.
+指輪 | ゆびわ | noun | Ring | ring | انگشتر | 彼は彼女に指輪をあげました。 | Er hat ihr einen Ring geschenkt. | He gave her a ring.
+腕 | うで | noun | Arm | arm | بازو | 重いかばんで腕がいたいです。 | Von der schweren Tasche tut mir der Arm weh. | My arm hurts from the heavy bag.
+ぬれる | ぬれる | verb | nass werden | to get wet | خیس شدن | 雨で服がぬれました。 | Durch den Regen ist die Kleidung nass geworden. | My clothes got wet in the rain.
+サンダル | サンダル | noun | Sandalen | sandals | صندل | 夏はサンダルをはきます。 | Im Sommer trage ich Sandalen. | I wear sandals in summer.
+形 | かたち | noun | Form, Gestalt | shape, form | شکل | このかばんは形がおもしろいです。 | Diese Tasche hat eine interessante Form. | This bag has an interesting shape.
+踏む | ふむ | verb | treten auf | to step on | پا گذاشتن روی | 電車で人の足を踏みました。 | Im Zug bin ich jemandem auf den Fuß getreten. | I stepped on someone's foot on the train.
+絹 | きぬ | noun | Seide | silk | ابریشم | 母のハンカチは絹です。 | Das Taschentuch meiner Mutter ist aus Seide. | My mother's handkerchief is silk.
+首 | くび | noun | Hals, Nacken | neck | گردن | きりんは首が長いです。 | Die Giraffe hat einen langen Hals. | The giraffe has a long neck.
+落ちる | おちる | verb | fallen, herunterfallen | to fall, to drop | افتادن | 秋は木の葉が落ちます。 | Im Herbst fallen die Blätter. | Leaves fall in autumn.
+かっこう | かっこう | noun | Aussehen, Aufmachung | appearance, outfit | سر و وضع | そんなかっこうで出かけるのですか。 | Gehst du etwa in dem Aufzug aus dem Haus? | Are you going out dressed like that?
+手袋 | てぶくろ | noun | Handschuhe | gloves | دستکش | 寒いので、手袋をします。 | Weil es kalt ist, trage ich Handschuhe. | It's cold, so I wear gloves.
+折る | おる | verb | falten, abbrechen | to fold, to break | تا کردن، شکستن | この紙を半分に折ってください。 | Bitte falten Sie dieses Papier in der Mitte. | Please fold this paper in half.
+髪 | かみ | noun | Haar (auf dem Kopf) | hair (on the head) | موی سر | 妹は髪が長いです。 | Meine Schwester hat lange Haare. | My sister has long hair.
+付く | つく | verb | haften, befestigt sein | to be attached, to stick | چسبیدن، وصل بودن | シャツにソースが付きました。 | Auf dem Hemd ist ein Soßenfleck. | Some sauce got on my shirt.
+背中 | せなか | noun | Rücken | back | پشت (بدن) | 背中を洗ってくれませんか。 | Kannst du mir den Rücken waschen? | Could you wash my back?
+揺れる | ゆれる | verb | schwanken, wackeln | to shake, to sway | تکان خوردن | バスがひどく揺れました。 | Der Bus hat stark geschaukelt. | The bus shook badly.
+毛 | け | noun | Haar, Fell, Wolle | hair, fur, wool | مو، پشم | この犬は毛がみじかいです。 | Dieser Hund hat kurzes Fell. | This dog has short fur.
+ハンドバッグ | ハンドバッグ | noun | Handtasche | handbag | کیف دستی | かぎはハンドバッグの中にあります。 | Der Schlüssel ist in der Handtasche. | The key is in the handbag.
+点 | てん | noun | Punkt | point, dot | نقطه | 地図の赤い点は駅です。 | Der rote Punkt auf der Karte ist der Bahnhof. | The red dot on the map is the station.
+取り替える | とりかえる | verb | austauschen, umtauschen | to exchange, to change | عوض کردن | 古い電池を新しいのに取り替えました。 | Ich habe die alten Batterien gegen neue getauscht. | I replaced the old batteries with new ones.
+心 | こころ | noun | Herz, Gemüt | heart, mind | دل | 彼は心がやさしい人です。 | Er ist ein gutherziger Mensch. | He is a kind-hearted person.
+触る | さわる | verb | berühren, anfassen | to touch | دست زدن | この絵に触らないでください。 | Bitte berühren Sie dieses Bild nicht. | Please do not touch this picture.
+落とす | おとす | verb | fallen lassen, verlieren | to drop | انداختن | さいふを落とさないようにしてください。 | Passen Sie auf, dass Sie Ihre Geldbörse nicht verlieren. | Be careful not to drop your wallet.
+糸 | いと | noun | Faden, Garn | thread | نخ | 赤い糸でボタンを付けます。 | Ich nähe den Knopf mit rotem Faden an. | I sew the button on with red thread.
+滑る | すべる | verb | rutschen, gleiten | to slip, to slide | سر خوردن | ゆきの道は滑るので、気をつけてください。 | Verschneite Wege sind glatt, passen Sie bitte auf. | Snowy roads are slippery, so please be careful.

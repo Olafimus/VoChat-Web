@@ -1,0 +1,21 @@
+.level-path { display: grid; gap: 0.8rem; grid-template-columns: minmax(0, 1fr); align-items: start; }
+.level-list { display: grid; gap: 0.6rem; min-width: 0; }
+.level-block { display: grid; gap: 0.6rem; scroll-margin-top: var(--topbar-h); }
+/* Der Kopf der offenen Stufe bleibt beim Scrollen unter der Kopfzeile stehen. */
+.level-tab { display: flex; align-items: center; gap: 0.75rem; width: 100%; min-height: 48px; padding: 0.5rem 0.9rem; border-radius: var(--radius-sm); background: var(--surface); color: var(--text); border: 1.5px solid var(--border); text-align: start; }
+.level-tab:hover:not(:disabled) { background: var(--surface-2); color: var(--text); border-color: var(--accent); }
+.level-tab.on, .level-tab.on:hover:not(:disabled) { position: sticky; top: var(--topbar-h); z-index: 3; background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+.level-count { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.level-chevron { flex: none; transition: transform 0.15s; }
+.level-tab.on .level-chevron { transform: rotate(90deg); }
+.level-unit { flex: 1; min-width: 0; }
+.level-head { justify-content: space-between; min-height: 1.75rem; gap: 0.5rem; }
+.level-head .link { text-align: start; min-width: 0; }
+.level-head .badge { flex: none; }
+.level-next { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.level-extra { background: transparent; box-shadow: none; }
+@media (min-width: 900px) {
+  .level-path { grid-template-columns: minmax(240px, 1fr) minmax(0, 2.4fr); }
+  .level-side { position: sticky; top: calc(var(--topbar-h) + 0.8rem); }
+}
+@media (prefers-reduced-motion: reduce) { .level-chevron { transition: none; } }

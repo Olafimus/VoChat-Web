@@ -1,0 +1,37 @@
+group: hobbys
+title: Basketball, Volleyball & Tennis | Basketball, volleyball and tennis | بسکتبال، والیبال و تنیس
+description: Aufschlagen, werfen und punkten auf Platz und in der Halle. | Serving, shooting and scoring on court and indoors. | سرویس زدن، پرتاب کردن و امتیاز گرفتن در زمین و سالن.
+langs: de, en, fa, ja
+== words
+Basketball | m | A2 | basketball | A2 | بسکتبال | basketbāl | A2 | バスケットボール | バスケットボール | N3
+Volleyball | m | A2 | volleyball | A2 | والیبال | vālibāl | A2 | バレーボール | バレーボール | N3
+Tennis | n | A2 | tennis | A2 | تنیس | tenis | A2 | テニス | テニス | N5
+Tischtennis | n | A2 | table tennis | A2 | پینگ‌پنگ | ping-pong | A2 | 卓球 | たっきゅう | N2
+Badminton | n | B1 | badminton | B1 | بدمینتون | badminton | B1 | バドミントン | バドミントン | N2
+Schläger | m | B1 | racket | B1 | راکت | rāket | B1 | ラケット | ラケット | N2
+Netz | n | B1 | net | B1 | تور | tur | B1 | ネット | ネット | N3
+Korb | m | B1 | basket | B1 | سبد | sabad | B1 | バスケット | バスケット | N2
+Halle | f | B1 | sports hall | B2 | سالن ورزشی | sālon-e varzeši | B1 | 体育館 | たいいくかん | N3
+Platz | m | B1 | court | B1 | زمین | zamin | A2 | コート | コート | N2
+werfen | verb | A2 | throw | A2 | پرتاب کردن | partāb kardan | B1 | 投げる | なげる | N4
+fangen | verb | B1 | catch | B1 | گرفتن | gereftan | A2 | 捕る | とる | N2
+dribbeln | verb | B2 | dribble | B2 | دریبل زدن | dribl zadan | B2 | ドリブルする | ドリブルする | N1
+aufschlagen | verb | B2 | serve | B1 | سرویس زدن | servis zadan | B1 | サーブを打つ | サーブをうつ | N2
+schmettern | verb | C1 | smash | B2 | آبشار زدن | ābšār zadan | B2 | スマッシュする | スマッシュする | N1
+blocken | verb | B2 | block | B2 | دفاع روی تور کردن | defā'-e ru-ye tur kardan | C1 | ブロックする | ブロックする | N2
+baggern | verb | C1 | dig | C1 | ساعد زدن | sā'ed zadan | C1 | レシーブする | レシーブする | N1
+pritschen | verb | C1 | overhand pass | C1 | پنجه زدن | panje zadan | C1 | トスを上げる | トスをあげる | N1
+zurückschlagen | verb | B2 | hit back | B2 | برگرداندن توپ | bargardāndan-e tup | B1 | 打ち返す | うちかえす | N1
+punkten | verb | B2 | score a point | B1 | امتیاز گرفتن | emtiyāz gereftan | B1 | 点を取る | てんをとる | N3
+Aufschlag | m | B2 | service | B1 | سرویس | servis | B1 | サーブ | サーブ | N2
+Rückhand | f | C1 | backhand | B2 | بک‌هند | bak-hand | C1 | バックハンド | バックハンド | N1
+Vorhand | f | C1 | forehand | B2 | فورهند | forhand | C1 | フォアハンド | フォアハンド | N1
+Freiwurf | m | C1 | free throw | B2 | پرتاب آزاد | partāb-e āzād | B2 | フリースロー | フリースロー | N1
+Satz | m | B1 | set | B1 | ست | set | B1 | セット | セット | N3
+Spielstand | m | B2 | score | B1 | نتیجه‌ی بازی | natije-ye bāzi | B1 | スコア | スコア | N2
+Doppel | n | B2 | doubles | B2 | بازی دو نفره | bāzi-ye do nafare | B1 | ダブルス | ダブルス | N1
+Einzel | n | B2 | singles | B2 | بازی انفرادی | bāzi-ye enferādi | B2 | シングルス | シングルス | N1
+Turnier | n | B2 | tournament | B1 | تورنمنت | turnoment | B2 | 大会 | たいかい | N3
+Mannschaftskapitän | m | B2 | team captain | B1 | کاپیتان | kāpitān | B1 | キャプテン | キャプテン | N2
+Endspiel | n | B1 | final | B1 | فینال | fināl | B1 | 決勝戦 | けっしょうせん | N1
+Auszeit | f | C1 | time-out | B2 | تایم‌اوت | tāym-out | B2 | タイムアウト | タイムアウト | N1

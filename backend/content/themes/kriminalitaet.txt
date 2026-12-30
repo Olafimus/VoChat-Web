@@ -1,0 +1,38 @@
+group: gesellschaft
+title: Kriminalität und Polizei | Crime and police | جرم و پلیس
+description: Diebstahl, Ermittlung und Sicherheit im Alltag. | Theft, investigation and everyday safety. | دزدی، تحقیقات و امنیت در زندگی روزمره.
+langs: de, en, fa, ja
+== words
+Polizei | f | A1 | police | A2 | پلیس | polis | A1 | 警察 | けいさつ | N4
+Verbrechen | n | B2 | crime | B2 | جرم | jorm | B2 | 犯罪 | はんざい | N2
+Verbrecher | m | B2 | criminal | B2 | مجرم | mojrem | B2 | 犯罪者 | はんざいしゃ | N1
+Täter | m | C1 | perpetrator | C1 | عامل جرم | āmel-e jorm | C1 | 犯人 | はんにん | N2
+Opfer | n | B2 | victim | B2 | قربانی | qorbāni | B2 | 被害者 | ひがいしゃ | N1
+verdächtig | adj | B2 | suspicious | B2 | مشکوک | maškuk | B2 | 怪しい | あやしい | N2
+Verdächtige | m | C1 | suspect | C1 | مظنون | maznun | C1 | 容疑者 | ようぎしゃ | N1
+Dieb | m | B1 | thief | B1 | دزد | dozd | B1 | 泥棒 | どろぼう | N4
+stehlen | verb | B1 | steal | B1 | دزدیدن | dozdidan | B1 | 盗む | ぬすむ | N3
+Diebstahl | m | B2 | theft | B2 | دزدی | dozdi | B1 | 窃盗 | せっとう | N1
+einbrechen | verb | B2 | break into a house | B2 | دستبرد زدن | dastbord zadan | C1 | 侵入する | しんにゅうする | N1
+Einbruch | m | B2 | burglary | B2 | سرقت از منزل | serqat az manzel | C1 | 空き巣 | あきす | N1
+überfallen | verb | B2 | mug | C1 | زورگیری کردن | zurgiri kardan | C1 | 襲う | おそう | N2
+Raub | m | C1 | robbery | C1 | سرقت مسلحانه | serqat-e mosallahāne | C1 | 強盗 | ごうとう | N1
+Taschendieb | m | B1 | pickpocket | B2 | جیب‌بر | jibbor | B2 | すり | すり | N2
+betrügen | verb | B2 | cheat | B2 | کلاهبرداری کردن | kolāhbardāri kardan | B2 | 騙す | だます | N1
+Betrug | m | B2 | fraud | B2 | کلاهبرداری | kolāhbardāri | B2 | 詐欺 | さぎ | N1
+fälschen | verb | C1 | forge | C1 | جعل کردن | ja'l kardan | C1 | 偽造する | ぎぞうする | N1
+bestechen | verb | C1 | bribe | C1 | رشوه دادن | rešve dādan | B2 | 賄賂を贈る | わいろをおくる | N1
+schmuggeln | verb | C1 | smuggle | C1 | قاچاق کردن | qāčāq kardan | B2 | 密輸する | みつゆする | N1
+erpressen | verb | C1 | blackmail | C1 | باج گرفتن | bāj gereftan | C1 | 脅迫する | きょうはくする | N1
+entführen | verb | B2 | kidnap | B2 | آدم‌ربایی کردن | ādamrobāyi kardan | C1 | 誘拐する | ゆうかいする | N1
+Mord | m | B2 | murder | B2 | قتل | qatl | B2 | 殺人 | さつじん | N1
+töten | verb | B1 | kill | B1 | کشتن | koštan | B1 | 殺す | ころす | N3
+Waffe | f | B2 | weapon | B2 | اسلحه | aslahe | B2 | 武器 | ぶき | N1
+ermitteln | verb | C1 | investigate | B2 | تحقیق کردن | tahqiq kardan | B2 | 捜査する | そうさする | N1
+Spur | f | B2 | clue | B2 | سرنخ | sarnax | C1 | 手がかり | てがかり | N1
+verhaften | verb | B2 | arrest | B2 | دستگیر کردن | dastgir kardan | B2 | 逮捕する | たいほする | N1
+verhören | verb | C1 | interrogate | C1 | بازجویی کردن | bāzjuyi kardan | C1 | 尋問する | じんもんする | N1
+Überwachungskamera | f | B2 | security camera | B2 | دوربین مداربسته | durbin-e madārbaste | B2 | 防犯カメラ | ぼうはんカメラ | N1
+Alarmanlage | f | B2 | alarm system | B2 | دزدگیر | dozdgir | B1 | 警報装置 | けいほうそうち | N1
+Fundbüro | n | B1 | lost property office | B2 | دفتر اشیای گمشده | daftar-e ašyā-ye gomšode | B2 | 遺失物センター | いしつぶつセンター | N1
+abschließen | verb | A2 | lock | B1 | قفل کردن | qofl kardan | B1 | 鍵をかける | かぎをかける | N4

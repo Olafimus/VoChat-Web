@@ -1,0 +1,52 @@
+title: Katakana: Alltag und Stil | Katakana: everyday life and style | کاتاکانا: زندگی روزمره و سبک
+description: Du kannst gängige Lehnwörter rund um Wohnen, Stil und Freizeit verstehen und verwenden. | You can understand and use common loanwords about home, style and leisure. | شما می‌توانید وام‌واژه‌های رایج دربارهٔ خانه، سبک و اوقات فراغت را بفهمید و به کار ببرید.
+== sentences
+このレストランはアットホームなムードで人気です。 | Dieses Restaurant ist wegen seiner familiären Atmosphäre beliebt. | This restaurant is popular for its homely mood.
+彼女はシックで、エレガントな服が似合います。 | Ihr stehen schicke, elegante Kleider. | Chic, elegant clothes suit her.
+アマチュアの歌手がアンコールにこたえて、ソロで歌いました。 | Der Amateursänger sang als Zugabe ein Solo. | The amateur singer answered the encore with a solo.
+ガレージの前にスペースがないので、車は止められません。 | Vor der Garage ist kein Platz, deshalb kann man nicht parken. | There is no space in front of the garage, so you can't park.
+ギフトには、ユニークなラベルのワインを選びました。 | Als Geschenk habe ich einen Wein mit originellem Etikett gewählt. | As a gift I chose a wine with a unique label.
+インテリアのコントラストを考えて、カーペットを替えました。 | Um im Raum Kontrast zu schaffen, habe ich den Teppich ausgetauscht. | With the contrast of the interior in mind, I changed the carpet.
+== words
+アンコール | アンコール | noun | Zugabe | encore | تکرار به درخواست تماشاگران | 客はアンコールを何度も求めました。 | Das Publikum verlangte immer wieder eine Zugabe. | The audience called for an encore again and again.
+カーペット | カーペット | noun | Teppich | carpet | موکت | 床に厚いカーペットを敷きました。 | Ich habe einen dicken Teppich auf den Boden gelegt. | I laid a thick carpet on the floor.
+グルメ | グルメ | noun | Feinschmecker, feines Essen | gourmet | خوش‌خوراک | 彼はグルメで、おいしい店をよく知っています。 | Er ist ein Feinschmecker und kennt viele gute Lokale. | He is a gourmet and knows lots of good restaurants.
+ロマンチック | ロマンチック | adj | romantisch | romantic | رمانتیک | 夜景がとてもロマンチックでした。 | Die nächtliche Aussicht war sehr romantisch. | The night view was very romantic.
+ホース | ホース | noun | Schlauch | hose | شلنگ | ホースで庭に水をまきます。 | Ich sprenge den Garten mit dem Schlauch. | I water the garden with a hose.
+エレガント | エレガント | adj | elegant | elegant | برازنده | 母はエレガントなドレスを着ていました。 | Meine Mutter trug ein elegantes Kleid. | My mother was wearing an elegant dress.
+ジャンル | ジャンル | noun | Genre, Sparte | genre | ژانر | どんなジャンルの音楽が好きですか。 | Welches Musikgenre mögen Sie? | What genre of music do you like?
+パジャマ | パジャマ | noun | Schlafanzug | pyjamas | پیژامه | 子供はもうパジャマに着替えました。 | Die Kinder haben schon den Schlafanzug an. | The children have already changed into pyjamas.
+ゆとり教育 | ゆとりきょういく | noun | entlastete Schulbildung (Japan) | relaxed education policy | آموزش کم‌فشار | ゆとり教育では、授業の時間が減らされました。 | Bei der entlasteten Schulbildung wurde die Unterrichtszeit gekürzt. | Under the relaxed education policy, class hours were cut.
+ブーム | ブーム | noun | Boom, Welle | boom, craze | تب و رواج | 今、キャンプがブームになっています。 | Zurzeit boomt das Camping. | Camping is booming right now.
+デリケート | デリケート | adj | heikel, empfindlich | delicate, sensitive | حساس | これはデリケートな問題です。 | Das ist eine heikle Angelegenheit. | This is a delicate issue.
+コンディション | コンディション | noun | Verfassung, Zustand | condition | آمادگی | 今日は体のコンディションがいいです。 | Heute bin ich körperlich in guter Verfassung. | I'm in good physical condition today.
+インテリ | インテリ | noun | Intellektueller | intellectual | روشنفکر | 彼の一家はインテリばかりです。 | In seiner Familie sind alle Intellektuelle. | His family are all intellectuals.
+チャイム | チャイム | noun | Klingel, Gong | chime, doorbell | زنگ | 授業の終わりのチャイムが鳴りました。 | Der Gong zum Unterrichtsende ertönte. | The chime for the end of class rang.
+シート | シート | noun | Sitz, Plane | seat, sheet | صندلی | 後ろのシートに荷物を置きました。 | Ich habe das Gepäck auf den Rücksitz gelegt. | I put the luggage on the back seat.
+ヒステリー | ヒステリー | noun | hysterischer Anfall | hysterics | حملهٔ عصبی | 彼は怒ると、ヒステリーを起こします。 | Wenn er wütend ist, bekommt er einen hysterischen Anfall. | When he gets angry, he has hysterics.
+セレモニー | セレモニー | noun | Zeremonie, Festakt | ceremony | مراسم | 開会のセレモニーは十時からです。 | Der Eröffnungsakt beginnt um zehn Uhr. | The opening ceremony starts at ten.
+マンネリ | マンネリ | noun | eingefahrene Routine | rut, mannerism | یکنواختی | 毎日の料理がマンネリになってきました。 | Das tägliche Kochen ist zur eintönigen Routine geworden. | My daily cooking has fallen into a rut.
+デコレーション | デコレーション | noun | Verzierung, Dekoration | decoration | تزیین | ケーキのデコレーションを手伝いました。 | Ich habe beim Verzieren der Torte geholfen. | I helped decorate the cake.
+レッスン | レッスン | noun | Unterrichtsstunde | lesson | جلسهٔ درس | 週に一回、ピアノのレッスンがあります。 | Einmal die Woche habe ich Klavierstunde. | I have a piano lesson once a week.
+ドライ | ドライ | adj | nüchtern, trocken (Art) | businesslike, dry | خشک و بی‌احساس | 彼はお金のことにはドライです。 | In Geldsachen ist er ganz nüchtern. | He is businesslike about money.
+カクテル | カクテル | noun | Cocktail | cocktail | کوکتل | バーで甘いカクテルを飲みました。 | In der Bar habe ich einen süßen Cocktail getrunken. | I drank a sweet cocktail at the bar.
+ストレート | ストレート | adj | direkt, gerade heraus | straight, direct | رک | 彼はいつもストレートに意見を言います。 | Er sagt seine Meinung immer ganz direkt. | He always states his opinion directly.
+レディー | レディー | noun | Dame | lady | خانم متشخص | 娘はもう立派なレディーです。 | Meine Tochter ist schon eine richtige Dame. | My daughter is quite a lady now.
+フォーム | フォーム | noun | Haltung (Sport), Formular | form | فرم | コーチに投げ方のフォームを直されました。 | Der Trainer hat meine Wurfhaltung korrigiert. | The coach corrected my throwing form.
+アットホーム | アットホーム | adj | familiär, gemütlich | homely, cosy | صمیمی و خانگی | この会社はアットホームな雰囲気です。 | In dieser Firma herrscht eine familiäre Stimmung. | This company has a homely atmosphere.
+ラベル | ラベル | noun | Etikett | label | برچسب | 瓶にラベルをはってください。 | Kleben Sie bitte ein Etikett auf die Flasche. | Please stick a label on the bottle.
+サイクル | サイクル | noun | Zyklus, Kreislauf | cycle | چرخه | 製品の開発のサイクルが短くなりました。 | Der Entwicklungszyklus der Produkte ist kürzer geworden. | The product development cycle has become shorter.
+シック | シック | adj | schick, dezent-elegant | chic | شیک | 部屋をシックな色でまとめました。 | Ich habe das Zimmer in dezent-eleganten Farben gestaltet. | I did the room in chic colours.
+ハードル | ハードル | noun | Hürde | hurdle | مانع | 留学にはお金というハードルがあります。 | Beim Auslandsstudium ist Geld eine Hürde. | Money is a hurdle to studying abroad.
+ガレージ | ガレージ | noun | Garage | garage | گاراژ | 父はガレージで車を洗っています。 | Mein Vater wäscht in der Garage das Auto. | My father is washing the car in the garage.
+ソロ | ソロ | noun | Solo | solo | تک‌نوازی | 彼がバイオリンのソロを弾きました。 | Er spielte ein Violinsolo. | He played a violin solo.
+ムード | ムード | noun | Stimmung, Atmosphäre | mood, atmosphere | حال‌وهوا | 音楽で部屋のムードが変わります。 | Musik verändert die Stimmung im Raum. | Music changes the mood of a room.
+ナンセンス | ナンセンス | noun | Unsinn | nonsense | مزخرف | そんな規則はナンセンスです。 | So eine Regel ist Unsinn. | A rule like that is nonsense.
+コントラスト | コントラスト | noun | Kontrast | contrast | تضاد | 白と黒のコントラストがきれいです。 | Der Kontrast von Weiß und Schwarz ist schön. | The contrast of white and black is beautiful.
+ギフト | ギフト | noun | Geschenk, Präsent | gift | هدیه | 夏のギフトにお菓子を送りました。 | Als Sommergeschenk habe ich Süßigkeiten geschickt. | I sent sweets as a summer gift.
+ポーズ | ポーズ | noun | Pose, Haltung | pose | ژست | 写真の前でポーズをとりました。 | Vor der Aufnahme habe ich mich in Pose gestellt. | I struck a pose for the photo.
+インテリア | インテリア | noun | Inneneinrichtung | interior decor | دکوراسیون داخلی | 姉はインテリアに興味があります。 | Meine Schwester interessiert sich für Inneneinrichtung. | My sister is interested in interior decor.
+アマチュア | アマチュア | noun | Amateur | amateur | آماتور | この写真はアマチュアが撮りました。 | Dieses Foto hat ein Amateur gemacht. | An amateur took this photo.
+スペース | スペース | noun | Platz, Raum | space | فضا | 机を置くスペースがありません。 | Es gibt keinen Platz für einen Schreibtisch. | There's no space to put a desk.
+レギュラー | レギュラー | noun | Stammspieler, feste Besetzung | regular member | بازیکن ثابت | 弟はサッカー部のレギュラーになりました。 | Mein Bruder ist Stammspieler im Fußballklub geworden. | My brother became a regular on the football team.
+ユニーク | ユニーク | adj | originell, einzigartig | unique | منحصربه‌فرد | 彼の考え方はとてもユニークです。 | Seine Denkweise ist sehr originell. | His way of thinking is very unique.

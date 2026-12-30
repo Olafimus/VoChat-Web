@@ -1,0 +1,30 @@
+{"id":"geben-bekommen","topic":"verb",
+"title":{"de":"Geben und Bekommen: あげる, くれる, もらう","en":"Giving and receiving: あげる, くれる, もらう"},
+"summary":{"de":"Du kannst sagen, wer wem etwas gibt oder einen Gefallen tut.","en":"You can say who gives something or does a favour to whom."},
+"blocks":[
+{"type":"text","text":{"de":"Japanisch unterscheidet die Richtung. **あげる**: ich (oder jemand) gebe einem anderen. **くれる**: jemand gibt **mir** oder meiner Familie. **もらう**: der Empfänger ist das Subjekt, er „bekommt“.","en":"Japanese marks the direction. **あげる**: I (or someone) give to another. **くれる**: someone gives to **me** or my family. **もらう**: the receiver is the subject who “gets”."}},
+{"type":"table","head":[{"de":"Verb","en":"Verb"},{"de":"Satzmuster","en":"Pattern"},{"de":"Richtung","en":"Direction"}],"rows":[
+["あげる","A は B に N を あげる",{"de":"von A zu B (nicht zu mir)","en":"from A to B (not to me)"}],
+["くれる","A が 私に N を くれる",{"de":"von A zu mir","en":"from A to me"}],
+["もらう","A は B に/から N を もらう",{"de":"A bekommt von B","en":"A gets from B"}]]},
+{"type":"examples","items":[
+{"text":"友だちに本を**あげました**。","reading":"ともだちにほんをあげました。","de":"Ich habe einem Freund ein Buch geschenkt.","en":"I gave my friend a book."},
+{"text":"祖母が私に時計を**くれました**。","reading":"そぼがわたしにとけいをくれました。","de":"Meine Großmutter hat mir eine Uhr geschenkt.","en":"My grandmother gave me a watch."},
+{"text":"私は父に靴を**もらいました**。","reading":"わたしはちちにくつをもらいました。","de":"Ich habe von meinem Vater Schuhe bekommen.","en":"I got shoes from my father."},
+{"text":"弟に宿題を**教えてあげた**。","reading":"おとうとにしゅくだいをおしえてあげた。","de":"Ich habe meinem Bruder bei den Hausaufgaben geholfen.","en":"I helped my brother with his homework."},
+{"text":"友だちが引っ越しを**手伝ってくれた**。","reading":"ともだちがひっこしをてつだってくれた。","de":"Ein Freund hat mir beim Umzug geholfen.","en":"A friend helped me move."},
+{"text":"先生に作文を**直してもらいました**。","reading":"せんせいにさくぶんをなおしてもらいました。","de":"Ich habe meinen Aufsatz von der Lehrerin korrigieren lassen.","en":"I had the teacher correct my essay."}]},
+{"type":"text","text":{"de":"Mit der **て-Form** werden daraus Gefallen: ～てあげる (ich tue etwas für jemanden), ～てくれる (jemand tut etwas für mich), ～てもらう (ich lasse bzw. darf mir etwas tun). ～てくれる und ～てもらう zeigen auch Dankbarkeit.","en":"With the **て form** these express favours: ～てあげる (I do something for someone), ～てくれる (someone does something for me), ～てもらう (I get someone to do it). ～てくれる and ～てもらう also show gratitude."}},
+{"type":"tip","text":{"de":"～てあげる kann gegenüber Höhergestellten herablassend wirken. Sag dann lieber 手伝いましょうか.","en":"～てあげる can sound condescending to superiors. Say 手伝いましょうか instead."}}],
+"exercises":[
+{"type":"choice","q":"母が わたしに セーターを ___。","options":["あげました","くれました","もらいました","やりました"],"answer":1,"tr":{"de":"Meine Mutter hat mir einen Pullover geschenkt.","en":"My mother gave me a sweater."},"why":{"de":"Jemand gibt mir: くれる.","en":"Someone gives to me: くれる."}},
+{"type":"choice","q":"わたしは 妹に おかしを ___。","options":["くれました","もらうました","あげました","くだいました"],"answer":2,"tr":{"de":"Ich habe meiner Schwester Süßigkeiten gegeben.","en":"I gave my little sister sweets."},"why":{"de":"Ich gebe: あげる.","en":"I give: あげる."}},
+{"type":"choice","q":"わたしは 友だち___ きっぷを もらいました。","options":["に","を","へ","で"],"answer":0,"tr":{"de":"Ich habe von einem Freund eine Karte bekommen.","en":"I got a ticket from a friend."},"why":{"de":"Geber bei もらう: に oder から.","en":"Giver with もらう: に or から."}},
+{"type":"choice","q":"かれは いつも わたしを たすけて___。","options":["あげます","もらいます","やります","くれます"],"answer":3,"tr":{"de":"Er hilft mir immer.","en":"He always helps me."},"why":{"de":"Gefallen für mich: てくれる.","en":"Favour to me: てくれる."}},
+{"type":"choice","q":"わたしは 友だちに しゃしんを とって___。","options":["くれました","もらいました","あげられました","いました"],"answer":1,"tr":{"de":"Ich habe mich von einem Freund fotografieren lassen.","en":"I had a friend take my photo."},"why":{"de":"私は…に = ich bekomme: てもらう.","en":"私は…に = I receive: てもらう."}},
+{"type":"choice","q":"おばあさんの にもつを 持って___。","options":["くれました","もらいました","あげました","ありました"],"answer":2,"tr":{"de":"Ich habe der alten Frau das Gepäck getragen.","en":"I carried the old lady's luggage for her."}},
+{"type":"type","q":"友だちが おみやげを ___。（くれる・ました）","answers":["くれました"],"tr":{"de":"Ein Freund hat mir ein Mitbringsel geschenkt.","en":"A friend gave me a souvenir."}},
+{"type":"type","q":"先生に 本を かして___。（もらう・ました）","answers":["もらいました"],"tr":{"de":"Die Lehrerin hat mir ein Buch geliehen (ich durfte es leihen).","en":"I had the teacher lend me a book."}},
+{"type":"type","q":"わたしは 弟に ケーキを 作って___。（あげる・た形）","answers":["あげた"],"tr":{"de":"Ich habe meinem Bruder einen Kuchen gebacken.","en":"I baked a cake for my little brother."}},
+{"type":"order","parts":["姉が","私に","かばんを","くれました。"],"also":[[1,0,2,3]],"tr":{"de":"Meine Schwester hat mir eine Tasche geschenkt.","en":"My sister gave me a bag."}},
+{"type":"order","parts":["私は","父に","駅まで","送ってもらいました。"],"also":[[0,2,1,3]],"tr":{"de":"Mein Vater hat mich zum Bahnhof gebracht.","en":"I had my father drive me to the station."}}]}

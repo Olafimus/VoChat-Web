@@ -1,0 +1,29 @@
+{"id":"satzbau-sov","topic":"syntax",
+"title":{"de":"Satzbau: Verb am Ende","en":"Word order: the verb comes last"},
+"summary":{"de":"Du baust einfache Sätze in der Reihenfolge Subjekt, Objekt, Verb.","en":"You build simple sentences in the order subject, object, verb."},
+"blocks":[
+{"type":"text","text":{"de":"Im persischen Satz steht das **Verb am Ende**. Die Grundreihenfolge ist Subjekt (wer), Objekt (was), Verb (tut). Das Deutsche stellt das Verb an die zweite Stelle, Persisch nicht.","en":"In a Persian sentence the **verb comes last**. The basic order is subject (who), object (what), verb (does). English puts the verb after the subject, Persian does not."}},
+{"type":"table","caption":{"de":"Ich trinke Tee.","en":"I drink tea."},"head":[{"de":"Subjekt","en":"Subject"},{"de":"Objekt","en":"Object"},{"de":"Verb","en":"Verb"},{"de":"Umschrift","en":"Romanization"}],"rows":[["من","چای","می‌خورم","man čāy mixoram"],["او","نان","می‌خرد","u nān mixarad"],["ما","فارسی","می‌خوانیم","mā fārsi mixānim"]]},
+{"type":"text","text":{"de":"Die Verbendung zeigt schon, wer handelt. Deshalb lässt man die Pronomen من (ich), تو (du), ما (wir) meistens **weg**. Man sagt sie nur, um etwas zu betonen oder zu vergleichen.","en":"The verb ending already shows who acts. So the pronouns من (I), تو (you), ما (we) are usually **left out**. You only say them for emphasis or contrast."}},
+{"type":"table","caption":{"de":"Pronomen","en":"Pronouns"},"head":[{"de":"Persisch","en":"Persian"},{"de":"Umschrift","en":"Romanization"},{"de":"Bedeutung","en":"Meaning"}],"rows":[["من","man",{"de":"ich","en":"I"}],["تو","to",{"de":"du","en":"you (informal)"}],["او","u",{"de":"er, sie","en":"he, she"}],["ما","mā",{"de":"wir","en":"we"}],["شما","šomā",{"de":"ihr, Sie","en":"you (plural/formal)"}],["آنها","ānhā",{"de":"sie (Mehrzahl)","en":"they"}]]},
+{"type":"examples","items":[
+{"text":"من آب **می‌خورم**.","reading":"man āb mixoram","de":"Ich trinke Wasser.","en":"I drink water."},
+{"text":"کتاب **می‌خوانم**.","reading":"ketāb mixānam","de":"Ich lese ein Buch.","en":"I read a book."},
+{"text":"ما در تهران **زندگی می‌کنیم**.","reading":"mā dar tehrān zendegi mikonim","de":"Wir wohnen in Teheran.","en":"We live in Tehran."},
+{"text":"علی نامه **می‌نویسد**.","reading":"ali nāme minevisad","de":"Ali schreibt einen Brief.","en":"Ali writes a letter."},
+{"text":"امروز هوا خوب **است**.","reading":"emruz havā xub ast","de":"Heute ist das Wetter schön.","en":"The weather is nice today."}]},
+{"type":"tip","text":{"de":"Zeit und Ort stehen vor dem Verb, oft nach dem Subjekt: من امروز کار می‌کنم. Er und sie ist dasselbe Wort: او.","en":"Time and place come before the verb, often after the subject: من امروز کار می‌کنم. He and she are the same word: او."}}
+],
+"exercises":[
+{"type":"choice","q":"من چای ___.","options":["می‌خورم","چای","خوب","من"],"answer":0,"tr":{"de":"Ich trinke Tee.","en":"I drink tea."},"why":{"de":"Das Verb steht am Ende.","en":"The verb stands at the end."}},
+{"type":"choice","q":"___ نان می‌خریم.","options":["ما","او","من","تو"],"answer":0,"tr":{"de":"Wir kaufen Brot.","en":"We buy bread."},"why":{"de":"Die Endung ـیم gehört zu ما (wir).","en":"The ending ـیم belongs to ما (we)."}},
+{"type":"choice","q":{"de":"«او» bedeutet ___.","en":"«او» means ___."},"options":[{"de":"wir","en":"we"},{"de":"du","en":"you"},{"de":"er oder sie","en":"he or she"},{"de":"ich","en":"I"}],"answer":2,"tr":{"de":"Was bedeutet او?","en":"What does او mean?"},"why":{"de":"Persisch unterscheidet nicht zwischen er und sie.","en":"Persian makes no difference between he and she."}},
+{"type":"choice","q":"___ آب می‌خوری.","options":["ما","او","تو","من"],"answer":2,"tr":{"de":"Du trinkst Wasser.","en":"You drink water."}},
+{"type":"choice","q":"علی ___ می‌خواند.","options":["می‌خورم","کتاب","هستم","می‌روم"],"answer":1,"tr":{"de":"Ali liest ein Buch.","en":"Ali reads a book."},"why":{"de":"Vor dem Verb steht das Objekt.","en":"The object comes before the verb."}},
+{"type":"choice","q":"___ می‌روم.","options":["شما","من","آنها","ما"],"answer":1,"tr":{"de":"Ich gehe.","en":"I am going."},"why":{"de":"Die Endung ـم gehört zu من.","en":"The ending ـم belongs to من."}},
+{"type":"type","q":"من آب ___.","answers":["می‌خورم","میخورم","می خورم"],"tr":{"de":"Ich trinke Wasser. (می‌خور- = trinken)","en":"I drink water. (می‌خور- = drink)"}},
+{"type":"type","q":"___ فارسی می‌خوانم.","answers":["من"],"tr":{"de":"Ich lerne Persisch. (Setze das Pronomen ein.)","en":"I study Persian. (Fill in the pronoun.)"}},
+{"type":"order","parts":["من","چای","می‌خورم"],"tr":{"de":"Ich trinke Tee.","en":"I drink tea."}},
+{"type":"order","parts":["ما","امروز","کتاب","می‌خوانیم"],"also":[[1,0,2,3]],"tr":{"de":"Wir lesen heute ein Buch.","en":"We are reading a book today."}},
+{"type":"order","parts":["علی","در","تهران","کار","می‌کند"],"tr":{"de":"Ali arbeitet in Teheran.","en":"Ali works in Tehran."}}
+]}

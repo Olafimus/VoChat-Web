@@ -1,0 +1,29 @@
+{"id":"ueberzeugung","topic":"mood",
+"title":{"de":"Nachdrücklich Stellung nehmen: ～てやまない, ～てはばからない, ～に越したことはない, ～までもない","en":"Taking a firm stance: ～てやまない, ～てはばからない, ～に越したことはない, ～までもない"},
+"summary":{"de":"Du kannst tiefe Wünsche, kühne Behauptungen und klare Einschätzungen ausdrücken.","en":"You can express deep wishes, bold claims and clear judgements."},
+"blocks":[
+{"type":"text","text":{"de":"**～てやまない** heißt „von ganzem Herzen und unablässig“: 願う, 祈る, 愛する, 尊敬する. **～てはばからない** heißt „scheut sich nicht zu …“: Jemand behauptet etwas offen, obwohl Zurückhaltung angebracht wäre.","en":"**～てやまない** means 'wholeheartedly and unceasingly': 願う, 祈る, 愛する, 尊敬する. **～てはばからない** means 'does not hesitate to': someone openly claims something where restraint would be expected."}},
+{"type":"text","text":{"de":"**～に越したことはない** heißt „am besten ist es natürlich, wenn …“. **～までもない** heißt „man braucht gar nicht erst …“, weil die Sache selbstverständlich ist.","en":"**～に越したことはない** means 'it is of course best if …'. **～までもない** means 'there is no need to …' because the matter is obvious."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Anschluss","en":"Attaches to"},{"de":"Beispiel","en":"Example"}],"rows":[
+["～てやまない",{"de":"て-Form (Gefühl, Wunsch)","en":"て-form (feeling, wish)"},"願ってやまない"],
+["～てはばからない",{"de":"て-Form (meist 言う, 断言する)","en":"て-form (mostly 言う, 断言する)"},"公言してはばからない"],
+["～に越したことはない",{"de":"schlichte Form, Nomen","en":"plain form, noun"},"早いに越したことはない"],
+["～までもない",{"de":"Wörterbuchform","en":"dictionary form"},"言うまでもない"]]},
+{"type":"examples","items":[
+{"text":"皆様のご健康を願っ**てやみません**。","reading":"みなさまのごけんこうをねがってやみません。","de":"Ich wünsche Ihnen allen von Herzen Gesundheit.","en":"I sincerely wish you all good health."},
+{"text":"彼は自分が一番だと言っ**てはばからない**。","reading":"かれはじぶんがいちばんだといってはばからない。","de":"Er behauptet ungeniert, er sei der Beste.","en":"He does not hesitate to say he is the best."},
+{"text":"お金はある**に越したことはない**。","reading":"おかねはあるにこしたことはない。","de":"Geld zu haben ist natürlich immer besser.","en":"It is always better to have money."},
+{"text":"このくらいの雨なら、傘をさす**までもない**。","reading":"このくらいのあめなら、かさをさすまでもない。","de":"Bei dem bisschen Regen braucht man keinen Schirm.","en":"With this little rain there is no need for an umbrella."},
+{"text":"言う**までもなく**、安全が第一です。","reading":"いうまでもなく、あんぜんがだいいちです。","de":"Selbstverständlich geht Sicherheit vor.","en":"Needless to say, safety comes first."}]},
+{"type":"tip","text":{"de":"**てやまない** passt nicht zu kurzen Gefühlen wie 驚く oder がっかりする. **までもない** (unnötig) nicht mit **ようがない** (unmöglich) verwechseln.","en":"**てやまない** does not go with momentary feelings like 驚く or がっかりする. Do not confuse **までもない** (unnecessary) with **ようがない** (impossible)."}}],
+"exercises":[
+{"type":"choice","q":"一日も早い回復を祈って___。","options":["はばかりません","足りません","やみません","かまいません"],"answer":2,"tr":{"de":"Ich bete inständig für eine baldige Genesung.","en":"I sincerely pray for a swift recovery."}},
+{"type":"choice","q":"そんな簡単なことは、先生に聞く___。","options":["までもない","に越したことはない","てやまない","にかたくない"],"answer":0,"tr":{"de":"Etwas so Einfaches braucht man den Lehrer nicht erst zu fragen.","en":"There is no need to ask the teacher something so simple."}},
+{"type":"choice","q":"旅行の予約は早い___。","options":["までもない","に越したことはない","てやまない","に堪えない"],"answer":1,"tr":{"de":"Eine Reise bucht man am besten früh.","en":"It is best to book a trip early."}},
+{"type":"choice","q":"彼は「この理論は間違いだ」と断言して___。","options":["やまない","おかない","すまない","はばからない"],"answer":3,"tr":{"de":"Er behauptet ungescheut: „Diese Theorie ist falsch.“","en":"He boldly asserts that this theory is wrong."}},
+{"type":"choice","q":"結果は見る___明らかだ。","options":["に越して","までもなく","てはばからず","かぎりで"],"answer":1,"tr":{"de":"Das Ergebnis ist klar, man muss gar nicht erst hinsehen.","en":"The result is obvious without even looking."}},
+{"type":"choice","q":"私が尊敬して___のは、亡くなった祖父です。","options":["はばからない","足りない","やまない","たまらない"],"answer":2,"tr":{"de":"Der, den ich zutiefst verehre, ist mein verstorbener Großvater.","en":"The one I deeply respect is my late grandfather."}},
+{"type":"type","q":"用心するに___したことはない。","answers":["越","こ","超"],"tr":{"de":"Vorsicht ist auf jeden Fall das Beste.","en":"One cannot be too careful."}},
+{"type":"type","q":"日本の首都が東京であることは、説明する___もない。","answers":["まで","迄"],"tr":{"de":"Dass Tokio die Hauptstadt Japans ist, muss man nicht erklären.","en":"That Tokyo is Japan's capital needs no explanation."}},
+{"type":"order","parts":["世界の平和を","願って","やまない","次第です。"],"tr":{"de":"Von Herzen wünsche ich der Welt Frieden.","en":"It is my heartfelt wish that the world be at peace."}},
+{"type":"order","parts":["健康で","いられる","に越した","ことはない。"],"tr":{"de":"Gesund zu bleiben ist natürlich das Beste.","en":"Nothing is better than staying healthy."}}]}

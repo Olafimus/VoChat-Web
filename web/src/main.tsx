@@ -1,21 +1,15 @@
-import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
-import { App } from "./App";
-import { SessionProvider } from "./session";
 import "@fontsource-variable/figtree";
 import "@fontsource-variable/bricolage-grotesque";
 import "@fontsource-variable/vazirmatn";
 import "./index.css";
 import { applyTheme } from "./lib/theme";
 import { registerServiceWorker } from "./lib/pwa";
+import { loadUiLang } from "./lib/i18n";
 
 applyTheme();
 void registerServiceWorker();
 
-createRoot(document.getElementById("root")!).render(
-  <StrictMode>
-    <SessionProvider>
-      <App />
-    </SessionProvider>
-  </StrictMode>,
-);
+// Erst die Oberflächensprache, dann die App: Texte auf Modulebene werden beim Import übersetzt.
+void loadUiLang()
+  .then(() => import("./start"))
+  .then(({ start }) => start());

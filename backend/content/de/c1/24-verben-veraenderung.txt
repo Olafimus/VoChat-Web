@@ -1,0 +1,50 @@
+title: Verben der Veränderung | Verbs of change | فعل‌های دگرگونی
+description: Du kannst Entwicklungen, Zunahme und Abnahme präzise beschreiben. | You can describe developments, increases and decreases precisely. | می‌توانید روندها، افزایش و کاهش را دقیق توصیف کنید.
+== sentences
+Gegen Abend begann der Sturm endlich abzuflauen. | Towards evening the storm finally began to die down. | نزدیک غروب توفان بالاخره رو به آرام شدن گذاشت.
+Die Regierung will die steigenden Kosten eindämmen. | The government wants to curb rising costs. | دولت می‌خواهد افزایش هزینه‌ها را مهار کند.
+In letzter Zeit häufen sich die Beschwerden. | Complaints have been piling up lately. | این اواخر شکایت‌ها زیاد شده است.
+Allmählich zeichnet sich eine Lösung ab. | A solution is gradually emerging. | کم‌کم راه‌حلی نمایان می‌شود.
+Wir sollten den Plan noch einmal optimieren. | We should optimise the plan once more. | باید برنامه را یک بار دیگر بهینه کنیم.
+Nach dem Gespräch konnte er den Fehler wettmachen. | After the conversation he was able to make up for the mistake. | بعد از آن گفت‌وگو توانست اشتباهش را جبران کند.
+== words
+abflauen | verb | to die down, to subside | آرام گرفتن, فروکش کردن | Das Interesse an dem Thema flaut langsam ab. | Interest in the topic is slowly dying down. | علاقه به این موضوع کم‌کم فروکش می‌کند.
+ausweiten | verb | to expand, to extend | گسترش دادن | Der Konzern will sein Angebot auf Asien ausweiten. | The group wants to extend its offering to Asia. | شرکت می‌خواهد خدماتش را به آسیا گسترش دهد.
+hemmen | verb | to hinder, to inhibit | بازداشتن, کند کردن | Hohe Zinsen hemmen das Wachstum der Wirtschaft. | High interest rates hinder economic growth. | نرخ بهرهٔ بالا رشد اقتصاد را کند می‌کند.
+sich zuspitzen | verb | to come to a head, to escalate | حاد شدن, وخیم‌تر شدن | Der Konflikt zwischen den Nachbarn spitzt sich zu. | The conflict between the neighbours is coming to a head. | درگیری میان همسایه‌ها دارد حادتر می‌شود.
+verkümmern | verb | to wither, to atrophy | پژمردن, تحلیل رفتن | Ohne Übung verkümmern die Muskeln schnell. | Without exercise muscles quickly waste away. | بدون تمرین، ماهیچه‌ها زود تحلیل می‌روند.
+abklingen | verb | to subside, to wear off | فروکش کردن, برطرف شدن | Die Schmerzen sollten in wenigen Tagen abklingen. | The pain should subside within a few days. | درد باید ظرف چند روز برطرف شود.
+forcieren | verb | to push ahead, to step up | شتاب دادن, با فشار پیش بردن | Die Stadt forciert den Ausbau der Radwege. | The city is pushing ahead with building cycle paths. | شهر ساخت مسیرهای دوچرخه را با شتاب پیش می‌برد.
+lahmlegen | verb | to paralyse, to bring to a standstill | فلج کردن, از کار انداختن | Ein Hackerangriff hat die Verwaltung lahmgelegt. | A hacker attack paralysed the administration. | یک حملهٔ سایبری اداره را فلج کرد.
+überhandnehmen | verb | to get out of hand | از حد گذشتن, زیاد شدن | Wenn die Schnecken überhandnehmen, leidet der ganze Garten. | When the snails get out of hand, the whole garden suffers. | اگر حلزون‌ها از حد بگذرند، کل باغچه آسیب می‌بیند.
+anschwellen | verb | to swell, to rise | ورم کردن, بالا آمدن | Nach dem Sturz ist der Knöchel stark angeschwollen. | After the fall the ankle swelled badly. | بعد از زمین خوردن، مچ پا بدجور ورم کرده است.
+minimieren | verb | to minimise | به حداقل رساندن | Mit Helm lässt sich das Risiko minimieren. | A helmet can minimise the risk. | با کلاه ایمنی می‌شود خطر را به حداقل رساند.
+revidieren | verb | to revise | بازنگری کردن, تجدیدنظر کردن در | Nach dem Treffen musste er seine Meinung revidieren. | After the meeting he had to revise his opinion. | بعد از آن دیدار مجبور شد در نظرش تجدیدنظر کند.
+umkrempeln | verb | to turn upside down, to overhaul | زیر و رو کردن | Die neue Leiterin hat die ganze Abteilung umgekrempelt. | The new manager turned the whole department upside down. | مدیر جدید کل بخش را زیر و رو کرد.
+erlahmen | verb | to flag, to slacken | سست شدن, فروکاستن | Nach einigen Wochen erlahmte sein Eifer. | After a few weeks his zeal flagged. | بعد از چند هفته شور و شوقش فروکش کرد.
+intensivieren | verb | to intensify | تشدید کردن, فشرده‌تر کردن | Beide Länder wollen ihre Zusammenarbeit intensivieren. | Both countries want to intensify their cooperation. | هر دو کشور می‌خواهند همکاری‌شان را گسترده‌تر کنند.
+sich anbahnen | verb | to be in the offing, to be developing | در راه بودن, کم‌کم شکل گرفتن | Zwischen den beiden bahnt sich eine Freundschaft an. | A friendship is developing between the two. | میان آن دو دارد دوستی‌ای شکل می‌گیرد.
+versiegen | verb | to dry up, to run out | خشکیدن, ته کشیدن | Im heißen Sommer versiegte die Quelle. | In the hot summer the spring dried up. | در تابستان گرم چشمه خشکید.
+maximieren | verb | to maximise | به حداکثر رساندن | Jede Firma will ihren Gewinn maximieren. | Every company wants to maximise its profit. | هر شرکتی می‌خواهد سودش را به حداکثر برساند.
+ausufern | verb | to get out of control, to escalate | از کنترل خارج شدن, بیش از حد کش پیدا کردن | Die Diskussion droht völlig auszuufern. | The discussion threatens to get completely out of control. | بحث دارد کاملاً از کنترل خارج می‌شود.
+verschärfen | verb | to tighten, to aggravate | تشدید کردن, سخت‌گیرانه‌تر کردن | Die Behörden wollen die Kontrollen verschärfen. | The authorities want to tighten the checks. | مقامات می‌خواهند بازرسی‌ها را سخت‌گیرانه‌تر کنند.
+verebben | verb | to ebb away | آرام‌آرام خاموش شدن, فرو نشستن | Langsam verebbte der Applaus im Saal. | The applause in the hall slowly ebbed away. | تشویق سالن آرام‌آرام خاموش شد.
+modifizieren | verb | to modify | تغییر دادن, اصلاح کردن | Man kann das Rezept leicht modifizieren. | The recipe can easily be modified. | می‌شود دستور غذا را به‌راحتی تغییر داد.
+sich herauskristallisieren | verb | to crystallise, to become clear | به‌تدریج آشکار شدن | Im Gespräch kristallisierte sich ein gemeinsames Ziel heraus. | A common goal crystallised during the talk. | در طول گفت‌وگو هدفی مشترک آشکار شد.
+entarten | verb | to degenerate | به تباهی کشیدن, تبدیل شدن به چیز بدی | Die Feier drohte in eine Schlägerei zu entarten. | The party threatened to degenerate into a brawl. | جشن نزدیک بود به کتک‌کاری بکشد.
+eindämmen | verb | to curb, to contain | مهار کردن | Die Feuerwehr konnte den Brand rasch eindämmen. | The fire brigade was able to contain the fire quickly. | آتش‌نشانی توانست آتش را به‌سرعت مهار کند.
+vermindern | verb | to reduce, to lessen | کاهش دادن | Langsames Fahren vermindert den Verbrauch. | Driving slowly reduces fuel consumption. | آهسته رانندگی کردن مصرف سوخت را کاهش می‌دهد.
+zusammenbrechen | verb | to collapse, to break down | فرو ریختن, از پا درآمدن | Unter der Last des Schnees brach das Dach zusammen. | The roof collapsed under the weight of the snow. | سقف زیر سنگینی برف فرو ریخت.
+kulminieren | verb | to culminate | به اوج رسیدن | Die Proteste kulminierten in einem Generalstreik. | The protests culminated in a general strike. | اعتراض‌ها با اعتصاب سراسری به اوج رسید.
+verflachen | verb | to become superficial, to flatten out | سطحی شدن, بی‌رمق شدن | Gegen Ende verflachte das Gespräch immer mehr. | Towards the end the conversation became more and more superficial. | گفت‌وگو رو به پایان هرچه سطحی‌تر شد.
+potenzieren | verb | to multiply, to compound | چند برابر کردن | Schlafmangel kann die Wirkung des Alkohols potenzieren. | Lack of sleep can multiply the effect of alcohol. | کم‌خوابی می‌تواند اثر الکل را چند برابر کند.
+abebben | verb | to die away, to recede | فروکش کردن, کم‌کم آرام شدن | Die Aufregung um den Vorfall ist längst abgeebbt. | The excitement about the incident has long since died away. | هیاهوی آن ماجرا مدت‌هاست فروکش کرده است.
+zutage treten | expr | to come to light | آشکار شدن, رو شدن | Bei der Prüfung traten schwere Mängel zutage. | Serious defects came to light during the inspection. | در بازرسی نقص‌های جدی آشکار شد.
+erstarken | verb | to grow stronger | نیرومند شدن, قدرت گرفتن | Nach der Krise ist die Wirtschaft wieder erstarkt. | After the crisis the economy grew strong again. | اقتصاد بعد از بحران دوباره جان گرفت.
+sich abzeichnen | verb | to emerge, to become apparent | نمایان شدن, به چشم آمدن | Ein Ende des Streiks zeichnet sich noch nicht ab. | No end to the strike is in sight yet. | هنوز پایانی برای اعتصاب به چشم نمی‌آید.
+verfallen | verb | to decay, to fall into disrepair | رو به ویرانی رفتن | Das leere Schloss verfällt seit Jahren. | The empty castle has been falling into disrepair for years. | قصر خالی سال‌هاست رو به ویرانی می‌رود.
+überschäumen | verb | to overflow, to bubble over | لبریز شدن, سر رفتن | Die Freude der Fans schien überzuschäumen. | The fans' joy seemed to be bubbling over. | شادی هواداران انگار داشت لبریز می‌شد.
+sich häufen | verb | to pile up, to become more frequent | زیاد شدن, پشت سر هم رخ دادن | Im Herbst häufen sich die Erkältungen. | Colds become more frequent in autumn. | در پاییز سرماخوردگی زیاد می‌شود.
+optimieren | verb | to optimise | بهینه کردن | Die Software soll die Abläufe im Lager optimieren. | The software is meant to optimise procedures in the warehouse. | قرار است نرم‌افزار روند کار انبار را بهینه کند.
+umwälzen | verb | to revolutionise, to transform radically | دگرگون کردن | Das Internet hat unseren Alltag völlig umgewälzt. | The internet has completely transformed our daily lives. | اینترنت زندگی روزمرهٔ ما را کاملاً دگرگون کرده است.
+wettmachen | verb | to make up for | جبران کردن | Mit Fleiß kann er die fehlende Erfahrung wettmachen. | He can make up for the lack of experience with hard work. | او می‌تواند کمبود تجربه را با پشتکار جبران کند.

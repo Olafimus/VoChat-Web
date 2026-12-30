@@ -1,0 +1,51 @@
+title: Kleidung und Farben | Clothes and colours | لباس و رنگ‌ها
+description: Du kannst Kleidung beschreiben und im Geschäft etwas anprobieren. | You can describe clothes and try things on in a shop. | شما می‌توانید لباس‌ها را توصیف کنید و در فروشگاه لباس پرو کنید.
+grammar: plural
+== sentences
+Die Schuhe sind mir zu klein. | The shoes are too small for me. | کفش‌ها برایم خیلی کوچک هستند.
+Welche Farbe hat dein Kleid? | What colour is your dress? | پیراهنت چه رنگی است؟
+Kann ich die Jacke anprobieren? | Can I try the jacket on? | می‌توانم کاپشن را پرو کنم؟
+Im Winter trage ich warme Pullover. | In winter I wear warm jumpers. | زمستان پلیور گرم می‌پوشم.
+Die Hose passt sehr gut. | The trousers fit very well. | شلوار خیلی خوب اندازه است.
+Er hat zwei blaue Hemden. | He has two blue shirts. | او دو پیراهن آبی دارد.
+== words
+Kleidung | f | clothing | لباس, پوشاک | Meine Kleidung ist noch nass. | My clothes are still wet. | لباس‌هایم هنوز خیس است.
+rot | adj | red | قرمز | Sie trägt ein rotes Kleid. | She is wearing a red dress. | او پیراهن قرمزی پوشیده است.
+Hose | f | trousers | شلوار | Die schwarze Hose ist neu. | The black trousers are new. | شلوار مشکی نو است.
+anziehen | verb | to put on | پوشیدن | Ich ziehe eine warme Jacke an. | I am putting on a warm jacket. | یک کاپشن گرم می‌پوشم.
+Schuh | m | shoe | کفش | Wo ist mein linker Schuh? | Where is my left shoe? | لنگهٔ چپ کفشم کجاست؟
+blau | adj | blue | آبی | Der Himmel ist heute blau. | The sky is blue today. | امروز آسمان آبی است.
+Größe | f | size | سایز, اندازه | Welche Größe haben Sie? | What size are you? | سایز شما چند است؟
+Hemd | n | shirt | پیراهن (مردانه) | Er bügelt sein weißes Hemd. | He is ironing his white shirt. | او پیراهن سفیدش را اتو می‌کند.
+welcher | det | which | کدام | Welcher Mantel gefällt dir? | Which coat do you like? | از کدام پالتو خوشت می‌آید؟
+grün | adj | green | سبز | Ich suche einen grünen Schal. | I am looking for a green scarf. | دنبال یک شال‌گردن سبز می‌گردم.
+Mantel | m | coat | پالتو | Der Mantel ist sehr teuer. | The coat is very expensive. | این پالتو خیلی گران است.
+tragen | verb | to wear | پوشیدن, بر تن داشتن | Heute trägt er eine Jeans. | Today he is wearing jeans. | امروز شلوار جین پوشیده است.
+Brille | f | glasses | عینک | Ohne Brille kann ich nicht lesen. | I cannot read without glasses. | بدون عینک نمی‌توانم بخوانم.
+gelb | adj | yellow | زرد | Die Bananen sind schön gelb. | The bananas are nice and yellow. | موزها حسابی زرد هستند.
+Jeans | f | jeans | شلوار جین | Diese Jeans ist mir zu eng. | These jeans are too tight for me. | این شلوار جین برایم خیلی تنگ است.
+kurz | adj | short | کوتاه | Im Sommer trage ich kurze Hosen. | In summer I wear shorts. | تابستان شلوارک می‌پوشم.
+Jacke | f | jacket | کاپشن, ژاکت | Nimm deine Jacke mit! | Take your jacket with you! | کاپشنت را با خودت ببر!
+anprobieren | verb | to try on | پرو کردن | Ich probiere die Stiefel an. | I am trying on the boots. | چکمه‌ها را امتحان می‌کنم.
+Mütze | f | cap, beanie | کلاه | Das Kind braucht eine Mütze. | The child needs a cap. | بچه یک کلاه لازم دارد.
+schwarz | adj | black | سیاه, مشکی | Er hat schwarze Haare. | He has black hair. | موهای او مشکی است.
+dieser | det | this | این | Dieser Rock ist sehr schön. | This skirt is very pretty. | این دامن خیلی قشنگ است.
+Bluse | f | blouse | بلوز | Die Bluse hat kleine Knöpfe. | The blouse has small buttons. | بلوز دکمه‌های کوچکی دارد.
+ausziehen | verb | to take off | درآوردن | Bitte ziehen Sie die Schuhe aus. | Please take off your shoes. | لطفاً کفش‌هایتان را درآورید.
+weiß | adj | white | سفید | Der Schnee ist ganz weiß. | The snow is completely white. | برف کاملاً سفید است.
+Rock | m | skirt | دامن | Sie kauft einen langen Rock. | She is buying a long skirt. | او یک دامن بلند می‌خرد.
+zu viel | adv | too much | زیادی, بیش از حد | Zwanzig Euro sind zu viel. | Twenty euros is too much. | بیست یورو زیاد است.
+Tasche | f | bag | کیف | Meine Tasche ist sehr schwer. | My bag is very heavy. | کیفم خیلی سنگین است.
+grau | adj | grey | خاکستری | Mein Opa hat graue Haare. | My grandpa has grey hair. | پدربزرگم موهای خاکستری دارد.
+T-Shirt | n | T-shirt | تی‌شرت | Das T-Shirt kostet zehn Euro. | The T-shirt costs ten euros. | تی‌شرت ده یورو است.
+lang | adj | long | بلند | Der Mantel ist mir zu lang. | The coat is too long for me. | پالتو برایم خیلی بلند است.
+Stiefel | m | boot | چکمه | Bei Regen trage ich Stiefel. | I wear boots when it rains. | وقت باران چکمه می‌پوشم.
+braun | adj | brown | قهوه‌ای | Ihre Augen sind braun. | Her eyes are brown. | چشم‌هایش قهوه‌ای است.
+Pullover | m | jumper, sweater | پلیور | Der Pullover ist schön weich. | The sweater is nice and soft. | این پلیور خیلی نرم است.
+passen | verb | to fit | اندازه بودن | Das Hemd passt mir nicht. | The shirt does not fit me. | این پیراهن اندازه‌ام نیست.
+Socke | f | sock | جوراب | Ich finde nur eine Socke. | I can only find one sock. | فقط یک لنگه جوراب پیدا می‌کنم.
+Farbe | f | colour | رنگ | Die Farbe steht dir gut. | The colour suits you. | این رنگ به تو می‌آید.
+Kleid | n | dress | پیراهن (زنانه) | Das Kleid ist aus Italien. | The dress is from Italy. | این پیراهن مال ایتالیا است.
+bunt | adj | colourful | رنگارنگ | Die Kinder malen bunte Blumen. | The children are painting colourful flowers. | بچه‌ها گل‌های رنگارنگ نقاشی می‌کنند.
+Schal | m | scarf | شال‌گردن | Mein Schal ist sehr warm. | My scarf is very warm. | شال‌گردنم خیلی گرم است.
+siebzig | num | seventy | هفتاد | Die Stiefel kosten siebzig Euro. | The boots cost seventy euros. | چکمه‌ها هفتاد یورو قیمت دارند.

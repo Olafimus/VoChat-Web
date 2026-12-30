@@ -1,0 +1,45 @@
+title: Beschreiben: Wie ist etwas? | Describing: what is it like? | توصیف کردن: چیزها چگونه‌اند؟
+description: Du kannst Dinge und Situationen beschreiben, vergleichen und sagen, was du kannst. | You can describe and compare things and situations and say what you can do. | شما می‌توانید چیزها و موقعیت‌ها را توصیف و مقایسه کنید و بگویید چه کاری از دستتان برمی‌آید.
+== sentences
+新しいアパートは広くて、明いです。 | Die neue Wohnung ist geräumig und hell. | The new apartment is spacious and bright.
+この道は暗くて狭いですから、危ないです。 | Diese Straße ist dunkel und eng, deshalb ist sie gefährlich. | This road is dark and narrow, so it is dangerous.
+初めてこの町に来た時は、とても困りました。 | Als ich zum ersten Mal in diese Stadt kam, hatte ich große Schwierigkeiten. | When I first came to this town, I had a lot of trouble.
+厚い本と薄い本を持っています。 | Ich habe ein dickes und ein dünnes Buch. | I have a thick book and a thin book.
+大切なものを無くさないでください。 | Verlieren Sie bitte nichts Wichtiges. | Please don't lose important things.
+この辞書は古いですが、便利でいいです。 | Dieses Wörterbuch ist alt, aber praktisch und gut. | This dictionary is old, but handy and good.
+== words
+いい | いい | adj | gut | good | خوب | 今日はいい一日でした。 | Heute war ein guter Tag. | Today was a good day.
+持つ | もつ | verb | halten, tragen, haben | to hold, to carry | داشتن، در دست گرفتن | 私はかばんを持ちます。 | Ich trage die Tasche. | I will carry the bag.
+古い | ふるい | adj | alt (Sache) | old (thing) | کهنه، قدیمی | この家はとても古いです。 | Dieses Haus ist sehr alt. | This house is very old.
+便利 | べんり | adj | praktisch, bequem | convenient, handy | راحت، به‌دردبخور | 駅が近いから、便利です。 | Weil der Bahnhof nah ist, ist es praktisch. | It is convenient because the station is near.
+違う | ちがう | verb | verschieden sein, nicht stimmen | to differ, to be wrong | فرق داشتن، اشتباه بودن | 私の答えは友だちと違います。 | Meine Antwort ist anders als die meines Freundes. | My answer is different from my friend's.
+次 | つぎ | noun | der Nächste, als Nächstes | next | بعدی | 次の駅はどこですか。 | Welches ist der nächste Bahnhof? | What is the next station?
+汚い | きたない | adj | schmutzig | dirty | کثیف | 手が汚いですから、あらいます。 | Meine Hände sind schmutzig, deshalb wasche ich sie. | My hands are dirty, so I will wash them.
+使う | つかう | verb | benutzen | to use | استفاده کردن | はしを上手に使います。 | Er benutzt die Stäbchen geschickt. | He uses chopsticks well.
+早い | はやい | adj | früh | early | زود | まだ朝早いです。 | Es ist noch früh am Morgen. | It is still early in the morning.
+嫌 | いや | adj | unangenehm, widerwillig | unpleasant, disliked | ناخوشایند | 雨の日の買い物は嫌です。 | Bei Regen einkaufen mag ich nicht. | I hate shopping on rainy days.
+する | する | verb | tun, machen | to do | کردن، انجام دادن | 日曜日は何をしますか。 | Was machen Sie am Sonntag? | What do you do on Sunday?
+同じ | おなじ | adj | gleich, derselbe | same | یکسان، همان | 友だちと同じクラスです。 | Ich bin mit meinem Freund in derselben Klasse. | I am in the same class as my friend.
+暗い | くらい | adj | dunkel | dark | تاریک | 冬は五時にもう暗いです。 | Im Winter ist es um fünf schon dunkel. | In winter it is already dark at five.
+置く | おく | verb | hinlegen, hinstellen | to put, to place | گذاشتن | 本を机の上に置きます。 | Ich lege das Buch auf den Tisch. | I put the book on the desk.
+大切 | たいせつ | adj | wichtig, wertvoll | important, precious | مهم، عزیز | 家族はとても大切です。 | Die Familie ist sehr wichtig. | Family is very important.
+ほか | ほか | noun | andere, sonst | other, else | دیگر | ほかの色はありますか。 | Gibt es andere Farben? | Do you have other colours?
+かかる | かかる | verb | dauern, kosten | to take (time), to cost | طول کشیدن، خرج برداشتن | 駅まで十分かかります。 | Bis zum Bahnhof braucht man zehn Minuten. | It takes ten minutes to the station.
+悪い | わるい | adj | schlecht | bad | بد | 今日は天気が悪いです。 | Heute ist das Wetter schlecht. | The weather is bad today.
+広い | ひろい | adj | weit, geräumig | wide, spacious | وسیع، جادار | この公園はとても広いです。 | Dieser Park ist sehr weitläufig. | This park is very spacious.
+できる | できる | verb | können, möglich sein | can, to be able to | توانستن | 兄は料理ができます。 | Mein älterer Bruder kann kochen. | My older brother can cook.
+薄い | うすい | adj | dünn (flach) | thin | نازک | 夏は薄いシャツを着ます。 | Im Sommer trage ich dünne Hemden. | In summer I wear thin shirts.
+初め | はじめ | noun | Anfang | beginning | آغاز، اول | 映画の初めを見ませんでした。 | Den Anfang des Films habe ich nicht gesehen. | I did not see the beginning of the film.
+危ない | あぶない | adj | gefährlich | dangerous | خطرناک | 車が多いですから、危ないです。 | Es gibt viele Autos, das ist gefährlich. | There are many cars, so it is dangerous.
+無くす | なくす | verb | verlieren | to lose | گم کردن | きのう、かぎを無くしました。 | Gestern habe ich den Schlüssel verloren. | I lost my key yesterday.
+遅い | おそい | adj | spät, langsam | late, slow | دیر، کند | 父は帰りが遅いです。 | Mein Vater kommt spät nach Hause. | My father gets home late.
+取る | とる | verb | nehmen | to take | برداشتن، گرفتن | そのしおを取ってください。 | Reichen Sie mir bitte das Salz. | Please pass me the salt.
+狭い | せまい | adj | eng, schmal | narrow, small | تنگ، کوچک | 私の部屋は狭いです。 | Mein Zimmer ist eng. | My room is small.
+先 | さき | noun | vorher, zuerst, Spitze | ahead, first | جلو، زودتر | お先に帰ります。 | Ich gehe schon mal nach Hause. | I will head home before you.
+なる | なる | verb | werden | to become | شدن | 子どもは大きくなりました。 | Das Kind ist groß geworden. | The child has grown big.
+明い | あかるい | adj | hell | bright | روشن | この教室は明いです。 | Dieses Klassenzimmer ist hell. | This classroom is bright.
+新しい | あたらしい | adj | neu | new | نو، جدید | 新しい靴を買いました。 | Ich habe neue Schuhe gekauft. | I bought new shoes.
+困る | こまる | verb | in Schwierigkeiten sein | to be in trouble | گرفتار شدن، درماندن | お金がなくて、困っています。 | Ich habe kein Geld und bin in Not. | I have no money and am in trouble.
+厚い | あつい | adj | dick (flach) | thick | ضخیم | 寒いから、厚いコートを着ます。 | Es ist kalt, deshalb ziehe ich einen dicken Mantel an. | It is cold, so I wear a thick coat.
+初めて | はじめて | adv | zum ersten Mal | for the first time | برای اولین بار | 初めてすしを食べました。 | Ich habe zum ersten Mal Sushi gegessen. | I ate sushi for the first time.
+煩い | うるさい | adj | laut, lästig | noisy, annoying | پرسروصدا، مزاحم | 外の車の音が煩いです。 | Der Autolärm draußen stört. | The noise of the cars outside is annoying.

@@ -1,0 +1,52 @@
+title: Religion, Glaube und Schicksal | Religion, faith and fate | دین، ایمان و سرنوشت
+description: Du kannst über Glauben, Bräuche und Schicksal sprechen. | You can talk about faith, customs and fate. | شما می‌توانید دربارهٔ ایمان، آیین‌ها و سرنوشت صحبت کنید.
+== sentences
+正月には鳥居をくぐって神社に参拝します。 | Zu Neujahr gehen wir durch das Torii und beten am Schrein. | At New Year we pass through the torii and worship at the shrine.
+僧は寺で厳しい修行をしています。 | Die Mönche üben im Tempel strenge Askese. | The monks undergo strict training at the temple.
+故人の冥福を心から祈ります。 | Ich bete von Herzen für die Seelenruhe des Verstorbenen. | I sincerely pray for the repose of the deceased.
+占いで今年は厄年だと言われました。 | Beim Wahrsagen hieß es, dieses Jahr sei für mich ein Unglücksjahr. | A fortune teller told me this is an unlucky year for me.
+信者たちは聖書の教えを大切にしています。 | Die Gläubigen halten die Lehren der Bibel hoch. | The believers cherish the teachings of the Bible.
+天国や地獄があるかどうかは分かりません。 | Ob es Himmel und Hölle gibt, weiß ich nicht. | I do not know whether heaven and hell exist.
+== words
+神殿 | しんでん | noun | Tempel, Heiligtum (antik) | temple, shrine | پرستشگاه | 丘の上に古代の神殿が残っています。 | Auf dem Hügel steht noch ein antiker Tempel. | An ancient temple still stands on the hill.
+運命 | うんめい | noun | Schicksal | fate | سرنوشت | 二人の出会いは運命だと思います。 | Ich halte die Begegnung der beiden für Schicksal. | I think their meeting was fate.
+僧 | そう | noun | buddhistischer Mönch | Buddhist monk | راهب بودایی | 若い僧が庭を掃いています。 | Ein junger Mönch fegt den Garten. | A young monk is sweeping the garden.
+幽霊 | ゆうれい | noun | Geist, Gespenst | ghost | روح سرگردان | あの古い家には幽霊が出るそうです。 | In dem alten Haus soll es spuken. | They say that old house is haunted.
+教え | おしえ | noun | Lehre | teaching | آموزه | 私は祖母の教えを今も守っています。 | Ich halte mich noch heute an die Lehren meiner Großmutter. | I still follow my grandmother's teachings.
+占い | うらない | noun | Wahrsagerei, Horoskop | fortune-telling | فال‌بینی | 朝のテレビで星占いを見ます。 | Morgens sehe ich im Fernsehen das Horoskop. | I watch the horoscope on morning television.
+天国 | てんごく | noun | Himmel, Paradies | heaven | بهشت | 祖父は天国で見守ってくれていると思います。 | Ich glaube, Großvater wacht vom Himmel aus über uns. | I believe Grandpa is watching over us from heaven.
+牧師 | ぼくし | noun | Pastor | pastor, minister | کشیش پروتستان | 日曜日に牧師の話を聞きました。 | Am Sonntag habe ich die Predigt des Pastors gehört. | On Sunday I listened to the pastor speak.
+祈り | いのり | noun | Gebet | prayer | دعا | 人々は平和への祈りをささげました。 | Die Menschen sprachen ein Gebet für den Frieden. | People offered a prayer for peace.
+縁起 | えんぎ | noun | Vorzeichen, Omen | omen, luck | شگون | 鶴は縁起のいい鳥とされています。 | Der Kranich gilt als Glücksvogel. | The crane is considered a bird of good omen.
+禅 | ぜん | noun | Zen | Zen | ذن | 彼は禅の思想に興味を持っています。 | Er interessiert sich für die Gedankenwelt des Zen. | He is interested in Zen thought.
+悟り | さとり | noun | Erleuchtung | enlightenment | اشراق | 長い修行の末に悟りを開きました。 | Nach langer Übung erlangte er die Erleuchtung. | After long training he attained enlightenment.
+信者 | しんじゃ | noun | Gläubiger, Anhänger | believer, follower | پیرو | この宗教は世界中に信者がいます。 | Diese Religion hat Anhänger auf der ganzen Welt. | This religion has followers all over the world.
+不吉 | ふきつ | adj | unheilvoll | ominous | شوم | 黒い猫は不吉だと言う人もいます。 | Manche sagen, schwarze Katzen bringen Unglück. | Some people say black cats are ominous.
+宣教 | せんきょう | noun | Missionierung | missionary work | تبلیغ دینی | 宣教のために多くの人が海を渡りました。 | Viele Menschen überquerten zur Mission das Meer. | Many people crossed the sea to do missionary work.
+魂 | たましい | noun | Seele | soul | روح، جان | この作品には作者の魂がこもっています。 | In diesem Werk steckt die Seele seines Schöpfers. | The artist's soul is in this work.
+聖書 | せいしょ | noun | Bibel | Bible | کتاب مقدس | 寝る前に聖書を読む習慣があります。 | Ich lese gewohnheitsmäßig vor dem Schlafen in der Bibel. | I have a habit of reading the Bible before bed.
+罰当たり | ばちあたり | adj | frevelhaft, gottlos | sacrilegious | گناه‌آلود و سزاوار کیفر | 食べ物を粗末にするのは罰当たりです。 | Mit Essen achtlos umzugehen, ist ein Frevel. | Wasting food is sacrilege.
+鳥居 | とりい | noun | Torii, Schreintor | torii, shrine gate | دروازهٔ معبد شینتو | 神社の入口に赤い鳥居があります。 | Am Eingang des Schreins steht ein rotes Torii. | There is a red torii at the shrine entrance.
+予言 | よげん | noun | Prophezeiung | prophecy | پیشگویی | その予言は結局当たりませんでした。 | Die Prophezeiung ist am Ende nicht eingetroffen. | In the end the prophecy did not come true.
+仏教徒 | ぶっきょうと | noun | Buddhist | Buddhist | بودایی | この国の人の多くは仏教徒です。 | Die meisten Menschen in diesem Land sind Buddhisten. | Most people in this country are Buddhists.
+怪獣 | かいじゅう | noun | Monster, Ungeheuer | monster | هیولا | 弟は怪獣の映画が大好きです。 | Mein kleiner Bruder liebt Monsterfilme. | My little brother loves monster movies.
+因縁 | いんねん | noun | Fügung, Verbindung | fate, connection | پیوند تقدیری | この土地とは不思議な因縁があります。 | Mit diesem Ort verbindet mich eine seltsame Fügung. | I have a strange connection with this place.
+神秘 | しんぴ | noun | Mysterium, Geheimnis | mystery | رمز و راز | 宇宙の神秘に心を引かれます。 | Die Geheimnisse des Weltalls faszinieren mich. | I am fascinated by the mysteries of the universe.
+来世 | らいせ | noun | nächstes Leben, Jenseits | the next life | زندگی پس از مرگ | 来世でもまた会いたいと言いました。 | Er sagte, er wolle uns auch im nächsten Leben wiedersehen. | He said he wanted to meet again in the next life.
+巡礼 | じゅんれい | noun | Pilgerfahrt | pilgrimage | زیارت | 定年後に四国の巡礼に出かけました。 | Nach der Pensionierung brach er zur Pilgerreise durch Shikoku auf. | After retiring he set out on the Shikoku pilgrimage.
+崇拝 | すうはい | noun | Verehrung, Anbetung | worship | پرستش | 古代の人々は太陽を崇拝していました。 | Die Menschen des Altertums verehrten die Sonne. | Ancient people worshipped the sun.
+地獄 | じごく | noun | Hölle | hell | جهنم | 嘘をつくと地獄に落ちると言われました。 | Man sagte mir, wer lügt, komme in die Hölle. | I was told that liars go to hell.
+万物 | ばんぶつ | noun | alle Dinge, die ganze Schöpfung | all things, all creation | همهٔ موجودات | 春は万物がよみがえる季節です。 | Der Frühling ist die Zeit, in der alles neu erwacht. | Spring is the season when all things come back to life.
+戒め | いましめ | noun | Mahnung, Gebot | admonition, precept | پند و هشدار | この失敗を今後の戒めにします。 | Diesen Fehler werde ich mir für die Zukunft eine Mahnung sein lassen. | I will take this failure as a warning for the future.
+賛美 | さんび | noun | Lobpreis | praise | ستایش | 教会で神を賛美する歌が流れています。 | In der Kirche erklingt ein Lied zum Lobpreis Gottes. | A song praising God is playing in the church.
+予感 | よかん | noun | Vorahnung | premonition | دلشوره، احساس قبلی | 今日は何かいいことがある予感がします。 | Ich habe das Gefühl, dass heute etwas Gutes passiert. | I have a feeling something good will happen today.
+極楽 | ごくらく | noun | Paradies (buddhistisch) | paradise | بهشت بودایی | 温泉に入ると極楽のような気分です。 | Im Thermalbad fühle ich mich wie im Paradies. | Soaking in a hot spring feels like paradise.
+前世 | ぜんせ | noun | früheres Leben | previous life | زندگی پیشین | あなたは前世を信じますか。 | Glauben Sie an ein früheres Leben? | Do you believe in past lives?
+冥福 | めいふく | noun | Seelenfrieden (eines Toten) | repose of a soul | آمرزش روح | 亡くなった方々の冥福をお祈りします。 | Ich bete für den Seelenfrieden der Verstorbenen. | I pray for the souls of those who have died.
+天地 | てんち | noun | Himmel und Erde | heaven and earth | آسمان و زمین | その神話は天地の始まりを語っています。 | Der Mythos erzählt vom Anfang von Himmel und Erde. | The myth tells of the beginning of heaven and earth.
+修行 | しゅぎょう | noun | Übung, Ausbildung, Askese | training, ascetic practice | ریاضت و کارآموزی | 兄は京都の料理店で修行しています。 | Mein älterer Bruder geht in einem Restaurant in Kyoto in die harte Lehre. | My older brother is training at a restaurant in Kyoto.
+厄年 | やくどし | noun | Unglücksjahr (Lebensalter) | unlucky age | سال نحس عمر | 父は厄年なので神社でお祓いを受けました。 | Weil mein Vater im Unglücksjahr ist, ließ er sich am Schrein reinigen. | My father had a purification at the shrine because it is his unlucky year.
+教訓 | きょうくん | noun | Lehre, Lektion | lesson | درس عبرت | この昔話には大切な教訓があります。 | Dieses Märchen enthält eine wichtige Lehre. | This folk tale contains an important lesson.
+信仰心 | しんこうしん | noun | Frömmigkeit, Glaube | religious faith, piety | دینداری | 祖母はとても信仰心の厚い人です。 | Meine Großmutter ist ein sehr frommer Mensch. | My grandmother is a very devout person.
+参拝 | さんぱい | noun | Schrein-/Tempelbesuch zum Gebet | visit to worship | زیارت معبد | 朝早く神社に参拝しました。 | Ich habe frühmorgens am Schrein gebetet. | I went to worship at the shrine early in the morning.
+布教 | ふきょう | noun | Glaubensverbreitung | propagation of religion | ترویج آیین | その僧は各地を回って布教しました。 | Der Mönch zog durch die Lande und verbreitete den Glauben. | The monk travelled around spreading the faith.

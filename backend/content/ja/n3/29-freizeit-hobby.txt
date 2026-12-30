@@ -1,0 +1,48 @@
+title: Freizeit, Spiele und Hobbys | Leisure, games and hobbies | اوقات فراغت، بازی و سرگرمی
+description: Du kannst über Spiele, Pläne und deine Kleidung für die Freizeit sprechen. | You can talk about games, plans and what you wear in your free time. | شما می‌توانید دربارهٔ بازی‌ها، برنامه‌ها و لباس اوقات فراغت صحبت کنید.
+== sentences
+週末の集まりでトランプやゲームをしました。 | Beim Treffen am Wochenende haben wir Karten und andere Spiele gespielt. | At the weekend gathering we played cards and games.
+このドレスはあなたによく似合います。 | Dieses Kleid steht dir sehr gut. | This dress really suits you.
+予報を見て、プランを変えました。 | Ich habe die Vorhersage gesehen und den Plan geändert. | I saw the forecast and changed the plan.
+ジーンズを履いて、バッグを持って出かけます。 | Ich ziehe Jeans an, nehme die Tasche und gehe aus. | I put on jeans, take my bag and go out.
+グループの中で手品が人気になりました。 | Zaubertricks sind in der Gruppe beliebt geworden. | Magic tricks became popular in the group.
+退屈な日は、楽な服装で本を読みます。 | An langweiligen Tagen lese ich in bequemer Kleidung. | On boring days I read in comfortable clothes.
+== words
+ゲーム | ゲーム | noun | Spiel | game | بازی | 弟は夜遅くまでゲームをします。 | Mein kleiner Bruder spielt bis spät in die Nacht. | My little brother plays games late into the night.
+服装 | ふくそう | noun | Kleidung, Aufzug | clothing, dress | پوشش, لباس | 山へは動きやすい服装で来てください。 | Kommen Sie in bequemer Kleidung in die Berge. | Please come to the mountain in clothes you can move in.
+予算 | よさん | noun | Budget | budget | بودجه | 旅行の予算は五万円です。 | Das Reisebudget beträgt 50.000 Yen. | The budget for the trip is 50,000 yen.
+トランプ | トランプ | noun | Spielkarten | playing cards | ورق بازی | 寝る前にみんなでトランプをしました。 | Vor dem Schlafen haben wir alle Karten gespielt. | Before bed we all played cards.
+化粧 | けしょう | noun | Make-up, Schminken | makeup | آرایش | 姉は出かける前に化粧をします。 | Meine ältere Schwester schminkt sich vor dem Ausgehen. | My older sister puts on makeup before going out.
+集中 | しゅうちゅう | noun | Konzentration | concentration | تمرکز | 音がうるさくて集中できません。 | Bei dem Lärm kann ich mich nicht konzentrieren. | It is so noisy that I cannot concentrate.
+ベンチ | ベンチ | noun | Bank (zum Sitzen) | bench | نیمکت | 公園のベンチで少し休みましょう。 | Lass uns auf der Parkbank kurz ausruhen. | Let's rest a bit on the park bench.
+手品 | てじな | noun | Zaubertrick | magic trick | شعبده‌بازی | おじさんは手品を見せてくれました。 | Mein Onkel hat uns einen Zaubertrick gezeigt. | My uncle showed us a magic trick.
+帯 | おび | noun | Kimonogürtel, Gürtel | obi, sash | کمربند پهن | 着物の帯を母に結んでもらいました。 | Meine Mutter hat mir den Kimonogürtel gebunden. | My mother tied the sash of my kimono.
+予報 | よほう | noun | Vorhersage | forecast | پیش‌بینی | 天気の予報では明日は雨です。 | Laut Wetterbericht regnet es morgen. | The weather forecast says rain tomorrow.
+グループ | グループ | noun | Gruppe | group | گروه | 四人のグループに分かれましょう。 | Teilen wir uns in Vierergruppen auf. | Let's split into groups of four.
+ダイヤ | ダイヤ | noun | Fahrplan, Diamant | train schedule, diamond | جدول حرکت قطار, الماس | 雪で電車のダイヤが乱れました。 | Durch den Schnee geriet der Fahrplan durcheinander. | The snow disrupted the train schedule.
+袖 | そで | noun | Ärmel | sleeve | آستین | このシャツは袖が長いです。 | Dieses Hemd hat lange Ärmel. | This shirt has long sleeves.
+チャンス | チャンス | noun | Gelegenheit | chance | فرصت | いいチャンスだから、やってみます。 | Es ist eine gute Gelegenheit, also versuche ich es. | It is a good chance, so I will try.
+誕生 | たんじょう | noun | Geburt | birth | تولد | 赤ちゃんの誕生をみんなで祝いました。 | Wir haben alle die Geburt des Babys gefeiert. | We all celebrated the baby's birth.
+ライター | ライター | noun | Feuerzeug | lighter | فندک | ろうそくにライターで火をつけます。 | Ich zünde die Kerze mit dem Feuerzeug an. | I light the candle with a lighter.
+似合う | にあう | verb | gut stehen, passen | to suit, to look good on | آمدن به کسی | 青い帽子は父に似合います。 | Die blaue Mütze steht meinem Vater. | The blue hat looks good on my father.
+集まり | あつまり | noun | Treffen, Zusammenkunft | gathering | دورهمی | 日曜日に趣味の集まりがあります。 | Am Sonntag gibt es ein Hobbytreffen. | There is a hobby gathering on Sunday.
+空き | あき | noun | freier Platz, freie Zeit | vacancy, free slot | جای خالی | 土曜日のテニス教室に空きがあります。 | Im Tenniskurs am Samstag ist ein Platz frei. | There is an opening in the Saturday tennis class.
+楽 | らく | adj | bequem, mühelos | comfortable, easy | راحت, آسان | 休みの日は楽な服がいいです。 | An freien Tagen mag ich bequeme Kleidung. | On days off I like comfortable clothes.
+ミス | ミス | noun | Fehler, Patzer | mistake | اشتباه | ゲームで小さいミスをしました。 | Im Spiel habe ich einen kleinen Fehler gemacht. | I made a small mistake in the game.
+衣服 | いふく | noun | Kleidungsstücke | clothes, garments | پوشاک | 冬の衣服を箱に入れました。 | Ich habe die Wintersachen in eine Kiste gepackt. | I put the winter clothes in a box.
+予期 | よき | noun | Erwartung | expectation | انتظار | 予期しない客が来ました。 | Es kam unerwarteter Besuch. | An unexpected guest came.
+ジーンズ | ジーンズ | noun | Jeans | jeans | شلوار جین | 休みの日はいつもジーンズです。 | An freien Tagen trage ich immer Jeans. | On days off I always wear jeans.
+出来事 | できごと | noun | Ereignis | event, happening | رویداد, اتفاق | 日記に今日の出来事を書きます。 | Ich schreibe die Ereignisse des Tages ins Tagebuch. | I write the day's events in my diary.
+浴びる | あびる | verb | duschen, abbekommen | to shower, to bathe in | دوش گرفتن | 運動の後でシャワーを浴びます。 | Nach dem Sport dusche ich. | I take a shower after exercising.
+セット | セット | noun | Set, Satz | set | ست, دست | 絵の道具をセットで買いました。 | Ich habe das Malzeug im Set gekauft. | I bought the painting supplies as a set.
+バッグ | バッグ | noun | Tasche | bag | کیف | この小さいバッグは旅行に便利です。 | Diese kleine Tasche ist auf Reisen praktisch. | This small bag is handy for travel.
+退屈 | たいくつ | adj | langweilig | boring | کسل‌کننده | 雨の午後は少し退屈です。 | Regnerische Nachmittage sind etwas langweilig. | Rainy afternoons are a little boring.
+プラン | プラン | noun | Plan | plan | برنامه, طرح | 夏休みのプランを考えています。 | Ich überlege mir Pläne für die Sommerferien. | I am thinking about plans for the summer break.
+ドレス | ドレス | noun | Kleid | dress | پیراهن مجلسی | 彼女は白いドレスを着ています。 | Sie trägt ein weißes Kleid. | She is wearing a white dress.
+様子 | ようす | noun | Zustand, Aussehen | state, appearance | وضعیت, حال | 少し祭の様子を見に行きます。 | Ich gehe mal schauen, wie es auf dem Fest zugeht. | I will go and see how the festival is going.
+人気 | にんき | noun | Beliebtheit | popularity | محبوبیت | このゲームは子供に人気があります。 | Dieses Spiel ist bei Kindern beliebt. | This game is popular with children.
+センター | センター | noun | Zentrum | center | مرکز | 市のスポーツセンターで泳ぎます。 | Ich schwimme im städtischen Sportzentrum. | I swim at the city sports center.
+ベルト | ベルト | noun | Gürtel | belt | کمربند | 黒いベルトを探しています。 | Ich suche einen schwarzen Gürtel. | I am looking for a black belt.
+予測 | よそく | noun | Prognose, Einschätzung | prediction | پیش‌بینی, برآورد | 試合の結果は予測できません。 | Das Spielergebnis lässt sich nicht vorhersagen. | The result of the match cannot be predicted.
+履く | はく | verb | (Schuhe, Hose) anziehen | to wear, to put on (shoes, trousers) | پوشیدن | 玄関で靴を履きます。 | Im Eingang ziehe ich die Schuhe an. | I put on my shoes at the entrance.
+集団 | しゅうだん | noun | Gruppe, Menge | group, mass | جمع, گروه | 学生の集団が駅の前を歩いています。 | Eine Gruppe Studenten läuft vor dem Bahnhof. | A group of students is walking in front of the station.

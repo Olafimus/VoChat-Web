@@ -1,0 +1,28 @@
+{"id":"ursache-bewertung","topic":"form",
+"title":{"de":"Dank und Schuld: ～おかげで, ～せいで, ～ばかりに","en":"Thanks and blame: ～おかげで, ～せいで, ～ばかりに"},
+"summary":{"de":"Du kannst eine Ursache nennen und dabei Dankbarkeit, Vorwurf oder Bedauern mitsagen.","en":"You can give a cause and at the same time convey gratitude, blame or regret."},
+"blocks":[
+{"type":"text","text":{"de":"**～おかげで** nennt die Ursache eines guten Ergebnisses (dank). **～せいで** nennt die Ursache eines schlechten (wegen, schuld ist). **～ばかりに** heißt „nur weil …“: eine Kleinigkeit hatte schlimme Folgen, man bereut sie.","en":"**～おかげで** gives the cause of a good result (thanks to). **～せいで** gives the cause of a bad one (because of, the fault of). **～ばかりに** means 'just because': a small thing had bad consequences and you regret it."}},
+{"type":"table","head":[{"de":"Wortart","en":"Word type"},"おかげで","せいで","ばかりに"],"rows":[
+[{"de":"Verb","en":"Verb"},"手伝ったおかげで","寝坊したせいで","忘れたばかりに"],
+[{"de":"い-Adjektiv","en":"i-adjective"},"若いおかげで","暑いせいで","弱いばかりに"],
+[{"de":"な-Adjektiv","en":"na-adjective"},"便利なおかげで","下手なせいで","下手なばかりに"],
+[{"de":"Nomen","en":"Noun"},"薬のおかげで","雨のせいで","学生であるばかりに"]]},
+{"type":"examples","items":[
+{"text":"先生の**おかげで**、合格できました。","reading":"せんせいのおかげで、ごうかくできました。","de":"Dank Ihnen habe ich bestanden.","en":"Thanks to you, I passed."},
+{"text":"駅が近い**おかげで**、毎朝ゆっくりできる。","reading":"えきがちかいおかげで、まいあさゆっくりできる。","de":"Weil der Bahnhof nah ist, habe ich morgens Ruhe.","en":"Because the station is close, I can take it easy every morning."},
+{"text":"渋滞の**せいで**、会議に遅れた。","reading":"じゅうたいのせいで、かいぎにおくれた。","de":"Wegen des Staus kam ich zu spät zur Sitzung.","en":"Because of the traffic jam I was late for the meeting."},
+{"text":"うそをついた**ばかりに**、友達を失った。","reading":"うそをついたばかりに、ともだちをうしなった。","de":"Nur wegen einer Lüge habe ich einen Freund verloren.","en":"Just because I lied, I lost a friend."},
+{"text":"お金がない**ばかりに**、大学に行けなかった。","reading":"おかねがないばかりに、だいがくにいけなかった。","de":"Nur weil das Geld fehlte, konnte ich nicht studieren.","en":"Simply for lack of money I could not go to university."}]},
+{"type":"tip","text":{"de":"**おかげで** kann ironisch sein: 君のおかげで大変だった. **気のせい** ist eine feste Wendung für „das bildest du dir ein“.","en":"**おかげで** can be ironic: 君のおかげで大変だった. **気のせい** is a set phrase for 'it is just your imagination'."}}],
+"exercises":[
+{"type":"choice","q":"みんなが手伝ってくれた___、早く終わりました。","options":["せいで","おかげで","ばかりに","くせに"],"answer":1,"tr":{"de":"Dank der Hilfe aller waren wir früh fertig.","en":"Thanks to everyone's help we finished early."}},
+{"type":"choice","q":"夜遅くまでゲームをした___、朝起きられなかった。","options":["せいで","おかげで","わりに","反面"],"answer":0,"tr":{"de":"Weil ich bis spät gespielt habe, kam ich nicht aus dem Bett.","en":"Because I played games late, I could not get up."}},
+{"type":"choice","q":"パスポートを忘れた___、飛行機に乗れなかった。","options":["ものの","おかげで","ばかりに","ばかりか"],"answer":2,"tr":{"de":"Nur weil ich den Pass vergessen hatte, durfte ich nicht mitfliegen.","en":"Just because I forgot my passport, I could not board."},"why":{"de":"ばかりに = nur weil, mit Bedauern.","en":"ばかりに = just because, with regret."}},
+{"type":"choice","q":"熱の___、頭がぼんやりする。","options":["ばかり","おかげ","まま","せいか"],"answer":3,"tr":{"de":"Vielleicht liegt es am Fieber, mein Kopf ist benommen.","en":"Perhaps because of the fever, my head is foggy."},"why":{"de":"せいか = vielleicht weil (unangenehm).","en":"せいか = maybe because (unwelcome)."}},
+{"type":"choice","q":"健康な___、毎日楽しく暮らせます。","options":["のせいで","おかげで","ばかりに","のおかげで"],"answer":1,"tr":{"de":"Weil ich gesund bin, lebe ich jeden Tag froh.","en":"Being healthy, I enjoy every day."},"why":{"de":"な-Adjektiv + な + おかげで.","en":"na-adjective + な + おかげで."}},
+{"type":"choice","q":"日本語が下手な___、誤解されてしまった。","options":["おかげに","ものに","ばかりに","ところに"],"answer":2,"tr":{"de":"Nur wegen meines schlechten Japanisch wurde ich missverstanden.","en":"Just because my Japanese is poor, I was misunderstood."}},
+{"type":"type","q":"台風の___で、旅行が中止になった。","answers":["せい"],"tr":{"de":"Wegen des Taifuns fiel die Reise aus.","en":"The trip was cancelled because of the typhoon."}},
+{"type":"type","q":"この薬の___で、すっかり元気になりました。","answers":["おかげ","お陰","御蔭"],"tr":{"de":"Dank dieser Medizin bin ich wieder ganz fit.","en":"Thanks to this medicine I am completely well again."}},
+{"type":"order","parts":["一言","余計なことを","言ったばかりに、","彼を","怒らせた。"],"tr":{"de":"Nur wegen einer überflüssigen Bemerkung habe ich ihn verärgert.","en":"Just one unnecessary remark and I made him angry."}},
+{"type":"order","parts":["インターネットの","おかげで、","遠くの友達とも","話せる。"],"tr":{"de":"Dank des Internets kann ich auch mit fernen Freunden reden.","en":"Thanks to the internet I can talk with friends far away."}}]}

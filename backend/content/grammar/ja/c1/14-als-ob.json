@@ -1,0 +1,28 @@
+{"id":"als-ob","topic":"verb",
+"title":{"de":"Um jeden Preis und als ob: ～んがため, ～んばかりに, ～とばかりに","en":"At all costs and as if: ～んがため, ～んばかりに, ～とばかりに"},
+"summary":{"de":"Du kannst ein dringendes Ziel nennen und bildhaft schildern, wie etwas wirkt.","en":"You can name a pressing goal and vividly describe how something comes across."},
+"blocks":[
+{"type":"text","text":{"de":"**～んがため(に)** heißt „um unbedingt zu …“: ein Ziel, für das man viel in Kauf nimmt. **～んばかりに** heißt „als würde gleich …“: Es geschieht nicht wirklich, sieht aber so aus.","en":"**～んがため(に)** means 'for the sake of achieving …': a goal for which one accepts a great deal. **～んばかりに** means 'as if about to …': it does not actually happen but looks that way."}},
+{"type":"text","text":{"de":"**～とばかりに** heißt „als wollte man sagen: …“. Davor steht, was die Person zu denken oder zu rufen scheint. Man benutzt es für andere, nicht für sich selbst.","en":"**～とばかりに** means 'as if to say …'. Before it stands what the person seems to think or shout. It describes others, not oneself."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Anschluss","en":"Attaches to"},{"de":"Beispiel","en":"Example"}],"rows":[
+["～んがため(に)",{"de":"ない-Stamm (する → せん)","en":"ない-stem (する → せん)"},"勝たんがために"],
+["～んばかりに / の",{"de":"ない-Stamm (する → せん)","en":"ない-stem (する → せん)"},"泣かんばかりに"],
+["～とばかりに",{"de":"Ausspruch (schlichte Form, Befehl)","en":"utterance (plain form, imperative)"},"今だとばかりに"]]},
+{"type":"examples","items":[
+{"text":"夢を実現せ**んがため**、彼は故郷を離れた。","reading":"ゆめをじつげんせんがため、かれはこきょうをはなれた。","de":"Um seinen Traum zu verwirklichen, verließ er seine Heimat.","en":"In order to realise his dream, he left his home town."},
+{"text":"生き**んがための**選択だった。","reading":"いきんがためのせんたくだった。","de":"Es war eine Entscheidung, um zu überleben.","en":"It was a choice made in order to survive."},
+{"text":"彼女は泣き出さ**んばかりの**顔をしていた。","reading":"かのじょはなきださんばかりのかおをしていた。","de":"Sie sah aus, als würde sie gleich in Tränen ausbrechen.","en":"She looked as if she were about to burst into tears."},
+{"text":"会場は割れ**んばかりの**拍手に包まれた。","reading":"かいじょうはわれんばかりのはくしゅにつつまれた。","de":"Der Saal bebte vor Beifall.","en":"The hall was filled with thunderous applause."},
+{"text":"彼は早く帰れ**とばかりに**、時計を見た。","reading":"かれははやくかえれとばかりに、とけいをみた。","de":"Er sah auf die Uhr, als wollte er sagen: „Geh endlich!“","en":"He looked at his watch as if to say 'Hurry up and leave'."}]},
+{"type":"tip","text":{"de":"Dieses **ん** ist eine alte Form für die Absicht, keine Verneinung: 泣かんばかり heißt „fast weinend“, nicht „ohne zu weinen“. する wird zu **せん**, 来る zu **来ん** (こん).","en":"This **ん** is an old volitional, not a negation: 泣かんばかり means 'almost crying', not 'without crying'. する becomes **せん**, 来る becomes **来ん** (こん)."}}],
+"exercises":[
+{"type":"choice","q":"彼は今にも殴りかから___の勢いで怒った。","options":["んがため","んとも","んばかり","ずくめ"],"answer":2,"tr":{"de":"Er war so wütend, als würde er gleich zuschlagen.","en":"He was so angry he looked about to hit someone."}},
+{"type":"choice","q":"研究を完成させ___ため、彼は寝る間も惜しんだ。","options":["んが","んの","るが","ずが"],"answer":0,"tr":{"de":"Um die Forschung unbedingt abzuschließen, gönnte er sich kaum Schlaf.","en":"Determined to complete the research, he begrudged himself even sleep."}},
+{"type":"choice","q":"相手がミスをすると、今がチャンス___攻撃した。","options":["んばかりに","とばかりに","んがために","ともなく"],"answer":1,"tr":{"de":"Als der Gegner patzte, griffen sie an, als wollten sie sagen: „Jetzt oder nie!“","en":"When the opponent slipped, they attacked as if to say 'Now is our chance!'"}},
+{"type":"choice","q":"勝利を手に___がため、彼はあらゆる手段を使った。","options":["入れる","入れて","入れた","入れん"],"answer":3,"tr":{"de":"Um den Sieg zu erringen, nutzte er jedes Mittel.","en":"To seize victory, he used every means."},"why":{"de":"ない-Stamm + んがため.","en":"ない-stem + んがため."}},
+{"type":"choice","q":"子どもはいやだ___、首を横に振った。","options":["んがために","とばかりに","んばかりの","ばかりか"],"answer":1,"tr":{"de":"Das Kind schüttelte den Kopf, als wollte es sagen: „Will nicht!“","en":"The child shook its head as if to say 'No way!'"}},
+{"type":"choice","q":"彼は土下座せ___謝った。","options":["んがために","とばかりに","んばかりに","ずばかりに"],"answer":2,"tr":{"de":"Er entschuldigte sich so, dass er beinahe auf die Knie fiel.","en":"He apologised, all but going down on his knees."}},
+{"type":"type","q":"目標を達成___んがために、毎日訓練している。(する)","answers":["せ"],"tr":{"de":"Um das Ziel unbedingt zu erreichen, trainiert er jeden Tag.","en":"He trains every day in order to achieve his goal."},"why":{"de":"する → せん.","en":"する → せん."}},
+{"type":"type","q":"彼は私が悪いと言わん___に、こちらをにらんだ。","answers":["ばかり"],"tr":{"de":"Er funkelte mich an, als wollte er sagen, ich sei schuld.","en":"He glared at me as if to say it was my fault."}},
+{"type":"order","parts":["彼は","飛び上がらん","ばかりに","喜んだ。"],"tr":{"de":"Er freute sich so, dass er fast in die Luft sprang.","en":"He was so happy he almost jumped for joy."}},
+{"type":"order","parts":["家族を","養わんがために、","父は","昼も夜も","働いた。"],"also":[[2,0,1,3,4]],"tr":{"de":"Um die Familie zu ernähren, arbeitete mein Vater Tag und Nacht.","en":"To support the family, my father worked day and night."}}]}

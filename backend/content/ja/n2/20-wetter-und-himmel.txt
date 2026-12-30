@@ -1,0 +1,48 @@
+title: Wetter und Himmel | Weather and sky | آب‌وهوا و آسمان
+description: Du kannst Wetter, Himmel, Licht und Tageszeiten anschaulich beschreiben. | You can vividly describe weather, sky, light and times of day. | شما می‌توانید آب‌وهوا، آسمان، نور و وقت‌های روز را گویا توصیف کنید.
+== sentences
+夕立の後、空に虹が出ました。 | Nach dem Abendschauer erschien ein Regenbogen am Himmel. | After the evening shower, a rainbow appeared in the sky.
+明け方は冷えますが、昼は暖まります。 | Im Morgengrauen ist es kalt, tagsüber wird es warm. | It is chilly at daybreak but warms up during the day.
+今日は快晴で、風がさわやかです。 | Heute ist es wolkenlos, und der Wind ist erfrischend. | Today is clear and the breeze is refreshing.
+日当たりのいい部屋は湿気が少ないです。 | Ein sonniges Zimmer ist weniger feucht. | A sunny room has less damp.
+深夜は真っ暗で、三日月だけが見えました。 | Tief in der Nacht war es stockdunkel, nur die Mondsichel war zu sehen. | Late at night it was pitch dark and only the crescent moon was visible.
+日本の四季では、秋の紅葉が有名です。 | Unter den vier Jahreszeiten Japans ist die Herbstfärbung berühmt. | Of Japan's four seasons, the autumn colours are famous.
+== words
+快晴 | かいせい | noun | wolkenloses Wetter | clear weather | هوای کاملاً صاف | 旅行の日は快晴でした。 | Am Reisetag war der Himmel wolkenlos. | The weather was perfectly clear on the day of the trip.
+湿度 | しつど | noun | Luftfeuchtigkeit | humidity | میزان رطوبت | 今日は湿度が高いです。 | Heute ist die Luftfeuchtigkeit hoch. | The humidity is high today.
+赤道 | せきどう | noun | Äquator | equator | خط استوا | この国は赤道の近くにあります。 | Dieses Land liegt nahe am Äquator. | This country is near the equator.
+蒸し暑い | むしあつい | adj | schwül | hot and humid | شرجی | 日本の夏は蒸し暑いです。 | Der Sommer in Japan ist schwül. | Summer in Japan is hot and humid.
+日の出 | ひので | noun | Sonnenaufgang | sunrise | طلوع آفتاب | 山の上で日の出を見ました。 | Wir haben auf dem Berg den Sonnenaufgang gesehen. | We watched the sunrise from the mountaintop.
+湯気 | ゆげ | noun | Dampfschwaden | steam | بخار آب داغ | スープから湯気が立っています。 | Die Suppe dampft. | Steam is rising from the soup.
+射す | さす | verb | hereinscheinen | to shine in | تابیدن | 窓から朝の光が射しています。 | Morgenlicht fällt durchs Fenster. | Morning light is shining in through the window.
+吹雪 | ふぶき | noun | Schneesturm | snowstorm | کولاک | 吹雪で電車が止まりました。 | Wegen des Schneesturms stand der Zug still. | The train stopped because of the snowstorm.
+夜間 | やかん | noun | Nachtzeit | night-time | ساعات شب | 夜間は入口が閉まります。 | Nachts ist der Eingang geschlossen. | The entrance is closed at night.
+紅葉 | こうよう | noun | Herbstfärbung | autumn leaves | رنگ‌های پاییزی | 京都へ紅葉を見に行きました。 | Wir sind nach Kyoto gefahren, um das Herbstlaub zu sehen. | We went to Kyoto to see the autumn leaves.
+日陰 | ひかげ | noun | Schatten | shade | سایه | 暑いので日陰で休みましょう。 | Es ist heiß, ruhen wir uns im Schatten aus. | It is hot, so let's rest in the shade.
+澄む | すむ | verb | klar werden, klar sein | to become clear | صاف و زلال شدن | 秋の空は澄んでいます。 | Der Herbsthimmel ist klar. | The autumn sky is clear.
+温帯 | おんたい | noun | gemäßigte Zone | temperate zone | منطقه‌ی معتدل | 日本の大部分は温帯にあります。 | Der größte Teil Japans liegt in der gemäßigten Zone. | Most of Japan is in the temperate zone.
+虹 | にじ | noun | Regenbogen | rainbow | رنگین‌کمان | 雨の後に虹がかかりました。 | Nach dem Regen spannte sich ein Regenbogen. | A rainbow appeared after the rain.
+薄暗い | うすぐらい | adj | dämmrig, halbdunkel | dim, gloomy | کم‌نور | この部屋は昼でも薄暗いです。 | Dieses Zimmer ist selbst tagsüber dämmrig. | This room is dim even in the daytime.
+暖める | あたためる | verb | erwärmen, heizen | to warm, to heat | گرم کردن | ストーブで部屋を暖めます。 | Ich heize das Zimmer mit dem Ofen. | I heat the room with a stove.
+南極 | なんきょく | noun | Südpol, Antarktis | South Pole, Antarctica | قطب جنوب | 南極にはペンギンがいます。 | In der Antarktis gibt es Pinguine. | There are penguins in Antarctica.
+夕日 | ゆうひ | noun | Abendsonne | setting sun | آفتاب غروب | 海に沈む夕日はきれいです。 | Die im Meer versinkende Abendsonne ist schön. | The sun setting into the sea is beautiful.
+水滴 | すいてき | noun | Wassertropfen | water drop | قطره‌ی آب | 窓に水滴がついています。 | Am Fenster hängen Wassertropfen. | There are water droplets on the window.
+更ける | ふける | verb | (Nacht) fortschreiten | to get late | از شب گذشتن | 夜が更けるまで話しました。 | Wir haben bis tief in die Nacht geredet. | We talked until late into the night.
+空中 | くうちゅう | noun | in der Luft | in the air | در هوا | 風船が空中に浮いています。 | Ein Ballon schwebt in der Luft. | A balloon is floating in the air.
+寒帯 | かんたい | noun | Polarzone | frigid zone | منطقه‌ی سردسیر | 寒帯では木があまり育ちません。 | In der Polarzone wachsen kaum Bäume. | Trees hardly grow in the frigid zone.
+日差し | ひざし | noun | Sonnenstrahlung, Sonnenlicht | sunlight | تابش آفتاب | 今日は日差しが強いです。 | Heute ist die Sonne stark. | The sunlight is strong today.
+照る | てる | verb | scheinen (Sonne) | to shine | تابیدن خورشید | 今日は太陽がよく照っています。 | Heute scheint die Sonne kräftig. | The sun is shining brightly today.
+真っ暗 | まっくら | adj | stockdunkel | pitch dark | تاریک مطلق | 停電で町が真っ暗になりました。 | Durch den Stromausfall wurde die Stadt stockdunkel. | The blackout left the town pitch dark.
+さわやか | さわやか | adj | erfrischend, frisch | refreshing | دل‌انگیز و خنک | さわやかな朝の空気を吸います。 | Ich atme die frische Morgenluft ein. | I breathe in the fresh morning air.
+北極 | ほっきょく | noun | Nordpol, Arktis | North Pole, Arctic | قطب شمال | 北極の氷が減っています。 | Das Eis der Arktis nimmt ab. | The Arctic ice is shrinking.
+日の入り | ひのいり | noun | Sonnenuntergang | sunset | غروب آفتاب | 冬は日の入りが早いです。 | Im Winter geht die Sonne früh unter. | The sun sets early in winter.
+透き通る | すきとおる | verb | durchsichtig sein, glasklar sein | to be transparent | زلال بودن | 川の水は底まで透き通っています。 | Das Flusswasser ist bis zum Grund glasklar. | The river water is clear to the bottom.
+照らす | てらす | verb | beleuchten | to illuminate | روشن کردن | 月が道を明るく照らしています。 | Der Mond erhellt den Weg. | The moon lights up the road brightly.
+明け方 | あけがた | noun | Morgengrauen | daybreak | سپیده‌دم | 明け方に鳥の声が聞こえました。 | Im Morgengrauen waren Vogelstimmen zu hören. | I heard birds at daybreak.
+暖まる | あたたまる | verb | warm werden | to get warm | گرم شدن | お風呂に入ると体が暖まります。 | Ein Bad wärmt den Körper. | A bath warms you up.
+湿気 | しっけ | noun | Feuchtigkeit | moisture, damp | نم | 湿気で紙が曲がりました。 | Durch die Feuchtigkeit hat sich das Papier gewellt. | The damp made the paper curl.
+三日月 | みかづき | noun | Mondsichel | crescent moon | هلال ماه | 西の空に三日月が見えます。 | Am Westhimmel ist die Mondsichel zu sehen. | A crescent moon can be seen in the western sky.
+深夜 | しんや | noun | tiefe Nacht | late night | نیمه‌شب | 深夜まで仕事をしました。 | Ich habe bis spät in die Nacht gearbeitet. | I worked until late at night.
+日当たり | ひあたり | noun | Sonneneinfall, sonnige Lage | exposure to sunlight | آفتاب‌گیری | この部屋は日当たりがいいです。 | Dieses Zimmer liegt sonnig. | This room gets plenty of sun.
+夕立 | ゆうだち | noun | Abendschauer (Sommer) | evening shower | رگبار عصرگاهی | 帰り道で夕立にあいました。 | Auf dem Heimweg geriet ich in einen Abendschauer. | I got caught in an evening shower on the way home.
+四季 | しき | noun | die vier Jahreszeiten | the four seasons | چهار فصل | 日本は四季がはっきりしています。 | In Japan sind die vier Jahreszeiten deutlich ausgeprägt. | Japan has four distinct seasons.

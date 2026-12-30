@@ -1,0 +1,51 @@
+title: Über sich erzählen | Talking about yourself | از خود گفتن
+description: Du kannst von deiner Herkunft, deiner Kindheit und deinem Leben früher und heute erzählen. | You can talk about where you come from, your childhood and your life then and now. | می‌توانید دربارهٔ اصلیت، دوران کودکی و زندگی گذشته و امروزتان صحبت کنید.
+grammar: participle
+== sentences
+Ich bin im Iran geboren und dort aufgewachsen. | I was born in Iran and grew up there. | من در ایران به دنیا آمده‌ام و همان‌جا بزرگ شده‌ام.
+In meiner Kindheit haben wir viele Gäste gehabt. | In my childhood we had a lot of guests. | در دوران کودکی‌ام مهمان‌های زیادی داشتیم.
+Zuerst habe ich nur meine Nachbarin kennengelernt. | At first I only got to know my neighbour. | اول فقط با خانم همسایه‌ام آشنا شدم.
+Danach habe ich im Ausland viel erlebt. | After that I experienced a lot abroad. | بعدش در خارج از کشور چیزهای زیادی تجربه کردم.
+Damals habe ich neue deutsche Wörter schnell wieder vergessen. | Back then I quickly forgot new German words again. | آن موقع کلمه‌های تازهٔ آلمانی را زود فراموش می‌کردم.
+Inzwischen ist Deutsch für mich fast wie meine Muttersprache geworden. | By now German has become almost like my mother tongue for me. | تا حالا آلمانی برایم تقریباً مثل زبان مادری‌ام شده است.
+== words
+erzählen | verb | to tell | تعریف کردن | Erzähl mir etwas über deine Familie. | Tell me something about your family. | کمی دربارهٔ خانواده‌ات برایم تعریف کن.
+Heimat | f | homeland, home | وطن, زادگاه | Meine Heimat fehlt mir manchmal sehr. | I sometimes miss my homeland very much. | گاهی خیلی دلم برای وطنم تنگ می‌شود.
+früher | adv | in the past, formerly | قبلاً, در گذشته | Früher habe ich in einem Dorf gewohnt. | I used to live in a village. | قبلاً در یک روستا زندگی می‌کردم.
+mir | pron | me, to me | به من, برایم | Kannst du mir bitte helfen? | Can you please help me? | می‌توانی لطفاً به من کمک کنی؟
+Nachbar | m | neighbour | همسایه | Unser Nachbar kommt aus der Türkei. | Our neighbour comes from Turkey. | همسایهٔ ما اهل ترکیه است.
+geboren | adj | born | متولد, زاده | Sie ist in Teheran geboren. | She was born in Tehran. | او در تهران به دنیا آمده است.
+eigentlich | adv | actually | در واقع, راستش | Eigentlich wollte ich Arzt werden. | Actually I wanted to become a doctor. | راستش می‌خواستم پزشک شوم.
+Ausland | n | foreign countries, abroad | خارج (از کشور) | Mein Bruder arbeitet im Ausland. | My brother works abroad. | برادرم در خارج از کشور کار می‌کند.
+werden | verb | to become | شدن | Meine Tochter möchte Lehrerin werden. | My daughter wants to become a teacher. | دخترم می‌خواهد معلم شود.
+Kindheit | f | childhood | کودکی | Meine Kindheit war sehr schön. | My childhood was very nice. | دوران کودکی‌ام خیلی خوب بود.
+zuerst | adv | first, at first | اول, ابتدا | Zuerst möchte ich mich kurz vorstellen. | First I would like to introduce myself briefly. | اول می‌خواهم خودم را کوتاه معرفی کنم.
+sich vorstellen | verb | to introduce oneself | خود را معرفی کردن | Darf ich mich kurz vorstellen? | May I briefly introduce myself? | اجازه هست خودم را کوتاه معرفی کنم؟
+Gast | m | guest | مهمان | Heute haben wir einen Gast. | We have a guest today. | امروز یک مهمان داریم.
+Muttersprache | f | mother tongue | زبان مادری | Meine Muttersprache ist Persisch. | My mother tongue is Persian. | زبان مادری من فارسی است.
+damals | adv | back then, at that time | آن موقع, آن زمان | Damals war ich erst zehn Jahre alt. | Back then I was only ten years old. | آن موقع من فقط ده ساله بودم.
+Grund | m | reason | دلیل | Was war der Grund für deinen Umzug? | What was the reason for your move? | دلیل اسباب‌کشی‌ات چه بود؟
+aufwachsen | verb | to grow up | بزرگ شدن | Die Kinder sollen zweisprachig aufwachsen. | The children are supposed to grow up bilingual. | قرار است بچه‌ها دوزبانه بزرگ شوند.
+Nachbarin | f | neighbour (female) | همسایه (زن) | Meine Nachbarin gießt die Blumen. | My neighbour waters the flowers. | خانم همسایه‌ام گل‌ها را آب می‌دهد.
+danach | adv | after that, afterwards | بعدش, پس از آن | Wir essen zuerst, danach gehen wir spazieren. | We eat first, after that we go for a walk. | اول غذا می‌خوریم، بعدش می‌رویم قدم می‌زنیم.
+vergessen | verb | to forget | فراموش کردن | Ich habe seinen Namen vergessen. | I have forgotten his name. | اسمش را فراموش کرده‌ام.
+Fremdsprache | f | foreign language | زبان خارجی | Englisch war meine erste Fremdsprache. | English was my first foreign language. | انگلیسی اولین زبان خارجی من بود.
+Erwachsene | pl | adults | بزرگسالان | Der Kurs ist nur für Erwachsene. | The course is only for adults. | این دوره فقط برای بزرگسالان است.
+vor allem | expr | above all, especially | به‌ویژه, مخصوصاً | Ich mag die Stadt, vor allem im Sommer. | I like the city, especially in summer. | این شهر را دوست دارم، مخصوصاً در تابستان.
+passieren | verb | to happen | اتفاق افتادن | Was ist gestern passiert? | What happened yesterday? | دیروز چه اتفاقی افتاد؟
+Jugend | f | youth | نوجوانی, جوانی | In meiner Jugend habe ich viel Fußball gespielt. | In my youth I played a lot of football. | در جوانی‌ام خیلی فوتبال بازی می‌کردم.
+dir | pron | you, to you | به تو, برایت | Ich gebe dir meine Telefonnummer. | I'll give you my phone number. | شماره تلفنم را به تو می‌دهم.
+bleiben | verb | to stay | ماندن | Wie lange bleibst du in Deutschland? | How long are you staying in Germany? | تا کی در آلمان می‌مانی؟
+Religion | f | religion | دین, مذهب | Welche Religion hat deine Familie? | What religion does your family have? | خانواده‌ات چه دینی دارد؟
+letzter | adj | last | گذشته, آخرین | Letzter Sommer war sehr heiß. | Last summer was very hot. | تابستان گذشته خیلی گرم بود.
+sich erinnern | verb | to remember | به یاد آوردن | Ich kann mich gut an die Schule erinnern. | I can remember school well. | مدرسه را خوب به یاد می‌آورم.
+Ausländer | m | foreigner | خارجی, بیگانه | Als Ausländer braucht er ein Visum. | As a foreigner he needs a visa. | او به‌عنوان خارجی به ویزا نیاز دارد.
+schließlich | adv | finally, in the end | سرانجام, بالاخره | Schließlich habe ich eine Arbeit gefunden. | Finally I found a job. | سرانجام یک کار پیدا کردم.
+Jugendliche | pl | young people, teenagers | نوجوانان | Viele Jugendliche lernen hier ein Instrument. | Many young people learn an instrument here. | نوجوانان زیادی اینجا یک ساز یاد می‌گیرند.
+seitdem | adv | since then | از آن موقع, از آن وقت | Ich bin umgezogen und seitdem sehr zufrieden. | I moved and have been very happy since then. | اسباب‌کشی کردم و از آن موقع خیلی راضی‌ام.
+Bekannte | pl | acquaintances | آشنایان | Wir besuchen heute Bekannte in Köln. | We are visiting acquaintances in Cologne today. | امروز در کلن به دیدن آشنایان می‌رویم.
+kennenlernen | verb | to get to know, to meet | آشنا شدن | Ich möchte neue Leute kennenlernen. | I would like to meet new people. | می‌خواهم با آدم‌های جدید آشنا شوم.
+Staatsangehörigkeit | f | nationality, citizenship | تابعیت | Welche Staatsangehörigkeit haben Sie? | What is your nationality? | تابعیت شما چیست؟
+erleben | verb | to experience | تجربه کردن | Im Urlaub kann man viel erleben. | You can experience a lot on holiday. | در تعطیلات می‌شود چیزهای زیادی تجربه کرد.
+inzwischen | adv | by now, meanwhile | تا حالا, در این فاصله | Inzwischen spreche ich ganz gut Deutsch. | By now I speak German quite well. | تا حالا آلمانی را نسبتاً خوب صحبت می‌کنم.
+nächster | adj | next | بعدی, آینده | Nächster Halt ist der Hauptbahnhof. | The next stop is the main station. | ایستگاه بعدی ایستگاه مرکزی است.

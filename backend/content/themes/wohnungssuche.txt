@@ -1,0 +1,39 @@
+group: alltag
+title: Wohnungssuche | Flat hunting | جستجوی خانه
+description: Anzeigen lesen, besichtigen, Mietvertrag unterschreiben und einziehen. | Read ads, view flats, sign the lease and move in. | خواندن آگهی، دیدن خانه، امضای قرارداد اجاره و اسباب‌کشی.
+langs: de, en, ja
+== words
+Wohnung | f | A1 | apartment | A2 | آپارتمان | āpārtemān | A1 | アパート | アパート | N4
+Miete | f | A2 | monthly rent | B1 | اجاره | ejāre | A2 | 家賃 | やちん | N3
+Kaution | f | B1 | deposit | B1 | ودیعه | vadi'e | B2 | 敷金 | しききん | N1
+Nebenkosten | pl | B1 | utilities | B1 | هزینه‌های جانبی | hazinehā-ye jānebi | B2 | 共益費 | きょうえきひ | N1
+Vermieter | m | A2 | landlord | B1 | صاحبخانه | sāhebxāne | A2 | 大家 | おおや | N3
+Mieter | m | B1 | tenant | B1 | مستأجر | mosta'jer | B1 | 借り主 | かりぬし | N1
+Mietvertrag | m | B1 | lease | B2 | اجاره‌نامه | ejārenāme | B2 | 賃貸契約 | ちんたいけいやく | N1
+Makler | m | B1 | estate agent | B2 | مشاور املاک | mošāver-e amlāk | B1 | 不動産屋 | ふどうさんや | N2
+Anzeige | f | B1 | advertisement | B1 | آگهی | āgahi | B1 | 広告 | こうこく | N3
+Besichtigung | f | B1 | viewing | B2 | بازدید | bāzdid | B1 | 内見 | ないけん | N1
+besichtigen | verb | B1 | view | B1 | بازدید کردن | bāzdid kardan | B1 | 見学する | けんがくする | N3
+mieten | verb | A2 | rent | A2 | اجاره کردن | ejāre kardan | A2 | 借りる | かりる | N5
+vermieten | verb | B1 | let | B2 | اجاره دادن | ejāre dādan | A2 | 貸す | かす | N5
+umziehen | verb | A2 | move house | A2 | اسباب‌کشی کردن | asbābkeši kardan | B1 | 引っ越す | ひっこす | N4
+einziehen | verb | B1 | move in | B1 | نقل مکان کردن | naql-e makān kardan | B2 | 入居する | にゅうきょする | N1
+ausziehen | verb | B1 | move out | B1 | تخلیه کردن | taxliye kardan | B2 | 退去する | たいきょする | N1
+kündigen | verb | B1 | give notice | B2 | فسخ کردن | fasx kardan | B2 | 解約する | かいやくする | N2
+Kündigungsfrist | f | B2 | notice period | B2 | مهلت فسخ | mohlat-e fasx | C1 | 解約予告期間 | かいやくよこくきかん | N1
+unterschreiben | verb | A2 | sign | A2 | امضا کردن | emzā kardan | A2 | 署名する | しょめいする | N2
+sich bewerben | verb | B1 | apply | B1 | درخواست دادن | darxāst dādan | B1 | 申し込む | もうしこむ | N3
+möbliert | adj | B1 | furnished | B1 | مبله | moble | B1 | 家具付き | かぐつき | N2
+Kaltmiete | f | B2 | basic rent | C1 | اجاره‌ی خالص | ejāre-ye xāles | C1 | 本体家賃 | ほんたいやちん | N1
+Quadratmeter | m | A2 | square metre | A2 | متر مربع | metr-e morabba' | A2 | 平方メートル | へいほうメートル | N2
+Zimmer | n | A1 | room | A1 | اتاق | otāq | A1 | 部屋 | へや | N5
+Stockwerk | n | B1 | floor | A2 | طبقه | tabaqe | A2 | 階 | かい | N5
+Aufzug | m | B1 | lift | A2 | آسانسور | āsānsor | A2 | エレベーター | エレベーター | N4
+Balkon | m | A2 | balcony | A2 | بالکن | bālkon | A2 | ベランダ | ベランダ | N3
+Keller | m | A2 | basement | B1 | زیرزمین | zirzamin | B1 | 地下室 | ちかしつ | N2
+Heizung | f | A2 | heating | B1 | شوفاژ | šofāž | B1 | 暖房 | だんぼう | N4
+Schimmel | m | B2 | mould | B2 | کپک | kapak | B2 | カビ | カビ | N1
+renovieren | verb | B1 | renovate | B2 | بازسازی کردن | bāzsāzi kardan | B2 | 改装する | かいそうする | N1
+Übergabeprotokoll | n | C1 | handover record | C1 | صورتجلسه‌ی تحویل | suratjalase-ye tahvil | C1 | 引き渡し確認書 | ひきわたしかくにんしょ | N1
+Wohngemeinschaft | f | B1 | flat share | B2 | خانه‌ی اشتراکی | xāne-ye ešterāki | B2 | シェアハウス | シェアハウス | N2
+Lage | f | B1 | location | B1 | موقعیت | mowqe'iyat | B2 | 立地 | りっち | N1

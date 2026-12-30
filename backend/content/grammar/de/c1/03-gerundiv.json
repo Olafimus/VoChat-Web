@@ -1,0 +1,28 @@
+{"id":"gerundiv","topic":"form",
+"title":{"de":"Gerundiv: die zu lösende Aufgabe","en":"The gerundive: die zu lösende Aufgabe","fa":"ساخت die zu lösende Aufgabe"},
+"summary":{"de":"Du kannst mit zu + Partizip I ausdrücken, was getan werden muss oder kann.","en":"You can use zu + participle I to say what must or can be done.","fa":"می‌توانید با zu و وجه وصفی اول بگویید چه کاری باید یا می‌توان انجام داد."},
+"blocks":[
+{"type":"text","text":{"de":"**zu + Partizip I** vor einem Nomen hat eine passive Bedeutung mit **müssen** oder **können**: die **zu lösende** Aufgabe = die Aufgabe, die gelöst werden muss. Bei trennbaren Verben steht **zu** in der Mitte: die ab**zu**gebende Arbeit.","en":"**zu + participle I** before a noun has a passive meaning with **müssen** or **können**. With separable verbs **zu** goes in the middle.","fa":"**zu + وجه وصفی اول** پیش از اسم معنای مجهول با **müssen** (باید) یا **können** (می‌توان) دارد. در فعل‌های جداشدنی **zu** در وسط قرار می‌گیرد."}},
+{"type":"table","head":[{"de":"Verb","en":"Verb","fa":"فعل"},{"de":"Gerundiv","en":"Gerundive","fa":"ساخت وصفی"},{"de":"Relativsatz","en":"Relative clause","fa":"جملهٔ موصولی"}],
+"rows":[["lösen","das zu lösende Problem","das Problem, das gelöst werden muss"],["zahlen","der zu zahlende Betrag","der Betrag, der gezahlt werden muss"],["abgeben","die abzugebenden Unterlagen","die Unterlagen, die abgegeben werden müssen"],["erwarten","der zu erwartende Schaden","der Schaden, der erwartet werden kann"],["unterschätzen","eine nicht zu unterschätzende Gefahr","eine Gefahr, die man nicht unterschätzen darf"]]},
+{"type":"examples","items":[
+{"text":"Die **zu prüfenden** Anträge liegen auf dem Tisch.","en":"The applications to be checked are on the table.","fa":"درخواست‌هایی که باید بررسی شوند روی میزند."},
+{"text":"Der monatlich **zu zahlende** Beitrag steigt.","en":"The fee to be paid monthly is rising.","fa":"حق عضویتی که باید ماهانه پرداخت شود بالا می‌رود."},
+{"text":"Das ist ein kaum **zu übersehender** Fehler.","en":"That is a mistake that can hardly be overlooked.","fa":"این خطایی است که به‌سختی می‌توان ندیدش."},
+{"text":"Alle **einzureichenden** Formulare finden Sie online.","en":"You will find all forms to be submitted online.","fa":"همهٔ فرم‌هایی که باید تحویل داده شوند در اینترنت هستند."}]},
+{"type":"text","text":{"de":"Das Gerundiv gibt es nur von Verben mit **Akkusativobjekt**. Es steht nur vor dem Nomen. Nach **sein** benutzt man die Form ohne -d: Die Aufgabe **ist zu lösen** (nicht: ist zu lösend).","en":"The gerundive is only formed from verbs with an **accusative object** and only stands before a noun. After **sein** use zu + infinitive.","fa":"این ساخت فقط از فعل‌هایی که **مفعول Akkusativ** دارند ساخته می‌شود و فقط پیش از اسم می‌آید. پس از **sein** از zu + مصدر استفاده می‌کنیم."}},
+{"type":"tip","text":{"de":"Verwechsle nicht: **das lösende** Mittel (es löst, aktiv) und **das zu lösende** Problem (es wird gelöst, passiv).","en":"Do not confuse: **das lösende** Mittel (it dissolves, active) and **das zu lösende** Problem (it gets solved, passive).","fa":"اشتباه نگیرید: **das lösende** Mittel (خودش حل می‌کند، معلوم) و **das zu lösende** Problem (باید حل شود، مجهول)."}}
+],
+"exercises":[
+{"type":"choice","q":"die ___ Aufgabe","options":["zu lösend","zu lösende","lösen zu","zu gelöste"],"answer":1},
+{"type":"choice","q":"der bis Freitag ___ Betrag","options":["überweisende","zu überwiesene","zu überweisende","überzuweisende"],"answer":2,"why":{"de":"„überweisen“ ist untrennbar, „zu“ steht davor.","en":"„überweisen“ is inseparable, so „zu“ comes before it.","fa":"«überweisen» جدانشدنی است و «zu» پیش از آن می‌آید."}},
+{"type":"choice","q":"die morgen ___ Arbeit","options":["abzugebende","zu abgebende","abgebende zu","abgezugebende"],"answer":0},
+{"type":"choice","q":"„der Text, der übersetzt werden muss“ → der ___ Text","options":["übersetzende","zu übersetzte","übersetzte","zu übersetzende"],"answer":3},
+{"type":"choice","q":"Die Frage ist leicht ___.","options":["zu beantwortende","zu beantwortend","zu beantworten","beantwortend"],"answer":2,"why":{"de":"Nach „sein“: zu + Infinitiv.","en":"After „sein“: zu + infinitive.","fa":"پس از «sein»: zu + مصدر."}},
+{"type":"choice","q":"„Ein nicht zu vermeidender Konflikt“ ist ein Konflikt, ___.","options":["den man nicht vermeiden kann","der nichts vermeidet","den man nicht vermeiden darf","der schon vermieden wurde"],"answer":0},
+{"type":"type","q":"die Kosten, die berechnet werden müssen → die ___ berechnenden Kosten","answers":["zu"]},
+{"type":"type","q":"die Gäste, die eingeladen werden müssen → die ___ Gäste (einladen)","answers":["einzuladenden"],"why":{"de":"Trennbar: ein-zu-laden, Plural mit „die“: -en.","en":"Separable: ein-zu-laden, plural after „die“: -en.","fa":"جداشدنی: ein-zu-laden، جمع با «die»: -en."}},
+{"type":"order","parts":["Die","noch","zu klärenden","Fragen","besprechen wir","morgen"],"also":[[5,4,0,1,2,3]],"tr":{"de":"Die Fragen, die noch geklärt werden müssen, besprechen wir morgen.","en":"We will discuss the questions still to be clarified tomorrow.","fa":"پرسش‌هایی را که هنوز باید روشن شوند فردا بررسی می‌کنیم."}},
+{"type":"order","parts":["Das ist","eine","nicht","zu unterschätzende","Gefahr."],"tr":{"de":"Diese Gefahr darf man nicht unterschätzen.","en":"That is a danger not to be underestimated.","fa":"این خطری است که نباید دست‌کم گرفته شود."}},
+{"type":"choice","q":"Er nannte die ___ Maßnahmen.","options":["zu ergreifende","zu ergreifenden","ergriffen zu","zu ergriffenen"],"answer":1,"why":{"de":"Plural nach „die“: -en.","en":"Plural after „die“: -en.","fa":"جمع پس از «die»: -en."}}
+]}

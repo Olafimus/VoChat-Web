@@ -1,0 +1,50 @@
+title: Unterwegs mit Auto, Bahn und Rad | Getting around by car, train and bike | رفت‌وآمد با خودرو، قطار و دوچرخه
+description: Du kannst über Verkehr, Pannen und deinen Arbeitsweg sprechen. | You can talk about traffic, breakdowns and your commute. | شما می‌توانید درباره‌ی ترافیک، خرابی خودرو و مسیر رفت‌وآمد خود صحبت کنید.
+== sentences
+Auf der Autobahn gab es wegen einer Baustelle eine Sperrung. | There was a closure on the motorway because of roadworks. | به‌خاطر عملیات عمرانی، بخشی از بزرگراه بسته بود.
+Im Berufsverkehr brauche ich mit dem Fahrzeug viel länger. | In rush hour it takes me much longer by vehicle. | در ساعت شلوغی با خودرو خیلی بیشتر طول می‌کشد.
+Als Pendler nehme ich lieber den Nahverkehr. | As a commuter I prefer to take local transport. | من که هر روز رفت‌وآمد می‌کنم، حمل‌ونقل درون‌شهری را ترجیح می‌دهم.
+Der Motor macht Probleme, wir brauchen den Abschleppdienst. | The engine is causing trouble, we need the tow service. | موتور مشکل دارد، به یدک‌کش نیاز داریم.
+Bitte anschnallen, bevor du losfährst. | Please buckle up before you drive off. | لطفاً پیش از حرکت کمربندت را ببند.
+Auf dem Radweg trage ich immer einen Helm. | On the cycle path I always wear a helmet. | در مسیر دوچرخه همیشه کلاه ایمنی می‌گذارم.
+== words
+Fahrzeug | n | vehicle | وسیله‌ی نقلیه | Das Fahrzeug darf hier nicht parken. | The vehicle is not allowed to park here. | این وسیله‌ی نقلیه اینجا اجازه‌ی پارک ندارد.
+Bremse | f | brake | ترمز | Die Bremse am Fahrrad funktioniert nicht richtig. | The brake on the bike doesn't work properly. | ترمز دوچرخه درست کار نمی‌کند.
+Stoßzeit | f | rush hour, peak time | ساعت شلوغی | In der Stoßzeit sind die Züge voll. | The trains are full at peak times. | در ساعت شلوغی قطارها پر هستند.
+pendeln | verb | to commute | رفت‌وآمد روزانه کردن | Er pendelt jeden Tag zwischen Bonn und Köln. | He commutes between Bonn and Cologne every day. | او هر روز بین بن و کلن رفت‌وآمد می‌کند.
+Gehweg | m | pavement, sidewalk | پیاده‌رو | Kinder sollen auf dem Gehweg bleiben. | Children should stay on the pavement. | بچه‌ها باید در پیاده‌رو بمانند.
+Strafzettel | m | parking ticket, fine notice | برگه‌ی جریمه | Ich habe einen Strafzettel fürs Parken bekommen. | I got a ticket for parking. | برای پارک کردن برگه‌ی جریمه گرفتم.
+Kofferraum | m | boot, trunk | صندوق عقب | Die Koffer passen nicht in den Kofferraum. | The suitcases don't fit in the boot. | چمدان‌ها در صندوق عقب جا نمی‌شوند.
+Fähre | f | ferry | کشتی مسافربری | Die Fähre bringt uns auf die Insel. | The ferry takes us to the island. | کشتی ما را به جزیره می‌برد.
+Zebrastreifen | m | zebra crossing | خط عابر پیاده | Am Zebrastreifen muss man anhalten. | You have to stop at a zebra crossing. | پشت خط عابر پیاده باید ایستاد.
+überholen | verb | to overtake | سبقت گرفتن | Hier darf man nicht überholen. | Overtaking is not allowed here. | اینجا سبقت گرفتن ممنوع است.
+Parkhaus | n | multi-storey car park | پارکینگ طبقاتی | Das Parkhaus ist nachts geschlossen. | The car park is closed at night. | پارکینگ طبقاتی شب‌ها بسته است.
+Zugverbindung | f | train connection | ارتباط ریلی, مسیر قطار | Gibt es eine direkte Zugverbindung nach Prag? | Is there a direct train connection to Prague? | قطار مستقیم به پراگ هست؟
+Geschwindigkeit | f | speed | سرعت | Bitte verringern Sie Ihre Geschwindigkeit. | Please reduce your speed. | لطفاً سرعت خود را کم کنید.
+Fahrgemeinschaft | f | car pool | هم‌سفری, استفاده‌ی مشترک از خودرو | Wir bilden eine Fahrgemeinschaft zur Arbeit. | We car-share to work. | ما با هم با یک خودرو به سر کار می‌رویم.
+Schiene | f | rail, track | ریل | Auf der Schiene liegt ein Baum. | There is a tree on the track. | درختی روی ریل افتاده است.
+Verkehrszeichen | n | road sign | علامت راهنمایی | Dieses Verkehrszeichen bedeutet Halteverbot. | This road sign means no stopping. | این علامت یعنی توقف ممنوع است.
+Helm | m | helmet | کلاه ایمنی | Auf dem Motorrad ist ein Helm Pflicht. | A helmet is compulsory on a motorbike. | موتورسواری بدون کلاه ایمنی ممنوع است.
+Bußgeld | n | fine | جریمه‌ی نقدی | Wer zu schnell fährt, zahlt ein Bußgeld. | Anyone who drives too fast pays a fine. | کسی که تند براند باید جریمه بپردازد.
+Lenkrad | n | steering wheel | فرمان خودرو | Halte das Lenkrad mit beiden Händen fest. | Hold the steering wheel firmly with both hands. | فرمان را محکم با دو دست بگیر.
+Umleitung | f | diversion, detour | مسیر جایگزین, انحراف مسیر | Wegen der Bauarbeiten gibt es eine Umleitung. | There is a diversion because of the works. | به‌خاطر کارهای ساختمانی مسیر جایگزین گذاشته‌اند.
+Nahverkehr | m | local public transport | حمل‌ونقل درون‌شهری | Der Nahverkehr in der Stadt ist gut. | Local transport in the city is good. | حمل‌ونقل درون‌شهری خوب است.
+Panne | f | breakdown | خرابی خودرو | Auf der Fahrt hatten wir eine Panne. | We had a breakdown on the way. | در راه خودرومان خراب شد.
+Ausfahrt | f | exit | خروجی | Bitte parken Sie nicht vor der Ausfahrt. | Please don't park in front of the exit. | لطفاً جلوی خروجی پارک نکنید.
+Tempolimit | n | speed limit | محدودیت سرعت | Vor der Schule gilt ein Tempolimit. | A speed limit applies outside the school. | جلوی مدرسه محدودیت سرعت هست.
+Schwarzfahren | n | fare dodging | سفر بدون بلیت | Schwarzfahren kann sehr teuer werden. | Fare dodging can get very expensive. | سفر بدون بلیت می‌تواند خیلی گران تمام شود.
+Fahrbahn | f | roadway, lane | سطح خیابان, سواره‌رو | Die Fahrbahn ist bei Regen sehr glatt. | The road surface is very slippery in the rain. | سطح خیابان هنگام باران خیلی لغزنده است.
+Sicherheitsgurt | m | seat belt | کمربند ایمنی | Der Sicherheitsgurt rettet oft Leben. | The seat belt often saves lives. | کمربند ایمنی اغلب جان‌ها را نجات می‌دهد.
+Vorfahrt | f | right of way | حق تقدم | Hier hat der Bus Vorfahrt. | The bus has right of way here. | اینجا حق تقدم با اتوبوس است.
+Mietwagen | m | hire car | خودروی اجاره‌ای | Im Urlaub nehmen wir einen Mietwagen. | On holiday we take a hire car. | در تعطیلات خودروی اجاره‌ای می‌گیریم.
+bremsen | verb | to brake | ترمز کردن | Er musste plötzlich stark bremsen. | He suddenly had to brake hard. | ناگهان مجبور شد محکم ترمز کند.
+Berufsverkehr | m | commuter traffic | ترافیک ساعت رفت‌وآمد کاری | Der Berufsverkehr beginnt schon um sieben. | Commuter traffic starts as early as seven. | ترافیک کاری از ساعت هفت شروع می‌شود.
+Einfahrt | f | entrance, driveway | ورودی | Die Einfahrt zum Hof ist sehr schmal. | The entrance to the yard is very narrow. | ورودی حیاط خیلی باریک است.
+Pendler | m | commuter | مسافر روزانه | Viele Pendler fahren mit der Bahn. | Many commuters travel by train. | خیلی از مسافران روزانه با قطار می‌روند.
+Fernzug | m | long-distance train | قطار مسافت طولانی | Der Fernzug nach Hamburg hat Verspätung. | The long-distance train to Hamburg is delayed. | قطار مسافت طولانی به هامبورگ تأخیر دارد.
+Abschleppdienst | m | breakdown recovery service | خدمات یدک‌کشی | Der Abschleppdienst kommt in einer halben Stunde. | The recovery service will come in half an hour. | یدک‌کش تا نیم ساعت دیگر می‌رسد.
+Motor | m | engine, motor | موتور | Der Motor springt bei Kälte nicht an. | The engine won't start in the cold. | موتور در سرما روشن نمی‌شود.
+Sperrung | f | closure | مسدود شدن, بستن مسیر | Die Sperrung der Brücke dauert zwei Wochen. | The bridge closure will last two weeks. | بسته بودن پل دو هفته طول می‌کشد.
+Radweg | m | cycle path | مسیر دوچرخه | Der Radweg führt am Fluss entlang. | The cycle path runs along the river. | مسیر دوچرخه از کنار رودخانه می‌گذرد.
+Baustelle | f | construction site, roadworks | کارگاه ساختمانی, عملیات عمرانی | Vor unserem Haus ist eine große Baustelle. | There are big roadworks in front of our house. | جلوی خانه‌مان کارگاه ساختمانی بزرگی است.
+anschnallen | verb | to fasten the seat belt | کمربند بستن | Vergiss nicht, die Kinder anzuschnallen. | Don't forget to buckle the children in. | فراموش نکن کمربند بچه‌ها را ببندی.

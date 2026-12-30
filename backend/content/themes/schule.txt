@@ -1,0 +1,40 @@
+group: arbeit
+title: Schule | School | مدرسه
+description: Unterricht, Hausaufgaben, Noten und Elternabend. | Lessons, homework, grades and parents' evening. | درس، تکلیف، نمره و جلسه‌ی اولیا.
+langs: de, en, ja
+== words
+Schule | f | A1 | school | A1 | مدرسه | madrese | A1 | 学校 | がっこう | N5
+Unterricht | m | A2 | lessons | A2 | کلاس درس | kelās-e dars | B1 | 授業 | じゅぎょう | N4
+Lehrer | m | A1 | teacher | A1 | معلم | mo'allem | A1 | 先生 | せんせい | N5
+Schüler | m | A1 | pupil | A2 | دانش‌آموز | dāneš-āmuz | A2 | 生徒 | せいと | N3
+Klassenzimmer | n | A2 | classroom | A2 | کلاس | kelās | A1 | 教室 | きょうしつ | N4
+Tafel | f | A2 | blackboard | B1 | تخته | taxte | A2 | 黒板 | こくばん | N3
+Hausaufgabe | f | A2 | homework | A2 | تکلیف | taklif | B1 | 宿題 | しゅくだい | N5
+abschreiben | verb | B1 | copy from someone | B2 | از روی دست کسی نوشتن | az ru-ye dast-e kasi neveštan | B2 | カンニングする | カンニングする | N1
+sich melden | verb | B1 | raise one's hand | B1 | دست بلند کردن | dast boland kardan | B1 | 手を挙げる | てをあげる | N3
+aufpassen | verb | B1 | pay attention | B1 | حواس جمع کردن | havās jam' kardan | B2 | 集中する | しゅうちゅうする | N2
+erklären | verb | A2 | explain | A2 | توضیح دادن | towzih dādan | A2 | 説明する | せつめいする | N4
+wiederholen | verb | A2 | repeat | A2 | تکرار کردن | tekrār kardan | A2 | 繰り返す | くりかえす | N3
+Pause | f | A1 | break | B1 | زنگ تفریح | zang-e tafrih | B1 | 休み時間 | やすみじかん | N4
+Klassenarbeit | f | B1 | class test | B1 | امتحان کلاسی | emtehān-e kelāsi | B1 | 小テスト | しょうテスト | N3
+Note | f | A2 | grade | B1 | نمره | nomre | A2 | 成績 | せいせき | N3
+Zeugnis | n | B1 | school report | B1 | کارنامه | kārnāme | B1 | 通知表 | つうちひょう | N1
+versetzt werden | expr | C1 | move up a year | C1 | به پایه‌ی بالاتر رفتن | be pāye-ye bālātar raftan | B2 | 進級する | しんきゅうする | N1
+sitzenbleiben | verb | B2 | repeat a year | C1 | مردود شدن | mardud šodan | B2 | 留年する | りゅうねんする | N1
+schwänzen | verb | B2 | skip class | B2 | از کلاس جیم شدن | az kelās jim šodan | C1 | サボる | サボる | N1
+Nachhilfe | f | B1 | private tutoring | B2 | کلاس تقویتی | kelās-e taqviyati | B2 | 個別指導 | こべつしどう | N1
+Elternabend | m | B2 | parents' evening | B2 | جلسه‌ی اولیا | jalase-ye owliyā | B2 | 保護者会 | ほごしゃかい | N1
+Stundenplan | m | B1 | timetable | B1 | برنامه‌ی درسی | barnāme-ye darsi | B1 | 時間割 | じかんわり | N2
+Fach | n | A2 | subject | A2 | رشته‌ی درسی | rešte-ye darsi | B1 | 科目 | かもく | N2
+Turnhalle | f | B1 | gym | A2 | سالن ورزش | sālon-e varzeš | B1 | 体育館 | たいいくかん | N3
+Schulranzen | m | B1 | school bag | A2 | کیف مدرسه | kif-e madrese | A2 | ランドセル | ランドセル | N1
+Federmäppchen | n | B1 | pencil case | B1 | جامدادی | jāmedādi | B1 | 筆箱 | ふでばこ | N1
+Radiergummi | m | A2 | rubber | B1 | پاک‌کن | pākkon | A2 | 消しゴム | けしゴム | N4
+Lineal | n | B1 | ruler | B1 | خط‌کش | xatkeš | B1 | 定規 | じょうぎ | N1
+rechnen | verb | A2 | calculate | B1 | حساب کردن | hesāb kardan | A2 | 計算する | けいさんする | N3
+vorlesen | verb | B1 | read aloud | B1 | بلند خواندن | boland xāndan | B1 | 音読する | おんどくする | N1
+auswendig lernen | expr | B1 | learn by heart | B1 | حفظ کردن | hefz kardan | B1 | 暗記する | あんきする | N2
+Schulferien | pl | A2 | school holidays | B1 | تعطیلات مدرسه | ta'tilāt-e madrese | A2 | 学校の休み | がっこうのやすみ | N4
+Kindergarten | m | A1 | nursery school | B1 | مهدکودک | mahd-e kudak | A2 | 幼稚園 | ようちえん | N3
+einschulen | verb | C1 | enrol in school | C1 | در مدرسه ثبت‌نام کردن | dar madrese sabtenām kardan | B2 | 入学させる | にゅうがくさせる | N2
+mobben | verb | B2 | bully | B2 | قلدری کردن | qoldori kardan | C1 | いじめる | いじめる | N2

@@ -1,0 +1,50 @@
+title: Abstrakta: Argument und Bedeutung | Abstract words: argument and meaning | واژه‌های انتزاعی: استدلال و معنا
+description: Du kannst argumentieren, Annahmen benennen und Eigenschaften von Ideen beschreiben. | You can argue a point, name assumptions and describe qualities of ideas. | شما می‌توانید استدلال کنید، فرض‌ها را بیان کنید و ویژگی‌های ایده‌ها را توصیف کنید.
+== sentences
+この研究には大きな意義があると思います。 | Ich denke, diese Forschung hat eine große Bedeutung. | I think this research is of great significance.
+彼の話は前の説明と矛盾しています。 | Was er sagt, widerspricht der früheren Erklärung. | What he says contradicts the earlier explanation.
+どんな規則にも例外があります。 | Jede Regel hat Ausnahmen. | Every rule has exceptions.
+いい発想を思い付いたので、すぐメモしました。 | Mir kam ein guter Gedanke, den ich sofort notiert habe. | I came up with a good idea and noted it down right away.
+優勝を目指して、毎日練習しています。 | Mit dem Turniersieg als Ziel trainiere ich jeden Tag. | I practise every day, aiming to win the championship.
+抽象的な説明だけでなく、実例も見せてください。 | Zeigen Sie bitte nicht nur abstrakte Erklärungen, sondern auch konkrete Beispiele. | Please show actual examples too, not just abstract explanations.
+== words
+意義 | いぎ | noun | Bedeutung, Sinn | significance, meaning | اهمیت | ボランティア活動には大きな意義があります。 | Ehrenamtliche Arbeit hat einen großen Sinn. | Volunteer work has great significance.
+例外 | れいがい | noun | Ausnahme | exception | استثنا | 今回は例外として認めます。 | Diesmal erlaube ich es als Ausnahme. | I will allow it as an exception this time.
+思い付く | おもいつく | verb | einfallen, auf eine Idee kommen | to think of, to hit upon | به ذهن رسیدن | 散歩中にいい方法を思い付きました。 | Beim Spazierengehen ist mir eine gute Methode eingefallen. | I hit upon a good method while taking a walk.
+抽象 | ちゅうしょう | noun | Abstraktion | abstraction | انتزاع | この絵は抽象的でよく分かりません。 | Dieses Bild ist abstrakt, ich verstehe es nicht recht. | This painting is abstract and I don't really understand it.
+用途 | ようと | noun | Verwendungszweck | use, purpose | کاربرد | この布はいろいろな用途に使えます。 | Diesen Stoff kann man für vieles verwenden. | This cloth can be used for various purposes.
+仮定 | かてい | noun | Annahme, Hypothese | assumption, supposition | فرض | 百万円あると仮定して考えましょう。 | Nehmen wir einmal an, wir hätten eine Million Yen. | Let's suppose we have a million yen.
+純情 | じゅんじょう | adj | unschuldig, arglos | naive, pure-hearted | ساده‌دل | 彼は純情な青年です。 | Er ist ein arglos-ehrlicher junger Mann. | He is a pure-hearted young man.
+効力 | こうりょく | noun | Wirksamkeit, Gültigkeit | effect, validity | اعتبار | この契約は来月から効力を持ちます。 | Dieser Vertrag wird ab nächstem Monat wirksam. | This contract takes effect next month.
+狙う | ねらう | verb | zielen auf, es abgesehen haben auf | to aim at, to target | نشانه گرفتن | 猫が庭の鳥を狙っています。 | Die Katze hat es auf den Vogel im Garten abgesehen. | The cat is stalking the bird in the garden.
+体系 | たいけい | noun | System (geordnetes Ganzes) | system | نظام | 日本の教育の体系について調べています。 | Ich informiere mich über das japanische Bildungssystem. | I am looking into the Japanese education system.
+肯定 | こうてい | noun | Bejahung | affirmation | تأیید | 彼はそのうわさを肯定しませんでした。 | Er hat das Gerücht nicht bestätigt. | He did not confirm the rumour.
+特色 | とくしょく | noun | Besonderheit, Profil | characteristic, feature | ویژگی | この学校の特色は英語の教育です。 | Das Besondere an dieser Schule ist der Englischunterricht. | This school is distinguished by its English education.
+実力 | じつりょく | noun | tatsächliches Können | real ability | توانایی واقعی | 試合で実力を出すことができました。 | Beim Spiel konnte ich mein Können zeigen. | I was able to show my real ability in the match.
+観念 | かんねん | noun | Vorstellung, Begriff | idea, sense, concept | مفهوم | 彼には時間の観念がありません。 | Er hat keinerlei Zeitgefühl. | He has no sense of time.
+平凡 | へいぼん | adj | gewöhnlich, durchschnittlich | ordinary, common | معمولی | 私は平凡な生活が好きです。 | Ich mag ein ganz gewöhnliches Leben. | I like an ordinary life.
+相違 | そうい | noun | Unterschied, Abweichung | difference | تفاوت | 二人の意見には大きな相違があります。 | Zwischen den Meinungen der beiden besteht ein großer Unterschied. | There is a big difference between their opinions.
+重点 | じゅうてん | noun | Schwerpunkt | emphasis, priority | تأکید | 今年は会話の練習に重点を置きます。 | Dieses Jahr legen wir den Schwerpunkt auf Konversationsübungen. | This year we will focus on conversation practice.
+断定 | だんてい | noun | definitive Feststellung | definite conclusion | نتیجه‌گیری قطعی | まだ原因を断定することはできません。 | Die Ursache lässt sich noch nicht eindeutig feststellen. | We cannot yet say definitively what caused it.
+応用 | おうよう | noun | Anwendung, Übertragung | application | به‌کارگیری | この技術はいろいろな分野に応用されています。 | Diese Technik wird in vielen Bereichen angewendet. | This technology is applied in many fields.
+形式 | けいしき | noun | Form, Format | form, format | قالب | 試験は面接の形式で行われます。 | Die Prüfung findet in Form eines Gesprächs statt. | The exam takes the form of an interview.
+思い込む | おもいこむ | verb | fest überzeugt sein (oft irrig) | to be convinced, to assume | گمان بردن | 今日は休みだと思い込んでいました。 | Ich war fest davon überzeugt, heute sei frei. | I was convinced that today was a holiday.
+特殊 | とくしゅ | adj | speziell, besonders | special, particular | خاص | これは特殊な紙で作られています。 | Das ist aus einem Spezialpapier gemacht. | This is made of a special paper.
+推定 | すいてい | noun | Schätzung | estimate | برآورد | この木は樹齢三百年と推定されています。 | Das Alter dieses Baums wird auf dreihundert Jahre geschätzt. | This tree is estimated to be three hundred years old.
+実用 | じつよう | noun | praktische Anwendung | practical use | استفادهٔ عملی | このロボットはまだ実用の段階ではありません。 | Dieser Roboter ist noch nicht praxisreif. | This robot is not yet at the stage of practical use.
+打ち消す | うちけす | verb | dementieren, verneinen | to deny, to negate | تکذیب کردن | 社長はそのうわさを打ち消しました。 | Der Firmenchef hat das Gerücht dementiert. | The company president denied the rumour.
+純粋 | じゅんすい | adj | rein, unverfälscht | pure | خالص | 子供の純粋な気持ちを大切にしたいです。 | Ich möchte die unverfälschten Gefühle der Kinder achten. | I want to cherish children's pure feelings.
+系統 | けいとう | noun | System, Linie | system, line | سلسله | このバスは三つの系統があります。 | Bei diesem Bus gibt es drei Linien. | This bus service has three routes.
+狙い | ねらい | noun | Ziel, Absicht | aim, purpose | هدف | この企画の狙いは若い客を増やすことです。 | Dieses Projekt zielt darauf ab, mehr junge Kundschaft zu gewinnen. | The aim of this project is to attract more young customers.
+実物 | じつぶつ | noun | Original, das Ding selbst | the real thing | اصل | 実物は写真よりずっと大きいです。 | Das Original ist viel größer als auf dem Foto. | The real thing is much bigger than in the photo.
+思い掛けない | おもいがけない | adj | unerwartet | unexpected | غیرمنتظره | 駅で思い掛けない人に会いました。 | Am Bahnhof habe ich jemanden getroffen, mit dem ich nicht gerechnet hatte. | I met someone unexpected at the station.
+特定 | とくてい | noun | Festlegung auf Bestimmtes | specific, particular | مشخص | この薬は特定の病気にだけ使います。 | Diese Arznei verwendet man nur bei bestimmten Krankheiten. | This medicine is used only for specific illnesses.
+空想 | くうそう | noun | Fantasie, Tagtraum | fantasy, daydream | خیال‌پردازی | 子供のころは空想するのが好きでした。 | Als Kind habe ich gern fantasiert. | As a child I liked to daydream.
+活力 | かつりょく | noun | Vitalität, Lebenskraft | vitality | سرزندگی | 朝ご飯は一日の活力になります。 | Das Frühstück gibt Kraft für den ganzen Tag. | Breakfast gives you energy for the whole day.
+同格 | どうかく | noun | gleicher Rang | equal rank | هم‌رتبه | 新しい会社では、二人は同格です。 | In der neuen Firma sind die beiden gleichrangig. | At the new company the two are equal in rank.
+発想 | はっそう | noun | Denkansatz, Idee | way of thinking, idea | طرز فکر | 彼の自由な発想にはいつも驚きます。 | Seine freien Einfälle überraschen mich immer wieder. | His free way of thinking always surprises me.
+標準 | ひょうじゅん | noun | Standard, Norm | standard | استاندارد | これは日本人の体の標準に合わせた大きさです。 | Diese Größe ist an japanische Standardmaße angepasst. | This size matches the standard Japanese body.
+実例 | じつれい | noun | konkretes Beispiel | actual example | مثال واقعی | 先生は実例を挙げて説明しました。 | Der Lehrer hat es anhand konkreter Beispiele erklärt. | The teacher explained it using actual examples.
+特長 | とくちょう | noun | Stärke, besonderer Vorzug | strong point, merit | مزیت | この車の特長は音が静かなことです。 | Der Vorzug dieses Autos ist, dass es leise ist. | The strong point of this car is its quietness.
+矛盾 | むじゅん | noun | Widerspruch | contradiction | تناقض | その二つの意見は矛盾していません。 | Diese beiden Ansichten widersprechen sich nicht. | Those two opinions do not contradict each other.
+目指す | めざす | verb | anstreben | to aim for | هدف قرار دادن | 妹は医者を目指して勉強しています。 | Meine Schwester lernt mit dem Ziel, Ärztin zu werden. | My younger sister is studying to become a doctor.

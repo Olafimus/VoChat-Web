@@ -1,0 +1,39 @@
+group: hobbys
+title: Wintersport | Winter sports | ورزش‌های زمستانی
+description: Ski fahren, rodeln und Schlittschuh laufen – auf der Piste und am Lift. | Skiing, sledding and ice skating, on the slopes and at the lift. | اسکی، سورتمه‌سواری و اسکیت روی یخ، در پیست و کنار تله‌سی‌یژ.
+langs: de, en, fa, ja
+== words
+Ski fahren | verb | A2 | ski | A2 | اسکی کردن | eski kardan | A2 | スキーをする | スキーをする | N5
+rodeln | verb | B2 | sled | B2 | سورتمه‌سواری کردن | surtme-savāri kardan | B2 | そり遊びをする | そりあそびをする | N1
+Schlittschuh laufen | verb | B1 | ice-skate | B1 | اسکیت روی یخ کردن | eskeyt ru-ye yax kardan | B1 | スケートをする | スケートをする | N4
+wedeln | verb | C1 | make short turns | C2 | مارپیچ رفتن | mārpič raftan | C1 | ウェーデルンする | ウェーデルンする | N1
+bremsen | verb | B1 | brake | B1 | ترمز کردن | tormoz kardan | B1 | ブレーキをかける | ブレーキをかける | N2
+stürzen | verb | B1 | fall over | B1 | زمین خوردن | zamin xordan | A2 | 転ぶ | ころぶ | N3
+rutschen | verb | B1 | slip | B1 | سر خوردن | sor xordan | B1 | 滑る | すべる | N3
+anschnallen | verb | B2 | strap on | C1 | محکم بستن | mohkam bastan | B1 | 装着する | そうちゃくする | N1
+frieren | verb | B1 | feel cold | A2 | یخ کردن | yax kardan | B1 | 凍える | こごえる | N1
+sich aufwärmen | verb | B1 | warm up | B1 | گرم شدن | garm šodan | A2 | 体を温める | からだをあたためる | N3
+wachsen | verb | C1 | wax | B2 | واکس زدن | vāks zadan | B1 | ワックスを塗る | ワックスをぬる | N2
+ausleihen | verb | A2 | rent | B1 | کرایه کردن | kerāye kardan | B1 | レンタルする | レンタルする | N3
+Schnee | m | A2 | snow | A2 | برف | barf | A1 | 雪 | ゆき | N5
+Eis | n | A2 | ice | A2 | یخ | yax | A2 | 氷 | こおり | N3
+Piste | f | B1 | slope | B2 | پیست | pist | B1 | ゲレンデ | ゲレンデ | N1
+Lift | m | B1 | ski lift | B2 | تله‌سی‌یژ | tele-siyež | B2 | リフト | リフト | N2
+Seilbahn | f | B1 | cable car | B1 | تله‌کابین | tele-kābin | B1 | ロープウェイ | ロープウェイ | N2
+Skier | pl | A2 | skis | A2 | چوب اسکی | čub-e eski | B1 | スキー板 | スキーいた | N2
+Skistock | m | B2 | ski pole | B2 | باتوم اسکی | bātum-e eski | B2 | ストック | ストック | N2
+Skischuh | m | B1 | ski boot | B2 | کفش اسکی | kafš-e eski | B1 | スキー靴 | スキーぐつ | N3
+Schlitten | m | B1 | sledge | B1 | سورتمه | surtme | B2 | そり | そり | N1
+Skibrille | f | B2 | ski goggles | B2 | عینک اسکی | eynak-e eski | B2 | ゴーグル | ゴーグル | N2
+Helm | m | B1 | helmet | B1 | کلاه ایمنی | kolāh-e imeni | B1 | ヘルメット | ヘルメット | N3
+Handschuh | m | A2 | glove | A2 | دستکش | dastkeš | A2 | 手袋 | てぶくろ | N4
+Mütze | f | A2 | woolly hat | B1 | کلاه بافتنی | kolāh-e bāftani | A2 | ニット帽 | ニットぼう | N2
+Schal | m | A2 | scarf | A2 | شال‌گردن | šāl-gardan | A2 | マフラー | マフラー | N3
+Skikurs | m | B1 | ski lesson | B1 | کلاس اسکی | kelās-e eski | B1 | スキー教室 | スキーきょうしつ | N3
+Skigebiet | n | B1 | ski resort | B2 | پیست اسکی | pist-e eski | B1 | スキー場 | スキーじょう | N3
+Hütte | f | B1 | mountain lodge | B2 | کلبه | kolbe | B1 | 山小屋 | やまごや | N1
+Lawine | f | B2 | avalanche | C1 | بهمن | bahman | B2 | 雪崩 | なだれ | N1
+Schneesturm | m | B2 | blizzard | C1 | کولاک | kulāk | C1 | 吹雪 | ふぶき | N1
+Schneeflocke | f | B2 | snowflake | B2 | دانه برف | dāne-ye barf | B1 | 雪の結晶 | ゆきのけっしょう | N1
+Langlauf | m | B2 | cross-country skiing | C1 | اسکی صحرانوردی | eski-ye sahrā-navardi | C1 | クロスカントリースキー | クロスカントリースキー | N1
+glatt | adj | B1 | slippery | B1 | لیز | liz | B1 | つるつるの | つるつるの | N2

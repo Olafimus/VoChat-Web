@@ -1,0 +1,50 @@
+title: Feine Unterschiede: Verben mit Vorsilbe | Fine distinctions: prefixed verbs | تفاوت‌های ظریف: فعل‌های پیشونددار
+description: Du kannst ähnliche Verben mit Vorsilben sicher unterscheiden. | You can confidently tell similar prefixed verbs apart. | می‌توانید فعل‌های پیشونددارِ مشابه را با اطمینان از هم تشخیص دهید.
+== sentences
+Der Angeklagte beteuerte immer wieder seine Unschuld. | The defendant repeatedly protested his innocence. | متهم بارها بر بی‌گناهی‌اش تأکید کرد.
+Diese Zahlen unterstreichen, wie ernst die Lage ist. | These figures underline how serious the situation is. | این آمار نشان می‌دهد که وضع چقدر جدی است.
+Man sollte die Gefahr nicht verkennen. | One should not misjudge the danger. | نباید خطر را دست کم گرفت.
+Wir müssen dem Trend rechtzeitig entgegenwirken. | We must counteract the trend in good time. | باید به‌موقع با این روند مقابله کنیم.
+Der Roman spiegelt die Sorgen seiner Zeit wider. | The novel reflects the worries of its time. | این رمان نگرانی‌های روزگار خود را بازتاب می‌دهد.
+Sie hat alle Erwartungen weit übertroffen. | She far exceeded all expectations. | او از همهٔ انتظارها بسیار فراتر رفت.
+== words
+begutachten | verb | to inspect, to assess | کارشناسی کردن, ارزیابی کردن | Ein Fachmann soll den Schaden begutachten. | An expert is to assess the damage. | قرار است کارشناسی خسارت را ارزیابی کند.
+entgehen | verb | to escape, to miss | از دست رفتن, پنهان ماندن | Diese Chance sollten Sie sich nicht entgehen lassen. | You should not let this chance slip by. | نباید این فرصت را از دست بدهید.
+missachten | verb | to disregard, to ignore | نادیده گرفتن, زیر پا گذاشتن | Der Fahrer hat die rote Ampel missachtet. | The driver ignored the red light. | راننده چراغ قرمز را نادیده گرفت.
+überbrücken | verb | to bridge, to tide over | پر کردن (فاصله), سر کردن | Mit einem Nebenjob überbrückt sie die Wartezeit. | She bridges the waiting period with a side job. | او با یک کار پاره‌وقت دوران انتظار را سر می‌کند.
+veranlassen | verb | to arrange, to prompt | ترتیب دادن, وادار کردن | Der Direktor veranlasste eine sofortige Überprüfung. | The director ordered an immediate review. | مدیر دستور بررسی فوری داد.
+beharren auf | expr | to insist on | پافشاری کردن بر | Sie beharren auf ihrer ursprünglichen Forderung. | They insist on their original demand. | آن‌ها بر خواستهٔ اولیهٔ خود پافشاری می‌کنند.
+entlarven | verb | to unmask, to expose | رسوا کردن, دست کسی را رو کردن | Ein kleiner Fehler entlarvte den Betrüger. | A small mistake exposed the fraudster. | یک اشتباه کوچک کلاهبردار را رسوا کرد.
+missbilligen | verb | to disapprove of | ناپسند دانستن, تقبیح کردن | Die Eltern missbilligen sein Verhalten. | The parents disapprove of his behaviour. | والدین رفتار او را ناپسند می‌دانند.
+übergehen | verb | to pass over, to ignore | نادیده گرفتن, از قلم انداختن | Bei der Beförderung wurde er wieder übergangen. | He was passed over for promotion again. | در ترفیع باز هم او را نادیده گرفتند.
+verfehlen | verb | to miss | خطا رفتن, نرسیدن به | Der Ball verfehlte das Tor nur knapp. | The ball only just missed the goal. | توپ با فاصلهٔ کمی از دروازه رد شد.
+bekräftigen | verb | to reaffirm, to confirm | تأکید دوباره کردن | Der Sprecher bekräftigte die Haltung der Regierung. | The spokesman reaffirmed the government's position. | سخنگو بار دیگر بر موضع دولت تأکید کرد.
+erschließen | verb | to develop, to open up | توسعه دادن, دایر کردن | Die Firma will neue Märkte erschließen. | The company wants to open up new markets. | شرکت می‌خواهد بازارهای تازه‌ای به دست آورد.
+überfrachten | verb | to overload | بیش از حد پر کردن | Man sollte den Vortrag nicht mit Details überfrachten. | You should not overload the talk with details. | نباید سخنرانی را با جزئیات بیش از حد پر کرد.
+entziehen | verb | to withdraw, to take away | سلب کردن, گرفتن | Die Polizei hat ihm den Führerschein entzogen. | The police took away his driving licence. | پلیس گواهینامه‌اش را گرفت.
+unterlaufen | verb | to happen (of a mistake), to undermine | سر زدن (اشتباه), دور زدن | Bei der Abrechnung ist mir ein Fehler unterlaufen. | I made a mistake in the statement. | در صورت‌حساب اشتباهی از من سر زده است.
+beteuern | verb | to affirm, to protest | سوگند خوردن که, مصرانه گفتن | Er beteuerte, von nichts gewusst zu haben. | He insisted that he had known nothing. | او مصرانه می‌گفت که از هیچ چیز خبر نداشته است.
+ergattern | verb | to snag, to get hold of | به چنگ آوردن | Wir konnten noch zwei Karten für das Konzert ergattern. | We managed to snag two tickets for the concert. | توانستیم دو بلیت کنسرت به چنگ بیاوریم.
+missdeuten | verb | to misinterpret | بد تعبیر کردن | Sein Schweigen wurde als Zustimmung missdeutet. | His silence was misinterpreted as agreement. | سکوتش به اشتباه موافقت تعبیر شد.
+umreißen | verb | to outline | طرح کلی ارائه دادن | Zu Beginn umreißt die Autorin das Problem. | At the outset the author outlines the problem. | نویسنده در آغاز طرحی کلی از مسئله ارائه می‌دهد.
+verwerfen | verb | to reject, to discard | رد کردن, کنار گذاشتن | Nach langem Überlegen verwarf er den Plan. | After long reflection he rejected the plan. | بعد از مدت‌ها فکر، آن نقشه را کنار گذاشت.
+entgegenwirken | verb | to counteract | مقابله کردن | Bewegung kann Rückenschmerzen entgegenwirken. | Exercise can counteract back pain. | تحرک می‌تواند با کمردرد مقابله کند.
+erschüttern | verb | to shake, to shock | تکان دادن, متأثر کردن | Die Nachricht vom Unfall hat alle erschüttert. | The news of the accident shook everyone. | خبر تصادف همه را تکان داد.
+überwiegen | verb | to outweigh, to predominate | غلبه داشتن, چربیدن | Für mich überwiegen die Vorteile deutlich. | For me the advantages clearly outweigh. | به نظر من مزایا به‌وضوح بیشتر است.
+vergegenwärtigen | verb | to bring to mind, to realise | به یاد آوردن, پیش چشم مجسم کردن | Man muss sich die damalige Lage vergegenwärtigen. | One has to picture the situation at that time. | باید وضع آن زمان را پیش چشم مجسم کرد.
+entrinnen | verb | to escape | گریختن, جان سالم به در بردن | Die Familie konnte den Flammen knapp entrinnen. | The family narrowly escaped the flames. | خانواده به‌زحمت از شعله‌ها جان سالم به در برد.
+missgönnen | verb | to begrudge | حسادت ورزیدن به, روا نداشتن | Niemand will ihr den Erfolg missgönnen. | Nobody wants to begrudge her the success. | هیچ‌کس نمی‌خواهد به موفقیتش حسادت کند.
+übertreffen | verb | to surpass, to exceed | پیشی گرفتن, فراتر رفتن | Das Ergebnis übertrifft unsere kühnsten Hoffnungen. | The result surpasses our wildest hopes. | نتیجه از جسورانه‌ترین امیدهای ما فراتر است.
+verkennen | verb | to misjudge, to fail to recognise | درست نشناختن, دست کم گرفتن | Sie verkennen den Ernst der Lage. | You misjudge the seriousness of the situation. | شما وخامت اوضاع را درست درک نمی‌کنید.
+widerstreben | verb | to go against the grain | خوش نیامدن, با میل نبودن | Es widerstrebt mir, andere zu belügen. | Lying to others goes against my grain. | دروغ گفتن به دیگران با طبعم جور نیست.
+entsprechen | verb | to correspond to, to meet | مطابق بودن, برآوردن | Die Ware entspricht nicht der Beschreibung. | The goods do not match the description. | کالا با توضیحات مطابقت ندارد.
+ersinnen | verb | to devise, to think up | تدبیر کردن, از خود درآوردن | Die Kinder ersannen ein neues Spiel. | The children devised a new game. | بچه‌ها بازی تازه‌ای از خودشان درآوردند.
+umgehen | verb | to circumvent, to avoid | دور زدن | Manche versuchen, die Steuern geschickt zu umgehen. | Some people try to cleverly circumvent taxes. | بعضی‌ها می‌کوشند زیرکانه مالیات را دور بزنند.
+unterschlagen | verb | to embezzle, to withhold | اختلاس کردن, پنهان نگه داشتن | Der Kassierer hat jahrelang Geld unterschlagen. | The cashier embezzled money for years. | صندوقدار سال‌ها پول اختلاس کرده است.
+verleiten | verb | to tempt, to lead astray | وسوسه کردن, اغوا کردن | Die niedrigen Preise verleiten zum Kaufen. | The low prices tempt people to buy. | قیمت‌های پایین آدم را وسوسهٔ خرید می‌کند.
+widerspiegeln | verb | to reflect, to mirror | بازتاب دادن, منعکس کردن | Die Zahlen spiegeln die Stimmung im Land wider. | The figures reflect the mood in the country. | این ارقام حال و هوای کشور را منعکس می‌کنند.
+erwirken | verb | to obtain, to secure | (با پیگیری) گرفتن, به دست آوردن | Der Anwalt konnte einen Aufschub erwirken. | The lawyer was able to obtain a postponement. | وکیل توانست مهلت بگیرد.
+unterstreichen | verb | to underline, to emphasise | تأکید کردن, برجسته کردن | Er unterstrich die Bedeutung guter Bildung. | He emphasised the importance of good education. | او بر اهمیت آموزش خوب تأکید کرد.
+verschmähen | verb | to spurn, to turn down | پس زدن, رد کردن | Ein Stück Kuchen verschmäht er nie. | He never turns down a piece of cake. | او هیچ‌وقت یک تکه کیک را رد نمی‌کند.
+zergliedern | verb | to dissect, to break down | تجزیه کردن | Der Forscher zergliedert den Text in einzelne Abschnitte. | The researcher breaks the text down into individual sections. | پژوهشگر متن را به بخش‌های جداگانه تجزیه می‌کند.
+zerrütten | verb | to wreck, to ruin (relationships, health) | از هم پاشاندن, ویران کردن | Der ständige Streit hat die Ehe zerrüttet. | The constant arguing wrecked the marriage. | دعوای دائمی زندگی زناشویی را از هم پاشاند.

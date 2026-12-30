@@ -1,0 +1,50 @@
+title: Medien und Information | Media and information | رسانه و اطلاعات
+description: Du kannst über Nachrichten, das Internet und den Umgang mit Daten sprechen. | You can talk about news, the internet and handling data. | شما می‌توانید درباره‌ی خبرها، اینترنت و حفظ داده‌ها صحبت کنید.
+== sentences
+Die Journalistin führt ein Interview für den Rundfunk. | The journalist is doing an interview for broadcasting. | آن خبرنگار زن برای رادیو و تلویزیون مصاحبه می‌کند.
+Diese Meldung ist nur ein Gerücht ohne Quelle. | This report is just a rumour without a source. | این خبر فقط شایعه‌ای بدون منبع است.
+In sozialen Netzwerken sollte man den Datenschutz ernst nehmen. | On social networks you should take data protection seriously. | در شبکه‌های اجتماعی باید حفظ داده‌ها را جدی گرفت.
+Ich habe den Link angeklickt und den Artikel gelesen. | I clicked the link and read the article. | روی پیوند کلیک کردم و مقاله را خواندم.
+Freie Medien und Meinungsfreiheit sind für die Öffentlichkeit wichtig. | Free media and freedom of speech are important for the public. | رسانه‌های آزاد و آزادی بیان برای جامعه مهم‌اند.
+Der Fernsehsender überträgt das Spiel live. | The TV station is broadcasting the match live. | شبکه‌ی تلویزیونی بازی را زنده پخش می‌کند.
+== words
+Medien | pl | media | رسانه‌ها | Die Medien berichten viel über die Wahl. | The media report a lot about the election. | رسانه‌ها درباره‌ی انتخابات زیاد گزارش می‌دهند.
+Umfrage | f | survey, poll | نظرسنجی | Laut einer Umfrage lesen viele online. | According to a survey, many people read online. | طبق یک نظرسنجی خیلی‌ها آنلاین می‌خوانند.
+Leser | m | reader | خواننده (ی متن) | Der Leser schreibt einen Brief an die Zeitung. | The reader writes a letter to the newspaper. | خواننده‌ای برای روزنامه نامه می‌نویسد.
+klicken | verb | to click | کلیک کردن | Klicken Sie hier, um weiterzulesen. | Click here to read on. | برای ادامه‌ی خواندن اینجا کلیک کنید.
+Schlagzeile | f | headline | تیتر خبر | Die Schlagzeile auf Seite eins ist riesig. | The headline on page one is huge. | تیتر صفحه‌ی اول خیلی بزرگ است.
+Nutzer | m | user | کاربر | Jeder Nutzer braucht ein sicheres Passwort. | Every user needs a secure password. | هر کاربر به رمز امنی نیاز دارد.
+Presse | f | press | مطبوعات | Die Presse hat sofort davon erfahren. | The press found out about it immediately. | مطبوعات فوراً از آن باخبر شدند.
+öffentlich | adj | public | عمومی, علنی | Die Bibliothek ist für alle öffentlich. | The library is open to the public. | کتابخانه برای همه عمومی است.
+Rundfunk | m | broadcasting | رادیو و تلویزیون | Der öffentliche Rundfunk kostet einen Beitrag. | Public broadcasting costs a fee. | رادیو و تلویزیون عمومی حق اشتراک دارد.
+Link | m | link | پیوند, لینک | Ich schicke dir den Link per Handy. | I'll send you the link by phone. | لینک را با گوشی برایت می‌فرستم.
+Journalist | m | journalist | روزنامه‌نگار | Der Journalist schreibt über die Umwelt. | The journalist writes about the environment. | روزنامه‌نگار درباره‌ی محیط زیست می‌نویسد.
+Daten | pl | data | داده‌ها, اطلاعات | Meine Daten möchte ich nicht weitergeben. | I don't want to share my data. | نمی‌خواهم اطلاعاتم را در اختیار کسی بگذارم.
+posten | verb | to post (online) | پست گذاشتن | Sie postet jeden Tag Fotos vom Essen. | She posts photos of food every day. | او هر روز از غذا عکس می‌گذارد.
+Überschrift | f | heading, title | عنوان | Die Überschrift passt nicht zum Text. | The heading doesn't match the text. | عنوان با متن جور نیست.
+Sender | m | channel, station | شبکه, ایستگاه پخش | Auf welchem Sender läuft die Serie? | Which channel is the series on? | سریال از کدام شبکه پخش می‌شود؟
+kommentieren | verb | to comment | نظر دادن, تفسیر کردن | Viele Leute kommentieren den Beitrag. | Many people are commenting on the post. | خیلی‌ها زیر این پست نظر می‌دهند.
+Reporter | m | reporter | گزارشگر | Der Reporter steht direkt vor dem Rathaus. | The reporter is standing right in front of the town hall. | گزارشگر درست جلوی شهرداری ایستاده است.
+Profil | n | profile | پروفایل, نمایه | Mein Profil ist nur für Freunde sichtbar. | My profile is only visible to friends. | پروفایل من فقط برای دوستانم قابل دیدن است.
+übertragen | verb | to broadcast, to transmit | پخش کردن, منتقل کردن | Das Radio überträgt das Konzert direkt. | The radio is broadcasting the concert live. | رادیو کنسرت را زنده پخش می‌کند.
+Gerücht | n | rumour | شایعه | Das Gerücht verbreitet sich sehr schnell. | The rumour is spreading very quickly. | شایعه خیلی سریع پخش می‌شود.
+Webseite | f | web page | صفحه‌ی وب | Auf der Webseite finden Sie alle Termine. | You will find all the dates on the web page. | همه‌ی تاریخ‌ها را در صفحه‌ی وب می‌یابید.
+Artikel | m | article | مقاله | Ich habe einen Artikel über Schlaf gelesen. | I read an article about sleep. | مقاله‌ای درباره‌ی خواب خواندم.
+Meinungsfreiheit | f | freedom of speech | آزادی بیان | Die Meinungsfreiheit ist ein wichtiges Recht. | Freedom of speech is an important right. | آزادی بیان حقی مهم است.
+anklicken | verb | to click on | کلیک کردن روی | Diese Werbung sollte man nicht anklicken. | You shouldn't click on this ad. | روی این تبلیغ نباید کلیک کرد.
+Quelle | f | source | منبع | Nenne bitte die Quelle deiner Information. | Please name the source of your information. | لطفاً منبع اطلاعاتت را بگو.
+Zeitungsanzeige | f | newspaper advertisement | آگهی روزنامه | Er fand die Wohnung über eine Zeitungsanzeige. | He found the flat through a newspaper ad. | او خانه را از طریق آگهی روزنامه پیدا کرد.
+privat | adj | private | خصوصی | Das Foto ist privat, bitte nicht teilen. | The photo is private, please don't share it. | این عکس خصوصی است، لطفاً آن را به اشتراک نگذارید.
+Interview | n | interview | مصاحبه | Der Schauspieler gibt heute kein Interview. | The actor isn't giving any interviews today. | بازیگر امروز مصاحبه نمی‌کند.
+Suchmaschine | f | search engine | موتور جست‌وجو | Die Suchmaschine zeigt tausend Ergebnisse. | The search engine shows a thousand results. | موتور جست‌وجو هزار نتیجه نشان می‌دهد.
+Meldung | f | news report, notice | خبر, اطلاعیه | Gerade kommt eine wichtige Meldung herein. | An important news report is just coming in. | همین الان خبر مهمی رسیده است.
+Journalistin | f | journalist (female) | روزنامه‌نگار زن | Die Journalistin stellt kritische Fragen. | The journalist asks critical questions. | آن روزنامه‌نگار زن پرسش‌های انتقادی می‌پرسد.
+soziale Netzwerke | expr | social networks | شبکه‌های اجتماعی | Soziale Netzwerke kosten mich viel Zeit. | Social networks take up a lot of my time. | شبکه‌های اجتماعی وقت زیادی از من می‌گیرند.
+Fernsehsender | m | TV station | شبکه‌ی تلویزیونی | Der Fernsehsender zeigt abends Nachrichten. | The TV station shows the news in the evening. | شبکه‌ی تلویزیونی شب‌ها اخبار پخش می‌کند.
+Kommentar | m | comment | نظر, تفسیر | Sein Kommentar unter dem Foto war nett. | His comment under the photo was nice. | نظر او زیر عکس محبت‌آمیز بود.
+Hörer | m | listener | شنونده | Viele Hörer rufen beim Radio an. | Many listeners call the radio station. | شنونده‌های زیادی با رادیو تماس می‌گیرند.
+Datenschutz | m | data protection | حفاظت از داده‌ها | Der Datenschutz ist in Europa sehr streng. | Data protection is very strict in Europe. | قانون حفاظت از داده‌ها در اروپا خیلی سخت‌گیرانه است.
+Internetseite | f | website | وب‌سایت | Die Internetseite der Stadt ist übersichtlich. | The city's website is clear and easy to use. | وب‌سایت شهر مرتب و خواناست.
+Übertragung | f | broadcast, transmission | پخش, انتقال | Die Übertragung beginnt um halb neun. | The broadcast starts at half past eight. | پخش ساعت هشت‌ونیم شروع می‌شود.
+Öffentlichkeit | f | the public | افکار عمومی, عموم مردم | Die Öffentlichkeit hat lange nichts davon gewusst. | The public knew nothing about it for a long time. | عموم مردم مدت‌ها از آن خبر نداشتند.
+aktuell | adj | current, up to date | تازه, روز | Die Zeitung berichtet über aktuelle Ereignisse. | The newspaper reports on current events. | روزنامه درباره‌ی رویدادهای روز گزارش می‌دهد.

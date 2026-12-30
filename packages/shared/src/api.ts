@@ -1,4 +1,7 @@
+import type { GlyphScript } from "./glyphs.js";
+import type { FormMatch } from "./morph/types.js";
 import type { CEFR_LEVELS, LangCode } from "./languages.js";
+import type { LocalText } from "./i18n.js";
 
 /** Öffentliche API-Typen zwischen Backend und Web-App. */
 
@@ -88,6 +91,8 @@ export interface LexemeDetail extends LexemeSummary {
   categories: { name: string; kind: string }[];
   /** Lautschrift aus dem Wörterbuch (z. B. Wiktionary). */
   ipa?: string | null;
+  /** Beugungsklasse (Japanisch, JMdict: „v5k“, „adj-i“), für regelhaft gebildete Formen. */
+  inflection?: string | null;
   /** Aussprache-Aufnahmen mit freier Lizenz (z. B. Lingua Libre / Wikimedia Commons). */
   audio?: AudioRecording[];
   /** Gebeugte Formen mit grammatischen Tags (siehe grammar.ts, groupForms für die Anzeige). */
@@ -131,14 +136,23 @@ export interface CatalogItem {
   cefr: string | null;
   /** Häufigkeitsrang (nur bei eingebauten Lernpfaden). */
   rank?: number | null;
+  /** Kuratierte Bedeutungen je Sprache (nur serverintern; Antworten enthalten die passende in `gloss`). */
+  glosses?: Partial<Record<"de" | "en" | "fa" | "ja", string>>;
 }
 
 export interface CatalogCollection {
   id: string;
   kind: "path" | "media";
   mediaType: string | null;
+  /** Deutsch; `titleText`/`descriptionText` enthalten alle Sprachfassungen, die Oberfläche wählt mit `localText()`. */
   title: string;
   description: string;
+  titleText?: LocalText;
+  descriptionText?: LocalText;
+  /** Gruppe der VoChat-Sammlung (Schlüssel aus `COLLECTION_GROUPS`). */
+  group?: string;
+  /** Niveaus der enthaltenen Wörter, leichtestes zuerst. */
+  levels?: (typeof CEFR_LEVELS)[number][];
   lang: LangCode;
   level: (typeof CEFR_LEVELS)[number] | null;
   ownerName: string;
@@ -151,13 +165,15 @@ export interface CatalogCollection {
   sentences?: { text: string; translation: string; translationLang: string }[];
   /** Position in einer Reihe aufeinander aufbauender Schritte (1 = Anfang). */
   step?: number;
+  /** Geübte Formen dieses Schritts (Slot-IDs des Grammatik-Katalogs). */
+  grammar?: string[];
 }
 
 /** Station im empfohlenen Lernpfad: Schrift lernen, ein Wort-Schritt oder eine Sammlung (Lied, Thema). */
 export type RoadmapStation =
-  | { kind: "glyphs"; script: "hiragana" | "katakana" | "kanji" }
-  | { kind: "words"; path: CatalogCollection }
-  | { kind: "collection"; collection: CatalogCollection; note: string };
+  | { kind: "glyphs"; script: GlyphScript }
+  | { kind: "words"; path: CatalogCollection; /** Wörter der Einheit, nur bei Niveau-Pfaden (für den Fortschritt). */ lemmas?: string[] }
+  | { kind: "collection"; collection: CatalogCollection; note: string; noteText?: LocalText };
 
 /** Lernstand gegen eine Referenzliste (z. B. JLPT N5 oder CEFR A1). */
 export interface LevelCheck {
@@ -174,7 +190,7 @@ export interface LevelCheck {
 }
 
 export interface SyncChange {
-  entity: "cards" | "messages" | "reviews" | "collections" | "notes" | "goals" | "glyphs";
+  entity: "cards" | "messages" | "reviews" | "collections" | "notes" | "goals" | "glyphs" | "forms" | "practice";
   row: Record<string, unknown>;
 }
 
@@ -195,8 +211,17 @@ export interface ExtractResult {
   matches: LexemeSummary[];
   /** Wörter ohne Treffer. */
   unknown: string[];
-  /** Gebeugte Formen aus dem Text je Lexem-ID (z. B. 12 → ["aß"] für „essen“). */
-  forms?: Record<number, string[]>;
+  /** So steht das Wort im Text, je Lexem-ID, mit grammatischer Bestimmung (z. B. 12 → „aß“, 3. Person Singular Präteritum). */
+  forms?: Record<number, FormMatch[]>;
+  /** Nur auf Wunsch: „gemeint war vielleicht …“ für Wörter aus `unknown` (Lesefehler der Texterkennung), beste zuerst. */
+  suggestions?: Record<string, WordSuggestion[]>;
+}
+
+/** Vermutete Lesart eines nicht gefundenen Worts. Wird nie ohne Zustimmung übernommen. */
+export interface WordSuggestion {
+  /** So stünde es im Text; zwei Wörter, wenn das Leerzeichen fehlte. */
+  text: string;
+  words: { lexeme: LexemeSummary; form: FormMatch }[];
 }
 
 // ---- Admin: Daten-Importe und Seeds ---------------------------------------

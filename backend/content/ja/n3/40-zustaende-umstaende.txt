@@ -1,0 +1,50 @@
+title: Lage, Umstände und Dinge | Situations, circumstances and things | وضعیت، شرایط و امور
+description: Du kannst eine Lage beschreiben, etwas überprüfen und über Umstände und Einflüsse sprechen. | You can describe a situation, check things and talk about circumstances and influences. | شما می‌توانید وضعیتی را شرح دهید، چیزی را بررسی کنید و از شرایط و تأثیرها حرف بزنید.
+== sentences
+現場の状況を確認してから、報告します。 | Ich berichte, nachdem ich die Lage vor Ort überprüft habe. | I will report after checking the situation on site.
+この地域の環境は、人の生活に大きな影響を与えます。 | Die Umwelt dieser Region hat großen Einfluss auf das Leben der Menschen. | The environment of this area strongly affects people's lives.
+山の上には見事な風景が広がっていました。 | Oben auf dem Berg breitete sich eine prächtige Landschaft aus. | A magnificent landscape stretched out on top of the mountain.
+一人一人の立場や事情は様々です。 | Die Lage und die Umstände jedes Einzelnen sind verschieden. | Each person's position and circumstances differ.
+友達が入院したので、見舞いに行きました。 | Mein Freund lag im Krankenhaus, also habe ich ihn besucht. | My friend was in hospital, so I went to visit him.
+朝早く目が覚めて、鳥の様子を観察しました。 | Ich bin früh aufgewacht und habe die Vögel beobachtet. | I woke up early and observed the birds.
+== words
+覚める | さめる | verb | aufwachen | to wake up | بیدار شدن | 今朝は五時に目が覚めました。 | Heute Morgen bin ich um fünf aufgewacht. | I woke up at five this morning.
+事情 | じじょう | noun | Umstände, Gründe | circumstances | شرایط, ماجرا | 家の事情で、仕事を休みました。 | Aus familiären Gründen habe ich nicht gearbeitet. | I took time off for family reasons.
+環境 | かんきょう | noun | Umwelt, Umgebung | environment | محیط, محیط زیست | 静かな環境で勉強したいです。 | Ich möchte in ruhiger Umgebung lernen. | I want to study in a quiet environment.
+影 | かげ | noun | Schatten (Umriss) | shadow | سایه (شبح) | 夕方になると、影が長くなります。 | Am Abend werden die Schatten länger. | In the evening the shadows grow long.
+確認 | かくにん | noun | Überprüfung, Bestätigung | confirmation, check | تأیید, وارسی | 予約の時間を確認してください。 | Bitte überprüfen Sie die Zeit Ihrer Reservierung. | Please check the time of your booking.
+事 | こと | noun | Sache, Angelegenheit | thing, matter | چیز, موضوع | 大切な事を忘れていました。 | Ich hatte etwas Wichtiges vergessen. | I had forgotten something important.
+傾向 | けいこう | noun | Tendenz, Trend | tendency, trend | گرایش, روند | 若い人は車を持たない傾向があります。 | Junge Leute neigen dazu, kein Auto zu besitzen. | Young people tend not to own cars.
+地下 | ちか | noun | Untergeschoss, Untergrund | basement, underground | زیرزمین | 駐車場は地下にあります。 | Der Parkplatz befindet sich im Untergeschoss. | The car park is in the basement.
+現れる | あらわれる | verb | erscheinen, sich zeigen | to appear | ظاهر شدن, پدیدار شدن | 雲の間から月が現れました。 | Zwischen den Wolken erschien der Mond. | The moon appeared from between the clouds.
+常識 | じょうしき | noun | gesunder Menschenverstand, Allgemeinwissen | common sense | عقل سلیم, دانسته‌ی همگانی | そんなことは常識です。 | So etwas weiß doch jeder. | That is common knowledge.
+見事 | みごと | adj | prächtig, hervorragend | splendid, magnificent | عالی, باشکوه | 庭の桜が見事に咲きました。 | Die Kirschbäume im Garten sind herrlich erblüht. | The cherry trees in the garden have bloomed beautifully.
+状態 | じょうたい | noun | Zustand | state, condition | حالت, وضع | 中古ですが、状態はとてもいいです。 | Es ist gebraucht, aber in sehr gutem Zustand. | It is second-hand, but in very good condition.
+自身 | じしん | noun | selbst | oneself | خود, خویشتن | 自分自身でよく考えてください。 | Denken Sie bitte selbst gut darüber nach. | Please think it over carefully for yourself.
+場面 | ばめん | noun | Szene, Situation | scene, situation | صحنه, موقعیت | 映画の最後の場面で泣きました。 | Bei der letzten Szene des Films habe ich geweint. | I cried at the last scene of the film.
+影響 | えいきょう | noun | Einfluss, Auswirkung | influence, effect | تأثیر | 台風の影響で電車が遅れています。 | Wegen des Taifuns haben die Züge Verspätung. | The trains are delayed because of the typhoon.
+級 | きゅう | noun | Stufe, Klasse | grade, level | درجه, سطح | 私は水泳の二級を持っています。 | Ich habe im Schwimmen den zweiten Grad. | I have a second-class swimming certificate.
+状況 | じょうきょう | noun | Lage, Situation | situation, circumstances | وضعیت, اوضاع | 今の状況を説明してください。 | Erklären Sie bitte die aktuelle Lage. | Please explain the current situation.
+物音 | ものおと | noun | Geräusch | noise, sound | صدا | 夜中に変な物音が聞こえました。 | Mitten in der Nacht war ein seltsames Geräusch zu hören. | I heard a strange noise in the middle of the night.
+地位 | ちい | noun | Stellung, Position | status, position | مقام, جایگاه | 彼は会社で高い地位にいます。 | Er hat in der Firma eine hohe Stellung. | He holds a high position in the company.
+現実 | げんじつ | noun | Wirklichkeit, Realität | reality | واقعیت | 夢と現実は違います。 | Traum und Wirklichkeit sind zweierlei. | Dreams and reality are different.
+監督 | かんとく | noun | Regisseur, Trainer, Aufsicht | director, coach, supervision | کارگردان, سرمربی | この映画の監督は有名です。 | Der Regisseur dieses Films ist berühmt. | The director of this film is famous.
+確かめる | たしかめる | verb | sich vergewissern, prüfen | to make sure, to check | مطمئن شدن, وارسی کردن | かぎがかかっているか確かめました。 | Ich habe nachgesehen, ob abgeschlossen ist. | I checked whether the door was locked.
+場 | ば | noun | Ort, Stelle | place, spot | محل, جا | その場ですぐに返事をしました。 | Ich habe an Ort und Stelle geantwortet. | I answered right there and then.
+水準 | すいじゅん | noun | Niveau, Standard | level, standard | سطح, معیار | この国は生活の水準が高いです。 | Dieses Land hat einen hohen Lebensstandard. | This country has a high standard of living.
+物事 | ものごと | noun | Dinge, Angelegenheiten | things, matters | امور, مسائل | 彼は物事をよく考えてから決めます。 | Er denkt gründlich über die Dinge nach, bevor er entscheidet. | He thinks things over carefully before deciding.
+光景 | こうけい | noun | Anblick, Szenerie | scene, sight | منظره, صحنه | それは忘れられない光景でした。 | Es war ein unvergesslicher Anblick. | It was an unforgettable sight.
+確実 | かくじつ | adj | sicher, zuverlässig | certain, reliable | قطعی, مطمئن | 早く出れば、確実に間に合います。 | Wenn wir früh losgehen, schaffen wir es sicher. | If we leave early, we will certainly make it in time.
+地域 | ちいき | noun | Gegend, Region | area, region | منطقه, ناحیه | この地域は米が有名です。 | Diese Gegend ist für ihren Reis bekannt. | This region is famous for its rice.
+現状 | げんじょう | noun | Status quo, gegenwärtiger Stand | current situation, status quo | وضع موجود | 現状を変えるのは難しいです。 | Den jetzigen Zustand zu ändern ist schwer. | It is hard to change the status quo.
+型 | かた | noun | Form, Modell, Typ | mould, model, type | قالب, مدل | これは少し古い型の車です。 | Das ist ein etwas älteres Automodell. | This is a slightly older model of car.
+陰 | かげ | noun | Schatten (schattige Stelle) | shade | سایه (جای خنک) | 暑いので、木の陰で休みました。 | Weil es heiß war, habe ich im Schatten eines Baumes gerastet. | It was hot, so I rested in the shade of a tree.
+様々 | さまざま | adj | verschiedenste, allerlei | various | گوناگون, مختلف | 町には様々な国の人が住んでいます。 | In der Stadt leben Menschen aus den verschiedensten Ländern. | People from various countries live in the town.
+立場 | たちば | noun | Standpunkt, Lage | standpoint, position | موضع, جایگاه | 相手の立場になって考えましょう。 | Versetzen wir uns in die Lage des anderen. | Let us put ourselves in the other person's position.
+現象 | げんしょう | noun | Phänomen, Erscheinung | phenomenon | پدیده | 虹は自然の現象です。 | Der Regenbogen ist eine Naturerscheinung. | A rainbow is a natural phenomenon.
+風景 | ふうけい | noun | Landschaft | scenery, landscape | چشم‌انداز | 窓から見える風景がきれいです。 | Die Landschaft vor dem Fenster ist schön. | The view from the window is beautiful.
+見舞い | みまい | noun | Krankenbesuch, Genesungswunsch | visit to a sick person | عیادت | 見舞いに果物を持って行きました。 | Zum Krankenbesuch habe ich Obst mitgebracht. | I took fruit when I visited the patient.
+地 | ち | noun | Boden, Erde, Ort | ground, land, place | زمین, سرزمین | 飛行機が地に下りました。 | Das Flugzeug ist auf dem Boden gelandet. | The plane came down to the ground.
+現れ | あらわれ | noun | Ausdruck, Zeichen | expression, sign | نشانه, جلوه | この手紙は感謝の現れです。 | Dieser Brief ist ein Ausdruck der Dankbarkeit. | This letter is an expression of gratitude.
+観察 | かんさつ | noun | Beobachtung | observation | مشاهده | 夏休みに花の観察をしました。 | In den Sommerferien habe ich Blumen beobachtet. | During the summer holidays I observed flowers.
+一人一人 | ひとりひとり | noun | jeder Einzelne | each one, one by one | تک‌تک افراد | 先生は一人一人の名前を呼びました。 | Die Lehrerin rief jeden Einzelnen beim Namen. | The teacher called each one by name.

@@ -1,0 +1,38 @@
+group: haushalt
+title: Bad und Körperpflege | Bathroom and grooming | حمام و بهداشت فردی
+description: Duschen, föhnen, rasieren und alles, was im Bad herumsteht. | Showering, blow-drying, shaving and everything in the bathroom. | دوش گرفتن، سشوار کشیدن، اصلاح و وسایل حمام.
+langs: de, en, fa, ja
+== words
+duschen | verb | A1 | shower | A2 | دوش گرفتن | duš gereftan | A2 | シャワーを浴びる | シャワーをあびる | N5
+baden | verb | A2 | take a bath | A2 | حمام کردن | hammām kardan | A2 | お風呂に入る | おふろにはいる | N5
+sich waschen | verb | A2 | wash up | B1 | دست و رو شستن | dast o ru šostan | A2 | 顔や手を洗う | かおやてをあらう | N4
+Zähne putzen | expr | A1 | brush one's teeth | A2 | مسواک زدن | mesvāk zadan | A2 | 歯を磨く | はをみがく | N4
+föhnen | verb | B1 | blow-dry | B2 | سشوار کشیدن | sešvār kešidan | B1 | ドライヤーをかける | ドライヤーをかける | N3
+sich rasieren | verb | B1 | shave | B1 | ریش تراشیدن | riš tarāšidan | B1 | ひげを剃る | ひげをそる | N1
+sich kämmen | verb | B1 | comb one's hair | B1 | شانه کردن | šāne kardan | B1 | 髪をとかす | かみをとかす | N1
+sich schminken | verb | B1 | put on make-up | B1 | آرایش کردن | ārāyeš kardan | B1 | 化粧する | けしょうする | N3
+sich abschminken | verb | C1 | remove make-up | C1 | آرایش را پاک کردن | ārāyeš rā pāk kardan | B2 | 化粧を落とす | けしょうをおとす | N2
+sich eincremen | verb | B2 | apply lotion | C1 | کرم زدن | kerem zadan | B1 | クリームを塗る | クリームをぬる | N2
+Nägel schneiden | expr | B1 | cut one's nails | B1 | ناخن گرفتن | nāxon gereftan | B1 | 爪を切る | つめをきる | N2
+gurgeln | verb | C1 | gargle | C1 | غرغره کردن | qarqare kardan | C1 | うがいをする | うがいをする | N2
+Dusche | f | A1 | shower cubicle | B1 | دوش | duš | A2 | シャワー | シャワー | N5
+Badewanne | f | A2 | bathtub | B1 | وان | vān | B1 | 浴槽 | よくそう | N1
+Waschbecken | n | B1 | washbasin | B2 | روشویی | rušuyi | B1 | 洗面台 | せんめんだい | N2
+Toilette | f | A1 | toilet | A1 | دستشویی | dastšuyi | A1 | トイレ | トイレ | N5
+Toilettenpapier | n | A2 | toilet paper | B1 | دستمال توالت | dastmāl-e tuvālet | A2 | トイレットペーパー | トイレットペーパー | N3
+Handtuch | n | A2 | towel | A2 | حوله | howle | A2 | タオル | タオル | N4
+Seife | f | A2 | soap | A2 | صابون | sābun | A2 | 石けん | せっけん | N4
+Shampoo | n | A2 | shampoo | A2 | شامپو | šāmpu | A2 | シャンプー | シャンプー | N3
+Zahnbürste | f | A2 | toothbrush | A2 | مسواک | mesvāk | A2 | 歯ブラシ | はブラシ | N3
+Zahnpasta | f | A2 | toothpaste | A2 | خمیردندان | xamirdandān | A2 | 歯磨き粉 | はみがきこ | N3
+Zahnseide | f | C1 | dental floss | C1 | نخ دندان | nax-e dandān | B2 | デンタルフロス | デンタルフロス | N1
+Föhn | m | B1 | hairdryer | B1 | سشوار | sešvār | B1 | ドライヤー | ドライヤー | N3
+Rasierer | m | B2 | razor | B2 | ریش‌تراش | rištarāš | B2 | かみそり | かみそり | N1
+Kamm | m | B1 | comb | B2 | شانه | šāne | B1 | くし | くし | N1
+Haarbürste | f | B2 | hairbrush | B2 | برس مو | bores-e mu | B2 | ヘアブラシ | ヘアブラシ | N2
+Schere | f | A2 | scissors | B1 | قیچی | qeyči | B1 | はさみ | はさみ | N3
+Pinzette | f | C1 | tweezers | C1 | موچین | močin | C1 | 毛抜き | けぬき | N1
+Deo | n | B1 | deodorant | B2 | دئودورانت | deodorānt | B2 | 制汗剤 | せいかんざい | N1
+Sonnencreme | f | B1 | sunscreen | B1 | کرم ضدآفتاب | kerem-e zedd-e āftāb | B1 | 日焼け止め | ひやけどめ | N2
+Wattestäbchen | n | C1 | cotton swab | C1 | گوش‌پاک‌کن | gušpākkon | B2 | 綿棒 | めんぼう | N1
+Waage | f | B1 | scales | B1 | ترازو | tarāzu | B1 | 体重計 | たいじゅうけい | N2

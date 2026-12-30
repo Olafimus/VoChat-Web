@@ -1,0 +1,50 @@
+title: Krankheit und Behandlung | Illness and treatment | بیماری و درمان
+description: Du kannst Beschwerden beschreiben und eine Behandlung verstehen. | You can describe symptoms and understand a treatment. | شما می‌توانید ناراحتی‌های خود را شرح دهید و روش درمان را بفهمید.
+== sentences
+Mein Hausarzt hat mich an einen Facharzt überwiesen. | My family doctor has referred me to a specialist. | پزشک خانواده‌ام من را به متخصص ارجاع داده است.
+Bei Übelkeit und Schwindel sollte man sich hinlegen. | If you feel sick and dizzy, you should lie down. | هنگام تهوع و سرگیجه بهتر است دراز بکشید.
+Die Diagnose war eine Entzündung im Gelenk. | The diagnosis was an inflammation in the joint. | تشخیص، التهاب مفصل بود.
+Nach der Operation braucht sie gute Pflege. | After the operation she needs good care. | او پس از عمل به مراقبت خوب نیاز دارد.
+Der Krankenwagen brachte den Mann in die Notaufnahme. | The ambulance took the man to the emergency room. | آمبولانس مرد را به بخش اورژانس برد.
+Diese Infektion ist ansteckend, also bleib zu Hause. | This infection is contagious, so stay at home. | این عفونت مسری است، پس در خانه بمان.
+== words
+Krankheit | f | illness, disease | بیماری | Nach der Krankheit ist er noch sehr schwach. | He is still very weak after the illness. | او پس از بیماری هنوز خیلی ضعیف است.
+Narkose | f | anaesthesia | بیهوشی | Während der Narkose spürt man gar nichts. | Under anaesthesia you feel nothing at all. | در حالت بیهوشی آدم هیچ چیزی حس نمی‌کند.
+impfen | verb | to vaccinate | واکسن زدن | Die Ärztin impft das Baby gegen Masern. | The doctor vaccinates the baby against measles. | پزشک نوزاد را علیه سرخک واکسینه می‌کند.
+Magen | m | stomach | معده | Mir tut seit heute Morgen der Magen weh. | My stomach has been hurting since this morning. | از صبح امروز معده‌ام درد می‌کند.
+Klinik | f | clinic, hospital | درمانگاه, کلینیک | Er liegt seit Montag in der Klinik. | He has been in the clinic since Monday. | او از دوشنبه در کلینیک بستری است.
+Symptom | n | symptom | علامت بیماری | Husten ist ein typisches Symptom bei Erkältung. | A cough is a typical symptom of a cold. | سرفه یک علامت معمول سرماخوردگی است.
+heilen | verb | to heal, to cure | خوب شدن, درمان کردن | Die Wunde heilt schneller als erwartet. | The wound is healing faster than expected. | زخم زودتر از انتظار خوب می‌شود.
+Blutdruck | m | blood pressure | فشار خون | Die Schwester misst meinen Blutdruck. | The nurse is taking my blood pressure. | پرستار فشار خونم را اندازه می‌گیرد.
+Therapie | f | therapy | درمان, روان‌درمانی | Die Therapie dauert mehrere Wochen. | The therapy takes several weeks. | درمان چند هفته طول می‌کشد.
+Knochen | m | bone | استخوان | Beim Sturz hat er sich einen Knochen gebrochen. | He broke a bone in the fall. | او در اثر زمین خوردن استخوانی را شکست.
+Facharzt | m | medical specialist | پزشک متخصص | Für die Haut brauchen Sie einen Facharzt. | For your skin you need a specialist. | برای پوست به پزشک متخصص نیاز دارید.
+anstecken | verb | to infect, to pass on | مبتلا کردن, سرایت دادن | Pass auf, ich will dich nicht anstecken. | Careful, I don't want to give it to you. | مواظب باش، نمی‌خواهم بیماری‌ام را به تو منتقل کنم.
+Übelkeit | f | nausea | حالت تهوع | Nach dem Essen hatte ich starke Übelkeit. | After the meal I felt very nauseous. | پس از غذا حالت تهوع شدیدی داشتم.
+Operation | f | operation, surgery | عمل جراحی | Die Operation ist gut verlaufen. | The operation went well. | عمل جراحی خوب پیش رفت.
+Lunge | f | lung | ریه, شش | Rauchen schadet besonders der Lunge. | Smoking is especially harmful to the lungs. | سیگار کشیدن به‌ویژه به ریه آسیب می‌زند.
+Überweisungsschein | m | referral slip | برگه‌ی ارجاع | Bringen Sie bitte den Überweisungsschein mit. | Please bring the referral slip with you. | لطفاً برگه‌ی ارجاع را همراه بیاورید.
+Durchfall | m | diarrhoea | اسهال | Bei Durchfall sollte man viel trinken. | With diarrhoea you should drink a lot. | هنگام اسهال باید زیاد مایعات نوشید.
+Station | f | ward | بخش بیمارستان | Meine Oma liegt auf Station drei. | My grandma is on ward three. | مادربزرگم در بخش سه بستری است.
+ohnmächtig | adj | unconscious, faint | بیهوش | Bei der Hitze wurde sie plötzlich ohnmächtig. | In the heat she suddenly fainted. | در آن گرما ناگهان بیهوش شد.
+behandeln | verb | to treat | درمان کردن | Der Arzt behandelt die Verletzung sofort. | The doctor treats the injury immediately. | پزشک فوراً آسیب‌دیدگی را درمان می‌کند.
+Kreislauf | m | circulation | گردش خون | Sport ist gut für den Kreislauf. | Sport is good for the circulation. | ورزش برای گردش خون خوب است.
+Impfung | f | vaccination | واکسیناسیون, واکسن | Die Impfung tut kaum weh. | The vaccination hardly hurts. | واکسن تقریباً درد ندارد.
+Muskel | m | muscle | عضله, ماهیچه | Nach dem Training schmerzt jeder Muskel. | After training every muscle hurts. | پس از تمرین همه‌ی عضله‌ها درد می‌کنند.
+Diagnose | f | diagnosis | تشخیص | Die Ärztin erklärt mir die Diagnose. | The doctor explains the diagnosis to me. | پزشک تشخیص را برایم توضیح می‌دهد.
+Virus | n | virus | ویروس | Das Virus verbreitet sich sehr schnell. | The virus spreads very quickly. | این ویروس خیلی سریع پخش می‌شود.
+pflegen | verb | to nurse, to care for | پرستاری کردن, مراقبت کردن | Sie pflegt ihren kranken Vater zu Hause. | She looks after her sick father at home. | او در خانه از پدر بیمارش پرستاری می‌کند.
+Gelenk | n | joint | مفصل | Mein rechtes Gelenk ist geschwollen. | My right joint is swollen. | مفصل راستم ورم کرده است.
+Notaufnahme | f | emergency room | بخش اورژانس | In der Notaufnahme mussten wir lange warten. | We had to wait a long time in the emergency room. | در بخش اورژانس خیلی منتظر ماندیم.
+ansteckend | adj | contagious | مسری, واگیردار | Windpocken sind für Kinder sehr ansteckend. | Chickenpox is very contagious among children. | آبله‌مرغان برای بچه‌ها خیلی مسری است.
+Beschwerden | pl | complaints, symptoms | ناراحتی, علائم | Welche Beschwerden haben Sie im Moment? | What symptoms do you have at the moment? | در حال حاضر چه ناراحتی‌هایی دارید؟
+Leber | f | liver | کبد, جگر | Zu viel Alkohol schadet der Leber. | Too much alcohol harms the liver. | الکل زیاد به کبد آسیب می‌زند.
+Erste Hilfe | expr | first aid | کمک‌های اولیه | Bei einem Unfall muss man Erste Hilfe leisten. | In an accident you must give first aid. | هنگام تصادف باید کمک‌های اولیه انجام داد.
+Pflege | f | care, nursing | مراقبت, پرستاری | Ältere Menschen brauchen oft viel Pflege. | Elderly people often need a lot of care. | سالمندان اغلب به مراقبت زیادی نیاز دارند.
+Infektion | f | infection | عفونت | Gegen die Infektion bekomme ich Antibiotika. | I am getting antibiotics for the infection. | برای عفونت آنتی‌بیوتیک می‌گیرم.
+Hausarzt | m | family doctor, GP | پزشک خانواده | Zuerst gehe ich immer zum Hausarzt. | I always go to my family doctor first. | همیشه اول پیش پزشک خانواده می‌روم.
+operieren | verb | to operate on | عمل کردن | Der Chirurg muss das Knie operieren. | The surgeon has to operate on the knee. | جراح باید زانو را عمل کند.
+Schwindel | m | dizziness | سرگیجه | Beim Aufstehen habe ich oft Schwindel. | I often feel dizzy when I stand up. | هنگام بلند شدن اغلب سرگیجه دارم.
+Behandlung | f | treatment | درمان | Die Behandlung bezahlt die Krankenkasse. | The health insurance pays for the treatment. | بیمه‌ی درمانی هزینه‌ی درمان را می‌پردازد.
+Entzündung | f | inflammation | التهاب | Die Entzündung am Zahn tut sehr weh. | The inflammation in the tooth hurts a lot. | التهاب دندان خیلی درد دارد.
+Krankenwagen | m | ambulance | آمبولانس | Bitte rufen Sie sofort einen Krankenwagen. | Please call an ambulance immediately. | لطفاً فوراً آمبولانس خبر کنید.

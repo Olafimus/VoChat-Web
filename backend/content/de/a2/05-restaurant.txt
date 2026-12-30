@@ -1,0 +1,51 @@
+title: Im Restaurant | At the restaurant | در رستوران
+description: Du kannst einen Tisch reservieren, bestellen, etwas empfehlen und bezahlen. | You can book a table, order, make recommendations and pay. | می‌توانید میز رزرو کنید، غذا سفارش دهید، پیشنهاد بدهید و حساب کنید.
+grammar: imperative.2p
+== sentences
+Nehmt euch die Speisekarte und wählt ein Hauptgericht. | Take the menu and choose a main course. | منو را بردارید و یک غذای اصلی انتخاب کنید.
+Der Kellner empfiehlt uns heute die Pizza. | The waiter recommends the pizza to us today. | گارسون امروز پیتزا را به ما پیشنهاد می‌کند.
+Ich möchte bitte ein Mineralwasser und eine Portion Pommes. | I would like a mineral water and a portion of fries, please. | لطفاً یک آب معدنی و یک پرس سیب‌زمینی سرخ‌کرده می‌خواهم.
+Wir sind satt und nehmen lieber keinen Nachtisch. | We are full and would rather not have a dessert. | ما سیر شده‌ایم و بهتر است دسر نخوریم.
+Die Rechnung bitte, wir zahlen getrennt. | The bill, please; we'll pay separately. | لطفاً صورت‌حساب، جدا حساب می‌کنیم.
+Guten Appetit und lasst es euch schmecken! | Enjoy your meal and tuck in! | نوش جان، بفرمایید میل کنید!
+== words
+Speisekarte | f | menu | منو | Könnten wir bitte die Speisekarte haben? | Could we have the menu, please? | می‌شود لطفاً منو را بیاورید؟
+hungrig | adj | hungry | گرسنه | Nach dem Sport bin ich sehr hungrig. | I'm very hungry after sport. | بعد از ورزش خیلی گرسنه‌ام.
+Kellner | m | waiter | گارسون, پیشخدمت | Der Kellner bringt die Getränke. | The waiter brings the drinks. | گارسون نوشیدنی‌ها را می‌آورد.
+Eis | n | ice cream, ice | بستنی, یخ | Die Kinder wollen ein Eis. | The children want an ice cream. | بچه‌ها بستنی می‌خواهند.
+bestellen | verb | to order | سفارش دادن | Wir möchten jetzt bestellen. | We would like to order now. | می‌خواهیم حالا سفارش بدهیم.
+Vorspeise | f | starter | پیش‌غذا | Als Vorspeise nehme ich einen Salat. | I'll have a salad as a starter. | به‌عنوان پیش‌غذا سالاد می‌خورم.
+getrennt | adv | separately | جدا | Zahlen Sie zusammen oder getrennt? | Are you paying together or separately? | با هم حساب می‌کنید یا جدا؟
+Guten Appetit | expr | enjoy your meal | نوش جان | Das Essen ist fertig, guten Appetit! | The food is ready, enjoy your meal! | غذا آماده است، نوش جان!
+Mensa | f | university canteen | سلف دانشگاه | Mittags esse ich in der Mensa. | At lunchtime I eat in the university canteen. | ظهرها در سلف دانشگاه غذا می‌خورم.
+Trinkgeld | n | tip | انعام | Wir haben zwei Euro Trinkgeld gegeben. | We gave a two-euro tip. | دو یورو انعام دادیم.
+Schokolade | f | chocolate | شکلات | Ich trinke gern heiße Schokolade. | I like drinking hot chocolate. | دوست دارم شکلات داغ بنوشم.
+empfehlen | verb | to recommend | پیشنهاد کردن, توصیه کردن | Was können Sie mir empfehlen? | What can you recommend to me? | چه چیزی را به من پیشنهاد می‌کنید؟
+Gericht | n | dish | غذا, خوراک | Das ist ein typisches Gericht aus Bayern. | That is a typical dish from Bavaria. | این یک غذای سنتی بایرن است.
+durstig | adj | thirsty | تشنه | Die Wanderer sind sehr durstig. | The hikers are very thirsty. | کوه‌پیماها خیلی تشنه‌اند.
+Reservierung | f | reservation | رزرو | Ich habe eine Reservierung auf den Namen Ahmadi. | I have a reservation in the name of Ahmadi. | به نام احمدی رزرو دارم.
+Beilage | f | side dish | مخلفات, غذای کنار | Als Beilage gibt es Reis oder Pommes. | As a side dish there is rice or fries. | به‌عنوان مخلفات برنج یا سیب‌زمینی سرخ‌کرده هست.
+Becher | m | cup, mug | لیوان (کاغذی), ماگ | Ich nehme einen Becher Kaffee mit. | I'll take a cup of coffee with me. | یک لیوان قهوه با خودم می‌برم.
+reservieren | verb | to reserve, to book | رزرو کردن | Ich möchte einen Tisch für vier Personen reservieren. | I would like to reserve a table for four. | می‌خواهم یک میز برای چهار نفر رزرو کنم.
+Kellnerin | f | waitress | گارسون (خانم) | Die Kellnerin ist sehr freundlich. | The waitress is very friendly. | خانم گارسون خیلی مهربان است.
+Pizza | f | pizza | پیتزا | Wir teilen uns eine große Pizza. | We are sharing a large pizza. | یک پیتزای بزرگ را با هم تقسیم می‌کنیم.
+satt | adj | full (not hungry) | سیر | Danke, ich bin wirklich satt. | Thank you, I'm really full. | ممنون، واقعاً سیر شدم.
+Nachtisch | m | dessert | دسر | Zum Nachtisch gibt es Obst. | There is fruit for dessert. | برای دسر میوه هست.
+Kreditkarte | f | credit card | کارت اعتباری | Kann ich mit Kreditkarte zahlen? | Can I pay by credit card? | می‌توانم با کارت اعتباری پرداخت کنم؟
+Imbiss | m | snack bar, snack | اغذیه‌فروشی, ساندویچی | Am Bahnhof gibt es einen Imbiss. | There is a snack bar at the station. | در ایستگاه یک اغذیه‌فروشی هست.
+sich beschweren | verb | to complain | شکایت کردن | Die Gäste beschweren sich über den Lärm. | The guests complain about the noise. | مهمان‌ها از سروصدا شکایت می‌کنند.
+Getränk | n | drink | نوشیدنی | Welche Getränke haben Sie ohne Alkohol? | Which drinks do you have without alcohol? | چه نوشیدنی‌های بدون الکلی دارید؟
+ausgezeichnet | adj | excellent | عالی | Das Essen war ausgezeichnet. | The food was excellent. | غذا عالی بود.
+Hauptgericht | n | main course | غذای اصلی | Das Hauptgericht dauert noch zehn Minuten. | The main course will take another ten minutes. | غذای اصلی هنوز ده دقیقه طول می‌کشد.
+Serviette | f | napkin | دستمال سفره | Kann ich noch eine Serviette bekommen? | Could I have another napkin? | می‌شود یک دستمال دیگر هم بدهید؟
+Rechnung | f | bill, invoice | صورت‌حساب | Die Rechnung kommt sofort. | The bill is coming right away. | صورت‌حساب همین الان می‌رسد.
+Prost | intj | cheers | به سلامتی | Prost, auf das Geburtstagskind! | Cheers, to the birthday child! | به سلامتی کسی که تولدش است!
+Kantine | f | canteen | غذاخوری (محل کار) | Unsere Kantine macht um zwei Uhr zu. | Our canteen closes at two o'clock. | غذاخوری ما ساعت دو تعطیل می‌شود.
+genug | adv | enough | کافی, بس | Danke, ich habe genug gegessen. | Thanks, I've eaten enough. | ممنون، به اندازهٔ کافی خوردم.
+Pommes | pl | chips, fries | سیب‌زمینی سرخ‌کرده | Die Pommes sind schön knusprig. | The fries are nice and crispy. | سیب‌زمینی‌ها خوب ترد شده‌اند.
+bar | adv | in cash | نقد | Ich bezahle lieber bar. | I prefer to pay in cash. | ترجیح می‌دهم نقد پرداخت کنم.
+Bestellung | f | order | سفارش | Ist das Ihre Bestellung? | Is this your order? | این سفارش شماست؟
+vegetarisch | adj | vegetarian | گیاهی | Haben Sie auch vegetarische Gerichte? | Do you also have vegetarian dishes? | غذای گیاهی هم دارید؟
+lieber nicht | expr | rather not | بهتر است نه | Noch ein Stück Kuchen? Lieber nicht. | Another piece of cake? Rather not. | یک تکهٔ دیگر کیک؟ بهتر است نخورم.
+Empfehlung | f | recommendation | پیشنهاد, توصیه | Danke für die gute Empfehlung. | Thanks for the good recommendation. | ممنون از پیشنهاد خوبتان.
+Mineralwasser | n | mineral water | آب معدنی | Ein Mineralwasser ohne Kohlensäure, bitte. | A still mineral water, please. | لطفاً یک آب معدنی بدون گاز.

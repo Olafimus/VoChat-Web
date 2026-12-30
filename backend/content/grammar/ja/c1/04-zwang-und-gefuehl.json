@@ -1,0 +1,29 @@
+{"id":"zwang-und-gefuehl","topic":"verb",
+"title":{"de":"Unausweichlich: ～ずにはすまない, ～ずにはおかない, ～を禁じ得ない, ～を余儀なくされる","en":"Unavoidable: ～ずにはすまない, ～ずにはおかない, ～を禁じ得ない, ～を余儀なくされる"},
+"summary":{"de":"Du kannst ausdrücken, dass eine Handlung oder ein Gefühl nicht zu vermeiden ist.","en":"You can express that an action or a feeling cannot be avoided."},
+"blocks":[
+{"type":"text","text":{"de":"**～ずにはすまない** heißt „man kommt nicht darum herum“: Anstand oder Lage verlangen es. **～ずにはおかない** heißt „löst unweigerlich aus“ (ein Gefühl, eine Reaktion) oder „ich werde auf jeden Fall …“.","en":"**～ずにはすまない** means 'one cannot get away without': decency or the situation demands it. **～ずにはおかない** means 'is bound to cause' (a feeling, a reaction) or 'I will certainly …'."}},
+{"type":"text","text":{"de":"**～を禁じ得ない** heißt „man kann ein Gefühl nicht unterdrücken“. **～を余儀なくされる** heißt „durch Umstände zu etwas gezwungen werden“. Beides ist Schriftsprache.","en":"**～を禁じ得ない** means 'one cannot suppress a feeling'. **～を余儀なくされる** means 'to be forced into something by circumstances'. Both are written style."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Anschluss","en":"Attaches to"},{"de":"Beispiel","en":"Example"}],"rows":[
+["～ずにはすまない",{"de":"ない-Stamm (する → せず)","en":"ない-stem (する → せず)"},"謝らずにはすまない"],
+["～ずにはおかない",{"de":"ない-Stamm (する → せず)","en":"ない-stem (する → せず)"},"感動させずにはおかない"],
+["～を禁じ得ない",{"de":"Gefühlsnomen","en":"noun of emotion"},"同情を禁じ得ない"],
+["～を余儀なくされる",{"de":"Handlungsnomen","en":"noun of action"},"中止を余儀なくされる"]]},
+{"type":"examples","items":[
+{"text":"大事な約束を破ったのだから、謝ら**ずにはすまない**。","reading":"だいじなやくそくをやぶったのだから、あやまらずにはすまない。","de":"Ich habe ein wichtiges Versprechen gebrochen und muss mich entschuldigen.","en":"I broke an important promise, so I cannot get away without apologising."},
+{"text":"彼の演技は見る人を感動させ**ずにはおかない**。","reading":"かれのえんぎはみるひとをかんどうさせずにはおかない。","de":"Sein Spiel rührt jeden Zuschauer unweigerlich.","en":"His acting is bound to move everyone who sees it."},
+{"text":"この事件には怒り**を禁じ得ない**。","reading":"このじけんにはいかりをきんじえない。","de":"Bei diesem Vorfall kann man seinen Zorn nicht zurückhalten.","en":"One cannot help feeling angry at this incident."},
+{"text":"大雨で試合は中止**を余儀なくされた**。","reading":"おおあめでしあいはちゅうしをよぎなくされた。","de":"Wegen des Starkregens musste das Spiel abgesagt werden.","en":"Heavy rain forced the match to be cancelled."},
+{"text":"業績の悪化が工場の閉鎖**を余儀なくさせた**。","reading":"ぎょうせきのあっかがこうじょうのへいさをよぎなくさせた。","de":"Die schlechte Geschäftslage erzwang die Schließung des Werks.","en":"Worsening results forced the factory to close."}]},
+{"type":"tip","text":{"de":"Wer gezwungen wird, sagt **を余儀なくされる**; die Ursache, die zwingt, steht mit **を余儀なくさせる**. Und する wird vor ず zu **せ**: せずにはおかない.","en":"Whoever is forced uses **を余儀なくされる**; the cause doing the forcing takes **を余儀なくさせる**. Before ず, する becomes **せ**: せずにはおかない."}}],
+"exercises":[
+{"type":"choice","q":"地震で多くの人が避難生活___。","options":["を禁じ得なかった","を余儀なくさせた","を余儀なくされた","ずにはおかなかった"],"answer":2,"tr":{"de":"Wegen des Erdbebens mussten viele Menschen in Notunterkünften leben.","en":"The earthquake forced many people to live as evacuees."}},
+{"type":"choice","q":"被害者の話を聞いて、涙___。","options":["を禁じ得なかった","を余儀なくされた","にすぎなかった","に越したことはなかった"],"answer":0,"tr":{"de":"Als ich die Betroffenen hörte, konnte ich die Tränen nicht zurückhalten.","en":"Hearing the victims, I could not hold back my tears."}},
+{"type":"choice","q":"人の物を壊した以上、弁償___すまないだろう。","options":["しずには","せずには","すずには","さずには"],"answer":1,"tr":{"de":"Da ich fremdes Eigentum beschädigt habe, werde ich um Ersatz nicht herumkommen.","en":"Since I broke someone's property, I will have to pay for it."},"why":{"de":"する → せず.","en":"する → せず."}},
+{"type":"choice","q":"この小説の結末は、読者を驚かせ___。","options":["ずにはいけない","っぱなしだ","がてらだ","ずにはおかない"],"answer":3,"tr":{"de":"Das Ende dieses Romans überrascht die Leser unweigerlich.","en":"The ending of this novel is bound to surprise readers."}},
+{"type":"choice","q":"資金不足が計画の延期___。","options":["を余儀なくされた","を余儀なくさせた","を禁じ得た","を余儀なくなった"],"answer":1,"tr":{"de":"Der Geldmangel erzwang die Verschiebung des Plans.","en":"Lack of funds forced the plan to be postponed."},"why":{"de":"Subjekt ist die Ursache: させる.","en":"The subject is the cause: させる."}},
+{"type":"choice","q":"彼の身勝手な態度には、不快感を___。","options":["余儀なくされる","おかない","禁じ得ない","すまない"],"answer":2,"tr":{"de":"Sein eigensinniges Verhalten löst unweigerlich Unbehagen aus (man kann es nicht unterdrücken).","en":"One cannot help feeling displeasure at his selfish attitude."}},
+{"type":"type","q":"これほど世話になったのだから、お礼をせずには___。(済む)","answers":["すまない","済まない","すみません","済みません"],"tr":{"de":"Nach so viel Hilfe komme ich nicht darum herum, mich erkenntlich zu zeigen.","en":"After so much help, I cannot get away without returning the favour."}},
+{"type":"type","q":"病気のため、彼は引退を___なくされた。","answers":["余儀","よぎ"],"tr":{"de":"Wegen der Krankheit war er zum Rücktritt gezwungen.","en":"Illness forced him to retire."}},
+{"type":"order","parts":["台風で","旅行の","中止を","余儀なく","された。"],"tr":{"de":"Wegen des Taifuns mussten wir die Reise absagen.","en":"The typhoon forced us to cancel the trip."}},
+{"type":"order","parts":["彼の","無責任な発言に、","怒りを","禁じ得ない。"],"tr":{"de":"Über seine verantwortungslose Äußerung kann man nur zornig sein.","en":"One cannot help being angry at his irresponsible remark."}}]}

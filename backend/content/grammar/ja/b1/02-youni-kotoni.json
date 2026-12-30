@@ -1,0 +1,31 @@
+{"id":"youni-kotoni","topic":"form",
+"title":{"de":"Veränderung und Entscheidung: ～ようになる, ～ことになる, ～ことにする","en":"Change and decisions: ～ようになる, ～ことになる, ～ことにする"},
+"summary":{"de":"Du kannst sagen, was sich allmählich geändert hat und wer etwas beschlossen hat.","en":"You can say what has gradually changed and who decided something."},
+"blocks":[
+{"type":"text","text":{"de":"**ようになる** beschreibt eine allmähliche Veränderung: Etwas, das früher nicht so war, ist jetzt so. Oft steht davor die Potenzialform (泳げるようになる: schwimmen lernen).","en":"**ようになる** describes a gradual change: something that was not so before is so now. It often follows the potential form (泳げるようになる: become able to swim)."}},
+{"type":"text","text":{"de":"**ことにする** heißt: Ich habe mich entschieden. **ことになる** heißt: Es wurde entschieden oder ergab sich so, zum Beispiel durch die Firma. Die eigene Gewohnheit drückt **ことにしている** aus, eine Regel **ことになっている**.","en":"**ことにする** means: I have decided. **ことになる** means: it has been decided or turned out that way, for example by your company. **ことにしている** expresses your own habit, **ことになっている** a rule."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Bedeutung","en":"Meaning"},{"de":"Wer bestimmt?","en":"Who decides?"}],"rows":[
+["V-るようになる",{"de":"allmählich dahin kommen","en":"come to, become able to"},{"de":"Entwicklung","en":"development"}],
+["V-ることにする",{"de":"sich entschließen","en":"decide to"},{"de":"ich selbst","en":"myself"}],
+["V-ることになる",{"de":"es steht fest, dass","en":"it has been decided that"},{"de":"andere / Umstände","en":"others / circumstances"}],
+["V-ることにしている",{"de":"es sich zur Regel machen","en":"make it a habit to"},{"de":"ich selbst","en":"myself"}],
+["V-ることになっている",{"de":"Vorschrift, Plan","en":"rule, schedule"},{"de":"Regelung","en":"regulation"}]]},
+{"type":"examples","items":[
+{"text":"日本の新聞が読める**ようになりました**。","reading":"にほんのしんぶんがよめるようになりました。","de":"Ich kann jetzt japanische Zeitungen lesen.","en":"I can now read Japanese newspapers."},
+{"text":"来月から大阪で働く**ことになりました**。","reading":"らいげつからおおさかではたらくことになりました。","de":"Ab nächstem Monat werde ich in Osaka arbeiten (so wurde entschieden).","en":"It has been decided that I will work in Osaka from next month."},
+{"text":"今年からたばこをやめる**ことにしました**。","reading":"ことしからたばこをやめることにしました。","de":"Ich habe beschlossen, ab diesem Jahr nicht mehr zu rauchen.","en":"I have decided to stop smoking from this year."},
+{"text":"毎晩、日記を書く**ことにしています**。","reading":"まいばん、にっきをかくことにしています。","de":"Ich schreibe grundsätzlich jeden Abend Tagebuch.","en":"I make it a rule to write a diary every night."},
+{"text":"この寮では、十時に帰る**ことになっています**。","reading":"このりょうでは、じゅうじにかえることになっています。","de":"In diesem Wohnheim muss man um zehn zurück sein.","en":"In this dormitory you are supposed to be back at ten."}]},
+{"type":"tip","text":{"de":"Verneinung: aus ないようになる wird meist **なくなる** (食べなくなりました: ich esse es nicht mehr). Beim Entschluss sagt man **ないことにする**.","en":"Negation: ないようになる usually becomes **なくなる** (食べなくなりました: I no longer eat it). For decisions you say **ないことにする**."}}],
+"exercises":[
+{"type":"choice","q":"練習して、百メートル泳げる___。","options":["ことにしました","ようになりました","ためになりました","ことがしました"],"answer":1,"why":{"de":"Allmählich erworbenes Können.","en":"An ability gained gradually."}},
+{"type":"choice","q":"自分で決めました。明日から毎朝走る___。","options":["ことにします","ことになります","ようになります","ためにします"],"answer":0,"why":{"de":"Eigener Entschluss.","en":"Your own decision."}},
+{"type":"choice","q":"会社の命令で、来年アメリカへ行く___。","options":["ようにしました","ためになりました","ことになりました","そうにしました"],"answer":2,"why":{"de":"Die Firma hat entschieden.","en":"The company decided."}},
+{"type":"choice","q":"この学校では、制服を着る___。","options":["ようになってきます","ためになっています","ことがしています","ことになっています"],"answer":3,"why":{"de":"Eine Schulregel.","en":"A school rule."}},
+{"type":"choice","q":"健康のために、甘いものは食べない___。","options":["ことにしています","ようになれます","ためにしています","ことがしています"],"answer":0,"why":{"de":"Persönliche Regel.","en":"A personal rule."}},
+{"type":"choice","q":"前は納豆が嫌いでしたが、今は食べられる___。","options":["ことにしました","ためにしました","ようになりました","ことをしました"],"answer":2},
+{"type":"type","q":"日本語で電話ができる___なりました。","answers":["ように"],"tr":{"de":"Ich kann jetzt auf Japanisch telefonieren.","en":"I can now make phone calls in Japanese."}},
+{"type":"type","q":"今日から早く寝る___しました。","answers":["ことに","事に"],"tr":{"de":"Ich habe beschlossen, ab heute früh ins Bett zu gehen.","en":"I have decided to go to bed early from today."}},
+{"type":"order","parts":["来週","東京へ","出張する","ことになりました"],"also":[[1,0,2,3]],"tr":{"de":"Es steht fest, dass ich nächste Woche dienstlich nach Tokio fahre.","en":"It has been arranged that I go to Tokyo on business next week."}},
+{"type":"order","parts":["漢字が","少し","読める","ようになりました"],"also":[[1,0,2,3]],"tr":{"de":"Ich kann inzwischen ein wenig Kanji lesen.","en":"I can now read a little kanji."}}
+]}

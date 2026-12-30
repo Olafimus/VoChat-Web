@@ -1,0 +1,51 @@
+title: Wohnen: Haus und Haushalt | Living: house and household | خانه و خانه‌داری
+description: Du kannst deine Wohnung beschreiben und über Haushalt und Defekte sprechen. | You can describe your home and talk about chores and breakdowns. | شما می‌توانید خانه‌تان را توصیف کنید و دربارهٔ کارهای خانه و خرابی‌ها صحبت کنید.
+grammar: tai
+== sentences
+来年、二階建ての家を建てたいです。 | Nächstes Jahr möchte ich ein zweistöckiges Haus bauen. | I want to build a two-story house next year.
+引っ越す前に、ごみを全部捨てたいです。 | Vor dem Umzug möchte ich den ganzen Müll wegwerfen. | I want to throw away all the rubbish before moving.
+寒いので、暖房をつけてお湯を沸かしました。 | Weil es kalt war, habe ich die Heizung angemacht und Wasser gekocht. | It was cold, so I turned on the heating and boiled water.
+壁に鏡を掛けて、棚に花を飾りました。 | Ich habe einen Spiegel an die Wand gehängt und Blumen ins Regal gestellt. | I hung a mirror on the wall and decorated the shelf with flowers.
+ベルが故障して鳴らないので、直したいです。 | Die Klingel ist kaputt und läutet nicht, deshalb möchte ich sie reparieren. | The bell is broken and doesn't ring, so I want to fix it.
+押し入れから布団を出して、畳の部屋でねました。 | Ich habe den Futon aus dem Wandschrank geholt und im Tatami-Zimmer geschlafen. | I took the futon out of the closet and slept in the tatami room.
+== words
+畳 | たたみ | noun | Tatami, Reisstrohmatte | tatami mat | تاتامی (حصیر ژاپنی) | この部屋には新しい畳があります。 | In diesem Zimmer liegen neue Tatami. | There are new tatami mats in this room.
+カーテン | カーテン | noun | Vorhang | curtain | پرده | 朝、カーテンを開けました。 | Am Morgen habe ich den Vorhang aufgezogen. | I opened the curtain in the morning.
+引っ越す | ひっこす | verb | umziehen | to move house | اسباب‌کشی کردن | 来月、新しい町に引っ越します。 | Nächsten Monat ziehe ich in eine neue Stadt. | I am moving to a new town next month.
+壊れる | こわれる | verb | kaputtgehen | to break, to be broken | خراب شدن | 古いいすが壊れました。 | Der alte Stuhl ist kaputtgegangen. | The old chair broke.
+冷房 | れいぼう | noun | Klimaanlage (Kühlung) | air conditioning (cooling) | سرمایش، کولر | 暑いので、冷房を入れましょう。 | Es ist heiß, schalten wir die Klimaanlage ein. | It's hot, let's turn on the air conditioning.
+道具 | どうぐ | noun | Werkzeug, Gerät | tool, utensil | ابزار، وسیله | 料理の道具を台所におきます。 | Die Kochutensilien kommen in die Küche. | I put the cooking utensils in the kitchen.
+汚れる | よごれる | verb | schmutzig werden | to get dirty | کثیف شدن | 雨でくつが汚れました。 | Durch den Regen sind die Schuhe schmutzig geworden. | My shoes got dirty in the rain.
+屋上 | おくじょう | noun | Dachterrasse, Dach | rooftop | پشت‌بام | 屋上から山が見えます。 | Vom Dach aus sieht man die Berge. | You can see the mountains from the rooftop.
+沸かす | わかす | verb | (Wasser) kochen | to boil (something) | جوش آوردن | お茶を飲むので、お湯を沸かします。 | Ich koche Wasser, weil ich Tee trinken möchte. | I am boiling water to drink tea.
+引き出し | ひきだし | noun | Schublade | drawer | کشو | はさみは引き出しの中にあります。 | Die Schere ist in der Schublade. | The scissors are in the drawer.
+ガス | ガス | noun | Gas | gas | گاز | 出かける前に、ガスを止めてください。 | Bitte drehen Sie vor dem Weggehen das Gas ab. | Please turn off the gas before going out.
+片付ける | かたづける | verb | aufräumen | to tidy up | مرتب کردن | 食事の後で、テーブルを片付けます。 | Nach dem Essen räume ich den Tisch ab. | I clear the table after the meal.
+鏡 | かがみ | noun | Spiegel | mirror | آینه | 出かける前に鏡を見ます。 | Bevor ich gehe, schaue ich in den Spiegel. | I look in the mirror before going out.
+建てる | たてる | verb | bauen | to build | ساختن (بنا) | 父は三年前に家を建てました。 | Mein Vater hat vor drei Jahren ein Haus gebaut. | My father built a house three years ago.
+湯 | ゆ | noun | heißes Wasser | hot water | آب داغ | おふろの湯はあついです。 | Das Badewasser ist heiß. | The bath water is hot.
+割れる | われる | verb | zerbrechen, zerspringen | to crack, to smash | شکستن (ترک خوردن) | コップが落ちて割れました。 | Das Glas ist heruntergefallen und zerbrochen. | The glass fell and broke.
+布団 | ふとん | noun | Futon, Bettzeug | futon, bedding | تشک و لحاف ژاپنی | 天気がいいので、布団を外に出しました。 | Bei dem schönen Wetter habe ich das Bettzeug hinausgehängt. | The weather was nice, so I put the futon out.
+ガラス | ガラス | noun | Glas (Material), Glasscheibe | glass, pane | شیشه | まどのガラスはとてもきれいです。 | Die Fensterscheibe ist sehr sauber. | The window glass is very clean.
+掛ける | かける | verb | aufhängen | to hang up | آویزان کردن | 上着はここに掛けてください。 | Hängen Sie Ihre Jacke bitte hier auf. | Please hang your jacket here.
+下宿 | げしゅく | noun | Zimmer zur Untermiete | lodgings, rented room | خوابگاه اجاره‌ای، پانسیون | 大学の近くの下宿に住んでいます。 | Ich wohne in einem gemieteten Zimmer in der Nähe der Uni. | I live in lodgings near the university.
+直る | なおる | verb | repariert werden, wieder gehen | to be repaired | تعمیر شدن، درست شدن | テレビはもう直りましたか。 | Ist der Fernseher schon repariert? | Has the TV been fixed yet?
+隅 | すみ | noun | Ecke, Winkel | corner | گوشه | 部屋の隅につくえがあります。 | In der Ecke des Zimmers steht ein Schreibtisch. | There is a desk in the corner of the room.
+ステレオ | ステレオ | noun | Stereoanlage | stereo | دستگاه پخش استریو | 兄はステレオで音楽を聞いています。 | Mein Bruder hört Musik über die Stereoanlage. | My brother is listening to music on the stereo.
+飾る | かざる | verb | schmücken, dekorieren | to decorate | تزیین کردن | 部屋に家族の写真を飾っています。 | Im Zimmer habe ich Familienfotos aufgestellt. | I display family photos in my room.
+故障 | こしょう | noun | Defekt, Störung | breakdown, fault | خرابی | エレベーターは故障しています。 | Der Aufzug ist defekt. | The elevator is out of order.
+ごみ | ごみ | noun | Müll, Abfall | rubbish, trash | زباله | 朝、ごみを出してください。 | Bitte bringen Sie morgens den Müll hinaus. | Please take out the trash in the morning.
+電灯 | でんとう | noun | elektrisches Licht, Lampe | electric light | چراغ برق | くらいので、電灯をつけます。 | Es ist dunkel, ich mache das Licht an. | It's dark, so I turn on the light.
+引き出す | ひきだす | verb | herausziehen, (Geld) abheben | to pull out, to withdraw | بیرون کشیدن، برداشت کردن | 銀行でお金を引き出しました。 | Ich habe bei der Bank Geld abgehoben. | I withdrew money at the bank.
+二階建て | にかいだて | noun | zweistöckiges Gebäude | two-story building | ساختمان دوطبقه | となりの家は二階建てです。 | Das Nachbarhaus ist zweistöckig. | The house next door has two stories.
+壊す | こわす | verb | kaputt machen | to break (something) | خراب کردن | 子どもが時計を壊しました。 | Das Kind hat die Uhr kaputt gemacht. | The child broke the clock.
+水道 | すいどう | noun | Wasserleitung, Leitungswasser | water supply, tap water | آب لوله‌کشی | この村には水道がありません。 | In diesem Dorf gibt es keine Wasserleitung. | There is no water supply in this village.
+鳴る | なる | verb | klingeln, läuten | to ring, to sound | زنگ خوردن | 夜中に電話が鳴りました。 | Mitten in der Nacht hat das Telefon geklingelt. | The phone rang in the middle of the night.
+押し入れ | おしいれ | noun | Wandschrank | built-in closet | کمد دیواری | 布団は押し入れに入れます。 | Der Futon kommt in den Wandschrank. | The futon goes in the closet.
+捨てる | すてる | verb | wegwerfen | to throw away | دور انداختن | 古い新聞を捨てました。 | Ich habe die alten Zeitungen weggeworfen. | I threw away the old newspapers.
+暖房 | だんぼう | noun | Heizung | heating | گرمایش | この部屋の暖房は弱いです。 | Die Heizung in diesem Zimmer ist schwach. | The heating in this room is weak.
+ベル | ベル | noun | Klingel, Glocke | bell | زنگ | 入口のベルをおしてください。 | Bitte drücken Sie die Klingel am Eingang. | Please press the bell at the entrance.
+直す | なおす | verb | reparieren, ausbessern | to repair, to fix | تعمیر کردن | 父が自転車を直してくれました。 | Mein Vater hat mir das Fahrrad repariert. | My father fixed my bicycle for me.
+棚 | たな | noun | Regal, Bord | shelf | قفسه | 本を棚に並べました。 | Ich habe die Bücher ins Regal gestellt. | I lined up the books on the shelf.
+沸く | わく | verb | (Wasser) kochen, heiß werden | to boil, to heat up | جوش آمدن | おふろが沸きました。 | Das Badewasser ist heiß. | The bath is ready.
+壁 | かべ | noun | Wand | wall | دیوار | 白い壁に絵があります。 | An der weißen Wand hängt ein Bild. | There is a picture on the white wall.

@@ -1,0 +1,24 @@
+{"id":"reflexive-verben","topic":"verb",
+"title":{"de":"Reflexive Verben","en":"Reflexive verbs","fa":"فعل‌های انعکاسی"},
+"summary":{"de":"Du kannst Verben wie sich freuen und sich waschen richtig benutzen.","en":"You can use verbs like sich freuen and sich waschen.","fa":"می‌توانید فعل‌هایی مثل sich freuen و sich waschen را درست به کار ببرید."},
+"blocks":[
+{"type":"text","text":{"de":"Reflexive Verben brauchen ein **Reflexivpronomen**, das zum Subjekt gehört: „Ich freue **mich**.“ Im Wörterbuch stehen sie mit **sich**. Das entspricht oft dem persischen خود.","en":"Reflexive verbs need a **reflexive pronoun** that matches the subject: “Ich freue **mich**.” Dictionaries list them with **sich**.","fa":"فعل‌های انعکاسی به یک **ضمیر انعکاسی** مطابق با فاعل نیاز دارند: «Ich freue **mich**». در فرهنگ لغت با **sich** نوشته می‌شوند، شبیه «خود» در فارسی."}},
+{"type":"table","head":[{"de":"Person","en":"Person","fa":"شخص"},"Akkusativ","Dativ"],"rows":[["ich","mich","mir"],["du","dich","dir"],["er / sie / es","sich","sich"],["wir","uns","uns"],["ihr","euch","euch"],["sie / Sie","sich","sich"]]},
+{"type":"examples","items":[{"text":"Ich **freue mich** auf das Wochenende.","en":"I'm looking forward to the weekend.","fa":"مشتاق آخر هفته‌ام."},{"text":"**Setzen** Sie **sich**, bitte.","en":"Please sit down.","fa":"لطفاً بنشینید."},{"text":"Er **interessiert sich** für Musik.","en":"He is interested in music.","fa":"او به موسیقی علاقه دارد."},{"text":"Wir **treffen uns** um sechs.","en":"We'll meet at six.","fa":"ساعت شش همدیگر را می‌بینیم."},{"text":"Du musst **dich beeilen**.","en":"You need to hurry.","fa":"باید عجله کنی."}]},
+{"type":"text","text":{"de":"Gibt es im Satz noch ein **Akkusativobjekt** (zum Beispiel die Hände oder die Zähne), steht das Reflexivpronomen im **Dativ**. Nur **ich** und **du** sehen dann anders aus.","en":"If the sentence has another **accusative object** (hands, teeth), the reflexive pronoun is in the **dative**. Only **ich** and **du** look different.","fa":"اگر جمله یک **مفعول Akkusativ** دیگر هم داشته باشد (مثلاً دست‌ها یا دندان‌ها)، ضمیر انعکاسی در **Dativ** می‌آید. فقط در **ich** و **du** شکل فرق می‌کند."}},
+{"type":"examples","items":[{"text":"Ich wasche **mich**.","en":"I wash (myself).","fa":"خودم را می‌شویم."},{"text":"Ich wasche **mir** die Hände.","en":"I wash my hands.","fa":"دست‌هایم را می‌شویم."},{"text":"Putz **dir** die Zähne!","en":"Brush your teeth!","fa":"دندان‌هایت را مسواک بزن!"},{"text":"Er zieht **sich** die Jacke an.","en":"He puts his jacket on.","fa":"او کاپشنش را می‌پوشد."}]},
+{"type":"tip","text":{"de":"Merke dir bei jedem Verb, ob es **sich** braucht: sich freuen, sich ärgern, sich erholen, sich erkälten, sich verspäten. Und: „Ich wasche mir **die** Hände“, nicht „meine Hände“.","en":"Learn with each verb whether it needs **sich**. Also: “Ich wasche mir **die** Hände”, not usually “meine Hände”.","fa":"برای هر فعل یاد بگیرید آیا **sich** می‌خواهد یا نه. نکته: معمولاً می‌گویند «Ich wasche mir **die** Hände»، نه «meine Hände»."}}
+],
+"exercises":[
+{"type":"choice","q":"Ich freue ___ auf den Urlaub.","options":["mir","mich","sich","mein"],"answer":1},
+{"type":"choice","q":"Er interessiert ___ für Fußball.","options":["ihn","ihm","sich","er"],"answer":2,"why":{"de":"er → sich.","en":"er → sich.","fa":"er → sich"}},
+{"type":"choice","q":"Wir treffen ___ vor dem Kino.","options":["uns","sich","euch","wir"],"answer":0},
+{"type":"choice","q":"Du hast ___ erkältet.","options":["dir","sich","dich","du"],"answer":2},
+{"type":"choice","q":"Ich putze ___ die Zähne.","options":["mich","mir","sich","mein"],"answer":1,"why":{"de":"„die Zähne“ ist schon Akkusativ, also Dativ: mir.","en":"“die Zähne” is already accusative, so dative: mir.","fa":"«die Zähne» خودش Akkusativ است، پس ضمیر Dativ است: mir."}},
+{"type":"choice","q":"Kinder, wascht ___ die Hände!","options":["euch","sich","uns","ihr"],"answer":0},
+{"type":"choice","q":"Entschuldigung, ich habe mich ___.","options":["verspäten","verspätet","geverspätet","spät"],"answer":1},
+{"type":"type","q":"Beeil ___, der Bus kommt! (du)","answers":["dich"]},
+{"type":"type","q":"Sie ärgert ___ über den Lärm. (sie, Singular)","answers":["sich"]},
+{"type":"order","parts":["Ich","muss","mich","noch","anziehen"],"tr":{"de":"Meine Kleidung fehlt noch – ich habe zu tun.","en":"I still have to get dressed.","fa":"هنوز باید لباس بپوشم."}},
+{"type":"order","parts":["Wir","treffen","uns","am Samstag","im Park"],"also":[[0,1,2,4,3],[3,1,0,2,4],[4,1,0,2,3]],"tr":{"de":"Verabredung: Samstag, Park.","en":"We're meeting in the park on Saturday.","fa":"شنبه در پارک همدیگر را می‌بینیم."}}
+]}

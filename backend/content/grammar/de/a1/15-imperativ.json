@@ -1,0 +1,29 @@
+{"id":"imperativ","topic":"mood",
+"title":{"de":"Der Imperativ: Bitten und Anweisungen","en":"The imperative: requests and instructions","fa":"وجه امری: درخواست و دستور"},
+"summary":{"de":"Du kannst Freunde und Fremde höflich um etwas bitten.","en":"You can politely ask friends and strangers to do something.","fa":"می‌توانید از دوستان و غریبه‌ها مؤدبانه چیزی بخواهید."},
+"blocks":[
+{"type":"text","text":{"de":"Mit dem **Imperativ** bittet oder fordert man. Es gibt drei Formen: für **du**, für **ihr** und für **Sie**. Das Verb steht am Anfang.","en":"The **imperative** is used for requests and instructions. There are three forms: **du**, **ihr** and **Sie**. The verb comes first.","fa":"**وجه امری** برای درخواست و دستور است و سه شکل دارد: برای **du**، **ihr** و **Sie**. فعل در آغاز جمله می‌آید (برخلاف فارسی که فعل معمولاً آخر است)."}},
+{"type":"table","head":["","kommen","nehmen","sein"],"rows":[
+["du","Komm!","Nimm!","Sei!"],["ihr","Kommt!","Nehmt!","Seid!"],["Sie","Kommen Sie!","Nehmen Sie!","Seien Sie!"]]},
+{"type":"text","text":{"de":"Bei **du** fällt **-st** weg: du kommst → **komm**. Der Wechsel e → i bleibt: **Nimm! Lies! Iss!** Der Wechsel a → ä fällt weg: **Fahr!**","en":"For **du** drop **-st**: du kommst → **komm**. The e → i change stays: **Nimm! Lies! Iss!** The a → ä change is dropped: **Fahr!**","fa":"برای **du** پایان **-st** حذف می‌شود: du kommst → **komm**. تغییر e → i باقی می‌ماند: **Nimm! Lies! Iss!** اما تغییر a → ä حذف می‌شود: **Fahr!**"}},
+{"type":"examples","items":[
+{"text":"**Komm** bitte her!","en":"Please come here!","fa":"لطفاً بیا اینجا!"},
+{"text":"**Mach** die Tür zu!","en":"Close the door!","fa":"در را ببند!"},
+{"text":"**Seid** bitte leise!","en":"Please be quiet!","fa":"لطفاً ساکت باشید!"},
+{"text":"**Nehmen Sie** bitte Platz!","en":"Please take a seat!","fa":"بفرمایید بنشینید!"},
+{"text":"**Ruf** mich morgen **an**!","en":"Call me tomorrow!","fa":"فردا به من زنگ بزن!"}]},
+{"type":"tip","text":{"de":"**bitte** und **doch** oder **mal** machen es freundlich: **Warte mal, bitte!** Bei **Sie** bleibt das **Sie** hinter dem Verb.","en":"**bitte**, **doch** or **mal** make it friendlier: **Warte mal, bitte!** With **Sie** keep **Sie** right after the verb.","fa":"با **bitte**، **doch** یا **mal** درخواست دوستانه‌تر می‌شود: **Warte mal, bitte!** (یک لحظه صبر کن لطفاً!) در شکل **Sie** ضمیر **Sie** بعد از فعل می‌ماند."}}
+],
+"exercises":[
+{"type":"choice","q":"(du) ___ bitte langsam!","options":["Sprichst","Sprich","Sprechen"],"answer":1},
+{"type":"choice","q":"(ihr) ___ eure Bücher auf!","options":["Macht","Mach","Machen"],"answer":0},
+{"type":"choice","q":"(Sie) ___ Sie bitte hier!","options":["Wartet","Warte","Warten"],"answer":2},
+{"type":"choice","q":"(du) ___ den Bus!","options":["Nehm","Nehme Sie","Nimm"],"answer":2},
+{"type":"choice","q":"(du) ___ nicht so laut!","options":["Sei","Bist","Seid"],"answer":0},
+{"type":"choice","q":"(du) ___ vorsichtig!","options":["Fährst","Fahr","Fähr"],"answer":1,"why":{"de":"a → ä fällt weg.","en":"No a → ä in the imperative.","fa":"در امر، a به ä تبدیل نمی‌شود."}},
+{"type":"choice","q":"(Sie) ___ Sie bitte leise!","options":["Sind","Seid","Seien"],"answer":2},
+{"type":"type","q":"(du) ___ das Buch! (lesen)","answers":["Lies"],"tr":{"de":"Lies das Buch!","en":"Read the book!","fa":"کتاب را بخوان!"}},
+{"type":"type","q":"(ihr) ___ schnell! (kommen)","answers":["Kommt"],"tr":{"de":"Kommt schnell!","en":"Come quickly!","fa":"زود بیایید!"}},
+{"type":"order","parts":["Mach","bitte","das","Fenster","auf"],"also":[[0,2,3,1,4]],"tr":{"de":"Mach bitte das Fenster auf!","en":"Please open the window!","fa":"لطفاً پنجره را باز کن!"}},
+{"type":"order","parts":["Rufen","Sie","mich","bitte","an"],"also":[[0,1,3,2,4]],"tr":{"de":"Rufen Sie mich bitte an!","en":"Please call me!","fa":"لطفاً به من زنگ بزنید!"}}
+]}

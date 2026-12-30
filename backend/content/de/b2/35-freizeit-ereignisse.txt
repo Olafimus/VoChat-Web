@@ -1,0 +1,53 @@
+title: Veranstaltungen, Sport und Freizeit | Events, sport and leisure | رویدادها، ورزش و اوقات فراغت
+description: Du kannst über Veranstaltungen, Wettkämpfe, Vereine und deine Freizeit sprechen. | You can talk about events, competitions, clubs and your free time. | می‌توانید درباره رویدادها، مسابقه‌ها، باشگاه‌ها و اوقات فراغتتان صحبت کنید.
+== sentences
+Der Veranstalter hat das Stadtfest wegen des Sturms abgesagt. | The organiser cancelled the town festival because of the storm. | برگزارکننده جشن شهر را به‌خاطر طوفان لغو کرد.
+Nach der Verlängerung stand es immer noch unentschieden. | After extra time it was still a draw. | بعد از وقت اضافه هنوز بازی مساوی بود.
+Beim Turnier haben die Zuschauer ihre Mannschaft kräftig angefeuert. | At the tournament the spectators cheered their team on loudly. | در مسابقات، تماشاگران تیمشان را حسابی تشویق کردند.
+In der Kletterhalle kann ich nach der Arbeit gut abschalten. | I can really switch off at the climbing gym after work. | بعد از کار در سالن صخره‌نوردی خوب ذهنم آرام می‌شود.
+Unser Verein organisiert eine Spendenaktion auf dem Flohmarkt. | Our club is organising a fundraiser at the flea market. | باشگاه ما در بازار دست‌دوم برنامه جمع‌آوری کمک برگزار می‌کند.
+Wer sich rechtzeitig anmeldet, kann am Brettspielabend teilnehmen. | Anyone who registers in time can take part in the board game evening. | کسی که به‌موقع ثبت‌نام کند می‌تواند در شب بازی‌های رومیزی شرکت کند.
+== words
+Veranstaltung | f | event | رویداد, برنامه | Die Veranstaltung beginnt um sieben Uhr im Rathaus. | The event begins at seven o'clock in the town hall. | برنامه ساعت هفت در ساختمان شهرداری شروع می‌شود.
+antreten | verb | to compete | به رقابت رفتن | Morgen tritt unser Team gegen den Meister an. | Tomorrow our team competes against the champions. | فردا تیم ما به مصاف قهرمان می‌رود.
+Jahrmarkt | m | funfair | شهربازی سیار, بازار مکاره | Auf dem Jahrmarkt sind wir Riesenrad gefahren. | At the funfair we rode the big wheel. | در شهربازی سیار سوار چرخ‌وفلک شدیم.
+Schiedsrichter | m | referee | داور | Der Schiedsrichter zeigte dem Spieler die rote Karte. | The referee showed the player the red card. | داور به بازیکن کارت قرمز نشان داد.
+gesellig | adj | sociable, convivial | خوش‌مشرب, دورهمی | Wir haben einen geselligen Abend am Feuer verbracht. | We spent a convivial evening by the fire. | شب دورهمی خوشی را کنار آتش گذراندیم.
+Festspiele | pl | festival (of performing arts) | جشنواره | Die Festspiele ziehen jeden Sommer viele Gäste an. | The festival attracts many visitors every summer. | جشنواره هر تابستان مهمانان زیادی را جذب می‌کند.
+besiegen | verb | to defeat | شکست دادن | Im Finale besiegte sie die Titelverteidigerin. | In the final she defeated the title holder. | او در فینال مدافع عنوان قهرمانی را شکست داد.
+Vereinsleben | n | club life | زندگی باشگاهی | Das Vereinsleben spielt in diesem Dorf eine große Rolle. | Club life plays a big role in this village. | فعالیت باشگاه‌ها در این روستا نقش بزرگی دارد.
+Zeitvertreib | m | pastime | سرگرمی | Puzzeln ist für sie ein beliebter Zeitvertreib. | Doing jigsaws is a favourite pastime for her. | پازل‌چیدن سرگرمی محبوب اوست.
+teilnehmen an | expr | to take part in | شرکت کردن در | Über hundert Läufer nehmen an dem Rennen teil. | Over a hundred runners are taking part in the race. | بیش از صد دونده در این مسابقه شرکت می‌کنند.
+Spielstand | m | score | نتیجه لحظه‌ای بازی | Wie ist der aktuelle Spielstand? | What's the current score? | نتیجه بازی الان چند چند است؟
+eintönig | adj | monotonous | یکنواخت | Ohne Hobby wird der Alltag schnell eintönig. | Without a hobby, everyday life quickly becomes monotonous. | بدون سرگرمی، روزمرگی زود یکنواخت می‌شود.
+Brauchtum | n | customs, traditions | آداب و رسوم | In den Bergdörfern wird das alte Brauchtum gepflegt. | In the mountain villages the old customs are kept alive. | در روستاهای کوهستانی آداب و رسوم قدیمی را زنده نگه می‌دارند.
+sich anmelden zu | expr | to register for | ثبت‌نام کردن برای | Ich möchte mich zu dem Kochkurs anmelden. | I'd like to register for the cookery course. | می‌خواهم برای کلاس آشپزی ثبت‌نام کنم.
+Siegerehrung | f | award ceremony | مراسم اهدای جوایز | Die Siegerehrung findet direkt nach dem Finale statt. | The award ceremony takes place right after the final. | مراسم اهدای جوایز بلافاصله بعد از فینال برگزار می‌شود.
+Campingausrüstung | f | camping equipment | وسایل کمپینگ | Unsere Campingausrüstung liegt noch im Keller. | Our camping equipment is still in the cellar. | وسایل کمپینگ ما هنوز در زیرزمین است.
+ausscheiden aus | expr | to be eliminated from | حذف شدن از | Die Mannschaft schied schon früh aus dem Pokal aus. | The team was eliminated from the cup early on. | تیم خیلی زود از جام حذف شد.
+Mannschaftsgeist | m | team spirit | روحیه تیمی | Ohne Mannschaftsgeist gewinnt man kein Spiel. | You don't win a match without team spirit. | بدون روحیه تیمی هیچ بازی‌ای برده نمی‌شود.
+Geselligkeit | f | sociability, company | دورهمی, معاشرت | Ihm ist die Geselligkeit beim Kegeln wichtiger als das Gewinnen. | For him the company at bowling matters more than winning. | برای او دورهمی در بولینگ مهم‌تر از برنده شدن است.
+anfeuern | verb | to cheer on | تشویق کردن, روحیه دادن | Die Kinder feuern ihren Vater beim Marathon an. | The children cheer their father on during the marathon. | بچه‌ها پدرشان را در ماراتن تشویق می‌کنند.
+Reiseveranstalter | m | tour operator | برگزارکننده تور | Der Reiseveranstalter hat das Hotel kurzfristig geändert. | The tour operator changed the hotel at short notice. | برگزارکننده تور در آخرین لحظه هتل را عوض کرد.
+Turnier | n | tournament | مسابقات, تورنمنت | Am Samstag organisiert der Klub ein Turnier. | The club is organising a tournament on Saturday. | باشگاه روز شنبه یک تورنمنت برگزار می‌کند.
+sich austoben | verb | to let off steam | انرژی خود را تخلیه کردن | Die Kinder können sich im Garten richtig austoben. | The children can really let off steam in the garden. | بچه‌ها می‌توانند در حیاط حسابی انرژی‌شان را تخلیه کنند.
+Verlängerung | f | extra time, extension | وقت اضافه | Das entscheidende Tor fiel erst in der Verlängerung. | The decisive goal only came in extra time. | گل سرنوشت‌ساز تازه در وقت اضافه زده شد.
+kurzweilig | adj | entertaining, keeping time flying | سرگرم‌کننده | Die lange Zugfahrt war dank der Gespräche sehr kurzweilig. | Thanks to the conversations the long train ride flew by. | به لطف گفت‌وگوها سفر طولانی با قطار خیلی زود گذشت.
+Mitgliedschaft | f | membership | عضویت | Die Mitgliedschaft kostet zehn Euro im Monat. | Membership costs ten euros a month. | عضویت ماهی ده یورو هزینه دارد.
+Rekord aufstellen | expr | to set a record | رکورد ثبت کردن | Die Schwimmerin will einen neuen Rekord aufstellen. | The swimmer wants to set a new record. | آن شناگر می‌خواهد رکورد تازه‌ای ثبت کند.
+Flohmarkt | m | flea market | بازار دست‌دوم | Auf dem Flohmarkt habe ich eine alte Kamera gefunden. | I found an old camera at the flea market. | در بازار دست‌دوم یک دوربین قدیمی پیدا کردم.
+unentschieden spielen | expr | to draw | مساوی کردن | Gestern haben wir gegen den Tabellenführer unentschieden gespielt. | Yesterday we drew against the league leaders. | دیروز مقابل صدرنشین مساوی کردیم.
+veranstalten | verb | to organise, to host | برگزار کردن | Die Nachbarn veranstalten im August ein Sommerfest. | The neighbours are organising a summer party in August. | همسایه‌ها در ماه اوت جشن تابستانی برگزار می‌کنند.
+Wanderroute | f | hiking route | مسیر پیاده‌روی | Die Wanderroute führt an drei Seen vorbei. | The hiking route leads past three lakes. | مسیر پیاده‌روی از کنار سه دریاچه می‌گذرد.
+disqualifizieren | verb | to disqualify | محروم کردن از مسابقه | Nach einem Fehlstart wurde der Läufer disqualifiziert. | After a false start the runner was disqualified. | دونده بعد از استارت اشتباه از مسابقه محروم شد.
+abschalten | verb | to switch off, to unwind | ذهن را آزاد کردن | Im Urlaub kann ich endlich einmal richtig abschalten. | On holiday I can finally really switch off. | در تعطیلات بالاخره می‌توانم ذهنم را کاملاً آزاد کنم.
+Veranstalter | m | organiser | برگزارکننده | Der Veranstalter rechnet mit über tausend Besuchern. | The organiser expects over a thousand visitors. | برگزارکننده انتظار بیش از هزار بازدیدکننده دارد.
+Trainingslager | n | training camp | اردوی تمرینی | Vor der Saison fährt das Team ins Trainingslager. | Before the season the team goes to a training camp. | تیم پیش از شروع فصل به اردوی تمرینی می‌رود.
+Gelenkigkeit | f | flexibility, agility | انعطاف‌پذیری بدن | Yoga verbessert die Gelenkigkeit auch im höheren Alter. | Yoga improves flexibility even in old age. | یوگا انعطاف بدن را حتی در سنین بالا بهتر می‌کند.
+abwechslungsreich | adj | varied | متنوع | Das Programm für das Wochenende ist sehr abwechslungsreich. | The weekend programme is very varied. | برنامه آخر هفته بسیار متنوع است.
+Stadtfest | n | town festival | جشن شهر | Beim Stadtfest spielen mehrere Bands auf dem Marktplatz. | Several bands play in the market square at the town festival. | در جشن شهر چند گروه موسیقی در میدان اصلی می‌نوازند.
+sich entspannen bei | expr | to relax with | آرام گرفتن با | Am Abend entspanne ich mich bei leiser Musik. | In the evening I relax with quiet music. | شب‌ها با موسیقی ملایم خستگی‌ام را در می‌کنم.
+Niederlage einstecken | expr | to suffer a defeat | متحمل شکست شدن | Die Gäste mussten eine bittere Niederlage einstecken. | The visitors had to suffer a bitter defeat. | تیم مهمان متحمل شکست تلخی شد.
+Spendenaktion | f | fundraiser | کمپین جمع‌آوری کمک | Die Spendenaktion hat mehr als erwartet eingebracht. | The fundraiser brought in more than expected. | کمپین جمع‌آوری کمک بیش از انتظار پول جمع کرد.
+Kletterhalle | f | indoor climbing gym | سالن صخره‌نوردی | Die Kletterhalle hat auch sonntags geöffnet. | The climbing gym is also open on Sundays. | سالن صخره‌نوردی یکشنبه‌ها هم باز است.
+Brettspielabend | m | board game evening | شب بازی رومیزی | Freitags treffen wir uns zum Brettspielabend. | On Fridays we meet for a board game evening. | جمعه‌ها برای شب بازی رومیزی دور هم جمع می‌شویم.

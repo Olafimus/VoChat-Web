@@ -1,0 +1,49 @@
+title: Reaktionen, Meinungen und Gesprächswörter | Reactions, Opinions and Conversation Words | واکنش، نظر و واژه‌های گفت‌وگو
+description: Du kannst im Gespräch reagieren, begründen und deine Meinung sagen. | You can react, give reasons and state your opinion in a conversation. | می‌توانید در گفت‌وگو واکنش نشان دهید، دلیل بیاورید و نظرتان را بگویید.
+grammar: mashou
+== sentences
+雨の場合は、うちで映画を見ましょう。 | Falls es regnet, sehen wir uns zu Hause einen Film an. | If it rains, let's watch a movie at home.
+もしよかったら、一緒に行きましょう。 | Wenn du magst, gehen wir zusammen. | If you like, let's go together.
+なるほど、それで遅くなったんですね。 | Ach so, deshalb ist es also spät geworden. | I see, so that's why you were late.
+なるべくはっきり話すつもりです。 | Ich will möglichst deutlich sprechen. | I intend to speak as clearly as possible.
+あなたのおかげで、日本語がどんどん上手になりました。 | Dank dir wird mein Japanisch immer besser. | Thanks to you, my Japanese is getting better and better.
+体の為に、できるだけ歩きましょう。 | Gehen wir unserer Gesundheit zuliebe möglichst viel zu Fuß. | For the sake of our health, let's walk as much as possible.
+== words
+あ | あ | intj | ah, oh | oh, ah | ا، آخ | あ、かぎを忘れました。 | Oh, ich habe den Schlüssel vergessen. | Oh, I forgot the key.
+もちろん | もちろん | adv | natürlich, selbstverständlich | of course | البته | もちろん、手伝いますよ。 | Natürlich helfe ich. | Of course I'll help.
+そんな | そんな | det | so ein, solch | that kind of | چنان، آن‌جور | そんな話は聞いたことがありません。 | So etwas habe ich noch nie gehört. | I've never heard of such a thing.
+だから | だから | conj | deshalb, also | so, therefore | برای همین | 明日は早いです。だから、もう寝ます。 | Morgen muss ich früh raus. Deshalb gehe ich jetzt schlafen. | I have an early start tomorrow. So I'm going to bed now.
+はず | はず | noun | sollte (Erwartung) | should, be expected to | قاعدتاً، باید (انتظار) | 彼はもう駅に着いたはずです。 | Er müsste schon am Bahnhof angekommen sein. | He should have arrived at the station by now.
+ああ | ああ | intj | ach, ja | ah, oh | آه | ああ、そうですか。分かりました。 | Ach so. Verstanden. | Ah, I see. I understand.
+きっと | きっと | adv | sicher, bestimmt | surely | حتماً، لابد | あしたはきっといい天気です。 | Morgen wird bestimmt schönes Wetter. | The weather will surely be nice tomorrow.
+それに | それに | conj | außerdem | besides, moreover | تازه، علاوه بر این | この部屋は広いです。それに、静かです。 | Dieses Zimmer ist groß. Außerdem ist es ruhig. | This room is spacious. Besides, it's quiet.
+うそ | うそ | noun | Lüge | lie | دروغ | 私にうそをつかないでください。 | Lüg mich bitte nicht an. | Please don't lie to me.
+こう | こう | adv | so, auf diese Weise | like this | این‌طور | この字はこう書きます。 | Dieses Zeichen schreibt man so. | You write this character like this.
+特に | とくに | adv | besonders | especially | به‌ویژه | 果物の中で、特にぶどうが好きです。 | Unter den Früchten mag ich besonders Trauben. | Among fruits, I especially like grapes.
+もし | もし | adv | falls, wenn | if | اگر | もし雨が降ったら、行きません。 | Falls es regnet, gehe ich nicht. | If it rains, I won't go.
+こと | こと | noun | Sache, Angelegenheit | thing, matter | چیز، موضوع | 大切なことをノートに書きます。 | Wichtige Dinge schreibe ich ins Heft. | I write important things in my notebook.
+うん | うん | intj | ja, mhm (vertraut) | yeah | آره | うん、いいよ。一緒に行こう。 | Ja, gut. Gehen wir zusammen. | Yeah, sure. Let's go together.
+けれど | けれど | conj | aber, obwohl | but, although | ولی، هرچند | 雨でしたけれど、楽しかったです。 | Es hat geregnet, aber es war schön. | It rained, but it was fun.
+しっかり | しっかり | adv | tüchtig, fest, ordentlich | firmly, properly | محکم، درست و حسابی | 朝ご飯をしっかり食べましょう。 | Lass uns ordentlich frühstücken. | Let's eat a proper breakfast.
+あんな | あんな | det | solch, so ein (dort) | that kind of (over there) | آن‌چنان | あんな大きい家に住みたいです。 | In so einem großen Haus möchte ich wohnen. | I want to live in a big house like that.
+例えば | たとえば | adv | zum Beispiel | for example | مثلاً | 例えば、日曜日はどうですか。 | Wie wäre es zum Beispiel mit Sonntag? | How about Sunday, for example?
+じゃま | じゃま | noun | Störung, Hindernis | hindrance, intrusion | مزاحمت | 勉強のじゃまをしないでください。 | Bitte stör mich nicht beim Lernen. | Please don't disturb my studying.
+そう | そう | adv | so, das stimmt | so, that's right | همین‌طور، درست | はい、私もそう思います。 | Ja, das denke ich auch. | Yes, I think so too.
+やはり | やはり | adv | wie erwartet, doch | as expected, after all | همان‌طور که فکر می‌کردم | やはりこの店がいちばんおいしいです。 | Dieses Lokal ist eben doch das beste. | This restaurant is the best after all.
+非常に | ひじょうに | adv | äußerst, sehr | extremely | بسیار زیاد | これは非常に大切な問題です。 | Das ist eine äußerst wichtige Frage. | This is an extremely important issue.
+すると | すると | conj | da, daraufhin | then, thereupon | آن‌وقت، همان موقع | ドアを開けました。すると、ねこが入ってきました。 | Ich habe die Tür geöffnet. Da kam eine Katze herein. | I opened the door. Then a cat came in.
+つもり | つもり | noun | Absicht, Vorhaben | intention | قصد | 来年は日本へ行くつもりです。 | Ich habe vor, nächstes Jahr nach Japan zu fahren. | I intend to go to Japan next year.
+それほど | それほど | adv | so sehr, dermaßen | that much | آن‌قدرها | このテストはそれほど難しくないです。 | Dieser Test ist nicht so schwer. | This test isn't that difficult.
+場合 | ばあい | noun | Fall, Situation | case, situation | مورد، صورت | 休む場合は、電話してください。 | Falls Sie fehlen, rufen Sie bitte an. | In case you're absent, please call.
+どんどん | どんどん | adv | immer mehr, zügig | more and more, steadily | پشت سر هم، روزبه‌روز | 分からないことは、どんどん聞いてください。 | Fragen Sie ruhig immer weiter, wenn Sie etwas nicht verstehen. | Feel free to keep asking about anything you don't understand.
+または | または | conj | oder | or | یا | 黒または青のペンで書いてください。 | Bitte schreiben Sie mit schwarzem oder blauem Stift. | Please write with a black or blue pen.
+できるだけ | できるだけ | adv | so viel wie möglich | as much as possible | تا حد امکان | できるだけ早く返事をください。 | Bitte antworten Sie so bald wie möglich. | Please reply as soon as possible.
+なるほど | なるほど | intj | ach so, verstehe | I see | که این‌طور | なるほど、よく分かりました。 | Ach so, jetzt habe ich es gut verstanden. | I see, now I understand well.
+すっと | すっと | adv | rasch, leicht, mit einem Mal | quickly, smoothly | سریع و بی‌صدا، یک‌دفعه | 彼はすっと立って、部屋を出ました。 | Er stand rasch auf und verließ das Zimmer. | He stood up quickly and left the room.
+為 | ため | noun | Zweck, zuliebe, wegen | sake, purpose | برای، به خاطر | 家族の為に働いています。 | Ich arbeite für meine Familie. | I work for my family.
+そんなに | そんなに | adv | so sehr, so viel | so much | این‌قدر، آن‌قدر | そんなに急がなくてもいいですよ。 | Du brauchst dich nicht so zu beeilen. | You don't need to hurry so much.
+はっきり | はっきり | adv | deutlich, klar | clearly | به‌روشنی | 眼鏡をかけると、はっきり見えます。 | Mit Brille sehe ich klar. | With glasses I can see clearly.
+それで | それで | conj | deswegen, und dann | and so, because of that | به همین خاطر | 熱がありました。それで、会社を休みました。 | Ich hatte Fieber. Deswegen bin ich nicht zur Arbeit gegangen. | I had a fever. So I took the day off work.
+おかげ | おかげ | noun | dank (jemandes Hilfe) | thanks to | لطف، به برکت | 先生のおかげで、試験に合格しました。 | Dank meiner Lehrerin habe ich die Prüfung bestanden. | Thanks to my teacher, I passed the exam.
+もっとも | もっとも | adv | am meisten, höchst | most | بیش از همه، ترین | これは日本でもっとも古い寺です。 | Das ist der älteste Tempel Japans. | This is the oldest temple in Japan.
+なるべく | なるべく | adv | möglichst | if possible, as far as possible | ترجیحاً، تا جای ممکن | 夜はなるべく早く寝るようにしています。 | Ich versuche, abends möglichst früh ins Bett zu gehen. | I try to go to bed as early as possible.

@@ -1,0 +1,49 @@
+title: Charakter: Schwächen | Character: weaknesses | شخصیت: نقاط ضعف
+description: Du kannst schwierige Eigenschaften von Menschen differenziert benennen. | You can name people's difficult traits in a nuanced way. | شما می‌توانید ویژگی‌های ناخوشایند آدم‌ها را با ظرافت بیان کنید.
+== sentences
+身勝手で横柄な態度は、周りの反発を招きます。 | Eigennütziges und überhebliches Auftreten ruft in der Umgebung Widerstand hervor. | Selfish, arrogant behaviour provokes resistance from those around you.
+私は内気で人見知りなので、初対面では無口になります。 | Ich bin schüchtern und fremdle, deshalb bin ich beim ersten Treffen wortkarg. | I'm timid and shy with strangers, so I become quiet at first meetings.
+彼は短気でせっかちですが、冷淡な人ではありません。 | Er ist aufbrausend und ungeduldig, aber kein kalter Mensch. | He is short-tempered and impatient, but not a cold person.
+優柔不断な性格を直したいと、ずっと思っています。 | Ich möchte schon lange meine Unentschlossenheit ablegen. | I've long wanted to get over my indecisiveness.
+あの親切には、何か下心があるかもしれません。 | Hinter dieser Freundlichkeit steckt vielleicht eine Absicht. | There may be an ulterior motive behind that kindness.
+頑固な父も、自分の軽率な発言は認めました。 | Selbst mein sturer Vater gab seine unbedachte Äußerung zu. | Even my stubborn father admitted his careless remark.
+== words
+身勝手 | みがって | adj | eigennützig, rücksichtslos | selfish | خودخواه | 身勝手な理由で約束を破らないでください。 | Brechen Sie Versprechen nicht aus eigennützigen Gründen. | Don't break promises for selfish reasons.
+臆病 | おくびょう | adj | feige, ängstlich | cowardly, timid | ترسو | うちの犬は臆病で、すぐに隠れます。 | Unser Hund ist ängstlich und versteckt sich sofort. | Our dog is timid and hides at once.
+冷酷 | れいこく | adj | grausam, kaltherzig | cruel, ruthless | بی‌رحم | 犯人の冷酷な行為に、皆が驚きました。 | Alle waren über die kaltblütige Tat des Täters entsetzt. | Everyone was shocked at the culprit's ruthless act.
+無口 | むくち | adj | wortkarg, schweigsam | taciturn, quiet | کم‌حرف | 弟は無口ですが、考えは深いです。 | Mein Bruder ist wortkarg, aber denkt tief nach. | My brother is quiet, but he thinks deeply.
+頑固 | がんこ | adj | stur, starrköpfig | stubborn | لجباز | 祖父は頑固で、病院に行こうとしません。 | Mein Großvater ist stur und will nicht ins Krankenhaus. | My grandfather is stubborn and won't go to the hospital.
+せっかち | せっかち | adj | ungeduldig, hastig | impatient, hasty | عجول | 母はせっかちで、料理も急いで作ります。 | Meine Mutter ist ungeduldig und kocht auch in Eile. | My mother is impatient and even cooks in a hurry.
+嘘つき | うそつき | noun | Lügner | liar | دروغ‌گو | 約束を守らないと、嘘つきと言われますよ。 | Wenn du Versprechen nicht hältst, nennt man dich einen Lügner. | If you don't keep your promises, people will call you a liar.
+見栄 | みえ | noun | Eitelkeit, Geltungssucht | vanity, show | خودنمایی | 彼は見栄を張って、高い車を買いました。 | Um anzugeben, hat er sich ein teures Auto gekauft. | To show off, he bought an expensive car.
+傲慢 | ごうまん | adj | hochmütig, anmaßend | arrogant, haughty | متکبر | 成功した後、彼は傲慢になりました。 | Nach seinem Erfolg wurde er hochmütig. | After his success he became arrogant.
+ずぼら | ずぼら | adj | nachlässig, schlampig | slovenly, lazy about details | شلخته | 私はずぼらなので、簡単な料理しか作りません。 | Ich bin nachlässig und koche nur Einfaches. | I'm lazy about such things, so I only cook simple dishes.
+内気 | うちき | adj | schüchtern, in sich gekehrt | shy, introverted | خجالتی | 内気な妹が舞台に立ちました。 | Meine schüchterne Schwester stand auf der Bühne. | My shy sister stood on the stage.
+陰険 | いんけん | adj | heimtückisch, hinterhältig | sly, treacherous | موذی | 陰で悪口を言うなんて、陰険なやり方です。 | Hinter dem Rücken zu lästern ist eine hinterhältige Art. | Badmouthing someone behind their back is a sly way to act.
+強情 | ごうじょう | adj | eigensinnig, trotzig | obstinate, headstrong | یک‌دنده | 娘は強情で、なかなか謝りません。 | Meine Tochter ist trotzig und entschuldigt sich kaum. | My daughter is headstrong and rarely apologizes.
+怠慢 | たいまん | adj | pflichtvergessen, nachlässig | negligent | سهل‌انگار | 事故の原因は担当者の怠慢な管理でした。 | Die Unfallursache war die nachlässige Aufsicht des Zuständigen. | The accident was caused by the person in charge's negligent supervision.
+卑しい | いやしい | adj | niederträchtig, schäbig | base, vulgar | پست | お金のためにうそをつくのは卑しいことです。 | Für Geld zu lügen ist schäbig. | Lying for money is a base thing to do.
+きざ | きざ | adj | affektiert, geckenhaft | affected, showy | پرادا | あんなきざなせりふは言えません。 | So einen affektierten Spruch bringe ich nicht über die Lippen. | I couldn't say such an affected line.
+うぬぼれ | うぬぼれ | noun | Selbstgefälligkeit, Einbildung | conceit | خودشیفتگی | 少しのうぬぼれが失敗を招きました。 | Ein wenig Einbildung führte zum Scheitern. | A little conceit led to failure.
+短気 | たんき | adj | aufbrausend, jähzornig | short-tempered | زودجوش | 短気な性格で、よく損をします。 | Weil ich aufbrausend bin, habe ich oft das Nachsehen. | Being short-tempered, I often lose out.
+浅ましい | あさましい | adj | erbärmlich, gierig-würdelos | shameful, wretched | حقارت‌آمیز | 遺産を争う姿は浅ましく見えました。 | Der Streit ums Erbe wirkte erbärmlich. | Fighting over the inheritance looked shameful.
+自尊心 | じそんしん | noun | Selbstachtung, Stolz | self-esteem, pride | عزت نفس | 彼は自尊心が高くて、助けを求めません。 | Er ist sehr stolz und bittet nicht um Hilfe. | He is very proud and doesn't ask for help.
+軽率 | けいそつ | adj | unbedacht, leichtfertig | rash, careless | نسنجیده | 軽率な行動は控えてください。 | Unterlassen Sie bitte unbedachte Handlungen. | Please refrain from rash actions.
+ぞんざい | ぞんざい | adj | ruppig, lieblos | rough, sloppy | بی‌ادبانه | 店員のぞんざいな言い方が気になりました。 | Die ruppige Art des Verkäufers störte mich. | The clerk's rough way of speaking bothered me.
+陰気 | いんき | adj | düster, trübsinnig | gloomy | عبوس | 彼は陰気な顔で座っていました。 | Er saß mit düsterer Miene da. | He sat there with a gloomy face.
+薄情 | はくじょう | adj | herzlos, gefühlskalt | heartless | بی‌عاطفه | 困っている友人を放っておくのは薄情です。 | Einen Freund in Not im Stich zu lassen ist herzlos. | Leaving a friend in trouble is heartless.
+横柄 | おうへい | adj | überheblich, anmaßend | arrogant, overbearing | گستاخ و ازخودراضی | 客の横柄な態度に、店員は困っていました。 | Das überhebliche Auftreten des Kunden machte dem Verkäufer zu schaffen. | The clerk was troubled by the customer's overbearing attitude.
+下心 | したごころ | noun | Hintergedanke | ulterior motive | نیت پنهان | 下心があって近づく人もいます。 | Manche nähern sich mit Hintergedanken. | Some people approach you with ulterior motives.
+気まぐれ | きまぐれ | adj | launisch, wankelmütig | capricious, whimsical | دمدمی‌مزاج | 猫は気まぐれで、呼んでも来ません。 | Katzen sind launisch und kommen nicht, wenn man ruft. | Cats are capricious and don't come when called.
+鈍感 | どんかん | adj | unsensibel, begriffsstutzig | insensitive, thick-skinned | بی‌توجه به احساسات | 私は鈍感で、彼の気持ちに気づきませんでした。 | Ich war unsensibel und habe seine Gefühle nicht bemerkt. | I was so dense that I didn't notice his feelings.
+欲深い | よくぶかい | adj | habgierig | greedy | طمع‌کار | 欲深い商人は結局すべてを失いました。 | Der habgierige Händler verlor am Ende alles. | The greedy merchant lost everything in the end.
+素っ気ない | そっけない | adj | kurz angebunden, kühl | curt, cold | سرد و کوتاه | 彼女の返事はいつも素っ気ないです。 | Ihre Antworten sind immer kurz angebunden. | Her replies are always curt.
+冷淡 | れいたん | adj | gleichgültig, kühl | indifferent, cold | بی‌اعتنا | 世間は被害者に冷淡でした。 | Die Öffentlichkeit zeigte sich den Opfern gegenüber gleichgültig. | The public was indifferent to the victims.
+ルーズ | ルーズ | adj | lax, unzuverlässig | lax, sloppy | بی‌قید | 彼は時間にルーズで、よく遅れます。 | Er nimmt es mit der Zeit nicht genau und kommt oft zu spät. | He is lax about time and is often late.
+人見知り | ひとみしり | noun | Fremdeln, Scheu vor Fremden | shyness with strangers | غریبی کردن | この子は人見知りして、母親から離れません。 | Dieses Kind fremdelt und weicht der Mutter nicht von der Seite. | This child is shy with strangers and won't leave its mother.
+意地汚い | いじきたない | adj | verfressen, raffgierig | greedy, gluttonous | شکم‌پرست و حریص | 人の分まで食べるのは意地汚いですよ。 | Auch die Portion anderer zu essen ist verfressen. | Eating other people's share too is greedy.
+陰湿 | いんしつ | adj | hinterhältig, perfide | insidious, nasty | آب‌زیرکاه و آزاردهنده | 学校で陰湿ないじめがありました。 | An der Schule gab es perfides Mobbing. | There was insidious bullying at the school.
+不愛想 | ぶあいそう | adj | unfreundlich, mürrisch | unsociable, surly | بدعنق | 店の主人は不愛想ですが、味は一流です。 | Der Wirt ist mürrisch, aber das Essen ist erstklassig. | The owner is surly, but the food is first-class.
+優柔不断 | ゆうじゅうふだん | adj | unentschlossen | indecisive | دودل | 優柔不断な私は、注文にも時間がかかります。 | Unentschlossen wie ich bin, brauche ich selbst beim Bestellen lange. | Being indecisive, I take a long time even to order.
+軽薄 | けいはく | adj | oberflächlich, leichtfertig | frivolous, shallow | سبک‌سر | 軽薄に見えますが、実はまじめな人です。 | Er wirkt oberflächlich, ist aber eigentlich ernsthaft. | He looks frivolous, but he is actually a serious person.
+小心 | しょうしん | adj | kleinmütig, zaghaft | timid, faint-hearted | کم‌دل | 小心な私は、値段の交渉ができません。 | Zaghaft wie ich bin, kann ich nicht handeln. | I'm too timid to haggle over prices.

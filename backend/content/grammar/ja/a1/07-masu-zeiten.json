@@ -1,0 +1,29 @@
+{"id":"masu-zeiten","topic":"tense",
+"title":{"de":"ません・ました・ませんでした","en":"ません・ました・ませんでした"},
+"summary":{"de":"Du kannst höflich verneinen und über die Vergangenheit sprechen.","en":"You can politely say “not” and talk about the past."},
+"blocks":[
+{"type":"text","text":{"de":"Hast du die ます-Form, sind die anderen Zeiten leicht: Du tauschst nur das **Ende** aus. Das gilt für alle Verbgruppen ohne Ausnahme.","en":"Once you have the ます form, the other tenses are easy: you only swap the **ending**. This works for all verb groups without exception."}},
+{"type":"table","head":["",{"de":"bejaht","en":"affirmative"},{"de":"verneint","en":"negative"}],"rows":[
+[{"de":"Gegenwart / Zukunft","en":"present / future"},"食べます","食べません"],
+[{"de":"Vergangenheit","en":"past"},"食べました","食べませんでした"]]},
+{"type":"examples","items":[
+{"text":"私はお酒を飲み**ません**。","reading":"わたしはおさけをのみません。","de":"Ich trinke keinen Alkohol.","en":"I don't drink alcohol."},
+{"text":"きのう映画を見**ました**。","reading":"きのうえいがをみました。","de":"Gestern habe ich einen Film gesehen.","en":"I watched a film yesterday."},
+{"text":"今朝は何も食べ**ませんでした**。","reading":"けさはなにもたべませんでした。","de":"Heute Morgen habe ich nichts gegessen.","en":"I ate nothing this morning."},
+{"text":"先週京都へ行き**ました**。","reading":"せんしゅうきょうとへいきました。","de":"Letzte Woche bin ich nach Kyoto gefahren.","en":"I went to Kyoto last week."},
+{"text":"あしたは働き**ません**。","reading":"あしたははたらきません。","de":"Morgen arbeite ich nicht.","en":"I won't work tomorrow."}]},
+{"type":"tip","text":{"de":"Es gibt keine eigene Zukunftsform: Wörter wie あした zeigen, dass etwas noch kommt. Nach あまり (nicht oft) und ぜんぜん (überhaupt nicht) steht im Lehrbuch-Japanisch die Verneinung.","en":"There is no separate future tense: words like あした show that something is yet to come. あまり (not much) and ぜんぜん (not at all) take the negative in textbook Japanese."}}
+],
+"exercises":[
+{"type":"choice","q":"きのうほんを___。","options":["よみます","よみました","よみません"],"answer":1,"tr":{"de":"Gestern habe ich ein Buch gelesen.","en":"I read a book yesterday."}},
+{"type":"choice","q":"わたしはたばこを___。","options":["すいません","すいませんでした","すいました"],"answer":0,"tr":{"de":"Ich rauche nicht.","en":"I don't smoke."}},
+{"type":"choice","q":"けさはなにも___。","options":["たべます","たべました","たべませんでした"],"answer":2,"tr":{"de":"Heute Morgen habe ich nichts gegessen.","en":"I ate nothing this morning."}},
+{"type":"choice","q":"あしたともだちに___。","options":["あいました","あいます","あいませんでした"],"answer":1,"tr":{"de":"Morgen treffe ich einen Freund.","en":"I will meet a friend tomorrow."}},
+{"type":"choice","q":"せんしゅうはがっこうへ___。","options":["いきません","いきます","いきませんでした"],"answer":2,"tr":{"de":"Letzte Woche bin ich nicht zur Schule gegangen.","en":"I didn't go to school last week."}},
+{"type":"choice","q":"わたしはぜんぜんテレビを___。","options":["みません","みます","みました"],"answer":0,"why":{"de":"ぜんぜん verlangt die Verneinung.","en":"ぜんぜん takes the negative."}},
+{"type":"type","q":"きのうはともだちが___。(くる)","answers":["きました","来ました"],"tr":{"de":"Gestern kam ein Freund.","en":"A friend came yesterday."}},
+{"type":"type","q":"わたしはにくを___。(たべる)","answers":["たべません","食べません"],"tr":{"de":"Ich esse kein Fleisch.","en":"I don't eat meat."}},
+{"type":"type","q":"にちようびはべんきょう___。(する)","answers":["しませんでした"],"tr":{"de":"Am Sonntag habe ich nicht gelernt.","en":"I didn't study on Sunday."}},
+{"type":"order","parts":["きのう","えいが","を","みました"],"also":[[1,2,0,3]],"tr":{"de":"Gestern habe ich einen Film gesehen.","en":"I watched a film yesterday."}},
+{"type":"order","parts":["わたし","は","コーヒー","を","のみません"],"also":[[2,3,0,1,4]],"tr":{"de":"Ich trinke keinen Kaffee.","en":"I don't drink coffee."}}
+]}

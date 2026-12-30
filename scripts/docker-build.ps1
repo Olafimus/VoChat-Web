@@ -1,5 +1,5 @@
 # Usage: scripts/docker-build.ps1 [-Repo olafimus/olivers-master-repo] [-Tag 0.1.0] [-Push] [-Platform linux/arm64]
-# Images: <repo>:vochat-backend-<tag>, <repo>:vochat-web-<tag> (+ -latest, wenn tag != latest)
+# Images: <repo>:vochat-backend-<tag>, <repo>:vochat-web-<tag>, <repo>:vochat-caddy-<tag> (+ -latest, wenn tag != latest)
 #
 #   -Push      baut für amd64 + arm64 (Raspberry Pi) und lädt direkt nach Docker Hub hoch (vorher "docker login")
 #   ohne -Push baut nur für die lokale Plattform und lädt die Images in den lokalen Docker
@@ -26,9 +26,10 @@ if ($Push) {
   if ($Platform -like "*,*") { Write-Host "Mehrere Plattformen gehen nur mit -Push"; exit 1 }
 }
 
-foreach ($app in "backend", "web") {
+foreach ($app in "backend", "web", "caddy") {
+  $dir = if ($app -eq "caddy") { "deploy/raspi/caddy" } else { $app }
   $t = @("-t", "${Repo}:vochat-$app-$Tag")
   if ($Tag -ne "latest") { $t += @("-t", "${Repo}:vochat-$app-latest") }
   Write-Host "==> ${Repo}:vochat-$app-$Tag ($Platform)"
-  docker buildx build --builder $builder --platform $Platform $out -f "$app/Dockerfile" @t .; Check
+  docker buildx build --builder $builder --platform $Platform $out -f "$dir/Dockerfile" @t .; Check
 }

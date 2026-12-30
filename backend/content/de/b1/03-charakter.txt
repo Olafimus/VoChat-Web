@@ -1,0 +1,50 @@
+title: Persönlichkeit beschreiben | Describing personality | توصیف شخصیت
+description: Du kannst den Charakter von Menschen genau beschreiben. | You can describe people's character precisely. | شما می‌توانید شخصیت آدم‌ها را دقیق توصیف کنید.
+== sentences
+Meine Chefin ist zuverlässig und sehr aufmerksam. | My boss is reliable and very attentive. | رئیسم آدم قابل‌اعتماد و بسیار دقیقی است.
+Er wirkt schüchtern, aber er hat viel Humor. | He seems shy, but he has a great sense of humour. | او خجالتی به نظر می‌رسد، اما خیلی شوخ‌طبع است.
+Geduld ist eine meiner größten Stärken. | Patience is one of my greatest strengths. | صبر یکی از بزرگ‌ترین نقاط قوت من است.
+Mein Bruder ist chaotisch, aber unglaublich kreativ. | My brother is chaotic but incredibly creative. | برادرم نامرتب است، اما فوق‌العاده خلاق است.
+Sei nicht so stur und bleib offen. | Don't be so stubborn and stay open. | این‌قدر لجباز نباش و ذهنت باز باشد.
+Ihr Verhalten zeigt, wie hilfsbereit sie ist. | Her behaviour shows how helpful she is. | رفتارش نشان می‌دهد چقدر کمک‌رسان است.
+== words
+Charakter | m | character | شخصیت, منش | Sein Charakter gefällt mir sehr. | I like his character very much. | منش او را خیلی دوست دارم.
+schüchtern | adj | shy | خجالتی | Als Kind war ich sehr schüchtern. | As a child I was very shy. | بچه که بودم خیلی خجالتی بودم.
+Ehrgeiz | m | ambition | جاه‌طلبی, پشتکار | Mit viel Ehrgeiz erreichte sie ihr Ziel. | With great ambition she reached her goal. | او با پشتکار زیاد به هدفش رسید.
+großzügig | adj | generous | دست‌ودل‌باز | Mein Onkel ist sehr großzügig. | My uncle is very generous. | عمویم خیلی دست‌ودل‌باز است.
+unzuverlässig | adj | unreliable | غیرقابل‌اعتماد | Leider ist er ziemlich unzuverlässig. | Unfortunately he is rather unreliable. | متأسفانه او خیلی قابل‌اعتماد نیست.
+Persönlichkeit | f | personality | شخصیت | Sie hat eine starke Persönlichkeit. | She has a strong personality. | او شخصیت قوی‌ای دارد.
+mutig | adj | brave | شجاع | Es war mutig, die Wahrheit zu sagen. | It was brave to tell the truth. | گفتن حقیقت شجاعانه بود.
+Schwäche | f | weakness | نقطه ضعف | Schokolade ist meine große Schwäche. | Chocolate is my great weakness. | شکلات نقطه ضعف بزرگ من است.
+charmant | adj | charming | جذاب, دلنشین | Der neue Kollege ist sehr charmant. | The new colleague is very charming. | همکار جدید خیلی دلنشین است.
+egoistisch | adj | selfish | خودخواه | Das war wirklich egoistisch von dir. | That was really selfish of you. | این کارت واقعاً خودخواهانه بود.
+ordentlich | adj | tidy, orderly | مرتب | Mein Mitbewohner ist sehr ordentlich. | My flatmate is very tidy. | هم‌خانه‌ام خیلی مرتب است.
+wirken | verb | to seem, to appear | به نظر رسیدن | Heute wirkst du sehr entspannt. | You seem very relaxed today. | امروز خیلی آرام به نظر می‌رسی.
+pessimistisch | adj | pessimistic | بدبین | Sei doch nicht immer so pessimistisch. | Don't always be so pessimistic. | همیشه این‌قدر بدبین نباش.
+Geduld | f | patience | صبر | Für Kinder braucht man viel Geduld. | You need a lot of patience with children. | برای بچه‌ها خیلی صبر لازم است.
+hilfsbereit | adj | helpful | آماده‌به‌کمک, کمک‌رسان | Die Nachbarn sind freundlich und hilfsbereit. | The neighbours are friendly and helpful. | همسایه‌ها مهربان و کمک‌رسان هستند.
+sich verhalten | verb | to behave | رفتار کردن | Er hat sich sehr fair verhalten. | He behaved very fairly. | او خیلی منصفانه رفتار کرد.
+geizig | adj | stingy | خسیس | Er ist so geizig, dass er nie einlädt. | He is so stingy that he never treats anyone. | او آن‌قدر خسیس است که هیچ‌وقت کسی را مهمان نمی‌کند.
+Stärke | f | strength | نقطه قوت | Welche Stärken haben Sie für diese Stelle? | What strengths do you have for this job? | برای این شغل چه نقاط قوتی دارید؟
+launisch | adj | moody | دمدمی‌مزاج | Am Morgen ist sie oft launisch. | She is often moody in the morning. | او صبح‌ها اغلب دمدمی‌مزاج است.
+tolerant | adj | tolerant | بامدارا | Meine Eltern sind sehr tolerant. | My parents are very tolerant. | پدر و مادرم خیلی اهل مدارا هستند.
+selbstbewusst | adj | self-confident | با اعتمادبه‌نفس | Sie spricht ruhig und selbstbewusst. | She speaks calmly and confidently. | او آرام و با اعتمادبه‌نفس حرف می‌زند.
+Eigenschaft | f | trait, quality | ویژگی | Ehrlichkeit ist eine gute Eigenschaft. | Honesty is a good quality. | صداقت ویژگی خوبی است.
+vorsichtig | adj | careful, cautious | محتاط | Mit Geld ist er sehr vorsichtig. | He is very careful with money. | او در خرج کردن پول خیلی محتاط است.
+humorvoll | adj | humorous | شوخ‌طبع | Unser Lehrer ist klug und humorvoll. | Our teacher is clever and humorous. | معلم ما باهوش و شوخ‌طبع است.
+verschlossen | adj | reserved, withdrawn | تودار | Gegenüber Fremden ist er eher verschlossen. | He is rather reserved with strangers. | او در برابر غریبه‌ها تقریباً تودار است.
+ehrgeizig | adj | ambitious | جاه‌طلب, پرتلاش | Die junge Sportlerin ist sehr ehrgeizig. | The young athlete is very ambitious. | آن ورزشکار جوان خیلی جاه‌طلب است.
+spontan | adj | spontaneous | بی‌برنامه, خودجوش | Wir sind spontan ans Meer gefahren. | We spontaneously drove to the sea. | ما بی‌برنامه رفتیم کنار دریا.
+arrogant | adj | arrogant | متکبر | Anfangs fand ich ihn arrogant. | At first I found him arrogant. | اوایل به نظرم متکبر می‌آمد.
+Verhalten | n | behaviour | رفتار | Dein Verhalten war nicht in Ordnung. | Your behaviour was not okay. | رفتارت درست نبود.
+optimistisch | adj | optimistic | خوش‌بین | Trotz allem bleibt sie optimistisch. | Despite everything she stays optimistic. | او با وجود همه چیز خوش‌بین می‌ماند.
+ängstlich | adj | anxious, timid | ترسو, نگران | Der kleine Hund ist sehr ängstlich. | The little dog is very timid. | آن سگ کوچک خیلی ترسو است.
+kreativ | adj | creative | خلاق | Für diese Arbeit muss man kreativ sein. | For this work you have to be creative. | برای این کار باید خلاق بود.
+bescheiden | adj | modest | فروتن, متواضع | Trotz seines Erfolgs ist er bescheiden. | Despite his success he is modest. | او با وجود موفقیتش فروتن است.
+Humor | m | humour, sense of humour | شوخ‌طبعی | Zum Glück hat meine Chefin Humor. | Luckily my boss has a sense of humour. | خوشبختانه رئیسم شوخ‌طبع است.
+chaotisch | adj | chaotic | شلخته, بی‌نظم | Sein Schreibtisch sieht chaotisch aus. | His desk looks chaotic. | میز کارش به‌هم‌ریخته به نظر می‌رسد.
+offen | adj | open | روراست, باز | Mit ihr kann man offen reden. | You can talk openly with her. | با او می‌شود روراست حرف زد.
+stur | adj | stubborn | لجباز | Mein Großvater war ziemlich stur. | My grandfather was rather stubborn. | پدربزرگم نسبتاً لجباز بود.
+aufmerksam | adj | attentive | بادقت, متوجه | Danke, das ist sehr aufmerksam von dir. | Thank you, that is very thoughtful of you. | ممنون، خیلی حواست به من بود.
+scheinbar | adv | seemingly, apparently | ظاهراً | Er hat scheinbar nichts gemerkt. | He apparently didn't notice anything. | او ظاهراً متوجه چیزی نشده است.
+zuverlässig | adj | reliable | قابل‌اعتماد | Wir suchen eine zuverlässige Babysitterin. | We are looking for a reliable babysitter. | ما دنبال یک پرستار بچهٔ قابل‌اعتماد هستیم.

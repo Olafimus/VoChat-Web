@@ -1,0 +1,40 @@
+group: natur
+title: Weltraum | Space | فضا
+description: Sterne, Planeten, Raketen und Raumfahrt. | Stars, planets, rockets and space travel. | ستاره‌ها، سیاره‌ها، موشک‌ها و سفرهای فضایی.
+langs: de, en, fa, ja
+== words
+Weltraum | m | B1 | space | B1 | فضا | fazā | B1 | 宇宙空間 | うちゅうくうかん | N1
+Universum | n | B2 | universe | B2 | کیهان | keyhān | C1 | 宇宙 | うちゅう | N3
+Himmel | m | A1 | sky | A1 | آسمان | āsemān | A1 | 空 | そら | N5
+Stern | m | A1 | star | A1 | ستاره | setāre | A1 | 星 | ほし | N4
+Sonne | f | A1 | sun | A1 | خورشید | xoršid | A2 | 太陽 | たいよう | N3
+Mond | m | A1 | moon | A1 | ماه | māh | A1 | 月 | つき | N5
+Erde | f | A2 | Earth | A2 | زمین | zamin | A2 | 地球 | ちきゅう | N3
+Planet | m | B1 | planet | B1 | سیاره | sayyāre | B1 | 惑星 | わくせい | N1
+Galaxie | f | B2 | galaxy | B2 | کهکشان | kahkešān | B2 | 銀河 | ぎんが | N1
+Milchstraße | f | B2 | Milky Way | B2 | راه شیری | rāh-e širi | B2 | 天の川 | あまのがわ | N1
+Sternbild | n | C1 | constellation | C1 | صورت فلکی | surat-e falaki | C1 | 星座 | せいざ | N1
+Komet | m | B2 | comet | C1 | دنباله‌دار | donbāledār | C1 | 彗星 | すいせい | N1
+Sternschnuppe | f | B2 | shooting star | B2 | شهاب | šahāb | B2 | 流れ星 | ながれぼし | N1
+Meteorit | m | C1 | meteorite | C1 | شهاب‌سنگ | šahāb-sang | C1 | 隕石 | いんせき | N1
+Schwarzes Loch | expr | C1 | black hole | B2 | سیاه‌چاله | siyāh-čāle | B2 | ブラックホール | ブラックホール | N1
+Sonnenfinsternis | f | B2 | solar eclipse | C1 | خورشیدگرفتگی | xoršid-gereftegi | C1 | 日食 | にっしょく | N1
+Vollmond | m | B1 | full moon | B1 | ماه کامل | māh-e kāmel | B1 | 満月 | まんげつ | N1
+Schwerkraft | f | B2 | gravity | B2 | جاذبه | jāzebe | B2 | 重力 | じゅうりょく | N1
+Schwerelosigkeit | f | C1 | weightlessness | C1 | بی‌وزنی | bi-vazni | C1 | 無重力 | むじゅうりょく | N1
+Umlaufbahn | f | C1 | orbit | C1 | مدار | madār | C1 | 軌道 | きどう | N1
+umkreisen | verb | C1 | circle | B2 | دور چیزی چرخیدن | dowr-e čizi čarxidan | B2 | 周りを回る | まわりをまわる | N3
+Rakete | f | B1 | rocket | B1 | موشک | mušak | B1 | ロケット | ロケット | N2
+starten | verb | A2 | launch | B2 | پرتاب کردن | partāb kardan | B2 | 打ち上げる | うちあげる | N1
+landen | verb | B1 | land | B1 | فرود آمدن | forud āmadan | B2 | 着陸する | ちゃくりくする | N1
+Raumschiff | n | B1 | spaceship | B2 | فضاپیما | fazāpeymā | B2 | 宇宙船 | うちゅうせん | N1
+Raumstation | f | B2 | space station | B2 | ایستگاه فضایی | istgāh-e fazāyi | B2 | 宇宙ステーション | うちゅうステーション | N1
+Astronaut | m | B1 | astronaut | B1 | فضانورد | fazānavard | B1 | 宇宙飛行士 | うちゅうひこうし | N1
+Raumanzug | m | C1 | spacesuit | C1 | لباس فضایی | lebās-e fazāyi | B2 | 宇宙服 | うちゅうふく | N1
+Satellit | m | B2 | satellite | B2 | ماهواره | māhvāre | B1 | 衛星 | えいせい | N1
+Teleskop | n | B2 | telescope | B2 | تلسکوپ | teleskop | B1 | 望遠鏡 | ぼうえんきょう | N2
+beobachten | verb | B1 | observe | B2 | رصد کردن | rasad kardan | C1 | 観測する | かんそくする | N1
+erforschen | verb | B2 | explore | B1 | کاوش کردن | kāvoš kardan | C1 | 探査する | たんさする | N1
+entdecken | verb | B1 | discover | B1 | کشف کردن | kašf kardan | B1 | 発見する | はっけんする | N2
+Außerirdische | m | B2 | alien | B1 | آدم فضایی | ādam fazāyi | B1 | 宇宙人 | うちゅうじん | N2
+Lichtjahr | n | C1 | light year | C1 | سال نوری | sāl-e nuri | B2 | 光年 | こうねん | N1

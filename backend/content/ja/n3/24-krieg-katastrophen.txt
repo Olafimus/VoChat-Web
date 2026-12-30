@@ -1,0 +1,50 @@
+title: Konflikte, Krieg und Gefahr | Conflicts, war and danger | درگیری، جنگ و خطر
+description: Du kannst über Kriege, Katastrophen und Warnungen berichten. | You can talk about wars, disasters and warnings. | شما می‌توانید دربارهٔ جنگ، حوادث و هشدارها صحبت کنید.
+== sentences
+大戦で多くの命が奪われました。 | Im großen Krieg wurden viele Leben genommen. | Many lives were taken in the great war.
+火災が起きたら、大きい声で叫んでください。 | Wenn ein Feuer ausbricht, rufen Sie laut. | If a fire breaks out, please shout loudly.
+軍は国の独立を守るために戦いました。 | Die Armee kämpfte, um die Unabhängigkeit des Landes zu wahren. | The army fought to protect the country's independence.
+爆発の後、町は大きな混乱になりました。 | Nach der Explosion brach in der Stadt großes Chaos aus. | After the explosion the town fell into great confusion.
+消防の人が子供を無事に救助しました。 | Die Feuerwehr hat das Kind unversehrt gerettet. | The firefighters rescued the child safely.
+現代の文明は昔の伝統も大切にしています。 | Die moderne Zivilisation schätzt auch alte Traditionen. | Modern civilization also values old traditions.
+== words
+軍 | ぐん | noun | Armee, Streitkräfte | army, military | ارتش | 彼の祖父は軍で働いていました。 | Sein Großvater hat beim Militär gearbeitet. | His grandfather worked in the military.
+無事 | ぶじ | adj | wohlbehalten, sicher | safe, unharmed | سالم | 家族は無事に帰ってきました。 | Die Familie ist wohlbehalten zurückgekommen. | The family came home safely.
+占める | しめる | verb | ausmachen, einnehmen | to occupy, to account for | تشکیل دادن, اشغال کردن | 学生の半分以上を女性が占めています。 | Frauen machen mehr als die Hälfte der Studierenden aus. | Women make up more than half of the students.
+爆発 | ばくはつ | noun | Explosion | explosion | انفجار | 工場で大きな爆発がありました。 | In der Fabrik gab es eine große Explosion. | There was a big explosion at the factory.
+助ける | たすける | verb | helfen, retten | to help, to save | کمک کردن, نجات دادن | 近所の人がおばあさんを助けました。 | Die Nachbarn haben der alten Frau geholfen. | The neighbors helped the old woman.
+世紀 | せいき | noun | Jahrhundert | century | قرن | この建物は前の世紀に建てられました。 | Dieses Gebäude wurde im letzten Jahrhundert errichtet. | This building was built in the last century.
+攻撃 | こうげき | noun | Angriff | attack | حمله | 敵の攻撃は夜に始まりました。 | Der Angriff des Feindes begann in der Nacht. | The enemy's attack began at night.
+騒音 | そうおん | noun | Lärm | noise | سر و صدا | 工事の騒音で眠れませんでした。 | Wegen des Baulärms konnte ich nicht schlafen. | I could not sleep because of the construction noise.
+戦う | たたかう | verb | kämpfen | to fight | جنگیدن | 医者は病気と毎日戦っています。 | Ärzte kämpfen täglich gegen Krankheiten. | Doctors fight disease every day.
+支配 | しはい | noun | Herrschaft | rule, domination | سلطه | この国は長い間、外国の支配を受けました。 | Dieses Land stand lange unter Fremdherrschaft. | This country was under foreign rule for a long time.
+混雑 | こんざつ | noun | Gedränge, Überfüllung | congestion, crowding | ازدحام | 朝の電車の混雑はひどいです。 | Das Gedränge im Frühzug ist schlimm. | The crowding on morning trains is terrible.
+宗教 | しゅうきょう | noun | Religion | religion | دین, مذهب | 私は色々な宗教に興味があります。 | Ich interessiere mich für verschiedene Religionen. | I am interested in various religions.
+防ぐ | ふせぐ | verb | verhindern, abwehren | to prevent, to defend against | جلوگیری کردن | 手を洗うと病気を防ぐことができます。 | Händewaschen kann Krankheiten vorbeugen. | Washing your hands can prevent illness.
+命 | いのち | noun | Leben | life | جان | 医者は子供の命を救いました。 | Der Arzt hat dem Kind das Leben gerettet. | The doctor saved the child's life.
+大戦 | たいせん | noun | Weltkrieg, großer Krieg | great war | جنگ بزرگ | 祖母は大戦の話をよくしてくれました。 | Meine Großmutter erzählte oft vom großen Krieg. | My grandmother often told me about the great war.
+避ける | さける | verb | meiden, ausweichen | to avoid | دوری کردن | 危ない道は避けて帰りましょう。 | Lass uns die gefährliche Straße meiden. | Let's avoid the dangerous road on the way home.
+深刻 | しんこく | adj | ernst, gravierend | serious, grave | وخیم | 水の不足は深刻な問題です。 | Wassermangel ist ein ernstes Problem. | Water shortage is a serious problem.
+独立 | どくりつ | noun | Unabhängigkeit | independence | استقلال | その国は百年前に独立しました。 | Das Land wurde vor hundert Jahren unabhängig. | The country became independent a hundred years ago.
+恐れる | おそれる | verb | fürchten | to fear | ترسیدن | 失敗を恐れないでください。 | Fürchten Sie sich nicht vor Fehlern. | Please do not be afraid of failure.
+軍隊 | ぐんたい | noun | Truppen, Armee | armed forces, troops | نیروهای نظامی | 災害の時、軍隊が町を助けました。 | Bei der Katastrophe halfen Truppen der Stadt. | During the disaster, troops helped the town.
+破る | やぶる | verb | zerreißen, brechen | to tear, to break | پاره کردن, شکستن | 彼は約束を一度も破りません。 | Er bricht nie ein Versprechen. | He never breaks a promise.
+重大 | じゅうだい | adj | schwerwiegend, bedeutend | serious, important | مهم, جدی | 会社で重大なミスがありました。 | In der Firma gab es einen schwerwiegenden Fehler. | There was a serious mistake at the company.
+叫ぶ | さけぶ | verb | schreien, rufen | to shout | فریاد زدن | 誰かが外で「火事だ」と叫びました。 | Draußen rief jemand „Feuer!“. | Someone outside shouted "Fire!"
+火災 | かさい | noun | Brand | fire | آتش‌سوزی | 昨夜、ホテルで火災がありました。 | Gestern Nacht brannte es in einem Hotel. | There was a fire at a hotel last night.
+逆らう | さからう | verb | sich widersetzen | to disobey, to go against | سرپیچی کردن | 子供のころは親に逆らいませんでした。 | Als Kind habe ich mich den Eltern nicht widersetzt. | As a child I did not disobey my parents.
+伝統 | でんとう | noun | Tradition | tradition | سنت | この祭りは長い伝統があります。 | Dieses Fest hat eine lange Tradition. | This festival has a long tradition.
+警告 | けいこく | noun | Warnung | warning | هشدار | 警察は強い雨について警告しました。 | Die Polizei warnte vor starkem Regen. | The police warned about heavy rain.
+奪う | うばう | verb | rauben, entreißen | to snatch, to take away | ربودن, گرفتن | 泥棒は女性のかばんを奪いました。 | Der Dieb entriss der Frau die Tasche. | The thief snatched the woman's bag.
+事態 | じたい | noun | Lage, Situation | situation | وضعیت | 事態は少しずつ良くなっています。 | Die Lage bessert sich allmählich. | The situation is gradually improving.
+近代 | きんだい | noun | Neuzeit, Moderne | modern era | دوران مدرن | 近代の歴史を勉強しています。 | Ich studiere die Geschichte der Neuzeit. | I am studying modern history.
+救う | すくう | verb | retten | to rescue | نجات دادن | この薬は多くの人を救いました。 | Dieses Medikament hat viele Menschen gerettet. | This medicine has saved many people.
+倒す | たおす | verb | umwerfen, besiegen | to knock down, to defeat | انداختن, شکست دادن | 強い風が木を倒しました。 | Der starke Wind hat einen Baum umgeworfen. | The strong wind knocked down a tree.
+騒ぎ | さわぎ | noun | Aufruhr, Tumult | uproar, commotion | هیاهو | 駅の前で大きな騒ぎがありました。 | Vor dem Bahnhof gab es einen großen Tumult. | There was a big commotion in front of the station.
+現代 | げんだい | noun | Gegenwart, Moderne | present day, modern times | عصر حاضر | 現代の生活にはインターネットが必要です。 | Zum heutigen Leben gehört das Internet. | Modern life needs the internet.
+現す | あらわす | verb | zeigen, erscheinen lassen | to show, to reveal | آشکار کردن, نشان دادن | 雲の間から山が姿を現しました。 | Zwischen den Wolken zeigte sich der Berg. | The mountain showed itself between the clouds.
+戦い | たたかい | noun | Kampf, Schlacht | battle, fight | نبرد | 長い戦いがやっと終わりました。 | Der lange Kampf ist endlich vorbei. | The long battle is finally over.
+混乱 | こんらん | noun | Verwirrung, Chaos | confusion, chaos | آشفتگی | 大雪で交通が混乱しました。 | Wegen des starken Schneefalls herrschte Verkehrschaos. | The heavy snow caused traffic chaos.
+消防 | しょうぼう | noun | Feuerwehr, Brandbekämpfung | fire department, firefighting | آتش‌نشانی | 兄は消防の仕事をしています。 | Mein Bruder arbeitet bei der Feuerwehr. | My older brother works for the fire department.
+文明 | ぶんめい | noun | Zivilisation | civilization | تمدن | 川の近くで古い文明が生まれました。 | An Flüssen entstanden alte Zivilisationen. | Ancient civilizations arose near rivers.
+救助 | きゅうじょ | noun | Rettung | rescue | امداد و نجات | 山で救助を待ちました。 | Wir warteten in den Bergen auf Rettung. | We waited for rescue in the mountains.

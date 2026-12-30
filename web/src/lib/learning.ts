@@ -15,6 +15,7 @@ import {
   type StatsReview,
 } from "@vochat/shared";
 import type { CardRow, ReviewRow } from "../local/collections";
+import { t, tn, uiLocale } from "./i18n";
 import { prefs } from "./prefs";
 
 /** Lern-Einstellungen (gerätebezogen, im Profil/Statistik einstellbar). */
@@ -27,8 +28,16 @@ export interface LearningSettings {
   direction: DirectionPref;
   /** Antwort eintippen statt aufdecken und selbst bewerten. */
   typing: boolean;
+  /** Umfang einer Runde: ein Lernblock oder alles, was heute dran ist. */
+  scope: "block" | "all";
   /** Tippen: nach richtiger Antwort automatisch weiter nach so vielen ms; 0 = erst auf „Weiter“. */
   autoAdvanceMs: number;
+  /** Wortformen sitzender Wörter mitlernen. */
+  forms: boolean;
+  /** Höchstzahl neu eingeführter Formen pro Tag (0 = keine neuen). */
+  newFormsPerDay: number;
+  /** Neue Wörter vor der ersten Abfrage vorstellen (Kennenlernen). */
+  intro: boolean;
 }
 
 /** Wählbare Wartezeiten für „automatisch weiter“ (0 = aus). */
@@ -41,7 +50,11 @@ export const DEFAULT_LEARNING: LearningSettings = {
   blockSize: 20,
   direction: "auto",
   typing: false,
+  scope: "block",
   autoAdvanceMs: 1100,
+  forms: true,
+  newFormsPerDay: 5,
+  intro: true,
 };
 
 const KEY = "vochat.learning";
@@ -80,10 +93,13 @@ export const startOfToday = (now = Date.now()): number => {
 };
 
 /** Antworten einer Karte, die für das Modell zählen (nach einem Zurücksetzen nur die neueren). */
-export function historyOf(card: Pick<CardRow, "id" | "resetAt">, reviews: ReviewRow[]): { at: number; grade: Grade; mode: Mode; direction: Direction | null }[] {
+export function historyOf(
+  card: Pick<CardRow, "id" | "resetAt">,
+  reviews: ReviewRow[],
+): { at: number; grade: Grade; mode: Mode; direction: Direction | null; manual: boolean }[] {
   return reviews
     .filter((r) => !r.deleted && r.cardId === card.id && (!card.resetAt || r.at >= card.resetAt))
-    .map((r) => ({ at: r.at, grade: gradeOf(r), mode: r.mode as Mode, direction: directionOf(r.mode) }));
+    .map((r) => ({ at: r.at, grade: gradeOf(r), mode: r.mode as Mode, direction: directionOf(r.mode), manual: r.mode === "manual" }));
 }
 
 /** Zeitplan einer Karte aus ihrer Historie (optional mit einer hypothetischen weiteren Antwort). */
@@ -107,6 +123,7 @@ export const toPlannerCard = (c: CardRow): PlannerCard => ({
   rank: c.rank,
   cefr: c.cefr,
   origin: c.origin,
+  introducedAt: c.introducedAt ?? null,
 });
 
 export const toStatsCard = (c: CardRow): StatsCard => ({
@@ -133,9 +150,9 @@ export function plannerSettings(s: LearningSettings, extra: Partial<PlannerSetti
 
 /** Lesbare Dauer: „10 Min.“, „5 Std.“, „3 Tage“, „4 Monate“. */
 export function formatDays(days: number): string {
-  if (days < 1 / 24) return `${Math.max(1, Math.round(days * 24 * 60))} Min.`;
-  if (days < 1) return `${Math.round(days * 24)} Std.`;
-  if (days < 45) return `${Math.round(days)} ${Math.round(days) === 1 ? "Tag" : "Tage"}`;
-  if (days < 365) return `${Math.round(days / 30)} Monate`;
-  return `${(days / 365).toFixed(1).replace(".", ",")} Jahre`;
+  if (days < 1 / 24) return t("{n} Min.", { n: Math.max(1, Math.round(days * 24 * 60)) });
+  if (days < 1) return t("{n} Std.", { n: Math.round(days * 24) });
+  if (days < 45) return tn(Math.round(days), "{n} Tag", "{n} Tage");
+  if (days < 365) return t("{n} Monate", { n: Math.round(days / 30) });
+  return t("{years} Jahre", { years: (days / 365).toLocaleString(uiLocale(), { minimumFractionDigits: 1, maximumFractionDigits: 1 }) });
 }

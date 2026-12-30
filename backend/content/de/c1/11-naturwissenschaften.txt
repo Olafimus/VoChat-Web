@@ -1,0 +1,50 @@
+title: Naturwissenschaften | Natural sciences | علوم طبیعی
+description: Du kannst über physikalische und chemische Vorgänge sowie über das Weltall sprechen. | You can talk about physical and chemical processes and about space. | می‌توانید درباره‌ی فرایندهای فیزیکی و شیمیایی و همچنین فضا صحبت کنید.
+== sentences
+Bei starker Hitze beginnen die Metalle zu schmelzen. | In intense heat the metals start to melt. | در گرمای شدید، فلزها شروع به ذوب شدن می‌کنند.
+Die Schwerkraft hält jeden Planeten auf seiner Umlaufbahn. | Gravity keeps every planet in its orbit. | گرانش هر سیاره را در مدارش نگه می‌دارد.
+Im Teilchenbeschleuniger erreichen die Teilchen fast die Lichtgeschwindigkeit. | In the particle accelerator the particles almost reach the speed of light. | در شتاب‌دهنده‌ی ذرات، ذرات تقریباً به سرعت نور می‌رسند.
+Durch Verdunstung kühlt sich die Haut im Sommer ab. | Through evaporation the skin cools down in summer. | پوست در تابستان با تبخیر خنک می‌شود.
+Der Katalysator beschleunigt die Reaktion, ohne selbst verbraucht zu werden. | The catalyst speeds up the reaction without being consumed itself. | کاتالیزور واکنش را سریع‌تر می‌کند بدون آن‌که خودش مصرف شود.
+In der Sternwarte konnten wir eine ferne Galaxie betrachten. | At the observatory we were able to view a distant galaxy. | در رصدخانه توانستیم یک کهکشان دوردست را تماشا کنیم.
+== words
+Materie | f | matter | ماده | Alles, was wir sehen, besteht aus Materie. | Everything we see is made of matter. | هر چه می‌بینیم از ماده ساخته شده است.
+Säure | f | acid | اسید | Diese Säure greift selbst Metall an. | This acid attacks even metal. | این اسید حتی فلز را هم می‌خورد.
+verdunsten | verb | to evaporate | تبخیر شدن | An heißen Tagen verdunstet das Wasser im Teich schnell. | On hot days the water in the pond evaporates quickly. | در روزهای داغ آب برکه زود تبخیر می‌شود.
+Sonnensystem | n | solar system | منظومه‌ی شمسی | Unser Sonnensystem besteht aus acht Planeten. | Our solar system consists of eight planets. | منظومه‌ی شمسی ما از هشت سیاره تشکیل شده است.
+Reibung | f | friction | اصطکاک | Durch die Reibung werden die Bremsen sehr heiß. | Friction makes the brakes very hot. | اصطکاک ترمزها را خیلی داغ می‌کند.
+leitfähig | adj | conductive | رسانا | Salzwasser ist viel leitfähiger als reines Wasser. | Salt water is much more conductive than pure water. | آب‌نمک خیلی رساناتر از آب خالص است.
+Molekül | n | molecule | مولکول | Ein Molekül Wasser besteht aus drei Atomen. | A water molecule consists of three atoms. | یک مولکول آب از سه اتم تشکیل شده است.
+Urknall | m | Big Bang | مهبانگ, بیگ‌بنگ | Nach heutigem Wissen begann das Universum mit dem Urknall. | According to current knowledge the universe began with the Big Bang. | طبق دانش امروز، جهان با مهبانگ آغاز شد.
+erstarren | verb | to solidify | منجمد شدن, سفت شدن | Die Lava erstarrt, sobald sie abkühlt. | The lava solidifies as soon as it cools. | گدازه همین که سرد شود سفت می‌شود.
+Dichte | f | density | چگالی | Öl hat eine geringere Dichte als Wasser. | Oil has a lower density than water. | چگالی روغن کمتر از آب است.
+Lauge | f | alkaline solution, lye | محلول قلیایی | Vorsicht, diese Lauge kann die Haut verätzen. | Careful, this lye can burn your skin. | مراقب باشید، این محلول قلیایی می‌تواند پوست را بسوزاند.
+Sonnenfinsternis | f | solar eclipse | خورشیدگرفتگی | Die nächste Sonnenfinsternis wollen wir unbedingt beobachten. | We definitely want to watch the next solar eclipse. | خورشیدگرفتگی بعدی را حتماً می‌خواهیم تماشا کنیم.
+chemisch | adj | chemical | شیمیایی | Beim Rosten läuft eine chemische Reaktion ab. | A chemical reaction takes place during rusting. | هنگام زنگ زدن یک واکنش شیمیایی رخ می‌دهد.
+Beschleunigung | f | acceleration | شتاب | Die Beschleunigung dieses Zuges ist erstaunlich hoch. | The acceleration of this train is surprisingly high. | شتاب این قطار به‌طرز شگفت‌آوری زیاد است.
+gären | verb | to ferment | تخمیر شدن | Der Traubensaft gärt mehrere Wochen im Fass. | The grape juice ferments in the barrel for several weeks. | آب انگور چند هفته در بشکه تخمیر می‌شود.
+Wellenlänge | f | wavelength | طول موج | Rotes Licht hat eine größere Wellenlänge als blaues. | Red light has a longer wavelength than blue light. | طول موج نور قرمز بلندتر از نور آبی است.
+Legierung | f | alloy | آلیاژ | Messing ist eine Legierung aus Kupfer und Zink. | Brass is an alloy of copper and zinc. | برنج آلیاژی از مس و روی است.
+radioaktiv | adj | radioactive | رادیواکتیو | Radioaktive Abfälle müssen sehr lange sicher gelagert werden. | Radioactive waste has to be stored safely for a very long time. | زباله‌های رادیواکتیو باید مدت بسیار طولانی ایمن نگهداری شوند.
+Atomkern | m | atomic nucleus | هسته‌ی اتم | Der Atomkern ist winzig im Vergleich zum ganzen Atom. | The atomic nucleus is tiny compared with the whole atom. | هسته‌ی اتم در مقایسه با کل اتم بسیار کوچک است.
+sich ausdehnen | verb | to expand | منبسط شدن | Die meisten Stoffe dehnen sich bei Wärme aus. | Most substances expand when heated. | بیشتر مواد در اثر گرما منبسط می‌شوند.
+Umlaufbahn | f | orbit | مدار | Der Satellit hat seine Umlaufbahn um die Erde erreicht. | The satellite has reached its orbit around the earth. | ماهواره به مدار خود دور زمین رسیده است.
+dickflüssig | adj | thick, viscous | غلیظ | Der Honig ist bei Kälte besonders dickflüssig. | Honey is especially thick when it is cold. | عسل در سرما به‌خصوص غلیظ است.
+Teilchen | n | particle | ذره | In der Luft schweben winzige Teilchen. | Tiny particles float in the air. | ذرات ریزی در هوا معلق‌اند.
+kondensieren | verb | to condense | میعان شدن | Der Wasserdampf kondensiert an der kalten Scheibe. | The water vapour condenses on the cold pane. | بخار آب روی شیشه‌ی سرد میعان می‌شود.
+Galaxie | f | galaxy | کهکشان | Unsere Galaxie enthält Milliarden von Sternen. | Our galaxy contains billions of stars. | کهکشان ما میلیاردها ستاره دارد.
+physikalisch | adj | physical | فیزیکی | Das Schmelzen von Eis ist ein physikalischer Vorgang. | The melting of ice is a physical process. | ذوب شدن یخ یک فرایند فیزیکی است.
+Gärung | f | fermentation | تخمیر | Durch die Gärung entsteht aus Zucker Alkohol. | Fermentation turns sugar into alcohol. | از طریق تخمیر، قند به الکل تبدیل می‌شود.
+Schwerkraft | f | gravity | گرانش, جاذبه | Auf dem Mond ist die Schwerkraft viel geringer. | Gravity is much weaker on the moon. | جاذبه روی ماه خیلی کمتر است.
+oxidieren | verb | to oxidize | اکسید شدن | Eisen oxidiert an feuchter Luft sehr schnell. | Iron oxidizes very quickly in damp air. | آهن در هوای مرطوب خیلی سریع اکسید می‌شود.
+Lichtgeschwindigkeit | f | speed of light | سرعت نور | Nichts bewegt sich schneller als mit Lichtgeschwindigkeit. | Nothing moves faster than the speed of light. | هیچ چیز سریع‌تر از سرعت نور حرکت نمی‌کند.
+löslich | adj | soluble | محلول, حل‌شدنی | Dieses Pulver ist in kaltem Wasser löslich. | This powder is soluble in cold water. | این پودر در آب سرد حل می‌شود.
+Strahlung | f | radiation | تابش, پرتو | Die Strahlung der Sonne kann der Haut schaden. | The sun's radiation can damage the skin. | تابش خورشید می‌تواند به پوست آسیب بزند.
+schmelzen | verb | to melt | ذوب شدن, آب شدن | Das Eis in der Arktis schmilzt immer früher im Jahr. | The ice in the Arctic melts earlier and earlier in the year. | یخ قطب شمال هر سال زودتر آب می‌شود.
+Sternwarte | f | observatory | رصدخانه | Die Sternwarte liegt weit außerhalb der hellen Stadt. | The observatory is far outside the brightly lit city. | رصدخانه بسیار دور از شهر پرنور قرار دارد.
+Kondensation | f | condensation | میعان | Durch Kondensation bilden sich Wolken am Himmel. | Clouds form in the sky through condensation. | ابرها در آسمان از طریق میعان تشکیل می‌شوند.
+unendlich | adj | infinite | بی‌پایان, نامتناهی | Ob das Universum unendlich ist, weiß niemand sicher. | Nobody knows for sure whether the universe is infinite. | هیچ‌کس دقیقاً نمی‌داند که جهان نامتناهی است یا نه.
+Teilchenbeschleuniger | m | particle accelerator | شتاب‌دهنده‌ی ذرات | Der größte Teilchenbeschleuniger liegt tief unter der Erde. | The largest particle accelerator lies deep underground. | بزرگ‌ترین شتاب‌دهنده‌ی ذرات در اعماق زمین قرار دارد.
+Verdunstung | f | evaporation | تبخیر | Die Verdunstung ist bei Wind deutlich stärker. | Evaporation is considerably stronger when it is windy. | تبخیر هنگام وزش باد به‌مراتب شدیدتر است.
+Aggregatzustand | m | state of matter | حالت ماده | Wasser kommt in drei Aggregatzuständen vor. | Water occurs in three states of matter. | آب در سه حالت ماده وجود دارد.
+Katalysator | m | catalyst | کاتالیزور | Ein Katalysator senkt die nötige Energie für die Reaktion. | A catalyst lowers the energy needed for the reaction. | کاتالیزور انرژی لازم برای واکنش را کم می‌کند.

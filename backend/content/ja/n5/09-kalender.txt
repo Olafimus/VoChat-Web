@@ -1,0 +1,51 @@
+title: Kalender und Termine | Calendar and appointments | تقویم و قرارها
+description: Du kannst Wochentage und Daten nennen und einen Termin ausmachen. | You can name weekdays and dates and arrange to meet. | شما می‌توانید روزهای هفته و تاریخ‌ها را بگویید و قرار بگذارید.
+== sentences
+今日は何曜日ですか。 | Welcher Wochentag ist heute? | What day of the week is it today?
+来週の金曜日に会いましょう。 | Treffen wir uns nächsten Freitag. | Let's meet next Friday.
+誕生日はいつですか。 | Wann hast du Geburtstag? | When is your birthday?
+去年の一月に日本へ来ました。 | Ich bin letztes Jahr im Januar nach Japan gekommen. | I came to Japan in January last year.
+テストは四月八日です。 | Der Test ist am achten April. | The test is on April eighth.
+毎週土曜日は休みです。 | Jeden Samstag habe ich frei. | I have every Saturday off.
+== words
+今日 | きょう | noun | heute | today | امروز | 今日はいい天気です。 | Heute ist schönes Wetter. | The weather is nice today.
+月曜日 | げつようび | noun | Montag | Monday | دوشنبه | 月曜日は忙しいです。 | Montags habe ich viel zu tun. | I'm busy on Mondays.
+いつ | いつ | pron | wann | when | کی، چه وقت | 休みはいつからですか。 | Ab wann hast du Urlaub? | When does your vacation start?
+明日 | あした | noun | morgen | tomorrow | فردا | 明日、また来ます。 | Ich komme morgen wieder. | I'll come again tomorrow.
+一日 | いちにち | noun | ein Tag, der ganze Tag | one day, all day | یک روز | 一日中、雨でした。 | Es hat den ganzen Tag geregnet. | It rained all day.
+水曜日 | すいようび | noun | Mittwoch | Wednesday | چهارشنبه | 水曜日にテストがあります。 | Am Mittwoch ist ein Test. | There is a test on Wednesday.
+昨日 | きのう | noun | gestern | yesterday | دیروز | 昨日は早く寝ました。 | Gestern bin ich früh schlafen gegangen. | I went to bed early yesterday.
+今週 | こんしゅう | noun | diese Woche | this week | این هفته | 今週は暇です。 | Diese Woche habe ich Zeit. | I'm free this week.
+二日 | ふつか | noun | der Zweite, zwei Tage | the second, two days | دوم ماه، دو روز | 二日間、京都にいました。 | Ich war zwei Tage in Kyoto. | I was in Kyoto for two days.
+日曜日 | にちようび | noun | Sonntag | Sunday | یکشنبه | 日曜日は何をしますか。 | Was machst du am Sonntag? | What do you do on Sunday?
+来月 | らいげつ | noun | nächster Monat | next month | ماه آینده | 来月、旅行に行きます。 | Nächsten Monat verreise ich. | I am going on a trip next month.
+カレンダー | カレンダー | noun | Kalender | calendar | تقویم | 壁にカレンダーがあります。 | An der Wand hängt ein Kalender. | There is a calendar on the wall.
+火曜日 | かようび | noun | Dienstag | Tuesday | سه‌شنبه | 火曜日の午後は空いています。 | Dienstagnachmittag habe ich Zeit. | I'm free on Tuesday afternoon.
+来週 | らいしゅう | noun | nächste Woche | next week | هفتهٔ آینده | 来週は時間があります。 | Nächste Woche habe ich Zeit. | I have time next week.
+三日 | みっか | noun | der Dritte, drei Tage | the third, three days | سوم ماه، سه روز | 五月三日は休みです。 | Der dritte Mai ist frei. | May third is a holiday.
+あさって | あさって | noun | übermorgen | the day after tomorrow | پس‌فردا | あさって、友達が来ます。 | Übermorgen kommt ein Freund. | A friend is coming the day after tomorrow.
+今年 | ことし | noun | dieses Jahr | this year | امسال | 今年の夏はとても暑いです。 | Dieser Sommer ist sehr heiß. | This summer is very hot.
+四日 | よっか | noun | der Vierte, vier Tage | the fourth, four days | چهارم ماه، چهار روز | 旅行は四日間です。 | Die Reise dauert vier Tage. | The trip is four days long.
+金曜日 | きんようび | noun | Freitag | Friday | جمعه | 金曜日の夜は楽しいです。 | Der Freitagabend macht Spaß. | Friday night is fun.
+先週 | せんしゅう | noun | letzte Woche | last week | هفتهٔ پیش | 先週、映画を見ました。 | Letzte Woche habe ich einen Film gesehen. | I saw a film last week.
+五日 | いつか | noun | der Fünfte, fünf Tage | the fifth, five days | پنجم ماه، پنج روز | 五日は子供の日です。 | Der Fünfte ist Kindertag. | The fifth is Children's Day.
+年 | とし | noun | Jahr | year | سال | 新しい年が始まりました。 | Ein neues Jahr hat begonnen. | A new year has begun.
+六日 | むいか | noun | der Sechste, sechs Tage | the sixth, six days | ششم ماه، شش روز | パーティーは六日です。 | Die Party ist am Sechsten. | The party is on the sixth.
+毎週 | まいしゅう | noun | jede Woche | every week | هر هفته | 毎週、母に電話をします。 | Ich rufe meine Mutter jede Woche an. | I call my mother every week.
+木曜日 | もくようび | noun | Donnerstag | Thursday | پنج‌شنبه | 木曜日に病院へ行きます。 | Am Donnerstag gehe ich ins Krankenhaus. | I'm going to the hospital on Thursday.
+一昨日 | おととい | noun | vorgestern | the day before yesterday | پریروز | 一昨日、手紙を出しました。 | Vorgestern habe ich einen Brief abgeschickt. | I sent a letter the day before yesterday.
+今月 | こんげつ | noun | dieser Monat | this month | این ماه | 今月はお金がありません。 | Diesen Monat habe ich kein Geld. | I have no money this month.
+七日 | なのか | noun | der Siebte, sieben Tage | the seventh, seven days | هفتم ماه، هفت روز | 七月七日は休みです。 | Am siebten Juli habe ich frei. | I have July seventh off.
+来年 | らいねん | noun | nächstes Jahr | next year | سال آینده | 来年、大学に入ります。 | Nächstes Jahr gehe ich an die Universität. | I'll start university next year.
+土曜日 | どようび | noun | Samstag | Saturday | شنبه | 土曜日は働きません。 | Samstags arbeite ich nicht. | I don't work on Saturdays.
+八日 | ようか | noun | der Achte, acht Tage | the eighth, eight days | هشتم ماه، هشت روز | 八日に国へ帰ります。 | Am Achten fahre ich in die Heimat zurück. | I'm going back home on the eighth.
+先月 | せんげつ | noun | letzter Monat | last month | ماه پیش | 先月、この町に来ました。 | Letzten Monat bin ich in diese Stadt gekommen. | I came to this town last month.
+一月 | ひとつき | noun | ein Monat | one month | یک ماه | 仕事を一月休みます。 | Ich nehme einen Monat frei. | I'm taking a month off work.
+九日 | ここのか | noun | der Neunte, neun Tage | the ninth, nine days | نهم ماه، نه روز | 九月九日に会いました。 | Wir haben uns am neunten September getroffen. | We met on September ninth.
+去年 | きょねん | noun | letztes Jahr | last year | پارسال | 去年は雪が多かったです。 | Letztes Jahr gab es viel Schnee. | There was a lot of snow last year.
+毎月 | まいつき | noun | jeden Monat | every month | هر ماه | 毎月、本を二さつ読みます。 | Ich lese jeden Monat zwei Bücher. | I read two books every month.
+十日 | とおか | noun | der Zehnte, zehn Tage | the tenth, ten days | دهم ماه، ده روز | 夏休みは十日しかありません。 | Die Sommerferien dauern nur zehn Tage. | The summer break is only ten days.
+一昨年 | おととし | noun | vorletztes Jahr | the year before last | پیرارسال | 一昨年、結婚しました。 | Vorletztes Jahr habe ich geheiratet. | I got married the year before last.
+二十日 | はつか | noun | der Zwanzigste, zwanzig Tage | the twentieth, twenty days | بیستم ماه، بیست روز | 私の誕生日は二十日です。 | Ich habe am Zwanzigsten Geburtstag. | My birthday is on the twentieth.
+さ来年 | さらいねん | noun | übernächstes Jahr | the year after next | دو سال دیگر | さ来年、日本へ行きます。 | Übernächstes Jahr fahre ich nach Japan. | I'm going to Japan the year after next.
+毎年 | まいとし | noun | jedes Jahr | every year | هر سال | 毎年、海へ行きます。 | Jedes Jahr fahre ich ans Meer. | I go to the sea every year.

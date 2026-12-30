@@ -1,0 +1,55 @@
+title: Begrüßungen und Alltagsformeln | Greetings and everyday phrases | احوال‌پرسی و عبارت‌های روزمره
+description: Du kannst Gäste begrüßen, dich höflich bedanken und entschuldigen und jemanden einladen. | You can welcome guests, thank and apologise politely and invite someone. | می‌توانید به مهمان خوشامد بگویید، مؤدبانه تشکر و عذرخواهی کنید و کسی را دعوت کنید.
+grammar: ba
+== sentences
+時間があれば、ぜひうちを訪問してください。 | Wenn Sie Zeit haben, besuchen Sie uns bitte unbedingt. | If you have time, please do visit our home.
+笑顔で挨拶すれば、友達ができます。 | Wenn man lächelnd grüßt, findet man Freunde. | If you greet people with a smile, you will make friends.
+よく話し合えば、きっと分かります。 | Wenn wir uns gut besprechen, werden wir uns sicher verstehen. | If we talk it over well, we will surely understand each other.
+彼を誘えば、喜んで来ると思います。 | Wenn man ihn einlädt, kommt er sicher gern. | If you invite him, I think he will gladly come.
+礼を言わなければ、失礼になります。 | Wenn man sich nicht bedankt, ist das unhöflich. | If you do not say thank you, it is rude.
+どうかよろしくお願いします。 | Ich bitte Sie herzlich um Ihre Unterstützung. | I sincerely ask for your kind support.
+== words
+いらっしゃい | いらっしゃい | expr | willkommen | welcome | خوش آمدید | いらっしゃい、どうぞ入ってください。 | Willkommen, kommen Sie bitte herein. | Welcome, please come in.
+挨拶 | あいさつ | noun | Gruß, Begrüßung | greeting | سلام و احوال‌پرسی | 先生に大きな声で挨拶をします。 | Ich grüße den Lehrer mit lauter Stimme. | I greet the teacher in a loud voice.
+しまった | しまった | intj | oh nein, verflixt | oh no, damn | ای وای | しまった、かぎを忘れました。 | Oh nein, ich habe den Schlüssel vergessen. | Oh no, I forgot my key.
+尊敬 | そんけい | noun | Respekt, Hochachtung | respect, esteem | احترام | 私は父を尊敬しています。 | Ich habe großen Respekt vor meinem Vater. | I respect my father.
+いただきます | いただきます | expr | guten Appetit, ich greife zu | thanks for the meal (before eating) | نوش جان (پیش از غذا) | では、いただきます。 | Also dann, guten Appetit. | Well then, let's eat.
+握手 | あくしゅ | noun | Händedruck | handshake | دست دادن | 会う時に握手をしました。 | Beim Treffen haben wir uns die Hand gegeben. | We shook hands when we met.
+まさか | まさか | intj | das kann doch nicht sein | no way, surely not | محال است | まさか、そんなはずはありません。 | Das kann doch nicht sein. | No way, that can't be true.
+祝う | いわう | verb | feiern | to celebrate | جشن گرفتن | 家族で母の誕生日を祝います。 | Die Familie feiert Mutters Geburtstag. | The family celebrates mother's birthday.
+ごめんなさい | ごめんなさい | expr | Entschuldigung, es tut mir leid | I'm sorry | ببخشید | 遅くなって、ごめんなさい。 | Entschuldigung, dass ich so spät bin. | I'm sorry I'm late.
+訪問 | ほうもん | noun | Besuch | visit | دیدار | 来週、お客さまの会社を訪問します。 | Nächste Woche besuche ich die Firma eines Kunden. | Next week I will visit a client's company.
+あっ | あっ | intj | oh, ah | oh | اِ | あっ、雨が降ってきました。 | Oh, es fängt an zu regnen. | Oh, it has started to rain.
+礼儀 | れいぎ | noun | Manieren, Anstand | manners, etiquette | ادب | 彼は礼儀を知っている人です。 | Er ist ein Mensch mit Manieren. | He is a person with good manners.
+おめでとう | おめでとう | expr | herzlichen Glückwunsch | congratulations | تبریک | 合格、おめでとう。 | Glückwunsch zur bestandenen Prüfung. | Congratulations on passing.
+黙る | だまる | verb | schweigen, still sein | to keep silent | ساکت ماندن | 彼は黙って話を聞いていました。 | Er hörte schweigend zu. | He listened in silence.
+とんでもない | とんでもない | adj | ach was, keineswegs | not at all, absurd | اختیار دارید | とんでもない、こちらこそ助かりました。 | Aber nein, mir wurde ja auch geholfen. | Not at all, you helped me too.
+招く | まねく | verb | einladen | to invite | دعوت کردن | 友達を家に招きました。 | Ich habe Freunde zu mir nach Hause eingeladen. | I invited friends to my home.
+よろしく | よろしく | expr | freut mich, mit besten Grüßen | pleased to meet you, regards | از آشنایی‌تان خوشوقتم | はじめまして、どうぞよろしく。 | Guten Tag, freut mich sehr. | How do you do, nice to meet you.
+敬意 | けいい | noun | Ehrerbietung, Achtung | respect, homage | احترام | 皆は先生に敬意を持っています。 | Alle begegnen dem Lehrer mit Achtung. | Everyone has respect for the teacher.
+おや | おや | intj | nanu | oh? | عجب | おや、もうこんな時間ですか。 | Nanu, ist es schon so spät? | Oh, is it this late already?
+しゃべる | しゃべる | verb | plaudern, reden | to chat, to talk | حرف زدن | 授業中にしゃべらないでください。 | Bitte reden Sie nicht während des Unterrichts. | Please don't talk during class.
+ちょうだい | ちょうだい | expr | gib mir bitte | please give me | لطفاً بده | そのおかしを一つちょうだい。 | Gib mir bitte eins von den Süßigkeiten. | Please give me one of those sweets.
+褒める | ほめる | verb | loben | to praise | تعریف کردن | 先生は私の作文を褒めました。 | Der Lehrer lobte meinen Aufsatz. | The teacher praised my essay.
+いえ | いえ | intj | nein | no | نه | いえ、大丈夫です。 | Nein, schon gut. | No, it's all right.
+感謝 | かんしゃ | noun | Dankbarkeit, Dank | gratitude, thanks | قدردانی | 皆さんに心から感謝します。 | Ich danke Ihnen allen von Herzen. | I thank you all from the bottom of my heart.
+まあ | まあ | intj | ach, na ja | oh my, well | وای | まあ、きれいな花ですね。 | Ach, was für schöne Blumen. | Oh my, what beautiful flowers.
+誘う | さそう | verb | einladen, auffordern mitzukommen | to invite, to ask along | دعوت به همراهی کردن | 友達を映画に誘いました。 | Ich habe einen Freund ins Kino eingeladen. | I asked a friend to the movies.
+申し訳 | もうしわけ | noun | Entschuldigung, Rechtfertigung | apology, excuse | عذرخواهی | 本当に申し訳ありません。 | Es tut mir aufrichtig leid. | I am truly sorry.
+笑顔 | えがお | noun | Lächeln, lachendes Gesicht | smiling face, smile | چهرهٔ خندان | 店の人は笑顔で迎えてくれました。 | Die Leute im Laden empfingen uns mit einem Lächeln. | The shop staff welcomed us with a smile.
+さて | さて | intj | nun denn | well now | خب | さて、そろそろ始めましょう。 | Nun denn, fangen wir langsam an. | Well now, let's get started.
+歓迎 | かんげい | noun | Willkommen, Empfang | welcome | استقبال | 新しい社員を歓迎する会があります。 | Es gibt eine Willkommensfeier für die neuen Angestellten. | There is a welcome party for the new employees.
+御 | ご | prefix | höfliche Vorsilbe | honorific prefix | پیشوند احترام | 御家族はお元気ですか。 | Geht es Ihrer Familie gut? | Is your family well?
+じゃあ | じゃあ | intj | also dann | well then | پس | じゃあ、また明日。 | Also dann, bis morgen. | See you tomorrow then.
+尊重 | そんちょう | noun | Achtung, Wertschätzung | respect, regard | احترام گذاشتن | 相手の意見を尊重します。 | Ich achte die Meinung meines Gegenübers. | I respect the other person's opinion.
+宜しい | よろしい | adj | gut, in Ordnung | good, all right | مناسب | お時間は宜しいですか。 | Haben Sie gerade Zeit? | Do you have a moment?
+ね | ね | part | nicht wahr, ne | isn't it, right | مگر نه | 今日は暑いですね。 | Heute ist es heiß, nicht wahr? | It's hot today, isn't it?
+ノック | ノック | noun | Anklopfen | knock | در زدن | 入る前にノックをしてください。 | Klopfen Sie bitte vor dem Eintreten an. | Please knock before entering.
+祝い | いわい | noun | Feier, Glückwunschgeschenk | celebration, congratulatory gift | جشن، هدیهٔ تبریک | 結婚の祝いを送りました。 | Ich habe ein Hochzeitsgeschenk geschickt. | I sent a wedding present.
+下さる | くださる | verb | geben (höflich), so freundlich sein | to give (honorific) | لطف کردن | 先生がこの本を下さいました。 | Der Lehrer hat mir dieses Buch geschenkt. | The teacher kindly gave me this book.
+どうか | どうか | adv | bitte (inständig) | please | خواهشمندم | どうか許してください。 | Bitte verzeihen Sie mir. | Please forgive me.
+握る | にぎる | verb | ergreifen, fest halten | to grip, to clasp | محکم گرفتن | 子供は母の手を握りました。 | Das Kind ergriff die Hand der Mutter. | The child gripped the mother's hand.
+礼 | れい | noun | Dank, Verbeugung | thanks, bow | تشکر | 手伝ってくれた人に礼を言います。 | Ich danke den Menschen, die geholfen haben. | I thank the people who helped.
+おしゃべり | おしゃべり | noun | Plauderei, Schwätzchen | chat | گپ زدن | 友達とおしゃべりを楽しみました。 | Ich habe das Plaudern mit Freunden genossen. | I enjoyed chatting with friends.
+話し合う | はなしあう | verb | besprechen, sich beraten | to discuss, to talk over | گفت‌وگو کردن | 旅行の計画を話し合いました。 | Wir haben die Reisepläne besprochen. | We discussed our travel plans.
+方々 | かたがた | noun | Damen und Herren, Leute (höflich) | people (honorific) | آقایان و خانم‌ها | 会場の方々にお知らせします。 | Eine Mitteilung an alle Anwesenden. | An announcement for everyone in the hall.

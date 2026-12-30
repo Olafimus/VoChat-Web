@@ -1,0 +1,32 @@
+{"id":"to-ya-mo","topic":"particle",
+"title":{"de":"と, や und も: und, mit, auch","en":"と, や and も: and, with, also"},
+"summary":{"de":"Du kannst Dinge aufzählen, „mit jemandem“ und „auch“ sagen.","en":"You can list things and say “with someone” and “too”."},
+"blocks":[
+{"type":"text","text":{"de":"**と** verbindet Nomen zu einer **vollständigen** Liste. **や** nennt nur **Beispiele**, oft mit など (und so weiter). と heißt auch „zusammen mit“.","en":"**と** joins nouns into a **complete** list. **や** only gives **examples**, often with など (etc.). と also means “together with”."}},
+{"type":"text","text":{"de":"**も** heißt „auch“. Es **ersetzt** は, が und を. Hinter に oder で wird es angehängt: にも, でも.","en":"**も** means “also”. It **replaces** は, が and を. After に or で it is added on: にも, でも."}},
+{"type":"table","head":[{"de":"Partikel","en":"Particle"},{"de":"Bedeutung","en":"Meaning"},{"de":"Beispiel","en":"Example"}],"rows":[
+["と",{"de":"und (alles genannt)","en":"and (complete)"},"パンと卵"],
+["や",{"de":"und (z. B.)","en":"and (among others)"},"本やノートなど"],
+["と",{"de":"mit","en":"with"},"友だちと行く"],
+["も",{"de":"auch","en":"also"},"私も"],
+["も … ません",{"de":"auch nicht","en":"not either"},"私も行きません"]]},
+{"type":"examples","items":[
+{"text":"パン**と**卵を食べました。","reading":"パンとたまごをたべました。","de":"Ich habe Brot und Ei gegessen.","en":"I ate bread and egg."},
+{"text":"机の上に本**や**ペンがあります。","reading":"つくえのうえにほんやペンがあります。","de":"Auf dem Tisch liegen Bücher, Stifte und so.","en":"There are books, pens and such on the desk."},
+{"text":"家族**と**旅行します。","reading":"かぞくとりょこうします。","de":"Ich verreise mit der Familie.","en":"I travel with my family."},
+{"text":"私**も**学生です。","reading":"わたしもがくせいです。","de":"Ich bin auch Student.","en":"I am a student too."},
+{"text":"京都に**も**行きました。","reading":"きょうとにもいきました。","de":"Ich war auch in Kyoto.","en":"I also went to Kyoto."}]},
+{"type":"tip","text":{"de":"と und や verbinden nur **Nomen**, keine Sätze oder Verben. Falsch ist auch 私はも: も tritt an die Stelle von は.","en":"と and や only join **nouns**, not sentences or verbs. 私はも is also wrong: も takes the place of は."}}
+],
+"exercises":[
+{"type":"choice","q":"A：わたしはがくせいです。 B：わたし___がくせいです。","options":["と","も","や"],"answer":1,"tr":{"de":"Ich bin auch Student.","en":"I am a student too."}},
+{"type":"choice","q":"ともだち___えいがをみました。","options":["と","や","を"],"answer":0,"tr":{"de":"Ich habe mit einem Freund einen Film gesehen.","en":"I watched a film with a friend."}},
+{"type":"choice","q":"かばんにほん___じしょなどがあります。","options":["も","を","や"],"answer":2,"why":{"de":"など passt zur Beispielliste mit や.","en":"など goes with the example list using や."}},
+{"type":"choice","q":"にくもさかな___すきです。","options":["は","と","も"],"answer":2,"tr":{"de":"Ich mag sowohl Fleisch als auch Fisch.","en":"I like both meat and fish."}},
+{"type":"choice","q":"かんこくにいきました。ちゅうごく___いきました。","options":["にも","もに","をも"],"answer":0,"tr":{"de":"Ich war in Korea. Auch in China war ich.","en":"I went to Korea. I also went to China."}},
+{"type":"choice","q":"かったのはりんご___バナナのふたつだけです。","options":["や","と","も"],"answer":1,"tr":{"de":"Gekauft habe ich nur zwei Sachen: Äpfel und Bananen.","en":"I bought only two things: apples and bananas."},"why":{"de":"Vollständige Liste: と.","en":"Complete list: と."}},
+{"type":"type","q":"あね___かいものにいきます。","answers":["と"],"tr":{"de":"Ich gehe mit meiner Schwester einkaufen.","en":"I go shopping with my sister."}},
+{"type":"type","q":"きのうもきょう___あめです。","answers":["も"],"tr":{"de":"Gestern wie heute Regen.","en":"Rain both yesterday and today."}},
+{"type":"order","parts":["パン","と","ぎゅうにゅう","を","かいます"],"also":[[2,1,0,3,4]],"tr":{"de":"Ich kaufe Brot und Milch.","en":"I'll buy bread and milk."}},
+{"type":"order","parts":["わたし","も","コーヒー","を","のみます"],"also":[[2,3,0,1,4]],"tr":{"de":"Ich trinke auch Kaffee.","en":"I'll have coffee too."}}
+]}

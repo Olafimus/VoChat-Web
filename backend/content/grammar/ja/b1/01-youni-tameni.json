@@ -1,0 +1,31 @@
+{"id":"youni-tameni","topic":"syntax",
+"title":{"de":"Ziel und Zweck: ～ように und ～ために","en":"Purpose: ～ように and ～ために"},
+"summary":{"de":"Du kannst sagen, wozu du etwas tust, und zwischen ように und ために wählen.","en":"You can say why you do something and choose between ように and ために."},
+"blocks":[
+{"type":"text","text":{"de":"Beide Formen bedeuten **damit / um zu**. **ために** steht nach einer Handlung, die man selbst steuert (勉強する, 買う). Beide Satzteile haben dabei dasselbe Subjekt.","en":"Both mean **so that / in order to**. **ために** follows an action you control yourself (勉強する, 買う). Both halves of the sentence have the same subject."}},
+{"type":"text","text":{"de":"**ように** steht nach einem Zustand, den man nicht direkt steuert: Potenzialform (話せる), Verben wie 分かる oder 見える und Verneinungen (忘れない). Auch wenn jemand anderes handeln soll, nimmt man ように.","en":"**ように** follows a state you cannot control directly: the potential form (話せる), verbs such as 分かる or 見える, and negatives (忘れない). It is also used when someone else is meant to act."}},
+{"type":"table","head":[{"de":"Davor steht","en":"What comes before"},{"de":"Form","en":"Form"},{"de":"Beispiel","en":"Example"}],"rows":[
+[{"de":"willentliches Verb (Wörterbuchform)","en":"volitional verb (dictionary form)"},"ために","買うために"],
+[{"de":"Nomen","en":"noun"},"のために","家族のために"],
+[{"de":"Potenzialform","en":"potential form"},"ように","読めるように"],
+[{"de":"Verneinung","en":"negative"},"ように","忘れないように"],
+[{"de":"Verb ohne Willen","en":"non-volitional verb"},"ように","分かるように"]]},
+{"type":"examples","items":[
+{"text":"日本へ行く**ために**、お金をためています。","reading":"にほんへいくために、おかねをためています。","de":"Ich spare Geld, um nach Japan zu fahren.","en":"I am saving money in order to go to Japan."},
+{"text":"日本語が話せる**ように**、毎日練習しています。","reading":"にほんごがはなせるように、まいにちれんしゅうしています。","de":"Ich übe jeden Tag, damit ich Japanisch sprechen kann.","en":"I practise every day so that I can speak Japanese."},
+{"text":"忘れない**ように**、メモします。","reading":"わすれないように、メモします。","de":"Ich notiere es, damit ich es nicht vergesse.","en":"I will write it down so I don't forget."},
+{"text":"健康の**ために**、毎朝走っています。","reading":"けんこうのために、まいあさはしっています。","de":"Für meine Gesundheit laufe ich jeden Morgen.","en":"I run every morning for my health."},
+{"text":"後ろの人にも見える**ように**、大きく書いてください。","reading":"うしろのひとにもみえるように、おおきくかいてください。","de":"Schreiben Sie bitte groß, damit man es auch hinten sieht.","en":"Please write large so people at the back can see it too."}]},
+{"type":"tip","text":{"de":"Typischer Fehler: 話せるために. Die Potenzialform beschreibt ein Können, deshalb heißt es **話せるように**.","en":"Typical mistake: 話せるために. The potential form describes an ability, so it must be **話せるように**."}}],
+"exercises":[
+{"type":"choice","q":"漢字が読める___、毎日勉強しています。","options":["ために","ように","ことに","ばかり"],"answer":1,"why":{"de":"読める ist Potenzialform.","en":"読める is the potential form."}},
+{"type":"choice","q":"車を買う___、アルバイトをしています。","options":["ために","ように","ままで","うちに"],"answer":0,"why":{"de":"買う ist eine willentliche Handlung.","en":"買う is a volitional action."}},
+{"type":"choice","q":"風邪をひかない___、気をつけてください。","options":["ために","ことに","ように","ところ"],"answer":2,"why":{"de":"Nach der Verneinung steht ように.","en":"ように follows the negative."}},
+{"type":"choice","q":"子供___、毎日料理を作ります。","options":["ように","ために","のように","のために"],"answer":3,"tr":{"de":"Für mein Kind koche ich jeden Tag.","en":"I cook every day for my child."},"why":{"de":"Nomen + のために = zugunsten von.","en":"Noun + のために = for the sake of."}},
+{"type":"choice","q":"みんなに分かる___、ゆっくり話しました。","options":["ように","ために","ことで","ままに"],"answer":0,"why":{"de":"分かる lässt sich nicht willentlich steuern.","en":"分かる is not under one's control."}},
+{"type":"choice","q":"大学に入る___、一生懸命勉強しています。","options":["ように","ばかり","ために","ところ"],"answer":2,"why":{"de":"入る ist hier das eigene Ziel.","en":"入る is your own goal here."}},
+{"type":"type","q":"日本語が話せる___、毎日練習します。","answers":["ように"],"tr":{"de":"Ich übe täglich, damit ich Japanisch sprechen kann.","en":"I practise daily so that I can speak Japanese."}},
+{"type":"type","q":"旅行の___、お金をためています。","answers":["ために","為に"],"tr":{"de":"Ich spare Geld für eine Reise.","en":"I am saving money for a trip."}},
+{"type":"order","parts":["忘れないように","手帳に","書きます"],"also":[[1,0,2]],"tr":{"de":"Ich schreibe es in den Kalender, damit ich es nicht vergesse.","en":"I write it in my planner so I don't forget."}},
+{"type":"order","parts":["日本で","働くために","日本語を","習っています"],"also":[[2,0,1,3]],"tr":{"de":"Ich lerne Japanisch, um in Japan zu arbeiten.","en":"I am learning Japanese in order to work in Japan."}}
+]}

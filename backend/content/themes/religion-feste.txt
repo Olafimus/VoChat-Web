@@ -1,0 +1,39 @@
+group: kultur
+title: Religion und Feste | Religion and festivals | دین و جشن‌ها
+description: Glauben, Gebetshäuser, Bräuche und Feiertage. | Faith, places of worship, customs and holidays. | ایمان، عبادتگاه‌ها، آیین‌ها و روزهای جشن.
+langs: de, en, ja
+== words
+Religion | f | B1 | religion | B1 | دین | din | B1 | 宗教 | しゅうきょう | N2
+Glaube | m | B2 | faith | B2 | ایمان | imān | B2 | 信仰 | しんこう | N1
+glauben | verb | A2 | believe | A2 | اعتقاد داشتن | e'teqād dāštan | B1 | 信じる | しんじる | N3
+Gott | m | A2 | God | A2 | خدا | xodā | A2 | 神 | かみ | N2
+beten | verb | B1 | pray | B1 | دعا کردن | do'ā kardan | B1 | 祈る | いのる | N2
+Gebet | n | B2 | prayer | B2 | دعا | do'ā | B1 | 祈り | いのり | N1
+Kirche | f | A1 | church | A1 | کلیسا | kelisā | B1 | 教会 | きょうかい | N3
+Moschee | f | A2 | mosque | B1 | مسجد | masjed | A2 | モスク | モスク | N1
+Synagoge | f | B2 | synagogue | C1 | کنیسه | kenise | C2 | シナゴーグ | シナゴーグ | N1
+Tempel | m | B1 | temple | B1 | معبد | ma'bad | B2 | 寺 | てら | N4
+Schrein | m | C1 | shrine | C1 | زیارتگاه | ziyāratgāh | B2 | 神社 | じんじゃ | N3
+Gottesdienst | m | B2 | church service | C1 | مراسم عبادی | marāsem-e ebādi | C1 | 礼拝 | れいはい | N1
+fasten | verb | B2 | fast | B2 | روزه گرفتن | ruze gereftan | B1 | 断食する | だんじきする | N1
+pilgern | verb | C1 | go on a pilgrimage | C1 | زیارت کردن | ziyārat kardan | B2 | 巡礼する | じゅんれいする | N1
+segnen | verb | C1 | bless | C1 | برکت دادن | barekat dādan | C1 | 祝福する | しゅくふくする | N1
+Priester | m | B2 | priest | B2 | کشیش | kešiš | B2 | 神父 | しんぷ | N1
+Mönch | m | B2 | monk | C1 | راهب | rāheb | C1 | 僧侶 | そうりょ | N1
+Engel | m | B1 | angel | B1 | فرشته | ferešte | B1 | 天使 | てんし | N1
+Paradies | n | B2 | paradise | B2 | بهشت | behešt | B2 | 天国 | てんごく | N1
+Fest | n | A2 | festival | B1 | جشن | jašn | A2 | 祭り | まつり | N3
+feiern | verb | A1 | celebrate | A2 | جشن گرفتن | jašn gereftan | A2 | 祝う | いわう | N2
+Feiertag | m | A2 | public holiday | B1 | تعطیل رسمی | ta'til-e rasmi | B1 | 祝日 | しゅくじつ | N2
+Weihnachten | n | A1 | Christmas | A1 | کریسمس | kerismas | A2 | クリスマス | クリスマス | N4
+Heiligabend | m | B1 | Christmas Eve | B1 | شب کریسمس | šab-e kerismas | B1 | クリスマスイブ | クリスマスイブ | N2
+Ostern | n | A2 | Easter | B1 | عید پاک | eyd-e pāk | B2 | 復活祭 | ふっかつさい | N1
+Silvester | n | A2 | New Year's Eve | B1 | شب سال نو | šab-e sāl-e now | B1 | 大晦日 | おおみそか | N2
+Neujahr | n | A2 | New Year's Day | B1 | روز سال نو | ruz-e sāl-e now | A2 | 元日 | がんじつ | N1
+Ramadan | m | B1 | Ramadan | B2 | ماه رمضان | māh-e ramazān | B1 | ラマダン | ラマダン | N1
+Brauch | m | C1 | custom | B2 | رسم | rasm | B2 | 風習 | ふうしゅう | N1
+Tradition | f | B1 | tradition | B1 | سنت | sonnat | B2 | 伝統 | でんとう | N2
+schmücken | verb | B2 | decorate | B1 | تزئین کردن | taz'in kardan | B1 | 飾る | かざる | N3
+Kerze | f | B1 | candle | B1 | شمع | šam' | B1 | ろうそく | ろうそく | N2
+schenken | verb | A2 | give as a present | B1 | هدیه دادن | hadiye dādan | A2 | 贈る | おくる | N2
+Frohes Fest | expr | B1 | happy holidays | B1 | عیدتان مبارک | eydetān mobārak | A2 | よいお祭りを | よいおまつりを | N3

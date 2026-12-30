@@ -1,0 +1,30 @@
+{"id":"genitiv-dativ","topic":"case",
+"title":{"de":"Verben und Adjektive mit Genitiv oder Dativ","en":"Verbs and adjectives with genitive or dative","fa":"فعل‌ها و صفت‌های دارای Genitiv یا Dativ"},
+"summary":{"de":"Du kannst wichtige Verben und Adjektive mit dem richtigen Kasus verwenden.","en":"You can use important verbs and adjectives with the correct case.","fa":"می‌توانید فعل‌ها و صفت‌های مهم را با حالت درست به کار ببرید."},
+"blocks":[
+{"type":"text","text":{"de":"Einige Verben verlangen ein Objekt im **Genitiv**. Sie klingen gehoben oder juristisch. Der Genitiv antwortet auf **wessen?**: Wir gedenken **der Opfer**.","en":"A few verbs require a **genitive** object. They sound formal or legal. The genitive answers **wessen?** (whose / of what).","fa":"چند فعل مفعول **Genitiv** می‌خواهند و رسمی یا حقوقی‌اند. Genitiv به پرسش **wessen?** پاسخ می‌دهد."}},
+{"type":"table","caption":{"de":"Verben mit Genitiv","en":"Verbs with genitive","fa":"فعل‌های دارای Genitiv"},"head":[{"de":"Verb","en":"Verb","fa":"فعل"},{"de":"Beispiel","en":"Example","fa":"مثال"}],
+"rows":[["bedürfen","Das bedarf einer Erklärung."],["gedenken","Wir gedenken der Toten."],["sich erfreuen","Er erfreut sich bester Gesundheit."],["sich bedienen","Sie bedient sich eines Tricks."],["sich enthalten","Ich enthalte mich der Stimme."],["jdn. beschuldigen / verdächtigen / anklagen","Man verdächtigt ihn des Diebstahls."]]},
+{"type":"table","caption":{"de":"Adjektive","en":"Adjectives","fa":"صفت‌ها"},"head":["Genitiv","Dativ"],
+"rows":[["sich (D.) einer Sache bewusst sein","jemandem ähnlich sein"],["sich (D.) einer Sache sicher sein","jemandem dankbar sein"],["einer Sache würdig sein","jemandem treu sein"],["einer Tat fähig sein","jemandem überlegen sein"],["eines Vergehens schuldig sein","einer Aufgabe gewachsen sein"]]},
+{"type":"examples","items":[
+{"text":"Er ist sich **der Gefahr** bewusst.","en":"He is aware of the danger.","fa":"او از خطر آگاه است."},
+{"text":"Der Fall bedarf **einer genauen Prüfung**.","en":"The case requires careful examination.","fa":"این پرونده نیازمند بررسی دقیق است."},
+{"text":"Sie wurde **des Betrugs** beschuldigt.","en":"She was accused of fraud.","fa":"به کلاهبرداری متهم شد."},
+{"text":"Die Tochter sieht **ihrem Vater** ähnlich.","en":"The daughter looks like her father.","fa":"دختر به پدرش شبیه است."},
+{"text":"Er ist **dieser Aufgabe** nicht gewachsen.","en":"He is not up to this task.","fa":"او از عهدهٔ این کار برنمی‌آید."}]},
+{"type":"tip","text":{"de":"Maskuline und neutrale Nomen bekommen im Genitiv **-s / -es**: des Diebstahl**s**. Bei Dativ-Adjektiven steht das Dativobjekt meist **vor** dem Adjektiv: Ich bin **dir** dankbar.","en":"Masculine and neuter nouns take **-s / -es** in the genitive. With dative adjectives the object usually comes **before** the adjective.","fa":"اسم‌های مذکر و خنثی در Genitiv **-s / -es** می‌گیرند. در صفت‌های Dativ مفعول معمولاً **پیش** از صفت می‌آید."}}
+],
+"exercises":[
+{"type":"choice","q":"Wir gedenken ___ Opfer des Krieges.","options":["die","den","der","dem"],"answer":2},
+{"type":"choice","q":"Diese Entscheidung bedarf ___ Begründung.","options":["eine","einer","einem","eines"],"answer":1,"why":{"de":"„Begründung“ ist feminin, Genitiv: einer.","en":"„Begründung“ is feminine, genitive: einer.","fa":"«Begründung» مؤنث است؛ Genitiv: einer."}},
+{"type":"choice","q":"Man verdächtigt ihn ___.","options":["der Mord","den Mord","dem Mord","des Mordes"],"answer":3},
+{"type":"choice","q":"Ich bin ___ sehr dankbar.","options":["dir","dich","deiner","du"],"answer":0},
+{"type":"choice","q":"Er ist sich ___ Fehlers bewusst.","options":["der","dem","seines","seinem"],"answer":2},
+{"type":"choice","q":"Die Kopie ist ___ Original täuschend ähnlich.","options":["des","das","dem","den"],"answer":2},
+{"type":"choice","q":"Der alte Herr erfreut sich ___ Gesundheit.","options":["gute","guten","gutem","guter"],"answer":3,"why":{"de":"Genitiv feminin ohne Artikel: -er.","en":"Feminine genitive without article: -er.","fa":"Genitiv مؤنث بدون حرف تعریف: -er."}},
+{"type":"type","q":"Ich enthalte mich ___ Stimme.","answers":["der"]},
+{"type":"type","q":"Der Hund ist ___ Herrn treu. (sein, Dativ)","answers":["seinem"]},
+{"type":"order","parts":["Sie","ist","ihrem Gegner","weit","überlegen."],"tr":{"de":"Sie ist viel besser als ihr Gegner.","en":"She is far superior to her opponent.","fa":"او بسیار برتر از حریفش است."}},
+{"type":"order","parts":["Er","bediente sich","eines","einfachen","Tricks."],"tr":{"de":"Er benutzte einen einfachen Trick.","en":"He made use of a simple trick.","fa":"از یک ترفند ساده استفاده کرد."}}
+]}

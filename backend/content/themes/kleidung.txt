@@ -1,0 +1,39 @@
+group: grundlagen
+title: Kleidung | Clothes | لباس
+description: Kleidungsstücke und alles vom Anziehen bis zum Flicken. | Items of clothing and everything from getting dressed to mending. | انواع لباس و همه چیز از پوشیدن تا وصله کردن.
+langs: de, en
+== words
+Kleidung | f | A2 | clothes | A1 | لباس | lebās | A1 | 服 | ふく | N5
+Hose | f | A1 | trousers | A1 | شلوار | šalvār | A1 | ズボン | ズボン | N5
+Hemd | n | A1 | shirt | A1 | پیراهن | pirāhan | A2 | シャツ | シャツ | N5
+Rock | m | A2 | skirt | A2 | دامن | dāman | A2 | スカート | スカート | N5
+Jacke | f | A1 | jacket | A2 | کاپشن | kāpšen | A2 | 上着 | うわぎ | N5
+Mantel | m | A2 | coat | A2 | پالتو | pālto | A2 | コート | コート | N5
+Schuhe | pl | A1 | shoes | A1 | کفش | kafš | A1 | 靴 | くつ | N5
+Stiefel | m | B1 | boots | A2 | چکمه | čakme | B1 | ブーツ | ブーツ | N3
+Hausschuhe | pl | B1 | slippers | B2 | دمپایی | dampāyi | A2 | スリッパ | スリッパ | N5
+Socke | f | A2 | sock | A2 | جوراب | jurāb | A2 | 靴下 | くつした | N5
+Unterwäsche | f | B1 | underwear | B1 | لباس زیر | lebās-e zir | B1 | 下着 | したぎ | N3
+Schlafanzug | m | B1 | pyjamas | B1 | پیژامه | pižāme | B2 | パジャマ | パジャマ | N3
+Mütze | f | A2 | cap | B1 | کلاه | kolāh | A2 | 帽子 | ぼうし | N5
+Schal | m | A2 | scarf | B1 | شال گردن | šāl-gardan | B1 | マフラー | マフラー | N3
+Handschuhe | pl | A2 | gloves | A2 | دستکش | dastkeš | A2 | 手袋 | てぶくろ | N4
+Gürtel | m | B1 | belt | B1 | کمربند | kamarband | B1 | ベルト | ベルト | N3
+Ärmel | m | B2 | sleeve | B2 | آستین | āstin | B1 | 袖 | そで | N2
+Kragen | m | B2 | collar | B2 | یقه | yaqe | B2 | 襟 | えり | N1
+Tasche | f | A2 | pocket | A2 | جیب | jib | A2 | ポケット | ポケット | N5
+Knopf | m | B1 | button | B1 | دکمه | dokme | A2 | ボタン | ボタン | N5
+Reißverschluss | m | B2 | zip | B2 | زیپ | zip | B1 | ファスナー | ファスナー | N1
+anziehen | verb | A2 | put on | A2 | پوشیدن | pušidan | A2 | 着る | きる | N5
+ausziehen | verb | A2 | take off | A2 | در آوردن | dar āvardan | A2 | 脱ぐ | ぬぐ | N5
+sich umziehen | verb | B1 | get changed | B1 | لباس عوض کردن | lebās avaz kardan | B1 | 着替える | きがえる | N4
+anprobieren | verb | A2 | try on | B1 | امتحان کردن | emtehān kardan | A2 | 試着する | しちゃくする | N2
+passen | verb | A2 | fit | B1 | اندازه بودن | andāze budan | B1 | サイズが合う | サイズがあう | N3
+stehen | verb | B1 | suit | B2 | به کسی آمدن | be kasi āmadan | B2 | 似合う | にあう | N3
+zuknöpfen | verb | B2 | button up | C1 | دکمه بستن | dokme bastan | B1 | ボタンを留める | ボタンをとめる | N2
+binden | verb | B1 | tie | B1 | بستن | bastan | A2 | 結ぶ | むすぶ | N3
+nähen | verb | B2 | sew | B2 | دوختن | duxtan | B2 | 縫う | ぬう | N1
+flicken | verb | C1 | mend | C1 | وصله کردن | vasle kardan | C1 | 繕う | つくろう | N1
+eng | adj | A2 | tight | B1 | تنگ | tang | A2 | きつい | きつい | N3
+weit | adj | B1 | loose | B1 | گشاد | gošād | B1 | ゆるい | ゆるい | N2
+Loch | n | B1 | hole | B1 | سوراخ | surāx | B1 | 穴 | あな | N3

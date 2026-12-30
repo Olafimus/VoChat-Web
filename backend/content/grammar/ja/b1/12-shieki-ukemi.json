@@ -1,0 +1,32 @@
+{"id":"shieki-ukemi","topic":"verb",
+"title":{"de":"Kausativ-Passiv und ～させてもらう","en":"Causative-passive and ～させてもらう"},
+"summary":{"de":"Du kannst sagen, dass du zu etwas gezwungen wurdest oder etwas tun durftest.","en":"You can say that you were made to do something or were allowed to do it."},
+"blocks":[
+{"type":"text","text":{"de":"Der **Kausativ** (させる) heißt „jemanden etwas tun lassen“. Das **Kausativ-Passiv** (させられる) heißt: Ich wurde dazu **gebracht oder gezwungen** und wollte es eigentlich nicht.","en":"The **causative** (させる) means „make/let someone do“. The **causative-passive** (させられる) means: I was **made** to do it and did not really want to."}},
+{"type":"table","head":[{"de":"Wörterbuchform","en":"Dictionary form"},{"de":"Kausativ","en":"Causative"},{"de":"Kausativ-Passiv","en":"Causative-passive"}],"rows":[
+["待つ","待たせる","待たされる / 待たせられる"],
+["飲む","飲ませる","飲まされる / 飲ませられる"],
+["話す","話させる","話させられる"],
+["食べる","食べさせる","食べさせられる"],
+["する","させる","させられる"],
+["来る（くる）","来させる（こさせる）","来させられる（こさせられる）"]]},
+{"type":"text","text":{"de":"Bei Gruppe 1 ist die Kurzform **される** üblich, außer bei Verben auf す. Die Person, die zwingt, steht mit **に**. **させてもらう / させていただく** bedeutet dagegen: Ich darf es, und ich bin dankbar.","en":"Group 1 verbs usually take the short form **される**, except verbs ending in す. The person who forces you takes **に**. **させてもらう / させていただく** means instead: I am allowed to, and I am grateful."}},
+{"type":"examples","items":[
+{"text":"子供の時、母に野菜を**食べさせられました**。","reading":"こどものとき、ははにやさいをたべさせられました。","de":"Als Kind musste ich auf Geheiß meiner Mutter Gemüse essen.","en":"As a child, my mother made me eat vegetables."},
+{"text":"駅で一時間**待たされました**。","reading":"えきでいちじかんまたされました。","de":"Man hat mich eine Stunde am Bahnhof warten lassen.","en":"I was kept waiting at the station for an hour."},
+{"text":"部長に歌を**歌わされました**。","reading":"ぶちょうにうたをうたわされました。","de":"Der Abteilungsleiter hat mich zum Singen gedrängt.","en":"The manager made me sing."},
+{"text":"今日は早く**帰らせてもらいます**。","reading":"きょうははやくかえらせてもらいます。","de":"Ich gehe heute, wenn Sie erlauben, früher.","en":"I will leave early today, if I may."},
+{"text":"写真を**撮らせて**いただけませんか。","reading":"しゃしんをとらせていただけませんか。","de":"Dürfte ich vielleicht ein Foto machen?","en":"Might I take a photo?"}]},
+{"type":"tip","text":{"de":"Achte darauf, **wer** handelt: 帰らせてください = lassen Sie **mich** gehen. 帰ってください = gehen **Sie**.","en":"Watch **who** acts: 帰らせてください = let **me** go. 帰ってください = **you** please go."}}],
+"exercises":[
+{"type":"choice","q":"私は母に部屋を___。","tr":{"de":"Meine Mutter hat mich gezwungen, das Zimmer zu putzen.","en":"My mother made me clean the room."},"options":["掃除させました","掃除させられました","掃除してあげました","掃除してもいいです"],"answer":1,"why":{"de":"Ich wurde gezwungen: Kausativ-Passiv.","en":"I was forced: causative-passive."}},
+{"type":"choice","q":"先輩にお酒を___、気分が悪くなりました。","options":["飲まされて","飲ませて","飲んであげて","飲まれて"],"answer":0,"why":{"de":"飲む → 飲まされる.","en":"飲む → 飲まされる."}},
+{"type":"choice","q":"すみません、ちょっと質問___ください。","tr":{"de":"Entschuldigung, lassen Sie mich bitte kurz etwas fragen.","en":"Excuse me, please let me ask a quick question."},"options":["されて","させられて","させて","して"],"answer":2,"why":{"de":"させてください: lassen Sie mich.","en":"させてください: let me."}},
+{"type":"choice","q":"友達に三十分も___。","options":["待ちさせた","待たれさせた","待ってあげた","待たされた"],"answer":3},
+{"type":"choice","q":"熱があるので、今日は___いただけませんか。","options":["休まされて","休ませて","休まれて","休まさせて"],"answer":1,"why":{"de":"休む → 休ませて.","en":"休む → 休ませて."}},
+{"type":"choice","q":"子供の時、ピアノを___のは嫌でした。","options":["習わせてあげる","習わせてくれる","習わされる","習ってもらう"],"answer":2},
+{"type":"type","q":"父に毎朝ジョギングを___られました。","answers":["させ"],"tr":{"de":"Mein Vater hat mich jeden Morgen joggen lassen (gegen meinen Willen).","en":"My father made me go jogging every morning."}},
+{"type":"type","q":"この電話を使わ___もらえませんか。","answers":["せて"],"tr":{"de":"Dürfte ich dieses Telefon benutzen?","en":"May I use this phone?"}},
+{"type":"order","parts":["私は","先生に","作文を","書き直させられました"],"also":[[1,0,2,3],[0,2,1,3]],"tr":{"de":"Der Lehrer hat mich den Aufsatz neu schreiben lassen.","en":"The teacher made me rewrite my essay."}},
+{"type":"order","parts":["自己紹介","させて","いただきます"],"tr":{"de":"Erlauben Sie, dass ich mich vorstelle.","en":"Allow me to introduce myself."}}
+]}

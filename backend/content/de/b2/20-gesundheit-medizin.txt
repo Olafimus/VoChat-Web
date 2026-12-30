@@ -1,0 +1,55 @@
+title: Gesundheit und Medizin | Health and medicine | سلامت و پزشکی
+description: Du kannst über Untersuchungen, Behandlungen und Vorbeugung genau sprechen. | You can talk precisely about examinations, treatments and prevention. | شما می‌توانید دقیق درباره‌ی معاینه، درمان و پیشگیری صحبت کنید.
+== sentences
+Vor dem Eingriff erklärt die Ärztin mir den Befund. | Before the procedure the doctor explains the findings to me. | پیش از عمل، خانم دکتر نتیجه‌ی معاینه را برایم توضیح می‌دهد.
+Im Beipackzettel stehen die Nebenwirkungen und die richtige Dosis. | The package leaflet lists the side effects and the correct dose. | در بروشور دارو عوارض جانبی و مقدار درست مصرف نوشته شده است.
+Bei Schüttelfrost und Schwindelgefühl solltest du dich untersuchen lassen. | With chills and dizziness you should get yourself examined. | اگر لرز و سرگیجه داری، بهتر است خودت را معاینه کنی.
+Eine Verstauchung verheilt meist schneller als ein Knochenbruch. | A sprain usually heals faster than a broken bone. | پیچ‌خوردگی معمولاً زودتر از شکستگی خوب می‌شود.
+Bring bitte deinen Impfausweis zur Vorsorgeuntersuchung mit. | Please bring your vaccination card to the check-up. | لطفاً کارت واکسنت را برای معاینه‌ی پیشگیرانه بیاور.
+Die Sprechstundenhilfe fragt, ob die Schmerzen akut oder chronisch sind. | The receptionist asks whether the pain is acute or chronic. | منشی مطب می‌پرسد که درد حاد است یا مزمن.
+== words
+Befund | m | findings, test result | نتیجه‌ی معاینه, نتیجه‌ی آزمایش | Der Befund ist zum Glück unauffällig. | Fortunately the findings are normal. | خوشبختانه نتیجه‌ی معاینه طبیعی است.
+Nebenwirkung | f | side effect | عارضه‌ی جانبی | Müdigkeit ist eine häufige Nebenwirkung dieses Medikaments. | Tiredness is a common side effect of this medication. | خستگی یکی از عوارض جانبی شایع این دارو است.
+Gips | m | cast, plaster | گچ | Mein Arm liegt seit zwei Wochen im Gips. | My arm has been in a cast for two weeks. | دستم دو هفته است که در گچ است.
+vorbeugen gegen | expr | to prevent, to guard against | پیشگیری کردن از | Regelmäßige Bewegung kann gegen Rückenschmerzen vorbeugen. | Regular exercise can help prevent back pain. | تحرک منظم می‌تواند از کمردرد پیشگیری کند.
+chronisch | adj | chronic | مزمن | Seit Jahren leidet sie an chronischem Husten. | She has suffered from a chronic cough for years. | او سال‌هاست سرفه‌ی مزمن دارد.
+Impfstoff | m | vaccine | واکسن | Der neue Impfstoff wird gut vertragen. | The new vaccine is well tolerated. | بدن واکسن جدید را خوب تحمل می‌کند.
+Schwellung | f | swelling | تورم, ورم | Mit Eis geht die Schwellung schneller zurück. | With ice the swelling goes down faster. | با یخ، ورم زودتر می‌خوابد.
+genesen | verb | to recover, to convalesce | بهبود یافتن | Nach der langen Krankheit ist er vollständig genesen. | He has fully recovered after the long illness. | او پس از آن بیماری طولانی کاملاً بهبود یافته است.
+Wirkstoff | m | active ingredient | ماده‌ی مؤثر | Beide Tabletten enthalten denselben Wirkstoff. | Both tablets contain the same active ingredient. | هر دو قرص ماده‌ی مؤثر یکسانی دارند.
+Seuche | f | epidemic, plague | همه‌گیری, بیماری واگیر | Früher hat eine Seuche oft ganze Dörfer ausgelöscht. | In the past an epidemic often wiped out whole villages. | در گذشته یک بیماری واگیر اغلب روستاهای کامل را از بین می‌برد.
+rezeptpflichtig | adj | prescription-only | نیازمند نسخه | Starke Schlafmittel sind in Deutschland rezeptpflichtig. | Strong sleeping pills require a prescription in Germany. | داروهای خواب قوی در آلمان فقط با نسخه فروخته می‌شوند.
+Krücke | f | crutch | عصای زیر بغل | Nach der Operation musste ich mit einer Krücke laufen. | After the operation I had to walk with a crutch. | بعد از عمل مجبور بودم با عصا راه بروم.
+untersuchen lassen | expr | to get examined | برای معاینه رفتن, معاینه شدن | Du solltest den Leberfleck unbedingt untersuchen lassen. | You should definitely get that mole examined. | حتماً باید آن خال را به دکتر نشان بدهی.
+Abwehrkräfte | pl | immune defences | سیستم ایمنی, نیروی دفاعی بدن | Viel Obst und Schlaf stärken die Abwehrkräfte. | Plenty of fruit and sleep strengthen your immune defences. | میوه و خواب کافی سیستم ایمنی را تقویت می‌کنند.
+Ansteckung | f | infection, contagion | سرایت, ابتلا | Händewaschen schützt wirksam vor einer Ansteckung. | Washing your hands protects effectively against infection. | شستن دست‌ها به‌خوبی از سرایت بیماری جلوگیری می‌کند.
+Verband anlegen | expr | to apply a bandage | پانسمان کردن | Die Pflegerin muss mir noch einen Verband anlegen. | The nurse still has to apply a bandage to me. | پرستار هنوز باید زخمم را پانسمان کند.
+Dosis | f | dose | دوز, مقدار مصرف | Bitte erhöhen Sie die Dosis nicht ohne Rücksprache. | Please do not increase the dose without consulting me. | لطفاً بدون مشورت مقدار مصرف را بیشتر نکنید.
+Pflegefall | m | person in need of care | فرد نیازمند مراقبت | Seit dem Schlaganfall ist mein Großvater ein Pflegefall. | Since the stroke my grandfather has needed full-time care. | پدربزرگم از زمان سکته نیاز به مراقبت دائم دارد.
+schmerzstillend | adj | pain-relieving | مسکن, ضد درد | Diese Salbe wirkt kühlend und schmerzstillend. | This ointment has a cooling and pain-relieving effect. | این پماد اثر خنک‌کننده و ضد درد دارد.
+Blutbild | n | blood count | آزمایش خون | Das Blutbild zeigt einen leichten Eisenmangel. | The blood count shows a slight iron deficiency. | آزمایش خون کمبود خفیف آهن را نشان می‌دهد.
+Heilung | f | healing, cure | درمان, التیام | Ruhe ist für die Heilung der Wunde wichtig. | Rest is important for the healing of the wound. | استراحت برای التیام زخم مهم است.
+sich anstecken | verb | to catch an infection | مبتلا شدن, واگیر گرفتن | Ich habe mich im Büro bei einem Kollegen angesteckt. | I caught it from a colleague at the office. | در اداره از یک همکار بیماری گرفتم.
+Ultraschall | m | ultrasound | سونوگرافی | Beim Ultraschall konnte man das Baby schon gut sehen. | On the ultrasound you could already see the baby well. | در سونوگرافی می‌شد بچه را به‌خوبی دید.
+bösartig | adj | malignant, vicious | بدخیم | Der Tumor war glücklicherweise nicht bösartig. | Fortunately the tumour was not malignant. | خوشبختانه تومور بدخیم نبود.
+Hausarztpraxis | f | GP surgery, family doctor's practice | مطب پزشک خانواده | Unsere Hausarztpraxis ist freitags nur vormittags geöffnet. | Our GP surgery is only open in the morning on Fridays. | مطب پزشک خانوادگی ما جمعه‌ها فقط صبح باز است.
+Ausschlag | m | rash | جوش پوستی, کهیر | Von der neuen Creme habe ich einen Ausschlag bekommen. | I got a rash from the new cream. | از کرم جدید پوستم جوش زد.
+kurieren | verb | to cure, to treat | درمان کردن, مداوا کردن | Du solltest die Erkältung erst richtig kurieren. | You should first get over your cold properly. | بهتر است اول سرماخوردگی‌ات را درست درمان کنی.
+Stoffwechsel | m | metabolism | سوخت‌وساز, متابولیسم | Sport bringt den Stoffwechsel in Schwung. | Sport gets your metabolism going. | ورزش سوخت‌وساز بدن را به راه می‌اندازد.
+Prellung | f | bruise, contusion | کوفتگی | Zum Glück ist es nur eine Prellung am Knie. | Luckily it's only a bruise on the knee. | خوشبختانه فقط کوفتگی زانو است.
+Beipackzettel | m | package leaflet | بروشور دارو | Lies vor der Einnahme bitte den Beipackzettel. | Please read the package leaflet before taking it. | لطفاً قبل از مصرف، بروشور دارو را بخوان.
+verheilen | verb | to heal up | جوش خوردن, خوب شدن | Die Narbe ist inzwischen gut verheilt. | The scar has healed well by now. | جای زخم حالا خوب جوش خورده است.
+Röntgenaufnahme | f | X-ray image | عکس رادیولوژی | Auf der Röntgenaufnahme erkennt man keinen Bruch. | No fracture can be seen on the X-ray. | در عکس رادیولوژی شکستگی‌ای دیده نمی‌شود.
+Eingriff | m | procedure, operation | عمل جراحی | Der Eingriff dauert nur eine halbe Stunde. | The procedure only takes half an hour. | این عمل فقط نیم ساعت طول می‌کشد.
+Schüttelfrost | m | chills, shivers | لرز | In der Nacht bekam sie Fieber und Schüttelfrost. | During the night she developed a fever and chills. | شب تب و لرز کرد.
+lindern | verb | to relieve, to soothe | تسکین دادن | Warmer Tee mit Honig lindert die Halsschmerzen. | Warm tea with honey relieves a sore throat. | چای گرم با عسل گلودرد را تسکین می‌دهد.
+Vorsorgeuntersuchung | f | preventive check-up | معاینه‌ی پیشگیرانه | Die Kasse bezahlt eine jährliche Vorsorgeuntersuchung beim Zahnarzt. | The health insurance pays for an annual check-up at the dentist. | بیمه هزینه‌ی معاینه‌ی سالانه‌ی دندان را می‌پردازد.
+Knochenbruch | m | bone fracture | شکستگی استخوان | Ein komplizierter Knochenbruch braucht viele Wochen Geduld. | A complicated fracture requires many weeks of patience. | شکستگی پیچیده‌ی استخوان هفته‌ها صبر می‌خواهد.
+akut | adj | acute | حاد | Bei akuten Beschwerden bekommen Sie noch heute einen Termin. | With acute symptoms you will get an appointment today. | اگر مشکل حاد داشته باشید، همین امروز وقت می‌گیرید.
+Krankheitsbild | n | clinical picture | تصویر بالینی, علائم بیماری | Dieses Krankheitsbild ist bei Kindern sehr selten. | This clinical picture is very rare in children. | این نوع بیماری در کودکان خیلی نادر است.
+Impfausweis | m | vaccination card | کارت واکسن | Ich kann meinen Impfausweis nirgends finden. | I can't find my vaccination card anywhere. | کارت واکسنم را هیچ‌جا پیدا نمی‌کنم.
+Genesung | f | recovery | بهبودی | Wir wünschen dir eine schnelle Genesung. | We wish you a speedy recovery. | برایت آرزوی بهبودی سریع داریم.
+Schwindelgefühl | n | dizziness | سرگیجه | Beim schnellen Aufstehen habe ich oft ein Schwindelgefühl. | I often feel dizzy when I stand up quickly. | وقتی تند بلند می‌شوم، اغلب سرم گیج می‌رود.
+Sprechstundenhilfe | f | doctor's receptionist | منشی مطب | Die Sprechstundenhilfe gab mir einen Termin am Montag. | The receptionist gave me an appointment on Monday. | منشی مطب برای دوشنبه به من وقت داد.
+Verstauchung | f | sprain | پیچ‌خوردگی | Mit einer Verstauchung darfst du vorerst nicht joggen. | With a sprain you mustn't go jogging for now. | با پیچ‌خوردگی فعلاً نباید بدوی.
+ausheilen | verb | to heal completely | کاملاً خوب شدن | Die Entzündung muss erst vollständig ausheilen. | The inflammation has to heal completely first. | التهاب باید اول کاملاً خوب شود.

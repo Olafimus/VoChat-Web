@@ -5,8 +5,8 @@ const path = require("node:path");
 const BASE = process.env.BASE_URL || "http://localhost:41740";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
 (async () => {
-  const browser = await chromium.launch();
-  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true });
+  const browser = await chromium.launch({ channel: "chrome" });
+  const ctx = await browser.newContext({ locale: "de-DE", viewport: { width: 390, height: 844 }, isMobile: true });
   // Frischer Kontext würde auf die Einführung (/welcome) umgeleitet – hier geht es um die App-Hülle.
   await ctx.addInitScript(() => localStorage.setItem("vochat.onboarded", "1"));
   const page = await ctx.newPage();

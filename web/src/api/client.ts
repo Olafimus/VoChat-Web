@@ -6,6 +6,10 @@ import type {
   RoadmapStation,
   LangCode,
   LexemeDetail,
+  PackCatalog,
+  PackChanges,
+  PackInfo,
+  PackPart,
   LexemeSummary,
   PullResponse,
   PushResponse,
@@ -31,7 +35,7 @@ export class ApiError extends Error {
 }
 
 /** Netzwerkfehler (offline) werden als ApiError mit Status 0 gemeldet. */
-async function request<T>(path: string, init: { method?: string; body?: unknown; token?: string | null } = {}): Promise<T> {
+async function request<T>(path: string, init: { method?: string; body?: unknown; token?: string | null; signal?: AbortSignal } = {}): Promise<T> {
   let res: Response;
   try {
     res = await fetch(BASE + path, {
@@ -41,6 +45,7 @@ async function request<T>(path: string, init: { method?: string; body?: unknown;
         ...(init.token ? { authorization: `Bearer ${init.token}` } : {}),
       },
       body: init.body !== undefined ? JSON.stringify(init.body) : undefined,
+      signal: init.signal,
     });
   } catch {
     throw new ApiError(0, "offline");
@@ -49,7 +54,10 @@ async function request<T>(path: string, init: { method?: string; body?: unknown;
     const data = (await res.json().catch(() => ({}))) as { error?: string };
     throw new ApiError(res.status, data.error ?? res.statusText);
   }
-  return (await res.json()) as T;
+  // Bricht die Verbindung mitten in der Antwort ab, ist das ebenfalls „offline“.
+  return (await res.json().catch(() => {
+    throw new ApiError(0, "offline");
+  })) as T;
 }
 
 /** Öffentliche Endpunkte (Wörterbuch, Katalog) brauchen kein Konto. */
@@ -76,6 +84,15 @@ export const api = {
       `/dictionary/browse?lang=${o.lang}&native=${o.native}${o.cefr ? `&cefr=${o.cefr}` : ""}${o.q ? `&q=${encodeURIComponent(o.q)}` : ""}&sort=${o.sort ?? "rank"}${o.glossed ? "&glossed=1" : ""}&limit=${o.limit}&offset=${o.offset}`,
     ),
   lexeme: (id: number, native: LangCode) => request<LexemeDetail>(`/dictionary/lexemes/${id}?native=${native}`),
+
+  /** Wörterbuch-Pakete zum Laden auf das Gerät (Vertrag: packages/shared/src/packs.ts). */
+  packs: {
+    list: (native: LangCode) => request<PackInfo[]>(`/packs?native=${native}`),
+    part: (lang: LangCode, part: number, native: LangCode, version: number, signal?: AbortSignal) =>
+      request<PackPart>(`/packs/${lang}/parts/${part}?native=${native}&v=${version}`, { signal }),
+    changes: (lang: LangCode, since: number, native: LangCode) => request<PackChanges>(`/packs/${lang}/changes?since=${since}&native=${native}`),
+    catalog: (lang: LangCode, native: LangCode, signal?: AbortSignal) => request<PackCatalog>(`/packs/${lang}/catalog?native=${native}`, { signal }),
+  },
 
   paths: (lang: LangCode) => request<CatalogCollection[]>(`/catalog/paths?lang=${lang}`),
   roadmap: (lang: LangCode) => request<RoadmapStation[]>(`/catalog/roadmap?lang=${lang}`),
@@ -198,11 +215,11 @@ export interface PublicUserView {
   relation: { following: "none" | "requested" | "accepted"; followedBy: boolean; friend: "none" | "outgoing" | "incoming" | "accepted" };
 }
 
-/** Wortextraktion ist lesend und funktioniert ohne Konto. */
-export const extract = (lang: LangCode, text: string, native: LangCode) =>
+/** Wortextraktion ist lesend und funktioniert ohne Konto. `suggest`: für unbekannte Wörter mögliche Lesefehler vorschlagen. */
+export const extract = (lang: LangCode, text: string, native: LangCode, suggest = false) =>
   request<import("@vochat/shared").ExtractResult>(`/dictionary/extract?native=${native}`, {
     method: "POST",
-    body: { lang, text },
+    body: { lang, text, ...(suggest ? { suggest } : {}) },
   });
 
 /** Wörter zu Wörterbuch-Einträgen auflösen (Schlüssel -> Eintrag). Lesend, ohne Konto. */
@@ -463,6 +480,8 @@ export const admin = {
   runSeed: (token: string, taskId: string, body: { force?: boolean } = {}) =>
     request<SeedJob>(`/admin/seeds/${encodeURIComponent(taskId)}/run`, { method: "POST", body, token }),
   seedJob: (token: string, id: string) => request<SeedJob>(`/admin/seeds/jobs/${encodeURIComponent(id)}`, { token }),
+  /** Löscht die gesamte Datenbank; danach ist auch die eigene Sitzung beendet. */
+  resetDatabase: (token: string, password: string) => request<{ ok: boolean; refilling: boolean }>("/admin/reset", { method: "POST", body: { password }, token }),
   /** Kurzlebiger signierter Link zum Herunterladen des Inhalts-Snapshots (Browser-Downloads senden keinen Token). */
   contentSnapshotLink: (token: string) => request<{ url: string }>("/admin/content-snapshot/link", { method: "POST", body: {}, token }),
 };

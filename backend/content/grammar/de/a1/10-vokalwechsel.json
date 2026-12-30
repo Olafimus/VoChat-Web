@@ -1,0 +1,29 @@
+{"id":"vokalwechsel","topic":"verb",
+"title":{"de":"Verben mit Vokalwechsel","en":"Verbs with a vowel change","fa":"فعل‌هایی با تغییر مصوت"},
+"summary":{"de":"Du kannst Verben wie fahren, sprechen und lesen richtig mit du und er bilden.","en":"You can use verbs like fahren, sprechen and lesen correctly with du and er.","fa":"می‌توانید فعل‌هایی مثل fahren، sprechen و lesen را با du و er درست صرف کنید."},
+"blocks":[
+{"type":"text","text":{"de":"Manche häufigen Verben ändern im Präsens den Vokal im Stamm, aber **nur bei du und er/sie/es**. Die Endungen sind wie gewohnt. Bei ich, wir, ihr und sie bleibt der Vokal.","en":"Some common verbs change the stem vowel in the present, but **only with du and er/sie/es**. The endings stay as usual. With ich, wir, ihr and sie the vowel stays the same.","fa":"بعضی فعل‌های پرکاربرد در زمان حال مصوت بن را تغییر می‌دهند، اما **فقط برای du و er/sie/es**. شناسه‌ها همان همیشگی‌اند. برای ich، wir، ihr و sie مصوت تغییر نمی‌کند."}},
+{"type":"table","head":[{"de":"Wechsel","en":"Change","fa":"تغییر"},{"de":"Infinitiv","en":"Infinitive","fa":"مصدر"},"du","er"],"rows":[
+["a → ä","fahren","fährst","fährt"],["a → ä","schlafen","schläfst","schläft"],["au → äu","laufen","läufst","läuft"],["e → i","sprechen","sprichst","spricht"],["e → i","essen","isst","isst"],["e → i","nehmen","nimmst","nimmt"],["e → ie","lesen","liest","liest"],["e → ie","sehen","siehst","sieht"]]},
+{"type":"examples","items":[
+{"text":"Er **fährt** mit dem Bus.","en":"He goes by bus.","fa":"او با اتوبوس می‌رود."},
+{"text":"Du **sprichst** sehr gut Deutsch.","en":"You speak German very well.","fa":"خیلی خوب آلمانی حرف می‌زنی."},
+{"text":"Sie **liest** jeden Abend.","en":"She reads every evening.","fa":"او هر شب کتاب می‌خواند."},
+{"text":"Was **isst** du gern?","en":"What do you like to eat?","fa":"دوست داری چه بخوری؟"},
+{"text":"Das Baby **schläft**.","en":"The baby is sleeping.","fa":"نوزاد خوابیده است."}]},
+{"type":"text","text":{"de":"**nehmen** ändert auch den Konsonanten: du **nimmst**, er **nimmt**. Bei **essen** haben du und er dieselbe Form: **isst**. Auch **geben** (er gibt) und **helfen** (er hilft) wechseln.","en":"**nehmen** also changes the consonant: du **nimmst**, er **nimmt**. With **essen** du and er look the same: **isst**. **geben** (er gibt) and **helfen** (er hilft) change too.","fa":"در **nehmen** صامت هم تغییر می‌کند: du **nimmst**، er **nimmt**. در **essen** شکل du و er یکی است: **isst**. فعل‌های **geben** (er gibt) و **helfen** (er hilft) هم تغییر می‌کنند."}},
+{"type":"tip","text":{"de":"Lerne bei diesen Verben die er-Form mit: **fahren – er fährt**. Nicht „er fahrt“, aber **ihr fahrt** ist richtig.","en":"Learn the er form with these verbs: **fahren – er fährt**. Not “er fahrt”, but **ihr fahrt** is correct.","fa":"برای این فعل‌ها شکل er را هم حفظ کنید: **fahren – er fährt**. «er fahrt» غلط است، ولی **ihr fahrt** درست است."}}
+],
+"exercises":[
+{"type":"choice","q":"Du ___ sehr schnell.","options":["fahrst","fährst","fahren"],"answer":1},
+{"type":"choice","q":"Er ___ eine Zeitung.","options":["lest","lesen","liest"],"answer":2},
+{"type":"choice","q":"Ich ___ Deutsch und Persisch.","options":["spreche","spriche","sprichst"],"answer":0,"why":{"de":"Bei ich kein Wechsel.","en":"No change with ich.","fa":"برای ich تغییری نیست."}},
+{"type":"choice","q":"Sie ___ den Bus. (Frau)","options":["nehmt","nimmt","nehme"],"answer":1},
+{"type":"choice","q":"Ihr ___ zu lange.","options":["schläft","schläfst","schlaft"],"answer":2,"why":{"de":"Bei ihr kein Wechsel.","en":"No change with ihr.","fa":"برای ihr تغییری نیست."}},
+{"type":"choice","q":"___ du das Haus dort?","options":["Siehst","Sehst","Sieht"],"answer":0},
+{"type":"choice","q":"Er ___ gern Obst.","options":["esst","esse","isst"],"answer":2},
+{"type":"type","q":"Meine Schwester ___ gut. (helfen)","answers":["hilft"],"tr":{"de":"Meine Schwester hilft gut.","en":"My sister helps well.","fa":"خواهرم خوب کمک می‌کند."}},
+{"type":"type","q":"Der Hund ___ im Park. (laufen)","answers":["läuft"],"tr":{"de":"Der Hund läuft im Park.","en":"The dog runs in the park.","fa":"سگ در پارک می‌دود."}},
+{"type":"order","parts":["Er","fährt","nach","Berlin"],"tr":{"de":"Er fährt nach Berlin.","en":"He is going to Berlin.","fa":"او به برلین می‌رود."}},
+{"type":"order","parts":["Was","liest","du","gern"],"tr":{"de":"Was liest du gern?","en":"What do you like to read?","fa":"دوست داری چه بخوانی؟"}}
+]}

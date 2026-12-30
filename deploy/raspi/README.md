@@ -13,43 +13,99 @@ scripts/docker-build.ps1 -Push              # Tag "latest"
 scripts/docker-build.ps1 -Tag 0.1.0 -Push   # fester Tag, zusätzlich als latest
 ```
 
-Baut `olafimus/olivers-master-repo:vochat-backend-<tag>` und `:vochat-web-<tag>` für amd64 und arm64.
+Baut `olafimus/olivers-master-repo:vochat-backend-<tag>`, `:vochat-web-<tag>` und `:vochat-caddy-<tag>` für amd64 und arm64.
 (Linux/macOS/Git Bash: `scripts/docker-build.sh --push`.)
 
 ## Installation auf dem Pi
 
+Vorher einmalig Domain und Tailscale einrichten (nächster Abschnitt).
+
 ```bash
 mkdir -p ~/vochat && cd ~/vochat
-# docker-compose.yml, Caddyfile und .env.example aus deploy/raspi/ hierher kopieren, z.B. vom PC aus:
-#   scp deploy/raspi/docker-compose.yml deploy/raspi/Caddyfile deploy/raspi/.env.example pi@<ip>:~/vochat/
+# docker-compose.yml, Caddyfile, backup.sh und .env.example aus deploy/raspi/ hierher kopieren, z.B. vom PC aus:
+#   scp deploy/raspi/docker-compose.yml deploy/raspi/Caddyfile deploy/raspi/backup.sh deploy/raspi/.env.example pi@<ip>:~/vochat/
 cp .env.example .env
-nano .env                      # POSTGRES_PASSWORD, ADMIN_EMAIL/ADMIN_PASSWORD, PI_HOST + PUBLIC_ORIGIN setzen
+nano .env                      # POSTGRES_PASSWORD, ADMIN_EMAIL/ADMIN_PASSWORD, DOMAIN, TAILSCALE_IP, CF_API_TOKEN, PUBLIC_ORIGIN
 docker login -u olafimus       # Repo ist privat (Token als Passwort, siehe Gamenight-README)
 docker compose --profile https pull
 docker compose --profile https up -d
 ```
 
-- HTTPS: `https://<ip-des-pi>:8443` – fürs Handy diese Adresse nehmen
-- HTTP: `http://<ip-des-pi>:8090` – reicht zum Anschauen, aber ohne Mikrofon, App-Installation und Offline-Modus
+- HTTPS: `https://vochat.<domain>` – von jedem Gerät im Tailnet, fürs Handy diese Adresse nehmen
+- HTTP im LAN: `http://<ip-des-pi>:<WEB_PORT>` – reicht zum Anschauen, aber ohne Mikrofon, App-Installation und Offline-Modus
 
 Migrationen und der erste Admin laufen beim Start automatisch.
 
-## Handy: dem Zertifikat vertrauen
+## Domain und Tailscale einrichten (einmalig)
 
-Caddy stellt das Zertifikat mit einer eigenen lokalen CA aus. Ohne Vertrauen zeigt der Browser eine Warnung;
-nach „Trotzdem fortfahren“ läuft die App, aber der Service Worker (Installation/Offline) wird blockiert.
-Für den vollen Test die CA einmal aufs Handy bringen:
+Ergebnis: `https://vochat.<domain>`, `https://games.<domain>` usw. mit echtem Zertifikat. Die Namen stehen im
+öffentlichen DNS, zeigen aber auf die Tailscale-IP und sind nur für Geräte im Tailnet erreichbar.
 
-```bash
-docker compose cp caddy:/data/caddy/pki/authorities/local/root.crt ./vochat-ca.crt
+1. **Domain** registrieren und das DNS bei Cloudflare verwalten (der kostenlose Tarif reicht).
+2. **Tailscale** auf dem Pi und auf jedem Gerät einrichten, das zugreifen soll. IP des Pi: `tailscale ip -4`.
+3. **DNS-Eintrag** bei Cloudflare: Typ `A`, Name `*`, Wert = Tailscale-IP des Pi, Proxy **aus** („DNS only“, graue Wolke).
+4. **API-Token** bei Cloudflare anlegen: Berechtigung Zone → DNS → Edit, nur für diese Domain.
+5. **`.env`**: `DOMAIN`, `TAILSCALE_IP`, `CF_API_TOKEN` und `PUBLIC_ORIGIN=https://vochat.<domain>` setzen.
+6. Damit Caddy nach einem Neustart auch startet, wenn Tailscale noch nicht verbunden ist:
+
+   ```bash
+   echo 'net.ipv4.ip_nonlocal_bind=1' | sudo tee /etc/sysctl.d/99-vochat.conf
+   sudo sysctl --system
+   ```
+
+7. **Port 443 muss frei sein.** „port is already allocated“ heißt, dass ihn ein anderer Container belegt:
+   `docker ps --format '{{.Names}} {{.Ports}}' | grep ':443->'`. Bei Pi-hole (ab Version 6) in dessen Compose-Datei die Zeile
+   mit `443:443` entfernen und Pi-hole neu starten; seine Oberfläche bleibt über Port 80 erreichbar, DNS (Port 53) ist nicht betroffen.
+   Port 80 braucht Caddy nicht, Adressen deshalb immer mit `https://` eingeben.
+8. Läuft auf dem Pi schon `tailscale serve` auf Port 443, vorher abschalten (`tailscale serve status`,
+   alles entfernen: `tailscale serve reset`). Sonst landen die Aufrufe dort statt bei Caddy.
+
+Das erste Zertifikat dauert bis zu ein paar Minuten: `docker compose --profile https logs -f caddy`.
+
+Auf dem Handy muss die Tailscale-App verbunden sein, ein Zertifikat muss nicht installiert werden. Nach dem Wechsel von
+der alten Adresse dort neu anmelden und die App neu installieren; das alte CA-Zertifikat kann vom Handy gelöscht werden.
+
+Name wird nicht gefunden? Mit `nslookup vochat.<domain>` prüfen. Kommt nur im Heimnetz keine Antwort, blockiert
+vermutlich der DNS-Rebind-Schutz des Routers: die Domain dort als Ausnahme eintragen.
+
+## Alternative ohne eigene Domain: Tailscale Services
+
+Jede App bekommt einen eigenen Namen im Tailnet, z. B. `https://vochat.<tailnet>.ts.net` und `https://games.<tailnet>.ts.net`,
+mit automatischem Zertifikat. Domain, Cloudflare und das Profil `https` (Caddy) entfallen. Nötig ist Tailscale ab 1.86 auf dem Pi.
+
+1. In der Tailscale-Verwaltung MagicDNS und HTTPS-Zertifikate einschalten.
+2. Unter „Access controls“ einen Tag anlegen, z. B. `"tagOwners": { "tag:pi": ["autogroup:admin"] }`. Ein Pi, der Services
+   anbietet, muss einen Tag tragen: `sudo tailscale up --advertise-tags=tag:pi` (nennt der Befehl weitere nötige Optionen, diese
+   übernehmen). Der Pi gehört danach dem Tag statt deinem Konto. Gelten eigene Zugriffsregeln, müssen sie den Tag und die
+   Services erlauben, auch für SSH.
+3. Unter „Services“ je App einen Service anlegen (`vochat`, `games` …), Port `tcp:443`.
+4. Auf dem Pi je App einmal ausführen (Port = Port der App, bleibt nach Neustarts bestehen):
+
+   ```bash
+   sudo tailscale serve --service=svc:vochat --https=443 127.0.0.1:4090
+   sudo tailscale serve --service=svc:games --https=443 127.0.0.1:8080
+   ```
+
+5. Den Pi in der Verwaltung beim jeweiligen Service bestätigen.
+6. In `.env`: `PUBLIC_ORIGIN=https://vochat.<tailnet>.ts.net`, dann ohne Profil starten: `docker compose up -d`.
+   Läuft Caddy noch: `docker compose --profile https stop caddy`. In den Befehlen unten `--profile https` weglassen.
+
+## Weitere App hinzufügen
+
+Im `Caddyfile` einen Block ergänzen (Port = Port der App auf dem Pi), DNS und Zertifikat gelten schon für alle Namen:
+
+```
+rezepte.{$DOMAIN} {
+	reverse_proxy host.docker.internal:3000
+}
 ```
 
-Datei aufs Handy schicken, dann
-- **Android:** Einstellungen → Sicherheit → Weitere Einstellungen → Verschlüsselung & Anmeldedaten →
-  Zertifikat installieren → **CA-Zertifikat** (Pfad je nach Hersteller leicht anders)
-- **iPhone:** Profil installieren, dann Einstellungen → Allgemein → Info → Zertifikatsvertrauenseinstellungen → einschalten
+```bash
+docker compose --profile https up -d --force-recreate caddy
+```
 
-Das Zertifikat bleibt im Volume `caddy-data` erhalten, das muss also nur einmal gemacht werden.
+Die App muss auf dem Pi auf `0.0.0.0:<port>` lauschen, nicht nur auf `127.0.0.1`. Hat sie eine Einstellung für ihre
+öffentliche Adresse (wie hier `PUBLIC_ORIGIN`), dort den neuen Namen eintragen.
 
 ## Wörterbuch befüllen
 
@@ -99,16 +155,73 @@ docker compose --profile https pull && docker compose --profile https up -d
 docker image prune -f
 ```
 
-## Backup / Restore
+Bringt das neue Image eine neuere Initial-Datenbank mit, aktualisiert der Server das Wörterbuch beim Start im Hintergrund
+(Fortschritt unter Verwaltung → Daten): Neue Wörter und Themen kommen dazu, Korrekturen werden übernommen. Konten, Karten,
+Lernstände, eigene Aufnahmen und von Experten bearbeitete Einträge bleiben, und kein Wort wird gelöscht. Das klappt nur, wenn
+das Wörterbuch hier aus einer Initial-Datenbank entstanden ist (nicht bei Weg A und B oben). `AUTO_SNAPSHOT=off` schaltet es ab.
+Vor jedem Update ein Backup machen: `docker compose exec backup sh /backup.sh now`.
+
+## Neu aufsetzen (Datenbank zurücksetzen)
+
+Löscht alles: Konten, Lernstände, Sammlungen, Chats, Bilder, Aufnahmen und das Wörterbuch. Danach werden das Admin-Konto und das
+Wörterbuch aus der mitgelieferten Initial-Datenbank neu angelegt. Zusammen mit einem Update:
 
 ```bash
-docker compose exec -T db pg_dump -U vochat vochat | gzip > backup-$(date +%F).sql.gz
-gunzip -c backup-2026-11-13.sql.gz | docker compose exec -T db psql -U vochat vochat
+cd ~/vochat
+docker compose exec backup sh /backup.sh now                   # Backup von Datenbank und Medien
+docker compose --profile https pull
+docker compose stop backend
+docker compose run --rm backend npm run db:reset              # zeigt nur, was gelöscht würde
+docker compose run --rm backend npm run db:reset -- --yes     # löscht und baut neu auf
+docker compose --profile https up -d
 ```
+
+- `ADMIN_EMAIL` und `ADMIN_PASSWORD` (mindestens 8 Zeichen) müssen in `.env` stehen. Sonst bricht der Befehl ab, ohne etwas zu löschen.
+- Ist `CONTENT_SNAPSHOT` gesetzt, wird diese Datei eingespielt statt der im Image. Für den neuen Stand die Zeile entfernen.
+- Das Zurücksetzen lässt vorhandene Backups stehen.
+- `Snapshot`-Zeilen laufen ein paar Minuten durch (hunderttausende Einträge). Wird der Befehl dabei abgebrochen, ist nichts kaputt:
+  Der Server füllt das leere Wörterbuch beim nächsten Start selbst.
+- Ohne Kommandozeile: **Verwaltung → Daten → „Datenbank zurücksetzen“**, bestätigt mit dem eigenen Passwort. Dein Admin-Konto bleibt dabei.
+- Alle müssen sich danach neu anmelden. Beim Anmelden mit dem neuen Konto wird der alte Lernstand auf dem Gerät verworfen.
+
+## Backup / Restore
+
+Der Dienst `backup` sichert jede Nacht ab 3 Uhr Datenbank und Medien nach `~/vochat/backups` und prüft jede Datei. War der Pi aus,
+holt er das nach. Behalten werden 7 Tage, 4 Wochen und 6 Monate (einstellbar in `.env`), zusammen rund 0,5 GB.
+
+```bash
+docker compose ps backup                              # "healthy": in den letzten 26 Stunden hat ein Backup geklappt
+docker compose logs backup
+docker compose exec backup sh /backup.sh now          # sofort sichern
+docker compose exec backup sh /backup.sh list
+```
+
+Datenbank zurückspielen (der aktuelle Stand wird vorher automatisch unter `manual/` gesichert; bei einem Fehler bleibt er erhalten):
+
+```bash
+docker compose stop backend
+docker compose exec backup sh /backup.sh restore daily/2026-12-30.dump
+docker compose start backend
+```
+
+Bilder und Aufnahmen zurückspielen, falls sie fehlen:
+
+```bash
+docker compose cp backups/media/. backend:/app/backend/data/media/
+docker compose exec -u root backend chown -R node:node /app/backend/data/media
+```
+
+**Backups auf derselben SD-Karte helfen nicht, wenn die Karte ausfällt.** Deshalb eins von beiden:
+
+- USB-Stick: in `/etc/fstab` dauerhaft einhängen (mit `nofail`), einen Ordner darauf anlegen und `BACKUP_DIR=/mnt/usb/vochat` setzen. Ist der
+  Stick beim Start nicht eingehängt, landen die Backups auf der SD-Karte.
+- Ab und zu auf den PC kopieren: `scp -r pi@<ip>:~/vochat/backups .`
+
+Die `.env` ist nicht im Backup: eine Kopie im Passwortmanager aufheben. Die Backups enthalten alle Konten und Chats unverschlüsselt.
 
 ## Hinweise
 
 - Logs: `docker compose logs -f backend`
 - Admin-Passwort vergessen: `ADMIN_PASSWORD_RESET=1` in `.env`, `docker compose up -d`, danach wieder entfernen.
-- Statt eigener CA geht auch Tailscale (`tailscale serve --bg --https=443 http://localhost:8090`) – liefert ein
-  echtes Zertifikat, dann muss auf dem Handy nichts installiert werden (Handy braucht die Tailscale-App).
+- Ohne eigene Domain geht auch `tailscale serve --bg --https=443 http://localhost:<WEB_PORT>` (Adresse `https://<pi>.<tailnet>.ts.net`),
+  dann ohne das Profil `https` starten.

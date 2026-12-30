@@ -1,5 +1,5 @@
 import type { MailAdapter } from "./adapters.js";
-import { LANGUAGES, type LangCode } from "@vochat/shared";
+import { MAIL_TEXTS, mailLang, type MailLang } from "./texts.js";
 
 export interface MailMessage {
   to: string;
@@ -68,7 +68,7 @@ export class MailService {
       return { ok: true };
     } catch (err) {
       const error = err instanceof Error ? err.message : String(err);
-      this.log(`[mail] Versand an ${message.to} fehlgeschlagen (${this.adapter.name}): ${error}`);
+      this.log(`[mail] Versand an ${message.to} fehlgeschlagen (${this.adapter.name}): ${error}`); // i18n-ok
       return { ok: false, error };
     }
   }
@@ -107,13 +107,17 @@ export class MailService {
   // ---- Vorlagen ------------------------------------------------------------
 
   /** Einheitlicher Rahmen: Klartext und schlichtes HTML aus Absätzen und optionalem Knopf. */
-  compose(to: string, subject: string, paragraphs: string[], action?: { label: string; url: string }): MailMessage {
+  compose(to: string, subject: string, paragraphs: string[], action?: { label: string; url: string }, lang: MailLang = "de"): MailMessage {
     const text = [...paragraphs, ...(action ? [`${action.label}: ${action.url}`] : []), `– ${this.appName}`].join("\n\n");
+    const rtl = lang === "fa";
+    // Adressen bleiben auch in persischen Mails von links nach rechts.
+    const url = action ? (rtl ? `<bdi dir="ltr">${escapeHtml(action.url)}</bdi>` : escapeHtml(action.url)) : "";
     const button = action
       ? `<p style="margin:24px 0"><a href="${escapeHtml(action.url)}" style="background:#6d4aff;color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600">${escapeHtml(action.label)}</a></p>
-<p style="color:#666;font-size:13px">Falls der Knopf nicht funktioniert: ${escapeHtml(action.url)}</p>`
+<p style="color:#666;font-size:13px">${MAIL_TEXTS[lang].linkHint} ${url}</p>`
       : "";
-    const html = `<!doctype html><html><body style="font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.5;color:#222;max-width:560px;margin:0 auto;padding:24px">
+    const root = lang === "de" ? "<html>" : `<html lang="${lang}" dir="${rtl ? "rtl" : "ltr"}">`;
+    const html = `<!doctype html>${root}<body${rtl ? ' dir="rtl"' : ""} style="font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.5;color:#222;max-width:560px;margin:0 auto;padding:24px">
 <h2 style="margin:0 0 16px">${escapeHtml(this.appName)}</h2>
 ${paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("\n")}
 ${button}
@@ -121,57 +125,48 @@ ${button}
     return { to, subject, text, html };
   }
 
-  welcome(to: string, name: string): MailMessage {
+  /* `nativeLang`: Muttersprache des Empfängers; ohne Angabe wird deutsch verschickt. */
+
+  welcome(to: string, name: string, nativeLang?: string | null): MailMessage {
+    const lang = mailLang(nativeLang);
+    const x = MAIL_TEXTS[lang];
+    return this.compose(to, x.welcomeSubject(this.appName), [x.greeting(name), x.welcomeBody], { label: x.open(this.appName), url: this.link("/") }, lang);
+  }
+
+  passwordReset(to: string, name: string, token: string, validMinutes: number, nativeLang?: string | null): MailMessage {
+    const lang = mailLang(nativeLang);
+    const x = MAIL_TEXTS[lang];
     return this.compose(
       to,
-      `Willkommen bei ${this.appName}`,
-      [`Hallo ${name},`, `schön, dass du dabei bist! Dein Konto ist eingerichtet und deine Daten werden ab jetzt zwischen deinen Geräten synchronisiert.`],
-      { label: `${this.appName} öffnen`, url: this.link("/") },
+      x.resetSubject,
+      [x.greeting(name), x.resetBody(validMinutes), x.resetIgnore],
+      { label: x.resetAction, url: this.link(`/reset-password?token=${encodeURIComponent(token)}`) },
+      lang,
     );
   }
 
-  passwordReset(to: string, name: string, token: string, validMinutes: number): MailMessage {
+  roleChanged(to: string, name: string, role: string, roleLang: string, granted: boolean, nativeLang?: string | null): MailMessage {
+    const lang = mailLang(nativeLang);
+    const x = MAIL_TEXTS[lang];
+    const label = x.role(role, roleLang);
     return this.compose(
       to,
-      "Passwort zurücksetzen",
-      [
-        `Hallo ${name},`,
-        `jemand (hoffentlich du) möchte das Passwort für dein Konto zurücksetzen. Der Link ist ${validMinutes} Minuten gültig und funktioniert nur einmal.`,
-        "Wenn du das nicht warst, kannst du diese Mail ignorieren – dein Passwort bleibt unverändert.",
-      ],
-      { label: "Neues Passwort festlegen", url: this.link(`/reset-password?token=${encodeURIComponent(token)}`) },
+      x.roleSubject(label, granted),
+      [x.greeting(name), x.roleBody(label, granted)],
+      granted ? { label: x.roleAction, url: this.link("/community") } : undefined,
+      lang,
     );
   }
 
-  roleChanged(to: string, name: string, role: string, lang: string, granted: boolean): MailMessage {
-    const label = role === "admin" ? "Admin" : `Experte für ${LANGUAGES[lang as LangCode]?.name ?? lang}`;
-    return this.compose(
-      to,
-      granted ? `Neue Rolle: ${label}` : `Rolle entzogen: ${label}`,
-      [
-        `Hallo ${name},`,
-        granted
-          ? `dir wurde die Rolle „${label}“ zugewiesen. Danke, dass du die Community unterstützt!`
-          : `die Rolle „${label}“ wurde von deinem Konto entfernt.`,
-      ],
-      granted ? { label: "Zur Community", url: this.link("/community") } : undefined,
-    );
+  accountStatus(to: string, name: string, disabled: boolean, nativeLang?: string | null): MailMessage {
+    const lang = mailLang(nativeLang);
+    const x = MAIL_TEXTS[lang];
+    return this.compose(to, x.statusSubject(disabled), [x.greeting(name), x.statusBody(disabled)], undefined, lang);
   }
 
-  accountStatus(to: string, name: string, disabled: boolean): MailMessage {
-    return this.compose(to, disabled ? "Dein Konto wurde gesperrt" : "Dein Konto ist wieder aktiv", [
-      `Hallo ${name},`,
-      disabled
-        ? "dein Konto wurde von einem Admin gesperrt. Bei Fragen antworte einfach auf diese Mail."
-        : "dein Konto wurde wieder freigeschaltet. Du kannst dich wie gewohnt anmelden.",
-    ]);
-  }
-
-  test(to: string, by: string): MailMessage {
-    return this.compose(to, `Testmail von ${this.appName}`, [
-      `Diese Testmail wurde von ${by} über die Admin-Seite verschickt.`,
-      `Versandweg: ${this.driver ?? "aus"} · Absender: ${this.from}`,
-      "Wenn du sie liest, funktioniert der Mailversand.",
-    ]);
+  test(to: string, by: string, nativeLang?: string | null): MailMessage {
+    const lang = mailLang(nativeLang);
+    const x = MAIL_TEXTS[lang];
+    return this.compose(to, x.testSubject(this.appName), [x.testSent(by), x.testRoute(this.driver, this.from), x.testWorks], undefined, lang);
   }
 }

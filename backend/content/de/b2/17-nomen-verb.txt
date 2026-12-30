@@ -1,0 +1,49 @@
+title: Nomen-Verb-Verbindungen | Noun-verb collocations | ترکیب‌های اسم و فعل
+description: Du kannst gehobene Wendungen aus Nomen und Verb in Beruf und Amtssprache verstehen und benutzen. | You can understand and use formal noun-verb phrases at work and in official language. | شما می‌توانید عبارت‌های رسمی اسم و فعل را در محیط کار و زبان اداری بفهمید و به کار ببرید.
+== sentences
+Die Stadt stellt dem Verein einen Raum zur Verfügung. | The city makes a room available to the club. | شهرداری اتاقی در اختیار انجمن می‌گذارد.
+Bevor die Regelung in Kraft tritt, möchte der Betriebsrat Bedenken zur Sprache bringen. | Before the rule comes into force, the works council wants to raise concerns. | پیش از آنکه مقررات لازم‌الاجرا شود، شورای کارکنان می‌خواهد نگرانی‌ها را مطرح کند.
+Beim Bauen muss man Rücksicht nehmen und Vorkehrungen gegen Lärm treffen. | When building, one has to be considerate and take precautions against noise. | هنگام ساخت‌وساز باید ملاحظهٔ دیگران را کرد و برای سروصدا تدابیری اندیشید.
+Wenn Sie Hilfe in Anspruch nehmen möchten, stellen Sie bitte einen Antrag. | If you would like to make use of support, please submit an application. | اگر می‌خواهید از کمک استفاده کنید، لطفاً درخواست بدهید.
+Die Initiative hat große Beachtung gefunden und eine wichtige Rolle gespielt. | The initiative attracted much attention and played an important role. | این ابتکار توجه زیادی جلب کرد و نقش مهمی داشت.
+Wir ziehen am Jahresende Bilanz und ziehen daraus unsere Schlüsse. | At the end of the year we take stock and draw our conclusions from it. | پایان سال جمع‌بندی می‌کنیم و از آن نتیجه می‌گیریم.
+== words
+zur Verfügung stehen | expr | to be available | در دسترس بودن | Für Fragen stehe ich Ihnen gern zur Verfügung. | I am happy to be available for any questions. | برای پرسش‌ها با کمال میل در خدمتتان هستم.
+eine Rolle spielen | expr | to play a role, to matter | نقش داشتن | Beim Kauf spielt der Preis eine große Rolle. | Price plays a major role when buying. | هنگام خرید قیمت نقش بزرگی دارد.
+in Kraft treten | expr | to come into force | لازم‌الاجرا شدن | Das neue Gesetz soll im Januar in Kraft treten. | The new law is to come into force in January. | قرار است قانون جدید در ژانویه لازم‌الاجرا شود.
+Kritik üben | expr | to criticise | انتقاد کردن | Mehrere Verbände üben Kritik an den Plänen. | Several associations are criticising the plans. | چند اتحادیه از این طرح‌ها انتقاد می‌کنند.
+einen Beitrag leisten | expr | to make a contribution | سهمی ادا کردن | Jeder kann einen Beitrag zum Klimaschutz leisten. | Everyone can make a contribution to climate protection. | هر کس می‌تواند در حفاظت از اقلیم سهمی داشته باشد.
+in Gang setzen | expr | to set in motion | به راه انداختن | Der Vorschlag hat eine lebhafte Debatte in Gang gesetzt. | The proposal set a lively debate in motion. | این پیشنهاد بحث پرشوری به راه انداخت.
+zur Kenntnis nehmen | expr | to take note of | در جریان قرار گرفتن، ملاحظه کردن | Wir nehmen Ihre Beschwerde zur Kenntnis. | We take note of your complaint. | شکایت شما را ملاحظه کردیم.
+Abschied nehmen | expr | to say goodbye, to take leave | وداع کردن | Am Freitag mussten wir von unserem Kollegen Abschied nehmen. | On Friday we had to say goodbye to our colleague. | جمعه مجبور شدیم با همکارمان وداع کنیم.
+Maßnahmen ergreifen | expr | to take measures | اقدامات انجام دادن | Die Regierung will Maßnahmen gegen die Inflation ergreifen. | The government intends to take measures against inflation. | دولت می‌خواهد علیه تورم اقداماتی انجام دهد.
+in Betracht ziehen | expr | to take into consideration | مد نظر قرار دادن | Wir sollten auch andere Anbieter in Betracht ziehen. | We should also consider other providers. | باید عرضه‌کنندگان دیگر را هم مد نظر قرار دهیم.
+Anspruch haben auf | expr | to be entitled to | حق داشتن نسبت به | Arbeitnehmer haben Anspruch auf bezahlten Urlaub. | Employees are entitled to paid leave. | کارکنان حق مرخصی با حقوق دارند.
+unter Druck setzen | expr | to put under pressure | تحت فشار گذاشتن | Ich lasse mich nicht unter Druck setzen. | I will not let myself be put under pressure. | نمی‌گذارم مرا تحت فشار بگذارند.
+Widerstand leisten | expr | to resist | مقاومت کردن | Die Anwohner wollen gegen den Abriss Widerstand leisten. | The residents want to resist the demolition. | ساکنان می‌خواهند در برابر تخریب مقاومت کنند.
+zum Ausdruck bringen | expr | to express | ابراز کردن | Sie brachte ihre Dankbarkeit deutlich zum Ausdruck. | She clearly expressed her gratitude. | او قدردانی‌اش را آشکارا ابراز کرد.
+Vorkehrungen treffen | expr | to take precautions | تمهیدات اندیشیدن | Vor dem Sturm sollte man Vorkehrungen treffen. | You should take precautions before the storm. | پیش از توفان باید تمهیداتی اندیشید.
+zur Folge haben | expr | to result in | در پی داشتن | Die Sparpläne werden Entlassungen zur Folge haben. | The savings plans will result in redundancies. | طرح‌های صرفه‌جویی اخراج کارکنان را در پی خواهد داشت.
+Einfluss nehmen | expr | to exert influence | اعمال نفوذ کردن | Die Firma versucht, auf die Entscheidung Einfluss zu nehmen. | The company is trying to influence the decision. | شرکت می‌کوشد بر این تصمیم اعمال نفوذ کند.
+außer Kraft setzen | expr | to suspend, to repeal | از اعتبار انداختن، لغو کردن | Das Gericht kann die Verordnung außer Kraft setzen. | The court can repeal the regulation. | دادگاه می‌تواند این آیین‌نامه را لغو کند.
+Hilfe leisten | expr | to provide help | کمک رساندن | Bei einem Unfall muss man Hilfe leisten. | In an accident you are obliged to help. | در تصادف باید کمک رساند.
+in Aussicht stellen | expr | to hold out the prospect of | وعده دادن | Der Chef hat uns eine Gehaltserhöhung in Aussicht gestellt. | The boss has held out the prospect of a pay rise. | رئیس وعدهٔ افزایش حقوق به ما داده است.
+die Initiative ergreifen | expr | to take the initiative | پیش‌قدم شدن | Wenn niemand fragt, muss man selbst die Initiative ergreifen. | If nobody asks, you have to take the initiative yourself. | وقتی کسی نمی‌پرسد، خودت باید پیش‌قدم شوی.
+Bezug nehmen | expr | to refer (to) | ارجاع دادن، اشاره کردن | Ich nehme Bezug auf Ihr Schreiben vom März. | I refer to your letter of March. | پیرو نامهٔ شما در ماه مارس می‌نویسم.
+eine Wahl treffen | expr | to make a choice | انتخاب کردن | Bei so vielen Angeboten fällt es schwer, eine Wahl zu treffen. | With so many offers it is hard to make a choice. | با این‌همه پیشنهاد انتخاب کردن سخت است.
+in Anspruch nehmen | expr | to make use of, to take up | استفاده کردن از | Viele Eltern nehmen die Elternzeit in Anspruch. | Many parents take up parental leave. | بسیاری از والدین از مرخصی فرزندپروری استفاده می‌کنند.
+Anklage erheben | expr | to bring charges | کیفرخواست صادر کردن | Die Staatsanwaltschaft will nun Anklage erheben. | The public prosecutor now intends to bring charges. | دادستانی اکنون می‌خواهد کیفرخواست صادر کند.
+Rücksicht nehmen | expr | to be considerate | ملاحظه کردن | Bitte nehmen Sie Rücksicht auf die Nachbarn. | Please be considerate towards the neighbours. | لطفاً ملاحظهٔ همسایه‌ها را بکنید.
+zum Einsatz kommen | expr | to be used, to be deployed | به کار گرفته شدن | Bei der Ernte kommen moderne Maschinen zum Einsatz. | Modern machines are used in the harvest. | در برداشت محصول ماشین‌های مدرن به کار گرفته می‌شوند.
+in Erfahrung bringen | expr | to find out | پرس‌وجو کردن و فهمیدن | Ich versuche, die Öffnungszeiten in Erfahrung zu bringen. | I am trying to find out the opening hours. | سعی می‌کنم ساعت کاری را جویا شوم.
+zu Ende führen | expr | to bring to an end, to complete | به پایان رساندن | Sie möchte die Ausbildung unbedingt zu Ende führen. | She definitely wants to complete her training. | او حتماً می‌خواهد دورهٔ آموزشی را به پایان برساند.
+zur Sprache bringen | expr | to bring up, to raise | مطرح کردن | Das Problem sollten wir in der Sitzung zur Sprache bringen. | We should bring up the problem at the meeting. | باید این مشکل را در جلسه مطرح کنیم.
+Beachtung finden | expr | to receive attention | مورد توجه قرار گرفتن | Ihr erstes Buch fand kaum Beachtung. | Her first book received hardly any attention. | کتاب اولش چندان مورد توجه قرار نگرفت.
+zur Verfügung stellen | expr | to make available, to provide | در اختیار گذاشتن | Die Firma kann uns einen Laptop zur Verfügung stellen. | The company can provide us with a laptop. | شرکت می‌تواند لپ‌تاپی در اختیار ما بگذارد.
+in Erwägung ziehen | expr | to consider | در نظر گرفتن، سنجیدن | Wir ziehen einen Umzug ernsthaft in Erwägung. | We are seriously considering a move. | جدی به اسباب‌کشی فکر می‌کنیم.
+Schlüsse ziehen | expr | to draw conclusions | نتیجه گرفتن | Aus so wenigen Daten kann man keine Schlüsse ziehen. | No conclusions can be drawn from so little data. | از داده‌هایی این‌قدر کم نمی‌توان نتیجه گرفت.
+Anwendung finden | expr | to be applied | کاربرد یافتن | Das Verfahren findet auch in der Medizin Anwendung. | The method is also applied in medicine. | این روش در پزشکی هم کاربرد دارد.
+einen Antrag stellen | expr | to submit an application | درخواست دادن | Für das Wohngeld muss man einen Antrag stellen. | You have to submit an application for housing benefit. | برای کمک‌هزینهٔ مسکن باید درخواست بدهید.
+im Begriff sein | expr | to be about to | در شرفِ (کاری) بودن | Ich war gerade im Begriff zu gehen, als er anrief. | I was just about to leave when he called. | داشتم می‌رفتم که او زنگ زد.
+Bilanz ziehen | expr | to take stock | جمع‌بندی کردن | Nach einem Jahr zieht die Ministerin Bilanz. | After one year the minister takes stock. | وزیر پس از یک سال عملکرد را جمع‌بندی می‌کند.
+Wert legen auf | expr | to attach importance to | اهمیت دادن به | Meine Eltern legen großen Wert auf Pünktlichkeit. | My parents attach great importance to punctuality. | پدر و مادرم به وقت‌شناسی خیلی اهمیت می‌دهند.

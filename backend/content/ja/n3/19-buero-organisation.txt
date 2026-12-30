@@ -1,0 +1,50 @@
+title: Im Büro: Organisation und Abläufe | At the office: organisation and procedures | در اداره: سازمان‌دهی و روند کار
+description: Du kannst Büroaufgaben, Absprachen, Berichte und Postsendungen regeln. | You can handle office tasks, arrangements, reports and mail. | شما می‌توانید کارهای اداری، هماهنگی‌ها، گزارش‌ها و مرسوله‌ها را مدیریت کنید.
+== sentences
+オフィスの掲示で会合の知らせを読みました。 | Am Aushang im Büro habe ich die Ankündigung des Treffens gelesen. | I read the notice about the meeting on the office board.
+会計の記録は正確に管理してください。 | Verwalten Sie die Buchhaltungsunterlagen bitte genau. | Please manage the accounting records accurately.
+依頼された小包は明日配達されます。 | Das bestellte Päckchen wird morgen zugestellt. | The requested parcel will be delivered tomorrow.
+みんなで協力して、計画を実現しました。 | Gemeinsam haben wir den Plan verwirklicht. | By working together we made the plan a reality.
+報告に間違いがあったので、修正しました。 | Der Bericht enthielt Fehler, deshalb habe ich ihn korrigiert. | The report had mistakes, so I corrected it.
+事務の手伝いをするように命じられました。 | Ich wurde angewiesen, bei der Büroarbeit zu helfen. | I was ordered to help with the clerical work.
+== words
+オフィス | オフィス | noun | Büro | office | دفتر کار | 新しいオフィスは駅のそばです。 | Das neue Büro liegt nahe am Bahnhof. | The new office is near the station.
+届く | とどく | verb | ankommen (Sendung) | to arrive | رسیدن به دست | 注文した本が今朝届きました。 | Das bestellte Buch ist heute früh angekommen. | The book I ordered arrived this morning.
+管理 | かんり | noun | Verwaltung, Management | management | مدیریت | 父はビルの管理をしています。 | Mein Vater verwaltet ein Gebäude. | My father manages a building.
+郵便 | ゆうびん | noun | Post | mail | پست | この村では郵便が一日一回来ます。 | In dieses Dorf kommt die Post einmal am Tag. | Mail comes once a day in this village.
+実行 | じっこう | noun | Ausführung, Umsetzung | execution, carrying out | اجرا | 計画を立てても、実行は難しいです。 | Pläne machen ist leicht, sie umzusetzen schwer. | Even with a plan, carrying it out is hard.
+手伝い | てつだい | noun | Hilfe, Mithilfe | help | کمک دستی | 引っ越しの手伝いに来てくれませんか。 | Könntest du beim Umzug helfen kommen? | Could you come and help with the move?
+会合 | かいごう | noun | Zusammenkunft, Treffen | meeting, gathering | گردهمایی | 今夜は町の人の会合があります。 | Heute Abend treffen sich die Leute aus dem Ort. | There is a gathering of townspeople tonight.
+完全 | かんぜん | adj | vollständig, perfekt | complete | کامل | この世に完全な人はいません。 | Kein Mensch auf der Welt ist vollkommen. | No one in this world is perfect.
+便り | たより | noun | Nachricht, Brief | news, letter | خبر, نامه | 友達から久しぶりに便りがありました。 | Nach langer Zeit habe ich von einem Freund gehört. | I heard from a friend after a long time.
+管 | くだ | noun | Rohr, Schlauch | pipe, tube | لوله | 古い管から水が漏れています。 | Aus dem alten Rohr tropft Wasser. | Water is leaking from the old pipe.
+指導 | しどう | noun | Anleitung | guidance | راهنمایی و آموزش | 先生の指導で発音がよくなりました。 | Durch die Anleitung des Lehrers ist meine Aussprache besser geworden. | With the teacher's guidance my pronunciation improved.
+参加 | さんか | noun | Teilnahme | participation | شرکت کردن | 大会には百人が参加しました。 | Am Turnier haben hundert Leute teilgenommen. | A hundred people took part in the tournament.
+ケース | ケース | noun | Fall, Etui | case | مورد, جعبه | 眼鏡はこのケースに入れてください。 | Legen Sie die Brille bitte in dieses Etui. | Please put the glasses in this case.
+事務 | じむ | noun | Büroarbeit, Verwaltung | clerical work | امور دفتری | 会社で事務の仕事をしています。 | Ich arbeite in der Firma in der Verwaltung. | I do clerical work at a company.
+保証 | ほしょう | noun | Garantie | guarantee | ضمانت | この時計には二年の保証があります。 | Auf diese Uhr gibt es zwei Jahre Garantie. | This watch has a two-year guarantee.
+命令 | めいれい | noun | Befehl, Anweisung | order | فرمان, دستور | 犬は主人の命令をよく聞きます。 | Der Hund gehorcht den Befehlen seines Herrn gut. | The dog obeys its owner's commands well.
+知らせ | しらせ | noun | Mitteilung, Nachricht | notice, news | خبر, اطلاعیه | うれしい知らせを聞きました。 | Ich habe eine erfreuliche Nachricht gehört. | I heard some happy news.
+共同 | きょうどう | noun | gemeinsam, Gemeinschafts- | joint, shared | مشترک | 寮の台所は共同です。 | Die Küche im Wohnheim wird gemeinsam benutzt. | The dormitory kitchen is shared.
+掲示 | けいじ | noun | Aushang | notice, bulletin | اعلان | 試験の日は掲示を見てください。 | Den Prüfungstermin finden Sie am Aushang. | Check the notice board for the exam date.
+整理 | せいり | noun | Ordnen, Aufräumen | sorting, tidying | مرتب کردن | 週末に机の中を整理しました。 | Am Wochenende habe ich meinen Schreibtisch aufgeräumt. | At the weekend I tidied my desk.
+援助 | えんじょ | noun | Unterstützung, Hilfe | aid, assistance | یاری, کمک مالی | 国は学生に援助をしています。 | Der Staat unterstützt Studierende. | The state gives aid to students.
+便 | びん | noun | Flug, Verbindung | flight, service | پرواز, سرویس | 次の便は午後三時に出ます。 | Der nächste Flug geht um fünfzehn Uhr. | The next flight leaves at three in the afternoon.
+処理 | しょり | noun | Bearbeitung | processing | رسیدگی, پردازش | 書類の処理に一週間かかります。 | Die Bearbeitung der Unterlagen dauert eine Woche. | Processing the documents takes a week.
+依頼 | いらい | noun | Bitte, Auftrag | request | درخواست | 知らない会社から仕事の依頼が来ました。 | Von einer unbekannten Firma kam eine Auftragsanfrage. | A work request came from an unknown company.
+実現 | じつげん | noun | Verwirklichung | realization | تحقق | やっと子供のころの夢が実現しました。 | Endlich ist mein Kindheitstraum wahr geworden. | My childhood dream finally came true.
+支える | ささえる | verb | stützen, unterstützen | to support | پشتیبانی کردن | 家族がいつも私を支えてくれます。 | Meine Familie steht mir immer bei. | My family always supports me.
+小包 | こづつみ | noun | Päckchen, Paket | parcel | بسته‌ی پستی | 母から小包が届きました。 | Ein Päckchen von meiner Mutter ist angekommen. | A parcel from my mother arrived.
+完了 | かんりょう | noun | Abschluss, Fertigstellung | completion | اتمام | 手続きは今日で完了しました。 | Die Formalitäten sind seit heute erledigt. | The procedure was completed today.
+通信 | つうしん | noun | Kommunikation, Datenverbindung | communication | ارتباطات | 地震の後、通信ができなくなりました。 | Nach dem Erdbeben gab es keine Verbindung mehr. | Communication was cut off after the earthquake.
+間違い | まちがい | noun | Fehler | mistake | اشتباه | 作文に間違いが三つありました。 | Im Aufsatz waren drei Fehler. | There were three mistakes in the essay.
+協力 | きょうりょく | noun | Zusammenarbeit, Mithilfe | cooperation | همکاری | 調査にご協力ください。 | Bitte unterstützen Sie die Umfrage. | Please cooperate with the survey.
+記録 | きろく | noun | Aufzeichnung, Rekord | record | ثبت, رکورد | 毎日の気温を記録しています。 | Ich halte die tägliche Temperatur fest. | I keep a record of the daily temperature.
+命じる | めいじる | verb | befehlen, anweisen | to order | دستور دادن | 部長は急に出張を命じました。 | Der Abteilungsleiter ordnete plötzlich eine Dienstreise an. | The manager suddenly ordered a business trip.
+実施 | じっし | noun | Durchführung | implementation | برگزاری, اجرای طرح | 試験は七月に実施されます。 | Die Prüfung findet im Juli statt. | The exam will be held in July.
+手段 | しゅだん | noun | Mittel, Weg | means | وسیله, راه | 電車は便利な交通の手段です。 | Die Bahn ist ein praktisches Verkehrsmittel. | The train is a convenient means of transport.
+配達 | はいたつ | noun | Zustellung, Lieferung | delivery | تحویل, پخش | 弟は朝、新聞の配達をしています。 | Mein kleiner Bruder trägt morgens Zeitungen aus. | My little brother delivers newspapers in the morning.
+報告 | ほうこく | noun | Bericht | report | گزارش | 結果を部長に報告しました。 | Ich habe dem Abteilungsleiter das Ergebnis berichtet. | I reported the result to the manager.
+完成 | かんせい | noun | Fertigstellung | completion, finishing | تکمیل | 新しい橋は来年完成します。 | Die neue Brücke wird nächstes Jahr fertig. | The new bridge will be finished next year.
+会計 | かいけい | noun | Buchhaltung, Rechnung | accounting, bill | حسابداری, صورت‌حساب | 店を出る前に会計をします。 | Bevor ich das Lokal verlasse, zahle ich. | I pay the bill before leaving the restaurant.
+修正 | しゅうせい | noun | Korrektur, Änderung | correction, revision | اصلاح | この予定は少し修正が必要です。 | Dieser Zeitplan muss etwas geändert werden. | This schedule needs some revision.

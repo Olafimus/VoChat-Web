@@ -1,0 +1,41 @@
+group: arbeit
+title: Fabrik und Lager | Factory and warehouse | کارخانه و انبار
+description: Maschinen bedienen, Ware verpacken, stapeln und verladen. | Run machines, pack, stack and load goods. | کار با دستگاه، بسته‌بندی، روی هم چیدن و بارگیری کالا.
+langs: de, en, fa, ja
+== words
+Fabrik | f | A2 | factory | A2 | کارخانه | kārxāne | A2 | 工場 | こうじょう | N4
+Lager | n | B1 | warehouse | B1 | انبار | anbār | B1 | 倉庫 | そうこ | N2
+Maschine | f | A2 | machine | A2 | دستگاه | dastgāh | B1 | 機械 | きかい | N3
+bedienen | verb | B2 | operate | B2 | کار کردن با دستگاه | kār kardan bā dastgāh | B1 | 操作する | そうさする | N1
+Fließband | n | B2 | conveyor belt | C1 | نوار نقاله | navār-e naqqāle | C1 | ベルトコンベア | ベルトコンベア | N1
+montieren | verb | C1 | assemble | B2 | مونتاژ کردن | montāž kardan | B2 | 組み立てる | くみたてる | N2
+herstellen | verb | B1 | manufacture | B2 | تولید کردن | towlid kardan | B1 | 製造する | せいぞうする | N2
+verpacken | verb | B1 | pack | A2 | بسته‌بندی کردن | bastebandi kardan | B1 | 梱包する | こんぽうする | N1
+auspacken | verb | B1 | unpack | B1 | باز کردن بسته | bāz kardan-e baste | B1 | 開梱する | かいこんする | N1
+stapeln | verb | B2 | stack | B2 | روی هم چیدن | ru-ye ham čidan | B2 | 積み重ねる | つみかさねる | N2
+verladen | verb | C1 | load | B1 | بارگیری کردن | bārgiri kardan | B2 | 積み込む | つみこむ | N1
+entladen | verb | C1 | unload | B2 | تخلیه کردن | taxliye kardan | B2 | 荷下ろしする | におろしする | N1
+tragen | verb | A2 | carry | A2 | حمل کردن | haml kardan | B1 | 運ぶ | はこぶ | N4
+heben | verb | B1 | lift | B1 | بلند کردن | boland kardan | A2 | 持ち上げる | もちあげる | N3
+schieben | verb | B1 | push | A2 | هل دادن | hol dādan | A2 | 押す | おす | N5
+ziehen | verb | A2 | pull | A2 | کشیدن | kešidan | A2 | 引く | ひく | N4
+Gabelstapler | m | B2 | forklift | C1 | لیفتراک | liftrāk | B2 | フォークリフト | フォークリフト | N1
+Hubwagen | m | C1 | pallet truck | C1 | جک پالت | jak-e pālet | C1 | ハンドリフト | ハンドリフト | N1
+Palette | f | B2 | pallet | C1 | پالت | pālet | B2 | パレット | パレット | N1
+Karton | m | B1 | cardboard box | B1 | کارتن | kārton | A2 | 段ボール箱 | だんボールばこ | N2
+Kiste | f | B1 | crate | B2 | جعبه | ja'be | A2 | 木箱 | きばこ | N1
+Regal | n | A2 | shelf | A2 | قفسه | qafase | B1 | 棚 | たな | N3
+Ware | f | B1 | goods | B1 | کالا | kālā | B1 | 商品 | しょうひん | N3
+Lieferung | f | B1 | delivery | B1 | محموله | mahmule | B2 | 納品 | のうひん | N1
+liefern | verb | B1 | deliver | B1 | تحویل دادن | tahvil dādan | B1 | 配達する | はいたつする | N3
+kommissionieren | verb | C1 | pick orders | C1 | جمع‌آوری سفارش کردن | jam'-āvari-ye sefāreš kardan | C1 | ピッキングする | ピッキングする | N1
+Etikett | n | B2 | label | B1 | برچسب | barčasb | B2 | ラベル | ラベル | N2
+zählen | verb | A2 | count | A2 | شمردن | šemordan | A2 | 数える | かぞえる | N3
+Inventur | f | C1 | stocktaking | C1 | انبارگردانی | anbār-gardāni | C1 | 棚卸し | たなおろし | N1
+Schichtleiter | m | B2 | shift supervisor | C1 | سرپرست شیفت | sarparast-e šift | C1 | 現場責任者 | げんばせきにんしゃ | N1
+Frühschicht | f | B1 | early shift | B2 | شیفت صبح | šift-e sobh | B1 | 早番 | はやばん | N1
+Stempeluhr | f | C1 | time clock | C1 | دستگاه ثبت ساعت | dastgāh-e sabt-e sā'at | C1 | タイムレコーダー | タイムレコーダー | N1
+Arbeitskleidung | f | B1 | work clothes | B1 | لباس کار | lebās-e kār | A2 | 作業服 | さぎょうふく | N2
+Sicherheitsschuhe | pl | B2 | safety boots | B2 | کفش ایمنی | kafš-e imeni | B2 | 安全靴 | あんぜんぐつ | N1
+Störung | f | B2 | malfunction | C1 | خرابی | xarābi | B1 | 故障 | こしょう | N3
+warten | verb | B2 | maintain | B2 | سرویس کردن | servis kardan | B1 | 点検する | てんけんする | N1

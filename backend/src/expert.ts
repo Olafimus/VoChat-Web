@@ -1,8 +1,9 @@
-import { isLangCode, lemmaKey, type LangCode, type ReviewLexeme, type ReviewSummary } from "@vochat/shared";
+import { isLangCode, msg, lemmaKey, type LangCode, type ReviewLexeme, type ReviewSummary } from "@vochat/shared";
 import type { Db, Param } from "./db/index.js";
 import { logAudit } from "./audit.js";
 import { addSense } from "./importers/common.js";
 import { lexemeSearchClause } from "./dictionary.js";
+import { markDictionaryDirty } from "./packs.js";
 
 /**
  * Expertenprüfung des Wörterbuchs. Alles gilt als ungeprüft, bis ein Experte der Sprache (oder
@@ -191,7 +192,7 @@ function listWhere(opts: ReviewListOpts): { where: string[]; params: Param[] } {
     params.push(opts.level);
   }
   // Wortschlüssel (Lemma und gebeugte Formen) als Präfix; Aussprache und Bedeutungen als Teilstring.
-  const search = lexemeSearchClause(opts.q, opts.glossLang);
+  const search = lexemeSearchClause(opts.q, opts.glossLang, opts.lang);
   if (search) {
     where.push(search.sql);
     params.push(...search.params);
@@ -289,9 +290,11 @@ export type ActionResult = { ok: true; suspicious: number } | { ok: false; statu
  * Führt eine Expertenaktion an einem Lexem aus (in einer Transaktion), protokolliert sie und
  * markiert verwandte Einträge als verdächtig. Rückgabe: Anzahl neu markierter Einträge.
  */
-export function expertAction(db: Db, actorId: string, lexemeId: number, a: ExpertAction, now: number): Promise<ActionResult> {
-  return db.tx(async (t): Promise<ActionResult> => {
+export async function expertAction(db: Db, actorId: string, lexemeId: number, a: ExpertAction, now: number): Promise<ActionResult> {
+  let changedLang: string | null = null;
+  const result = await db.tx(async (t): Promise<ActionResult> => {
     const lang = await lexemeLang(t, lexemeId);
+    changedLang = lang;
     if (!lang) return { ok: false, status: 404, error: "not found" };
     const audit = (action: string, details: Record<string, unknown>, itemType = "lexeme", itemId: string | number = lexemeId) =>
       logAudit(t, { actorId, action, lang, lexemeId, itemType, itemId, details }, now);
@@ -336,7 +339,8 @@ export function expertAction(db: Db, actorId: string, lexemeId: number, a: Exper
           auditId = await audit("sense.hide", { gloss: sense.gloss, reason: a.reason ?? null }, "sense", a.senseId);
         }
         const related = await sameGloss(t, lang, sense.gloss_lang, sense.gloss, lexemeId);
-        await markSuspicious(t, related, `Gleiche Bedeutung „${sense.gloss}“ wurde bei einem anderen Eintrag korrigiert`, 3, auditId, now, sense.gloss_lang);
+        const reason = msg("Gleiche Bedeutung „{gloss}“ wurde bei einem anderen Eintrag korrigiert").replace("{gloss}", () => sense.gloss);
+        await markSuspicious(t, related, reason, 3, auditId, now, sense.gloss_lang);
         suspicious = related.length;
         break;
       }
@@ -368,4 +372,7 @@ export function expertAction(db: Db, actorId: string, lexemeId: number, a: Exper
     }
     return { ok: true, suspicious };
   });
+  // Offline-Pakete bald neu veröffentlichen (außerhalb der Transaktion).
+  if (result.ok && changedLang) markDictionaryDirty(db, changedLang);
+  return result;
 }

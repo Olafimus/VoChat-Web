@@ -1,0 +1,30 @@
+{"id":"dearu-stil","topic":"politeness",
+"title":{"de":"Schriftsprache: である-Stil und したがって, すなわち, ただし","en":"Written style: である and したがって, すなわち, ただし"},
+"summary":{"de":"Du kannst sachliche Texte verstehen und im である-Stil mit formellen Konnektoren schreiben.","en":"You can understand factual texts and write in である style with formal connectors."},
+"blocks":[
+{"type":"text","text":{"de":"Aufsätze, Berichte und Fachtexte stehen oft im **である-Stil**: である ersetzt だ / です, Verben stehen in der Grundform. Man mischt ihn nicht mit です・ます.","en":"Essays, reports and academic texts often use **である style**: である replaces だ / です and verbs take the plain form. It is not mixed with です・ます."}},
+{"type":"table","head":[{"de":"です・ます","en":"desu/masu"},{"de":"である-Stil","en":"dearu style"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+["学生です","学生である",{"de":"ist Student","en":"is a student"}],
+["学生でした","学生であった",{"de":"war Student","en":"was a student"}],
+["学生ではありません","学生ではない",{"de":"ist kein Student","en":"is not a student"}],
+["学生でしょう","学生であろう",{"de":"ist wohl Student","en":"is probably a student"}],
+["重要です","重要である",{"de":"ist wichtig","en":"is important"}]]},
+{"type":"text","text":{"de":"Drei Bindewörter: **したがって** = folglich (Schluss aus dem Vorigen). **すなわち** = das heißt (gleiche Sache anders gesagt). **ただし** = allerdings (Einschränkung oder Ausnahme).","en":"Three connectors: **したがって** = therefore (conclusion). **すなわち** = that is (the same thing put differently). **ただし** = however, provided that (condition or exception)."}},
+{"type":"examples","items":[
+{"text":"水は生活に不可欠な資源**である**。","reading":"みずはせいかつにふかけつなしげんである。","de":"Wasser ist eine lebensnotwendige Ressource.","en":"Water is a resource essential to life."},
+{"text":"需要が増えた。**したがって**、価格も上がった。","reading":"じゅようがふえた。したがって、かかくもあがった。","de":"Die Nachfrage stieg. Folglich stieg auch der Preis.","en":"Demand rose. Consequently, prices rose too."},
+{"text":"成人、**すなわち**十八歳以上の人が対象である。","reading":"せいじん、すなわちじゅうはっさいいじょうのひとがたいしょうである。","de":"Angesprochen sind Volljährige, das heißt Personen ab achtzehn.","en":"The target is adults, that is, people aged eighteen and over."},
+{"text":"入場は無料である。**ただし**、予約が必要だ。","reading":"にゅうじょうはむりょうである。ただし、よやくがひつようだ。","de":"Der Eintritt ist frei. Allerdings muss man reservieren.","en":"Admission is free. However, a reservation is required."},
+{"text":"この問題は解決が難しいと言える**であろう**。","reading":"このもんだいはかいけつがむずかしいといえるであろう。","de":"Man kann wohl sagen, dass dieses Problem schwer zu lösen ist.","en":"It can probably be said that this problem is hard to solve."}]},
+{"type":"tip","text":{"de":"Vor einem Nomen heißt es **である** + N (医者である父) oder **という**. Nach い-Adjektiven steht kein である: 高い, nicht 高いである.","en":"Before a noun use **である** + N (医者である父) or **という**. No である after i-adjectives: 高い, not 高いである."}}],
+"exercises":[
+{"type":"choice","q":"日本は島国___。","options":["だです","である","であるです","ですである"],"answer":1,"tr":{"de":"Japan ist ein Inselstaat (sachlicher Stil).","en":"Japan is an island nation (formal written style)."}},
+{"type":"choice","q":"調査の回答数は少ない。___、この結果だけで判断することはできない。","options":["したがって","すなわち","ただし","あるいは"],"answer":0,"tr":{"de":"Es gab wenige Antworten. Daher lässt sich allein daraus nicht urteilen.","en":"There were few responses. Therefore one cannot judge from these results alone."}},
+{"type":"choice","q":"図書館はだれでも利用できる。___、貸し出しには登録が必要である。","options":["したがって","すなわち","ただし","そのうえ"],"answer":2,"tr":{"de":"Die Bibliothek darf jeder nutzen. Zum Ausleihen muss man sich allerdings registrieren.","en":"Anyone may use the library. However, registration is required to borrow."}},
+{"type":"choice","q":"首都、___政治の中心となる都市である。","options":["ただし","しかも","したがって","すなわち"],"answer":3,"tr":{"de":"Die Hauptstadt, das heißt die Stadt, die das politische Zentrum bildet.","en":"The capital, that is, the city that is the centre of politics."}},
+{"type":"choice","q":"当時、この地域は非常に貧しい村___。","options":["であろう","であった","である","でした"],"answer":1,"tr":{"de":"Damals war diese Gegend ein sehr armes Dorf.","en":"At that time this area was a very poor village."}},
+{"type":"choice","q":"次のうち、「である体」に合うものはどれか。「この方法は___。」","options":["便利です","便利だよ","便利である","便利でございます"],"answer":2,"tr":{"de":"Welche Form passt zum sachlichen Stil? Diese Methode ist praktisch.","en":"Which form fits written style? This method is convenient."}},
+{"type":"type","q":"教育は社会にとって重要で___。（である体）","answers":["ある"],"tr":{"de":"Bildung ist für die Gesellschaft wichtig.","en":"Education is important to society."}},
+{"type":"type","q":"参加費は不要です。___、交通費は自分で払ってください。","answers":["ただし","但し","しかし"],"tr":{"de":"Die Teilnahme ist kostenlos. Die Fahrt zahlen Sie allerdings selbst.","en":"There is no fee. However, please pay your own travel costs."}},
+{"type":"order","parts":["雨が","少なかった。","したがって、","米の収穫は","減った。"],"tr":{"de":"Es regnete wenig. Folglich fiel die Reisernte geringer aus.","en":"There was little rain. Consequently the rice harvest shrank."}},
+{"type":"order","parts":["言語は","文化の","重要な一部","である。"],"tr":{"de":"Sprache ist ein wichtiger Teil der Kultur.","en":"Language is an important part of culture."}}]}

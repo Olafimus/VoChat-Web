@@ -33,6 +33,21 @@ describe("supplement", () => {
     expect(await glossesOf(db, gap)).toEqual(["Strafe (Wörterbuch) [test]"]);
   });
 
+  it("puts the main meaning first, which also joins the twin without part of speech", async () => {
+    const db = await testDb();
+    const noun = await addLexeme(db, { lang: "fa", lemma: "گزارش", pos: "noun" });
+    await addGloss(db, noun, "de", "Gutachten");
+    const bare = await addLexeme(db, { lang: "fa", lemma: "گزارش", pos: "" });
+    await addGloss(db, bare, "de", "Bericht", 0);
+    await addGloss(db, bare, "de", "Reportage", 1);
+    const text = jsonl({ lemma: "گزارش", pos: "noun", main: "Bericht" });
+    for (let run = 0; run < 2; run++) {
+      await importSupplement(db, { lang: "fa", file: "t", text });
+      expect((await glossesOf(db, noun)).map((g) => g.replace(/ \[.*/, ""))).toEqual(["Bericht", "Gutachten", "Reportage"]);
+      expect(Number((await db.get<{ hidden: number }>("SELECT hidden FROM lexemes WHERE id = ?", [bare]))!.hidden)).toBe(1);
+    }
+  });
+
   it("creates missing words only when asked, with part of speech, romanization and searchable spellings", async () => {
     const db = await testDb();
     const text = jsonl(

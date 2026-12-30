@@ -1,0 +1,50 @@
+title: Natur und Landschaft | Nature and landscape | طبیعت و چشم‌انداز
+description: Du kannst Landschaften, Tiere und Pflanzen anschaulich beschreiben. | You can describe landscapes, animals and plants vividly. | شما می‌توانید چشم‌اندازها، جانوران و گیاهان را زنده و روشن توصیف کنید.
+== sentences
+Vom Gipfel sieht man den Gletscher und eine tiefe Schlucht. | From the summit you can see the glacier and a deep gorge. | از قله، یخچال طبیعی و دره‌ای ژرف دیده می‌شود.
+Am Ufer des Bachs wachsen seltene Pflanzen. | Rare plants grow on the bank of the stream. | در کنار جویبار گیاهان کمیابی می‌رویند.
+Diese Tierart ist in unseren Wäldern heimisch. | This animal species is native to our forests. | این گونه‌ی جانوری بومی جنگل‌های ماست.
+Zugvögel kehren im Frühling an ihre Brutstätten zurück. | Migratory birds return to their breeding grounds in spring. | پرندگان مهاجر بهار به محل جوجه‌آوری خود بازمی‌گردند.
+Auf dem fruchtbaren Acker gedeiht das Gemüse ohne viel Düngemittel. | Vegetables thrive on the fertile field without much fertilizer. | در زمین حاصلخیز، سبزیجات بدون کود زیاد خوب رشد می‌کنند.
+An der Steilküste liegt eine kleine, unberührte Bucht. | On the cliff coast there is a small, unspoilt bay. | کنار ساحل صخره‌ای خلیج کوچک و دست‌نخورده‌ای قرار دارد.
+== words
+Gipfel | m | summit, peak | قله | Nach fünf Stunden erreichten wir endlich den Gipfel. | After five hours we finally reached the summit. | بعد از پنج ساعت بالاخره به قله رسیدیم.
+züchten | verb | to breed, to grow | پرورش دادن | Mein Nachbar züchtet seit Jahren alte Tomatensorten. | My neighbour has been growing old tomato varieties for years. | همسایه‌ام سال‌هاست رقم‌های قدیمی گوجه‌فرنگی پرورش می‌دهد.
+Moor | n | bog, moor | باتلاق, تورب‌زار | Im Moor wächst eine besondere Pflanzenwelt. | A special plant life grows in the bog. | در باتلاق پوشش گیاهی ویژه‌ای می‌روید.
+Säugetier | n | mammal | پستاندار | Der Wal ist ein Säugetier und kein Fisch. | The whale is a mammal and not a fish. | نهنگ پستاندار است، نه ماهی.
+karg | adj | barren, sparse | بایر, کم‌حاصل | Oberhalb der Baumgrenze wird die Landschaft karg. | Above the tree line the landscape becomes barren. | بالاتر از مرز رویش درختان، طبیعت خشک و بی‌بار می‌شود.
+Bucht | f | bay | خلیج کوچک | Das Boot ankert in einer ruhigen Bucht. | The boat is anchored in a calm bay. | قایق در خلیج کوچک و آرامی لنگر انداخته است.
+Düne | f | dune | تپه‌ی شنی | Die Dünen dürfen nicht betreten werden. | Walking on the dunes is not permitted. | راه رفتن روی تپه‌های شنی ممنوع است.
+Raubtier | n | predator, beast of prey | جانور شکارچی | Der Luchs ist ein scheues Raubtier. | The lynx is a shy predator. | سیاه‌گوش جانور شکارچی خجالتی‌ای است.
+Flussbett | n | riverbed | بستر رودخانه | Im Sommer liegt das Flussbett fast trocken. | In summer the riverbed is almost dry. | تابستان بستر رودخانه تقریباً خشک است.
+verwelken | verb | to wilt | پژمرده شدن | Ohne Wasser sind die Blumen schnell verwelkt. | Without water the flowers wilted quickly. | گل‌ها بدون آب زود پژمرده شدند.
+Gletscher | m | glacier | یخچال طبیعی | Der Gletscher ist in den letzten Jahrzehnten stark geschrumpft. | The glacier has shrunk considerably in recent decades. | این یخچال طبیعی در دهه‌های اخیر بسیار کوچک شده است.
+Winterschlaf | m | hibernation | خواب زمستانی | Der Igel hält von November an Winterschlaf. | The hedgehog hibernates from November on. | جوجه‌تیغی از ماه نوامبر به خواب زمستانی می‌رود.
+Lichtung | f | clearing | محوطه‌ی باز در جنگل | Auf der Lichtung standen zwei Rehe. | Two deer were standing in the clearing. | دو آهو در محوطه‌ی باز جنگل ایستاده بودند.
+Gattung | f | genus, category | جنس, سرده | Löwe und Tiger gehören zur selben Gattung. | The lion and the tiger belong to the same genus. | شیر و ببر از یک سرده‌اند.
+fruchtbar | adj | fertile | حاصلخیز | Der Boden im Tal ist besonders fruchtbar. | The soil in the valley is particularly fertile. | خاک دره به‌ویژه حاصلخیز است.
+Höhle | f | cave | غار | Die Höhle darf man nur mit Führung betreten. | You may only enter the cave with a guide. | فقط با راهنما می‌شود وارد غار شد.
+Halbinsel | f | peninsula | شبه‌جزیره | Italien ist eine lange Halbinsel im Mittelmeer. | Italy is a long peninsula in the Mediterranean. | ایتالیا شبه‌جزیره‌ای دراز در دریای مدیترانه است.
+Fortpflanzung | f | reproduction | تولیدمثل | Zur Fortpflanzung wandern die Frösche ins Wasser. | The frogs migrate to the water to reproduce. | قورباغه‌ها برای تولیدمثل به آب می‌روند.
+Quellwasser | n | spring water | آب چشمه | Das Quellwasser ist klar und eiskalt. | The spring water is clear and ice-cold. | آب چشمه زلال و بسیار سرد است.
+Dickicht | n | thicket | بیشه‌ی انبوه | Der Fuchs verschwand blitzschnell im Dickicht. | The fox vanished into the thicket in a flash. | روباه مثل برق در بیشه ناپدید شد.
+Reptil | n | reptile | خزنده | Die Eidechse ist ein Reptil, das Wärme liebt. | The lizard is a reptile that loves warmth. | مارمولک خزنده‌ای است که گرما را دوست دارد.
+sich vermehren | verb | to reproduce, to multiply | زیاد شدن, تکثیر شدن | Ohne natürliche Feinde vermehren sich die Kaninchen rasch. | Without natural enemies the rabbits multiply rapidly. | خرگوش‌ها بدون دشمن طبیعی به‌سرعت زیاد می‌شوند.
+Hochebene | f | plateau | فلات | Iran besteht zum großen Teil aus einer Hochebene. | Iran consists largely of a plateau. | بخش بزرگی از ایران فلات است.
+Gewässer | n | body of water, waters | آب‌ها, منبع آبی | Viele Gewässer in der Region sind wieder sauber. | Many bodies of water in the region are clean again. | خیلی از آب‌های منطقه دوباره تمیز شده‌اند.
+Baumkrone | f | treetop, crown | تاج درخت | In der Baumkrone hat ein Vogel sein Nest gebaut. | A bird has built its nest in the treetop. | پرنده‌ای در تاج درخت لانه ساخته است.
+gedeihen | verb | to thrive | رشد کردن, بالیدن | Zitronen gedeihen nur in warmem Klima. | Lemons only thrive in a warm climate. | لیمو فقط در آب‌وهوای گرم خوب رشد می‌کند.
+Brutstätte | f | breeding ground | محل تخم‌گذاری و جوجه‌آوری | Die Insel ist eine wichtige Brutstätte für Seevögel. | The island is an important breeding ground for seabirds. | آن جزیره محل مهم جوجه‌آوری پرندگان دریایی است.
+Wasserfall | m | waterfall | آبشار | Schon von weitem hört man den Wasserfall rauschen. | You can hear the waterfall roaring from far away. | صدای آبشار از دور شنیده می‌شود.
+heimisch | adj | native, local | بومی | Im Garten pflanzen wir lieber heimische Sträucher. | In the garden we prefer to plant native shrubs. | در باغ ترجیح می‌دهیم درختچه‌های بومی بکاریم.
+Acker | m | field, farmland | زمین زراعی | Nach dem Regen ist der Acker ganz matschig. | After the rain the field is very muddy. | بعد از باران زمین زراعی حسابی گلی است.
+Tierhaltung | f | animal husbandry, keeping animals | نگهداری دام, دامداری | Die Regeln zur Tierhaltung sind strenger geworden. | The rules on keeping animals have become stricter. | مقررات نگهداری دام سخت‌گیرانه‌تر شده است.
+Steilküste | f | cliff coast | ساحل صخره‌ای | Von der Steilküste hat man einen herrlichen Blick. | There is a magnificent view from the cliffs. | از ساحل صخره‌ای چشم‌انداز باشکوهی دیده می‌شود.
+Tierart | f | animal species | گونه‌ی جانوری | Jedes Jahr werden neue Tierarten entdeckt. | New animal species are discovered every year. | هر سال گونه‌های جانوری تازه‌ای کشف می‌شوند.
+Bach | m | stream, brook | جویبار, نهر | Hinter unserem Haus fließt ein kleiner Bach. | A small stream flows behind our house. | پشت خانه‌مان جویبار کوچکی روان است.
+Düngemittel | n | fertilizer | کود | Zu viel Düngemittel schadet dem Grundwasser. | Too much fertilizer harms the groundwater. | کود زیاد به آب‌های زیرزمینی آسیب می‌زند.
+unberührt | adj | unspoilt, untouched | دست‌نخورده, بکر | Im Norden gibt es noch unberührte Natur. | In the north there is still unspoilt nature. | در شمال هنوز طبیعت بکر هست.
+Tiefebene | f | lowland plain | جلگه | Die norddeutsche Tiefebene ist sehr flach. | The North German lowland plain is very flat. | جلگه‌ی شمال آلمان بسیار هموار است.
+Zugvogel | m | migratory bird | پرنده‌ی مهاجر | Der Storch ist ein bekannter Zugvogel. | The stork is a well-known migratory bird. | لک‌لک پرنده‌ی مهاجر شناخته‌شده‌ای است.
+Schlucht | f | gorge, ravine | دره‌ی تنگ, تنگه | Eine schmale Brücke führt über die Schlucht. | A narrow bridge leads across the gorge. | پلی باریک از روی دره می‌گذرد.
+Ufer | n | bank, shore | ساحل, کنار آب | Am anderen Ufer steht eine alte Mühle. | An old mill stands on the other bank. | آن طرف رودخانه آسیابی قدیمی هست.

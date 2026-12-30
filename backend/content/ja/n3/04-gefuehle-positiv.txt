@@ -1,0 +1,49 @@
+title: Gefühle: Freude und Zuneigung | Feelings: joy and affection | احساسات: شادی و دلبستگی
+description: Du kannst sagen, was dich freut, bewegt und begeistert. | You can say what makes you happy, moves you and excites you. | می‌توانید بگویید چه چیزی شما را خوشحال، متأثر و هیجان‌زده می‌کند.
+grammar: passive
+== sentences
+先生に褒められて、とても嬉しいです。 | Ich wurde vom Lehrer gelobt und freue mich sehr. | I was praised by the teacher and I am very happy.
+彼の熱心な話は多くの人に期待されています。 | Seine engagierten Vorträge werden von vielen mit Spannung erwartet. | His enthusiastic talks are eagerly awaited by many people.
+子供の笑いに家族は幸せを感じます。 | Beim Lachen der Kinder fühlt die Familie Glück. | The family feels happiness when the children laugh.
+その映画は多くの人に感動を与えたと言われています。 | Der Film soll viele Menschen bewegt haben. | The film is said to have moved many people.
+夢中で話していたら、にっこり笑われました。 | Als ich ganz vertieft redete, wurde ich angelächelt. | While I was talking eagerly, someone smiled at me.
+平和な世界が世界中で望まれています。 | Eine friedliche Welt wird überall ersehnt. | A peaceful world is wished for all over the world.
+== words
+感情 | かんじょう | noun | Gefühl, Emotion | emotion, feeling | احساس | 彼はあまり感情を顔に出しません。 | Er zeigt seine Gefühle kaum im Gesicht. | He rarely shows his feelings on his face.
+嬉しい | うれしい | adj | froh, erfreut | glad, happy | خوشحال | お手紙をもらって嬉しいです。 | Ich freue mich über Ihren Brief. | I am glad to receive your letter.
+希望 | きぼう | noun | Hoffnung, Wunsch | hope, wish | امید | 若い人は未来に希望を持っています。 | Junge Menschen blicken hoffnungsvoll in die Zukunft. | Young people have hope for the future.
+素晴らしい | すばらしい | adj | wunderbar, großartig | wonderful | فوق‌العاده | 山の上の景色は素晴らしいです。 | Die Aussicht vom Berg ist wunderbar. | The view from the mountain is wonderful.
+勇気 | ゆうき | noun | Mut | courage | شجاعت | 勇気を出して先生に質問しました。 | Ich habe Mut gefasst und den Lehrer gefragt. | I plucked up the courage to ask the teacher.
+感じる | かんじる | verb | fühlen, spüren | to feel | احساس کردن | 朝の風に秋を感じます。 | Im Morgenwind spürt man den Herbst. | You can feel autumn in the morning breeze.
+愉快 | ゆかい | adj | vergnüglich, lustig | pleasant, fun | دلپذیر | 昨日の夜はとても愉快でした。 | Gestern Abend war es sehr vergnüglich. | Last night was great fun.
+誇り | ほこり | noun | Stolz | pride | افتخار | 私は自分の仕事に誇りを持っています。 | Ich bin stolz auf meine Arbeit. | I take pride in my work.
+期待 | きたい | noun | Erwartung | expectation | انتظار | 新しい先生は皆に期待されています。 | Von dem neuen Lehrer wird viel erwartet. | Everyone has high expectations of the new teacher.
+穏やか | おだやか | adj | ruhig, sanft | calm, gentle | ملایم | 今日の海はとても穏やかです。 | Das Meer ist heute sehr ruhig. | The sea is very calm today.
+感覚 | かんかく | noun | Empfindung, Sinn | sense, sensation | حس | 寒さで手の感覚がありません。 | Vor Kälte habe ich kein Gefühl in den Händen. | My hands are numb from the cold.
+幸せ | しあわせ | adj | glücklich | happy, fortunate | خوشبخت | 二人は幸せな生活をしています。 | Die beiden führen ein glückliches Leben. | The two lead a happy life.
+夢中 | むちゅう | adj | völlig vertieft, begeistert | absorbed, crazy about | غرق در کاری | 弟はゲームに夢中です。 | Mein Bruder ist ganz in sein Spiel vertieft. | My brother is absorbed in his game.
+気に入る | きにいる | verb | Gefallen finden | to like, to take a liking to | خوش آمدن | この部屋がとても気に入りました。 | Dieses Zimmer gefällt mir sehr. | I really like this room.
+さっぱり | さっぱり | adv | erfrischt, erleichtert | refreshed | سرحال | シャワーを浴びてさっぱりしました。 | Nach dem Duschen fühlte ich mich erfrischt. | I felt refreshed after a shower.
+感心 | かんしん | noun | Bewunderung | admiration | تحسین | 彼の努力には感心しました。 | Seine Mühe hat mich beeindruckt. | I was impressed by his effort.
+幸い | さいわい | adv | zum Glück | fortunately | خوشبختانه | 幸い、けがはありませんでした。 | Zum Glück gab es keine Verletzten. | Fortunately, nobody was hurt.
+陽気 | ようき | adj | heiter, fröhlich | cheerful | سرزنده | 彼女は陽気な性格です。 | Sie hat ein heiteres Wesen. | She has a cheerful nature.
+自慢 | じまん | noun | Prahlerei, Stolz | boast, pride | افتخار، پز | これは祖父の自慢の庭です。 | Das ist Großvaters ganzer Stolz, sein Garten. | This is my grandfather's pride, his garden.
+すてき | すてき | adj | toll, schön | lovely, great | قشنگ | すてきな帽子をかぶっていますね。 | Sie tragen aber einen schönen Hut. | That's a lovely hat you're wearing.
+喜び | よろこび | noun | Freude | joy | شادی | 合格した時の喜びは忘れません。 | Die Freude über die bestandene Prüfung vergesse ich nie. | I will never forget the joy of passing.
+熱心 | ねっしん | adj | eifrig, engagiert | enthusiastic, eager | پرشور | 学生たちは熱心に勉強しています。 | Die Studenten lernen eifrig. | The students are studying eagerly.
+望む | のぞむ | verb | wünschen, erhoffen | to hope, to wish | آرزو داشتن | 親は子供の成功を望みます。 | Eltern wünschen sich den Erfolg ihrer Kinder. | Parents wish for their children's success.
+にっこり | にっこり | adv | mit einem Lächeln | with a smile | با لبخند | 赤ちゃんがにっこり笑いました。 | Das Baby hat strahlend gelächelt. | The baby gave a big smile.
+幸福 | こうふく | noun | Glück | happiness | خوشبختی | お金だけでは幸福になれません。 | Geld allein macht nicht glücklich. | Money alone does not bring happiness.
+感じ | かんじ | noun | Gefühl, Eindruck | feeling, impression | برداشت | 駅前の店はいい感じです。 | Der Laden am Bahnhof macht einen guten Eindruck. | The shop by the station gives a nice impression.
+魅力 | みりょく | noun | Reiz, Charme | charm, appeal | جذابیت | この町には不思議な魅力があります。 | Diese Stadt hat einen seltsamen Reiz. | This town has a curious charm.
+のんびり | のんびり | adv | gemütlich, entspannt | leisurely, relaxed | با خیال راحت | 休みの日は家でのんびりします。 | An freien Tagen entspanne ich mich zu Hause. | On days off I relax at home.
+感動 | かんどう | noun | Rührung, Ergriffenheit | being moved | تأثر | その音楽を聞いて感動しました。 | Die Musik hat mich tief bewegt. | I was deeply moved by that music.
+すごい | すごい | adj | toll, unglaublich | amazing, great | عالی | 一人で全部作ったなんて、すごいですね。 | Alles allein gemacht? Das ist ja toll. | You made it all by yourself? Amazing.
+幸運 | こううん | noun | Glück, günstiger Zufall | good luck | خوش‌شانسی | いい仕事が見つかって幸運でした。 | Es war ein Glück, eine gute Stelle zu finden. | I was lucky to find a good job.
+冷静 | れいせい | adj | besonnen, gelassen | calm, level-headed | خونسرد | 事故の時も彼は冷静でした。 | Auch beim Unfall blieb er besonnen. | He stayed calm even during the accident.
+微笑む | ほほえむ | verb | lächeln | to smile | لبخند زدن | 母は私を見て微笑みました。 | Mutter sah mich an und lächelte. | Mother looked at me and smiled.
+望み | のぞみ | noun | Wunsch, Hoffnung | wish, hope | آرزو | 私の望みは家族の健康です。 | Mein Wunsch ist, dass die Familie gesund bleibt. | My wish is for my family's health.
+平和 | へいわ | noun | Frieden | peace | صلح | 世界の平和を祈ります。 | Ich bete für den Frieden der Welt. | I pray for world peace.
+笑い | わらい | noun | Lachen | laughter | خنده | 教室に笑いが起こりました。 | Im Klassenzimmer brach Gelächter aus. | Laughter broke out in the classroom.
+満足 | まんぞく | noun | Zufriedenheit | satisfaction | رضایت | 今の生活に満足しています。 | Ich bin mit meinem jetzigen Leben zufrieden. | I am satisfied with my life as it is.
+熱中 | ねっちゅう | noun | Begeisterung, Vertiefung | enthusiasm, absorption | شیفتگی | 兄は野球に熱中しています。 | Mein Bruder ist mit Leib und Seele beim Baseball. | My brother is crazy about baseball.

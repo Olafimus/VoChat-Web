@@ -1,0 +1,50 @@
+title: Zukunftstechnologien | Technologies of the future | فناوری‌های آینده
+description: Du kannst über neue Technologien und ihre Chancen und Risiken diskutieren. | You can discuss new technologies along with their opportunities and risks. | شما می‌توانید دربارهٔ فناوری‌های نو و فرصت‌ها و خطرهای آن‌ها بحث کنید.
+== sentences
+Maschinelles Lernen beschleunigt die Datenauswertung in rasantem Tempo. | Machine learning speeds up data analysis at a rapid pace. | یادگیری ماشین تحلیل داده‌ها را با سرعتی شتابان پیش می‌برد.
+Ein Datenleck kann schnell zum Identitätsdiebstahl führen. | A data leak can quickly lead to identity theft. | نشت داده‌ها می‌تواند به‌سرعت به سرقت هویت بینجامد.
+Die Gesichtserkennung ermöglicht eine beinahe lückenlose Überwachung. | Facial recognition makes almost total surveillance possible. | تشخیص چهره نظارتی تقریباً بی‌وقفه را ممکن می‌کند.
+Viele Betriebe automatisieren Abläufe und vernetzen ihre Maschinen. | Many businesses automate processes and network their machines. | بسیاری از شرکت‌ها روندها را خودکار می‌کنند و دستگاه‌هایشان را به هم متصل می‌سازند.
+Robotik ist zugleich Segen und Fluch für den Arbeitsmarkt. | Robotics is both a blessing and a curse for the labour market. | رباتیک برای بازار کار هم موهبت است و هم بلا.
+Wer mit der Entwicklung nicht Schritt hält, gilt bald als überholt. | Anyone who does not keep pace with developments is soon seen as outdated. | هر کس با پیشرفت همگام نشود، به‌زودی کهنه به شمار می‌آید.
+== words
+Quantencomputer | m | quantum computer | رایانهٔ کوانتومی | Ein Quantencomputer löst bestimmte Aufgaben unvorstellbar schnell. | A quantum computer solves certain tasks unimaginably fast. | رایانهٔ کوانتومی بعضی مسائل را با سرعتی باورنکردنی حل می‌کند.
+automatisieren | verb | to automate | خودکار کردن | Die Firma will die Buchhaltung vollständig automatisieren. | The company wants to fully automate its accounting. | شرکت می‌خواهد حسابداری را کاملاً خودکار کند.
+Raumfahrt | f | space travel | فضانوردی | Private Anbieter verändern die Raumfahrt grundlegend. | Private providers are fundamentally changing space travel. | شرکت‌های خصوصی فضانوردی را از بنیاد دگرگون می‌کنند.
+Schadsoftware | f | malware | بدافزار | Der Anhang enthielt eine gefährliche Schadsoftware. | The attachment contained dangerous malware. | پیوست حاوی بدافزاری خطرناک بود.
+rasant | adj | rapid, breakneck | شتابان, بسیار سریع | Die Technik entwickelt sich derzeit rasant. | Technology is currently developing at breakneck speed. | فناوری در حال حاضر با شتاب پیشرفت می‌کند.
+Drohne | f | drone | پهپاد | Eine Drohne liefert Bilder aus dem Überschwemmungsgebiet. | A drone supplies images from the flooded area. | پهپاد تصویرهایی از منطقهٔ سیل‌زده می‌فرستد.
+Halbleiter | m | semiconductor | نیمه‌رسانا | Ohne Halbleiter läuft kein modernes Auto. | No modern car runs without semiconductors. | هیچ خودرو مدرنی بدون نیمه‌رسانا کار نمی‌کند.
+ausspähen | verb | to spy on | جاسوسی کردن, زیر نظر گرفتن | Die Betrüger versuchen, Passwörter auszuspähen. | The fraudsters try to spy out passwords. | کلاهبرداران می‌کوشند رمزهای عبور را یواشکی به دست آورند.
+Technikfolgen | pl | consequences of technology | پیامدهای فناوری | Ein Ausschuss befasst sich mit den Technikfolgen. | A committee deals with the consequences of technology. | کمیته‌ای به پیامدهای فناوری می‌پردازد.
+Funkloch | n | mobile dead zone | نقطهٔ بدون آنتن | Unser Haus liegt leider mitten in einem Funkloch. | Unfortunately our house is right in the middle of a dead zone. | متأسفانه خانهٔ ما درست در نقطه‌ای بدون آنتن است.
+zukunftsweisend | adj | forward-looking, trendsetting | آینده‌ساز, پیشرو | Die Stadt hat ein zukunftsweisendes Verkehrskonzept vorgestellt. | The city has presented a forward-looking transport plan. | شهر طرح حمل‌ونقلی آینده‌ساز ارائه کرده است.
+Nanotechnologie | f | nanotechnology | فناوری نانو | Die Nanotechnologie findet auch in der Medizin Anwendung. | Nanotechnology is also used in medicine. | فناوری نانو در پزشکی نیز کاربرد دارد.
+überflüssig machen | expr | to make redundant, to render unnecessary | بی‌نیاز کردن, زائد ساختن | Die neue Software soll viele Formulare überflüssig machen. | The new software is meant to make many forms unnecessary. | قرار است نرم‌افزار تازه بسیاری از فرم‌ها را زائد کند.
+Satellit | m | satellite | ماهواره | Der Satellit beobachtet das Eis an den Polen. | The satellite observes the ice at the poles. | ماهواره یخ‌های قطبی را رصد می‌کند.
+Datenleck | n | data leak | نشت اطلاعات | Nach dem Datenleck musste jeder sein Passwort ändern. | After the data leak everyone had to change their password. | پس از نشت اطلاعات همه مجبور شدند رمز خود را عوض کنند.
+simulieren | verb | to simulate | شبیه‌سازی کردن | Am Rechner lässt sich ein Unfall gefahrlos simulieren. | An accident can be simulated safely on a computer. | تصادف را می‌توان بی‌خطر در رایانه شبیه‌سازی کرد.
+Wasserstoffantrieb | m | hydrogen drive | پیشرانهٔ هیدروژنی | Der Zug fährt mit einem Wasserstoffantrieb. | The train runs on a hydrogen drive. | این قطار با پیشرانهٔ هیدروژنی حرکت می‌کند.
+disruptiv | adj | disruptive | برهم‌زننده, دگرگون‌کننده | Das Internet war eine disruptive Erfindung. | The internet was a disruptive invention. | اینترنت اختراعی دگرگون‌کننده بود.
+Einzug halten | expr | to make its entry, to arrive | وارد شدن, راه یافتن | Künstliche Intelligenz hält in immer mehr Büros Einzug. | Artificial intelligence is making its way into more and more offices. | هوش مصنوعی به دفترهای بیشتری راه می‌یابد.
+Überwachung | f | surveillance, monitoring | نظارت, پایش | Die ständige Überwachung der Angestellten ist verboten. | Constant surveillance of employees is forbidden. | نظارت دائمی بر کارمندان ممنوع است.
+wegrationalisieren | verb | to rationalise away, to cut | حذف کردن (شغل) به‌دلیل صرفه‌جویی | Durch die Umstellung wurden viele Stellen wegrationalisiert. | Many jobs were cut as a result of the changeover. | با این تغییر بسیاری از شغل‌ها حذف شد.
+Robotik | f | robotics | رباتیک | An der Universität studiert sie Robotik. | She is studying robotics at university. | او در دانشگاه رباتیک می‌خواند.
+datenschutzkonform | adj | compliant with data protection law | مطابق با قانون حفاظت از داده‌ها | Die App speichert alle Angaben datenschutzkonform. | The app stores all details in compliance with data protection law. | برنامه همهٔ اطلاعات را مطابق قانون حفاظت از داده‌ها ذخیره می‌کند.
+den Weg ebnen | expr | to pave the way | راه را هموار کردن | Diese Forschung soll neuen Therapien den Weg ebnen. | This research is meant to pave the way for new therapies. | این پژوهش قرار است راه درمان‌های تازه را هموار کند.
+Kernfusion | f | nuclear fusion | همجوشی هسته‌ای | Von der Kernfusion erhoffen sich Forscher saubere Energie. | Researchers hope nuclear fusion will provide clean energy. | پژوهشگران از همجوشی هسته‌ای انرژی پاک انتظار دارند.
+Gesichtserkennung | f | facial recognition | تشخیص چهره | Das Handy wird per Gesichtserkennung entsperrt. | The phone is unlocked by facial recognition. | قفل گوشی با تشخیص چهره باز می‌شود.
+unaufhaltsam | adj | unstoppable | توقف‌ناپذیر | Der digitale Wandel schreitet unaufhaltsam voran. | The digital transformation is advancing unstoppably. | تحول دیجیتال بی‌وقفه پیش می‌رود.
+Glasfaserausbau | m | fibre-optic rollout | گسترش شبکهٔ فیبر نوری | Der Glasfaserausbau kommt auf dem Land nur langsam voran. | The fibre-optic rollout is progressing only slowly in rural areas. | گسترش فیبر نوری در روستاها به‌کندی پیش می‌رود.
+Segen und Fluch | expr | blessing and curse | هم موهبت و هم بلا | Die ständige Erreichbarkeit ist Segen und Fluch zugleich. | Being reachable all the time is both a blessing and a curse. | همیشه در دسترس بودن هم موهبت است و هم بلا.
+vernetzen | verb | to network, to connect | به هم متصل کردن, شبکه‌سازی کردن | Im Smart Home lassen sich alle Geräte vernetzen. | In a smart home all devices can be networked. | در خانهٔ هوشمند می‌توان همهٔ دستگاه‌ها را به هم متصل کرد.
+Fernerkundung | f | remote sensing | سنجش از دور | Die Fernerkundung hilft, Dürren früh zu erkennen. | Remote sensing helps to detect droughts early. | سنجش از دور به تشخیص زودهنگام خشکسالی کمک می‌کند.
+überholt | adj | outdated, obsolete | کهنه, منسوخ | Dieses Verfahren gilt inzwischen als überholt. | This method is now considered outdated. | این روش اکنون منسوخ به شمار می‌رود.
+autonomes Fahren | expr | autonomous driving | رانندگی خودران | Autonomes Fahren wirft viele rechtliche Fragen auf. | Autonomous driving raises many legal questions. | رانندگی خودران پرسش‌های حقوقی بسیاری پیش می‌آورد.
+Identitätsdiebstahl | m | identity theft | سرقت هویت | Sichere Passwörter schützen vor Identitätsdiebstahl. | Secure passwords protect against identity theft. | رمزهای قوی از سرقت هویت جلوگیری می‌کنند.
+lückenlos | adj | complete, seamless | بی‌وقفه, بدون خلأ | Der Weg jedes Pakets wird lückenlos erfasst. | The route of every parcel is recorded without any gaps. | مسیر هر بسته بدون هیچ خلأیی ثبت می‌شود.
+Schritt halten | expr | to keep pace | همگام شدن, پابه‌پا رفتن | Ältere Kollegen wollen mit der Technik Schritt halten. | Older colleagues want to keep pace with technology. | همکاران مسن‌تر می‌خواهند با فناوری همگام بمانند.
+Datenauswertung | f | data analysis | تحلیل داده‌ها | Die Datenauswertung dauerte mehrere Wochen. | The data analysis took several weeks. | تحلیل داده‌ها چند هفته طول کشید.
+Innovationsschub | m | surge of innovation | جهش نوآوری | Die Förderung löste einen regelrechten Innovationsschub aus. | The funding triggered a real surge of innovation. | این حمایت مالی جهشی واقعی در نوآوری پدید آورد.
+Rechenzentrum | n | data centre | مرکز داده | Ein Rechenzentrum verbraucht enorme Mengen Strom. | A data centre consumes enormous amounts of electricity. | مرکز داده مقدار عظیمی برق مصرف می‌کند.
+maschinelles Lernen | expr | machine learning | یادگیری ماشین | Maschinelles Lernen braucht große Mengen an Daten. | Machine learning needs large amounts of data. | یادگیری ماشین به داده‌های فراوان نیاز دارد.

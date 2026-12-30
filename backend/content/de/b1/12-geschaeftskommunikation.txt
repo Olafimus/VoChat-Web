@@ -1,0 +1,51 @@
+title: E-Mails und Anrufe im Beruf | Emails and phone calls at work | ایمیل و تماس تلفنی در کار
+description: Du kannst berufliche E-Mails schreiben und höflich telefonieren. | You can write work emails and speak politely on the phone. | شما می‌توانید ایمیل کاری بنویسید و مؤدبانه تلفنی صحبت کنید.
+grammar: subjunctive2.1s
+== sentences
+Ich hätte eine Anfrage bezüglich Ihres Angebots. | I have an enquiry regarding your offer. | درباره‌ی پیشنهاد شما پرسشی داشتم.
+Ich würde mich über eine kurze Rückmeldung freuen. | I would be glad to get a short reply. | خوشحال می‌شوم پاسخ کوتاهی دریافت کنم.
+Könnte ich eine Nachricht für Frau Weber hinterlassen? | Could I leave a message for Ms Weber? | می‌توانم برای خانم وبر پیامی بگذارم؟
+Ich könnte Ihnen einen neuen Terminvorschlag schicken. | I could send you a new proposed date. | می‌توانم زمان پیشنهادی تازه‌ای برایتان بفرستم.
+Wäre es passend, wenn ich Sie morgen zurückrufe? | Would it suit you if I called you back tomorrow? | مناسب است فردا با شما دوباره تماس بگیرم؟
+Im Anhang finden Sie die Bestätigung mit freundlichen Grüßen. | Attached you will find the confirmation with kind regards. | تأییدیه را همراه با احترام در پیوست می‌یابید.
+== words
+Anrede | f | form of address, salutation | خطاب, عنوان مخاطب | Die Anrede in einer E-Mail ist wichtig. | The salutation in an email is important. | خطاب در ایمیل مهم است.
+Auskunft | f | information | اطلاعات, راهنمایی | Können Sie mir eine kurze Auskunft geben? | Can you give me some brief information? | می‌توانید اطلاعات کوتاهی به من بدهید؟
+bitten | verb | to ask, to request | خواهش کردن, درخواست کردن | Ich würde Sie um etwas Geduld bitten. | I would ask you for a little patience. | از شما خواهش می‌کنم کمی صبر داشته باشید.
+dringend | adj | urgent | فوری | Die Sache ist wirklich sehr dringend. | The matter really is very urgent. | موضوع واقعاً خیلی فوری است.
+Sehr geehrte | expr | Dear (formal) | محترم, گرامی | Sehr geehrte Frau Schmidt, vielen Dank. | Dear Ms Schmidt, thank you very much. | خانم اشمیت گرامی، بسیار سپاسگزارم.
+weiterleiten | verb | to forward | ارسال کردن برای دیگری | Ich würde die E-Mail an den Chef weiterleiten. | I would forward the email to the boss. | من ایمیل را برای رئیس می‌فرستادم.
+Betreff | m | subject (line) | موضوع | Schreib bitte das Thema in den Betreff. | Please put the topic in the subject line. | لطفاً موضوع را در قسمت موضوع بنویس.
+Rückruf | m | call back | تماس دوباره | Wir bitten um Rückruf bis heute Abend. | Please call us back by this evening. | خواهشمندیم تا امشب دوباره تماس بگیرید.
+sich bedanken | verb | to say thank you | تشکر کردن | Ich möchte mich für Ihre Hilfe bedanken. | I would like to thank you for your help. | می‌خواهم از کمک شما تشکر کنم.
+Vorschlag | m | suggestion, proposal | پیشنهاد | Das ist ein guter Vorschlag, danke. | That is a good suggestion, thanks. | پیشنهاد خوبی است، ممنون.
+gemäß | prep | according to, in accordance with | طبق, مطابق | Gemäß dem Vertrag zahlen wir bis Freitag. | In accordance with the contract we will pay by Friday. | طبق قرارداد تا جمعه پرداخت می‌کنیم.
+Durchwahl | f | direct extension | شماره‌ی داخلی | Meine Durchwahl steht unten in der E-Mail. | My direct extension is at the bottom of the email. | شماره‌ی داخلی من پایین ایمیل نوشته شده است.
+anfragen | verb | to enquire, to request | استعلام کردن, جویا شدن | Ich müsste zuerst beim Hotel anfragen. | I would have to enquire at the hotel first. | باید اول از هتل استعلام کنم.
+Mitteilung | f | notice, message | اطلاعیه, پیام | Wir haben Ihre Mitteilung gestern erhalten. | We received your message yesterday. | دیروز پیام شما را دریافت کردیم.
+sich melden | verb | to get in touch | خبر دادن, تماس گرفتن | Ich würde mich nächste Woche bei Ihnen melden. | I would get in touch with you next week. | هفته‌ی بعد با شما تماس می‌گیرم.
+hiermit | adv | hereby | بدین وسیله | Hiermit bestätige ich den Eingang Ihrer Bewerbung. | I hereby confirm receipt of your application. | بدین وسیله دریافت درخواست شما را تأیید می‌کنم.
+Grüße | pl | greetings, regards | درود, سلام | Viele Grüße an das ganze Team. | Best regards to the whole team. | سلام فراوان به همه‌ی تیم.
+verbinden | verb | to put through, to connect | وصل کردن | Könnten Sie mich mit Herrn Wolf verbinden? | Could you put me through to Mr Wolf? | می‌توانید من را به آقای ولف وصل کنید؟
+im Voraus | expr | in advance | پیشاپیش | Vielen Dank im Voraus für Ihre Mühe. | Many thanks in advance for your effort. | پیشاپیش از زحمت شما سپاسگزارم.
+Anhang | m | attachment | پیوست | Das Formular finden Sie im Anhang. | You will find the form in the attachment. | فرم را در پیوست می‌یابید.
+informieren | verb | to inform | اطلاع دادن, مطلع کردن | Ich hätte Sie früher informieren sollen. | I should have informed you earlier. | باید زودتر به شما اطلاع می‌دادم.
+baldmöglichst | adv | as soon as possible | هرچه زودتر | Bitte antworten Sie uns baldmöglichst. | Please reply to us as soon as possible. | لطفاً هرچه زودتر به ما پاسخ دهید.
+Anfrage | f | enquiry, request | استعلام, درخواست | Vielen Dank für Ihre freundliche Anfrage. | Thank you very much for your kind enquiry. | از درخواست محبت‌آمیز شما بسیار سپاسگزاریم.
+ausrichten | verb | to pass on (a message) | پیغام رساندن | Kann ich ihm etwas ausrichten? | Can I pass on a message to him? | پیغامی دارید که به او برسانم؟
+Bestätigung | f | confirmation | تأییدیه | Die Bestätigung kommt in den nächsten Tagen. | The confirmation will arrive in the next few days. | تأییدیه در روزهای آینده می‌رسد.
+vorschlagen | verb | to suggest, to propose | پیشنهاد دادن | Ich würde Dienstag um zehn Uhr vorschlagen. | I would suggest Tuesday at ten o'clock. | من سه‌شنبه ساعت ده را پیشنهاد می‌کنم.
+beiliegend | adj | enclosed | ضمیمه, پیوست‌شده | Beiliegend erhalten Sie die gewünschten Unterlagen. | Enclosed you will receive the requested documents. | مدارک درخواستی به پیوست برایتان فرستاده می‌شود.
+Verbindung | f | connection, line | ارتباط, خط | Die Verbindung ist leider sehr schlecht. | Unfortunately the connection is very bad. | متأسفانه ارتباط خیلی ضعیف است.
+Mit freundlichen Grüßen | expr | Yours sincerely, Kind regards | با احترام | Am Ende schreibt man: Mit freundlichen Grüßen. | At the end you write: Kind regards. | در پایان می‌نویسند: با احترام.
+beantworten | verb | to answer | پاسخ دادن | Ich konnte noch nicht alle E-Mails beantworten. | I have not been able to answer all emails yet. | هنوز نتوانسته‌ام به همه‌ی ایمیل‌ها پاسخ دهم.
+zufolge | prep | according to | بنا بر, به گفته‌ی | Ihrer E-Mail zufolge fehlt noch eine Rechnung. | According to your email, an invoice is still missing. | بنا بر ایمیل شما هنوز یک صورت‌حساب کم است.
+mitteilen | verb | to let know, to notify | اطلاع دادن, خبر دادن | Bitte teilen Sie uns Ihre neue Adresse mit. | Please let us know your new address. | لطفاً نشانی تازه‌تان را به ما اطلاع دهید.
+Terminvorschlag | m | proposed date | زمان پیشنهادی | Ihr Terminvorschlag passt mir sehr gut. | Your proposed date suits me very well. | زمان پیشنهادی شما برای من خیلی مناسب است.
+hinterlassen | verb | to leave (behind) | گذاشتن, به‌جا گذاشتن | Er hat eine Nachricht auf dem Anrufbeantworter hinterlassen. | He left a message on the answering machine. | او پیامی روی پیام‌گیر گذاشته است.
+bezüglich | prep | regarding | در مورد, درباره‌ی | Ich schreibe Ihnen bezüglich unseres Gesprächs. | I am writing to you regarding our conversation. | درباره‌ی گفت‌وگویمان برایتان می‌نویسم.
+Bescheid geben | expr | to let someone know | خبر دادن | Könntest du mir bis morgen Bescheid geben? | Could you let me know by tomorrow? | می‌توانی تا فردا به من خبر بدهی؟
+sich verabschieden | verb | to say goodbye | خداحافظی کردن | Am Ende des Anrufs verabschiedet man sich höflich. | At the end of a call you say goodbye politely. | در پایان تماس مؤدبانه خداحافظی می‌کنند.
+passend | adj | suitable, fitting | مناسب | Wir suchen noch eine passende Uhrzeit. | We are still looking for a suitable time. | هنوز دنبال ساعت مناسبی هستیم.
+Rückmeldung | f | reply, feedback | بازخورد, پاسخ | Wir warten noch auf eine Rückmeldung vom Kunden. | We are still waiting for a reply from the customer. | هنوز منتظر پاسخ مشتری هستیم.
+bestätigen | verb | to confirm | تأیید کردن | Könnten Sie den Termin bitte schriftlich bestätigen? | Could you please confirm the appointment in writing? | می‌توانید لطفاً قرار را کتبی تأیید کنید؟

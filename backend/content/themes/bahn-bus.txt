@@ -1,0 +1,39 @@
+group: reisen
+title: Bahn und Bus | Trains and buses | قطار و اتوبوس
+description: Ticket kaufen, Anschluss erwischen und richtig aussteigen. | Buy a ticket, catch the connection and get off at the right stop. | خرید بلیت، رسیدن به قطار بعدی و پیاده شدن در ایستگاه درست.
+langs: de, en, fa, ja
+== words
+einsteigen | verb | A1 | get on | A2 | سوار شدن | savār šodan | A1 | 乗車する | じょうしゃする | N3
+aussteigen | verb | A1 | get off | A2 | پیاده شدن | piyāde šodan | A1 | 降りる | おりる | N5
+umsteigen | verb | A2 | change trains | B1 | خط عوض کردن | xat avaz kardan | B1 | 乗り換える | のりかえる | N4
+abfahren | verb | A2 | depart | B1 | حرکت کردن | harakat kardan | A2 | 発車する | はっしゃする | N2
+ankommen | verb | A1 | arrive | A2 | رسیدن | residan | A1 | 到着する | とうちゃくする | N3
+verpassen | verb | A2 | miss | A2 | جا ماندن | jā māndan | B1 | 乗り遅れる | のりおくれる | N3
+pendeln | verb | B2 | commute | B1 | رفت‌وآمد کردن | raft-o-āmad kardan | B1 | 通勤する | つうきんする | N2
+entwerten | verb | C1 | validate a ticket | C1 | مهر زدن بلیت | mohr zadan-e belit | C1 | 切符に刻印する | きっぷにこくいんする | N1
+sich festhalten | verb | B1 | hold on | B1 | دستگیره را گرفتن | dastgire rā gereftan | B1 | つかまる | つかまる | N3
+Bahnhof | m | A1 | railway station | A2 | ایستگاه راه‌آهن | istgāh-e rāh-āhan | A2 | 駅 | えき | N5
+Gleis | n | A2 | platform | B1 | سکو | sakku | B1 | ホーム | ホーム | N3
+Zug | m | A1 | train | A1 | قطار | qatār | A1 | 電車 | でんしゃ | N5
+Bus | m | A1 | bus | A1 | اتوبوس | otobus | A1 | バス | バス | N5
+Straßenbahn | f | A2 | tram | B1 | تراموا | terāmvā | B1 | 路面電車 | ろめんでんしゃ | N1
+U-Bahn | f | A1 | underground | A2 | مترو | metro | A1 | 地下鉄 | ちかてつ | N5
+Haltestelle | f | A2 | bus stop | A2 | ایستگاه اتوبوس | istgāh-e otobus | A1 | バス停 | バスてい | N4
+Fahrkarte | f | A1 | ticket | A1 | بلیت | belit | A1 | 切符 | きっぷ | N5
+Fahrkartenautomat | m | B1 | ticket machine | B1 | دستگاه فروش بلیت | dastgāh-e foruš-e belit | B1 | 券売機 | けんばいき | N1
+Fahrplan | m | B1 | timetable | B1 | جدول حرکت | jadval-e harakat | B2 | 時刻表 | じこくひょう | N2
+Verspätung | f | A2 | delay | B1 | تأخیر | ta'xir | B1 | 遅れ | おくれ | N3
+Anschluss | m | B1 | connection | B2 | قطار بعدی | qatār-e ba'di | B1 | 接続 | せつぞく | N2
+Abteil | n | B2 | compartment | B2 | کوپه | kupe | B2 | コンパートメント | コンパートメント | N1
+Waggon | m | B2 | carriage | B2 | واگن | vāgon | B1 | 車両 | しゃりょう | N1
+Schaffner | m | B2 | conductor | B2 | مأمور کنترل بلیت | ma'mur-e kontorol-e belit | B2 | 車掌 | しゃしょう | N1
+Endstation | f | B1 | terminus | C1 | ایستگاه آخر | istgāh-e āxar | A2 | 終点 | しゅうてん | N2
+Fahrgast | m | B2 | passenger | B1 | مسافر | mosāfer | A2 | 乗客 | じょうきゃく | N2
+Sitzplatz | m | A2 | seat | A2 | صندلی خالی | sandali-ye xāli | A2 | 座席 | ざせき | N2
+Berufsverkehr | m | B2 | rush hour | B1 | ساعت شلوغی | sā'at-e šoluqi | B1 | ラッシュアワー | ラッシュアワー | N2
+Schienenersatzverkehr | m | C1 | rail replacement bus | C2 | اتوبوس جایگزین قطار | otobus-e jāygozin-e qatār | C1 | 代行バス | だいこうバス | N1
+schwarzfahren | verb | B2 | dodge the fare | C1 | بدون بلیت سوار شدن | bedun-e belit savār šodan | B1 | 無賃乗車する | むちんじょうしゃする | N1
+ermäßigt | adj | B2 | reduced-fare | C1 | نیم‌بها | nimbahā | B2 | 割引の | わりびきの | N2
+Hin- und Rückfahrt | f | B1 | round trip | B2 | رفت و برگشت | raft-o-bargašt | A2 | 往復 | おうふく | N3
+überfüllt | adj | B2 | overcrowded | B2 | پر از جمعیت | por az jam'iyat | B1 | 満員 | まんいん | N3
+Notbremse | f | C1 | emergency brake | C1 | ترمز اضطراری | tormoz-e ezterāri | C1 | 非常ブレーキ | ひじょうブレーキ | N1

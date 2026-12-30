@@ -1,0 +1,49 @@
+title: Denken, Logik und Wahrheit | Thought, logic and truth | اندیشه، منطق و حقیقت
+description: Du kannst über Begriffe, Gründe und Erkenntnis sachlich diskutieren. | You can discuss concepts, reasons and knowledge in an objective way. | شما می‌توانید دربارهٔ مفاهیم، دلایل و شناخت، منطقی بحث کنید.
+== sentences
+この仮説には、論理的な根拠が欠けています。 | Dieser Hypothese fehlt eine logische Grundlage. | This hypothesis lacks a logical basis.
+客観的な事実と主観的な推測を混同してはいけません。 | Man darf objektive Tatsachen nicht mit subjektiven Mutmaßungen verwechseln. | We mustn't confuse objective facts with subjective guesses.
+問題の本質を把握するには、観点を変えることも必要です。 | Um den Kern des Problems zu erfassen, muss man auch einmal den Blickwinkel wechseln. | To grasp the essence of the problem, you sometimes need to change your viewpoint.
+事件の真相は、鋭い洞察と推理で明らかになりました。 | Scharfer Einblick und kluge Schlussfolgerung brachten die Wahrheit über den Fall ans Licht. | Keen insight and deduction revealed the truth of the case.
+前提が違えば、同じ言葉の定義も変わります。 | Bei anderen Voraussetzungen ändert sich auch die Definition desselben Wortes. | If the premises differ, the definition of the same word changes too.
+直感だけでなく、理性で判断してください。 | Urteilen Sie bitte nicht nur nach dem Gefühl, sondern mit Vernunft. | Please judge with reason, not just intuition.
+== words
+概念 | がいねん | noun | Begriff, Konzept | concept | مفهوم | 時間という概念は説明が難しいです。 | Der Begriff der Zeit ist schwer zu erklären. | The concept of time is hard to explain.
+根拠 | こんきょ | noun | Grundlage, Beleg | grounds, basis | دلیل و مدرک | その批判には根拠がありません。 | Diese Kritik entbehrt jeder Grundlage. | That criticism is groundless.
+自我 | じが | noun | Ich, Selbst | ego, self | خود (من) | 子供は二歳ごろから自我が芽生えます。 | Bei Kindern erwacht etwa mit zwei Jahren das Ich. | A child's sense of self begins to emerge around age two.
+推測 | すいそく | noun | Vermutung | guess, conjecture | گمان | これは私の推測にすぎません。 | Das ist nur eine Vermutung von mir. | This is nothing more than my guess.
+真理 | しんり | noun | (allgemeingültige) Wahrheit | truth | حقیقت | 学者は真理を求め続けます。 | Gelehrte suchen unablässig nach der Wahrheit. | Scholars never stop seeking the truth.
+認識 | にんしき | noun | Erkenntnis, Bewusstsein | recognition, awareness | آگاهی و شناخت | 環境問題に対する認識が高まっています。 | Das Bewusstsein für Umweltprobleme wächst. | Awareness of environmental problems is growing.
+盲点 | もうてん | noun | blinder Fleck | blind spot | نقطهٔ کور | その規則には意外な盲点があります。 | Diese Regel hat eine unerwartete Lücke, die niemand sieht. | That rule has a surprising blind spot.
+理念 | りねん | noun | Leitidee, Ideal | philosophy, ideal | آرمان | 当社は創業の理念を大切にしています。 | Unsere Firma hält die Leitidee der Gründung in Ehren. | Our company values its founding philosophy.
+類推 | るいすい | noun | Analogieschluss | analogy, inference by analogy | قیاس | 過去の例から結果を類推しました。 | Aus früheren Fällen habe ich per Analogie auf das Ergebnis geschlossen. | I inferred the result by analogy with past cases.
+理屈 | りくつ | noun | Theorie, Argumentation (oft spitzfindig) | logic, theory, argument | استدلال (گاه بهانه) | 理屈は分かりますが、納得できません。 | Theoretisch verstehe ich das, aber überzeugt bin ich nicht. | I see the logic, but I'm not convinced.
+根底 | こんてい | noun | Fundament, Unterbau | root, foundation | شالوده | この考えの根底には平和への願いがあります。 | Diesem Gedanken liegt der Wunsch nach Frieden zugrunde. | A wish for peace lies at the root of this idea.
+把握 | はあく | noun | Erfassen, Überblick | grasp, understanding | درک و اشراف | まず現状を把握する必要があります。 | Zuerst muss man die aktuelle Lage erfassen. | First we need to grasp the current situation.
+錯覚 | さっかく | noun | Sinnestäuschung, Illusion | illusion | خطای حسی | 線が曲がって見えるのは目の錯覚です。 | Dass die Linie krumm aussieht, ist eine optische Täuschung. | The line only looks bent because of an optical illusion.
+仮説 | かせつ | noun | Hypothese | hypothesis | فرضیه | 実験で仮説が正しいと分かりました。 | Das Experiment hat die Hypothese bestätigt. | The experiment showed the hypothesis to be correct.
+知性 | ちせい | noun | Intellekt | intelligence, intellect | هوشمندی و خرد | 彼女の話し方には知性が感じられます。 | Ihre Art zu sprechen verrät Intellekt. | Her way of speaking shows intelligence.
+主観 | しゅかん | noun | subjektive Sicht | subjectivity | ذهنیت (دید شخصی) | 評価には主観が入りやすいです。 | In Bewertungen fließt leicht die eigene Sicht ein. | Subjectivity easily creeps into evaluations.
+着目 | ちゃくもく | noun | Augenmerk | attention, focus | توجه ویژه | 研究者は食生活の違いに着目しました。 | Die Forscher richteten ihr Augenmerk auf die unterschiedliche Ernährung. | The researchers focused on differences in diet.
+整合性 | せいごうせい | noun | Widerspruchsfreiheit, Stimmigkeit | consistency | سازگاری منطقی | 二つのデータの整合性を確認します。 | Wir prüfen, ob die beiden Datensätze zusammenpassen. | We will check the two sets of data for consistency.
+定義 | ていぎ | noun | Definition | definition | تعریف | この言葉の定義は人によって違います。 | Die Definition dieses Wortes ist von Mensch zu Mensch verschieden. | The definition of this word varies from person to person.
+模索 | もさく | noun | tastende Suche | groping, searching | جست‌وجو و کندوکاو | 会社は新しい道を模索しています。 | Die Firma sucht tastend nach neuen Wegen. | The company is searching for a new way forward.
+普遍 | ふへん | noun | Allgemeingültigkeit | universality | همگانی بودن | 家族を思う気持ちは普遍的なものです。 | Die Sorge um die Familie ist etwas Universelles. | Caring about one's family is universal.
+論理 | ろんり | noun | Logik | logic | منطق | 彼の話は論理がはっきりしています。 | Seine Ausführungen folgen einer klaren Logik. | His argument has a clear logic.
+客観 | きゃっかん | noun | Objektivität | objectivity | عینیت | 自分を客観的に見るのは難しいです。 | Sich selbst objektiv zu sehen, ist schwer. | It is hard to see yourself objectively.
+推察 | すいさつ | noun | einfühlende Vermutung | guess, surmise | حدس (از سر همدلی) | ご苦労のほど、推察いたします。 | Ich kann mir vorstellen, wie mühsam das für Sie war. | I can well imagine the hardships you have been through.
+要因 | よういん | noun | Faktor, Ursache | factor, cause | عامل | 事故の要因はいくつか考えられます。 | Für den Unfall kommen mehrere Faktoren in Betracht. | Several factors may have caused the accident.
+着眼 | ちゃくがん | noun | Blickwinkel, Ansatzpunkt | viewpoint, focus of attention | زاویهٔ توجه | 彼の着眼点はとてもユニークです。 | Sein Ansatzpunkt ist sehr originell. | His point of focus is very original.
+理性 | りせい | noun | Vernunft | reason | عقل | 怒ると理性を失うことがあります。 | Im Zorn verliert man manchmal die Vernunft. | When angry, people can lose their reason.
+直感 | ちょっかん | noun | Intuition | intuition | شهود | 私の直感はよく当たります。 | Meine Intuition trifft oft zu. | My intuition is often right.
+根本 | こんぽん | noun | Wurzel, Grundlage | root, basis | ریشه و اساس | 問題を根本から解決しなければなりません。 | Das Problem muss an der Wurzel gelöst werden. | The problem must be solved at its root.
+洞察 | どうさつ | noun | Einsicht, Scharfblick | insight | بینش | この本は鋭い洞察に満ちています。 | Dieses Buch ist voller scharfsinniger Einsichten. | This book is full of sharp insight.
+混同 | こんどう | noun | Verwechslung, Vermischung | confusion, mixing up | خلط | 公私を混同してはいけません。 | Dienstliches und Privates darf man nicht vermischen. | You mustn't mix public and private matters.
+本質 | ほんしつ | noun | Wesen, Kern | essence | ماهیت | 彼の指摘は問題の本質を突いています。 | Sein Hinweis trifft den Kern des Problems. | His remark goes to the heart of the problem.
+推理 | すいり | noun | Schlussfolgerung | deduction, reasoning | استنتاج | 探偵の推理は見事に当たりました。 | Die Schlussfolgerung des Detektivs traf genau zu. | The detective's deduction was spot on.
+前提 | ぜんてい | noun | Voraussetzung, Prämisse | premise, precondition | پیش‌فرض | 全員の賛成を前提に計画を立てます。 | Wir planen unter der Voraussetzung, dass alle zustimmen. | We are planning on the premise that everyone agrees.
+見地 | けんち | noun | Standpunkt, Gesichtspunkt | standpoint | دیدگاه | 教育の見地から意見を述べます。 | Ich äußere mich aus pädagogischer Sicht. | I will give my opinion from an educational standpoint.
+錯誤 | さくご | noun | Irrtum, Fehler | error, mistake | خطا | 何度も試行錯誤を重ねました。 | Wir haben immer wieder durch Versuch und Irrtum gelernt. | We went through repeated trial and error.
+真相 | しんそう | noun | wahrer Sachverhalt | truth (of a matter) | حقیقت ماجرا | 事件の真相はまだ分かりません。 | Was wirklich hinter dem Fall steckt, ist noch unklar. | The truth behind the case is still unknown.
+観点 | かんてん | noun | Blickwinkel | point of view | منظر | 安全の観点から見直しが必要です。 | Unter dem Aspekt der Sicherheit ist eine Überprüfung nötig. | From a safety point of view, a review is needed.
+因果 | いんが | noun | Ursache und Wirkung, Kausalität | cause and effect | علت و معلول | 二つの現象に因果関係はありません。 | Zwischen den beiden Phänomenen besteht kein Kausalzusammenhang. | There is no causal link between the two phenomena.

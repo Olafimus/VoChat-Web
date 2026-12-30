@@ -1,0 +1,28 @@
+{"id":"wenn-schon-dann","topic":"form",
+"title":{"de":"Nach und da: ～上で, ～上は, ～以上(は)","en":"After and since: ～上で, ～上は, ～以上(は)"},
+"summary":{"de":"Du kannst sagen, was erst nach etwas geschieht und wozu eine Lage verpflichtet.","en":"You can say what happens only after something and what a situation obliges you to do."},
+"blocks":[
+{"type":"text","text":{"de":"**V た + 上で** heißt „erst … und dann“: Das Erste ist Voraussetzung. **V + 上は** und **V + 以上(は)** heißen „da nun einmal …“, danach folgen Pflicht, Entschluss oder Schlussfolgerung. 上は klingt feierlicher.","en":"**V た + 上で** means 'first …, then': the first step is a precondition. **V + 上は** and **V + 以上(は)** mean 'now that / since', followed by duty, resolve or a conclusion. 上は sounds more solemn."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Beispiel","en":"Example"},{"de":"danach folgt","en":"followed by"}],"rows":[
+["V た + 上で","相談した上で",{"de":"nächster Schritt","en":"next step"}],
+["N の + 上で","確認の上で",{"de":"nächster Schritt","en":"next step"}],
+["V る・た + 上は","引き受けた上は",{"de":"Entschluss, Pflicht","en":"resolve, duty"}],
+["V・N である + 以上","学生である以上",{"de":"Pflicht, Schluss","en":"duty, conclusion"}]]},
+{"type":"examples","items":[
+{"text":"家族と相談した**上で**、お返事します。","reading":"かぞくとそうだんしたうえで、おへんじします。","de":"Ich antworte, nachdem ich mit der Familie gesprochen habe.","en":"I will reply after consulting my family."},
+{"text":"説明書をよく読んだ**上で**、使ってください。","reading":"せつめいしょをよくよんだうえで、つかってください。","de":"Lesen Sie erst gründlich die Anleitung und benutzen Sie es dann.","en":"Please use it after reading the manual carefully."},
+{"text":"やると決めた**上は**、最後までやります。","reading":"やるときめたうえは、さいごまでやります。","de":"Da ich mich nun entschieden habe, ziehe ich es durch.","en":"Now that I have decided, I will see it through."},
+{"text":"約束した**以上**、守らなければならない。","reading":"やくそくしたいじょう、まもらなければならない。","de":"Versprochen ist versprochen, ich muss es halten.","en":"Since I promised, I must keep my word."},
+{"text":"学生である**以上**、勉強するのは当然だ。","reading":"がくせいであるいじょう、べんきょうするのはとうぜんだ。","de":"Wer Student ist, soll natürlich lernen.","en":"As long as you are a student, studying is a matter of course."}]},
+{"type":"tip","text":{"de":"**た上で** (nach) nicht verwechseln mit **上に** (obendrein): 安い上においしい. Nomen und な-Adjektiv brauchen vor 以上 meist **である**.","en":"Do not confuse **た上で** (after) with **上に** (on top of that): 安い上においしい. Nouns and na-adjectives usually need **である** before 以上."}}],
+"exercises":[
+{"type":"choice","q":"内容をご確認の___、サインをお願いします。","options":["上は","上で","以上","上に"],"answer":1,"tr":{"de":"Bitte unterschreiben Sie, nachdem Sie den Inhalt geprüft haben.","en":"Please sign after checking the contents."}},
+{"type":"choice","q":"お金をもらう___、いい仕事をしなければならない。","options":["以上","上で","ところ","一方"],"answer":0,"tr":{"de":"Da man dafür bezahlt wird, muss man gute Arbeit leisten.","en":"Since you are being paid, you must do good work."}},
+{"type":"choice","q":"実物を___上で、買うかどうか決めます。","options":["見る","見て","見た","見"],"answer":2,"tr":{"de":"Ich schaue mir das Stück erst an und entscheide dann.","en":"I will decide whether to buy after seeing the actual item."},"why":{"de":"V た + 上で.","en":"V た + 上で."}},
+{"type":"choice","q":"親___以上、子どもを守る責任がある。","options":["な","だ","の","である"],"answer":3,"tr":{"de":"Als Elternteil ist man verantwortlich, das Kind zu schützen.","en":"As a parent you are responsible for protecting your child."}},
+{"type":"choice","q":"この店は安い___、味もいい。","options":["上で","上に","上は","以上"],"answer":1,"tr":{"de":"Der Laden ist billig und obendrein gut.","en":"This place is cheap and, on top of that, tasty."},"why":{"de":"上に = obendrein.","en":"上に = on top of that."}},
+{"type":"choice","q":"試合に出る___は、必ず勝ちたい。","options":["前","中","上","下"],"answer":2,"tr":{"de":"Wenn ich schon antrete, will ich auch gewinnen.","en":"Since I am competing, I definitely want to win."}},
+{"type":"type","q":"両親とよく話し合った___で、進路を決めた。","answers":["上","うえ"],"tr":{"de":"Nach reiflichem Gespräch mit den Eltern habe ich meinen Weg gewählt.","en":"I chose my path after talking it over with my parents."}},
+{"type":"type","q":"日本に住む___は、ルールを守るべきだ。","answers":["以上","いじょう","上","うえ","からに"],"tr":{"de":"Wer in Japan lebt, sollte die Regeln einhalten.","en":"As long as you live in Japan, you should follow the rules."}},
+{"type":"order","parts":["担当者と","相談した","上で、","ご返事","いたします。"],"tr":{"de":"Ich antworte nach Rücksprache mit dem Zuständigen.","en":"I will reply after consulting the person in charge."}},
+{"type":"order","parts":["引き受けた","以上は、","責任を","持って","やります。"],"tr":{"de":"Da ich es übernommen habe, mache ich es verantwortungsvoll.","en":"Since I took it on, I will do it responsibly."}}]}

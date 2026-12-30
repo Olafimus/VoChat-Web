@@ -29,6 +29,7 @@ export {
   Clock3 as IconClock,
   TriangleAlert as IconAlert,
   ArrowLeft as IconBack,
+  ChevronRight as IconChevron,
   ArrowDown as IconDown,
   X as IconClose,
   Menu as IconMenu,
@@ -67,6 +68,7 @@ export {
   Upload as IconUpload,
   NotebookPen as IconNotes,
   Link2 as IconLink,
+  SpellCheck as IconGrammar,
 } from "lucide-react";
 
 /** Serie/Streak-Symbol im Lucide-Stil: Flamme mit Häkchen. */

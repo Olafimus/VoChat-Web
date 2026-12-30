@@ -1,0 +1,29 @@
+{"id":"erst-recht","topic":"particle",
+"title":{"de":"Geschweige denn und sogar: ～はおろか, ～もさることながら, ～すら, ～だに","en":"Let alone and even: ～はおろか, ～もさることながら, ～すら, ～だに"},
+"summary":{"de":"Du kannst Aussagen steigern: nicht einmal, geschweige denn, und nicht nur das eine.","en":"You can intensify statements: not even, let alone, and not only the one thing."},
+"blocks":[
+{"type":"text","text":{"de":"**AはおろかBも** heißt „von A ganz zu schweigen, nicht einmal B“; meist geht es um etwas Schlechtes oder Fehlendes. **～もさることながら** heißt „… ist schon beachtlich, aber noch mehr …“; das Zweite wird hervorgehoben.","en":"**AはおろかBも** means 'let alone A, not even B'; usually about something bad or lacking. **～もさることながら** means '… is notable, but even more so …'; the second item is emphasised."}},
+{"type":"text","text":{"de":"**～すら** ist ein gehobenes „sogar, nicht einmal“ (wie さえ). **～だに** ist noch altertümlicher und lebt in festen Wendungen: 想像するだに恐ろしい, 夢にだに思わない, 微動だにしない.","en":"**～すら** is an elevated 'even' (like さえ). **～だに** is older still and survives in set phrases: 想像するだに恐ろしい, 夢にだに思わない, 微動だにしない."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Bedeutung","en":"Meaning"},{"de":"Beispiel","en":"Example"}],"rows":[
+["N はおろか",{"de":"geschweige denn","en":"let alone"},"漢字はおろか"],
+["N もさることながら",{"de":"nicht nur, mehr noch","en":"not only, even more"},"味もさることながら"],
+["N(助詞)すら",{"de":"sogar, nicht einmal","en":"even"},"名前すら"],
+["N / V + だに",{"de":"schon beim bloßen …, nicht das Geringste","en":"merely to …, not in the slightest"},"想像するだに"]]},
+{"type":"examples","items":[
+{"text":"彼は漢字**はおろか**、ひらがなも読めない。","reading":"かれはかんじはおろか、ひらがなもよめない。","de":"Er kann nicht einmal Hiragana lesen, geschweige denn Kanji.","en":"He cannot even read hiragana, let alone kanji."},
+{"text":"この店は味**もさることながら**、雰囲気がすばらしい。","reading":"このみせはあじもさることながら、ふんいきがすばらしい。","de":"Das Essen hier ist gut, aber noch schöner ist die Atmosphäre.","en":"The food here is good, but the atmosphere is even better."},
+{"text":"忙しくて、食事をする時間**すら**ない。","reading":"いそがしくて、しょくじをするじかんすらない。","de":"Ich bin so beschäftigt, dass ich nicht einmal Zeit zum Essen habe.","en":"I am so busy I do not even have time to eat."},
+{"text":"専門家で**すら**、答えられなかった。","reading":"せんもんかですら、こたえられなかった。","de":"Selbst die Fachleute konnten nicht antworten.","en":"Even the experts could not answer."},
+{"text":"彼は少しも動じず、微動**だに**しなかった。","reading":"かれはすこしもどうじず、びどうだにしなかった。","de":"Er blieb ungerührt und bewegte sich nicht im Geringsten.","en":"He was unfazed and did not move a muscle."}]},
+{"type":"tip","text":{"de":"**はおろか** steht nicht vor Bitten oder Befehlen. Bei einem Subjekt heißt es **ですら**: 子どもですら知っている.","en":"**はおろか** is not used before requests or commands. With a subject, use **ですら**: 子どもですら知っている."}}],
+"exercises":[
+{"type":"choice","q":"足をけがして、走ること___、歩くこともできない。","options":["もさることながら","ですら","はおろか","だに"],"answer":2,"tr":{"de":"Mit dem verletzten Fuß kann ich nicht einmal gehen, geschweige denn laufen.","en":"With my injured foot I cannot even walk, let alone run."}},
+{"type":"choice","q":"彼の演奏は技術___、表現力が素晴らしい。","options":["もさることながら","はおろか","すらなく","だにせず"],"answer":0,"tr":{"de":"Sein Spiel besticht durch Technik, mehr noch durch Ausdruck.","en":"His playing is impressive in technique, and even more in expression."}},
+{"type":"choice","q":"地震のことは、思い出す___恐ろしい。","options":["すら","だに","おろか","こそ"],"answer":1,"tr":{"de":"Schon die bloße Erinnerung an das Erdbeben ist entsetzlich.","en":"The mere memory of the earthquake is terrifying."},"why":{"de":"Verb + だに (literarisch).","en":"Verb + だに (literary)."}},
+{"type":"choice","q":"緊張して、自分の名前___忘れてしまった。","options":["はおろか","だの","なり","すら"],"answer":3,"tr":{"de":"Vor Aufregung habe ich sogar meinen eigenen Namen vergessen.","en":"I was so nervous I even forgot my own name."}},
+{"type":"choice","q":"親友に___、この秘密は話していない。","options":["だに","すら","おろか","もさる"],"answer":1,"tr":{"de":"Nicht einmal meinem besten Freund habe ich das Geheimnis erzählt.","en":"I have not told this secret even to my best friend."}},
+{"type":"choice","q":"全財産を失い、家___、今日の食費もない。","options":["すら","もさることながら","はおろか","だに"],"answer":2,"tr":{"de":"Er hat alles verloren: nicht einmal Geld für das heutige Essen hat er, vom Haus ganz zu schweigen.","en":"He has lost everything: he has not even money for today's food, let alone a house."}},
+{"type":"type","q":"こんな結果になるとは、夢に___思わなかった。","answers":["だに","も","すら","さえ"],"tr":{"de":"Dass es so ausgeht, hätte ich mir nicht im Traum gedacht.","en":"I never dreamed it would turn out like this."},"why":{"de":"夢にだに (literarisch), alltäglich 夢にも.","en":"夢にだに (literary), everyday 夢にも."}},
+{"type":"type","q":"見た目もさる___ながら、この車は性能がいい。","answers":["こと","事"],"tr":{"de":"Der Wagen sieht gut aus, leistet aber noch mehr.","en":"This car looks good, but its performance is even better."}},
+{"type":"order","parts":["この村には","病院は","おろか、","薬局も","ない。"],"tr":{"de":"In diesem Dorf gibt es nicht einmal eine Apotheke, geschweige denn ein Krankenhaus.","en":"This village does not even have a pharmacy, let alone a hospital."}},
+{"type":"order","parts":["彼は","あいさつ","すら","せずに","帰った。"],"tr":{"de":"Er ging, ohne auch nur zu grüßen.","en":"He left without even saying goodbye."}}]}

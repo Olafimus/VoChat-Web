@@ -1,0 +1,50 @@
+title: Zahlen und persönliche Angaben | Numbers and personal details | اعداد و مشخصات فردی
+description: Du kannst Zahlen nennen und ein Formular mit deinen Daten ausfüllen. | You can say numbers and fill in a form with your details. | شما می‌توانید اعداد را بگویید و فرمی را با مشخصات خود پر کنید.
+== sentences
+Wie ist deine Telefonnummer? | What is your phone number? | شماره تلفن تو چیست؟
+Meine Hausnummer ist zehn. | My house number is ten. | شماره پلاک من ده است.
+Bitte füllen Sie das Formular aus. | Please fill in the form. | لطفاً این فرم را پر کنید.
+Hier ist mein Ausweis. | Here is my ID card. | این کارت شناسایی من است.
+Wie viele Kinder haben Sie? | How many children do you have? | چند فرزند دارید؟
+Schreiben Sie bitte Ihre Adresse. | Please write your address. | لطفاً آدرستان را بنویسید.
+== words
+null | num | zero | صفر | Die Nummer ist null, eins. | The number is zero, one. | شماره صفر، یک است.
+Zahl | f | number, figure | عدد | Die Zahl ist falsch. | The number is wrong. | این عدد غلط است.
+eins | num | one | یک | Eins und eins ist zwei. | One and one is two. | یک و یک می‌شود دو.
+Adresse | f | address | آدرس, نشانی | Meine Adresse ist neu. | My address is new. | آدرس من جدید است.
+zwei | num | two | دو | Ich habe zwei Brüder. | I have two brothers. | من دو برادر دارم.
+schreiben | verb | to write | نوشتن | Wie schreiben Sie das? | How do you write that? | این را چطور می‌نویسید؟
+drei | num | three | سه | Wir haben drei Kinder. | We have three children. | ما سه فرزند داریم.
+Straße | f | street | خیابان | Die Straße ist sehr laut. | The street is very noisy. | این خیابان خیلی پر سر و صداست.
+vier | num | four | چهار | Vier Leute wohnen hier. | Four people live here. | چهار نفر اینجا زندگی می‌کنند.
+Telefonnummer | f | phone number | شماره تلفن | Ist das deine Telefonnummer? | Is that your phone number? | این شماره تلفن توست؟
+fünf | num | five | پنج | Er hat fünf Geschwister. | He has five siblings. | او پنج خواهر و برادر دارد.
+Handy | n | mobile phone | موبایل, تلفن همراه | Mein Handy ist neu. | My phone is new. | موبایل من جدید است.
+sechs | num | six | شش | Das Kind ist sechs. | The child is six. | بچه شش ساله است.
+lesen | verb | to read | خواندن | Bitte lesen Sie das Formular. | Please read the form. | لطفاً فرم را بخوانید.
+sieben | num | seven | هفت | Die Hausnummer ist sieben. | The house number is seven. | شماره پلاک هفت است.
+Jahr | n | year | سال | Ich bin ein Jahr hier. | I have been here for one year. | من یک سال است که اینجا هستم.
+acht | num | eight | هشت | Meine Tochter ist acht Jahre alt. | My daughter is eight years old. | دخترم هشت ساله است.
+Nummer | f | number | شماره | Wie ist die Nummer, bitte? | What is the number, please? | لطفاً بفرمایید شماره چند است؟
+neun | num | nine | نه (عدد) | Neun ist eine Zahl. | Nine is a number. | نه یک عدد است.
+Hausnummer | f | house number | شماره پلاک | Wie ist Ihre Hausnummer? | What is your house number? | شماره پلاک شما چیست؟
+zehn | num | ten | ده | Er ist zehn Jahre alt. | He is ten years old. | او ده ساله است.
+anrufen | verb | to call, to phone | زنگ زدن, تلفن کردن | Ich rufe meine Mutter an. | I am calling my mother. | من به مادرم زنگ می‌زنم.
+elf | num | eleven | یازده | Mein Sohn ist elf. | My son is eleven. | پسرم یازده ساله است.
+Geburtstag | m | birthday | تولد, روز تولد | Hast du auch Geburtstag? | Is it your birthday too? | تولد تو هم هست؟
+zwölf | num | twelve | دوازده | Drei und neun ist zwölf. | Three and nine is twelve. | سه و نه می‌شود دوازده.
+Postleitzahl | f | postcode | کد پستی | Wie ist die Postleitzahl? | What is the postcode? | کد پستی چیست؟
+E-Mail | f | email | ایمیل | Ich schreibe eine E-Mail. | I am writing an email. | من یک ایمیل می‌نویسم.
+richtig | adj | correct, right | درست, صحیح | Ist die Adresse richtig? | Is the address correct? | این آدرس درست است؟
+Alter | n | age | سن | Ist das Alter richtig? | Is the age correct? | آیا سن درست است؟
+Formular | n | form | فرم | Das Formular ist neu. | The form is new. | این فرم جدید است.
+ausfüllen | verb | to fill in | پر کردن | Ich fülle das Formular aus. | I am filling in the form. | من فرم را پر می‌کنم.
+Geburtsort | m | place of birth | محل تولد | Mein Geburtsort ist Teheran. | My place of birth is Tehran. | محل تولد من تهران است.
+unterschreiben | verb | to sign | امضا کردن | Bitte unterschreiben Sie hier. | Please sign here. | لطفاً اینجا را امضا کنید.
+falsch | adj | wrong, false | غلط, اشتباه | Nein, das ist falsch. | No, that is wrong. | نه، این اشتباه است.
+Unterschrift | f | signature | امضا | Ist das Ihre Unterschrift? | Is that your signature? | این امضای شماست؟
+wie viel | expr | how much | چقدر, چند | Wie viel ist zwei und drei? | How much is two plus three? | دو و سه چند می‌شود؟
+dies | det | this | این | Dies ist mein Pass. | This is my passport. | این گذرنامه من است.
+Ausweis | m | ID card | کارت شناسایی | Haben Sie einen Ausweis? | Do you have an ID card? | کارت شناسایی دارید؟
+wie viele | expr | how many | چند تا, چند | Wie viele Geschwister hast du? | How many siblings do you have? | چند خواهر و برادر داری؟
+Pass | m | passport | گذرنامه, پاسپورت | Mein Pass ist neu. | My passport is new. | گذرنامه من جدید است.

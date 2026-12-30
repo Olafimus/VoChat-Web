@@ -1,0 +1,55 @@
+title: Wirtschaft und Unternehmen | The economy and businesses | اقتصاد و شرکت‌ها
+description: Du kannst Wirtschaftsnachrichten verstehen und über die Lage von Firmen sprechen. | You can follow business news and talk about how companies are doing. | شما می‌توانید خبرهای اقتصادی را بفهمید و دربارهٔ وضعیت شرکت‌ها صحبت کنید.
+== sentences
+Die Konjunktur erholt sich, und viele Branchen wachsen wieder. | The economy is recovering and many industries are growing again. | وضع اقتصاد رو به بهبود است و بسیاری از صنایع دوباره رشد می‌کنند.
+Das Start-up hat eine Marktlücke entdeckt und sucht einen Investor. | The start-up has spotted a gap in the market and is looking for an investor. | این استارتاپ جای خالی‌ای در بازار پیدا کرده و دنبال سرمایه‌گذار است.
+Trotz harter Konkurrenz konnte die Firma ihren Marktanteil vergrößern. | Despite tough competition the company was able to increase its market share. | شرکت با وجود رقابت سخت توانست سهم خود از بازار را بیشتر کند.
+Wegen der schwachen Auftragslage plant die Geschäftsführung eine Umstrukturierung. | Because of weak order books, management is planning a restructuring. | مدیریت به دلیل کمبود سفارش قصد تغییر ساختار دارد.
+Nach der Insolvenz des Zulieferers stand die Produktion still. | After the supplier's insolvency, production came to a standstill. | پس از ورشکستگی تأمین‌کننده، تولید متوقف شد.
+Der Inhaber will expandieren und eine zweite Niederlassung eröffnen. | The owner wants to expand and open a second branch. | صاحب شرکت می‌خواهد کسب‌وکار را گسترش دهد و شعبهٔ دومی باز کند.
+== words
+Wirtschaftswachstum | n | economic growth | رشد اقتصادی | Das Wirtschaftswachstum fiel in diesem Jahr schwächer aus. | Economic growth was weaker this year. | رشد اقتصادی امسال ضعیف‌تر بود.
+expandieren | verb | to expand | گسترش یافتن، توسعه دادن کسب‌وکار | Das Unternehmen will nach Asien expandieren. | The company wants to expand into Asia. | این شرکت می‌خواهد فعالیت خود را به آسیا گسترش دهد.
+Branche | f | industry, sector | صنف، شاخهٔ صنعت | In unserer Branche werden dringend Fachkräfte gesucht. | Skilled workers are urgently needed in our industry. | در صنف ما به‌شدت به نیروی متخصص نیاز است.
+rentabel | adj | profitable | سودآور، به‌صرفه | Ohne neue Kunden ist der Laden nicht mehr rentabel. | Without new customers the shop is no longer profitable. | مغازه بدون مشتری تازه دیگر سودآور نیست.
+Konjunktur | f | economic situation, economy | وضع رونق اقتصادی | Die Konjunktur zieht seit dem Frühjahr wieder an. | The economy has been picking up again since spring. | اقتصاد از بهار دوباره جان گرفته است.
+Zulieferer | m | supplier | تأمین‌کنندهٔ قطعات | Viele Zulieferer der Autoindustrie sitzen in dieser Region. | Many suppliers to the car industry are based in this region. | بسیاری از تأمین‌کنندگان صنعت خودرو در این منطقه هستند.
+stagnieren | verb | to stagnate | راکد ماندن | Die Umsätze stagnieren seit zwei Jahren. | Sales have been stagnating for two years. | فروش دو سال است که راکد مانده است.
+Bilanz | f | balance sheet | ترازنامه | Die Bilanz des vergangenen Jahres fiel erfreulich aus. | Last year's balance sheet turned out pleasingly. | ترازنامهٔ سال گذشته رضایت‌بخش بود.
+Geschäftsführung | f | management | مدیریت شرکت | Die Geschäftsführung lehnt weitere Entlassungen ab. | Management rejects further redundancies. | مدیریت شرکت با اخراج‌های بیشتر مخالف است.
+Aufschwung | m | upswing, boom | رونق | Nach langen Krisenjahren erlebt die Region einen Aufschwung. | After long years of crisis, the region is experiencing an upswing. | منطقه پس از سال‌ها بحران دوباره رونق گرفته است.
+Kosten senken | expr | to cut costs | هزینه‌ها را کاهش دادن | Die Firma muss Kosten senken, ohne an Qualität zu verlieren. | The company has to cut costs without losing quality. | شرکت باید بدون افت کیفیت هزینه‌ها را کاهش دهد.
+Investor | m | investor | سرمایه‌گذار | Ein ausländischer Investor will das Werk übernehmen. | A foreign investor wants to take over the plant. | یک سرمایه‌گذار خارجی می‌خواهد کارخانه را بخرد.
+florieren | verb | to flourish, to thrive | شکوفا بودن، رونق داشتن | Der Online-Handel floriert seit Jahren. | Online retail has been flourishing for years. | خرید اینترنتی سال‌هاست رونق دارد.
+Insolvenz | f | insolvency, bankruptcy | ورشکستگی، ناتوانی در پرداخت بدهی | Die Traditionsfirma musste Insolvenz anmelden. | The long-established company had to file for insolvency. | این شرکت قدیمی مجبور شد اعلام ورشکستگی کند.
+Absatz | m | sales, sales volume | میزان فروش | Der Absatz von Elektroautos ist deutlich gestiegen. | Sales of electric cars have risen significantly. | فروش خودروهای برقی به‌طور محسوسی بالا رفته است.
+Tochtergesellschaft | f | subsidiary | شرکت تابعه | Die Bank hat eine Tochtergesellschaft in der Schweiz. | The bank has a subsidiary in Switzerland. | این بانک یک شرکت تابعه در سوئیس دارد.
+Rezession | f | recession | رکود اقتصادی | Fachleute befürchten eine längere Rezession. | Experts fear a prolonged recession. | کارشناسان از رکودی طولانی نگران‌اند.
+ankurbeln | verb | to boost, to stimulate | رونق دادن، به حرکت انداختن | Die Regierung will mit Steuersenkungen den Konsum ankurbeln. | The government wants to boost consumption with tax cuts. | دولت می‌خواهد با کاهش مالیات مصرف را رونق دهد.
+Standort | m | location, business site | محل استقرار، مقر تولید | Der Standort ist wegen der guten Anbindung attraktiv. | The location is attractive because of its good transport links. | این محل به خاطر دسترسی خوب جذاب است.
+zahlungsunfähig | adj | insolvent, unable to pay | ناتوان از پرداخت | Ohne den Kredit wäre der Betrieb zahlungsunfähig. | Without the loan the business would be insolvent. | بدون این وام، کارگاه از پرداخت بدهی ناتوان می‌شد.
+Kennzahl | f | key figure, indicator | شاخص | Der Umsatz pro Mitarbeiter ist eine wichtige Kennzahl. | Turnover per employee is an important key figure. | درآمد فروش به ازای هر کارمند شاخص مهمی است.
+Gewinn abwerfen | expr | to yield a profit | سود دادن | Das neue Geschäft wird erst in zwei Jahren Gewinn abwerfen. | The new business will not yield a profit for two years. | این کسب‌وکار نوپا تا دو سال دیگر سوددهی نخواهد داشت.
+Fusion | f | merger | ادغام | Durch die Fusion entsteht der größte Anbieter des Landes. | The merger creates the country's largest provider. | با این ادغام بزرگ‌ترین عرضه‌کنندهٔ کشور شکل می‌گیرد.
+Teilhaber | m | partner, co-owner | شریک (در شرکت) | Er ist seit Kurzem Teilhaber einer kleinen Druckerei. | He has recently become a partner in a small printing firm. | او به‌تازگی در یک چاپخانهٔ کوچک شریک شده است.
+schrumpfen | verb | to shrink | کوچک شدن، کاهش یافتن | Die Wirtschaft ist im letzten Quartal leicht geschrumpft. | The economy shrank slightly in the last quarter. | اقتصاد در فصل گذشته کمی کوچک شده است.
+Mittelstand | m | small and medium-sized businesses | بنگاه‌های کوچک و متوسط | Der Mittelstand schafft die meisten Arbeitsplätze. | Small and medium-sized businesses create most jobs. | بنگاه‌های کوچک و متوسط بیشترین شغل را ایجاد می‌کنند.
+Gewinnspanne | f | profit margin | حاشیهٔ سود | Im Lebensmittelhandel ist die Gewinnspanne sehr klein. | The profit margin in food retail is very small. | حاشیهٔ سود در فروش مواد غذایی خیلی کم است.
+Aufsichtsrat | m | supervisory board | هیئت نظارت | Der Aufsichtsrat muss dem Verkauf noch zustimmen. | The supervisory board still has to approve the sale. | هیئت نظارت هنوز باید با فروش موافقت کند.
+fusionieren | verb | to merge | ادغام شدن | Die beiden Verlage wollen nächstes Jahr fusionieren. | The two publishers want to merge next year. | این دو انتشارات می‌خواهند سال آینده ادغام شوند.
+Lagerbestand | m | stock, inventory | موجودی انبار | Vor dem Jahresende wird der Lagerbestand genau gezählt. | Before the end of the year the stock is counted carefully. | پیش از پایان سال موجودی انبار دقیق شمرده می‌شود.
+Wettbewerb | m | competition | رقابت | Der Wettbewerb unter den Anbietern wird immer härter. | Competition among providers is getting tougher. | رقابت میان عرضه‌کنندگان روزبه‌روز سخت‌تر می‌شود.
+erwirtschaften | verb | to generate, to earn (a profit) | (سود) به دست آوردن | Der Konzern konnte erstmals wieder Gewinne erwirtschaften. | The group was able to generate profits again for the first time. | شرکت بزرگ برای اولین بار دوباره توانست سود به دست آورد.
+Niederlassung | f | branch, branch office | شعبه، نمایندگی | Unsere Niederlassung in Leipzig sucht zwei Ingenieure. | Our branch in Leipzig is looking for two engineers. | شعبهٔ ما در لایپزیگ دو مهندس می‌خواهد.
+in Kauf nehmen | expr | to accept, to put up with | به جان خریدن، پذیرفتن (پیامد) | Für das schnelle Wachstum muss man Verluste in Kauf nehmen. | For rapid growth you have to accept losses. | برای رشد سریع باید زیان را به جان خرید.
+Geschäftsmodell | n | business model | مدل کسب‌وکار | Ihr Geschäftsmodell beruht auf monatlichen Abonnements. | Their business model is based on monthly subscriptions. | مدل کسب‌وکار آن‌ها بر اشتراک ماهانه استوار است.
+konjunkturell | adj | economic, cyclical | مربوط به چرخهٔ اقتصادی | Der Rückgang der Aufträge ist rein konjunkturell bedingt. | The drop in orders is purely due to the economic cycle. | کاهش سفارش‌ها صرفاً ناشی از وضع چرخهٔ اقتصادی است.
+Firmensitz | m | company headquarters, registered office | دفتر مرکزی شرکت | Der Firmensitz befindet sich seit 1990 in München. | The company headquarters have been in Munich since 1990. | دفتر مرکزی شرکت از سال ۱۹۹۰ در مونیخ است.
+Start-up | n | start-up | استارتاپ، شرکت نوپا | Ihr Start-up entwickelt eine App für Handwerker. | Their start-up is developing an app for tradespeople. | استارتاپ آن‌ها برنامه‌ای برای صنعتگران می‌سازد.
+Bankrott | m | bankruptcy, ruin | ورشکستگی | Die falschen Entscheidungen führten das Unternehmen in den Bankrott. | The wrong decisions drove the company into bankruptcy. | تصمیم‌های نادرست شرکت را به ورشکستگی کشاند.
+Marktlücke | f | gap in the market | جای خالی در بازار | Mit veganem Hundefutter hat er eine Marktlücke gefunden. | With vegan dog food he found a gap in the market. | او با غذای گیاهی برای سگ جای خالی‌ای در بازار پیدا کرد.
+abzweigen | verb | to set aside, to divert | کنار گذاشتن، برداشتن (بخشی از پول) | Jeden Monat zweigt sie etwas Geld für ihr Projekt ab. | Every month she sets aside some money for her project. | او هر ماه مقداری پول برای پروژه‌اش کنار می‌گذارد.
+Marktanteil | m | market share | سهم بازار | Der Marktanteil des Herstellers ist leicht gesunken. | The manufacturer's market share has fallen slightly. | سهم بازار این تولیدکننده کمی کم شده است.
+Umstrukturierung | f | restructuring | تغییر ساختار | Bei der Umstrukturierung fielen viele Stellen weg. | Many jobs were lost in the restructuring. | در تغییر ساختار شغل‌های زیادی حذف شد.
+Inhaber | m | owner, proprietor | صاحب، مالک | Der Inhaber des Cafés steht selbst hinter der Theke. | The owner of the café stands behind the counter himself. | صاحب کافه خودش پشت پیشخوان می‌ایستد.
+Auftragslage | f | order situation, order books | وضعیت سفارش‌ها | Dank der guten Auftragslage stellt der Betrieb neu ein. | Thanks to healthy order books the firm is hiring. | به لطف سفارش‌های زیاد، کارگاه نیروی تازه استخدام می‌کند.

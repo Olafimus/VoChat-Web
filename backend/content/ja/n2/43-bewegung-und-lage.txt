@@ -1,0 +1,48 @@
+title: Verben: Bewegung und Lage | Verbs: movement and position | فعل‌ها: حرکت و وضعیت
+description: Du kannst beschreiben, wie Dinge sich bewegen, kaputtgehen, sich stauen oder stapeln. | You can describe how things move, break, clog or pile up. | شما می‌توانید توصیف کنید که اشیا چگونه حرکت می‌کنند، خراب می‌شوند، گیر می‌کنند یا روی هم جمع می‌شوند.
+== sentences
+自転車で走っていて、電柱にぶつかりました。 | Ich bin mit dem Rad gegen einen Strommast gefahren. | I was cycling and ran into a utility pole.
+雨水が川からあふれました。 | Das Regenwasser ließ den Fluss über die Ufer treten. | The rainwater overflowed from the river.
+机の上に本を何冊も重ねました。 | Ich habe mehrere Bücher auf dem Schreibtisch gestapelt. | I piled several books on the desk.
+木の枝に服が引っ掛かって、破れました。 | Meine Kleidung blieb an einem Ast hängen und riss. | My clothes caught on a branch and tore.
+ボールが道に転がって行きました。 | Der Ball ist auf die Straße gerollt. | The ball rolled out into the road.
+ストレスが溜まったら、少し休みましょう。 | Wenn sich Stress anstaut, sollte man kurz pausieren. | When stress builds up, let's take a little rest.
+== words
+ぶつかる | ぶつかる | verb | zusammenstoßen | to collide, to bump into | برخورد کردن | 角でトラックとバスがぶつかりました。 | An der Ecke sind ein Laster und ein Bus zusammengestoßen. | A truck and a bus collided at the corner.
+傾く | かたむく | verb | sich neigen | to tilt, to lean | کج شدن | 地震で古い家が少し傾きました。 | Durch das Erdbeben steht das alte Haus etwas schief. | The old house tilted a little in the earthquake.
+潰す | つぶす | verb | zerdrücken | to crush, to mash | له کردن | 空き缶は潰してから捨ててください。 | Drücken Sie leere Dosen bitte vor dem Wegwerfen zusammen. | Please crush empty cans before throwing them away.
+湧く | わく | verb | hervorquellen | to spring up, to well up | جوشیدن | この山ではきれいな水が湧いています。 | Auf diesem Berg quillt sauberes Wasser hervor. | Clear water springs up on this mountain.
+外れる | はずれる | verb | abgehen, sich lösen, danebenliegen | to come off, to be wrong | جدا شدن | シャツのボタンが外れています。 | Ein Knopf an Ihrem Hemd ist offen. | A button on your shirt has come undone.
+積む | つむ | verb | aufladen, stapeln | to load, to stack | بار زدن | トラックに荷物を積みました。 | Ich habe das Gepäck auf den Laster geladen. | I loaded the luggage onto the truck.
+引っ込む | ひっこむ | verb | sich zurückziehen | to draw back, to retreat | تو رفتن | かめは驚くと頭が引っ込みます。 | Wenn die Schildkröte erschrickt, zieht sich ihr Kopf zurück. | A turtle's head draws back when it is startled.
+余る | あまる | verb | übrig bleiben | to be left over | اضافه آمدن | 料理を作りすぎて、たくさん余りました。 | Ich habe zu viel gekocht, und es ist viel übrig geblieben. | I cooked too much and a lot was left over.
+裂く | さく | verb | zerreißen, aufschlitzen | to tear, to split | جر دادن | 古い布を裂いて、ひもを作りました。 | Ich habe altes Tuch zerrissen und Schnüre daraus gemacht. | I tore up old cloth and made strings from it.
+塞ぐ | ふさぐ | verb | verstopfen, versperren | to block, to cover | بستن | 大きな車が道を塞いでいます。 | Ein großer Wagen versperrt den Weg. | A large vehicle is blocking the road.
+流行る | はやる | verb | in Mode sein, grassieren | to be popular, to be going around | مد شدن | 今、学校でかぜが流行っています。 | Gerade geht in der Schule eine Erkältung um. | A cold is going around at school now.
+転がす | ころがす | verb | rollen (etwas) | to roll | غلتاندن | 子供が雪の玉を転がしています。 | Das Kind rollt eine Schneekugel. | The child is rolling a snowball.
+重たい | おもたい | adj | schwer | heavy | سنگین | このかばんは重たくて持てません。 | Diese Tasche ist so schwer, dass ich sie nicht tragen kann. | This bag is so heavy that I can't carry it.
+突く | つく | verb | stoßen, stechen | to poke, to thrust | سیخونک زدن | 棒で地面を突いてみました。 | Ich habe mit einem Stock in den Boden gestoßen. | I poked the ground with a stick.
+詰まる | つまる | verb | verstopft sein | to be clogged | گرفتن | 風邪で鼻が詰まっています。 | Durch die Erkältung ist meine Nase verstopft. | My nose is blocked from a cold.
+崩れる | くずれる | verb | einstürzen, abrutschen | to collapse, to crumble | فرو ریختن | 大雨で山の道が崩れました。 | Durch den Starkregen ist der Bergweg abgerutscht. | The mountain road collapsed in the heavy rain.
+退ける | どける | verb | beiseiteschaffen | to move out of the way | کنار زدن | 通れないので、その箱を退けてください。 | Ich komme nicht durch, räumen Sie bitte die Kiste weg. | I can't get through, so please move that box.
+引っ繰り返す | ひっくりかえす | verb | umdrehen, umwerfen | to turn over, to overturn | برگرداندن | 魚が焼けたら引っ繰り返してください。 | Wenden Sie den Fisch, wenn eine Seite gebraten ist. | Turn the fish over once it is grilled.
+重なる | かさなる | verb | sich überschneiden, übereinanderliegen | to overlap, to pile up | هم‌زمان شدن | 仕事の予定と旅行が重なってしまいました。 | Die Reise fällt leider mit einem Arbeitstermin zusammen. | The trip unfortunately clashes with work plans.
+放る | ほうる | verb | werfen, schleudern | to throw, to toss | پرت کردن | 彼はかばんをソファーに放りました。 | Er hat die Tasche auf das Sofa geworfen. | He tossed his bag onto the sofa.
+破れる | やぶれる | verb | zerreißen (von selbst) | to get torn | پاره شدن | 紙の袋が破れて、りんごが落ちました。 | Die Papiertüte riss und die Äpfel fielen heraus. | The paper bag tore and the apples fell out.
+留まる | とまる | verb | sich niederlassen, hängen bleiben | to perch, to stay | نشستن (پرنده) | 鳥が窓の近くの枝に留まっています。 | Ein Vogel sitzt auf einem Ast nah am Fenster. | A bird is perched on a branch near the window.
+逸れる | それる | verb | abweichen, abschweifen | to stray, to veer off | منحرف شدن | 台風は東に逸れました。 | Der Taifun ist nach Osten abgedreht. | The typhoon veered off to the east.
+曲げる | まげる | verb | biegen, beugen | to bend | خم کردن | 膝をゆっくり曲げてください。 | Beugen Sie langsam die Knie. | Please bend your knees slowly.
+突っ込む | つっこむ | verb | hineinstecken, hineinrasen | to thrust into, to crash into | فرو کردن | 彼はポケットに手を突っ込んで歩いています。 | Er läuft mit den Händen in den Taschen. | He is walking with his hands stuffed in his pockets.
+塞がる | ふさがる | verb | besetzt sein, sich schließen | to be occupied, to be blocked | بند بودن | 荷物で両手が塞がっています。 | Ich habe mit dem Gepäck beide Hände voll. | My hands are both full with luggage.
+潰れる | つぶれる | verb | zerquetscht werden, pleitegehen | to be crushed, to go bankrupt | ورشکست شدن | 近所の本屋が潰れてしまいました。 | Die Buchhandlung in der Nachbarschaft ist pleitegegangen. | The neighbourhood bookshop went out of business.
+あふれる | あふれる | verb | überlaufen | to overflow | لبریز شدن | お風呂のお湯があふれています。 | Das Badewasser läuft über. | The bath water is overflowing.
+引っ繰り返る | ひっくりかえる | verb | umkippen | to tip over, to flip | واژگون شدن | 強い波で船が引っ繰り返りました。 | Eine starke Welle hat das Boot zum Kentern gebracht. | The boat capsized in the strong waves.
+退く | どく | verb | aus dem Weg gehen | to step aside | کنار رفتن | 車が来るから、そこを退いてください。 | Da kommt ein Auto, gehen Sie bitte dort weg. | A car is coming, so please step out of the way.
+重ねる | かさねる | verb | aufeinanderlegen | to stack, to layer | روی هم گذاشتن | 洗ったお皿を重ねて、棚に入れます。 | Ich stapele die gespülten Teller und räume sie ins Regal. | I stack the washed plates and put them on the shelf.
+放れる | はなれる | verb | sich losreißen, freikommen | to get loose | رها شدن | 犬がひもから放れて走り出しました。 | Der Hund hat sich von der Leine losgerissen und ist losgerannt. | The dog got loose from the leash and ran off.
+崩す | くずす | verb | niederreißen, (Gesundheit) angreifen | to tear down, to ruin | خراب کردن | 無理をして体の調子を崩しました。 | Ich habe mich übernommen und meine Gesundheit angegriffen. | I overdid it and ruined my health.
+引っ掛かる | ひっかかる | verb | hängen bleiben | to get caught | گیر کردن | 凧が電線に引っ掛かっています。 | Der Drachen hängt in der Stromleitung. | The kite is caught in the power lines.
+溜まる | たまる | verb | sich ansammeln | to accumulate | جمع شدن | 棚の上にほこりが溜まっています。 | Auf dem Regal hat sich Staub angesammelt. | Dust has collected on top of the shelf.
+ぶつける | ぶつける | verb | anstoßen, werfen gegen | to hit, to bang | کوبیدن | ドアに頭をぶつけました。 | Ich habe mir den Kopf an der Tür gestoßen. | I hit my head on the door.
+釣り合う | つりあう | verb | im Gleichgewicht sein, zueinander passen | to balance, to match | متعادل بودن | 給料と仕事の量が釣り合っていません。 | Das Gehalt steht in keinem Verhältnis zur Arbeitsmenge. | The pay does not match the amount of work.
+転がる | ころがる | verb | rollen, kullern | to roll, to tumble | غلت خوردن | 坂の上から石が転がって来ました。 | Ein Stein kam den Hang heruntergerollt. | A stone came rolling down the slope.

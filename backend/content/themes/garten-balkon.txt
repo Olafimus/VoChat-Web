@@ -1,0 +1,40 @@
+group: haushalt
+title: Garten und Balkon | Garden and balcony | باغچه و بالکن
+description: Säen, gießen, schneiden und draußen sitzen. | Sowing, watering, pruning and sitting outside. | کاشتن، آبیاری، هرس کردن و نشستن در فضای باز.
+langs: de, en, fa, ja
+== words
+Garten | m | A1 | garden | A1 | باغ | bāq | A1 | 庭 | にわ | N5
+Balkon | m | A2 | balcony | A2 | بالکن | bālkon | A2 | ベランダ | ベランダ | N3
+Terrasse | f | B1 | terrace | B1 | تراس | terās | B1 | テラス | テラス | N2
+Beet | n | B2 | flower bed | B2 | باغچه | bāqče | B1 | 花壇 | かだん | N1
+Rasen | m | B1 | lawn | B1 | چمن | čaman | B1 | 芝生 | しばふ | N2
+Erde | f | A2 | soil | B1 | خاک | xāk | A2 | 土 | つち | N3
+Samen | m | B2 | seed | B1 | بذر | bazr | B2 | 種 | たね | N3
+Setzling | m | C1 | seedling | C1 | نشا | našā | C1 | 苗 | なえ | N1
+Blumentopf | m | B1 | flowerpot | B1 | گلدان | goldān | A2 | 植木鉢 | うえきばち | N1
+Gießkanne | f | B2 | watering can | B2 | آبپاش | ābpāš | B2 | じょうろ | じょうろ | N1
+Gartenschlauch | m | C1 | garden hose | B2 | شلنگ | šelang | B1 | ホース | ホース | N2
+Spaten | m | C1 | spade | B2 | بیل | bil | B1 | シャベル | シャベル | N1
+Rechen | m | C1 | rake | C1 | شن‌کش | šenkeš | C1 | 熊手 | くまで | N1
+Gartenschere | f | C1 | pruning shears | C1 | قیچی باغبانی | qeyči-ye bāqbāni | B2 | 剪定ばさみ | せんていばさみ | N1
+Rasenmäher | m | B2 | lawnmower | B2 | ماشین چمن‌زنی | māšin-e čamanzani | B2 | 芝刈り機 | しばかりき | N1
+Dünger | m | B2 | fertilizer | B2 | کود | kud | B1 | 肥料 | ひりょう | N1
+Unkraut | n | B2 | weeds | B2 | علف هرز | alaf-e harz | B2 | 雑草 | ざっそう | N1
+Hecke | f | C1 | hedge | B2 | پرچین | parčin | C1 | 生け垣 | いけがき | N1
+Zaun | m | B1 | fence | B1 | حصار | hesār | B2 | 柵 | さく | N1
+Liegestuhl | m | B2 | deckchair | C1 | صندلی راحتی تاشو | sandali-ye rāhati-ye tāšo | B2 | デッキチェア | デッキチェア | N1
+Sonnenschirm | m | B1 | parasol | B2 | سایه‌بان | sāyebān | B2 | パラソル | パラソル | N2
+Grill | m | B1 | barbecue | B1 | منقل | manqal | B1 | バーベキューコンロ | バーベキューコンロ | N2
+gießen | verb | A2 | water | B1 | آبیاری کردن | ābyāri kardan | B2 | 水やりをする | みずやりをする | N3
+säen | verb | B2 | sow | C1 | بذر پاشیدن | bazr pāšidan | B2 | 種をまく | たねをまく | N2
+pflanzen | verb | B1 | plant | B1 | کاشتن | kāštan | A2 | 植える | うえる | N3
+umtopfen | verb | C1 | repot | C2 | گلدان عوض کردن | goldān avaz kardan | B2 | 植え替える | うえかえる | N1
+düngen | verb | C1 | fertilize | C1 | کود دادن | kud dādan | B2 | 肥料をやる | ひりょうをやる | N1
+jäten | verb | C1 | weed | C1 | علف هرز کندن | alaf-e harz kandan | B2 | 草むしりをする | くさむしりをする | N1
+mähen | verb | B2 | mow | B2 | چمن زدن | čaman zadan | B2 | 芝を刈る | しばをかる | N1
+beschneiden | verb | C1 | prune | C1 | هرس کردن | haras kardan | C1 | 剪定する | せんていする | N1
+ernten | verb | B2 | harvest | B2 | برداشت کردن | bardāšt kardan | B2 | 収穫する | しゅうかくする | N2
+wachsen | verb | A2 | grow | A2 | رشد کردن | rošd kardan | B1 | 育つ | そだつ | N3
+blühen | verb | B1 | bloom | B2 | گل دادن | gol dādan | B1 | 咲く | さく | N4
+verwelken | verb | C1 | wilt | C1 | پژمردن | pažmordan | C1 | 枯れる | かれる | N2
+grillen | verb | A2 | have a barbecue | B1 | کباب کردن | kabāb kardan | A2 | バーベキューをする | バーベキューをする | N3

@@ -1,0 +1,38 @@
+group: alltag
+title: Im Supermarkt | At the supermarket | در سوپرمارکت
+description: Einkaufswagen, Kasse, Pfand und Angebote – vom Regal bis zum Bezahlen. | Trolley, checkout, deposit and special offers, from shelf to payment. | چرخ خرید، صندوق، پول گرو و حراج، از قفسه تا پرداخت.
+langs: de, en, fa, ja
+== words
+einkaufen | verb | A1 | shop | A2 | خرید کردن | xarid kardan | A1 | 買い物をする | かいものをする | N5
+bezahlen | verb | A1 | pay | A2 | پرداخت کردن | pardāxt kardan | B1 | 支払う | しはらう | N3
+wiegen | verb | B1 | weigh | B1 | وزن کردن | vazn kardan | B1 | 量る | はかる | N2
+einpacken | verb | B1 | bag | B2 | در کیسه گذاشتن | dar kise gozāštan | B1 | 袋に詰める | ふくろにつめる | N2
+sich anstellen | verb | B2 | queue | B2 | در صف ایستادن | dar saf istādan | B1 | 列に並ぶ | れつにならぶ | N3
+einscannen | verb | B2 | scan | B2 | اسکن کردن | eskan kardan | B1 | スキャンする | スキャンする | N2
+nachfüllen | verb | B2 | restock | C1 | دوباره پر کردن | dobāre por kardan | B2 | 補充する | ほじゅうする | N1
+vergleichen | verb | B1 | compare | B1 | مقایسه کردن | moqāyese kardan | B1 | 比べる | くらべる | N3
+ausverkauft sein | verb | B1 | be sold out | B2 | تمام شده بودن | tamām šode budan | A2 | 売り切れる | うりきれる | N2
+ablaufen | verb | B2 | expire | B2 | منقضی شدن | monqazi šodan | B2 | 賞味期限が切れる | しょうみきげんがきれる | N1
+Einkaufswagen | m | A2 | trolley | B1 | چرخ خرید | čarx-e xarid | B1 | カート | カート | N3
+Einkaufskorb | m | A2 | shopping basket | B1 | سبد خرید | sabad-e xarid | A2 | 買い物かご | かいものかご | N2
+Einkaufszettel | m | A2 | shopping list | A2 | فهرست خرید | fehrest-e xarid | B1 | 買い物リスト | かいものリスト | N3
+Kasse | f | A1 | checkout | B1 | صندوق | sanduq | B1 | レジ | レジ | N4
+Kassierer | m | B1 | cashier | B1 | صندوقدار | sanduqdār | B1 | レジ係 | レジがかり | N2
+Kassenzettel | m | B1 | receipt | B1 | رسید | resid | B1 | レシート | レシート | N3
+Regal | n | B1 | shelf | B1 | قفسه | qafase | B1 | 棚 | たな | N3
+Gang | m | B2 | aisle | B2 | راهرو | rāhrow | B1 | 通路 | つうろ | N2
+Tiefkühltruhe | f | B2 | chest freezer | C1 | فریزر صندوقی | ferizer-e sanduqi | C1 | 冷凍ケース | れいとうケース | N1
+Frischetheke | f | C1 | fresh food counter | C1 | پیشخوان مواد تازه | pišxān-e mavādd-e tāze | C1 | 対面販売コーナー | たいめんはんばいコーナー | N1
+Sonderangebot | n | A2 | special offer | B1 | فروش ویژه | foruš-e viže | B1 | 特売 | とくばい | N2
+Pfand | n | B1 | deposit | B2 | پول گرو | pul-e gerow | B2 | デポジット | デポジット | N1
+Leergut | n | C1 | empty bottles | B2 | بطری خالی | botri-ye xāli | B1 | 空き瓶 | あきびん | N1
+Mindesthaltbarkeitsdatum | n | B2 | best-before date | C1 | تاریخ انقضا | tārix-e enqezā | B1 | 賞味期限 | しょうみきげん | N2
+Tüte | f | A2 | carrier bag | B1 | کیسه | kise | A2 | レジ袋 | レジぶくろ | N2
+Pfund | n | A2 | pound | A2 | نیم کیلو | nim kilo | A2 | 五百グラム | ごひゃくグラム | N5
+Dose | f | A2 | can | A2 | قوطی | quti | B1 | 缶 | かん | N3
+Glas | n | A2 | jar | B1 | شیشه | šiše | A2 | 瓶 | びん | N3
+Packung | f | A2 | packet | A2 | بسته | baste | A2 | パック | パック | N3
+Kiste | f | B1 | crate | B2 | جعبه | ja'be | A2 | 箱 | はこ | N4
+Filiale | f | B2 | branch | B2 | شعبه | šo'be | B1 | 支店 | してん | N2
+Selbstbedienungskasse | f | B2 | self-checkout | B2 | صندوق خودپرداز | sanduq-e xod-pardāz | C1 | セルフレジ | セルフレジ | N2
+haltbar | adj | B2 | long-life | C1 | ماندگار | māndegār | B2 | 日持ちする | ひもちする | N1

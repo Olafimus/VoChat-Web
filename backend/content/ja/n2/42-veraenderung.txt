@@ -1,0 +1,48 @@
+title: Verben: Zunehmen, Abnehmen, Verändern | Verbs: increasing, decreasing, changing | فعل‌ها: افزایش، کاهش و تغییر
+description: Du kannst beschreiben, wie etwas wächst, schrumpft oder sich verändert. | You can describe how something grows, shrinks or changes. | شما می‌توانید توصیف کنید که چیزی چگونه رشد می‌کند، کوچک می‌شود یا تغییر می‌کند.
+== sentences
+会社は社員の数を増やすことにしました。 | Die Firma hat beschlossen, die Zahl der Angestellten zu erhöhen. | The company decided to increase the number of employees.
+洗ったら、セーターが縮んでしまいました。 | Beim Waschen ist der Pullover eingelaufen. | The sweater shrank in the wash.
+携帯電話は世界中に普及しています。 | Das Handy ist weltweit verbreitet. | Mobile phones are widespread all over the world.
+気温は三十度を超えました。 | Die Temperatur ist über dreißig Grad gestiegen. | The temperature went over thirty degrees.
+砂糖はお湯によく溶け込みます。 | Zucker löst sich gut in heißem Wasser auf. | Sugar dissolves well into hot water.
+古い家を改造して、店にしました。 | Wir haben ein altes Haus umgebaut und einen Laden daraus gemacht. | We remodelled an old house and turned it into a shop.
+== words
+増やす | ふやす | verb | erhöhen, vermehren | to increase | زیاد کردن | 来年は勉強の時間を増やしたいです。 | Nächstes Jahr möchte ich mehr Zeit zum Lernen nehmen. | Next year I want to increase my study time.
+固い | かたい | adj | hart, fest | hard, firm | سفت | このパンは固くて食べにくいです。 | Dieses Brot ist hart und schwer zu essen. | This bread is hard and difficult to eat.
+低下 | ていか | noun | Sinken, Nachlassen | decline, drop | افت | 年を取ると、体力が低下します。 | Mit dem Alter lässt die Körperkraft nach. | Physical strength declines with age.
+尖る | とがる | verb | spitz sein | to be pointed | نوک‌تیز بودن | この鉛筆は先が尖っています。 | Dieser Bleistift ist spitz. | This pencil has a sharp point.
+普及 | ふきゅう | noun | Verbreitung | spread, diffusion | فراگیر شدن | 電気自動車の普及には時間がかかります。 | Die Verbreitung von Elektroautos braucht Zeit. | The spread of electric cars takes time.
+広げる | ひろげる | verb | ausbreiten, verbreitern | to spread out, to widen | پهن کردن | テーブルの上に地図を広げました。 | Ich habe die Karte auf dem Tisch ausgebreitet. | I spread out the map on the table.
+代える | かえる | verb | ersetzen durch | to substitute | جایگزین کردن | 挨拶に代えて、手紙を送ります。 | Anstelle eines Grußworts schicke ich einen Brief. | I send a letter in place of a greeting.
+縮小 | しゅくしょう | noun | Verkleinerung, Kürzung | reduction | کوچک‌سازی | 会社は来年、工場を縮小する予定です。 | Die Firma will nächstes Jahr das Werk verkleinern. | The company plans to downsize the factory next year.
+混ざる | まざる | verb | sich vermischen | to be mixed | قاطی شدن | この米には小さい石が混ざっています。 | In diesem Reis sind kleine Steine. | There are small stones mixed into this rice.
+超える | こえる | verb | überschreiten | to exceed | فراتر رفتن | 参加者は百人を超えました。 | Es waren mehr als hundert Teilnehmende. | There were over a hundred participants.
+膨らむ | ふくらむ | verb | anschwellen, sich aufblähen | to swell, to expand | باد کردن | パンがオーブンの中で大きく膨らみました。 | Das Brot ist im Ofen kräftig aufgegangen. | The bread rose a lot in the oven.
+拡充 | かくじゅう | noun | Ausbau, Erweiterung | expansion | گسترش | 市は図書館の拡充を決めました。 | Die Stadt hat den Ausbau der Bibliothek beschlossen. | The city decided to expand the library.
+殖える | ふえる | verb | sich vermehren | to multiply, to grow | تکثیر شدن | 銀行に預けたお金が少しずつ殖えています。 | Das Geld auf der Bank wird nach und nach mehr. | The money in the bank is gradually growing.
+凹む | へこむ | verb | eingedellt werden | to be dented | فرو رفتن | ぶつかって、車のドアが凹みました。 | Durch den Zusammenstoß hat die Autotür eine Delle bekommen. | The car door got dented in the collision.
+改める | あらためる | verb | ändern, verbessern | to revise, to reform | اصلاح کردن | 悪い習慣は早く改めたほうがいいです。 | Schlechte Gewohnheiten sollte man früh ablegen. | You should correct bad habits early.
+縮れる | ちぢれる | verb | sich kräuseln | to curl, to be frizzy | فر خوردن | 雨の日は髪の毛が縮れます。 | An Regentagen kräuseln sich meine Haare. | My hair gets frizzy on rainy days.
+交替 | こうたい | noun | Ablösung, Abwechseln | shift, taking turns | نوبت عوض کردن | 二人は交替で運転しました。 | Die beiden sind abwechselnd gefahren. | The two took turns driving.
+激増 | げきぞう | noun | sprunghafter Anstieg | sharp increase | افزایش شدید | この町では観光客が激増しています。 | In dieser Stadt steigt die Zahl der Touristen sprunghaft. | Tourists are increasing sharply in this town.
+高める | たかめる | verb | steigern, erhöhen | to raise, to enhance | بالا بردن | この練習は集中力を高めます。 | Diese Übung steigert die Konzentration. | This exercise improves concentration.
+交じる | まじる | verb | sich daruntermischen | to be mingled with | آمیخته بودن | 彼の髪には白いものが交じっています。 | In seine Haare mischt sich schon Grau. | There is some grey mixed in his hair.
+固まる | かたまる | verb | fest werden | to harden, to set | سفت شدن | このゼリーは冷やすと固まります。 | Dieses Gelee wird beim Kühlen fest. | This jelly sets when chilled.
+縮める | ちぢめる | verb | verkürzen | to shorten | کوتاه کردن | 新しい道路は通勤の時間を縮めました。 | Die neue Straße hat den Arbeitsweg verkürzt. | The new road has shortened the commute.
+超す | こす | verb | übersteigen | to go over | گذشتن از | 祖母は九十歳を超しています。 | Meine Großmutter ist über neunzig. | My grandmother is over ninety.
+循環 | じゅんかん | noun | Kreislauf, Zirkulation | circulation, cycle | گردش | お風呂に入ると、血液の循環がよくなります。 | Ein Bad regt den Blutkreislauf an. | Taking a bath improves blood circulation.
+代る | かわる | verb | an jemandes Stelle treten | to take the place of | جای کسی را گرفتن | 父に代って私がお礼を言います。 | Ich bedanke mich an Stelle meines Vaters. | I will thank you on behalf of my father.
+拡張 | かくちょう | noun | Erweiterung, Verbreiterung | extension, widening | توسعه | 駅前の道路の拡張工事が始まりました。 | Die Straße vor dem Bahnhof wird jetzt verbreitert. | Work to widen the road in front of the station has begun.
+膨らます | ふくらます | verb | aufblasen | to inflate | باد کردن | 子供たちは風船を膨らましています。 | Die Kinder blasen Luftballons auf. | The children are blowing up balloons.
+下降 | かこう | noun | Abstieg, Sinken | descent, fall | سیر نزولی | 飛行機はゆっくり下降し始めました。 | Das Flugzeug begann langsam zu sinken. | The plane slowly began to descend.
+強化 | きょうか | noun | Verstärkung | strengthening | تقویت | 警察は町の安全を強化しています。 | Die Polizei verstärkt die Sicherheit in der Stadt. | The police are strengthening safety in the town.
+殖やす | ふやす | verb | vermehren | to increase, to breed | تکثیر کردن | この花は株を分けて殖やします。 | Diese Blume vermehrt man durch Teilen. | You propagate this flower by dividing it.
+改造 | かいぞう | noun | Umbau | remodelling | بازسازی | 台所の改造には一週間かかります。 | Der Umbau der Küche dauert eine Woche. | Remodelling the kitchen takes a week.
+深まる | ふかまる | verb | sich vertiefen | to deepen | عمیق‌تر شدن | 話し合いで、お互いの理解が深まりました。 | Durch das Gespräch wuchs das gegenseitige Verständnis. | The talk deepened our mutual understanding.
+広める | ひろめる | verb | verbreiten | to spread, to popularize | رواج دادن | 彼は日本の文化を海外に広めています。 | Er macht die japanische Kultur im Ausland bekannt. | He is spreading Japanese culture abroad.
+混じる | まじる | verb | sich hineinmischen (Stoffe, Klänge) | to be mixed in | مخلوط بودن | 雨に雪が混じってきました。 | In den Regen mischt sich jetzt Schnee. | Snow has started to mix in with the rain.
+縮む | ちぢむ | verb | einlaufen, schrumpfen | to shrink | آب رفتن | 綿のシャツは洗うと少し縮みます。 | Baumwollhemden laufen beim Waschen etwas ein. | Cotton shirts shrink a little when washed.
+増大 | ぞうだい | noun | Zunahme, Anwachsen | increase, growth | افزایش | 電気の需要の増大が問題になっています。 | Der wachsende Strombedarf wird zum Problem. | The growing demand for electricity is becoming a problem.
+溶け込む | とけこむ | verb | sich auflösen, sich einleben | to melt into, to fit in | حل شدن، جا افتادن | 彼はすぐ新しいクラスに溶け込みました。 | Er hat sich schnell in die neue Klasse eingelebt. | He quickly fitted into the new class.
+交ざる | まざる | verb | sich (darunter)mischen | to be mixed among | قاطی بودن | 大人の中に子供が一人交ざっていました。 | Unter den Erwachsenen war auch ein Kind. | There was one child among the adults.

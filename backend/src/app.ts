@@ -23,7 +23,8 @@ import { normalizeTtsText, Tts } from "./tts.js";
 import { notifications } from "./notifications.js";
 import { logAudit } from "./audit.js";
 import { z } from "zod";
-import { getSeedJob, seedOverview, SeedJobError, startSeedJob } from "./seeds/jobs.js";
+import { resetDatabase } from "./reset.js";
+import { autoImportSnapshot, getSeedJob, seedOverview, SeedJobError, startSeedJob, withoutSeedJobs } from "./seeds/jobs.js";
 import { streamSSE } from "hono/streaming";
 import {
   chatMediaByFile,
@@ -45,7 +46,8 @@ import {
 } from "./chat.js";
 import { signMedia, verifyMediaSignature } from "./users.js";
 import { Readable } from "node:stream";
-import { createGzip } from "node:zlib";
+import { createGzip, gunzipSync } from "node:zlib";
+import { Packs } from "./packs.js";
 import { snapshotLines } from "./snapshot.js";
 import { deleteRecording, MAX_RECORDING_BYTES, recordingByFile, recordingOwner, recordingsFor, saveRecording } from "./recordings.js";
 import { createUser, findUserByEmail, loadProfile, authResponse, setAvatarSecret, verifyAvatarSignature } from "./users.js";
@@ -96,6 +98,8 @@ export interface AppOptions {
   chatHub?: ChatHub;
   /** E-Mail-Versand (Standard: ausgeschaltet). */
   mail?: MailService;
+  /** Ordner für gebaute Offline-Pakete; `null` (Standard): nur im Speicher. */
+  packCacheDir?: string | null;
 }
 
 const LOGIN_WINDOW_MS = 15 * 60 * 1000;
@@ -114,6 +118,7 @@ export function createApp({
   tts = new Tts(),
   chatHub = new ChatHub(),
   mail = new MailService(null),
+  packCacheDir = null,
 }: AppOptions): Hono {
   const app = new Hono();
   if (appSecret) setAvatarSecret(appSecret);
@@ -149,7 +154,7 @@ export function createApp({
       return c.json({ error: "email already registered" }, 409); // gleichzeitige Registrierung
     }
     const token = await createSession(db, userId, now());
-    mail.sendLater(mail.welcome(email, parsed.data.name.trim()));
+    mail.sendLater(mail.welcome(email, parsed.data.name.trim(), parsed.data.nativeLang));
     return c.json(authResponse(token, (await loadProfile(db, userId))!), 201);
   });
 
@@ -193,7 +198,7 @@ export function createApp({
     const user = await findUserByEmail(db, email);
     if (user && user.disabled_at === null) {
       const token = await createPasswordReset(db, user.id, now());
-      mail.sendLater(mail.passwordReset(email, user.name, token, RESET_TTL_MS / 60_000));
+      mail.sendLater(mail.passwordReset(email, user.name, token, RESET_TTL_MS / 60_000, user.native_lang));
     }
     return c.json({ ok: true });
   });
@@ -388,12 +393,12 @@ export function createApp({
 
   /** Wörter aus einem Text (Chat-Nachricht, eingefügter Text) gegen das Wörterbuch abgleichen. */
   app.post("/dictionary/extract", publicLimit, jsonLimit(256 * 1024), async (c) => {
-    const body = (await c.req.json().catch(() => null)) as { lang?: string; text?: string } | null;
+    const body = (await c.req.json().catch(() => null)) as { lang?: string; text?: string; suggest?: boolean } | null;
     if (!body || !isLangCode(body.lang ?? "") || typeof body.text !== "string" || body.text.length > 100_000) {
       return c.json({ error: "invalid input" }, 400);
     }
     const nativeLang = nativeParam(c.req.query("native"));
-    return c.json(await extractWords(db, body.lang as LangCode, body.text, nativeLang));
+    return c.json(await extractWords(db, body.lang as LangCode, body.text, nativeLang, undefined, body.suggest === true));
   });
 
   /** Wörter zu Wörterbuch-Einträgen auflösen (automatisches Verknüpfen eigener Vokabeln und Sammlungen). */
@@ -946,7 +951,7 @@ export function createApp({
     else await revokeRole(db, target.id, role, lang ?? "");
     if (grant !== has) {
       await audit(c, grant ? "admin.role_grant" : "admin.role_revoke", target.id, { role, lang });
-      mail.sendLater(mail.roleChanged(target.email, target.name, role, lang ?? "", grant));
+      mail.sendLater(mail.roleChanged(target.email, target.name, role, lang ?? "", grant, target.nativeLang));
     }
     return c.json({ ok: true, roles: await rolesOf(db, target.id) }, grant ? 201 : 200);
   };
@@ -983,7 +988,7 @@ export function createApp({
       if (disabled && target.id === currentUserId(c)) return c.json({ error: "cannot disable yourself" }, 409);
       await setDisabled(db, target.id, disabled, now());
       await audit(c, disabled ? "admin.user_disable" : "admin.user_enable", target.id);
-      mail.sendLater(mail.accountStatus(target.email, target.name, disabled));
+      mail.sendLater(mail.accountStatus(target.email, target.name, disabled, target.nativeLang));
     }
     if (name !== undefined && name !== target.name) {
       await db.run("UPDATE users SET name = ? WHERE id = ?", [name, target.id]);
@@ -1026,7 +1031,7 @@ export function createApp({
     if (!target) return c.json({ error: "not found" }, 404);
     if (target.disabledAt !== null) return c.json({ error: "account disabled" }, 409);
     const token = await createPasswordReset(db, target.id, now());
-    const sent = await mail.send(mail.passwordReset(target.email, target.name, token, RESET_TTL_MS / 60_000));
+    const sent = await mail.send(mail.passwordReset(target.email, target.name, token, RESET_TTL_MS / 60_000, target.nativeLang));
     if (!sent.ok) return c.json({ error: "mail failed", detail: sent.error }, 502);
     await audit(c, "admin.password_reset_mail", target.id);
     return c.json({ ok: true });
@@ -1052,7 +1057,8 @@ export function createApp({
     if (!parsed.success) return c.json({ error: "invalid input" }, 400);
     if (!mail.enabled) return c.json({ error: "mail not configured" }, 503);
     const me = await loadProfile(db, currentUserId(c));
-    const sent = await mail.send(mail.test(parsed.data.to, me?.name ?? "Admin"));
+    const recipient = await findUserByEmail(db, parsed.data.to.toLowerCase());
+    const sent = await mail.send(mail.test(parsed.data.to, me?.name ?? "Admin", recipient?.native_lang));
     return sent.ok ? c.json({ ok: true }) : c.json({ error: "mail failed", detail: sent.error }, 502);
   });
 
@@ -1080,6 +1086,24 @@ export function createApp({
     }
   });
 
+  // ---- Admin: Datenbank zurücksetzen (alles löschen, Initial-Datenbank einspielen) ----
+  const wipeLimit = rateLimit({ windowMs: 15 * 60_000, max: 5, trustProxy, name: "db-reset" });
+  app.post("/admin/reset", wipeLimit, async (c) => {
+    const parsed = z.object({ password: z.string().min(1).max(200) }).safeParse(await c.req.json().catch(() => null));
+    if (!parsed.success) return c.json({ error: "invalid input" }, 400);
+    const adminId = currentUserId(c);
+    const own = await db.get<{ password_hash: string }>("SELECT password_hash FROM users WHERE id = ?", [adminId]);
+    if (!own || !(await verifyPassword(parsed.data.password, own.password_hash))) return c.json({ error: "wrong password" }, 403);
+    try {
+      await withoutSeedJobs(() => resetDatabase(db, { initialAdmin: null, keepAdminId: adminId, media, now: now() }));
+    } catch (err) {
+      if (err instanceof SeedJobError) return c.json({ error: "a seed job is already running" }, 409);
+      throw err;
+    }
+    // Ohne Snapshot bleibt das Wörterbuch leer; der Admin baut es dann unter „Daten“ auf.
+    return c.json({ ok: true, refilling: (await autoImportSnapshot(db)) !== null });
+  });
+
   // ---- Admin: Inhalts-Snapshot (Wörterbuch + öffentliche Sammlungen, ohne Nutzer) herunterladen ----
   // Browser-Downloads schicken keinen Authorization-Header: der Admin holt sich einen kurzlebigen signierten Link.
   app.post("/admin/content-snapshot/link", async (c) => {
@@ -1102,6 +1126,46 @@ export function createApp({
         "cache-control": "no-store",
       },
     });
+  });
+
+  // ---- Wörterbuch-Pakete zum Offline-Laden (öffentlich) ----------------
+  const packs = new Packs(db, packCacheDir);
+  /** Fertig komprimiertes JSON; ohne gzip-Unterstützung des Clients entpackt. */
+  const sendGzip = (c: Context, data: Buffer, cacheControl: string) => {
+    const accepts = /\bgzip\b/.test(c.req.header("accept-encoding") ?? "");
+    c.header("content-type", "application/json; charset=utf-8");
+    c.header("cache-control", cacheControl);
+    c.header("vary", "Accept-Encoding", { append: true });
+    if (accepts) c.header("content-encoding", "gzip");
+    return c.body(new Uint8Array(accepts ? data : gunzipSync(data)));
+  };
+
+  app.get("/packs", publicLimit, async (c) => {
+    c.header("cache-control", "no-cache");
+    return c.json(await packs.list(nativeParam(c.req.query("native"))));
+  });
+
+  app.get("/packs/:lang/parts/:n", publicLimit, async (c) => {
+    const lang = c.req.param("lang");
+    if (!isLangCode(lang)) return c.json({ error: "invalid input" }, 400);
+    const found = await packs.part(lang, nativeParam(c.req.query("native")), Number(c.req.query("v")), Number(c.req.param("n")));
+    if (!found) return c.json({ error: "not found" }, 404);
+    if ("conflict" in found) return c.json({ error: "version outdated", version: found.conflict }, 409);
+    return sendGzip(c, found.gzip, "public, max-age=31536000, immutable");
+  });
+
+  app.get("/packs/:lang/changes", publicLimit, async (c) => {
+    const lang = c.req.param("lang");
+    const since = Number(c.req.query("since"));
+    if (!isLangCode(lang) || !Number.isInteger(since)) return c.json({ error: "invalid input" }, 400);
+    const data = await packs.changes(lang, nativeParam(c.req.query("native")), since);
+    return data ? sendGzip(c, data, "no-cache") : c.json({ error: "not found" }, 404);
+  });
+
+  app.get("/packs/:lang/catalog", publicLimit, async (c) => {
+    const lang = c.req.param("lang");
+    if (!isLangCode(lang)) return c.json({ error: "invalid input" }, 400);
+    return sendGzip(c, await packs.catalog(lang, nativeParam(c.req.query("native"))), "no-cache");
   });
 
   // ---- Katalog: Lernpfade & Medien-Sammlungen (öffentlich lesbar) ------
@@ -1144,7 +1208,8 @@ export function createApp({
         owner: c.req.query("owner") || undefined,
       },
       sort,
-      50,
+      // Alle VoChat-Sammlungen (Themen und Lieder, je Sprache gut hundert) auf einmal; die Oberfläche filtert selbst.
+      1000,
     );
     return c.json(items);
   });

@@ -1,0 +1,39 @@
+group: arbeit
+title: Bewerbung | Job application | درخواست کار
+description: Stelle finden, Lebenslauf schreiben, Vorstellungsgespräch und Vertrag. | Find a job, write a CV, get through the interview and sign. | پیدا کردن کار، نوشتن رزومه، مصاحبه و قرارداد.
+langs: de, en, fa, ja
+== words
+Bewerbung | f | A2 | application | B1 | درخواست کار | darxāst-e kār | B1 | 応募 | おうぼ | N1
+sich bewerben | verb | B1 | apply | B1 | تقاضای کار دادن | taqāzā-ye kār dādan | B2 | 応募する | おうぼする | N1
+Stellenanzeige | f | B1 | job advert | B2 | آگهی استخدام | āgahi-ye estexdām | B1 | 求人広告 | きゅうじんこうこく | N1
+Stelle | f | B1 | position | B1 | موقعیت شغلی | mowqe'iyat-e šoqli | B2 | 職 | しょく | N2
+Lebenslauf | m | B1 | CV | B1 | رزومه | rezume | B1 | 履歴書 | りれきしょ | N2
+Anschreiben | n | B2 | cover letter | B2 | نامه‌ی همراه | nāme-ye hamrāh | C1 | 送付状 | そうふじょう | N1
+Zeugnis | n | B1 | certificate | B1 | گواهینامه | govāhināme | B1 | 証明書 | しょうめいしょ | N2
+Referenz | f | C1 | reference | B2 | معرفی‌نامه | mo'arrefināme | B2 | 推薦状 | すいせんじょう | N1
+Ausbildung | f | B1 | vocational training | B2 | کارآموزی | kārāmuzi | B2 | 職業訓練 | しょくぎょうくんれん | N1
+Studium | n | A2 | studies | B1 | تحصیلات | tahsilāt | B1 | 学歴 | がくれき | N1
+Berufserfahrung | f | B1 | work experience | B1 | سابقه‌ی کار | sābeqe-ye kār | B1 | 職務経験 | しょくむけいけん | N1
+Kenntnisse | pl | B2 | skills | B1 | مهارت‌ها | mahārathā | B1 | 技能 | ぎのう | N1
+Stärke | f | B1 | strength | B1 | نقطه‌ی قوت | noqte-ye qovvat | B2 | 長所 | ちょうしょ | N2
+Schwäche | f | B1 | weakness | B2 | نقطه‌ضعف | noqte-za'f | B2 | 短所 | たんしょ | N2
+Vorstellungsgespräch | n | B1 | job interview | B1 | مصاحبه‌ی شغلی | mosāhebe-ye šoqli | B1 | 面接 | めんせつ | N3
+Termin vereinbaren | expr | B1 | make an appointment | B1 | وقت تعیین کردن | vaqt ta'yin kardan | B1 | 日程を調整する | にっていをちょうせいする | N1
+sich vorstellen | verb | A2 | introduce oneself | A2 | خود را معرفی کردن | xod rā mo'arrefi kardan | A2 | 自己紹介する | じこしょうかいする | N4
+überzeugen | verb | B2 | convince | B2 | قانع کردن | qāne' kardan | B2 | 納得させる | なっとくさせる | N2
+einstellen | verb | B2 | hire | B2 | استخدام کردن | estexdām kardan | B1 | 採用する | さいようする | N1
+Zusage | f | C1 | job offer | B1 | پیشنهاد کار | pišnehād-e kār | B1 | 内定 | ないてい | N1
+Absage | f | B1 | rejection | B2 | جواب رد | javāb-e rad | B1 | 不採用 | ふさいよう | N1
+Probezeit | f | B1 | probation | C1 | دوره‌ی آزمایشی | dowre-ye āzmāyeši | B2 | 試用期間 | しようきかん | N1
+Arbeitsvertrag | m | B1 | employment contract | B2 | قرارداد کار | qarārdād-e kār | B1 | 雇用契約 | こようけいやく | N1
+Gehalt | n | B1 | salary | B1 | حقوق | hoquq | B1 | 給料 | きゅうりょう | N3
+verhandeln | verb | B2 | negotiate | B2 | مذاکره کردن | mozākere kardan | B2 | 交渉する | こうしょうする | N1
+Vollzeit | f | B1 | full-time | B1 | تمام‌وقت | tamāmvaqt | B1 | 正社員 | せいしゃいん | N2
+Teilzeit | f | B1 | part-time | B1 | پاره‌وقت | pārevaqt | B1 | パートタイム | パートタイム | N2
+Praktikum | n | B1 | internship | B1 | کارورزی | kārvarzi | B2 | 研修 | けんしゅう | N2
+Unterlagen | pl | B1 | documents | B1 | مدارک | madārek | B1 | 書類 | しょるい | N3
+einreichen | verb | B2 | submit | B1 | تحویل دادن | tahvil dādan | B1 | 提出する | ていしゅつする | N2
+Frist | f | B2 | deadline | B1 | مهلت | mohlat | B1 | 締め切り | しめきり | N3
+arbeitslos | adj | B1 | unemployed | B1 | بیکار | bikār | A2 | 無職 | むしょく | N1
+Arbeit suchen | expr | A2 | look for work | A2 | دنبال کار گشتن | donbāl-e kār gaštan | A2 | 仕事を探す | しごとをさがす | N4
+kündigen | verb | B1 | resign | B2 | استعفا دادن | este'fā dādan | B2 | 辞める | やめる | N4

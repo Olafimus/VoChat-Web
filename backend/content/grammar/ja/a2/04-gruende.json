@@ -1,0 +1,29 @@
+{"id":"gruende","topic":"particle",
+"title":{"de":"Gründe und Widerspruch: から, ので, のに","en":"Reasons and contrast: から, ので, のに"},
+"summary":{"de":"Du kannst Gründe nennen und sagen, was trotz allem passiert ist.","en":"You can give reasons and say what happened despite something."},
+"blocks":[
+{"type":"text","text":{"de":"**から** und **ので** bedeuten beide „weil“; der Grund steht immer zuerst. から klingt direkter und passt zu Bitten und Vorschlägen. ので ist sanfter und höflicher, gut für Entschuldigungen.","en":"**から** and **ので** both mean “because”; the reason always comes first. から sounds more direct and suits requests and suggestions. ので is softer and more polite, good for excuses."}},
+{"type":"table","head":[{"de":"Vor dem Wort","en":"Before the word"},"～から","～ので / ～のに"],"rows":[
+[{"de":"Verb","en":"Verb"},"行くから","行くので / 行くのに"],
+[{"de":"い-Adjektiv","en":"i-adjective"},"寒いから","寒いので / 寒いのに"],
+[{"de":"な-Adjektiv","en":"na-adjective"},"静かだから","静かなので / 静かなのに"],
+[{"de":"Nomen","en":"Noun"},"休みだから","休みなので / 休みなのに"]]},
+{"type":"examples","items":[
+{"text":"暑い**から**、窓を開けてください。","reading":"あついから、まどをあけてください。","de":"Es ist heiß, also mach bitte das Fenster auf.","en":"It's hot, so please open the window."},
+{"text":"頭が痛い**ので**、帰ります。","reading":"あたまがいたいので、かえります。","de":"Ich habe Kopfschmerzen und gehe deshalb nach Hause.","en":"I have a headache, so I'm going home."},
+{"text":"明日は休み**なので**、ゆっくり寝ます。","reading":"あしたはやすみなので、ゆっくりねます。","de":"Morgen habe ich frei, deshalb schlafe ich aus.","en":"Tomorrow is my day off, so I'll sleep in."},
+{"text":"たくさん勉強した**のに**、テストは難しかったです。","reading":"たくさんべんきょうしたのに、テストはむずかしかったです。","de":"Obwohl ich viel gelernt habe, war der Test schwer.","en":"Although I studied a lot, the test was difficult."},
+{"text":"春**なのに**、まだ寒いです。","reading":"はるなのに、まださむいです。","de":"Es ist Frühling, und trotzdem ist es noch kalt.","en":"It's spring, and yet it's still cold."}]},
+{"type":"text","text":{"de":"**のに** heißt „obwohl“: Das Ergebnis ist anders als erwartet. Oft schwingt Enttäuschung oder Erstaunen mit. Für Bitten und Vorschläge nach dem „obwohl“ nimmt man es nicht.","en":"**のに** means “although”: the result is not what you expected. It often carries disappointment or surprise. It is not followed by requests or suggestions."}},
+{"type":"tip","text":{"de":"Vor ので und のに steht bei Nomen und な-Adjektiven **な**, vor から dagegen **だ**: 雨なので, aber 雨だから.","en":"Before ので and のに, nouns and na-adjectives take **な**; before から they take **だ**: 雨なので, but 雨だから."}}],
+"exercises":[
+{"type":"choice","q":"あぶない___、ここで あそばないで ください。","options":["のに","から","まで","けど"],"answer":1,"tr":{"de":"Es ist gefährlich, also spielt bitte nicht hier.","en":"It's dangerous, so please don't play here."}},
+{"type":"choice","q":"やくそくした___、かれは 来ませんでした。","options":["ので","から","のに","と"],"answer":2,"tr":{"de":"Obwohl er es versprochen hatte, kam er nicht.","en":"Although he promised, he didn't come."},"why":{"de":"Gegen die Erwartung: のに.","en":"Against expectation: のに."}},
+{"type":"choice","q":"きょうは にちようび___、ぎんこうは 休みです。","options":["なので","ので","だので","のに"],"answer":0,"tr":{"de":"Heute ist Sonntag, deshalb ist die Bank zu.","en":"Today is Sunday, so the bank is closed."},"why":{"de":"Nomen + な + ので.","en":"Noun + な + ので."}},
+{"type":"choice","q":"この へやは ___から、べんきょうしやすいです。","options":["しずかな","しずか","しずかで","しずかだ"],"answer":3,"tr":{"de":"Das Zimmer ist ruhig, deshalb kann man gut lernen.","en":"This room is quiet, so it's easy to study."},"why":{"de":"Vor から steht だ.","en":"Before から use だ."}},
+{"type":"choice","q":"くすりを 飲んだ___、ねつが 下がりません。","options":["ので","のに","から","なら"],"answer":1,"tr":{"de":"Obwohl ich die Medizin genommen habe, sinkt das Fieber nicht.","en":"Although I took the medicine, the fever won't go down."}},
+{"type":"choice","q":"でんしゃが ___ので、おくれました。","options":["とまったな","とまって","とまった","とまっただ"],"answer":2,"tr":{"de":"Der Zug hielt an, deshalb bin ich zu spät.","en":"The train stopped, so I was late."},"why":{"de":"Vor ので steht die schlichte Form: とまった.","en":"Before ので use the plain form: とまった."}},
+{"type":"type","q":"かれは 子ども___のに、かんじが よめます。","answers":["な"],"tr":{"de":"Obwohl er ein Kind ist, kann er Kanji lesen.","en":"Although he is a child, he can read kanji."}},
+{"type":"type","q":"じかんが ___から、いそぎましょう。（ある・nicht / not）","answers":["ない"],"tr":{"de":"Wir haben keine Zeit, also beeilen wir uns.","en":"We have no time, so let's hurry."}},
+{"type":"order","parts":["雨なので、","今日は","どこにも","行きません。"],"also":[[1,0,2,3]],"tr":{"de":"Weil es regnet, gehe ich heute nirgendwohin.","en":"It's raining, so I'm not going anywhere today."}},
+{"type":"order","parts":["高かったのに、","この靴は","すぐ","壊れました。"],"also":[[1,0,2,3]],"tr":{"de":"Obwohl diese Schuhe teuer waren, sind sie schnell kaputtgegangen.","en":"Although these shoes were expensive, they broke quickly."}}]}

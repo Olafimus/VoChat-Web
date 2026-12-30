@@ -1,0 +1,38 @@
+group: gesundheit
+title: Notfall und Erste Hilfe | Emergencies and first aid | اورژانس و کمک‌های اولیه
+description: Hilfe rufen und richtig handeln, wenn etwas passiert. | Call for help and act correctly when something happens. | کمک خواستن و واکنش درست هنگام حادثه.
+langs: de, en, fa, ja
+== words
+Notfall | m | A2 | emergency | B1 | وضعیت اضطراری | vaz'iyat-e ezterāri | B2 | 緊急事態 | きんきゅうじたい | N1
+Hilfe | f | A1 | help | A1 | کمک | komak | A1 | 助け | たすけ | N3
+um Hilfe rufen | expr | B1 | call for help | B1 | کمک خواستن | komak xāstan | A2 | 助けを呼ぶ | たすけをよぶ | N3
+Notruf | m | B1 | emergency call | B2 | تماس اضطراری | tamās-e ezterāri | B2 | 緊急通報 | きんきゅうつうほう | N1
+Erste Hilfe leisten | expr | B1 | give first aid | B2 | کمک‌های اولیه کردن | komakhā-ye avvaliye kardan | B2 | 応急手当をする | おうきゅうてあてをする | N1
+Verbandskasten | m | B2 | first aid kit | B2 | جعبه کمک‌های اولیه | ja'be-ye komakhā-ye avvaliye | B1 | 救急箱 | きゅうきゅうばこ | N2
+Unfall | m | A2 | accident | A2 | تصادف | tasādof | B1 | 事故 | じこ | N4
+sich verletzen | verb | B1 | get injured | B1 | آسیب دیدن | āsib didan | B1 | 怪我をする | けがをする | N4
+Wunde | f | B1 | wound | B2 | زخم | zaxm | B1 | 傷 | きず | N3
+Verbrennung | f | B2 | burn | B2 | سوختگی | suxtegi | B2 | 火傷 | やけど | N2
+sich verbrennen | verb | B1 | burn oneself | B1 | سوختن | suxtan | B1 | 火傷する | やけどする | N2
+sich schneiden | verb | A2 | cut oneself | B1 | دست خود را بریدن | dast-e xod rā boridan | B1 | 指を切る | ゆびをきる | N4
+sich den Arm brechen | expr | B1 | break one's arm | B1 | دست خود را شکستن | dast-e xod rā šekastan | B1 | 腕を骨折する | うでをこっせつする | N2
+Knochenbruch | m | B2 | fracture | B2 | شکستگی استخوان | šekastegi-ye ostexān | B2 | 骨折 | こっせつ | N2
+verstauchen | verb | B2 | sprain | C1 | پیچ خوردن | pič xordan | B2 | 捻挫する | ねんざする | N1
+bewusstlos | adj | B2 | unconscious | B2 | بی‌هوش | bihuš | B2 | 意識不明の | いしきふめいの | N1
+atmen | verb | B1 | breathe | B1 | نفس کشیدن | nafas kešidan | B1 | 呼吸する | こきゅうする | N2
+ersticken | verb | B2 | choke | C1 | خفه شدن | xafe šodan | B1 | 窒息する | ちっそくする | N1
+ertrinken | verb | B2 | drown | B2 | غرق شدن | ğarq šodan | B2 | 溺れる | おぼれる | N1
+reanimieren | verb | C1 | resuscitate | C1 | احیا کردن | ehyā kardan | C1 | 蘇生する | そせいする | N1
+Herzdruckmassage | f | C1 | chest compressions | C1 | ماساژ قلبی | māsāž-e qalbi | C1 | 心臓マッサージ | しんぞうマッサージ | N2
+Herzinfarkt | m | B2 | heart attack | B2 | سکته قلبی | sekte-ye qalbi | B1 | 心筋梗塞 | しんきんこうそく | N1
+Schlaganfall | m | C1 | stroke | B2 | سکته مغزی | sekte-ye mağzi | B2 | 脳卒中 | のうそっちゅう | N1
+Vergiftung | f | B2 | poisoning | C1 | مسمومیت | masmumiyat | B2 | 中毒 | ちゅうどく | N1
+Stromschlag | m | C1 | electric shock | B2 | برق‌گرفتگی | barqgereftegi | B2 | 感電 | かんでん | N1
+retten | verb | B1 | rescue | B1 | نجات دادن | nejāt dādan | B1 | 救う | すくう | N2
+Feuerwehr | f | A2 | fire brigade | B1 | آتش‌نشانی | ātašnešāni | B1 | 消防署 | しょうぼうしょ | N2
+Notausgang | m | B1 | emergency exit | B1 | خروج اضطراری | xoruj-e ezterāri | B1 | 非常口 | ひじょうぐち | N2
+evakuieren | verb | C1 | evacuate | C1 | تخلیه کردن | taxliye kardan | B2 | 避難させる | ひなんさせる | N1
+Vorsicht | f | A2 | caution | B2 | احتیاط | ehtiyāt | B1 | 注意 | ちゅうい | N4
+Lebensgefahr | f | B2 | mortal danger | C1 | خطر مرگ | xatar-e marg | B2 | 命の危険 | いのちのきけん | N3
+stabile Seitenlage | f | C1 | recovery position | C1 | وضعیت بهبودی | vaz'iyat-e behbudi | C1 | 回復体位 | かいふくたいい | N1
+kühlen | verb | B1 | cool | B1 | خنک کردن | xonak kardan | B1 | 冷やす | ひやす | N2

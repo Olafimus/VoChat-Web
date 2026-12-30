@@ -1,0 +1,39 @@
+group: reisen
+title: Strand und Meer | Beach and sea | ساحل و دریا
+description: Schwimmen, tauchen, sich eincremen und Muscheln sammeln. | Swim, dive, put on sunscreen and collect shells. | شنا، غواصی، ضدآفتاب زدن و جمع کردن صدف.
+langs: de, en, fa, ja
+== words
+schwimmen | verb | A1 | swim | A1 | شنا کردن | šenā kardan | A2 | 泳ぐ | およぐ | N5
+baden | verb | A2 | bathe | B1 | آب‌تنی کردن | ābtani kardan | B1 | 海水浴をする | かいすいよくをする | N2
+tauchen | verb | B1 | dive | B1 | غواصی کردن | qavvāsi kardan | B2 | 潜る | もぐる | N1
+schnorcheln | verb | B2 | snorkel | C1 | غواصی سطحی کردن | qavāsi-ye sathi kardan | C1 | シュノーケリングする | シュノーケリングする | N1
+sich sonnen | verb | B1 | sunbathe | B2 | آفتاب گرفتن | āftāb gereftan | B1 | 日光浴をする | にっこうよくをする | N2
+sich eincremen | verb | B2 | put on sunscreen | B1 | ضدآفتاب زدن | zedd-e āftāb zadan | B1 | 日焼け止めを塗る | ひやけどめをぬる | N2
+braun werden | expr | B1 | get a tan | B2 | برنزه شدن | boronze šodan | B2 | 日焼けする | ひやけする | N2
+paddeln | verb | B2 | paddle | B2 | پارو زدن | pāru zadan | B2 | こぐ | こぐ | N1
+surfen | verb | B1 | surf | B1 | موج‌سواری کردن | mowjsavāri kardan | B2 | サーフィンをする | サーフィンをする | N3
+ertrinken | verb | B2 | drown | B2 | غرق شدن | qarq šodan | B1 | 溺れる | おぼれる | N1
+Strand | m | A2 | beach | A2 | ساحل | sāhel | B1 | 砂浜 | すなはま | N2
+Meer | n | A1 | sea | A2 | دریا | daryā | A1 | 海 | うみ | N5
+Welle | f | A2 | wave | B1 | موج | mowj | B1 | 波 | なみ | N3
+Ebbe | f | B2 | low tide | B2 | جزر | jazr | C1 | 干潮 | かんちょう | N1
+Flut | f | B2 | high tide | B2 | مد دریا | madd-e daryā | C1 | 満潮 | まんちょう | N1
+Strömung | f | C1 | current | B2 | جریان آب | jarayān-e āb | B2 | 潮の流れ | しおのながれ | N1
+Sand | m | A2 | sand | A2 | ماسه | māse | B1 | 砂 | すな | N3
+Muschel | f | B1 | seashell | B2 | صدف | sadaf | B1 | 貝殻 | かいがら | N1
+Qualle | f | B2 | jellyfish | B2 | عروس دریایی | arus-e daryāyi | B2 | くらげ | くらげ | N1
+Möwe | f | C1 | seagull | B2 | مرغ دریایی | morq-e daryāyi | B2 | かもめ | かもめ | N1
+Liegestuhl | m | B2 | deck chair | C1 | صندلی ساحلی | sandali-ye sāheli | B2 | デッキチェア | デッキチェア | N1
+Sonnenschirm | m | B1 | parasol | C1 | چتر آفتابی | čatr-e āftābi | B1 | パラソル | パラソル | N1
+Badehose | f | A2 | swimming trunks | B1 | مایو مردانه | māyo-ye mardāne | B1 | 海水パンツ | かいすいパンツ | N2
+Badeanzug | m | B1 | swimsuit | B1 | مایو | māyo | B1 | 水着 | みずぎ | N3
+Schwimmflügel | pl | C1 | armbands | C1 | بازوبند شنا | bāzuband-e šenā | B2 | 腕浮き輪 | うでうきわ | N1
+Schwimmring | m | B2 | rubber ring | C1 | حلقه‌ی شنا | halqe-ye šenā | B2 | 浮き輪 | うきわ | N1
+Sonnenbrand | m | B1 | sunburn | B1 | آفتاب‌سوختگی | āftābsuxtegi | B2 | ひどい日焼け | ひどいひやけ | N2
+Sonnencreme | f | A2 | sunscreen | B1 | کرم ضدآفتاب | kerem-e zedd-e āftāb | B1 | 日焼け止め | ひやけどめ | N2
+Rettungsschwimmer | m | C1 | lifeguard | B2 | نجات‌غریق | nejāt-e qariq | B2 | ライフセーバー | ライフセーバー | N1
+Sandburg | f | B2 | sandcastle | B2 | قلعه‌ی شنی | qal'e-ye šeni | B2 | 砂の城 | すなのしろ | N2
+Küste | f | B1 | coast | B1 | کرانه | karāne | B2 | 海岸 | かいがん | N3
+Insel | f | B1 | island | B1 | جزیره | jazire | B1 | 島 | しま | N3
+Horizont | m | B2 | horizon | B2 | افق | ofoq | B2 | 水平線 | すいへいせん | N1
+salzig schmecken | expr | B1 | taste salty | B1 | مزه‌ی شوری دادن | maze-ye šuri dādan | B1 | しょっぱい味がする | しょっぱいあじがする | N3

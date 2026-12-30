@@ -1,0 +1,51 @@
+title: Naturwissenschaft und Mathematik | Science and mathematics | علوم طبیعی و ریاضیات
+description: Du kannst über Chemie, Physik, Astronomie, Biologie und Mathematik sprechen. | You can talk about chemistry, physics, astronomy, biology and mathematics. | شما می‌توانید دربارهٔ شیمی، فیزیک، ستاره‌شناسی، زیست‌شناسی و ریاضی صحبت کنید.
+== sentences
+水の分子は水素原子と酸素原子からできています。 | Ein Wassermolekül besteht aus Wasserstoff- und Sauerstoffatomen. | A water molecule is made of hydrogen and oxygen atoms.
+地球は自転しながら、太陽の周りを公転しています。 | Die Erde dreht sich um sich selbst und umkreist dabei die Sonne. | The Earth rotates while revolving around the sun.
+溶液を蒸留して、純粋な水を取り出します。 | Durch Destillieren der Lösung gewinnt man reines Wasser. | We distil the solution to extract pure water.
+化石を調べると、生物の進化が分かります。 | An Fossilien lässt sich die Evolution der Lebewesen erkennen. | Examining fossils reveals the evolution of living things.
+遺伝子の研究は医学の発展に役立っています。 | Die Genforschung trägt zum Fortschritt der Medizin bei. | Genetic research is helping medicine advance.
+グラフの座標には、少し誤差があります。 | Die Koordinaten im Diagramm weisen eine kleine Abweichung auf. | There is a slight error in the coordinates on the graph.
+== words
+元素 | げんそ | noun | chemisches Element | chemical element | عنصر شیمیایی | 金は元素の一つです。 | Gold ist eines der chemischen Elemente. | Gold is one of the elements.
+惑星 | わくせい | noun | Planet | planet | سیاره | 火星は地球の隣の惑星です。 | Der Mars ist ein Nachbarplanet der Erde. | Mars is a neighbouring planet of Earth.
+比例 | ひれい | noun | Proportionalität | proportion | تناسب | 値段は大きさに比例します。 | Der Preis verhält sich proportional zur Größe. | The price is proportional to the size.
+酸化 | さんか | noun | Oxidation | oxidation | اکسایش | 鉄は酸化すると、さびます。 | Wenn Eisen oxidiert, rostet es. | When iron oxidizes, it rusts.
+胎児 | たいじ | noun | Fötus | fetus | جنین | 胎児は順調に育っています。 | Der Fötus entwickelt sich gut. | The fetus is developing well.
+浮力 | ふりょく | noun | Auftrieb | buoyancy | نیروی شناوری | 船は浮力のおかげで水に浮きます。 | Dank des Auftriebs schwimmt ein Schiff auf dem Wasser. | A ship floats thanks to buoyancy.
+奇数 | きすう | noun | ungerade Zahl | odd number | عدد فرد | 一、三、五は奇数です。 | Eins, drei und fünf sind ungerade Zahlen. | One, three and five are odd numbers.
+軌道 | きどう | noun | Umlaufbahn | orbit | مدار | 衛星は予定の軌道に乗りました。 | Der Satellit hat die geplante Umlaufbahn erreicht. | The satellite entered its planned orbit.
+原子 | げんし | noun | Atom | atom | اتم | 原子はとても小さくて目に見えません。 | Atome sind so winzig, dass man sie nicht sehen kann. | Atoms are too small to see.
+蒸留 | じょうりゅう | noun | Destillation | distillation | تقطیر | この酒は蒸留して作られます。 | Dieser Schnaps wird durch Destillation hergestellt. | This liquor is made by distillation.
+屈折 | くっせつ | noun | Brechung (Optik) | refraction | شکست نور | 光の屈折で、底が浅く見えます。 | Durch die Lichtbrechung wirkt der Grund flacher. | Refraction of light makes the bottom look shallower.
+酵素 | こうそ | noun | Enzym | enzyme | آنزیم | 酵素は食べ物の消化を助けます。 | Enzyme helfen beim Verdauen der Nahrung. | Enzymes help digest food.
+座標 | ざひょう | noun | Koordinate | coordinates | مختصات | この点の座標を求めてください。 | Bestimmen Sie die Koordinaten dieses Punktes. | Find the coordinates of this point.
+炭素 | たんそ | noun | Kohlenstoff | carbon | کربن | ダイヤモンドは炭素でできています。 | Diamant besteht aus Kohlenstoff. | Diamond is made of carbon.
+放射能 | ほうしゃのう | noun | Radioaktivität | radioactivity | پرتوزایی | 水の放射能を検査しました。 | Das Wasser wurde auf Radioaktivität untersucht. | The water was tested for radioactivity.
+公転 | こうてん | noun | Umlauf (um ein Gestirn) | orbital revolution | حرکت انتقالی | 地球の公転には約一年かかります。 | Der Umlauf der Erde dauert etwa ein Jahr. | The Earth's revolution takes about a year.
+密度 | みつど | noun | Dichte | density | چگالی | 氷は水より密度が小さいです。 | Eis hat eine geringere Dichte als Wasser. | Ice is less dense than water.
+化合 | かごう | noun | chemische Verbindung (Vorgang) | chemical combination | ترکیب شیمیایی | 水素と酸素が化合すると水になります。 | Verbinden sich Wasserstoff und Sauerstoff, entsteht Wasser. | When hydrogen and oxygen combine, water forms.
+星座 | せいざ | noun | Sternbild | constellation | صورت فلکی | 冬の空でよく知られた星座を探しました。 | Am Winterhimmel haben wir nach bekannten Sternbildern gesucht. | We looked for well-known constellations in the winter sky.
+比率 | ひりつ | noun | Verhältnis, Anteil | ratio, proportion | نسبت | 男女の比率はほぼ同じです。 | Der Anteil von Männern und Frauen ist fast gleich. | The ratio of men to women is almost equal.
+退化 | たいか | noun | Rückbildung | degeneration, atrophy | تحلیل رفتن | 使わない器官は退化することがあります。 | Organe, die nicht genutzt werden, können sich zurückbilden. | Organs that are not used may degenerate.
+沈殿 | ちんでん | noun | Ausfällung, Ablagerung | precipitation, sediment | رسوب | びんの底に白い沈殿ができました。 | Am Boden der Flasche hat sich ein weißer Niederschlag gebildet. | A white precipitate formed at the bottom of the bottle.
+磁気 | じき | noun | Magnetismus | magnetism | مغناطیس | このカードは磁気に弱いです。 | Diese Karte ist magnetempfindlich. | This card is sensitive to magnetism.
+分母 | ぶんぼ | noun | Nenner | denominator | مخرج کسر | 二つの分数の分母をそろえます。 | Wir bringen die beiden Brüche auf denselben Nenner. | We give the two fractions a common denominator.
+燃焼 | ねんしょう | noun | Verbrennung | combustion | احتراق | 燃焼には酸素が必要です。 | Zur Verbrennung braucht es Sauerstoff. | Combustion requires oxygen.
+天体 | てんたい | noun | Himmelskörper | celestial body | جرم آسمانی | 望遠鏡で天体を観察します。 | Mit dem Teleskop beobachten wir Himmelskörper. | We observe celestial bodies through a telescope.
+微量 | びりょう | noun | Spurenmenge | trace amount | مقدار بسیار کم | 水から微量の鉛が見つかりました。 | Im Wasser wurden Spuren von Blei gefunden. | Trace amounts of lead were found in the water.
+弾力 | だんりょく | noun | Elastizität, Spannkraft | elasticity | خاصیت ارتجاعی | 年を取ると肌の弾力が失われます。 | Im Alter verliert die Haut an Elastizität. | Skin loses its elasticity with age.
+溶液 | ようえき | noun | Lösung (Chemie) | solution | محلول | この溶液の色は青に変わります。 | Diese Lösung färbt sich blau. | This solution turns blue.
+倍率 | ばいりつ | noun | Vergrößerung, Bewerberquote | magnification, ratio of applicants | ضریب بزرگ‌نمایی | 顕微鏡の倍率を上げてください。 | Stellen Sie bitte am Mikroskop eine stärkere Vergrößerung ein. | Please increase the magnification of the microscope.
+放射 | ほうしゃ | noun | Strahlung, Abstrahlung | radiation, emission | تابش | 太陽は大量の熱を放射しています。 | Die Sonne strahlt große Mengen Wärme ab. | The sun radiates an enormous amount of heat.
+進化 | しんか | noun | Evolution, Weiterentwicklung | evolution | تکامل | 人間は長い時間をかけて進化しました。 | Der Mensch hat sich über lange Zeit entwickelt. | Humans evolved over a long period of time.
+断面 | だんめん | noun | Querschnitt | cross-section | سطح مقطع | 木の幹の断面には年輪があります。 | Der Querschnitt eines Baumstamms zeigt Jahresringe. | The cross-section of a tree trunk shows annual rings.
+分子量 | ぶんしりょう | noun | Molekülmasse | molecular weight | جرم مولکولی | 水の分子量は約十八です。 | Die Molekülmasse von Wasser beträgt etwa achtzehn. | The molecular weight of water is about eighteen.
+自転 | じてん | noun | Eigendrehung, Rotation | rotation | حرکت وضعی | 地球の自転で昼と夜ができます。 | Durch die Erdrotation entstehen Tag und Nacht. | The Earth's rotation creates day and night.
+飽和 | ほうわ | noun | Sättigung | saturation | اشباع | 携帯電話の市場はもう飽和状態です。 | Der Handymarkt ist bereits gesättigt. | The mobile phone market is already saturated.
+化石 | かせき | noun | Fossil | fossil | سنگواره | この山で恐竜の化石が見つかりました。 | In diesem Berg wurde ein Dinosaurierfossil gefunden. | A dinosaur fossil was found in this mountain.
+分子 | ぶんし | noun | Molekül, Zähler (Bruch) | molecule, numerator | مولکول | 分子は原子が集まってできています。 | Moleküle bestehen aus zusammengeschlossenen Atomen. | Molecules are made up of atoms joined together.
+周期 | しゅうき | noun | Periode, Zyklus | period, cycle | دورهٔ تناوب | 月の満ち欠けの周期は約一か月です。 | Der Zyklus der Mondphasen dauert etwa einen Monat. | The cycle of the moon's phases is about a month.
+遺伝子 | いでんし | noun | Gen | gene | ژن | 目の色は遺伝子で決まります。 | Die Augenfarbe wird durch die Gene bestimmt. | Eye colour is determined by genes.
+誤差 | ごさ | noun | Messfehler, Abweichung | error, margin of error | خطای اندازه‌گیری | 測定には多少の誤差があります。 | Jede Messung hat eine gewisse Abweichung. | There is some error in any measurement.

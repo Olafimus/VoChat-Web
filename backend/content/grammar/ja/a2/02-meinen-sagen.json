@@ -1,0 +1,30 @@
+{"id":"meinen-sagen","topic":"syntax",
+"title":{"de":"～と思う und ～と言う","en":"～と思う and ～と言う"},
+"summary":{"de":"Du kannst deine Meinung sagen und wiedergeben, was andere gesagt haben.","en":"You can give your opinion and report what others have said."},
+"blocks":[
+{"type":"text","text":{"de":"Mit **と思う** (ich denke, dass …) sagst du deine Meinung. Vor と steht ein ganzer Satz in der **schlichten Form**, auch wenn du mit と思います höflich bleibst. と wirkt wie ein Anführungszeichen, das den Inhalt abschließt.","en":"With **と思う** (I think that …) you give your opinion. The sentence before と is in the **plain form**, even if you stay polite with と思います. と works like a closing quotation mark around the content."}},
+{"type":"table","head":[{"de":"Vor と","en":"Before と"},{"de":"Form","en":"Form"},{"de":"Beispiel","en":"Example"}],"rows":[
+[{"de":"Verb","en":"Verb"},{"de":"schlicht","en":"plain"},"雨が降ると思う"],
+[{"de":"い-Adjektiv","en":"i-adjective"},{"de":"ohne だ","en":"no だ"},"高いと思う"],
+[{"de":"な-Adjektiv","en":"na-adjective"},{"de":"mit だ","en":"with だ"},"便利だと思う"],
+[{"de":"Nomen","en":"Noun"},{"de":"mit だ","en":"with だ"},"学生だと思う"]]},
+{"type":"examples","items":[
+{"text":"明日は雨だ**と思います**。","reading":"あしたはあめだとおもいます。","de":"Ich glaube, morgen regnet es.","en":"I think it will rain tomorrow."},
+{"text":"この本はおもしろい**と思う**。","reading":"このほんはおもしろいとおもう。","de":"Ich finde dieses Buch interessant.","en":"I think this book is interesting."},
+{"text":"彼は来ない**と思います**。","reading":"かれはこないとおもいます。","de":"Ich glaube nicht, dass er kommt.","en":"I don't think he will come."},
+{"text":"母は「早く寝なさい」**と言いました**。","reading":"はははは「はやくねなさい」といいました。","de":"Meine Mutter sagte: „Geh früh ins Bett.“","en":"My mother said, “Go to bed early.”"},
+{"text":"田中さんは忙しい**と言っていました**。","reading":"たなかさんはいそがしいといっていました。","de":"Herr Tanaka hat gesagt, er habe viel zu tun.","en":"Tanaka said he was busy."}]},
+{"type":"text","text":{"de":"Mit **と言う** gibst du Aussagen wieder: wörtlich in 「」 oder indirekt in der schlichten Form. Wer jemandem eine Nachricht weitergibt, sagt meist **と言っていました**. Die Person, mit der man spricht, bekommt に.","en":"With **と言う** you report speech: word for word inside 「」, or indirectly in the plain form. When passing on a message you usually say **と言っていました**. The person spoken to takes に."}},
+{"type":"tip","text":{"de":"と思う gilt nur für deine eigene Meinung (oder als Frage an dein Gegenüber). Bei anderen sagt man と思っています. „Ich glaube nicht“ wird meist zu 来ないと思う, nicht zu 来ると思わない.","en":"と思う is for your own opinion (or a question to the listener). For other people use と思っています. “I don't think he'll come” usually becomes 来ないと思う, not 来ると思わない."}}],
+"exercises":[
+{"type":"choice","q":"日本語は おもしろい___ 思います。","options":["を","と","に","が"],"answer":1,"tr":{"de":"Ich finde Japanisch interessant.","en":"I think Japanese is interesting."},"why":{"de":"と markiert den Inhalt des Gedankens.","en":"と marks the content of the thought."}},
+{"type":"choice","q":"この まちは ___と思います。","options":["しずか","しずかな","しずかだ","しずかに"],"answer":2,"tr":{"de":"Ich finde diese Stadt ruhig.","en":"I think this town is quiet."},"why":{"de":"な-Adjektive brauchen vor と ein だ.","en":"na-adjectives need だ before と."}},
+{"type":"choice","q":"あの 本は ___と思う。","options":["たかいだ","たかいな","たかいです","たかい"],"answer":3,"tr":{"de":"Ich glaube, das Buch ist teuer.","en":"I think that book is expensive."},"why":{"de":"い-Adjektiv: kein だ, schlichte Form.","en":"i-adjective: no だ, plain form."}},
+{"type":"choice","q":"山田さんは あした ___と 言っていました。","options":["こない","きません","こなくて","こないだ"],"answer":0,"tr":{"de":"Frau Yamada hat gesagt, dass sie morgen nicht kommt.","en":"Yamada said she isn't coming tomorrow."},"why":{"de":"Indirekte Rede steht in der schlichten Form.","en":"Indirect speech uses the plain form."}},
+{"type":"choice","q":"先生___ 「ありがとう」と 言いました。","options":["を","に","で","と思って"],"answer":1,"tr":{"de":"Ich sagte zur Lehrerin „Danke“.","en":"I said “thank you” to the teacher."},"why":{"de":"Angesprochene Person mit に.","en":"The person addressed takes に."}},
+{"type":"choice","q":"きのうの テストは ___と思います。","options":["むずかしいでした","むずかしいだった","むずかしかった","むずかしくて"],"answer":2,"tr":{"de":"Ich fand den Test gestern schwer.","en":"I think yesterday's test was difficult."}},
+{"type":"type","q":"かれは がくせい___と思います。","answers":["だ"],"tr":{"de":"Ich glaube, er ist Student.","en":"I think he is a student."},"why":{"de":"Nomen + だ + と.","en":"Noun + だ + と."}},
+{"type":"type","q":"母は いつも「べんきょうしなさい」と ___。（言う・ます形）","answers":["言います","いいます"],"tr":{"de":"Meine Mutter sagt immer: „Lern!“","en":"My mother always says, “Study!”"}},
+{"type":"type","q":"あしたは 雨が ___と思います。（ふる・nicht / not）","answers":["ふらない","降らない"],"tr":{"de":"Ich glaube, morgen regnet es nicht.","en":"I don't think it will rain tomorrow."}},
+{"type":"order","parts":["この料理は","とても","おいしい","と思います。"],"tr":{"de":"Ich finde dieses Gericht sehr lecker.","en":"I think this dish is very tasty."}},
+{"type":"order","parts":["父は","来週","帰る","と言っていました。"],"also":[[1,0,2,3]],"tr":{"de":"Mein Vater hat gesagt, dass er nächste Woche zurückkommt.","en":"My father said he is coming back next week."}}]}

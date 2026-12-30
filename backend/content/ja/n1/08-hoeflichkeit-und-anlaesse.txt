@@ -1,0 +1,50 @@
+title: Höflichkeit und Anlässe | Politeness and occasions | ادب و مناسبت‌ها
+description: Du kannst dich sehr höflich ausdrücken und über Feiern und Bräuche sprechen. | You can express yourself very politely and talk about ceremonies and customs. | شما می‌توانید بسیار مؤدبانه حرف بزنید و دربارهٔ جشن‌ها و رسوم صحبت کنید.
+== sentences
+お招きにあずかり、まことに恐れ入ります。 | Haben Sie vielen Dank für Ihre freundliche Einladung. | Thank you very much for your kind invitation.
+何とぞご了承くださいますようお願いいたします。 | Wir bitten höflich um Ihr Verständnis. | We kindly ask for your understanding.
+式場の係の人の心遣いと気配りに感心しました。 | Die Aufmerksamkeit und Umsicht des Personals im Festsaal haben mich beeindruckt. | I was impressed by the thoughtfulness and attentiveness of the venue staff.
+地域の風習に従って、祖先にお供えをします。 | Dem örtlichen Brauch folgend bringen wir den Ahnen Opfergaben dar. | Following local custom, we make offerings to our ancestors.
+来場の方々を、心のこもったもてなしで迎えました。 | Wir haben die Besucher mit herzlicher Gastfreundschaft empfangen. | We welcomed the visitors with heartfelt hospitality.
+謹んで新年のお喜びを申し上げます。 | Ich erlaube mir, Ihnen ein glückliches neues Jahr zu wünschen. | I respectfully wish you a happy New Year.
+== words
+拝啓 | はいけい | expr | Sehr geehrte Damen und Herren (Briefanfang) | Dear Sir or Madam | با سلام و احترام (آغاز نامه) | 「拝啓」は手紙の最初に書きます。 | „Haikei“ schreibt man an den Anfang eines Briefes. | “Haikei” is written at the start of a letter.
+恐れ入る | おそれいる | verb | sehr verbunden sein, um Verzeihung bitten | to be much obliged, to be sorry to trouble | شرمنده شدن | 恐れ入りますが、お名前をお願いします。 | Verzeihen Sie, dürfte ich um Ihren Namen bitten? | Excuse me, may I have your name?
+式場 | しきじょう | noun | Festsaal, Ort der Zeremonie | ceremony hall | تالار مراسم | 結婚式の式場を予約しました。 | Ich habe den Saal für die Hochzeit reserviert. | I booked the wedding venue.
+風習 | ふうしゅう | noun | Brauch | custom | رسم | この村には珍しい風習があります。 | In diesem Dorf gibt es einen seltenen Brauch. | This village has an unusual custom.
+世辞 | せじ | noun | Schmeichelei, Kompliment | flattery, compliment | تعارف و چاپلوسی | 彼はお世辞がとても上手です。 | Er versteht sich aufs Schmeicheln. | He is very good at flattery.
+拝借 | はいしゃく | noun | Ausleihen (bescheiden) | borrowing (humble) | امانت گرفتن (مؤدبانه) | ペンを拝借してもよろしいですか。 | Dürfte ich mir Ihren Stift ausleihen? | May I borrow your pen?
+詫び | わび | noun | Entschuldigung, Abbitte | apology | پوزش | 遅れたお詫びを申し上げます。 | Ich bitte für die Verspätung um Entschuldigung. | I offer my apologies for the delay.
+祝賀 | しゅくが | noun | Feier, Gratulation | celebration | جشن تبریک | 優勝の祝賀パーティーを開きました。 | Wir haben eine Siegesfeier veranstaltet. | We held a victory celebration party.
+供える | そなえる | verb | als Opfergabe darbringen | to offer (at an altar or grave) | نثار کردن، پیشکش نهادن | お墓に花を供えました。 | Ich habe Blumen am Grab niedergelegt. | I placed flowers on the grave.
+賜る | たまわる | verb | erhalten dürfen (bescheiden) | to be granted, to receive (humble) | مرحمت دریافت کردن | ご支援を賜り、ありがとうございます。 | Wir danken für die uns gewährte Unterstützung. | Thank you for the support you have granted us.
+勘弁 | かんべん | noun | Nachsicht, Verzeihen | forgiveness, pardon | گذشت | それだけは勘弁してください。 | Bitte ersparen Sie mir wenigstens das. | Please spare me that.
+催す | もよおす | verb | veranstalten | to hold (an event) | برگزار کردن | 市は毎年、花火大会を催します。 | Die Stadt veranstaltet jedes Jahr ein Feuerwerk. | The city holds a fireworks festival every year.
+祈願 | きがん | noun | Gebet um etwas | prayer for something | دعا و حاجت‌خواهی | 神社で合格を祈願しました。 | Ich habe am Schrein um das Bestehen der Prüfung gebetet. | I prayed at the shrine to pass the exam.
+召す | めす | verb | zu sich nehmen, anziehen (ehrerbietig) | to eat, to wear (honorific) | میل فرمودن، پوشیدن (محترمانه) | こちらのお着物をお召しになりますか。 | Möchten Sie diesen Kimono anziehen? | Would you like to wear this kimono?
+社交辞令 | しゃこうじれい | noun | höfliche Floskel | polite formality, lip service | تعارف مرسوم | 「また今度」はただの社交辞令かもしれません。 | „Ein andermal“ ist vielleicht nur eine Höflichkeitsfloskel. | “Another time” may just be a polite formality.
+格式 | かくしき | noun | Rang, gehobene Förmlichkeit | formality, social standing | تشریفات و اعتبار | ここは格式の高い旅館です。 | Dies ist ein vornehmes Ryokan mit Tradition. | This is a prestigious inn.
+参上 | さんじょう | noun | Aufwartung, Vorbeikommen (bescheiden) | calling on someone (humble) | شرفیابی | 明日、こちらから参上いたします。 | Ich werde Sie morgen persönlich aufsuchen. | I will call on you tomorrow.
+進呈 | しんてい | noun | Überreichen als Geschenk | presentation of a gift | اهدا | ご来店のお客様に記念品を進呈します。 | Unsere Kundschaft erhält ein Erinnerungsgeschenk. | We present a souvenir to customers who visit.
+しきたり | しきたり | noun | überlieferte Sitte | tradition, convention | آداب سنتی | この家には古いしきたりがあります。 | In dieser Familie gibt es alte Sitten. | This family has old traditions.
+へりくだる | へりくだる | verb | sich bescheiden zurücknehmen | to humble oneself | فروتنی کردن | 謙譲語は自分をへりくだる表現です。 | Mit der Bescheidenheitssprache stellt man sich selbst zurück. | Humble language is a way of lowering oneself.
+お供 | おとも | noun | Begleitung (bescheiden) | accompanying someone | همراهی، ملازمت | 駅まで私がお供します。 | Ich begleite Sie bis zum Bahnhof. | I will accompany you to the station.
+寄贈 | きぞう | noun | Stiftung, Schenkung | donation | اهدا به نهاد | 卒業生が図書館に本を寄贈しました。 | Ein Absolvent hat der Bibliothek Bücher gestiftet. | A graduate donated books to the library.
+かしこまる | かしこまる | verb | förmlich werden, ehrerbietig dasitzen | to be formal, to sit respectfully | خود را رسمی گرفتن | そんなにかしこまらないでください。 | Seien Sie doch nicht so förmlich. | Please do not be so formal.
+慣習 | かんしゅう | noun | Gepflogenheit | custom, convention | عرف | 国によって商売の慣習は違います。 | Geschäftsgepflogenheiten sind je nach Land verschieden. | Business customs differ between countries.
+言伝 | ことづて | noun | ausgerichtete Nachricht | verbal message | پیغام | 田中さんから言伝を預かりました。 | Ich soll von Herrn Tanaka etwas ausrichten. | I have a message from Mr. Tanaka.
+敬具 | けいぐ | expr | mit freundlichen Grüßen (Briefschluss) | yours sincerely | با احترام (پایان نامه) | 手紙の最後に「敬具」と書きました。 | Ans Ende des Briefes schrieb ich „keigu“. | I wrote “keigu” at the end of the letter.
+何とぞ | なにとぞ | adv | bitte (sehr förmlich) | kindly, please | خواهشمند است | 何とぞよろしくお願い申し上げます。 | Wir bitten höflichst um Ihr Wohlwollen. | We humbly ask for your kind favor.
+了承 | りょうしょう | noun | Einverständnis, Kenntnisnahme | consent, understanding | موافقت | 上司の了承を得てから進めます。 | Ich mache erst weiter, wenn der Vorgesetzte zustimmt. | I will proceed after getting my boss's consent.
+弁償 | べんしょう | noun | Ersatz, Entschädigung | compensation | جبران خسارت | 割った花瓶を弁償しました。 | Ich habe die zerbrochene Vase ersetzt. | I paid for the vase I broke.
+招き | まねき | noun | Einladung | invitation | دعوت | 大学の招きで日本に来ました。 | Ich bin auf Einladung der Universität nach Japan gekommen. | I came to Japan at the invitation of the university.
+来場 | らいじょう | noun | Besuch einer Veranstaltung | attendance, visit to a venue | حضور در محل برنامه | ご来場の皆様にお願いいたします。 | Eine Bitte an alle Besucherinnen und Besucher. | A request to all our visitors.
+もてなし | もてなし | noun | Gastfreundschaft, Bewirtung | hospitality | پذیرایی | 温かいもてなしを受けました。 | Ich wurde herzlich bewirtet. | I received warm hospitality.
+余興 | よきょう | noun | Einlage, Unterhaltungsprogramm | entertainment at a party | برنامهٔ سرگرمی مجلس | 宴会の余興で歌を歌いました。 | Als Einlage beim Bankett habe ich gesungen. | I sang a song as entertainment at the banquet.
+心遣い | こころづかい | noun | Aufmerksamkeit, Fürsorge | thoughtfulness | لطف و توجه | 温かいお心遣いに感謝します。 | Ich danke für Ihre herzliche Aufmerksamkeit. | Thank you for your warm thoughtfulness.
+気配り | きくばり | noun | Umsicht, Rücksicht | attentiveness, consideration | ملاحظه و حواس‌جمعی | 彼女は細かい気配りができる人です。 | Sie hat ein Auge für die kleinen Bedürfnisse anderer. | She is attentive to small details for others.
+礼儀正しい | れいぎただしい | adj | höflich, wohlerzogen | polite, courteous | باادب | あの学生はとても礼儀正しいです。 | Dieser Student ist sehr höflich. | That student is very polite.
+無礼 | ぶれい | adj | unhöflich, respektlos | rude, impolite | بی‌ادب | 無礼な言い方をして、すみません。 | Verzeihen Sie meine unhöfliche Ausdrucksweise. | I am sorry for speaking so rudely.
+贈答 | ぞうとう | noun | Austausch von Geschenken | exchange of gifts | رد و بدل کردن هدیه | 年末は贈答用の品がよく売れます。 | Zum Jahresende verkaufen sich Geschenkartikel gut. | Gift items sell well at the end of the year.
+謹んで | つつしんで | adv | ehrerbietig | respectfully | با کمال احترام | 謹んでお悔やみ申し上げます。 | Ich spreche Ihnen mein aufrichtiges Beileid aus. | I offer my sincere condolences.
+供養 | くよう | noun | Totengedenken, Gedenkfeier | memorial service | خیرات و یادبود درگذشتگان | 寺で先祖の供養をしました。 | Im Tempel haben wir der Ahnen gedacht. | We held a memorial service for our ancestors at the temple.

@@ -1,0 +1,25 @@
+{"id":"komparativ-superlativ","topic":"adjective",
+"title":{"de":"Komparativ und Superlativ","en":"Comparative and superlative","fa":"صفت برتر و برترین"},
+"summary":{"de":"Du kannst Dinge vergleichen: größer als, am größten.","en":"You can compare things: größer als, am größten.","fa":"می‌توانید چیزها را مقایسه کنید: größer als، am größten."},
+"blocks":[
+{"type":"text","text":{"de":"Der **Komparativ** bekommt **-er**, der **Superlativ** heißt **am …-sten**. Beim Vergleichen benutzt man **als**: „Ali ist größer als ich.“ Bei Gleichheit sagt man **so … wie**.","en":"The **comparative** adds **-er**, the **superlative** is **am …-sten**. Use **als** to compare: “Ali ist größer als ich.” For equality use **so … wie**.","fa":"**صفت برتر** پایان **-er** می‌گیرد و **برترین** به صورت **am …-sten** است. برای مقایسه **als** (از) می‌آید: «Ali ist größer als ich». برای برابری **so … wie** (به اندازهٔ) گفته می‌شود."}},
+{"type":"table","head":[{"de":"Grundform","en":"Basic","fa":"ساده"},{"de":"Komparativ","en":"Comparative","fa":"برتر"},{"de":"Superlativ","en":"Superlative","fa":"برترین"}],"rows":[["klein","kleiner","am kleinsten"],["schnell","schneller","am schnellsten"],["alt","älter","am ältesten"],["groß","größer","am größten"],["jung","jünger","am jüngsten"],["teuer","teurer","am teuersten"]]},
+{"type":"examples","items":[{"text":"Berlin ist **größer als** Bonn.","en":"Berlin is bigger than Bonn.","fa":"برلین بزرگ‌تر از بن است."},{"text":"Mein Bruder ist **so groß wie** ich.","en":"My brother is as tall as I am.","fa":"برادرم هم‌قد من است."},{"text":"Der Zug ist **am schnellsten**.","en":"The train is the fastest.","fa":"قطار از همه سریع‌تر است."},{"text":"Heute ist es **wärmer als** gestern.","en":"Today it's warmer than yesterday.","fa":"امروز گرم‌تر از دیروز است."}]},
+{"type":"text","text":{"de":"Einige Adjektive sind unregelmäßig. Kurze Adjektive mit a, o, u bekommen oft einen Umlaut (alt – älter).","en":"Some adjectives are irregular. Short ones with a, o, u often get an umlaut (alt – älter).","fa":"بعضی صفت‌ها بی‌قاعده‌اند. صفت‌های کوتاه با a، o یا u اغلب اوملاوت می‌گیرند (alt → älter)."}},
+{"type":"table","head":[{"de":"Grundform","en":"Basic","fa":"ساده"},{"de":"Komparativ","en":"Comparative","fa":"برتر"},{"de":"Superlativ","en":"Superlative","fa":"برترین"}],"rows":[["gut","besser","am besten"],["viel","mehr","am meisten"],["gern","lieber","am liebsten"],["hoch","höher","am höchsten"],["nah","näher","am nächsten"]]},
+{"type":"tip","text":{"de":"Nach dem Komparativ steht **als**, nicht „wie“: „besser **als**“. Und nicht „mehr groß“ sagen, sondern **größer**. Vor Nomen bekommt auch der Komparativ eine Endung: „ein schnell**eres** Auto“.","en":"After a comparative use **als**, not “wie”. Don't say “mehr groß”, say **größer**. Before a noun add endings: “ein schnell**eres** Auto”.","fa":"بعد از صفت برتر **als** می‌آید، نه «wie»: «besser **als**». به‌جای «mehr groß» بگویید **größer**. قبل از اسم، صفت برتر هم پایان می‌گیرد: «ein schnell**eres** Auto»."}}
+],
+"exercises":[
+{"type":"choice","q":"Ein Flugzeug ist ___ als ein Auto.","options":["schnell","schneller","am schnellsten","schnellste"],"answer":1},
+{"type":"choice","q":"Meine Schwester ist älter ___ ich.","options":["wie","als","so","dann"],"answer":1,"why":{"de":"Nach Komparativ: als.","en":"After a comparative: als.","fa":"بعد از صفت برتر: als."}},
+{"type":"choice","q":"Er ist so alt ___ du.","options":["als","so","wie","denn"],"answer":2},
+{"type":"choice","q":"Ich trinke lieber Tee ___ Kaffee.","options":["als","wie","so","von"],"answer":0},
+{"type":"choice","q":"Von allen Sportarten mag ich Schwimmen ___.","options":["am liebsten","lieber","am gernsten","gerner"],"answer":0,"why":{"de":"gern – lieber – am liebsten.","en":"gern – lieber – am liebsten.","fa":"gern → lieber → am liebsten"}},
+{"type":"choice","q":"Dieser Kuchen schmeckt ___ als der andere.","options":["guter","gut","am besten","besser"],"answer":3},
+{"type":"choice","q":"Der Mount Everest ist der ___ Berg der Welt.","options":["hochste","höchste","höhere","am höchsten"],"answer":1,"why":{"de":"Vor einem Nomen: höchste (mit Endung).","en":"Before a noun: höchste.","fa":"قبل از اسم: höchste (با پایان)."}},
+{"type":"type","q":"Im Sommer ist es ___ als im Winter. (warm)","answers":["wärmer"]},
+{"type":"type","q":"Ich esse viel, aber mein Bruder isst ___. (viel, Komparativ)","answers":["mehr"]},
+{"type":"type","q":"Von uns dreien läuft Sara am ___. (schnell)","answers":["schnellsten"]},
+{"type":"order","parts":["Mein Zimmer","ist","größer","als","dein Zimmer"],"tr":{"de":"Vergleich der Zimmer: Meines hat mehr Platz.","en":"My room is bigger than your room.","fa":"اتاق من از اتاق تو بزرگ‌تر است."}},
+{"type":"order","parts":["Heute","ist","es","so kalt","wie","gestern"],"also":[[2,1,0,3,4,5]],"tr":{"de":"Gestern und heute: gleiche Kälte.","en":"Today it is as cold as yesterday.","fa":"امروز به اندازهٔ دیروز سرد است."}}
+]}

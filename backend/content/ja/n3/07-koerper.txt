@@ -1,0 +1,50 @@
+title: Der Körper und seine Bewegungen | The body and its movements | بدن و حرکت‌های آن
+description: Du kannst Körperteile, Atmung und Körperbewegungen benennen. | You can name body parts, breathing and body movements. | می‌توانید اعضای بدن، تنفس و حرکت‌های بدن را نام ببرید.
+== sentences
+腰と膝が痛いので、ゆっくり身体を伸ばします。 | Hüfte und Knie tun weh, deshalb strecke ich mich langsam. | My lower back and knees hurt, so I stretch slowly.
+走ったら、汗が出て呼吸が速くなりました。 | Nach dem Laufen schwitzte ich und atmete schneller. | After running I was sweating and breathing fast.
+母は赤ちゃんを胸に抱きました。 | Die Mutter drückte das Baby an die Brust. | The mother held the baby to her chest.
+彼は手を振って、姿が見えなくなりました。 | Er winkte und verschwand aus dem Blick. | He waved and disappeared from sight.
+風邪で喉が痛くて、咳が出ます。 | Wegen der Erkältung tut mir der Hals weh und ich huste. | Because of a cold my throat hurts and I am coughing.
+寝る前に筋肉を伸ばすといいです。 | Es tut gut, vor dem Schlafen die Muskeln zu dehnen. | It is good to stretch your muscles before sleeping.
+== words
+身体 | からだ | noun | Körper | body | بدن | 運動は身体にいいです。 | Bewegung tut dem Körper gut. | Exercise is good for the body.
+喉 | のど | noun | Kehle, Hals | throat | گلو | 喉がかわいたので、水を飲みます。 | Ich habe Durst und trinke Wasser. | I'm thirsty, so I drink water.
+涙 | なみだ | noun | Träne | tear | اشک | 映画を見て涙が出ました。 | Beim Film kamen mir die Tränen. | The film brought tears to my eyes.
+肩 | かた | noun | Schulter | shoulder | شانه | 長く座ると肩が痛くなります。 | Langes Sitzen macht Schulterschmerzen. | Sitting for a long time makes my shoulders hurt.
+抱く | だく | verb | im Arm halten, umarmen | to hold, to hug | در آغوش گرفتن | 父は子供を優しく抱きました。 | Der Vater nahm das Kind sanft in den Arm. | The father gently held the child.
+胃 | い | noun | Magen | stomach | معده | 食べすぎて胃が重いです。 | Ich habe zu viel gegessen, der Magen ist schwer. | I ate too much and my stomach feels heavy.
+表情 | ひょうじょう | noun | Gesichtsausdruck | facial expression | حالت چهره | 彼の表情が急に変わりました。 | Sein Gesichtsausdruck änderte sich plötzlich. | His expression suddenly changed.
+膝 | ひざ | noun | Knie | knee | زانو | 転んで膝を打ちました。 | Ich bin hingefallen und habe mir das Knie gestoßen. | I fell and hit my knee.
+叩く | たたく | verb | klopfen, schlagen | to hit, to knock | زدن | 誰かがドアを叩いています。 | Jemand klopft an die Tür. | Someone is knocking on the door.
+肌 | はだ | noun | Haut | skin | پوست | 冬は肌が乾きます。 | Im Winter wird die Haut trocken. | The skin gets dry in winter.
+髪の毛 | かみのけ | noun | Haar | hair | مو | 髪の毛を短く切りました。 | Ich habe mir die Haare kurz schneiden lassen. | I cut my hair short.
+心臓 | しんぞう | noun | Herz (Organ) | heart | قلب | 走ると心臓がどきどきします。 | Beim Laufen pocht das Herz. | My heart pounds when I run.
+吐く | はく | verb | ausatmen, sich übergeben | to breathe out, to vomit | بیرون دادن، بالا آوردن | ゆっくり息を吐いてください。 | Atmen Sie bitte langsam aus. | Please breathe out slowly.
+翼 | つばさ | noun | Flügel, Schwinge | wing | بال | 大きな鳥が翼を広げました。 | Der große Vogel breitete die Flügel aus. | The big bird spread its wings.
+胸 | むね | noun | Brust | chest | سینه | 胸が少し苦しいです。 | Ich habe ein leichtes Engegefühl in der Brust. | My chest feels a little tight.
+掴む | つかむ | verb | packen, ergreifen | to grab | قاپیدن | 彼は急に私の腕を掴みました。 | Er packte plötzlich meinen Arm. | He suddenly grabbed my arm.
+舌 | した | noun | Zunge | tongue | زبان | 熱いお茶で舌をやけどしました。 | Ich habe mir die Zunge am heißen Tee verbrannt. | I burned my tongue on hot tea.
+骨 | ほね | noun | Knochen | bone | استخوان | この魚は骨が多いです。 | Dieser Fisch hat viele Gräten. | This fish has a lot of bones.
+呼吸 | こきゅう | noun | Atmung | breathing | تنفس | 深い呼吸をすると落ち着きます。 | Tiefes Atmen beruhigt. | Deep breathing calms you down.
+腰 | こし | noun | Hüfte, Kreuz | lower back, waist | کمر | 重い荷物で腰が痛くなりました。 | Vom schweren Gepäck tut mir das Kreuz weh. | The heavy luggage hurt my lower back.
+裸 | はだか | noun | Nacktheit, nackt | nakedness, naked | برهنگی | 子供が裸で走り回っています。 | Das Kind läuft nackt herum. | The child is running around naked.
+伸ばす | のばす | verb | ausstrecken, wachsen lassen | to stretch, to extend | دراز کردن | 腕をまっすぐ伸ばしてください。 | Strecken Sie bitte den Arm gerade aus. | Please stretch your arm out straight.
+筋肉 | きんにく | noun | Muskel | muscle | عضله | 毎日歩くと足の筋肉が強くなります。 | Tägliches Gehen stärkt die Beinmuskeln. | Walking every day strengthens your leg muscles.
+お腹 | おなか | noun | Bauch | belly, stomach | شکم | お腹がいっぱいです。 | Ich bin satt. | I am full.
+神経 | しんけい | noun | Nerv | nerve | عصب | 歯の神経が痛みます。 | Der Zahnnerv tut weh. | The nerve in my tooth hurts.
+身長 | しんちょう | noun | Körpergröße | height | قد | 弟の身長は私より高いです。 | Mein Bruder ist größer als ich. | My brother is taller than me.
+咳 | せき | noun | Husten | cough | سرفه | 夜になると咳が出ます。 | Nachts muss ich husten. | I cough at night.
+頬 | ほお | noun | Wange | cheek | گونه | 赤ちゃんの頬は柔らかいです。 | Die Wangen eines Babys sind weich. | A baby's cheeks are soft.
+抱える | かかえる | verb | im Arm tragen, (Probleme) haben | to carry in one's arms, to have (problems) | زیر بغل گرفتن، گرفتار بودن | 彼は大きな箱を抱えています。 | Er trägt eine große Kiste in den Armen. | He is carrying a big box in his arms.
+息 | いき | noun | Atem | breath | نفس | 寒い朝は息が白くなります。 | An kalten Morgen wird der Atem weiß. | On cold mornings your breath turns white.
+尻 | しり | noun | Gesäß, Po | buttocks | باسن | 子供が転んで尻を打ちました。 | Das Kind ist auf den Po gefallen. | The child fell on its bottom.
+筋 | すじ | noun | Sehne, Muskel | sinew, muscle | رگ و پی | 運動して足の筋を痛めました。 | Beim Sport habe ich mir eine Sehne im Bein gezerrt. | I strained a muscle in my leg while exercising.
+姿 | すがた | noun | Gestalt, Erscheinung | figure, appearance | هیئت، ظاهر | 鏡で自分の姿を見ました。 | Ich habe mich im Spiegel betrachtet. | I looked at myself in the mirror.
+伸びる | のびる | verb | wachsen, länger werden | to grow, to extend | بلند شدن، رشد کردن | 息子の背がずいぶん伸びました。 | Mein Sohn ist ein ganzes Stück gewachsen. | My son has grown quite a bit.
+汗 | あせ | noun | Schweiß | sweat | عرق | 暑くて汗をたくさんかきました。 | Es war heiß und ich habe stark geschwitzt. | It was hot and I sweated a lot.
+脇 | わき | noun | Achsel, Seite | armpit, side | زیر بغل، پهلو | 本を脇にはさんで歩きます。 | Ich gehe mit einem Buch unter dem Arm. | I walk with a book under my arm.
+振る | ふる | verb | schwenken, schütteln | to wave, to shake | تکان دادن | 子供が電車に手を振っています。 | Das Kind winkt dem Zug. | The child is waving at the train.
+身 | み | noun | Leib, man selbst | body, oneself | تن | 冷たい風が身にしみます。 | Der kalte Wind geht durch Mark und Bein. | The cold wind cuts to the bone.
+羽 | はね | noun | Feder, Flügel | feather, wing | پر | 庭に鳥の羽が落ちていました。 | Im Garten lag eine Vogelfeder. | There was a bird's feather in the garden.
+うがい | うがい | noun | Gurgeln | gargling | غرغره | 外から帰ったら、うがいをします。 | Wenn ich nach Hause komme, gurgle ich. | When I get home, I gargle.

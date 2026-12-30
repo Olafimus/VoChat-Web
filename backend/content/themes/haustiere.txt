@@ -1,0 +1,39 @@
+group: haushalt
+title: Haustiere | Pets | حیوانات خانگی
+description: Füttern, Gassi gehen, streicheln und der Besuch beim Tierarzt. | Feeding, walking, stroking and visiting the vet. | غذا دادن، گرداندن سگ، نوازش کردن و رفتن به دامپزشک.
+langs: de, en, fa, ja
+== words
+Haustier | n | A2 | pet | A2 | حیوان خانگی | heyvān-e xānegi | A2 | ペット | ペット | N3
+Hund | m | A1 | dog | A1 | سگ | sag | A1 | 犬 | いぬ | N5
+Katze | f | A1 | cat | A1 | گربه | gorbe | A1 | 猫 | ねこ | N5
+Welpe | m | B2 | puppy | B1 | توله‌سگ | tulesag | B1 | 子犬 | こいぬ | N3
+Kätzchen | n | B1 | kitten | B1 | بچه‌گربه | baččegorbe | B1 | 子猫 | こねこ | N3
+Kaninchen | n | B1 | rabbit | A2 | خرگوش | xarguš | A2 | うさぎ | うさぎ | N3
+Meerschweinchen | n | B2 | guinea pig | B2 | خوکچه هندی | xukče-ye hendi | C1 | モルモット | モルモット | N1
+Hamster | m | B1 | hamster | B1 | همستر | hamster | B1 | ハムスター | ハムスター | N2
+Wellensittich | m | C1 | budgie | C1 | مرغ عشق | morq-e ešq | B2 | インコ | インコ | N1
+Fisch | m | A1 | fish | A1 | ماهی | māhi | A1 | 魚 | さかな | N5
+Schildkröte | f | B1 | tortoise | B2 | لاک‌پشت | lākpošt | B1 | 亀 | かめ | N1
+Fell | n | B2 | fur | B2 | پشم | pašm | B1 | 毛並み | けなみ | N1
+Pfote | f | B2 | paw | B2 | پنجه | panje | B2 | 肉球 | にくきゅう | N1
+Schwanz | m | B1 | tail | B1 | دم | dom | B1 | 尻尾 | しっぽ | N2
+Leine | f | B2 | lead | B2 | قلاده | qallāde | B2 | リード | リード | N2
+Käfig | m | B2 | cage | B2 | قفس | qafas | B1 | かご | かご | N2
+Aquarium | n | B1 | aquarium | B1 | آکواریوم | ākvāriyom | B1 | 水槽 | すいそう | N1
+Katzenklo | n | C1 | litter box | C1 | خاک گربه | xāk-e gorbe | B2 | 猫のトイレ | ねこのトイレ | N4
+Futter | n | B1 | pet food | B1 | غذای حیوان | qazā-ye heyvān | A2 | 餌 | えさ | N2
+Napf | m | C1 | pet bowl | C1 | ظرف غذای حیوان | zarf-e qazā-ye heyvān | B1 | 餌入れ | えさいれ | N1
+Tierarzt | m | B1 | vet | B1 | دامپزشک | dāmpezešk | B1 | 獣医 | じゅうい | N1
+Impfung | f | B2 | vaccination | B2 | واکسن | vāksan | B1 | 予防接種 | よぼうせっしゅ | N1
+Tierheim | n | B2 | animal shelter | B2 | پناهگاه حیوانات | panāhgāh-e heyvānāt | B2 | 保護施設 | ほごしせつ | N1
+füttern | verb | B1 | feed | B1 | غذا دادن | qazā dādan | A2 | 餌をやる | えさをやる | N3
+Gassi gehen | expr | B2 | walk the dog | B1 | سگ را بیرون بردن | sag rā birun bordan | B1 | 犬の散歩をする | いぬのさんぽをする | N4
+streicheln | verb | B2 | stroke | B2 | نوازش کردن | navāzeš kardan | B2 | 撫でる | なでる | N1
+bürsten | verb | B2 | brush | B1 | برس کشیدن | bores kešidan | B2 | ブラシをかける | ブラシをかける | N2
+bellen | verb | B1 | bark | B2 | پارس کردن | pārs kardan | B2 | 吠える | ほえる | N1
+miauen | verb | B2 | meow | B2 | میو میو کردن | miyu miyu kardan | B2 | ニャーと鳴く | ニャーとなく | N3
+schnurren | verb | C1 | purr | C1 | خرخر کردن | xorxor kardan | C1 | 喉を鳴らす | のどをならす | N1
+beißen | verb | B1 | bite | B1 | گاز گرفتن | gāz gereftan | B1 | 噛む | かむ | N2
+kratzen | verb | B2 | scratch | B2 | چنگ انداختن | čang andāxtan | B2 | 引っかく | ひっかく | N1
+zahm | adj | C1 | tame | B2 | اهلی | ahli | B2 | 人に慣れた | ひとになれた | N2
+verspielt | adj | C1 | playful | C1 | بازیگوش | bāziguš | B2 | 遊び好きな | あそびずきな | N2

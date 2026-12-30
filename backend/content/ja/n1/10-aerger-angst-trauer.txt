@@ -1,0 +1,51 @@
+title: Gefühle: Ärger, Angst, Trauer | Feelings: anger, fear, sorrow | احساسات: خشم، ترس، اندوه
+description: Du kannst fein ausdrücken, was dich ärgert, beunruhigt oder traurig macht. | You can express precisely what annoys, worries or saddens you. | شما می‌توانید دقیق بگویید چه چیزی شما را خشمگین، نگران یا غمگین می‌کند.
+== sentences
+彼の無責任な態度には、怒りより虚しい気持ちを覚えました。 | Sein verantwortungsloses Verhalten hinterließ bei mir eher Leere als Zorn. | His irresponsible attitude left me feeling empty rather than angry.
+初めての一人暮らしは心細くて、毎晩憂鬱でした。 | Das erste Mal allein zu wohnen machte mich unsicher, und jeden Abend war ich bedrückt. | Living alone for the first time made me feel helpless, and every evening I was gloomy.
+忘れ物を指摘されて、彼は照れるように笑いました。 | Als man ihn auf das Vergessene hinwies, lachte er verlegen. | When someone pointed out what he had forgotten, he laughed sheepishly.
+けんかの後は、顔を合わせるのが気まずいです。 | Nach einem Streit ist es unangenehm, sich gegenüberzustehen. | After a quarrel it is awkward to face each other.
+突然の知らせに戸惑い、何も言えませんでした。 | Die plötzliche Nachricht verwirrte mich, und ich brachte kein Wort heraus. | Bewildered by the sudden news, I couldn't say anything.
+悔いが残らないように、最後まで絶望しないでください。 | Verzweifeln Sie nicht bis zum Schluss, damit Sie nichts bereuen. | Don't despair until the very end, so that you have no regrets.
+== words
+憤慨 | ふんがい | noun | Empörung, Entrüstung | indignation | برآشفتگی | 不公平な判定に、観客は憤慨しました。 | Die Zuschauer waren über die ungerechte Entscheidung empört. | The spectators were indignant at the unfair decision.
+怯える | おびえる | verb | sich ängstigen, verschreckt sein | to be frightened, to cower | وحشت کردن | 子犬が雷の音に怯えています。 | Der Welpe ängstigt sich vor dem Donner. | The puppy is frightened by the thunder.
+憂鬱 | ゆううつ | adj | bedrückt, schwermütig | depressed, gloomy | دلگیر | 雨の月曜日は少し憂鬱です。 | Ein verregneter Montag ist etwas bedrückend. | A rainy Monday is a bit gloomy.
+憤り | いきどおり | noun | Groll, gerechter Zorn | resentment, indignation | خشم | 政府の対応に強い憤りを感じます。 | Ich empfinde starken Zorn über das Vorgehen der Regierung. | I feel strong indignation at the government's response.
+心細い | こころぼそい | adj | verzagt, sich hilflos fühlend | helpless, forlorn | بی‌پناه | 知らない町で一人は心細いです。 | Allein in einer fremden Stadt fühlt man sich verloren. | Being alone in an unfamiliar town feels forlorn.
+嘆く | なげく | verb | beklagen, jammern | to lament, to grieve | ناله کردن | 祖父は物価の高さを嘆いています。 | Mein Großvater beklagt die hohen Preise. | My grandfather laments the high prices.
+腹立ち | はらだち | noun | Verärgerung, Wut | anger, irritation | عصبانیت | 腹立ちを抑えて、静かに話しました。 | Ich unterdrückte meine Wut und sprach ruhig. | I held back my anger and spoke calmly.
+うろたえる | うろたえる | verb | die Fassung verlieren | to lose one's composure | دستپاچه شدن | 急な質問に、彼はうろたえました。 | Die plötzliche Frage brachte ihn aus der Fassung. | The sudden question threw him into a fluster.
+後ろめたい | うしろめたい | adj | mit schlechtem Gewissen | guilty, having a bad conscience | دارای عذاب وجدان | うそをついたので、後ろめたいです。 | Ich habe gelogen und deshalb ein schlechtes Gewissen. | I lied, so I feel guilty.
+癇癪 | かんしゃく | noun | Wutausbruch, Jähzorn | fit of temper, tantrum | قشقرق | 子供が店の前で癇癪を起こしました。 | Das Kind bekam vor dem Laden einen Wutanfall. | The child threw a tantrum in front of the shop.
+反感 | はんかん | noun | Abneigung, Antipathie | antipathy, hostility | ناخشنودی | その言い方は人の反感を買います。 | So eine Ausdrucksweise ruft bei anderen Abneigung hervor. | That way of speaking arouses hostility in people.
+切ない | せつない | adj | wehmütig, herzzerreißend | bittersweet, heartrending | دلتنگ‌کننده | この歌を聞くと切ない気持ちになります。 | Bei diesem Lied wird mir wehmütig zumute. | This song makes me feel wistful.
+悲鳴 | ひめい | noun | Schrei, Aufschrei | scream, shriek | جیغ | 暗い道から悲鳴が聞こえました。 | Von der dunklen Straße war ein Schrei zu hören. | A scream was heard from the dark street.
+むかつく | むかつく | verb | sich ärgern, angewidert sein | to be irritated, to feel disgusted | لج آدم درآمدن | 彼の自慢話には本当にむかつきます。 | Seine Angeberei regt mich wirklich auf. | His bragging really gets on my nerves.
+危ぶむ | あやぶむ | verb | befürchten, bezweifeln | to fear, to have doubts about | بیم داشتن | 専門家は計画の成功を危ぶんでいます。 | Die Fachleute bezweifeln, dass der Plan gelingt. | Experts doubt that the plan will succeed.
+未練 | みれん | noun | Nachtrauern, Anhänglichkeit | lingering attachment | دلبستگی | 彼は前の仕事にまだ未練があります。 | Er hängt noch an seiner früheren Arbeit. | He still has a lingering attachment to his old job.
+苛立つ | いらだつ | verb | gereizt werden | to become irritated | کلافه شدن | 返事が来ないので、部長は苛立っています。 | Weil keine Antwort kommt, ist der Abteilungsleiter gereizt. | The manager is irritated because no reply has come.
+恥じる | はじる | verb | sich schämen | to be ashamed | شرمسار بودن | 彼は自分の軽率な発言を恥じています。 | Er schämt sich für seine unbedachte Bemerkung. | He is ashamed of his careless remark.
+悩ましい | なやましい | adj | heikel, Kopfzerbrechen bereitend | vexing, troubling | دغدغه‌آور | どちらを選ぶかは悩ましい問題です。 | Welches man wählt, ist eine heikle Frage. | Which one to choose is a vexing question.
+うっとうしい | うっとうしい | adj | lästig, drückend | annoying, oppressive | آزاردهنده | 前髪が長くてうっとうしいです。 | Die langen Stirnfransen sind lästig. | My long fringe is annoying.
+気兼ね | きがね | noun | Rücksichtnahme, Befangenheit | feeling of constraint, hesitation | رودربایستی | 友達の家なら、気兼ねなく過ごせます。 | Bei Freunden kann man sich ganz ungezwungen aufhalten. | At a friend's house you can relax without holding back.
+落胆 | らくたん | noun | Niedergeschlagenheit, Enttäuschung | dejection, discouragement | دلسردی | 不合格の知らせに、弟は落胆しました。 | Die Nachricht vom Durchfallen entmutigte meinen Bruder. | My brother was dejected at the news that he had failed.
+不服 | ふふく | adj | unzufrieden, nicht einverstanden | dissatisfied, objecting | ناراضی | 選手は判定が不服のようです。 | Der Spieler scheint mit der Entscheidung nicht einverstanden. | The player seems unhappy with the ruling.
+おっかない | おっかない | adj | furchteinflößend, unheimlich | scary | ترسناک | 隣のおじさんは顔がおっかないです。 | Der Nachbar hat ein furchteinflößendes Gesicht. | The man next door has a scary face.
+戸惑い | とまどい | noun | Verwirrung, Ratlosigkeit | bewilderment, confusion | سردرگمی | 新しい制度に戸惑いの声が出ています。 | Zur neuen Regelung gibt es ratlose Stimmen. | People are voicing confusion about the new system.
+煩わしい | わずらわしい | adj | umständlich, lästig | troublesome, bothersome | دردسرساز | 書類の手続きは本当に煩わしいです。 | Der Papierkram ist wirklich lästig. | The paperwork is really a nuisance.
+哀れむ | あわれむ | verb | bemitleiden | to pity | ترحم کردن | 人に哀れまれるのは好きではありません。 | Ich mag es nicht, bemitleidet zu werden. | I don't like being pitied.
+がっくり | がっくり | adv | niedergeschlagen (nach einer Enttäuschung) | crestfallen (after a letdown) | وارفته (از ناامیدی) | 試合に負けて、彼はがっくり肩を落としました。 | Nach der Niederlage ließ er niedergeschlagen die Schultern hängen. | After losing the match, his shoulders slumped.
+悲観 | ひかん | noun | Pessimismus, Schwarzsehen | pessimism | بدبینی | 一度の失敗で将来を悲観しないでください。 | Sehen Sie wegen eines Fehlschlags nicht schwarz für die Zukunft. | Don't be pessimistic about the future because of one failure.
+忌々しい | いまいましい | adj | verflixt, ärgerlich | infuriating, wretched | لعنتی | 忌々しいことに、またかぎをなくしました。 | Ärgerlicherweise habe ich schon wieder den Schlüssel verloren. | Annoyingly, I've lost my key again.
+まごつく | まごつく | verb | nicht zurechtkommen, verwirrt sein | to be flustered, to be at a loss | گیج شدن | 新しい機械の使い方にまごつきました。 | Ich kam mit der Bedienung der neuen Maschine nicht zurecht. | I was at a loss how to use the new machine.
+憎しみ | にくしみ | noun | Hass | hatred | نفرت | 憎しみからは何も生まれません。 | Aus Hass entsteht nichts. | Nothing comes of hatred.
+恥じらう | はじらう | verb | schüchtern erröten, verschämt sein | to be bashful | شرم کردن | 少女は恥じらいながら花を渡しました。 | Das Mädchen überreichte verschämt die Blumen. | The girl bashfully handed over the flowers.
+虚しい | むなしい | adj | leer, vergeblich | empty, futile | پوچ | 努力が無駄になって虚しいです。 | Dass die Mühe umsonst war, fühlt sich leer an. | It feels empty that my efforts came to nothing.
+動揺 | どうよう | noun | Erschütterung, Aufregung | agitation, shock | تشویش | 突然の発表に、社内で動揺が広がりました。 | Die plötzliche Bekanntgabe löste in der Firma Unruhe aus. | The sudden announcement spread unease through the company.
+照れる | てれる | verb | verlegen werden | to be shy, to feel embarrassed | خجالت کشیدن | 父は褒められると、すぐ照れます。 | Mein Vater wird sofort verlegen, wenn man ihn lobt. | My father gets bashful as soon as he is praised.
+嫌悪 | けんお | noun | Abscheu, Widerwillen | disgust, loathing | انزجار | 彼は暴力に強い嫌悪を感じます。 | Er empfindet starke Abscheu vor Gewalt. | He feels a strong loathing for violence.
+悔い | くい | noun | Reue, Bedauern | regret | پشیمانی | 全力を出したので、悔いはありません。 | Ich habe alles gegeben und bereue nichts. | I gave it my all, so I have no regrets.
+気まずい | きまずい | adj | peinlich, betreten | awkward, uncomfortable | معذب‌کننده | 二人の間に気まずい沈黙が流れました。 | Zwischen den beiden entstand ein betretenes Schweigen. | An awkward silence fell between the two.
+悩ます | なやます | verb | plagen, quälen | to torment, to trouble | به ستوه آوردن | 夜の騒音が住民を悩ませています。 | Der nächtliche Lärm plagt die Anwohner. | Night-time noise is tormenting the residents.
+絶望 | ぜつぼう | noun | Verzweiflung | despair | ناامیدی | 彼は一度も絶望したことがありません。 | Er ist noch nie verzweifelt. | He has never once despaired.

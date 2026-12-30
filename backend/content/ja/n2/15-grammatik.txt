@@ -1,0 +1,47 @@
+title: Sprache und Grammatik | Language and grammar | زبان و دستور
+description: Du kannst über Grammatik, Schrift und Übersetzen auf Japanisch sprechen. | You can talk about grammar, script and translation in Japanese. | شما می‌توانید به ژاپنی درباره‌ی دستور زبان، خط و ترجمه صحبت کنید.
+== sentences
+この文の主語と述語はどれですか。 | Was sind Subjekt und Prädikat dieses Satzes? | Which are the subject and predicate of this sentence?
+平仮名と片仮名は五十音の順で覚えました。 | Hiragana und Katakana habe ich in der Reihenfolge der fünfzig Laute gelernt. | I learned hiragana and katakana in the order of the fifty sounds.
+長い英文を分かりやすく訳してください。 | Übersetzen Sie den langen englischen Satz bitte verständlich. | Please translate the long English sentence clearly.
+方言はアクセントが少し違います。 | Dialekte haben eine etwas andere Betonung. | Dialects have a slightly different accent.
+知らない熟語は文脈から考えます。 | Unbekannte Wendungen erschließe ich aus dem Zusammenhang. | I work out unknown compounds from the context.
+句読点で文を区切ると読みやすいです。 | Ein Satz ist gut lesbar, wenn man ihn mit Satzzeichen gliedert. | A sentence is easy to read if you divide it with punctuation.
+== words
+主語 | しゅご | noun | Subjekt | subject | فاعل | 日本語では主語をよく省きます。 | Im Japanischen lässt man das Subjekt oft weg. | In Japanese the subject is often omitted.
+平仮名 | ひらがな | noun | Hiragana | hiragana | هیراگانا | 子供は先に平仮名を習います。 | Kinder lernen zuerst Hiragana. | Children learn hiragana first.
+訳す | やくす | verb | übersetzen | to translate | ترجمه کردن | この文を日本語に訳してください。 | Übersetzen Sie diesen Satz bitte ins Japanische. | Please translate this sentence into Japanese.
+単数 | たんすう | noun | Einzahl | singular | مفرد | この単語は単数の形です。 | Dieses Wort steht in der Einzahl. | This word is in the singular.
+括弧 | かっこ | noun | Klammer | brackets, parentheses | پرانتز | 読み方は括弧の中に書いてあります。 | Die Lesung steht in Klammern. | The reading is written in parentheses.
+代名詞 | だいめいし | noun | Pronomen | pronoun | ضمیر | 「彼」は人を指す代名詞です。 | „Er“ ist ein Pronomen, das auf eine Person verweist. | "He" is a pronoun that refers to a person.
+方言 | ほうげん | noun | Dialekt | dialect | گویش | 祖母はいつも方言で話します。 | Meine Großmutter spricht immer Dialekt. | My grandmother always speaks in dialect.
+形容詞 | けいようし | noun | Adjektiv (i-Adjektiv) | adjective (i-adjective) | صفت | 「高い」は形容詞です。 | „Hoch“ ist ein Adjektiv. | "High" is an adjective.
+振り仮名 | ふりがな | noun | Furigana, Lesehilfe | furigana, reading aid | آوانوشت بالای کانجی | 難しい漢字には振り仮名があります。 | Bei schwierigen Kanji stehen Lesehilfen. | Difficult kanji have furigana.
+省略 | しょうりゃく | noun | Auslassung, Kürzung | omission | حذف | 時間がないので説明は省略します。 | Aus Zeitmangel lasse ich die Erklärung weg. | Since there is no time, I will skip the explanation.
+名詞 | めいし | noun | Substantiv | noun | اسم | この文には名詞が三つあります。 | In diesem Satz stehen drei Substantive. | There are three nouns in this sentence.
+記号 | きごう | noun | Zeichen, Symbol | symbol | علامت | この記号は何という意味ですか。 | Was bedeutet dieses Zeichen? | What does this symbol mean?
+言葉遣い | ことばづかい | noun | Ausdrucksweise | wording, way of speaking | طرز بیان | お客さんには丁寧な言葉遣いをします。 | Kunden gegenüber drückt man sich höflich aus. | You speak politely to customers.
+部首 | ぶしゅ | noun | Radikal (Kanji) | radical | ریشه‌ی کانجی | この漢字の部首は「木」です。 | Das Radikal dieses Kanji ist „Baum“. | The radical of this kanji is "tree".
+英文 | えいぶん | noun | englischer Text, englischer Satz | English sentence, English text | متن انگلیسی | 英文の手紙を書くのは難しいです。 | Einen Brief auf Englisch zu schreiben ist schwer. | Writing a letter in English is difficult.
+複数 | ふくすう | noun | Mehrzahl, mehrere | plural, multiple | جمع، چندتا | 答えは複数あります。 | Es gibt mehrere Antworten. | There are multiple answers.
+送り仮名 | おくりがな | noun | Okurigana (Kana-Endung) | okurigana | پسوند کانایی | この漢字の送り仮名を間違えました。 | Ich habe die Kana-Endung zu diesem Kanji falsch geschrieben. | I got the okurigana for this kanji wrong.
+通訳 | つうやく | noun | Dolmetschen, Dolmetscher | interpreting, interpreter | مترجم شفاهی | 会議で通訳を頼みました。 | Für die Sitzung habe ich um einen Dolmetscher gebeten. | I asked for an interpreter at the meeting.
+形容動詞 | けいようどうし | noun | Na-Adjektiv | na-adjective | صفت نا | 「静か」は形容動詞です。 | „Still“ ist ein Na-Adjektiv. | "Quiet" is a na-adjective.
+下線 | かせん | noun | Unterstreichung | underline | خط زیر | 下線の部分を直してください。 | Verbessern Sie bitte den unterstrichenen Teil. | Please correct the underlined part.
+用語 | ようご | noun | Fachausdruck, Begriff | term, terminology | اصطلاح | この本は専門の用語が多いです。 | Dieses Buch enthält viele Fachbegriffe. | This book has many technical terms.
+仮名遣い | かなづかい | noun | Kana-Rechtschreibung | kana orthography | املای کانا | 昔の仮名遣いは今と違います。 | Die frühere Kana-Rechtschreibung weicht von der heutigen ab. | The old kana spelling differs from today's.
+早口 | はやくち | noun | schnelles Sprechen | fast talking | تندحرف‌زدن | 彼は早口なので聞き取りにくいです。 | Er spricht schnell und ist deshalb schwer zu verstehen. | He talks fast, so he is hard to understand.
+副詞 | ふくし | noun | Adverb | adverb | قید | 「ゆっくり」は副詞です。 | „Langsam“ ist ein Adverb. | "Slowly" is an adverb.
+ローマ字 | ローマじ | noun | lateinische Umschrift | romaji, Latin letters | حروف لاتین | 名前はローマ字で書いてください。 | Schreiben Sie Ihren Namen bitte in lateinischen Buchstaben. | Please write your name in Latin letters.
+文脈 | ぶんみゃく | noun | Kontext | context | بافت متن | 言葉の意味は文脈で変わります。 | Die Bedeutung eines Wortes ändert sich mit dem Kontext. | The meaning of a word changes with context.
+略す | りゃくす | verb | abkürzen, weglassen | to abbreviate, to omit | مخفف کردن | 長い名前は略して呼びます。 | Lange Namen kürzt man beim Sprechen ab. | We shorten long names when saying them.
+熟語 | じゅくご | noun | Kanji-Kompositum, Redewendung | compound word, idiom | واژه‌ی مرکب | 毎日、漢字の熟語を覚えています。 | Jeden Tag lerne ich Kanji-Komposita. | I memorize kanji compounds every day.
+アクセント | アクセント | noun | Betonung, Akzent | accent, stress | تکیه، لهجه | この言葉はアクセントの位置が大切です。 | Bei diesem Wort ist die Lage der Betonung wichtig. | The position of the accent is important in this word.
+片仮名 | かたかな | noun | Katakana | katakana | کاتاکانا | 外国の名前は片仮名で書きます。 | Ausländische Namen schreibt man in Katakana. | Foreign names are written in katakana.
+句読点 | くとうてん | noun | Satzzeichen | punctuation marks | نشانه‌های سجاوندی | 句読点を正しい場所に打ちましょう。 | Setzen wir die Satzzeichen an die richtige Stelle. | Let's put the punctuation in the right places.
+区切る | くぎる | verb | unterteilen, gliedern | to divide, to separate | جدا کردن | 部屋を二つに区切りました。 | Ich habe das Zimmer in zwei Bereiche unterteilt. | I divided the room into two.
+述語 | じゅつご | noun | Prädikat | predicate | گزاره | 日本語の述語は文の最後に来ます。 | Im Japanischen steht das Prädikat am Satzende. | In Japanese the predicate comes at the end of the sentence.
+仮名 | かな | noun | Kana (Silbenschrift) | kana | کانا | この本は仮名だけで書いてあります。 | Dieses Buch ist nur in Kana geschrieben. | This book is written only in kana.
+符号 | ふごう | noun | Zeichen, Code | sign, code | نشانه، رمز | プラスとマイナスの符号を間違えました。 | Ich habe Plus- und Minuszeichen verwechselt. | I mixed up the plus and minus signs.
+文体 | ぶんたい | noun | Schreibstil | writing style | سبک نگارش | この作家の文体は読みやすいです。 | Der Stil dieses Autors liest sich leicht. | This author's style is easy to read.
+五十音 | ごじゅうおん | noun | die fünfzig Laute (Kana-Ordnung) | the fifty-sound syllabary | جدول پنجاه آوایی | 辞書の言葉は五十音の順に並んでいます。 | Die Wörter im Wörterbuch sind nach der Fünfzig-Laute-Ordnung sortiert. | Words in the dictionary are arranged in syllabary order.

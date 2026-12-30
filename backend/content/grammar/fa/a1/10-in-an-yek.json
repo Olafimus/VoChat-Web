@@ -1,0 +1,28 @@
+{"id":"in-an-yek","topic":"article",
+"title":{"de":"Dies, jenes, ein: این، آن، یک","en":"This, that, a: این، آن، یک"},
+"summary":{"de":"Du zeigst auf Dinge und sagst, ob es ein bestimmtes oder irgendeines ist.","en":"You point at things and mark whether something is specific or just one."},
+"blocks":[
+{"type":"text","text":{"de":"**این** heißt dieser/diese/dieses, **آن** jener/jene/jenes. Sie stehen vor dem Nomen und bleiben unverändert. Bei der Mehrzahl sagt man این کتاب‌ها.","en":"**این** means this, **آن** means that. They stand before the noun and do not change. In the plural you say این کتاب‌ها."}},
+{"type":"table","head":[{"de":"Persisch","en":"Persian"},{"de":"Umschrift","en":"Romanization"},{"de":"Bedeutung","en":"Meaning"}],"rows":[["این کتاب","in ketāb",{"de":"dieses Buch","en":"this book"}],["آن مرد","ān mard",{"de":"jener Mann","en":"that man"}],["این‌ها / اینها","inhā",{"de":"diese (hier)","en":"these"}],["اینجا","injā",{"de":"hier","en":"here"}],["آنجا","ānjā",{"de":"dort","en":"there"}]]},
+{"type":"text","text":{"de":"Persisch hat keinen bestimmten Artikel. Für „ein“ nimmt man **یک** (yek) oder die Endung **ـی** (i) am Nomen, oft beides: یک کتابی. Ohne Zusatz ist das Nomen meist bestimmt oder allgemein.","en":"Persian has no definite article. For “a” use **یک** (yek) or the ending **ـی** (i) on the noun, often both: یک کتابی. Without anything the noun is usually definite or general."}},
+{"type":"examples","items":[
+{"text":"**این** خانه بزرگ است.","reading":"in xāne bozorg ast","de":"Dieses Haus ist groß.","en":"This house is big."},
+{"text":"**آن** زن معلم است.","reading":"ān zan mo'allem ast","de":"Jene Frau ist Lehrerin.","en":"That woman is a teacher."},
+{"text":"**یک** سیب می‌خورم.","reading":"yek sib mixoram","de":"Ich esse einen Apfel.","en":"I am eating an apple."},
+{"text":"مرد**ی** آنجا است.","reading":"mardi ānjā ast","de":"Ein Mann ist dort.","en":"A man is there."},
+{"text":"**اینجا** کجاست؟","reading":"injā kojāst?","de":"Wo sind wir hier?","en":"What place is this?"}]},
+{"type":"tip","text":{"de":"Nach ـه schreibt man ‌ای: خانه‌ای (ein Haus). Nach ا oder و steht یی: پایی.","en":"After ـه write ‌ای: خانه‌ای (a house). After ا or و write یی: پایی."}}
+],
+"exercises":[
+{"type":"choice","q":"___ خانه","options":["این","یک","خانه‌ای","آن"],"answer":0,"tr":{"de":"dieses Haus","en":"this house"}},
+{"type":"choice","q":"___ مرد پدرم است.","options":["یک‌ی","اینجا","آنجا","آن"],"answer":3,"tr":{"de":"Jener Mann ist mein Vater.","en":"That man is my father."}},
+{"type":"choice","q":"من ___ کتاب می‌خرم.","options":["ها","یک","اینجا","آنجا"],"answer":1,"tr":{"de":"Ich kaufe ein Buch.","en":"I am buying a book."}},
+{"type":"choice","q":{"de":"«ein Haus» (mit Endung) heißt ___.","en":"«a house» (with an ending) is ___."},"options":["خانه‌ای","خانه‌ها","خانه‌یک","خانه‌ی"],"answer":0,"tr":{"de":"ein Haus","en":"a house"},"why":{"de":"Nach ـه steht ‌ای. خانه‌ی wäre die Ezafe.","en":"After ـه use ‌ای. خانه‌ی would be the ezafe."}},
+{"type":"choice","q":"کتاب ___ است.","options":["یک‌جا","آن‌ها","این","آنجا"],"answer":3,"tr":{"de":"Das Buch ist dort.","en":"The book is there."}},
+{"type":"choice","q":"___ کتاب‌ها خوب هستند.","options":["این","آنجا","اینجا","یک"],"answer":0,"tr":{"de":"Diese Bücher sind gut.","en":"These books are good."},"why":{"de":"این bleibt auch vor der Mehrzahl gleich.","en":"این stays the same before a plural."}},
+{"type":"choice","q":"من دوست___ در تهران دارم.","options":["ها","ان","ی","ِ"],"answer":2,"tr":{"de":"Ich habe einen Freund in Teheran.","en":"I have a friend in Tehran."}},
+{"type":"type","q":"___ کتاب خوب است.","answers":["این"],"tr":{"de":"Dieses Buch ist gut.","en":"This book is good."}},
+{"type":"type","q":"من ___ سیب می‌خورم.","answers":["یک","یه"],"tr":{"de":"Ich esse einen Apfel.","en":"I am eating an apple."}},
+{"type":"order","parts":["آن","زن","دکتر","است"],"tr":{"de":"Jene Frau ist Ärztin.","en":"That woman is a doctor."}},
+{"type":"order","parts":["این","خانه","خیلی","بزرگ","است"],"tr":{"de":"Dieses Haus ist sehr groß.","en":"This house is very big."}}
+]}

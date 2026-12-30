@@ -1,0 +1,51 @@
+title: Medien und Journalismus | Media and journalism | رسانه و روزنامه‌نگاری
+description: Du kannst Nachrichten kritisch einordnen und über die Arbeit der Medien sprechen. | You can assess the news critically and talk about how the media work. | شما می‌توانید خبرها را نقادانه بسنجید و دربارهٔ کار رسانه‌ها صحبت کنید.
+== sentences
+Die Redaktion recherchiert gründlich, bevor sie über den Fall berichtet. | The editorial team researches thoroughly before reporting on the case. | هیئت تحریریه پیش از گزارش دادن از این ماجرا دقیق تحقیق می‌کند.
+Eine Falschmeldung kann in sozialen Netzwerken eine enorme Reichweite erzielen. | A false report can achieve enormous reach on social networks. | یک خبر جعلی می‌تواند در شبکه‌های اجتماعی بسیار گسترده پخش شود.
+Laut Angaben des Pressesprechers ist die Summe noch umstritten. | According to the press spokesperson, the sum is still disputed. | به گفتهٔ سخنگوی مطبوعاتی، این مبلغ هنوز محل اختلاف است.
+Die Reportage wird heute Abend ausgestrahlt und steht danach in der Mediathek. | The report will be broadcast this evening and then be available in the media library. | این گزارش امشب پخش می‌شود و بعد در آرشیو اینترنتی در دسترس است.
+Ohne Pressefreiheit könnten Journalisten keine Skandale enthüllen. | Without freedom of the press, journalists could not expose scandals. | بدون آزادی مطبوعات، روزنامه‌نگاران نمی‌توانستند رسوایی‌ها را افشا کنند.
+Der Leitartikel klingt einseitig und verschweigt wichtige Gegenargumente. | The leading article sounds one-sided and leaves out important counterarguments. | سرمقاله یک‌طرفه به نظر می‌رسد و دلایل مخالف مهمی را ناگفته می‌گذارد.
+== words
+Berichterstattung | f | news coverage, reporting | پوشش خبری | Die Berichterstattung über den Sturm war sehr ausführlich. | The coverage of the storm was very detailed. | پوشش خبری توفان بسیار مفصل بود.
+recherchieren | verb | to research, to investigate | تحقیق و جست‌وجو کردن | Sie hat wochenlang für diesen Artikel recherchiert. | She researched for weeks for this article. | او هفته‌ها برای این مقاله تحقیق کرد.
+Leitartikel | m | leading article, editorial | سرمقاله | Der Leitartikel befasst sich heute mit der Rentenreform. | Today's leading article deals with the pension reform. | سرمقالهٔ امروز به اصلاح بازنشستگی می‌پردازد.
+glaubwürdig | adj | credible | قابل اعتماد | Die Aussage des Zeugen wirkt glaubwürdig. | The witness's statement seems credible. | گفتهٔ شاهد قابل اعتماد به نظر می‌رسد.
+Redaktion | f | editorial office, editorial team | هیئت تحریریه | Die Redaktion hat viele Leserbriefe bekommen. | The editorial team received many letters from readers. | نامه‌های زیادی از خوانندگان به تحریریه رسیده است.
+berichten über | expr | to report on | دربارهٔ چیزی گزارش دادن | Alle Zeitungen berichten über den Streik. | All the newspapers are reporting on the strike. | همهٔ روزنامه‌ها دربارهٔ اعتصاب گزارش می‌دهند.
+Redakteur | m | editor | دبیر تحریریه | Der Redakteur hat den Text stark gekürzt. | The editor cut the text considerably. | دبیر تحریریه متن را خیلی کوتاه کرد.
+angeblich | adv | allegedly, supposedly | ظاهراً، به ادعای برخی | Der Schauspieler hat sich angeblich zurückgezogen. | The actor has supposedly retired. | ظاهراً آن بازیگر کناره‌گیری کرده است.
+Korrespondent | m | correspondent | خبرنگار اعزامی | Unser Korrespondent in Rom kennt die Hintergründe. | Our correspondent in Rome knows the background. | خبرنگار ما در رم از پشت پردهٔ ماجرا خبر دارد.
+ausstrahlen | verb | to broadcast | پخش کردن (رادیو و تلویزیون) | Der Sender will die Serie ab März ausstrahlen. | The station plans to broadcast the series from March. | این شبکه می‌خواهد سریال را از مارس پخش کند.
+Pressefreiheit | f | freedom of the press | آزادی مطبوعات | Die Pressefreiheit ist im Grundgesetz verankert. | Freedom of the press is enshrined in the Basic Law. | آزادی مطبوعات در قانون اساسی تضمین شده است.
+sachlich | adj | objective, factual | عینی و بی‌طرفانه | Die Diskussion blieb trotz allem sachlich. | Despite everything, the discussion remained objective. | با وجود همه‌چیز، بحث منطقی و بی‌حاشیه ماند.
+Glaubwürdigkeit | f | credibility | اعتبار، باورپذیری | Durch den Fehler verlor die Zeitung an Glaubwürdigkeit. | Because of the mistake the newspaper lost credibility. | روزنامه با آن اشتباه بخشی از اعتبارش را از دست داد.
+enthüllen | verb | to reveal, to expose | افشا کردن | Ein Magazin konnte geheime Absprachen enthüllen. | A magazine was able to expose secret agreements. | یک مجله توانست توافق‌های پنهانی را افشا کند.
+Falschmeldung | f | false report, fake news | خبر نادرست | Die Nachricht stellte sich als Falschmeldung heraus. | The news turned out to be a false report. | معلوم شد آن خبر نادرست بوده است.
+Zielgruppe | f | target group | گروه مخاطب هدف | Die Zielgruppe der Sendung sind Jugendliche. | The programme's target group is young people. | مخاطب هدف این برنامه نوجوانان‌اند.
+manipulieren | verb | to manipulate | دستکاری کردن | Bilder lassen sich heute leicht manipulieren. | Images can easily be manipulated today. | امروزه عکس‌ها را به‌راحتی می‌توان دستکاری کرد.
+Einschaltquote | f | viewing figures, ratings | میزان بیننده | Das Finale erreichte eine hohe Einschaltquote. | The final achieved high ratings. | فینال بینندگان بسیار زیادی داشت.
+verbreiten | verb | to spread | پخش کردن، منتشر کردن | Man sollte keine ungeprüften Gerüchte verbreiten. | You should not spread unverified rumours. | نباید شایعه‌های تأییدنشده را پخش کرد.
+Rundfunkbeitrag | m | broadcasting fee | حق اشتراک رادیو و تلویزیون | Jeder Haushalt zahlt monatlich den Rundfunkbeitrag. | Every household pays the broadcasting fee monthly. | هر خانوار ماهانه حق رادیو و تلویزیون می‌پردازد.
+umstritten | adj | controversial, disputed | جنجالی، محل اختلاف | Das Interview war von Anfang an umstritten. | The interview was controversial from the start. | آن مصاحبه از همان اول جنجالی بود.
+Ausstrahlung | f | broadcast | پخش (برنامه) | Die Ausstrahlung des Films wurde kurzfristig verschoben. | The broadcast of the film was postponed at short notice. | پخش فیلم ناگهان به وقت دیگری موکول شد.
+Reportage | f | report, feature | گزارش مستند | Ihre Reportage über das Leben im Gebirge wurde ausgezeichnet. | Her report on life in the mountains won an award. | گزارش او از زندگی در کوهستان جایزه گرفت.
+einseitig | adj | one-sided, biased | یک‌طرفه، جانبدارانه | Viele Leser finden den Kommentar einseitig. | Many readers find the comment one-sided. | بسیاری از خوانندگان این یادداشت را یک‌طرفه می‌دانند.
+Stellungnahme | f | statement, comment | اظهارنظر رسمی | Das Ministerium lehnte eine Stellungnahme ab. | The ministry declined to comment. | وزارتخانه از اظهارنظر خودداری کرد.
+Aufmerksamkeit | f | attention | توجه | Die Kampagne hat große Aufmerksamkeit erregt. | The campaign attracted a great deal of attention. | این کارزار توجه زیادی جلب کرد.
+verschweigen | verb | to conceal, to keep quiet about | پنهان کردن، نگفتن | Die Firma hat die Risiken lange verschwiegen. | The company concealed the risks for a long time. | شرکت مدت‌ها خطرها را پنهان کرده بود.
+Manipulation | f | manipulation | دستکاری | Experten warnen vor gezielter Manipulation der Meinung. | Experts warn of targeted manipulation of opinion. | کارشناسان دربارهٔ دستکاری هدفمند افکار هشدار می‌دهند.
+Reichweite | f | reach, audience | میزان دسترسی به مخاطب | Der Kanal hat eine Reichweite von zwei Millionen Menschen. | The channel reaches two million people. | این کانال به دو میلیون نفر دسترسی دارد.
+laut Angaben | expr | according to information from | بنا به اطلاعات اعلام‌شده | Laut Angaben der Polizei wurde niemand verletzt. | According to the police, nobody was injured. | بنا به اعلام پلیس کسی آسیب ندیده است.
+Titelseite | f | front page | صفحهٔ اول | Das Foto erschien auf der Titelseite aller Zeitungen. | The photo appeared on the front page of all the newspapers. | آن عکس در صفحهٔ اول همهٔ روزنامه‌ها چاپ شد.
+Talkshow | f | talk show | برنامهٔ گفت‌وگومحور | In der Talkshow wurde heftig gestritten. | There was a fierce argument on the talk show. | در برنامهٔ گفت‌وگو جدل شدیدی درگرفت.
+Schlagwort | n | catchword, buzzword | واژهٔ پرتکرار، شعار | Digitalisierung ist zu einem beliebten Schlagwort geworden. | Digitalisation has become a popular buzzword. | دیجیتالی‌سازی به یک واژهٔ پرطرفدار تبدیل شده است.
+Moderator | m | presenter, host | مجری | Der Moderator unterbrach den Gast mehrmals. | The presenter interrupted the guest several times. | مجری چند بار حرف مهمان را قطع کرد.
+Mediathek | f | online media library | آرشیو اینترنتی برنامه‌ها | Die Folge ist noch eine Woche in der Mediathek. | The episode will stay in the media library for another week. | این قسمت یک هفتهٔ دیگر در آرشیو اینترنتی می‌ماند.
+Pressesprecher | m | press spokesperson | سخنگوی مطبوعاتی | Der Pressesprecher beantwortete alle Fragen geduldig. | The press spokesperson answered all questions patiently. | سخنگوی مطبوعاتی با حوصله به همهٔ پرسش‌ها جواب داد.
+moderieren | verb | to present, to host | مجری‌گری کردن | Seit Januar darf sie die Abendsendung moderieren. | Since January she has been presenting the evening programme. | او از ژانویه برنامهٔ شبانه را اجرا می‌کند.
+Sondersendung | f | special broadcast | برنامهٔ ویژه | Nach dem Erdbeben gab es eine Sondersendung. | After the earthquake there was a special broadcast. | پس از زلزله برنامهٔ ویژه پخش شد.
+Werbeunterbrechung | f | commercial break | وقفهٔ تبلیغاتی | Nach der Werbeunterbrechung geht die Show weiter. | The show continues after the commercial break. | برنامه بعد از آگهی‌ها ادامه پیدا می‌کند.
+Liveübertragung | f | live broadcast | پخش زنده | Die Liveübertragung des Konzerts beginnt um acht. | The live broadcast of the concert begins at eight. | پخش زندهٔ کنسرت ساعت هشت شروع می‌شود.
+Berichterstatter | m | reporter, rapporteur | گزارشگر | Der Berichterstatter meldete sich direkt vom Unfallort. | The reporter reported live from the scene of the accident. | گزارشگر مستقیم از محل حادثه گزارش داد.

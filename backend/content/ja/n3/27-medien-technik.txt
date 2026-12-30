@@ -1,0 +1,49 @@
+title: Medien und Technik | Media and technology | رسانه و فناوری
+description: Du kannst über Nachrichten, Geräte, Erfindungen und Versuche sprechen. | You can talk about news, devices, inventions and experiments. | شما می‌توانید دربارهٔ خبرها، دستگاه‌ها، اختراع‌ها و آزمایش‌ها صحبت کنید.
+== sentences
+新しい機械の機能を記事で読みました。 | Ich habe in einem Artikel über die Funktionen der neuen Maschine gelesen. | I read an article about the functions of the new machine.
+スイッチを入れると、自動で動きます。 | Wenn man den Schalter anmacht, läuft es automatisch. | When you turn on the switch, it runs automatically.
+実験の結果を分析して、発表します。 | Wir analysieren die Versuchsergebnisse und stellen sie vor. | We will analyze the results of the experiment and present them.
+この広告はコンピューターで作りました。 | Diese Anzeige habe ich am Computer erstellt. | I made this advertisement on a computer.
+その発明は科学の発展に役立ちました。 | Diese Erfindung hat zur Entwicklung der Wissenschaft beigetragen. | That invention contributed to the development of science.
+情報を有効に活用することが大切です。 | Es ist wichtig, Informationen sinnvoll zu nutzen. | It is important to use information effectively.
+== words
+情報 | じょうほう | noun | Information | information | اطلاعات | 旅行の情報をインターネットで探します。 | Ich suche Reiseinformationen im Internet. | I look for travel information online.
+機械 | きかい | noun | Maschine | machine | ماشین, دستگاه | この機械は使い方が簡単です。 | Diese Maschine ist leicht zu bedienen. | This machine is easy to use.
+効く | きく | verb | wirken | to work, to be effective | اثر کردن | この薬は頭が痛い時によく効きます。 | Dieses Medikament hilft gut gegen Kopfschmerzen. | This medicine works well for headaches.
+記事 | きじ | noun | Artikel | article | مقاله, خبر | 新聞で面白い記事を見つけました。 | Ich habe in der Zeitung einen interessanten Artikel gefunden. | I found an interesting article in the newspaper.
+ペンキ | ペンキ | noun | Lackfarbe | paint | رنگ | 壁に白いペンキをぬりました。 | Ich habe die Wand weiß gestrichen. | I painted the wall white.
+発明 | はつめい | noun | Erfindung | invention | اختراع | 電話の発明は生活を変えました。 | Die Erfindung des Telefons hat das Leben verändert. | The invention of the telephone changed daily life.
+コード | コード | noun | Kabel | cord, cable | سیم | パソコンのコードが短すぎます。 | Das Kabel des Computers ist zu kurz. | The computer cord is too short.
+結果 | けっか | noun | Ergebnis | result | نتیجه | 試験の結果は来週わかります。 | Das Prüfungsergebnis erfährt man nächste Woche. | We will know the exam results next week.
+タイプライター | タイプライター | noun | Schreibmaschine | typewriter | ماشین تحریر | 祖父は古いタイプライターを持っています。 | Mein Großvater besitzt eine alte Schreibmaschine. | My grandfather owns an old typewriter.
+有利 | ゆうり | adj | vorteilhaft | advantageous | سودمند, به نفع | 英語ができると仕事に有利です。 | Englischkenntnisse sind im Beruf von Vorteil. | Knowing English is an advantage at work.
+発見 | はっけん | noun | Entdeckung | discovery | کشف | 科学者は新しい星を発見しました。 | Wissenschaftler haben einen neuen Stern entdeckt. | Scientists discovered a new star.
+マイク | マイク | noun | Mikrofon | microphone | میکروفون | マイクを使って話してください。 | Bitte sprechen Sie ins Mikrofon. | Please speak using the microphone.
+刺激 | しげき | noun | Anreiz, Reiz | stimulus, stimulation | تحریک, انگیزه | 外国での生活はいい刺激になります。 | Das Leben im Ausland gibt gute Anregungen. | Living abroad is good stimulation.
+コピー | コピー | noun | Kopie | copy | کپی | この書類のコピーを三枚取ってください。 | Bitte machen Sie drei Kopien von diesem Dokument. | Please make three copies of this document.
+機関 | きかん | noun | Einrichtung, Organ | institution, organization | نهاد, مؤسسه | 大学は大切な教育の機関です。 | Die Universität ist eine wichtige Bildungseinrichtung. | A university is an important educational institution.
+不利 | ふり | adj | nachteilig | disadvantageous | به ضرر, نامساعد | 雨のせいで私たちは不利になりました。 | Durch den Regen waren wir im Nachteil. | The rain put us at a disadvantage.
+広告 | こうこく | noun | Werbung | advertisement | تبلیغ, آگهی | 電車の中には広告がたくさんあります。 | In der Bahn gibt es viel Werbung. | There are many advertisements on the train.
+ピン | ピン | noun | Stecknadel, Pin | pin | سنجاق | 地図をピンで壁に止めました。 | Ich habe die Karte mit einer Stecknadel an die Wand geheftet. | I pinned the map to the wall.
+実験 | じっけん | noun | Experiment | experiment | آزمایش | 学生たちは水で実験をしました。 | Die Studenten machten ein Experiment mit Wasser. | The students did an experiment with water.
+流行 | りゅうこう | noun | Mode, Trend | fashion, trend | مد, رواج | 今年はこの色が流行しています。 | Dieses Jahr ist diese Farbe in Mode. | This color is in fashion this year.
+開始 | かいし | noun | Beginn | start | شروع, آغاز | 放送の開始は午後七時です。 | Die Sendung beginnt um 19 Uhr. | The broadcast starts at 7 p.m.
+ビデオ | ビデオ | noun | Video | video | ویدیو | 子供の時のビデオを見ました。 | Ich habe mir Videos aus meiner Kindheit angesehen. | I watched videos from when I was a child.
+分析 | ぶんせき | noun | Analyse | analysis | تحلیل | 専門家がデータを分析しています。 | Fachleute analysieren die Daten. | Experts are analyzing the data.
+人工 | じんこう | noun | künstlich | artificial | مصنوعی | これは人工の島です。 | Das ist eine künstliche Insel. | This is an artificial island.
+適用 | てきよう | noun | Anwendung | application (of a rule) | اعمال, شمول | この割引は学生にも適用されます。 | Dieser Rabatt gilt auch für Studenten. | This discount also applies to students.
+パイプ | パイプ | noun | Rohr, Pfeife | pipe | لوله, پیپ | 台所のパイプから水がもれています。 | Aus dem Rohr in der Küche tropft Wasser. | Water is leaking from the kitchen pipe.
+話題 | わだい | noun | Gesprächsthema | topic | موضوع | その映画は今、大きな話題です。 | Über diesen Film wird gerade viel geredet. | That movie is a hot topic right now.
+機能 | きのう | noun | Funktion | function | قابلیت, کارکرد | この電話には便利な機能があります。 | Dieses Telefon hat praktische Funktionen. | This phone has handy functions.
+自動 | じどう | noun | automatisch | automatic | خودکار | この店のドアは自動で開きます。 | Die Tür dieses Ladens öffnet sich automatisch. | This shop's door opens automatically.
+発達 | はったつ | noun | Entwicklung, Fortschritt | development | رشد, پیشرفت | 子供の体の発達は早いです。 | Kinder entwickeln sich körperlich schnell. | Children's bodies develop quickly.
+アルバム | アルバム | noun | Album | album | آلبوم | 写真をアルバムにまとめました。 | Ich habe die Fotos in ein Album geklebt. | I put the photos in an album.
+使用 | しよう | noun | Benutzung | use | استفاده | 会場ではカメラの使用はできません。 | Im Saal darf man keine Kameras benutzen. | Cameras may not be used in the hall.
+有効 | ゆうこう | adj | gültig, wirksam | valid, effective | معتبر, مؤثر | この切符は今日だけ有効です。 | Diese Fahrkarte ist nur heute gültig. | This ticket is valid only today.
+コンピューター | コンピューター | noun | Computer | computer | رایانه, کامپیوتر | 仕事で毎日コンピューターを使います。 | Bei der Arbeit benutze ich täglich den Computer. | I use a computer every day at work.
+効果 | こうか | noun | Wirkung | effect | اثر, تأثیر | 運動の効果がすぐに出ました。 | Die Wirkung des Trainings zeigte sich schnell. | The effect of exercise showed quickly.
+操作 | そうさ | noun | Bedienung | operation, handling | کار با دستگاه | この機械の操作は難しくないです。 | Die Bedienung dieses Geräts ist nicht schwer. | Operating this machine is not difficult.
+スイッチ | スイッチ | noun | Schalter | switch | کلید | 寝る前にスイッチを切ってください。 | Bitte schalten Sie vor dem Schlafen aus. | Please turn off the switch before going to bed.
+活用 | かつよう | noun | Nutzung | practical use | بهره‌برداری | 空いた時間を活用して勉強します。 | Ich nutze die freie Zeit zum Lernen. | I make use of my spare time to study.
+発展 | はってん | noun | Entwicklung, Aufschwung | development, growth | توسعه | この町は駅のおかげで発展しました。 | Dank des Bahnhofs ist die Stadt gewachsen. | The town developed thanks to the station.

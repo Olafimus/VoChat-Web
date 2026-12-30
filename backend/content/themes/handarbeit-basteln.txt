@@ -1,0 +1,37 @@
+group: hobbys
+title: Handarbeit und Basteln | Crafts and DIY | کاردستی و هنرهای دستی
+description: Nähen, stricken, kleben und basteln – vom Faden bis zum fertigen Stück. | Sewing, knitting, gluing and crafting, from thread to finished piece. | خیاطی، بافتنی، چسباندن و ساختن، از نخ تا کار تمام‌شده.
+langs: de, en, fa, ja
+== words
+basteln | verb | A2 | craft | B1 | کاردستی درست کردن | kārdasti dorost kardan | B1 | 工作する | こうさくする | N3
+nähen | verb | A2 | sew | B1 | دوختن | duxtan | B1 | 縫う | ぬう | N2
+stricken | verb | B1 | knit | B1 | بافتن | bāftan | B1 | 編む | あむ | N2
+häkeln | verb | B2 | crochet | C1 | قلاب‌بافی کردن | qollāb-bāfi kardan | B2 | かぎ針で編む | かぎばりであむ | N1
+sticken | verb | B2 | embroider | C1 | گلدوزی کردن | golduzi kardan | B2 | 刺繍する | ししゅうする | N1
+schneiden | verb | A2 | cut | A2 | بریدن | boridan | A2 | 切る | きる | N5
+kleben | verb | A2 | glue | B1 | چسباندن | časbāndan | B1 | 貼る | はる | N4
+falten | verb | B1 | fold | B1 | تا کردن | tā kardan | B1 | 折る | おる | N3
+ausmalen | verb | B1 | color in | B2 | رنگ‌آمیزی کردن | rang-āmizi kardan | B1 | 色を塗る | いろをぬる | N3
+messen | verb | B1 | measure | B1 | اندازه گرفتن | andāze gereftan | B1 | 測る | はかる | N3
+flicken | verb | B2 | mend | C1 | وصله زدن | vasle zadan | B2 | 繕う | つくろう | N1
+einfädeln | verb | C1 | thread a needle | C1 | نخ کردن | nax kardan | B2 | 糸を通す | いとをとおす | N2
+Schere | f | A2 | scissors | A2 | قیچی | qeyči | A2 | はさみ | はさみ | N4
+Nadel | f | B1 | needle | B1 | سوزن | suzan | B1 | 針 | はり | N2
+Stecknadel | f | B2 | pin | B1 | سنجاق | sanjāq | B2 | まち針 | まちばり | N1
+Faden | m | B1 | thread | B2 | نخ | nax | B1 | 糸 | いと | N3
+Wolle | f | B1 | wool | B1 | پشم | pašm | B2 | 毛糸 | けいと | N2
+Stoff | m | B1 | fabric | B1 | پارچه | pārče | A2 | 布 | ぬの | N3
+Knopf | m | B1 | button | A2 | دکمه | dokme | A2 | ボタン | ボタン | N5
+Reißverschluss | m | B1 | zipper | B2 | زیپ | zip | B1 | ファスナー | ファスナー | N2
+Nähmaschine | f | B1 | sewing machine | B2 | چرخ خیاطی | čarx-e xayyāti | B1 | ミシン | ミシン | N2
+Kleber | m | B1 | glue stick | B1 | چسب | časb | A2 | のり | のり | N3
+Klebeband | n | B2 | adhesive tape | B2 | نوار چسب | navār časb | B1 | セロハンテープ | セロハンテープ | N3
+Pappe | f | B2 | cardboard | B1 | مقوا | moqavvā | B1 | 厚紙 | あつがみ | N2
+Pinsel | m | B1 | paintbrush | B1 | قلم‌مو | qalam-mu | B1 | 筆 | ふで | N2
+Perle | f | B2 | bead | B2 | مهره | mohre | B2 | ビーズ | ビーズ | N1
+Muster | n | B1 | pattern | B1 | طرح | tarh | B1 | 模様 | もよう | N2
+Schnittmuster | n | C1 | sewing pattern | C1 | الگوی خیاطی | olgu-ye xayyāti | B2 | 型紙 | かたがみ | N1
+Masche | f | C1 | stitch | B2 | دانه بافتنی | dāne-ye bāftani | C1 | 編み目 | あみめ | N1
+Töpfern | n | B2 | pottery | B2 | سفالگری | sofālgari | B2 | 陶芸 | とうげい | N1
+Schablone | f | C1 | stencil | C1 | شابلون | šāblon | C1 | ステンシル | ステンシル | N1
+handgemacht | adj | B1 | handmade | B1 | دست‌ساز | dast-sāz | B1 | 手作りの | てづくりの | N3

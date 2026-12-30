@@ -1,0 +1,37 @@
+group: alltag
+title: Friseur und Kosmetik | Hairdresser and beauty | آرایشگاه و زیبایی
+description: Schneiden, färben, föhnen und pflegen – beim Friseur und im Kosmetikstudio. | Cutting, coloring, blow-drying and skin care at the hairdresser and beauty salon. | کوتاه کردن، رنگ کردن، سشوار و مراقبت در آرایشگاه و سالن زیبایی.
+langs: de, en, fa, ja
+== words
+föhnen | verb | B1 | blow-dry | C1 | سشوار کشیدن | sešvār kešidan | B1 | ドライヤーで乾かす | ドライヤーでかわかす | N2
+schneiden lassen | verb | A2 | get cut | B1 | کوتاه کردن | kutāh kardan | A2 | 髪を切ってもらう | かみをきってもらう | N4
+färben | verb | B1 | dye | B2 | رنگ کردن | rang kardan | A2 | 染める | そめる | N2
+tönen | verb | C1 | tint | C1 | رنگ موقت زدن | rang-e movaqqat zadan | C1 | 軽く染める | かるくそめる | N2
+kämmen | verb | B1 | comb | B1 | شانه کردن | šāne kardan | B1 | 髪をとかす | かみをとかす | N2
+rasieren | verb | B1 | shave | B1 | تراشیدن | tarāšidan | B2 | 剃る | そる | N1
+stutzen | verb | C1 | trim | B2 | مرتب کردن | morattab kardan | A2 | 毛先を整える | けさきをととのえる | N1
+zupfen | verb | B2 | pluck | C1 | ابرو برداشتن | abru bar dāštan | B2 | 眉を抜く | まゆをぬく | N2
+glätten | verb | B2 | straighten | C1 | صاف کردن | sāf kardan | B1 | ストレートにする | ストレートにする | N2
+sich schminken | verb | B1 | put on make-up | B1 | آرایش کردن | ārāyeš kardan | B1 | 化粧する | けしょうする | N3
+eincremen | verb | B2 | apply lotion | B2 | کرم زدن | kerem zadan | B1 | クリームを塗る | クリームをぬる | N2
+lackieren | verb | B2 | polish | C1 | لاک زدن | lāk zadan | B2 | ネイルを塗る | ネイルをぬる | N2
+Friseur | m | A2 | hairdresser | A2 | آرایشگر | ārāyešgar | B1 | 美容師 | びようし | N2
+Friseursalon | m | B1 | hair salon | B1 | آرایشگاه | ārāyešgāh | A2 | 美容院 | びよういん | N3
+Termin | m | A2 | appointment | B1 | وقت قبلی | vaqt-e qabli | B1 | 予約 | よやく | N4
+Haarschnitt | m | B1 | haircut | A2 | مدل مو | model-e mu | B1 | 髪型 | かみがた | N3
+Pony | m | B2 | bangs | B2 | چتری | čatri | B2 | 前髪 | まえがみ | N2
+Spitzen | pl | B2 | ends | B2 | نوک مو | nok-e mu | B2 | 毛先 | けさき | N1
+Strähne | f | B2 | strand | C1 | طره‌ی مو | torre-ye mu | C2 | 毛束 | けたば | N1
+Locke | f | B2 | curl | B2 | فر مو | fer-e mu | B1 | 巻き髪 | まきがみ | N1
+Bart | m | A2 | beard | B1 | ریش | riš | B1 | ひげ | ひげ | N3
+Dauerwelle | f | C1 | perm | C1 | فر دائم | fer-e dā'em | C1 | パーマ | パーマ | N2
+Schuppen | pl | B2 | dandruff | C1 | شوره سر | šure-ye sar | B2 | ふけ | ふけ | N1
+Gesichtsbehandlung | f | C1 | facial | B2 | پاکسازی پوست | pāksāzi-ye pust | B2 | フェイシャルエステ | フェイシャルエステ | N1
+Augenbraue | f | B1 | eyebrow | B2 | ابرو | abru | B1 | 眉毛 | まゆげ | N2
+Wimper | f | B2 | eyelash | B2 | مژه | može | B1 | まつ毛 | まつげ | N2
+Lippenstift | m | B1 | lipstick | B1 | رژ لب | rož-e lab | B1 | 口紅 | くちべに | N2
+Nagellack | m | B1 | nail polish | B1 | لاک ناخن | lāk-e nāxon | B1 | マニキュア | マニキュア | N2
+Haargel | n | B1 | hair gel | B2 | ژل مو | žel-e mu | B1 | ヘアジェル | ヘアジェル | N2
+Spiegel | m | A2 | mirror | A2 | آینه | āyene | A2 | 鏡 | かがみ | N4
+Trinkgeld | n | A2 | tip | B1 | انعام | an'ām | B1 | チップ | チップ | N2
+Nur die Spitzen, bitte | expr | B1 | Just a trim, please | B2 | فقط نوکش را کوتاه کنید | faqat nokaš rā kutāh konid | B1 | 毛先だけお願いします | けさきだけおねがいします | N2

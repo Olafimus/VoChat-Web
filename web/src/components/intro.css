@@ -1,0 +1,43 @@
+/* Kennenlernen: feste Mindesthöhe und Knöpfe am unteren Rand, damit zwischen den Schritten nichts springt. */
+.learn .flashcard.intro-card { display: flex; flex-direction: column; align-items: center; gap: 0.8rem; min-height: 33rem; overflow: clip; }
+.intro-badge { background: color-mix(in srgb, var(--lime) 28%, var(--surface)); color: var(--text); }
+
+.intro-steps { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; gap: 0.3rem; width: 100%; min-width: 0; }
+.intro-steps li {
+  min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.8rem; color: var(--muted);
+  padding: 0.2rem 0.55rem; border-radius: 999px; border: 1.5px solid var(--border);
+}
+.intro-steps li.done { background: var(--surface-2); }
+.intro-steps li.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 750; }
+
+.intro-body { flex: 1; width: 100%; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.8rem; overflow-wrap: anywhere; }
+.intro-article { font-size: 1.3rem; font-weight: 700; color: var(--accent); margin-block-end: -0.6rem; }
+.intro-headword { font-size: 1.5rem; font-weight: 700; }
+.intro-loading { min-height: 1.3em; }
+
+.intro-examples { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; gap: 0.5rem; }
+.intro-examples li {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(11rem, 100%), 1fr)); gap: 0.2rem 0.8rem; align-items: center;
+  text-align: start; padding: 0.55rem 0.7rem; border-radius: 12px; background: var(--surface-2);
+}
+
+.intro-forms { width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(11rem, 100%), 1fr)); gap: 0.8rem; align-items: start; text-align: start; }
+.intro-forms h4 { margin: 0 0 0.3rem; font-size: 0.85rem; }
+.intro-forms dl { margin: 0; display: grid; gap: 0.15rem; }
+.intro-forms dl > div { display: flex; justify-content: space-between; align-items: baseline; gap: 0.6rem; min-width: 0; }
+.intro-forms dt { font-size: 0.82rem; min-width: 0; }
+.intro-forms dd { margin: 0; margin-inline-start: auto; min-width: 0; text-align: end; }
+
+.intro-input { width: 100%; max-width: 420px; text-align: center; font-size: 1.2rem; }
+
+/* Knöpfe bleiben an ihrer Stelle und auch bei viel Inhalt sichtbar (über der mobilen Navigation). */
+.intro-actions {
+  position: sticky; inset-block-end: 4.6rem; z-index: 1; width: 100%; background: var(--surface);
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 0.5rem; padding-block: 0.4rem;
+}
+.intro-actions button { min-height: 44px; }
+.intro-actions .intro-known { grid-column: 1 / -1; }
+
+@media (min-width: 720px) {
+  .intro-actions { inset-block-end: 0; }
+}

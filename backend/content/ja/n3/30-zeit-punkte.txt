@@ -1,0 +1,52 @@
+title: Zeit: Zeitpunkte und Zeiträume | Time: points and periods | زمان: لحظه‌ها و دوره‌ها
+description: Du kannst sagen, wann etwas war, ist oder sein wird und wie lange es dauert. | You can say when something happened, happens or will happen and how long it lasts. | شما می‌توانید بگویید چیزی چه زمانی بوده، هست یا خواهد بود و چقدر طول می‌کشد.
+== sentences
+今回の旅行の期間は二週間です。 | Diese Reise dauert zwei Wochen. | This trip lasts two weeks.
+以前は月曜に会議がありましたが、今後は火曜になります。 | Früher war die Sitzung montags, künftig ist sie dienstags. | The meeting used to be on Mondays, but from now on it will be on Tuesdays.
+過去と現在を比べて、未来を考えます。 | Ich vergleiche Vergangenheit und Gegenwart und denke an die Zukunft. | I compare past and present and think about the future.
+日曜は一年の中で一番好きな曜日です。 | Sonntag ist mir übers Jahr der liebste Wochentag. | Sunday is my favorite day of the week all year round.
+先日は雨で試合が中止になりました。 | Neulich wurde das Spiel wegen Regens abgesagt. | The other day the match was cancelled because of rain.
+夜が明ける瞬間を山で見ました。 | Ich habe in den Bergen den Moment des Tagesanbruchs erlebt. | I watched the moment of daybreak in the mountains.
+== words
+時 | とき | noun | Zeit, Zeitpunkt | time, moment | وقت, هنگام | 困った時は電話してください。 | Wenn du in Not bist, ruf an. | When you are in trouble, please call.
+土曜 | どよう | noun | Samstag | Saturday | شنبه | 土曜の朝は市場が開きます。 | Am Samstagmorgen ist Markt. | The market opens on Saturday mornings.
+以来 | いらい | noun | seitdem | since | از آن زمان به بعد | 卒業して以来、彼に会っていません。 | Seit dem Abschluss habe ich ihn nicht gesehen. | I have not seen him since graduation.
+未来 | みらい | noun | Zukunft | future | آینده | 子供たちの未来は明るいです。 | Die Zukunft der Kinder ist hell. | The children's future is bright.
+年間 | ねんかん | noun | Jahr(es), pro Jahr | yearly, a year | سالانه | この町には年間百万人が来ます。 | In diese Stadt kommen jährlich eine Million Menschen. | A million people visit this town a year.
+明後日 | みょうごにち | noun | übermorgen | day after tomorrow | پس‌فردا | 明後日、こちらからご連絡します。 | Übermorgen melden wir uns bei Ihnen. | We will contact you the day after tomorrow.
+日常 | にちじょう | noun | Alltag | everyday life | زندگی روزمره | 日常の会話は少しできます。 | Alltagsgespräche kann ich ein wenig führen. | I can manage a little everyday conversation.
+月曜 | げつよう | noun | Montag | Monday | دوشنبه | 月曜から仕事が始まります。 | Ab Montag geht die Arbeit los. | Work starts on Monday.
+瞬間 | しゅんかん | noun | Augenblick | moment, instant | لحظه | ドアを開けた瞬間、猫が出ました。 | In dem Augenblick, als ich die Tür öffnete, lief die Katze hinaus. | The moment I opened the door, the cat ran out.
+時期 | じき | noun | Zeit, Saison | period, season | دوره, فصل | 今は一年で一番忙しい時期です。 | Jetzt ist die geschäftigste Zeit des Jahres. | This is the busiest time of the year.
+中止 | ちゅうし | noun | Absage, Abbruch | cancellation, suspension | لغو | 台風で祭は中止になりました。 | Wegen des Taifuns wurde das Fest abgesagt. | The festival was cancelled because of the typhoon.
+年月 | としつき | noun | Jahre, lange Zeit | years, time | سالیان | 長い年月がたちました。 | Viele Jahre sind vergangen. | Many years have passed.
+曜日 | ようび | noun | Wochentag | day of the week | روز هفته | ごみを出す曜日は決まっています。 | Die Wochentage für den Müll stehen fest. | The days for putting out the garbage are fixed.
+当時 | とうじ | noun | damals | at that time | آن زمان | 当時、私はまだ学生でした。 | Damals war ich noch Student. | At that time I was still a student.
+暮れ | くれ | noun | Jahresende, Abenddämmerung | year end, nightfall | آخر سال, غروب | 年の暮れはみんな忙しいです。 | Zum Jahresende haben alle viel zu tun. | Everyone is busy at the end of the year.
+今にも | いまにも | adv | jeden Moment | at any moment | هر لحظه | 空は今にも雨が降りそうです。 | Es sieht aus, als würde es jeden Moment regnen. | It looks like it could rain at any moment.
+週 | しゅう | noun | Woche | week | هفته | 週に三回、走っています。 | Ich laufe dreimal pro Woche. | I run three times a week.
+過去 | かこ | noun | Vergangenheit | past | گذشته | 過去のことは忘れましょう。 | Vergessen wir die Vergangenheit. | Let's forget the past.
+火曜 | かよう | noun | Dienstag | Tuesday | سه‌شنبه | 火曜は図書館が休みです。 | Dienstags ist die Bibliothek zu. | The library is closed on Tuesdays.
+今後 | こんご | noun | von nun an, künftig | from now on | از این پس | 今後もよろしくお願いします。 | Auf weiterhin gute Zusammenarbeit. | I look forward to working with you from now on.
+際 | さい | noun | Anlass, bei Gelegenheit | occasion | هنگام, موقع | お帰りの際は忘れ物にご注意ください。 | Achten Sie beim Gehen darauf, nichts zu vergessen. | When leaving, please be careful not to forget anything.
+期間 | きかん | noun | Zeitraum, Dauer | period, term | مدت | 工事の期間は三か月です。 | Die Bauzeit beträgt drei Monate. | The construction period is three months.
+今回 | こんかい | noun | diesmal | this time | این بار | 今回は私が払います。 | Diesmal bezahle ich. | This time I will pay.
+定期 | ていき | noun | regelmäßig | regular, periodic | دوره‌ای | 会社で定期の健康チェックがあります。 | In der Firma gibt es regelmäßige Gesundheitschecks. | The company has regular health checkups.
+木曜 | もくよう | noun | Donnerstag | Thursday | پنج‌شنبه | 木曜の夜は料理の教室です。 | Donnerstagabend ist Kochkurs. | Thursday evening is cooking class.
+現在 | げんざい | noun | derzeit, Gegenwart | present, currently | اکنون | 現在、この道は使えません。 | Zurzeit ist diese Straße gesperrt. | This road cannot be used at present.
+年代 | ねんだい | noun | Jahrzehnt, Altersgruppe | era, age group | دهه, رده سنی | この歌は九十年代に流行しました。 | Dieses Lied war in den Neunzigern ein Hit. | This song was popular in the nineties.
+夕べ | ゆうべ | noun | gestern Abend, Abend | last night, evening | دیشب | 夕べはよく眠れましたか。 | Haben Sie gestern Nacht gut geschlafen? | Did you sleep well last night?
+長期 | ちょうき | noun | lange Dauer, langfristig | long term | بلندمدت | 長期の休みには国へ帰ります。 | In den langen Ferien fahre ich in die Heimat. | I go home during long holidays.
+明ける | あける | verb | anbrechen, enden | to dawn, to end | سر زدن, تمام شدن | 夜が明けると鳥が鳴きます。 | Wenn der Tag anbricht, singen die Vögel. | When day breaks, the birds sing.
+時刻 | じこく | noun | Uhrzeit | time of day | ساعت, زمان دقیق | バスの時刻を調べてください。 | Sehen Sie bitte die Abfahrtszeit des Busses nach. | Please check the bus times.
+日付 | ひづけ | noun | Datum | date | تاریخ | 書類に今日の日付を書いてください。 | Schreiben Sie bitte das heutige Datum auf das Formular. | Please write today's date on the document.
+先日 | せんじつ | noun | neulich | the other day | چند روز پیش | 先日はありがとうございました。 | Vielen Dank für neulich. | Thank you for the other day.
+週間 | しゅうかん | counter | Woche(n) (Dauer) | week(s) | هفته (مدت) | 一週間、旅行に行きます。 | Ich verreise für eine Woche. | I am going on a trip for a week.
+昨 | さく | prefix | letzter, gestrig | last, yesterday's | پیشین, گذشته | 昨年の冬は雪が多かったです。 | Letzten Winter lag viel Schnee. | Last winter there was a lot of snow.
+金曜 | きんよう | noun | Freitag | Friday | جمعه | 金曜の夜は友達と食事します。 | Freitagabend esse ich mit Freunden. | On Friday nights I eat with friends.
+最中 | さいちゅう | noun | mitten in, währenddessen | in the middle of | در گیرودار | 会議の最中に電話が鳴りました。 | Mitten in der Sitzung klingelte das Telefon. | The phone rang in the middle of the meeting.
+年中 | ねんじゅう | noun | das ganze Jahr | all year round | تمام سال | その店は年中開いています。 | Der Laden hat das ganze Jahr offen. | That shop is open all year round.
+日曜 | にちよう | noun | Sonntag | Sunday | یکشنبه | 日曜はゆっくり休みます。 | Sonntags ruhe ich mich aus. | On Sundays I take it easy.
+今に | いまに | adv | bald, eines Tages noch | before long, someday | به زودی | 彼は今に有名になるでしょう。 | Er wird bestimmt noch berühmt. | He will be famous before long.
+以前 | いぜん | noun | früher, zuvor | before, formerly | قبلاً | 以前、ここは公園でした。 | Früher war hier ein Park. | This used to be a park.
+旧 | きゅう | prefix | ehemalig, alt | former, old | سابق, قدیم | 旧市役所は今、博物館です。 | Das alte Rathaus ist heute ein Museum. | The former city hall is now a museum.

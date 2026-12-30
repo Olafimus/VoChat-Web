@@ -1,0 +1,30 @@
+{"id":"wake-dewanai","topic":"mood",
+"title":{"de":"Einschränken mit わけ: ～わけではない, ～わけにはいかない, ～わけがない","en":"Qualifying with わけ: ～わけではない, ～わけにはいかない, ～わけがない"},
+"summary":{"de":"Du kannst höflich widersprechen, Teilverneinungen bilden und sagen, was nicht geht.","en":"You can disagree gently, partly negate and say what you cannot do."},
+"blocks":[
+{"type":"text","text":{"de":"**わけではない** = es ist nicht so, dass. Damit korrigiert man eine naheliegende Annahme. Oft mit 全部 oder いつも: nicht alles, nicht immer.","en":"**わけではない** = it is not that. You correct an obvious assumption. Often with 全部 or いつも: not all, not always."}},
+{"type":"text","text":{"de":"**わけにはいかない** = ich kann das nicht tun, weil Pflicht, Anstand oder die Lage es verbieten. Körperlich wäre es möglich. **ないわけにはいかない** = ich komme nicht darum herum.","en":"**わけにはいかない** = I cannot do it because duty, manners or the situation forbid it, although it is physically possible. **ないわけにはいかない** = I have no choice but to."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+["～わけではない",{"de":"nicht unbedingt, nicht dass","en":"it is not that"}],
+["～わけがない",{"de":"ausgeschlossen","en":"no way"}],
+["V-るわけにはいかない",{"de":"darf / kann ich nicht bringen","en":"cannot very well"}],
+["V-ないわけにはいかない",{"de":"muss wohl","en":"have to"}]]},
+{"type":"examples","items":[
+{"text":"嫌いな**わけではありません**が、あまり食べません。","reading":"きらいなわけではありませんが、あまりたべません。","de":"Nicht, dass ich es nicht mag, aber ich esse es selten.","en":"It's not that I dislike it, but I don't eat it much."},
+{"text":"日本人がみんなすしを作れる**わけではない**。","reading":"にほんじんがみんなすしをつくれるわけではない。","de":"Nicht alle Japaner können Sushi machen.","en":"Not every Japanese person can make sushi."},
+{"text":"大事な会議だから、休む**わけにはいきません**。","reading":"だいじなかいぎだから、やすむわけにはいきません。","de":"Es ist eine wichtige Sitzung, ich kann nicht fehlen.","en":"It's an important meeting, so I can't stay away."},
+{"text":"部長に頼まれたら、行かない**わけにはいかない**。","reading":"ぶちょうにたのまれたら、いかないわけにはいかない。","de":"Wenn der Abteilungsleiter darum bittet, muss ich hingehen.","en":"If the manager asks me, I have to go."},
+{"text":"そんな簡単に覚えられる**わけがない**。","reading":"そんなかんたんにおぼえられるわけがない。","de":"So leicht kann man sich das unmöglich merken.","en":"There's no way you can memorise it that easily."}]},
+{"type":"tip","text":{"de":"**できない** heißt, die Fähigkeit fehlt. **わけにはいかない** heißt, du könntest, aber es wäre nicht in Ordnung.","en":"**できない** means you lack the ability. **わけにはいかない** means you could, but it would not be right."}}],
+"exercises":[
+{"type":"choice","q":"車で来たので、お酒を飲む___。","tr":{"de":"Ich bin mit dem Auto da, ich kann also keinen Alkohol trinken.","en":"I came by car, so I can’t drink alcohol."},"options":["はずはありません","わけにはいきません","わけではありません","べきになります"],"answer":1,"why":{"de":"Die Lage verbietet es.","en":"The situation forbids it."}},
+{"type":"choice","q":"高い店がいつもおいしい___。","options":["わけではない","わけにはいかない","ことにしない","ようにならない"],"answer":0,"tr":{"de":"Teure Lokale sind nicht immer gut.","en":"Expensive restaurants are not always good."}},
+{"type":"choice","q":"まだ始めたばかりだから、上手にできる___。","options":["わけにはいかない","ことにしない","わけがない","ようにしない"],"answer":2,"why":{"de":"Unmöglich.","en":"Impossible."}},
+{"type":"choice","q":"約束したから、行かない___。","tr":{"de":"Ich habe es versprochen, ich muss also hingehen.","en":"I promised, so I have to go."},"options":["わけではない","わけがない","はずがない","わけにはいかない"],"answer":3,"why":{"de":"ないわけにはいかない = muss.","en":"ないわけにはいかない = must."}},
+{"type":"choice","q":"全然泳げない___ではありませんが、苦手です。","options":["わけ","べき","ため","まま"],"answer":0},
+{"type":"choice","q":"これは友達の秘密だから、話す___。","options":["わけではない","ことがない","わけにはいかない","ようではない"],"answer":2,"tr":{"de":"Das ist das Geheimnis eines Freundes, ich kann es nicht erzählen.","en":"It is a friend's secret, so I can't tell it."}},
+{"type":"type","q":"お金があれば幸せになれるという___ではありません。","answers":["わけ","訳"],"tr":{"de":"Geld allein macht nicht zwangsläufig glücklich.","en":"Money does not necessarily make you happy."}},
+{"type":"type","q":"明日は試験だから、遊ぶわけには___。","answers":["いかない","いきません","いかないです"],"tr":{"de":"Morgen ist Prüfung, ich kann jetzt nicht spielen.","en":"I have an exam tomorrow, so I can't go and play."}},
+{"type":"order","parts":["肉が","嫌いな","わけでは","ありません"],"tr":{"de":"Nicht, dass ich Fleisch nicht mag.","en":"It's not that I dislike meat."}},
+{"type":"order","parts":["この仕事は","途中で","やめる","わけにはいきません"],"also":[[1,0,2,3]],"tr":{"de":"Diese Arbeit kann ich nicht mittendrin abbrechen.","en":"I can't just give up this work halfway."}}
+]}

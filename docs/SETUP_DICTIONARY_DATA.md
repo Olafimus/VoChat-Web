@@ -9,9 +9,12 @@ stehen in [DICTIONARY_SOURCES.md](DICTIONARY_SOURCES.md).
 1. **Grundausstattung** (`starter`): wordhoard (de/en/es), FreeDict es-en, Legacy fa-de, Häufigkeitslisten. Braucht Internet, ca. 15 s.
 2. **Japanisch (JMdict)** (`jmdict`): englisch, dann deutsch, dann Beispielsätze. Fehlende Dateien lädt der Admin-Bereich selbst aus dem neuesten jmdict-simplified-Release (siehe unten).
 3. **Wiktionary Persisch** (`kaikki`) und **deutsche Bedeutungen für Persisch** (`translations`).
-4. **Ergänzungen** (`supplement`): füllt Lücken für Persisch und Japanisch (siehe DICTIONARY_SOURCES.md, „Ergänzungen“). Nach allen Wörterbüchern.
-5. **Häufigkeiten** (`frequency`): Ränge nur für vorhandene Einträge – deshalb nach den Ergänzungen.
-6. **Lieder und Themen** (`public-collections`): öffentliche Sammlungen aus `backend/data/seeds/`. Läuft zuletzt, weil die Wörter mit dem Wörterbuch verknüpft
+4. **Deutsche Wörter** (`wiktionary-de`): Grundwörter mit Genus, Formen und englischen/persischen Bedeutungen aus dem
+   deutschen Wiktionary (CC BY-SA 4.0; dieselbe Datei wie bei `translations`), dazu die Häufigkeitsliste `de_50k.txt`.
+5. **Ergänzungen** (`supplement`): füllt Lücken für Persisch und Japanisch (siehe DICTIONARY_SOURCES.md, „Ergänzungen“). Nach allen Wörterbüchern.
+6. **Kursinhalte** (`course`): Wörter der Lernpfade und Themen (maschinell erzeugt, siehe DICTIONARY_SOURCES.md). Nach den Ergänzungen.
+7. **Häufigkeiten** (`frequency`): Ränge nur für vorhandene Einträge – deshalb danach.
+8. **Lieder und Themen** (`public-collections`): öffentliche Sammlungen aus `backend/data/seeds/`. Läuft zuletzt, weil die Wörter mit dem Wörterbuch verknüpft
    werden. Die kuratierte Bedeutung aus der Seed-Datei bleibt vorn; kurze Begriffe aus dem Wörterbuch werden ergänzt (höchstens vier Alternativen).
 
 ## Weg 1: im Admin-Bereich (empfohlen)
@@ -69,7 +72,7 @@ npm run snapshot:export -- data/snapshot/vochat-content.jsonl.gz --db data/build
 ```
 
 `npm run seed -- <aufgabe>` startet dieselben Aufgaben wie der Admin-Bereich (`initial`, `starter`, `jmdict`, `kaikki`,
-`translations`, `supplement`, `frequency`, `public-collections`, `snapshot`); `--db` wählt die Datenbank, sonst gilt
+`translations`, `wiktionary-de`, `supplement`, `course`, `frequency`, `public-collections`, `snapshot`); `--db` wählt die Datenbank, sonst gilt
 `DATABASE_URL` bzw. `data/vochat.db`. Den Snapshot danach in eine Datenbank mit leerem Wörterbuch einspielen
 (`npm run db:reset` und Server starten – er wird automatisch geladen – oder `npm run snapshot:import`).
 Über Postgres dauert derselbe Aufbau deutlich länger als mit SQLite; der Weg über den Snapshot ist der schnellere.

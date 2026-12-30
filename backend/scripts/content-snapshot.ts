@@ -13,6 +13,7 @@ import { pipeline } from "node:stream/promises";
 import { createGzip } from "node:zlib";
 import { openDatabase } from "../src/db/index.js";
 import { recordRun } from "../src/importers/common.js";
+import { markPending, publishAndLog } from "../src/packs.js";
 import { backendDir, jsonlLines, parseArgs } from "../src/seeds/dictionary.js";
 import { importSnapshot, snapshotLines } from "../src/snapshot.js";
 
@@ -32,10 +33,12 @@ async function main() {
       else await pipeline(lines, createWriteStream(path));
       console.log(`exportiert nach ${path}`);
     } else {
+      await markPending(db, "*");
       const r = await importSnapshot(db, jsonlLines(path), console.log);
       const rows = Object.values(r.tables).reduce((a, b) => a + b, 0);
       await recordRun(db, "snapshot", null, `${path.split(/[\\/]/).pop()}@${new Date(r.createdAt).toISOString().slice(0, 10)}`, rows);
       console.log(`${rows.toLocaleString("de-DE")} Zeilen eingespielt`);
+      await publishAndLog(db, console.log);
     }
     console.log(`fertig in ${((Date.now() - started) / 1000).toFixed(1)}s`);
   } finally {

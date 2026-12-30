@@ -1,0 +1,51 @@
+title: Verben: Reden und Urteilen | Verbs: speaking and judging | فعل‌ها: گفتن و داوری
+description: Du kannst genau sagen, wie jemand spricht, drängt, täuscht oder urteilt. | You can say precisely how someone speaks, urges, deceives or judges. | شما می‌توانید دقیق بگویید کسی چگونه حرف می‌زند، اصرار می‌کند، فریب می‌دهد یا داوری می‌کند.
+== sentences
+母はぼやきながらも、私の気持ちを察してくれました。 | Obwohl Mutter vor sich hin murrte, erriet sie, wie mir zumute war. | Though she grumbled, my mother sensed how I felt.
+彼は本当のことを打ち明けようとして、言いそびれました。 | Er wollte die Wahrheit anvertrauen, verpasste aber den Moment. | He meant to confess the truth but missed his chance.
+過去を顧みて、これからの道を見定めます。 | Ich blicke zurück und bestimme dann den künftigen Weg. | I will look back on the past and settle on the way ahead.
+子供がお菓子をねだると、祖父はいつも負けます。 | Wenn das Kind um Süßes bettelt, gibt Großvater immer nach. | When the child begs for sweets, Grandpa always gives in.
+人をおだてたり、けなしたりしないように心掛けています。 | Ich achte darauf, niemandem zu schmeicheln und niemanden herabzusetzen. | I try neither to flatter people nor to run them down.
+相手の本音を見抜くのは簡単ではありません。 | Die wahren Gedanken des Gegenübers zu durchschauen, ist nicht leicht. | Seeing through to what someone really thinks isn't easy.
+== words
+告げる | つげる | verb | mitteilen, verkünden | to tell, to announce | اعلام کردن | 彼は何も告げずに町を出ました。 | Er verließ die Stadt, ohne etwas zu sagen. | He left town without saying a word.
+打ち明ける | うちあける | verb | anvertrauen, gestehen | to confide, to confess | در میان گذاشتن (راز) | 友達に悩みを打ち明けました。 | Ich habe einem Freund meine Sorgen anvertraut. | I confided my worries to a friend.
+欺く | あざむく | verb | täuschen, betrügen | to deceive | فریب دادن | 彼は長い間、周りの人を欺いていました。 | Er hat seine Umgebung lange getäuscht. | He deceived those around him for a long time.
+つぶやく | つぶやく | verb | murmeln | to mutter, to murmur | زیر لب گفتن | 彼女は「もう遅い」とつぶやきました。 | Sie murmelte: „Es ist schon zu spät.“ | She murmured, "It's too late now."
+促す | うながす | verb | auffordern, anregen | to urge, to prompt | ترغیب کردن | 係の人が客に移動を促しました。 | Das Personal forderte die Gäste zum Weitergehen auf. | The staff urged the guests to move along.
+見抜く | みぬく | verb | durchschauen | to see through | پی بردن (به نیت) | 先生は私のうそをすぐに見抜きました。 | Der Lehrer hat meine Lüge sofort durchschaut. | The teacher saw through my lie at once.
+唱える | となえる | verb | aufsagen, vertreten (These) | to chant, to advocate | مطرح کردن | その学者は新しい説を唱えています。 | Dieser Gelehrte vertritt eine neue Theorie. | The scholar advocates a new theory.
+なじる | なじる | verb | heftig vorwerfen | to rebuke, to reproach | سرزنش کردن | 彼は約束を破った友人をなじりました。 | Er machte dem Freund Vorwürfe, weil er sein Versprechen gebrochen hatte. | He rebuked his friend for breaking the promise.
+申し出る | もうしでる | verb | sich anbieten, sich melden | to offer, to volunteer | پیشنهاد دادن | 彼女は手伝いを申し出てくれました。 | Sie hat angeboten zu helfen. | She offered to help.
+わきまえる | わきまえる | verb | wissen, was sich gehört | to know one's place, to discern | رعایت کردن | 場所をわきまえて話してください。 | Bitte überlegen Sie, wo Sie sind, wenn Sie reden. | Please speak with a sense of where you are.
+冷やかす | ひやかす | verb | necken, aufziehen | to tease | دست انداختن | 二人で歩いていたら、友達に冷やかされました。 | Als wir zu zweit spazierten, haben uns Freunde aufgezogen. | Our friends teased us when they saw us walking together.
+諮る | はかる | verb | zur Beratung vorlegen | to consult, to submit for deliberation | به مشورت گذاشتن | この問題は委員会に諮ります。 | Wir legen diese Frage dem Ausschuss zur Beratung vor. | We will put this matter before the committee.
+説く | とく | verb | darlegen, predigen | to explain, to preach | تبیین کردن | 彼は平和の大切さを説いています。 | Er legt dar, wie wichtig Frieden ist. | He preaches the importance of peace.
+せかす | せかす | verb | drängen, hetzen | to hurry, to rush | عجله دادن | 朝から母にせかされました。 | Schon am Morgen hat mich Mutter gehetzt. | My mother was rushing me from early morning.
+悟る | さとる | verb | erkennen, begreifen | to realize, to perceive | دریافتن | 彼の顔を見て、失敗を悟りました。 | An seinem Gesicht erkannte ich, dass es schiefgegangen war. | From his face I realized it had failed.
+口ずさむ | くちずさむ | verb | vor sich hin summen | to hum, to sing to oneself | زمزمه کردن | 父は料理しながら古い歌を口ずさみます。 | Mein Vater summt beim Kochen alte Lieder. | My father hums old songs while cooking.
+踏まえる | ふまえる | verb | ausgehen von, berücksichtigen | to be based on, to take into account | مبنا قرار دادن | 調査の結果を踏まえて計画を立てます。 | Wir planen auf der Grundlage der Untersuchungsergebnisse. | We will plan based on the survey results.
+罵る | ののしる | verb | beschimpfen | to abuse, to curse at | فحش دادن | 二人は人前で相手を罵り合いました。 | Die beiden beschimpften sich vor allen Leuten. | The two hurled abuse at each other in public.
+言い張る | いいはる | verb | beharrlich behaupten | to insist | پافشاری کردن | 弟は自分は悪くないと言い張っています。 | Mein Bruder beharrt darauf, nicht schuld zu sein. | My brother insists he did nothing wrong.
+志す | こころざす | verb | anstreben, sich widmen wollen | to aspire to | در سر داشتن | 彼女は子供のころから医者を志していました。 | Sie wollte schon als Kind Ärztin werden. | She had aspired to be a doctor since childhood.
+諭す | さとす | verb | gütlich ermahnen | to admonish gently | نصیحت کردن | 父はうそをついた子供を静かに諭しました。 | Der Vater redete dem Kind, das gelogen hatte, ruhig ins Gewissen. | The father quietly admonished the child who had lied.
+ほのめかす | ほのめかす | verb | andeuten | to hint at | تلویحاً گفتن | 社長は引退をほのめかしました。 | Der Chef deutete seinen Rücktritt an. | The president hinted at retirement.
+問いただす | といただす | verb | zur Rede stellen, ausfragen | to question closely | بازخواست کردن | 母は帰りが遅い理由を問いただしました。 | Mutter verlangte Auskunft, warum er so spät heimkam. | Mother grilled him on why he was home late.
+省みる | かえりみる | verb | sich selbst prüfen | to reflect on oneself | در رفتار خود اندیشیدن | 一日の終わりに自分の行動を省みます。 | Am Ende des Tages prüfe ich mein eigenes Verhalten. | At the end of the day I reflect on my conduct.
+とがめる | とがめる | verb | tadeln, anlasten | to blame, to find fault with | ملامت کردن | 小さなミスを誰もとがめませんでした。 | Den kleinen Fehler hat ihm niemand angelastet. | No one blamed him for the small mistake.
+図る | はかる | verb | anstreben, bezwecken | to aim for, to plan | در پی چیزی بودن | 会社はサービスの向上を図っています。 | Die Firma ist um besseren Service bemüht. | The company is working to improve its service.
+まくしたてる | まくしたてる | verb | wie ein Wasserfall reden | to rattle off, to talk rapidly | تندتند حرف زدن | 彼は一人で早口にまくしたてました。 | Er redete ohne Punkt und Komma auf die anderen ein. | He rattled on rapidly all by himself.
+見極める | みきわめる | verb | genau beurteilen, ergründen | to ascertain, to judge carefully | دقیق سنجیدن | 品物の良し悪しを見極めるのは難しいです。 | Die Qualität einer Ware richtig einzuschätzen, ist schwer. | It is hard to judge the quality of goods.
+そそのかす | そそのかす | verb | anstiften, verleiten | to incite, to tempt | اغوا کردن | 悪い仲間にそそのかされて、学校を休みました。 | Von schlechten Freunden verleitet, schwänzte er die Schule. | Egged on by bad friends, he skipped school.
+申し入れる | もうしいれる | verb | förmlich beantragen, vorschlagen | to formally request, to propose | رسماً درخواست کردن | 住民は市に工事の中止を申し入れました。 | Die Anwohner haben bei der Stadt einen Baustopp beantragt. | Residents formally asked the city to stop the construction.
+けなす | けなす | verb | heruntermachen | to disparage | تحقیر کردن | 彼は人の作品をけなしてばかりいます。 | Er macht ständig die Werke anderer schlecht. | He is always running down other people's work.
+察する | さっする | verb | erahnen, nachfühlen | to sense, to guess | حدس زدن (حال کسی) | 彼の苦しい立場を察してください。 | Bitte haben Sie Verständnis für seine schwierige Lage. | Please understand the difficult position he is in.
+嘲笑う | あざわらう | verb | verhöhnen | to sneer at, to mock | پوزخند زدن | 人の失敗を嘲笑うのはよくありません。 | Über die Misserfolge anderer zu höhnen, ist nicht gut. | It's wrong to sneer at others' failures.
+ぼやく | ぼやく | verb | murren, jammern | to grumble | غر زدن | 父は給料が安いとぼやいています。 | Vater jammert über sein niedriges Gehalt. | My father grumbles that his pay is low.
+見定める | みさだめる | verb | sorgfältig feststellen | to make sure of, to determine | به‌دقت تشخیص دادن | 状況を見定めてから行動しましょう。 | Lasst uns erst die Lage klären und dann handeln. | Let's size up the situation before acting.
+おだてる | おだてる | verb | schmeicheln, Honig um den Bart schmieren | to flatter | چاپلوسی کردن | 妹をおだてて、掃除を手伝わせました。 | Mit Schmeicheleien habe ich meine Schwester zum Putzen gebracht. | I flattered my sister into helping with the cleaning.
+言いそびれる | いいそびれる | verb | nicht dazu kommen zu sagen | to miss the chance to say | فرصت گفتن را از دست دادن | お礼を言いそびれてしまいました。 | Ich bin nicht dazu gekommen, mich zu bedanken. | I missed the chance to say thank you.
+ねだる | ねだる | verb | betteln um | to pester for, to beg | با اصرار خواستن | 子供が新しいおもちゃをねだっています。 | Das Kind bettelt um ein neues Spielzeug. | The child is pestering for a new toy.
+心掛ける | こころがける | verb | darauf achten, sich bemühen | to keep in mind, to try to | کوشیدن (همیشه) | 毎日早く寝るように心掛けています。 | Ich bemühe mich, jeden Tag früh ins Bett zu gehen. | I try to go to bed early every day.
+顧みる | かえりみる | verb | zurückblicken, Rücksicht nehmen auf | to look back, to heed | به گذشته نگریستن | 彼は危険を顧みず、川に飛び込みました。 | Ohne auf die Gefahr zu achten, sprang er in den Fluss. | Heedless of the danger, he jumped into the river.
+偽る | いつわる | verb | falsch angeben, vortäuschen | to lie about, to feign | دروغ گفتن دربارهٔ چیزی | 彼は年齢を偽って応募しました。 | Er bewarb sich mit einer falschen Altersangabe. | He applied under a false age.

@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
 import { useSession } from "../session";
 import type { CardRow } from "../local/collections";
-import { migrateSchedules } from "./cards";
+import { migrateSchedules, refreshStatuses } from "./cards";
 
 /**
  * Karten aus älteren Versionen (oder von anderen Geräten) ohne Modellwerte einmal aus ihrer
@@ -21,4 +21,18 @@ export function useScheduleMigration(): void {
     const t = setTimeout(() => migrateSchedules(collections, pending), 500);
     return () => clearTimeout(t);
   }, [cards, reviewsReady, collections]);
+
+  // Einstufung nach den aktuellen Regeln: sobald Karten und Historie da sind und nach jedem größeren Nachladen (Sync).
+  const latest = useRef(cards);
+  latest.current = cards;
+  const checked = useRef(0);
+  const hasCards = cards.length > 0;
+  useEffect(() => {
+    if (!hasCards || (checked.current > 0 && Math.abs(reviewsReady - checked.current) < 5)) return;
+    const t = setTimeout(() => {
+      checked.current = reviewsReady;
+      refreshStatuses(collections, latest.current);
+    }, 1500);
+    return () => clearTimeout(t);
+  }, [hasCards, reviewsReady, collections]);
 }

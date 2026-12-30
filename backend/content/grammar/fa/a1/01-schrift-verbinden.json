@@ -1,0 +1,29 @@
+{"id":"schrift-verbinden","topic":"word",
+"title":{"de":"Schrift: verbinden und kurze Vokale","en":"Script: joining letters and short vowels"},
+"summary":{"de":"Du verstehst, wie persische Buchstaben sich verbinden und wo die kurzen Vokale bleiben.","en":"You understand how Persian letters connect and where the short vowels go."},
+"blocks":[
+{"type":"text","text":{"de":"Persisch wird **von rechts nach links** geschrieben. Die meisten Buchstaben verbinden sich mit dem nächsten und ändern dabei ihre Form: am Anfang, in der Mitte, am Ende oder allein. Großbuchstaben gibt es nicht.","en":"Persian is written **from right to left**. Most letters connect to the next one and change shape: at the start, in the middle, at the end or alone. There are no capital letters."}},
+{"type":"table","caption":{"de":"Formen des Buchstabens ب (b)","en":"Shapes of the letter ب (b)"},"head":[{"de":"Position","en":"Position"},{"de":"Form","en":"Shape"},{"de":"Beispielwort","en":"Example word"},{"de":"Umschrift","en":"Romanization"}],"rows":[[{"de":"Anfang","en":"initial"},"بـ","بار","bār"],[{"de":"Mitte","en":"medial"},"ـبـ","صبر","sabr"],[{"de":"Ende","en":"final"},"ـب","شب","šab"],[{"de":"allein","en":"isolated"},"ب","آب","āb"]]},
+{"type":"text","text":{"de":"Sieben Buchstaben verbinden sich **nie nach links**: ا د ذ ر ز ژ و. Nach ihnen beginnt der nächste Buchstabe wieder in der Anfangsform, mitten im Wort. Das ist kein neues Wort.","en":"Seven letters **never connect to the left**: ا د ذ ر ز ژ و. After them the next letter starts again in its initial shape, in the middle of a word. That is not a new word."}},
+{"type":"table","caption":{"de":"Kurze Vokale werden meist nicht geschrieben","en":"Short vowels are usually not written"},"head":[{"de":"Zeichen","en":"Mark"},{"de":"Laut","en":"Sound"},{"de":"mit Zeichen","en":"with mark"},{"de":"normal","en":"normal"},{"de":"Umschrift","en":"Romanization"}],"rows":[["ـَ","a","دَر","در","dar"],["ـِ","e","دِل","دل","del"],["ـُ","o","گُل","گل","gol"]]},
+{"type":"examples","items":[
+{"text":"**مادر**","reading":"mādar","de":"Mutter","en":"mother"},
+{"text":"**کتاب**","reading":"ketāb","de":"Buch","en":"book"},
+{"text":"**دوست**","reading":"dust","de":"Freund","en":"friend"},
+{"text":"**مرد**","reading":"mard","de":"Mann","en":"man"},
+{"text":"**پنج**","reading":"panj","de":"fünf","en":"five"}]},
+{"type":"tip","text":{"de":"Lange Vokale stehen dagegen im Wort: ا (ā), و (u), ی (i). Die kurzen a, e, o lernst du am besten zusammen mit jedem neuen Wort. Zwischen Wortteilen gibt es außerdem den Halbabstand (ZWNJ), z. B. می‌روم.","en":"Long vowels, however, are written: ا (ā), و (u), ی (i). Learn the short a, e, o together with every new word. There is also the half space (ZWNJ) between word parts, e.g. می‌روم."}}
+],
+"exercises":[
+{"type":"choice","q":{"de":"Welcher Buchstabe verbindet sich nicht nach links? ___","en":"Which letter does not connect to the left? ___"},"options":["س","د","م","ب"],"answer":1,"tr":{"de":"Welcher Buchstabe verbindet sich nie mit dem folgenden?","en":"Which letter never connects to the following one?"},"why":{"de":"د gehört zu den sieben Buchstaben ا د ذ ر ز ژ و.","en":"د is one of the seven letters ا د ذ ر ز ژ و."}},
+{"type":"choice","q":"ب + ا + ر = ___","options":["باز","یار","بار","بر"],"answer":2,"tr":{"de":"Setze die Buchstaben zusammen: bār","en":"Put the letters together: bār"}},
+{"type":"choice","q":{"de":"«کتاب» (Buch) liest man ___.","en":"«کتاب» (book) is read ___."},"options":["katab","kitub","kotob","ketāb"],"answer":3,"tr":{"de":"Wie wird das Wort für Buch ausgesprochen?","en":"How is the word for book pronounced?"},"why":{"de":"Das kurze e wird nicht geschrieben, das lange ā steht als ا.","en":"The short e is not written; the long ā is written as ا."}},
+{"type":"choice","q":{"de":"In «گل» (Blume) fehlt in der Schrift der Vokal ___.","en":"In «گل» (flower) the vowel ___ is not written."},"options":["i","u","o","a"],"answer":2,"tr":{"de":"gol = Blume","en":"gol = flower"},"why":{"de":"Gelesen wird gol; das kurze o (ـُ) schreibt man meist nicht.","en":"It is read gol; the short o (ـُ) is usually not written."}},
+{"type":"choice","q":{"de":"Das Zeichen für das kurze a ist ___.","en":"The mark for the short a is ___."},"options":["ـِ","ـَ","ـْ","ـُ"],"answer":1,"tr":{"de":"Kurzes a","en":"short a"}},
+{"type":"choice","q":{"de":"Die Anfangsform von ب ist ___.","en":"The initial shape of ب is ___."},"options":["ـبـ","ب","ـب","بـ"],"answer":3,"tr":{"de":"Welche Form steht am Wortanfang?","en":"Which shape stands at the start of a word?"},"why":{"de":"Am Anfang verbindet sich ب nur nach links.","en":"At the start ب only connects to the left."}},
+{"type":"choice","q":{"de":"Persisch schreibt man von ___.","en":"Persian is written from ___."},"options":[{"de":"oben nach unten","en":"top to bottom"},{"de":"unten nach oben","en":"bottom to top"},{"de":"rechts nach links","en":"right to left"},{"de":"links nach rechts","en":"left to right"}],"answer":2,"tr":{"de":"Schreibrichtung","en":"Writing direction"}},
+{"type":"type","q":"م + ا + د + ر = ___","answers":["مادر"],"tr":{"de":"mādar (Mutter): schreibe das Wort zusammen.","en":"mādar (mother): write the word."}},
+{"type":"type","q":"آ + ب = ___","answers":["آب"],"tr":{"de":"āb (Wasser)","en":"āb (water)"}},
+{"type":"order","parts":["این","کتاب","است"],"tr":{"de":"Das ist ein Buch. (Lies von rechts nach links.)","en":"This is a book. (Read from right to left.)"}},
+{"type":"order","parts":["او","مادر","من","است"],"tr":{"de":"Sie ist meine Mutter.","en":"She is my mother."}}
+]}

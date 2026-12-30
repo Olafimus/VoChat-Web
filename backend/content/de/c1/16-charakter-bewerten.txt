@@ -1,0 +1,50 @@
+title: Menschen charakterisieren | Describing people's character | توصیف شخصیت آدم‌ها
+description: Du kannst den Charakter von Menschen differenziert beschreiben und bewerten. | You can describe and assess people's character in a nuanced way. | می‌توانید شخصیت آدم‌ها را دقیق و سنجیده توصیف و ارزیابی کنید.
+== sentences
+Sie arbeitet gewissenhaft und bleibt auch in Krisen besonnen. | She works conscientiously and stays level-headed even in crises. | او با وجدان کار می‌کند و حتی در بحران هم خونسرد می‌ماند.
+Er ist beharrlich, aber keineswegs störrisch. | He is persistent but by no means stubborn. | او پیگیر است، اما به‌هیچ‌وجه لجباز نیست.
+Hinter seiner herablassenden Art steckt oft ein unsicherer Mensch. | Behind his condescending manner there is often an insecure person. | پشت رفتار تحقیرآمیزش اغلب آدمی نامطمئن پنهان است.
+Unsere neue Chefin ist tatkräftig, schlagfertig und überhaupt nicht überheblich. | Our new boss is energetic, quick-witted and not at all arrogant. | رئیس جدیدمان پرتکاپو و حاضرجواب است و اصلاً متکبر نیست.
+Wer zu gutgläubig ist, fällt leicht auf hinterlistige Angebote herein. | Anyone too trusting easily falls for deceitful offers. | آدمِ زودباور راحت فریب پیشنهادهای حیله‌گرانه را می‌خورد.
+Der wortkarge Nachbar erwies sich als selbstlos und aufrichtig. | The taciturn neighbour turned out to be selfless and sincere. | همسایه‌ی کم‌حرف، آدمی ازخودگذشته و صادق از آب درآمد.
+== words
+besonnen | adj | level-headed, prudent | خونسرد, سنجیده | Der Fahrer hat in der Gefahr sehr besonnen reagiert. | The driver reacted very level-headedly in the danger. | راننده در خطر بسیار سنجیده واکنش نشان داد.
+redselig | adj | talkative, chatty | پرحرف | Nach dem zweiten Glas wurde er ziemlich redselig. | After the second glass he became quite talkative. | بعد از لیوان دوم حسابی پرحرف شد.
+akribisch | adj | meticulous | بسیار دقیق, موشکاف | Sie hat jeden Beleg akribisch geprüft. | She checked every receipt meticulously. | او هر رسید را موشکافانه بررسی کرد.
+waghalsig | adj | daredevil, reckless | بی‌باک, بی‌کله | Das waghalsige Überholmanöver hätte böse enden können. | The reckless overtaking manoeuvre could have ended badly. | آن سبقت بی‌باکانه می‌توانست عاقبت بدی داشته باشد.
+bodenständig | adj | down-to-earth | خاکی, بی‌تکلف | Trotz des Erfolgs ist er bodenständig geblieben. | Despite his success he has remained down-to-earth. | با وجود موفقیت، خاکی مانده است.
+charismatisch | adj | charismatic | کاریزماتیک, پرجاذبه | Der charismatische Redner zog alle in seinen Bann. | The charismatic speaker captivated everyone. | سخنران کاریزماتیک همه را مجذوب کرد.
+eigensinnig | adj | wilful, headstrong | خودرأی | Das eigensinnige Kind will alles allein machen. | The headstrong child wants to do everything alone. | بچه‌ی خودرأی می‌خواهد همه‌ی کارها را تنها انجام دهد.
+nachlässig | adj | careless, negligent | سهل‌انگار | Er ist beim Abschließen der Türen oft nachlässig. | He is often careless about locking the doors. | او در قفل کردن درها اغلب سهل‌انگار است.
+unscheinbar | adj | inconspicuous, plain | معمولی, بی‌جلوه | Der unscheinbare Mann entpuppte sich als berühmter Forscher. | The inconspicuous man turned out to be a famous researcher. | آن مردِ بی‌جلوه پژوهشگری مشهور از آب درآمد.
+nachsichtig | adj | lenient, indulgent | باگذشت, آسان‌گیر | Die Lehrerin ist mit Anfängern sehr nachsichtig. | The teacher is very lenient with beginners. | معلم با تازه‌کارها خیلی باگذشت است.
+scharfsinnig | adj | astute, sharp-witted | تیزبین, نکته‌سنج | Seine scharfsinnige Analyse hat alle überzeugt. | His astute analysis convinced everyone. | تحلیل نکته‌سنجانه‌اش همه را قانع کرد.
+wankelmütig | adj | fickle, vacillating | دمدمی‌مزاج | Wankelmütige Partner machen die Planung schwer. | Fickle partners make planning difficult. | شریک‌های دمدمی‌مزاج برنامه‌ریزی را سخت می‌کنند.
+verschwenderisch | adj | wasteful, extravagant | ولخرج, اسراف‌کار | Sie geht mit ihrem Geld sehr verschwenderisch um. | She is very wasteful with her money. | او خیلی ولخرج است.
+aufrichtig | adj | sincere | صادق, بی‌ریا | Ich danke dir für deine aufrichtige Antwort. | Thank you for your sincere answer. | از پاسخ صادقانه‌ات ممنونم.
+pedantisch | adj | pedantic | ملانقطی, وسواسی در جزئیات | Sein pedantischer Ordnungssinn nervt die ganze Familie. | His pedantic sense of order annoys the whole family. | وسواسِ نظمش همه‌ی خانواده را کلافه می‌کند.
+einfältig | adj | simple-minded | ساده‌لوح, کم‌خرد | Die Frage klang einfältig, war aber durchaus berechtigt. | The question sounded simple-minded but was quite justified. | سؤال ساده‌لوحانه به نظر می‌رسید، اما کاملاً به‌جا بود.
+antriebslos | adj | listless, lacking drive | بی‌انگیزه, بی‌رمق | Seit Wochen fühlt er sich müde und antriebslos. | For weeks he has felt tired and listless. | هفته‌هاست که احساس خستگی و بی‌انگیزگی می‌کند.
+anmaßend | adj | presumptuous | گستاخ, پرمدعا | Es wäre anmaßend, das allein zu beurteilen. | It would be presumptuous to judge that on my own. | قضاوتِ یک‌تنه درباره‌ی آن پرمدعایی است.
+umsichtig | adj | circumspect, careful | دوراندیش, محتاط | Eine umsichtige Planung erspart uns viel Ärger. | Careful planning spares us a lot of trouble. | برنامه‌ریزی دوراندیشانه دردسرهای زیادی را از ما دور می‌کند.
+heuchlerisch | adj | hypocritical | ریاکارانه | Sein heuchlerisches Mitleid glaubt ihm niemand. | Nobody believes his hypocritical pity. | هیچ‌کس دلسوزی ریاکارانه‌اش را باور نمی‌کند.
+weltfremd | adj | unworldly, out of touch | دور از واقعیت | Der Vorschlag ist leider ziemlich weltfremd. | Unfortunately the proposal is rather out of touch. | متأسفانه این پیشنهاد تا حدی دور از واقعیت است.
+beharrlich | adj | persistent | پیگیر, مصمم | Durch beharrliches Üben hat sie die Aussprache gemeistert. | Through persistent practice she mastered the pronunciation. | با تمرین پیگیر، تلفظ را خوب یاد گرفت.
+schlagfertig | adj | quick-witted | حاضرجواب | Auf die freche Frage antwortete er schlagfertig. | He gave a quick-witted answer to the cheeky question. | به آن سؤال گستاخانه حاضرجوابانه پاسخ داد.
+hartnäckig | adj | stubborn, tenacious | سمج, سرسخت | Die Journalistin fragte hartnäckig immer wieder nach. | The journalist kept asking tenaciously again and again. | خبرنگار سرسختانه بارها و بارها پرسید.
+eigennützig | adj | self-interested | منفعت‌طلبانه | Seine Hilfe hatte eigennützige Gründe. | His help had self-interested motives. | کمکش انگیزه‌ی منفعت‌طلبانه داشت.
+störrisch | adj | stubborn, obstinate | لجباز | Der störrische Esel wollte keinen Schritt weitergehen. | The stubborn donkey would not take another step. | الاغ لجباز حاضر نبود یک قدم هم جلوتر برود.
+wohlwollend | adj | benevolent, favourable | خیرخواه, با حسن‌نیت | Der Chef hat den Antrag wohlwollend geprüft. | The boss examined the request favourably. | رئیس درخواست را با حسن‌نیت بررسی کرد.
+leichtsinnig | adj | careless, reckless | بی‌احتیاط | Es ist leichtsinnig, ohne Helm zu fahren. | It is reckless to ride without a helmet. | بدون کلاه ایمنی راندن بی‌احتیاطی است.
+wortkarg | adj | taciturn | کم‌حرف | Morgens ist er ausgesprochen wortkarg. | In the mornings he is decidedly taciturn. | او صبح‌ها واقعاً کم‌حرف است.
+tatkräftig | adj | energetic, active | پرتکاپو, کارآمد | Die Nachbarn halfen uns tatkräftig beim Umzug. | The neighbours helped us energetically with the move. | همسایه‌ها در اسباب‌کشی با تمام توان کمکمان کردند.
+blauäugig | adj | naive, starry-eyed | خوش‌خیال | Es war blauäugig, ihm ohne Vertrag zu vertrauen. | It was naive to trust him without a contract. | اعتماد به او بدون قرارداد خوش‌خیالی بود.
+unentschlossen | adj | indecisive | مردد | Vor der Speisekarte sitzt er immer unentschlossen. | He is always indecisive over the menu. | جلوی منوی غذا همیشه مردد است.
+hinterlistig | adj | cunning, deceitful | حیله‌گر, آب‌زیرکاه | Mit einem hinterlistigen Trick nahm er ihr das Geld ab. | With a cunning trick he took her money. | با ترفندی حیله‌گرانه پولش را گرفت.
+selbstlos | adj | selfless | ازخودگذشته | Sie pflegte ihren Vater jahrelang selbstlos. | She selflessly cared for her father for years. | سال‌ها با ازخودگذشتگی از پدرش پرستاری کرد.
+unnachgiebig | adj | unyielding, uncompromising | انعطاف‌ناپذیر | Der Vermieter blieb in diesem Punkt unnachgiebig. | The landlord remained unyielding on this point. | صاحب‌خانه در این مورد انعطاف‌ناپذیر ماند.
+gewissenhaft | adj | conscientious | باوجدان, دقیق | Die Pflegerin führt das Protokoll gewissenhaft. | The nurse keeps the records conscientiously. | پرستار گزارش‌ها را با وجدان کاری ثبت می‌کند.
+herablassend | adj | condescending | تحقیرآمیز, ازبالا | Er sprach herablassend mit dem Kellner. | He spoke condescendingly to the waiter. | با لحنی تحقیرآمیز با پیشخدمت حرف زد.
+gutgläubig | adj | gullible, trusting | زودباور | Gutgläubig unterschrieb die alte Dame den Vertrag. | Trustingly, the old lady signed the contract. | خانم سالخورده از روی زودباوری قرارداد را امضا کرد.
+genügsam | adj | modest, content with little | قانع | Mein Großvater war ein genügsamer Mensch. | My grandfather was a man content with little. | پدربزرگم آدم قانعی بود.
+überheblich | adj | arrogant | متکبر, خودبین | Seine überhebliche Art macht ihn unbeliebt. | His arrogant manner makes him unpopular. | رفتار متکبرانه‌اش او را نامحبوب می‌کند.

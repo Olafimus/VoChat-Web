@@ -1,0 +1,49 @@
+title: Freundschaft und Liebe | Friendship and love | دوستی و عشق
+description: Du kannst über Freunde, Beziehungen, Streit und Vertrauen sprechen. | You can talk about friends, relationships, quarrels and trust. | می‌توانید دربارهٔ دوستان، روابط، دعوا و اعتماد صحبت کنید.
+== sentences
+親友と喧嘩をしましたが、すぐに仲直りしました。 | Ich habe mich mit meinem besten Freund gestritten, aber wir haben uns schnell versöhnt. | I quarrelled with my best friend, but we soon made up.
+二人は旅行中に出会い、恋人になりました。 | Die beiden lernten sich auf einer Reise kennen und wurden ein Paar. | The two met while travelling and became a couple.
+友人の秘密は誰にも話しません。 | Die Geheimnisse meiner Freunde erzähle ich niemandem. | I never tell anyone my friends' secrets.
+互いに信じることが大切です。 | Es ist wichtig, einander zu vertrauen. | It is important to trust each other.
+嘘をつくと、信頼を失います。 | Wer lügt, verliert das Vertrauen. | If you lie, you lose trust.
+独りより仲間と一緒の方が楽しいです。 | Mit Kameraden macht es mehr Spaß als allein. | It is more fun with companions than alone.
+== words
+友 | とも | noun | Freund | friend | یار | 彼は古い友です。 | Er ist ein alter Freund. | He is an old friend.
+恋 | こい | noun | Liebe, Verliebtheit | romantic love | عشق | 兄は恋をしているようです。 | Mein Bruder scheint verliebt zu sein. | My brother seems to be in love.
+敵 | てき | noun | Feind, Gegner | enemy | دشمن | 昨日の敵が今日は味方になりました。 | Der Feind von gestern ist heute ein Verbündeter. | Yesterday's enemy is today an ally.
+嘘 | うそ | noun | Lüge | lie | دروغ | 子供が小さな嘘をつきました。 | Das Kind hat eine kleine Lüge erzählt. | The child told a small lie.
+デート | デート | noun | Date, Verabredung | date | قرار عاشقانه | 日曜日は彼女とデートします。 | Am Sonntag habe ich ein Date mit meiner Freundin. | On Sunday I have a date with my girlfriend.
+親しい | したしい | adj | vertraut, eng befreundet | close, intimate | صمیمی | 親しい友達だけを招きました。 | Ich habe nur enge Freunde eingeladen. | I invited only close friends.
+噂 | うわさ | noun | Gerücht | rumour | شایعه | その噂は本当ではありません。 | Dieses Gerücht ist nicht wahr. | That rumour is not true.
+愛 | あい | noun | Liebe | love | عشق | 子供には親の愛が必要です。 | Kinder brauchen die Liebe ihrer Eltern. | Children need their parents' love.
+味方 | みかた | noun | Verbündeter, auf jemandes Seite | ally, supporter | طرفدار | どんな時も私はあなたの味方です。 | Ich stehe immer auf deiner Seite. | I am always on your side.
+秘密 | ひみつ | noun | Geheimnis | secret | راز | これは二人だけの秘密です。 | Das ist ein Geheimnis nur zwischen uns beiden. | This is a secret just between the two of us.
+出会う | であう | verb | begegnen, kennenlernen | to meet, to encounter | آشنا شدن | 私は大学でいい先生に出会いました。 | An der Universität bin ich einem guten Lehrer begegnet. | I met a good teacher at university.
+仲 | なか | noun | Verhältnis, Beziehung | relationship, terms | رابطه | 姉と妹は仲がいいです。 | Die beiden Schwestern verstehen sich gut. | The two sisters get along well.
+婚約 | こんやく | noun | Verlobung | engagement | نامزدی | 二人は去年婚約しました。 | Die beiden haben sich letztes Jahr verlobt. | The two got engaged last year.
+嫌う | きらう | verb | nicht mögen, hassen | to dislike | بیزار بودن | 彼は人の悪口を嫌います。 | Er hasst es, wenn schlecht über andere geredet wird. | He dislikes it when people speak ill of others.
+友情 | ゆうじょう | noun | Freundschaft | friendship | دوستی | 私たちの友情は変わりません。 | Unsere Freundschaft bleibt unverändert. | Our friendship does not change.
+恋人 | こいびと | noun | Partner, Geliebter | boyfriend, girlfriend, lover | معشوق | 恋人に手紙を書きました。 | Ich habe meinem Partner einen Brief geschrieben. | I wrote a letter to my sweetheart.
+喧嘩 | けんか | noun | Streit | quarrel, fight | دعوا | 弟とよく喧嘩をします。 | Ich streite oft mit meinem jüngeren Bruder. | I often quarrel with my younger brother.
+互い | たがい | noun | einander, gegenseitig | each other | همدیگر | 二人は互いの顔を見ました。 | Die beiden sahen einander an. | The two looked at each other.
+愛する | あいする | verb | lieben | to love | دوست داشتن | 父は家族を深く愛しています。 | Der Vater liebt seine Familie sehr. | The father loves his family deeply.
+仲間 | なかま | noun | Kamerad, Gruppe von Gleichgesinnten | companion, group | رفیق | サッカーの仲間と食事をしました。 | Ich habe mit meinen Fußballkameraden gegessen. | I had a meal with my football mates.
+裏切る | うらぎる | verb | verraten | to betray | خیانت کردن | 友達の信頼を裏切ってはいけません。 | Man darf das Vertrauen eines Freundes nicht missbrauchen. | You must not betray a friend's trust.
+誰か | だれか | pron | jemand | someone | کسی | 誰かが私の名前を呼びました。 | Jemand hat meinen Namen gerufen. | Someone called my name.
+好み | このみ | noun | Geschmack, Vorliebe | taste, preference | سلیقه | この色は私の好みではありません。 | Diese Farbe ist nicht nach meinem Geschmack. | This colour is not to my taste.
+親友 | しんゆう | noun | bester Freund | best friend | دوست صمیمی | 親友が遠くへ引っ越しました。 | Mein bester Freund ist weit weggezogen. | My best friend moved far away.
+離婚 | りこん | noun | Scheidung | divorce | طلاق | あの二人は離婚しました。 | Die beiden haben sich scheiden lassen. | Those two got divorced.
+信じる | しんじる | verb | glauben, vertrauen | to believe, to trust | باور کردن | 私はあなたの言葉を信じます。 | Ich glaube deinen Worten. | I believe what you say.
+約 | やく | adv | ungefähr | approximately | حدود | 駅まで約十分かかります。 | Bis zum Bahnhof dauert es etwa zehn Minuten. | It takes about ten minutes to the station.
+愛情 | あいじょう | noun | Zuneigung, Liebe | affection | محبت | 母は愛情を込めて料理を作ります。 | Mutter kocht mit viel Liebe. | Mother cooks with affection.
+連れ | つれ | noun | Begleitung | companion | همراه | お連れの方はあちらでお待ちです。 | Ihre Begleitung wartet dort drüben. | Your companion is waiting over there.
+お互い | おたがい | noun | einander, beide Seiten | each other | یکدیگر | 困った時はお互いに助けます。 | In der Not helfen wir einander. | We help each other in times of trouble.
+出会い | であい | noun | Begegnung | encounter, meeting | آشنایی | 旅ではいい出会いがありました。 | Auf der Reise gab es schöne Begegnungen. | I had some nice encounters on the trip.
+悪口 | わるくち | noun | üble Nachrede, Schimpfen | bad-mouthing | بدگویی | 人の悪口を言わないでください。 | Reden Sie bitte nicht schlecht über andere. | Please don't speak ill of others.
+共に | ともに | adv | gemeinsam, zusammen | together | با هم | 長い年月を妻と共に過ごしました。 | Ich habe viele Jahre gemeinsam mit meiner Frau verbracht. | I have spent many years together with my wife.
+信頼 | しんらい | noun | Vertrauen | trust | اعتماد | 彼は皆から信頼されています。 | Er genießt das Vertrauen aller. | He is trusted by everyone.
+付き合い | つきあい | noun | Umgang, Bekanntschaft | association, acquaintance | معاشرت | 彼とは長い付き合いです。 | Ich kenne ihn schon lange. | I have known him for a long time.
+独り | ひとり | noun | allein, für sich | alone | تنها | 祖母は独りで暮らしています。 | Großmutter lebt allein. | Grandmother lives alone.
+友人 | ゆうじん | noun | Freund, Bekannter | friend | دوست | 友人の結婚式に出席します。 | Ich nehme an der Hochzeit eines Freundes teil. | I will attend a friend's wedding.
+好む | このむ | verb | mögen, bevorzugen | to like, to prefer | پسندیدن | 若い人はこの音楽を好みます。 | Junge Leute mögen diese Musik. | Young people like this music.
+交際 | こうさい | noun | Beziehung, Umgang | dating, association | رفت‌وآمد، رابطه | 二人は三年間交際しました。 | Die beiden waren drei Jahre lang zusammen. | The two dated for three years.

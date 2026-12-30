@@ -1,0 +1,49 @@
+title: Arbeit und Büro | Work and the office | کار و اداره
+description: Du kannst über deine Arbeit sprechen, Termine abstimmen und um Erklärungen bitten. | You can talk about your work, arrange appointments and ask for explanations. | شما می‌توانید دربارهٔ کارتان صحبت کنید، قرار بگذارید و توضیح بخواهید.
+== sentences
+会議の予定が変わったので、部長に連絡しました。 | Weil sich der Sitzungstermin geändert hat, habe ich den Abteilungsleiter benachrichtigt. | The meeting schedule changed, so I contacted the department head.
+受付で社長の事務所まで案内してもらいました。 | Am Empfang hat man mich zum Büro des Firmenchefs geführt. | At the reception I was shown to the president's office.
+アルバイトを始める理由を簡単に説明してください。 | Erklären Sie bitte kurz, warum Sie den Nebenjob anfangen. | Please briefly explain why you are starting the part-time job.
+昼休みに課長と大事な相談をしました。 | In der Mittagspause habe ich mit dem Gruppenleiter etwas Wichtiges besprochen. | During the lunch break I discussed something important with the section manager.
+会議室の準備を手伝ってくれませんか。 | Kannst du mir beim Vorbereiten des Sitzungsraums helfen? | Could you help me prepare the meeting room?
+約束があるので、返事は明日でもいいですか。 | Ich habe eine Verabredung; kann ich morgen antworten? | I have an appointment, so may I reply tomorrow?
+== words
+アルバイト | アルバイト | noun | Nebenjob, Aushilfsjob | part-time job (side job) | کار دانشجویی | 週に三回、アルバイトをしています。 | Ich jobbe dreimal pro Woche. | I work part-time three times a week.
+会議 | かいぎ | noun | Besprechung, Sitzung | meeting | جلسه | 午後は長い会議があります。 | Am Nachmittag habe ich eine lange Sitzung. | I have a long meeting in the afternoon.
+都合 | つごう | noun | Zeit (ob es passt), Umstände | convenience, circumstances | وقت مناسب، شرایط | 土曜日は都合がいいですか。 | Passt es Ihnen am Samstag? | Is Saturday convenient for you?
+社長 | しゃちょう | noun | Firmenchef | company president | رئیس شرکت | 社長は今、出かけています。 | Der Chef ist gerade außer Haus. | The president is out at the moment.
+説明 | せつめい | noun | Erklärung | explanation | توضیح | もう一度、説明をお願いします。 | Bitte erklären Sie es noch einmal. | Please explain it once more.
+始める | はじめる | verb | anfangen | to begin, to start | شروع کردن | 九時に仕事を始めます。 | Um neun Uhr fange ich mit der Arbeit an. | I start work at nine.
+公務員 | こうむいん | noun | Beamter, im öffentlichen Dienst | public servant | کارمند دولت | 父は公務員です。 | Mein Vater ist Beamter. | My father is a civil servant.
+簡単 | かんたん | adj | einfach, leicht | simple, easy | ساده، آسان | この仕事は簡単です。 | Diese Arbeit ist einfach. | This job is easy.
+受付 | うけつけ | noun | Empfang, Anmeldung | reception desk | پذیرش | 受付で名前を書いてください。 | Bitte schreiben Sie am Empfang Ihren Namen auf. | Please write your name at the reception desk.
+意見 | いけん | noun | Meinung | opinion | نظر | あなたの意見を聞かせてください。 | Sagen Sie mir bitte Ihre Meinung. | Please tell me your opinion.
+昼休み | ひるやすみ | noun | Mittagspause | lunch break | استراحت ناهار | 昼休みは十二時からです。 | Die Mittagspause beginnt um zwölf. | The lunch break starts at twelve.
+失敗 | しっぱい | noun | Fehler, Misserfolg | failure, mistake | اشتباه، شکست | 失敗しても、大丈夫です。 | Auch wenn es schiefgeht, ist das nicht schlimm. | It's all right even if you fail.
+社会 | しゃかい | noun | Gesellschaft | society | جامعه | 大学を出て、社会で働き始めました。 | Nach der Uni bin ich ins Berufsleben eingestiegen. | After university I started working in society.
+用意 | ようい | noun | Vorbereitung, Bereitstellung | preparation | تهیه، آمادگی | お客様のお茶を用意します。 | Ich bereite Tee für die Gäste vor. | I will get tea ready for the guests.
+部長 | ぶちょう | noun | Abteilungsleiter | department head | مدیر بخش | 部長は来週、大阪へ行きます。 | Der Abteilungsleiter fährt nächste Woche nach Osaka. | The department head is going to Osaka next week.
+連絡 | れんらく | noun | Kontakt, Benachrichtigung | contact, message | تماس، خبر | 後で連絡します。 | Ich melde mich später. | I will contact you later.
+適当 | てきとう | adj | passend, geeignet | suitable, appropriate | مناسب | この仕事には適当な人がいません。 | Für diese Arbeit gibt es keine geeignete Person. | There is no suitable person for this job.
+会場 | かいじょう | noun | Veranstaltungsort | venue | محل برگزاری | パーティーの会場は駅の近くです。 | Die Party findet in der Nähe des Bahnhofs statt. | The party venue is near the station.
+用事 | ようじ | noun | etwas zu erledigen, Angelegenheit | errand, business to attend to | کار (ی که باید انجام شود) | 今日は用事があるので、早く帰ります。 | Ich habe heute etwas zu erledigen und gehe früh. | I have something to do today, so I'll leave early.
+手伝う | てつだう | verb | helfen | to help | کمک کردن | 荷物を運ぶのを手伝いましょう。 | Ich helfe Ihnen, das Gepäck zu tragen. | Let me help you carry the luggage.
+必要 | ひつよう | adj | nötig, erforderlich | necessary | لازم | この仕事にはパソコンが必要です。 | Für diese Arbeit braucht man einen Computer. | A computer is necessary for this job.
+パート | パート | noun | Teilzeitarbeit | part-time work | کار پاره‌وقت | 母はスーパーでパートをしています。 | Meine Mutter arbeitet Teilzeit im Supermarkt. | My mother works part-time at a supermarket.
+案内 | あんない | noun | Führung, Information | guidance, showing around | راهنمایی | 会社の中を案内します。 | Ich führe Sie durch die Firma. | I will show you around the company.
+予定 | よてい | noun | Plan, Vorhaben | plan, schedule | برنامه | 明日の予定は何ですか。 | Was ist morgen geplant? | What is the plan for tomorrow?
+大事 | だいじ | adj | wichtig | important | مهم | これは大事な書類です。 | Das sind wichtige Unterlagen. | These are important documents.
+事務所 | じむしょ | noun | Büro (Geschäftsstelle) | office | دفتر کار | 事務所は三階にあります。 | Das Büro ist im dritten Stock. | The office is on the third floor.
+支度 | したく | noun | Vorbereitungen, Sichfertigmachen | preparations, getting ready | آماده شدن | 出かける支度はできましたか。 | Bist du fertig zum Gehen? | Are you ready to go out?
+用 | よう | noun | Anliegen, Zweck | business, errand | کار، امر | 何か用ですか。 | Kann ich etwas für Sie tun? | Is there something you need?
+課長 | かちょう | noun | Gruppenleiter, Referatsleiter | section manager | رئیس قسمت | 課長は親切な人です。 | Der Gruppenleiter ist ein netter Mensch. | The section manager is a kind person.
+約束 | やくそく | noun | Verabredung, Versprechen | appointment, promise | قرار، قول | 友だちと三時に会う約束をしました。 | Ich habe mich mit einem Freund um drei verabredet. | I arranged to meet a friend at three.
+理由 | りゆう | noun | Grund | reason | علت | 会社をやめた理由は何ですか。 | Warum haben Sie die Firma verlassen? | Why did you leave the company?
+利用 | りよう | noun | Nutzung | use | استفاده | 社員はこの食堂を利用できます。 | Die Angestellten können diese Kantine nutzen. | Employees can use this cafeteria.
+返事 | へんじ | noun | Antwort, Rückmeldung | reply | جواب | まだ返事がありません。 | Es gibt noch keine Antwort. | There is no reply yet.
+準備 | じゅんび | noun | Vorbereitung | preparation | آماده‌سازی | 会議の準備はもう終わりました。 | Die Sitzungsvorbereitung ist schon fertig. | The meeting preparations are already done.
+複雑 | ふくざつ | adj | kompliziert | complicated | پیچیده | この問題はとても複雑です。 | Dieses Problem ist sehr kompliziert. | This problem is very complicated.
+会議室 | かいぎしつ | noun | Besprechungsraum | meeting room | اتاق جلسه | 会議室は二階です。 | Der Besprechungsraum ist im zweiten Stock. | The meeting room is on the second floor.
+続ける | つづける | verb | fortsetzen, weitermachen | to continue | ادامه دادن | この仕事をずっと続けたいです。 | Ich möchte diese Arbeit lange weitermachen. | I want to keep doing this job.
+相談 | そうだん | noun | Beratung, Rücksprache | consultation, discussion | مشورت | ちょっと相談があります。 | Ich möchte kurz etwas mit Ihnen besprechen. | I'd like to talk something over with you.
+仕方 | しかた | noun | Art und Weise, Methode | way, method | روش | 電話の仕方を教えてください。 | Bitte zeigen Sie mir, wie man richtig telefoniert. | Please teach me how to handle phone calls.

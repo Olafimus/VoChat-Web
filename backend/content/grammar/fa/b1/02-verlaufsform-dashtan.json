@@ -1,0 +1,31 @@
+{
+"id":"verlaufsform-dashtan","topic":"tense",
+"title":{"de":"Gerade dabei: die Verlaufsform mit داشتن","en":"Right now: the progressive with داشتن"},
+"summary":{"de":"Du kannst sagen, was gerade passiert oder gerade passierte.","en":"You can say what is or was happening at a particular moment."},
+"blocks":[
+{"type":"text","text":{"de":"Für „ich bin gerade dabei, etwas zu tun“ stellt man **داشتن** (dāštan, haben) vor das normale Verb mit می. Beide Verben bekommen die Personalendung: **دارم** می‌خور**م**. In der Vergangenheit: **داشتم** می‌خوردم.","en":"To say “I am in the middle of doing something”, put **داشتن** (dāštan, to have) before the normal می- verb. Both verbs take the personal ending: **دارم** می‌خور**م**. In the past: **داشتم** می‌خوردم."}},
+{"type":"table","caption":{"de":"رفتن (gehen)","en":"رفتن (to go)"},"head":[{"de":"Person","en":"Person"},{"de":"jetzt","en":"now"},{"de":"damals","en":"then"}],"rows":[["من","دارم می‌روم","داشتم می‌رفتم"],["تو","داری می‌روی","داشتی می‌رفتی"],["او","دارد می‌رود","داشت می‌رفت"],["ما","داریم می‌رویم","داشتیم می‌رفتیم"],["شما","دارید می‌روید","داشتید می‌رفتید"],["آن‌ها","دارند می‌روند","داشتند می‌رفتند"]]},
+{"type":"examples","items":[
+{"text":"**دارم** شام **می‌پزم**.","reading":"dāram šām mipazam","de":"Ich koche gerade das Abendessen.","en":"I am cooking dinner."},
+{"text":"بچه‌ها **دارند** در حیاط **بازی می‌کنند**.","reading":"baččehā dārand dar hayāt bāzi mikonand","de":"Die Kinder spielen gerade im Hof.","en":"The children are playing in the yard."},
+{"text":"وقتی زنگ زدی، **داشتم** دوش **می‌گرفتم**.","reading":"vaqti zang zadi, dāštam duš migereftam","de":"Als du anriefst, habe ich gerade geduscht.","en":"When you called, I was taking a shower."},
+{"text":"قطار **دارد می‌رسد**.","reading":"qatār dārad miresad","de":"Der Zug kommt gerade an.","en":"The train is arriving."},
+{"text":"ما **داشتیم** دربارهٔ تو **حرف می‌زدیم**.","reading":"mā dāštim darbāre-ye to harf mizadim","de":"Wir haben gerade über dich geredet.","en":"We were just talking about you."}
+]},
+{"type":"text","text":{"de":"Zwischen داشتن und dem Verb dürfen andere Wörter stehen: دارم **یک نامه** می‌نویسم. Die Verlaufsform hat **keine Verneinung**. Für „ich esse gerade nicht“ sagt man einfach: نمی‌خورم.","en":"Other words may stand between داشتن and the verb: دارم **یک نامه** می‌نویسم. The progressive has **no negative form**. For “I am not eating” simply say: نمی‌خورم."}},
+{"type":"tip","text":{"de":"Verben für Zustände wie دانستن (wissen) oder داشتن selbst stehen nicht in dieser Form. Die Form ist vor allem gesprochen und in lockeren Texten üblich.","en":"Stative verbs such as دانستن (to know) or داشتن itself are not used in this form. It is mainly found in speech and informal writing."}}
+],
+"exercises":[
+{"type":"choice","q":"من ___ درس می‌خوانم.","options":["دارد","داریم","دارم","داشت"],"answer":2,"tr":{"de":"Ich lerne gerade.","en":"I am studying."}},
+{"type":"choice","q":"مادرم دارد با تلفن حرف ___.","options":["می‌زند","زد","بزند","زده"],"answer":0,"tr":{"de":"Meine Mutter telefoniert gerade.","en":"My mother is talking on the phone."}},
+{"type":"choice","q":"وقتی برق رفت، داشتیم فیلم ___.","options":["می‌بینیم","دیده","ببینیم","می‌دیدیم"],"answer":3,"tr":{"de":"Als der Strom ausfiel, sahen wir gerade einen Film.","en":"When the power went out, we were watching a film."},"why":{"de":"Vergangenheit: beide Verben in der Vergangenheitsform.","en":"Past: both verbs take the past form."}},
+{"type":"choice","q":"شما دارید چه کار ___؟","options":["می‌کنند","می‌کنید","می‌کنی"],"answer":1,"tr":{"de":"Was macht ihr gerade?","en":"What are you doing?"}},
+{"type":"choice","q":"الان غذا ___، سیر هستم.","options":["دارم نمی‌خورم","ندارم می‌خورم","نمی‌خورم"],"answer":2,"tr":{"de":"Ich esse jetzt nicht, ich bin satt.","en":"I'm not eating now, I'm full."},"why":{"de":"Die Verlaufsform hat keine Verneinung.","en":"The progressive has no negative form."}},
+{"type":"choice","q":"باران ___ می‌بارد.","options":["دارند","دارم","دارد","داشتند"],"answer":2,"tr":{"de":"Es regnet gerade.","en":"It is raining."}},
+{"type":"type","q":"تو داری چی ___؟ (نوشتن)","answers":["می‌نویسی","مینویسی"],"tr":{"de":"Was schreibst du gerade?","en":"What are you writing?"}},
+{"type":"type","q":"دیشب ساعت ده من ___ می‌خوابیدم. (داشتن)","answers":["داشتم"],"tr":{"de":"Gestern Abend um zehn war ich gerade beim Einschlafen.","en":"At ten last night I was just falling asleep."}},
+{"type":"order","parts":["پدرم","دارد","روزنامه","می‌خواند"],"tr":{"de":"Mein Vater liest gerade Zeitung.","en":"My father is reading the newspaper."}},
+{"type":"order","parts":["داشتم","از","خانه","بیرون","می‌رفتم"],"tr":{"de":"Ich ging gerade aus dem Haus.","en":"I was just leaving the house."}},
+{"type":"order","parts":["ما","داریم","برای","امتحان","آماده","می‌شویم"],"tr":{"de":"Wir bereiten uns gerade auf die Prüfung vor.","en":"We are preparing for the exam."}}
+]
+}

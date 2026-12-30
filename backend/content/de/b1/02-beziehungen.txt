@@ -1,0 +1,50 @@
+title: Beziehungen und Zusammenleben | Relationships and living together | روابط و زندگی مشترک
+description: Du kannst über Freundschaft, Partnerschaft und Konflikte sprechen. | You can talk about friendship, partnership and conflicts. | شما می‌توانید دربارهٔ دوستی، رابطهٔ عاطفی و اختلاف‌ها صحبت کنید.
+== sentences
+Nach einem Streit sollte man miteinander reden. | After an argument you should talk to each other. | بعد از دعوا بهتر است آدم‌ها با هم صحبت کنند.
+In einer Partnerschaft braucht man Vertrauen und Respekt. | A partnership needs trust and respect. | در رابطهٔ زوجی اعتماد و احترام لازم است.
+Sie haben sich verliebt und bald verlobt. | They fell in love and soon got engaged. | آن‌ها عاشق هم شدند و خیلی زود نامزد کردند.
+Gute Freunde kümmern sich umeinander und verstehen sich. | Good friends look after each other and get along. | دوستان خوب به فکر هم هستند و همدیگر را می‌فهمند.
+Ich habe dir versprochen, das Geheimnis zu bewahren. | I promised you to keep the secret. | من به تو قول داده‌ام این راز را نگه دارم.
+Manchmal ist ein Kompromiss besser als eine Trennung. | Sometimes a compromise is better than a separation. | گاهی مصالحه بهتر از جدایی است.
+== words
+Beziehung | f | relationship | رابطه | Unsere Beziehung ist sehr eng geworden. | Our relationship has become very close. | رابطهٔ ما خیلی صمیمی شده است.
+lügen | verb | to lie | دروغ گفتن | Kinder lügen manchmal aus Angst. | Children sometimes lie out of fear. | بچه‌ها گاهی از ترس دروغ می‌گویند.
+sich verstehen | verb | to get along | با هم کنار آمدن | Ich verstehe mich gut mit meiner Schwester. | I get along well with my sister. | من با خواهرم خوب کنار می‌آیم.
+Verlobung | f | engagement | نامزدی | Sie feiern ihre Verlobung im Garten. | They are celebrating their engagement in the garden. | آن‌ها نامزدی‌شان را در باغ جشن می‌گیرند.
+einsam | adj | lonely | تنها | Im Alter fühlen sich viele einsam. | Many people feel lonely in old age. | خیلی‌ها در سالمندی احساس تنهایی می‌کنند.
+Rücksicht | f | consideration | ملاحظه | Bitte nehmt Rücksicht auf eure Nachbarn. | Please be considerate of your neighbours. | لطفاً ملاحظهٔ همسایه‌هایتان را بکنید.
+sich streiten | verb | to argue, to quarrel | دعوا کردن | Die Geschwister streiten sich ständig. | The siblings argue constantly. | خواهر و برادرها مدام دعوا می‌کنند.
+füreinander | adv | for each other | برای همدیگر | In der Familie sind wir füreinander da. | In our family we are there for each other. | در خانواده ما پشت همدیگر هستیم.
+Gespräch | n | conversation, talk | گفت‌وگو | Wir hatten ein langes Gespräch am Telefon. | We had a long conversation on the phone. | ما گفت‌وگوی تلفنی طولانی‌ای داشتیم.
+Alleinerziehende | f | single mother, single parent | مادر مجرد (سرپرست فرزند) | Als Alleinerziehende hat sie wenig Zeit. | As a single mother she has little time. | او به‌عنوان مادر مجرد وقت کمی دارد.
+verzeihen | verb | to forgive | بخشیدن | Kannst du mir diesen Fehler verzeihen? | Can you forgive me this mistake? | می‌توانی این اشتباهم را ببخشی؟
+Freundschaft | f | friendship | دوستی | Unsere Freundschaft besteht seit der Schulzeit. | Our friendship goes back to our school days. | دوستی ما از دوران مدرسه برقرار است.
+Treue | f | loyalty, faithfulness | وفاداری | Treue ist ihr in der Ehe wichtig. | Faithfulness is important to her in marriage. | وفاداری در ازدواج برایش مهم است.
+sich versöhnen | verb | to make up, to reconcile | آشتی کردن | Nach zwei Tagen haben sie sich versöhnt. | After two days they made up. | آن‌ها بعد از دو روز آشتی کردند.
+eigen | adj | own | خودِ, شخصی | Jedes Kind braucht ein eigenes Zimmer. | Every child needs their own room. | هر بچه‌ای به اتاق خودش نیاز دارد.
+Zuneigung | f | affection | محبت, علاقه | Er zeigt seine Zuneigung durch kleine Gesten. | He shows his affection through small gestures. | او محبتش را با کارهای کوچک نشان می‌دهد.
+Lüge | f | lie | دروغ | Diese Lüge hat alles kaputt gemacht. | This lie ruined everything. | این دروغ همه چیز را خراب کرد.
+sich verlieben | verb | to fall in love | عاشق شدن | Er hat sich in seine Kollegin verliebt. | He has fallen in love with his colleague. | او عاشق همکارش شده است.
+gegenseitig | adj | mutual | متقابل | Sie helfen sich gegenseitig beim Lernen. | They help each other with studying. | آن‌ها در درس خواندن به همدیگر کمک می‌کنند.
+Scheidung | f | divorce | طلاق | Nach der Scheidung zog er um. | After the divorce he moved. | او بعد از طلاق اسباب‌کشی کرد.
+respektieren | verb | to respect | احترام گذاشتن | Ich respektiere deine Meinung, auch wenn ich widerspreche. | I respect your opinion, even if I disagree. | من به نظرت احترام می‌گذارم، حتی اگر مخالف باشم.
+Geheimnis | n | secret | راز | Das bleibt unser kleines Geheimnis. | That will remain our little secret. | این راز کوچک ما می‌ماند.
+treu | adj | loyal, faithful | وفادار | Er ist ein treuer Freund. | He is a loyal friend. | او دوست وفاداری است.
+sich unterhalten | verb | to chat, to converse | گپ زدن | Wir haben uns bis Mitternacht unterhalten. | We chatted until midnight. | ما تا نیمه‌شب گپ زدیم.
+Partnerschaft | f | partnership | رابطهٔ زوجی, شراکت | Eine gute Partnerschaft braucht Zeit. | A good partnership takes time. | یک رابطهٔ خوب به زمان نیاز دارد.
+Wahrheit | f | truth | حقیقت | Sag mir bitte die Wahrheit. | Please tell me the truth. | لطفاً حقیقت را به من بگو.
+sich trennen | verb | to separate, to break up | جدا شدن | Das Paar hat sich letztes Jahr getrennt. | The couple separated last year. | آن زوج پارسال از هم جدا شدند.
+einander | pron | each other | یکدیگر | Die Nachbarn kennen einander seit Jahren. | The neighbours have known each other for years. | همسایه‌ها سال‌هاست یکدیگر را می‌شناسند.
+Vertrauen | n | trust | اعتماد | Ich habe großes Vertrauen zu ihr. | I have great trust in her. | من به او خیلی اعتماد دارم.
+eifersüchtig | adj | jealous | حسود (در عشق) | Er wird schnell eifersüchtig. | He gets jealous quickly. | او زود حسودی‌اش می‌شود.
+Single | m | single (person) | مجرد | Als Single reist sie oft allein. | As a single she often travels alone. | او به‌عنوان یک مجرد اغلب تنها سفر می‌کند.
+versprechen | verb | to promise | قول دادن | Ich verspreche dir, pünktlich zu sein. | I promise you I will be on time. | به تو قول می‌دهم سر وقت باشم.
+Verständnis | n | understanding | درک | Danke für dein Verständnis. | Thank you for your understanding. | ممنون از اینکه درک می‌کنی.
+sich kümmern | verb | to take care of | رسیدگی کردن | Wer kümmert sich um den Hund? | Who is looking after the dog? | چه کسی به سگ رسیدگی می‌کند؟
+Trennung | f | separation, break-up | جدایی | Die Trennung war für beide schwer. | The break-up was hard for both of them. | جدایی برای هر دو سخت بود.
+miteinander | adv | with each other | با هم | Die Kinder spielen friedlich miteinander. | The children play peacefully with each other. | بچه‌ها با آرامش با هم بازی می‌کنند.
+Streit | m | argument, quarrel | دعوا | Es gab Streit wegen des Geldes. | There was an argument about money. | سر پول دعوا شد.
+sich verloben | verb | to get engaged | نامزد کردن | Sie wollen sich im Sommer verloben. | They want to get engaged in summer. | آن‌ها می‌خواهند تابستان نامزد کنند.
+Kompromiss | m | compromise | مصالحه | Am Ende fanden wir einen Kompromiss. | In the end we found a compromise. | آخرش به یک مصالحه رسیدیم.
+Respekt | m | respect | احترام | Man sollte mit Respekt miteinander umgehen. | People should treat each other with respect. | باید با احترام با هم رفتار کرد.

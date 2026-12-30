@@ -1,0 +1,49 @@
+title: Politik und Staat | Politics and the state | سیاست و حکومت
+description: Du kannst über Regierung, Behörden, Gesetze und Konflikte sprechen. | You can talk about government, public offices, laws and conflicts. | شما می‌توانید دربارهٔ دولت، اداره‌ها، قانون‌ها و درگیری‌ها صحبت کنید.
+== sentences
+総理大臣が新しい政策を公表しました。 | Der Premierminister hat eine neue Politik verkündet. | The prime minister announced a new policy.
+国会で法律の改正が可決されました。 | Das Parlament hat die Gesetzesänderung angenommen. | The amendment to the law was passed by parliament.
+市の役所で税金を納めます。 | Ich zahle meine Steuern beim Rathaus der Stadt. | I pay my taxes at the city office.
+二つの政党が連合することになりました。 | Zwei Parteien werden ein Bündnis eingehen. | Two parties have decided to form a coalition.
+役人は公正に公務を行うべきです。 | Beamte sollten ihren Dienst unparteiisch ausüben. | Officials should carry out public duties fairly.
+両国は友好を深めて、争うことをやめました。 | Die beiden Länder vertieften ihre Freundschaft und beendeten den Streit. | The two countries deepened their friendship and stopped fighting.
+== words
+総理大臣 | そうりだいじん | noun | Premierminister | prime minister | نخست‌وزیر | 総理大臣がテレビで話しています。 | Der Premierminister spricht im Fernsehen. | The prime minister is speaking on TV.
+公害 | こうがい | noun | Umweltverschmutzung | environmental pollution | آلودگی محیط‌زیست | この町は公害に苦しみました。 | Diese Stadt litt unter Umweltverschmutzung. | This town suffered from pollution.
+兵隊 | へいたい | noun | Soldat, Truppen | soldier, troops | سرباز | 祖父は若いころ兵隊でした。 | Mein Großvater war als junger Mann Soldat. | My grandfather was a soldier when he was young.
+開会 | かいかい | noun | Eröffnung einer Sitzung | opening of a session | گشایش جلسه | 十時に国会が開会しました。 | Um zehn Uhr wurde die Parlamentssitzung eröffnet. | The Diet session opened at ten.
+政党 | せいとう | noun | politische Partei | political party | حزب سیاسی | どの政党を支持していますか。 | Welche Partei unterstützen Sie? | Which political party do you support?
+治める | おさめる | verb | regieren, beherrschen | to govern | حکومت کردن | その王は長い間、国を治めました。 | Dieser König regierte das Land lange Zeit. | That king governed the country for a long time.
+公共 | こうきょう | noun | Öffentlichkeit, öffentlich | public | عمومی | 公共の場所ではたばこを吸えません。 | An öffentlichen Orten darf man nicht rauchen. | You can't smoke in public places.
+解散 | かいさん | noun | Auflösung | dissolution | انحلال | 衆議院が解散されました。 | Das Unterhaus wurde aufgelöst. | The lower house was dissolved.
+国立 | こくりつ | noun | staatlich | national, state-run | ملی و دولتی | 彼は国立の大学に通っています。 | Er besucht eine staatliche Universität. | He attends a national university.
+目上 | めうえ | noun | Höhergestellter, Älterer | one's superior, elder | فرد بالادست و بزرگ‌تر | 目上の人には丁寧な言葉を使います。 | Gegenüber Höhergestellten verwendet man höfliche Sprache. | You use polite language with your superiors.
+役所 | やくしょ | noun | Behörde, Amt | government office | ادارهٔ دولتی | 引っ越したら役所に届けを出します。 | Nach einem Umzug meldet man sich beim Amt. | After moving you file a notice at the government office.
+課税 | かぜい | noun | Besteuerung | taxation | مالیات‌بندی | 輸入品には課税されます。 | Auf Importwaren werden Steuern erhoben. | Imported goods are taxed.
+基地 | きち | noun | Stützpunkt, Basis | base | پایگاه | この島には大きな基地があります。 | Auf dieser Insel gibt es einen großen Stützpunkt. | There is a large base on this island.
+自治 | じち | noun | Selbstverwaltung | self-government | خودگردانی | この地方には広い自治が認められています。 | Diese Region hat weitgehende Selbstverwaltung. | This region is granted broad self-government.
+成立 | せいりつ | noun | Zustandekommen, Verabschiedung | establishment, enactment | به تصویب رسیدن | 新しい法律が成立しました。 | Das neue Gesetz ist zustande gekommen. | The new law has been enacted.
+私立 | しりつ | noun | privat (Schule, Einrichtung) | private | غیردولتی | 私立の学校は学費が高いです。 | Privatschulen haben hohe Schulgebühren. | Private schools have high tuition fees.
+集会 | しゅうかい | noun | Versammlung, Kundgebung | assembly, rally | گردهمایی | 駅前で大きな集会がありました。 | Vor dem Bahnhof fand eine große Kundgebung statt. | A large rally was held in front of the station.
+自衛 | じえい | noun | Selbstverteidigung | self-defence | دفاع از خود | どの国にも自衛の権利があります。 | Jedes Land hat das Recht auf Selbstverteidigung. | Every country has the right to self-defence.
+公衆 | こうしゅう | noun | Allgemeinheit, Publikum | the general public | عموم مردم | 公衆の前で話すのは緊張します。 | Vor Publikum zu sprechen macht nervös. | Speaking in public makes me nervous.
+民間 | みんかん | noun | privatwirtschaftlich, zivil | private sector, civilian | بخش خصوصی | この仕事は民間の会社が行います。 | Diese Arbeit übernimmt eine private Firma. | A private company does this work.
+可決 | かけつ | noun | Annahme eines Antrags | approval, passage of a bill | تصویب | 予算案は賛成多数で可決されました。 | Der Haushaltsentwurf wurde mit Mehrheit angenommen. | The budget bill was passed by a majority.
+攻める | せめる | verb | angreifen | to attack | حمله کردن | 敵は夜のうちに城を攻めました。 | Der Feind griff die Burg in der Nacht an. | The enemy attacked the castle during the night.
+官庁 | かんちょう | noun | Regierungsbehörde, Ministerium | government ministry, agency | وزارتخانه | この地域には官庁が集まっています。 | In diesem Viertel liegen die Ministerien dicht beieinander. | Government ministries are concentrated in this area.
+閉会 | へいかい | noun | Schließung einer Sitzung | closing of a session | پایان جلسه | 議長が閉会を告げました。 | Der Vorsitzende schloss die Sitzung. | The chair declared the session closed.
+公正 | こうせい | adj | gerecht, unparteiisch | fair, impartial | منصفانه | 選挙は公正に行われました。 | Die Wahl verlief fair. | The election was conducted fairly.
+専制 | せんせい | noun | Despotie, Alleinherrschaft | despotism, autocracy | استبداد | 国民は専制の政治に反対しました。 | Das Volk widersetzte sich der Alleinherrschaft. | The people opposed autocratic rule.
+県庁 | けんちょう | noun | Präfekturverwaltung | prefectural office | استانداری | 県庁は駅の北側にあります。 | Die Präfekturverwaltung liegt nördlich des Bahnhofs. | The prefectural office is north of the station.
+解放 | かいほう | noun | Befreiung, Freilassung | liberation, release | آزادسازی | 捕まっていた人々が解放されました。 | Die Gefangenen wurden freigelassen. | The captured people were released.
+体制 | たいせい | noun | System, Ordnung, Struktur | system, structure | ساختار حاکم | 国の体制が大きく変わりました。 | Das System des Landes hat sich stark verändert. | The country's system changed greatly.
+討つ | うつ | verb | (einen Feind) töten, niederschlagen | to strike down (an enemy) | از پا درآوردن دشمن | 武士は父の敵を討ちました。 | Der Samurai rächte den Vater am Feind. | The samurai struck down his father's enemy.
+就任 | しゅうにん | noun | Amtsantritt | taking office | تصدی مقام | 彼女が新しい市長に就任しました。 | Sie hat das Amt der neuen Bürgermeisterin angetreten. | She took office as the new mayor.
+納める | おさめる | verb | zahlen, abliefern | to pay, to deliver | پرداخت کردن | 国民は税金を納める義務があります。 | Die Bürger sind verpflichtet, Steuern zu zahlen. | Citizens have a duty to pay taxes.
+公表 | こうひょう | noun | Veröffentlichung, Bekanntgabe | official announcement | اعلام رسمی | 調査の結果はまだ公表されていません。 | Die Ergebnisse der Untersuchung sind noch nicht veröffentlicht. | The survey results have not been made public yet.
+友好 | ゆうこう | noun | Freundschaft zwischen Ländern | friendship, amity | دوستی | 二つの市は友好の関係を結びました。 | Die beiden Städte haben eine Partnerschaft geschlossen. | The two cities established friendly relations.
+役人 | やくにん | noun | Beamter | government official | کارمند دولت | 役人が書類を調べています。 | Der Beamte prüft die Unterlagen. | The official is checking the documents.
+改正 | かいせい | noun | Änderung, Novellierung | revision, amendment | اصلاح قانون | 来年から法律が改正されます。 | Ab nächstem Jahr wird das Gesetz geändert. | The law will be amended from next year.
+連合 | れんごう | noun | Bündnis, Verband | union, alliance | اتحادیه | 小さな会社が連合を作りました。 | Kleine Firmen haben einen Verband gegründet. | Small companies formed an alliance.
+争う | あらそう | verb | streiten, konkurrieren | to compete, to fight | رقابت و نزاع کردن | 三人が市長の席を争っています。 | Drei Personen kämpfen um das Bürgermeisteramt. | Three people are competing for the mayor's seat.
+公務 | こうむ | noun | öffentlicher Dienst, Dienstgeschäfte | official duties | امور دولتی | 大臣は公務で外国へ行きました。 | Der Minister ist dienstlich ins Ausland gereist. | The minister went abroad on official business.

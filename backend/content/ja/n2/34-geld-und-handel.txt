@@ -1,0 +1,45 @@
+title: Geld und Handel | Money and trade | پول و داد و ستد
+description: Du kannst über Bezahlen, Sparen, Verkaufen und Läden sprechen. | You can talk about paying, saving, selling and shops. | شما می‌توانید دربارهٔ پرداخت، پس‌انداز، فروش و مغازه‌ها صحبت کنید.
+== sentences
+銀行で通帳を使ってお金を払い込みました。 | Ich habe bei der Bank mit dem Sparbuch Geld eingezahlt. | I paid money in at the bank using my passbook.
+この商店では日用品を定価の割引で売っています。 | Dieses Geschäft verkauft Haushaltswaren unter dem Listenpreis. | This store sells daily necessities below list price.
+新しく発売された本は売行きがいいです。 | Das neu erschienene Buch verkauft sich gut. | The newly released book is selling well.
+小遣いを溜めて、手頃な時計を買いました。 | Ich habe mein Taschengeld gespart und eine preiswerte Uhr gekauft. | I saved my pocket money and bought a reasonably priced watch.
+特売の卵はすぐに売り切れます。 | Die Eier im Sonderangebot sind sofort ausverkauft. | The eggs on special sell out right away.
+為替が変わると、商業にも影響があります。 | Ändert sich der Wechselkurs, wirkt sich das auch auf den Handel aus. | When the exchange rate changes, it affects trade too.
+== words
+通貨 | つうか | noun | Währung | currency | واحد پول | 日本の通貨は円です。 | Die Währung Japans ist der Yen. | Japan's currency is the yen.
+床屋 | とこや | noun | Herrenfriseur | barber's shop | آرایشگاه مردانه | 土曜日に床屋で髪を切りました。 | Am Samstag habe ich mir beim Friseur die Haare schneiden lassen. | I had my hair cut at the barber's on Saturday.
+儲かる | もうかる | verb | Gewinn abwerfen, sich lohnen | to be profitable | سودآور بودن | この商売はあまり儲かりません。 | Dieses Geschäft wirft nicht viel ab. | This business isn't very profitable.
+紙幣 | しへい | noun | Geldschein | banknote | اسکناس | 来年、新しい紙幣が出ます。 | Nächstes Jahr kommen neue Geldscheine heraus. | New banknotes will be issued next year.
+割引 | わりびき | noun | Rabatt, Ermäßigung | discount | تخفیف | 学生には割引があります。 | Für Studierende gibt es eine Ermäßigung. | There is a discount for students.
+只 | ただ | noun | gratis, umsonst | free of charge | مجانی | 子供の入場は只です。 | Kinder haben freien Eintritt. | Children get in free.
+包装 | ほうそう | noun | Verpackung | wrapping, packaging | بسته‌بندی | 贈り物の包装をお願いします。 | Bitte packen Sie es als Geschenk ein. | Please gift-wrap it.
+蓄える | たくわえる | verb | Vorräte anlegen, ansparen | to store up, to save | ذخیره کردن | 災害に備えて食料を蓄えています。 | Für den Katastrophenfall lege ich Lebensmittelvorräte an. | I store up food in case of disaster.
+売上 | うりあげ | noun | Umsatz | sales, turnover | میزان فروش | 今月は店の売上が増えました。 | Diesen Monat ist der Umsatz des Ladens gestiegen. | The shop's sales went up this month.
+通帳 | つうちょう | noun | Sparbuch, Kontobuch | bankbook, passbook | دفترچهٔ حساب | 通帳と印鑑を持って銀行へ行きます。 | Ich gehe mit Sparbuch und Stempel zur Bank. | I go to the bank with my passbook and seal.
+卸す | おろす | verb | an Händler liefern | to sell wholesale | عمده فروختن | この会社は店に野菜を卸しています。 | Diese Firma beliefert Läden im Großhandel mit Gemüse. | This company supplies vegetables wholesale to shops.
+有料 | ゆうりょう | noun | gebührenpflichtig | charged, not free | پولی | この駐車場は有料です。 | Dieser Parkplatz ist gebührenpflichtig. | This car park charges a fee.
+払い戻す | はらいもどす | verb | erstatten | to refund | پس دادن پول | 切符の代金は駅で払い戻します。 | Der Fahrpreis wird am Bahnhof erstattet. | The ticket fare is refunded at the station.
+売店 | ばいてん | noun | Kiosk, Verkaufsstand | kiosk, stall | دکه | 駅の売店で新聞を買いました。 | Ich habe am Bahnhofskiosk eine Zeitung gekauft. | I bought a newspaper at the station kiosk.
+定価 | ていか | noun | Listenpreis, Festpreis | list price | قیمت رسمی | この本の定価は千円です。 | Der Listenpreis dieses Buchs beträgt tausend Yen. | The list price of this book is one thousand yen.
+売り切れる | うりきれる | verb | ausverkauft sein | to sell out | تمام شدن موجودی | 人気のパンは午前中に売り切れます。 | Das beliebte Brot ist schon vormittags ausverkauft. | The popular bread sells out in the morning.
+小遣い | こづかい | noun | Taschengeld | pocket money | پول توجیبی | 毎月、母から小遣いをもらいます。 | Jeden Monat bekomme ich Taschengeld von meiner Mutter. | I get pocket money from my mother every month.
+商業 | しょうぎょう | noun | Handel, Gewerbe | commerce | تجارت | この町は昔から商業が盛んです。 | In dieser Stadt blüht seit jeher der Handel. | Commerce has long flourished in this town.
+高級 | こうきゅう | adj | edel, erstklassig | high-class, luxury | لوکس | 駅前に高級なホテルができました。 | Vor dem Bahnhof ist ein Luxushotel entstanden. | A luxury hotel has been built in front of the station.
+為替 | かわせ | noun | Wechselkurs, Devisen | exchange rate, money order | ارز | 旅行の前に為替を調べます。 | Vor der Reise sehe ich mir den Wechselkurs an. | I check the exchange rate before travelling.
+発売 | はつばい | noun | Verkaufsstart | release, launch | عرضه به بازار | 新しいゲームは来週発売されます。 | Das neue Spiel kommt nächste Woche in den Handel. | The new game goes on sale next week.
+集金 | しゅうきん | noun | Kassieren von Beiträgen | collection of money | جمع‌آوری پول | 毎月、新聞代の集金に来ます。 | Jeden Monat kommt jemand, um das Zeitungsgeld zu kassieren. | Someone comes every month to collect the newspaper fee.
+必需品 | ひつじゅひん | noun | unentbehrlicher Artikel | necessity | کالای ضروری | 冬の旅行にはコートが必需品です。 | Auf Winterreisen ist ein Mantel unverzichtbar. | A coat is a necessity for winter travel.
+手頃 | てごろ | adj | preiswert, gerade passend | reasonable, handy | مناسب و به‌صرفه | この店は値段が手頃です。 | In diesem Laden sind die Preise moderat. | The prices at this shop are reasonable.
+貸し出し | かしだし | noun | Verleih, Ausleihe | lending, loan | امانت دادن | 図書館の本の貸し出しは二週間です。 | Bücher der Bibliothek kann man zwei Wochen ausleihen. | Library books are lent for two weeks.
+商店 | しょうてん | noun | Geschäft, Handlung | store, shop | فروشگاه | 駅の近くに小さな商店が並んでいます。 | In Bahnhofsnähe reihen sich kleine Geschäfte. | Small shops line the area near the station.
+払い込む | はらいこむ | verb | einzahlen | to pay in | واریز کردن | 授業料は今月中に払い込んでください。 | Bitte zahlen Sie die Kursgebühr noch diesen Monat ein. | Please pay the tuition by the end of this month.
+日用品 | にちようひん | noun | Artikel des täglichen Bedarfs | daily necessities | لوازم روزمره | 週末に日用品をまとめて買います。 | Am Wochenende kaufe ich den Haushaltsbedarf auf Vorrat. | I buy daily necessities in bulk at the weekend.
+売り切れ | うりきれ | noun | Ausverkauf, ausverkauft | sold out | ناموجود | その切符はもう売り切れです。 | Diese Karten sind schon ausverkauft. | Those tickets are already sold out.
+儲ける | もうける | verb | Gewinn machen, verdienen | to make a profit | سود بردن | 彼は土地を売ってお金を儲けました。 | Er hat mit einem Grundstücksverkauf Geld verdient. | He made money by selling land.
+店屋 | みせや | noun | Laden | shop | مغازه | 角の店屋で飲み物を買いました。 | Ich habe im Laden an der Ecke ein Getränk gekauft. | I bought a drink at the shop on the corner.
+特売 | とくばい | noun | Sonderverkauf | special sale | حراج ویژه | 今日は肉の特売日です。 | Heute ist Fleisch im Sonderangebot. | Today meat is on special sale.
+溜める | ためる | verb | ansammeln, sparen | to accumulate, to save | جمع کردن | 旅行のためにお金を溜めています。 | Ich spare Geld für eine Reise. | I'm saving money for a trip.
+売行き | うれゆき | noun | Absatz | sales (how well something sells) | رونق فروش | 暑いので、飲み物の売行きがいいです。 | Weil es heiß ist, gehen Getränke gut weg. | Because it's hot, drinks are selling well.
+売買 | ばいばい | noun | Kauf und Verkauf | buying and selling | خرید و فروش | この会社は土地の売買をしています。 | Diese Firma handelt mit Grundstücken. | This company buys and sells land.

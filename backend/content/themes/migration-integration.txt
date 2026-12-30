@@ -1,0 +1,38 @@
+group: gesellschaft
+title: Migration und Integration | Migration and integration | مهاجرت و ادغام
+description: Ankommen, Ämter, Aufenthalt und Zusammenleben. | Arriving, offices, residence and living together. | ورود، ادارات، اقامت و زندگی در کنار هم.
+langs: de, en, fa, ja
+== words
+auswandern | verb | B2 | emigrate | B2 | مهاجرت کردن | mohājerat kardan | B1 | 移住する | いじゅうする | N1
+Einwanderer | m | B2 | immigrant | B2 | مهاجر | mohājer | B1 | 移民 | いみん | N1
+Flüchtling | m | B1 | refugee | B1 | پناهنده | panāhande | B2 | 難民 | なんみん | N1
+fliehen | verb | B2 | flee | B2 | فرار کردن | farār kardan | B1 | 逃げる | にげる | N3
+Heimat | f | B1 | homeland | B2 | وطن | vatan | B2 | 故郷 | こきょう | N1
+Heimweh | n | B2 | homesickness | B2 | دلتنگی | deltangi | B2 | ホームシック | ホームシック | N1
+Asylantrag | m | C1 | asylum application | C1 | درخواست پناهندگی | darxāst-e panāhandegi | C1 | 難民申請 | なんみんしんせい | N1
+Aufenthaltserlaubnis | f | B2 | residence permit | B2 | اجازه اقامت | ejāze-ye eqāmat | B2 | 在留許可 | ざいりゅうきょか | N1
+Visum | n | B1 | visa | B1 | ویزا | vizā | A2 | ビザ | ビザ | N3
+verlängern | verb | B1 | extend | B1 | تمدید کردن | tamdid kardan | B2 | 延長する | えんちょうする | N2
+beantragen | verb | B2 | apply for | B1 | درخواست دادن | darxāst dādan | B1 | 申請する | しんせいする | N2
+Antrag | m | B1 | application form | B2 | فرم درخواست | form-e darxāst | B1 | 申請書 | しんせいしょ | N1
+Amt | n | B1 | government office | B2 | اداره | edāre | A2 | 役所 | やくしょ | N2
+Behörde | f | C1 | authority | C1 | مقامات اداری | maqāmāt-e edāri | C1 | 当局 | とうきょく | N1
+sich anmelden | verb | A2 | register | B1 | ثبت‌نام کردن | sabtenām kardan | B1 | 登録する | とうろくする | N2
+Einbürgerung | f | C1 | naturalization | C1 | تابعیت گرفتن | tābe'iyat gereftan | C1 | 帰化 | きか | N1
+Staatsangehörigkeit | f | B2 | nationality | B1 | ملیت | melliyat | B1 | 国籍 | こくせき | N1
+Reisepass | m | A2 | passport | A2 | گذرنامه | gozarnāme | B1 | パスポート | パスポート | N4
+Grenze | f | B1 | border | B1 | مرز | marz | B1 | 国境 | こっきょう | N2
+abschieben | verb | C1 | deport | C1 | اخراج کردن | exrāj kardan | B2 | 強制送還する | きょうせいそうかんする | N1
+Sprachkurs | m | A2 | language course | A2 | کلاس زبان | kelās-e zabān | A2 | 語学講座 | ごがくこうざ | N2
+Muttersprache | f | A2 | mother tongue | B1 | زبان مادری | zabān-e mādari | B1 | 母語 | ぼご | N1
+übersetzen | verb | A2 | translate | B1 | ترجمه کردن | tarjome kardan | B1 | 翻訳する | ほんやくする | N2
+dolmetschen | verb | C1 | interpret | C1 | ترجمه شفاهی کردن | tarjome-ye šafāhi kardan | C1 | 通訳する | つうやくする | N2
+anerkennen | verb | B2 | recognize officially | C1 | به رسمیت شناختن | be rasmiyat šenāxtan | C1 | 認定する | にんていする | N1
+Zeugnis | n | B1 | certificate | B1 | مدرک تحصیلی | madrak-e tahsili | B2 | 証明書 | しょうめいしょ | N2
+Arbeitserlaubnis | f | B2 | work permit | B2 | اجازه کار | ejāze-ye kār | B1 | 就労許可 | しゅうろうきょか | N1
+sich einleben | verb | B2 | settle in | B2 | جا افتادن | jā oftādan | C1 | 慣れる | なれる | N4
+sich integrieren | verb | C1 | integrate | C1 | خود را وفق دادن | xod rā vafq dādan | C1 | 溶け込む | とけこむ | N1
+Vorurteil | n | B2 | prejudice | B2 | پیش‌داوری | pišdāvari | C1 | 偏見 | へんけん | N1
+Diskriminierung | f | C1 | discrimination | C1 | تبعیض | tab'iz | B2 | 差別 | さべつ | N2
+Vielfalt | f | C1 | diversity | B2 | تنوع | tanavvo' | B2 | 多様性 | たようせい | N1
+Ausland | n | A2 | foreign countries | B1 | خارج از کشور | xārej az kešvar | A2 | 外国 | がいこく | N5

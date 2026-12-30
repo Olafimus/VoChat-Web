@@ -1,0 +1,50 @@
+title: Vorstellen und erste Sätze | Introductions and first sentences | معرفی و اولین جمله‌ها
+description: Du kannst dich vorstellen, grüßen und nach Personen und Dingen fragen. | You can introduce yourself, greet people and ask about people and things. | شما می‌توانید خودتان را معرفی کنید، سلام کنید و دربارهٔ آدم‌ها و چیزها بپرسید.
+== sentences
+こんにちは。私は学生です。 | Guten Tag. Ich bin Student. | Hello. I am a student.
+お名前は何ですか。 | Wie ist Ihr Name? | What is your name?
+あの方は先生ですか。 | Ist die Person dort Lehrerin? | Is that person a teacher?
+いいえ、あの人は会社の人です。 | Nein, der dort ist jemand von einer Firma. | No, that person is from a company.
+これは友達の本です。 | Das ist das Buch eines Freundes. | This is a friend's book.
+皆さん、どうもありがとうございます。 | Vielen Dank, alle zusammen. | Thank you all very much.
+== words
+私 | わたし | pron | ich | I | من | 私は学生です。 | Ich bin Student. | I am a student.
+こんにちは | こんにちは | intj | guten Tag, hallo | hello, good afternoon | سلام، روز بخیر | 皆さん、こんにちは。 | Guten Tag, alle zusammen. | Hello, everyone.
+は | は | part | Themenpartikel (was … betrifft) | topic marker | حرف اضافهٔ موضوع جمله | 私は先生です。 | Ich bin Lehrer. | I am a teacher.
+名前 | なまえ | noun | Name | name | اسم | 私の名前はマリアです。 | Mein Name ist Maria. | My name is Maria.
+です | です | aux | sein (höflich) | to be (polite) | بودن (مؤدبانه) | 私は学生です。 | Ich bin Student. | I am a student.
+学生 | がくせい | noun | Student | student | دانشجو | 兄も学生です。 | Mein älterer Bruder ist auch Student. | My older brother is also a student.
+これ | これ | pron | das hier, dies | this, this one | این | これは私の本です。 | Das hier ist mein Buch. | This is my book.
+か | か | part | Fragepartikel | question marker | نشانهٔ پرسش | あなたは学生ですか。 | Sind Sie Student? | Are you a student?
+人 | ひと | noun | Mensch, Person | person | آدم، شخص | あの人は誰ですか。 | Wer ist die Person dort? | Who is that person?
+はい | はい | intj | ja | yes | بله | はい、そうです。 | Ja, das stimmt. | Yes, that's right.
+の | の | part | von, Besitzpartikel | of, possessive marker | نشانهٔ مالکیت | これは先生の本です。 | Das ist das Buch des Lehrers. | This is the teacher's book.
+先生 | せんせい | noun | Lehrer, Arzt | teacher, doctor | معلم، استاد | 田中先生は日本の人です。 | Herr Tanaka, der Lehrer, ist Japaner. | Mr. Tanaka, the teacher, is Japanese.
+それ | それ | pron | das (bei dir) | that, that one | آن (نزدیک شما) | それは何ですか。 | Was ist das bei dir? | What is that?
+ありがとう | ありがとう | intj | danke | thank you | ممنون | 先生、ありがとうございます。 | Vielen Dank, Herr Lehrer. | Thank you, teacher.
+国 | くに | noun | Land, Heimatland | country | کشور | お国はどこですか。 | Aus welchem Land kommen Sie? | Which country are you from?
+あなた | あなた | pron | du, Sie | you | تو، شما | あなたは先生ですか。 | Sind Sie Lehrer? | Are you a teacher?
+何 | なん | pron | was | what | چه، چی | これは何ですか。 | Was ist das hier? | What is this?
+会社 | かいしゃ | noun | Firma | company | شرکت | ここは父の会社です。 | Das hier ist die Firma meines Vaters. | This is my father's company.
+も | も | part | auch | also, too | هم | 私も学生です。 | Ich bin auch Student. | I am a student too.
+本 | ほん | noun | Buch | book | کتاب | これは英語の本です。 | Das ist ein Englischbuch. | This is an English book.
+いいえ | いいえ | intj | nein | no | نه | いいえ、学生ではありません。 | Nein, ich bin kein Student. | No, I am not a student.
+誰 | だれ | pron | wer | who | چه کسی | あの人は誰ですか。 | Wer ist das dort? | Who is that over there?
+外国 | がいこく | noun | Ausland | foreign country | کشور خارجی | これは外国の本です。 | Das ist ein Buch aus dem Ausland. | This is a foreign book.
+どうぞ | どうぞ | adv | bitte (beim Anbieten) | please, here you are | بفرمایید | この本をどうぞ。 | Bitte, nehmen Sie dieses Buch. | Please take this book.
+友達 | ともだち | noun | Freund | friend | دوست | 田中さんは私の友達です。 | Tanaka ist mein Freund. | Tanaka is my friend.
+あれ | あれ | pron | das dort | that over there | آن (دورتر) | あれは何ですか。 | Was ist das dort drüben? | What is that over there?
+仕事 | しごと | noun | Arbeit, Beruf | work, job | کار، شغل | お仕事は何ですか。 | Was sind Sie von Beruf? | What is your job?
+すみません | すみません | intj | Entschuldigung | excuse me, sorry | ببخشید | すみません、お名前は。 | Entschuldigung, wie heißen Sie? | Excuse me, what is your name?
+英語 | えいご | noun | Englisch | English | انگلیسی | この本は英語です。 | Dieses Buch ist auf Englisch. | This book is in English.
+と | と | part | und, mit | and, with | و، با | これは私と友達の本です。 | Das sind die Bücher von mir und meinem Freund. | These are the books of me and my friend.
+生徒 | せいと | noun | Schüler | pupil | دانش‌آموز | あの子は先生の生徒です。 | Das Kind dort ist ein Schüler des Lehrers. | That child is the teacher's pupil.
+どなた | どなた | pron | wer (höflich) | who (polite) | چه کسی (مؤدبانه) | 失礼ですが、どなたですか。 | Verzeihung, wer sind Sie? | Excuse me, who are you?
+ええ | ええ | intj | ja (locker) | yes (casual) | آره، بله | ええ、私もそうです。 | Ja, bei mir ist es auch so. | Yes, me too.
+外国人 | がいこくじん | noun | Ausländer | foreigner | خارجی | あの人は外国人ですか。 | Ist die Person dort Ausländer? | Is that person a foreigner?
+どうも | どうも | adv | vielen Dank | thanks | مرسی | どうも、すみません。 | Oh, vielen Dank. | Oh, thank you so much.
+皆さん | みなさん | pron | alle, meine Damen und Herren | everyone | همگی، دوستان | 皆さん、私はアリです。 | Hallo zusammen, ich bin Ali. | Everyone, I am Ali.
+留学生 | りゅうがくせい | noun | Austauschstudent | international student | دانشجوی خارجی | 私はドイツの留学生です。 | Ich bin Austauschstudent aus Deutschland. | I am an exchange student from Germany.
+方 | かた | noun | Person, Dame oder Herr | person (polite) | شخص (محترمانه) | あの方はどなたですか。 | Wer ist der Herr dort? | Who is that gentleman?
+自分 | じぶん | noun | selbst | oneself | خود | これは自分の本ですか。 | Ist das dein eigenes Buch? | Is this your own book?
+みんな | みんな | pron | alle | everyone, all | همه | 友達はみんな学生です。 | Meine Freunde sind alle Studenten. | My friends are all students.

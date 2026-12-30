@@ -1,0 +1,28 @@
+{"id":"verneinung","topic":"form",
+"title":{"de":"Verneinung: نـ und نیست","en":"Negation: نـ and نیست"},
+"summary":{"de":"Du sagst, was nicht ist und was nicht passiert.","en":"You can say what is not and what does not happen."},
+"blocks":[
+{"type":"text","text":{"de":"Verben verneint man mit der Vorsilbe **نـ**. Sie steht ganz vorne. Vor می spricht man sie **ne** (نمی‌روم), sonst meist **na** (ندارم).","en":"Verbs are negated with the prefix **نـ**. It stands at the very front. Before می it is pronounced **ne** (نمی‌روم), otherwise usually **na** (ندارم)."}},
+{"type":"table","head":[{"de":"bejaht","en":"positive"},{"de":"verneint","en":"negative"},{"de":"Umschrift","en":"Romanization"},{"de":"Bedeutung","en":"Meaning"}],"rows":[["می‌روم","نمی‌روم","nemiravam",{"de":"ich gehe nicht","en":"I do not go"}],["می‌خورد","نمی‌خورد","nemixorad",{"de":"er isst nicht","en":"he does not eat"}],["دارم","ندارم","nadāram",{"de":"ich habe nicht","en":"I do not have"}],["است","نیست","nist",{"de":"ist nicht","en":"is not"}],["هستم","نیستم","nistam",{"de":"ich bin nicht","en":"I am not"}]]},
+{"type":"text","text":{"de":"Das Verb sein hat eine eigene Verneinung: **نیستم, نیستی, نیست, نیستیم, نیستید, نیستند**. Bei zusammengesetzten Verben steht نـ am Verbteil: کار نمی‌کنم.","en":"The verb to be has its own negative: **نیستم, نیستی, نیست, نیستیم, نیستید, نیستند**. In compound verbs نـ goes on the verb part: کار نمی‌کنم."}},
+{"type":"examples","items":[
+{"text":"من گوشت **نمی‌خورم**.","reading":"man gušt nemixoram","de":"Ich esse kein Fleisch.","en":"I do not eat meat."},
+{"text":"او دانشجو **نیست**.","reading":"u dānešju nist","de":"Er ist kein Student.","en":"He is not a student."},
+{"text":"ما ماشین **نداریم**.","reading":"mā māšin nadārim","de":"Wir haben kein Auto.","en":"We have no car."},
+{"text":"امروز کار **نمی‌کنم**.","reading":"emruz kār nemikonam","de":"Heute arbeite ich nicht.","en":"I do not work today."},
+{"text":"هیچ چیز **نمی‌دانم**.","reading":"hič čiz nemidānam","de":"Ich weiß nichts.","en":"I know nothing."}]},
+{"type":"tip","text":{"de":"Nach هیچ (kein, nichts) bleibt das Verb trotzdem verneint: هیچ چیز نمی‌دانم. Doppelte Verneinung ist im Persischen richtig.","en":"After هیچ (no, nothing) the verb stays negative: هیچ چیز نمی‌دانم. Double negation is correct in Persian."}}
+],
+"exercises":[
+{"type":"choice","q":"من گوشت ___.","options":["نمی‌خورم","نمی‌خورد","می‌خورم","ناخورم"],"answer":0,"tr":{"de":"Ich esse kein Fleisch.","en":"I do not eat meat."}},
+{"type":"choice","q":"او معلم ___.","options":["نیستم","نیست","نمی‌است","ندارد"],"answer":1,"tr":{"de":"Er ist kein Lehrer.","en":"He is not a teacher."}},
+{"type":"choice","q":"ما وقت ___.","options":["نداریم","نیستیم","نمی‌داریم","نمی‌هستیم"],"answer":0,"tr":{"de":"Wir haben keine Zeit.","en":"We have no time."},"why":{"de":"داشتن bekommt kein می‌, die Verneinung ist ندارم.","en":"داشتن takes no می‌; the negative is ندارم."}},
+{"type":"choice","q":"من امروز کار ___.","options":["نمی‌کنم","نکنم","نیستم","نمی‌کند"],"answer":0,"tr":{"de":"Ich arbeite heute nicht.","en":"I am not working today."}},
+{"type":"choice","q":"آنها خسته ___.","options":["نیست","نمی‌روند","ندارند","نیستند"],"answer":3,"tr":{"de":"Sie sind nicht müde.","en":"They are not tired."}},
+{"type":"choice","q":"تو به مدرسه ___؟","options":["ندارم","نمی‌روی","نمی‌روم","نیستی"],"answer":1,"tr":{"de":"Gehst du nicht zur Schule?","en":"Aren't you going to school?"}},
+{"type":"choice","q":"هیچ چیز ___.","options":["می‌دانم","نیستم","می‌دارم","نمی‌دانم"],"answer":3,"tr":{"de":"Ich weiß nichts.","en":"I know nothing."}},
+{"type":"type","q":"من ___. (رفتن)","answers":["نمی‌روم","نمیروم","نمی روم"],"tr":{"de":"Ich gehe nicht.","en":"I am not going."}},
+{"type":"type","q":"این خوب ___.","answers":["نیست"],"tr":{"de":"Das ist nicht gut.","en":"This is not good."}},
+{"type":"order","parts":["من","ماشین","ندارم"],"tr":{"de":"Ich habe kein Auto.","en":"I do not have a car."}},
+{"type":"order","parts":["او","امروز","اینجا","نیست"],"also":[[1,0,2,3]],"tr":{"de":"Sie ist heute nicht hier.","en":"She is not here today."}}
+]}

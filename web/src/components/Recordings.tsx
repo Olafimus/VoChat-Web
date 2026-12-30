@@ -2,9 +2,11 @@ import { useEffect, useRef, useState } from "react";
 import type { AudioRecording } from "@vochat/shared";
 import { ApiError, apiUrl, recordings } from "../api/client";
 import { useSession } from "../session";
+import { num, t, uiLocale } from "../lib/i18n";
 import { canRecord, MAX_RECORDING_MS, MAX_UPLOAD_BYTES, startRecording, type ActiveRecorder, type Recording } from "../lib/recorder";
 import { IconMic, IconPlay, IconSpeak, IconStop, IconTrash } from "./icons";
 
+const seconds = (ms: number) => (ms / 1000).toLocaleString(uiLocale(), { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const play = (url: string) => void new Audio(apiUrl(url)).play().catch(() => undefined);
 
 /**
@@ -51,7 +53,7 @@ export function Recordings({ lexemeId, lemma }: { lexemeId: number; lemma: strin
       const result = await r.done;
       setTake(result);
     } catch (e) {
-      setMsg(e instanceof DOMException && e.name === "NotAllowedError" ? "Mikrofon nicht erlaubt." : "Aufnahme nicht möglich.");
+      setMsg(e instanceof DOMException && e.name === "NotAllowedError" ? t("Mikrofon nicht erlaubt.") : t("Aufnahme nicht möglich."));
     } finally {
       setActive(null);
       setElapsed(0);
@@ -60,24 +62,24 @@ export function Recordings({ lexemeId, lemma }: { lexemeId: number; lemma: strin
 
   const upload = async () => {
     if (!take || !token) return;
-    if (take.blob.size > MAX_UPLOAD_BYTES) return setMsg("Aufnahme zu groß.");
+    if (take.blob.size > MAX_UPLOAD_BYTES) return setMsg(t("Aufnahme zu groß."));
     try {
       const rec = await recordings.upload(token, lexemeId, take.blob, take.durationMs);
       URL.revokeObjectURL(take.url);
       setTake(null);
-      setMsg(rec.status === "approved" ? "Gespeichert und freigegeben." : "Gespeichert – für andere sichtbar, sobald Experten sie freigeben.");
+      setMsg(rec.status === "approved" ? t("Gespeichert und freigegeben.") : t("Gespeichert – für andere sichtbar, sobald Experten sie freigeben."));
       void load();
     } catch (e) {
       setMsg(
         e instanceof ApiError
           ? e.status === 0
-            ? "Offline – bitte später hochladen."
+            ? t("Offline – bitte später hochladen.")
             : e.status === 429
-              ? "Tageslimit für Aufnahmen erreicht."
+              ? t("Tageslimit für Aufnahmen erreicht.")
               : e.status === 503
-                ? "Aufnahmen sind auf diesem Server noch nicht aktiviert."
-                : "Hochladen fehlgeschlagen."
-          : "Hochladen fehlgeschlagen.",
+                ? t("Aufnahmen sind auf diesem Server noch nicht aktiviert.")
+                : t("Hochladen fehlgeschlagen.")
+          : t("Hochladen fehlgeschlagen."),
       );
     }
   };
@@ -89,19 +91,25 @@ export function Recordings({ lexemeId, lemma }: { lexemeId: number; lemma: strin
   };
 
   const others = list ?? [];
+  const nameOf = (r: AudioRecording) => r.mine ? t("du") : r.speaker ?? (r.source.startsWith("commons") || r.source.startsWith("kaikki") ? "Wikimedia" : t("Community"));
+  /** Gleichnamige Aufnahmen durchzählen („Wikimedia 1“, „Wikimedia 2“). */
+  const labelOf = (r: AudioRecording) => {
+    const same = others.filter((o) => nameOf(o) === nameOf(r));
+    return same.length > 1 ? `${nameOf(r)} ${num(same.indexOf(r) + 1)}` : nameOf(r);
+  };
   return (
     <div className="recordings stack">
       <div className="row wrap">
-        <b className="small">Aussprache</b>
-        {others.length === 0 && list !== null && <span className="muted small">noch keine Aufnahme</span>}
+        <b className="small">{t("Aussprache")}</b>
+        {others.length === 0 && list !== null && <span className="muted small">{t("noch keine Aufnahme")}</span>}
         {others.map((r) => (
           <span key={r.id ?? r.url} className="rec-chip">
-            <button className="small-btn" onClick={() => play(r.url)} aria-label={`Aufnahme von ${r.speaker ?? "unbekannt"} abspielen`}>
-              <IconSpeak size={15} aria-hidden /> {r.mine ? "du" : r.speaker ?? (r.source.startsWith("commons") || r.source.startsWith("kaikki") ? "Wikimedia" : "Community")}
+            <button className="small-btn" onClick={() => play(r.url)} aria-label={t("Aufnahme {name} abspielen", { name: labelOf(r) })}>
+              <IconSpeak size={15} aria-hidden /> {labelOf(r)}
             </button>
-            {r.status === "pending" && <span className="badge subtle">wartet auf Freigabe</span>}
+            {r.status === "pending" && <span className="badge subtle">{t("wartet auf Freigabe")}</span>}
             {r.mine && r.id && (
-              <button className="link small danger" onClick={() => remove(r.id!)} aria-label="Eigene Aufnahme löschen"><IconTrash size={14} /></button>
+              <button className="link small danger" onClick={() => remove(r.id!)} aria-label={t("Eigene Aufnahme löschen")}><IconTrash size={14} /></button>
             )}
           </span>
         ))}
@@ -109,23 +117,23 @@ export function Recordings({ lexemeId, lemma }: { lexemeId: number; lemma: strin
       {token && uploads && canRecord() && (
         <div className="row wrap">
           {!active ? (
-            <button className="small-btn" onClick={() => void record()}><IconMic size={15} aria-hidden /> {others.some((r) => r.mine) ? "Neu aufnehmen" : `„${lemma}“ einsprechen`}</button>
+            <button className="small-btn" onClick={() => void record()}><IconMic size={15} aria-hidden /> {others.some((r) => r.mine) ? t("Neu aufnehmen") : t("„{word}“ einsprechen", { word: lemma })}</button>
           ) : (
             <button className="small-btn primary recording" onClick={() => active.stop()}>
-              <IconStop size={13} aria-hidden /> Stopp ({((MAX_RECORDING_MS - elapsed) / 1000).toFixed(1).replace(".", ",")} s)
+              <IconStop size={13} aria-hidden /> {t("Stopp ({seconds} s)", { seconds: seconds(MAX_RECORDING_MS - elapsed) })}
             </button>
           )}
           {take && (
             <>
-              <button className="small-btn" onClick={() => void new Audio(take.url).play()}><IconPlay size={14} aria-hidden /> Anhören</button>
-              <button className="small-btn primary" onClick={() => void upload()}>Speichern</button>
-              <button className="link small" onClick={() => { URL.revokeObjectURL(take.url); setTake(null); }}>Verwerfen</button>
-              <span className="muted small">{(take.durationMs / 1000).toFixed(1).replace(".", ",")} s · {Math.round(take.blob.size / 1024)} KB</span>
+              <button className="small-btn" onClick={() => void new Audio(take.url).play()}><IconPlay size={14} aria-hidden /> {t("Anhören")}</button>
+              <button className="small-btn primary" onClick={() => void upload()}>{t("Speichern")}</button>
+              <button className="link small" onClick={() => { URL.revokeObjectURL(take.url); setTake(null); }}>{t("Verwerfen")}</button>
+              <span className="muted small">{t("{seconds} s · {size} KB", { seconds: seconds(take.durationMs), size: Math.round(take.blob.size / 1024) })}</span>
             </>
           )}
         </div>
       )}
-      {!token && <span className="muted small">Mit Konto kannst du eigene Aufnahmen beisteuern.</span>}
+      {!token && <span className="muted small">{t("Mit Konto kannst du eigene Aufnahmen beisteuern.")}</span>}
       {msg && <span className="muted small" role="status">{msg}</span>}
     </div>
   );

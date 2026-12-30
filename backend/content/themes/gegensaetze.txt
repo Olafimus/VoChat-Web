@@ -1,0 +1,41 @@
+group: grundlagen
+title: Gegensätze | Opposites | متضادها
+description: Eigenschaften und Tätigkeiten, die man paarweise lernt. | Qualities and actions that are best learned in pairs. | صفت‌ها و کارهایی که بهتر است جفت‌جفت یاد گرفت.
+langs: de, en, ja
+== words
+groß | adj | A1 | big | A1 | بزرگ | bozorg | A1 | 大きい | おおきい | N5
+klein | adj | A1 | small | A1 | کوچک | kuček | A1 | 小さい | ちいさい | N5
+lang | adj | A1 | long | A1 | دراز | derāz | B1 | 長い | ながい | N5
+kurz | adj | A1 | short | A1 | کوتاه | kutāh | A2 | 短い | みじかい | N5
+schwer | adj | A2 | heavy | A2 | سنگین | sangin | A2 | 重い | おもい | N5
+leicht | adj | A2 | light | A2 | سبک | sabok | A2 | 軽い | かるい | N5
+dick | adj | A2 | thick | B1 | کلفت | koloft | B2 | 厚い | あつい | N4
+dünn | adj | A2 | thin | A2 | نازک | nāzok | B1 | 薄い | うすい | N4
+breit | adj | B1 | wide | A2 | پهن | pahn | B1 | 広い | ひろい | N5
+schmal | adj | B1 | narrow | B1 | باریک | bārik | B1 | 狭い | せまい | N5
+tief | adj | B1 | deep | B1 | عمیق | amiq | B1 | 深い | ふかい | N3
+flach | adj | B1 | shallow | B2 | کم‌عمق | kam-omq | B2 | 浅い | あさい | N3
+voll | adj | A2 | full | A2 | پر | por | A2 | いっぱい | いっぱい | N5
+leer | adj | A2 | empty | A2 | خالی | xāli | A2 | 空っぽ | からっぽ | N2
+sauber | adj | A2 | clean | A1 | تمیز | tamiz | A2 | きれい | きれい | N5
+schmutzig | adj | A2 | dirty | A2 | کثیف | kasif | A2 | 汚い | きたない | N5
+trocken | adj | B1 | dry | A2 | خشک | xošk | A2 | 乾いた | かわいた | N4
+nass | adj | A2 | wet | A2 | خیس | xis | B1 | 濡れた | ぬれた | N3
+hart | adj | B1 | hard | B1 | سفت | seft | B1 | 固い | かたい | N3
+weich | adj | B1 | soft | B1 | نرم | narm | B1 | 柔らかい | やわらかい | N3
+rau | adj | B2 | rough | B2 | زبر | zebr | B2 | ざらざら | ざらざら | N1
+glatt | adj | B1 | smooth | B2 | صاف | sāf | B1 | 滑らか | なめらか | N1
+laut | adj | A2 | loud | A2 | بلند | boland | A2 | うるさい | うるさい | N5
+leise | adj | A2 | quiet | A2 | آهسته | āheste | A2 | 静か | しずか | N5
+großzügig | adj | B2 | generous | B2 | دست‌ودل‌باز | dast-o delbāz | C1 | 気前がいい | きまえがいい | N1
+geizig | adj | B2 | stingy | C1 | خسیس | xasis | B1 | けち | けち | N2
+mutig | adj | B1 | brave | B1 | شجاع | šojā' | B1 | 勇敢 | ゆうかん | N1
+feige | adj | B2 | cowardly | C1 | ترسو | tarsu | B1 | 臆病 | おくびょう | N1
+öffnen | verb | A1 | open | A1 | باز کردن | bāz kardan | A1 | 開ける | あける | N5
+schließen | verb | A2 | close | A2 | بستن | bastan | A2 | 閉める | しめる | N5
+zunehmen | verb | B1 | increase | B1 | افزایش یافتن | afzāyeš yāftan | B2 | 増える | ふえる | N4
+abnehmen | verb | B1 | decrease | B2 | کاهش یافتن | kāheš yāftan | B2 | 減る | へる | N3
+erlauben | verb | B1 | allow | B1 | اجازه دادن | ejāze dādan | B1 | 許す | ゆるす | N3
+verbieten | verb | B1 | forbid | B2 | ممنوع کردن | mamnu' kardan | B2 | 禁止する | きんしする | N3
+gewinnen | verb | A2 | win | A2 | برنده شدن | barande šodan | B1 | 勝つ | かつ | N4
+verlieren | verb | A2 | lose | A2 | باختن | bāxtan | B1 | 負ける | まける | N4

@@ -1,0 +1,38 @@
+group: gesellschaft
+title: Politik und Wahlen | Politics and elections | سیاست و انتخابات
+description: Parteien, Parlament, Regierung und Abstimmungen. | Parties, parliament, government and votes. | حزب‌ها، مجلس، دولت و رأی‌گیری.
+langs: de, en, ja
+== words
+Politik | f | B1 | politics | B1 | سیاست | siyāsat | B1 | 政治 | せいじ | N3
+Wahl | f | B1 | election | B1 | انتخابات | entexābāt | B1 | 選挙 | せんきょ | N2
+wählen | verb | A2 | vote | B1 | رأی دادن | ra'y dādan | B1 | 投票する | とうひょうする | N1
+Stimme | f | B1 | vote cast | B2 | رأی | ra'y | B1 | 票 | ひょう | N1
+Partei | f | B1 | political party | B1 | حزب | hezb | B2 | 政党 | せいとう | N1
+Regierung | f | B1 | government | B1 | دولت | dowlat | B1 | 政府 | せいふ | N2
+Opposition | f | B2 | opposition | B2 | جناح مخالف | janāh-e moxālef | C1 | 野党 | やとう | N1
+Koalition | f | C1 | coalition | C1 | ائتلاف | e'telāf | C1 | 連立政権 | れんりつせいけん | N1
+Parlament | n | B2 | parliament | B2 | مجلس | majles | B1 | 国会 | こっかい | N2
+Abgeordnete | f | B2 | member of parliament | C1 | نماینده | namāyande | B1 | 議員 | ぎいん | N1
+Kanzler | m | B2 | chancellor | B2 | صدراعظم | sadr-e a'zam | C1 | 首相 | しゅしょう | N1
+Präsident | m | A2 | president | B1 | رئیس‌جمهور | ra'is-e jomhur | B1 | 大統領 | だいとうりょう | N2
+Minister | m | B1 | minister | B1 | وزیر | vazir | B1 | 大臣 | だいじん | N2
+Bürgermeisterin | f | B1 | mayor | B1 | شهردار | šahrdār | B1 | 市長 | しちょう | N2
+Kandidat | m | B2 | candidate | B2 | نامزد انتخاباتی | nāmzad-e entexābāti | C1 | 候補者 | こうほしゃ | N1
+kandidieren | verb | C1 | run for office | C1 | نامزد شدن | nāmzad šodan | B2 | 立候補する | りっこうほする | N1
+Wahlkampf | m | B2 | election campaign | B2 | مبارزه انتخاباتی | mobāreze-ye entexābāti | C1 | 選挙運動 | せんきょうんどう | N1
+Wahllokal | n | C1 | polling station | C1 | حوزه رأی‌گیری | howze-ye ra'ygiri | C1 | 投票所 | とうひょうじょ | N1
+Stimmzettel | m | C1 | ballot paper | C1 | برگه رأی | barge-ye ra'y | B2 | 投票用紙 | とうひょうようし | N1
+Mehrheit | f | B2 | majority | B2 | اکثریت | aksariyat | B2 | 多数派 | たすうは | N1
+Minderheit | f | B2 | minority | B2 | اقلیت | aqalliyat | B2 | 少数派 | しょうすうは | N1
+Gesetz | n | B1 | law | B1 | قانون | qānun | B1 | 法律 | ほうりつ | N3
+beschließen | verb | B2 | pass a resolution | C1 | تصویب کردن | tasvib kardan | C1 | 可決する | かけつする | N1
+abstimmen | verb | B2 | take a vote | B2 | رأی‌گیری کردن | ra'ygiri kardan | B2 | 採決する | さいけつする | N1
+zurücktreten | verb | B2 | resign | B2 | استعفا دادن | este'fā dādan | B2 | 辞任する | じにんする | N1
+regieren | verb | B2 | govern | B2 | حکومت کردن | hokumat kardan | B2 | 治める | おさめる | N1
+demonstrieren | verb | B2 | demonstrate | B2 | تظاهرات کردن | tazāhorāt kardan | B2 | デモをする | デモをする | N2
+Demokratie | f | B2 | democracy | B2 | دموکراسی | demokrāsi | B2 | 民主主義 | みんしゅしゅぎ | N1
+Verfassung | f | C1 | constitution | C1 | قانون اساسی | qānun-e asāsi | B2 | 憲法 | けんぽう | N2
+Bündnis | n | C1 | alliance | B2 | اتحاد | ettehād | B2 | 同盟 | どうめい | N1
+Außenpolitik | f | C1 | foreign policy | C1 | سیاست خارجی | siyāsat-e xāreji | B2 | 外交 | がいこう | N1
+Steuerreform | f | C1 | tax reform | C1 | اصلاح مالیاتی | eslāh-e māliyāti | C1 | 税制改革 | ぜいせいかいかく | N1
+sich engagieren | verb | B2 | get involved | B2 | فعالیت کردن | fa'āliyat kardan | B1 | 活動に参加する | かつどうにさんかする | N2

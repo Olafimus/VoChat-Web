@@ -1,0 +1,50 @@
+title: Abstrakte Begriffe | Abstract concepts | مفاهیم انتزاعی
+description: Du kannst über abstrakte Ideen, Ursachen und Zusammenhänge sprechen. | You can talk about abstract ideas, causes and connections. | می‌توانید دربارهٔ مفاهیم انتزاعی، علت‌ها و ارتباط‌ها حرف بزنید.
+== sentences
+Neugier ist oft die Triebfeder großer Errungenschaften. | Curiosity is often the driving force behind great achievements. | کنجکاوی اغلب محرک دستاوردهای بزرگ است.
+Zwischen Freiheit und Sicherheit besteht ein Spannungsfeld. | There is a tension between freedom and security. | میان آزادی و امنیت تنشی وجود دارد.
+Unter diesen Umständen ist ein Mindestmaß an Geduld nötig. | Under these circumstances a minimum of patience is necessary. | در این شرایط دست‌کم کمی شکیبایی لازم است.
+Der Regen prasselte ohne Unterlass gegen die Fenster. | The rain pelted against the windows without ceasing. | باران بی‌وقفه به پنجره‌ها می‌کوبید.
+Ein Schicksalsschlag kann das Weltbild eines Menschen verändern. | A stroke of fate can change a person's view of the world. | ضربهٔ سرنوشت می‌تواند جهان‌بینی آدم را عوض کند.
+Die Gepflogenheiten des Landes waren ihm zunächst fremd. | At first the customs of the country were unfamiliar to him. | رسم و رسوم آن کشور در ابتدا برایش ناآشنا بود.
+== words
+Wesen | n | essence, nature | ماهیت, سرشت | Es gehört zum Wesen der Kunst, Fragen zu stellen. | It is in the nature of art to raise questions. | پرسش برانگیختن از سرشت هنر است.
+Merkmal | n | feature, characteristic | ویژگی, مشخصه | Ein typisches Merkmal dieser Vögel ist der rote Schnabel. | A typical feature of these birds is the red beak. | ویژگی بارز این پرندگان منقار قرمز است.
+Anlass | m | occasion, cause | مناسبت, دلیل | Der Geburtstag war ein schöner Anlass zum Feiern. | The birthday was a nice occasion to celebrate. | تولد مناسبت خوبی برای جشن گرفتن بود.
+Zeitgeist | m | spirit of the age, zeitgeist | روح زمانه | Die Mode spiegelt den Zeitgeist wider. | Fashion reflects the spirit of the age. | مد روح زمانه را بازتاب می‌دهد.
+Muße | f | leisure | فراغت, فرصت آسوده | Endlich habe ich die Muße, ein dickes Buch zu lesen. | At last I have the leisure to read a thick book. | بالاخره فراغت آن را دارم که کتابی قطور بخوانم.
+Wirklichkeit | f | reality | واقعیت | Im Film ist vieles schöner als in der Wirklichkeit. | In films much is nicer than in reality. | در فیلم خیلی چیزها قشنگ‌تر از واقعیت است.
+Beweggrund | m | motive | انگیزه | Ihr Beweggrund war reine Hilfsbereitschaft. | Her motive was pure helpfulness. | انگیزهٔ او فقط کمک کردن بود.
+Vermächtnis | n | legacy | میراث | Seine Werke sind ein wertvolles Vermächtnis. | His works are a valuable legacy. | آثار او میراثی ارزشمند است.
+Gleichnis | n | parable | تمثیل | Der Lehrer erklärte die Idee mit einem Gleichnis. | The teacher explained the idea with a parable. | معلم موضوع را با یک تمثیل توضیح داد.
+Obhut | f | care, custody | سرپرستی, مراقبت | Die Kinder sind bei der Oma in guter Obhut. | The children are in good care with their grandma. | بچه‌ها پیش مادربزرگ تحت مراقبت خوبی هستند.
+Beschaffenheit | f | nature, texture, condition | کیفیت, جنس | Die Beschaffenheit des Bodens bestimmt, was hier wächst. | The nature of the soil determines what grows here. | کیفیت خاک تعیین می‌کند که اینجا چه می‌روید.
+Antriebskraft | f | driving force | نیروی محرکه | Ehrgeiz ist seine wichtigste Antriebskraft. | Ambition is his most important driving force. | جاه‌طلبی مهم‌ترین نیروی محرک اوست.
+Sinnbild | n | symbol, emblem | نماد | Die Taube gilt als Sinnbild des Friedens. | The dove is regarded as a symbol of peace. | کبوتر نماد صلح به شمار می‌آید.
+Willkür | f | arbitrariness | خودسری, استبداد رأی | Die Menschen protestieren gegen die Willkür der Beamten. | The people are protesting against the officials' arbitrary conduct. | مردم به خودسری مأموران اعتراض می‌کنند.
+ohne Unterlass | expr | incessantly, without a break | بی‌وقفه, پیوسته | Er redete ohne Unterlass von seiner Reise. | He talked incessantly about his trip. | او بی‌وقفه از سفرش حرف می‌زد.
+Eigenart | f | peculiarity | خصلت, ویژگی خاص | Jede Region hat ihre Eigenart. | Every region has its own peculiarity. | هر منطقه ویژگی خاص خودش را دارد.
+Gepflogenheit | f | custom, practice | رسم, عادت مرسوم | Es ist eine alte Gepflogenheit, Gästen Tee anzubieten. | It is an old custom to offer guests tea. | تعارف چای به مهمان رسمی قدیمی است.
+Unterfangen | n | undertaking, venture | اقدام, کار دشوار | Die Besteigung war ein gewagtes Unterfangen. | The climb was a daring undertaking. | آن صعود اقدامی جسورانه بود.
+Vergänglichkeit | f | transience | ناپایداری, فناپذیری | Verwelkte Blumen erinnern an die Vergänglichkeit. | Withered flowers are a reminder of transience. | گل‌های پژمرده ناپایداری را یادآوری می‌کنند.
+Wechselwirkung | f | interaction | تأثیر متقابل, برهم‌کنش | Zwischen Körper und Psyche besteht eine Wechselwirkung. | There is an interaction between body and mind. | میان جسم و روان تأثیر متقابل وجود دارد.
+Fügung | f | stroke of providence | تقدیر | Es war eine glückliche Fügung, dass wir uns trafen. | It was a happy stroke of fate that we met. | آشنایی ما تقدیر خوشی بود.
+Unwägbarkeit | f | imponderable, uncertainty | عامل پیش‌بینی‌ناپذیر | Jede Expedition ist mit Unwägbarkeiten verbunden. | Every expedition involves imponderables. | هر سفر اکتشافی با عوامل پیش‌بینی‌ناپذیر همراه است.
+Ausprägung | f | form, manifestation | شکل بروز, جلوه | Die Krankheit kommt in verschiedenen Ausprägungen vor. | The illness occurs in various forms. | این بیماری به شکل‌های گوناگون بروز می‌کند.
+Errungenschaft | f | achievement | دستاورد | Die Pressefreiheit ist eine wichtige Errungenschaft. | Freedom of the press is an important achievement. | آزادی مطبوعات دستاوردی مهم است.
+Spannungsfeld | n | area of tension | عرصهٔ تنش | Die Forschung steht im Spannungsfeld zwischen Ethik und Fortschritt. | Research lies in the tension between ethics and progress. | پژوهش در تنشِ میان اخلاق و پیشرفت قرار دارد.
+Beständigkeit | f | constancy, permanence | ثبات, پایداری | In unsicheren Zeiten suchen viele nach Beständigkeit. | In uncertain times many look for constancy. | در روزگار نامطمئن خیلی‌ها در پی ثبات هستند.
+Schicksalsschlag | m | stroke of fate, blow | ضربهٔ سرنوشت | Nach dem Schicksalsschlag brauchte sie viel Zeit. | After the blow she needed a lot of time. | بعد از آن ضربهٔ سرنوشت به زمان زیادی نیاز داشت.
+Erscheinungsbild | n | appearance | ظاهر, نما | Der neue Anstrich verändert das Erscheinungsbild des Hauses. | The new paint changes the appearance of the house. | رنگ تازه ظاهر خانه را عوض می‌کند.
+Inbegriff | m | epitome | مظهر | Für viele ist der Garten der Inbegriff von Ruhe. | For many the garden is the epitome of calm. | برای خیلی‌ها باغ مظهر آرامش است.
+Unbeständigkeit | f | instability, changeability | بی‌ثباتی, ناپایداری | Die Unbeständigkeit des Wetters erschwert die Ernte. | The changeable weather makes harvesting harder. | ناپایداری هوا برداشت محصول را دشوار می‌کند.
+Gegebenheit | f | circumstance, condition | شرایط موجود | Wir müssen uns den örtlichen Gegebenheiten anpassen. | We have to adapt to local conditions. | باید خودمان را با شرایط محلی وفق دهیم.
+Triebfeder | f | mainspring, driving force | محرک | Die Neugier ist die Triebfeder der Wissenschaft. | Curiosity is the mainspring of science. | کنجکاوی محرک علم است.
+Zwiespalt | m | inner conflict, dilemma | دوگانگی, دودلی | Sie befindet sich in einem inneren Zwiespalt. | She is torn by an inner conflict. | او دچار دوگانگی درونی است.
+Mindestmaß | n | minimum | حداقل | Zusammenarbeit verlangt ein Mindestmaß an Vertrauen. | Cooperation requires a minimum of trust. | همکاری به حداقلی از اعتماد نیاز دارد.
+Begebenheit | f | incident, event | ماجرا, رویداد | Der Großvater erzählte eine seltsame Begebenheit. | Grandfather told of a strange incident. | پدربزرگ ماجرای عجیبی تعریف کرد.
+Sinnhaftigkeit | f | meaningfulness, point | معناداری | Viele zweifeln an der Sinnhaftigkeit dieser Regel. | Many doubt the point of this rule. | خیلی‌ها در معنادار بودن این قانون تردید دارند.
+Müßiggang | m | idleness | بیکارگی, تن‌آسایی | Im Urlaub genießt er den süßen Müßiggang. | On holiday he enjoys sweet idleness. | در تعطیلات از بیکاریِ دلپذیر لذت می‌برد.
+Gemengelage | f | complex situation, mix of factors | وضعیت درهم‌تنیده | Die politische Gemengelage ist schwer zu durchschauen. | The complex political situation is hard to see through. | سر درآوردن از اوضاع درهم‌تنیدهٔ سیاسی دشوار است.
+Umstand | m | circumstance, fact | وضعیت, شرایط | Dieser Umstand macht die Sache kompliziert. | This circumstance complicates the matter. | این وضعیت کار را پیچیده می‌کند.
+Belang | m | relevance, concern | اهمیت | Für das Ergebnis ist das ohne Belang. | That is of no relevance to the result. | این برای نتیجه اهمیتی ندارد.

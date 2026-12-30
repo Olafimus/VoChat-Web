@@ -1,0 +1,52 @@
+title: Gefühle: Freude und Zuneigung | Feelings: joy and affection | احساسات: شادی و مهر
+description: Du kannst Freude, Rührung und Zuneigung fein abgestuft ausdrücken. | You can express joy, emotion and affection with nuance. | شما می‌توانید شادی، تأثر و محبت را با ظرافت بیان کنید.
+== sentences
+朝のすがすがしい空気に、心が和らぎます。 | Die frische Morgenluft macht mir das Herz leicht. | The fresh morning air soothes my heart.
+合格の朗報に、家族みんなが歓声を上げました。 | Bei der frohen Nachricht vom Bestehen jubelte die ganze Familie. | The whole family cheered at the good news of passing.
+故郷の写真を見ると、郷愁と懐かしさを感じます。 | Fotos aus der Heimat wecken Heimweh und Wehmut in mir. | Photos of my hometown fill me with homesickness and nostalgia.
+子どもがはしゃぐ姿は、とても微笑ましいです。 | Ausgelassen tobende Kinder sind ein herzerwärmender Anblick. | Children romping about are a heartwarming sight.
+彼の演奏に深い感銘を受けて、感無量でした。 | Sein Spiel hat mich tief beeindruckt und überwältigt. | His performance deeply impressed me and left me overwhelmed.
+温かいお風呂でくつろぐと、満ち足りた気分になります。 | Wenn ich im warmen Bad entspanne, bin ich rundum zufrieden. | Relaxing in a warm bath makes me feel content.
+== words
+心地 | ここち | noun | Gefühl, Empfinden | feeling, sensation | حال و احساس | 合格した時は夢のような心地でした。 | Als ich bestanden hatte, war mir wie im Traum. | When I passed, it felt like a dream.
+朗報 | ろうほう | noun | frohe Nachricht | good news | مژده | 患者にとって、これは朗報です。 | Für die Patienten ist das eine gute Nachricht. | This is good news for patients.
+愛着 | あいちゃく | noun | Anhänglichkeit, Verbundenheit | attachment | دلبستگی | この古い机には愛着があります。 | An diesem alten Schreibtisch hänge ich. | I am attached to this old desk.
+はしゃぐ | はしゃぐ | verb | ausgelassen sein | to frolic, to be in high spirits | ذوق‌زده ورجه‌وورجه کردن | 雪が降って、子どもたちがはしゃいでいます。 | Es schneit, und die Kinder sind ganz ausgelassen. | It is snowing and the children are romping around.
+くつろぐ | くつろぐ | verb | sich entspannen | to relax | لم دادن و آسودن | 休日は家でゆっくりくつろぎます。 | An freien Tagen entspanne ich gemütlich zu Hause. | On days off I relax at home.
+心地よい | ここちよい | adj | angenehm, behaglich | pleasant, comfortable | دلپذیر | 海からの風が心地よいです。 | Der Wind vom Meer ist angenehm. | The breeze from the sea is pleasant.
+感慨 | かんがい | noun | tiefe Bewegung | deep emotion | تأثر عمیق | 母校を訪ねて、感慨を覚えました。 | Beim Besuch meiner alten Schule wurde mir ganz eigen zumute. | Visiting my old school, I was deeply moved.
+好意 | こうい | noun | Wohlwollen, Zuneigung | goodwill, affection | حسن نیت، علاقه | ご好意に甘えて、泊まらせていただきます。 | Ich nehme Ihr freundliches Angebot an und übernachte hier. | I will accept your kindness and stay the night.
+快感 | かいかん | noun | Lustgefühl, Hochgefühl | pleasant sensation | احساس لذت | 速く走ると快感があります。 | Schnelles Laufen verschafft ein Hochgefühl. | Running fast gives a thrill.
+郷愁 | きょうしゅう | noun | Heimweh, Nostalgie | nostalgia, homesickness | دلتنگی برای زادگاه | この歌は郷愁を誘います。 | Dieses Lied weckt Heimweh. | This song evokes nostalgia.
+快い | こころよい | adj | wohltuend, bereitwillig | pleasant, willing | خوشایند | 彼は快い返事をくれました。 | Er hat mir bereitwillig zugesagt. | He gave me a ready, pleasant answer.
+有頂天 | うちょうてん | noun | Überschwang, siebter Himmel | ecstasy, being over the moon | سر از پا نشناختن | 彼はほめられて有頂天になっています。 | Er ist nach dem Lob völlig aus dem Häuschen. | He is over the moon after being praised.
+愛しい | いとしい | adj | geliebt, lieb | dear, beloved | عزیز و دلبند | 愛しい人に手紙を書きました。 | Ich habe meinem geliebten Menschen einen Brief geschrieben. | I wrote a letter to my beloved.
+浮かれる | うかれる | verb | übermütig vor Freude sein | to be elated, to get carried away | از خوشی سر به هوا شدن | 休みの前で、みんな浮かれています。 | Vor den Ferien sind alle ganz übermütig. | Before the holidays everyone is in a giddy mood.
+和らぐ | やわらぐ | verb | nachlassen, milder werden | to soften, to ease | ملایم شدن | 薬を飲むと痛みが和らぎました。 | Nach dem Medikament ließ der Schmerz nach. | The pain eased after I took the medicine.
+すがすがしい | すがすがしい | adj | erfrischend | refreshing | روح‌بخش و باطراوت | 掃除をして、すがすがしい気分です。 | Nach dem Putzen fühle ich mich erfrischt. | After cleaning I feel refreshed.
+歓声 | かんせい | noun | Jubel | cheer, shout of joy | هلهلهٔ شادی | 会場から大きな歓声が上がりました。 | Aus der Halle erscholl lauter Jubel. | A loud cheer rose from the hall.
+感銘 | かんめい | noun | tiefer Eindruck | deep impression | تأثیر ژرف | 先生の言葉に感銘を受けました。 | Die Worte des Lehrers haben mich tief beeindruckt. | I was deeply impressed by the teacher's words.
+いとおしい | いとおしい | adj | herzlich liebgewonnen | dear, endearing | دوست‌داشتنی و عزیز | 眠る赤ちゃんがいとおしいです。 | Das schlafende Baby ist mir unendlich lieb. | The sleeping baby is so dear to me.
+興じる | きょうじる | verb | sich vergnügen mit | to amuse oneself with | سرگرم تفریح شدن | 老人たちが将棋に興じています。 | Die alten Männer vergnügen sich beim Shogi. | The old men are enjoying a game of shogi.
+弾む | はずむ | verb | lebhaft werden, hüpfen | to bounce, to become lively | گرم شدن، جَستن | 昔の話で会話が弾みました。 | Bei den alten Geschichten kam das Gespräch in Schwung. | Talk of old times made the conversation lively.
+爽快 | そうかい | adj | belebend, erquickend | refreshing, exhilarating | فرح‌بخش | 運動の後のシャワーは爽快です。 | Eine Dusche nach dem Sport ist erquickend. | A shower after exercise is refreshing.
+歓喜 | かんき | noun | große Freude | great joy, delight | وجد و سرور | 優勝が決まり、町は歓喜に包まれました。 | Als der Sieg feststand, war die Stadt voller Freude. | When the title was won, the town was filled with joy.
+共鳴 | きょうめい | noun | innere Zustimmung, Resonanz | resonance, sympathy | هم‌آوایی | 彼の考えに多くの人が共鳴しました。 | Seine Ideen fanden bei vielen Widerhall. | His ideas resonated with many people.
+好ましい | このましい | adj | wünschenswert, sympathisch | desirable, likeable | مطلوب | 室内では禁煙が好ましいです。 | In Innenräumen sollte besser nicht geraucht werden. | It is preferable not to smoke indoors.
+満ち足りる | みちたりる | verb | rundum zufrieden sein | to be fully content | سرشار و خرسند بودن | 今は満ち足りた生活を送っています。 | Jetzt führe ich ein erfülltes Leben. | I now lead a contented life.
+ときめく | ときめく | verb | vor Aufregung höher schlagen | to flutter, to throb | تپیدن دل | 初めて会った時、胸がときめきました。 | Bei der ersten Begegnung schlug mein Herz höher. | My heart fluttered when we first met.
+和やか | なごやか | adj | freundlich, harmonisch | peaceful, friendly | دوستانه و آرام | 会議は和やかな雰囲気で進みました。 | Die Sitzung verlief in freundlicher Atmosphäre. | The meeting proceeded in a friendly atmosphere.
+共感 | きょうかん | noun | Mitgefühl, Nachempfinden | empathy | همدلی | 彼女の話に強く共感しました。 | Ihre Geschichte konnte ich sehr gut nachempfinden. | I strongly empathized with her story.
+微笑ましい | ほほえましい | adj | herzerwärmend | heartwarming | لبخندآور و دلنشین | 兄が妹の手を引く姿は微笑ましいです。 | Wie der Bruder die Schwester an der Hand führt, ist rührend. | It is heartwarming to see the boy leading his sister by the hand.
+心強い | こころづよい | adj | ermutigend, beruhigend | reassuring, encouraging | دلگرم‌کننده | あなたがいてくれると心強いです。 | Wenn du da bist, fühle ich mich gestärkt. | It is reassuring to have you here.
+安堵 | あんど | noun | Erleichterung | relief | آسودگی خاطر | 無事だと聞いて、安堵しました。 | Als ich hörte, dass alles gut ist, war ich erleichtert. | I was relieved to hear they were safe.
+胸が躍る | むねがおどる | expr | das Herz hüpft vor Freude | one's heart leaps with excitement | دل از شوق به تپش افتادن | 旅行の計画を立てると胸が躍ります。 | Beim Planen der Reise hüpft mir das Herz. | My heart leaps when I plan a trip.
+待ち遠しい | まちどおしい | adj | sehnlich erwartet | long-awaited, hard to wait for | بی‌صبرانه در انتظار | 夏休みが待ち遠しいです。 | Ich kann die Sommerferien kaum erwarten. | I can hardly wait for the summer holidays.
+名残惜しい | なごりおしい | adj | den Abschied bedauernd | reluctant to part | دل‌نکندنی هنگام وداع | お別れするのは名残惜しいです。 | Es fällt mir schwer, Abschied zu nehmen. | I am reluctant to say goodbye.
+うっとり | うっとり | adv | verzückt | entranced, spellbound | مسحور | 美しい音楽にうっとりしました。 | Von der schönen Musik war ich ganz verzückt. | I was entranced by the beautiful music.
+恵み | めぐみ | noun | Segen, Gabe | blessing, bounty | نعمت | 雨は自然の恵みです。 | Regen ist eine Gabe der Natur. | Rain is a blessing of nature.
+待ち望む | まちのぞむ | verb | herbeisehnen | to eagerly await | چشم‌به‌راه بودن | 人々は平和を待ち望んでいます。 | Die Menschen sehnen den Frieden herbei. | People are eagerly waiting for peace.
+感無量 | かんむりょう | adj | überwältigt vor Rührung | deeply moved, overwhelmed | سرشار از احساس | 夢がかなって、感無量です。 | Dass der Traum wahr wurde, überwältigt mich. | I am overwhelmed that my dream has come true.
+懐かしむ | なつかしむ | verb | wehmütig zurückdenken an | to look back fondly on | با حسرتِ شیرین یاد کردن | 祖父は若いころを懐かしんでいます。 | Mein Großvater denkt wehmütig an seine Jugend zurück. | My grandfather looks back fondly on his youth.
+陶酔 | とうすい | noun | Berauschtsein, Verzückung | rapture, intoxication | سرمستی | 観客は美しい歌声に陶酔しました。 | Das Publikum war von der schönen Stimme berauscht. | The audience was enraptured by the beautiful voice.
+冥利 | みょうり | noun | Glück, das ein Beruf schenkt | reward, blessing (of one's role) | موهبت و پاداشِ کار | 生徒に感謝されると、教師冥利に尽きます。 | Dank von Schülern ist das größte Glück eines Lehrers. | Being thanked by students is the greatest reward for a teacher.

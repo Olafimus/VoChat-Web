@@ -1,0 +1,50 @@
+title: Begrüßen und vorstellen | Greetings and introductions | سلام و معرفی
+description: Du kannst andere höflich begrüßen und um Wiederholung bitten. | You can greet people politely and ask them to repeat. | شما می‌توانید مؤدبانه سلام کنید و بخواهید که حرف‌ها تکرار شوند.
+grammar: present.2s, present.3p
+== sentences
+Guten Tag, Frau Weber! | Good afternoon, Ms Weber! | روز بخیر، خانم وبر!
+Wie ist Ihr Vorname? | What is your first name? | اسم کوچک شما چیست؟
+Ich komme aus dem Iran. | I come from Iran. | من اهل ایران هستم.
+Wir lernen Deutsch und Englisch. | We are learning German and English. | ما آلمانی و انگلیسی یاد می‌گیریم.
+Bitte sprechen Sie langsam. | Please speak slowly. | لطفاً آهسته صحبت کنید.
+Entschuldigung, ich verstehe nicht. | Sorry, I don't understand. | ببخشید، متوجه نمی‌شوم.
+== words
+Guten Morgen | expr | good morning | صبح بخیر | Guten Morgen, Herr Schmidt! | Good morning, Mr Schmidt! | صبح بخیر، آقای اشمیت!
+Herr | m | Mr, gentleman | آقا | Das ist Herr Braun. | This is Mr Braun. | ایشان آقای براون هستند.
+wir | pron | we | ما | Wir wohnen in Berlin. | We live in Berlin. | ما در برلین زندگی می‌کنیم.
+Sprache | f | language | زبان | Persisch ist eine schöne Sprache. | Persian is a beautiful language. | فارسی زبان زیبایی است.
+Frau | f | Mrs, woman | خانم, زن | Guten Tag, Frau Klein! | Good afternoon, Ms Klein! | روز بخیر، خانم کلاین!
+Guten Tag | expr | good afternoon, hello | روز بخیر | Guten Tag, wie heißen Sie? | Hello, what is your name? | روز بخیر، اسم شما چیست؟
+Sie | pron | you (formal) | شما | Woher kommen Sie? | Where are you from? | شما اهل کجا هستید؟
+Wie geht's? | expr | how are you? | حالت چطوره؟ | Hallo Ali, wie geht's? | Hi Ali, how are you? | سلام علی، حالت چطور است؟
+sehr | adv | very | خیلی, بسیار | Danke, sehr gut! | Thanks, very well! | ممنون، خیلی خوبم!
+mein | det | my | من (مال من) | Mein Name ist Sara. | My name is Sara. | اسم من سارا است.
+Vorname | m | first name | اسم کوچک, نام | Mein Vorname ist Reza. | My first name is Reza. | اسم کوچک من رضا است.
+dein | det | your (informal) | تو (مال تو) | Wie ist dein Name? | What is your name? | اسم تو چیست؟
+Nachname | m | surname, last name | نام خانوادگی | Ist das dein Nachname? | Is that your surname? | این نام خانوادگی توست؟
+Freut mich | expr | nice to meet you | خوشوقتم, خوشحالم | Freut mich, Herr Weber! | Nice to meet you, Mr Weber! | خوشوقتم، آقای وبر!
+Iran | m | Iran | ایران | Der Iran ist sehr schön. | Iran is very beautiful. | ایران خیلی زیباست.
+schön | adj | beautiful, nice | زیبا, قشنگ | Die Stadt ist sehr schön. | The city is very beautiful. | این شهر خیلی زیباست.
+Persisch | n | Persian (language) | فارسی | Ich spreche Persisch und Deutsch. | I speak Persian and German. | من فارسی و آلمانی صحبت می‌کنم.
+Englisch | n | English (language) | انگلیسی | Sprechen Sie Englisch? | Do you speak English? | شما انگلیسی صحبت می‌کنید؟
+ein bisschen | expr | a little | کمی, یه کم | Ich spreche ein bisschen Deutsch. | I speak a little German. | من کمی آلمانی صحبت می‌کنم.
+lernen | verb | to learn, to study | یاد گرفتن | Sie lernen auch Deutsch. | They are learning German too. | آن‌ها هم آلمانی یاد می‌گیرند.
+ihr | pron | you (plural) | شما (جمع، خودمانی) | Woher kommt ihr? | Where are you from? | شماها اهل کجایید؟
+neu | adj | new | جدید, تازه | Ich bin neu hier. | I am new here. | من اینجا تازه‌وارد هستم.
+alt | adj | old | قدیمی, پیر | Die Stadt ist sehr alt. | The city is very old. | این شهر خیلی قدیمی است.
+verstehen | verb | to understand | فهمیدن, متوجه شدن | Verstehst du Englisch? | Do you understand English? | تو انگلیسی می‌فهمی؟
+Entschuldigung | f | excuse me, sorry | ببخشید, معذرت | Entschuldigung, wie bitte? | Sorry, pardon? | ببخشید، چی فرمودید؟
+noch einmal | expr | once again | یک بار دیگر, دوباره | Noch einmal, bitte! | Once again, please! | لطفاً یک بار دیگر!
+sagen | verb | to say | گفتن | Was sagen Sie? | What are you saying? | شما چه می‌گویید؟
+langsam | adv | slowly | آهسته, یواش | Du sprichst sehr langsam. | You speak very slowly. | تو خیلی آهسته صحبت می‌کنی.
+wiederholen | verb | to repeat | تکرار کردن | Bitte wiederholen Sie das. | Please repeat that. | لطفاً آن را تکرار کنید.
+laut | adj | loud | بلند | Die Stadt ist laut. | The city is loud. | این شهر پر سر و صداست.
+leise | adj | quiet, soft | آرام, آهسته | Er spricht sehr leise. | He speaks very quietly. | او خیلی آرام صحبت می‌کند.
+buchstabieren | verb | to spell | هجی کردن | Bitte buchstabieren Sie Ihren Namen. | Please spell your name. | لطفاً اسمتان را هجی کنید.
+fragen | verb | to ask | پرسیدن | Die Frau fragt den Herrn. | The woman asks the man. | آن خانم از آن آقا می‌پرسد.
+antworten | verb | to answer | جواب دادن, پاسخ دادن | Bitte antworten Sie langsam! | Please answer slowly! | لطفاً آهسته جواب بدهید!
+wohin | adv | where to | کجا, به کجا | Wohin kommt ihr? | Where are you coming to? | شماها کجا می‌آیید؟
+nach | prep | to, after | به (سمت) | Wir kommen nach Deutschland. | We are coming to Germany. | ما به آلمان می‌آییم.
+Guten Abend | expr | good evening | عصر بخیر | Guten Abend, Frau Klein! | Good evening, Ms Klein! | عصر بخیر، خانم کلاین!
+Auf Wiedersehen | expr | goodbye | خداحافظ, به امید دیدار | Auf Wiedersehen und danke! | Goodbye and thank you! | خداحافظ و ممنون!
+Gute Nacht | expr | good night | شب بخیر | Gute Nacht und tschüss! | Good night and bye! | شب بخیر و خداحافظ!

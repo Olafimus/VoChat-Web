@@ -1,0 +1,50 @@
+title: Wetter und Jahreszeiten | Weather and seasons | آب‌وهوا و فصل‌ها
+description: Du kannst über das Wetter sprechen und ein Datum nennen. | You can talk about the weather and give a date. | شما می‌توانید دربارهٔ هوا صحبت کنید و تاریخ بگویید.
+== sentences
+Heute scheint die Sonne. | The sun is shining today. | امروز هوا آفتابی است.
+Im Winter ist es sehr kalt. | It is very cold in winter. | زمستان هوا خیلی سرد است.
+Morgen regnet es den ganzen Tag. | It will rain all day tomorrow. | فردا تمام روز باران می‌بارد.
+Im Juli sind es dreißig Grad. | In July it is thirty degrees. | در ژوئیه هوا سی درجه است.
+Welches Datum ist heute? | What is the date today? | امروز چندم است؟
+Der Frühling ist endlich wieder da. | Spring is finally here again. | بالاخره دوباره بهار آمد.
+== words
+Wetter | n | weather | آب‌وهوا | Wie ist das Wetter bei euch? | What is the weather like where you are? | هوای آنجا چطور است؟
+Januar | m | January | ژانویه | Im Januar liegt oft Schnee. | There is often snow in January. | در ژانویه اغلب برف روی زمین است.
+warm | adj | warm | گرم | Heute ist es schön warm. | It is nice and warm today. | امروز هوا خوب و گرم است.
+Wolke | f | cloud | ابر | Am Himmel ist keine Wolke. | There is not a cloud in the sky. | در آسمان هیچ ابری نیست.
+August | m | August | اوت | Im August fahren wir ans Meer. | In August we go to the sea. | در ماه اوت به دریا می‌رویم.
+schneien | verb | to snow | برف باریدن | Heute Nacht schneit es vielleicht. | It might snow tonight. | شاید امشب برف ببارد.
+Jahreszeit | f | season | فصل | Welche Jahreszeit magst du am liebsten? | Which season do you like best? | کدام فصل را بیشتر دوست داری؟
+Sonne | f | sun | خورشید, آفتاب | Die Sonne ist heute sehr stark. | The sun is very strong today. | آفتاب امروز خیلی تند است.
+März | m | March | مارس | Mein Kurs beginnt im März. | My course starts in March. | دورهٔ من در مارس شروع می‌شود.
+kalt | adj | cold | سرد | Mir ist ein bisschen kalt. | I am a bit cold. | کمی سردم است.
+Herbst | m | autumn | پاییز | Im Herbst fallen die Blätter. | The leaves fall in autumn. | پاییز برگ‌ها می‌ریزند.
+hundert | num | a hundred | صد | Mein Uropa ist fast hundert Jahre alt. | My great-grandpa is almost a hundred years old. | پدرِ پدربزرگم تقریباً صد ساله است.
+Regen | m | rain | باران | Ich mag den Regen nicht. | I do not like the rain. | من باران را دوست ندارم.
+Oktober | m | October | اکتبر | Im Oktober ist es oft windig. | It is often windy in October. | در اکتبر اغلب باد می‌وزد.
+heiß | adj | hot | داغ, خیلی گرم | Im Sommer ist es oft heiß. | It is often hot in summer. | تابستان اغلب هوا خیلی گرم است.
+Monat | m | month | ماه | Ein Jahr hat zwölf Monate. | A year has twelve months. | یک سال دوازده ماه دارد.
+Mai | m | May | مه | Im Mai blühen viele Blumen. | Many flowers bloom in May. | در ماه مه گل‌های زیادی باز می‌شوند.
+Himmel | m | sky | آسمان | Der Himmel ist heute grau. | The sky is grey today. | امروز آسمان خاکستری است.
+wieder | adv | again | دوباره | Morgen wird es wieder warm. | It will be warm again tomorrow. | فردا دوباره هوا گرم می‌شود.
+September | m | September | سپتامبر | Im September beginnt die Schule. | School starts in September. | مدرسه در سپتامبر شروع می‌شود.
+Schnee | m | snow | برف | Die Kinder spielen im Schnee. | The children are playing in the snow. | بچه‌ها در برف بازی می‌کنند.
+Februar | m | February | فوریه | Der Februar ist sehr kurz. | February is very short. | فوریه خیلی کوتاه است.
+achtzig | num | eighty | هشتاد | Meine Oma wird achtzig Jahre alt. | My grandma is turning eighty. | مادربزرگم هشتادساله می‌شود.
+kühl | adj | cool | خنک | Am Abend ist es kühl. | It is cool in the evening. | عصر هوا خنک است.
+Juni | m | June | ژوئن | Im Juni sind die Tage lang. | The days are long in June. | در ژوئن روزها بلند هستند.
+scheinen | verb | to shine | تابیدن | Die Sonne scheint ins Zimmer. | The sun shines into the room. | آفتاب توی اتاق می‌تابد.
+im | prep | in the | در | Er wohnt im ersten Stock. | He lives on the first floor. | او در طبقهٔ اول زندگی می‌کند.
+November | m | November | نوامبر | Der November ist oft dunkel. | November is often dark. | نوامبر اغلب تاریک است.
+Grad | m | degree | درجه | Heute sind es nur fünf Grad. | It is only five degrees today. | امروز فقط پنج درجه است.
+Frühling | m | spring | بهار | Im Frühling werden die Bäume grün. | The trees turn green in spring. | بهار درخت‌ها سبز می‌شوند.
+Juli | m | July | ژوئیه | Im Juli habe ich Geburtstag. | My birthday is in July. | تولدم در ژوئیه است.
+Wind | m | wind | باد | Der Wind ist sehr stark. | The wind is very strong. | باد خیلی شدید است.
+neunzig | num | ninety | نود | Hier darf man nur neunzig fahren. | You may only drive ninety here. | اینجا فقط با سرعت نود می‌شود رانندگی کرد.
+ganz | adv | quite, very | کاملاً, خیلی | Das Wetter ist ganz schön. | The weather is quite nice. | هوا نسبتاً خوب است.
+April | m | April | آوریل | Im April regnet es oft. | It often rains in April. | در آوریل اغلب باران می‌بارد.
+Sommer | m | summer | تابستان | Der Sommer ist dieses Jahr heiß. | Summer is hot this year. | تابستان امسال گرم است.
+regnen | verb | to rain | باران باریدن | Es regnet seit drei Stunden. | It has been raining for three hours. | سه ساعت است که باران می‌بارد.
+Datum | n | date | تاریخ | Bitte schreiben Sie das Datum. | Please write the date. | لطفاً تاریخ را بنویسید.
+Dezember | m | December | دسامبر | Im Dezember kaufen wir Geschenke. | In December we buy presents. | در دسامبر هدیه می‌خریم.
+Winter | m | winter | زمستان | Der Winter dauert lange. | The winter lasts a long time. | زمستان طولانی است.

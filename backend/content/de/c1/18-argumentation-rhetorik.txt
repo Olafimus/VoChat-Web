@@ -1,0 +1,50 @@
+title: Rhetorik und gehobene Argumentation | Rhetoric and advanced argumentation | فن بیان و استدلال پیشرفته
+description: Du kannst Argumente prüfen, entkräften und präzise auf den Punkt bringen. | You can examine and refute arguments and state your point precisely. | می‌توانید استدلال‌ها را بسنجید، رد کنید و حرف خود را دقیق بیان کنید.
+== sentences
+Zunächst sollten wir den Sachverhalt sachlich darlegen. | First we should set out the facts objectively. | نخست باید اصل ماجرا را بی‌طرفانه شرح دهیم.
+Diese Binsenweisheit kann meine Bedenken nicht entkräften. | This truism cannot dispel my concerns. | این حرف بدیهی نگرانی‌های مرا برطرف نمی‌کند.
+Ich gebe zu bedenken, dass die Sache eine Kehrseite hat. | I would ask you to consider that the matter has a downside. | یادآوری می‌کنم که این موضوع روی دیگری هم دارد.
+Wer pauschalisiert, lässt wichtige Unterschiede außer Acht. | Anyone who generalizes ignores important differences. | کسی که کلی‌گویی می‌کند تفاوت‌های مهم را نادیده می‌گیرد.
+Sie führte triftige Gründe ins Feld und gewann an Überzeugungskraft. | She put forward compelling reasons and became more persuasive. | او دلایل محکمی آورد و سخنش قانع‌کننده‌تر شد.
+Um es auf den Punkt zu bringen: Wir stecken in einer Zwickmühle. | To put it in a nutshell: we are in a catch-22. | خلاصه‌اش این است که در تنگنا گیر کرده‌ایم.
+== words
+Sachverhalt | m | facts of the matter | اصل ماجرا, واقعیت امر | Der Sachverhalt ist komplizierter als gedacht. | The facts of the matter are more complicated than expected. | اصل ماجرا پیچیده‌تر از تصور است.
+strittig | adj | disputed, contentious | مورد اختلاف | Dieser Punkt ist unter Fachleuten noch strittig. | This point is still disputed among experts. | این نکته هنوز میان کارشناسان محل اختلاف است.
+Tragweite | f | implications, scope | ابعاد و پیامدها | Die Tragweite dieser Entscheidung war ihm nicht bewusst. | He was not aware of the implications of this decision. | از ابعاد این تصمیم آگاه نبود.
+darlegen | verb | to set out, to explain | شرح دادن | Bitte legen Sie Ihre Gründe schriftlich dar. | Please set out your reasons in writing. | لطفاً دلایل خود را کتباً شرح دهید.
+Trugschluss | m | fallacy | نتیجه‌گیری غلط, مغالطه | Zu meinen, teuer sei immer besser, ist ein Trugschluss. | Thinking that expensive is always better is a fallacy. | این تصور که گران همیشه بهتر است، مغالطه است.
+Floskel | f | empty phrase | عبارت کلیشه‌ای | Seine Antwort bestand nur aus höflichen Floskeln. | His answer consisted only of polite empty phrases. | پاسخش فقط تعارف‌های کلیشه‌ای بود.
+relativieren | verb | to qualify, to put into perspective | تعدیل کردن | Er musste seine Behauptung später relativieren. | He later had to qualify his claim. | بعداً مجبور شد ادعایش را تعدیل کند.
+Dilemma | n | dilemma | دوراهی | Die Regierung befindet sich in einem echten Dilemma. | The government is in a real dilemma. | دولت در یک دوراهی واقعی قرار دارد.
+haltlos | adj | unfounded | بی‌اساس | Die Vorwürfe erwiesen sich als völlig haltlos. | The accusations proved to be completely unfounded. | اتهامات کاملاً بی‌اساس از آب درآمد.
+Stellenwert | m | status, importance | جایگاه, اهمیت | Bildung hat in dieser Familie einen hohen Stellenwert. | Education has great importance in this family. | تحصیل در این خانواده جایگاه والایی دارد.
+suggerieren | verb | to suggest, to create the impression | القا کردن | Die Werbung suggeriert, dass Schönheit käuflich ist. | The advert suggests that beauty can be bought. | تبلیغ چنین القا می‌کند که زیبایی خریدنی است.
+Zweifelsfall | m | case of doubt | مورد تردید | Im Zweifelsfall sollten Sie lieber nachfragen. | If in doubt, you had better ask. | در صورت تردید بهتر است بپرسید.
+auf den Punkt bringen | expr | to sum up precisely | لُبّ مطلب را گفتن | Sie konnte das Problem in einem Satz auf den Punkt bringen. | She was able to sum up the problem in one sentence. | توانست لُبّ مشکل را در یک جمله بگوید.
+Widersprüchlichkeit | f | contradictoriness | تناقض | Die Widersprüchlichkeit seiner Aussagen fiel sofort auf. | The contradictoriness of his statements was immediately noticeable. | تناقض حرف‌هایش فوراً به چشم آمد.
+implizieren | verb | to imply | تلویحاً رساندن | Ihre Frage impliziert, dass wir versagt haben. | Your question implies that we have failed. | سؤال شما تلویحاً می‌گوید که ما شکست خورده‌ایم.
+Vorbehalt | m | reservation | قیدوشرط, تردید | Ich stimme zu, allerdings mit einem Vorbehalt. | I agree, though with one reservation. | موافقم، البته با یک قید.
+abwegig | adj | far-fetched, absurd | پرت, بی‌ربط | Der Gedanke ist gar nicht so abwegig. | The idea is not so far-fetched at all. | این فکر آن‌قدرها هم پرت نیست.
+Plattitüde | f | platitude | حرف پیش‌پاافتاده | Die Rede war voller Plattitüden. | The speech was full of platitudes. | سخنرانی پر از حرف‌های پیش‌پاافتاده بود.
+insinuieren | verb | to insinuate | به کنایه نسبت دادن | Willst du etwa insinuieren, ich hätte gelogen? | Are you insinuating that I lied? | یعنی می‌خواهی به کنایه بگویی که دروغ گفته‌ام؟
+Zirkelschluss | m | circular reasoning | استدلال دوری | Diese Begründung ist ein klassischer Zirkelschluss. | This reasoning is a classic case of circularity. | این دلیل‌آوری نمونه‌ی بارز استدلال دوری است.
+entkräften | verb | to refute, to invalidate | رد کردن, بی‌اعتبار کردن | Mit neuen Zahlen entkräftete er den Einwand. | With new figures he refuted the objection. | با آمار جدید آن ایراد را رد کرد.
+Gratwanderung | f | tightrope walk | راه رفتن روی لبه‌ی تیغ | Offene Kritik ohne Kränkung ist eine Gratwanderung. | Criticizing openly without hurting is a tightrope walk. | انتقاد صریح بدون رنجاندن مثل راه رفتن روی لبه‌ی تیغ است.
+konstatieren | verb | to state, to note | خاطرنشان کردن | Der Bericht konstatiert einen deutlichen Rückgang. | The report notes a marked decline. | گزارش از کاهشی محسوس خبر می‌دهد.
+Bedenken | n | concern, misgiving | ملاحظه, نگرانی | Gegen den Plan habe ich erhebliche Bedenken. | I have considerable misgivings about the plan. | درباره‌ی این طرح ملاحظات جدی دارم.
+ins Feld führen | expr | to put forward (an argument) | به‌عنوان دلیل مطرح کردن | Die Gegner führen vor allem die Kosten ins Feld. | Opponents mainly put forward the costs. | مخالفان بیش از همه هزینه‌ها را مطرح می‌کنند.
+Spitzfindigkeit | f | hair-splitting, quibble | موشکافیِ بیجا | Für solche Spitzfindigkeiten haben wir keine Zeit. | We have no time for such quibbles. | برای این مته به خشخاش گذاشتن‌ها وقت نداریم.
+zuspitzen | verb | to put pointedly | تند و برجسته بیان کردن | Um es zuzuspitzen: Ohne Reform geht nichts mehr. | To put it pointedly: nothing works without reform. | بی‌پرده بگویم: بدون اصلاح هیچ کاری پیش نمی‌رود.
+Zwickmühle | f | catch-22, quandary | تنگنا | Mit beiden Zusagen saß er in der Zwickmühle. | Having accepted both, he was in a quandary. | با هر دو قولی که داده بود در تنگنا گیر کرد.
+triftig | adj | valid, compelling | موجه, محکم | Er hatte einen triftigen Grund für sein Fehlen. | He had a valid reason for his absence. | برای غیبتش دلیل موجهی داشت.
+anmerken | verb | to remark, to add | یادآور شدن | Dazu möchte ich noch kurz etwas anmerken. | I would like to add a brief remark on that. | می‌خواهم در این باره نکته‌ی کوتاهی یادآور شوم.
+Überzeugungskraft | f | persuasiveness | قدرت اقناع | Ihren Argumenten fehlt es an Überzeugungskraft. | Your arguments lack persuasiveness. | استدلال‌های شما قدرت اقناع ندارد.
+in Abrede stellen | expr | to deny, to dispute | انکار کردن | Das Unternehmen stellt jede Schuld in Abrede. | The company denies any blame. | شرکت هرگونه تقصیر را انکار می‌کند.
+Binsenweisheit | f | truism | حرف بدیهی | Dass Schlaf gesund ist, ist eine Binsenweisheit. | That sleep is healthy is a truism. | این‌که خواب برای سلامتی خوب است حرفی بدیهی است.
+pauschalisieren | verb | to generalize sweepingly | کلی‌گویی کردن | Man darf hier nicht einfach pauschalisieren. | One must not simply generalize here. | اینجا نباید همین‌طور کلی‌گویی کرد.
+Kehrseite | f | downside, flip side | روی دیگر | Die Kehrseite des Erfolgs ist der ständige Druck. | The downside of success is the constant pressure. | روی دیگر موفقیت فشار دائمی است.
+zu bedenken geben | expr | to ask to consider | گوشزد کردن | Ich möchte zu bedenken geben, dass die Zeit drängt. | I would like you to consider that time is pressing. | می‌خواهم گوشزد کنم که وقت تنگ است.
+differenzieren | verb | to differentiate | تفکیک قائل شدن | Bei diesem Thema muss man genau differenzieren. | With this topic one has to differentiate carefully. | در این موضوع باید دقیق تفکیک قائل شد.
+außer Acht lassen | expr | to disregard | نادیده گرفتن | Diesen Aspekt darf man nicht außer Acht lassen. | This aspect must not be disregarded. | این جنبه را نباید نادیده گرفت.
+hieb- und stichfest | expr | watertight, irrefutable | محکم و بی‌چون‌وچرا | Sein Alibi ist hieb- und stichfest. | His alibi is watertight. | مدرک غیبتش از محل جرم بی‌چون‌وچراست.
+unstrittig | adj | undisputed | مسلّم, بی‌چون‌وچرا | Dass gehandelt werden muss, ist unstrittig. | It is undisputed that action is needed. | این‌که باید اقدام کرد مسلّم است.

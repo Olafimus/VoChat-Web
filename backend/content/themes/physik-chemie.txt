@@ -1,0 +1,41 @@
+group: natur
+title: Physik und Chemie | Physics and chemistry | فیزیک و شیمی
+description: Stoffe, Kräfte und typische Vorgänge im Labor und im Alltag. | Substances, forces and typical processes in the lab and at home. | مواد، نیروها و فرایندهای رایج در آزمایشگاه و زندگی.
+langs: de, en, fa, ja
+== words
+Stoff | m | B2 | substance | B2 | ماده | mādde | B1 | 物質 | ぶっしつ | N1
+Atom | n | B1 | atom | B2 | اتم | atom | B1 | 原子 | げんし | N1
+Molekül | n | B2 | molecule | B2 | مولکول | molekul | B2 | 分子 | ぶんし | N1
+Element | n | B2 | element | B2 | عنصر | onsor | B2 | 元素 | げんそ | N1
+Sauerstoff | m | B1 | oxygen | B1 | اکسیژن | oksižen | B1 | 酸素 | さんそ | N1
+Wasserstoff | m | B2 | hydrogen | B2 | هیدروژن | hidrožen | B2 | 水素 | すいそ | N1
+Kohlendioxid | n | B2 | carbon dioxide | B2 | دی‌اکسید کربن | di-oksid-e karbon | B2 | 二酸化炭素 | にさんかたんそ | N1
+Metall | n | B1 | metal | B1 | فلز | felez | B1 | 金属 | きんぞく | N2
+Säure | f | B2 | acid | B2 | اسید | asid | B2 | 酸 | さん | N1
+Flüssigkeit | f | B2 | liquid | B2 | مایع | māye' | B2 | 液体 | えきたい | N2
+Gas | n | B1 | gas | B1 | گاز | gāz | A2 | 気体 | きたい | N2
+fest | adj | B2 | solid | B2 | جامد | jāmed | B2 | 固体の | こたいの | N2
+schmelzen | verb | B1 | melt | B1 | ذوب شدن | zowb šodan | B2 | 溶ける | とける | N2
+gefrieren | verb | B2 | freeze | B1 | یخ بستن | yax bastan | B1 | 凍る | こおる | N2
+verdampfen | verb | C1 | evaporate | C1 | بخار شدن | boxār šodan | B2 | 蒸発する | じょうはつする | N1
+kondensieren | verb | C1 | condense | C1 | میعان یافتن | mey'ān yāftan | C2 | 凝結する | ぎょうけつする | N1
+sieden | verb | C1 | boil | B1 | جوشیدن | jušidan | B1 | 沸騰する | ふっとうする | N1
+auflösen | verb | B2 | dissolve | B2 | حل کردن | hal kardan | B1 | 溶かす | とかす | N2
+mischen | verb | B1 | mix | B1 | مخلوط کردن | maxlut kardan | B1 | 混ぜる | まぜる | N2
+reagieren | verb | B2 | react | B2 | واکنش دادن | vākoneš dādan | B2 | 反応する | はんのうする | N1
+brennen | verb | B1 | burn | B1 | سوختن | suxtan | B1 | 燃える | もえる | N3
+rosten | verb | B2 | rust | B2 | زنگ زدن | zang zadan | B2 | 錆びる | さびる | N1
+messen | verb | B1 | measure | B1 | اندازه گرفتن | andāze gereftan | B1 | 測る | はかる | N2
+wiegen | verb | A2 | weigh | B1 | وزن کردن | vazn kardan | B1 | 重さを量る | おもさをはかる | N2
+Kraft | f | B1 | force | B2 | نیرو | niru | B1 | 力 | ちから | N4
+Energie | f | B1 | energy | B1 | انرژی | enerži | B1 | エネルギー | エネルギー | N2
+Geschwindigkeit | f | B1 | speed | B1 | سرعت | sor'at | B1 | 速度 | そくど | N2
+Druck | m | B2 | pressure | B2 | فشار | fešār | B2 | 圧力 | あつりょく | N1
+Dichte | f | C1 | density | C1 | چگالی | čegāli | C1 | 密度 | みつど | N1
+Reibung | f | C1 | friction | C1 | اصطکاک | estekāk | C1 | 摩擦 | まさつ | N1
+Strom | m | B1 | electric current | B2 | جریان برق | jarayān-e barq | B2 | 電流 | でんりゅう | N1
+leiten | verb | C1 | conduct | C1 | رسانا بودن | resānā budan | C1 | 伝導する | でんどうする | N1
+Magnet | m | B1 | magnet | B1 | آهن‌ربا | āhanrobā | B1 | 磁石 | じしゃく | N1
+Schall | m | C1 | sound | A2 | صوت | sowt | C1 | 音波 | おんぱ | N1
+Versuch | m | B1 | experiment | B1 | آزمایش | āzmāyeš | B1 | 実験 | じっけん | N3
+Reagenzglas | n | C1 | test tube | C1 | لوله آزمایش | lule-ye āzmāyeš | B2 | 試験管 | しけんかん | N1

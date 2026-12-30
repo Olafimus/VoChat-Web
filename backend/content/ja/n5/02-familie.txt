@@ -1,0 +1,51 @@
+title: Familie und Menschen | Family and people | خانواده و آدم‌ها
+description: Du kannst über deine Familie erzählen und sagen, was du magst. | You can talk about your family and say what you like. | شما می‌توانید دربارهٔ خانوادهٔ خود صحبت کنید و بگویید چه چیزی را دوست دارید.
+grammar: masu
+== sentences
+私の家族は五人です。 | Meine Familie hat fünf Personen. | There are five people in my family.
+兄と姉がいます。 | Ich habe einen älteren Bruder und eine ältere Schwester. | I have an older brother and an older sister.
+両親は大阪に住んでいます。 | Meine Eltern wohnen in Osaka. | My parents live in Osaka.
+妹は犬が大好きです。 | Meine kleine Schwester liebt Hunde. | My little sister loves dogs.
+お母さんはお元気ですか。 | Geht es Ihrer Mutter gut? | Is your mother well?
+夏に子供が生まれます。 | Im Sommer wird ein Kind geboren. | A child will be born in summer.
+== words
+家族 | かぞく | noun | Familie | family | خانواده | 私の家族は元気です。 | Meiner Familie geht es gut. | My family is well.
+が | が | part | Subjektpartikel | subject marker | نشانهٔ فاعل | 家に犬がいます。 | Im Haus ist ein Hund. | There is a dog at home.
+兄 | あに | noun | mein älterer Bruder | my older brother | برادر بزرگترم | 兄は会社の人です。 | Mein älterer Bruder ist Angestellter. | My older brother works for a company.
+お母さん | おかあさん | noun | Mutter (höflich) | mother (polite) | مادر | お母さんは先生ですか。 | Ist deine Mutter Lehrerin? | Is your mother a teacher?
+好き | すき | adj | gern mögen | liked, to like | دوست‌داشتنی، دوست داشتن | 私は本が好きです。 | Ich mag Bücher. | I like books.
+住む | すむ | verb | wohnen | to live | زندگی کردن، ساکن بودن | 来年は東京に住みます。 | Nächstes Jahr wohne ich in Tokio. | I will live in Tokyo next year.
+弟 | おとうと | noun | jüngerer Bruder | younger brother | برادر کوچکتر | 弟は生徒です。 | Mein jüngerer Bruder ist Schüler. | My younger brother is a pupil.
+子供 | こども | noun | Kind | child | بچه | あそこに子供がいます。 | Dort drüben ist ein Kind. | There is a child over there.
+お父さん | おとうさん | noun | Vater (höflich) | father (polite) | پدر | お父さんのお仕事は何ですか。 | Was ist Ihr Vater von Beruf? | What is your father's job?
+を | を | part | Objektpartikel | object marker | نشانهٔ مفعول (را) | 父は本を読みます。 | Mein Vater liest Bücher. | My father reads books.
+若い | わかい | adj | jung | young | جوان | 母はまだ若いです。 | Meine Mutter ist noch jung. | My mother is still young.
+姉 | あね | noun | meine ältere Schwester | my older sister | خواهر بزرگترم | 姉は英語の先生です。 | Meine ältere Schwester ist Englischlehrerin. | My older sister is an English teacher.
+一人 | ひとり | noun | eine Person, allein | one person, alone | یک نفر، تنها | 弟は一人で寝ます。 | Mein kleiner Bruder schläft allein. | My little brother sleeps alone.
+男 | おとこ | noun | Mann | man | مرد | あの男の人は誰ですか。 | Wer ist der Mann dort? | Who is that man?
+に | に | part | in, nach, an | in, to, at | در، به | 母は今、家にいます。 | Meine Mutter ist jetzt zu Hause. | My mother is at home now.
+おばあさん | おばあさん | noun | Großmutter, alte Dame | grandmother, old woman | مادربزرگ، خانم سالمند | おばあさんはお茶が好きです。 | Die Großmutter mag Tee. | Grandmother likes tea.
+元気 | げんき | adj | gesund, munter | well, energetic | سرحال، سالم | 両親はとても元気です。 | Meinen Eltern geht es sehr gut. | My parents are very well.
+妹 | いもうと | noun | jüngere Schwester | younger sister | خواهر کوچکتر | 妹は五つです。 | Meine kleine Schwester ist fünf. | My little sister is five.
+結婚 | けっこん | noun | Heirat, Hochzeit | marriage | ازدواج | 姉は来年結婚します。 | Meine ältere Schwester heiratet nächstes Jahr. | My older sister will get married next year.
+女 | おんな | noun | Frau | woman | زن | あの女の人は先生です。 | Die Frau dort ist Lehrerin. | That woman is a teacher.
+お兄さん | おにいさん | noun | älterer Bruder (höflich) | older brother (polite) | برادر بزرگتر | お兄さんは学生ですか。 | Ist Ihr älterer Bruder Student? | Is your older brother a student?
+二人 | ふたり | noun | zwei Personen | two people | دو نفر | 子供は二人います。 | Ich habe zwei Kinder. | I have two children.
+両親 | りょうしん | noun | Eltern | parents | پدر و مادر | 両親は国にいます。 | Meine Eltern sind in der Heimat. | My parents are in my home country.
+かわいい | かわいい | adj | süß, niedlich | cute | ناز، بامزه | 妹の子供はかわいいです。 | Das Kind meiner Schwester ist süß. | My sister's child is cute.
+居る | いる | verb | da sein, es gibt (Lebewesen) | to be, to exist | بودن، وجود داشتن | 庭に猫がいます。 | Im Garten ist eine Katze. | There is a cat in the garden.
+お姉さん | おねえさん | noun | ältere Schwester (höflich) | older sister (polite) | خواهر بزرگتر | お姉さんはおいくつですか。 | Wie alt ist Ihre ältere Schwester? | How old is your older sister?
+誕生日 | たんじょうび | noun | Geburtstag | birthday | روز تولد | 私の誕生日は五月です。 | Mein Geburtstag ist im Mai. | My birthday is in May.
+伯父 | おじ | noun | Onkel (älter als die Eltern) | uncle | عمو، دایی | 伯父はアメリカに住んでいます。 | Mein Onkel wohnt in Amerika. | My uncle lives in America.
+男の子 | おとこのこ | noun | Junge | boy | پسربچه | あの男の子は元気です。 | Der Junge dort ist munter. | That boy is lively.
+嫌い | きらい | adj | nicht mögen | disliked, to dislike | متنفر، ناخوشایند | 弟は魚が嫌いです。 | Mein kleiner Bruder mag keinen Fisch. | My little brother dislikes fish.
+大人 | おとな | noun | Erwachsener | adult | بزرگسال | 兄はもう大人です。 | Mein älterer Bruder ist schon erwachsen. | My older brother is already an adult.
+一緒 | いっしょ | adv | zusammen | together | با هم | 友達と一緒に行きます。 | Ich gehe zusammen mit einem Freund. | I go together with a friend.
+伯母さん | おばさん | noun | Tante | aunt | عمه، خاله | 伯母さんは料理が好きです。 | Meine Tante kocht gern. | My aunt likes cooking.
+生まれる | うまれる | verb | geboren werden | to be born | به دنیا آمدن | 四月に弟が生まれます。 | Im April wird mein Bruder geboren. | My brother will be born in April.
+兄弟 | きょうだい | noun | Geschwister | siblings | خواهر و برادر | 兄弟は何人いますか。 | Wie viele Geschwister haben Sie? | How many siblings do you have?
+女の子 | おんなのこ | noun | Mädchen | girl | دختربچه | その女の子は五つです。 | Das Mädchen da ist fünf Jahre alt. | That girl is five years old.
+大好き | だいすき | adj | sehr mögen, lieben | to love, like very much | خیلی دوست داشتن | 私は母が大好きです。 | Ich habe meine Mutter sehr lieb. | I love my mother very much.
+奥さん | おくさん | noun | Ehefrau (eines anderen) | wife (someone else's) | همسر، خانم | 先生の奥さんは日本人です。 | Die Frau des Lehrers ist Japanerin. | The teacher's wife is Japanese.
+大勢 | おおぜい | noun | viele Menschen | many people | تعداد زیادی آدم | 公園に子供が大勢います。 | Im Park sind viele Kinder. | There are many children in the park.
+二十歳 | はたち | noun | zwanzig Jahre alt | twenty years old | بیست‌سالگی | 妹は今年二十歳です。 | Meine Schwester ist dieses Jahr zwanzig. | My sister is twenty this year.

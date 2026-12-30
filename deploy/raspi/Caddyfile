@@ -1,13 +1,21 @@
-# HTTPS für VoChat im LAN mit Caddys eigener lokaler CA.
-# Das Zertifikat ist nur gültig, wenn das Handy der CA vertraut (siehe README: root.crt installieren).
-{
-	local_certs
-	skip_install_trust
-	auto_https disable_redirects
-	# Aufruf per IP schickt kein SNI – dann trotzdem das Zertifikat für PI_HOST verwenden
-	default_sni {$PI_HOST}
+# Alle Apps auf dem Pi unter eigenen Namen, erreichbar nur im Tailnet (Caddy lauscht nur auf TAILSCALE_IP).
+# DNS: *.<DOMAIN> zeigt auf die Tailscale-IP des Pi. Ein Wildcard-Zertifikat von Let's Encrypt gilt für alle Apps.
+
+*.{$DOMAIN} {
+	tls {
+		dns cloudflare {$CF_API_TOKEN}
+	}
+	# Unbekannte Namen: Verbindung beenden
+	abort
 }
 
-{$PI_HOST} {
+vochat.{$DOMAIN} {
 	reverse_proxy web:80
 }
+
+games.{$DOMAIN} {
+	reverse_proxy host.docker.internal:8080
+}
+
+# Weitere App: Block kopieren, Name und Port auf dem Pi anpassen, dann
+#   docker compose --profile https up -d --force-recreate caddy

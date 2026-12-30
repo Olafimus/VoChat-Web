@@ -1,0 +1,54 @@
+title: Eigenschaften und Zustände | Qualities and states | ویژگی‌ها و حالت‌ها
+description: Du kannst Dinge beurteilen und Unterschiede und Gemeinsamkeiten benennen. | You can judge things and describe differences and similarities. | شما می‌توانید چیزها را ارزیابی کنید و تفاوت‌ها و شباهت‌ها را بیان کنید.
+== sentences
+この二つの言葉は、意味が微妙に異なります。 | Diese beiden Wörter unterscheiden sich in der Bedeutung ein wenig. | These two words differ subtly in meaning.
+この説明は単純で、とても明確です。 | Diese Erklärung ist einfach und sehr eindeutig. | This explanation is simple and very clear.
+参加することは可能ですが、簡単ではありません。 | Eine Teilnahme ist möglich, aber nicht leicht. | Taking part is possible, but not easy.
+貴重な時間を無駄にしないでください。 | Verschwenden Sie nicht Ihre kostbare Zeit. | Please do not waste your precious time.
+すべての人に平等な機会を与えることは重要です。 | Es ist wichtig, allen Menschen gleiche Chancen zu geben. | It is important to give everyone equal opportunities.
+生活が安定すると、不平を言う人も減ります。 | Wenn das Leben stabil ist, klagen auch weniger Leute. | When life is stable, fewer people complain.
+== words
+可能 | かのう | adj | möglich | possible | ممکن | インターネットで予約することも可能です。 | Eine Reservierung über das Internet ist auch möglich. | Booking online is also possible.
+違い | ちがい | noun | Unterschied | difference | تفاوت, فرق | この二つの違いは何ですか。 | Was ist der Unterschied zwischen diesen beiden? | What is the difference between these two?
+貴重 | きちょう | adj | wertvoll, kostbar | precious, valuable | باارزش, گران‌بها | 貴重な経験をさせていただきました。 | Ich durfte eine wertvolle Erfahrung machen. | I was given a valuable experience.
+平均 | へいきん | noun | Durchschnitt | average | میانگین | 私は一日平均七時間寝ます。 | Ich schlafe durchschnittlich sieben Stunden am Tag. | I sleep seven hours a day on average.
+不 | ふ | prefix | un-, nicht- | un-, non- | نا-, غیر- | 説明が不十分で、よく分かりません。 | Die Erklärung ist unzureichend, ich verstehe sie nicht recht. | The explanation is insufficient, so I do not really understand it.
+適切 | てきせつ | adj | angemessen, passend | appropriate, suitable | مناسب, درست | 医者は適切な薬を出してくれました。 | Der Arzt hat mir das passende Medikament gegeben. | The doctor gave me the appropriate medicine.
+硬い | かたい | adj | hart | hard, tough | سفت, سخت | このパンは硬くて食べにくいです。 | Dieses Brot ist hart und schwer zu essen. | This bread is hard and difficult to eat.
+単位 | たんい | noun | Einheit, Studienpunkt | unit, credit | واحد | 卒業するには単位が足りません。 | Zum Abschluss fehlen mir Studienpunkte. | I do not have enough credits to graduate.
+不自由 | ふじゆう | adj | eingeschränkt, unbequem | inconvenient, restricted | محدود, دچار سختی | 車がなくても、生活に不自由はありません。 | Auch ohne Auto fehlt es mir im Alltag an nichts. | Even without a car, I have no trouble in daily life.
+等しい | ひとしい | adj | gleich | equal | برابر, مساوی | この二つの辺の長さは等しいです。 | Diese beiden Seiten sind gleich lang. | These two sides are equal in length.
+異常 | いじょう | adj | ungewöhnlich, abnormal | abnormal, unusual | غیرعادی | 今年の暑さは異常です。 | Die Hitze dieses Jahr ist nicht normal. | This year's heat is abnormal.
+困難 | こんなん | adj | schwierig | difficult | دشوار | 雪で、駅まで歩くのは困難でした。 | Wegen des Schnees war es schwer, zum Bahnhof zu laufen. | Because of the snow it was difficult to walk to the station.
+全 | ぜん | prefix | ganz, alle | all, whole | کل, تمام | この町は全世界に知られています。 | Diese Stadt ist auf der ganzen Welt bekannt. | This town is known all over the world.
+明かり | あかり | noun | Licht, Lampenschein | light | نور, روشنایی | 部屋の明かりがまだついています。 | Im Zimmer brennt noch Licht. | The light in the room is still on.
+単なる | たんなる | det | bloß, reine | mere, simple | صرفاً یک, محض | それは単なるうわさです。 | Das ist bloß ein Gerücht. | That is just a rumour.
+主要 | しゅよう | adj | wichtigste, Haupt- | main, principal | اصلی, عمده | 米はこの国の主要な食べ物です。 | Reis ist das Hauptnahrungsmittel dieses Landes. | Rice is the staple food of this country.
+同様 | どうよう | adj | gleich, ebenso | same, similar | همانند, همین‌طور | 私も彼と同様に考えています。 | Ich denke genauso wie er. | I think the same way he does.
+無し | なし | noun | ohne, nichts | without, none | بدون, هیچ | 今日の宿題は無しです。 | Heute gibt es keine Hausaufgaben. | There is no homework today.
+詳しい | くわしい | adj | ausführlich, bewandert | detailed, knowledgeable | مفصل, وارد | 詳しいことは後で説明します。 | Die Einzelheiten erkläre ich später. | I will explain the details later.
+適度 | てきど | adj | maßvoll | moderate | متعادل, به‌اندازه | 適度な運動は体にいいです。 | Maßvolle Bewegung ist gut für den Körper. | Moderate exercise is good for the body.
+公平 | こうへい | adj | fair, gerecht | fair, impartial | منصفانه | 先生は生徒を公平に扱います。 | Der Lehrer behandelt die Schüler gerecht. | The teacher treats the pupils fairly.
+可 | か | noun | zulässig, erlaubt | acceptable, allowed | مجاز | このアパートはペット可です。 | In dieser Wohnung sind Haustiere erlaubt. | Pets are allowed in this flat.
+共通 | きょうつう | noun | Gemeinsamkeit | common, shared | مشترک | 二人には共通の趣味があります。 | Die beiden haben ein gemeinsames Hobby. | The two of them share a hobby.
+差 | さ | noun | Unterschied, Differenz | difference, gap | اختلاف, فاصله | 昼と夜の温度の差が大きいです。 | Der Temperaturunterschied zwischen Tag und Nacht ist groß. | There is a big temperature difference between day and night.
+容易 | ようい | adj | leicht, einfach | easy | آسان | この問題を解決するのは容易ではありません。 | Dieses Problem zu lösen ist nicht leicht. | Solving this problem is not easy.
+違いない | ちがいない | expr | sicher, zweifellos | must be, no doubt | بی‌شک, حتماً | あれは彼の車に違いない。 | Das ist sicher sein Auto. | That must be his car.
+平ら | たいら | adj | eben, flach | flat, level | صاف, هموار | 平らな場所にテントを立てました。 | Ich habe das Zelt auf einer ebenen Stelle aufgebaut. | I put up the tent on flat ground.
+明らか | あきらか | adj | offensichtlich, klar | obvious, clear | آشکار, روشن | これは明らかな間違いです。 | Das ist ein offensichtlicher Fehler. | This is an obvious mistake.
+等 | など | noun | und so weiter | and so on, et cetera | و غیره, و مانند آن | 申し込みには名前、住所等が必要です。 | Für die Anmeldung braucht man Name, Adresse und so weiter. | To apply you need your name, address and so on.
+不可 | ふか | noun | nicht erlaubt | not allowed | غیرمجاز | 試験中の電話の使用は不可です。 | Während der Prüfung ist das Telefonieren nicht erlaubt. | Phone use during the exam is not allowed.
+同一 | どういつ | adj | ein und derselbe, identisch | identical, same | یکسان, همان | この二つの事件の犯人は同一人物です。 | Der Täter ist in beiden Fällen dieselbe Person. | The culprit in both cases is the same person.
+単に | たんに | adv | nur, lediglich | simply, merely | صرفاً, فقط | 単に忘れていただけです。 | Ich hatte es schlicht vergessen. | I had simply forgotten.
+重要 | じゅうよう | adj | wichtig | important | مهم | 今日は重要な会議があります。 | Heute gibt es eine wichtige Besprechung. | There is an important meeting today.
+どんな | どんな | det | was für ein, welche Art | what kind of | چه جور | どんな音楽が好きですか。 | Was für Musik mögen Sie? | What kind of music do you like?
+安定 | あんてい | noun | Stabilität | stability | ثبات, پایداری | 安定した仕事を探しています。 | Ich suche eine sichere Arbeitsstelle. | I am looking for a stable job.
+単純 | たんじゅん | adj | einfach, simpel | simple | ساده | これは単純な計算です。 | Das ist eine einfache Rechnung. | This is a simple calculation.
+適する | てきする | verb | sich eignen | to be suitable | مناسب بودن | この土は野菜作りに適しています。 | Dieser Boden eignet sich für den Gemüseanbau. | This soil is suitable for growing vegetables.
+明確 | めいかく | adj | klar, eindeutig | clear, definite | واضح, مشخص | 目的を明確にしてください。 | Legen Sie den Zweck bitte klar fest. | Please make the purpose clear.
+無 | む | noun | Nichts | nothing, zero | هیچ, نیستی | 努力が無になりました。 | Die ganze Mühe war umsonst. | All the effort came to nothing.
+平等 | びょうどう | adj | gleichberechtigt, gleich | equal | برابر, یکسان | 法律の前では、みんな平等です。 | Vor dem Gesetz sind alle gleich. | Everyone is equal before the law.
+異なる | ことなる | verb | sich unterscheiden, verschieden sein | to differ | متفاوت بودن | 国によって習慣が異なります。 | Die Bräuche sind je nach Land verschieden. | Customs differ from country to country.
+不平 | ふへい | noun | Klage, Unzufriedenheit | complaint, grievance | گله, شکایت | 彼はいつも不平ばかり言っています。 | Er beschwert sich ständig. | He is always complaining.
+無駄 | むだ | adj | nutzlos, verschwendet | useless, wasteful | بیهوده, هدررفته | それは時間の無駄です。 | Das ist Zeitverschwendung. | That is a waste of time.
+微妙 | びみょう | adj | fein, heikel | subtle, delicate | ظریف, جزئی | 二つの色には微妙な違いがあります。 | Zwischen den beiden Farben gibt es einen feinen Unterschied. | There is a subtle difference between the two colours.

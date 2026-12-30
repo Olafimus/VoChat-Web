@@ -1,0 +1,28 @@
+{"id":"ezafe","topic":"particle",
+"title":{"de":"Ezafe: Wörter verbinden","en":"Ezafe: linking words"},
+"summary":{"de":"Du verbindest Nomen mit Adjektiv oder Besitzer: mein Name, großes Haus.","en":"You link nouns to adjectives or owners: my name, big house."},
+"blocks":[
+{"type":"text","text":{"de":"Die **Ezafe** ist ein kurzes **-e**, das zwischen zwei zusammengehörige Wörter kommt. Sie steht nach dem Hauptwort: erst das Ding, dann die Beschreibung oder der Besitzer. Meist wird sie nicht geschrieben.","en":"The **ezafe** is a short **-e** between two words that belong together. It comes after the main noun: first the thing, then the description or the owner. It is usually not written."}},
+{"type":"table","head":[{"de":"Persisch","en":"Persian"},{"de":"Umschrift","en":"Romanization"},{"de":"Bedeutung","en":"Meaning"}],"rows":[["کتابِ من","ketāb-e man",{"de":"mein Buch","en":"my book"}],["خانه‌ی بزرگ","xāne-ye bozorg",{"de":"ein/das große Haus","en":"the big house"}],["پای من","pā-ye man",{"de":"mein Fuß","en":"my foot"}],["شهرِ تهران","šahr-e tehrān",{"de":"die Stadt Teheran","en":"the city of Tehran"}]]},
+{"type":"text","text":{"de":"Nach einem Vokal wird die Ezafe zu **-ye** und wird geschrieben: nach ا und و als ی (پای, موی), nach ـه meist als ـه‌ی (خانه‌ی).","en":"After a vowel the ezafe becomes **-ye** and is written: after ا and و as ی (پای, موی), after ـه usually as ـه‌ی (خانه‌ی)."}},
+{"type":"examples","items":[
+{"text":"اسم**ِ** من سارا است.","reading":"esm-e man sārā ast","de":"Mein Name ist Sara.","en":"My name is Sara."},
+{"text":"این **خانه‌ی** بزرگ است.","reading":"in xāne-ye bozorg ast","de":"Das ist ein großes Haus.","en":"This is a big house."},
+{"text":"کیف**ِ** مادرم قرمز است.","reading":"kif-e mādaram qermez ast","de":"Die Tasche meiner Mutter ist rot.","en":"My mother's bag is red."},
+{"text":"من **هوای** سرد دوست دارم.","reading":"man havā-ye sard dust dāram","de":"Ich mag kaltes Wetter.","en":"I like cold weather."},
+{"text":"**دوستِ** خوب من اینجا است.","reading":"dust-e xub-e man injā ast","de":"Mein guter Freund ist hier.","en":"My good friend is here."}]},
+{"type":"tip","text":{"de":"Die Reihenfolge ist anders als im Deutschen: کتابِ خوب = Buch gutes. Mehrere Ezafen hintereinander sind normal: دوستِ خوبِ من.","en":"The order differs from English: کتابِ خوب = book good. Several ezafes in a row are normal: دوستِ خوبِ من."}}
+],
+"exercises":[
+{"type":"choice","q":"اسم___ من علی است.","options":["ها","م","ی","ِ"],"answer":3,"tr":{"de":"Mein Name ist Ali.","en":"My name is Ali."},"why":{"de":"Zwischen اسم und من steht die Ezafe -e.","en":"The ezafe -e stands between اسم and من."}},
+{"type":"choice","q":"خانه___ بزرگ","options":["ا","‌ی","ِ","ی"],"answer":1,"tr":{"de":"das große Haus","en":"the big house"},"why":{"de":"Nach ـه schreibt man ‌ی.","en":"After ـه you write ‌ی."}},
+{"type":"choice","q":{"de":"«mein Buch» heißt ___.","en":"«my book» is ___."},"options":["من‌ِ کتاب","من کتاب","کتابی من","کتابِ من"],"answer":3,"tr":{"de":"mein Buch","en":"my book"},"why":{"de":"Erst das Ding, dann der Besitzer, mit Ezafe.","en":"First the thing, then the owner, with ezafe."}},
+{"type":"choice","q":{"de":"«das rote Auto» heißt ___.","en":"«the red car» is ___."},"options":["ماشین قرمزی است","قرمزِ ماشین","ماشینِ قرمز","قرمز ماشین"],"answer":2,"tr":{"de":"das rote Auto","en":"the red car"}},
+{"type":"choice","q":"پا___ من درد می‌کند.","options":["‌ی","ه","ِ","ی"],"answer":3,"tr":{"de":"Mein Fuß tut weh.","en":"My foot hurts."},"why":{"de":"Nach ا wird die Ezafe als ی geschrieben: پای من.","en":"After ا the ezafe is written ی: پای من."}},
+{"type":"choice","q":"دوست___ خوب من","options":["‌ی","ی","ها","ِ"],"answer":3,"tr":{"de":"mein guter Freund","en":"my good friend"},"why":{"de":"Nach einem Konsonanten spricht man -e.","en":"After a consonant you say -e."}},
+{"type":"choice","q":{"de":"«kaltes Wasser» heißt ___.","en":"«cold water» is ___."},"options":["سردِ آب","سرد آب","آب سردی است","آبِ سرد"],"answer":3,"tr":{"de":"kaltes Wasser","en":"cold water"}},
+{"type":"type","q":"هوا___ سرد","answers":["ی"],"tr":{"de":"das kalte Wetter (Ezafe nach ا)","en":"the cold weather (ezafe after ا)"}},
+{"type":"type","q":"___ مادرم بزرگ است.","answers":["خانه‌ی","خانه ی","خانه","خانۀ"],"tr":{"de":"Das Haus meiner Mutter ist groß. (خانه mit Ezafe)","en":"My mother’s house is big. (خانه with ezafe)"}},
+{"type":"order","parts":["اسمِ","من","سارا","است"],"tr":{"de":"Mein Name ist Sara.","en":"My name is Sara."}},
+{"type":"order","parts":["این","خانه‌ی","بزرگ","است"],"tr":{"de":"Das ist ein großes Haus.","en":"This is a big house."}}
+]}

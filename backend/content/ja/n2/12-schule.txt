@@ -1,0 +1,49 @@
+title: Schule und Unterricht | School and lessons | مدرسه و درس
+description: Du kannst über Schulalltag, Fächer, Prüfungen und Noten sprechen. | You can talk about school life, subjects, exams and grades. | شما می‌توانید درباره‌ی زندگی مدرسه، درس‌ها، امتحان و نمره حرف بزنید.
+== sentences
+時間割を見ると、午後は理科と算数があります。 | Laut Stundenplan habe ich nachmittags Naturkunde und Rechnen. | According to the timetable I have science and arithmetic in the afternoon.
+小学生が遠足で工場を見学します。 | Grundschüler besichtigen beim Ausflug eine Fabrik. | Primary school pupils tour a factory on their outing.
+満点を取るために、毎晩自習しています。 | Um die volle Punktzahl zu erreichen, lerne ich jeden Abend selbst. | I study on my own every night to get full marks.
+寮の後輩に勉強を教えます。 | Ich helfe den jüngeren Mitbewohnern im Wohnheim beim Lernen. | I help the younger students in the dorm study.
+下書きを直してから、清書します。 | Ich verbessere den Entwurf und schreibe ihn dann ins Reine. | I correct the draft and then make a clean copy.
+講師の採点は少し厳しいです。 | Der Dozent bewertet etwas streng. | The lecturer marks a bit strictly.
+== words
+校舎 | こうしゃ | noun | Schulgebäude | school building | ساختمان مدرسه | 新しい校舎が建ちました。 | Ein neues Schulgebäude ist entstanden. | A new school building has been built.
+算盤 | そろばん | noun | Abakus | abacus | چرتکه | 子どもの時、算盤を習いました。 | Als Kind habe ich das Rechnen mit dem Abakus gelernt. | As a child I learned the abacus.
+教わる | おそわる | verb | unterrichtet werden, lernen von | to be taught | یاد گرفتن (از کسی) | 祖母に料理を教わりました。 | Das Kochen habe ich von meiner Großmutter gelernt. | I learned cooking from my grandmother.
+落第 | らくだい | noun | Durchfallen, Sitzenbleiben | failing (an exam or year) | رد شدن، مردودی | 勉強しないと落第しますよ。 | Wenn du nicht lernst, fällst du durch. | If you don't study, you will fail.
+時間割 | じかんわり | noun | Stundenplan | timetable | برنامه‌ی درسی | 来週の時間割が変わります。 | Der Stundenplan ändert sich nächste Woche. | Next week's timetable changes.
+幼稚園 | ようちえん | noun | Kindergarten | kindergarten | کودکستان | 娘は幼稚園に通っています。 | Meine Tochter geht in den Kindergarten. | My daughter goes to kindergarten.
+点数 | てんすう | noun | Punktzahl | score, marks | نمره | テストの点数が上がりました。 | Meine Testpunktzahl ist gestiegen. | My test score has gone up.
+学級 | がっきゅう | noun | Schulklasse | class | کلاس (گروه دانش‌آموزان) | この学級には三十人います。 | In dieser Klasse sind dreißig Schüler. | There are thirty pupils in this class.
+遠足 | えんそく | noun | Schulausflug | school outing | اردوی یک‌روزه | 明日の遠足が楽しみです。 | Ich freue mich auf den Ausflug morgen. | I am looking forward to tomorrow's outing.
+教養 | きょうよう | noun | Bildung | culture, education | فرهیختگی | 彼は教養のある人です。 | Er ist ein gebildeter Mensch. | He is a cultivated person.
+受験 | じゅけん | noun | Ablegen einer Aufnahmeprüfung | taking an entrance exam | شرکت در کنکور | 兄は大学を受験します。 | Mein Bruder macht die Aufnahmeprüfung für die Universität. | My brother is taking the university entrance exam.
+習字 | しゅうじ | noun | Schönschreiben | calligraphy practice | مشق خوش‌نویسی | 毎週、習字を習っています。 | Ich nehme jede Woche Schreibunterricht. | I take calligraphy lessons every week.
+学年 | がくねん | noun | Jahrgangsstufe, Schuljahr | school year, grade | پایه‌ی تحصیلی | あなたは何学年ですか。 | In welcher Jahrgangsstufe bist du? | What grade are you in?
+写生 | しゃせい | noun | Zeichnen nach der Natur | sketching from life | طراحی از طبیعت | 公園で花の写生をしました。 | Ich habe im Park Blumen nach der Natur gezeichnet. | I sketched flowers in the park.
+上級 | じょうきゅう | noun | Oberstufe, Fortgeschrittenenniveau | advanced level | سطح پیشرفته | 来月から上級のクラスに入ります。 | Ab nächstem Monat bin ich im Fortgeschrittenenkurs. | From next month I will be in the advanced class.
+理科 | りか | noun | Naturkunde | science | علوم | 理科の実験はおもしろいです。 | Experimente in Naturkunde sind spannend. | Science experiments are interesting.
+実習 | じっしゅう | noun | Praktikum, praktische Übung | practical training | کارآموزی | 看護の学生が病院で実習します。 | Pflegeschüler absolvieren ein Praktikum im Krankenhaus. | Nursing students do practical training at the hospital.
+寮 | りょう | noun | Wohnheim | dormitory | خوابگاه | 大学の寮に住んでいます。 | Ich wohne im Studentenwohnheim. | I live in the university dorm.
+学力 | がくりょく | noun | schulisches Leistungsniveau | academic ability | توان تحصیلی | 子どもの学力を調べます。 | Man prüft den Leistungsstand der Kinder. | They assess the children's academic ability.
+零点 | れいてん | noun | null Punkte | zero marks | نمره‌ی صفر | 名前を書かないと零点になります。 | Ohne Namen gibt es null Punkte. | Without your name you get zero.
+書取 | かきとり | noun | Diktat | dictation | املا | 国語で漢字の書取をします。 | Im Japanischunterricht schreiben wir ein Kanji-Diktat. | We do a kanji dictation in Japanese class.
+校庭 | こうてい | noun | Schulhof | schoolyard | حیاط مدرسه | 子どもが校庭で遊んでいます。 | Die Kinder spielen auf dem Schulhof. | The children are playing in the schoolyard.
+課程 | かてい | noun | Studiengang, Lehrplan | course, curriculum | دوره‌ی تحصیلی | 姉は博士課程で学んでいます。 | Meine Schwester studiert im Doktorandenprogramm. | My sister is in a doctoral course.
+下書き | したがき | noun | Entwurf, Konzept | draft | پیش‌نویس | 手紙の下書きをします。 | Ich setze einen Entwurf für den Brief auf. | I write a draft of the letter.
+高等 | こうとう | adj | höher, gehoben | high-level, advanced | عالی، سطح بالا | 兄は高等な数学を勉強しています。 | Mein Bruder lernt höhere Mathematik. | My brother is studying advanced mathematics.
+稽古 | けいこ | noun | Übung (Künste, Sport) | practice, lesson | تمرین (هنر یا ورزش) | 週に一回、ピアノの稽古があります。 | Einmal pro Woche habe ich Klavierunterricht. | I have a piano lesson once a week.
+小学生 | しょうがくせい | noun | Grundschüler | primary school pupil | دانش‌آموز دبستان | 弟はまだ小学生です。 | Mein Bruder ist noch Grundschüler. | My brother is still in primary school.
+絵の具 | えのぐ | noun | Malfarben | paints | رنگ نقاشی | 絵の具で海をかきます。 | Ich male das Meer mit Farben. | I paint the sea with paints.
+見学 | けんがく | noun | Besichtigung zum Lernen | study visit | بازدید آموزشی | 工場の見学は楽しかったです。 | Die Fabrikbesichtigung hat Spaß gemacht. | The factory tour was fun.
+初級 | しょきゅう | noun | Anfängerstufe | beginner level | سطح مبتدی | この本は初級の学生向けです。 | Dieses Buch ist für Anfänger gedacht. | This book is for beginners.
+採点 | さいてん | noun | Benotung, Korrektur | marking, grading | تصحیح و نمره‌دهی | 先生はテストの採点をしています。 | Der Lehrer korrigiert die Tests. | The teacher is marking the tests.
+在学 | ざいがく | noun | Eingeschriebensein | being enrolled | مشغول به تحصیل بودن | 在学中に日本へ行きたいです。 | Während der Schulzeit möchte ich nach Japan. | I want to go to Japan while still a student.
+清書 | せいしょ | noun | Reinschrift | clean copy | پاک‌نویس | 作文を清書して出します。 | Ich schreibe den Aufsatz ins Reine und gebe ihn ab. | I make a clean copy of the essay and hand it in.
+学科 | がっか | noun | Fachbereich, Fach | department, subject | رشته، گروه درسی | 大学で何の学科に入りましたか。 | In welchen Fachbereich sind Sie eingetreten? | Which department did you enter at university?
+後輩 | こうはい | noun | Jüngerer (Schule, Firma) | junior | سال‌پایینی | 後輩が入って、うれしいです。 | Ich freue mich, dass Jüngere dazugekommen sind. | I am glad that some juniors have joined.
+算数 | さんすう | noun | Rechnen | arithmetic | حساب | 息子は算数がきらいです。 | Mein Sohn mag Rechnen nicht. | My son dislikes arithmetic.
+満点 | まんてん | noun | volle Punktzahl | full marks | نمره‌ی کامل | 漢字のテストで満点を取りました。 | Ich habe im Kanji-Test die volle Punktzahl erreicht. | I got full marks on the kanji test.
+自習 | じしゅう | noun | Selbststudium | self-study | مطالعه‌ی فردی | 図書館で静かに自習します。 | Ich lerne still in der Bibliothek. | I study quietly by myself in the library.
+講師 | こうし | noun | Dozent, Lehrbeauftragter | lecturer, instructor | مدرس | 講師の説明はわかりやすいです。 | Die Erklärungen des Dozenten sind verständlich. | The lecturer's explanations are easy to follow.

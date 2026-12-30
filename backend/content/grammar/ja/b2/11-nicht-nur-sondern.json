@@ -1,0 +1,28 @@
+{"id":"nicht-nur-sondern","topic":"form",
+"title":{"de":"Nicht nur, sondern auch: ～ばかりか, ～のみならず, ～はもとより","en":"Not only but also: ～ばかりか, ～のみならず, ～はもとより"},
+"summary":{"de":"Du kannst Aufzählungen steigern, im Gespräch wie in der Schriftsprache.","en":"You can build up lists, in conversation and in formal writing."},
+"blocks":[
+{"type":"text","text":{"de":"**～ばかりか** heißt „nicht nur …, sondern sogar“, oft mit Überraschung. **～のみならず** ist die schriftsprachliche Form von だけでなく. **～はもとより** heißt „ganz zu schweigen von / selbstverständlich …, aber auch“.","en":"**～ばかりか** means 'not only … but even', often with surprise. **～のみならず** is the written form of だけでなく. **～はもとより** means '… goes without saying, and also'."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Anschluss","en":"Attaches to"},{"de":"Stil","en":"Style"}],"rows":[
+["～ばかりか",{"de":"Nomen; Verb/Adjektiv wie vor Nomen","en":"noun; verb/adj as before a noun"},{"de":"neutral","en":"neutral"}],
+["～のみならず",{"de":"Nomen; Verb; である","en":"noun; verb; である"},{"de":"schriftlich","en":"written"}],
+["～はもとより","N",{"de":"förmlich","en":"formal"}],
+["～はもちろん","N",{"de":"alltäglich","en":"everyday"}]]},
+{"type":"examples","items":[
+{"text":"彼は遅刻した**ばかりか**、宿題も忘れた。","reading":"かれはちこくしたばかりか、しゅくだいもわすれた。","de":"Er kam nicht nur zu spät, er hatte auch die Hausaufgaben vergessen.","en":"Not only was he late, he also forgot his homework."},
+{"text":"その歌手は日本**のみならず**、海外でも人気がある。","reading":"そのかしゅはにほんのみならず、かいがいでもにんきがある。","de":"Die Sängerin ist nicht nur in Japan, sondern auch im Ausland beliebt.","en":"The singer is popular not only in Japan but also abroad."},
+{"text":"この町は観光客**のみならず**、住民にも便利だ。","reading":"このまちはかんこうきゃくのみならず、じゅうみんにもべんりだ。","de":"Die Stadt ist nicht nur für Touristen, sondern auch für Einwohner praktisch.","en":"The town is convenient not only for tourists but also for residents."},
+{"text":"平日**はもとより**、休日も営業しています。","reading":"へいじつはもとより、きゅうじつもえいぎょうしています。","de":"Wir haben werktags und auch an Feiertagen geöffnet.","en":"We are open on weekdays and, of course, on holidays too."},
+{"text":"彼女は英語**はもとより**、中国語も話せる。","reading":"かのじょはえいごはもとより、ちゅうごくごもはなせる。","de":"Sie spricht selbstverständlich Englisch und auch Chinesisch.","en":"She speaks not only English, of course, but Chinese too."}]},
+{"type":"tip","text":{"de":"Im zweiten Teil steht meist **も** oder **まで**. Bei な-Adjektiven: 便利なばかりか; bei Nomen: 雨ばかりか.","en":"The second part usually contains **も** or **まで**. With na-adjectives: 便利なばかりか; with nouns: 雨ばかりか."}}],
+"exercises":[
+{"type":"choice","q":"このパソコンは軽い___、値段も安い。","options":["どころで","ばかりか","はもとより","ものの"],"answer":1,"tr":{"de":"Der Computer ist nicht nur leicht, sondern auch billig.","en":"This computer is not only light but also cheap."}},
+{"type":"choice","q":"環境問題は一国___、世界全体の課題である。","options":["のみならず","のわりに","に反して","をはじめ"],"answer":0,"tr":{"de":"Umweltprobleme betreffen nicht nur ein Land, sondern die ganze Welt.","en":"Environmental problems are a task not only for one country but for the whole world."}},
+{"type":"choice","q":"会場の準備は___もとより、片づけも手伝います。","options":["を","が","は","で"],"answer":2,"tr":{"de":"Ich helfe natürlich beim Aufbau und auch beim Aufräumen.","en":"I will help with setting up, of course, and with clearing away."}},
+{"type":"choice","q":"あの店は味が悪いばかり___、店員の態度もひどい。","options":["に","で","と","か"],"answer":3,"tr":{"de":"Das Lokal schmeckt nicht nur schlecht, auch das Personal ist unmöglich.","en":"Not only is the food bad there, the staff are awful too."},"why":{"de":"ばかりに hieße „nur weil“.","en":"ばかりに would mean 'just because'."}},
+{"type":"choice","q":"この辞書は学生___もとより、社会人にも役立つ。","options":["のみ","はや","はもちろん","は"],"answer":3,"tr":{"de":"Das Wörterbuch nützt Studierenden und auch Berufstätigen.","en":"This dictionary helps students and working adults alike."},"why":{"de":"N はもとより.","en":"N はもとより."}},
+{"type":"choice","q":"彼は仕事ができる___、性格もいい。","options":["のみならず","はもとより","だけあり","どころか"],"answer":0,"tr":{"de":"Er ist nicht nur tüchtig, sondern auch nett.","en":"He is not only capable but also good-natured."},"why":{"de":"はもとより folgt nicht direkt auf ein Verb.","en":"はもとより does not follow a verb directly."}},
+{"type":"type","q":"子ども___ならず、大人もこのアニメに夢中だ。","answers":["のみ"],"tr":{"de":"Nicht nur Kinder, auch Erwachsene sind von dem Anime begeistert.","en":"Not only children but also adults are hooked on this anime."}},
+{"type":"type","q":"雨ばかり___、風も強くなってきた。","answers":["か","でなく"],"tr":{"de":"Nicht nur Regen, nun frischt auch der Wind auf.","en":"Not just rain, the wind is picking up too."}},
+{"type":"order","parts":["地震で","家が","壊れたばかりか、","仕事も","失った。"],"tr":{"de":"Durch das Beben verlor er nicht nur sein Haus, sondern auch die Arbeit.","en":"The quake cost him not only his house but also his job."}},
+{"type":"order","parts":["この大学は","研究は","もとより、","教育にも","力を入れている。"],"tr":{"de":"Diese Universität legt neben der Forschung auch Wert auf die Lehre.","en":"This university puts effort into teaching as well as research."}}]}

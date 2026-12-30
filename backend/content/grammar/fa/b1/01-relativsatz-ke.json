@@ -1,0 +1,31 @@
+{
+"id":"relativsatz-ke","topic":"syntax",
+"title":{"de":"Relativsätze mit که","en":"Relative clauses with که"},
+"summary":{"de":"Du kannst Personen und Dinge mit Relativsätzen näher beschreiben.","en":"You can describe people and things with relative clauses."},
+"blocks":[
+{"type":"text","text":{"de":"Persisch hat für alle Relativsätze nur ein Wort: **که** (ke). Es steht für „der, die, das“ und ändert sich nie. Soll der Satz eine bestimmte Person oder Sache aus mehreren heraussuchen, bekommt das Nomen davor die Endung **ـی** (-i): مردی که … „der Mann, der …“.","en":"Persian uses just one word for all relative clauses: **که** (ke). It means “who, which, that” and never changes. When the clause picks out one person or thing among several, the noun before it takes the ending **ـی** (-i): مردی که … “the man who …”."}},
+{"type":"table","caption":{"de":"So hängt man ـی an","en":"How to attach ـی"},"head":[{"de":"Wort endet auf","en":"Word ends in"},{"de":"Form","en":"Form"},{"de":"Umschrift","en":"Transcription"}],"rows":[[{"de":"Konsonant","en":"consonant"},"مردی که","mardi ke"],[{"de":"stummes ـه","en":"silent ـه"},"خانه‌ای که","xāne-i ke"],["ـا / ـو","آقایی که","āqā-yi ke"],["ـی","صندلی‌ای که","sandali-i ke"],[{"de":"Eigenname (ohne ـی)","en":"proper name (no ـی)"},"رضا که","Rezā ke"]]},
+{"type":"examples","items":[
+{"text":"**مردی که** آنجا ایستاده، عموی من است.","reading":"mardi ke ānjā istāde, amu-ye man ast","de":"Der Mann, der dort steht, ist mein Onkel.","en":"The man who is standing there is my uncle."},
+{"text":"**فیلمی که** دیشب دیدیم خیلی خوب بود.","reading":"filmi ke dišab didim xeyli xub bud","de":"Der Film, den wir gestern Abend gesehen haben, war sehr gut.","en":"The film we watched last night was very good."},
+{"text":"**خانه‌ای که** در آن زندگی می‌کنم کوچک است.","reading":"xāne-i ke dar ān zendegi mikonam kučak ast","de":"Das Haus, in dem ich wohne, ist klein.","en":"The house I live in is small."},
+{"text":"**دوستی که** با او سفر کردم پزشک است.","reading":"dusti ke bā u safar kardam pezešk ast","de":"Der Freund, mit dem ich gereist bin, ist Arzt.","en":"The friend I travelled with is a doctor."},
+{"text":"**کتابی را که** خریدی به من بده.","reading":"ketābi rā ke xaridi be man bede","de":"Gib mir das Buch, das du gekauft hast.","en":"Give me the book that you bought."}
+]},
+{"type":"text","text":{"de":"Ist das Nomen im Hauptsatz ein bestimmtes Objekt, steht **را** meist vor که: کتابی **را** که خریدی. Nach einer Präposition kann که nicht allein stehen. Dann nimmt man ein Fürwort mit: دوستی که **با او** … „der Freund, mit dem …“, خانه‌ای که **در آن** …","en":"If the noun is a definite object of the main clause, **را** usually comes before که: کتابی **را** که خریدی. After a preposition, که cannot stand alone. You add a pronoun: دوستی که **با او** … “the friend with whom …”, خانه‌ای که **در آن** …"}},
+{"type":"tip","text":{"de":"Typischer Fehler: „با که“ wie im Deutschen „mit dem“. Richtig: که … با او. Bei Sachen nimmt man آن (در آن, از آن), bei Personen او oder آن‌ها.","en":"Common mistake: putting the preposition before که as in “with whom”. Correct: که … با او. Use آن for things (در آن, از آن) and او or آن‌ها for people."}}
+],
+"exercises":[
+{"type":"choice","q":"زنی ___ آنجا نشسته، معلم من است.","options":["چه","که","کی","اگر"],"answer":1,"tr":{"de":"Die Frau, die dort sitzt, ist meine Lehrerin.","en":"The woman sitting there is my teacher."}},
+{"type":"choice","q":"___ که دیروز خریدم گران بود.","options":["کیف","کیفِ","کیفی"],"answer":2,"tr":{"de":"Die Tasche, die ich gestern gekauft habe, war teuer.","en":"The bag I bought yesterday was expensive."},"why":{"de":"Vor dem Relativsatz steht ـی.","en":"ـی comes before the relative clause."}},
+{"type":"choice","q":"___ که در آن به دنیا آمدم خیلی قدیمی است.","options":["خانه‌ای","خانهٔ","خانهی"],"answer":0,"tr":{"de":"Das Haus, in dem ich geboren wurde, ist sehr alt.","en":"The house I was born in is very old."},"why":{"de":"Nach stummem ـه schreibt man ـ‌ای.","en":"After silent ـه you write ـ‌ای."}},
+{"type":"choice","q":"مردی که با ___ حرف زدم همسایهٔ ماست.","options":["که","او","خود"],"answer":1,"tr":{"de":"Der Mann, mit dem ich gesprochen habe, ist unser Nachbar.","en":"The man I spoke with is our neighbour."},"why":{"de":"Nach der Präposition braucht man ein Fürwort.","en":"A pronoun is needed after the preposition."}},
+{"type":"choice","q":"غذایی ___ که پختی، همه‌اش را خوردم.","options":["از","به","را","با"],"answer":2,"tr":{"de":"Das Essen, das du gekocht hast, habe ich ganz aufgegessen.","en":"I ate all the food you cooked."},"why":{"de":"Bestimmtes Objekt: را steht vor که.","en":"Definite object: را stands before که."}},
+{"type":"choice","q":"شهری که ___ آن درس می‌خوانم بزرگ است.","options":["را","به","در","و"],"answer":2,"tr":{"de":"Die Stadt, in der ich studiere, ist groß.","en":"The city where I study is big."}},
+{"type":"type","q":"پسر___ که بازی می‌کند برادر من است.","answers":["ی"],"tr":{"de":"Der Junge, der spielt, ist mein Bruder.","en":"The boy who is playing is my brother."},"why":{"de":"پسر + ی + که","en":"پسر + ی + که"}},
+{"type":"type","q":"آقا___ که زنگ زد اسمش را نگفت.","answers":["یی"],"tr":{"de":"Der Herr, der angerufen hat, hat seinen Namen nicht genannt.","en":"The gentleman who called didn't give his name."},"why":{"de":"Nach ـا schreibt man ـیی.","en":"After ـا you write ـیی."}},
+{"type":"order","parts":["کتابی","که","خریدم","جالب","است"],"tr":{"de":"Das Buch, das ich gekauft habe, ist interessant.","en":"The book I bought is interesting."}},
+{"type":"order","parts":["دختری","که","می‌خندد","خواهر","من","است"],"tr":{"de":"Das Mädchen, das lacht, ist meine Schwester.","en":"The girl who is laughing is my sister."}},
+{"type":"order","parts":["ماشینی","را","که","دیدی","فروختم"],"tr":{"de":"Ich habe das Auto, das du gesehen hast, verkauft.","en":"I sold the car that you saw."}}
+]
+}

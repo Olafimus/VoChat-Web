@@ -1,0 +1,32 @@
+{"id":"relativsaetze","topic":"syntax",
+"title":{"de":"Relativsätze: der Satz vor dem Nomen","en":"Relative clauses: the sentence before the noun"},
+"summary":{"de":"Du kannst Personen und Dinge mit einem ganzen Satz näher beschreiben.","en":"You can describe people and things with a whole sentence."},
+"blocks":[
+{"type":"text","text":{"de":"Japanisch hat kein „der, die, das“ für Relativsätze. Du stellst die Beschreibung einfach **direkt vor das Nomen**: 読む本 = das Buch, das ich lese. Das Verb steht dabei in der schlichten Form, nicht in der ます-Form.","en":"Japanese has no “who” or “which”. You simply put the description **directly before the noun**: 読む本 = the book that I read. The verb is in the plain form, not the ます form."}},
+{"type":"table","head":[{"de":"Beschreibung","en":"Description"},{"de":"Mit Nomen","en":"With noun"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+[{"de":"Verb jetzt","en":"Verb present"},"読む本",{"de":"das Buch, das ich lese","en":"the book I read"}],
+[{"de":"Verb Vergangenheit","en":"Verb past"},"読んだ本",{"de":"das Buch, das ich gelesen habe","en":"the book I read (past)"}],
+[{"de":"verneint","en":"negative"},"読まない本",{"de":"das Buch, das ich nicht lese","en":"the book I don't read"}],
+[{"de":"läuft / Zustand","en":"ongoing / state"},"読んでいる人",{"de":"die Person, die liest","en":"the person who is reading"}],
+[{"de":"な-Adjektiv","en":"na-adjective"},"歌が上手な人",{"de":"jemand, der gut singt","en":"someone who sings well"}],
+[{"de":"Nomen","en":"Noun"},"学生の人",{"de":"die Person, die Student ist","en":"the person who is a student"}]]},
+{"type":"examples","items":[
+{"text":"これは**母が作った**ケーキです。","reading":"これはははがつくったケーキです。","de":"Das ist der Kuchen, den meine Mutter gebacken hat.","en":"This is the cake my mother made."},
+{"text":"**めがねをかけている**人は兄です。","reading":"めがねをかけているひとはあにです。","de":"Der Mann mit der Brille ist mein Bruder.","en":"The man wearing glasses is my brother."},
+{"text":"**私が住んでいる**町は静かです。","reading":"わたしがすんでいるまちはしずかです。","de":"Die Stadt, in der ich wohne, ist ruhig.","en":"The town where I live is quiet."},
+{"text":"**明日着る**服を選びます。","reading":"あしたきるふくをえらびます。","de":"Ich suche die Kleidung aus, die ich morgen trage.","en":"I'm choosing the clothes I'll wear tomorrow."},
+{"text":"**朝ご飯を食べない**人もいます。","reading":"あさごはんをたべないひともいます。","de":"Es gibt auch Leute, die nicht frühstücken.","en":"Some people don't eat breakfast."}]},
+{"type":"text","text":{"de":"Das Subjekt **innerhalb** der Beschreibung bekommt が (oder の), nicht は: 母が作ったケーキ. Der ganze Block mit Nomen verhält sich dann wie ein einziges Nomen und kann は, を oder に bekommen.","en":"The subject **inside** the description takes が (or の), not は: 母が作ったケーキ. The whole block plus noun then behaves like a single noun and can take は, を or に."}},
+{"type":"tip","text":{"de":"Lies von hinten: Erst das Nomen finden, dann die Beschreibung davor. Zwischen Verb und Nomen steht nichts, kein の und kein と.","en":"Read backwards: find the noun first, then the description before it. Nothing goes between verb and noun, no の and no と."}}],
+"exercises":[
+{"type":"choice","q":"これは きのう ___ 本です。","options":["かいました","かった","かって","かったの"],"answer":1,"tr":{"de":"Das ist das Buch, das ich gestern gekauft habe.","en":"This is the book I bought yesterday."},"why":{"de":"Vor dem Nomen steht die schlichte Form.","en":"Before a noun use the plain form."}},
+{"type":"choice","q":"母___ 作った りょうりは おいしいです。","options":["は","を","が","へ"],"answer":2,"tr":{"de":"Das Essen, das meine Mutter gekocht hat, ist lecker.","en":"The food my mother cooked is delicious."},"why":{"de":"Subjekt im Relativsatz mit が.","en":"The subject in the clause takes が."}},
+{"type":"choice","q":"あそこで ___ 人は だれですか。","options":["うたっている","うたっています","うたって","うたっているの"],"answer":0,"tr":{"de":"Wer ist die Person, die dort singt?","en":"Who is the person singing over there?"}},
+{"type":"choice","q":"にくを ___ 人も います。","options":["たべなくて","たべません","たべないの","たべない"],"answer":3,"tr":{"de":"Es gibt auch Leute, die kein Fleisch essen.","en":"There are also people who don't eat meat."}},
+{"type":"choice","q":"ピアノが ___ 人を しっていますか。","options":["じょうずだ","じょうずな","じょうず","じょうずの"],"answer":1,"tr":{"de":"Kennst du jemanden, der gut Klavier spielt?","en":"Do you know someone who plays the piano well?"},"why":{"de":"な-Adjektiv + な + Nomen.","en":"na-adjective + な + noun."}},
+{"type":"choice","q":"パリで ___ しゃしんを 見せます。","options":["とったの","とって","とった","とりました"],"answer":2,"tr":{"de":"Ich zeige dir die Fotos, die ich in Paris gemacht habe.","en":"I'll show you the photos I took in Paris."}},
+{"type":"type","q":"まいあさ ___ コーヒーは おいしいです。（飲む）","answers":["飲む","のむ"],"tr":{"de":"Der Kaffee, den ich jeden Morgen trinke, ist lecker.","en":"The coffee I drink every morning is good."}},
+{"type":"type","q":"これは 先生が ___ じしょです。（くれる・Vergangenheit / past）","answers":["くれた"],"tr":{"de":"Das ist das Wörterbuch, das mir die Lehrerin gegeben hat.","en":"This is the dictionary the teacher gave me."}},
+{"type":"order","parts":["これは","父が","撮った","写真です。"],"tr":{"de":"Das ist ein Foto, das mein Vater gemacht hat.","en":"This is a photo my father took."}},
+{"type":"order","parts":["赤い","かばんを","持っている","人は","姉です。"],"tr":{"de":"Die Person mit der roten Tasche ist meine ältere Schwester.","en":"The person with the red bag is my older sister."}},
+{"type":"order","parts":["ここは","私が","生まれた","町です。"],"tr":{"de":"Das ist die Stadt, in der ich geboren bin.","en":"This is the town where I was born."}}]}

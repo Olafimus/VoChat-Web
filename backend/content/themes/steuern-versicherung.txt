@@ -1,0 +1,37 @@
+group: arbeit
+title: Steuern und Versicherung | Taxes and insurance | مالیات و بیمه
+description: Steuererklärung, Beiträge, Schadensmeldung und Vertrag kündigen. | Tax returns, premiums, claims and cancelling a policy. | اظهارنامه‌ی مالیاتی، حق بیمه، اعلام خسارت و فسخ قرارداد.
+langs: de, en, fa, ja
+== words
+Steuer | f | B1 | tax | B1 | مالیات | māliyāt | B1 | 税金 | ぜいきん | N3
+Steuererklärung | f | B1 | tax return | B2 | اظهارنامه‌ی مالیاتی | ezhārnāme-ye māliyāti | C1 | 確定申告 | かくていしんこく | N1
+Finanzamt | n | B1 | tax office | B2 | اداره‌ی مالیات | edāre-ye māliyāt | B1 | 税務署 | ぜいむしょ | N1
+Lohnsteuer | f | B2 | income tax | B2 | مالیات بر درآمد | māliyāt bar darāmad | B2 | 所得税 | しょとくぜい | N1
+Mehrwertsteuer | f | B2 | value added tax | C1 | مالیات بر ارزش افزوده | māliyāt bar arzeš-e afzude | C1 | 消費税 | しょうひぜい | N1
+Steuerklasse | f | B2 | tax bracket | C1 | طبقه‌ی مالیاتی | tabaqe-ye māliyāti | C1 | 税率区分 | ぜいりつくぶん | N1
+brutto | adv | B1 | before tax | B2 | ناخالص | nāxāles | B2 | 税込み | ぜいこみ | N1
+netto | adv | B1 | after tax | B2 | خالص | xāles | B2 | 手取り | てどり | N1
+absetzen | verb | C1 | deduct | C1 | از مالیات کسر کردن | az māliyāt kasr kardan | C1 | 控除する | こうじょする | N1
+nachzahlen | verb | B2 | pay extra | C1 | مابه‌التفاوت پرداختن | mābettafāvot pardāxtan | C1 | 追納する | ついのうする | N1
+erstatten | verb | C1 | reimburse | C1 | بازپرداخت کردن | bāzpardāxt kardan | B2 | 払い戻す | はらいもどす | N1
+Quittung | f | B1 | receipt | B1 | رسید | resid | B1 | 領収書 | りょうしゅうしょ | N2
+aufbewahren | verb | B2 | keep | A2 | نگه داشتن | negah dāštan | A2 | 保管する | ほかんする | N1
+Versicherung | f | B1 | insurance | B1 | بیمه | bime | B1 | 保険 | ほけん | N3
+sich versichern | verb | B2 | take out insurance | C1 | بیمه شدن | bime šodan | B1 | 保険に入る | ほけんにはいる | N3
+Krankenkasse | f | B1 | health insurance fund | B2 | سازمان بیمه‌ی درمانی | sāzmān-e bime-ye darmāni | C1 | 健康保険組合 | けんこうほけんくみあい | N1
+Versichertenkarte | f | B1 | insurance card | B1 | دفترچه‌ی بیمه | daftarče-ye bime | B1 | 保険証 | ほけんしょう | N2
+Haftpflichtversicherung | f | B2 | liability insurance | C1 | بیمه‌ی مسئولیت | bime-ye mas'uliyat | C1 | 賠償責任保険 | ばいしょうせきにんほけん | N1
+Hausratversicherung | f | C1 | contents insurance | C1 | بیمه‌ی لوازم منزل | bime-ye lavāzem-e manzel | C1 | 家財保険 | かざいほけん | N1
+Rentenversicherung | f | B2 | pension insurance | C1 | بیمه‌ی بازنشستگی | bime-ye bāznešastegi | C1 | 年金保険 | ねんきんほけん | N1
+Rente | f | B1 | pension | B1 | مستمری | mostamerri | C1 | 年金 | ねんきん | N1
+Beitrag | m | B2 | contribution | B2 | حق بیمه | haqq-e bime | B2 | 保険料 | ほけんりょう | N2
+Schaden | m | B1 | damage | B1 | خسارت | xesārat | B2 | 損害 | そんがい | N1
+melden | verb | B1 | report | B1 | گزارش دادن | gozāreš dādan | B1 | 届け出る | とどけでる | N2
+haften | verb | C1 | be liable | C1 | مسئول بودن | mas'ul budan | B2 | 責任を負う | せきにんをおう | N1
+abdecken | verb | B2 | cover | B1 | پوشش دادن | pušeš dādan | B2 | 補償する | ほしょうする | N1
+abschließen | verb | B2 | sign up for | B2 | قرارداد بستن | qarārdād bastan | B2 | 契約する | けいやくする | N2
+kündigen | verb | B1 | cancel | B1 | فسخ کردن | fasx kardan | B2 | 解約する | かいやくする | N2
+Vertrag | m | B1 | contract | B1 | قرارداد | qarārdād | B1 | 契約 | けいやく | N2
+Formular ausfüllen | expr | A2 | fill in a form | A2 | فرم پر کردن | form por kardan | A2 | 用紙に記入する | ようしにきにゅうする | N2
+Frist verpassen | expr | B2 | miss the deadline | B2 | مهلت را از دست دادن | mohlat rā az dast dādan | B2 | 期限を過ぎる | きげんをすぎる | N2
+Mahnung | f | B2 | payment reminder | C1 | اخطاریه‌ی پرداخت | extāriye-ye pardāxt | C1 | 督促状 | とくそくじょう | N1

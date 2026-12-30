@@ -1,6 +1,10 @@
 import { lemmaKey } from "@vochat/shared";
 import type { Db } from "../db/index.js";
 import { addExample, addSense, clearSource, recordRun, upsertLexeme } from "./common.js";
+import { guessLegacyPos, OTHER_POS } from "./legacy-pos.js";
+import { findPosEntry } from "./merge-bare.js";
+
+export { guessLegacyPos };
 
 interface LegacyItem {
   vocab?: string[];
@@ -29,33 +33,21 @@ const isExampleSentence = (gloss: string, item: LegacyItem) =>
 
 const cleanPersianPhrase = (s: string) => s.replace(/\s*\[[^\]]*\]\s*$/, "").trim();
 
-/** Wortarten, zu denen eine klein geschriebene deutsche Bedeutung passt, die kein Verb ist. */
-const OTHER_POS = new Set(["adj", "adv", "prep", "pron", "conj", "intj", "num", "det", "particle", "phrase"]);
-
-/**
- * Wortart aus der deutschen Bedeutung geraten: groß geschrieben = Substantiv; persischer Infinitiv (-ن) mit
- * deutschem Infinitiv (-en/-ln/-rn) = Verb; sonst „klein geschrieben“ (Adjektiv, Adverb, Präposition …).
- */
-export function guessLegacyPos(lemma: string, glosses: readonly string[]): "noun" | "verb" | "other" | null {
-  const first = glosses[0]?.replace(/^\(.*?\)\s*/, "").trim();
-  if (!first) return null;
-  const word = first.split(/[\s,;(]/)[0];
-  if (/^\p{Lu}/u.test(word)) return "noun";
-  if (/ن$/u.test(lemma) && /(en|ln|rn)$/.test(first.split(/[,;(]/)[0].trim())) return "verb";
-  return "other";
-}
-
 /**
  * Lexem für einen Legacy-Eintrag. Die Liste kennt keine Wortart: Auf einer leeren Datenbank entsteht ein Lexem ohne
  * Wortart, das der erste Wiktionary-Eintrag mit gleichem Wortschlüssel später übernimmt. Gibt es das Wort schon
  * (erneuter Lauf, eingespielter Snapshot), wird der vorhandene Eintrag ergänzt – sonst stünde jedes Wort doppelt da,
- * einmal mit englischer und einmal mit deutscher Bedeutung. Bei Homographen entscheidet die geratene Wortart.
+ * einmal mit englischer und einmal mit deutscher Bedeutung. Der eindeutig passende Eintrag mit Wortart geht einem
+ * leeren vor (siehe merge-bare.ts); bei Homographen entscheidet sonst die geratene Wortart.
  */
-async function legacyLexeme(db: Db, lemma: string, glosses: readonly string[]): Promise<number> {
-  const cands = await db.all<{ id: number; lemma: string; pos: string }>("SELECT id, lemma, pos FROM lexemes WHERE lang = 'fa' AND lemma_key = ? ORDER BY id", [
-    lemmaKey(lemma),
-  ]);
+async function legacyLexeme(db: Db, lemma: string, glosses: string[], romanization: string | null): Promise<number> {
+  const cands = await db.all<{ id: number; lemma: string; pos: string }>(
+    "SELECT id, lemma, pos FROM lexemes WHERE lang = 'fa' AND lemma_key = ? AND hidden = 0 ORDER BY id",
+    [lemmaKey(lemma)],
+  );
   if (cands.length === 0) return upsertLexeme(db, "fa", lemma, "");
+  const known = await findPosEntry(db, "fa", lemma, romanization, glosses);
+  if (known !== null) return known;
   const bare = cands.find((c) => c.pos === "" && c.lemma === lemma) ?? cands.find((c) => c.pos === "");
   if (bare) return Number(bare.id);
   const guess = guessLegacyPos(lemma, glosses);
@@ -80,7 +72,7 @@ export async function importLegacyFaDe(db: Db, file: string, json: string): Prom
       const lemma = item.vocab?.[0]?.trim();
       if (!lemma || item.vocLanguage !== "Farsi") continue;
       const glosses = (item.translation ?? []).map(cleanGerman).filter(Boolean);
-      const id = await legacyLexeme(t, lemma, glosses);
+      const id = await legacyLexeme(t, lemma, glosses, item.pronunciation?.[0] ?? null);
       if (item.pronunciation?.[0]) {
         await t.run("UPDATE lexemes SET romanization = COALESCE(romanization, ?) WHERE id = ?", [item.pronunciation[0], id]);
       }

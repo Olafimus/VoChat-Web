@@ -1,0 +1,29 @@
+{"id":"anlass-beispiel","topic":"form",
+"title":{"de":"Anlass und Beispiel: ～をきっかけに, ～を契機に, ～をはじめ","en":"Trigger and example: ～をきっかけに, ～を契機に, ～をはじめ"},
+"summary":{"de":"Du kannst sagen, was eine Veränderung ausgelöst hat, und ein führendes Beispiel nennen.","en":"You can say what triggered a change and name a leading example."},
+"blocks":[
+{"type":"text","text":{"de":"**～をきっかけに** nennt den Auslöser: Seitdem ist etwas anders. **～を契機に** bedeutet dasselbe, ist aber förmlicher und steht oft bei großen Wendepunkten. **～をはじめ** heißt „allen voran …, und auch andere“.","en":"**～をきっかけに** names the trigger: things changed from then on. **～を契機に** means the same but is more formal, often for major turning points. **～をはじめ** means 'starting with … and others too'."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Beispiel","en":"Example"},{"de":"Stil","en":"Style"}],"rows":[
+["N をきっかけに","旅行をきっかけに",{"de":"neutral","en":"neutral"}],
+["N をきっかけとして","事件をきっかけとして",{"de":"etwas förmlicher","en":"somewhat formal"}],
+["N を契機に","法改正を契機に",{"de":"förmlich","en":"formal"}],
+["N をはじめ","社長をはじめ",{"de":"neutral bis förmlich","en":"neutral to formal"}],
+["N1 をはじめとする N2","京都をはじめとする観光地",{"de":"vor einem Nomen","en":"before a noun"}]]},
+{"type":"examples","items":[
+{"text":"留学**をきっかけに**、料理を始めた。","reading":"りゅうがくをきっかけに、りょうりをはじめた。","de":"Durch das Auslandsstudium habe ich mit dem Kochen angefangen.","en":"Studying abroad got me started on cooking."},
+{"text":"映画を見たの**をきっかけに**、日本語に興味を持った。","reading":"えいがをみたのをきっかけに、にほんごにきょうみをもった。","de":"Durch einen Film begann ich mich für Japanisch zu interessieren.","en":"Watching a film sparked my interest in Japanese."},
+{"text":"震災**を契機に**、防災の意識が高まった。","reading":"しんさいをけいきに、ぼうさいのいしきがたかまった。","de":"Seit der Erdbebenkatastrophe ist das Bewusstsein für Vorsorge gestiegen.","en":"The earthquake disaster raised awareness of disaster prevention."},
+{"text":"校長先生**をはじめ**、皆様にお世話になりました。","reading":"こうちょうせんせいをはじめ、みなさまにおせわになりました。","de":"Dem Schulleiter und allen anderen danke ich für die Unterstützung.","en":"I am grateful to the principal and everyone else."},
+{"text":"すし**をはじめとする**和食は世界で人気だ。","reading":"すしをはじめとするわしょくはせかいでにんきだ。","de":"Die japanische Küche, allen voran Sushi, ist weltweit beliebt.","en":"Japanese food, sushi above all, is popular worldwide."}]},
+{"type":"tip","text":{"de":"Ein Verbsatz braucht **の** oder **こと**, bevor をきっかけに folgt: 引っ越したのをきっかけに. をはじめ nennt das wichtigste Beispiel zuerst, nicht irgendeines.","en":"A verb clause needs **の** or **こと** before をきっかけに: 引っ越したのをきっかけに. をはじめ names the most important example, not a random one."}}],
+"exercises":[
+{"type":"choice","q":"けがで入院したの___、たばこをやめた。","options":["をはじめ","をきっかけに","をもとに","を問わず"],"answer":1,"tr":{"de":"Seit ich wegen einer Verletzung im Krankenhaus war, rauche ich nicht mehr.","en":"My hospital stay after an injury made me quit smoking."}},
+{"type":"choice","q":"当社では、社長___全社員が清掃に参加します。","options":["をはじめ","をきっかけに","を契機に","をこめて"],"answer":0,"tr":{"de":"Bei uns putzen alle mit, vom Chef angefangen.","en":"In our company everyone joins the cleaning, starting with the president."}},
+{"type":"choice","q":"オリンピックを___、町の交通が便利になった。","options":["はじめ","問わず","契機に","通して"],"answer":2,"tr":{"de":"Mit den Olympischen Spielen als Wendepunkt wurde der Verkehr der Stadt besser.","en":"The Olympics were the turning point that improved the city's transport."}},
+{"type":"choice","q":"東京___とする大都市では、家賃が高い。","options":["をきっかけ","を中心で","を契機","をはじめ"],"answer":3,"tr":{"de":"In Großstädten wie vor allem Tokio sind die Mieten hoch.","en":"In big cities, Tokyo above all, rents are high."},"why":{"de":"Feste Form: をはじめとする.","en":"Fixed form: をはじめとする."}},
+{"type":"choice","q":"友達に誘われた___をきっかけに、登山を始めた。","options":["が","の","に","で"],"answer":1,"tr":{"de":"Ein Freund lud mich ein, so fing ich mit dem Bergsteigen an.","en":"A friend invited me, and that started my mountaineering."}},
+{"type":"choice","q":"この会には、医者___看護師や学生も参加している。","options":["をもとに","をきっかけに","をはじめ","を契機"],"answer":2,"tr":{"de":"An dem Treffen nehmen Ärzte, aber auch Pflegekräfte und Studierende teil.","en":"Doctors, as well as nurses and students, take part in this group."}},
+{"type":"type","q":"結婚を___に、料理を習い始めた。","answers":["きっかけ","契機","けいき","機","切っ掛け"],"tr":{"de":"Anlässlich meiner Heirat begann ich, kochen zu lernen.","en":"Getting married prompted me to learn to cook."}},
+{"type":"type","q":"ご両親を___、ご家族の皆様によろしくお伝えください。","answers":["はじめ","始め","初め"],"tr":{"de":"Grüßen Sie bitte Ihre Eltern und die ganze Familie.","en":"Please give my regards to your parents and all your family."}},
+{"type":"order","parts":["事故を","きっかけに、","安全対策が","見直された。"],"tr":{"de":"Der Unfall führte dazu, dass die Sicherheitsmaßnahmen überprüft wurden.","en":"The accident led to a review of safety measures."}},
+{"type":"order","parts":["富士山を","はじめ、","日本には","美しい山が","多い。"],"also":[[2,0,1,3,4]],"tr":{"de":"In Japan gibt es viele schöne Berge, allen voran den Fuji.","en":"Japan has many beautiful mountains, Mount Fuji first among them."}}]}

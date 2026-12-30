@@ -52,6 +52,11 @@ describe("schemas", () => {
     deleted: false,
   };
 
+  it("defaults introducedAt of old cards to null", () => {
+    expect(cardSchema.parse(baseCard).introducedAt).toBeNull();
+    expect(cardSchema.parse({ ...baseCard, introducedAt: 5 }).introducedAt).toBe(5);
+  });
+
   it("defaults the gloss language of old cards to null and keeps a given one", () => {
     expect(cardSchema.parse(baseCard).glossLang).toBeNull();
     expect(cardSchema.parse({ ...baseCard, glossLang: "en" }).glossLang).toBe("en");

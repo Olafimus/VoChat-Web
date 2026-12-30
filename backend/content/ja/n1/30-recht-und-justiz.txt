@@ -1,0 +1,50 @@
+title: Recht und Justiz | Law and justice | قانون و دادگستری
+description: Du kannst über Gerichtsverfahren, Urteile, Strafen und Rechtsnormen sprechen. | You can talk about court proceedings, rulings, penalties and legal norms. | شما می‌توانید دربارهٔ دادرسی، حکم دادگاه، مجازات‌ها و قواعد حقوقی صحبت کنید.
+== sentences
+原告は賠償を求めて訴訟を起こしました。 | Der Kläger erhob Klage auf Schadensersatz. | The plaintiff filed a lawsuit seeking damages.
+被告は有罪の判決を受けましたが、控訴しました。 | Der Angeklagte wurde schuldig gesprochen, legte aber Berufung ein. | The defendant was found guilty but appealed.
+裁判の途中で、双方は和解しました。 | Während des Verfahrens haben sich beide Seiten verglichen. | Both sides settled during the trial.
+新しい条例は四月から施行されます。 | Die neue kommunale Satzung tritt im April in Kraft. | The new ordinance takes effect in April.
+特許の侵害を理由に、会社が提訴されました。 | Die Firma wurde wegen Patentverletzung verklagt. | The company was sued for patent infringement.
+法廷での証言が判決に大きく影響しました。 | Die Zeugenaussage vor Gericht beeinflusste das Urteil stark. | The testimony in court strongly influenced the verdict.
+== words
+司法 | しほう | noun | Justiz, Rechtsprechung | judiciary, administration of justice | قوهٔ قضائیه | 司法は政治から独立していなければなりません。 | Die Justiz muss von der Politik unabhängig sein. | The judiciary must be independent of politics.
+訴訟 | そしょう | noun | Prozess, Klage | lawsuit, litigation | دعوی قضایی | 住民は市に対して訴訟を起こしました。 | Die Anwohner haben die Stadt verklagt. | The residents filed a lawsuit against the city.
+無罪 | むざい | noun | Unschuld, Freispruch | innocence, not guilty | بی‌گناهی | 裁判所は男性に無罪を言い渡しました。 | Das Gericht sprach den Mann frei. | The court acquitted the man.
+賠償 | ばいしょう | noun | Schadensersatz | compensation for damages | غرامت | 会社は被害者に賠償を支払いました。 | Die Firma zahlte den Geschädigten Schadensersatz. | The company paid damages to the victims.
+制定 | せいてい | noun | Erlass, Verabschiedung (eines Gesetzes) | enactment, establishment | وضع قانون | この法律は戦後に制定されました。 | Dieses Gesetz wurde nach dem Krieg erlassen. | This law was enacted after the war.
+検事 | けんじ | noun | Staatsanwalt | public prosecutor | دادستان | 検事は被告に厳しい質問をしました。 | Der Staatsanwalt stellte dem Angeklagten harte Fragen. | The prosecutor put tough questions to the defendant.
+憲章 | けんしょう | noun | Charta | charter | منشور | 国連憲章は一九四五年に作られました。 | Die Charta der Vereinten Nationen entstand 1945. | The United Nations Charter was drawn up in 1945.
+原告 | げんこく | noun | Kläger | plaintiff | خواهان | 原告の主張は認められませんでした。 | Dem Vorbringen des Klägers wurde nicht stattgegeben. | The plaintiff's claim was not upheld.
+死刑 | しけい | noun | Todesstrafe | death penalty | مجازات اعدام | 多くの国が死刑を廃止しました。 | Viele Länder haben die Todesstrafe abgeschafft. | Many countries have abolished the death penalty.
+和解 | わかい | noun | Vergleich, Aussöhnung | settlement, reconciliation | سازش | 両者は和解に合意しました。 | Beide Parteien einigten sich auf einen Vergleich. | The two parties agreed to a settlement.
+是正 | ぜせい | noun | Berichtigung, Abhilfe | correction, redress | اصلاح | 政府は格差の是正を目指しています。 | Die Regierung will die Ungleichheit beseitigen. | The government aims to correct the disparity.
+特許 | とっきょ | noun | Patent | patent | حق ثبت اختراع | 彼は新しい技術の特許を取りました。 | Er hat auf die neue Technik ein Patent erhalten. | He obtained a patent on the new technology.
+条例 | じょうれい | noun | kommunale Satzung, Verordnung | local ordinance | آیین‌نامهٔ محلی | 市の条例で路上の喫煙は禁止されています。 | Laut städtischer Satzung ist Rauchen auf der Straße verboten. | A city ordinance bans smoking on the street.
+被告 | ひこく | noun | Angeklagter, Beklagter | defendant, accused | متهم | 被告は事実を認めませんでした。 | Der Angeklagte bestritt die Tat. | The defendant did not admit the facts.
+調停 | ちょうてい | noun | Schlichtung, Mediation | mediation, conciliation | میانجی‌گری | 離婚の問題は調停で話し合いました。 | Die Scheidungsfragen wurden in einem Schlichtungsverfahren besprochen. | The divorce issues were discussed in mediation.
+裁く | さばく | verb | richten, urteilen über | to judge | داوری کردن | 人が人を裁くのは難しいことです。 | Es ist schwer, als Mensch über Menschen zu richten. | It is difficult for people to judge other people.
+権限 | けんげん | noun | Befugnis, Kompetenz | authority, power | اختیار قانونی | 部長には契約を結ぶ権限があります。 | Der Abteilungsleiter ist befugt, Verträge zu schließen. | The department head has the authority to sign contracts.
+弁護 | べんご | noun | Verteidigung (vor Gericht), Fürsprache | defense, advocacy | دفاع وکیل | 有名な弁護士が彼の弁護を引き受けました。 | Ein bekannter Anwalt übernahm seine Verteidigung. | A well-known lawyer took on his defense.
+上告 | じょうこく | noun | Revision (höchste Instanz) | final appeal | فرجام‌خواهی | 弁護側は最高裁に上告しました。 | Die Verteidigung legte beim Obersten Gerichtshof Revision ein. | The defense appealed to the Supreme Court.
+規約 | きやく | noun | Nutzungsbedingungen, Satzung | terms, rules | مقررات و شرایط | 利用する前に規約をよく読んでください。 | Bitte lesen Sie vor der Nutzung die Bedingungen genau. | Please read the terms carefully before use.
+制裁 | せいさい | noun | Sanktion | sanction | تحریم | その国に経済制裁が加えられました。 | Gegen das Land wurden Wirtschaftssanktionen verhängt. | Economic sanctions were imposed on that country.
+特権 | とっけん | noun | Privileg, Vorrecht | privilege | امتیاز ویژه | 昔の貴族には多くの特権がありました。 | Der Adel hatte früher viele Vorrechte. | The aristocracy once had many privileges.
+法廷 | ほうてい | noun | Gerichtssaal, Gericht | court, courtroom | صحن دادگاه | 証人として法廷に立ちました。 | Ich habe als Zeuge vor Gericht ausgesagt. | I took the stand in court as a witness.
+示談 | じだん | noun | außergerichtliche Einigung | out-of-court settlement | توافق خارج از دادگاه | 事故の件は示談で解決しました。 | Die Unfallsache wurde außergerichtlich geregelt. | The accident case was settled out of court.
+廃止 | はいし | noun | Abschaffung, Aufhebung | abolition | لغو | その古い制度は去年廃止されました。 | Das alte System wurde letztes Jahr abgeschafft. | The old system was abolished last year.
+証言 | しょうげん | noun | Zeugenaussage | testimony | شهادت | 目撃者の証言が事件を解く鍵になりました。 | Die Aussage des Augenzeugen wurde zum Schlüssel für den Fall. | The eyewitness testimony became the key to the case.
+免除 | めんじょ | noun | Befreiung, Erlass | exemption | معافیت | 成績がよい学生は授業料が免除されます。 | Studierenden mit guten Noten werden die Studiengebühren erlassen. | Students with good grades are exempted from tuition fees.
+刑罰 | けいばつ | noun | Strafe (strafrechtlich) | criminal penalty | کیفر | 罪の重さに合った刑罰が必要です。 | Die Strafe muss der Schwere der Tat entsprechen. | The penalty must fit the seriousness of the crime.
+調印 | ちょういん | noun | Unterzeichnung (eines Vertrags) | signing (of a treaty) | امضای پیمان | 両国は平和条約に調印しました。 | Beide Staaten haben den Friedensvertrag unterzeichnet. | The two countries signed the peace treaty.
+有罪 | ゆうざい | noun | Schuld (strafrechtlich), Schuldspruch | guilt, guilty | مجرمیت | 証拠がなければ有罪にはできません。 | Ohne Beweise kann niemand schuldig gesprochen werden. | No one can be found guilty without evidence.
+侵害 | しんがい | noun | Verletzung (von Rechten) | infringement, violation | نقض حقوق | それはプライバシーの侵害です。 | Das ist eine Verletzung der Privatsphäre. | That is an invasion of privacy.
+規範 | きはん | noun | Norm, Richtschnur | norm, standard | هنجار | 社会の規範は時代とともに変わります。 | Gesellschaftliche Normen wandeln sich mit der Zeit. | Social norms change with the times.
+提訴 | ていそ | noun | Klageerhebung | filing a suit | طرح شکایت در دادگاه | 消費者団体は企業の提訴を決めました。 | Der Verbraucherverband beschloss, das Unternehmen zu verklagen. | The consumer group decided to sue the company.
+罷免 | ひめん | noun | Amtsenthebung, Abberufung | dismissal from office | عزل | 裁判官の罷免には特別な手続きが必要です。 | Die Amtsenthebung eines Richters erfordert ein besonderes Verfahren. | Removing a judge from office requires a special procedure.
+処罰 | しょばつ | noun | Bestrafung | punishment | مجازات کردن | 違反した者は法律で処罰されます。 | Wer dagegen verstößt, wird nach dem Gesetz bestraft. | Violators are punished by law.
+施行 | しこう | noun | Inkrafttreten, Vollzug (eines Gesetzes) | enforcement, coming into effect | اجرای قانون | 改正された法律は来年から施行されます。 | Das geänderte Gesetz tritt nächstes Jahr in Kraft. | The amended law comes into effect next year.
+判決 | はんけつ | noun | Urteil | judgment, ruling | حکم دادگاه | 明日、裁判の判決が出ます。 | Morgen wird in dem Prozess das Urteil verkündet. | The verdict in the trial will be delivered tomorrow.
+補償 | ほしょう | noun | Entschädigung | compensation | جبران خسارت | 国は被害を受けた人々に補償をしました。 | Der Staat hat die Betroffenen entschädigt. | The state compensated those affected.
+控訴 | こうそ | noun | Berufung | appeal (to a higher court) | تجدیدنظرخواهی | 検察は判決を不服として控訴しました。 | Die Staatsanwaltschaft war mit dem Urteil nicht einverstanden und legte Berufung ein. | The prosecution disagreed with the ruling and appealed.
+知的財産 | ちてきざいさん | noun | geistiges Eigentum | intellectual property | مالکیت فکری | 企業は知的財産を守る必要があります。 | Unternehmen müssen ihr geistiges Eigentum schützen. | Companies need to protect their intellectual property.

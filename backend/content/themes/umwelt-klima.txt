@@ -1,0 +1,38 @@
+group: gesellschaft
+title: Umwelt und Klima | Environment and climate | محیط زیست و اقلیم
+description: Klimawandel, Energie, Müll und Naturschutz. | Climate change, energy, waste and conservation. | تغییرات اقلیمی، انرژی، زباله و حفاظت از طبیعت.
+langs: de, en, ja
+== words
+Umwelt | f | B1 | environment | B1 | محیط زیست | mohit-e zist | B1 | 環境 | かんきょう | N3
+Klima | n | B1 | climate | B1 | اقلیم | eqlim | C1 | 気候 | きこう | N2
+Klimawandel | m | B2 | climate change | B2 | تغییرات اقلیمی | tağyirāt-e eqlimi | B2 | 気候変動 | きこうへんどう | N1
+Erderwärmung | f | C1 | global warming | B2 | گرمایش زمین | garmāyeš-e zamin | B2 | 地球温暖化 | ちきゅうおんだんか | N1
+Treibhausgas | n | C1 | greenhouse gas | C1 | گاز گلخانه‌ای | gāz-e golxāne'i | C1 | 温室効果ガス | おんしつこうかガス | N1
+ausstoßen | verb | C1 | emit | C1 | منتشر کردن | montašer kardan | B2 | 排出する | はいしゅつする | N1
+verschmutzen | verb | B2 | pollute | B2 | آلوده کردن | ālude kardan | B2 | 汚染する | おせんする | N1
+Luftverschmutzung | f | B2 | air pollution | B1 | آلودگی هوا | āludegi-ye havā | B1 | 大気汚染 | たいきおせん | N1
+Abgase | pl | B2 | exhaust fumes | B2 | دود اگزوز | dud-e egzoz | B2 | 排気ガス | はいきガス | N1
+Müll | m | A2 | rubbish | A2 | زباله | zobāle | B1 | ごみ | ごみ | N4
+Müll trennen | expr | B1 | separate waste | B1 | زباله‌ها را تفکیک کردن | zobālehā rā tafkik kardan | C1 | ごみを分別する | ごみをぶんべつする | N1
+wiederverwerten | verb | C1 | recycle | B1 | بازیافت کردن | bāzyāft kardan | B2 | リサイクルする | リサイクルする | N2
+wegwerfen | verb | A2 | throw away | B1 | دور انداختن | dur andāxtan | A2 | 捨てる | すてる | N4
+Plastik | n | A2 | plastic | B1 | پلاستیک | pelāstik | A2 | プラスチック | プラスチック | N3
+Energie sparen | expr | B1 | save energy | B1 | در مصرف انرژی صرفه‌جویی کردن | dar masraf-e enerži sarfejuyi kardan | B2 | 節電する | せつでんする | N1
+erneuerbare Energien | pl | C1 | renewable energy | B2 | انرژی‌های تجدیدپذیر | eneržihā-ye tajdidpazir | C1 | 再生可能エネルギー | さいせいかのうエネルギー | N1
+Solaranlage | f | B2 | solar panel system | B2 | پنل خورشیدی | panel-e xoršidi | B2 | 太陽光パネル | たいようこうパネル | N1
+Windrad | n | B2 | wind turbine | B2 | توربین بادی | turbin-e bādi | B2 | 風力発電機 | ふうりょくはつでんき | N1
+Atomkraftwerk | n | C1 | nuclear power plant | B2 | نیروگاه هسته‌ای | nirugāh-e haste'i | B2 | 原子力発電所 | げんしりょくはつでんしょ | N1
+Kohle | f | B2 | coal | B2 | زغال‌سنگ | zoğālsang | B2 | 石炭 | せきたん | N1
+Erdöl | n | B2 | crude oil | B2 | نفت | naft | B1 | 石油 | せきゆ | N2
+Dürre | f | C1 | drought | C1 | خشکسالی | xošksāli | B2 | 干ばつ | かんばつ | N1
+Überschwemmung | f | B2 | flood | B2 | سیل | seyl | B1 | 洪水 | こうずい | N2
+Waldbrand | m | B2 | forest fire | B2 | آتش‌سوزی جنگل | ātašsuzi-ye jangal | B1 | 山火事 | やまかじ | N1
+schmelzen | verb | B2 | melt | B2 | آب شدن | āb šodan | A2 | 溶ける | とける | N2
+Meeresspiegel | m | C1 | sea level | B2 | سطح دریا | sath-e daryā | B2 | 海面 | かいめん | N1
+Artenvielfalt | f | C1 | biodiversity | C1 | تنوع زیستی | tanavvo'-e zisti | C1 | 生物多様性 | せいぶつたようせい | N1
+aussterben | verb | B2 | become extinct | B2 | منقرض شدن | monqarez šodan | C1 | 絶滅する | ぜつめつする | N1
+Naturschutz | m | B2 | nature conservation | B2 | حفاظت از طبیعت | hefāzat az tabi'at | B2 | 自然保護 | しぜんほご | N2
+schützen | verb | B1 | protect | B1 | محافظت کردن | mohāfezat kardan | B1 | 守る | まもる | N3
+nachhaltig | adj | C1 | sustainable | B2 | پایدار | pāydār | C1 | 持続可能な | じぞくかのうな | N1
+Verbrauch | m | B2 | consumption | B2 | مصرف | masraf | B1 | 消費 | しょうひ | N2
+verschwenden | verb | B2 | waste | B1 | هدر دادن | hadar dādan | B2 | 無駄にする | むだにする | N3

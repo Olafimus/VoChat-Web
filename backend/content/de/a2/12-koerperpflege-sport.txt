@@ -1,0 +1,50 @@
+title: Sport und Fitness | Sport and fitness | ورزش و تناسب اندام
+description: Du kannst über deinen Sport, Spiele und deine Fitness sprechen. | You can talk about your sport, matches and your fitness. | شما می‌توانید درباره‌ی ورزش خود، مسابقه‌ها و تناسب اندام‌تان صحبت کنید.
+== sentences
+Ich trainiere zweimal pro Woche im Fitnessstudio. | I train at the gym twice a week. | من هفته‌ای دو بار در باشگاه تمرین می‌کنم.
+Unsere Mannschaft hat das Spiel leider verloren. | Unfortunately our team lost the match. | متأسفانه تیم ما بازی را باخت.
+Am Sonntag machen wir einen langen Spaziergang. | On Sunday we are going for a long walk. | یکشنبه یک پیاده‌روی طولانی می‌کنیم.
+Er hat mit dem Rauchen aufgehört und joggt jetzt. | He has stopped smoking and now goes jogging. | او سیگار را ترک کرده و حالا آهسته می‌دود.
+Wer beim Volleyball mitmachen will, muss sich anmelden. | Anyone who wants to join the volleyball has to register. | هر کس بخواهد در والیبال شرکت کند باید ثبت‌نام کند.
+Tausende Fans warten vor dem Stadion. | Thousands of fans are waiting outside the stadium. | هزاران طرفدار جلوی ورزشگاه منتظرند.
+== words
+trainieren | verb | to train | تمرین کردن | Die Kinder trainieren heute auf dem Sportplatz. | The children are training on the sports field today. | بچه‌ها امروز در زمین ورزش تمرین می‌کنند.
+Ball | m | ball | توپ | Wirf mir bitte den Ball zu. | Please throw me the ball. | لطفاً توپ را به طرف من پرت کن.
+Niederlage | f | defeat | شکست, باخت | Nach der Niederlage waren alle sehr traurig. | After the defeat everyone was very sad. | بعد از باخت همه خیلی ناراحت بودند.
+klettern | verb | to climb | صخره‌نوردی کردن, بالا رفتن | Am Wochenende gehen wir in den Bergen klettern. | At the weekend we go climbing in the mountains. | آخر هفته در کوه صخره‌نوردی می‌کنیم.
+Trainer | m | coach | مربی | Unser Trainer ist sehr geduldig mit uns. | Our coach is very patient with us. | مربی ما با ما خیلی صبور است.
+anstrengend | adj | exhausting, strenuous | خسته‌کننده, سخت | Der Lauf war heute wirklich anstrengend. | The run was really exhausting today. | دویدن امروز واقعاً خسته‌کننده بود.
+Tennis | n | tennis | تنیس | Spielst du im Sommer gern Tennis? | Do you like playing tennis in summer? | تابستان دوست داری تنیس بازی کنی؟
+Mitglied | n | member | عضو | Ich bin seit einem Jahr Mitglied im Sportverein. | I have been a member of the sports club for a year. | یک سال است که عضو باشگاه ورزشی هستم.
+wandern | verb | to hike | کوه‌پیمایی کردن, پیاده‌روی کردن | Im Herbst wandern wir gern durch den Wald. | In autumn we like hiking through the forest. | پاییز دوست داریم در جنگل پیاده‌روی کنیم.
+Sieg | m | victory | پیروزی, برد | Die Mannschaft feiert ihren ersten Sieg. | The team is celebrating its first victory. | تیم اولین پیروزی‌اش را جشن می‌گیرد.
+abnehmen | verb | to lose weight | وزن کم کردن | Ich möchte bis zum Sommer etwas abnehmen. | I want to lose some weight by summer. | می‌خواهم تا تابستان کمی وزن کم کنم.
+Turnhalle | f | gym, sports hall | سالن ورزش | Bei Regen spielen wir in der Turnhalle. | When it rains we play in the sports hall. | وقتی باران می‌آید در سالن ورزش بازی می‌کنیم.
+Training | n | training, practice | تمرین | Das Training beginnt heute um sechs Uhr. | Training starts at six today. | تمرین امروز ساعت شش شروع می‌شود.
+Fan | m | fan | طرفدار, هوادار | Mein Bruder ist ein großer Fan dieser Mannschaft. | My brother is a big fan of this team. | برادرم طرفدار پروپاقرص این تیم است.
+Ski fahren | verb | to ski | اسکی کردن | In den Ferien wollen wir Ski fahren. | We want to go skiing in the holidays. | می‌خواهیم در تعطیلات اسکی کنیم.
+rauchen | verb | to smoke | سیگار کشیدن | In der Halle darf man nicht rauchen. | You are not allowed to smoke in the hall. | در سالن نباید سیگار کشید.
+Wettkampf | m | competition | مسابقه | Am Samstag hat sie einen wichtigen Wettkampf. | She has an important competition on Saturday. | او شنبه مسابقه‌ی مهمی دارد.
+sich bewegen | verb | to move, to exercise | تحرک داشتن, حرکت کردن | Im Büro bewege ich mich viel zu wenig. | I move far too little at the office. | در اداره خیلی کم تحرک دارم.
+Basketball | m | basketball | بسکتبال | Für Basketball ist er leider zu klein. | Unfortunately he is too short for basketball. | متأسفانه قدش برای بسکتبال کوتاه است.
+anmelden | verb | to register, to sign up (someone) | ثبت‌نام کردن | Ich will meine Tochter zum Schwimmkurs anmelden. | I want to sign my daughter up for the swimming course. | می‌خواهم دخترم را در کلاس شنا ثبت‌نام کنم.
+Tor | n | goal | گل | Kurz vor Schluss fiel das zweite Tor. | The second goal came shortly before the end. | کمی قبل از پایان بازی گل دوم زده شد.
+reiten | verb | to ride (a horse) | اسب‌سواری کردن | Als Kind habe ich reiten gelernt. | I learned to ride as a child. | در کودکی اسب‌سواری یاد گرفتم.
+gewinnen | verb | to win | بردن | Wir wollen heute unbedingt gewinnen. | We really want to win today. | امروز حتماً می‌خواهیم ببریم.
+Gewicht | n | weight | وزن | Mein Gewicht ist seit Monaten gleich geblieben. | My weight has stayed the same for months. | ماه‌هاست که وزنم تغییر نکرده است.
+Meisterschaft | f | championship | قهرمانی | Nächstes Jahr ist die Meisterschaft in unserer Stadt. | Next year the championship is in our town. | سال آینده مسابقات قهرمانی در شهر ما برگزار می‌شود.
+aufhören | verb | to stop, to quit | دست کشیدن, تمام کردن | Wann hören Sie heute mit dem Training auf? | When do you finish training today? | امروز کی تمرین را تمام می‌کنید؟
+Fitnessstudio | n | gym, fitness studio | باشگاه بدنسازی | Das Fitnessstudio ist auch am Sonntag offen. | The gym is open on Sundays too. | باشگاه بدنسازی یکشنبه‌ها هم باز است.
+unentschieden | adj | drawn, tied | مساوی | Das Spiel ging unentschieden aus. | The match ended in a draw. | بازی مساوی تمام شد.
+Spieler | m | player | بازیکن | Ein Spieler hat sich am Fuß verletzt. | A player injured his foot. | پای یکی از بازیکنان آسیب دید.
+Bewegung | f | movement, exercise | تحرک, حرکت | Der Arzt sagt, ich brauche mehr Bewegung. | The doctor says I need more exercise. | دکتر می‌گوید به تحرک بیشتری نیاز دارم.
+joggen | verb | to jog | آهسته دویدن | Morgens jogge ich eine halbe Stunde im Park. | In the morning I jog in the park for half an hour. | صبح‌ها نیم ساعت در پارک آهسته می‌دوم.
+Stadion | n | stadium | ورزشگاه, استادیوم | Das Stadion war bis auf den letzten Platz voll. | The stadium was full to the last seat. | ورزشگاه تا آخرین صندلی پر بود.
+verlieren | verb | to lose | باختن | Niemand verliert gern ein Spiel. | Nobody likes losing a match. | هیچ‌کس دوست ندارد بازی را ببازد.
+Sportplatz | m | sports field | زمین ورزش | Der Sportplatz liegt direkt hinter der Schule. | The sports field is right behind the school. | زمین ورزش درست پشت مدرسه است.
+Volleyball | m | volleyball | والیبال | Am Strand spielen wir oft Volleyball. | We often play volleyball on the beach. | ما اغلب در ساحل والیبال بازی می‌کنیم.
+fit | adj | fit | سرحال, روی فرم | Durch das Schwimmen bleibe ich fit. | Swimming keeps me fit. | با شنا روی فرم می‌مانم.
+zunehmen | verb | to gain weight | وزن اضافه کردن | Im Winter habe ich drei Kilo zugenommen. | I put on three kilos in winter. | زمستان سه کیلو وزن اضافه کردم.
+mitmachen | verb | to join in, to take part | شرکت کردن | Möchtest du beim Spiel mitmachen? | Would you like to join the game? | می‌خواهی در بازی شرکت کنی؟
+Anmeldung | f | registration | ثبت‌نام | Die Anmeldung für den Kurs ist kostenlos. | Registration for the course is free. | ثبت‌نام در این دوره رایگان است.
+Spaziergang | m | walk, stroll | پیاده‌روی, قدم زدن | Ein kurzer Spaziergang tut mir immer gut. | A short walk always does me good. | یک پیاده‌روی کوتاه همیشه حالم را خوب می‌کند.

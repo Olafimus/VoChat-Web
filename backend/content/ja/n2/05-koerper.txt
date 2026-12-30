@@ -1,0 +1,48 @@
+title: Körper und Sinne | Body and senses | بدن و حواس
+description: Du kannst Körperteile benennen und körperliche Empfindungen beschreiben. | You can name body parts and describe physical sensations. | شما می‌توانید اعضای بدن را نام ببرید و حس‌های بدنی را توصیف کنید.
+== sentences
+手首と肘がかゆいです。 | Mein Handgelenk und mein Ellbogen jucken. | My wrist and elbow itch.
+朝からめまいと吐き気がします。 | Seit dem Morgen ist mir schwindlig und übel. | I have felt dizzy and nauseous since morning.
+長く座って、足がしびれました。 | Vom langen Sitzen sind mir die Beine eingeschlafen. | My legs went numb from sitting so long.
+寒さで唇が青くなり、体が凍えました。 | Vor Kälte wurden die Lippen blau und der Körper erstarrte. | My lips turned blue and I was frozen from the cold.
+親指の爪を切りすぎました。 | Ich habe den Daumennagel zu kurz geschnitten. | I cut my thumbnail too short.
+血圧と血液の検査を受けます。 | Ich lasse Blutdruck und Blut untersuchen. | I am having my blood pressure and blood tested.
+== words
+へそ | へそ | noun | Bauchnabel | navel | ناف | 子どもがへそを出して寝ています。 | Das Kind schläft mit nacktem Bauchnabel. | The child is sleeping with its navel showing.
+血液 | けつえき | noun | Blut | blood | خون | あなたの血液は何型ですか。 | Welche Blutgruppe haben Sie? | What is your blood type?
+くしゃみ | くしゃみ | noun | Niesen | sneeze | عطسه | 花を見るとくしゃみが出ます。 | Bei Blumen muss ich niesen. | Flowers make me sneeze.
+瞳 | ひとみ | noun | Pupille, Augen | pupil, eyes | مردمک چشم | 彼女の瞳はきれいな茶色です。 | Ihre Augen sind von einem schönen Braun. | Her eyes are a beautiful brown.
+全身 | ぜんしん | noun | ganzer Körper | whole body | سرتاسر بدن | 運動した後、全身が痛いです。 | Nach dem Sport tut mir der ganze Körper weh. | My whole body aches after exercise.
+親指 | おやゆび | noun | Daumen | thumb | انگشت شست | ドアで親指をけがしました。 | Ich habe mir den Daumen an der Tür verletzt. | I hurt my thumb in the door.
+くたびれる | くたびれる | verb | erschöpft sein | to get tired out | از پا افتادن | 一日中歩いて、くたびれました。 | Ich bin den ganzen Tag gelaufen und völlig erschöpft. | I walked all day and am worn out.
+白髪 | しらが | noun | graues Haar | grey hair | موی سفید | 父は最近、白髪がふえました。 | Mein Vater bekommt in letzter Zeit mehr graue Haare. | My father has been getting more grey hair lately.
+消化 | しょうか | noun | Verdauung | digestion | گوارش | この料理は消化にいいです。 | Dieses Gericht ist leicht verdaulich. | This dish is easy to digest.
+まぶた | まぶた | noun | Augenlid | eyelid | پلک | 眠くて、まぶたが重いです。 | Ich bin müde, meine Lider sind schwer. | I am sleepy and my eyelids are heavy.
+渇く | かわく | verb | durstig sein | to be thirsty | تشنه شدن | 走ったら、のどが渇きました。 | Nach dem Laufen hatte ich Durst. | I got thirsty after running.
+小指 | こゆび | noun | kleiner Finger | little finger | انگشت کوچک | 赤ちゃんの小指はとても小さいです。 | Der kleine Finger eines Babys ist winzig. | A baby's little finger is tiny.
+寿命 | じゅみょう | noun | Lebensdauer | life span | طول عمر | 日本人の寿命は長いです。 | Die Lebenserwartung der Japaner ist hoch. | The Japanese have a long life span.
+爪 | つめ | noun | Fingernagel | nail | ناخن | 料理の前に爪を切ってください。 | Schneiden Sie vor dem Kochen die Nägel. | Cut your nails before cooking.
+嗅ぐ | かぐ | verb | riechen an | to smell, to sniff | بوییدن | 犬がくつのにおいを嗅いでいます。 | Der Hund schnüffelt an den Schuhen. | The dog is sniffing the shoes.
+血圧 | けつあつ | noun | Blutdruck | blood pressure | فشار خون | 祖父は血圧が高いです。 | Mein Großvater hat hohen Blutdruck. | My grandfather has high blood pressure.
+薬指 | くすりゆび | noun | Ringfinger | ring finger | انگشت حلقه | 彼女は薬指に指輪をしています。 | Sie trägt einen Ring am Ringfinger. | She wears a ring on her ring finger.
+あくび | あくび | noun | Gähnen | yawn | خمیازه | 会議中にあくびが出ました。 | Während der Sitzung musste ich gähnen. | I yawned during the meeting.
+皮膚 | ひふ | noun | Haut | skin | پوست | 冬は皮膚が乾きます。 | Im Winter wird die Haut trocken. | Skin gets dry in winter.
+手首 | てくび | noun | Handgelenk | wrist | مچ دست | 手首に時計をつけています。 | Ich trage eine Uhr am Handgelenk. | I wear a watch on my wrist.
+かゆい | かゆい | adj | juckend | itchy | دارای خارش | 虫にさされた所がかゆいです。 | Der Insektenstich juckt. | The insect bite itches.
+頭脳 | ずのう | noun | Verstand, Köpfchen | brains, intellect | هوش، فکر | 彼はすぐれた頭脳の持ち主です。 | Er hat einen hervorragenden Verstand. | He has an excellent mind.
+吐き気 | はきけ | noun | Übelkeit | nausea | حالت تهوع | 車に酔って、吐き気がします。 | Mir ist vom Autofahren übel. | I feel sick from the car ride.
+中指 | なかゆび | noun | Mittelfinger | middle finger | انگشت میانی | 中指がいちばん長いです。 | Der Mittelfinger ist am längsten. | The middle finger is the longest.
+飢える | うえる | verb | hungern | to starve | گرسنگی کشیدن | 世界には飢える子どもがいます。 | Auf der Welt gibt es hungernde Kinder. | There are starving children in the world.
+脂 | あぶら | noun | Fett | fat, grease | چربی | この肉は脂が多いです。 | Dieses Fleisch ist sehr fett. | This meat is very fatty.
+唇 | くちびる | noun | Lippe | lip | لب | 冬は唇が乾きやすいです。 | Im Winter werden die Lippen leicht trocken. | Lips dry easily in winter.
+しゃっくり | しゃっくり | noun | Schluckauf | hiccups | سکسکه | しゃっくりが止まりません。 | Mein Schluckauf hört nicht auf. | My hiccups won't stop.
+心身 | しんしん | noun | Körper und Geist | mind and body | جسم و روح | 旅行で心身が元気になりました。 | Die Reise hat Körper und Seele gutgetan. | The trip refreshed me in mind and body.
+人差指 | ひとさしゆび | noun | Zeigefinger | index finger | انگشت اشاره | 人差指で地図を指しました。 | Ich zeigte mit dem Zeigefinger auf die Karte. | I pointed at the map with my index finger.
+消耗 | しょうもう | noun | Verschleiß, Erschöpfung | exhaustion, consumption | تحلیل رفتن، مصرف | 暑い日は体力の消耗が激しいです。 | An heißen Tagen zehrt es stark an den Kräften. | Hot days drain one's strength severely.
+肘 | ひじ | noun | Ellbogen | elbow | آرنج | テーブルに肘をつかないでください。 | Stützen Sie bitte nicht die Ellbogen auf den Tisch. | Please don't put your elbows on the table.
+味わう | あじわう | verb | auskosten, genießen (Geschmack) | to taste, to savour | مزه‌مزه کردن | ゆっくり料理を味わいます。 | Ich genieße das Essen in Ruhe. | I savour the food slowly.
+しびれる | しびれる | verb | taub werden, einschlafen (Glieder) | to go numb | خواب رفتن (اندام) | 冷たい水で手がしびれました。 | Vom kalten Wasser wurden meine Hände taub. | My hands went numb in the cold water.
+髭 | ひげ | noun | Bart | beard, moustache | ریش، سبیل | 父は毎朝、髭をそります。 | Mein Vater rasiert sich jeden Morgen. | My father shaves every morning.
+めまい | めまい | noun | Schwindel | dizziness | سرگیجه | 急に立つとめまいがします。 | Wenn ich plötzlich aufstehe, wird mir schwindlig. | I get dizzy when I stand up suddenly.
+小便 | しょうべん | noun | Urin | urine | ادرار | ここで小便をしてはいけません。 | Hier darf man nicht urinieren. | You must not urinate here.
+凍える | こごえる | verb | durchgefroren sein | to be freezing | یخ زدن (از سرما) | 寒くて凍えそうです。 | Mir ist so kalt, dass ich fast erfriere. | I am so cold I could freeze.

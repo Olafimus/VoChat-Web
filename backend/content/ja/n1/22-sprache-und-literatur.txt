@@ -1,0 +1,51 @@
+title: Sprache und Literatur | Language and literature | زبان و ادبیات
+description: Du kannst über Wörter, Grammatik und Texte sprechen. | You can talk about words, grammar and texts. | شما می‌توانید دربارهٔ واژه‌ها، دستور زبان و متن‌ها صحبت کنید.
+== sentences
+この単語の語源を辞書で調べました。 | Ich habe die Herkunft dieses Wortes im Wörterbuch nachgeschlagen. | I looked up the origin of this word in the dictionary.
+日本語の助詞は使い方が難しいです。 | Die japanischen Partikeln sind schwer zu verwenden. | Japanese particles are difficult to use.
+先生が小説の冒頭を朗読しました。 | Die Lehrerin las den Anfang des Romans laut vor. | The teacher read the opening of the novel aloud.
+翻訳する時は原文をよく読みます。 | Beim Übersetzen lese ich das Original genau. | When translating, I read the source text carefully.
+自動詞と他動詞の違いを習いました。 | Wir haben den Unterschied zwischen intransitiven und transitiven Verben gelernt. | We learned the difference between intransitive and transitive verbs.
+口語と文語では表現が大きく違います。 | Umgangssprache und Schriftsprache unterscheiden sich stark im Ausdruck. | Spoken and literary language differ greatly in expression.
+== words
+語彙 | ごい | noun | Wortschatz | vocabulary | دایرهٔ واژگان | 本を読むと語彙が増えます。 | Durch Lesen wächst der Wortschatz. | Reading books increases your vocabulary.
+朗読 | ろうどく | noun | Vorlesen, Rezitation | reading aloud | خوانش با صدای بلند | 子供たちの前で詩を朗読しました。 | Ich habe vor den Kindern ein Gedicht vorgetragen. | I read a poem aloud to the children.
+助詞 | じょし | noun | Partikel (Grammatik) | particle | حرف (دستوری) | この文には助詞が一つ足りません。 | In diesem Satz fehlt eine Partikel. | One particle is missing from this sentence.
+比喩 | ひゆ | noun | Metapher, Gleichnis | metaphor, figure of speech | استعاره | 彼の詩には美しい比喩が多いです。 | Seine Gedichte enthalten viele schöne Metaphern. | His poems are full of beautiful metaphors.
+原文 | げんぶん | noun | Originaltext | original text | متن اصلی | 翻訳と原文を比べて読みました。 | Ich habe die Übersetzung beim Lesen mit dem Original verglichen. | I read the translation side by side with the original.
+略語 | りゃくご | noun | Abkürzung | abbreviation | کوته‌نوشت | 若者の略語は私には分かりません。 | Die Abkürzungen der jungen Leute verstehe ich nicht. | I don't understand young people's abbreviations.
+短歌 | たんか | noun | Tanka (Kurzgedicht) | tanka poem | تانکا (شعر کوتاه ژاپنی) | 祖母は毎月短歌を作っています。 | Meine Großmutter dichtet jeden Monat Tanka. | My grandmother writes tanka every month.
+接続詞 | せつぞくし | noun | Konjunktion | conjunction | حرف ربط | 接続詞を使うと文が分かりやすくなります。 | Mit Konjunktionen werden Sätze verständlicher. | Using conjunctions makes sentences clearer.
+筆跡 | ひっせき | noun | Handschrift, Schriftzüge | handwriting | دست‌خط | この手紙の筆跡は父のものです。 | Die Handschrift in diesem Brief ist die meines Vaters. | The handwriting in this letter is my father's.
+語源 | ごげん | noun | Wortherkunft, Etymologie | etymology, word origin | ریشهٔ واژه | この言葉の語源には色々な説があります。 | Zur Herkunft dieses Wortes gibt es verschiedene Theorien. | There are various theories about the origin of this word.
+長編 | ちょうへん | noun | langes Werk, Roman | full-length work | اثر بلند | 夏休みに長編の小説を読みました。 | In den Sommerferien habe ich einen langen Roman gelesen. | I read a long novel during the summer holidays.
+口頭 | こうとう | noun | mündlich | oral, verbal | شفاهی | 試験の結果は口頭で伝えられました。 | Das Prüfungsergebnis wurde mündlich mitgeteilt. | The exam result was communicated orally.
+文語 | ぶんご | noun | (klassische) Schriftsprache | literary language | زبان ادبی کهن | この詩は文語で書かれています。 | Dieses Gedicht ist in klassischer Schriftsprache verfasst. | This poem is written in classical literary language.
+訳語 | やくご | noun | Übersetzungsentsprechung | translated term | معادل ترجمه | ぴったりの訳語がなかなか見つかりません。 | Ich finde einfach keine passende Entsprechung. | I just can't find the right translation for the word.
+当て字 | あてじ | noun | Kanji nach dem Lautwert | phonetic kanji | کانجی بر پایهٔ تلفظ | 「珈琲」はコーヒーの当て字です。 | Die Zeichen für „Kaffee“ sind nach dem Lautwert gewählt. | The characters used to write "coffee" were chosen for their sound.
+韻文 | いんぶん | noun | gebundene Sprache, Verse | verse | نظم | この物語は韻文で書かれています。 | Diese Erzählung ist in Versen geschrieben. | This tale is written in verse.
+他動詞 | たどうし | noun | transitives Verb | transitive verb | فعل متعدی | 「開ける」は他動詞です。 | „Öffnen“ ist im Japanischen hier ein transitives Verb. | This Japanese verb for "to open" is transitive.
+冒頭 | ぼうとう | noun | Anfang, Einleitung | opening, beginning | آغاز متن | 会議の冒頭で社長があいさつしました。 | Zu Beginn der Sitzung sprach der Firmenchef ein Grußwort. | The president gave a greeting at the start of the meeting.
+語句 | ごく | noun | Wörter und Wendungen | words and phrases | واژه‌ها و عبارت‌ها | 難しい語句には線を引きましょう。 | Unterstreichen wir schwierige Wörter und Wendungen. | Let's underline difficult words and phrases.
+片言 | かたこと | noun | gebrochene Sprache, Gestammel | broken speech | دست‌وپاشکسته | 旅行先では片言の英語で話しました。 | Auf der Reise habe ich gebrochenes Englisch gesprochen. | On my trip I spoke in broken English.
+漢語 | かんご | noun | sinojapanisches Wort | Sino-Japanese word | واژهٔ چینی‌تبار | 硬い文章には漢語が多く使われます。 | In förmlichen Texten werden viele sinojapanische Wörter verwendet. | Formal writing uses many Sino-Japanese words.
+伝承 | でんしょう | noun | Überlieferung | tradition, folklore | روایت سینه‌به‌سینه | この村には古い伝承が残っています。 | In diesem Dorf haben sich alte Überlieferungen erhalten. | Old legends survive in this village.
+数詞 | すうし | noun | Zahlwort | numeral | عدد (دستور زبان) | 数詞の後には助数詞が付きます。 | Auf das Zahlwort folgt ein Zählwort. | A counter follows the numeral.
+婉曲 | えんきょく | noun | Umschreibung, Verblümtheit | euphemism, indirectness | غیرمستقیم‌گویی | 彼は婉曲な言い方で断りました。 | Er lehnte mit einer verblümten Formulierung ab. | He declined in a roundabout way.
+原典 | げんてん | noun | Urquelle, Originalwerk | original source | منبع اصلی | 引用する前に原典を確かめてください。 | Prüfen Sie vor dem Zitieren die Originalquelle. | Please check the original source before quoting.
+読み上げる | よみあげる | verb | laut vorlesen, verlesen | to read out | با صدای بلند خواندن | 係の人が合格者の名前を読み上げました。 | Der Zuständige verlas die Namen der Bestandenen. | The official read out the names of those who passed.
+字体 | じたい | noun | Schriftzeichenform, Schrifttyp | typeface, character form | شکل نوشتاری | この看板の字体は読みにくいです。 | Die Schrift auf diesem Schild ist schwer lesbar. | The lettering on this sign is hard to read.
+俳諧 | はいかい | noun | Haikai-Dichtung | haikai poetry | هایکای (شعر طنزآمیز ژاپنی) | 大学で江戸時代の俳諧を研究しています。 | An der Uni erforsche ich die Haikai-Dichtung der Edo-Zeit. | At university I study haikai poetry of the Edo period.
+助動詞 | じょどうし | noun | Hilfsverb | auxiliary verb | فعل کمکی | 助動詞は動詞の後ろに付きます。 | Hilfsverben werden an das Verb angehängt. | Auxiliary verbs attach to the end of the verb.
+文面 | ぶんめん | noun | Wortlaut (eines Schreibens) | wording of a letter | مضمون نامه | 文面から相手の怒りが伝わりました。 | Aus dem Wortlaut sprach der Ärger des Absenders. | The wording conveyed the writer's anger.
+和文 | わぶん | noun | japanischer Text | Japanese text | متن ژاپنی | この和文を英語に訳してください。 | Übersetzen Sie diesen japanischen Text ins Englische. | Please translate this Japanese text into English.
+行間 | ぎょうかん | noun | Zeilenabstand, zwischen den Zeilen | space between lines | میان سطرها | 手紙の行間を読むと本音が分かります。 | Liest man zwischen den Zeilen, erkennt man die wahre Meinung. | Reading between the lines reveals the true feelings.
+原書 | げんしょ | noun | Originalausgabe (fremdsprachig) | book in the original | کتاب به زبان اصلی | いつかこの小説を原書で読みたいです。 | Irgendwann möchte ich diesen Roman im Original lesen. | Someday I want to read this novel in the original.
+口述 | こうじゅつ | noun | mündlicher Vortrag, Diktat | dictation, oral statement | تقریر | 作家が口述し、娘が書き留めました。 | Der Schriftsteller diktierte, und seine Tochter schrieb mit. | The author dictated and his daughter wrote it down.
+自動詞 | じどうし | noun | intransitives Verb | intransitive verb | فعل لازم | 「起きる」は自動詞です。 | „Aufstehen“ ist im Japanischen ein intransitives Verb. | The Japanese verb for "to get up" is intransitive.
+死語 | しご | noun | veralteter Ausdruck, tote Sprache | obsolete word, dead language | واژهٔ منسوخ | その表現はもう死語だと言われました。 | Man sagte mir, der Ausdruck sei längst ausgestorben. | I was told that expression is obsolete now.
+箇条書き | かじょうがき | noun | Stichpunktliste | itemized list, bullet points | فهرست موردبه‌مورد | 要点を箇条書きにしてください。 | Bitte listen Sie die wichtigsten Punkte stichpunktartig auf. | Please list the main points as bullet points.
+講読 | こうどく | noun | Lektürekurs, Textlektüre | reading and interpretation | متن‌خوانی درسی | 今学期は古典の講読の授業を取ります。 | Dieses Semester belege ich einen Lektürekurs zu Klassikern. | This term I am taking a classics reading course.
+口語 | こうご | noun | gesprochene Sprache, Umgangssprache | spoken language, colloquial | زبان گفتاری | 「じゃない」は口語でよく使います。 | Die Verneinung „ja nai“ ist in der Umgangssprache häufig. | The negative form "ja nai" is common in colloquial speech.
+本文 | ほんぶん | noun | Haupttext | main text | متن اصلی نوشته | 詳しい説明は本文を読んでください。 | Die genaue Erklärung finden Sie im Haupttext. | Please read the main text for a detailed explanation.
+造語 | ぞうご | noun | Wortneuschöpfung | coined word | واژهٔ نوساخته | この言葉は作者の造語です。 | Dieses Wort ist eine Schöpfung des Autors. | This word was coined by the author.

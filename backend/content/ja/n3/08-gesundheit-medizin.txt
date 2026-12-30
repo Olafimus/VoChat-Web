@@ -1,0 +1,51 @@
+title: Gesundheit und Medizin | Health and medicine | سلامت و پزشکی
+description: Du kannst über Beschwerden, Untersuchungen und gesunde Gewohnheiten sprechen. | You can talk about complaints, examinations and healthy habits. | می‌توانید دربارهٔ ناراحتی‌های جسمی، معاینه و عادت‌های سالم صحبت کنید.
+grammar: causative
+== sentences
+医師は患者に深く息をさせました。 | Der Arzt ließ den Patienten tief atmen. | The doctor had the patient breathe deeply.
+母は子供に早く寝させて、睡眠をとらせます。 | Die Mutter schickt das Kind früh ins Bett, damit es genug schläft. | The mother has the child go to bed early and get enough sleep.
+体育の時間に先生は生徒を走らせました。 | Im Sportunterricht ließ der Lehrer die Schüler laufen. | In PE class the teacher made the students run.
+栄養のある物を食べさせて、病気を予防します。 | Man gibt nahrhaftes Essen und beugt so Krankheiten vor. | We feed nutritious food to prevent illness.
+怪我をした人に無理をさせないでください。 | Lassen Sie Verletzte sich bitte nicht überanstrengen. | Please don't make an injured person overdo it.
+検査の結果、手術は必要ないそうです。 | Laut Untersuchung ist keine Operation nötig. | According to the examination, no surgery is needed.
+== words
+健康 | けんこう | noun | Gesundheit | health | سلامتی | 健康のために毎日歩いています。 | Für meine Gesundheit gehe ich jeden Tag zu Fuß. | I walk every day for my health.
+頭痛 | ずつう | noun | Kopfschmerzen | headache | سردرد | 朝から頭痛がします。 | Seit dem Morgen habe ich Kopfschmerzen. | I have had a headache since this morning.
+手術 | しゅじゅつ | noun | Operation | surgery | عمل جراحی | 父は来週、手術を受けます。 | Mein Vater wird nächste Woche operiert. | My father is having surgery next week.
+睡眠 | すいみん | noun | Schlaf | sleep | خواب | 睡眠が足りないと集中できません。 | Bei zu wenig Schlaf kann man sich nicht konzentrieren. | Without enough sleep you can't concentrate.
+患者 | かんじゃ | noun | Patient | patient | بیمار | 病院には患者がたくさんいます。 | Im Krankenhaus sind viele Patienten. | There are many patients at the hospital.
+傷 | きず | noun | Wunde, Kratzer | wound, scratch | زخم | 腕の傷はもう治りました。 | Die Wunde am Arm ist schon verheilt. | The wound on my arm has healed.
+生き物 | いきもの | noun | Lebewesen | living creature | موجود زنده | 海にはいろいろな生き物がいます。 | Im Meer leben allerlei Lebewesen. | There are all kinds of creatures in the sea.
+予防 | よぼう | noun | Vorbeugung | prevention | پیشگیری | 風邪の予防に手を洗います。 | Zur Vorbeugung gegen Erkältung wasche ich die Hände. | I wash my hands to prevent colds.
+痛み | いたみ | noun | Schmerz | pain | درد | 薬を飲んだら痛みが消えました。 | Nach der Tablette verschwand der Schmerz. | The pain disappeared after I took the medicine.
+医師 | いし | noun | Arzt | doctor | پزشک | 医師の話をよく聞いてください。 | Hören Sie gut zu, was der Arzt sagt. | Please listen carefully to the doctor.
+骨折 | こっせつ | noun | Knochenbruch | bone fracture | شکستگی استخوان | スキーで足を骨折しました。 | Beim Skifahren habe ich mir das Bein gebrochen. | I broke my leg skiing.
+栄養 | えいよう | noun | Nährstoffe, Ernährung | nutrition | مواد مغذی | 野菜には栄養がたくさんあります。 | Gemüse hat viele Nährstoffe. | Vegetables are full of nutrients.
+濡れる | ぬれる | verb | nass werden | to get wet | خیس شدن | 雨で服が濡れました。 | Der Regen hat meine Kleidung durchnässt. | My clothes got wet in the rain.
+回復 | かいふく | noun | Genesung, Erholung | recovery | بهبود | 祖母の早い回復を祈ります。 | Ich wünsche der Großmutter baldige Genesung. | I pray for grandmother's quick recovery.
+生命 | せいめい | noun | Leben | life | حیات | 水は生命に欠かせません。 | Wasser ist für das Leben unverzichtbar. | Water is essential to life.
+ぐっすり | ぐっすり | adv | tief und fest | soundly | (خواب) عمیق | 昨夜はぐっすり眠れました。 | Letzte Nacht habe ich tief und fest geschlafen. | I slept soundly last night.
+症状 | しょうじょう | noun | Symptom | symptom | علائم | どんな症状がありますか。 | Welche Symptome haben Sie? | What symptoms do you have?
+体温 | たいおん | noun | Körpertemperatur | body temperature | دمای بدن | 看護師が体温を測りました。 | Die Pflegekraft hat die Temperatur gemessen. | The nurse took my temperature.
+死亡 | しぼう | noun | Tod, Ableben | death | فوت | 事故で二人が死亡しました。 | Bei dem Unfall kamen zwei Menschen ums Leben. | Two people died in the accident.
+虫歯 | むしば | noun | Karies, fauler Zahn | tooth decay, cavity | پوسیدگی دندان | 甘い物を食べすぎて虫歯になりました。 | Von zu viel Süßem habe ich Karies bekommen. | I got a cavity from eating too many sweets.
+疲れ | つかれ | noun | Müdigkeit, Erschöpfung | fatigue | خستگی | お風呂に入ると疲れがとれます。 | Ein Bad vertreibt die Müdigkeit. | A bath relieves fatigue.
+検査 | けんさ | noun | Untersuchung, Prüfung | examination, inspection | آزمایش | 病院で血の検査をしました。 | Im Krankenhaus wurde mein Blut untersucht. | I had a blood test at the hospital.
+毒 | どく | noun | Gift | poison | سم | このきのこには毒があります。 | Dieser Pilz ist giftig. | This mushroom is poisonous.
+快適 | かいてき | adj | angenehm, behaglich | comfortable | راحت | 新しい病室は広くて快適です。 | Das neue Krankenzimmer ist groß und angenehm. | The new hospital room is spacious and comfortable.
+診察 | しんさつ | noun | ärztliche Untersuchung, Sprechstunde | medical consultation | معاینه | 午後の診察は三時からです。 | Die Nachmittagssprechstunde beginnt um drei. | Afternoon consultations start at three.
+清潔 | せいけつ | adj | sauber, hygienisch | clean, hygienic | تمیز و بهداشتی | 台所はいつも清潔にしています。 | Die Küche halte ich immer sauber. | I always keep the kitchen clean.
+禁煙 | きんえん | noun | Rauchverbot, Rauchstopp | no smoking, quitting smoking | ترک سیگار، ممنوعیت سیگار | 父は今年から禁煙しています。 | Seit diesem Jahr raucht mein Vater nicht mehr. | My father has quit smoking as of this year.
+生 | せい | noun | Leben, Dasein | life | زندگی | 彼は生と死について考えました。 | Er dachte über Leben und Tod nach. | He thought about life and death.
+害 | がい | noun | Schaden | harm | ضرر | たばこは体に害があります。 | Rauchen schadet dem Körper. | Tobacco is harmful to the body.
+罹る | かかる | verb | erkranken | to contract (a disease) | مبتلا شدن | 弟は重い病気に罹りました。 | Mein Bruder ist schwer erkrankt. | My brother came down with a serious illness.
+怪我 | けが | noun | Verletzung | injury | آسیب‌دیدگی | 自転車で転んで怪我をしました。 | Ich bin mit dem Rad gestürzt und habe mich verletzt. | I fell off my bike and got hurt.
+育つ | そだつ | verb | aufwachsen, gedeihen | to grow up | بزرگ شدن | 子供は元気に育っています。 | Das Kind wächst gesund heran. | The child is growing up healthy.
+食欲 | しょくよく | noun | Appetit | appetite | اشتها | 熱があって食欲がありません。 | Ich habe Fieber und keinen Appetit. | I have a fever and no appetite.
+徹夜 | てつや | noun | durchwachte Nacht | staying up all night | شب‌زنده‌داری | 試験の前に徹夜をしました。 | Vor der Prüfung habe ich die Nacht durchgemacht. | I stayed up all night before the exam.
+医療 | いりょう | noun | medizinische Versorgung | medical care | خدمات درمانی | この村には医療が足りません。 | In diesem Dorf fehlt medizinische Versorgung. | This village lacks medical care.
+障害 | しょうがい | noun | Behinderung, Hindernis | disability, obstacle | معلولیت، مانع | 障害がある人にも使いやすい建物です。 | Das Gebäude ist auch für Menschen mit Behinderung gut nutzbar. | The building is easy to use for people with disabilities.
+酔う | よう | verb | betrunken werden, reisekrank werden | to get drunk, to get motion sick | مست شدن، دچار تهوع سفر شدن | 船に乗ると酔います。 | Auf dem Schiff werde ich seekrank. | I get seasick on boats.
+自殺 | じさつ | noun | Suizid | suicide | خودکشی | 自殺を防ぐための相談窓口があります。 | Es gibt Beratungsstellen zur Suizidvorbeugung. | There are help lines to prevent suicide.
+居眠り | いねむり | noun | Einnicken | dozing off | چرت زدن | 会議中に居眠りをしてしまいました。 | Ich bin in der Sitzung eingenickt. | I dozed off during the meeting.
+体育 | たいいく | noun | Sportunterricht | physical education | تربیت‌بدنی | 今日は体育の授業があります。 | Heute haben wir Sportunterricht. | We have PE class today.

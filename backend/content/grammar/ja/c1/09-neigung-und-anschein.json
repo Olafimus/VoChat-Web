@@ -1,0 +1,29 @@
+{"id":"neigung-und-anschein","topic":"noun",
+"title":{"de":"Neigung und Eindruck: ～きらいがある, ～まみれ, ～ずくめ, ～めく","en":"Tendency and impression: ～きらいがある, ～まみれ, ～ずくめ, ～めく"},
+"summary":{"de":"Du kannst schlechte Neigungen benennen und beschreiben, wovon etwas bedeckt oder geprägt ist.","en":"You can name bad tendencies and describe what something is covered in or marked by."},
+"blocks":[
+{"type":"text","text":{"de":"**～きらいがある** heißt „neigt leider dazu“ und ist eine zurückhaltende Kritik. **～まみれ** heißt „über und über beschmiert mit“: Etwas Unangenehmes haftet an der Oberfläche (血, 泥, 汗, ほこり), übertragen auch 借金まみれ.","en":"**～きらいがある** means 'has an unfortunate tendency to' and is a restrained criticism. **～まみれ** means 'smeared all over with': something unpleasant sticks to the surface (血, 泥, 汗, ほこり), figuratively also 借金まみれ."}},
+{"type":"text","text":{"de":"**～ずくめ** heißt „durch und durch, nichts als“, auch Gutes: 黒ずくめ, いいことずくめ. **～めく** macht aus einem Nomen ein Verb: „hat etwas von …“, z. B. 春めく, 謎めいた.","en":"**～ずくめ** means 'entirely, nothing but', also for good things: 黒ずくめ, いいことずくめ. **～めく** turns a noun into a verb: 'has an air of', e.g. 春めく, 謎めいた."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Anschluss","en":"Attaches to"},{"de":"Beispiel","en":"Example"}],"rows":[
+["～きらいがある",{"de":"Verb (Wörterbuch-/ない-Form), N + の","en":"verb (dictionary/ない-form), N + の"},"独断のきらいがある"],
+["～まみれ",{"de":"Nomen","en":"noun"},"泥まみれ"],
+["～ずくめ",{"de":"Nomen","en":"noun"},"黒ずくめ"],
+["～めく / めいた N",{"de":"Nomen","en":"noun"},"皮肉めいた言葉"]]},
+{"type":"examples","items":[
+{"text":"彼は人の話を最後まで聞かない**きらいがある**。","reading":"かれはひとのはなしをさいごまできかないきらいがある。","de":"Er neigt dazu, andere nicht ausreden zu lassen.","en":"He tends not to hear people out."},
+{"text":"子どもたちは泥**まみれ**になって遊んだ。","reading":"こどもたちはどろまみれになってあそんだ。","de":"Die Kinder spielten, bis sie voller Schlamm waren.","en":"The children played until they were covered in mud."},
+{"text":"黒**ずくめ**の男が立っていた。","reading":"くろずくめのおとこがたっていた。","de":"Da stand ein ganz in Schwarz gekleideter Mann.","en":"A man dressed all in black was standing there."},
+{"text":"今年は結婚、昇進と、いいこと**ずくめ**だ。","reading":"ことしはけっこん、しょうしんと、いいことずくめだ。","de":"Dieses Jahr läuft alles bestens: Hochzeit und Beförderung.","en":"This year has been all good news: marriage and promotion."},
+{"text":"日ごとに春**めいて**きました。","reading":"ひごとにはるめいてきました。","de":"Von Tag zu Tag wird es frühlingshafter.","en":"It is becoming more spring-like by the day."}]},
+{"type":"tip","text":{"de":"**まみれ** braucht etwas, das wirklich klebt: nicht 傷まみれ, sondern 傷だらけ. **だらけ** ist allgemeiner („voller“), **ずくめ** meint „ausschließlich“.","en":"**まみれ** needs something that actually sticks: not 傷まみれ but 傷だらけ. **だらけ** is more general ('full of'), **ずくめ** means 'exclusively'."}}],
+"exercises":[
+{"type":"choice","q":"選手たちは汗___になって練習した。","options":["ずくめ","めき","まみれ","ぎみ"],"answer":2,"tr":{"de":"Die Spieler trainierten schweißüberströmt.","en":"The players trained until they were drenched in sweat."}},
+{"type":"choice","q":"最近の若者は結論を急ぐ___がある。","options":["きらい","まみれ","ずくめ","がてら"],"answer":0,"tr":{"de":"Junge Leute neigen heute dazu, vorschnell zu urteilen.","en":"Young people these days tend to jump to conclusions."}},
+{"type":"choice","q":"夕食は、刺身にステーキと、ごちそう___だった。","options":["まみれ","ずくめ","めき","きらい"],"answer":1,"tr":{"de":"Das Abendessen bestand aus lauter Leckerbissen: Sashimi und Steak.","en":"Dinner was nothing but treats: sashimi and steak."}},
+{"type":"choice","q":"彼女は謎___笑みを浮かべた。","options":["まみれの","ずくめの","きらいの","めいた"],"answer":3,"tr":{"de":"Sie lächelte geheimnisvoll.","en":"She gave a mysterious smile."}},
+{"type":"choice","q":"物置から、ほこり___の古いアルバムが出てきた。","options":["めき","まみれ","きらい","ずくみ"],"answer":1,"tr":{"de":"Im Abstellraum fand sich ein völlig verstaubtes altes Album.","en":"A dust-covered old album turned up in the storeroom."}},
+{"type":"choice","q":"あの会社は規則___で、窮屈だ。","options":["めいた","まみれ","ずくめ","きらい"],"answer":2,"tr":{"de":"In der Firma besteht alles nur aus Vorschriften, das ist beengend.","en":"That company is nothing but rules; it feels stifling."},"why":{"de":"Regeln kleben nicht an, sie sind „nichts als“: ずくめ.","en":"Rules do not stick to you; 'nothing but' is ずくめ."}},
+{"type":"type","q":"彼の冗談___いた言い方が気になった。","answers":["め"],"tr":{"de":"Seine halb scherzhafte Art zu reden machte mich stutzig.","en":"The half-joking way he put it bothered me."},"why":{"de":"冗談めいた = wie im Scherz.","en":"冗談めいた = half in jest."}},
+{"type":"type","q":"部長は何でも一人で決める___がある。","answers":["きらい","嫌い"],"tr":{"de":"Der Abteilungsleiter neigt dazu, alles allein zu entscheiden.","en":"The department head has a tendency to decide everything alone."}},
+{"type":"order","parts":["彼は","借金","まみれの","生活を","送っていた。"],"tr":{"de":"Er führte ein Leben, das in Schulden versank.","en":"He led a life drowning in debt."}},
+{"type":"order","parts":["彼は","物事を","悲観的に","考える","きらいがある。"],"also":[[0,2,1,3,4]],"tr":{"de":"Er neigt dazu, die Dinge pessimistisch zu sehen.","en":"He tends to take a pessimistic view of things."}}]}

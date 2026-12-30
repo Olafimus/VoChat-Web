@@ -1,0 +1,30 @@
+{"id":"ratschlaege","topic":"mood",
+"title":{"de":"Ratschläge: ～たほうがいい und ～ないほうがいい","en":"Advice: ～たほうがいい and ～ないほうがいい"},
+"summary":{"de":"Du kannst raten, was man besser tun oder lassen sollte.","en":"You can advise what someone had better do or not do."},
+"blocks":[
+{"type":"text","text":{"de":"**～たほうがいい** heißt „es wäre besser, …“. Vor ほうがいい steht die **た-Form**, obwohl es um die Zukunft geht. Für den Rat, etwas zu lassen, nimmst du die **ない-Form**.","en":"**～たほうがいい** means “you had better …”. Before ほうがいい stands the **た form**, even though it is about the future. To advise against something use the **ない form**."}},
+{"type":"table","head":[{"de":"Rat","en":"Advice"},{"de":"Form","en":"Form"},{"de":"Beispiel","en":"Example"}],"rows":[
+[{"de":"besser tun","en":"better do"},"た + ほうがいい","寝たほうがいい"],
+[{"de":"besser lassen","en":"better not do"},"ない + ほうがいい","寝ないほうがいい"],
+[{"de":"höflicher","en":"more polite"},"…ほうがいいですよ","寝たほうがいいですよ"],
+[{"de":"Vorschlag","en":"suggestion"},"～たらどうですか","寝たらどうですか"]]},
+{"type":"examples","items":[
+{"text":"熱があるから、**休んだほうがいい**ですよ。","reading":"ねつがあるから、やすんだほうがいいですよ。","de":"Du hast Fieber, du solltest dich ausruhen.","en":"You have a fever, so you'd better rest."},
+{"text":"病院に**行ったほうがいい**と思います。","reading":"びょういんにいったほうがいいとおもいます。","de":"Ich finde, du solltest ins Krankenhaus.","en":"I think you should go to the hospital."},
+{"text":"夜は甘い物を**食べないほうがいい**。","reading":"よるはあまいものをたべないほうがいい。","de":"Abends isst man besser nichts Süßes.","en":"You'd better not eat sweets at night."},
+{"text":"傘を**持っていったほうがいい**ですよ。","reading":"かさをもっていったほうがいいですよ。","de":"Du solltest einen Schirm mitnehmen.","en":"You should take an umbrella."},
+{"text":"少し**休んだらどうですか**。","reading":"すこしやすんだらどうですか。","de":"Wie wäre es, wenn du dich kurz ausruhst?","en":"Why don't you rest a little?"}]},
+{"type":"text","text":{"de":"ほうがいい klingt recht bestimmt. Gegenüber Vorgesetzten ist die Frage たらどうですか höflicher. Ein weiches ですよ am Ende macht den Rat freundlicher.","en":"ほうがいい sounds fairly firm. With superiors the question たらどうですか is more polite. A soft ですよ at the end makes advice friendlier."}},
+{"type":"tip","text":{"de":"Nie 寝たないほうがいい: die Verneinung steht in der ない-Form ohne た.","en":"Never 寝たないほうがいい: the negative uses the plain ない form without た."}}],
+"exercises":[
+{"type":"choice","q":"かぜですね。はやく ___ほうがいいですよ。","options":["ねる","ねた","ねて","ねない"],"answer":1,"tr":{"de":"Du hast eine Erkältung. Geh besser früh ins Bett.","en":"You have a cold. You'd better go to bed early."},"why":{"de":"Rat: た-Form + ほうがいい.","en":"Advice: た form + ほうがいい."}},
+{"type":"choice","q":"からだに わるいから、たばこは ___ほうがいい。","options":["すわなかった","すわなくて","すわない","すった"],"answer":2,"tr":{"de":"Rauchen ist ungesund, lass es besser.","en":"Smoking is bad for you, you'd better not."},"why":{"de":"Verneint: ない + ほうがいい.","en":"Negative: ない + ほうがいい."}},
+{"type":"choice","q":"さむいから、コートを ___ほうがいいですよ。","options":["きた","きて","きって","きらない"],"answer":0,"tr":{"de":"Es ist kalt, zieh besser einen Mantel an.","en":"It's cold, you'd better wear a coat."},"why":{"de":"着る → 着た.","en":"着る → 着た."}},
+{"type":"choice","q":"先生に ___どうですか。","options":["そうだんして","そうだんする","そうだんしない","そうだんしたら"],"answer":3,"tr":{"de":"Wie wäre es, mit der Lehrerin zu sprechen?","en":"Why don't you talk to the teacher?"}},
+{"type":"choice","q":"よる おそくは ___ほうがいい。","options":["でかけなくて","でかけない","でかける の","でかけなかった"],"answer":1,"tr":{"de":"Spät nachts geht man besser nicht raus.","en":"You'd better not go out late at night."}},
+{"type":"choice","q":"毎日 やさいを ___ほうがいいですよ。","options":["たべて","たべるのは","たべた","たべます"],"answer":2,"tr":{"de":"Iss besser jeden Tag Gemüse.","en":"You should eat vegetables every day."}},
+{"type":"type","q":"つかれているから、___ほうがいい。（やすむ）","answers":["やすんだ","休んだ"],"tr":{"de":"Du bist müde, ruh dich besser aus.","en":"You're tired, you'd better rest."}},
+{"type":"type","q":"おさけは あまり ___ほうがいい。（飲む・nicht / not）","answers":["飲まない","のまない"],"tr":{"de":"Trink besser nicht so viel Alkohol.","en":"You'd better not drink much alcohol."}},
+{"type":"type","q":"くすりを ___ほうがいいですよ。（飲む）","answers":["飲んだ","のんだ"],"tr":{"de":"Du solltest die Medizin nehmen.","en":"You should take the medicine."}},
+{"type":"order","parts":["今日は","早く","帰った","ほうがいいです。"],"also":[[1,0,2,3]],"tr":{"de":"Heute gehst du besser früh nach Hause.","en":"You'd better go home early today."}},
+{"type":"order","parts":["雨だから、","出かけない","ほうがいい","と思います。"],"tr":{"de":"Es regnet, ich finde, man bleibt besser zu Hause.","en":"It's raining, so I think it's better not to go out."}}]}

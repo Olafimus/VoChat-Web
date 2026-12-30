@@ -9,9 +9,11 @@
  *    wenn sich Wiederholungen stauen.
  *
  * Neue Karten werden zwischen die Wiederholungen gemischt (jede vierte Position), damit Blöcke
- * abwechslungsreich bleiben. Jede Entscheidung trägt lesbare Gründe – keine Black Box.
+ * abwechslungsreich bleiben. Die ausgewählte Portion mischt anschließend `shuffleSession`, damit man nicht die
+ * Reihenfolge lernt; `buildPlan` selbst bleibt deterministisch. Jede Entscheidung trägt lesbare Gründe – keine Black Box.
  */
 import { CEFR_LEVELS, type Cefr } from "./languages.js";
+import { t, tn, uiLocale } from "./i18n.js";
 import { DAY_MS, retrievability } from "./memory.js";
 import { DEFAULT_RETENTION } from "./srs.js";
 
@@ -29,6 +31,8 @@ export interface PlannerCard {
   rank?: number | null;
   cefr?: string | null;
   origin?: string | null;
+  /** Im Kennenlern-Modus vorgestellt, siehe `needsIntro`. */
+  introducedAt?: number | null;
 }
 
 export interface PlannerSettings {
@@ -74,6 +78,54 @@ export interface PlannerReview {
   cardId: string;
   at: number;
   responseMs?: number | null;
+  /** "manual" = „schon bekannt“, keine echte Abfrage. */
+  mode?: string | null;
+}
+
+/** Noch nie gesehen: weder abgefragt noch im Kennenlern-Modus vorgestellt (und nicht ignoriert). */
+export const needsIntro = (card: { lastReviewAt?: number | null; introducedAt?: number | null; ignored?: boolean }): boolean =>
+  !card.lastReviewAt && !card.introducedAt && !card.ignored;
+
+/** Versuche, eine Mischung ohne Nachbarn der ursprünglichen Reihenfolge zu finden. */
+const SHUFFLE_ATTEMPTS = 50;
+/** Ab so vielen Karten einer Art darf keine ihren ursprünglichen Nachfolger direkt hinter sich haben. */
+const SEPARATE_FROM = 4;
+
+/**
+ * Ausgewählte Lernportion mischen: Das Muster der Arten (festigen/wiederholen/neu je Position) bleibt, innerhalb
+ * jeder Art wird gemischt. Was vorher nacheinander kam (1, 2, 3 …), steht danach nicht direkt hintereinander.
+ */
+export function shuffleSession<T extends { cardId: string; kind: PlanKind }>(items: T[], random: () => number = Math.random): T[] {
+  const groups = new Map<PlanKind, number[]>();
+  items.forEach((item, i) => {
+    const group = groups.get(item.kind);
+    if (group) group.push(i);
+    else groups.set(item.kind, [i]);
+  });
+  const successor = new Map<number, number>();
+  for (const group of groups.values()) {
+    if (group.length >= SEPARATE_FROM) for (let i = 1; i < group.length; i++) successor.set(group[i - 1]!, group[i]!);
+  }
+  let best: number[] = [];
+  let bestBad = Number.POSITIVE_INFINITY;
+  for (let attempt = 0; attempt < SHUFFLE_ATTEMPTS && bestBad > 0; attempt++) {
+    const pools = new Map<PlanKind, number[]>();
+    for (const [kind, group] of groups) {
+      const pool = [...group];
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(random() * (i + 1));
+        [pool[i], pool[j]] = [pool[j]!, pool[i]!];
+      }
+      pools.set(kind, pool);
+    }
+    const order = items.map((item) => pools.get(item.kind)!.shift()!);
+    const bad = order.filter((from, i) => successor.has(from) && successor.get(from) === order[i + 1]).length;
+    if (bad < bestBad) {
+      best = order;
+      bestBad = bad;
+    }
+  }
+  return best.map((i) => items[i]!);
 }
 
 const LOG_MAX_RANK = Math.log10(50_000);
@@ -84,42 +136,42 @@ export function importance(card: PlannerCard, settings: PlannerSettings): { scor
   let score = 0;
   if (card.pinned) {
     score += 2;
-    reasons.push("von dir vorgezogen");
+    reasons.push(t("von dir vorgezogen"));
   }
   if (card.rank) {
     const f = Math.max(0, 1 - Math.log10(card.rank) / LOG_MAX_RANK);
     score += f;
-    reasons.push(`Häufigkeitsrang ${card.rank}${card.rank <= 1000 ? " (Grundwortschatz)" : ""}`);
+    // Ein Rang ist eine Nummer: ohne Tausendertrennung.
+    const rank = { rank: new Intl.NumberFormat(uiLocale(), { useGrouping: false }).format(card.rank) };
+    reasons.push(card.rank <= 1000 ? t("Häufigkeitsrang {rank} (Grundwortschatz)", rank) : t("Häufigkeitsrang {rank}", rank));
   } else score += 0.3;
   const target = settings.targetCefr ? CEFR_LEVELS.indexOf(settings.targetCefr) : -1;
   const level = card.cefr ? CEFR_LEVELS.indexOf(card.cefr as Cefr) : -1;
   if (target >= 0 && level >= 0) {
     if (level <= target) {
       score += 0.3;
-      reasons.push(`Niveau ${card.cefr} passt zu deinem Ziel ${settings.targetCefr}`);
+      reasons.push(t("Niveau {level} passt zu deinem Ziel {target}", { level: card.cefr!, target: settings.targetCefr! }));
     } else if (level >= target + 2) {
       score -= 0.3;
-      reasons.push(`Niveau ${card.cefr} liegt deutlich über deinem Ziel`);
+      reasons.push(t("Niveau {level} liegt deutlich über deinem Ziel", { level: card.cefr! }));
     }
   } else if (level >= 0 && level <= 1) {
     score += 0.15;
-    reasons.push(`Niveau ${card.cefr}`);
+    reasons.push(t("Niveau {level}", { level: card.cefr! }));
   }
   const origin = card.origin ?? "";
   if (origin && settings.activeOrigins?.includes(origin)) {
     score += 0.5;
-    reasons.push("Teil einer laufenden Challenge");
+    reasons.push(t("Teil einer laufenden Challenge"));
   } else if (origin.startsWith("collection:")) {
     score += 0.2;
-    reasons.push("aus einer deiner Sammlungen");
+    reasons.push(t("aus einer deiner Sammlungen"));
   } else if (origin === "scan" || origin === "chat" || origin === "manual") {
     score += 0.15;
-    reasons.push(origin === "scan" ? "selbst in einem Text gefunden" : "selbst hinzugefügt");
+    reasons.push(origin === "scan" ? t("selbst in einem Text gefunden") : t("selbst hinzugefügt"));
   }
   return { score, reasons };
 }
-
-const fmtPct = (x: number) => `${Math.round(x * 100)} %`;
 
 export function buildPlan(
   cards: PlannerCard[],
@@ -132,25 +184,31 @@ export function buildPlan(
   const notes: string[] = [];
 
   // Heute bereits eingeführte neue Karten und Wiederholungen
-  const firstReview = new Map<string, number>();
+  const firstReview = new Map<string, PlannerReview>();
   let reviewsToday = 0;
   const times: number[] = [];
   for (const r of reviews) {
     const prev = firstReview.get(r.cardId);
-    if (prev === undefined || r.at < prev) firstReview.set(r.cardId, r.at);
+    if (prev === undefined || r.at < prev.at) firstReview.set(r.cardId, r);
     if (r.at >= startOfToday) reviewsToday++;
     if (r.responseMs && r.responseMs < 120_000) times.push(r.responseMs);
   }
-  const newIntroducedToday = [...firstReview.values()].filter((t) => t >= startOfToday).length;
+  // „Schon bekannt“ (erste Antwort manuell) verbraucht das Tageslimit nicht.
+  const newIntroducedToday = [...firstReview.values()].filter((r) => r.at >= startOfToday && r.mode !== "manual").length;
 
   const relearn: PlanItem[] = [];
   const due: PlanItem[] = [];
   const fresh: PlanItem[] = [];
   const forecast = Array.from({ length: 14 }, () => 0);
+  const introduced = new Set<string>();
 
   for (const c of active) {
     if (c.status === "new" || c.lastReviewAt === null) {
       const imp = importance(c, settings);
+      if (c.introducedAt) {
+        introduced.add(c.id);
+        imp.reasons.unshift(t("schon kennengelernt – jetzt zum ersten Mal abfragen"));
+      }
       fresh.push({ cardId: c.id, kind: "new", recallNow: null, score: imp.score - c.createdAt / 1e15, reasons: imp.reasons });
       continue;
     }
@@ -165,36 +223,37 @@ export function buildPlan(
         kind: "relearn",
         recallNow: recall,
         score: 10 - recall,
-        reasons: ["zuletzt falsch oder noch frisch – kurz danach festigen"],
+        reasons: [t("zuletzt falsch oder noch frisch – kurz danach festigen")],
       });
       continue;
     }
     const overdueDays = (now - c.dueAt) / DAY_MS;
-    const reasons = [`Erinnerung jetzt ≈ ${fmtPct(recall)} (Ziel ${fmtPct(target)})`];
-    if (overdueDays >= 1) reasons.push(`fällig seit ${Math.floor(overdueDays)} ${Math.floor(overdueDays) === 1 ? "Tag" : "Tagen"}`);
-    if (c.lapses >= 3) reasons.push(`${c.lapses}× vergessen – braucht Aufmerksamkeit`);
-    if (c.pinned) reasons.push("von dir vorgezogen");
-    if (c.retention && c.retention > settings.retention) reasons.push("du willst dieses Wort öfter üben");
+    const reasons = [t("Erinnerung jetzt ≈ {recall} % (Ziel {target} %)", { recall: Math.round(recall * 100), target: Math.round(target * 100) })];
+    if (overdueDays >= 1) reasons.push(tn(Math.floor(overdueDays), "fällig seit {n} Tag", "fällig seit {n} Tagen"));
+    if (c.lapses >= 3) reasons.push(t("{n}× vergessen – braucht Aufmerksamkeit", { n: c.lapses }));
+    if (c.pinned) reasons.push(t("von dir vorgezogen"));
+    if (c.retention && c.retention > settings.retention) reasons.push(t("du willst dieses Wort öfter üben"));
     due.push({ cardId: c.id, kind: "review", recallNow: recall, score: (c.pinned ? 2 : 0) + (target - recall), reasons });
   }
 
   relearn.sort((a, b) => b.score - a.score);
   due.sort((a, b) => b.score - a.score);
-  fresh.sort((a, b) => b.score - a.score);
+  // Schon Vorgestelltes zuerst, danach nach Wichtigkeit.
+  fresh.sort((a, b) => Number(introduced.has(b.cardId)) - Number(introduced.has(a.cardId)) || b.score - a.score);
 
   // Neue Wörter: Tageslimit, gebremst bei Rückstand
   let newAllowed = Math.max(0, settings.newPerDay - newIntroducedToday);
   const backlog = due.length + relearn.length;
   const half = settings.maxReviewsPerDay / 2;
   if (backlog >= settings.maxReviewsPerDay) {
-    if (newAllowed > 0) notes.push(`${backlog} Wiederholungen offen – heute keine neuen Wörter, erst den Rückstand abbauen.`);
+    if (newAllowed > 0) notes.push(t("{n} Wiederholungen offen – heute keine neuen Wörter, erst den Rückstand abbauen.", { n: backlog }));
     newAllowed = 0;
   } else if (backlog > half && newAllowed > 0) {
     const reduced = Math.round(newAllowed * (1 - (backlog - half) / half));
-    if (reduced < newAllowed) notes.push(`Viele Wiederholungen offen – neue Wörter heute auf ${reduced} reduziert.`);
+    if (reduced < newAllowed) notes.push(t("Viele Wiederholungen offen – neue Wörter heute auf {n} reduziert.", { n: reduced }));
     newAllowed = reduced;
   }
-  if (newIntroducedToday >= settings.newPerDay && fresh.length > 0) notes.push(`Tageslimit von ${settings.newPerDay} neuen Wörtern erreicht.`);
+  if (newIntroducedToday >= settings.newPerDay && fresh.length > 0) notes.push(t("Tageslimit von {n} neuen Wörtern erreicht.", { n: settings.newPerDay }));
   const pinnedIds = new Set(active.filter((c) => c.pinned).map((c) => c.id));
   const pinnedNew = fresh.filter((f) => pinnedIds.has(f.cardId));
   const chosenNew = [...pinnedNew, ...fresh.filter((f) => !pinnedNew.includes(f)).slice(0, Math.max(0, newAllowed - pinnedNew.length))];

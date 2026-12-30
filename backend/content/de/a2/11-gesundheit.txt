@@ -1,0 +1,51 @@
+title: Beim Arzt | At the doctor's | نزد پزشک
+description: Du kannst beim Arzt deine Beschwerden beschreiben und verstehst, was du tun sollst. | You can describe your symptoms at the doctor's and understand what to do. | شما می‌توانید نزد پزشک ناراحتی‌های خود را توضیح دهید و بفهمید چه باید بکنید.
+grammar: participle
+== sentences
+Ich habe seit drei Tagen starke Halsschmerzen. | I have had a bad sore throat for three days. | سه روز است که گلودرد شدیدی دارم.
+Die Patientin hat lange im Wartezimmer gesessen. | The patient sat in the waiting room for a long time. | بیمار مدت زیادی در اتاق انتظار نشست.
+Der Arzt hat mir eine Salbe verschrieben. | The doctor prescribed me an ointment. | دکتر برایم پماد تجویز کرد.
+Er ist gefallen und hat sich am Knie verletzt. | He fell and injured his knee. | او زمین خورد و زانویش آسیب دید.
+Mit Grippe müssen Sie sich gut ausruhen. | With the flu you have to rest well. | وقتی آنفلوانزا دارید باید خوب استراحت کنید.
+Die Krankenkasse bezahlt die Untersuchung. | The health insurance fund pays for the examination. | بیمه‌ی درمانی هزینه‌ی معاینه را می‌پردازد.
+== words
+Sprechstunde | f | consultation hours, office hours | ساعت ویزیت | Die Sprechstunde beginnt um acht Uhr. | Consultation hours start at eight o'clock. | ساعت ویزیت از ساعت هشت شروع می‌شود.
+Salbe | f | ointment | پماد | Die Salbe hilft gut gegen den Schmerz. | The ointment helps well against the pain. | این پماد برای درد خیلی خوب است.
+Patient | m | patient | بیمار | Der Patient wartet schon seit einer Stunde. | The patient has been waiting for an hour. | بیمار یک ساعت است که منتظر است.
+husten | verb | to cough | سرفه کردن | Das Kind hat die ganze Nacht gehustet. | The child coughed all night. | بچه تمام شب سرفه کرد.
+Versicherung | f | insurance | بیمه | Haben Sie eine private Versicherung? | Do you have private insurance? | آیا بیمه‌ی خصوصی دارید؟
+Knie | n | knee | زانو | Mein linkes Knie tut beim Gehen weh. | My left knee hurts when I walk. | زانوی چپم موقع راه رفتن درد می‌کند.
+untersuchen | verb | to examine | معاینه کردن | Die Ärztin untersucht jetzt meinen Hals. | The doctor is examining my throat now. | پزشک الان گلویم را معاینه می‌کند.
+Erkältung | f | cold | سرماخوردگی | Gegen eine Erkältung hilft viel Tee. | Lots of tea helps against a cold. | چای زیاد برای سرماخوردگی خوب است.
+schwach | adj | weak | ضعیف, بی‌حال | Nach dem Fieber bin ich noch schwach. | I am still weak after the fever. | بعد از تب هنوز بی‌حالم.
+Zahnarzt | m | dentist | دندانپزشک | Morgen muss ich zum Zahnarzt gehen. | I have to go to the dentist tomorrow. | فردا باید پیش دندانپزشک بروم.
+Verband | m | bandage | باند, پانسمان | Die Schwester wechselt jeden Tag den Verband. | The nurse changes the bandage every day. | پرستار هر روز پانسمان را عوض می‌کند.
+niesen | verb | to sneeze | عطسه کردن | Bei Staub muss ich immer niesen. | Dust always makes me sneeze. | وقتی گرد و غبار باشد همیشه عطسه می‌کنم.
+Krankenkasse | f | health insurance fund | صندوق بیمه‌ی درمانی | Bei welcher Krankenkasse sind Sie versichert? | Which health insurance fund are you with? | شما در کدام صندوق بیمه‌ی درمانی بیمه هستید؟
+brechen | verb | to break | شکستن | Er hat sich beim Sport den Arm gebrochen. | He broke his arm doing sport. | او موقع ورزش دستش را شکست.
+Allergie | f | allergy | حساسیت, آلرژی | Ich habe eine Allergie gegen Nüsse. | I have an allergy to nuts. | من به آجیل حساسیت دارم.
+Spritze | f | injection, shot | آمپول | Vor einer Spritze habe ich Angst. | I am afraid of injections. | من از آمپول می‌ترسم.
+Kopfschmerzen | pl | headache | سردرد | Seit heute Morgen habe ich Kopfschmerzen. | I have had a headache since this morning. | از امروز صبح سردرد دارم.
+sich fühlen | verb | to feel | احساس کردن | Heute fühle ich mich schon viel besser. | Today I already feel much better. | امروز حالم خیلی بهتر است.
+Wunde | f | wound | زخم | Die Wunde muss zuerst gereinigt werden. | The wound has to be cleaned first. | اول باید زخم را تمیز کرد.
+einnehmen | verb | to take (medicine) | مصرف کردن | Sie sollen die Tabletten nach dem Essen einnehmen. | You should take the tablets after meals. | باید قرص‌ها را بعد از غذا مصرف کنید.
+Tropfen | pl | drops | قطره | Nehmen Sie morgens zwanzig Tropfen mit Wasser. | Take twenty drops with water in the morning. | صبح‌ها بیست قطره با آب بخورید.
+verletzt | adj | injured | زخمی, مصدوم | Bei dem Unfall wurde niemand verletzt. | Nobody was injured in the accident. | در این تصادف کسی زخمی نشد.
+Grippe | f | flu | آنفلوانزا | Meine Mutter liegt mit Grippe im Bett. | My mother is in bed with the flu. | مادرم با آنفلوانزا در رختخواب است.
+Haut | f | skin | پوست | Im Winter ist meine Haut sehr trocken. | My skin is very dry in winter. | پوستم در زمستان خیلی خشک است.
+sich ausruhen | verb | to rest | استراحت کردن | Ruh dich nach der Arbeit ein bisschen aus. | Rest a little after work. | بعد از کار کمی استراحت کن.
+Wartezimmer | n | waiting room | اتاق انتظار | Bitte nehmen Sie im Wartezimmer Platz. | Please take a seat in the waiting room. | لطفاً در اتاق انتظار بنشینید.
+bluten | verb | to bleed | خونریزی کردن | Die Nase hat plötzlich stark geblutet. | The nose suddenly bled heavily. | بینی ناگهان به‌شدت خونریزی کرد.
+Pflaster | n | plaster, band-aid | چسب زخم | Hast du ein Pflaster für meinen Finger? | Do you have a plaster for my finger? | برای انگشتم چسب زخم داری؟
+stark | adj | strong, severe | شدید, قوی | Diese Tabletten sind sehr stark. | These tablets are very strong. | این قرص‌ها خیلی قوی هستند.
+Patientin | f | female patient | بیمار (زن) | Die neue Patientin füllt ein Formular aus. | The new patient is filling in a form. | بیمار جدید دارد فرم پر می‌کند.
+Blut | n | blood | خون | Heute nimmt man mir beim Arzt Blut ab. | They are taking blood from me at the doctor's today. | امروز در مطب از من خون می‌گیرند.
+Krankschreibung | f | sick note | گواهی استعلاجی | Ich schicke dem Chef die Krankschreibung. | I am sending the boss the sick note. | گواهی استعلاجی را برای رئیس می‌فرستم.
+fallen | verb | to fall | افتادن | Meine Oma ist auf der Treppe gefallen. | My grandma fell on the stairs. | مادربزرگم روی پله‌ها افتاد.
+Halsschmerzen | pl | sore throat | گلودرد | Bei Halsschmerzen trinke ich Tee mit Honig. | When I have a sore throat I drink tea with honey. | وقتی گلودرد دارم چای با عسل می‌خورم.
+sich erholen | verb | to recover | بهبود یافتن, تجدید قوا کردن | Er hat sich gut von der Operation erholt. | He has recovered well from the operation. | او بعد از عمل خوب بهبود یافته است.
+Notfall | m | emergency | مورد اورژانسی | Im Notfall rufen Sie bitte sofort an. | In an emergency, please call immediately. | در موارد اورژانسی لطفاً فوراً زنگ بزنید.
+Schulter | f | shoulder | شانه | Die rechte Schulter tut mir seit gestern weh. | My right shoulder has been hurting since yesterday. | شانه‌ی راستم از دیروز درد می‌کند.
+verschreiben | verb | to prescribe | تجویز کردن | Kann die Ärztin mir etwas dagegen verschreiben? | Can the doctor prescribe me something for it? | آیا پزشک می‌تواند دارویی برای آن تجویز کند؟
+sich verletzen | verb | to hurt oneself, to get injured | آسیب دیدن | Pass auf, dass du dich nicht verletzt. | Be careful not to hurt yourself. | مواظب باش آسیب نبینی.
+Untersuchung | f | examination | معاینه | Die Untersuchung dauert nur zehn Minuten. | The examination takes only ten minutes. | معاینه فقط ده دقیقه طول می‌کشد.

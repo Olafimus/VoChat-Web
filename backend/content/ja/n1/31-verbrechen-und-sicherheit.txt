@@ -1,0 +1,50 @@
+title: Verbrechen und Sicherheit | Crime and security | جرم و امنیت
+description: Du kannst Straftaten, Ermittlungen und Festnahmen beschreiben. | You can describe crimes, investigations and arrests. | شما می‌توانید جرم‌ها، تحقیقات پلیس و دستگیری را شرح دهید.
+== sentences
+覆面の男が店に入り、現金を略奪しました。 | Ein maskierter Mann drang in den Laden ein und raubte das Bargeld. | A masked man entered the shop and looted the cash.
+警察は手掛かりをもとに、容疑者を追跡しています。 | Die Polizei verfolgt den Verdächtigen anhand der Spuren. | The police are tracking the suspect based on the clues.
+逃走していた男は、昨夜自首しました。 | Der flüchtige Mann hat sich gestern Abend gestellt. | The man on the run turned himself in last night.
+取り調べで、彼は放火を白状しました。 | Beim Verhör gestand er die Brandstiftung. | Under questioning, he confessed to the arson.
+役人が賄賂を受け取った疑いで、捜査が始まりました。 | Wegen des Verdachts, ein Beamter habe Bestechungsgeld angenommen, wurden Ermittlungen eingeleitet. | An investigation began over suspicions that an official had taken bribes.
+不審な人を見かけたら、すぐに守衛に知らせてください。 | Wenn Sie eine verdächtige Person sehen, informieren Sie sofort den Wachmann. | If you see a suspicious person, tell the security guard at once.
+== words
+犯行 | はんこう | noun | Tat, Straftat | criminal act | ارتکاب جرم | 犯行は深夜に行われました。 | Die Tat wurde mitten in der Nacht begangen. | The crime was committed late at night.
+捜査 | そうさ | noun | Ermittlung | criminal investigation | تحقیقات جنایی | 警察は事件の捜査を続けています。 | Die Polizei setzt die Ermittlungen in dem Fall fort. | The police are continuing their investigation into the case.
+詐欺 | さぎ | noun | Betrug | fraud, scam | کلاهبرداری | お年寄りを狙った詐欺が増えています。 | Betrügereien, die auf alte Menschen zielen, nehmen zu. | Scams targeting the elderly are on the rise.
+手錠 | てじょう | noun | Handschellen | handcuffs | دستبند | 警官は男に手錠をかけました。 | Der Polizist legte dem Mann Handschellen an. | The officer put handcuffs on the man.
+誘拐 | ゆうかい | noun | Entführung | kidnapping, abduction | آدم‌ربایی | その子供は誘拐されかけました。 | Das Kind wäre beinahe entführt worden. | The child was nearly abducted.
+治安 | ちあん | noun | öffentliche Sicherheit | public order, public safety | امنیت عمومی | この町は治安がいいので安心です。 | Diese Stadt ist sicher, man kann beruhigt sein. | This town is safe, so you can feel at ease.
+取り調べる | とりしらべる | verb | verhören, vernehmen | to interrogate, to examine | بازجویی کردن | 警察は男を詳しく取り調べています。 | Die Polizei verhört den Mann eingehend. | The police are questioning the man in detail.
+窃盗 | せっとう | noun | Diebstahl | theft | سرقت | 彼は窃盗の疑いで逮捕されました。 | Er wurde wegen Verdachts auf Diebstahl festgenommen. | He was arrested on suspicion of theft.
+逃亡 | とうぼう | noun | Flucht (vor der Justiz) | escape, flight | فراری شدن | 犯人は海外へ逃亡したようです。 | Der Täter ist offenbar ins Ausland geflohen. | The culprit appears to have fled abroad.
+護衛 | ごえい | noun | Geleitschutz, Leibwache | guard, escort | محافظت | 首相は多くの警官に護衛されていました。 | Der Premierminister wurde von vielen Polizisten eskortiert. | The prime minister was guarded by many police officers.
+脅迫 | きょうはく | noun | Drohung, Nötigung | threat, intimidation | تهدید | 会社に脅迫の手紙が届きました。 | Bei der Firma ging ein Drohbrief ein. | A threatening letter arrived at the company.
+没収 | ぼっしゅう | noun | Beschlagnahme, Einziehung | confiscation | مصادره | 空港で危険な物は没収されます。 | Am Flughafen werden gefährliche Gegenstände eingezogen. | Dangerous items are confiscated at the airport.
+非行 | ひこう | noun | Fehlverhalten, Jugenddelinquenz | delinquency, misconduct | بزهکاری | 少年の非行には家庭の問題もあります。 | Jugendkriminalität hat auch mit Problemen in der Familie zu tun. | Juvenile delinquency is also linked to problems at home.
+尋問 | じんもん | noun | Befragung, Verhör | questioning, cross-examination | استنطاق | 弁護士は証人に尋問を行いました。 | Der Anwalt nahm den Zeugen ins Kreuzverhör. | The lawyer cross-examined the witness.
+密輸 | みつゆ | noun | Schmuggel | smuggling | قاچاق | 空港で金の密輸が見つかりました。 | Am Flughafen wurde Goldschmuggel aufgedeckt. | Gold smuggling was discovered at the airport.
+警戒 | けいかい | noun | Wachsamkeit, Alarmbereitschaft | vigilance, alert | آماده‌باش | 祭りの日は警察が警戒を強めます。 | Am Festtag verschärft die Polizei ihre Wachsamkeit. | On festival day the police step up their vigilance.
+殺人 | さつじん | noun | Mord, Tötungsdelikt | murder | قتل | 彼は殺人の罪に問われています。 | Er ist wegen Mordes angeklagt. | He is charged with murder.
+自首 | じしゅ | noun | Selbststellung | turning oneself in | خود را تسلیم کردن | 弟は兄に自首を勧めました。 | Der jüngere Bruder riet dem älteren, sich zu stellen. | The younger brother urged his older brother to turn himself in.
+恐喝 | きょうかつ | noun | Erpressung | extortion, blackmail | اخاذی | 男は恐喝の容疑で捕まりました。 | Der Mann wurde unter dem Verdacht der Erpressung gefasst. | The man was caught on suspicion of extortion.
+釈放 | しゃくほう | noun | Haftentlassung, Freilassung | release (from custody) | آزادی از بازداشت | 証拠が足りず、彼は釈放されました。 | Aus Mangel an Beweisen wurde er freigelassen. | He was released for lack of evidence.
+潜入 | せんにゅう | noun | Einschleusung, heimliches Eindringen | infiltration | نفوذ مخفیانه | 記者は工場に潜入して写真を撮りました。 | Der Reporter schleuste sich in die Fabrik ein und machte Fotos. | The reporter slipped into the factory and took photos.
+放火 | ほうか | noun | Brandstiftung | arson | آتش‌افروزی عمدی | 昨夜の火事は放火の疑いがあります。 | Bei dem Brand gestern Nacht besteht Verdacht auf Brandstiftung. | Last night's fire is suspected to have been arson.
+捜索 | そうさく | noun | Suche, Durchsuchung | search | جست‌وجو | 山で行方不明になった人の捜索が続いています。 | Die Suche nach der in den Bergen vermissten Person geht weiter. | The search for the person missing in the mountains continues.
+逮捕状 | たいほじょう | noun | Haftbefehl | arrest warrant | حکم جلب | 裁判所は男に逮捕状を出しました。 | Das Gericht erließ einen Haftbefehl gegen den Mann. | The court issued an arrest warrant for the man.
+横領 | おうりょう | noun | Unterschlagung, Veruntreuung | embezzlement | اختلاس | 社員が会社の金を横領していました。 | Ein Angestellter hatte Firmengelder veruntreut. | An employee had been embezzling company money.
+拘束 | こうそく | noun | Festhalten, Gewahrsam | detention, restraint | بازداشت | 男は空港で身柄を拘束されました。 | Der Mann wurde am Flughafen in Gewahrsam genommen. | The man was taken into custody at the airport.
+暗殺 | あんさつ | noun | Attentat, Ermordung | assassination | ترور | 大統領の暗殺計画が発覚しました。 | Ein Plan zur Ermordung des Präsidenten wurde aufgedeckt. | A plot to assassinate the president was uncovered.
+覆面 | ふくめん | noun | Maske (zur Tarnung) | mask, disguise | نقاب | 強盗は覆面で顔を隠していました。 | Der Räuber hatte sein Gesicht hinter einer Maske verborgen. | The robber hid his face behind a mask.
+監禁 | かんきん | noun | Freiheitsberaubung, Gefangenhalten | confinement, false imprisonment | حبس غیرقانونی | 被害者は三日間、部屋に監禁されました。 | Das Opfer wurde drei Tage lang in einem Zimmer eingesperrt. | The victim was held captive in a room for three days.
+白状 | はくじょう | noun | Geständnis, Beichte | confession | اعتراف | 彼はついに自分の罪を白状しました。 | Schließlich gestand er seine Schuld. | He finally confessed his guilt.
+容疑者 | ようぎしゃ | noun | Tatverdächtiger | suspect | مظنون | 容疑者はまだ見つかっていません。 | Der Tatverdächtige wurde noch nicht gefunden. | The suspect has not been found yet.
+守衛 | しゅえい | noun | Wachmann, Pförtner | security guard | نگهبان | 入口で守衛に名前を言ってください。 | Nennen Sie bitte am Eingang dem Pförtner Ihren Namen. | Please give your name to the guard at the entrance.
+略奪 | りゃくだつ | noun | Plünderung, Raub | looting, plunder | غارت | 暴動の中で店の略奪が起きました。 | Bei den Unruhen kam es zu Plünderungen von Geschäften. | Shops were looted during the riots.
+取り締まる | とりしまる | verb | kontrollieren, ahnden | to crack down on, to police | سخت‌گیری و برخورد کردن | 警察は飲酒運転を厳しく取り締まっています。 | Die Polizei geht streng gegen Alkohol am Steuer vor. | The police are cracking down hard on drunk driving.
+逃走 | とうそう | noun | Flucht, Davonlaufen | flight, getaway | گریز | 犯人は車で逃走しました。 | Der Täter flüchtete mit dem Auto. | The culprit fled by car.
+賄賂 | わいろ | noun | Bestechungsgeld | bribe | رشوه | 彼は賄賂を断りました。 | Er lehnte das Bestechungsgeld ab. | He refused the bribe.
+追跡 | ついせき | noun | Verfolgung | pursuit, tracking | تعقیب | パトカーが盗まれた車を追跡しました。 | Ein Streifenwagen verfolgte das gestohlene Auto. | A patrol car pursued the stolen vehicle.
+自供 | じきょう | noun | Geständnis (im Verhör) | confession (to the police) | اقرار متهم | 容疑者の自供で事件の全体が分かりました。 | Durch das Geständnis des Verdächtigen wurde der ganze Fall klar. | The suspect's confession revealed the whole picture of the case.
+手掛かり | てがかり | noun | Anhaltspunkt, Spur | clue, lead | سرنخ | 現場には何の手掛かりもありませんでした。 | Am Tatort gab es keinerlei Spuren. | There were no clues at all at the scene.
+不審 | ふしん | noun | Verdächtigkeit, Argwohn | suspiciousness, doubt | مشکوک بودن | 駅で不審な荷物が見つかりました。 | Am Bahnhof wurde ein verdächtiges Gepäckstück gefunden. | A suspicious package was found at the station.

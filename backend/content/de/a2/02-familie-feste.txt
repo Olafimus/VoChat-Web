@@ -1,0 +1,50 @@
+title: Familie und Feste | Family and celebrations | خانواده و جشن‌ها
+description: Du kannst über deine Verwandten sprechen, von Festen erzählen und gratulieren. | You can talk about your relatives, describe celebrations and congratulate people. | می‌توانید دربارهٔ خویشاوندانتان حرف بزنید، از جشن‌ها بگویید و تبریک بگویید.
+== sentences
+Zu Weihnachten kommen alle Verwandten zu uns. | All the relatives come to us at Christmas. | کریسمس همهٔ خویشاوندان پیش ما می‌آیند.
+Meine Cousine heiratet im Mai, und wir feiern groß. | My cousin is getting married in May, and we are having a big party. | دخترعمویم در ماه مه ازدواج می‌کند و جشن بزرگی می‌گیریم.
+Ich schenke meiner Nichte zum Geburtstag eine Kerze. | I'm giving my niece a candle for her birthday. | برای تولد خواهرزاده‌ام به او یک شمع هدیه می‌دهم.
+Zur Feier gibt es eine große Torte. | There is a big gateau for the celebration. | برای جشن یک کیک خامه‌ای بزرگ هست.
+Wir gratulieren dem Paar und wünschen ihnen viel Glück. | We congratulate the couple and wish them lots of luck. | به این زوج تبریک می‌گوییم و برایشان آرزوی خوشبختی می‌کنیم.
+Nach dem Tod ihres Mannes war sie lange traurig. | After her husband's death she was sad for a long time. | او بعد از فوت شوهرش مدت‌ها غمگین بود.
+== words
+Verwandte | pl | relatives | خویشاوندان, فامیل | Unsere Verwandten wohnen in Shiraz. | Our relatives live in Shiraz. | خویشاوندان ما در شیراز زندگی می‌کنند.
+heiraten | verb | to marry | ازدواج کردن | Sie wollen nächstes Jahr heiraten. | They want to get married next year. | می‌خواهند سال آینده ازدواج کنند.
+Kuchen | m | cake | کیک | Meine Oma backt jeden Sonntag Kuchen. | My grandma bakes cake every Sunday. | مادربزرگم هر یکشنبه کیک می‌پزد.
+Cousin | m | cousin (male) | پسرعمو, پسرخاله | Mein Cousin studiert in Berlin. | My cousin studies in Berlin. | پسرعمویم در برلین درس می‌خواند.
+glücklich | adj | happy | خوشبخت, خوشحال | Die beiden sind sehr glücklich. | The two of them are very happy. | آن دو خیلی خوشبخت‌اند.
+Weihnachten | n | Christmas | کریسمس | Weihnachten ist in Deutschland ein großes Fest. | Christmas is a big festival in Germany. | کریسمس در آلمان جشن بزرگی است.
+ihm | pron | him, to him | به او (مرد), برایش | Ich helfe ihm beim Aufräumen. | I'm helping him tidy up. | در مرتب کردن به او کمک می‌کنم.
+Schwiegermutter | f | mother-in-law | مادرزن, مادرشوهر | Meine Schwiegermutter kocht sehr gut. | My mother-in-law cooks very well. | مادرشوهرم خیلی خوب آشپزی می‌کند.
+Geschenk | n | present, gift | هدیه, کادو | Das Geschenk ist für meinen Bruder. | The present is for my brother. | این هدیه برای برادرم است.
+Enkel | m | grandson | نوه (پسر) | Der Enkel besucht seinen Opa oft. | The grandson often visits his grandpa. | نوه اغلب به دیدن پدربزرگش می‌رود.
+Fest | n | festival, celebration | جشن | Im Juni gibt es ein Fest im Park. | There is a festival in the park in June. | در ماه ژوئن جشنی در پارک برگزار می‌شود.
+uns | pron | us, to us | ما را, به ما | Kommst du am Samstag zu uns? | Are you coming to our place on Saturday? | شنبه پیش ما می‌آیی؟
+Ehe | f | marriage | زندگی زناشویی, ازدواج | Ihre Ehe dauert schon dreißig Jahre. | Their marriage has lasted thirty years. | زندگی مشترکشان سی سال است که ادامه دارد.
+Kerze | f | candle | شمع | Auf dem Tisch brennt eine Kerze. | A candle is burning on the table. | روی میز یک شمع روشن است.
+sterben | verb | to die | مردن, فوت کردن | Mein Großvater ist letztes Jahr gestorben. | My grandfather died last year. | پدربزرگم پارسال فوت کرد.
+Cousine | f | cousin (female) | دخترعمو, دخترخاله | Meine Cousine wohnt in Hamburg. | My cousin lives in Hamburg. | دخترخاله‌ام در هامبورگ زندگی می‌کند.
+feiern | verb | to celebrate | جشن گرفتن | Wir feiern heute seinen Geburtstag. | We are celebrating his birthday today. | امروز تولدش را جشن می‌گیریم.
+Silvester | n | New Year's Eve | شب سال نو (میلادی) | An Silvester gehen wir auf die Straße. | On New Year's Eve we go out into the street. | شب سال نو به خیابان می‌رویم.
+ihnen | pron | them, to them | به آن‌ها, برایشان | Ich schreibe ihnen eine Karte. | I'm writing them a card. | برایشان یک کارت می‌نویسم.
+Nichte | f | niece | خواهرزاده, برادرزاده (دختر) | Meine Nichte geht in den Kindergarten. | My niece goes to kindergarten. | برادرزاده‌ام به مهدکودک می‌رود.
+Torte | f | gateau, layer cake | کیک خامه‌ای | Die Torte sieht wunderbar aus. | The gateau looks wonderful. | کیک خامه‌ای عالی به نظر می‌رسد.
+Geburt | f | birth | تولد, زایمان | Nach der Geburt braucht die Mutter Ruhe. | After the birth the mother needs rest. | بعد از زایمان مادر به استراحت نیاز دارد.
+sich freuen | verb | to be glad, to look forward | خوشحال شدن | Die Kinder freuen sich auf die Ferien. | The children are looking forward to the holidays. | بچه‌ها از رسیدن تعطیلات خوشحال‌اند.
+Schwiegervater | m | father-in-law | پدرزن, پدرشوهر | Mein Schwiegervater arbeitet noch. | My father-in-law still works. | پدرزنم هنوز کار می‌کند.
+jeder | det | each, every | هر | Jeder Gast bekommt ein Getränk. | Every guest gets a drink. | هر مهمانی یک نوشیدنی می‌گیرد.
+Ostern | n | Easter | عید پاک | Zu Ostern suchen die Kinder Eier. | At Easter the children look for eggs. | بچه‌ها در عید پاک دنبال تخم‌مرغ می‌گردند.
+schenken | verb | to give as a present | هدیه دادن | Was schenkst du deiner Mutter? | What are you giving your mother? | به مادرت چه هدیه می‌دهی؟
+Enkelin | f | granddaughter | نوه (دختر) | Die Enkelin liest ihrer Oma vor. | The granddaughter reads to her grandma. | نوه برای مادربزرگش کتاب می‌خواند.
+Tod | m | death | مرگ | Der Tod seines Vaters war schwer für ihn. | His father's death was hard for him. | مرگ پدرش برایش سخت بود.
+Hochzeit | f | wedding | عروسی | Zur Hochzeit kommen hundert Gäste. | A hundred guests are coming to the wedding. | صد مهمان به عروسی می‌آیند.
+alle | det | all, everybody | همه | Alle sitzen am Tisch. | Everybody is sitting at the table. | همه سر میز نشسته‌اند.
+wünschen | verb | to wish | آرزو کردن | Ich wünsche dir ein gutes neues Jahr. | I wish you a happy new year. | برایت سال نو خوبی آرزو می‌کنم.
+Neffe | m | nephew | خواهرزاده, برادرزاده (پسر) | Mein Neffe ist fünf Jahre alt. | My nephew is five years old. | خواهرزاده‌ام پنج ساله است.
+Feier | f | party, celebration | جشن, مراسم | Die Feier beginnt um acht Uhr. | The party starts at eight o'clock. | جشن ساعت هشت شروع می‌شود.
+euch | pron | you (plural), to you | شما را, به شما | Wir besuchen euch am Wochenende. | We'll visit you at the weekend. | آخر هفته به دیدنتان می‌آییم.
+gratulieren | verb | to congratulate | تبریک گفتن | Ich gratuliere dir zum Geburtstag. | I congratulate you on your birthday. | تولدت را تبریک می‌گویم.
+traurig | adj | sad | غمگین, ناراحت | Warum bist du heute so traurig? | Why are you so sad today? | چرا امروز این‌قدر غمگینی؟
+Paar | n | couple | زوج | Das junge Paar sucht eine Wohnung. | The young couple is looking for a flat. | این زوج جوان دنبال خانه می‌گردند.
+Neujahr | n | New Year's Day | روز سال نو | An Neujahr haben alle Geschäfte geschlossen. | On New Year's Day all shops are closed. | روز سال نو همهٔ مغازه‌ها تعطیل‌اند.
+zusammenleben | verb | to live together | با هم زندگی کردن | Drei Generationen können gut zusammenleben. | Three generations can live together well. | سه نسل می‌توانند به‌خوبی با هم زندگی کنند.

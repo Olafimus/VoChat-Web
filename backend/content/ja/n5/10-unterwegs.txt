@@ -1,0 +1,48 @@
+title: Unterwegs mit Bahn und Bus | Getting around by train and bus | رفت‌وآمد با قطار و اتوبوس
+description: Du kannst nach dem Weg fragen und mit Bahn, Bus und Taxi ans Ziel kommen. | You can ask the way and get to your destination by train, bus and taxi. | شما می‌توانید راه را بپرسید و با قطار، اتوبوس و تاکسی به مقصد برسید.
+grammar: adj.negative
+== sentences
+駅はここから遠くないです。 | Der Bahnhof ist nicht weit von hier. | The station is not far from here.
+駅の出口でタクシーに乗ります。 | Am Bahnhofsausgang steige ich in ein Taxi. | I get into a taxi at the station exit.
+この道をまっすぐ歩いて、角を曲ってください。 | Gehen Sie diese Straße geradeaus und biegen Sie an der Ecke ab. | Walk straight along this street and turn at the corner.
+ホテルは橋を渡って右です。 | Das Hotel ist über die Brücke und dann rechts. | The hotel is across the bridge and then on the right.
+旅行の荷物はあまり多くないです。 | Ich habe nicht sehr viel Reisegepäck. | I don't have very much luggage for the trip.
+地下鉄は速いですが、バスは速くないです。 | Die U-Bahn ist schnell, aber der Bus ist nicht schnell. | The subway is fast, but the bus is not fast.
+== words
+駅 | えき | noun | Bahnhof | station | ایستگاه قطار | 駅で友だちと会います。 | Am Bahnhof treffe ich Freunde. | I meet friends at the station.
+乗る | のる | verb | einsteigen, fahren mit | to get on, to ride | سوار شدن | 毎朝、電車に乗ります。 | Jeden Morgen fahre ich mit dem Zug. | I take the train every morning.
+地図 | ちず | noun | Landkarte, Stadtplan | map | نقشه | 地図を見てください。 | Sehen Sie bitte auf die Karte. | Please look at the map.
+遠い | とおい | adj | weit, fern | far | دور | 学校は遠くないです。 | Die Schule ist nicht weit. | The school is not far.
+タクシー | タクシー | noun | Taxi | taxi | تاکسی | 駅の前でタクシーに乗ります。 | Vor dem Bahnhof nehme ich ein Taxi. | I take a taxi in front of the station.
+橋 | はし | noun | Brücke | bridge | پل | あの橋はとても長いです。 | Die Brücke dort ist sehr lang. | That bridge is very long.
+切符 | きっぷ | noun | Fahrkarte | ticket | بلیت | 駅で切符を買います。 | Ich kaufe am Bahnhof eine Fahrkarte. | I buy a ticket at the station.
+歩く | あるく | verb | zu Fuß gehen | to walk | پیاده رفتن | 学校まで歩きます。 | Ich gehe zu Fuß zur Schule. | I walk to school.
+電車 | でんしゃ | noun | Zug, Bahn | train | قطار | 電車で会社へ行きます。 | Ich fahre mit der Bahn zur Firma. | I go to the office by train.
+出口 | でぐち | noun | Ausgang | exit | خروجی | 出口は左です。 | Der Ausgang ist links. | The exit is on the left.
+自転車 | じてんしゃ | noun | Fahrrad | bicycle | دوچرخه | 自転車で図書館へ行きます。 | Ich fahre mit dem Fahrrad zur Bibliothek. | I go to the library by bicycle.
+まっすぐ | まっすぐ | adv | geradeaus | straight ahead | مستقیم | この道をまっすぐ行ってください。 | Gehen Sie diese Straße geradeaus. | Go straight along this street.
+ホテル | ホテル | noun | Hotel | hotel | هتل | このホテルは高くないです。 | Dieses Hotel ist nicht teuer. | This hotel is not expensive.
+降りる | おりる | verb | aussteigen | to get off | پیاده شدن | 次の駅で降ります。 | Ich steige am nächsten Bahnhof aus. | I get off at the next station.
+交番 | こうばん | noun | Polizeihäuschen | police box | کیوسک پلیس | 駅の前に交番があります。 | Vor dem Bahnhof ist ein Polizeihäuschen. | There is a police box in front of the station.
+飛行機 | ひこうき | noun | Flugzeug | airplane | هواپیما | 飛行機で日本へ行きます。 | Ich fliege mit dem Flugzeug nach Japan. | I go to Japan by plane.
+角 | かど | noun | Ecke | corner | نبش، سر پیچ | あの角に店があります。 | An der Ecke dort ist ein Laden. | There is a shop on that corner.
+バス | バス | noun | Bus | bus | اتوبوس | バスはまだ来ません。 | Der Bus kommt noch nicht. | The bus has not come yet.
+近い | ちかい | adj | nah | near | نزدیک | 私の家は駅に近いです。 | Mein Haus ist nah am Bahnhof. | My house is near the station.
+荷物 | にもつ | noun | Gepäck | luggage | بار، چمدان | この荷物は重くないです。 | Dieses Gepäck ist nicht schwer. | This luggage is not heavy.
+曲る | まがる | verb | abbiegen | to turn | پیچیدن | 次の角を右に曲ります。 | An der nächsten Ecke biege ich rechts ab. | I turn right at the next corner.
+車 | くるま | noun | Auto, Wagen | car | ماشین | 父の車は新しいです。 | Das Auto meines Vaters ist neu. | My father's car is new.
+警官 | けいかん | noun | Polizist | police officer | مأمور پلیس | 兄は警官です。 | Mein älterer Bruder ist Polizist. | My older brother is a police officer.
+着く | つく | verb | ankommen | to arrive | رسیدن | 電車は九時に駅に着きます。 | Der Zug kommt um neun Uhr am Bahnhof an. | The train arrives at the station at nine.
+道 | みち | noun | Weg, Straße | road, way | راه، خیابان | この道は広くないです。 | Diese Straße ist nicht breit. | This road is not wide.
+地下鉄 | ちかてつ | noun | U-Bahn | subway | مترو | 東京の地下鉄は便利です。 | Die U-Bahn in Tokio ist praktisch. | The Tokyo subway is convenient.
+走る | はしる | verb | laufen, rennen | to run | دویدن | 毎朝、公園を走ります。 | Jeden Morgen laufe ich im Park. | I run in the park every morning.
+入口 | いりぐち | noun | Eingang | entrance | ورودی | 入口はどこですか。 | Wo ist der Eingang? | Where is the entrance?
+大使館 | たいしかん | noun | Botschaft | embassy | سفارت | ドイツの大使館はどこですか。 | Wo ist die deutsche Botschaft? | Where is the German embassy?
+渡る | わたる | verb | überqueren | to cross | رد شدن، عبور کردن | ここで道を渡ります。 | Hier überquere ich die Straße. | I cross the street here.
+自動車 | じどうしゃ | noun | Automobil, Kraftfahrzeug | automobile | خودرو | 父は自動車の会社で働いています。 | Mein Vater arbeitet bei einer Autofirma. | My father works at a car company.
+速い | はやい | adj | schnell | fast | سریع | この電車はあまり速くないです。 | Dieser Zug ist nicht sehr schnell. | This train is not very fast.
+交差点 | こうさてん | noun | Kreuzung | intersection | چهارراه | 交差点を左に曲ってください。 | Biegen Sie bitte an der Kreuzung links ab. | Please turn left at the intersection.
+旅行 | りょこう | noun | Reise | trip, travel | سفر | 夏に日本へ旅行します。 | Im Sommer reise ich nach Japan. | I will travel to Japan in the summer.
+飛ぶ | とぶ | verb | fliegen | to fly | پرواز کردن | 鳥が空を飛んでいます。 | Ein Vogel fliegt am Himmel. | A bird is flying in the sky.
+おまわりさん | おまわりさん | noun | Polizist (umgangssprachlich) | policeman (friendly) | آقای پلیس | おまわりさんに道を聞きます。 | Ich frage den Polizisten nach dem Weg. | I ask the policeman the way.
+止まる | とまる | verb | anhalten | to stop | ایستادن، توقف کردن | バスは病院の前に止まります。 | Der Bus hält vor dem Krankenhaus. | The bus stops in front of the hospital.

@@ -1,0 +1,39 @@
+group: haushalt
+title: Müll und Recycling | Waste and recycling | زباله و بازیافت
+description: Trennen, entsorgen, Pfand zurückgeben und Abfall vermeiden. | Sorting, disposing, returning deposits and avoiding waste. | تفکیک، دور انداختن، پس دادن ظرف‌های گرویی و کم کردن زباله.
+langs: de, en, fa, ja
+== words
+Müll | m | A2 | rubbish | A2 | آشغال | āšqāl | A2 | ゴミ | ゴミ | N4
+Abfall | m | B1 | waste | B1 | زباله | zobāle | B1 | 廃棄物 | はいきぶつ | N1
+Restmüll | m | B2 | residual waste | C1 | زباله تر و خشک مخلوط | zobāle-ye tar o xošk-e maxlut | C1 | 燃えるゴミ | もえるゴミ | N3
+Biomüll | m | B2 | organic waste | B2 | زباله تر | zobāle-ye tar | B1 | 生ゴミ | なまゴミ | N2
+Sperrmüll | m | C1 | bulky waste | C1 | زباله‌های حجیم | zobālehā-ye hajim | C1 | 粗大ゴミ | そだいゴミ | N1
+Sondermüll | m | C1 | hazardous waste | C1 | زباله خطرناک | zobāle-ye xatarnāk | B2 | 有害ゴミ | ゆうがいゴミ | N1
+Altpapier | n | B2 | waste paper | B2 | کاغذ باطله | kāqaz-e bātele | B2 | 古紙 | こし | N1
+Altglas | n | B2 | used glass | C1 | شیشه بازیافتی | šiše-ye bāzyāfti | B2 | 空き瓶 | あきびん | N2
+Verpackung | f | B1 | packaging | B2 | بسته‌بندی | bastebandi | B2 | 包装 | ほうそう | N2
+Plastik | n | A2 | plastic | A2 | پلاستیک | pelāstik | A2 | プラスチック | プラスチック | N3
+Pappe | f | B2 | cardboard | B1 | مقوا | moqavvā | B2 | 段ボール | だんボール | N2
+Glas | n | A1 | glass | A2 | شیشه | šiše | A2 | ガラス | ガラス | N4
+Metall | n | B1 | metal | B1 | فلز | felez | B1 | 金属 | きんぞく | N2
+Dose | f | B1 | can | A2 | قوطی | quti | B1 | 缶 | かん | N3
+Flasche | f | A1 | bottle | A1 | بطری | botri | A2 | 瓶 | びん | N3
+Plastiktüte | f | B1 | plastic bag | A2 | کیسه پلاستیکی | kise-ye pelāstiki | B1 | レジ袋 | レジぶくろ | N2
+Mülleimer | m | B1 | bin | A2 | سطل آشغال | satl-e āšqāl | A2 | ゴミ箱 | ゴミばこ | N4
+Mülltonne | f | B2 | wheelie bin | C1 | سطل زباله بزرگ | satl-e zobāle-ye bozorg | B1 | 大型ゴミ容器 | おおがたゴミようき | N1
+Müllbeutel | m | B2 | bin bag | B2 | کیسه زباله | kise-ye zobāle | B1 | ゴミ袋 | ゴミぶくろ | N3
+Müllabfuhr | f | B2 | refuse collection | C1 | ماشین حمل زباله | māšin-e haml-e zobāle | B2 | ゴミ収集 | ゴミしゅうしゅう | N1
+Pfand | n | B1 | deposit | B2 | پول گرویی | pul-e gerowi | C1 | デポジット | デポジット | N1
+Recyclinghof | m | C1 | recycling centre | B2 | مرکز بازیافت | markaz-e bāzyāft | B2 | リサイクルセンター | リサイクルセンター | N2
+Kompost | m | B2 | compost | B2 | کمپوست | kompost | C1 | 堆肥 | たいひ | N1
+Umweltschutz | m | B1 | environmental protection | B2 | حفاظت از محیط زیست | hefāzat az mohit-e zist | B2 | 環境保護 | かんきょうほご | N2
+wegwerfen | verb | A2 | throw away | B1 | دور انداختن | dur andāxtan | A2 | 捨てる | すてる | N4
+trennen | verb | B1 | separate | B1 | تفکیک کردن | tafkik kardan | B2 | 分別する | ぶんべつする | N1
+recyceln | verb | B2 | recycle | B1 | بازیافت کردن | bāzyāft kardan | B2 | リサイクルする | リサイクルする | N3
+entsorgen | verb | C1 | dispose of | B2 | دفع کردن | daf' kardan | C1 | 処分する | しょぶんする | N2
+zurückgeben | verb | A2 | return | A2 | پس دادن | pas dādan | A2 | 返却する | へんきゃくする | N2
+wiederverwenden | verb | B2 | reuse | B2 | دوباره استفاده کردن | dobāre estefāde kardan | B1 | 再利用する | さいりようする | N2
+vermeiden | verb | B1 | avoid | B1 | پرهیز کردن | parhiz kardan | B2 | 減らす | へらす | N3
+zerdrücken | verb | C1 | crush | B2 | له کردن | leh kardan | B2 | 潰す | つぶす | N2
+überquellen | verb | C2 | overflow | B2 | سرریز شدن | sarriz šodan | B2 | あふれる | あふれる | N2
+umweltfreundlich | adj | B1 | environmentally friendly | B2 | دوستدار محیط زیست | dustdār-e mohit-e zist | B2 | 環境にやさしい | かんきょうにやさしい | N3

@@ -1,0 +1,34 @@
+{"id":"te-form","topic":"form",
+"title":{"de":"Die て-Form bilden","en":"Forming the て-form"},
+"summary":{"de":"Du kannst jedes Verb in die て-Form setzen und Handlungen nacheinander verbinden.","en":"You can put any verb into the て-form and link actions in sequence."},
+"blocks":[
+{"type":"text","text":{"de":"Die **て-Form** ist ein Baustein für Bitten, Verlaufsform und Satzverbindungen. Gruppe 2 und die unregelmäßigen Verben sind leicht. In **Gruppe 1** hängt die Form von der letzten Silbe ab.","en":"The **て-form** is a building block for requests, the progressive and linking sentences. Group 2 and the irregulars are easy. In **group 1** the form depends on the last syllable."}},
+{"type":"table","head":[{"de":"Endung","en":"Ending"},{"de":"wird zu","en":"becomes"},{"de":"Beispiel","en":"Example"}],"rows":[
+["う・つ・る","って","かう → かって、まつ → まって"],
+["む・ぶ・ぬ","んで","のむ → のんで、あそぶ → あそんで"],
+["く","いて","かく → かいて"],
+["ぐ","いで","およぐ → およいで"],
+["す","して","はなす → はなして"],
+[{"de":"Ausnahme","en":"exception"},"って","いく → いって"],
+[{"de":"Gruppe 2: る","en":"group 2: る"},"て","たべる → たべて"],
+[{"de":"unregelmäßig","en":"irregular"},"して・きて","する → して、くる → きて"]]},
+{"type":"examples","items":[
+{"text":"朝**起きて**、顔を洗います。","reading":"あさおきて、かおをあらいます。","de":"Ich stehe morgens auf und wasche mir das Gesicht.","en":"I get up in the morning and wash my face."},
+{"text":"本を**読んで**、寝ます。","reading":"ほんをよんで、ねます。","de":"Ich lese ein Buch und gehe schlafen.","en":"I read a book and go to bed."},
+{"text":"駅まで**歩いて**、電車に乗りました。","reading":"えきまであるいて、でんしゃにのりました。","de":"Ich bin zum Bahnhof gelaufen und in die Bahn gestiegen.","en":"I walked to the station and got on the train."},
+{"text":"デパートへ**行って**、靴を買いました。","reading":"デパートへいって、くつをかいました。","de":"Ich ging ins Kaufhaus und kaufte Schuhe.","en":"I went to the department store and bought shoes."}]},
+{"type":"tip","text":{"de":"Die Zeit zeigt erst das **letzte** Verb. Merkreihe für Gruppe 1: う・つ・る → って, む・ぶ・ぬ → んで, く → いて, ぐ → いで, す → して.","en":"Only the **last** verb shows the tense. Memory aid for group 1: う・つ・る → って, む・ぶ・ぬ → んで, く → いて, ぐ → いで, す → して."}}
+],
+"exercises":[
+{"type":"choice","q":"のむ → ___","options":["のみて","のんで","のって"],"answer":1},
+{"type":"choice","q":"まつ → ___","options":["まって","まちて","まんで"],"answer":0},
+{"type":"choice","q":"かく → ___","options":["かって","かきて","かいて"],"answer":2},
+{"type":"choice","q":"いく → ___","options":["いいて","いきて","いって"],"answer":2,"why":{"de":"いく ist die Ausnahme: いって.","en":"いく is the exception: いって."}},
+{"type":"choice","q":"およぐ → ___","tr":{"de":"schwimmen","en":"to swim"},"options":["およいで","およいて","およんで"],"answer":0},
+{"type":"choice","q":"帰る（かえる） → ___","tr":{"de":"heimgehen","en":"to go home"},"options":["かえて","かえって","かえんで"],"answer":1,"why":{"de":"帰る ist Gruppe 1.","en":"帰る is group 1."}},
+{"type":"type","q":"はなす → ___","answers":["はなして","話して"]},
+{"type":"type","q":"あそぶ → ___","answers":["あそんで","遊んで"]},
+{"type":"type","q":"くる → ___","answers":["きて","来て"]},
+{"type":"order","parts":["シャワーを","あびて、","あさごはんを","たべます"],"tr":{"de":"Ich dusche und frühstücke dann.","en":"I take a shower and then have breakfast."}},
+{"type":"order","parts":["うちへ","かえって、","テレビを","みました"],"tr":{"de":"Ich ging nach Hause und sah fern.","en":"I went home and watched TV."}}
+]}

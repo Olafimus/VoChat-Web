@@ -1,0 +1,37 @@
+group: alltag
+title: Verabreden und Dating | Meeting up and dating | قرار گذاشتن و آشنایی
+description: Sich verabreden, flirten, zusagen, absagen und sich näher kennenlernen. | Making plans, flirting, saying yes or no and getting to know each other. | قرار گذاشتن، لاس زدن، قبول یا رد کردن و بیشتر آشنا شدن.
+langs: de, en, fa, ja
+== words
+sich verabreden | verb | B1 | arrange to meet | B2 | قرار گذاشتن | qarār gozāštan | B1 | 会う約束をする | あうやくそくをする | N4
+ausgehen | verb | B1 | go out | A2 | بیرون رفتن | birun raftan | A2 | 出かける | でかける | N5
+kennenlernen | verb | A1 | get to know | A2 | آشنا شدن | āšnā šodan | A2 | 知り合う | しりあう | N3
+flirten | verb | B1 | flirt | B2 | لاس زدن | lās zadan | C1 | ナンパする | ナンパする | N1
+anbaggern | verb | C1 | hit on | C1 | مخ زدن | mox zadan | C1 | 言い寄る | いいよる | N1
+ansprechen | verb | B1 | approach | B2 | سر صحبت را باز کردن | sar-e sohbat rā bāz kardan | C1 | 声をかける | こえをかける | N3
+verschieben | verb | B1 | postpone | B2 | عقب انداختن | aqab andāxtan | B1 | 延期する | えんきする | N2
+versetzen | verb | C1 | stand up | C1 | سر قرار حاضر نشدن | sar-e qarār hāzer našodan | C1 | すっぽかす | すっぽかす | N1
+sich verspäten | verb | B1 | be late | A2 | دیر کردن | dir kardan | A2 | 遅刻する | ちこくする | N4
+sich verlieben | verb | B1 | fall in love | B1 | عاشق شدن | āšeq šodan | B1 | 恋に落ちる | こいにおちる | N2
+schwärmen | verb | C1 | have a crush | B2 | دل باختن | del bāxtan | C1 | 憧れる | あこがれる | N2
+küssen | verb | A2 | kiss | B1 | بوسیدن | busidan | B1 | キスする | キスする | N3
+umarmen | verb | B1 | hug | B1 | بغل کردن | baqal kardan | B1 | 抱きしめる | だきしめる | N1
+zusammenkommen | verb | B2 | get together | B1 | دوست شدن | dust šodan | A2 | 付き合い始める | つきあいはじめる | N2
+Schluss machen | verb | B2 | break up | B2 | رابطه را تمام کردن | rābete rā tamām kardan | C1 | 別れる | わかれる | N3
+Verabredung | f | B1 | appointment to meet | B2 | قرار ملاقات | qarār-e molāqāt | B1 | 約束 | やくそく | N4
+Treffen | n | B1 | meeting | A2 | دیدار | didār | B1 | 集まり | あつまり | N2
+Rendezvous | n | C1 | date | B1 | قرار عاشقانه | qarār-e āšeqāne | B1 | デート | デート | N4
+Freund | m | A1 | boyfriend | A2 | دوست‌پسر | dust-pesar | A2 | 彼氏 | かれし | N3
+Freundin | f | A1 | girlfriend | A2 | دوست‌دختر | dust-doxtar | A2 | 彼女 | かのじょ | N4
+Beziehung | f | B1 | relationship | B1 | رابطه | rābete | B1 | 関係 | かんけい | N3
+Liebeskummer | m | B2 | heartache | C1 | غم عشق | qam-e ešq | B2 | 失恋 | しつれん | N1
+Korb | m | B2 | rejection | B2 | جواب رد | javāb-e radd | B2 | お断り | おことわり | N2
+Treffpunkt | m | B1 | meeting point | B1 | محل قرار | mahall-e qarār | B1 | 待ち合わせ場所 | まちあわせばしょ | N2
+Schmetterlinge im Bauch | expr | C1 | butterflies in the stomach | C1 | دلشوره‌ی شیرین | delšure-ye širin | C2 | 胸のときめき | むねのときめき | N1
+schüchtern | adj | B1 | shy | B1 | خجالتی | xejālati | B1 | 恥ずかしがりの | はずかしがりの | N2
+verliebt | adj | B1 | in love | B1 | عاشق | āšeq | A2 | 恋している | こいしている | N3
+sympathisch | adj | A2 | likeable | B2 | دوست‌داشتنی | dust-dāštani | B1 | 感じがいい | かんじがいい | N2
+eifersüchtig | adj | B2 | jealous | B1 | حسود | hasud | B1 | 嫉妬深い | しっとぶかい | N1
+Hast du am Wochenende Zeit | expr | A2 | Are you free this weekend | A2 | آخر هفته وقت داری | āxar-e hafte vaqt dāri | A2 | 週末は空いていますか | しゅうまつはあいていますか | N4
+Wann treffen wir uns | expr | A2 | When shall we meet | B1 | کی همدیگر را ببینیم | key hamdigar rā bebinim | A2 | いつ会いましょうか | いつあいましょうか | N4
+Ich freue mich darauf | expr | B1 | I'm looking forward to it | B1 | بی‌صبرانه منتظرم | bi-sabrāne montazeram | B2 | 楽しみにしています | たのしみにしています | N4

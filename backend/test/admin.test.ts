@@ -224,6 +224,17 @@ describe("mail service", () => {
     expect((await req("/admin/mail/verify", { token: a.token, body: {} })).status).toBe(200);
   });
 
+  it("writes mails in the recipient's native language", () => {
+    const fa = mail.passwordReset("a@example.com", "Sara", "tok", 30, "fa");
+    expect(fa.subject).toBe("بازنشانی گذرواژه");
+    expect(fa.html).toContain('dir="rtl"');
+    expect(fa.text).toContain("https://vochat.test/reset-password?token=tok");
+    expect(mail.welcome("a@example.com", "Ann", "en").subject).toBe("Welcome to VoChat");
+    expect(mail.welcome("a@example.com", "Aki", "ja").subject).toBe("Welcome to VoChat");
+    expect(mail.welcome("a@example.com", "Anna", "de").subject).toBe("Willkommen bei VoChat");
+    expect(mail.welcome("a@example.com", "Anna").html).not.toContain("dir=");
+  });
+
   it("escapes user content in HTML mails", () => {
     const m = mail.welcome("a@example.com", "<script>x</script>");
     expect(m.html).not.toContain("<script>");

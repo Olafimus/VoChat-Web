@@ -1,0 +1,53 @@
+title: Physik und Chemie | Physics and chemistry | فیزیک و شیمی
+description: Du kannst einfache physikalische und chemische Vorgänge beschreiben. | You can describe simple physical and chemical processes. | شما می‌توانید فرایندهای ساده‌ی فیزیکی و شیمیایی را توصیف کنید.
+== sentences
+水が蒸発すると水蒸気になります。 | Wenn Wasser verdunstet, wird es zu Wasserdampf. | When water evaporates, it becomes water vapour.
+磁石と電流を使って発電します。 | Mit Magneten und elektrischem Strom wird Strom erzeugt. | Electricity is generated using magnets and current.
+塩を水に溶かして濃度を調べます。 | Ich löse Salz in Wasser auf und prüfe die Konzentration. | I dissolve salt in water and check the concentration.
+凸レンズは光線を焦点に集めます。 | Eine Sammellinse bündelt Lichtstrahlen im Brennpunkt. | A convex lens gathers light rays at the focal point.
+摩擦と重力は速力に影響します。 | Reibung und Schwerkraft beeinflussen die Geschwindigkeit. | Friction and gravity affect speed.
+この液体は透明ですが、混合すると濁ります。 | Diese Flüssigkeit ist klar, trübt sich aber beim Mischen. | This liquid is clear but turns cloudy when mixed.
+== words
+引力 | いんりょく | noun | Anziehungskraft | attraction, gravitation | نیروی جاذبه | 月の引力で海の水が動きます。 | Die Anziehungskraft des Mondes bewegt das Meerwasser. | The moon's gravitation moves the sea water.
+蒸気 | じょうき | noun | Dampf | steam, vapour | بخار | やかんから蒸気が出ています。 | Aus dem Kessel kommt Dampf. | Steam is coming out of the kettle.
+乾電池 | かんでんち | noun | Trockenbatterie | dry cell battery | باتری خشک | このおもちゃは乾電池で動きます。 | Dieses Spielzeug läuft mit Trockenbatterien. | This toy runs on dry cell batteries.
+液体 | えきたい | noun | Flüssigkeit | liquid | مایع | 飛行機に液体を持ち込むのは制限があります。 | Für Flüssigkeiten im Flugzeug gelten Beschränkungen. | There are limits on taking liquids onto a plane.
+加速 | かそく | noun | Beschleunigung | acceleration | شتاب‌گیری | この車は加速がいいです。 | Dieses Auto beschleunigt gut. | This car accelerates well.
+反る | そる | verb | sich verziehen, sich biegen | to warp, to bend | تاب برداشتن | 古い板が反ってしまいました。 | Das alte Brett hat sich verzogen. | The old board has warped.
+磁石 | じしゃく | noun | Magnet | magnet | آهن‌ربا | 磁石でメモを冷蔵庫につけます。 | Ich hefte den Zettel mit einem Magneten an den Kühlschrank. | I stick the note to the fridge with a magnet.
+水素 | すいそ | noun | Wasserstoff | hydrogen | هیدروژن | 水素で走る車があります。 | Es gibt Autos, die mit Wasserstoff fahren. | There are cars that run on hydrogen.
+焦点 | しょうてん | noun | Brennpunkt, Fokus | focus, focal point | کانون | 写真の焦点が合っていません。 | Das Foto ist unscharf. | The photo is out of focus.
+銅 | どう | noun | Kupfer | copper | مس | この線は銅でできています。 | Dieser Draht besteht aus Kupfer. | This wire is made of copper.
+時速 | じそく | noun | Stundengeschwindigkeit | speed per hour | سرعت در ساعت | この道は時速四十キロまでです。 | Auf dieser Straße sind höchstens vierzig Stundenkilometer erlaubt. | The limit on this road is forty kilometres per hour.
+分解 | ぶんかい | noun | Zerlegung, Zersetzung | disassembly, decomposition | تجزیه | 時計を分解して直しました。 | Ich habe die Uhr zerlegt und repariert. | I took the watch apart and fixed it.
+透明 | とうめい | adj | durchsichtig | transparent, clear | شفاف | 透明な袋に入れてください。 | Geben Sie es bitte in einen durchsichtigen Beutel. | Please put it in a clear bag.
+重力 | じゅうりょく | noun | Schwerkraft | gravity | گرانش | 宇宙では重力がほとんどありません。 | Im Weltraum gibt es fast keine Schwerkraft. | There is almost no gravity in space.
+気体 | きたい | noun | Gas | gas | گاز | 空気はいろいろな気体の混合です。 | Luft ist ein Gemisch verschiedener Gase. | Air is a mixture of various gases.
+直流 | ちょくりゅう | noun | Gleichstrom | direct current | جریان مستقیم | 電池の電気は直流です。 | Batterien liefern Gleichstrom. | Batteries supply direct current.
+溶ける | とける | verb | schmelzen, sich auflösen | to melt, to dissolve | حل شدن، آب شدن | 砂糖はお湯によく溶けます。 | Zucker löst sich in heißem Wasser gut auf. | Sugar dissolves well in hot water.
+鉱物 | こうぶつ | noun | Mineral | mineral | کانی | 博物館で珍しい鉱物を見ました。 | Im Museum habe ich seltene Minerale gesehen. | I saw rare minerals at the museum.
+濃度 | のうど | noun | Konzentration | concentration, density | غلظت | この液の濃度は五パーセントです。 | Die Konzentration dieser Lösung beträgt fünf Prozent. | The concentration of this solution is five percent.
+レンズ | レンズ | noun | Linse | lens | عدسی | カメラのレンズをきれいにします。 | Ich reinige das Kameraobjektiv. | I clean the camera lens.
+加速度 | かそくど | noun | Beschleunigung (physikalische Größe) | acceleration (rate) | شتاب | 物理の授業で加速度を計算しました。 | Im Physikunterricht haben wir die Beschleunigung berechnet. | In physics class we calculated acceleration.
+水蒸気 | すいじょうき | noun | Wasserdampf | water vapour | بخار آب | 空気には水蒸気が含まれています。 | Die Luft enthält Wasserdampf. | Air contains water vapour.
+電力 | でんりょく | noun | elektrische Energie | electric power | برق | 夏は電力の使用が増えます。 | Im Sommer steigt der Stromverbrauch. | Electricity use rises in summer.
+成分 | せいぶん | noun | Bestandteil, Inhaltsstoff | ingredient, component | ترکیبات | 薬の成分を確認してください。 | Prüfen Sie bitte die Inhaltsstoffe des Medikaments. | Please check the ingredients of the medicine.
+圧縮 | あっしゅく | noun | Verdichtung, Komprimierung | compression | فشرده‌سازی | ファイルを圧縮して送ります。 | Ich komprimiere die Datei und schicke sie. | I will compress the file and send it.
+真空 | しんくう | noun | Vakuum | vacuum | خلأ | 肉は真空の袋に入っています。 | Das Fleisch ist vakuumverpackt. | The meat is in a vacuum-sealed bag.
+濁る | にごる | verb | trüb werden | to become cloudy | کدر شدن | 雨の後、川の水が濁りました。 | Nach dem Regen war der Fluss trüb. | After the rain the river water turned muddy.
+交流 | こうりゅう | noun | Wechselstrom, Austausch | alternating current, exchange | جریان متناوب، تبادل | 家のコンセントは交流です。 | Die Steckdosen im Haus führen Wechselstrom. | The outlets at home supply alternating current.
+性質 | せいしつ | noun | Eigenschaft | property, nature | خاصیت | 水と油は性質が違います。 | Wasser und Öl haben unterschiedliche Eigenschaften. | Water and oil have different properties.
+光線 | こうせん | noun | Lichtstrahl | light ray | پرتو نور | 太陽の光線が窓から入ります。 | Sonnenstrahlen fallen durchs Fenster. | Sunlight comes in through the window.
+蒸発 | じょうはつ | noun | Verdunstung | evaporation | تبخیر | 夏は水がすぐ蒸発します。 | Im Sommer verdunstet Wasser schnell. | Water evaporates quickly in summer.
+溶かす | とかす | verb | schmelzen, auflösen | to melt, to dissolve | حل کردن، آب کردن | フライパンでバターを溶かします。 | Ich lasse Butter in der Pfanne schmelzen. | I melt butter in the frying pan.
+気圧 | きあつ | noun | Luftdruck | air pressure | فشار هوا | 山の上は気圧が低いです。 | Auf dem Berg ist der Luftdruck niedrig. | Air pressure is low on top of the mountain.
+発電 | はつでん | noun | Stromerzeugung | power generation | تولید برق | この島は風で発電しています。 | Diese Insel erzeugt Strom aus Wind. | This island generates power from wind.
+酸性 | さんせい | noun | sauer, Säuregehalt | acidity, acidic | اسیدی | レモンの汁は酸性です。 | Zitronensaft ist sauer. | Lemon juice is acidic.
+速力 | そくりょく | noun | Geschwindigkeit | speed, velocity | سرعت | 船は速力を上げました。 | Das Schiff erhöhte die Geschwindigkeit. | The ship increased its speed.
+噴水 | ふんすい | noun | Springbrunnen | fountain | فواره | 公園の噴水の前で待ち合わせます。 | Wir treffen uns vor dem Springbrunnen im Park. | We will meet in front of the fountain in the park.
+電流 | でんりゅう | noun | elektrischer Strom | electric current | جریان برق | この線には電流が流れています。 | Durch diese Leitung fließt Strom. | Current is flowing through this wire.
+混合 | こんごう | noun | Mischung | mixture, mixing | مخلوط | 男女混合のチームで試合をします。 | Wir spielen in gemischten Teams. | We play in mixed-gender teams.
+水分 | すいぶん | noun | Flüssigkeit, Wassergehalt | moisture, fluids | آب، رطوبت | 暑い日は水分を十分に取ってください。 | Trinken Sie an heißen Tagen genug. | Drink enough fluids on hot days.
+電池 | でんち | noun | Batterie | battery | باتری | リモコンの電池を替えました。 | Ich habe die Batterien der Fernbedienung gewechselt. | I changed the remote control's batteries.
+摩擦 | まさつ | noun | Reibung | friction | اصطکاک | 手を摩擦して温めます。 | Ich reibe die Hände, um sie zu wärmen. | I rub my hands to warm them.
+発射 | はっしゃ | noun | Start, Abschuss | launch, firing | پرتاب | ロケットの発射は成功しました。 | Der Raketenstart war erfolgreich. | The rocket launch was a success.

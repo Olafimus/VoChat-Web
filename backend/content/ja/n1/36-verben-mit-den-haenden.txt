@@ -1,0 +1,50 @@
+title: Verben: Hände und Körper | Verbs for hands and body | فعل‌های دست و بدن
+description: Du kannst feine Hand- und Körperbewegungen genau beschreiben. | You can precisely describe fine movements of the hands and body. | شما می‌توانید حرکت‌های ظریف دست و بدن را دقیق توصیف کنید.
+== sentences
+彼は荷物を担ぎ上げて、壁際に据えました。 | Er hievte das Gepäck auf die Schulter und stellte es fest an die Wand. | He heaved the luggage onto his shoulder and set it by the wall.
+子供が猫をいじると、猫はひっかきました。 | Als das Kind an der Katze herumfingerte, kratzte sie es. | When the child fiddled with the cat, it scratched.
+妹は枕を抱え込んで、壁に寄り掛かっていました。 | Meine Schwester lehnte mit einem Kissen in den Armen an der Wand. | My sister was leaning against the wall, hugging a pillow.
+空を仰いでから、彼はうつむきました。 | Er blickte zum Himmel auf und senkte dann den Kopf. | He looked up at the sky and then hung his head.
+包丁を研いで、魚の皮を剥ぎます。 | Ich schleife das Messer und ziehe dem Fisch die Haut ab. | I sharpen the knife and skin the fish.
+彼は靴を放り出して、布団に飛び込み、もがいていました。 | Er schleuderte die Schuhe von sich, warf sich auf den Futon und zappelte. | He flung off his shoes, dived into the futon and thrashed about.
+== words
+つまむ | つまむ | verb | mit den Fingerspitzen nehmen | to pick up with the fingertips | با نوک انگشت برداشتن | 皿の豆を指でつまんで食べました。 | Ich habe die Bohnen mit den Fingern vom Teller genommen und gegessen. | I picked the beans off the plate with my fingers and ate them.
+仰ぐ | あおぐ | verb | aufblicken zu, erbitten | to look up at, to seek (guidance) | رو به بالا نگریستن | 私たちは夜空を仰いで星を数えました。 | Wir blickten zum Nachthimmel auf und zählten die Sterne. | We looked up at the night sky and counted the stars.
+握りしめる | にぎりしめる | verb | fest umklammern | to clutch tightly | محکم در مشت فشردن | 子供は百円玉を握りしめて店へ行きました。 | Das Kind ging mit der fest umklammerten Hundert-Yen-Münze zum Laden. | The child went to the shop clutching a hundred-yen coin.
+ねじれる | ねじれる | verb | sich verdrehen, sich verzwirbeln | to be twisted, to get twisted | پیچ خوردن | かばんのひもがねじれています。 | Der Taschenriemen ist verdreht. | The bag strap is twisted.
+練る | ねる | verb | kneten, ausarbeiten | to knead, to work out (a plan) | ورز دادن | 小麦粉に水を入れてよく練ります。 | Ich gebe Wasser zum Mehl und knete alles gut durch. | Add water to the flour and knead it well.
+さする | さする | verb | sanft reiben, streicheln | to rub gently | آرام مالیدن | 祖母の痛む背中をさすってあげました。 | Ich habe meiner Großmutter den schmerzenden Rücken gerieben. | I gently rubbed my grandmother's aching back.
+ひざまずく | ひざまずく | verb | niederknien | to kneel | زانو زدن | 彼は王の前にひざまずきました。 | Er kniete vor dem König nieder. | He knelt before the king.
+もぎ取る | もぎとる | verb | abpflücken, entreißen | to pluck off, to wrest away | کندن از شاخه | 庭のトマトをもぎ取って食べました。 | Ich habe eine Tomate aus dem Garten abgepflückt und gegessen. | I plucked a tomato from the garden and ate it.
+裂ける | さける | verb | reißen, sich spalten | to tear, to split | شکافته شدن | 古い布が引っ張られて裂けました。 | Der alte Stoff ist beim Ziehen gerissen. | The old cloth tore when pulled.
+蹴飛ばす | けとばす | verb | wegkicken, treten | to kick away | با لگد پرت کردن | 彼は道の石を蹴飛ばしました。 | Er kickte einen Stein vom Weg weg. | He kicked a stone off the path.
+つねる | つねる | verb | kneifen | to pinch | نیشگون گرفتن | 夢かと思って、自分の頬をつねりました。 | Ich dachte, ich träume, und kniff mich in die Wange. | Thinking it was a dream, I pinched my cheek.
+添える | そえる | verb | beilegen, anlegen | to add to, to garnish, to attach | همراه چیزی گذاشتن | 贈り物に短い手紙を添えました。 | Ich habe dem Geschenk einen kurzen Brief beigelegt. | I attached a short note to the gift.
+またがる | またがる | verb | rittlings sitzen auf, sich erstrecken über | to straddle, to span | دو طرف چیزی پا گذاشتن | 弟は木の馬にまたがって遊んでいます。 | Mein kleiner Bruder spielt rittlings auf dem Holzpferd. | My little brother is playing astride a wooden horse.
+拭い取る | ぬぐいとる | verb | abwischen | to wipe off | پاک کردن با دستمال | タオルで顔の汗を拭い取りました。 | Ich habe mir mit dem Handtuch den Schweiß aus dem Gesicht gewischt. | I wiped the sweat off my face with a towel.
+むしる | むしる | verb | rupfen, ausreißen | to pluck, to pull out | کندن و جدا کردن | 庭の雑草をむしりました。 | Ich habe im Garten Unkraut gerupft. | I pulled up the weeds in the garden.
+抱え込む | かかえこむ | verb | mit beiden Armen umfassen, auf sich laden | to hold in one's arms, to take on | در آغوش گرفتن، همه را به دوش کشیدن | 一人で仕事を抱え込まないでください。 | Laden Sie sich bitte nicht die ganze Arbeit allein auf. | Please don't take on all the work by yourself.
+研ぐ | とぐ | verb | schleifen, schärfen, (Reis) waschen | to sharpen, to wash (rice) | تیز کردن | 父は週に一度包丁を研ぎます。 | Mein Vater schleift einmal in der Woche die Küchenmesser. | My father sharpens the kitchen knives once a week.
+叩きつける | たたきつける | verb | hinschmettern, auf etwas knallen | to slam down, to dash against | محکم کوبیدن | 彼は怒って帽子を床に叩きつけました。 | Er schmetterte wütend seinen Hut auf den Boden. | He angrily slammed his hat onto the floor.
+まさぐる | まさぐる | verb | herumtasten, kramen | to fumble about, to grope for | با دست کاویدن | 暗い中でポケットをまさぐって鍵を探しました。 | Im Dunkeln kramte ich in der Tasche nach dem Schlüssel. | I fumbled in my pocket for the key in the dark.
+突っ張る | つっぱる | verb | sich spannen, stemmen | to be tight, to brace against | کشیده شدن، تکیه دادن محکم | 洗った後、顔の皮膚が突っ張ります。 | Nach dem Waschen spannt die Haut im Gesicht. | My facial skin feels tight after washing.
+担ぎ上げる | かつぎあげる | verb | auf die Schulter hieven | to hoist onto one's shoulders | بر دوش بلند کردن | 父は重い米の袋を担ぎ上げました。 | Mein Vater hievte den schweren Reissack auf die Schulter. | My father hoisted the heavy sack of rice onto his shoulder.
+引っぱたく | ひっぱたく | verb | kräftig schlagen, klatschen | to slap, to whack | سیلی محکم زدن | 彼女は思わず蚊のいる腕を引っぱたきました。 | Unwillkürlich schlug sie kräftig auf den Arm mit der Mücke. | She instinctively slapped her arm where the mosquito was.
+弄ぶ | もてあそぶ | verb | herumspielen mit, ein Spiel treiben mit | to toy with, to trifle with | بازی‌بازی کردن | 彼は話しながらペンを弄んでいました。 | Beim Reden spielte er mit seinem Stift herum. | He toyed with his pen as he talked.
+掬う | すくう | verb | schöpfen | to scoop | برداشتن با ملاقه یا کف دست | 手で川の水を掬いました。 | Ich habe mit den Händen Wasser aus dem Fluss geschöpft. | I scooped up river water with my hands.
+かきむしる | かきむしる | verb | heftig kratzen, zerkratzen | to scratch hard, to tear at | به شدت خاراندن | かゆくて、腕をかきむしってしまいました。 | Es juckte so, dass ich mir den Arm aufgekratzt habe. | It itched so much that I scratched my arm raw.
+手繰る | たぐる | verb | Hand über Hand einholen | to haul in hand over hand | دست به دست کشیدن | 漁師が網を手繰っています。 | Die Fischer holen das Netz ein. | The fishermen are hauling in the net.
+据える | すえる | verb | fest aufstellen, hinsetzen | to set in place, to install | جای دادن و استوار کردن | 庭の真ん中に大きな石を据えました。 | Wir haben mitten im Garten einen großen Stein gesetzt. | We set a large stone in the middle of the garden.
+もがく | もがく | verb | zappeln, sich abstrampeln | to struggle, to writhe | دست‌وپا زدن | 虫が水の中でもがいています。 | Ein Insekt zappelt im Wasser. | An insect is struggling in the water.
+放り込む | ほうりこむ | verb | hineinwerfen | to throw into | انداختن توی چیزی | 汚れた服を洗濯機に放り込みました。 | Ich habe die schmutzige Kleidung in die Waschmaschine geworfen. | I threw the dirty clothes into the washing machine.
+削ぐ | そぐ | verb | abschaben, dünn abschneiden, dämpfen | to shave off, to dampen | تراشیدن | 木の皮を薄く削ぎました。 | Ich habe die Rinde dünn abgeschält. | I shaved off the bark thinly.
+揺さぶる | ゆさぶる | verb | rütteln, erschüttern | to shake, to move deeply | تکان دادن شدید | 木を揺さぶると、実が落ちてきました。 | Als ich am Baum rüttelte, fielen die Früchte herunter. | When I shook the tree, fruit fell down.
+投げ出す | なげだす | verb | von sich werfen, ausstrecken, hinschmeißen | to throw down, to give up | به کناری انداختن | 彼は疲れて、足を投げ出して座りました。 | Erschöpft setzte er sich mit ausgestreckten Beinen hin. | Exhausted, he sat down with his legs stretched out.
+ひっかく | ひっかく | verb | kratzen | to scratch | چنگ زدن | 猫に手をひっかかれました。 | Die Katze hat mir die Hand zerkratzt. | The cat scratched my hand.
+剥ぐ | はぐ | verb | abziehen, abreißen | to peel off, to strip off | کندن پوست | 古い壁紙を剥ぎました。 | Wir haben die alte Tapete abgerissen. | We stripped off the old wallpaper.
+抱きかかえる | だきかかえる | verb | in die Arme nehmen und tragen | to hold in one's arms | بغل کردن و بلند کردن | 母は眠った子を抱きかかえて部屋へ運びました。 | Die Mutter nahm das schlafende Kind in die Arme und trug es ins Zimmer. | The mother gathered the sleeping child in her arms and carried it to the room.
+寄り掛かる | よりかかる | verb | sich anlehnen | to lean against | تکیه دادن | 壁に寄り掛かって友達を待ちました。 | An die Wand gelehnt, wartete ich auf meinen Freund. | I leaned against the wall and waited for my friend.
+放り出す | ほうりだす | verb | hinwerfen, liegen lassen | to throw aside, to abandon | ول کردن | 弟はかばんを放り出して遊びに行きました。 | Mein Bruder warf seine Tasche hin und ging spielen. | My brother flung his bag aside and went out to play.
+いじる | いじる | verb | herumfingern, herumbasteln | to fiddle with | ور رفتن | 話を聞くときは髪をいじらないでください。 | Spielen Sie beim Zuhören bitte nicht an Ihren Haaren herum. | Please don't fiddle with your hair while listening.
+うつむく | うつむく | verb | den Kopf senken | to hang one's head, to look down | سر به زیر انداختن | しかられた子供は黙ってうつむきました。 | Das ausgeschimpfte Kind senkte schweigend den Kopf. | The scolded child silently hung its head.
+よじる | よじる | verb | verdrehen, sich winden | to twist, to writhe | پیچاندن | おかしくて、体をよじって笑いました。 | Es war so komisch, dass ich mich vor Lachen bog. | It was so funny that I doubled up laughing.

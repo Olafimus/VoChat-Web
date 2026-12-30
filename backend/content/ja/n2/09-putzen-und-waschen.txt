@@ -1,0 +1,47 @@
+title: Haushalt: Putzen und Waschen | Household: cleaning and laundry | خانه‌داری: نظافت و شست‌وشو
+description: Du kannst über Putzen, Wäsche, Handarbeit und Ordnung sprechen. | You can talk about cleaning, laundry, needlework and tidying. | شما می‌توانید درباره‌ی نظافت، رخت‌شویی، خیاطی و مرتب کردن حرف بزنید.
+== sentences
+箒で庭を掃いて、雑巾で床を拭きます。 | Ich fege den Garten mit dem Besen und wische den Boden mit dem Lappen. | I sweep the garden with a broom and wipe the floor with a cloth.
+洗った服を干して、乾いたら畳みます。 | Ich hänge die gewaschene Kleidung auf und falte sie, wenn sie trocken ist. | I hang up the washed clothes and fold them when dry.
+部屋が散らかると、なかなか片付きません。 | Ist das Zimmer erst unordentlich, wird es schwer wieder aufgeräumt. | Once the room is messy, it is hard to get it tidy.
+母は裁縫と編物が上手です。 | Meine Mutter kann gut nähen und stricken. | My mother is good at sewing and knitting.
+留守番をしながら、換気をします。 | Während ich das Haus hüte, lüfte ich. | While looking after the house I air the rooms.
+紙屑とぼろは別の袋に入れます。 | Papierschnipsel und Lumpen kommen in getrennte Beutel. | Scrap paper and rags go into separate bags.
+== words
+掃く | はく | verb | fegen | to sweep | جارو کردن | 毎朝、玄関を掃きます。 | Jeden Morgen fege ich den Eingang. | Every morning I sweep the entrance.
+ミシン | ミシン | noun | Nähmaschine | sewing machine | چرخ خیاطی | ミシンでかばんを作ります。 | Ich nähe eine Tasche mit der Maschine. | I make a bag with the sewing machine.
+洗剤 | せんざい | noun | Waschmittel, Reinigungsmittel | detergent | مواد شوینده | この洗剤はよく落ちます。 | Dieses Reinigungsmittel löst den Schmutz gut. | This detergent cleans well.
+散らかす | ちらかす | verb | Unordnung machen | to scatter, to make a mess | به‌هم ریختن | 弟はすぐ部屋を散らかします。 | Mein Bruder bringt das Zimmer sofort in Unordnung. | My brother quickly makes a mess of the room.
+縫う | ぬう | verb | nähen | to sew | دوختن | 破れたシャツを縫います。 | Ich nähe das zerrissene Hemd. | I sew up the torn shirt.
+扇風機 | せんぷうき | noun | Ventilator | electric fan | پنکه | 暑いので扇風機をつけます。 | Es ist heiß, also schalte ich den Ventilator ein. | It is hot, so I turn on the fan.
+雑巾 | ぞうきん | noun | Putzlappen | cleaning cloth | دستمال زمین‌شویی | 雑巾を水で洗います。 | Ich wasche den Putzlappen aus. | I rinse the cloth in water.
+畳む | たたむ | verb | zusammenlegen, falten | to fold | تا کردن | 寝る前に服を畳みます。 | Vor dem Schlafen lege ich die Kleider zusammen. | I fold my clothes before bed.
+お手伝いさん | おてつだいさん | noun | Haushaltshilfe | housekeeper, maid | خدمتکار | 週に二回、お手伝いさんが来ます。 | Zweimal pro Woche kommt die Haushaltshilfe. | The housekeeper comes twice a week.
+乾燥 | かんそう | noun | Trockenheit, Trocknen | dryness, drying | خشکی، خشک کردن | 冬は空気が乾燥します。 | Im Winter ist die Luft trocken. | The air is dry in winter.
+毛糸 | けいと | noun | Wolle, Wollgarn | knitting wool | کاموا | 赤い毛糸で手袋を編みます。 | Ich stricke Handschuhe aus roter Wolle. | I knit gloves with red wool.
+汚す | よごす | verb | schmutzig machen | to make dirty | کثیف کردن | 子どもが服を汚しました。 | Das Kind hat seine Kleidung schmutzig gemacht. | The child got its clothes dirty.
+手入れ | ていれ | noun | Pflege, Instandhaltung | care, maintenance | رسیدگی، نگهداری | 父は庭の手入れをしています。 | Mein Vater pflegt den Garten. | My father is tending the garden.
+拭く | ふく | verb | wischen, abtrocknen | to wipe | پاک کردن (با دستمال) | タオルで体を拭きます。 | Ich trockne mich mit dem Handtuch ab. | I dry myself with a towel.
+クリーニング | クリーニング | noun | chemische Reinigung | dry cleaning | خشک‌شویی | コートをクリーニングに出します。 | Ich bringe den Mantel in die Reinigung. | I take my coat to the cleaner's.
+物置 | ものおき | noun | Abstellraum, Schuppen | storeroom, shed | انباری | 使わない物は物置に入れます。 | Was wir nicht benutzen, kommt in den Schuppen. | Things we don't use go into the shed.
+片付く | かたづく | verb | aufgeräumt werden | to be tidied up | مرتب شدن | やっと部屋が片付きました。 | Endlich ist das Zimmer aufgeräumt. | The room is finally tidy.
+絞る | しぼる | verb | auswringen, auspressen | to wring, to squeeze | چلاندن | ぬれたタオルを固く絞ります。 | Ich wringe das nasse Handtuch fest aus. | I wring the wet towel tightly.
+塵紙 | ちりがみ | noun | Papiertuch, Toilettenpapier | tissue paper | دستمال کاغذی | 塵紙で鼻をかみます。 | Ich putze mir die Nase mit Papier. | I blow my nose on tissue paper.
+干す | ほす | verb | zum Trocknen aufhängen | to hang out to dry | پهن کردن (برای خشک شدن) | 天気がいいので布団を干します。 | Bei dem schönen Wetter lüfte ich das Bettzeug draußen. | The weather is nice, so I air the futon.
+編む | あむ | verb | stricken, flechten | to knit | بافتن | 祖母は靴下を編みます。 | Meine Großmutter strickt Socken. | My grandmother knits socks.
+修繕 | しゅうぜん | noun | Reparatur, Ausbesserung | repair | تعمیر | 屋根の修繕を頼みます。 | Ich gebe die Reparatur des Dachs in Auftrag. | I am asking for the roof to be repaired.
+散らかる | ちらかる | verb | unordentlich sein | to be in a mess | به‌هم ریخته شدن | 机の上が散らかっています。 | Auf dem Schreibtisch herrscht Durcheinander. | The desk is in a mess.
+バケツ | バケツ | noun | Eimer | bucket | سطل | バケツに水を入れます。 | Ich fülle Wasser in den Eimer. | I fill the bucket with water.
+濡らす | ぬらす | verb | nass machen | to wet | خیس کردن | タオルを濡らして顔を拭きます。 | Ich befeuchte das Handtuch und wische mein Gesicht ab. | I wet a towel and wipe my face.
+裁縫 | さいほう | noun | Nähen, Näharbeit | sewing, needlework | خیاطی | 学校で裁縫を習いました。 | In der Schule habe ich Nähen gelernt. | I learned sewing at school.
+クーラー | クーラー | noun | Klimaanlage | air conditioner | کولر | 寝る時はクーラーを消します。 | Zum Schlafen schalte ich die Klimaanlage aus. | I turn off the air conditioner when I sleep.
+屑 | くず | noun | Abfall, Krümel | waste, scraps | خرده‌ریز | パンの屑が床に落ちています。 | Brotkrümel liegen auf dem Boden. | There are bread crumbs on the floor.
+湿る | しめる | verb | feucht werden | to become damp | نم کشیدن | 雨の日は布団が湿ります。 | An Regentagen wird das Bettzeug klamm. | On rainy days the futon gets damp.
+整う | ととのう | verb | in Ordnung sein, bereit sein | to be in order, to be ready | مرتب و آماده شدن | 出かける準備が整いました。 | Alles ist bereit zum Ausgehen. | The preparations for going out are complete.
+編物 | あみもの | noun | Strickarbeit | knitting | بافتنی | 冬の夜は編物をします。 | An Winterabenden stricke ich. | I knit on winter evenings.
+乾かす | かわかす | verb | trocknen | to dry | خشک کردن | ぬれた髪を乾かします。 | Ich trockne die nassen Haare. | I dry my wet hair.
+紙屑 | かみくず | noun | Papierabfall | wastepaper | خرده‌کاغذ | 紙屑を拾って捨てます。 | Ich hebe die Papierschnipsel auf und werfe sie weg. | I pick up the scrap paper and throw it away.
+換気 | かんき | noun | Lüften | ventilation | تهویه | 料理の後は換気をしてください。 | Lüften Sie bitte nach dem Kochen. | Please ventilate after cooking.
+ぼろ | ぼろ | noun | Lumpen | rag | کهنه‌پارچه | 古いぼろで自転車をみがきます。 | Ich poliere das Fahrrad mit einem alten Lumpen. | I polish the bicycle with an old rag.
+留守番 | るすばん | noun | Haushüten | looking after the house | نگهبانی از خانه | 今日は一人で留守番です。 | Heute hüte ich allein das Haus. | Today I am watching the house alone.
+箒 | ほうき | noun | Besen | broom | جارو | 箒で落ち葉を集めます。 | Ich kehre das Laub mit dem Besen zusammen. | I gather fallen leaves with a broom.

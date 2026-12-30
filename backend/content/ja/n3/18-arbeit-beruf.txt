@@ -1,0 +1,50 @@
+title: Beruf und Stellen | Jobs and positions | شغل و استخدام
+description: Du kannst über Berufe, Stellensuche, Aufgaben und Verantwortung sprechen. | You can talk about jobs, job hunting, duties and responsibility. | شما می‌توانید درباره‌ی شغل، کاریابی، وظایف و مسئولیت صحبت کنید.
+== sentences
+上京して新しい職に就きました。 | Ich bin nach Tokio gezogen und habe eine neue Stelle angetreten. | I moved to Tokyo and took up a new job.
+失業した同僚のことが心配です。 | Ich mache mir Sorgen um meinen arbeitslos gewordenen Kollegen. | I am worried about my colleague who lost his job.
+この係の担当は責任が重いです。 | Wer diese Aufgabe übernimmt, trägt große Verantwortung. | Being in charge of this duty carries heavy responsibility.
+助手に作業の一部を任せました。 | Ich habe meinem Assistenten einen Teil der Arbeit anvertraut. | I entrusted part of the work to my assistant.
+父は会社を辞めて、コーチになりました。 | Mein Vater hat in der Firma gekündigt und ist Trainer geworden. | My father quit the company and became a coach.
+プロの技師は作業の質が違います。 | Bei einem Profi-Ingenieur ist die Qualität der Arbeit eine andere. | A professional engineer's work is of a different quality.
+== words
+職業 | しょくぎょう | noun | Beruf | occupation | شغل, حرفه | 紙に名前と職業を書いてください。 | Schreiben Sie bitte Namen und Beruf auf das Blatt. | Please write your name and occupation on the paper.
+手間 | てま | noun | Mühe, Zeitaufwand | time and effort | زحمت, وقت‌گیری | この料理は作るのに手間がかかります。 | Dieses Gericht macht viel Arbeit. | This dish takes a lot of work to make.
+雇う | やとう | verb | einstellen, anstellen | to hire | استخدام کردن | 店は学生を二人雇いました。 | Der Laden hat zwei Studierende eingestellt. | The shop hired two students.
+主婦 | しゅふ | noun | Hausfrau | housewife | خانم خانه‌دار | 母は十年間、主婦をしていました。 | Meine Mutter war zehn Jahre lang Hausfrau. | My mother was a housewife for ten years.
+進歩 | しんぽ | noun | Fortschritt | progress | پیشرفت | 科学の進歩は本当に速いです。 | Der Fortschritt der Wissenschaft ist wirklich rasant. | Scientific progress is really fast.
+就職 | しゅうしょく | noun | Stellenantritt, Anstellung | getting a job | استخدام شدن | 卒業した後、銀行に就職しました。 | Nach dem Abschluss habe ich bei einer Bank angefangen. | After graduating I got a job at a bank.
+係 | かかり | noun | Zuständiger | person in charge | مسئول | 分からない時は係の人に聞いてください。 | Fragen Sie bei Unklarheiten das zuständige Personal. | If unsure, please ask the staff in charge.
+刑事 | けいじ | noun | Kriminalbeamter | police detective | کارآگاه | 刑事は近所の人に話を聞きました。 | Der Kriminalbeamte befragte die Nachbarn. | The detective questioned the neighbours.
+勤め | つとめ | noun | Stelle, Dienst | employment, job | کار, خدمت | 姉は勤めの後で英語を勉強しています。 | Meine ältere Schwester lernt nach der Arbeit Englisch. | My older sister studies English after work.
+役割 | やくわり | noun | Rolle, Aufgabe | role | نقش | 先生の役割はとても大きいです。 | Lehrkräfte spielen eine sehr große Rolle. | Teachers play a very big role.
+出身 | しゅっしん | noun | Herkunft | place of origin | اهلِ | 私はイランのシラーズ出身です。 | Ich komme aus Schiras in Iran. | I am from Shiraz in Iran.
+辞める | やめる | verb | kündigen, aufhören (Stelle) | to quit | استعفا دادن | 来月、今の仕事を辞めます。 | Nächsten Monat kündige ich meine jetzige Stelle. | Next month I am quitting my current job.
+ボーイ | ボーイ | noun | Page, junger Kellner | bellboy, waiter | پیشخدمت هتل | ホテルのボーイが荷物を運んでくれました。 | Der Page im Hotel hat mir das Gepäck getragen. | The hotel bellboy carried my luggage.
+労働 | ろうどう | noun | Arbeit (Erwerbsarbeit) | labour | کار, نیروی کار | この会社は労働の時間が短いです。 | In dieser Firma ist die Arbeitszeit kurz. | Working hours at this company are short.
+務め | つとめ | noun | Pflicht, Amt | duty | وظیفه | 子供を守るのは大人の務めです。 | Kinder zu schützen ist die Pflicht der Erwachsenen. | Protecting children is an adult's duty.
+記者 | きしゃ | noun | Journalist, Reporter | reporter | خبرنگار | 彼女は新聞の記者をしています。 | Sie arbeitet als Zeitungsreporterin. | She works as a newspaper reporter.
+上達 | じょうたつ | noun | Verbesserung (einer Fertigkeit) | improvement | پیشرفت در مهارت | 料理は毎日作ると上達します。 | Wer täglich kocht, wird besser. | Your cooking improves if you cook daily.
+義務 | ぎむ | noun | Pflicht, Verpflichtung | obligation | تکلیف, الزام | 税金を払うのは国民の義務です。 | Steuern zu zahlen ist Bürgerpflicht. | Paying taxes is a citizen's duty.
+引退 | いんたい | noun | Rückzug aus dem Beruf | retirement | بازنشستگی, کناره‌گیری | その選手は今年引退しました。 | Dieser Sportler hat dieses Jahr seine Karriere beendet. | That athlete retired this year.
+作法 | さほう | noun | Umgangsformen, Etikette | etiquette, manners | آداب | 日本では食事の作法も大切です。 | In Japan sind auch die Tischsitten wichtig. | In Japan table manners are important too.
+就く | つく | verb | antreten (eine Stelle) | to take up (a post) | مشغول شدن به | 兄は先生の仕事に就きました。 | Mein Bruder ist Lehrer geworden. | My brother took up a teaching job.
+技師 | ぎし | noun | Ingenieur, Techniker | engineer | مهندس | 叔父は工場で技師をしています。 | Mein Onkel arbeitet als Ingenieur in einer Fabrik. | My uncle works as an engineer at a factory.
+責める | せめる | verb | Vorwürfe machen | to blame | سرزنش کردن | 失敗した人を責めないでください。 | Machen Sie jemandem keine Vorwürfe, der einen Fehler gemacht hat. | Please do not blame someone who failed.
+上等 | じょうとう | adj | erstklassig, hochwertig | first-class | مرغوب, اعلا | お祝いに上等なお茶をいただきました。 | Zur Feier habe ich erstklassigen Tee bekommen. | I received fine tea as a gift.
+失業 | しつぎょう | noun | Arbeitslosigkeit | unemployment | بیکاری | 不景気で失業する人が増えました。 | Durch die Flaute sind mehr Menschen arbeitslos geworden. | More people lost their jobs in the recession.
+役 | やく | noun | Rolle, Funktion | role, part | نقش, سمت | 劇で王様の役をしました。 | Ich habe im Theaterstück den König gespielt. | I played the part of the king in the play.
+作業 | さぎょう | noun | Arbeitsgang, Tätigkeit | work, operation | کار عملی | この作業は三時間ぐらいかかります。 | Diese Arbeit dauert etwa drei Stunden. | This work takes about three hours.
+質 | しつ | noun | Qualität | quality | کیفیت | 値段より質が大切です。 | Qualität ist wichtiger als der Preis. | Quality matters more than price.
+コーチ | コーチ | noun | Trainer | coach | مربی | コーチは選手に毎日走らせます。 | Der Trainer lässt die Spieler täglich laufen. | The coach makes the players run every day.
+責任 | せきにん | noun | Verantwortung | responsibility | مسئولیت | この失敗は私の責任です。 | Für diesen Fehler bin ich verantwortlich. | This mistake is my responsibility.
+上京 | じょうきょう | noun | Umzug nach Tokio | moving to Tokyo | رفتن به توکیو | 十八歳の時に上京しました。 | Mit achtzehn bin ich nach Tokio gezogen. | I moved to Tokyo at eighteen.
+同僚 | どうりょう | noun | Kollege | colleague | همکار | 昼休みは同僚と食事をします。 | In der Mittagspause esse ich mit Kollegen. | At lunch break I eat with colleagues.
+働き | はたらき | noun | Leistung, Funktion | work, function | عملکرد | よく寝ると頭の働きがよくなります。 | Mit gutem Schlaf arbeitet der Kopf besser. | Your brain works better if you sleep well.
+担当 | たんとう | noun | Zuständigkeit | being in charge | عهده‌داری, مسئول | 会計の担当は田中さんです。 | Für die Buchhaltung ist Herr Tanaka zuständig. | Mr Tanaka is in charge of the accounts.
+助手 | じょしゅ | noun | Assistent | assistant | دستیار | 大学で教授の助手をしています。 | An der Universität assistiere ich einem Professor. | I work as a professor's assistant at university.
+マスター | マスター | noun | Wirt, Chef eines Lokals | owner of a café or bar | صاحب کافه | 喫茶店のマスターはとても親切です。 | Der Wirt des Cafés ist sehr freundlich. | The owner of the café is very kind.
+任せる | まかせる | verb | anvertrauen, überlassen | to entrust | سپردن | この仕事は私に任せてください。 | Überlassen Sie diese Arbeit bitte mir. | Please leave this job to me.
+職 | しょく | noun | Stelle, Arbeit | job, position | کار, پست | 町で新しい職を探しています。 | Ich suche in der Stadt eine neue Stelle. | I am looking for a new job in town.
+一生 | いっしょう | noun | das ganze Leben | whole life | تمام عمر | この日のことは一生忘れません。 | Diesen Tag vergesse ich mein Leben lang nicht. | I will never forget this day.
+プロ | プロ | noun | Profi | professional | حرفه‌ای | 弟はプロのサッカー選手を目指しています。 | Mein kleiner Bruder will Fußballprofi werden. | My little brother aims to be a professional footballer.

@@ -1,0 +1,51 @@
+title: Büro und Berufsalltag | Office and working life | اداره و زندگی کاری
+description: Du kannst Abläufe, Aufgaben und Dokumente im Büro beschreiben. | You can describe processes, tasks and documents at the office. | شما می‌توانید روند کارها، وظایف و اسناد اداری را شرح دهید.
+== sentences
+出社したら打ち合わせの段取りを確認します。 | Sobald ich im Büro bin, prüfe ich den Ablauf der Besprechung. | When I get to the office, I check the arrangements for the meeting.
+担当者が休むので、引き継ぎをお願いしました。 | Weil die zuständige Person fehlt, habe ich um eine Übergabe gebeten. | As the person in charge will be away, I asked for a handover.
+書式に記入して、控えを保管してください。 | Füllen Sie das Formular aus und bewahren Sie die Kopie auf. | Please fill in the form and keep the copy.
+欠員が出て、業務が滞っています。 | Wegen einer unbesetzten Stelle stockt die Arbeit. | A vacancy has caused the work to stall.
+この仕事は皆で分担すればはかどります。 | Wenn wir diese Arbeit aufteilen, geht sie gut voran. | If we all share this job, it will go smoothly.
+定時に帰れるように、集計を手分けしました。 | Damit wir pünktlich gehen können, haben wir die Auswertung aufgeteilt. | We split up the tallying so that we could leave on time.
+== words
+勤務 | きんむ | noun | Dienst, Arbeit | work, duty | خدمت کاری | 来月から夜の勤務が始まります。 | Ab nächstem Monat beginnt mein Nachtdienst. | My night shift starts next month.
+打ち合わせ | うちあわせ | noun | Besprechung, Absprache | meeting, briefing | جلسهٔ هماهنگی | 午後三時から取引先と打ち合わせがあります。 | Ab fünfzehn Uhr habe ich eine Besprechung mit dem Geschäftspartner. | I have a meeting with a client from three p.m.
+用紙 | ようし | noun | Formularblatt, Papier | form, paper | برگهٔ فرم | 受付で申し込みの用紙をもらいました。 | Am Empfang habe ich das Anmeldeformular bekommen. | I got the application form at the reception desk.
+担う | になう | verb | tragen, übernehmen | to bear, to take on | بر عهده داشتن | 若い社員が新しい事業を担っています。 | Junge Mitarbeiter tragen das neue Geschäft. | Young employees are carrying the new business.
+欠勤 | けっきん | noun | Fehlen bei der Arbeit | absence from work | غیبت از کار | 熱が出たので、欠勤の連絡をしました。 | Weil ich Fieber bekam, habe ich mich abgemeldet. | I had a fever, so I called in to report my absence.
+稟議 | りんぎ | noun | Umlaufgenehmigung | approval by circular | گردش پیشنهاد برای تصویب | 新しい機械を買うには稟議が必要です。 | Für den Kauf einer neuen Maschine braucht man eine Umlaufgenehmigung. | Buying a new machine requires approval by circular.
+携わる | たずさわる | verb | mitwirken, beschäftigt sein mit | to be involved in | دست‌اندرکار بودن | 彼は長年、教育の仕事に携わっています。 | Er ist seit vielen Jahren im Bildungsbereich tätig. | He has been involved in education for many years.
+照合 | しょうごう | noun | Abgleich | collation, verification | تطبیق دادن | 伝票と注文書の照合をします。 | Ich gleiche die Belege mit den Bestellungen ab. | I check the slips against the order forms.
+庶務 | しょむ | noun | allgemeine Verwaltung | general affairs | امور عمومی اداری | 備品の注文は庶務の担当です。 | Für die Bestellung von Büromaterial ist die allgemeine Verwaltung zuständig. | Ordering supplies is handled by general affairs.
+根回し | ねまわし | noun | vorherige Abstimmung | laying the groundwork | زمینه‌چینی | 会議の前に部長への根回しをしておきました。 | Vor der Sitzung habe ich die Sache schon mit dem Abteilungsleiter abgestimmt. | Before the meeting I had already sounded out the department head.
+出社 | しゅっしゃ | noun | Erscheinen in der Firma | going to the office | حضور در شرکت | 今週は三日だけ出社します。 | Diese Woche komme ich nur drei Tage ins Büro. | This week I will go to the office only three days.
+配布 | はいふ | noun | Verteilung | distribution | توزیع | 会議の前に資料を配布します。 | Vor der Sitzung verteile ich die Unterlagen. | I will hand out the materials before the meeting.
+はかどる | はかどる | verb | gut vorankommen | to make good progress | خوب پیش رفتن | 静かな部屋では勉強がはかどります。 | In einem ruhigen Zimmer komme ich beim Lernen gut voran. | I make good progress studying in a quiet room.
+決裁 | けっさい | noun | Genehmigung (durch Vorgesetzte) | approval, sanction | تأیید نهایی مدیر | この書類は社長の決裁を待っています。 | Dieses Dokument wartet auf die Genehmigung des Chefs. | This document is awaiting the president's approval.
+分業 | ぶんぎょう | noun | Arbeitsteilung | division of labour | تقسیم کار | この工場では分業が進んでいます。 | In dieser Fabrik ist die Arbeitsteilung weit fortgeschritten. | Division of labour is highly developed in this factory.
+控え | ひかえ | noun | Kopie, Beleg | copy, stub | رونوشت، رسید | 申込書の控えは大切に取っておいてください。 | Bewahren Sie die Kopie des Antrags gut auf. | Please keep your copy of the application carefully.
+勤め先 | つとめさき | noun | Arbeitsstelle, Arbeitgeber | place of employment | محل کار | 勤め先の電話番号を教えてください。 | Nennen Sie mir bitte die Telefonnummer Ihrer Arbeitsstelle. | Please tell me your workplace phone number.
+回覧 | かいらん | noun | Umlauf (von Unterlagen) | circulation of a document | گردش نامه میان افراد | このお知らせは部内で回覧してください。 | Geben Sie diese Mitteilung bitte in der Abteilung in Umlauf. | Please circulate this notice within the department.
+多忙 | たぼう | adj | sehr beschäftigt | very busy | پرمشغله | 年末は多忙な日が続きます。 | Zum Jahresende folgt ein hektischer Tag auf den anderen. | Busy days continue at the end of the year.
+手掛ける | てがける | verb | selbst bearbeiten, betreuen | to handle, to work on | روی کاری کار کردن | 彼女は多くの大きな建物の設計を手掛けました。 | Sie hat viele große Gebäude selbst entworfen. | She has handled the design of many large buildings.
+定時 | ていじ | noun | reguläre (Feierabend-)Zeit | regular hours | ساعت مقرر کاری | 水曜日は全員が定時で帰ります。 | Mittwochs gehen alle pünktlich nach Hause. | On Wednesdays everyone leaves on time.
+代行 | だいこう | noun | Vertretung, Übernahme im Auftrag | acting on behalf | انجام کار به نیابت | 部長の代行で会議に出ました。 | Ich habe in Vertretung des Abteilungsleiters an der Sitzung teilgenommen. | I attended the meeting on behalf of the department head.
+職務 | しょくむ | noun | Dienstpflicht, Aufgaben | duties | وظایف شغلی | 警官は職務を果たしただけだと言いました。 | Der Polizist sagte, er habe nur seine Pflicht getan. | The officer said he had only done his duty.
+綴じる | とじる | verb | heften, abheften | to bind, to file | ته‌دوزی و بایگانی کردن | 書類を順番に並べて綴じてください。 | Ordnen Sie die Unterlagen und heften Sie sie ab. | Put the documents in order and bind them.
+申し送り | もうしおくり | noun | Übergabe von Informationen | passing on information | انتقال نکات به نفر بعدی | 看護師は交代の時に申し送りをします。 | Pflegekräfte geben beim Schichtwechsel Informationen weiter. | Nurses pass on information when they change shifts.
+分担 | ぶんたん | noun | Aufteilung, Anteil an der Arbeit | sharing, allotment | تقسیم مسئولیت | 二人で家事の分担を決めました。 | Wir beide haben die Hausarbeit aufgeteilt. | The two of us decided how to share the housework.
+有給 | ゆうきゅう | noun | bezahlter Urlaub | paid leave | مرخصی با حقوق | 来週の金曜日は有給を取ります。 | Nächsten Freitag nehme ich bezahlten Urlaub. | I will take paid leave next Friday.
+業務 | ぎょうむ | noun | Geschäftsaufgaben, Betrieb | business, operations | امور کاری | 本日の業務は午後六時で終了します。 | Der heutige Geschäftsbetrieb endet um achtzehn Uhr. | Today's business closes at six p.m.
+手筈 | てはず | noun | Vorbereitungen, Plan | arrangements | ترتیب کار | 車は九時に来る手筈になっています。 | Es ist vereinbart, dass der Wagen um neun Uhr kommt. | Arrangements have been made for the car to come at nine.
+回送 | かいそう | noun | Weiterleitung | forwarding | ارسال به نشانی دیگر | 郵便物は新しい事務所へ回送されます。 | Die Post wird an das neue Büro weitergeleitet. | The mail is forwarded to the new office.
+内勤 | ないきん | noun | Innendienst | office duty | کار داخلی اداره | 営業から内勤の部署に移りました。 | Ich bin vom Vertrieb in den Innendienst gewechselt. | I moved from sales to an office-based department.
+任務 | にんむ | noun | Auftrag, Mission | mission, task | مأموریت | 彼は大切な任務を任されました。 | Ihm wurde ein wichtiger Auftrag anvertraut. | He was entrusted with an important mission.
+引き継ぎ | ひきつぎ | noun | Übergabe (von Aufgaben) | handover | تحویل کار | 退職する前に引き継ぎを済ませます。 | Vor meinem Ausscheiden erledige ich die Übergabe. | I will finish the handover before I leave the company.
+欠員 | けついん | noun | unbesetzte Stelle | vacancy | پست خالی | 欠員が出たので、社員を募集しています。 | Weil eine Stelle frei ist, werden Mitarbeiter gesucht. | There is a vacancy, so we are recruiting.
+歩合 | ぶあい | noun | Provision, Prozentsatz | commission, percentage | درصد پورسانت | この仕事の給料は歩合で決まります。 | Bei dieser Arbeit richtet sich der Lohn nach Provision. | Pay for this job is based on commission.
+段取り | だんどり | noun | Ablaufplanung | planning, arrangements | برنامه‌ریزی مراحل | 料理は段取りが大切です。 | Beim Kochen kommt es auf eine gute Ablaufplanung an. | Good planning is important in cooking.
+書式 | しょしき | noun | Formatvorlage, Formular | format, form | قالب فرم | 会社の決まった書式で報告書を書きます。 | Ich schreibe den Bericht in der festen Vorlage der Firma. | I write the report in the company's standard format.
+滞る | とどこおる | verb | stocken, sich verzögern | to stagnate, to be delayed | به تعویق افتادن | 大雪で荷物の配達が滞っています。 | Wegen des starken Schneefalls stockt die Paketzustellung. | Parcel delivery is delayed by the heavy snow.
+集計 | しゅうけい | noun | Zusammenzählen, Auswertung | tallying, totalling | جمع‌بندی آمار | アンケートの集計に二日かかりました。 | Die Auswertung der Umfrage hat zwei Tage gedauert. | Tallying the survey took two days.
+手分け | てわけ | noun | Aufteilen (unter Helfern) | dividing up work | تقسیم کار بین چند نفر | みんなで手分けして会場を片付けました。 | Wir haben uns die Arbeit geteilt und den Saal aufgeräumt. | We split up the work and tidied the hall.
+従事 | じゅうじ | noun | Tätigkeit (in einem Bereich) | engaging in | اشتغال به کار | 祖父は農業に五十年従事しました。 | Mein Großvater war fünfzig Jahre in der Landwirtschaft tätig. | My grandfather worked in farming for fifty years.

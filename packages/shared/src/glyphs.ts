@@ -3,7 +3,7 @@ import { LANG_CODES } from "./languages.js";
 import { dueAfter, initialState, nextState, statusFor, DAY_MS, type CardStatus, type Grade } from "./memory.js";
 
 /**
- * Zeichen lernen (Schriften, deren Zeichen eigene Lerneinheiten sind – zuerst Japanisch).
+ * Zeichen lernen (Schriften, deren Zeichen eigene Lerneinheiten sind: Japanisch, persisches Alphabet).
  *
  * Je Zeichen gibt es zwei Fertigkeiten mit eigenem Gedächtnismodell (FSRS wie bei Vokabeln):
  *  - read:  Zeichen sehen → Lesung/Bedeutung erkennen
@@ -11,13 +11,18 @@ import { dueAfter, initialState, nextState, statusFor, DAY_MS, type CardStatus, 
  * Nachzeichnen (mit Vorlage) ist Einführung und Übung und zählt nur als Zähler `traces`.
  */
 
-export const GLYPH_SCRIPTS = ["hiragana", "katakana", "kanji"] as const;
+export const GLYPH_SCRIPTS = ["hiragana", "katakana", "kanji", "farsi", "farsi_forms", "farsi_digits"] as const;
 export type GlyphScript = (typeof GLYPH_SCRIPTS)[number];
 export const GLYPH_SKILLS = ["read", "write"] as const;
 export type GlyphSkill = (typeof GLYPH_SKILLS)[number];
 
 /** Sprachen mit Zeichen-Lernen und ihren Schriften. */
-export const GLYPH_LANGS: Partial<Record<string, readonly GlyphScript[]>> = { ja: GLYPH_SCRIPTS };
+export const GLYPH_LANGS: Partial<Record<string, readonly GlyphScript[]>> = {
+  ja: ["hiragana", "katakana", "kanji"],
+  fa: ["farsi", "farsi_forms", "farsi_digits"],
+};
+/** Verbundene Formen (بـ, ـبـ, ـب) werden nur gelesen; geschrieben werden die Grundformen. */
+export const isWritable = (script: GlyphScript): boolean => script !== "farsi_forms";
 export const hasGlyphLearning = (lang: string): boolean => !!GLYPH_LANGS[lang];
 
 const timestamp = z.number().int().nonnegative();

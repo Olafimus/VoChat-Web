@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { NavLink, Outlet, useLocation } from "react-router-dom";
 import { connectEvents } from "../lib/events";
 import { PwaUpdateBanner } from "./PwaBanner";
+import { LanguagePackHost, PackProgress } from "./LanguagePack";
 import { useConversations } from "../lib/useChats";
 import { useSession, useSyncStatus } from "../session";
 import { useDictionaryLinker } from "../lib/useDictionaryLinker";
@@ -9,6 +10,7 @@ import { useScheduleMigration } from "../lib/useScheduleMigration";
 import { Logo } from "./Logo";
 import { Avatar } from "./Avatar";
 import { LangFocus } from "./LangFocus";
+import { num, t, translateMessage } from "../lib/i18n";
 import {
   IconCards,
   IconChats,
@@ -16,6 +18,7 @@ import {
   IconClose,
   IconCollections,
   IconCommunity,
+  IconGrammar,
   IconHome,
   IconInfo,
   IconLanguages,
@@ -31,14 +34,15 @@ import {
 } from "./icons";
 
 const TABS = [
-  { to: "/", label: "Start", short: "Start", Icon: IconHome },
-  { to: "/chat", label: "Chats", short: "Chats", Icon: IconChats },
-  { to: "/vocab", label: "Wortschatz", short: "Wörter", Icon: IconVocab },
-  { to: "/learn", label: "Lernen", short: "Lernen", Icon: IconCards },
-  { to: "/paths", label: "Lernpfad", short: "Pfad", Icon: IconPaths },
-  { to: "/collections", label: "Sammlungen", short: "Sammlungen", Icon: IconCollections },
-  { to: "/community", label: "Community", short: "Leute", Icon: IconCommunity },
-  { to: "/profile", label: "Profil", short: "Profil", Icon: IconProfile },
+  { to: "/", label: t("Start"), short: t("Start"), Icon: IconHome },
+  { to: "/chat", label: t("Chats"), short: t("Chats"), Icon: IconChats },
+  { to: "/vocab", label: t("Wortschatz"), short: t("Wörter"), Icon: IconVocab },
+  { to: "/learn", label: t("Lernen"), short: t("Lernen"), Icon: IconCards },
+  { to: "/grammar", label: t("Grammatik"), short: t("Grammatik"), Icon: IconGrammar },
+  { to: "/paths", label: t("Lernpfad"), short: t("Pfad"), Icon: IconPaths },
+  { to: "/collections", label: t("Sammlungen"), short: t("Sammlungen"), Icon: IconCollections },
+  { to: "/community", label: t("Community"), short: t("Leute"), Icon: IconCommunity },
+  { to: "/profile", label: t("Profil"), short: t("Profil"), Icon: IconProfile },
 ];
 
 /** Mobil: unten nur die Kernfunktionen (Reihenfolge nach Wichtigkeit), der Rest im Seitenmenü. */
@@ -46,30 +50,30 @@ const MOBILE_CORE = ["/", "/learn", "/chat", "/collections"];
 
 /** Weitere Seiten, die mobil nur über das Seitenmenü erreichbar sind. */
 const MORE = [
-  { to: "/scan", label: "Foto scannen", Icon: IconScan },
-  { to: "/glyphs", label: "Zeichen lernen", Icon: IconLanguages },
-  { to: "/stats", label: "Statistik & Einstellungen", Icon: IconStats },
-  { to: "/goals", label: "Ziele", Icon: IconTarget },
-  { to: "/notes", label: "Notizen", Icon: IconNotes },
-  { to: "/about", label: "Quellen & Lizenzen", Icon: IconInfo },
+  { to: "/scan", label: t("Foto scannen"), Icon: IconScan },
+  { to: "/glyphs", label: t("Zeichen lernen"), Icon: IconLanguages },
+  { to: "/stats", label: t("Statistik & Einstellungen"), Icon: IconStats },
+  { to: "/goals", label: t("Ziele"), Icon: IconTarget },
+  { to: "/notes", label: t("Notizen"), Icon: IconNotes },
+  { to: "/about", label: t("Quellen & Lizenzen"), Icon: IconInfo },
 ];
 
 export function SyncIndicator() {
   const status = useSyncStatus();
   const label = !status.enabled
     ? status.pending > 0
-      ? `lokal · ${status.pending} ungesendet`
-      : "lokal"
+      ? t("lokal · {n} ungesendet", { n: status.pending })
+      : t("lokal")
     : !status.online
-      ? "offline"
+      ? t("offline")
       : status.syncing
-      ? "synchronisiert…"
+      ? t("synchronisiert…")
       : status.pending > 0
-        ? `${status.pending} ausstehend`
-        : "synchron";
+        ? t("{n} ausstehend", { n: status.pending })
+        : t("synchron");
   const tone = !status.enabled ? "local" : !status.online ? "warn" : status.error ? "error" : status.pending > 0 ? "pending" : "ok";
   return (
-    <span className={`sync sync-${tone}`} title={status.error ?? undefined}>
+    <span className={`sync sync-${tone}`} title={status.error ? translateMessage(status.error) : undefined}>
       <span className="dot" /> <span className="sync-label">{label}</span>
     </span>
   );
@@ -101,91 +105,95 @@ export function Layout() {
   return (
     <div className="app">
       <header className="topbar">
-        <NavLink to="/" className="brand" end aria-label="VoChat – Start">
+        <NavLink to="/" className="brand" end aria-label={t("VoChat – Start")}>
           <Logo />
           <span>VoChat</span>
         </NavLink>
         <nav className="tabs-desktop">
-          {TABS.map((t) => (
-            <NavLink key={t.to} to={t.to} end={t.to === "/"} title={t.label} className={({ isActive }) => (isActive ? "active" : undefined)}>
-              <t.Icon size={17} strokeWidth={2} aria-hidden />
-              <span className="tab-label">{t.label}</span>
-              {t.to === "/chat" && unread > 0 && <span className="nav-badge">{unread > 99 ? "99+" : unread}</span>}
+          {TABS.map((tab) => (
+            <NavLink key={tab.to} to={tab.to} end={tab.to === "/"} title={tab.label} className={({ isActive }) => (isActive ? "active" : undefined)}>
+              <tab.Icon size={17} strokeWidth={2} aria-hidden />
+              {/* Bei mittlerer Breite ersetzt die Kurzform lange Namen (index.css). */}
+              <span className={`tab-label tab-full ${tab.short === tab.label ? "" : "has-short"}`}>{tab.label}</span>
+              {tab.short !== tab.label && <span className="tab-label tab-short">{tab.short}</span>}
+              {tab.to === "/chat" && unread > 0 && <span className="nav-badge">{unread > 99 ? "99+" : num(unread)}</span>}
             </NavLink>
           ))}
         </nav>
         <div className="topbar-right">
+          <PackProgress />
           <LangFocus />
-          <NavLink to="/notes" className="scan-link hide-sm" aria-label="Notizen" title="Notizen">
+          <NavLink to="/notes" className="scan-link hide-sm" aria-label={t("Notizen")} title={t("Notizen")}>
             <IconNotes size={20} strokeWidth={2} />
           </NavLink>
           {canReview && (
-            <NavLink to="/review" className="scan-link hide-sm" aria-label="Review" title="Review">
+            <NavLink to="/review" className="scan-link hide-sm" aria-label={t("Review")} title={t("Review")}>
               <IconChecklist size={20} strokeWidth={2} />
             </NavLink>
           )}
           {token && user.roles?.some((r) => r.role === "admin") && (
-            <NavLink to="/admin" className="scan-link hide-sm" aria-label="Verwaltung" title="Verwaltung">
+            <NavLink to="/admin" className="scan-link hide-sm" aria-label={t("Verwaltung")} title={t("Verwaltung")}>
               <IconShield size={20} strokeWidth={2} />
             </NavLink>
           )}
-          <NavLink to="/scan" className="scan-link" aria-label="Foto scannen" title="Foto → Vokabeln">
+          <NavLink to="/scan" className="scan-link" aria-label={t("Foto scannen")} title={t("Foto → Vokabeln")}>
             <IconScan size={20} strokeWidth={2} />
           </NavLink>
           <SyncIndicator />
-          <NavLink to="/profile" className="me-link hide-sm" title={token ? user.name : "Gast"}>
-            <Avatar name={token ? user.name : "Gast"} url={token ? (user.avatarUrl ?? null) : null} size={30} />
+          <NavLink to="/profile" className="me-link hide-sm" title={token ? user.name : t("Gast")}>
+            <Avatar name={token ? user.name : t("Gast")} url={token ? (user.avatarUrl ?? null) : null} size={30} />
           </NavLink>
         </div>
       </header>
       <PwaUpdateBanner />
+      <LanguagePackHost />
       <main className={`content ${inConversation ? "content-chat" : ""}`}>
         <Outlet />
       </main>
-      <nav className="tabs-mobile" aria-label="Hauptnavigation">
-        {MOBILE_CORE.map((to) => TABS.find((t) => t.to === to)!).map((t) => (
-          <NavLink key={t.to} to={t.to} end={t.to === "/"} className={({ isActive }) => (isActive ? "active" : undefined)}>
+      <nav className="tabs-mobile" aria-label={t("Hauptnavigation")}>
+        {MOBILE_CORE.map((to) => TABS.find((tab) => tab.to === to)!).map((tab) => (
+          <NavLink key={tab.to} to={tab.to} end={tab.to === "/"} className={({ isActive }) => (isActive ? "active" : undefined)}>
             <span aria-hidden className="nav-icon">
-              <t.Icon size={21} strokeWidth={2} />
-              {t.to === "/chat" && unread > 0 && <span className="nav-badge">{unread > 99 ? "99+" : unread}</span>}
+              <tab.Icon size={21} strokeWidth={2} />
+              {tab.to === "/chat" && unread > 0 && <span className="nav-badge">{unread > 99 ? "99+" : num(unread)}</span>}
             </span>
-            <span>{t.short}</span>
+            <span>{tab.short}</span>
           </NavLink>
         ))}
         <button type="button" className={drawerOpen ? "active" : undefined} onClick={() => setDrawerOpen(true)} aria-expanded={drawerOpen} aria-controls="side-drawer">
           <span aria-hidden className="nav-icon"><IconMenu size={21} strokeWidth={2} /></span>
-          <span>Mehr</span>
+          <span>{t("Mehr")}</span>
         </button>
       </nav>
       {drawerOpen && (
         <div className="drawer-backdrop" onClick={() => setDrawerOpen(false)}>
-          <aside id="side-drawer" className="side-drawer" role="dialog" aria-modal="true" aria-label="Menü" onClick={(e) => e.stopPropagation()}>
+          <aside id="side-drawer" className="side-drawer" role="dialog" aria-modal="true" aria-label={t("Menü")} onClick={(e) => e.stopPropagation()}>
             <div className="row">
-              <Avatar name={token ? user.name : "Gast"} url={token ? (user.avatarUrl ?? null) : null} size={34} />
-              <b>{token ? user.name : "Gast"}</b>
+              <Avatar name={token ? user.name : t("Gast")} url={token ? (user.avatarUrl ?? null) : null} size={34} />
+              <b>{token ? user.name : t("Gast")}</b>
               <span className="spacer" />
-              <button type="button" className="icon-btn" onClick={() => setDrawerOpen(false)} aria-label="Menü schließen"><IconClose size={20} /></button>
+              <button type="button" className="icon-btn" onClick={() => setDrawerOpen(false)} aria-label={t("Menü schließen")}><IconClose size={20} /></button>
             </div>
             <nav className="drawer-links">
-              {TABS.filter((t) => !MOBILE_CORE.includes(t.to)).map((t) => (
-                <NavLink key={t.to} to={t.to} className={({ isActive }) => (isActive ? "active" : undefined)}>
-                  <t.Icon size={20} strokeWidth={2} aria-hidden /> {t.label}
+              {TABS.filter((tab) => !MOBILE_CORE.includes(tab.to)).map((tab) => (
+                <NavLink key={tab.to} to={tab.to} className={({ isActive }) => (isActive ? "active" : undefined)}>
+                  <tab.Icon size={20} strokeWidth={2} aria-hidden /> {tab.label}
                 </NavLink>
               ))}
               <hr />
-              {MORE.map((t) => (
-                <NavLink key={t.to} to={t.to} className={({ isActive }) => (isActive ? "active" : undefined)}>
-                  <t.Icon size={20} strokeWidth={2} aria-hidden /> {t.label}
+              {MORE.map((entry) => (
+                <NavLink key={entry.to} to={entry.to} className={({ isActive }) => (isActive ? "active" : undefined)}>
+                  <entry.Icon size={20} strokeWidth={2} aria-hidden /> {entry.label}
                 </NavLink>
               ))}
               {canReview && (
                 <NavLink to="/review" className={({ isActive }) => (isActive ? "active" : undefined)}>
-                  <IconChecklist size={20} strokeWidth={2} aria-hidden /> Review
+                  <IconChecklist size={20} strokeWidth={2} aria-hidden /> {t("Review")}
                 </NavLink>
               )}
               {token && user.roles?.some((r) => r.role === "admin") && (
                 <NavLink to="/admin" className={({ isActive }) => (isActive ? "active" : undefined)}>
-                  <IconShield size={20} strokeWidth={2} aria-hidden /> Verwaltung
+                  <IconShield size={20} strokeWidth={2} aria-hidden /> {t("Verwaltung")}
                 </NavLink>
               )}
             </nav>

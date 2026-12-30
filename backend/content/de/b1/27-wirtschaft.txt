@@ -1,0 +1,50 @@
+title: Wirtschaft und Handel | Economy and trade | اقتصاد و بازرگانی
+description: Du kannst über Märkte, Unternehmen und wirtschaftliche Entwicklungen sprechen. | You can talk about markets, companies and economic trends. | شما می‌توانید دربارهٔ بازارها، شرکت‌ها و تحولات اقتصادی صحبت کنید.
+== sentences
+Der Konzern macht in diesem Jahr hohen Gewinn. | The corporation is making a large profit this year. | این شرکت بزرگ امسال سود زیادی می‌کند.
+Die Inflation steigt, aber die Löhne wachsen langsam. | Inflation is rising, but wages are growing slowly. | تورم بالا می‌رود، اما دستمزدها آهسته رشد می‌کنند.
+Unsere Firma exportiert Maschinen in viele Länder. | Our company exports machines to many countries. | شرکت ما به کشورهای زیادی ماشین‌آلات صادر می‌کند.
+Im Handwerk fehlen derzeit viele Fachkräfte. | The skilled trades currently lack many qualified workers. | در حال حاضر در مشاغل فنی نیروی متخصص زیادی کم است.
+Die Nachfrage sinkt, deshalb gibt es weniger Umsatz. | Demand is falling, so there is less turnover. | تقاضا کم می‌شود، برای همین فروش کمتر است.
+Wer in Aktien investiert, riskiert auch Verluste. | Anyone who invests in shares also risks losses. | هر کس در سهام سرمایه‌گذاری کند، خطر ضرر هم دارد.
+== words
+Wirtschaft | f | economy | اقتصاد | Die Wirtschaft des Landes erholt sich langsam. | The country's economy is slowly recovering. | اقتصاد کشور کم‌کم بهبود می‌یابد.
+Aktie | f | share, stock | سهام | Er hat Aktien einer Autofirma gekauft. | He bought shares in a car company. | او سهام یک شرکت خودروسازی خرید.
+steigen | verb | to rise, to climb | بالا رفتن | Die Preise für Lebensmittel steigen weiter. | Food prices keep rising. | قیمت مواد غذایی همچنان بالا می‌رود.
+Konkurrenz | f | competition | رقابت, رقیبان | Die Konkurrenz auf dem Markt ist groß. | Competition on the market is fierce. | رقابت در بازار زیاد است.
+Export | m | export | صادرات | Der Export von Autos ist wichtig. | The export of cars is important. | صادرات خودرو مهم است.
+Krise | f | crisis | بحران | Viele Betriebe leiden unter der Krise. | Many businesses are suffering from the crisis. | خیلی از کسب‌وکارها از بحران آسیب دیده‌اند.
+Handwerk | n | craft, skilled trade | صنایع دستی و مشاغل فنی | Das Handwerk sucht dringend Lehrlinge. | The skilled trades urgently need apprentices. | مشاغل فنی فوراً به کارآموز نیاز دارند.
+Gewinn | m | profit, gain | سود | Die Firma teilt den Gewinn mit den Mitarbeitern. | The company shares the profit with its staff. | شرکت سود را با کارکنان تقسیم می‌کند.
+exportieren | verb | to export | صادر کردن | Das Land exportiert vor allem Obst. | The country mainly exports fruit. | این کشور بیشتر میوه صادر می‌کند.
+Filiale | f | branch | شعبه | Die Bank hat eine Filiale am Bahnhof. | The bank has a branch at the station. | بانک در ایستگاه قطار یک شعبه دارد.
+Arbeitsmarkt | m | labour market | بازار کار | Die Lage auf dem Arbeitsmarkt ist gut. | The situation on the labour market is good. | وضعیت بازار کار خوب است.
+wirtschaftlich | adj | economic | اقتصادی | Das Projekt ist wirtschaftlich nicht sinnvoll. | The project does not make economic sense. | این پروژه از نظر اقتصادی به‌صرفه نیست.
+Inflation | f | inflation | تورم | Wegen der Inflation wird alles teurer. | Because of inflation everything is getting more expensive. | به خاطر تورم همه‌چیز گران‌تر می‌شود.
+Angebot und Nachfrage | expr | supply and demand | عرضه و تقاضا | Angebot und Nachfrage bestimmen den Preis. | Supply and demand determine the price. | عرضه و تقاضا قیمت را تعیین می‌کنند.
+Messe | f | trade fair | نمایشگاه تجاری | Wir stellen unsere Produkte auf der Messe aus. | We exhibit our products at the trade fair. | محصولاتمان را در نمایشگاه عرضه می‌کنیم.
+Industrie | f | industry | صنعت | Die Industrie braucht günstige Energie. | Industry needs cheap energy. | صنعت به انرژی ارزان نیاز دارد.
+importieren | verb | to import | وارد کردن | Wir importieren Kaffee aus Brasilien. | We import coffee from Brazil. | ما از برزیل قهوه وارد می‌کنیم.
+Umsatz | m | turnover, sales | فروش, گردش مالی | Der Umsatz ist vor Weihnachten am höchsten. | Sales are highest before Christmas. | فروش قبل از کریسمس از همیشه بیشتر است.
+Fachkraft | f | skilled worker | نیروی متخصص | Als Fachkraft findet man leicht eine Stelle. | As a skilled worker you easily find a job. | نیروی متخصص راحت کار پیدا می‌کند.
+Börse | f | stock exchange | بورس | An der Börse fallen heute die Kurse. | Prices are falling on the stock exchange today. | امروز قیمت‌ها در بورس پایین می‌آیند.
+werben | verb | to advertise | تبلیغ کردن | Die Firma wirbt im Fernsehen für ihr Produkt. | The company advertises its product on television. | شرکت برای محصولش در تلویزیون تبلیغ می‌کند.
+Wachstum | n | growth | رشد | Die Regierung rechnet mit wenig Wachstum. | The government expects little growth. | دولت انتظار رشد کمی دارد.
+Handel | m | trade, commerce | تجارت, دادوستد | Der Handel im Internet nimmt zu. | Online trade is increasing. | خریدوفروش اینترنتی در حال افزایش است.
+Verlust | m | loss | زیان, ضرر | Das Geschäft hat großen Verlust gemacht. | The business made a big loss. | فروشگاه ضرر زیادی کرد.
+Zweigstelle | f | branch office | دفتر شعبه | Die Bibliothek hat eine Zweigstelle im Dorf. | The library has a branch in the village. | کتابخانه در روستا یک شعبه دارد.
+Investition | f | investment | سرمایه‌گذاری | Bildung ist eine gute Investition. | Education is a good investment. | آموزش سرمایه‌گذاری خوبی است.
+Prozent | n | percent | درصد | Die Miete ist um fünf Prozent gestiegen. | The rent has gone up by five percent. | اجاره پنج درصد بالا رفته است.
+Dienstleistung | f | service | خدمات | Die Reinigung ist eine bezahlte Dienstleistung. | Cleaning is a paid service. | نظافت یک خدمت پولی است.
+sinken | verb | to fall, to sink | پایین آمدن, کاهش یافتن | Im Sommer sinken die Preise für Heizöl. | Heating oil prices fall in summer. | تابستان قیمت گازوئیل گرمایشی پایین می‌آید.
+Import | m | import | واردات | Der Import von Gas wurde teurer. | Gas imports became more expensive. | واردات گاز گران‌تر شد.
+Konzern | m | corporation, group | شرکت بزرگ, گروه شرکت‌ها | Der Konzern schließt mehrere Werke. | The corporation is closing several plants. | این شرکت بزرگ چند کارخانه را تعطیل می‌کند.
+handeln | verb | to trade, to deal | تجارت کردن, معامله کردن | Er handelt seit Jahren mit Teppichen. | He has been trading in carpets for years. | او سال‌هاست فرش خریدوفروش می‌کند.
+Gewerbe | n | trade, business | کسب‌وکار, پیشه | Sie hat ein eigenes Gewerbe angemeldet. | She registered her own business. | او کسب‌وکار خودش را ثبت کرده است.
+Anstieg | m | rise, increase | افزایش | Der Anstieg der Mieten macht vielen Sorgen. | The rise in rents worries many people. | افزایش اجاره‌ها خیلی‌ها را نگران می‌کند.
+Kundschaft | f | customers, clientele | مشتریان | Unsere Kundschaft kommt meist aus der Nachbarschaft. | Our customers mostly come from the neighbourhood. | مشتریان ما بیشتر اهل همین محله‌اند.
+investieren | verb | to invest | سرمایه‌گذاری کردن | Die Stadt investiert viel Geld in Schulen. | The city invests a lot of money in schools. | شهر پول زیادی در مدرسه‌ها سرمایه‌گذاری می‌کند.
+Nachfrage | f | demand | تقاضا | Die Nachfrage nach Wohnungen ist sehr hoch. | Demand for flats is very high. | تقاضا برای آپارتمان خیلی زیاد است.
+Marktwirtschaft | f | market economy | اقتصاد بازار | Deutschland hat eine soziale Marktwirtschaft. | Germany has a social market economy. | آلمان اقتصاد بازار اجتماعی دارد.
+Rückgang | m | decline, drop | کاهش, افت | Die Händler klagen über einen Rückgang der Verkäufe. | Traders complain about a drop in sales. | فروشندگان از افت فروش گله دارند.
+Fachkräftemangel | m | shortage of skilled workers | کمبود نیروی متخصص | In der Pflege herrscht Fachkräftemangel. | There is a shortage of skilled workers in nursing care. | در بخش پرستاری کمبود نیروی متخصص وجود دارد.

@@ -33,6 +33,13 @@ export async function registerServiceWorker(): Promise<void> {
   if (!import.meta.env.PROD || !("serviceWorker" in navigator)) return;
   const { registerSW } = await import("virtual:pwa-register");
   updateSW = registerSW({
+    // Die installierte App bleibt oft tagelang offen: beim Zurückholen und stündlich nach einer neuen Version sehen.
+    onRegisteredSW(_url, registration) {
+      if (!registration) return;
+      const check = () => void registration.update().catch(() => undefined);
+      document.addEventListener("visibilitychange", () => document.visibilityState === "visible" && check());
+      setInterval(check, 60 * 60 * 1000);
+    },
     onNeedRefresh() {
       needRefresh = true;
       notify();

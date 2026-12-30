@@ -1,0 +1,39 @@
+group: alltag
+title: Soziale Medien | Social media | شبکه‌های اجتماعی
+description: Posten, liken, kommentieren und folgen – und wissen, wann Schluss ist. | Posting, liking, commenting and following, and knowing when to stop. | پست گذاشتن، لایک کردن، نظر دادن و دنبال کردن، و دانستن اینکه کی بس است.
+langs: de, en, fa, ja
+== words
+posten | verb | B1 | post | B1 | پست گذاشتن | post gozāštan | B1 | 投稿する | とうこうする | N1
+teilen | verb | A2 | share | B1 | به اشتراک گذاشتن | be ešterāk gozāštan | B1 | シェアする | シェアする | N3
+liken | verb | B1 | like | A2 | لایک کردن | lāyk kardan | A2 | いいねを押す | いいねをおす | N3
+kommentieren | verb | B1 | leave a comment | B1 | نظر دادن | nazar dādan | B1 | コメントする | コメントする | N3
+folgen | verb | B1 | follow | B1 | دنبال کردن | donbāl kardan | B1 | フォローする | フォローする | N3
+entfolgen | verb | B2 | unfollow | B2 | آنفالو کردن | ānfālo kardan | B2 | フォローを外す | フォローをはずす | N2
+blockieren | verb | B1 | block | B2 | مسدود کردن | masdud kardan | B2 | ブロックする | ブロックする | N2
+melden | verb | B2 | report | B2 | گزارش دادن | gozāreš dādan | B1 | 通報する | つうほうする | N1
+hochladen | verb | B1 | upload | B1 | آپلود کردن | āplod kardan | B1 | アップロードする | アップロードする | N3
+scrollen | verb | B1 | scroll | B2 | اسکرول کردن | eskrol kardan | B2 | スクロールする | スクロールする | N2
+markieren | verb | B2 | tag | B2 | تگ کردن | tag kardan | B1 | タグ付けする | タグづけする | N2
+weiterleiten | verb | B2 | forward | B2 | فوروارد کردن | forvārd kardan | B1 | 転送する | てんそうする | N1
+chatten | verb | A2 | chat | B1 | چت کردن | čat kardan | A2 | チャットする | チャットする | N3
+sich anmelden | verb | A2 | sign up | B1 | ثبت‌نام کردن | sabt-e nām kardan | B1 | 登録する | とうろくする | N2
+viral gehen | verb | C1 | go viral | C1 | وایرال شدن | vāyrāl šodan | B2 | バズる | バズる | N1
+Beitrag | m | B1 | posting | B1 | پست | post | A2 | 投稿 | とうこう | N2
+Kommentar | m | B1 | comment | B1 | نظر | nazar | A2 | コメント | コメント | N3
+Profil | n | B1 | profile | B1 | پروفایل | porofāyl | B1 | プロフィール | プロフィール | N2
+Profilbild | n | B1 | profile picture | B1 | عکس پروفایل | aks-e porofāyl | B1 | アイコン画像 | アイコンがぞう | N2
+Konto | n | B1 | account | B1 | حساب کاربری | hesāb-e kārbari | B1 | アカウント | アカウント | N3
+Nachricht | f | A2 | message | A2 | پیام | payām | A2 | メッセージ | メッセージ | N4
+Sprachnachricht | f | B1 | voice message | B1 | پیام صوتی | payām-e sowti | B1 | ボイスメッセージ | ボイスメッセージ | N2
+Gruppenchat | m | B1 | group chat | B2 | گروه چت | goruh-e čat | B1 | グループチャット | グループチャット | N3
+Anhänger | m | B2 | follower | B2 | دنبال‌کننده | donbāl-konande | B2 | フォロワー | フォロワー | N2
+Kurzvideo | n | B1 | short video | B1 | ویدیوی کوتاه | video-ye kutāh | B1 | ショート動画 | ショートどうが | N2
+Schlagwort | n | C1 | hashtag | B2 | هشتگ | haštag | B2 | ハッシュタグ | ハッシュタグ | N2
+Privatsphäre | f | B2 | privacy | B2 | حریم خصوصی | harim-e xosusi | B2 | プライバシー | プライバシー | N2
+Datenschutz | m | C1 | data protection | C1 | حفاظت از داده‌ها | hefāzat az dāde-hā | C1 | 個人情報保護 | こじんじょうほうほご | N1
+Falschmeldung | f | C1 | fake news | B2 | خبر جعلی | xabar-e ja'li | B2 | デマ | デマ | N1
+Hasskommentar | m | C1 | hate comment | C1 | کامنت نفرت‌آمیز | kāment-e nefrat-āmiz | C1 | 誹謗中傷 | ひぼうちゅうしょう | N1
+Werbung | f | B1 | advertisement | B1 | تبلیغ | tabliq | B1 | 広告 | こうこく | N2
+süchtig | adj | B2 | addicted | B2 | معتاد | mo'tād | B2 | 依存した | いぞんした | N1
+öffentlich | adj | B1 | public | B1 | عمومی | omumi | B1 | 公開の | こうかいの | N2
+privat | adj | B1 | private | B1 | خصوصی | xosusi | B1 | 非公開の | ひこうかいの | N1

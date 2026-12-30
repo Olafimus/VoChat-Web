@@ -1,0 +1,46 @@
+title: Grüße und Höflichkeitsformeln | Greetings and polite phrases | احوال‌پرسی و تعارف
+description: Du kannst höflich grüßen, danken, dich entschuldigen und Kunden ansprechen. | You can greet, thank, apologise and address customers politely. | شما می‌توانید مؤدبانه سلام و تشکر و عذرخواهی کنید و با مشتری حرف بزنید.
+== sentences
+おはようございます。今日もよろしくおねがいします。 | Guten Morgen. Auch heute auf gute Zusammenarbeit. | Good morning. I look forward to working with you again today.
+長いあいだご無沙汰して、申し訳ありません。 | Entschuldigen Sie, dass ich mich so lange nicht gemeldet habe. | I am sorry for not having been in touch for so long.
+おまたせしました。どうぞ、こちらをご覧ください。 | Danke fürs Warten. Bitte sehen Sie sich das hier an. | Thank you for waiting. Please take a look at this.
+おかげさまで、元気になりました。 | Dank Ihrer Anteilnahme geht es mir wieder gut. | Thanks to your kindness, I am well again.
+おさきに失礼します。おやすみなさい。 | Ich gehe schon einmal. Gute Nacht. | I will be leaving before you. Good night.
+敬語で話して、御辞儀をします。 | Ich spreche in der Höflichkeitssprache und verbeuge mich. | I speak politely and bow.
+== words
+おはよう | おはよう | expr | guten Morgen | good morning | صبح بخیر | おはよう、今日は早いですね。 | Guten Morgen, du bist heute aber früh dran. | Good morning, you are early today.
+かしこまりました | かしこまりました | expr | sehr wohl, verstanden | certainly, understood | چشم، حتماً | かしこまりました。すぐにお持ちします。 | Sehr wohl. Ich bringe es sofort. | Certainly. I will bring it right away.
+敬う | うやまう | verb | verehren, achten | to respect, to revere | احترام گذاشتن | お年寄りを敬うことは大切です。 | Alte Menschen zu achten ist wichtig. | It is important to respect the elderly.
+こんばんは | こんばんは | expr | guten Abend | good evening | عصر بخیر | こんばんは。今夜は寒いですね。 | Guten Abend. Heute Nacht ist es kalt, nicht wahr? | Good evening. It is cold tonight, isn't it?
+おじゃまします | おじゃまします | expr | darf ich hereinkommen, Entschuldigung für die Störung | excuse me for intruding | با اجازه، مزاحم می‌شوم | おじゃまします。きれいなお部屋ですね。 | Darf ich hereinkommen? Was für ein schönes Zimmer. | May I come in? What a lovely room.
+御中 | おんちゅう | suffix | an die Firma (Briefanrede) | to (a company, on letters) | به (سازمان، روی نامه) | 会社への手紙には「御中」と書きます。 | Auf Briefe an eine Firma schreibt man „onchū“. | On letters to a company you write “onchu”.
+おまちください | おまちください | expr | bitte warten Sie | please wait | لطفاً منتظر بمانید | 少々おまちください。 | Bitte warten Sie einen Augenblick. | Please wait a moment.
+万歳 | ばんざい | intj | hurra, ein Hoch | hurrah, three cheers | هورا، زنده باد | 試合に勝って、みんなで万歳をしました。 | Nach dem Sieg riefen wir alle Hurra. | After winning the game we all cheered banzai.
+おだいじに | おだいじに | expr | gute Besserung | take care, get well soon | مراقب خودتان باشید | 風邪ですか。どうぞおだいじに。 | Eine Erkältung? Gute Besserung. | A cold? Please take care of yourself.
+承る | うけたまわる | verb | entgegennehmen, vernehmen (höflich) | to receive, to hear (humble) | پذیرفتن، شنیدن (مؤدبانه) | ご注文は私が承ります。 | Ich nehme Ihre Bestellung entgegen. | I will take your order.
+さようなら | さようなら | expr | auf Wiedersehen | goodbye | خداحافظ | 先生、さようなら。また明日。 | Auf Wiedersehen, Herr Lehrer. Bis morgen. | Goodbye, teacher. See you tomorrow.
+ごくろうさま | ごくろうさま | expr | danke für die Mühe | thank you for your work | خسته نباشید | 配達、ごくろうさまです。 | Danke für die Lieferung und die Mühe. | Thank you for your trouble delivering this.
+恐縮 | きょうしゅく | noun | Beschämung, verbindlicher Dank | being obliged, feeling sorry | شرمندگی | お忙しいところ、恐縮です。 | Verzeihen Sie, dass ich Sie bei so viel Arbeit bemühe. | I am sorry to trouble you when you are busy.
+お帰り | おかえり | expr | willkommen zu Hause | welcome home | خوش آمدی | お帰り。今日は遅かったですね。 | Willkommen zu Hause. Heute warst du spät dran. | Welcome home. You were late today.
+はじめまして | はじめまして | expr | freut mich, Sie kennenzulernen | nice to meet you | از آشنایی با شما خوشوقتم | はじめまして、田中と申します。 | Freut mich, ich heiße Tanaka. | Nice to meet you, my name is Tanaka.
+詫びる | わびる | verb | um Entschuldigung bitten | to apologize | عذرخواهی کردن | 彼は遅れたことを詫びました。 | Er bat um Entschuldigung für seine Verspätung. | He apologized for being late.
+おまちどおさま | おまちどおさま | expr | entschuldigen Sie die Wartezeit | sorry to have kept you waiting | ببخشید که منتظر ماندید | おまちどおさま。ラーメンです。 | Entschuldigen Sie das Warten. Hier sind die Ramen. | Sorry for the wait. Here is your ramen.
+どうぞよろしく | どうぞよろしく | expr | auf gute Bekanntschaft | pleased to meet you | خوشوقتم، لطف دارید | これから、どうぞよろしく。 | Von nun an auf gute Zusammenarbeit. | I look forward to working with you from now on.
+すまない | すまない | expr | tut mir leid | sorry | شرمنده‌ام | 手伝ってもらって、すまないね。 | Tut mir leid, dass du mir helfen musst. | Sorry to make you help me.
+乾杯 | かんぱい | noun | Prost, Anstoßen | cheers, toast | به سلامتی | 友達の誕生日に乾杯しましょう。 | Stoßen wir auf den Geburtstag unseres Freundes an. | Let's drink a toast to our friend's birthday.
+ごめんください | ごめんください | expr | ist jemand da? | hello, is anyone home? | ببخشید، کسی هست؟ | ごめんください。どなたかいらっしゃいますか。 | Hallo, ist jemand zu Hause? | Excuse me, is anyone there?
+ご覧 | ごらん | noun | Ansehen (höflich) | looking, seeing (honorific) | ملاحظه، نگاه | こちらの写真をご覧ください。 | Bitte sehen Sie sich dieses Foto an. | Please look at this photo.
+おやすみ | おやすみ | expr | gute Nacht | good night | شب بخیر | もう寝ますね。おやすみ。 | Ich gehe jetzt schlafen. Gute Nacht. | I am going to bed now. Good night.
+ありがたい | ありがたい | adj | dankenswert, willkommen | grateful, welcome | مایه‌ی سپاس، ارزشمند | 友達の助けは本当にありがたいです。 | Für die Hilfe meiner Freunde bin ich wirklich dankbar. | I am truly grateful for my friends' help.
+おさきに | おさきに | expr | ich gehe schon vor | excuse me for going first | با اجازه، من زودتر می‌روم | では、おさきに失礼します。 | Dann verabschiede ich mich schon. | Well then, I will leave before you.
+こちらこそ | こちらこそ | expr | ganz meinerseits | it is I who should say so | من هم همین‌طور، اختیار دارید | こちらこそ、ありがとうございました。 | Ich habe zu danken. | No, thank you.
+ご無沙汰 | ごぶさた | noun | langes Nichtmelden (höflich) | long silence, long time no see | مدت‌ها بی‌خبری | 先生、ご無沙汰しております。 | Herr Lehrer, ich habe lange nichts von mir hören lassen. | Teacher, it has been a long time since I was in touch.
+おねがいします | おねがいします | expr | bitte (um etwas) | please | خواهش می‌کنم، لطفاً | コーヒーを一つおねがいします。 | Einen Kaffee, bitte. | One coffee, please.
+存じる | ぞんじる | verb | wissen, kennen (bescheiden) | to know, to think (humble) | دانستن (مؤدبانه) | その件はよく存じております。 | Diese Angelegenheit ist mir gut bekannt. | I am well aware of that matter.
+ごちそうさま | ごちそうさま | expr | danke für das Essen | thanks for the meal | دست شما درد نکند (بعد از غذا) | ごちそうさま。とてもおいしかったです。 | Danke für das Essen. Es war sehr lecker. | Thanks for the meal. It was delicious.
+申し訳ない | もうしわけない | adj | unverzeihlich, es tut mir leid | inexcusable, very sorry | شرمنده، متأسف | ご迷惑をかけて、申し訳ないです。 | Es tut mir sehr leid, dass ich Ihnen Umstände gemacht habe. | I am very sorry for causing you trouble.
+おまたせしました | おまたせしました | expr | danke fürs Warten | thank you for waiting | ببخشید که منتظرتان گذاشتم | おまたせしました。こちらへどうぞ。 | Danke fürs Warten. Bitte hier entlang. | Thank you for waiting. This way, please.
+敬語 | けいご | noun | Höflichkeitssprache | honorific language | زبان احترام | 日本語の敬語は難しいです。 | Die japanische Höflichkeitssprache ist schwierig. | Japanese honorific language is difficult.
+御免 | ごめん | noun | Verzeihung, Ablehnung | pardon, no thanks | عذر، بخشش | けんかはもう御免です。 | Auf Streit habe ich keine Lust mehr. | I have had enough of quarrels.
+おかげさまで | おかげさまで | expr | dank Ihnen, danke der Nachfrage | thanks to you, fortunately | به لطف شما | おかげさまで、仕事は順調です。 | Danke der Nachfrage, die Arbeit läuft gut. | Fortunately, work is going well.
+御辞儀 | おじぎ | noun | Verbeugung | bow | تعظیم | お客様に丁寧に御辞儀をします。 | Ich verbeuge mich höflich vor den Kunden. | I bow politely to the customers.

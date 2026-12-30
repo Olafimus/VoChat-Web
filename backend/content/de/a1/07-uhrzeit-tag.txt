@@ -1,0 +1,50 @@
+title: Uhrzeit und Tagesablauf | Time and daily routine | ساعت و برنامه روزانه
+description: Du kannst die Uhrzeit sagen und deinen Tag beschreiben. | You can tell the time and describe your day. | شما می‌توانید ساعت را بگویید و روز خود را توصیف کنید.
+== sentences
+Ich stehe um sieben Uhr auf. | I get up at seven o'clock. | من ساعت هفت بیدار می‌شوم.
+Dann dusche ich und frühstücke. | Then I shower and have breakfast. | بعد دوش می‌گیرم و صبحانه می‌خورم.
+Er arbeitet von acht bis vier. | He works from eight to four. | او از ساعت هشت تا چهار کار می‌کند.
+Wann isst du zu Mittag? | When do you have lunch? | کی ناهار می‌خوری؟
+Am Abend sehen wir fern. | In the evening we watch TV. | عصر تلویزیون تماشا می‌کنیم.
+Heute schlafe ich sehr früh. | I am going to sleep very early today. | امروز خیلی زود می‌خوابم.
+== words
+Uhr | f | o'clock, clock | ساعت | Es ist acht Uhr. | It is eight o'clock. | ساعت هشت است.
+heute | adv | today | امروز | Heute arbeite ich nicht. | I am not working today. | امروز کار نمی‌کنم.
+aufstehen | verb | to get up | بلند شدن, بیدار شدن | Wann stehst du auf? | When do you get up? | تو کی بلند می‌شوی؟
+Tag | m | day | روز | Der Tag ist schön. | The day is beautiful. | روز قشنگی است.
+um | prep | at (time) | ساعت, سرِ | Ich komme um neun Uhr. | I am coming at nine o'clock. | من ساعت نه می‌آیم.
+Frühstück | n | breakfast | صبحانه | Das Frühstück ist sehr lecker. | The breakfast is very tasty. | صبحانه خیلی خوشمزه است.
+duschen | verb | to shower | دوش گرفتن | Er duscht am Morgen. | He showers in the morning. | او صبح دوش می‌گیرد.
+Uhrzeit | f | time (of day) | ساعت, وقت | Die Uhrzeit ist richtig. | The time is correct. | ساعت درست است.
+wann | adv | when | کی, چه وقت | Wann kommst du? | When are you coming? | تو کی می‌آیی؟
+Morgen | m | morning | صبح | Der Morgen ist schön. | The morning is beautiful. | صبح قشنگی است.
+frühstücken | verb | to have breakfast | صبحانه خوردن | Wir frühstücken um halb acht. | We have breakfast at half past seven. | ما ساعت هفت و نیم صبحانه می‌خوریم.
+halb | adj | half | نیم | Es ist halb neun. | It is half past eight. | ساعت هشت و نیم است.
+Stunde | f | hour | ساعت (مدت) | Ich lerne eine Stunde Deutsch. | I study German for an hour. | من یک ساعت آلمانی می‌خوانم.
+arbeiten | verb | to work | کار کردن | Meine Mutter arbeitet in Berlin. | My mother works in Berlin. | مادرم در برلین کار می‌کند.
+Vormittag | m | late morning | پیش از ظهر | Am Vormittag lerne ich Deutsch. | In the late morning I study German. | پیش از ظهر آلمانی می‌خوانم.
+Minute | f | minute | دقیقه | Die Stunde hat viele Minuten. | An hour has many minutes. | هر ساعت دقیقه‌های زیادی دارد.
+anfangen | verb | to begin, to start | شروع شدن, شروع کردن | Wann fängst du an? | When do you start? | تو کی شروع می‌کنی؟
+Mittag | m | noon, midday | ظهر | Am Mittag esse ich Salat. | At midday I eat salad. | ظهر سالاد می‌خورم.
+Mittagessen | n | lunch | ناهار | Das Mittagessen ist um eins. | Lunch is at one o'clock. | ناهار ساعت یک است.
+jetzt | adv | now | الان, حالا | Ich frühstücke jetzt. | I am having breakfast now. | من الان صبحانه می‌خورم.
+Nachmittag | m | afternoon | بعدازظهر | Am Nachmittag trinken wir Kaffee. | In the afternoon we drink coffee. | بعدازظهر قهوه می‌خوریم.
+enden | verb | to end | تمام شدن | Der Tag endet spät. | The day ends late. | روز دیر تمام می‌شود.
+dann | adv | then | بعد, سپس | Ich dusche, dann frühstücke ich. | I shower, then I have breakfast. | دوش می‌گیرم، بعد صبحانه می‌خورم.
+Abend | m | evening | عصر, شب | Der Abend ist sehr schön. | The evening is very nice. | شب خیلی قشنگی است.
+von | prep | from, of | از | Ich arbeite von neun bis fünf. | I work from nine to five. | من از ساعت نه تا پنج کار می‌کنم.
+fernsehen | verb | to watch TV | تلویزیون تماشا کردن | Die Kinder sehen gern fern. | The children like watching TV. | بچه‌ها تماشای تلویزیون را دوست دارند.
+bis | prep | until, to | تا | Ich schlafe bis zehn Uhr. | I sleep until ten o'clock. | من تا ساعت ده می‌خوابم.
+Abendessen | n | dinner, supper | شام | Wann ist das Abendessen? | When is dinner? | شام کی است؟
+früh | adj | early | زود | Mein Vater steht früh auf. | My father gets up early. | پدرم زود بلند می‌شود.
+Nacht | f | night | شب | In der Nacht schlafe ich. | At night I sleep. | من شب‌ها می‌خوابم.
+schlafen | verb | to sleep | خوابیدن | Das Baby schläft jetzt. | The baby is sleeping now. | نوزاد الان خواب است.
+spät | adj | late | دیر | Wie spät ist es? | What time is it? | ساعت چند است؟
+Woche | f | week | هفته | Die Woche hat sieben Tage. | A week has seven days. | هر هفته هفت روز دارد.
+Viertel | n | quarter | ربع | Es ist Viertel nach drei. | It is a quarter past three. | ساعت سه و ربع است.
+gestern | adv | yesterday | دیروز | Gestern war ich in Bonn. | Yesterday I was in Bonn. | دیروز در بن بودم.
+pünktlich | adj | punctual, on time | سر وقت, وقت‌شناس | Mein Mann kommt immer pünktlich. | My husband always arrives on time. | شوهرم همیشه سر وقت می‌آید.
+immer | adv | always | همیشه | Er trinkt immer Kaffee. | He always drinks coffee. | او همیشه قهوه می‌خورد.
+übermorgen | adv | the day after tomorrow | پس‌فردا | Übermorgen habe ich Geburtstag. | The day after tomorrow is my birthday. | پس‌فردا تولد من است.
+am | prep | on, in the | در, روزِ | Am Abend lese ich gern. | I like reading in the evening. | عصرها دوست دارم مطالعه کنم.
+nie | adv | never | هرگز, هیچ‌وقت | Ich trinke nie Bier. | I never drink beer. | من هیچ‌وقت آبجو نمی‌خورم.

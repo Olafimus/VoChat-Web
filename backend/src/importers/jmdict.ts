@@ -64,6 +64,15 @@ export function jmdictPos(tags: readonly string[]): string {
   return "";
 }
 
+/** Beugungsklasse, aus der der Grammatik-Katalog Formen bilden kann, mit der zugehörigen Wortart; sonst null. */
+export function jmdictInflection(tags: readonly string[]): { inflection: string; pos: "verb" | "adjective" } | null {
+  for (const t of tags) {
+    if (/^(v1(-s)?|v5.+|vk|vs-i|vs-s)$/.test(t)) return { inflection: t, pos: "verb" };
+    if (t === "adj-i" || t === "adj-ix") return { inflection: t, pos: "adjective" };
+  }
+  return null;
+}
+
 /** Lemma, Lesung und Schreibvarianten eines Eintrags – bei „meist in Kana geschrieben“ ist das Kana das Lemma. */
 export function jmdictHeadword(w: JmdictWord): { lemma: string; alt: string; reading: string; variants: string[] } | null {
   // Sind alle Kanji-Schreibungen selten, veraltet oder nur zum Suchen gedacht (の: 乃, 之), ist das Kana das Stichwort;
@@ -175,6 +184,8 @@ export async function importJmdict(
         if (head.reading) await t.run("UPDATE lexemes SET romanization = COALESCE(romanization, ?) WHERE id = ?", [head.reading, id]);
         // „common“ = steht in den Häufigkeitslisten von JMdict (news, ichi, spec, gai): ordnet die Suche vor seltene Wörter.
         if (w.kanji.some((k) => k.common) || w.kana.some((k) => k.common)) await t.run("UPDATE lexemes SET common = 1 WHERE id = ? AND common = 0", [id]);
+        const cls = jmdictInflection(w.sense.flatMap((s) => s.partOfSpeech));
+        if (cls) await t.run("UPDATE lexemes SET inflection = COALESCE(inflection, ?) WHERE id = ? AND pos = ?", [cls.inflection, id, cls.pos]);
         for (const v of head.variants) await addForm(t, id, "ja", v);
         for (const s of w.sense.slice(0, MAX_SENSES)) {
           const glosses = s.gloss.map((g) => g.text).filter(Boolean);

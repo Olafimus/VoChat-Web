@@ -1,0 +1,28 @@
+{"id":"massstab","topic":"particle",
+"title":{"de":"Woran man sich ausrichtet: ～に即して, ～を踏まえて, ～に照らして","en":"What you go by: ～に即して, ～を踏まえて, ～に照らして"},
+"summary":{"de":"Du kannst sagen, ob du dich nach der Lage richtest, auf Ergebnissen aufbaust oder an einem Maßstab misst.","en":"You can say whether you follow the facts, build on findings or judge against a standard."},
+"blocks":[
+{"type":"text","text":{"de":"**～に即して** heißt „eng angepasst an“: Man bleibt nah an der Wirklichkeit, den Fakten oder der Lage. **～を踏まえて** heißt „aufbauend auf“: Man nimmt Ergebnisse oder Meinungen als Ausgangspunkt für den nächsten Schritt.","en":"**～に即して** means 'closely in line with': you stay close to reality, facts or the situation. **～を踏まえて** means 'building on': findings or opinions serve as the starting point for the next step."}},
+{"type":"text","text":{"de":"**～に照らして** heißt „im Licht von“: Man vergleicht etwas mit einem Maßstab (Gesetz, Erfahrung, gesunder Menschenverstand) und urteilt danach.","en":"**～に照らして** means 'in the light of': you compare something with a yardstick (law, experience, common sense) and judge it."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Typische Nomen","en":"Typical nouns"},{"de":"Bild","en":"Image"}],"rows":[
+["N に即して / 即した N","実情・現実・事実",{"de":"sich anschmiegen","en":"stick close to"}],
+["N を踏まえて / 踏まえた N","結果・意見・反省",{"de":"darauf stehen","en":"stand on"}],
+["N に照らして","法律・常識・経験",{"de":"prüfend anleuchten","en":"hold up to the light"}]]},
+{"type":"examples","items":[
+{"text":"現場の実情**に即して**、対策を立てる。","reading":"げんばのじつじょうにそくして、たいさくをたてる。","de":"Wir planen Maßnahmen passend zur Lage vor Ort.","en":"We will plan measures that fit conditions on the ground."},
+{"text":"時代**に即した**教育が求められている。","reading":"じだいにそくしたきょういくがもとめられている。","de":"Gefragt ist eine zeitgemäße Bildung.","en":"Education suited to the times is called for."},
+{"text":"調査結果**を踏まえて**、方針を決めます。","reading":"ちょうさけっかをふまえて、ほうしんをきめます。","de":"Auf Grundlage der Umfrageergebnisse legen wir den Kurs fest.","en":"We will set policy based on the survey results."},
+{"text":"前回の反省**を踏まえ**、準備を始めた。","reading":"ぜんかいのはんせいをふまえ、じゅんびをはじめた。","de":"Aus den Lehren vom letzten Mal begannen wir die Vorbereitung.","en":"Taking the lessons of last time into account, we began preparing."},
+{"text":"その行為は法律**に照らして**許されない。","reading":"そのこういはほうりつにてらしてゆるされない。","de":"Am Gesetz gemessen ist diese Handlung unzulässig.","en":"In the light of the law, that act is not permissible."}]},
+{"type":"tip","text":{"de":"Bei Regeln und Vorschriften schreibt man oft **則して** (規則に則して), bei Wirklichkeit und Fakten **即して**. Vor einem Nomen: 即した, 踏まえた.","en":"For rules one often writes **則して** (規則に則して), for reality and facts **即して**. Before a noun: 即した, 踏まえた."}}],
+"exercises":[
+{"type":"choice","q":"アンケートの結果___、サービスを改善します。","options":["に照らし合い","をよそに","を踏まえて","にひきかえ"],"answer":2,"tr":{"de":"Aufbauend auf den Umfrageergebnissen verbessern wir den Service.","en":"Building on the survey results, we will improve the service."}},
+{"type":"choice","q":"過去の経験に___、この計画には無理がある。","options":["照らすと","踏まえると","即すと","反すると"],"answer":0,"tr":{"de":"An der bisherigen Erfahrung gemessen ist der Plan unrealistisch.","en":"In the light of past experience, this plan is unrealistic."},"why":{"de":"Maßstab zum Urteilen: に照らす.","en":"A yardstick for judging: に照らす."}},
+{"type":"choice","q":"理論だけでなく、現実___指導が必要だ。","options":["に反した","に即した","にすぎない","をよそにした"],"answer":1,"tr":{"de":"Nötig ist nicht nur Theorie, sondern eine wirklichkeitsnahe Anleitung.","en":"We need guidance that fits reality, not just theory."}},
+{"type":"choice","q":"皆様のご意見を___、来年度の予算を作成いたします。","options":["即して","照らして","基づいて","踏まえて"],"answer":3,"tr":{"de":"Wir erstellen den Haushalt für nächstes Jahr unter Berücksichtigung Ihrer Meinungen.","en":"We will draw up next year's budget taking your views into account."}},
+{"type":"choice","q":"社会の常識___考えれば、彼の行動はおかしい。","options":["を問わず","に照らして","をめぐって","にかけては"],"answer":1,"tr":{"de":"Nach gesellschaftlichem Anstand beurteilt ist sein Verhalten seltsam.","en":"Judged by common sense, his behaviour is odd."}},
+{"type":"choice","q":"事実___報道することが大切だ。","options":["を踏まえる","に照らされ","に即して","をおいて"],"answer":2,"tr":{"de":"Es ist wichtig, sich beim Berichten eng an die Tatsachen zu halten.","en":"It is important to report in strict accordance with the facts."}},
+{"type":"type","q":"今回の失敗を___まえて、次の作戦を考えよう。","answers":["踏","ふ"],"tr":{"de":"Überlegen wir die nächste Strategie mit den Lehren aus diesem Fehlschlag.","en":"Let us plan the next strategy taking this failure into account."}},
+{"type":"type","q":"法律に___して、厳正に処分する。(照)","answers":["照ら","てら"],"tr":{"de":"Wir ahnden das streng nach Maßgabe des Gesetzes.","en":"We will deal with it strictly in the light of the law."}},
+{"type":"order","parts":["利用者の","実態に","即した","制度に","改めるべきだ。"],"tr":{"de":"Man sollte das System so ändern, dass es zur tatsächlichen Lage der Nutzer passt.","en":"The system should be changed to fit the users' actual situation."}},
+{"type":"order","parts":["前回の","議論を","踏まえて、","話を","進めます。"],"tr":{"de":"Wir fahren auf Grundlage der letzten Diskussion fort.","en":"We will proceed on the basis of the last discussion."}}]}

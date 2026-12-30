@@ -7,6 +7,8 @@
       "title": "بهت قول میدم – Behet Ghol Midam (Mohsen Yeganeh)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von Mohsen Yeganeh (2016): nur die vorkommenden Wörter in Grundform (Verben im Infinitiv, Präsensstamm in der Bedeutung), ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by Mohsen Yeganeh (2016): only the words that occur, in their base form (verbs in the infinitive, the present stem in the meaning), without lyrics.","fa":"واژگان ترانهٔ Mohsen Yeganeh (2016): فقط واژه‌های به‌کاررفته در شکل پایه (فعل‌ها به صورت مصدر و بن مضارع در معنی)، بدون متن ترانه."},
       "level": "A2",
       "items": [
         {
@@ -331,6 +333,8 @@
       "title": "صبحت بخیر عزیزم – Sobhet Bekheyr Azizam (Moein)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von Moein (1989): nur die vorkommenden Wörter in Grundform (Verben im Infinitiv, Präsensstamm in der Bedeutung), ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by Moein (1989): only the words that occur, in their base form (verbs in the infinitive, the present stem in the meaning), without lyrics.","fa":"واژگان ترانهٔ Moein (1989): فقط واژه‌های به‌کاررفته در شکل پایه (فعل‌ها به صورت مصدر و بن مضارع در معنی)، بدون متن ترانه."},
       "level": "B1",
       "items": [
         {
@@ -610,6 +614,8 @@
       "title": "کوچولو – Koochooloo (Aref)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von Aref: nur die vorkommenden Wörter in Grundform (Verben im Infinitiv, Präsensstamm in der Bedeutung), ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by Aref: only the words that occur, in their base form (verbs in the infinitive, the present stem in the meaning), without lyrics.","fa":"واژگان ترانهٔ Aref: فقط واژه‌های به‌کاررفته در شکل پایه (فعل‌ها به صورت مصدر و بن مضارع در معنی)، بدون متن ترانه."},
       "level": "B1",
       "items": [
         {
@@ -799,6 +805,8 @@
       "title": "گل یخ – Gole Yakh (Kourosh Yaghmaei)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von Kourosh Yaghmaei: nur die vorkommenden Wörter in Grundform (Verben im Infinitiv, Präsensstamm in der Bedeutung), ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by Kourosh Yaghmaei: only the words that occur, in their base form (verbs in the infinitive, the present stem in the meaning), without lyrics.","fa":"واژگان ترانهٔ Kourosh Yaghmaei: فقط واژه‌های به‌کاررفته در شکل پایه (فعل‌ها به صورت مصدر و بن مضارع در معنی)، بدون متن ترانه."},
       "level": "B2",
       "items": [
         {

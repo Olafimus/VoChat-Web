@@ -1,0 +1,37 @@
+group: gesellschaft
+title: Nachrichten und Medien | News and media | اخبار و رسانه
+description: Zeitung, Fernsehen, Internet und Berichterstattung. | Newspapers, television, the internet and reporting. | روزنامه، تلویزیون، اینترنت و خبررسانی.
+langs: de, en, fa, ja
+== words
+Nachrichten | pl | A2 | news | A2 | اخبار | axbār | B1 | ニュース | ニュース | N4
+Zeitung | f | A1 | newspaper | A2 | روزنامه | ruznāme | A2 | 新聞 | しんぶん | N5
+Zeitschrift | f | A2 | magazine | A2 | مجله | majalle | A2 | 雑誌 | ざっし | N5
+Fernsehen | n | A1 | television | A2 | تلویزیون | televiziyon | A1 | テレビ | テレビ | N5
+Sendung | f | B1 | broadcast program | B2 | برنامه | barnāme | A2 | 番組 | ばんぐみ | N4
+senden | verb | A2 | broadcast | B2 | پخش کردن | paxš kardan | B1 | 放送する | ほうそうする | N3
+Schlagzeile | f | C1 | headline | B2 | تیتر | titr | B2 | 見出し | みだし | N1
+Artikel | m | B1 | article | B1 | مقاله | maqāle | B1 | 記事 | きじ | N2
+Bericht | m | B2 | report | B1 | گزارش | gozāreš | B1 | 報告 | ほうこく | N3
+berichten | verb | B1 | cover | B1 | گزارش دادن | gozāreš dādan | B1 | 報道する | ほうどうする | N1
+Journalistin | f | B1 | journalist | B1 | خبرنگار | xabarnegār | B1 | 記者 | きしゃ | N1
+Reporter | m | B1 | reporter | B1 | گزارشگر | gozārešgar | B2 | リポーター | リポーター | N2
+Interview | n | B1 | interview | B1 | مصاحبه | mosāhebe | B1 | インタビュー | インタビュー | N3
+Redaktion | f | C1 | editorial office | C1 | تحریریه | tahririye | C1 | 編集部 | へんしゅうぶ | N1
+veröffentlichen | verb | B2 | publish | B2 | منتشر کردن | montašer kardan | B2 | 掲載する | けいさいする | N1
+Pressefreiheit | f | C1 | freedom of the press | C1 | آزادی مطبوعات | āzādi-ye matbu'āt | C1 | 報道の自由 | ほうどうのじゆう | N1
+Zensur | f | C1 | censorship | C1 | سانسور | sānsur | B2 | 検閲 | けんえつ | N1
+Quelle | f | B2 | source | B2 | منبع | manba' | B2 | 情報源 | じょうほうげん | N1
+Gerücht | n | B2 | rumor | B2 | شایعه | šāye'e | B2 | 噂 | うわさ | N2
+Falschmeldung | f | C1 | fake news | B2 | خبر جعلی | xabar-e ja'li | B2 | 誤報 | ごほう | N1
+Werbung | f | A2 | advertising | B1 | تبلیغ | tabliğ | B1 | 広告 | こうこく | N2
+soziale Netzwerke | pl | B1 | social media | B1 | شبکه‌های اجتماعی | šabakehā-ye ejtemā'i | B1 | ソーシャルメディア | ソーシャルメディア | N2
+teilen | verb | B1 | share | B1 | به اشتراک گذاشتن | be ešterāk gozāštan | B1 | シェアする | シェアする | N3
+kommentieren | verb | B2 | comment | B2 | نظر گذاشتن | nazar gozāštan | B1 | コメントする | コメントする | N3
+abonnieren | verb | B1 | subscribe | B2 | مشترک شدن | moštarak šodan | B2 | 購読する | こうどくする | N1
+Livestream | m | B2 | live stream | B2 | پخش زنده | paxš-e zende | B1 | 生配信 | なまはいしん | N2
+Meinung | f | A2 | opinion | B1 | نظر | nazar | A2 | 意見 | いけん | N4
+Umfrage | f | B2 | survey | B2 | نظرسنجی | nazarsanji | B2 | 世論調査 | よろんちょうさ | N1
+Pressekonferenz | f | C1 | press conference | C1 | کنفرانس خبری | konferāns-e xabari | B2 | 記者会見 | きしゃかいけん | N1
+bekannt geben | expr | B2 | announce | B2 | اعلام کردن | e'lām kardan | B2 | 発表する | はっぴょうする | N3
+Ereignis | n | B2 | event | B1 | رویداد | ruydād | C1 | 出来事 | できごと | N2
+Schriftsteller | m | B1 | writer | B1 | نویسنده | nevisande | B1 | 作家 | さっか | N2

@@ -1,0 +1,47 @@
+title: Zahlen und Rechnen | Numbers and calculating | اعداد و محاسبه
+description: Du kannst rechnen, Mengen vergleichen und Grenzen und Richtwerte angeben. | You can calculate, compare quantities and state limits and guidelines. | شما می‌توانید حساب کنید، مقدارها را مقایسه کنید و حدود و معیارها را بیان کنید.
+== sentences
+小数は四捨五入して整数にしてください。 | Runden Sie die Dezimalzahlen bitte auf ganze Zahlen. | Please round the decimals to whole numbers.
+この方程式は公式を使えば簡単です。 | Diese Gleichung ist mit der Formel leicht. | This equation is easy if you use the formula.
+定員を超過すると乗れません。 | Wenn die zulässige Personenzahl überschritten ist, kann man nicht mitfahren. | You cannot board once the capacity is exceeded.
+反対が過半数だったので、計画は中止です。 | Da die Mehrheit dagegen war, wird der Plan aufgegeben. | Since the majority was opposed, the plan is cancelled.
+掛け算と割り算は先に計算します。 | Multiplikation und Division rechnet man zuerst. | You calculate multiplication and division first.
+当たる確率は一パーセント未満です。 | Die Gewinnwahrscheinlichkeit liegt unter einem Prozent. | The probability of winning is below one percent.
+== words
+整数 | せいすう | noun | ganze Zahl | integer, whole number | عدد صحیح | 答えは整数で書いてください。 | Schreiben Sie die Antwort als ganze Zahl. | Write the answer as a whole number.
+定員 | ていいん | noun | zulässige Personenzahl | capacity | ظرفیت | このバスの定員は五十人です。 | Dieser Bus fasst fünfzig Personen. | This bus has a capacity of fifty.
+掛け算 | かけざん | noun | Multiplikation | multiplication | ضرب | 小学生が掛け算を練習しています。 | Die Grundschüler üben das Multiplizieren. | The elementary pupils are practising multiplication.
+前後 | ぜんご | noun | vorn und hinten, ungefähr | before and after, around | حدود، پس و پیش | 値段は千円前後です。 | Der Preis liegt bei ungefähr tausend Yen. | The price is around a thousand yen.
+桁 | けた | noun | Stelle (einer Zahl) | digit | رقم | 暗証番号は四桁の数字です。 | Die Geheimzahl hat vier Stellen. | The PIN is a four-digit number.
+損得 | そんとく | noun | Vor- und Nachteil | loss and gain | سود و زیان | 彼は損得を考えないで手伝います。 | Er hilft, ohne an seinen Vorteil zu denken. | He helps without thinking about gain or loss.
+分数 | ぶんすう | noun | Bruch | fraction | کسر | 分数の計算は苦手です。 | Bruchrechnen liegt mir nicht. | I am bad at calculating with fractions.
+目安 | めやす | noun | Anhaltspunkt, Richtwert | rough guide | معیار تقریبی | 料理の時間は十分が目安です。 | Als Richtwert für die Garzeit gelten zehn Minuten. | As a rough guide, the cooking time is ten minutes.
+四捨五入 | ししゃごにゅう | noun | Runden | rounding off | گرد کردن | 小数点以下を四捨五入します。 | Wir runden die Nachkommastellen. | We round off the digits after the decimal point.
+有無 | うむ | noun | Vorhandensein oder nicht | presence or absence | وجود یا عدم وجود | 経験の有無は問いません。 | Ob Erfahrung vorhanden ist, spielt keine Rolle. | Experience is not required either way.
+偶数 | ぐうすう | noun | gerade Zahl | even number | عدد زوج | 偶数の日だけ店が開きます。 | Der Laden öffnet nur an Tagen mit gerader Zahl. | The shop opens only on even-numbered days.
+限度 | げんど | noun | Grenze, Höchstmaß | limit | حد، سقف | 我慢にも限度があります。 | Auch die Geduld hat ihre Grenzen. | Even patience has its limits.
+差し引き | さしひき | noun | Saldo, nach Abzug | balance, deduction | مانده پس از کسر | 差し引き五百円の得になります。 | Unterm Strich spart man fünfhundert Yen. | On balance, you gain five hundred yen.
+大小 | だいしょう | noun | Größe (groß und klein) | large and small, size | بزرگی و کوچکی | 大小の箱を並べました。 | Ich habe große und kleine Schachteln aufgereiht. | I lined up boxes large and small.
+公式 | こうしき | noun | Formel | formula | فرمول | 面積を出す公式を覚えました。 | Ich habe mir die Flächenformel gemerkt. | I memorized the formula for area.
+満員 | まんいん | noun | voll besetzt | full to capacity | پر، تکمیل ظرفیت | 朝の電車はいつも満員です。 | Die Züge sind morgens immer voll. | The morning trains are always packed.
+割り算 | わりざん | noun | Division | division | تقسیم | 割り算の答えを確かめてください。 | Prüfen Sie bitte das Ergebnis der Division. | Please check the result of the division.
+上下 | じょうげ | noun | oben und unten, Auf und Ab | up and down, top and bottom | بالا و پایین | 値段が毎日上下しています。 | Die Preise gehen täglich auf und ab. | Prices go up and down every day.
+回数 | かいすう | noun | Anzahl der Male | number of times | تعداد دفعات | 運動の回数を少しずつ増やします。 | Ich steigere die Zahl der Wiederholungen allmählich. | I gradually increase the number of repetitions.
+正味 | しょうみ | noun | netto, Nettogewicht | net (weight, amount) | خالص | この袋の正味は二百グラムです。 | Der Nettoinhalt dieser Tüte ist zweihundert Gramm. | The net weight of this bag is two hundred grams.
+イコール | イコール | noun | Gleichheitszeichen, ist gleich | equals | مساوی | 二足す三イコール五です。 | Zwei plus drei ist gleich fünf. | Two plus three equals five.
+無数 | むすう | adj | unzählig | countless | بی‌شمار | 空には無数の星があります。 | Am Himmel sind unzählige Sterne. | There are countless stars in the sky.
+引き算 | ひきざん | noun | Subtraktion | subtraction | تفریق | 子供は引き算を習っています。 | Das Kind lernt gerade Subtrahieren. | The child is learning subtraction.
+基準 | きじゅん | noun | Kriterium, Maßstab | standard, criterion | ملاک، معیار | 安全の基準が厳しくなりました。 | Die Sicherheitsstandards sind strenger geworden. | The safety standards have become stricter.
+合同 | ごうどう | noun | gemeinsam, Zusammenschluss | joint, combined | مشترک | 二つの学校が合同で大会を開きます。 | Zwei Schulen veranstalten gemeinsam ein Turnier. | Two schools are holding a joint tournament.
+未満 | みまん | suffix | unter, weniger als | less than, under | کمتر از | 六歳未満の子供は無料です。 | Kinder unter sechs Jahren sind frei. | Children under six are free.
+方程式 | ほうていしき | noun | Gleichung | equation | معادله | この方程式を解いてください。 | Lösen Sie bitte diese Gleichung. | Please solve this equation.
+長短 | ちょうたん | noun | Länge, Stärken und Schwächen | length, merits and demerits | بلندی و کوتاهی، قوت و ضعف | それぞれの方法には長短があります。 | Jede Methode hat ihre Stärken und Schwächen. | Each method has its merits and demerits.
+マイナス | マイナス | noun | Minus | minus | منفی | 今朝の気温はマイナス五度でした。 | Heute früh waren es minus fünf Grad. | This morning it was minus five degrees.
+超過 | ちょうか | noun | Überschreitung | excess | مازاد | 荷物の重さが超過しています。 | Das Gepäck hat Übergewicht. | The baggage is over the weight limit.
+過半数 | かはんすう | noun | Mehrheit | majority | اکثریت | 会員の過半数が賛成しました。 | Die Mehrheit der Mitglieder stimmte zu. | The majority of members agreed.
+増減 | ぞうげん | noun | Zu- und Abnahme | increase and decrease | افزایش و کاهش | 人口の増減を調べます。 | Wir untersuchen die Zu- und Abnahme der Bevölkerung. | We examine increases and decreases in population.
+合理 | ごうり | noun | Vernunft, Rationalität | rationality | عقلانیت | 彼の考え方は合理的です。 | Seine Denkweise ist rational. | His way of thinking is rational.
+段階 | だんかい | noun | Stufe, Phase | stage, level | مرحله | 今はまだ準備の段階です。 | Wir sind noch in der Vorbereitungsphase. | We are still at the preparation stage.
+確率 | かくりつ | noun | Wahrscheinlichkeit | probability | احتمال | 明日は雨の確率が高いです。 | Für morgen ist die Regenwahrscheinlichkeit hoch. | There is a high probability of rain tomorrow.
+等分 | とうぶん | noun | Teilung in gleiche Teile | equal division | تقسیم مساوی | ケーキを六つに等分しました。 | Ich habe den Kuchen in sechs gleiche Stücke geteilt. | I cut the cake into six equal pieces.
+小数 | しょうすう | noun | Dezimalzahl | decimal | عدد اعشاری | 答えは小数でもいいです。 | Die Antwort darf auch eine Dezimalzahl sein. | The answer may also be a decimal.

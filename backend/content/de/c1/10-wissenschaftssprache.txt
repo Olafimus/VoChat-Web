@@ -1,0 +1,50 @@
+title: Wissenschaftliches Arbeiten | Academic work | کار علمی و دانشگاهی
+description: Du kannst wissenschaftliche Texte lesen und deine Argumentation präzise formulieren. | You can read academic texts and formulate your arguments precisely. | می‌توانید متن‌های علمی بخوانید و استدلال خود را دقیق بیان کنید.
+== sentences
+Die Dissertation beginnt mit einem Überblick über den Forschungsstand. | The dissertation begins with an overview of the state of research. | رسالهٔ دکتری با مروری بر وضعیت پژوهش‌ها آغاز می‌شود.
+Aus der Fachliteratur lässt sich eine Forschungslücke ableiten. | A research gap can be derived from the specialist literature. | از ادبیات تخصصی می‌توان به خلأ پژوهشی پی برد.
+Eine Korrelation allein belegt noch keine Kausalität. | A correlation alone does not yet prove causality. | همبستگی به‌تنهایی هنوز رابطهٔ علّی را ثابت نمی‌کند.
+Wer fremde Gedanken paraphrasiert, braucht eine Quellenangabe. | Anyone paraphrasing others' ideas needs to cite the source. | کسی که اندیشهٔ دیگران را بازنویسی می‌کند، باید منبع را ذکر کند.
+Die Definition der Kategorien sollte schlüssig und stringent sein. | The definition of the categories should be coherent and rigorous. | تعریف مقوله‌ها باید منسجم و دقیق باشد.
+Die Ergebnisse untermauern den Ansatz mit fundierten Belegen. | The results support the approach with well-founded evidence. | نتایج با شواهدی مستدل رویکرد را تقویت می‌کنند.
+== words
+Abhandlung | f | treatise | رساله، جستار مفصل | Er schrieb eine Abhandlung über die Geschichte der Sprache. | He wrote a treatise on the history of language. | او رساله‌ای دربارهٔ تاریخ زبان نوشت.
+Ansatz | m | approach | رویکرد | Dieser Ansatz hat sich in der Forschung bewährt. | This approach has proven itself in research. | این رویکرد در پژوهش کارایی خود را نشان داده است.
+zitieren | verb | to quote, to cite | نقل قول کردن | Sie zitiert mehrere bekannte Studien. | She cites several well-known studies. | او به چند پژوهش شناخته‌شده استناد می‌کند.
+Dissertation | f | doctoral thesis | رسالهٔ دکتری | Sie arbeitet seit drei Jahren an ihrer Dissertation. | She has been working on her doctoral thesis for three years. | او سه سال است روی رسالهٔ دکتری‌اش کار می‌کند.
+Variable | f | variable | متغیر | In dem Versuch wurde nur eine Variable verändert. | Only one variable was changed in the experiment. | در آزمایش فقط یک متغیر تغییر داده شد.
+herleiten | verb | to derive | استنتاج کردن | Die Formel lässt sich leicht herleiten. | The formula can easily be derived. | این فرمول را به‌سادگی می‌توان به دست آورد.
+Gegenstand | m | subject (of study) | موضوع (پژوهش) | Gegenstand der Untersuchung ist das Lernverhalten. | The subject of the study is learning behaviour. | موضوع این پژوهش رفتار یادگیری است.
+Plagiat | n | plagiarism | سرقت علمی | Wegen eines Plagiats verlor er seinen Titel. | He lost his title because of plagiarism. | او به دلیل سرقت علمی عنوانش را از دست داد.
+stringent | adj | rigorous, consistent | منسجم و دقیق | Die Argumentation ist stringent aufgebaut. | The line of argument is rigorously structured. | استدلال به‌شکلی منسجم چیده شده است.
+Prämisse | f | premise | پیش‌فرض | Die Theorie beruht auf einer fragwürdigen Prämisse. | The theory rests on a questionable premise. | این نظریه بر پیش‌فرضی تردیدآمیز استوار است.
+Quellenangabe | f | source reference | ذکر منبع | Bei diesem Zitat fehlt die Quellenangabe. | The source is missing for this quotation. | برای این نقل قول منبع ذکر نشده است.
+falsifizieren | verb | to falsify | ابطال کردن | Eine gute Hypothese muss man falsifizieren können. | A good hypothesis must be falsifiable. | فرضیهٔ خوب باید ابطال‌پذیر باشد.
+Kategorie | f | category | مقوله | Die Antworten wurden in drei Kategorien eingeteilt. | The answers were divided into three categories. | پاسخ‌ها در سه مقوله دسته‌بندی شدند.
+Forschungsstand | m | state of research | وضعیت فعلی پژوهش‌ها | Das Kapitel fasst den aktuellen Forschungsstand zusammen. | The chapter summarizes the current state of research. | این فصل وضعیت کنونی پژوهش‌ها را خلاصه می‌کند.
+untermauern | verb | to support, to substantiate | پشتوانه دادن | Neue Daten untermauern die Hypothese. | New data support the hypothesis. | داده‌های تازه فرضیه را تقویت می‌کنند.
+Paradigma | n | paradigm | پارادایم | Die Entdeckung führte zu einem neuen Paradigma. | The discovery led to a new paradigm. | این کشف به پارادایمی تازه انجامید.
+Kriterium | n | criterion | معیار | Ein wichtiges Kriterium ist die Zuverlässigkeit. | An important criterion is reliability. | معیاری مهم، قابلیت اعتماد است.
+postulieren | verb | to postulate | مسلّم فرض کردن | Der Autor postuliert einen engen Zusammenhang. | The author postulates a close connection. | نویسنده پیوندی تنگاتنگ را مسلّم می‌گیرد.
+Exkurs | m | digression, excursus | بحث فرعی | Ein kurzer Exkurs erklärt den historischen Hintergrund. | A short excursus explains the historical background. | یک بحث فرعی کوتاه پیشینهٔ تاریخی را توضیح می‌دهد.
+Methodik | f | methodology | روش‌شناسی | Die Methodik wird im zweiten Kapitel beschrieben. | The methodology is described in the second chapter. | روش‌شناسی در فصل دوم شرح داده شده است.
+schlüssig | adj | coherent, conclusive | منطقی و قانع‌کننده | Seine Erklärung klingt schlüssig. | His explanation sounds coherent. | توضیح او منطقی به نظر می‌رسد.
+Fachliteratur | f | specialist literature | ادبیات تخصصی | Zu diesem Thema gibt es wenig Fachliteratur. | There is little specialist literature on this topic. | دربارهٔ این موضوع منبع تخصصی کمی وجود دارد.
+Korrelation | f | correlation | همبستگی آماری | Die Studie zeigt eine Korrelation zwischen Schlaf und Gedächtnis. | The study shows a correlation between sleep and memory. | پژوهش همبستگی میان خواب و حافظه را نشان می‌دهد.
+verifizieren | verb | to verify | درستی‌آزمایی کردن | Die Angaben lassen sich schwer verifizieren. | The information is hard to verify. | درستی این اطلاعات را دشوار می‌توان سنجید.
+Habilitation | f | habilitation (post-doctoral qualification) | رسالهٔ فرادکتری | Nach der Habilitation bewarb sie sich um eine Professur. | After her habilitation she applied for a professorship. | او پس از رسالهٔ فرادکتری برای کرسی استادی درخواست داد.
+verallgemeinern | verb | to generalize | تعمیم دادن | Aus einem Einzelfall darf man nicht verallgemeinern. | One must not generalize from a single case. | از یک مورد تکی نباید تعمیم داد.
+Parameter | m | parameter | پارامتر | Ein einziger Parameter verändert das Ergebnis. | A single parameter changes the result. | تنها یک پارامتر نتیجه را تغییر می‌دهد.
+Forschungslücke | f | research gap | خلأ پژوهشی | Die Arbeit will eine Forschungslücke schließen. | The thesis aims to close a research gap. | این کار می‌خواهد خلأ پژوهشی را پر کند.
+Zitat | n | quotation | نقل قول | Das Zitat stammt aus einem älteren Aufsatz. | The quotation comes from an older essay. | این نقل قول از مقاله‌ای قدیمی‌تر است.
+eingrenzen | verb | to narrow down | محدود کردن | Zuerst muss man das Thema eingrenzen. | First you have to narrow down the topic. | ابتدا باید موضوع را محدود کرد.
+Axiom | n | axiom | اصل موضوعه | In der Geometrie gilt dieser Satz als Axiom. | In geometry this statement is regarded as an axiom. | در هندسه این گزاره اصل موضوعه است.
+Befundlage | f | state of evidence | وضعیت یافته‌های پژوهشی | Die Befundlage ist bisher uneinheitlich. | So far the evidence is inconsistent. | یافته‌ها تاکنون یکدست نیستند.
+Begrifflichkeit | f | terminology | اصطلاح‌شناسی | Die Begrifflichkeit ist in diesem Fach nicht einheitlich. | Terminology is not uniform in this discipline. | اصطلاحات در این رشته یکدست نیست.
+fundiert | adj | well-founded | مستدل و ریشه‌دار | Sie verfügt über fundierte Kenntnisse in Statistik. | She has a sound knowledge of statistics. | او دانش استواری در آمار دارد.
+Verallgemeinerung | f | generalization | تعمیم | Diese Verallgemeinerung ist zu gewagt. | This generalization is too bold. | این تعمیم بیش از حد جسورانه است.
+Fußnote | f | footnote | پانویس | Die Erläuterung steht in einer Fußnote. | The explanation is in a footnote. | توضیح در پانویس آمده است.
+ableiten | verb | to infer, to derive | نتیجه گرفتن | Aus den Zahlen lassen sich klare Trends ableiten. | Clear trends can be inferred from the figures. | از اعداد می‌توان روندهای روشنی نتیجه گرفت.
+Definition | f | definition | تعریف | Am Anfang steht eine Definition der Begriffe. | It begins with a definition of the terms. | در آغاز تعریفی از مفاهیم آمده است.
+Kausalität | f | causality | رابطهٔ علّی | Die Kausalität lässt sich hier nicht nachweisen. | Causality cannot be demonstrated here. | رابطهٔ علّی را اینجا نمی‌توان ثابت کرد.
+paraphrasieren | verb | to paraphrase | با بیان خود بازنویسی کردن | Versuchen Sie, den Absatz zu paraphrasieren. | Try to paraphrase the paragraph. | بکوشید این بند را با بیان خود بازنویسی کنید.

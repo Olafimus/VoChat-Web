@@ -2,6 +2,7 @@ import { useLiveQuery } from "@tanstack/react-db";
 import { Link } from "react-router-dom";
 import { wordRefKey, type LangCode } from "@vochat/shared";
 import { useSession } from "../session";
+import { t } from "../lib/i18n";
 import type { CardRow, NoteRow } from "../local/collections";
 import { foreignGlossLang, learnGlosses } from "../lib/cards";
 import { GlossLangTag, Lemma } from "./ui";
@@ -17,21 +18,21 @@ export function useNotesFor(card: Pick<CardRow, "id" | "lang" | "lemma">): NoteR
 
 /**
  * Persönliche Zusatzangaben einer Karte: weitere Übersetzungen, eigene Beispielsätze, Notiz
- * und verlinkte Notizen. Zeigt nichts an, wenn nichts vorhanden ist.
+ * und verlinkte Notizen. Zeigt nichts an, wenn nichts vorhanden ist. `showExamples={false}`, wenn die Sätze woanders stehen.
  */
-export function CardExtras({ card, showNote = true }: { card: CardRow; showNote?: boolean }) {
+export function CardExtras({ card, showNote = true, showExamples = true }: { card: CardRow; showNote?: boolean; showExamples?: boolean }) {
   const notes = useNotesFor(card);
   const { user } = useSession();
   const foreign = foreignGlossLang(card, user.nativeLang);
   const shown = new Set(learnGlosses(card));
   const glosses = (card.glosses ?? []).filter((g) => shown.has(g));
-  const examples = card.examples ?? [];
+  const examples = showExamples ? (card.examples ?? []) : [];
   const note = showNote ? card.note.trim() : "";
   if (!glosses.length && !examples.length && !note && !notes.length) return null;
   return (
     <div className="card-extras stack small">
       {glosses.length > 0 && (
-        <div className="chips" aria-label="Weitere Übersetzungen">
+        <div className="chips" aria-label={t("Weitere Übersetzungen")}>
           {glosses.map((g) => (
             <span key={g} className="chip">{foreign && <><GlossLangTag lang={foreign} />{" "}</>}{g}</span>
           ))}
@@ -52,7 +53,7 @@ export function CardExtras({ card, showNote = true }: { card: CardRow; showNote?
         <div className="row">
           <IconNotes size={15} aria-hidden />
           {notes.map((n) => (
-            <Link key={n.id} to={`/notes/${n.id}`} className="badge">{n.title || "Ohne Titel"}</Link>
+            <Link key={n.id} to={`/notes/${n.id}`} className="badge">{n.title || t("Ohne Titel")}</Link>
           ))}
         </div>
       )}

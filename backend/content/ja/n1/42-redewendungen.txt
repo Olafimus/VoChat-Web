@@ -1,0 +1,51 @@
+title: Feste Wendungen und Ausdrücke | Set phrases and idioms | عبارت‌ها و اصطلاحات
+description: Du kannst Ärger, Staunen und Verwicklungen mit typischen Wendungen ausdrücken. | You can express trouble, surprise and tangles with typical idioms. | شما می‌توانید دردسر، شگفتی و گرفتاری را با اصطلاحات رایج بیان کنید.
+== sentences
+案の定、二人の議論は水掛け論になりました。 | Wie zu erwarten, stand bei dem Streit der beiden bald Aussage gegen Aussage. | Sure enough, their argument turned into a he-said, she-said.
+猫の手も借りたい時に、よりによって機械が壊れました。 | Ausgerechnet als wir alle Hände voll zu tun hatten, ging die Maschine kaputt. | Just when we were swamped, of all things the machine broke down.
+彼は顔が広いので、皆が一目置いています。 | Er kennt Gott und die Welt, deshalb haben alle großen Respekt vor ihm. | He knows everyone, so people hold him in high regard.
+人の話を鵜呑みにすると、後の祭りになりかねません。 | Wer alles ungeprüft glaubt, merkt es womöglich erst, wenn es zu spät ist. | If you swallow everything you hear, you may only realize it when it's too late.
+正念場なのに、仕事を丸投げして油を売っています。 | Obwohl es jetzt ums Ganze geht, wälzt er die Arbeit ab und vertrödelt die Zeit. | Though it's crunch time, he dumps the work on others and loafs around.
+手が込んだ料理を見て、客は皆目を見張りました。 | Beim Anblick der aufwendigen Speisen machten alle Gäste große Augen. | All the guests stared in wonder at the elaborate dishes.
+== words
+案の定 | あんのじょう | expr | wie befürchtet, prompt | sure enough, as expected | همان‌طور که انتظار می‌رفت | 案の定、彼はまた遅刻しました。 | Wie nicht anders zu erwarten, kam er wieder zu spät. | Sure enough, he was late again.
+気が利く | きがきく | expr | aufmerksam sein, mitdenken | to be considerate, to be thoughtful | باملاحظه بودن | 新しい店員はよく気が利きます。 | Die neue Verkäuferin denkt wirklich mit. | The new shop assistant is very attentive.
+腕前 | うでまえ | noun | Können, Geschick | skill, ability | مهارت | 母の料理の腕前は大したものです。 | Mutters Kochkünste können sich sehen lassen. | My mother's cooking skill is quite something.
+棚上げ | たなあげ | expr | auf Eis legen, aufschieben | shelving, putting on hold | مسکوت گذاشتن | その問題は棚上げになりました。 | Diese Frage wurde auf Eis gelegt. | That issue was shelved.
+首を傾げる | くびをかしげる | expr | stutzen, skeptisch sein | to be puzzled, to doubt | با تردید نگریستن | その説明には皆が首を傾げました。 | Bei dieser Erklärung runzelten alle zweifelnd die Stirn. | Everyone was left puzzled by the explanation.
+台無し | だいなし | expr | ruiniert, für die Katz | ruined, spoiled | خراب و تباه | 雨で旅行が台無しになりました。 | Der Regen hat uns die ganze Reise verhagelt. | The rain ruined our trip.
+お手上げ | おてあげ | expr | mit seinem Latein am Ende sein | being at a complete loss | درمانده شدن | この故障には専門家もお手上げです。 | Bei dieser Störung sind selbst die Fachleute mit ihrem Latein am Ende. | Even the experts are stumped by this fault.
+足手まとい | あしでまとい | expr | Klotz am Bein | burden, hindrance | سربار | 皆の足手まといにはなりたくありません。 | Ich möchte für die anderen kein Klotz am Bein sein. | I don't want to be a burden to everyone.
+駆け引き | かけひき | noun | Taktieren, Verhandlungspoker | bargaining, tactical manoeuvring | چانه‌زنی و تاکتیک | 彼は商売の駆け引きが上手です。 | Er versteht sich aufs geschäftliche Taktieren. | He is good at business bargaining.
+半端 | はんぱ | adj | halbherzig, unvollständig | incomplete, half-hearted | نصفه‌نیمه | 彼の努力は半端ではありません。 | Sein Einsatz ist alles andere als halbherzig. | The effort he puts in is extraordinary.
+目処 | めど | noun | Aussicht, absehbarer Stand | prospect, rough target | چشم‌انداز | 工事は来月に終わる目処が立ちました。 | Es zeichnet sich ab, dass die Arbeiten nächsten Monat fertig sind. | It now looks as if the work will finish next month.
+初耳 | はつみみ | expr | mir ganz neu | news to me | اولین بار است می‌شنوم | 彼が結婚したなんて初耳です。 | Dass er geheiratet hat, ist mir ganz neu. | It's news to me that he got married.
+腑に落ちない | ふにおちない | expr | nicht einleuchten | to not sit right, to be unconvinced | به دل ننشستن | 彼の説明はどうも腑に落ちません。 | Seine Erklärung will mir nicht recht einleuchten. | His explanation just doesn't sit right with me.
+拍車をかける | はくしゃをかける | expr | zusätzlich anheizen | to spur on, to accelerate | شتاب بخشیدن | 円安が物価の上昇に拍車をかけています。 | Der schwache Yen heizt den Preisanstieg zusätzlich an. | The weak yen is accelerating price rises.
+辻褄 | つじつま | noun | Stimmigkeit (einer Geschichte) | consistency, coherence | انسجام | 彼の話は辻褄が合いません。 | Seine Geschichte ist hinten und vorne nicht stimmig. | His story doesn't add up.
+泣き寝入り | なきねいり | expr | Unrecht schlucken | suffering in silence, giving up in resignation | دم برنیاوردن و تحمل کردن | だまされても泣き寝入りする人が多いです。 | Viele schlucken es einfach, wenn sie betrogen werden. | Many people just put up with it when they are cheated.
+瀬戸際 | せとぎわ | noun | Rand (der Entscheidung), Kippe | brink, critical moment | لبهٔ پرتگاه | 会社は倒産の瀬戸際にあります。 | Die Firma steht am Rand der Pleite. | The company is on the brink of bankruptcy.
+持ち切り | もちきり | expr | Gesprächsthema Nummer eins | the talk (of the town) | نقل محافل | 町はその噂で持ち切りです。 | Die ganze Stadt redet nur noch von diesem Gerücht. | The whole town is talking about that rumour.
+口を挟む | くちをはさむ | expr | sich einmischen (ins Gespräch) | to butt in | وسط حرف دیگران پریدن | 大人の話に口を挟まないでください。 | Bitte misch dich nicht ein, wenn Erwachsene reden. | Please don't butt into grown-ups' conversation.
+八つ当たり | やつあたり | expr | den Frust an anderen auslassen | taking it out on others | دق دلی خالی کردن | 試合に負けて、弟に八つ当たりしました。 | Nach der Niederlage ließ ich meinen Frust am Bruder aus. | After losing the match I took it out on my brother.
+二の舞 | にのまい | expr | denselben Fehler wiederholen | repeating another's failure | تکرار اشتباه دیگران | 前の担当者の二の舞は避けたいです。 | Ich will nicht in dieselbe Falle tappen wie mein Vorgänger. | I want to avoid repeating my predecessor's mistake.
+目論見 | もくろみ | noun | Plan, Kalkül | plan, scheme | نقشه و حساب | 値下げで客を増やす目論見は外れました。 | Das Kalkül, mit Preissenkungen mehr Kunden zu gewinnen, ging nicht auf. | The scheme to win customers with price cuts failed.
+高嶺の花 | たかねのはな | expr | unerreichbar | out of reach | دست‌نیافتنی | 私には高級車は高嶺の花です。 | Eine Luxuslimousine ist für mich unerreichbar. | A luxury car is far out of my reach.
+気が気でない | きがきでない | expr | wie auf glühenden Kohlen sitzen | to be on edge, to be frantic with worry | دل توی دل نداشتن | 子供が帰るまで気が気ではありません。 | Bis das Kind zu Hause ist, sitze ich wie auf glühenden Kohlen. | I'm on edge until my child gets home.
+目を見張る | めをみはる | expr | große Augen machen, staunen | to be amazed | از تعجب خیره ماندن | 彼の成長には目を見張るものがあります。 | Seine Entwicklung ist wirklich erstaunlich. | His growth is truly remarkable.
+空回り | からまわり | expr | ins Leere laufen | spinning one's wheels, being ineffective | درجا زدن | 張り切りすぎて、努力が空回りしました。 | Vor lauter Übereifer lief alle Mühe ins Leere. | I was too eager and my efforts got nowhere.
+猫の手も借りたい | ねこのてもかりたい | expr | alle Hände voll zu tun haben | to be swamped, desperately short of hands | فرصت سر خاراندن نداشتن | 年末は猫の手も借りたいほど忙しいです。 | Zum Jahresende wissen wir vor Arbeit nicht, wo uns der Kopf steht. | At the end of the year we're absolutely swamped.
+肩を持つ | かたをもつ | expr | für jemanden Partei ergreifen | to take someone's side | طرف کسی را گرفتن | 母はいつも妹の肩を持ちます。 | Mutter ergreift immer Partei für meine Schwester. | Mother always takes my sister's side.
+見通しが立つ | みとおしがたつ | expr | absehbar werden | to have a clear outlook | دورنما روشن شدن | ようやく復旧の見通しが立ちました。 | Endlich ist absehbar, wann alles wieder läuft. | At last there is a clear outlook for restoration.
+手が込む | てがこむ | expr | aufwendig gemacht sein | to be elaborate | پرکار و ظریف بودن | これはずいぶん手が込んだ細工ですね。 | Das ist aber eine aufwendige Handarbeit. | This is very elaborate workmanship.
+丸投げ | まるなげ | expr | komplett abwälzen | dumping the whole job on someone | تمام کار را به دیگری سپردن | 上司は仕事を部下に丸投げしました。 | Der Chef hat die Arbeit komplett auf seine Leute abgewälzt. | The boss dumped the whole job on his staff.
+油を売る | あぶらをうる | expr | die Zeit vertrödeln | to loaf, to idle away time | وقت تلف کردن | こんな所で油を売ってはいけません。 | Hier herumzutrödeln, geht nicht. | You shouldn't be loafing around here.
+板挟み | いたばさみ | expr | zwischen zwei Stühlen sitzen | being caught in the middle | میان دو آتش ماندن | 上司と部下の板挟みになっています。 | Ich sitze zwischen Chef und Mitarbeitern in der Klemme. | I'm caught between my boss and my staff.
+水掛け論 | みずかけろん | expr | Aussage gegen Aussage, fruchtloser Streit | futile argument | جدل بی‌نتیجه | 証拠がないと水掛け論になります。 | Ohne Beweise steht nur Aussage gegen Aussage. | Without proof it's just one word against another.
+後の祭り | あとのまつり | expr | zu spät sein | too late | نوشدارو پس از مرگ سهراب | 今さら後悔しても後の祭りです。 | Jetzt noch zu bereuen, hilft auch nichts mehr. | It's too late for regrets now.
+一目置く | いちもくおく | expr | große Achtung haben vor | to acknowledge someone's superiority | احترام ویژه قائل بودن | 同僚は皆、彼女に一目置いています。 | Alle Kollegen haben großen Respekt vor ihr. | All her colleagues hold her in high regard.
+正念場 | しょうねんば | noun | entscheidende Bewährungsprobe | crucial moment, moment of truth | لحظهٔ سرنوشت‌ساز | 今年は会社にとって正念場です。 | Dieses Jahr geht es für die Firma ums Ganze. | This year is make-or-break for the company.
+鵜呑み | うのみ | expr | ungeprüft glauben | swallowing whole, accepting uncritically | چشم‌بسته پذیرفتن | 広告を鵜呑みにしてはいけません。 | Man sollte der Werbung nicht alles ungeprüft abnehmen. | You shouldn't take advertisements at face value.
+棒読み | ぼうよみ | expr | monoton heruntergelesen | reading in a monotone | روخوانی بی‌روح | 彼の挨拶は棒読みでした。 | Er hat seine Ansprache einfach heruntergeleiert. | He read his speech in a flat monotone.
+よりによって | よりによって | expr | ausgerechnet | of all things, of all times | از میان همه، درست | よりによって試験の日に熱が出ました。 | Ausgerechnet am Prüfungstag bekam ich Fieber. | Of all days, I got a fever on the day of the exam.
+顔が広い | かおがひろい | expr | viele Leute kennen | to know a lot of people | آشنای زیاد داشتن | 叔父はこの町でとても顔が広いです。 | Mein Onkel kennt in dieser Stadt Gott und die Welt. | My uncle knows just about everyone in this town.

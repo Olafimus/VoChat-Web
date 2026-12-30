@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { num, t, uiLocale } from "../lib/i18n";
 
 /**
  * Kleine, abhängigkeitsfreie Diagramme für die Statistik. Eine Farbe je Diagramm (Akzent),
@@ -24,7 +25,7 @@ export function BarChart({
   data,
   height = 140,
   label,
-  format = (n) => String(n),
+  format = num,
   highlight,
 }: {
   data: { label: string; value: number; tip?: string }[];
@@ -33,18 +34,18 @@ export function BarChart({
   format?: (n: number) => string;
   highlight?: number;
 }) {
-  const t = useTip();
+  const tip = useTip();
   const max = Math.max(1, ...data.map((d) => d.value));
   const showEvery = data.length > 16 ? Math.ceil(data.length / 8) : 1;
   return (
-    <div className="chart" ref={t.box} onMouseLeave={t.hide}>
+    <div className="chart" ref={tip.box} onMouseLeave={tip.hide}>
       <div className="vbars" style={{ height }} role="img" aria-label={`${label}: ${data.map((d) => `${d.label} ${format(d.value)}`).join(", ")}`}>
         {data.map((d, i) => (
           <div
             key={i}
             className={`vbar-col ${highlight === i ? "hl" : ""}`}
-            onMouseMove={(e) => t.show(e, <><b>{d.tip ?? d.label}</b>: {format(d.value)}</>)}
-            onClick={(e) => t.show(e, <><b>{d.tip ?? d.label}</b>: {format(d.value)}</>)}
+            onMouseMove={(e) => tip.show(e, <><b>{d.tip ?? d.label}</b>: {format(d.value)}</>)}
+            onClick={(e) => tip.show(e, <><b>{d.tip ?? d.label}</b>: {format(d.value)}</>)}
           >
             <span className="vbar" style={{ height: `${(d.value / max) * 100}%` }} />
           </div>
@@ -55,22 +56,22 @@ export function BarChart({
           <span key={i}>{i % showEvery === 0 ? d.label : ""}</span>
         ))}
       </div>
-      {t.node}
+      {tip.node}
     </div>
   );
 }
 
-const HM_DAY = new Intl.DateTimeFormat("de-DE", { weekday: "short", day: "numeric", month: "short" });
-const HM_MONTH = new Intl.DateTimeFormat("de-DE", { month: "short" });
+const HM_DAY = new Intl.DateTimeFormat(uiLocale(), { weekday: "short", day: "numeric", month: "short" });
+const HM_MONTH = new Intl.DateTimeFormat(uiLocale(), { month: "short" });
 
 /** Kalender-Heatmap: Spalten = Wochen (Mo–So), Farbe = Anzahl Antworten (fünf Stufen einer Farbe). */
 export function Heatmap({ days: allDays }: { days: { day: number; reviews: number }[] }) {
-  const t = useTip();
+  const tip = useTip();
   // Nur so viele Wochen, wie in die Breite passen (Zelle 13 px + 3 px Abstand)
   // So viele Wochen wie passen (Zellen 11–18 px), Zellgröße füllt die Breite
   const [layout, setLayout] = useState({ weeks: 26, cell: 13 });
   useEffect(() => {
-    const el = t.box.current;
+    const el = tip.box.current;
     if (!el || typeof ResizeObserver === "undefined") return;
     const ro = new ResizeObserver(([e]) => {
       const w = e.contentRect.width;
@@ -80,7 +81,7 @@ export function Heatmap({ days: allDays }: { days: { day: number; reviews: numbe
     });
     ro.observe(el);
     return () => ro.disconnect();
-  }, [t.box, allDays.length]);
+  }, [tip.box, allDays.length]);
   const days = useMemo(() => allDays.slice(-Math.min(allDays.length, layout.weeks * 7)), [allDays, layout.weeks]);
   const { weeks, months, steps } = useMemo(() => {
     const max = Math.max(1, ...days.map((d) => d.reviews));
@@ -105,9 +106,9 @@ export function Heatmap({ days: allDays }: { days: { day: number; reviews: numbe
   const total = days.reduce((n, d) => n + d.reviews, 0);
   const active = days.filter((d) => d.reviews > 0).length;
   return (
-    <div className="chart" ref={t.box} onMouseLeave={t.hide}>
+    <div className="chart" ref={tip.box} onMouseLeave={tip.hide}>
       <div className="heatmap-scroll">
-        <div className="heatmap" style={{ ["--cell" as string]: `${layout.cell}px` }} role="img" aria-label={`${total} Antworten an ${active} von ${days.length} Tagen`}>
+        <div className="heatmap" style={{ ["--cell" as string]: `${layout.cell}px` }} role="img" aria-label={t("{total} Antworten an {active} von {days} Tagen", { total, active, days: days.length })}>
           <div className="hm-months" aria-hidden>
             {months.map((m, i) => (
               <span key={i}>{m}</span>
@@ -122,8 +123,8 @@ export function Heatmap({ days: allDays }: { days: { day: number; reviews: numbe
                     <span
                       key={j}
                       className={`hm-cell hm-${c.level}`}
-                      onMouseMove={(e) => t.show(e, <><b>{HM_DAY.format(c.day)}</b>: {c.reviews} Antworten</>)}
-                      onClick={(e) => t.show(e, <><b>{HM_DAY.format(c.day)}</b>: {c.reviews} Antworten</>)}
+                      onMouseMove={(e) => tip.show(e, <><b>{HM_DAY.format(c.day)}</b>: {t("{n} Antworten", { n: c.reviews })}</>)}
+                      onClick={(e) => tip.show(e, <><b>{HM_DAY.format(c.day)}</b>: {t("{n} Antworten", { n: c.reviews })}</>)}
                     />
                   ) : (
                     <span key={j} className="hm-cell hm-empty" />
@@ -135,32 +136,32 @@ export function Heatmap({ days: allDays }: { days: { day: number; reviews: numbe
         </div>
       </div>
       <div className="hm-legend muted small">
-        weniger
+        {t("weniger")}
         {[0, 1, 2, 3, 4].map((l) => (
-          <span key={l} className={`hm-cell hm-${l}`} title={l === 0 ? "0" : `bis ${steps[l] ?? "mehr"}`} />
+          <span key={l} className={`hm-cell hm-${l}`} title={l === 0 ? num(0) : steps[l] === undefined ? t("bis mehr") : t("bis {n}", { n: steps[l] })} />
         ))}
-        mehr · {active} aktive Tage
+        {t("mehr · {n} aktive Tage", { n: active })}
       </div>
-      {t.node}
+      {tip.node}
     </div>
   );
 }
 
-const DATE = new Intl.DateTimeFormat("de-DE", { day: "numeric", month: "short" });
+const DATE = new Intl.DateTimeFormat(uiLocale(), { day: "numeric", month: "short" });
 
 /** Flächendiagramm mit Fadenkreuz: z. B. Wachstum des Wortschatzes. */
 export function AreaChart({ points, label, unit }: { points: { day: number; total: number }[]; label: string; unit: string }) {
-  const t = useTip();
+  const tip = useTip();
   const [hover, setHover] = useState<number | null>(null);
   // Breite messen, damit Achsentexte in echter Größe erscheinen (nicht mitskaliert)
   const [W, setW] = useState(600);
   useEffect(() => {
-    const el = t.box.current;
+    const el = tip.box.current;
     if (!el || typeof ResizeObserver === "undefined") return;
     const ro = new ResizeObserver(([e]) => setW(Math.max(280, Math.round(e.contentRect.width))));
     ro.observe(el);
     return () => ro.disconnect();
-  }, [t.box]);
+  }, [tip.box]);
   const H = 180;
   const P = { l: 34, r: 8, t: 10, b: 22 };
   const max = Math.max(1, ...points.map((p) => p.total));
@@ -175,23 +176,25 @@ export function AreaChart({ points, label, unit }: { points: { day: number; tota
     const rel = ((e.clientX - r.left) / r.width) * W;
     const i = Math.max(0, Math.min(points.length - 1, Math.round(((rel - P.l) / (W - P.l - P.r)) * (points.length - 1))));
     setHover(i);
-    t.show(e, <><b>{DATE.format(points[i].day)}</b>: {points[i].total} {unit}</>);
+    tip.show(e, <><b>{DATE.format(points[i].day)}</b>: {num(points[i].total)} {unit}</>);
   };
   const last = points[points.length - 1];
   return (
-    <div className="chart" ref={t.box}>
+    <div className="chart" ref={tip.box}>
       <svg
+        // Zeitachsen laufen auch in Rechts-nach-links-Sprachen von links nach rechts.
+        direction="ltr"
         viewBox={`0 0 ${W} ${H}`}
         className="area-chart"
         role="img"
-        aria-label={`${label}: von ${points[0]?.total ?? 0} auf ${last?.total ?? 0} ${unit}`}
+        aria-label={t("{label}: von {from} auf {to} {unit}", { label, from: points[0]?.total ?? 0, to: last?.total ?? 0, unit })}
         onMouseMove={onMove}
-        onMouseLeave={() => (setHover(null), t.hide())}
+        onMouseLeave={() => (setHover(null), tip.hide())}
       >
         {ticks.map((v) => (
           <g key={v}>
             <line x1={P.l} x2={W - P.r} y1={y(v)} y2={y(v)} className="grid" />
-            <text x={P.l - 6} y={y(v) + 4} className="axis" textAnchor="end">{v}</text>
+            <text x={P.l - 6} y={y(v) + 4} className="axis" textAnchor="end">{num(v)}</text>
           </g>
         ))}
         <path d={area} className="area" />
@@ -208,7 +211,7 @@ export function AreaChart({ points, label, unit }: { points: { day: number; tota
           </text>
         ))}
       </svg>
-      {t.node}
+      {tip.node}
     </div>
   );
 }
@@ -217,11 +220,11 @@ export function AreaChart({ points, label, unit }: { points: { day: number; tota
 export function Meter({ label, value, total, note }: { label: string; value: number; total: number; note?: string }) {
   const pct = total ? Math.round((value / total) * 100) : 0;
   return (
-    <div className="meter" role="img" aria-label={`${label}: ${value} von ${total} (${pct} %)`}>
+    <div className="meter" role="img" aria-label={t("{label}: {value} von {total} ({pct} %)", { label, value, total, pct })}>
       <div className="meter-head">
         <b>{label}</b>
         <span className="muted small">
-          {value}/{total} · {pct} %{note ? ` · ${note}` : ""}
+          {num(value)}/{num(total)} · {t("{n} %", { n: pct })}{note ? ` · ${note}` : ""}
         </span>
       </div>
       <div className="meter-track">

@@ -1,0 +1,51 @@
+title: Verben und Nomen: Veränderung und Menge | Change and quantity | تغییر و مقدار
+description: Du kannst beschreiben, wie etwas wächst, abnimmt, sich verändert oder aufgeteilt wird. | You can describe how things grow, shrink, change or are divided. | شما می‌توانید توضیح دهید چیزها چگونه زیاد یا کم می‌شوند، تغییر می‌کنند یا تقسیم می‌شوند.
+== sentences
+町の人口が減って、空いた家が増加しています。 | Die Einwohnerzahl sinkt und die Zahl leerer Häuser nimmt zu. | The town's population is falling and empty houses are increasing.
+予定の変更があったので、仕事を分けました。 | Weil sich der Plan geändert hat, haben wir die Arbeit aufgeteilt. | The plan changed, so we divided up the work.
+小さな会社が成長して、店の数を拡大しました。 | Die kleine Firma ist gewachsen und hat die Zahl ihrer Filialen ausgeweitet. | The small company grew and expanded its number of shops.
+この分野では、いろいろな種類の問題が生じます。 | Auf diesem Gebiet entstehen die verschiedensten Probleme. | All kinds of problems arise in this field.
+雪が積もって、景色が大きく変化しました。 | Der Schnee hat sich angehäuft und die Landschaft stark verändert. | Snow piled up and the scenery changed a great deal.
+塩を少し加えると、味がよくなります。 | Mit etwas Salz schmeckt es besser. | Adding a little salt improves the taste.
+== words
+変化 | へんか | noun | Veränderung, Wandel | change | تغییر, دگرگونی | この十年で社会は大きく変化しました。 | In diesen zehn Jahren hat sich die Gesellschaft stark verändert. | Society has changed a lot in the last ten years.
+部分 | ぶぶん | noun | Teil, Abschnitt | part, portion | بخش, قسمت | 最後の部分がよく分かりません。 | Den letzten Teil verstehe ich nicht richtig. | I do not really understand the last part.
+増す | ます | verb | zunehmen, größer werden | to increase, to grow | افزایش یافتن | 雨で川の水が増しています。 | Durch den Regen steigt das Wasser im Fluss. | The rain is raising the water in the river.
+欠点 | けってん | noun | Fehler, Schwäche | fault, shortcoming | عیب, نقطه‌ضعف | 誰にでも欠点はあります。 | Jeder hat Schwächen. | Everyone has faults.
+含む | ふくむ | verb | enthalten, einschließen | to include, to contain | شامل بودن | この値段は税金を含んでいます。 | Dieser Preis schließt die Steuer ein. | This price includes tax.
+組 | くみ | noun | Gruppe, Paar, Klasse | group, set | گروه, دسته | 三人ずつ組になってください。 | Bilden Sie bitte Dreiergruppen. | Please get into groups of three.
+失う | うしなう | verb | verlieren | to lose | از دست دادن | 彼は事故で仕事を失いました。 | Er hat durch den Unfall seine Arbeit verloren. | He lost his job because of the accident.
+加減 | かげん | noun | Maß, Regulierung, Befinden | adjustment, degree | تنظیم, اندازه | お風呂の加減はどうですか。 | Ist das Badewasser angenehm temperiert? | Is the bath the right temperature?
+分野 | ぶんや | noun | Fachgebiet, Bereich | field, area | حوزه, زمینه | 私の専門の分野は経済です。 | Mein Fachgebiet ist die Wirtschaft. | My field is economics.
+消費 | しょうひ | noun | Verbrauch, Konsum | consumption | مصرف | 夏は電気の消費が増えます。 | Im Sommer steigt der Stromverbrauch. | Electricity consumption rises in summer.
+分ける | わける | verb | teilen, aufteilen | to divide, to share | تقسیم کردن | ケーキを四つに分けました。 | Ich habe den Kuchen in vier Teile geteilt. | I divided the cake into four.
+位 | くらい | noun | Rang, Stelle, ungefähr | rank, about | رتبه, حدود | 大会で三位という位をもらいました。 | Beim Wettkampf habe ich den dritten Rang erreicht. | I achieved third place in the tournament.
+減らす | へらす | verb | verringern, reduzieren | to reduce | کم کردن | ごみの量を減らしましょう。 | Verringern wir die Müllmenge. | Let us reduce the amount of rubbish.
+欠陥 | けっかん | noun | Mangel, Defekt | defect, flaw | نقص | この車には欠陥が見つかりました。 | An diesem Auto wurde ein Defekt festgestellt. | A defect was found in this car.
+成功 | せいこう | noun | Erfolg | success | موفقیت | 実験は成功しました。 | Das Experiment war erfolgreich. | The experiment was a success.
+切れる | きれる | verb | reißen, leer werden, scharf sein | to break, to run out, to cut well | پاره شدن, تمام شدن, بُریدن | このはさみはよく切れます。 | Diese Schere schneidet gut. | These scissors cut well.
+加える | くわえる | verb | hinzufügen | to add | اضافه کردن | 最後に卵を加えてください。 | Geben Sie zum Schluss das Ei dazu. | Add the egg at the end.
+種 | たね | noun | Samen, Kern | seed | بذر, تخم | 春に花の種をまきました。 | Im Frühling habe ich Blumensamen gesät. | I sowed flower seeds in spring.
+分 | ぶん | noun | Anteil, Portion | share, portion | سهم | これはあなたの分です。 | Das ist dein Anteil. | This is your share.
+拡大 | かくだい | noun | Vergrößerung, Ausweitung | expansion, enlargement | گسترش, بزرگ‌نمایی | この写真を拡大して見せてください。 | Vergrößern Sie bitte dieses Foto. | Please enlarge this photo.
+生まれ | うまれ | noun | Geburt, Herkunft | birth, birthplace | زادگاه, متولد | 私は大阪の生まれです。 | Ich bin in Osaka geboren. | I was born in Osaka.
+変更 | へんこう | noun | Änderung | change, alteration | تغییر | 会議の時間を変更しました。 | Wir haben die Zeit der Besprechung geändert. | We changed the time of the meeting.
+満ちる | みちる | verb | voll werden, erfüllt sein | to be full, to fill | پر شدن, سرشار بودن | 彼女の顔は喜びに満ちていました。 | Ihr Gesicht war voller Freude. | Her face was full of joy.
+吸収 | きゅうしゅう | noun | Aufnahme, Absorption | absorption | جذب | このタオルは水をよく吸収します。 | Dieses Handtuch saugt Wasser gut auf. | This towel absorbs water well.
+減る | へる | verb | abnehmen, weniger werden | to decrease | کم شدن | 子供の数が減っています。 | Die Zahl der Kinder nimmt ab. | The number of children is decreasing.
+終 | おわり | noun | Ende, Schluss | end, finish | پایان | 映画の最後に「終」の字が出ました。 | Am Ende des Films erschien das Zeichen für „Ende“. | The character for "The End" appeared at the end of the film.
+種類 | しゅるい | noun | Art, Sorte | kind, type | نوع | この店にはパンが何種類もあります。 | In diesem Laden gibt es viele Sorten Brot. | This shop has many kinds of bread.
+放す | はなす | verb | loslassen, freilassen | to let go, to release | رها کردن | 捕まえた魚を川に放しました。 | Ich habe den gefangenen Fisch in den Fluss zurückgesetzt. | I released the fish I caught into the river.
+進める | すすめる | verb | voranbringen, vorantreiben | to advance, to proceed with | پیش بردن | 計画を予定通りに進めます。 | Wir treiben das Vorhaben planmäßig voran. | We will proceed with the plan on schedule.
+切れ | きれ | noun | Stück, Scheibe | slice, piece | تکه, برش | パンを二切れ食べました。 | Ich habe zwei Scheiben Brot gegessen. | I ate two slices of bread.
+絶滅 | ぜつめつ | noun | Aussterben | extinction | انقراض | この鳥は絶滅の恐れがあります。 | Dieser Vogel ist vom Aussterben bedroht. | This bird is in danger of extinction.
+欠ける | かける | verb | fehlen, abbrechen | to be lacking, to chip | کم داشتن, لب‌پر شدن | お皿の端が少し欠けています。 | Am Rand des Tellers ist eine kleine Ecke abgesprungen. | The edge of the plate is slightly chipped.
+組む | くむ | verb | zusammenfügen, ein Team bilden, verschränken | to put together, to team up, to cross | تشکیل دادن, درهم قفل کردن | 彼は腕を組んで考えていました。 | Er dachte mit verschränkten Armen nach. | He was thinking with his arms crossed.
+増加 | ぞうか | noun | Zunahme | increase | افزایش | 外国からの旅行者が増加しています。 | Die Zahl der ausländischen Touristen nimmt zu. | The number of tourists from abroad is increasing.
+生じる | しょうじる | verb | entstehen | to arise, to occur | پدید آمدن | 二人の間に誤解が生じました。 | Zwischen den beiden ist ein Missverständnis entstanden. | A misunderstanding arose between the two.
+広がる | ひろがる | verb | sich ausbreiten | to spread | گسترده شدن, پخش شدن | そのうわさはすぐに広がりました。 | Das Gerücht verbreitete sich schnell. | The rumour spread quickly.
+額 | がく | noun | Betrag, Summe | amount, sum | مبلغ | 支払う額を確認してください。 | Bitte überprüfen Sie den zu zahlenden Betrag. | Please check the amount to be paid.
+成る | なる | verb | bestehen aus, werden | to consist of, to become | تشکیل شدن از | この委員会は十人から成ります。 | Dieser Ausschuss besteht aus zehn Personen. | This committee consists of ten people.
+加わる | くわわる | verb | dazukommen, sich anschließen | to join, to be added | پیوستن, اضافه شدن | 新しいメンバーが一人加わりました。 | Ein neues Mitglied ist dazugekommen. | One new member has joined.
+成長 | せいちょう | noun | Wachstum, Entwicklung | growth | رشد | 子供の成長は本当に早いです。 | Kinder wachsen wirklich schnell. | Children really do grow fast.
+積もる | つもる | verb | sich anhäufen | to pile up | انباشته شدن | 机の上にほこりが積もっています。 | Auf dem Tisch liegt eine Staubschicht. | Dust has piled up on the desk.

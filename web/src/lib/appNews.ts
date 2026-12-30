@@ -1,0 +1,52 @@
+import { useState } from "react";
+import type { LangCode } from "@vochat/shared";
+import { t } from "./i18n";
+import { prefs } from "./prefs";
+
+/** Neue Funktionen und Inhalte der App. Neue Einträge oben anfügen; die Kennung bleibt für immer gleich. */
+export interface AppNews {
+  id: string;
+  text: string;
+  to: string;
+  /** Nur für diese Lernsprachen (fehlt = für alle). */
+  langs?: LangCode[];
+  lang?: LangCode;
+}
+
+const ITEMS: AppNews[] = [
+  { id: "2026-12-fa-alphabet", text: t("Neu: das persische Alphabet kennenlernen, lesen und selbst schreiben"), to: "/glyphs?script=farsi", langs: ["fa"], lang: "fa" },
+  { id: "2026-12-themes", text: t("Neu: über 100 Themen-Sammlungen, z. B. Haushalt, Reisen und Hobbys"), to: "/collections" },
+  { id: "2026-12-grammar", text: t("Neu: Grammatik-Lektionen mit Übungen"), to: "/grammar", langs: ["de", "fa", "ja"] },
+  { id: "2026-12-articles", text: t("Neu: Artikel-Trainer für der, die und das"), to: "/grammar", langs: ["de"], lang: "de" },
+  { id: "2026-12-de-path", text: t("Neu: Lernpfad Deutsch von A1 bis C1"), to: "/paths", langs: ["de"], lang: "de" },
+  { id: "2026-12-ja-path", text: t("Neu: Lernpfad Japanisch von N5 bis N1"), to: "/paths", langs: ["ja"], lang: "ja" },
+  { id: "2026-12-intro", text: t("Neu: neue Wörter erst kennenlernen, dann abfragen"), to: "/learn?mode=intro" },
+  { id: "2026-12-ui-lang", text: t("Neu: VoChat auf Deutsch, Englisch und Persisch"), to: "/profile" },
+];
+
+const KEY = "vochat.appNews";
+const KEEP_MS = 30 * 86_400_000;
+
+function firstSeen(): Record<string, number> {
+  try {
+    return JSON.parse(prefs.get(KEY) ?? "{}") as Record<string, number>;
+  } catch {
+    return {};
+  }
+}
+
+/**
+ * Meldungen für die Lernsprachen des Nutzers. „Neu“ zählt ab dem Moment, in dem dieses Gerät die Meldung zum ersten Mal zeigt
+ * (also nach dem Update), und bleibt bis zum nächsten Besuch markiert; nach 30 Tagen verschwindet sie.
+ */
+export function useAppNews(langs: LangCode[]): (AppNews & { at: number; unread: boolean })[] {
+  const [before] = useState(firstSeen);
+  const [now] = useState(Date.now);
+  const mine = ITEMS.filter((n) => !n.langs || n.langs.some((l) => langs.includes(l)));
+  if (mine.some((n) => !(n.id in before))) {
+    const known = firstSeen();
+    const next = { ...Object.fromEntries(mine.map((n) => [n.id, now])), ...known };
+    if (Object.keys(next).length !== Object.keys(known).length) prefs.set(KEY, JSON.stringify(next));
+  }
+  return mine.map((n) => ({ ...n, at: before[n.id] ?? now, unread: !(n.id in before) })).filter((n) => now - n.at < KEEP_MS);
+}

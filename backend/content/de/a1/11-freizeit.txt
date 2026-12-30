@@ -1,0 +1,50 @@
+title: Freizeit und Hobbys | Free time and hobbies | اوقات فراغت و سرگرمی‌ها
+description: Du kannst über deine Hobbys sprechen und sagen, was dir gefällt. | You can talk about your hobbies and say what you like. | شما می‌توانید دربارهٔ سرگرمی‌هایتان صحبت کنید و بگویید چه چیزی دوست دارید.
+== sentences
+Am liebsten spiele ich Fußball. | I like playing football best. | بیشتر از همه دوست دارم فوتبال بازی کنم.
+Wir gehen am Sonntag ins Museum. | We are going to the museum on Sunday. | ما یکشنبه به موزه می‌رویم.
+Mein Hobby ist Tanzen. | My hobby is dancing. | سرگرمی من رقصیدن است.
+Der Film ist wirklich interessant. | The film is really interesting. | فیلم واقعاً جالب است.
+Die Kinder spielen draußen im Park. | The children are playing outside in the park. | بچه‌ها بیرون در پارک بازی می‌کنند.
+Liest du gern ein Buch? | Do you like reading a book? | دوست داری کتاب بخوانی؟
+== words
+Hobby | n | hobby | سرگرمی | Kochen ist mein liebstes Hobby. | Cooking is my favourite hobby. | آشپزی محبوب‌ترین سرگرمی من است.
+schwimmen | verb | to swim | شنا کردن | Im Sommer schwimme ich viel. | In summer I swim a lot. | تابستان زیاد شنا می‌کنم.
+Buch | n | book | کتاب | Das Buch ist sehr spannend. | The book is very exciting. | این کتاب خیلی هیجان‌انگیز است.
+toll | adj | great | عالی | Deine Idee ist wirklich toll. | Your idea is really great. | ایده‌ات واقعاً عالی است.
+Park | m | park | پارک | Der Park ist sehr groß. | The park is very big. | پارک خیلی بزرگ است.
+spielen | verb | to play | بازی کردن | Die Kinder spielen im Garten. | The children are playing in the garden. | بچه‌ها در باغ بازی می‌کنند.
+gemeinsam | adv | together | با هم | Wir kochen heute gemeinsam. | We are cooking together today. | امروز با هم آشپزی می‌کنیم.
+Gitarre | f | guitar | گیتار | Meine Schwester spielt gut Gitarre. | My sister plays the guitar well. | خواهرم خوب گیتار می‌زند.
+Sport | m | sport | ورزش | Ich mache jeden Tag Sport. | I do sport every day. | من هر روز ورزش می‌کنم.
+Theater | n | theatre | تئاتر | Heute Abend gehen wir ins Theater. | This evening we are going to the theatre. | امشب به تئاتر می‌رویم.
+laufen | verb | to run | دویدن | Er läuft jeden Morgen im Park. | He runs in the park every morning. | او هر صبح در پارک می‌دود.
+langweilig | adj | boring | خسته‌کننده | Das Spiel ist ein bisschen langweilig. | The game is a bit boring. | بازی کمی خسته‌کننده است.
+Verein | m | club | باشگاه, انجمن | Ich bin in einem Verein. | I am in a club. | من عضو یک باشگاه هستم.
+reisen | verb | to travel | سفر کردن | Meine Eltern reisen sehr gern. | My parents love travelling. | پدر و مادرم خیلی سفر کردن را دوست دارند.
+Zeitung | f | newspaper | روزنامه | Opa liest morgens die Zeitung. | Grandpa reads the newspaper in the mornings. | پدربزرگ صبح‌ها روزنامه می‌خواند.
+vierzig | num | forty | چهل | Mein Vater ist vierzig Jahre alt. | My father is forty years old. | پدرم چهل سال دارد.
+tanzen | verb | to dance | رقصیدن | Am Wochenende tanzen wir gern. | At the weekend we like to dance. | آخر هفته دوست داریم برقصیم.
+Schwimmbad | n | swimming pool | استخر | Das Schwimmbad ist heute geschlossen. | The swimming pool is closed today. | استخر امروز تعطیل است.
+besonders | adv | especially | به‌خصوص | Ich mag besonders alte Filme. | I especially like old films. | من به‌خصوص فیلم‌های قدیمی را دوست دارم.
+Film | m | film | فیلم | Der Film beginnt um acht. | The film starts at eight. | فیلم ساعت هشت شروع می‌شود.
+spazieren gehen | verb | to go for a walk | قدم زدن | Wir gehen abends gern spazieren. | We like going for a walk in the evening. | ما دوست داریم عصرها قدم بزنیم.
+Mannschaft | f | team | تیم | Unsere Mannschaft spielt sehr gut. | Our team plays very well. | تیم ما خیلی خوب بازی می‌کند.
+drinnen | adv | inside | داخل | Es regnet, wir bleiben drinnen. | It is raining, we are staying inside. | باران می‌آید، داخل می‌مانیم.
+malen | verb | to paint | نقاشی کردن | Meine Tochter malt ein Haus. | My daughter is painting a house. | دخترم یک خانه نقاشی می‌کند.
+Foto | n | photo | عکس | Das Foto ist sehr schön. | The photo is very beautiful. | این عکس خیلی قشنگ است.
+gefallen | verb | to please, to like | خوش آمدن | Die Stadt gefällt mir gut. | I like the city a lot. | از این شهر خیلی خوشم می‌آید.
+Fußball | m | football | فوتبال | Er sieht gern Fußball im Fernsehen. | He likes watching football on TV. | او دوست دارد فوتبال را از تلویزیون ببیند.
+Ausflug | m | trip, outing | گردش | Am Samstag machen wir einen Ausflug. | On Saturday we are going on a trip. | شنبه به گردش می‌رویم.
+gehen | verb | to go | رفتن | Ich gehe jetzt ins Kino. | I am going to the cinema now. | الان می‌روم سینما.
+Spaß | m | fun | لذت, تفریح | Tanzen macht mir viel Spaß. | I really enjoy dancing. | رقصیدن برایم خیلی لذت‌بخش است.
+singen | verb | to sing | آواز خواندن | Sie singt gern unter der Dusche. | She likes singing in the shower. | او دوست دارد زیر دوش آواز بخواند.
+Museum | n | museum | موزه | Das Museum öffnet um zehn. | The museum opens at ten. | موزه ساعت ده باز می‌شود.
+am liebsten | adv | most of all | بیشتر از همه | Am liebsten trinke ich Tee. | I like drinking tea best. | بیشتر از همه دوست دارم چای بنوشم.
+Rad fahren | verb | to cycle | دوچرخه‌سواری کردن | Im Frühling fahre ich gern Rad. | In spring I like cycling. | بهار دوست دارم دوچرخه‌سواری کنم.
+interessant | adj | interesting | جالب | Dein Beruf ist sehr interessant. | Your job is very interesting. | شغل شما خیلی جالب است.
+Spiel | n | game, match | بازی | Das Spiel dauert neunzig Minuten. | The match lasts ninety minutes. | بازی نود دقیقه طول می‌کشد.
+draußen | adv | outside | بیرون | Draußen ist es heute warm. | It is warm outside today. | امروز بیرون گرم است.
+fotografieren | verb | to take photos | عکاسی کردن | Ich fotografiere gern alte Häuser. | I like photographing old houses. | دوست دارم از خانه‌های قدیمی عکس بگیرم.
+super | adj | super, great | خیلی خوب | Das Essen schmeckt super. | The food tastes great. | غذا خیلی خوشمزه است.
+Lieblingsfarbe | f | favourite colour | رنگ محبوب | Meine Lieblingsfarbe ist Blau. | My favourite colour is blue. | رنگ محبوب من آبی است.

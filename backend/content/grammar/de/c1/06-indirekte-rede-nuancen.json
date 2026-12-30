@@ -1,0 +1,31 @@
+{"id":"indirekte-rede-nuancen","topic":"mood",
+"title":{"de":"Indirekte Rede mit Zeitstufen","en":"Reported speech and its tenses","fa":"نقل قول غیرمستقیم و زمان‌ها"},
+"summary":{"de":"Du kannst Aussagen, Fragen und Aufforderungen neutral im Konjunktiv wiedergeben.","en":"You can report statements, questions and requests neutrally in the subjunctive.","fa":"می‌توانید خبر، پرسش و درخواست را بی‌طرفانه با وجه التزامی نقل کنید."},
+"blocks":[
+{"type":"text","text":{"de":"In Nachrichten und Berichten steht die indirekte Rede im **Konjunktiv I**. Er zeigt: Das hat jemand anderes gesagt. Man bildet ihn aus dem Infinitivstamm + **-e, -est, -e, -en, -et, -en**: er **komme**, er **habe**, er **werde**, er **sei**.","en":"News and reports use **Konjunktiv I** for reported speech. It shows that someone else said it.","fa":"در اخبار و گزارش‌ها نقل قول غیرمستقیم با **Konjunktiv I** می‌آید و نشان می‌دهد سخن از دیگری است."}},
+{"type":"table","caption":{"de":"Zeitstufen","en":"Time levels","fa":"زمان‌ها"},"head":[{"de":"Direkte Rede","en":"Direct speech","fa":"نقل قول مستقیم"},{"de":"Indirekte Rede","en":"Reported speech","fa":"نقل قول غیرمستقیم"}],
+"rows":[["„Ich komme.“","Er sagt, er komme."],["„Ich kam. / Ich bin gekommen. / Ich war gekommen.“","Er sagt, er sei gekommen."],["„Ich sah es. / Ich habe es gesehen.“","Er sagt, er habe es gesehen."],["„Ich werde kommen.“","Er sagt, er werde kommen."],["„Ich musste gehen.“","Er sagt, er habe gehen müssen."]]},
+{"type":"examples","items":[
+{"text":"Die Sprecherin erklärte, die Lage **sei** ruhig.","en":"The spokeswoman said the situation was calm.","fa":"سخنگو گفت اوضاع آرام است."},
+{"text":"Der Chef sagt, er **habe** davon nichts gewusst.","en":"The boss says he knew nothing about it.","fa":"رئیس می‌گوید از آن خبر نداشته."},
+{"text":"Sie behauptet, die Gäste **hätten** sich beschwert.","en":"She claims the guests complained.","fa":"ادعا می‌کند مهمان‌ها شکایت کرده‌اند."},
+{"text":"Er fragte, **ob** ich Zeit **habe**.","en":"He asked whether I had time.","fa":"پرسید آیا وقت دارم."},
+{"text":"Sie sagte, ich **solle** später anrufen.","en":"She told me to call later.","fa":"گفت بعداً زنگ بزنم."}]},
+{"type":"text","text":{"de":"Sieht der Konjunktiv I aus wie der Indikativ (**sie haben, wir kommen**), nimmt man den **Konjunktiv II**: sie **hätten**, sie **kämen** oder sie **würden** kommen. **Fragen** beginnen mit **ob** oder dem Fragewort. **Aufforderungen** stehen mit **sollen**, höfliche Bitten mit **mögen**.","en":"If Konjunktiv I looks like the indicative, use **Konjunktiv II**. Questions take **ob** or the question word. Requests use **sollen**, polite requests **mögen**.","fa":"اگر Konjunktiv I شبیه وجه اخباری باشد، از **Konjunktiv II** استفاده می‌کنیم. پرسش‌ها با **ob** یا کلمهٔ پرسشی و درخواست‌ها با **sollen** (مؤدبانه: **mögen**) می‌آیند."}},
+{"type":"table","caption":{"de":"sein und haben im Konjunktiv I","en":"sein and haben in Konjunktiv I","fa":"sein و haben در Konjunktiv I"},"head":[{"de":"Person","en":"Person","fa":"شخص"},"sein","haben"],
+"rows":[["ich","sei",{"de":"habe → hätte","en":"habe → hätte","fa":"habe → hätte"}],["er / sie / es","sei","habe"],["wir","seien",{"de":"haben → hätten","en":"haben → hätten","fa":"haben → hätten"}],["sie (Plural)","seien",{"de":"haben → hätten","en":"haben → hätten","fa":"haben → hätten"}]]},
+{"type":"tip","text":{"de":"Pronomen und Ortsangaben passen sich an: „**Ich** bin **hier**.“ → Er sagt, **er** sei **dort**. Für alle Vergangenheitsformen gibt es nur **eine**: habe / sei + Partizip II.","en":"Pronouns and place words change. All past tenses collapse into **one**: habe / sei + participle II.","fa":"ضمیرها و قیدهای مکان تغییر می‌کنند. همهٔ زمان‌های گذشته به **یک** شکل می‌آیند: habe / sei + وجه وصفی دوم."}}
+],
+"exercises":[
+{"type":"choice","q":"Er sagt, er ___ krank. (Nachrichtenstil)","options":["ist","sei","seie","seien"],"answer":1},
+{"type":"choice","q":"„Ich habe den Brief geschrieben.“ → Sie sagt, sie ___ den Brief geschrieben.","options":["hat","haben","habe","sei"],"answer":2,"tr":{"de":"neutral im Konjunktiv I","en":"neutrally in Konjunktiv I","fa":"بی‌طرفانه با Konjunktiv I"}},
+{"type":"choice","q":"„Wir haben keine Zeit.“ → Sie sagen, sie ___ keine Zeit.","options":["hätten","haben","habe","seien"],"answer":0,"tr":{"de":"im Konjunktiv","en":"in the subjunctive","fa":"با وجه التزامی"},"why":{"de":"„sie haben“ wäre wie der Indikativ, darum Konjunktiv II.","en":"„sie haben“ looks like the indicative, so use Konjunktiv II.","fa":"«sie haben» با اخباری یکی است، پس Konjunktiv II."}},
+{"type":"choice","q":"„Ich kam zu spät.“ → Er erklärt, er ___ zu spät gekommen.","options":["habe","sei","käme","war"],"answer":1,"tr":{"de":"neutral im Konjunktiv I","en":"neutrally in Konjunktiv I","fa":"بی‌طرفانه با Konjunktiv I"}},
+{"type":"choice","q":"„Wann beginnt der Kurs?“ → Sie fragte, ___ der Kurs beginne.","options":["ob","dass","wann","wenn"],"answer":2},
+{"type":"choice","q":"„Kommen Sie morgen!“ → Der Arzt sagte, ich ___ morgen kommen.","options":["solle","wolle","dürfte","sei"],"answer":0,"why":{"de":"Aufforderung → sollen.","en":"Request → sollen.","fa":"درخواست ← sollen."}},
+{"type":"choice","q":"„Ich werde helfen.“ → Er verspricht, er ___ helfen.","options":["wird","würde","werde","werden"],"answer":2,"tr":{"de":"neutral im Konjunktiv I","en":"neutrally in Konjunktiv I","fa":"بی‌طرفانه با Konjunktiv I"}},
+{"type":"type","q":"„Ich bin zufrieden.“ → Sie sagt, sie ___ zufrieden. (Konjunktiv I)","answers":["sei"]},
+{"type":"type","q":"„Bist du fertig?“ → Er fragt, ___ ich fertig sei.","answers":["ob"]},
+{"type":"order","parts":["Der Minister","erklärte,","man","habe","alles","geprüft."],"also":[[0,1,4,3,2,5]],"tr":{"de":"Der Minister sagte: „Wir haben alles geprüft.“","en":"The minister said everything had been checked.","fa":"وزیر گفت همه چیز بررسی شده است."}},
+{"type":"order","parts":["Sie","sagte,","sie","habe","nicht","kommen","können."],"tr":{"de":"Sie sagte: „Ich konnte nicht kommen.“","en":"She said she had not been able to come.","fa":"گفت نتوانسته بیاید."}}
+]}

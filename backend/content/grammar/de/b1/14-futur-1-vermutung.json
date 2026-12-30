@@ -1,0 +1,26 @@
+{"id":"futur-1-vermutung","topic":"tense",
+"title":{"de":"Futur I und Vermutung","en":"Future I and assumptions","fa":"آیندهٔ ساده (Futur I) و حدس زدن"},
+"summary":{"de":"Du kannst Pläne, Versprechen und Vermutungen ausdrücken.","en":"You can express plans, promises and assumptions.","fa":"می‌توانید برنامه، قول و حدس خود را بیان کنید."},
+"blocks":[
+{"type":"text","text":{"de":"Das Futur I bildet man mit **werden + Infinitiv** am Ende. Im Alltag reicht oft das Präsens mit Zeitangabe („Ich komme morgen.“). Das Futur betont Pläne, Versprechen oder Prognosen.","en":"Future I is formed with **werden + infinitive** at the end. In everyday speech the present plus a time word is often enough (“Ich komme morgen.”). The future stresses plans, promises or predictions.","fa":"Futur I با **werden + مصدر** (در آخر جمله) ساخته می‌شود. در گفتار، زمان حال همراه با قید زمان اغلب کافی است («Ich komme morgen.»). آینده بر برنامه، قول یا پیش‌بینی تأکید می‌کند."}},
+{"type":"table","head":[{"de":"Person","en":"Person","fa":"شخص"},"werden"],"rows":[["ich","werde"],["du","wirst"],["er/sie/es","wird"],["wir","werden"],["ihr","werdet"],["sie/Sie","werden"]]},
+{"type":"text","text":{"de":"Mit **wohl, sicher, vielleicht, bestimmt** drückt das Futur eine **Vermutung** über die Gegenwart aus: „Er wird wohl zu Hause sein.“ = Ich glaube, er ist zu Hause.","en":"With **wohl, sicher, vielleicht, bestimmt** the future expresses an **assumption** about the present: “Er wird wohl zu Hause sein.” = I think he is at home.","fa":"با **wohl، sicher، vielleicht، bestimmt** آینده، **حدس** دربارهٔ زمان حال را نشان می‌دهد: «Er wird wohl zu Hause sein.» یعنی «لابد خانه است»."}},
+{"type":"examples","items":[
+{"text":"Ich **werde** nächstes Jahr in Wien **studieren**.","en":"I will study in Vienna next year.","fa":"سال دیگر در وین درس خواهم خواند."},
+{"text":"Morgen **wird** es **regnen**.","en":"It will rain tomorrow.","fa":"فردا باران خواهد آمد."},
+{"text":"Ich **werde** dir **helfen**, versprochen.","en":"I will help you, I promise.","fa":"کمکت می‌کنم، قول می‌دهم."},
+{"text":"Sie **wird** wohl noch **schlafen**.","en":"She is probably still asleep.","fa":"لابد هنوز خواب است."},
+{"text":"Du **wirst** bestimmt **gewinnen**.","en":"You will surely win.","fa":"حتماً برنده می‌شوی."}]},
+{"type":"tip","text":{"de":"**werden** allein heißt „zu etwas werden“: „Er wird Arzt.“ Nicht „will“ für die Zukunft nehmen: „Ich will gehen“ = ich möchte gehen.","en":"**werden** alone means “to become”: “Er wird Arzt.” Don't use “will” for the future: “Ich will gehen” means I want to go.","fa":"**werden** به‌تنهایی یعنی «شدن»: «Er wird Arzt.» برای آینده از «will» استفاده نکنید: «Ich will gehen» یعنی «می‌خواهم بروم»."}}],
+"exercises":[
+{"type":"choice","q":"Nächste Woche ___ wir umziehen.","options":["wird","werden","werdet","wurden"],"answer":1,"why":{"de":"wir werden.","en":"wir werden.","fa":"wir werden."}},
+{"type":"choice","q":"___ du mich besuchen?","options":["Wirst","Wird","Werdet","Werde"],"answer":0,"why":{"de":"du wirst.","en":"du wirst.","fa":"du wirst."}},
+{"type":"choice","q":"Er ist nicht da. Er ___ wohl im Büro sein.","options":["werden","werdet","wird","wirst"],"answer":2,"why":{"de":"Vermutung: er wird wohl + Infinitiv.","en":"Assumption: er wird wohl + infinitive.","fa":"حدس: er wird wohl + مصدر."}},
+{"type":"choice","q":"Ich werde morgen früh ___.","options":["angerufen","rufe an","anrief","anrufen"],"answer":3,"why":{"de":"werden + Infinitiv.","en":"werden + infinitive.","fa":"werden + مصدر."}},
+{"type":"choice","q":"Ihr ___ bestimmt viel Spaß haben.","options":["wirst","werdet","werden","wird"],"answer":1,"why":{"de":"ihr werdet.","en":"ihr werdet.","fa":"ihr werdet."}},
+{"type":"choice","q":"„Ich will Ärztin werden.“ Das heißt: ___","options":["Ich bin schon Ärztin.","Ich war früher Ärztin.","Ich möchte Ärztin werden.","Ich brauche eine Ärztin."],"answer":2,"why":{"de":"will = möchten.","en":"will = want.","fa":"will یعنی خواستن."}},
+{"type":"type","q":"Es ___ morgen schneien. (werden)","answers":["wird"],"why":{"de":"es wird.","en":"es wird.","fa":"es wird."}},
+{"type":"type","q":"Du ___ das schon schaffen! (werden)","answers":["wirst"],"why":{"de":"du wirst.","en":"du wirst.","fa":"du wirst."}},
+{"type":"order","parts":["Ich","werde","dir","bald","schreiben."],"tr":{"de":"Ein Versprechen für die Post.","en":"I will write to you soon.","fa":"زود برایت می‌نویسم."}},
+{"type":"order","parts":["Sie","wird","wohl","keine Zeit","haben."],"tr":{"de":"Eine Vermutung über ihren Terminkalender.","en":"She probably has no time.","fa":"لابد وقت ندارد."}},
+{"type":"order","parts":["Wir","werden","im Sommer","ans Meer","fahren."],"also":[[2,1,0,3,4]],"tr":{"de":"Unser Urlaubsplan.","en":"We will go to the sea in summer.","fa":"تابستان به دریا خواهیم رفت."}}]}

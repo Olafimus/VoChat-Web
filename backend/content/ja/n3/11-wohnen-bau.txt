@@ -1,0 +1,51 @@
+title: Wohnen, Miete und Bauen | Housing, rent and construction | مسکن، اجاره و ساختمان‌سازی
+description: Du kannst über deine Wohnung, die Miete, dein Viertel und Bauprojekte sprechen. | You can talk about your home, rent, your neighbourhood and building projects. | شما می‌توانید درباره‌ی خانه، اجاره، محله و پروژه‌های ساختمانی صحبت کنید.
+== sentences
+都会の住宅は家賃がとても高いです。 | Wohnungen in der Großstadt haben eine sehr hohe Miete. | Housing in big cities has very high rent.
+大家さんは町の中央に住んでいます。 | Der Vermieter wohnt im Zentrum der Stadt. | The landlord lives in the centre of town.
+丘の上に古い城と高い塔があります。 | Auf dem Hügel stehen eine alte Burg und ein hoher Turm. | There is an old castle and a tall tower on the hill.
+帰宅する前に通りのパン屋に寄ります。 | Bevor ich heimgehe, schaue ich beim Bäcker an der Straße vorbei. | Before going home I stop at the bakery on the street.
+故郷では畑の近くで暮らしていました。 | In meiner Heimat habe ich nahe den Feldern gelebt. | In my hometown I lived near the fields.
+この土地に住宅を建設する予定です。 | Auf diesem Grundstück sollen Wohnhäuser gebaut werden. | Housing is to be built on this land.
+== words
+住宅 | じゅうたく | noun | Wohnhaus, Wohnung | house, housing | خانه‌ی مسکونی, مسکن | この辺は静かな住宅が多いです。 | In dieser Gegend gibt es viele ruhige Wohnhäuser. | There are many quiet houses around here.
+野 | の | noun | Feld, offene Landschaft | field, plain | دشت | 春の野にはたくさんの花が咲きます。 | Auf den Feldern blühen im Frühling viele Blumen. | Many flowers bloom in the fields in spring.
+家賃 | やちん | noun | Miete | rent | اجاره‌خانه, کرایه | 来月から家賃が上がります。 | Ab nächstem Monat steigt die Miete. | The rent goes up from next month.
+左右 | さゆう | noun | links und rechts | left and right | چپ و راست | 道を渡る前に左右をよく見ます。 | Vor dem Überqueren der Straße schaue ich gut nach links und rechts. | Before crossing the road I look carefully left and right.
+建築 | けんちく | noun | Architektur, Bau | architecture | معماری | 大学で建築を勉強しています。 | Ich studiere an der Universität Architektur. | I am studying architecture at university.
+暮らす | くらす | verb | leben, wohnen | to live | زندگی کردن | 両親は田舎で静かに暮らしています。 | Meine Eltern leben ruhig auf dem Land. | My parents live quietly in the countryside.
+宿 | やど | noun | Unterkunft, Gasthaus | inn, lodging | مسافرخانه, محل اقامت | 駅の近くに安い宿を見つけました。 | Ich habe nahe dem Bahnhof eine günstige Unterkunft gefunden. | I found a cheap inn near the station.
+歩道 | ほどう | noun | Gehweg | pavement, sidewalk | پیاده‌رو | 歩道に自転車を止めないでください。 | Bitte stellen Sie keine Fahrräder auf den Gehweg. | Please do not park bicycles on the pavement.
+大家 | おおや | noun | Vermieter | landlord | صاحبخانه | 大家さんに部屋のかぎをもらいました。 | Ich habe vom Vermieter den Zimmerschlüssel bekommen. | I got the room key from the landlord.
+辺り | あたり | noun | Gegend, Umgebung | area, vicinity | حوالی, اطراف | この辺りは夜になると静かです。 | Diese Gegend ist abends ruhig. | This area is quiet at night.
+塔 | とう | noun | Turm | tower | برج | 公園の中に白い塔が立っています。 | Im Park steht ein weißer Turm. | A white tower stands in the park.
+住民 | じゅうみん | noun | Einwohner, Anwohner | resident | ساکنان, اهالی | 住民は新しい計画に反対しています。 | Die Anwohner sind gegen den neuen Plan. | The residents are against the new plan.
+宿泊 | しゅくはく | noun | Übernachtung | overnight stay | اقامت شبانه | ホテルの宿泊を二日予約しました。 | Ich habe zwei Übernachtungen im Hotel gebucht. | I booked two nights at the hotel.
+側 | がわ | noun | Seite | side | طرف, سمت | 郵便局は道の向こう側にあります。 | Die Post ist auf der anderen Straßenseite. | The post office is on the other side of the road.
+設計 | せっけい | noun | Entwurf, Planung | design, planning | طراحی | 父は自分で家の設計をしました。 | Mein Vater hat das Haus selbst entworfen. | My father designed the house himself.
+故郷 | こきょう | noun | Heimat, Heimatort | hometown | زادگاه | 十年ぶりに故郷へ帰りました。 | Ich bin nach zehn Jahren in meine Heimat zurückgekehrt. | I returned to my hometown after ten years.
+通り | とおり | noun | Straße | street | خیابان | この通りには古い店が並んでいます。 | An dieser Straße reihen sich alte Geschäfte. | Old shops line this street.
+小屋 | こや | noun | Hütte, Schuppen | hut, shed | کلبه | 庭に犬の小屋を作りました。 | Ich habe im Garten eine Hundehütte gebaut. | I made a dog house in the garden.
+中央 | ちゅうおう | noun | Mitte, Zentrum | centre, middle | مرکز, وسط | 部屋の中央に大きいテーブルがあります。 | In der Mitte des Zimmers steht ein großer Tisch. | There is a big table in the middle of the room.
+帰宅 | きたく | noun | Heimkehr, Heimweg | returning home | برگشتن به خانه | 毎晩八時ごろに帰宅します。 | Ich komme jeden Abend gegen acht nach Hause. | I get home around eight every evening.
+谷 | たに | noun | Tal | valley | دره | 深い谷に長い橋がかかっています。 | Über das tiefe Tal führt eine lange Brücke. | A long bridge spans the deep valley.
+建設 | けんせつ | noun | Bau, Errichtung | construction | ساخت‌وساز | 駅前にビルを建設しています。 | Vor dem Bahnhof wird ein Gebäude errichtet. | A building is being constructed in front of the station.
+どこか | どこか | pron | irgendwo | somewhere | جایی | どこか静かな所で休みたいです。 | Ich möchte mich irgendwo ausruhen, wo es ruhig ist. | I want to rest somewhere quiet.
+都市 | とし | noun | Stadt | city | شهر | 東京は世界でも大きい都市です。 | Tokio ist auch weltweit eine große Stadt. | Tokyo is a big city even by world standards.
+端 | はし | noun | Rand, Ende | edge, end | لبه, کنار | コップを机の端に置かないでください。 | Stellen Sie das Glas bitte nicht an den Tischrand. | Please do not put the glass at the edge of the desk.
+一家 | いっか | noun | ganze Familie, Haushalt | family, household | خانواده | 隣の一家は先月引っ越しました。 | Die Familie von nebenan ist letzten Monat umgezogen. | The family next door moved last month.
+位置 | いち | noun | Lage, Position | position, location | موقعیت, جایگاه | 地図でホテルの位置を調べます。 | Ich suche auf der Karte die Lage des Hotels. | I check the location of the hotel on the map.
+丘 | おか | noun | Hügel | hill | تپه | 丘の上から町がよく見えます。 | Vom Hügel aus sieht man die Stadt gut. | You can see the town well from the hill.
+街 | まち | noun | Stadtviertel, Innenstadt | town, city streets | شهر, محله | 夜の街はとても明るいです。 | Die Stadt ist nachts sehr hell. | The city is very bright at night.
+暮らし | くらし | noun | Leben, Lebensweise | life, living | زندگی | 一人の暮らしにもう慣れました。 | Ich habe mich schon an das Leben allein gewöhnt. | I have got used to living alone.
+境 | さかい | noun | Grenze | boundary, border | مرز | この川が二つの町の境です。 | Dieser Fluss ist die Grenze zwischen den beiden Städten. | This river is the boundary between the two towns.
+城 | しろ | noun | Burg, Schloss | castle | قلعه, کاخ | 休みの日に古い城を見に行きました。 | An einem freien Tag habe ich eine alte Burg besichtigt. | On my day off I went to see an old castle.
+周囲 | しゅうい | noun | Umgebung, Umkreis | surroundings | اطراف, پیرامون | 家の周囲には木がたくさんあります。 | Rund um das Haus stehen viele Bäume. | There are many trees around the house.
+土地 | とち | noun | Grundstück, Boden | land | زمین | この辺は土地がとても高いです。 | In dieser Gegend ist Bauland sehr teuer. | Land is very expensive around here.
+前進 | ぜんしん | noun | Vorwärtsbewegung, Fortschritt | advance, progress | پیشروی, پیشرفت | 車は少しずつ前進しました。 | Das Auto fuhr langsam vorwärts. | The car moved forward little by little.
+奥 | おく | noun | hinterer Teil, Inneres | back, far end | ته, عمق | はさみは引き出しの奥にあります。 | Die Schere liegt hinten in der Schublade. | The scissors are at the back of the drawer.
+局 | きょく | noun | Amt, Büro, Sender | bureau, office | اداره | 荷物は局の窓口で受け取ります。 | Das Paket holt man am Schalter des Amtes ab. | You pick up the parcel at the office counter.
+あちこち | あちこち | adv | hier und da, überall | here and there | این‌ور و آن‌ور | かぎをあちこち探しました。 | Ich habe den Schlüssel überall gesucht. | I looked everywhere for the key.
+都会 | とかい | noun | Großstadt | big city | شهر بزرگ | 都会の生活は便利ですが、忙しいです。 | Das Leben in der Großstadt ist bequem, aber hektisch. | City life is convenient but busy.
+横切る | よこぎる | verb | überqueren | to cross | رد شدن از عرض | 黒い猫が道を横切りました。 | Eine schwarze Katze lief über die Straße. | A black cat crossed the road.
+畑 | はたけ | noun | Acker, Feld | field (for crops) | کشتزار, مزرعه | 祖母は畑で野菜を作っています。 | Meine Oma baut auf dem Feld Gemüse an. | My grandmother grows vegetables in the field.

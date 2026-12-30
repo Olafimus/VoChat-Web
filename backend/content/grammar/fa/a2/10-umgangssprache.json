@@ -1,0 +1,28 @@
+{"id":"umgangssprache","topic":"word",
+"title":{"de":"Umgangssprache und Schriftsprache","en":"Colloquial and written Persian"},
+"summary":{"de":"Du verstehst die gesprochene Form, die du in Teheran wirklich hörst.","en":"You understand the spoken forms you actually hear in Tehran."},
+"blocks":[
+{"type":"text","text":{"de":"Persisch hat eine **Schriftsprache** und eine **Umgangssprache**. Gesprochen werden viele Wörter verkürzt. Beim Schreiben von Nachrichten an Freunde schreibt man oft so, wie man spricht; in Briefen und Büchern nicht.","en":"Persian has a **written** and a **colloquial** register. Many words are shortened in speech. In messages to friends people often write as they speak; in letters and books they do not."}},
+{"type":"table","head":[{"de":"Schrift","en":"Written"},{"de":"gesprochen","en":"Spoken"},{"de":"Umschrift","en":"Romanization"},{"de":"Bedeutung","en":"Meaning"}],"rows":[["می‌خواهم","می‌خوام","mixām",{"de":"ich will","en":"I want"}],["می‌روم","می‌رم","miram",{"de":"ich gehe","en":"I go"}],["می‌گویم","می‌گم","migam",{"de":"ich sage","en":"I say"}],["می‌توانم","می‌تونم","mitunam",{"de":"ich kann","en":"I can"}],["خانه","خونه","xune",{"de":"Haus","en":"house"}],["نان","نون","nun",{"de":"Brot","en":"bread"}],["یک","یه","ye",{"de":"ein","en":"a"}]]},
+{"type":"text","text":{"de":"Außerdem wird **است** zu **ـه** (خوبه = خوب است), **را** zu **ـو** oder رو (کتابو = کتاب را) und **ـند** zu **ـن** (می‌رن = می‌روند). می‌رود wird zu **می‌ره**.","en":"Also **است** becomes **ـه** (خوبه = خوب است), **را** becomes **ـو** or رو (کتابو = کتاب را) and **ـند** becomes **ـن** (می‌رن = می‌روند). می‌رود becomes **می‌ره**."}},
+{"type":"examples","items":[
+{"text":"**می‌خوام** برم **خونه**.","reading":"mixām beram xune","de":"Ich will nach Hause.","en":"I want to go home."},
+{"text":"این خیلی **خوبه**.","reading":"in xeyli xube","de":"Das ist sehr gut.","en":"This is very good."},
+{"text":"کتابو **بده** به من.","reading":"ketābo bede be man","de":"Gib mir das Buch.","en":"Give me the book."},
+{"text":"کجا **می‌ری**؟","reading":"kojā miri?","de":"Wohin gehst du?","en":"Where are you going?"},
+{"text":"**نمی‌دونم**.","reading":"nemidunam","de":"Ich weiß nicht.","en":"I don't know."}]},
+{"type":"tip","text":{"de":"In Aufsätzen, Mails an Ämter und Bewerbungen immer die Schriftsprache benutzen. Zum Verstehen von Filmen brauchst du beides.","en":"Use written Persian in essays, official emails and applications. To understand films you need both."}}
+],
+"exercises":[
+{"type":"choice","q":{"de":"Schriftsprachlich für «می‌خوام» ist ___.","en":"The written form of «می‌خوام» is ___."},"options":["می‌خواهد","می‌خوانم","می‌خواهم","می‌خورم"],"answer":2,"tr":{"de":"Was ist die Schriftform von می‌خوام?","en":"What is the written form of می‌خوام?"}},
+{"type":"choice","q":{"de":"«خونه» bedeutet ___.","en":"«خونه» means ___."},"options":[{"de":"Blut","en":"blood"},{"de":"Haus","en":"house"},{"de":"Buch","en":"book"},{"de":"Brot","en":"bread"}],"answer":1,"tr":{"de":"Gesprochene Form von خانه","en":"Spoken form of خانه"},"why":{"de":"خونه = خانه.","en":"خونه = خانه."}},
+{"type":"choice","q":{"de":"«خوبه» heißt in der Schriftsprache ___.","en":"In written Persian «خوبه» is ___."},"options":["خوبی","خوب را","خوب‌ها","خوب است"],"answer":3,"tr":{"de":"Schriftform von خوبه","en":"Written form of خوبه"}},
+{"type":"choice","q":{"de":"«کتابو بده» heißt schriftsprachlich ___.","en":"In written Persian «کتابو بده» is ___."},"options":["کتاب تو بده","کتاب را بده","کتابی بده","کتابش بده"],"answer":1,"tr":{"de":"Gib das Buch.","en":"Give the book."},"why":{"de":"ـو steht für را.","en":"ـو stands for را."}},
+{"type":"choice","q":{"de":"«آنها می‌رن» ist gesprochen für ___.","en":"«آنها می‌رن» is the spoken form of ___."},"options":["آنها می‌روند","آنها می‌رود","آنها رفتند","آنها می‌روم"],"answer":0,"tr":{"de":"Sie gehen.","en":"They are going."}},
+{"type":"choice","q":{"de":"«یه چای» heißt schriftsprachlich ___.","en":"In written Persian «یه چای» is ___."},"options":["چای من","این چای","چای‌ها","یک چای"],"answer":3,"tr":{"de":"ein Tee","en":"a tea"}},
+{"type":"choice","q":{"de":"In einer Bewerbung schreibt man ___.","en":"In a job application you write ___."},"options":["می‌خواهم","می‌خوام","خونه","می‌رم"],"answer":0,"tr":{"de":"Welche Form ist angemessen?","en":"Which form is appropriate?"}},
+{"type":"type","q":{"de":"Gesprochen für «می‌روم»: ___","en":"Spoken form of «می‌روم»: ___"},"answers":["می‌رم","میرم","می رم"],"tr":{"de":"ich gehe (umgangssprachlich)","en":"I go (colloquial)"}},
+{"type":"type","q":{"de":"Schriftsprachlich für «نون»: ___","en":"Written form of «نون»: ___"},"answers":["نان"],"tr":{"de":"Brot (Schriftform)","en":"bread (written form)"}},
+{"type":"order","parts":["من","می‌خوام","برم","خونه"],"tr":{"de":"Ich will nach Hause. (umgangssprachlich)","en":"I want to go home. (colloquial)"}},
+{"type":"order","parts":["این","غذا","خیلی","خوشمزه‌ست"],"tr":{"de":"Dieses Essen ist sehr lecker. (umgangssprachlich)","en":"This food is very tasty. (colloquial)"}}
+]}

@@ -1,0 +1,50 @@
+title: Reisen und Urlaub | Travel and holidays | سفر و تعطیلات
+description: Du kannst eine Reise planen und von Ausflügen und Urlaubserlebnissen erzählen. | You can plan a trip and talk about excursions and holiday experiences. | شما می‌توانید برای سفر برنامه بریزید و از گردش‌ها و خاطرات تعطیلات تعریف کنید.
+== sentences
+休暇にヨーロッパを観光するつもりです。 | Im Urlaub will ich mir Europa ansehen. | On my holiday I plan to go sightseeing in Europe.
+海外へ行く前にパスポートを調べます。 | Vor einer Auslandsreise prüfe ich meinen Pass. | I check my passport before going abroad.
+湾の岸から大きい船を眺めました。 | Vom Ufer der Bucht aus habe ich große Schiffe betrachtet. | I watched big ships from the shore of the bay.
+キャンプではテントの前で休憩しました。 | Beim Camping haben wir vor dem Zelt Pause gemacht. | While camping we took a break in front of the tent.
+日本の土産を家族に買いました。 | Ich habe meiner Familie Mitbringsel aus Japan gekauft. | I bought souvenirs from Japan for my family.
+雨のため、登山は来週に延期しました。 | Wegen Regens haben wir die Bergtour auf nächste Woche verschoben. | Because of rain we postponed the climb to next week.
+== words
+旅 | たび | noun | Reise | journey, trip | سفر | 一人で旅をするのが好きです。 | Ich reise gern allein. | I like travelling alone.
+船 | ふね | noun | Schiff | ship | کشتی | 島へは船で二時間かかります。 | Zur Insel braucht man mit dem Schiff zwei Stunden. | It takes two hours by ship to the island.
+ハイキング | ハイキング | noun | Wanderung | hike, hiking | پیاده‌روی در طبیعت | 天気がいいので、ハイキングに行きましょう。 | Das Wetter ist schön, lass uns wandern gehen. | The weather is nice, so let's go hiking.
+両替 | りょうがえ | noun | Geldwechsel | money exchange | تبدیل پول, صرافی | 空港で円に両替しました。 | Ich habe am Flughafen Geld in Yen gewechselt. | I changed money into yen at the airport.
+滞在 | たいざい | noun | Aufenthalt | stay | اقامت | 京都には三日間滞在します。 | Ich bleibe drei Tage in Kyoto. | I am staying in Kyoto for three days.
+飛ばす | とばす | verb | fliegen lassen | to fly, to let fly | پرواز دادن | 子供たちが海で紙の飛行機を飛ばしています。 | Die Kinder lassen am Meer Papierflieger fliegen. | The children are flying paper planes by the sea.
+トンネル | トンネル | noun | Tunnel | tunnel | تونل | 長いトンネルを出ると、海が見えました。 | Nach dem langen Tunnel sah man das Meer. | Coming out of the long tunnel, we saw the sea.
+見送り | みおくり | noun | Verabschiedung | seeing someone off | بدرقه | 友達が空港まで見送りに来ました。 | Meine Freunde kamen zum Flughafen, um mich zu verabschieden. | My friends came to the airport to see me off.
+日本 | にほん | name | Japan | Japan | ژاپن | いつか日本へ行ってみたいです。 | Irgendwann möchte ich einmal nach Japan reisen. | I want to visit Japan someday.
+眺め | ながめ | noun | Aussicht | view | چشم‌انداز, منظره | 部屋からの眺めがすばらしいです。 | Die Aussicht vom Zimmer ist wunderbar. | The view from the room is wonderful.
+ヨット | ヨット | noun | Segelboot, Jacht | yacht, sailing boat | قایق بادبانی | 白いヨットが沖を走っています。 | Ein weißes Segelboot fährt weit draußen. | A white yacht is sailing offshore.
+冒険 | ぼうけん | noun | Abenteuer | adventure | ماجراجویی | 子供のころは冒険の本が大好きでした。 | Als Kind habe ich Abenteuerbücher geliebt. | As a child I loved adventure books.
+国境 | こっきょう | noun | Staatsgrenze | national border | مرز کشور | 列車で国境を越えました。 | Ich habe die Grenze mit dem Zug überquert. | I crossed the border by train.
+ピクニック | ピクニック | noun | Picknick | picnic | پیک‌نیک | 公園でピクニックをしませんか。 | Wollen wir im Park picknicken? | Shall we have a picnic in the park?
+飛行 | ひこう | noun | Flug | flight | پرواز | 東京までの飛行は十二時間です。 | Der Flug nach Tokio dauert zwölf Stunden. | The flight to Tokyo takes twelve hours.
+泉 | いずみ | noun | Quelle | spring, fountain | چشمه | 森の中にきれいな泉があります。 | Im Wald gibt es eine klare Quelle. | There is a beautiful spring in the forest.
+外出 | がいしゅつ | noun | Ausgehen | going out | بیرون رفتن | 午後は外出する予定です。 | Am Nachmittag will ich ausgehen. | I plan to go out this afternoon.
+ジェット機 | ジェットき | noun | Düsenflugzeug | jet plane | هواپیمای جت | ジェット機が高い空を飛んでいます。 | Ein Düsenflugzeug fliegt hoch am Himmel. | A jet is flying high in the sky.
+観光 | かんこう | noun | Tourismus, Besichtigung | sightseeing, tourism | گردشگری | この町は観光で有名です。 | Diese Stadt ist für den Tourismus bekannt. | This town is famous for tourism.
+岸 | きし | noun | Ufer, Küste | shore, bank | ساحل, کرانه | ボートはゆっくり岸に着きました。 | Das Boot legte langsam am Ufer an. | The boat slowly reached the shore.
+テント | テント | noun | Zelt | tent | چادر | 暗くなる前にテントを立てます。 | Wir bauen das Zelt auf, bevor es dunkel wird. | We pitch the tent before it gets dark.
+迎え | むかえ | noun | Abholen, Empfang | meeting someone, pick-up | استقبال | 父が駅まで迎えに来てくれました。 | Mein Vater hat mich am Bahnhof abgeholt. | My father came to meet me at the station.
+海外 | かいがい | noun | Ausland | overseas | خارج از کشور | 来年は海外で働きたいです。 | Nächstes Jahr möchte ich im Ausland arbeiten. | Next year I want to work abroad.
+ロケット | ロケット | noun | Rakete | rocket | موشک | 今朝、ロケットが打ち上げられました。 | Heute früh wurde eine Rakete gestartet. | A rocket was launched this morning.
+休憩 | きゅうけい | noun | Pause | break, rest | استراحت | 疲れたから、少し休憩しましょう。 | Ich bin müde, lass uns kurz Pause machen. | I am tired, so let's take a short break.
+パイロット | パイロット | noun | Pilot | pilot | خلبان | 兄は航空会社のパイロットです。 | Mein Bruder ist Pilot bei einer Fluggesellschaft. | My brother is an airline pilot.
+眺める | ながめる | verb | betrachten, in die Ferne schauen | to gaze at | تماشا کردن | 窓から山を眺めていました。 | Ich habe vom Fenster aus die Berge betrachtet. | I was gazing at the mountains from the window.
+入場 | にゅうじょう | noun | Eintritt, Einlass | admission, entry | ورود | この公園の入場は無料です。 | Der Eintritt in diesen Park ist kostenlos. | Admission to this park is free.
+沖 | おき | noun | offene See | offshore waters | دریای دور از ساحل | 沖には小さい島が見えます。 | Weit draußen sieht man eine kleine Insel. | A small island can be seen offshore.
+パスポート | パスポート | noun | Reisepass | passport | گذرنامه, پاسپورت | パスポートを忘れないでください。 | Vergessen Sie bitte den Pass nicht. | Please do not forget your passport.
+休暇 | きゅうか | noun | Urlaub | holiday, leave | مرخصی, تعطیلات | 八月に一週間の休暇を取ります。 | Im August nehme ich eine Woche Urlaub. | I am taking a week off in August.
+ボート | ボート | noun | Boot | boat | قایق | 公園の池でボートに乗りました。 | Wir sind auf dem Teich im Park Boot gefahren. | We rode a boat on the pond in the park.
+登山 | とざん | noun | Bergsteigen, Bergtour | mountain climbing | کوهنوردی | 夏は友達と登山を楽しみます。 | Im Sommer gehe ich gern mit Freunden bergsteigen. | In summer I enjoy mountain climbing with friends.
+航空 | こうくう | noun | Luftfahrt, Flugwesen | aviation | هوانوردی | 安い航空券を見つけました。 | Ich habe ein günstiges Flugticket gefunden. | I found a cheap plane ticket.
+延期 | えんき | noun | Verschiebung | postponement | به تعویق انداختن | 旅行は来月に延期になりました。 | Die Reise wurde auf nächsten Monat verschoben. | The trip was postponed to next month.
+湾 | わん | noun | Bucht | bay | خلیج | この町は静かな湾のそばにあります。 | Diese Stadt liegt an einer ruhigen Bucht. | This town is beside a calm bay.
+土産 | みやげ | noun | Mitbringsel, Souvenir | souvenir | سوغاتی | 旅行の土産にお茶をもらいました。 | Ich habe Tee als Reisemitbringsel bekommen. | I got tea as a souvenir from the trip.
+キャンプ | キャンプ | noun | Camping, Zeltlager | camping | اردو, کمپ | 週末は川の近くでキャンプします。 | Am Wochenende zelten wir nahe am Fluss. | At the weekend we are camping near the river.
+ヨーロッパ | ヨーロッパ | name | Europa | Europe | اروپا | 姉はヨーロッパに留学しています。 | Meine ältere Schwester studiert in Europa. | My older sister is studying in Europe.
+飛び出す | とびだす | verb | hinausspringen, herausstürmen | to dash out | بیرون پریدن | 子供が急に道に飛び出しました。 | Ein Kind lief plötzlich auf die Straße. | A child suddenly dashed into the road.

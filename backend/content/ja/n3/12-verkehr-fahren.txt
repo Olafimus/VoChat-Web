@@ -1,0 +1,53 @@
+title: Verkehr und Straßenverkehr | Transport and road traffic | حمل‌ونقل و ترافیک
+description: Du kannst über Autofahren, Bahnreisen und die Lage im Verkehr sprechen. | You can talk about driving, train travel and traffic conditions. | شما می‌توانید درباره‌ی رانندگی، سفر با قطار و وضعیت ترافیک صحبت کنید.
+grammar: adj.ba
+== sentences
+道路が込んでいなければ、ドライブは楽しいです。 | Wenn die Straßen nicht voll sind, macht eine Spazierfahrt Spaß. | If the roads are not crowded, a drive is fun.
+渋滞がひどければ、列車で移動します。 | Wenn der Stau schlimm ist, fahre ich mit dem Zug. | If the traffic jam is bad, I travel by train.
+速度が速ければ、ブレーキも大切です。 | Wenn die Geschwindigkeit hoch ist, sind auch die Bremsen wichtig. | If the speed is high, the brakes matter too.
+信号で止まっていたトラックに追い付きました。 | Ich habe den Lkw eingeholt, der an der Ampel stand. | I caught up with the truck stopped at the lights.
+ホームは乗客でいっぱいでした。 | Der Bahnsteig war voller Fahrgäste. | The platform was full of passengers.
+次の停留所でお年寄りを降ろします。 | An der nächsten Haltestelle lasse ich die älteren Leute aussteigen. | I will let the elderly people off at the next stop.
+== words
+ドライブ | ドライブ | noun | Spazierfahrt | drive | ماشین‌سواری | 日曜日に海までドライブをしました。 | Am Sonntag habe ich eine Spazierfahrt ans Meer gemacht. | On Sunday I went for a drive to the sea.
+到着 | とうちゃく | noun | Ankunft | arrival | رسیدن, ورود | 飛行機の到着が一時間遅れました。 | Die Ankunft des Flugzeugs verzögerte sich um eine Stunde. | The plane's arrival was delayed by an hour.
+エンジン | エンジン | noun | Motor | engine | موتور | 寒い朝はエンジンがかかりません。 | An kalten Morgen springt der Motor nicht an. | The engine will not start on cold mornings.
+通学 | つうがく | noun | Schulweg | commuting to school | رفت‌وآمد به مدرسه | 妹は自転車で通学しています。 | Meine kleine Schwester fährt mit dem Rad zur Schule. | My little sister cycles to school.
+追う | おう | verb | verfolgen, nachjagen | to chase | دنبال کردن | 警察は黒い車を追いました。 | Die Polizei verfolgte das schwarze Auto. | The police chased the black car.
+座席 | ざせき | noun | Sitzplatz | seat | صندلی | 窓のそばの座席を予約しました。 | Ich habe einen Sitzplatz am Fenster reserviert. | I reserved a window seat.
+渋滞 | じゅうたい | noun | Stau | traffic jam | راه‌بندان, ترافیک | 事故のため、長い渋滞になりました。 | Wegen eines Unfalls entstand ein langer Stau. | The accident caused a long traffic jam.
+越える | こえる | verb | überqueren, hinübergehen | to go over, to cross | گذشتن از | 電車は山を越えて海の町へ行きます。 | Der Zug fährt über die Berge in die Stadt am Meer. | The train goes over the mountains to the seaside town.
+トラック | トラック | noun | Lastwagen | truck | کامیون | 大きいトラックが店の前に止まっています。 | Ein großer Lastwagen steht vor dem Laden. | A big truck is parked in front of the shop.
+鉄道 | てつどう | noun | Eisenbahn | railway | راه‌آهن | この町にはまだ鉄道がありません。 | In dieser Stadt gibt es noch keine Eisenbahn. | This town does not have a railway yet.
+転ぶ | ころぶ | verb | hinfallen | to fall down | زمین خوردن | 雪の道で転んでしまいました。 | Ich bin auf der verschneiten Straße hingefallen. | I fell on the snowy road.
+行き | いき | noun | Richtung nach …, Hinweg | bound for, the way there | مقصد, رفت | 東京行きのバスは九時に出ます。 | Der Bus nach Tokio fährt um neun ab. | The bus for Tokyo leaves at nine.
+ブレーキ | ブレーキ | noun | Bremse | brake | ترمز | 危ないと思ってブレーキをかけました。 | Ich sah die Gefahr und habe gebremst. | I sensed danger and hit the brakes.
+列 | れつ | noun | Schlange, Reihe | line, queue | صف | 切符を買う人が長い列を作っています。 | Die Leute, die Fahrkarten kaufen, bilden eine lange Schlange. | People buying tickets form a long queue.
+高速 | こうそく | noun | hohe Geschwindigkeit, Schnellstraße | high speed, expressway | سرعت بالا, بزرگراه | 高速を使えば二時間で着きます。 | Über die Schnellstraße ist man in zwei Stunden da. | Using the expressway, you get there in two hours.
+経由 | けいゆ | noun | über, via | via | از طریق, از مسیر | この飛行機はドバイ経由でテヘランへ行きます。 | Dieses Flugzeug fliegt über Dubai nach Teheran. | This plane goes to Tehran via Dubai.
+乗せる | のせる | verb | mitnehmen, einsteigen lassen | to give a ride | سوار کردن | 駅まで車に乗せてくれませんか。 | Könnten Sie mich im Auto bis zum Bahnhof mitnehmen? | Could you give me a ride to the station?
+衝突 | しょうとつ | noun | Zusammenstoß | collision | تصادف | 二台の車が交差点で衝突しました。 | Zwei Autos sind an der Kreuzung zusammengestoßen. | Two cars collided at the intersection.
+列車 | れっしゃ | noun | Zug | train | قطار | 雪のため、列車が止まりました。 | Wegen des Schnees blieb der Zug stehen. | The train stopped because of the snow.
+カー | カー | noun | Auto, Wagen | car | ماشین, خودرو | 旅行の間はレンタルカーを使いました。 | Während der Reise habe ich einen Mietwagen benutzt. | I used a rental car during the trip.
+通り過ぎる | とおりすぎる | verb | vorbeifahren | to pass by | رد شدن | 寝ていて、降りる駅を通り過ぎました。 | Ich habe geschlafen und bin an meinem Bahnhof vorbeigefahren. | I fell asleep and went past my station.
+下り | くだり | noun | Zug stadtauswärts, Abwärtsfahrt | outbound, downward | مسیر خروج از شهر, سرازیری | 次の下りの電車は三番線です。 | Der nächste Zug stadtauswärts fährt von Gleis drei. | The next outbound train is on track three.
+バン | バン | noun | Lieferwagen, Kleinbus | van | ون | 友達のバンで荷物を運びました。 | Wir haben das Gepäck im Lieferwagen eines Freundes transportiert. | We moved the luggage in a friend's van.
+急速 | きゅうそく | adj | rasch, rapide | rapid | سریع, پرشتاب | この町は急速に大きくなりました。 | Diese Stadt ist rasch gewachsen. | This town grew rapidly.
+乗客 | じょうきゃく | noun | Fahrgast | passenger | مسافر | 乗客はみんな無事でした。 | Alle Fahrgäste blieben unverletzt. | All the passengers were safe.
+轢く | ひく | verb | überfahren | to run over | زیر گرفتن | もう少しで猫を轢くところでした。 | Beinahe hätte ich eine Katze überfahren. | I nearly ran over a cat.
+人込み | ひとごみ | noun | Menschenmenge, Gedränge | crowd | شلوغی, ازدحام | 人込みの中で友達を見失いました。 | Ich habe meinen Freund im Gedränge aus den Augen verloren. | I lost sight of my friend in the crowd.
+通行 | つうこう | noun | Durchfahrt, Verkehr | passage, traffic | عبور و مرور | 工事のため、この道は通行できません。 | Wegen Bauarbeiten ist diese Straße gesperrt. | This road is closed due to construction.
+方向 | ほうこう | noun | Richtung | direction | جهت, سمت | 駅はどの方向ですか。 | In welcher Richtung ist der Bahnhof? | Which direction is the station?
+停留所 | ていりゅうじょ | noun | Haltestelle | stop | ایستگاه | 停留所でバスを二十分待ちました。 | Ich habe an der Haltestelle zwanzig Minuten auf den Bus gewartet. | I waited twenty minutes for the bus at the stop.
+速度 | そくど | noun | Geschwindigkeit | speed | سرعت | 学校の近くでは速度を落としてください。 | Bitte fahren Sie in der Nähe der Schule langsamer. | Please slow down near the school.
+越す | こす | verb | hinübergehen, übersteigen | to cross, to exceed | گذشتن از | この道は山を越して隣の村に続きます。 | Dieser Weg führt über den Berg ins Nachbardorf. | This road crosses the mountain to the next village.
+ホーム | ホーム | noun | Bahnsteig | platform | سکوی قطار | 三番ホームで待っています。 | Ich warte an Bahnsteig drei. | I am waiting on platform three.
+発車 | はっしゃ | noun | Abfahrt | departure | حرکت | まもなく列車が発車します。 | Der Zug fährt in Kürze ab. | The train will depart shortly.
+道路 | どうろ | noun | Straße | road | جاده | 新しい道路ができて便利になりました。 | Durch die neue Straße ist es praktischer geworden. | The new road has made things more convenient.
+降ろす | おろす | verb | absetzen, ausladen | to drop off, to unload | پیاده کردن, پایین آوردن | 次の角で降ろしてください。 | Bitte setzen Sie mich an der nächsten Ecke ab. | Please drop me off at the next corner.
+通過 | つうか | noun | Durchfahrt | passing through | عبور | この駅は急行が通過します。 | Der Eilzug fährt durch diesen Bahnhof durch. | The express passes through this station.
+信号 | しんごう | noun | Ampel, Signal | traffic light, signal | چراغ راهنما | 信号が赤の時は止まります。 | Bei roter Ampel hält man an. | You stop when the light is red.
+追い付く | おいつく | verb | einholen | to catch up | رسیدن به | 走れば、みんなに追い付くでしょう。 | Wenn du läufst, holst du die anderen wohl ein. | If you run, you will probably catch up with everyone.
+運 | うん | noun | Glück, Schicksal | luck | شانس | 運がよくて、座ることができました。 | Ich hatte Glück und konnte mich setzen. | I was lucky and got a seat.
+駐車 | ちゅうしゃ | noun | Parken | parking | پارک کردن | ここは駐車してはいけません。 | Hier darf man nicht parken. | You must not park here.
+移動 | いどう | noun | Fortbewegung, Ortswechsel | movement, travel | جابه‌جایی | 市内の移動には地下鉄が便利です。 | Für Wege in der Stadt ist die U-Bahn praktisch. | The subway is handy for getting around the city.

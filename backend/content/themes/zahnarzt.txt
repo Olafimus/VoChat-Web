@@ -1,0 +1,37 @@
+group: gesundheit
+title: Zähne und Zahnarzt | Teeth and the dentist | دندان و دندان‌پزشک
+description: Vom Zähneputzen bis zur Füllung. | From brushing your teeth to getting a filling. | از مسواک زدن تا پر کردن دندان.
+langs: de, en, fa, ja
+== words
+Zahnarzt | m | A2 | dentist | A2 | دندان‌پزشک | dandānpezešk | A2 | 歯医者 | はいしゃ | N5
+Zahn | m | A1 | tooth | A2 | دندان | dandān | A1 | 歯 | は | N5
+Zahnfleisch | n | B1 | gums | B2 | لثه | lase | B2 | 歯茎 | はぐき | N1
+Zahnschmerzen | pl | A2 | toothache | A2 | دندان‌درد | dandāndard | A2 | 歯痛 | しつう | N1
+Zähne putzen | expr | A1 | brush one's teeth | A1 | مسواک زدن | mesvāk zadan | A1 | 歯を磨く | はをみがく | N4
+Zahnbürste | f | A2 | toothbrush | A2 | مسواک | mesvāk | A2 | 歯ブラシ | はブラシ | N3
+Zahnpasta | f | A2 | toothpaste | A2 | خمیردندان | xamirdandān | A2 | 歯磨き粉 | はみがきこ | N2
+Zahnseide | f | B2 | dental floss | B2 | نخ دندان | nax-e dandān | B2 | デンタルフロス | デンタルフロス | N1
+den Mund ausspülen | expr | B2 | rinse one's mouth | B2 | دهان را شستن | dahān rā šostan | B1 | 口をゆすぐ | くちをゆすぐ | N1
+gurgeln | verb | C1 | gargle | C1 | غرغره کردن | ğarğare kardan | C1 | うがいする | うがいする | N2
+den Mund öffnen | expr | A2 | open one's mouth | A2 | دهان را باز کردن | dahān rā bāz kardan | A2 | 口を開ける | くちをあける | N5
+zubeißen | verb | B2 | bite down | B2 | گاز گرفتن | gāz gereftan | B1 | 噛む | かむ | N3
+kauen | verb | B1 | chew | B2 | جویدن | javidan | B2 | 咀嚼する | そしゃくする | N1
+Karies | f | B2 | tooth decay | C1 | پوسیدگی دندان | pusidegi-ye dandān | B2 | 虫歯 | むしば | N2
+Loch | n | A2 | cavity | B2 | حفره | hofre | C1 | 穴 | あな | N3
+Füllung | f | B2 | filling | B2 | پرکردگی | porkardegi | C1 | 詰め物 | つめもの | N1
+plombieren | verb | C1 | fill a tooth | C1 | دندان پر کردن | dandān por kardan | B1 | 歯を詰める | はをつめる | N1
+bohren | verb | B1 | drill | B1 | تراشیدن | tarāšidan | B2 | 削る | けずる | N1
+ziehen | verb | A2 | pull out | B1 | کشیدن | kešidan | A2 | 抜く | ぬく | N3
+Betäubung | f | C1 | local anesthetic | C1 | بی‌حسی | bihessi | B2 | 局所麻酔 | きょくしょますい | N1
+Wurzelbehandlung | f | C1 | root canal treatment | C1 | عصب‌کشی | asabkeši | B2 | 根管治療 | こんかんちりょう | N1
+Krone | f | B2 | crown | B2 | روکش دندان | rukeš-e dandān | B2 | 被せ物 | かぶせもの | N1
+Zahnspange | f | B2 | braces | B2 | ارتودنسی | ortodonsi | B2 | 歯列矯正 | しれつきょうせい | N1
+Gebiss | n | C1 | dentures | B2 | دندان مصنوعی | dandān-e masnu'i | B1 | 入れ歯 | いれば | N1
+Weisheitszahn | m | B2 | wisdom tooth | B2 | دندان عقل | dandān-e aql | B1 | 親知らず | おやしらず | N1
+Milchzahn | m | B2 | baby tooth | B2 | دندان شیری | dandān-e širi | B2 | 乳歯 | にゅうし | N1
+Zahnstein | m | C1 | tartar | C1 | جرم دندان | jerm-e dandān | B2 | 歯石 | しせき | N1
+Zahnreinigung | f | B2 | teeth cleaning | B2 | جرم‌گیری | jermgiri | B2 | 歯のクリーニング | はのクリーニング | N2
+Kontrolle | f | B1 | check-up | B1 | معاینه | mo'āyene | B1 | 定期検診 | ていきけんしん | N1
+empfindlich | adj | B1 | sensitive | B2 | حساس | hassās | B1 | しみる | しみる | N2
+abbrechen | verb | B1 | break off | B2 | لب‌پر شدن | labpar šodan | C1 | 欠ける | かける | N2
+Zahnlücke | f | B2 | gap between teeth | C1 | فاصله بین دندان‌ها | fāsele-ye beyn-e dandānhā | B2 | 歯の隙間 | はのすきま | N1

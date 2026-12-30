@@ -1,0 +1,31 @@
+{
+"id":"plusquamperfekt","topic":"tense",
+"title":{"de":"Plusquamperfekt: رفته بودم","en":"Past perfect: رفته بودم"},
+"summary":{"de":"Du kannst sagen, was vor einem anderen Ereignis schon passiert war.","en":"You can say what had already happened before another event."},
+"blocks":[
+{"type":"text","text":{"de":"Das Plusquamperfekt beschreibt, was **vor** einem anderen Zeitpunkt in der Vergangenheit schon geschehen war. Man bildet es aus dem Partizip (Vergangenheitsstamm + ـه) und der Vergangenheit von **بودن** (sein): رفته بودم „ich war gegangen“.","en":"The past perfect describes what had already happened **before** another point in the past. It is made of the past participle (past stem + ـه) and the past tense of **بودن** (to be): رفته بودم “I had gone”."}},
+{"type":"table","head":[{"de":"Person","en":"Person"},{"de":"Form","en":"Form"},{"de":"verneint","en":"negative"}],"rows":[["من","رفته بودم","نرفته بودم"],["تو","رفته بودی","نرفته بودی"],["او","رفته بود","نرفته بود"],["ما","رفته بودیم","نرفته بودیم"],["شما","رفته بودید","نرفته بودید"],["آن‌ها","رفته بودند","نرفته بودند"]]},
+{"type":"examples","items":[
+{"text":"وقتی رسیدم، قطار **رفته بود**.","reading":"vaqti residam, qatār rafte bud","de":"Als ich ankam, war der Zug schon weg.","en":"When I arrived, the train had left."},
+{"text":"من قبلاً این فیلم را **دیده بودم**.","reading":"man qablan in film rā dide budam","de":"Ich hatte diesen Film schon vorher gesehen.","en":"I had seen this film before."},
+{"text":"او هنوز صبحانه **نخورده بود**.","reading":"u hanuz sobhāne naxorde bud","de":"Er hatte noch nicht gefrühstückt.","en":"He had not eaten breakfast yet."},
+{"text":"مهمان‌ها زود **آمده بودند**.","reading":"mehmānhā zud āmade budand","de":"Die Gäste waren früh gekommen.","en":"The guests had come early."},
+{"text":"کلیدم را در خانه **جا گذاشته بودم**.","reading":"kelidam rā dar xāne jā gozāšte budam","de":"Ich hatte meinen Schlüssel zu Hause liegen lassen.","en":"I had left my key at home."}
+]},
+{"type":"text","text":{"de":"Bei zusammengesetzten Verben bleibt der erste Teil unverändert: **کار** کرده بودم, **جا** گذاشته بودم. Die Verneinung ـن kommt an das Partizip: کار **ن**کرده بودم.","en":"With compound verbs the first part stays unchanged: **کار** کرده بودم, **جا** گذاشته بودم. The negative ـن attaches to the participle: کار **ن**کرده بودم."}},
+{"type":"tip","text":{"de":"Verben der Körperhaltung bedeuten in dieser Form einen Zustand: نشسته بود heißt oft „er saß“, ایستاده بود „er stand“, خوابیده بود „er schlief“.","en":"With verbs of posture this form describes a state: نشسته بود often means “he was sitting”, ایستاده بود “he was standing”, خوابیده بود “he was asleep”."}}
+],
+"exercises":[
+{"type":"choice","q":"وقتی به سینما رسیدیم، فیلم شروع شده ___.","options":["باشد","بود","هست","می‌شود"],"answer":1,"tr":{"de":"Als wir im Kino ankamen, hatte der Film schon begonnen.","en":"When we got to the cinema, the film had started."}},
+{"type":"choice","q":"من قبل از آن هرگز برف ___.","options":["ندیده بودم","نمی‌بینم","ندیده باشم","نخواهم دید"],"answer":0,"tr":{"de":"Vorher hatte ich noch nie Schnee gesehen.","en":"I had never seen snow before that."}},
+{"type":"choice","q":"بچه‌ها خسته بودند، چون خوب ___.","options":["نخوابیده بودی","نخوابیده بودم","نخوابیده بودند"],"answer":2,"tr":{"de":"Die Kinder waren müde, weil sie nicht gut geschlafen hatten.","en":"The children were tired because they had not slept well."}},
+{"type":"choice","q":"ما بلیت را قبلاً ___ بودیم.","options":["خریدن","خریده","می‌خریم","بخر"],"answer":1,"tr":{"de":"Wir hatten die Karte schon vorher gekauft.","en":"We had bought the ticket in advance."},"why":{"de":"Partizip = خرید + ه","en":"Participle = خرید + ه"}},
+{"type":"choice","q":"گرسنه بودم، چون ناهار ___.","options":["خورده نبودم","خورده بودنم","می‌خوردم","نخورده بودم"],"answer":3,"tr":{"de":"Ich hatte Hunger, weil ich nicht zu Mittag gegessen hatte.","en":"I was hungry because I had not had lunch."}},
+{"type":"choice","q":"وقتی وارد شدم، پدربزرگم روی مبل ___.","options":["نشسته بود","خواهد نشست","بنشیند","نشستن بود"],"answer":0,"tr":{"de":"Als ich hereinkam, saß mein Großvater auf dem Sofa.","en":"When I came in, my grandfather was sitting on the sofa."}},
+{"type":"type","q":"او قبلاً به ایران ___ بود. (رفتن)","answers":["رفته"],"tr":{"de":"Er war schon früher in den Iran gereist.","en":"He had been to Iran before."}},
+{"type":"type","q":"من هنوز تکالیفم را ___ بودم. (نوشتن، منفی)","answers":["ننوشته"],"tr":{"de":"Ich hatte meine Hausaufgaben noch nicht geschrieben.","en":"I had not written my homework yet."}},
+{"type":"type","q":"تو به من ___ بودی که می‌آیی. (گفتن)","answers":["گفته"],"tr":{"de":"Du hattest mir gesagt, dass du kommst.","en":"You had told me you would come."}},
+{"type":"order","parts":["مغازه","هنوز","باز","نشده","بود"],"tr":{"de":"Der Laden hatte noch nicht geöffnet.","en":"The shop had not opened yet."}},
+{"type":"order","parts":["من","کیفم","را","فراموش","کرده","بودم"],"tr":{"de":"Ich hatte meine Tasche vergessen.","en":"I had forgotten my bag."}}
+]
+}

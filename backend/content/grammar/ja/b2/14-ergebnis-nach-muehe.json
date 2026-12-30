@@ -1,0 +1,27 @@
+{"id":"ergebnis-nach-muehe","topic":"form",
+"title":{"de":"Übermaß und Ausgang: ～あまり, ～末(に), ～あげく","en":"Excess and outcome: ～あまり, ～末(に), ～あげく"},
+"summary":{"de":"Du kannst sagen, was aus zu viel Gefühl oder nach langem Ringen herauskam.","en":"You can say what came of too much feeling or of a long struggle."},
+"blocks":[
+{"type":"text","text":{"de":"**～あまり** heißt „vor lauter …“: Ein Zuviel führt zu etwas Ungewöhnlichem. **～末(に)** heißt „nach langem …, schließlich“ (neutral). **～あげく** heißt „nach langem …, am Ende“ mit schlechtem oder ärgerlichem Ausgang.","en":"**～あまり** means 'out of too much …': an excess leads to something unusual. **～末(に)** means 'after much …, finally' (neutral). **～あげく** means 'after much …, in the end' with a bad or annoying result."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Verb","en":"Verb"},{"de":"Nomen","en":"Noun"}],"rows":[
+["～あまり","心配するあまり","心配のあまり"],
+["～末(に)","悩んだ末に","長い議論の末に"],
+["～あげく","悩んだあげく","口論のあげく"]]},
+{"type":"examples","items":[
+{"text":"緊張の**あまり**、言葉が出なかった。","reading":"きんちょうのあまり、ことばがでなかった。","de":"Vor lauter Nervosität brachte ich kein Wort heraus.","en":"I was so nervous that I could not speak."},
+{"text":"子どもを心配する**あまり**、母は眠れなかった。","reading":"こどもをしんぱいするあまり、はははねむれなかった。","de":"Vor lauter Sorge um das Kind konnte die Mutter nicht schlafen.","en":"Worrying so much about her child, the mother could not sleep."},
+{"text":"よく考えた**末に**、留学を決めた。","reading":"よくかんがえたすえに、りゅうがくをきめた。","de":"Nach reiflicher Überlegung entschied ich mich für das Auslandsstudium.","en":"After much thought I decided to study abroad."},
+{"text":"三時間も待たされた**あげく**、断られた。","reading":"さんじかんもまたされたあげく、ことわられた。","de":"Man ließ mich drei Stunden warten und lehnte dann ab.","en":"After being kept waiting three hours, I was turned down."},
+{"text":"さんざん迷った**あげく**、何も買わなかった。","reading":"さんざんまよったあげく、なにもかわなかった。","de":"Nach ewigem Hin und Her habe ich gar nichts gekauft.","en":"After dithering endlessly, I bought nothing at all."}]},
+{"type":"tip","text":{"de":"**あげく** passt gut zu さんざん und いろいろ. Am Satzanfang heißt **あまりの**～に: „wegen übergroßer …“, z. B. あまりの暑さに.","en":"**あげく** goes well with さんざん and いろいろ. **あまりの**～に means 'because of the sheer …', e.g. あまりの暑さに."}}],
+"exercises":[
+{"type":"choice","q":"うれしさの___、涙が出た。","options":["末","あまり","あげく","うえ"],"answer":1,"tr":{"de":"Vor lauter Freude kamen mir die Tränen.","en":"I was so happy that I cried."}},
+{"type":"choice","q":"何度も話し合った___、ようやく結論が出た。","options":["末に","あまり","ばかりに","せいで"],"answer":0,"tr":{"de":"Nach vielen Gesprächen kamen wir schließlich zu einem Ergebnis.","en":"After many discussions we finally reached a conclusion."},"why":{"de":"Neutraler bis guter Ausgang: 末に.","en":"Neutral or good outcome: 末に."}},
+{"type":"choice","q":"彼は借金を重ねた___、町から姿を消した。","options":["あまりの","反面","あげく","次第"],"answer":2,"tr":{"de":"Er häufte Schulden an und verschwand am Ende aus der Stadt.","en":"He piled up debts and in the end vanished from town."}},
+{"type":"choice","q":"あまり___寒さに、手が動かない。","options":["に","な","で","の"],"answer":3,"tr":{"de":"Bei dieser Eiseskälte kann ich die Hände nicht bewegen.","en":"It is so cold that my hands will not move."}},
+{"type":"choice","q":"健康を気にする___、何も食べられなくなった。","options":["末の","あまり","かわりに","ものの"],"answer":1,"tr":{"de":"Aus übertriebener Sorge um die Gesundheit kann er nichts mehr essen.","en":"He worries so much about health that he can no longer eat anything."}},
+{"type":"choice","q":"長い苦労の___、ついに店を持つことができた。","options":["あまり","せい","末","くせ"],"answer":2,"tr":{"de":"Nach langen Mühen konnte er endlich einen eigenen Laden eröffnen.","en":"After long hardship he was finally able to own a shop."}},
+{"type":"type","q":"驚きの___、声も出なかった。","answers":["あまり","余り"],"tr":{"de":"Vor Schreck blieb mir die Stimme weg.","en":"I was so surprised that I could not make a sound."}},
+{"type":"type","q":"いろいろ文句を言った___、彼は帰ってしまった。","answers":["あげく","挙句","挙げ句","揚げ句"],"tr":{"de":"Erst beschwerte er sich über alles, dann ging er einfach.","en":"After all sorts of complaints, he simply went home."}},
+{"type":"order","parts":["悩んだ","末に、","会社を","辞める","ことにした。"],"tr":{"de":"Nach langem Grübeln beschloss ich zu kündigen.","en":"After much agonising I decided to quit."}},
+{"type":"order","parts":["急ぐ","あまり、","財布を","家に","忘れた。"],"also":[[0,1,3,2,4]],"tr":{"de":"Vor lauter Eile habe ich das Portemonnaie zu Hause vergessen.","en":"In my great hurry I left my wallet at home."}}]}

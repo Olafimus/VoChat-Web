@@ -1,0 +1,31 @@
+{"id":"ba-hodo-nitsurete","topic":"form",
+"title":{"de":"Je …, desto …: ～ば～ほど und ～につれて","en":"The more …, the more …: ～ば～ほど and ～につれて"},
+"summary":{"de":"Du kannst beschreiben, wie sich zwei Dinge miteinander verändern.","en":"You can describe how two things change together."},
+"blocks":[
+{"type":"text","text":{"de":"**～ば～ほど** heißt **je …, desto …**. Man wiederholt dasselbe Wort: erst in der ば-Form, dann in der Grundform + ほど. Bei な-Adjektiven: 静かなら静かなほど.","en":"**～ば～ほど** means **the more …, the more …**. You repeat the same word: first in the ば-form, then in the plain form + ほど. With な-adjectives: 静かなら静かなほど."}},
+{"type":"table","head":[{"de":"Wortart","en":"Word type"},{"de":"Grundwort","en":"Base word"},"～ば～ほど"],"rows":[
+[{"de":"Verb, Gruppe 1","en":"verb, group 1"},"読む","読めば読むほど"],
+[{"de":"Verb, Gruppe 2","en":"verb, group 2"},"食べる","食べれば食べるほど"],
+["する","勉強する","勉強すれば勉強するほど"],
+[{"de":"い-Adjektiv","en":"い-adjective"},"安い","安ければ安いほど"],
+[{"de":"な-Adjektiv","en":"な-adjective"},"便利","便利なら便利なほど"]]},
+{"type":"text","text":{"de":"**につれて** heißt **in dem Maße, wie**. Es beschreibt eine Entwicklung über die Zeit: Beide Seiten ändern sich nach und nach. Davor steht ein Verb in der Wörterbuchform oder ein Nomen der Veränderung (成長).","en":"**につれて** means **as**. It describes a development over time in which both sides change gradually. It follows a dictionary-form verb or a noun of change (成長)."}},
+{"type":"examples","items":[
+{"text":"この本は読め**ば**読む**ほど**面白いです。","reading":"このほんはよめばよむほどおもしろいです。","de":"Je mehr man dieses Buch liest, desto interessanter wird es.","en":"The more you read this book, the more interesting it gets."},
+{"text":"部屋は広けれ**ば**広い**ほど**いいです。","reading":"へやはひろければひろいほどいいです。","de":"Je größer das Zimmer, desto besser.","en":"The bigger the room, the better."},
+{"text":"考え**れば**考える**ほど**分からなくなります。","reading":"かんがえればかんがえるほどわからなくなります。","de":"Je länger ich nachdenke, desto weniger verstehe ich es.","en":"The more I think, the less I understand."},
+{"text":"年を取る**につれて**、朝早く起きるようになりました。","reading":"としをとるにつれて、あさはやくおきるようになりました。","de":"Mit dem Alter stehe ich immer früher auf.","en":"As I get older, I have started getting up early."},
+{"text":"北へ行く**につれて**、寒くなります。","reading":"きたへいくにつれて、さむくなります。","de":"Je weiter man nach Norden kommt, desto kälter wird es.","en":"It gets colder as you go north."}]},
+{"type":"tip","text":{"de":"**につれて** steht nicht mit einem Willen oder einer Bitte im zweiten Teil. „Je früher, desto besser“ sagt man mit ば～ほど oder kurz: 早いほどいい.","en":"**につれて** is not used with an intention or request in the second half. „The sooner the better“ uses ば～ほど or simply 早いほどいい."}}],
+"exercises":[
+{"type":"choice","q":"練習すれば___ほど上手になります。","options":["して","する","した","しない"],"answer":1,"why":{"de":"Vor ほど steht die Grundform.","en":"The plain form comes before ほど."}},
+{"type":"choice","q":"値段は安___安いほどいいです。","options":["ければ","ければば","いなら","くて"],"answer":0,"why":{"de":"い-Adjektiv: ～ければ.","en":"い-adjective: ～ければ."}},
+{"type":"choice","q":"駅に近ければ近い___、家賃が高いです。","options":["まで","だけに","ほど","ばかり"],"answer":2},
+{"type":"choice","q":"町が発展する___、緑が少なくなりました。","options":["について","にとって","に対して","につれて"],"answer":3,"why":{"de":"Allmähliche Entwicklung.","en":"Gradual development."}},
+{"type":"choice","q":"この歌は聞けば___ほど好きになります。","options":["聞く","聞き","聞いた","聞こう"],"answer":0},
+{"type":"choice","q":"パソコンは便利___便利なほどいいです。","options":["ければ","ば","なら","くて"],"answer":2,"why":{"de":"な-Adjektiv: ～なら.","en":"な-adjective: ～なら."}},
+{"type":"type","q":"日本語は勉強すればする___面白いです。","answers":["ほど"],"tr":{"de":"Je mehr ich Japanisch lerne, desto interessanter wird es.","en":"The more I study Japanese, the more interesting it is."}},
+{"type":"type","q":"春になる___つれて、暖かくなります。","answers":["に"],"tr":{"de":"Je näher der Frühling rückt, desto wärmer wird es.","en":"It gets warmer as spring comes."}},
+{"type":"order","parts":["見れば","見るほど","きれいな","絵です"],"tr":{"de":"Ein Bild, das schöner wird, je länger man es ansieht.","en":"A picture that gets more beautiful the more you look at it."}},
+{"type":"order","parts":["子供が","成長する","につれて","服が小さくなります"],"tr":{"de":"Wenn Kinder wachsen, wird die Kleidung zu klein.","en":"As a child grows, the clothes get too small."}}
+]}

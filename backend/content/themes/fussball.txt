@@ -1,0 +1,39 @@
+group: hobbys
+title: Fußball | Football | فوتبال
+description: Spielen, anfeuern und über das Spiel reden: vom Anstoß bis zum Elfmeter. | Play, cheer and talk about the match, from kick-off to penalties. | بازی کردن، تشویق کردن و صحبت درباره‌ی مسابقه، از ضربه‌ی شروع تا پنالتی.
+langs: de, en, fa, ja
+== words
+Ball | m | A1 | ball | A1 | توپ | tup | A1 | ボール | ボール | N5
+Mannschaft | f | A2 | team | A1 | تیم | tim | A1 | チーム | チーム | N4
+Tor | n | A2 | goal | A2 | گل | gol | A2 | ゴール | ゴール | N3
+Torwart | m | A2 | goalkeeper | B1 | دروازه‌بان | darvāzebān | B1 | ゴールキーパー | ゴールキーパー | N2
+Schiedsrichter | m | B1 | referee | B1 | داور | dāvar | B1 | 審判 | しんぱん | N2
+Stadion | n | A2 | stadium | A2 | ورزشگاه | varzešgāh | B1 | 競技場 | きょうぎじょう | N2
+Trikot | n | B1 | jersey | B2 | پیراهن ورزشی | pirāhan-e varzeši | B1 | ユニフォーム | ユニフォーム | N2
+Fußballschuh | m | B1 | football boot | B2 | کفش فوتبال | kafš-e futbāl | A2 | スパイク | スパイク | N1
+schießen | verb | B1 | shoot | B1 | شوت زدن | šut zadan | B1 | シュートする | シュートする | N3
+passen | verb | B1 | pass | A2 | پاس دادن | pās dādan | A2 | パスを出す | パスをだす | N3
+köpfen | verb | B2 | head | B2 | سر زدن | sar zadan | B2 | ヘディングする | ヘディングする | N1
+dribbeln | verb | B2 | dribble | B2 | دریبل کردن | dribl kardan | B2 | ドリブルする | ドリブルする | N1
+foulen | verb | B2 | foul | B2 | خطا کردن | xatā kardan | B1 | 反則する | はんそくする | N1
+gewinnen | verb | A2 | win | A2 | بردن | bordan | A2 | 勝つ | かつ | N4
+verlieren | verb | A2 | lose | A2 | باختن | bāxtan | A2 | 負ける | まける | N4
+unentschieden spielen | verb | B1 | draw | B1 | مساوی کردن | mosāvi kardan | B1 | 引き分ける | ひきわける | N1
+anfeuern | verb | B2 | cheer on | B2 | تشویق کردن | tašviq kardan | B1 | 応援する | おうえんする | N3
+auswechseln | verb | B2 | substitute | B2 | تعویض کردن | ta'viz kardan | B2 | 交代させる | こうたいさせる | N2
+Anstoß | m | B2 | kick-off | B2 | ضربه‌ی شروع | zarbe-ye šoru' | B2 | キックオフ | キックオフ | N1
+Halbzeit | f | B1 | half-time | B1 | بین دو نیمه | beyn-e do nime | B1 | ハーフタイム | ハーフタイム | N1
+Verlängerung | f | B2 | extra time | B2 | وقت اضافه | vaqt-e ezāfe | B2 | 延長戦 | えんちょうせん | N1
+Elfmeter | m | B1 | penalty | B2 | پنالتی | penālti | B1 | ペナルティーキック | ペナルティーキック | N1
+Freistoß | m | B2 | free kick | B2 | ضربه‌ی آزاد | zarbe-ye āzād | B2 | フリーキック | フリーキック | N1
+Eckball | m | B2 | corner kick | B2 | کرنر | korner | B1 | コーナーキック | コーナーキック | N1
+Abseits | n | B2 | offside | B2 | آفساید | āfsāyd | B1 | オフサイド | オフサイド | N1
+Gelbe Karte | f | B1 | yellow card | B1 | کارت زرد | kārt-e zard | B1 | イエローカード | イエローカード | N2
+Platzverweis | m | C1 | sending-off | C1 | اخراج از زمین | exrāj az zamin | C1 | 退場 | たいじょう | N1
+Spielfeld | n | B1 | pitch | B2 | زمین بازی | zamin-e bāzi | A2 | ピッチ | ピッチ | N1
+Stürmer | m | B1 | striker | B2 | مهاجم | mohājem | B2 | フォワード | フォワード | N1
+Verteidiger | m | B2 | defender | B2 | مدافع | modāfe' | B2 | ディフェンダー | ディフェンダー | N1
+Aufstellung | f | C1 | line-up | C1 | ترکیب تیم | tarkib-e tim | B2 | 先発メンバー | せんぱつメンバー | N1
+Meisterschaft | f | B2 | championship | B2 | قهرمانی | qahremāni | B2 | 選手権 | せんしゅけん | N1
+absteigen | verb | C1 | get relegated | C1 | سقوط کردن | soqut kardan | B2 | 降格する | こうかくする | N1
+Daumen drücken | verb | B1 | keep one's fingers crossed | B2 | آرزوی موفقیت کردن | ārezu-ye movaffaqiyat kardan | B2 | 勝利を祈る | しょうりをいのる | N2

@@ -1,0 +1,43 @@
+{"id":"aussprache","topic":"word",
+"title":{"de":"Aussprache und Buchstaben","en":"Pronunciation and letters","fa":"تلفظ و حروف"},
+"summary":{"de":"Du kannst deutsche Wörter richtig lesen und die besonderen Buchstaben schreiben.","en":"You can read German words correctly and write the special letters.","fa":"می‌توانید واژه‌های آلمانی را درست بخوانید و حرف‌های ویژه را بنویسید."},
+"blocks":[
+{"type":"text","text":{"de":"Deutsch liest man meistens so, wie man es schreibt. Alle Vokale werden geschrieben, auch die kurzen. **ä, ö, ü** sind eigene Laute, und die zwei Punkte ändern oft die Bedeutung: **schon** – **schön**.","en":"German is mostly read the way it is written. All vowels are written, including short ones. **ä, ö, ü** are separate sounds, and the two dots often change the meaning: **schon** (already) – **schön** (beautiful).","fa":"آلمانی را بیشتر همان‌طور که نوشته می‌شود می‌خوانند. برخلاف فارسی، همهٔ مصوت‌ها نوشته می‌شوند، حتی مصوت‌های کوتاه. **ä، ö، ü** صداهای جداگانه‌ای هستند و دو نقطه اغلب معنی را عوض می‌کند: **schon** (دیگر، قبلاً) – **schön** (زیبا)."}},
+{"type":"table","head":[{"de":"Schreibung","en":"Spelling","fa":"نوشتار"},{"de":"Klang","en":"Sound","fa":"صدا"},{"de":"Beispiel","en":"Example","fa":"مثال"}],"rows":[
+["ä",{"de":"wie e","en":"like e in bed","fa":"مانند «اِ»"},"Käse"],
+["ö",{"de":"e sagen, Lippen rund","en":"say e with rounded lips","fa":"«اِ» با لب‌های گرد"},"schön"],
+["ü",{"de":"i sagen, Lippen rund","en":"say ee with rounded lips","fa":"«ای» با لب‌های گرد"},"Tür"],
+["ß",{"de":"scharfes s","en":"sharp s","fa":"«س»"},"Straße"],
+["ei",{"de":"wie ai","en":"like i in mine","fa":"مانند «آی»"},"drei"],
+["ie",{"de":"langes i","en":"long ee","fa":"«ای» کشیده"},"vier"],
+["eu / äu",{"de":"wie oi","en":"like oy in boy","fa":"مانند «اُی»"},"neu, Häuser"]]},
+{"type":"table","head":[{"de":"Schreibung","en":"Spelling","fa":"نوشتار"},{"de":"Klang","en":"Sound","fa":"صدا"},{"de":"Beispiel","en":"Example","fa":"مثال"}],"rows":[
+["ch (a, o, u, au)",{"de":"rau, hinten im Hals","en":"rough, back of the throat","fa":"مانند «خ»"},"Buch, acht"],
+["ch (i, e, ä, ö, ü, ei)",{"de":"weich, vorne","en":"soft, at the front","fa":"«خ» نرم، جلوی دهان"},"ich, Milch"],
+["sch",{"de":"wie sch","en":"like sh","fa":"مانند «ش»"},"Schule"],
+["v",{"de":"meistens f","en":"usually f","fa":"بیشتر «ف»"},"Vater, vier"],
+["w",{"de":"wie englisches v","en":"like English v","fa":"مانند «و»"},"Wasser"],
+["z",{"de":"ts","en":"ts","fa":"«تْس»"},"Zug, zehn"],
+["sp / st (Wortanfang)",{"de":"schp / scht","en":"shp / sht","fa":"«شپ / شت»"},"Sport, Stadt"]]},
+{"type":"examples","items":[
+{"text":"Die T**ü**r ist offen.","en":"The door is open.","fa":"در باز است."},
+{"text":"I**ch** lese ein Bu**ch**.","en":"I am reading a book.","fa":"من یک کتاب می‌خوانم."},
+{"text":"Ich habe **zw**ei Br**ie**fe.","en":"I have two letters.","fa":"من دو نامه دارم."},
+{"text":"Mein **V**ater trinkt **W**asser.","en":"My father is drinking water.","fa":"پدرم آب می‌نوشد."},
+{"text":"Die **St**raße ist sehr sch**ö**n.","en":"The street is very beautiful.","fa":"خیابان خیلی قشنگ است."}]},
+{"type":"tip","text":{"de":"Vor Konsonanten am Wortanfang kein e sprechen: nicht „eschtadt“, sondern **Stadt**. Und nicht verwechseln: **ie** = langes i, **ei** = ai.","en":"Do not add an e before consonants at the start of a word: not “eshtadt” but **Stadt**. Do not mix up **ie** (long ee) and **ei** (like eye).","fa":"در فارسی پیش از دو صامت در آغاز واژه یک «اِ» می‌آید (استادیوم)؛ در آلمانی این کار را نکنید: **Stadt** یعنی «شتات»، نه «اشتات». **ie** (ای کشیده) و **ei** (آی) را هم اشتباه نگیرید."}},
+{"type":"text","text":{"de":"Alle Nomen schreibt man im Deutschen groß: **der Tisch**, **die Schule**. Auch das erste Wort im Satz beginnt groß.","en":"All nouns are capitalised in German: **der Tisch**, **die Schule**. The first word of a sentence is capitalised too.","fa":"در آلمانی همهٔ اسم‌ها با حرف بزرگ شروع می‌شوند: **der Tisch** (میز)، **die Schule** (مدرسه). واژهٔ اول جمله هم با حرف بزرگ آغاز می‌شود."}}
+],
+"exercises":[
+{"type":"choice","q":"Wie in „mein“ klingt der Vokal auch in ___ .","options":["Bier","viel","drei","Tee"],"answer":2,"tr":{"de":"Welches Wort klingt wie „mein“?","en":"Which word has the same vowel sound as “mein”?","fa":"کدام واژه همان صدای مصوت «mein» را دارد؟"},"why":{"de":"„ei“ klingt wie ai.","en":"“ei” sounds like the i in mine.","fa":"«ei» صدای «آی» می‌دهد."}},
+{"type":"choice","q":"Das Kind ist v___r Jahre alt.","options":["ie","ei","ö"],"answer":0,"tr":{"de":"Das Kind ist vier Jahre alt.","en":"The child is four years old.","fa":"بچه چهار ساله است."},"why":{"de":"vier mit langem i.","en":"vier has a long ee sound.","fa":"در vier صدای «ای» کشیده است."}},
+{"type":"choice","q":"Ich h___re gern Musik.","options":["o","ö","ü"],"answer":1,"tr":{"de":"Ich höre gern Musik.","en":"I like listening to music.","fa":"من دوست دارم موسیقی گوش کنم."}},
+{"type":"choice","q":"Wir wohnen in dieser Stra___e.","options":["ss","z","ß"],"answer":2,"why":{"de":"Nach langem a steht ß.","en":"After a long a you write ß.","fa":"بعد از a کشیده ß می‌آید."}},
+{"type":"choice","q":"Die Kinder gehen in die ___ule.","options":["Sch","Ch","S"],"answer":0,"tr":{"de":"Die Kinder gehen in die Schule.","en":"The children go to school.","fa":"بچه‌ها به مدرسه می‌روند."}},
+{"type":"choice","q":"Der Anfang klingt wie „f“: ___ .","options":["Wasser","Vater","Zug","Sonne"],"answer":1,"why":{"de":"v klingt hier wie f.","en":"Here v sounds like f.","fa":"در اینجا v مانند «ف» خوانده می‌شود."}},
+{"type":"type","q":"Bitte mach die T___r zu.","answers":["ü"],"tr":{"de":"Bitte mach die Tür zu.","en":"Please close the door.","fa":"لطفاً در را ببند."}},
+{"type":"type","q":"Eins, zwei, dr___ .","answers":["ei"],"tr":{"de":"Eins, zwei, drei.","en":"One, two, three.","fa":"یک، دو، سه."}},
+{"type":"type","q":"Der ___ug kommt um acht Uhr.","answers":["Z"],"tr":{"de":"Der Zug kommt um acht Uhr.","en":"The train arrives at eight o'clock.","fa":"قطار ساعت هشت می‌رسد."}},
+{"type":"order","parts":["Ich","lese","ein","Buch"],"tr":{"de":"Ich lese ein Buch.","en":"I am reading a book.","fa":"من یک کتاب می‌خوانم."}},
+{"type":"order","parts":["Die","Tür","ist","offen"],"tr":{"de":"Die Tür ist offen.","en":"The door is open.","fa":"در باز است."}}
+]}

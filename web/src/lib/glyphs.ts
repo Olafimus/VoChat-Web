@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
-import { applyGlyphAnswer, glyphId, type GlyphScript, type GlyphSkill, type Grade } from "@vochat/shared";
+import { applyGlyphAnswer, glyphId, isWritable, type GlyphScript, type GlyphSkill, type Grade, type LangCode, type LocalText } from "@vochat/shared";
 import { useSession } from "../session";
 import type { Collections, GlyphRow } from "../local/collections";
+import { t, uiLocale } from "./i18n";
 import { readLearning } from "./learning";
 
 /** Ein Zeichen aus web/public/glyphs/<sprache>/index.json (erzeugt von scripts/build-glyph-data.mjs). */
@@ -11,7 +12,7 @@ export interface GlyphInfo {
   script: GlyphScript;
   strokes: number;
   block: string;
-  /** Kana */
+  /** Kana: Umschrift; Persisch: Laut, Ziffern: Wert */
   romaji?: string;
   row?: string;
   set?: "basic" | "dakuten";
@@ -22,7 +23,17 @@ export interface GlyphInfo {
   meanings?: string[];
   on?: string[];
   kun?: string[];
+  /** Persisch: Buchstabenname, verbundene Formen (Anfang, Mitte, Ende; null = gibt es nicht), Grundbuchstabe, Hinweis, Beispiele */
+  name?: string;
+  forms?: (string | null)[] | null;
+  base?: string;
+  note?: LocalText;
+  examples?: { w: string; r: string; de: string; en: string }[];
 }
+
+const isPersian = (g: Pick<GlyphInfo, "script">) => g.script.startsWith("farsi");
+/** Schriftrichtung und Sprache des Zeichens für die Anzeige. */
+export const glyphLang = (g: Pick<GlyphInfo, "script">): LangCode => (isPersian(g) ? "fa" : "ja");
 
 interface GlyphIndex {
   lang: string;
@@ -60,7 +71,7 @@ export async function loadStrokes(lang: string, glyph: Pick<GlyphInfo, "c" | "bl
   }
   const block = await p;
   const strokes = block[glyph.c];
-  if (!strokes) throw new Error(`Keine Strichdaten für ${glyph.c}`);
+  if (!strokes) throw new Error(t("Keine Strichdaten für {char}", { char: glyph.c }));
   return strokes;
 }
 
@@ -71,7 +82,7 @@ export function useGlyphIndex(lang: string): { glyphs: GlyphInfo[] | null; sourc
     setState({ data: null, error: null });
     loadGlyphIndex(lang).then(
       (data) => alive && setState({ data, error: null }),
-      () => alive && setState({ data: null, error: "Zeichendaten konnten nicht geladen werden (offline und noch nie geöffnet?)." }),
+      () => alive && setState({ data: null, error: t("Zeichendaten konnten nicht geladen werden (offline und noch nie geöffnet?).") }),
     );
     return () => {
       alive = false;
@@ -158,52 +169,93 @@ const KANA_ROWS: [string, string][] = [
   ["ga", "が"], ["za", "ざ"], ["da", "だ"], ["ba", "ば"], ["pa", "ぱ"],
 ];
 
+/** Häufige Buchstaben zuerst, damit früh echte Wörter lesbar sind (آب, بابا, نان …). */
+const PERSIAN_STEPS = ["آ ا ب ن", "د ر م ت", "س ی و ه", "ک گ ل ز", "ش خ پ چ", "ج ف ق ح", "ع غ ص ط", "ژ ذ ث ض ظ"].map((s) => s.split(" "));
+const PERSIAN_FAMILIES = ["ب پ ت ث", "ج چ ح خ", "د ذ ر ز ژ", "س ش ص ض", "ط ظ ع غ", "ف ق ک گ"].map((s) => s.split(" "));
+
 const byFreq = (a: GlyphInfo, b: GlyphInfo) => (a.freq ?? 9999) - (b.freq ?? 9999);
 
-export const SCRIPT_LABEL: Record<GlyphScript, string> = { hiragana: "Hiragana", katakana: "Katakana", kanji: "Kanji" };
+export const SCRIPT_LABEL: Record<GlyphScript, string> = { hiragana: t("Hiragana"), katakana: t("Katakana"), kanji: t("Kanji"), farsi: t("Buchstaben"), farsi_forms: t("Verbundene Formen"), farsi_digits: t("Ziffern") };
+
+/** Schritte im Lernpfad: Titel, Beschreibung, Anzahl der Zeichen. */
+export const SCRIPT_STEP: Record<GlyphScript, { title: string; description: string; total: number }> = {
+  hiragana: { title: t("Hiragana – die Grundschrift"), description: t("46 Zeichen, mit denen sich jedes japanische Wort schreiben lässt. Lerne sie zuerst – dann kannst du alle Lesungen lesen."), total: 46 },
+  katakana: { title: t("Katakana – Lehnwörter"), description: t("Die zweite Silbenschrift, z. B. für コーヒー (Kaffee) oder ドイツ (Deutschland)."), total: 46 },
+  kanji: { title: t("Erste Kanji"), description: t("Die 79 Kanji der Stufe N5 – mit Bedeutung, Lesungen und Strichreihenfolge."), total: 79 },
+  farsi: { title: t("Das persische Alphabet"), description: t("Alle Buchstaben kennenlernen, lesen und selbst schreiben – am besten vor den ersten Wörtern."), total: 33 },
+  farsi_forms: { title: t("Buchstaben im Wort"), description: t("Wie die Buchstaben am Anfang, in der Mitte und am Ende eines Wortes aussehen."), total: 82 },
+  farsi_digits: { title: t("Persische Ziffern"), description: t("۰ bis ۹ lesen und schreiben, z. B. für Preise und Uhrzeiten."), total: 10 },
+};
+
+/** Zahl ohne Tausendertrennung („Top 1000“). */
+const plain = (n: number) => n.toLocaleString(uiLocale(), { useGrouping: false });
 
 export function categoriesFor(script: GlyphScript): GlyphCategory[] {
   const of = (all: GlyphInfo[]) => all.filter((g) => g.script === script);
+  if (script === "farsi_digits") return [{ id: "all", label: t("Alle"), group: t("Auswahl"), pick: of }];
+  if (script === "farsi_forms") {
+    return [
+      { id: "all", label: t("Alle"), group: t("Auswahl"), pick: of },
+      ...([["start", t("Am Anfang")], ["middle", t("In der Mitte")], ["end", t("Am Ende")]] as const).map(([row, label]) => ({ id: `pos-${row}`, label, group: t("Auswahl"), pick: (a: GlyphInfo[]) => of(a).filter((g) => g.row === row) })),
+    ];
+  }
+  if (script === "farsi") {
+    return [
+      { id: "all", label: t("Alle"), group: t("Auswahl"), pick: of },
+      ...PERSIAN_STEPS.map((chars, i) => ({ id: `step-${i + 1}`, label: t("Schritt {n}", { n: i + 1 }), group: t("In kleinen Schritten"), hint: chars.join(" "), pick: (a: GlyphInfo[]) => chars.flatMap((c) => of(a).filter((g) => g.c === c)) })),
+      ...PERSIAN_FAMILIES.map((chars) => ({ id: `shape-${chars[0]}`, label: chars.join(" "), group: t("Gleiche Grundform"), pick: (a: GlyphInfo[]) => of(a).filter((g) => chars.includes(g.c)) })),
+    ];
+  }
   if (script !== "kanji") {
     const toKata = (s: string) => (script === "katakana" ? String.fromCodePoint(s.codePointAt(0)! + 0x60) : s);
     return [
-      { id: "all", label: "Alle", group: "Auswahl", pick: of },
-      { id: "basic", label: "Grundzeichen", group: "Auswahl", hint: "46 Zeichen der Gojūon-Tafel", pick: (a) => of(a).filter((g) => g.set === "basic") },
-      { id: "dakuten", label: "Dakuten ゛゜", group: "Auswahl", hint: "stimmhafte Varianten (が, ぱ …)", pick: (a) => of(a).filter((g) => g.set === "dakuten") },
-      ...KANA_ROWS.map(([row, c]) => ({ id: `row-${row}`, label: `${toKata(c)}-Reihe`, group: "Reihen", pick: (a: GlyphInfo[]) => of(a).filter((g) => g.row === row) })),
+      { id: "all", label: t("Alle"), group: t("Auswahl"), pick: of },
+      { id: "basic", label: t("Grundzeichen"), group: t("Auswahl"), hint: t("46 Zeichen der Gojūon-Tafel"), pick: (a) => of(a).filter((g) => g.set === "basic") },
+      { id: "dakuten", label: t("Dakuten ゛゜"), group: t("Auswahl"), hint: t("stimmhafte Varianten (が, ぱ …)"), pick: (a) => of(a).filter((g) => g.set === "dakuten") },
+      ...KANA_ROWS.map(([row, c]) => ({ id: `row-${row}`, label: t("{kana}-Reihe", { kana: toKata(c) }), group: t("Reihen"), pick: (a: GlyphInfo[]) => of(a).filter((g) => g.row === row) })),
     ];
   }
   const jlpt = [5, 4, 3, 2, 1].map((n) => ({
     id: `n${n}`,
     label: `N${n}`,
     group: "JLPT",
-    hint: n === 5 ? "Einstieg" : n === 1 ? "höchste Stufe" : undefined,
+    hint: n === 5 ? t("Einstieg") : n === 1 ? t("höchste Stufe") : undefined,
     pick: (a: GlyphInfo[]) => of(a).filter((g) => g.jlpt === n),
   }));
   const grades = [1, 2, 3, 4, 5, 6].map((n) => ({
     id: `g${n}`,
-    label: `${n}. Klasse`,
-    group: "Schuljahr (Kyōiku)",
+    label: t("{n}. Klasse", { n }),
+    group: t("Schuljahr (Kyōiku)"),
     pick: (a: GlyphInfo[]) => of(a).filter((g) => g.grade === n).sort(byFreq),
   }));
   const freq = [100, 250, 500, 1000, 2500].map((n) => ({
     id: `top${n}`,
-    label: `Top ${n}`,
-    group: "Häufigkeit",
-    hint: "nach Häufigkeit in Zeitungstexten",
+    label: t("Top {count}", { count: plain(n) }),
+    group: t("Häufigkeit"),
+    hint: t("nach Häufigkeit in Zeitungstexten"),
     pick: (a: GlyphInfo[]) => of(a).filter((g) => g.freq != null).sort(byFreq).slice(0, n),
   }));
   return [
     ...jlpt,
     ...freq,
     ...grades,
-    { id: "secondary", label: "Mittelstufe (Jōyō)", group: "Schuljahr (Kyōiku)", hint: "übrige Jōyō-Kanji", pick: (a) => of(a).filter((g) => g.grade === 8).sort(byFreq) },
-    { id: "all", label: "Alle", group: "Weitere", pick: of },
+    { id: "secondary", label: t("Mittelstufe (Jōyō)"), group: t("Schuljahr (Kyōiku)"), hint: t("übrige Jōyō-Kanji"), pick: (a) => of(a).filter((g) => g.grade === 8).sort(byFreq) },
+    { id: "all", label: t("Alle"), group: t("Weitere"), pick: of },
   ];
 }
 
-/** Antwort beim Erkennen: Kana → Romaji, Kanji → erste Bedeutung. */
-export const glyphAnswer = (g: GlyphInfo): string => (g.script === "kanji" ? (g.meanings?.[0] ?? "") : (g.romaji ?? ""));
+/** Antwort beim Erkennen: Kana → Romaji, Kanji → erste Bedeutung, persische Buchstaben → Name und Laut, Ziffern → Wert. */
+export const glyphAnswer = (g: GlyphInfo): string =>
+  g.script === "kanji" ? (g.meanings?.[0] ?? "") : g.script === "farsi" || g.script === "farsi_forms" ? `${g.name} · ${g.romaji}` : (g.romaji ?? "");
+
+/** Schon einmal vorgestellt, geübt oder als bekannt markiert. */
+export const glyphSeen = (row: GlyphRow | undefined): boolean => !!row && (!!row.read || !!row.write || (row.traces ?? 0) > 0);
+
+/** „Schon bekannt“: gilt wie eine sichere Antwort, bei schreibbaren Zeichen in beiden Fertigkeiten. */
+export function markGlyphKnown(collections: Collections, lang: string, glyph: GlyphInfo): void {
+  recordGlyphAnswer(collections, lang, glyph, "read", "easy");
+  if (isWritable(glyph.script)) recordGlyphAnswer(collections, lang, glyph, "write", "easy");
+}
 
 /** Kun-Lesung lesbar: „ひと.つ“ → „ひと(つ)“, „-び“ bleibt. */
 export const formatKun = (k: string): string => k.replace(/\.(.+)$/, "($1)");

@@ -1,0 +1,31 @@
+{"id":"bakari-tokoro","topic":"form",
+"title":{"de":"Kurz davor, mittendrin, gerade fertig: ～ところ und ～ばかり","en":"About to, in the middle, just done: ～ところ and ～ばかり"},
+"summary":{"de":"Du kannst den genauen Stand einer Handlung angeben und „nur noch“ oder „ständig“ sagen.","en":"You can state exactly how far an action is and say „nothing but“ or „always“."},
+"blocks":[
+{"type":"text","text":{"de":"**ところ** bedeutet eigentlich Ort, hier aber **Zeitpunkt**. Die Verbform davor zeigt den Stand: kurz davor, gerade dabei oder soeben fertig.","en":"**ところ** literally means place, but here it means **point in time**. The verb form before it shows the stage: about to, in the middle of, or just finished."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Bedeutung","en":"Meaning"},{"de":"Beispiel","en":"Example"}],"rows":[
+["V-る + ところ",{"de":"gerade im Begriff zu","en":"about to"},"食べるところ"],
+["V-ている + ところ",{"de":"gerade dabei","en":"in the middle of"},"食べているところ"],
+["V-た + ところ",{"de":"eben fertig","en":"have just"},"食べたところ"],
+["V-た + ばかり",{"de":"erst vor Kurzem","en":"only recently"},"食べたばかり"]]},
+{"type":"text","text":{"de":"**たところ** meint den Augenblick direkt danach. **たばかり** ist gefühlt kurz her, kann aber auch Wochen meinen (先月来たばかり). **ばかり** nach Nomen oder て-Form heißt **nur, ständig** und klingt oft kritisch.","en":"**たところ** means the very moment afterwards. **たばかり** feels recent but may be weeks ago (先月来たばかり). **ばかり** after a noun or て-form means **nothing but, always** and often sounds critical."}},
+{"type":"examples","items":[
+{"text":"今から出かける**ところ**です。","reading":"いまからでかけるところです。","de":"Ich will gerade los.","en":"I am just about to go out."},
+{"text":"今、調べている**ところ**です。","reading":"いま、しらべているところです。","de":"Ich sehe gerade nach.","en":"I am looking into it right now."},
+{"text":"バスは今出た**ところ**です。","reading":"バスはいまでたところです。","de":"Der Bus ist eben abgefahren.","en":"The bus has just left."},
+{"text":"先月、日本に来た**ばかり**です。","reading":"せんげつ、にほんにきたばかりです。","de":"Ich bin erst letzten Monat nach Japan gekommen.","en":"I only came to Japan last month."},
+{"text":"弟はゲーム**ばかり**しています。","reading":"おとうとはゲームばかりしています。","de":"Mein Bruder spielt nur noch Computer.","en":"My brother does nothing but play games."},
+{"text":"寝て**ばかり**いないで、手伝ってください。","reading":"ねてばかりいないで、てつだってください。","de":"Lieg nicht nur herum, hilf mit.","en":"Don't just sleep all the time, help out."}]},
+{"type":"tip","text":{"de":"Mit einer Zeitangabe wie 先月 oder 三か月前 passt nur **たばかり**, nicht たところ.","en":"With a time expression like 先月 or 三か月前 only **たばかり** fits, not たところ."}}],
+"exercises":[
+{"type":"choice","q":"A：ご飯は？ B：これから食べる___です。","options":["ばかり","ところ","ことに","ように"],"answer":1,"why":{"de":"これから + Wörterbuchform: kurz davor.","en":"これから + dictionary form: about to."}},
+{"type":"choice","q":"今、レポートを___ところです。","options":["書いている","書いてばかり","書こう","書けば"],"answer":0,"tr":{"de":"Ich schreibe gerade am Bericht.","en":"I am in the middle of writing the report."}},
+{"type":"choice","q":"この車は先月___ばかりです。","options":["買う","買っている","買った","買って"],"answer":2,"why":{"de":"たばかり verlangt die た-Form.","en":"たばかり needs the た-form."}},
+{"type":"choice","q":"兄は肉___食べて、野菜を食べません。","options":["ところ","ことに","ように","ばかり"],"answer":3,"why":{"de":"Nomen + ばかり: nur noch.","en":"Noun + ばかり: nothing but."}},
+{"type":"choice","q":"遊んで___いないで、勉強しなさい。","options":["ばかり","ところ","ために","はず"],"answer":0,"tr":{"de":"Spiel nicht nur, lerne!","en":"Don't just play all the time, study!"}},
+{"type":"choice","q":"たった今、駅に___ところです。","options":["着くと","着いて","着いた","着けば"],"answer":2,"why":{"de":"たった今 = eben erst: た-Form.","en":"たった今 = just now: た-form."}},
+{"type":"type","q":"日本語を習い始めた___です。","answers":["ばかり","ところ"],"tr":{"de":"Ich habe erst angefangen, Japanisch zu lernen.","en":"I have only just started learning Japanese."}},
+{"type":"type","q":"今、料理を作って___ところです。","answers":["いる"],"tr":{"de":"Ich koche gerade.","en":"I am cooking right now."}},
+{"type":"order","parts":["ちょうど","今","帰ってきた","ところです"],"also":[[1,0,2,3]],"tr":{"de":"Ich bin gerade eben zurückgekommen.","en":"I have just this moment come back."}},
+{"type":"order","parts":["妹は","甘いもの","ばかり","食べています"],"tr":{"de":"Meine kleine Schwester isst nur Süßes.","en":"My little sister eats nothing but sweets."}}
+]}

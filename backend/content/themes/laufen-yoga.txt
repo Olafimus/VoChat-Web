@@ -1,0 +1,38 @@
+group: hobbys
+title: Laufen und Yoga | Running and yoga | دویدن و یوگا
+description: Joggen, dehnen, atmen und entspannen – für die Runde im Park und auf der Matte. | Jogging, stretching, breathing and relaxing, in the park and on the mat. | دویدن، کشش، نفس کشیدن و آرام شدن، در پارک و روی تشک.
+langs: de, en, fa, ja
+== words
+joggen | verb | A2 | jog | B1 | نرم دویدن | narm davidan | B1 | ジョギングする | ジョギングする | N3
+rennen | verb | A2 | run | A1 | دویدن | davidan | A2 | 走る | はしる | N5
+dehnen | verb | B2 | stretch | B1 | کشش دادن | kešeš dādan | B1 | ストレッチする | ストレッチする | N2
+atmen | verb | B1 | breathe | B1 | نفس کشیدن | nafas kešidan | A2 | 呼吸する | こきゅうする | N2
+einatmen | verb | B1 | inhale | B2 | دم گرفتن | dam gereftan | C1 | 息を吸う | いきをすう | N3
+ausatmen | verb | B2 | exhale | B2 | بازدم کردن | bāzdam kardan | C1 | 息を吐く | いきをはく | N2
+schwitzen | verb | B1 | sweat | B1 | عرق کردن | araq kardan | B1 | 汗をかく | あせをかく | N3
+keuchen | verb | C1 | pant | C1 | نفس‌نفس زدن | nafas-nafas zadan | B2 | 息を切らす | いきをきらす | N1
+sich entspannen | verb | B1 | relax | A2 | ریلکس کردن | rilaks kardan | B1 | リラックスする | リラックスする | N3
+meditieren | verb | B2 | meditate | B2 | مدیتیشن کردن | meditešen kardan | B2 | 瞑想する | めいそうする | N1
+sich strecken | verb | B2 | reach up | B2 | خود را کش دادن | xod rā keš dādan | B2 | 伸びをする | のびをする | N2
+sich beugen | verb | B2 | bend | B1 | خم شدن | xam šodan | B1 | 体を曲げる | からだをまげる | N3
+sich verbessern | verb | B1 | improve | B1 | پیشرفت کردن | pišraft kardan | B1 | 上達する | じょうたつする | N2
+durchhalten | verb | B2 | keep going | B2 | دوام آوردن | davām āvardan | B2 | 頑張り続ける | がんばりつづける | N2
+Gleichgewicht | n | B2 | balance | B2 | تعادل | ta'ādol | B2 | バランス | バランス | N3
+Ausdauer | f | B2 | stamina | C1 | استقامت | esteqāmat | B2 | 持久力 | じきゅうりょく | N1
+Muskelkater | m | B2 | sore muscles | B2 | گرفتگی عضلات بعد از ورزش | gereftegi-ye azolāt ba'd az varzeš | C1 | 筋肉痛 | きんにくつう | N1
+Muskel | m | B1 | muscle | B2 | عضله | azole | B2 | 筋肉 | きんにく | N2
+Puls | m | B2 | pulse | B2 | نبض | nabz | B2 | 脈拍 | みゃくはく | N1
+Matte | f | B1 | mat | B1 | تشک ورزشی | tošak-e varzeši | B1 | ヨガマット | ヨガマット | N3
+Übung | f | A2 | exercise | A2 | تمرین | tamrin | A2 | 練習 | れんしゅう | N4
+Haltung | f | B2 | posture | C1 | حالت بدن | hālat-e badan | B2 | 姿勢 | しせい | N2
+Laufschuh | m | B1 | running shoe | B1 | کفش دویدن | kafš-e davidan | B1 | ランニングシューズ | ランニングシューズ | N2
+Strecke | f | B1 | route | B1 | مسیر | masir | B1 | コース | コース | N3
+Runde | f | B1 | lap | B2 | دور | dowr | B1 | 一周 | いっしゅう | N3
+Marathon | m | B1 | marathon | B1 | ماراتن | mārāton | B1 | マラソン | マラソン | N3
+Ziellinie | f | B2 | finish line | B2 | خط پایان | xatt-e pāyān | B2 | ゴール | ゴール | N3
+Aufwärmen | n | B1 | warm-up | B1 | گرم کردن بدن | garm kardan-e badan | B1 | 準備運動 | じゅんびうんどう | N2
+Trinkflasche | f | B1 | water bottle | B1 | قمقمه | qomqome | B2 | 水筒 | すいとう | N2
+Fitnessuhr | f | B2 | fitness tracker | B2 | ساعت هوشمند ورزشی | sā'at-e hušmand-e varzeši | B2 | スマートウォッチ | スマートウォッチ | N1
+beweglich | adj | B2 | flexible | B2 | انعطاف‌پذیر | en'etāf-pazir | B2 | 体が柔らかい | からだがやわらかい | N3
+erschöpft | adj | B2 | exhausted | B2 | ازپاافتاده | az pā oftāde | C1 | へとへとの | へとへとの | N1
+Seitenstechen | n | C1 | side stitch | C2 | تیر کشیدن پهلو | tir kešidan-e pahlu | C1 | 脇腹の痛み | わきばらのいたみ | N1

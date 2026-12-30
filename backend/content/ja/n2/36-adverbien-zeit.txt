@@ -1,0 +1,46 @@
+title: Adverbien: Zeit und Abfolge | Adverbs of time and sequence | قیدهای زمان و ترتیب
+description: Du kannst Abläufe lebendig erzählen und sagen, wie plötzlich oder allmählich etwas geschieht. | You can narrate events vividly and say how suddenly or gradually something happens. | شما می‌توانید رویدادها را زنده تعریف کنید و بگویید چیزی ناگهانی یا تدریجی رخ می‌دهد.
+== sentences
+いきなり雨が降って、道はたちまち川のようになりました。 | Plötzlich regnete es und die Straße wurde im Nu wie ein Fluss. | It suddenly rained, and the road turned into something like a river in no time.
+いよいよ試合が間も無く始まります。 | Gleich beginnt nun endlich das Spiel. | At last the match is about to begin.
+先程の件は、至急調べて、改めて連絡します。 | Ich prüfe die Sache von vorhin dringend und melde mich noch einmal. | I'll look into the matter from a moment ago urgently and contact you again.
+初めに順序を説明してから、順々に進めます。 | Zuerst erkläre ich die Reihenfolge, dann gehen wir der Reihe nach vor. | First I'll explain the order, then we'll proceed one by one.
+そういえば、彼はあいかわらず忙しいそうです。 | Übrigens soll er immer noch so beschäftigt sein. | Come to think of it, I hear he is as busy as ever.
+ひとまず家に帰って、漸く落ち着きました。 | Ich bin erst einmal nach Hause gegangen und kam endlich zur Ruhe. | I went home for the time being and finally calmed down.
+== words
+いきなり | いきなり | adv | plötzlich, ohne Vorwarnung | suddenly, out of the blue | یک‌دفعه | 犬がいきなり走り出しました。 | Der Hund rannte plötzlich los. | The dog suddenly started running.
+絶えず | たえず | adv | ständig, unaufhörlich | constantly | پیوسته | 川の水は絶えず流れています。 | Das Wasser des Flusses fließt unaufhörlich. | The river water flows constantly.
+順序 | じゅんじょ | noun | Reihenfolge | order, sequence | ترتیب | 説明の順序を変えましょう。 | Ändern wir die Reihenfolge der Erklärung. | Let's change the order of the explanation.
+とっくに | とっくに | adv | längst | long ago, already | خیلی وقت پیش | 電車はとっくに出ました。 | Der Zug ist längst abgefahren. | The train left long ago.
+ひとまず | ひとまず | adv | vorerst, erst einmal | for the time being | فعلاً | ひとまず荷物をここに置きます。 | Ich stelle das Gepäck erst einmal hier ab. | I'll put the luggage here for now.
+どっと | どっと | adv | auf einmal, schlagartig | all at once, in a rush | یک‌باره | 客がどっと店に入ってきました。 | Die Kunden strömten auf einmal in den Laden. | Customers poured into the shop all at once.
+再三 | さいさん | adv | wiederholt, mehrmals | repeatedly | بارها | 再三注意しましたが、直りません。 | Ich habe wiederholt ermahnt, aber es bessert sich nicht. | I have warned them repeatedly, but nothing changes.
+早速 | さっそく | adv | sofort, umgehend | right away | بی‌درنگ | 新しい靴を早速はいてみました。 | Ich habe die neuen Schuhe gleich anprobiert. | I tried on the new shoes right away.
+元々 | もともと | adv | von Anfang an, ursprünglich | originally | از اول | ここは元々海でした。 | Hier war ursprünglich Meer. | This place was originally sea.
+流石 | さすが | adv | wie erwartet, wirklich beeindruckend | as expected, truly | واقعاً که | 流石に先生は何でも知っていますね。 | Die Lehrerin weiß wirklich alles, wie man es erwartet. | As expected, the teacher knows everything.
+のろのろ | のろのろ | adv | im Schneckentempo, trödelnd | slowly, sluggishly | لاک‌پشت‌وار | 車が渋滞でのろのろ進んでいます。 | Die Autos kriechen im Stau voran. | The cars are crawling along in the traffic jam.
+先程 | さきほど | adv | vorhin | a little while ago | چند لحظه پیش | 先程お電話をいただきました。 | Sie hatten vorhin angerufen. | You telephoned a little while ago.
+一旦 | いったん | adv | kurz, zunächst einmal | once, for a moment | یک لحظه | 一旦家に戻ってから、出かけます。 | Ich gehe kurz nach Hause und dann wieder los. | I'll go home briefly and then head out.
+続々 | ぞくぞく | adv | einer nach dem anderen, in Scharen | one after another | پشت سر هم | 会場に人が続々と集まっています。 | Immer mehr Menschen strömen zum Veranstaltungsort. | People are gathering at the venue one after another.
+いつのまにか | いつのまにか | adv | unbemerkt, ehe man sichs versieht | before one knows it | بی‌آن‌که متوجه شوم | いつのまにか外は暗くなっていました。 | Ehe ich michs versah, war es draußen dunkel. | Before I knew it, it had become dark outside.
+近々 | ちかぢか | adv | demnächst | before long | به‌زودی | 近々、新しい店が開きます。 | Demnächst eröffnet ein neuer Laden. | A new shop is opening soon.
+めっきり | めっきり | adv | merklich, deutlich | noticeably | به‌طور محسوس | 最近、めっきり寒くなりました。 | In letzter Zeit ist es merklich kälter geworden. | It has become noticeably colder recently.
+果たして | はたして | adv | tatsächlich, ob wirklich | really, as it turns out | آیا واقعاً | 果たして彼の話は本当でしょうか。 | Ob seine Geschichte wirklich stimmt? | Is his story really true?
+さっさと | さっさと | adv | zügig, ohne zu trödeln | quickly, briskly | زود و بی‌معطلی | さっさと宿題を終わらせなさい。 | Mach zügig deine Hausaufgaben fertig. | Hurry up and finish your homework.
+一斉 | いっせい | adv | gleichzeitig, auf einmal | all at once, in unison | هم‌زمان | 鳥が一斉に飛び立ちました。 | Die Vögel flogen alle gleichzeitig auf. | The birds took off all at once.
+どうせ | どうせ | adv | sowieso, ohnehin | anyway, after all | در هر صورت | どうせ行くなら、早く行きましょう。 | Wenn wir ohnehin gehen, dann lass uns früh gehen. | If we're going anyway, let's go early.
+始終 | しじゅう | adv | ständig, die ganze Zeit | all the time | مدام | 弟は始終ゲームをしています。 | Mein Bruder spielt ständig am Computer. | My brother is playing games all the time.
+こうして | こうして | adv | auf diese Weise, so | in this way | بدین ترتیب | こうして二人は友達になりました。 | So wurden die beiden Freunde. | In this way the two became friends.
+至急 | しきゅう | adv | dringend, umgehend | urgently | فوری | 至急、会社に電話してください。 | Rufen Sie dringend in der Firma an. | Please call the office urgently.
+着々 | ちゃくちゃく | adv | stetig, planmäßig | steadily | گام‌به‌گام | 工事は着々と進んでいます。 | Die Bauarbeiten gehen stetig voran. | The construction is progressing steadily.
+本来 | ほんらい | adv | eigentlich, von Natur aus | originally, by rights | در اصل | 本来、今日は休みのはずでした。 | Eigentlich hätte ich heute frei gehabt. | By rights today should have been my day off.
+漸く | ようやく | adv | endlich, mit Mühe | at last, finally | سرانجام | 漸く仕事が終わりました。 | Endlich ist die Arbeit fertig. | The work is finally finished.
+順々 | じゅんじゅん | adv | der Reihe nach | in turn | به نوبت | 名前を呼ぶので、順々に入ってください。 | Ich rufe die Namen auf, treten Sie der Reihe nach ein. | I'll call your names, so please come in one by one.
+間も無く | まもなく | adv | bald, in Kürze | soon, shortly | به‌زودی | 間も無く電車が参ります。 | Der Zug fährt in Kürze ein. | The train will arrive shortly.
+初めに | はじめに | adv | zuerst, zu Beginn | first, to begin with | در آغاز | 初めに自己紹介をします。 | Zuerst stelle ich mich vor. | First I will introduce myself.
+たちまち | たちまち | adv | im Nu | in no time | در یک چشم‌به‌هم‌زدن | 新しい商品はたちまち売れました。 | Die neue Ware war im Nu verkauft. | The new product sold in no time.
+あわただしい | あわただしい | adj | hektisch, überstürzt | hectic, hurried | پرشتاب | 年末はいつもあわただしいです。 | Das Jahresende ist immer hektisch. | The end of the year is always hectic.
+いよいよ | いよいよ | adv | endlich, nun wird es ernst | at last, finally | دیگر وقتش رسیده | いよいよ明日は出発です。 | Morgen ist es endlich so weit, wir reisen ab. | Tomorrow we finally set off.
+改めて | あらためて | adv | noch einmal, erneut | again, anew | دوباره | 後で改めて伺います。 | Ich komme später noch einmal vorbei. | I'll call on you again later.
+あいかわらず | あいかわらず | adv | wie immer, unverändert | as usual, still | مثل همیشه | この町はあいかわらず静かです。 | Diese Stadt ist so ruhig wie eh und je. | This town is as quiet as ever.
+そういえば | そういえば | expr | ach ja, übrigens | come to think of it | راستی | そういえば、明日は祝日ですね。 | Ach ja, morgen ist ja Feiertag. | Come to think of it, tomorrow is a holiday.

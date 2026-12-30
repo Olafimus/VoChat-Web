@@ -1,0 +1,48 @@
+title: Gesundheit und Pflege | Health and care | سلامت و مراقبت
+description: Du kannst über Arztbesuche, Erholung und Körperpflege sprechen. | You can talk about doctor's visits, rest and personal care. | شما می‌توانید درباره‌ی مراجعه به پزشک، استراحت و نظافت شخصی حرف بزنید.
+== sentences
+内科の先生に診てもらい、薬局へ行きました。 | Ich ließ mich beim Internisten untersuchen und ging zur Apotheke. | I saw the internist and went to the pharmacy.
+火傷をしたので、消毒して包帯をします。 | Ich habe mich verbrannt, also desinfiziere und verbinde ich die Stelle. | I burned myself, so I will disinfect and bandage it.
+起床の後は体操をして、歯磨きをします。 | Nach dem Aufstehen mache ich Gymnastik und putze die Zähne. | After getting up I do exercises and brush my teeth.
+看病で疲れたら、休養が必要です。 | Wenn die Krankenpflege erschöpft, braucht man Erholung. | If nursing someone tires you out, you need rest.
+昼寝や一休みは体にいいです。 | Ein Mittagsschlaf oder eine kurze Pause tut dem Körper gut. | A nap or a short break is good for the body.
+伝染を防ぐために、石鹸で手を洗います。 | Um Ansteckung zu verhindern, wasche ich die Hände mit Seife. | To prevent infection I wash my hands with soap.
+== words
+診る | みる | verb | untersuchen (Arzt) | to examine (a patient) | معاینه کردن | 医者が患者を診ています。 | Der Arzt untersucht den Patienten. | The doctor is examining the patient.
+香水 | こうすい | noun | Parfüm | perfume | عطر | 彼女はいい香水をつけています。 | Sie trägt ein angenehmes Parfüm. | She is wearing a nice perfume.
+重体 | じゅうたい | noun | kritischer Zustand | critical condition | وضعیت وخیم | 事故で一人が重体です。 | Bei dem Unfall ist eine Person in kritischem Zustand. | One person is in critical condition after the accident.
+トレーニング | トレーニング | noun | Training | training | تمرین ورزشی | 毎朝、公園でトレーニングをします。 | Ich trainiere jeden Morgen im Park. | I train in the park every morning.
+内科 | ないか | noun | innere Medizin | internal medicine | بخش داخلی | 熱があるので内科へ行きます。 | Ich habe Fieber und gehe zum Internisten. | I have a fever, so I am going to internal medicine.
+石鹸 | せっけん | noun | Seife | soap | صابون | 石鹸でよく手を洗ってください。 | Waschen Sie sich die Hände gründlich mit Seife. | Please wash your hands well with soap.
+保健 | ほけん | noun | Gesundheitsvorsorge | health care, hygiene | بهداشت | 学校で保健の授業があります。 | In der Schule gibt es Gesundheitsunterricht. | There are health classes at school.
+剃る | そる | verb | rasieren | to shave | تراشیدن | 朝、顔を剃ります。 | Morgens rasiere ich mir das Gesicht. | I shave my face in the morning.
+薬局 | やっきょく | noun | Apotheke | pharmacy | داروخانه | 駅前の薬局で薬を買いました。 | Ich habe das Medikament in der Apotheke am Bahnhof gekauft. | I bought the medicine at the pharmacy by the station.
+休息 | きゅうそく | noun | Ruhe, Erholungspause | rest, repose | آسایش | 少し休息を取りましょう。 | Gönnen wir uns etwas Ruhe. | Let's take a little rest.
+ビタミン | ビタミン | noun | Vitamin | vitamin | ویتامین | 果物にはビタミンが多いです。 | Obst enthält viele Vitamine. | Fruit is rich in vitamins.
+火傷 | やけど | noun | Verbrennung | burn | سوختگی | 熱いお湯で手に火傷をしました。 | Ich habe mir die Hand mit heißem Wasser verbrüht. | I scalded my hand with hot water.
+歯磨き | はみがき | noun | Zähneputzen | brushing teeth | مسواک زدن | 寝る前に歯磨きをします。 | Vor dem Schlafen putze ich die Zähne. | I brush my teeth before bed.
+輸血 | ゆけつ | noun | Bluttransfusion | blood transfusion | تزریق خون | 手術の時に輸血をしました。 | Bei der Operation wurde Blut übertragen. | A blood transfusion was given during the operation.
+看病 | かんびょう | noun | Krankenpflege | nursing | پرستاری از بیمار | 一晩中、子どもの看病をしました。 | Ich habe die ganze Nacht mein krankes Kind gepflegt. | I nursed my sick child all night.
+ブラシ | ブラシ | noun | Bürste | brush | برس | 靴をブラシでみがきます。 | Ich putze die Schuhe mit der Bürste. | I polish my shoes with a brush.
+診断 | しんだん | noun | Diagnose | diagnosis | تشخیص | 医者の診断は風邪でした。 | Die Diagnose des Arztes war Erkältung. | The doctor's diagnosis was a cold.
+昼寝 | ひるね | noun | Mittagsschlaf | nap | خواب نیمروز | 日曜日は一時間、昼寝をします。 | Sonntags halte ich eine Stunde Mittagsschlaf. | On Sundays I take an hour's nap.
+櫛 | くし | noun | Kamm | comb | شانه | 櫛で髪をとかします。 | Ich kämme mir die Haare. | I comb my hair with a comb.
+消毒 | しょうどく | noun | Desinfektion | disinfection | ضدعفونی | 傷口を消毒してください。 | Desinfizieren Sie bitte die Wunde. | Please disinfect the wound.
+外科 | げか | noun | Chirurgie | surgery | جراحی | 骨が折れて外科に入院しました。 | Ich wurde mit einem Knochenbruch in die Chirurgie eingewiesen. | I was admitted to surgery with a broken bone.
+不潔 | ふけつ | adj | unhygienisch, unsauber | unclean, dirty | غیربهداشتی | 不潔な手で食べてはいけません。 | Man darf nicht mit schmutzigen Händen essen. | You must not eat with dirty hands.
+治す | なおす | verb | heilen, auskurieren | to cure | درمان کردن | 早く寝て風邪を治します。 | Ich gehe früh schlafen und kuriere die Erkältung aus. | I will go to bed early and cure my cold.
+カロリー | カロリー | noun | Kalorie | calorie | کالری | このケーキはカロリーが高いです。 | Dieser Kuchen hat viele Kalorien. | This cake is high in calories.
+体操 | たいそう | noun | Gymnastik | gymnastics, exercises | نرمش | 毎朝、体操をしています。 | Ich mache jeden Morgen Gymnastik. | I do exercises every morning.
+薬品 | やくひん | noun | Chemikalie, Arzneimittel | medicine, chemicals | دارو، مواد شیمیایی | 危険な薬品に注意してください。 | Seien Sie vorsichtig mit gefährlichen Chemikalien. | Be careful with dangerous chemicals.
+美容 | びよう | noun | Schönheitspflege | beauty care | زیبایی | よく寝ることは美容にいいです。 | Viel Schlaf ist gut für die Schönheit. | Sleeping well is good for your beauty.
+一休み | ひとやすみ | noun | kurze Pause | short break | استراحت کوتاه | ここで一休みしましょう。 | Machen wir hier eine kurze Pause. | Let's take a short break here.
+伝染 | でんせん | noun | Ansteckung | contagion, infection | سرایت | この病気は伝染します。 | Diese Krankheit ist ansteckend. | This disease is contagious.
+剃刀 | かみそり | noun | Rasiermesser, Rasierer | razor | تیغ ریش‌تراشی | 古い剃刀は危ないです。 | Ein alter Rasierer ist gefährlich. | An old razor is dangerous.
+見舞う | みまう | verb | einen Kranken besuchen | to visit (the sick) | عیادت کردن | 入院した友達を見舞いました。 | Ich habe meinen Freund im Krankenhaus besucht. | I visited my friend in hospital.
+清掃 | せいそう | noun | Reinigung | cleaning | نظافت | 病院では毎日清掃をします。 | Im Krankenhaus wird täglich geputzt. | The hospital is cleaned every day.
+養分 | ようぶん | noun | Nährstoffe | nourishment | مواد مغذی | 体は食べ物から養分を取ります。 | Der Körper gewinnt Nährstoffe aus dem Essen. | The body gets nourishment from food.
+マスク | マスク | noun | Maske | mask | ماسک | 風邪の時はマスクをします。 | Bei Erkältung trage ich eine Maske. | I wear a mask when I have a cold.
+起床 | きしょう | noun | Aufstehen | getting up | بیدار شدن، برخاستن | 起床の時間は六時です。 | Aufgestanden wird um sechs Uhr. | Wake-up time is six o'clock.
+包帯 | ほうたい | noun | Verband | bandage | باندپیچی | 足に包帯を巻きました。 | Ich habe mir den Fuß verbunden. | I wrapped a bandage around my foot.
+口紅 | くちべに | noun | Lippenstift | lipstick | رژ لب | 母は赤い口紅をつけます。 | Meine Mutter trägt roten Lippenstift. | My mother wears red lipstick.
+休養 | きゅうよう | noun | Erholung | recuperation | تجدید قوا | 医者は休養が必要だと言いました。 | Der Arzt sagte, ich brauche Erholung. | The doctor said I need rest.

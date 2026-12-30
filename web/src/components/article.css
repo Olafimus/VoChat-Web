@@ -1,0 +1,15 @@
+/* Artikel vor deutschen Nomen: feste Farben je Genus, unabhängig vom Farbthema. */
+.word-view .word-head { display: inline-flex; align-items: baseline; gap: 0.3em; min-width: 0; }
+.word-view .article { flex: none; font-size: 0.9em; font-weight: 600; }
+.word-view.word-large .article { font-size: 1.05rem; }
+.art-m { color: #1d5fbf; }
+.art-f { color: #b3261e; }
+.art-n { color: #17703a; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .art-m { color: #8ab4f8; }
+  :root:not([data-theme="light"]) .art-f { color: #ff9d96; }
+  :root:not([data-theme="light"]) .art-n { color: #7ddc9c; }
+}
+:root[data-theme="dark"] .art-m { color: #8ab4f8; }
+:root[data-theme="dark"] .art-f { color: #ff9d96; }
+:root[data-theme="dark"] .art-n { color: #7ddc9c; }

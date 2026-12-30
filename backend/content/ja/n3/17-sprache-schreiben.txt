@@ -1,0 +1,54 @@
+title: Sprache und Schreiben | Language and writing | زبان و نوشتن
+description: Du kannst über Sprache, Texte, Bücher und Vorträge sprechen. | You can talk about language, texts, books and speeches. | شما می‌توانید درباره‌ی زبان، متن، کتاب و سخنرانی صحبت کنید.
+== sentences
+この作家は詩と物語の両方を書きます。 | Dieser Autor schreibt sowohl Gedichte als auch Erzählungen. | This writer writes both poems and stories.
+書類に署名して、印を押してください。 | Unterschreiben Sie bitte das Dokument und setzen Sie Ihren Stempel darauf. | Please sign the document and stamp it.
+諺は短い文で大切なことを表します。 | Sprichwörter drücken Wichtiges in kurzen Sätzen aus. | Proverbs express important things in short sentences.
+著者は講演で本の内容を述べました。 | Der Autor stellte in seinem Vortrag den Inhalt des Buches vor. | The author described the book's content in a lecture.
+誤りがあれば、誤解されるかもしれません。 | Fehler könnten zu Missverständnissen führen. | If there are errors, it might be misunderstood.
+図書館で言語の書物を読んでいます。 | Ich lese in der Bibliothek Werke über Sprache. | I am reading books on language in the library.
+== words
+言語 | げんご | noun | Sprache | language | زبان | 世界には色々な言語があります。 | Auf der Welt gibt es viele verschiedene Sprachen. | There are many different languages in the world.
+筆 | ふで | noun | Pinsel | writing brush | قلم‌مو | 筆で字を書くのは難しいです。 | Mit dem Pinsel zu schreiben ist schwer. | Writing with a brush is difficult.
+内容 | ないよう | noun | Inhalt | contents | محتوا | この本の内容は少し難しいです。 | Der Inhalt dieses Buches ist etwas schwierig. | The content of this book is a bit difficult.
+詩 | し | noun | Gedicht | poem | شعر | イランの人は詩が大好きです。 | Die Menschen in Iran lieben Gedichte. | People in Iran love poetry.
+印刷 | いんさつ | noun | Druck, Drucken | printing | چاپ | この紙を十枚印刷してください。 | Bitte drucken Sie dieses Blatt zehnmal aus. | Please print ten copies of this sheet.
+語る | かたる | verb | erzählen | to tell, to talk about | تعریف کردن, سخن گفتن | 祖父は昔の生活を語りました。 | Mein Großvater erzählte vom Leben früher. | My grandfather talked about life in the old days.
+章 | しょう | noun | Kapitel | chapter | فصل کتاب | 今日は三章まで読みました。 | Heute habe ich bis Kapitel drei gelesen. | Today I read up to chapter three.
+記入 | きにゅう | noun | Ausfüllen, Eintragen | filling in | پر کردن فرم | ここに住所を記入してください。 | Tragen Sie bitte hier Ihre Adresse ein. | Please fill in your address here.
+誤解 | ごかい | noun | Missverständnis | misunderstanding | سوءتفاهم | それは全くの誤解です。 | Das ist ein völliges Missverständnis. | That is a complete misunderstanding.
+詩人 | しじん | noun | Dichter | poet | شاعر | ハーフェズはイランの有名な詩人です。 | Hafis ist ein berühmter iranischer Dichter. | Hafez is a famous Iranian poet.
+図 | ず | noun | Abbildung, Diagramm | diagram, figure | نمودار, شکل | 下の図を見てください。 | Sehen Sie sich bitte die Abbildung unten an. | Please look at the figure below.
+語 | ご | noun | Wort | word | کلمه | この文には難しい語が多いです。 | Dieser Satz enthält viele schwere Wörter. | This sentence has many difficult words.
+表す | あらわす | verb | ausdrücken, darstellen | to express, to represent | نشان دادن, بیان کردن | 赤い色は喜びを表します。 | Die Farbe Rot steht für Freude. | The colour red represents joy.
+文字 | もじ | noun | Schriftzeichen, Buchstabe | character, letter | حرف, خط | この文字は小さくて読めません。 | Diese Schrift ist so klein, dass ich sie nicht lesen kann. | These letters are too small to read.
+出版 | しゅっぱん | noun | Veröffentlichung (eines Buches) | publication | انتشار | 彼女の本は来年出版されます。 | Ihr Buch erscheint nächstes Jahr. | Her book will be published next year.
+段 | だん | noun | Absatz, Stufe | paragraph, step | بند, پله | 二番目の段を読んでください。 | Lesen Sie bitte den zweiten Absatz. | Please read the second paragraph.
+省く | はぶく | verb | weglassen, auslassen | to omit | حذف کردن | 長い説明は省きます。 | Die lange Erklärung lasse ich weg. | I will skip the long explanation.
+句 | く | noun | Wendung, Vers | phrase, verse | عبارت, مصراع | この句の意味が分かりません。 | Ich verstehe die Bedeutung dieser Wendung nicht. | I do not understand the meaning of this phrase.
+署名 | しょめい | noun | Unterschrift | signature | امضا | 契約の書類に署名しました。 | Ich habe den Vertrag unterschrieben. | I signed the contract document.
+演説 | えんぜつ | noun | öffentliche Rede | public speech | نطق | 市長は駅前で演説をしました。 | Der Bürgermeister hielt vor dem Bahnhof eine Rede. | The mayor made a speech in front of the station.
+国語 | こくご | noun | Landessprache, Japanisch (Schulfach) | national language, Japanese (school subject) | زبان ملی, درس زبان ژاپنی | 国語の授業で短い話を読みました。 | Im Japanischunterricht haben wir eine kurze Geschichte gelesen. | In Japanese class we read a short story.
+書物 | しょもつ | noun | Buch, Schrift | book, volume | کتاب, اثر | 部屋には古い書物が並んでいます。 | Im Zimmer stehen alte Bücher aufgereiht. | Old books line the room.
+サイン | サイン | noun | Unterschrift, Autogramm | signature, autograph | امضا | こちらにサインをお願いします。 | Bitte unterschreiben Sie hier. | Please sign here.
+解釈 | かいしゃく | noun | Deutung, Auslegung | interpretation | تفسیر | この詩の解釈は人によって違います。 | Jeder deutet dieses Gedicht anders. | People interpret this poem differently.
+物語 | ものがたり | noun | Erzählung, Geschichte | story, tale | داستان | 寝る前に子供に物語を読みます。 | Vor dem Schlafen lese ich dem Kind eine Geschichte vor. | I read my child a story before bed.
+表現 | ひょうげん | noun | Ausdruck, Ausdrucksweise | expression | بیان, تعبیر | これは日本語らしい表現です。 | Das ist eine typisch japanische Ausdrucksweise. | This is a very Japanese expression.
+文句 | もんく | noun | Beschwerde, Gemecker | complaint | گله, غرغر | 兄はいつも料理に文句を言います。 | Mein Bruder meckert immer über das Essen. | My brother always complains about the food.
+著者 | ちょしゃ | noun | Verfasser, Autor | author | نویسنده‌ی اثر | この本の著者は大学の教授です。 | Der Verfasser dieses Buches ist Universitätsprofessor. | The author of this book is a university professor.
+題 | だい | noun | Titel, Thema | title, topic | عنوان, موضوع | 作文の題は「私の町」です。 | Das Thema des Aufsatzes ist „Meine Stadt“. | The essay title is "My Town".
+引用 | いんよう | noun | Zitat | quotation | نقل قول | 論文に先生の本を引用しました。 | In meiner Arbeit habe ich das Buch meines Lehrers zitiert. | I quoted my teacher's book in my paper.
+インク | インク | noun | Tinte | ink | جوهر | ペンのインクがなくなりました。 | Die Tinte des Stifts ist leer. | The pen has run out of ink.
+述べる | のべる | verb | äußern, darlegen | to state | بیان کردن | 会議で自分の意見を述べました。 | In der Sitzung habe ich meine Meinung dargelegt. | I stated my opinion at the meeting.
+諺 | ことわざ | noun | Sprichwort | proverb | ضرب‌المثل | 日本の諺を一つ覚えました。 | Ich habe ein japanisches Sprichwort gelernt. | I learned a Japanese proverb.
+図書 | としょ | noun | Bücher (Bestand) | books | کتاب‌ها | この部屋には子供の図書があります。 | In diesem Raum stehen Kinderbücher. | There are children's books in this room.
+一言 | ひとこと | noun | ein kurzes Wort | a few words | یک کلمه, چند کلمه | 最後に一言お願いします。 | Zum Schluss bitte noch ein kurzes Wort. | A few words to finish, please.
+作家 | さっか | noun | Schriftsteller | writer | نویسنده | 好きな作家は誰ですか。 | Wer ist Ihr Lieblingsschriftsteller? | Who is your favourite writer?
+スピーチ | スピーチ | noun | Ansprache | speech | سخنرانی | 結婚式で短いスピーチをしました。 | Bei der Hochzeit habe ich eine kurze Ansprache gehalten. | I gave a short speech at the wedding.
+誤り | あやまり | noun | Fehler, Irrtum | error | خطا, غلط | 文の中の誤りを直してください。 | Korrigieren Sie bitte die Fehler im Satz. | Please correct the errors in the sentence.
+文 | ぶん | noun | Satz | sentence | جمله | この言葉を使って文を作ってください。 | Bilden Sie bitte mit diesem Wort einen Satz. | Please make a sentence using this word.
+発表 | はっぴょう | noun | Vortrag, Bekanntgabe | presentation, announcement | ارائه, اعلام | 明日は授業で発表があります。 | Morgen halte ich im Unterricht einen Vortrag. | Tomorrow I have a presentation in class.
+印 | しるし | noun | Zeichen, Markierung | mark, sign | علامت, نشان | 大切な所に赤い印を付けました。 | Ich habe die wichtigen Stellen rot markiert. | I put a red mark on the important parts.
+説 | せつ | noun | Theorie, Ansicht | theory, view | نظریه | この町の名前には色々な説があります。 | Zum Namen dieser Stadt gibt es verschiedene Theorien. | There are various theories about this town's name.
+書類 | しょるい | noun | Unterlagen, Dokumente | documents | مدارک | 必要な書類を全部そろえました。 | Ich habe alle nötigen Unterlagen zusammengestellt. | I got all the necessary documents together.
+講演 | こうえん | noun | Fachvortrag | lecture | سخنرانی علمی | 教授の講演を聞きに行きました。 | Ich habe mir den Vortrag des Professors angehört. | I went to hear the professor's lecture.

@@ -1,10 +1,10 @@
 # VoChat auf dem Raspberry Pi (arm64, Raspberry Pi OS 64-bit).
 # Nutzt nur fertige Images von Docker Hub – kein Build auf dem Pi.
 #
-#   cp .env.example .env                    # Werte setzen (POSTGRES_PASSWORD, ADMIN_*, PI_HOST)
+#   cp .env.example .env                    # Werte setzen (POSTGRES_PASSWORD, ADMIN_*, DOMAIN, TAILSCALE_IP, CF_API_TOKEN)
 #   docker login                            # Repo ist privat
 #   docker compose up -d                    # App auf http://<pi>:8090
-#   docker compose --profile https up -d    # zusätzlich HTTPS auf https://<pi>:8443 (fürs Handy empfohlen)
+#   docker compose --profile https up -d    # zusätzlich https://vochat.<domain> im Tailnet (fürs Handy empfohlen)
 name: vochat
 
 x-logging: &logging
@@ -65,6 +65,38 @@ services:
       # Download-Cache der Wörterbuch-Importe (Verwaltung → Daten), überlebt Updates
       - cache:/app/backend/data/cache
 
+  # Tägliche Backups von Datenbank und Medien nach BACKUP_DIR (siehe README, "Backup / Restore")
+  backup:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    logging: *logging
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["sh", "/backup.sh", "run"]
+    stop_grace_period: 5s
+    environment:
+      PGHOST: db
+      PGUSER: vochat
+      PGDATABASE: vochat
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      TZ: ${TZ:-Europe/Berlin}
+      BACKUP_HOUR: ${BACKUP_HOUR:-3}
+      BACKUP_KEEP_DAILY: ${BACKUP_KEEP_DAILY:-7}
+      BACKUP_KEEP_WEEKLY: ${BACKUP_KEEP_WEEKLY:-4}
+      BACKUP_KEEP_MONTHLY: ${BACKUP_KEEP_MONTHLY:-6}
+      BACKUP_UID: ${BACKUP_UID:-1000}
+    volumes:
+      - ./backup.sh:/backup.sh:ro
+      - ${BACKUP_DIR:-./backups}:/backups
+      - media:/media:ro
+    healthcheck:
+      test: ["CMD", "sh", "/backup.sh", "check"]
+      interval: 10m
+      timeout: 10s
+      retries: 1
+      start_period: 15m
+
   web:
     image: ${IMAGE_REPO:-olafimus/olivers-master-repo}:vochat-web-${TAG:-latest}
     restart: unless-stopped
@@ -75,19 +107,25 @@ services:
     ports:
       - "${WEB_PORT:-8090}:80"
 
-  # HTTPS mit eigener lokaler CA (Caddy). Nötig fürs Handy: Mikrofon, App-Installation (PWA) und
+  # HTTPS für alle Apps auf dem Pi unter eigener Domain (Caddy), nur im Tailnet erreichbar. Nötig fürs Handy: Mikrofon, App-Installation (PWA) und
   # Offline-Modus gibt es im Browser nur über HTTPS.
   caddy:
     profiles: ["https"]
-    image: caddy:2-alpine
+    image: ${IMAGE_REPO:-olafimus/olivers-master-repo}:vochat-caddy-${TAG:-latest}
     restart: unless-stopped
     logging: *logging
     depends_on:
       - web
     environment:
-      PI_HOST: ${PI_HOST:?set PI_HOST (IP oder Hostname des Pi)}
+      DOMAIN: ${DOMAIN:?set DOMAIN (eigene Domain, z. B. example.net)}
+      CF_API_TOKEN: ${CF_API_TOKEN:?set CF_API_TOKEN (Cloudflare, Zone DNS Edit)}
+    # Andere Apps auf dem Pi (eigene Compose-Projekte) über ihren Host-Port erreichen
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    # Nur auf der Tailscale-IP, nicht im LAN. Port 80 bleibt frei (dort läuft oft schon Pi-hole): Das Zertifikat kommt per DNS,
+    # Adressen deshalb mit https:// eingeben.
     ports:
-      - "${HTTPS_PORT:-8443}:443"
+      - "${TAILSCALE_IP:?set TAILSCALE_IP (tailscale ip -4)}:443:443"
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - caddy-data:/data

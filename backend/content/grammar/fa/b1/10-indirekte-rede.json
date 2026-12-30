@@ -1,0 +1,31 @@
+{
+"id":"indirekte-rede","topic":"syntax",
+"title":{"de":"Indirekte Rede und indirekte Fragen","en":"Reported speech and questions"},
+"summary":{"de":"Du kannst weitergeben, was jemand gesagt, gefragt oder verlangt hat.","en":"You can report what someone said, asked or requested."},
+"blocks":[
+{"type":"text","text":{"de":"Indirekte Rede beginnt mit **گفت که** (er sagte, dass); که darf wegfallen. Anders als im Deutschen bleibt die **Zeitform der ursprünglichen Äußerung** erhalten: Er sagte „ich bin krank“ → گفت مریض **است** (nicht بود).","en":"Reported speech starts with **گفت که** (he said that); که may be omitted. Unlike English, Persian keeps the **tense of the original words**: he said “I am ill” → گفت مریض **است** (not بود)."}},
+{"type":"table","head":[{"de":"Art","en":"Type"},{"de":"Einleitung","en":"Opener"},{"de":"Beispiel","en":"Example"}],"rows":[[{"de":"Aussage","en":"statement"},"گفت که","گفت که می‌آید"],[{"de":"Ja/Nein-Frage","en":"yes/no question"},"پرسید (که) آیا","پرسید آیا می‌آیم"],[{"de":"Wortfrage","en":"wh- question"},"پرسید (که)","پرسید کجا می‌روم"],[{"de":"Aufforderung","en":"request"},"گفت (که)","گفت بیایم"]]},
+{"type":"examples","items":[
+{"text":"مریم گفت که فردا **می‌آید**.","reading":"Maryam goft ke fardā miāyad","de":"Maryam sagte, sie komme morgen.","en":"Maryam said she would come tomorrow."},
+{"text":"او گفت که غذا **خورده است**.","reading":"u goft ke qazā xorde ast","de":"Er sagte, er habe gegessen.","en":"He said he had eaten."},
+{"text":"از من پرسید **آیا** فارسی بلدم.","reading":"az man porsid āyā fārsi baladam","de":"Er fragte mich, ob ich Persisch kann.","en":"He asked me whether I knew Persian."},
+{"text":"پرسیدم ایستگاه **کجاست**.","reading":"porsidam istgāh kojāst","de":"Ich fragte, wo der Bahnhof ist.","en":"I asked where the station was."},
+{"text":"مادرم گفت زود **برگردم**.","reading":"mādaram goft zud bargardam","de":"Meine Mutter sagte, ich solle früh zurückkommen.","en":"My mother told me to come back early."}
+]},
+{"type":"text","text":{"de":"Die **Person** wird angepasst: „ich“ der anderen Person wird zu او. Bei Aufforderungen wird aus der Befehlsform der **Konjunktiv**: „بنشین!“ → گفت **بنشینم**. „Fragen“ heißt پرسیدن از: **از** من پرسید.","en":"The **person** changes: the speaker's “I” becomes او. In requests the imperative turns into the **subjunctive**: “بنشین!” → گفت **بنشینم**. “To ask someone” uses پرسیدن از: **از** من پرسید."}},
+{"type":"tip","text":{"de":"Typischer Fehler aus dem Deutschen: گفت که آیا … Aussagen haben kein آیا. Und „ob“ ist آیا, nicht اگر (اگر bedeutet „falls“).","en":"Common mistake: آیا belongs only to questions, never to statements. “Whether” is آیا, not اگر (اگر means “if” in conditions)."}}
+],
+"exercises":[
+{"type":"choice","q":"دیروز علی گفت: «خسته‌ام.» — علی گفت که خسته ___.","options":["بودم","است","باشم"],"answer":1,"tr":{"de":"Ali sagte, er sei müde.","en":"Ali said he was tired."},"why":{"de":"Gegenwart bleibt, die Person wird zur dritten.","en":"The present stays; the person changes to third."}},
+{"type":"choice","q":"معلم پرسید ___ تکالیفمان را نوشته‌ایم.","options":["آیا","اگر","چون","چه"],"answer":0,"tr":{"de":"Der Lehrer fragte, ob wir die Hausaufgaben gemacht haben.","en":"The teacher asked whether we had done our homework."}},
+{"type":"choice","q":"پدرم گفت در را ___. (خواسته: «در را ببند!»)","options":["می‌بندم","ببند من","ببندم","بستم"],"answer":2,"tr":{"de":"Mein Vater sagte, ich solle die Tür schließen.","en":"My father told me to close the door."}},
+{"type":"choice","q":"رضا ___ من پرسید ساعت چند است.","options":["به","را","با","از"],"answer":3,"tr":{"de":"Reza fragte mich, wie spät es ist.","en":"Reza asked me what time it was."}},
+{"type":"choice","q":"سارا دیروز گفت: «فیلم را دیدم.» — سارا گفت که فیلم را ___.","options":["ببیند","دیدن","دید"],"answer":2,"tr":{"de":"Sara sagte, sie habe den Film gesehen.","en":"Sara said she had seen the film."}},
+{"type":"choice","q":"آن‌ها پرسیدند ما ___ زندگی می‌کنیم.","options":["کجا","چه","کی را"],"answer":0,"tr":{"de":"Sie fragten, wo wir wohnen.","en":"They asked where we live."}},
+{"type":"type","q":"دکتر گفت که من باید استراحت ___. (کردن)","answers":["کنم"],"tr":{"de":"Der Arzt sagte, ich müsse mich ausruhen.","en":"The doctor said I had to rest."}},
+{"type":"type","q":"دوستم ___ من پرسید آیا گرسنه‌ام.","answers":["از"],"tr":{"de":"Mein Freund fragte mich, ob ich Hunger habe.","en":"My friend asked me if I was hungry."}},
+{"type":"order","parts":["او","گفت","که","امشب","کار","دارد"],"tr":{"de":"Sie sagte, sie habe heute Abend zu tun.","en":"She said she was busy tonight."}},
+{"type":"order","parts":["پرسیدم","این","اتوبوس","کجا","می‌رود"],"tr":{"de":"Ich fragte, wohin dieser Bus fährt.","en":"I asked where this bus goes."}},
+{"type":"order","parts":["مادر","به","بچه","گفت","دست‌هایش","را","بشوید"],"tr":{"de":"Die Mutter sagte dem Kind, es solle sich die Hände waschen.","en":"The mother told the child to wash its hands."}}
+]
+}

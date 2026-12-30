@@ -1,0 +1,50 @@
+title: Gehobene Adjektive | Sophisticated adjectives | صفت‌های ادبی و رسمی
+description: Du kannst Dinge differenziert und treffend bewerten. | You can evaluate things in a nuanced and precise way. | می‌توانید چیزها را دقیق و با ظرافت ارزیابی کنید.
+== sentences
+Der Sturm hatte verheerende Folgen für die Küste. | The storm had devastating consequences for the coast. | توفان پیامدهای ویرانگری برای ساحل داشت.
+Sie hielt einen prägnanten und zugleich profunden Vortrag. | She gave a concise yet profound talk. | او سخنرانی‌ای موجز و در عین حال عمیق ارائه کرد.
+Die Preise für Wohnungen sind geradezu exorbitant. | Flat prices are downright exorbitant. | قیمت خانه‌ها واقعاً سرسام‌آور است.
+Ein ausgeklügeltes System regelt die Temperatur im Haus. | A sophisticated system regulates the temperature in the house. | یک سامانهٔ هوشمندانه دمای خانه را تنظیم می‌کند.
+Zwischen beiden Gruppen gibt es keinen signifikanten Unterschied. | There is no significant difference between the two groups. | میان دو گروه تفاوت معناداری وجود ندارد.
+Was früher gängig war, gilt heute oft als obsolet. | What used to be common is now often considered obsolete. | آنچه پیش‌تر رایج بود امروز اغلب منسوخ به شمار می‌آید.
+== words
+ausgeklügelt | adj | sophisticated, ingenious | حساب‌شده, هوشمندانه | Die Diebe hatten einen ausgeklügelten Plan. | The thieves had an ingenious plan. | دزدها نقشهٔ حساب‌شده‌ای داشتند.
+belanglos | adj | trivial, irrelevant | بی‌اهمیت | Sie sprachen nur über belanglose Dinge. | They only talked about trivial things. | آن‌ها فقط از چیزهای بی‌اهمیت حرف زدند.
+drakonisch | adj | draconian | بسیار سخت‌گیرانه | Ihm droht eine drakonische Strafe. | He faces a draconian punishment. | مجازات بسیار سختی در انتظار اوست.
+erquicklich | adj | pleasant, gratifying | خوشایند, دلپذیر | Das Gespräch mit dem Vermieter war wenig erquicklich. | The talk with the landlord was far from pleasant. | گفت‌وگو با صاحب‌خانه چندان خوشایند نبود.
+fulminant | adj | brilliant, sensational | درخشان, خیره‌کننده | Die junge Geigerin gab ein fulminantes Debüt. | The young violinist made a brilliant debut. | نوازندهٔ جوان ویولن شروعی درخشان داشت.
+augenfällig | adj | conspicuous, obvious | چشمگیر, آشکار | Zwischen den Brüdern besteht eine augenfällige Ähnlichkeit. | There is an obvious resemblance between the brothers. | میان دو برادر شباهتی آشکار وجود دارد.
+kolossal | adj | colossal, enormous | عظیم, غول‌پیکر | Vor dem Tempel steht eine kolossale Statue. | A colossal statue stands in front of the temple. | جلوی معبد مجسمه‌ای غول‌پیکر قرار دارد.
+minutiös | adj | meticulous | موبه‌مو, بسیار دقیق | Die Reise war minutiös geplant. | The trip was meticulously planned. | سفر موبه‌مو برنامه‌ریزی شده بود.
+rigoros | adj | rigorous, strict | سخت‌گیرانه, قاطع | Die Stadt geht rigoros gegen Falschparker vor. | The city takes strict action against illegal parkers. | شهر قاطعانه با پارک غیرمجاز برخورد می‌کند.
+brachliegend | adj | fallow, unused | بایر, بلااستفاده | Auf dem brachliegenden Gelände sollen Wohnungen entstehen. | Flats are to be built on the unused site. | قرار است در آن زمین بایر خانه ساخته شود.
+eklatant | adj | glaring, blatant | فاحش, آشکار | Das ist ein eklatanter Widerspruch. | That is a glaring contradiction. | این تناقضی فاحش است.
+hanebüchen | adj | outrageous, absurd | مزخرف, باورنکردنی | Seine Ausrede war völlig hanebüchen. | His excuse was completely absurd. | بهانه‌اش کاملاً مزخرف بود.
+lapidar | adj | terse, succinct | مختصر و بی‌تکلف | Auf die lange Anfrage kam nur eine lapidare Antwort. | The long enquiry got only a terse reply. | به آن پرسش طولانی فقط جوابی مختصر و سرد دادند.
+sakrosankt | adj | sacrosanct | دست‌نخوردنی, مقدس | Für ihn ist der freie Sonntag sakrosankt. | For him the free Sunday is sacrosanct. | برای او تعطیلی یکشنبه دست‌نخوردنی است.
+ubiquitär | adj | ubiquitous | همه‌جا حاضر | Smartphones sind heute nahezu ubiquitär. | Smartphones are almost ubiquitous today. | گوشی‌های هوشمند امروز تقریباً همه‌جا هستند.
+beschaulich | adj | tranquil, quiet | آرام, دنج | Er führt ein beschauliches Leben auf dem Land. | He leads a tranquil life in the country. | او در روستا زندگی آرامی دارد.
+epochal | adj | epoch-making | دوران‌ساز | Der Buchdruck war eine epochale Erfindung. | Printing was an epoch-making invention. | صنعت چاپ اختراعی دوران‌ساز بود.
+imposant | adj | imposing, impressive | باشکوه, چشمگیر | Die alte Brücke ist ein imposantes Bauwerk. | The old bridge is an imposing structure. | پل قدیمی سازه‌ای باشکوه است.
+marode | adj | dilapidated, ailing | فرسوده, خراب | Die marode Schule muss dringend saniert werden. | The dilapidated school urgently needs renovation. | مدرسهٔ فرسوده فوراً به بازسازی نیاز دارد.
+subtil | adj | subtle | ظریف | Der Film arbeitet mit subtilem Humor. | The film works with subtle humour. | فیلم از طنزی ظریف بهره می‌گیرد.
+verheerend | adj | devastating, disastrous | ویرانگر, فاجعه‌بار | Die Dürre hatte verheerende Folgen. | The drought had devastating consequences. | خشکسالی پیامدهای فاجعه‌باری داشت.
+bestechend | adj | captivating, compelling | گیرا, مجاب‌کننده | Die Idee ist von bestechender Einfachheit. | The idea is captivatingly simple. | این ایده سادگی گیرایی دارد.
+frappierend | adj | striking, astonishing | حیرت‌انگیز | Die Ähnlichkeit der beiden Bilder ist frappierend. | The similarity between the two pictures is striking. | شباهت دو تصویر حیرت‌انگیز است.
+gravierend | adj | serious, grave | جدی, وخیم | Das Gutachten stellt gravierende Mängel fest. | The report identifies serious defects. | گزارش کارشناسی نقص‌های جدی را تأیید می‌کند.
+immens | adj | immense | بی‌اندازه, هنگفت | Der Umbau verursacht immense Kosten. | The conversion causes immense costs. | بازسازی هزینه‌های هنگفتی دارد.
+obsolet | adj | obsolete | منسوخ | Durch die neue Regel ist der Antrag obsolet. | The new rule makes the application obsolete. | با قانون جدید این درخواست دیگر موضوعیت ندارد.
+profund | adj | profound, thorough | عمیق, ژرف | Sie verfügt über profunde Kenntnisse der Geschichte. | She has a profound knowledge of history. | او دانشی عمیق از تاریخ دارد.
+unabdingbar | adj | indispensable | ضروری, اجتناب‌ناپذیر | Gute Sprachkenntnisse sind für diese Stelle unabdingbar. | Good language skills are indispensable for this post. | تسلط خوب به زبان برای این شغل ضروری است.
+vehement | adj | vehement | شدید, سرسختانه | Die Anwohner protestieren vehement gegen den Bau. | The residents are protesting vehemently against the construction. | ساکنان محله به‌شدت به این ساخت‌وساز اعتراض می‌کنند.
+exorbitant | adj | exorbitant | سرسام‌آور, گزاف | Die Mieten sind hier exorbitant hoch. | Rents here are exorbitantly high. | اجاره‌ها اینجا سرسام‌آور است.
+gängig | adj | common, customary | رایج, متداول | Kartenzahlung ist inzwischen eine gängige Methode. | Card payment is now a common method. | پرداخت با کارت دیگر روشی رایج است.
+marginal | adj | marginal | ناچیز, حاشیه‌ای | Die Unterschiede sind nur marginal. | The differences are only marginal. | تفاوت‌ها فقط ناچیز است.
+prägnant | adj | concise, succinct | موجز و گویا | Bitte fassen Sie Ihre Meinung prägnant zusammen. | Please summarise your opinion concisely. | لطفاً نظرتان را موجز و گویا خلاصه کنید.
+signifikant | adj | significant | معنادار, قابل توجه | Die Zahl der Unfälle ist signifikant gesunken. | The number of accidents has fallen significantly. | تعداد تصادف‌ها به‌طور معناداری کاهش یافته است.
+trivial | adj | trivial, banal | پیش‌پاافتاده | Die Frage klingt trivial, ist aber schwierig. | The question sounds trivial but is difficult. | سؤال پیش‌پاافتاده به نظر می‌رسد ولی دشوار است.
+redundant | adj | redundant | زائد, تکراری | Der zweite Absatz ist völlig redundant. | The second paragraph is completely redundant. | بند دوم کاملاً زائد است.
+unermesslich | adj | immeasurable | بی‌کران, بی‌حساب | Der Krieg brachte unermessliches Leid. | The war brought immeasurable suffering. | جنگ رنجی بی‌کران به بار آورد.
+unumstößlich | adj | irrefutable, irrevocable | خدشه‌ناپذیر, قطعی | Das ist eine unumstößliche Tatsache. | That is an irrefutable fact. | این واقعیتی خدشه‌ناپذیر است.
+virulent | adj | pressing, acute | حاد | Das Problem der Wohnungsnot ist wieder virulent. | The problem of the housing shortage is acute again. | مشکل کمبود مسکن دوباره حاد شده است.
+unverbrüchlich | adj | unwavering, steadfast | ناگسستنی, استوار | Die beiden verbindet eine unverbrüchliche Freundschaft. | An unwavering friendship binds the two. | آن دو را دوستی‌ای ناگسستنی به هم پیوند می‌دهد.

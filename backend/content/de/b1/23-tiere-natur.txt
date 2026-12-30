@@ -1,0 +1,50 @@
+title: Tiere, Pflanzen und Landschaft | Animals, plants and landscape | حیوانات، گیاهان و طبیعت
+description: Du kannst Tiere, Pflanzen und das Leben auf dem Land beschreiben. | You can describe animals, plants and life in the countryside. | شما می‌توانید حیوانات، گیاهان و زندگی در روستا را توصیف کنید.
+== sentences
+Auf dem Bauernhof füttern die Kinder die Ziegen. | On the farm the children feed the goats. | در مزرعه بچه‌ها به بزها غذا می‌دهند.
+Im Frühling säen die Bauern neue Samen. | In spring the farmers sow new seeds. | در بهار کشاورزها بذرهای تازه می‌کارند.
+Die Bienen fliegen zu den Blüten der Rosen. | The bees fly to the blossoms of the roses. | زنبورها به طرف شکوفه‌های رز پرواز می‌کنند.
+Unser Haustier bellt, aber es beißt nicht. | Our pet barks, but it doesn't bite. | حیوان خانگی ما پارس می‌کند، اما گاز نمی‌گیرد.
+Im Zoo haben wir Löwen, Elefanten und Affen gesehen. | At the zoo we saw lions, elephants and monkeys. | در باغ‌وحش شیر، فیل و میمون دیدیم.
+Ein Fuchs läuft durch das Laub unter der Tanne. | A fox runs through the leaves under the fir tree. | روباهی از میان برگ‌های زیر درخت صنوبر می‌دود.
+== words
+Haustier | n | pet | حیوان خانگی | Viele Familien haben ein Haustier. | Many families have a pet. | خیلی از خانواده‌ها حیوان خانگی دارند.
+Ernte | f | harvest | برداشت محصول | Die Ernte war dieses Jahr sehr gut. | The harvest was very good this year. | امسال برداشت محصول خیلی خوب بود.
+Wurzel | f | root | ریشه | Die Wurzeln des Baumes sind sehr tief. | The tree's roots are very deep. | ریشه‌های درخت خیلی عمیق‌اند.
+Löwe | m | lion | شیر | Der Löwe schläft fast den ganzen Tag. | The lion sleeps almost all day. | شیر تقریباً تمام روز می‌خوابد.
+wachsen | verb | to grow | رشد کردن, روییدن | In meinem Garten wachsen viele Tomaten. | Many tomatoes grow in my garden. | در باغچهٔ من گوجه‌فرنگی زیادی می‌روید.
+Biene | f | bee | زنبور عسل | Eine Biene sitzt auf der Blume. | A bee is sitting on the flower. | زنبوری روی گل نشسته است.
+Bauernhof | m | farm | مزرعه | Meine Großeltern leben auf einem Bauernhof. | My grandparents live on a farm. | پدربزرگ و مادربزرگم در یک مزرعه زندگی می‌کنند.
+Ast | m | branch, bough | شاخهٔ بزرگ | Der Vogel sitzt auf einem dicken Ast. | The bird is sitting on a thick branch. | پرنده روی شاخه‌ای کلفت نشسته است.
+Hase | m | hare | خرگوش صحرایی | Ein Hase rennt schnell über das Feld. | A hare runs quickly across the field. | خرگوشی صحرایی تند از مزرعه می‌گذرد.
+füttern | verb | to feed | غذا دادن | Wir füttern die Katze zweimal am Tag. | We feed the cat twice a day. | روزی دو بار به گربه غذا می‌دهیم.
+Rose | f | rose | گل رز | Er hat ihr eine rote Rose geschenkt. | He gave her a red rose. | او یک گل رز قرمز به او هدیه داد.
+Spinne | f | spider | عنکبوت | In der Badewanne sitzt eine große Spinne. | There is a big spider sitting in the bathtub. | عنکبوت بزرگی توی وان نشسته است.
+Fell | n | fur | خز, مو (حیوان) | Der Hund hat ein weiches Fell. | The dog has soft fur. | سگ موی نرمی دارد.
+Bauer | m | farmer | کشاورز | Der Bauer steht jeden Morgen früh auf. | The farmer gets up early every morning. | کشاورز هر روز صبح زود بیدار می‌شود.
+Zweig | m | twig | شاخهٔ کوچک | Sie stellt einen blühenden Zweig in die Vase. | She puts a flowering twig in the vase. | او شاخه‌ای پرشکوفه را در گلدان می‌گذارد.
+Wolf | m | wolf | گرگ | Der Wolf lebt wieder in unseren Wäldern. | The wolf lives in our forests again. | گرگ دوباره در جنگل‌های ما زندگی می‌کند.
+säen | verb | to sow | بذر پاشیدن, کاشتن | Im März säen wir den Salat. | In March we sow the lettuce. | در ماه مارس تخم کاهو می‌کاریم.
+Frosch | m | frog | قورباغه | Am Teich quakt ein kleiner Frosch. | A little frog is croaking by the pond. | قورباغهٔ کوچکی کنار برکه قورقور می‌کند.
+Stamm | m | trunk | تنه | Der Stamm der Eiche ist sehr dick. | The trunk of the oak is very thick. | تنهٔ درخت بلوط خیلی کلفت است.
+Kaninchen | n | rabbit | خرگوش | Unsere Tochter wünscht sich ein Kaninchen. | Our daughter wants a rabbit. | دخترمان دلش یک خرگوش می‌خواهد.
+bellen | verb | to bark | پارس کردن | Der Hund der Nachbarn bellt die ganze Nacht. | The neighbours' dog barks all night. | سگ همسایه‌ها تمام شب پارس می‌کند.
+Blüte | f | blossom | شکوفه, گل | Die Blüten des Kirschbaums sind weiß. | The blossoms of the cherry tree are white. | شکوفه‌های درخت گیلاس سفیدند.
+Elefant | m | elephant | فیل | Der Elefant trinkt mit seinem Rüssel Wasser. | The elephant drinks water with its trunk. | فیل با خرطومش آب می‌نوشد.
+Landwirtschaft | f | agriculture, farming | کشاورزی | Die Landwirtschaft braucht viel Wasser. | Agriculture needs a lot of water. | کشاورزی به آب زیادی نیاز دارد.
+Mücke | f | mosquito | پشه | Eine Mücke hat mich am Arm gestochen. | A mosquito bit me on the arm. | پشه‌ای بازویم را نیش زد.
+Tanne | f | fir | صنوبر, کاج نقره‌ای | Vor dem Haus steht eine hohe Tanne. | There is a tall fir tree in front of the house. | جلوی خانه یک درخت صنوبر بلند هست.
+Esel | m | donkey | الاغ | Der Esel trägt die schweren Säcke. | The donkey carries the heavy sacks. | الاغ کیسه‌های سنگین را حمل می‌کند.
+ernten | verb | to harvest | برداشت کردن, چیدن | Im Herbst ernten wir die Äpfel. | In autumn we harvest the apples. | در پاییز سیب‌ها را می‌چینیم.
+Feder | f | feather | پر | Das Kind hat eine bunte Feder gefunden. | The child found a colourful feather. | بچه یک پر رنگارنگ پیدا کرد.
+Affe | m | monkey, ape | میمون | Der Affe klettert auf den Baum. | The monkey climbs up the tree. | میمون از درخت بالا می‌رود.
+Samen | m | seed | بذر, تخم | Aus dem kleinen Samen wird eine Blume. | The little seed turns into a flower. | از بذر کوچک گلی می‌روید.
+Ziege | f | goat | بز | Die Ziege frisst alles, was sie findet. | The goat eats everything it finds. | بز هر چه پیدا کند می‌خورد.
+Laub | n | foliage, fallen leaves | برگ‌ها, برگ‌ریزان | Im Herbst liegt viel Laub auf dem Weg. | In autumn there are lots of leaves on the path. | در پاییز برگ زیادی روی راه ریخته است.
+beißen | verb | to bite | گاز گرفتن | Keine Angst, mein Hund beißt nicht. | Don't worry, my dog doesn't bite. | نترسید، سگ من گاز نمی‌گیرد.
+Schlange | f | snake | مار | Im Gras liegt eine grüne Schlange. | A green snake is lying in the grass. | مار سبزی توی علف‌ها خوابیده است.
+blühen | verb | to bloom | شکوفه دادن, گل دادن | Im April blühen die Obstbäume. | The fruit trees bloom in April. | در ماه آوریل درختان میوه شکوفه می‌دهند.
+Nutztier | n | farm animal | دام, حیوان اهلی سودمند | Die Kuh ist ein wichtiges Nutztier. | The cow is an important farm animal. | گاو دامی مهم است.
+Bär | m | bear | خرس | Der Bär schläft fast den ganzen Winter. | The bear sleeps almost all winter. | خرس تقریباً تمام زمستان را می‌خوابد.
+Futter | n | animal food, feed | غذای حیوانات, خوراک دام | Wir haben kein Futter mehr für den Hund. | We have no food left for the dog. | دیگر برای سگ غذا نداریم.
+Fuchs | m | fox | روباه | Nachts kommt manchmal ein Fuchs in den Garten. | Sometimes a fox comes into the garden at night. | شب‌ها گاهی روباهی به باغ می‌آید.

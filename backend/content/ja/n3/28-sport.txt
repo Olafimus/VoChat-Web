@@ -1,0 +1,47 @@
+title: Sport und Wettkampf | Sport and competition | ورزش و رقابت
+description: Du kannst über Mannschaften, Spiele und Siege sprechen. | You can talk about teams, matches and victories. | شما می‌توانید دربارهٔ تیم‌ها، مسابقه‌ها و پیروزی‌ها صحبت کنید.
+== sentences
+私たちのチームは大会で優勝しました。 | Unser Team hat das Turnier gewonnen. | Our team won the tournament.
+キャプテンがメンバーを強く引っ張っています。 | Der Kapitän führt die Mitglieder mit starker Hand. | The captain is strongly leading the members.
+選手は相手にボールをパスしませんでした。 | Der Spieler hat den Ball nicht zum Gegner gespielt. | The player did not pass the ball to the opponent.
+スタンドでは旗と笛の音で活気がありました。 | Auf der Tribüne herrschte mit Fahnen und Pfiffen reges Treiben. | The stands were lively with flags and whistles.
+激しい競技を終えて、みんな賞をもらいました。 | Nach dem harten Wettkampf erhielten alle einen Preis. | After finishing the fierce competition, everyone received a prize.
+冬はスキーやスケートのシーズンです。 | Der Winter ist die Saison zum Skifahren und Eislaufen. | Winter is the season for skiing and skating.
+== words
+スキー | スキー | noun | Skifahren, Ski | skiing | اسکی | 冬休みに家族でスキーをします。 | In den Winterferien fahren wir als Familie Ski. | During winter break our family goes skiing.
+相手 | あいて | noun | Gegner, Partner | opponent, partner | حریف, طرف مقابل | 今日の相手はとても強いです。 | Der heutige Gegner ist sehr stark. | Today's opponent is very strong.
+激しい | はげしい | adj | heftig, hart | fierce, intense | شدید | 二つのチームは激しい試合をしました。 | Die beiden Teams lieferten sich ein hartes Spiel. | The two teams played a fierce match.
+競技 | きょうぎ | noun | Wettkampf, Disziplin | competition, event | مسابقه, رشتهٔ ورزشی | 次の競技は午後に始まります。 | Der nächste Wettkampf beginnt am Nachmittag. | The next event starts in the afternoon.
+ボール | ボール | noun | Ball | ball | توپ | 子供が公園でボールを投げています。 | Ein Kind wirft im Park einen Ball. | A child is throwing a ball in the park.
+貢献 | こうけん | noun | Beitrag | contribution | نقش, سهم | 彼はチームの勝ちに大きく貢献しました。 | Er hat viel zum Sieg des Teams beigetragen. | He contributed greatly to the team's victory.
+優勝 | ゆうしょう | noun | Meisterschaftssieg | championship, victory | قهرمانی | 今年こそ優勝したいです。 | Dieses Jahr wollen wir unbedingt gewinnen. | This year we really want to win the championship.
+旗 | はた | noun | Fahne | flag | پرچم | 子供たちは小さい旗を振っています。 | Die Kinder schwenken kleine Fahnen. | The children are waving little flags.
+泳ぎ | およぎ | noun | Schwimmen | swimming | شنا | 私は泳ぎがあまり得意ではありません。 | Ich kann nicht besonders gut schwimmen. | I am not very good at swimming.
+キャプテン | キャプテン | noun | Kapitän | captain | کاپیتان | 兄はサッカー部のキャプテンです。 | Mein Bruder ist Kapitän der Fußballmannschaft. | My brother is captain of the soccer club.
+鋭い | するどい | adj | scharf | sharp | تیز | 彼は鋭い目でボールを追いました。 | Er verfolgte den Ball mit scharfem Blick. | He followed the ball with sharp eyes.
+ゴール | ゴール | noun | Tor, Ziel | goal, finish line | دروازه, خط پایان | 最後にゴールを決めたのは妹です。 | Das letzte Tor hat meine Schwester geschossen. | My sister scored the last goal.
+会員 | かいいん | noun | Mitglied | member | عضو | 私はこのスポーツクラブの会員です。 | Ich bin Mitglied in diesem Sportklub. | I am a member of this sports club.
+スケート | スケート | noun | Eislaufen | skating | اسکیت | 池の上でスケートをしました。 | Wir sind auf dem Teich Schlittschuh gelaufen. | We skated on the pond.
+達する | たっする | verb | erreichen | to reach | رسیدن | 参加者は五百人に達しました。 | Die Teilnehmerzahl erreichte fünfhundert. | The number of participants reached five hundred.
+ラケット | ラケット | noun | Schläger | racket | راکت | 新しいテニスのラケットを買いました。 | Ich habe einen neuen Tennisschläger gekauft. | I bought a new tennis racket.
+勢い | いきおい | noun | Schwung, Wucht | momentum, force | نیرو, شور | 後半から勢いが出てきました。 | Ab der zweiten Halbzeit kam Schwung auf. | They gained momentum in the second half.
+代表 | だいひょう | noun | Vertreter, Auswahl | representative | نماینده, تیم ملی | 彼女は国の代表に選ばれました。 | Sie wurde in die Nationalmannschaft berufen. | She was chosen to represent her country.
+パス | パス | noun | Pass, Zuspiel | pass | پاس | 彼からいいパスが来ました。 | Von ihm kam ein guter Pass. | A good pass came from him.
+囲む | かこむ | verb | umringen, umgeben | to surround | دور کسی حلقه زدن, احاطه کردن | みんなでコーチを囲んで写真を撮りました。 | Alle stellten sich um den Trainer und machten ein Foto. | Everyone gathered around the coach and took a photo.
+チーム | チーム | noun | Mannschaft, Team | team | تیم | どのチームが勝つと思いますか。 | Welches Team, glauben Sie, gewinnt? | Which team do you think will win?
+横断 | おうだん | noun | Überquerung | crossing | عبور, پیمودن | 彼は自転車で国を横断しました。 | Er hat das Land mit dem Fahrrad durchquert. | He crossed the country by bicycle.
+トップ | トップ | noun | Spitze | top, first place | صدر | マラソンで彼がトップに立ちました。 | Beim Marathon setzte er sich an die Spitze. | He took the lead in the marathon.
+笛 | ふえ | noun | Pfeife, Flöte | whistle, flute | سوت, نی | 笛が鳴って試合が始まりました。 | Ein Pfiff ertönte, und das Spiel begann. | The whistle blew and the match began.
+選手 | せんしゅ | noun | Sportler, Spieler | athlete, player | ورزشکار, بازیکن | あの選手は足がとても速いです。 | Dieser Spieler ist sehr schnell. | That player is a very fast runner.
+アウト | アウト | noun | Aus | out | اوت | ボールが線の外に出てアウトになりました。 | Der Ball ging über die Linie ins Aus. | The ball went over the line and was out.
+活動 | かつどう | noun | Aktivität | activity | فعالیت | 放課後はクラブの活動があります。 | Nach dem Unterricht ist Klubtraining. | After school there are club activities.
+強調 | きょうちょう | noun | Betonung | emphasis | تأکید | コーチは練習の大切さを強調しました。 | Der Trainer betonte, wie wichtig das Üben ist. | The coach emphasized the importance of practice.
+グラウンド | グラウンド | noun | Sportplatz | sports ground | زمین ورزش | 学生たちはグラウンドを走っています。 | Die Schüler laufen auf dem Sportplatz. | The students are running on the sports ground.
+克服 | こくふく | noun | Überwindung | overcoming | غلبه | 彼はけがを克服して戻ってきました。 | Er hat die Verletzung überwunden und ist zurück. | He overcame his injury and came back.
+強力 | きょうりょく | adj | stark, schlagkräftig | powerful | قدرتمند | 今年は強力な選手が入りました。 | Dieses Jahr ist ein starker Spieler dazugekommen. | A powerful player joined this year.
+メンバー | メンバー | noun | Mitglied, Aufstellung | member | عضو | 新しいメンバーを二人さがしています。 | Wir suchen zwei neue Mitglieder. | We are looking for two new members.
+スタンド | スタンド | noun | Tribüne | stands, grandstand | جایگاه تماشاگران | スタンドは客でいっぱいでした。 | Die Tribüne war voller Zuschauer. | The stands were full of spectators.
+賞 | しょう | noun | Preis, Auszeichnung | prize, award | جایزه | 大会で一番いい賞を取りました。 | Beim Turnier habe ich den ersten Preis gewonnen. | I won the top prize at the tournament.
+引っ張る | ひっぱる | verb | ziehen, anführen | to pull, to lead | کشیدن | 両方のチームがロープを引っ張ります。 | Beide Teams ziehen am Seil. | Both teams pull the rope.
+活気 | かっき | noun | Lebhaftigkeit | liveliness | شور و حال | 試合の日は町に活気があります。 | An Spieltagen ist die Stadt voller Leben. | On match days the town is full of life.
+終える | おえる | verb | beenden | to finish | تمام کردن | 練習を終えてシャワーを使いました。 | Nach dem Training habe ich geduscht. | After finishing practice I took a shower.

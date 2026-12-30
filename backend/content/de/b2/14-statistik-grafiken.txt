@@ -1,0 +1,52 @@
+title: Grafiken und Zahlen beschreiben | Describing charts and figures | توصیف نمودارها و اعداد
+description: Du kannst Diagramme beschreiben und Entwicklungen von Zahlen erklären. | You can describe charts and explain how figures develop. | شما می‌توانید نمودارها را توصیف کنید و روند تغییر اعداد را توضیح دهید.
+== sentences
+Das Schaubild zeigt den Anteil der Haushalte mit Haustieren. | The chart shows the share of households with pets. | این نمودار سهم خانوارهای دارای حیوان خانگی را نشان می‌دهد.
+Im Vergleich zum Vorjahr ist die Gesamtzahl der Besucher erheblich angestiegen. | Compared with the previous year, the total number of visitors has risen considerably. | در مقایسه با سال قبل، شمار کل بازدیدکنندگان به‌طور چشمگیری بالا رفته است.
+Auf Miete und Nebenkosten entfällt knapp die Hälfte des Einkommens. | Just under half of income goes on rent and utilities. | تقریباً نیمی از درآمد صرف اجاره و هزینه‌های جانبی می‌شود.
+Die Kurve verzeichnet im Mai den Höchstwert und im Januar den Tiefstand. | The curve records its peak in May and its low in January. | منحنی بیشترین مقدار را در ماه مه و کمترین را در ژانویه نشان می‌دهد.
+Dem Balkendiagramm kann man entnehmen, dass die Nachfrage rückläufig ist. | The bar chart shows that demand is declining. | از نمودار میله‌ای می‌توان دریافت که تقاضا رو به کاهش است.
+Die Zahl der Mitglieder ist gleichbleibend, während die Einnahmen leicht sinken. | The number of members is constant while income is falling slightly. | شمار اعضا ثابت است، در حالی که درآمد کمی کاهش می‌یابد.
+== words
+Schaubild | n | chart, graphic | نمودار، طرح نمایشی | Bitte beschreiben Sie das Schaubild mit eigenen Worten. | Please describe the chart in your own words. | لطفاً نمودار را با کلمات خودتان توصیف کنید.
+Anteil | m | share, proportion | سهم | Der Anteil erneuerbarer Energien wächst. | The share of renewable energy is growing. | سهم انرژی‌های تجدیدپذیر در حال رشد است.
+ansteigen | verb | to rise, to increase | بالا رفتن | Im Sommer steigt der Stromverbrauch stark an. | In summer electricity consumption rises sharply. | در تابستان مصرف برق به‌شدت بالا می‌رود.
+Diagramm | n | diagram, chart | نمودار | Das Diagramm ist auf den ersten Blick schwer zu lesen. | The diagram is hard to read at first glance. | خواندن این نمودار در نگاه اول سخت است.
+Durchschnitt | m | average | میانگین | Im Durchschnitt schläft man sieben Stunden. | On average, people sleep seven hours. | به‌طور میانگین آدم هفت ساعت می‌خوابد.
+geringfügig | adj | slight, minor | ناچیز، جزئی | Die Preise sind nur geringfügig gestiegen. | Prices have risen only slightly. | قیمت‌ها فقط اندکی بالا رفته‌اند.
+Säule | f | column, bar | ستون | Die rote Säule steht für das letzte Jahr. | The red column represents last year. | ستون قرمز نشان‌دهندهٔ سال گذشته است.
+betragen | verb | to amount to | بالغ شدن بر، بودن | Die Wartezeit beträgt ungefähr zwanzig Minuten. | The waiting time is about twenty minutes. | زمان انتظار حدود بیست دقیقه است.
+Zunahme | f | increase | افزایش | Die Zunahme des Verkehrs ist deutlich zu spüren. | The increase in traffic is clearly noticeable. | افزایش ترافیک کاملاً محسوس است.
+Hälfte | f | half | نیمه، نصف | Die Hälfte der Befragten fährt mit dem Bus. | Half of those surveyed travel by bus. | نیمی از پاسخ‌دهندگان با اتوبوس رفت‌وآمد می‌کنند.
+veranschaulichen | verb | to illustrate | به‌صورت ملموس نشان دادن | Die Grafik soll die Entwicklung veranschaulichen. | The graphic is meant to illustrate the development. | قرار است این گرافیک روند را روشن نشان دهد.
+Kurve | f | curve | منحنی | Die Kurve geht seit März steil nach oben. | The curve has been going steeply upwards since March. | منحنی از ماه مارس با شیب تند بالا رفته است.
+Abnahme | f | decrease | کاهش | Besonders auffällig ist die Abnahme bei den Jüngeren. | The decrease among younger people is particularly striking. | کاهش در میان جوان‌ترها به‌ویژه جلب توجه می‌کند.
+sprunghaft | adj | sudden, by leaps | جهشی، ناگهانی | Die Nachfrage ist sprunghaft gewachsen. | Demand has shot up. | تقاضا جهشی افزایش یافته است.
+Drittel | n | third | یک‌سوم | Ein Drittel der Fläche ist mit Wald bedeckt. | A third of the area is covered in forest. | یک‌سوم این منطقه پوشیده از جنگل است.
+sich verdoppeln | verb | to double | دو برابر شدن | Die Mieten haben sich in zehn Jahren verdoppelt. | Rents have doubled in ten years. | اجاره‌ها در ده سال دو برابر شده‌اند.
+Achse | f | axis | محور | Auf der waagerechten Achse stehen die Jahre. | The years are on the horizontal axis. | سال‌ها روی محور افقی آمده‌اند.
+entnehmen | verb | to gather, to take from | دریافتن، برداشت کردن | Der Tabelle kann man die genauen Werte entnehmen. | You can take the exact values from the table. | مقادیر دقیق را می‌توان از جدول برداشت کرد.
+Prozentsatz | m | percentage | درصد | Nur ein kleiner Prozentsatz ist davon betroffen. | Only a small percentage is affected by it. | فقط درصد کمی تحت تأثیر آن قرار دارند.
+Tendenz | f | tendency, trend | گرایش، روند | Die Tendenz geht klar zu kleineren Wohnungen. | The trend is clearly towards smaller flats. | روند آشکارا به سمت آپارتمان‌های کوچک‌تر است.
+im Vergleich zu | expr | compared with | در مقایسه با | Im Vergleich zu früher reisen die Menschen häufiger. | Compared with the past, people travel more often. | در مقایسه با گذشته مردم بیشتر سفر می‌کنند.
+Höchstwert | m | maximum, peak value | بیشترین مقدار | Der Höchstwert wurde im August erreicht. | The peak value was reached in August. | بیشترین مقدار در ماه اوت ثبت شد.
+darstellen | verb | to show, to represent | نشان دادن، نمایش دادن | Die Grafik stellt die Ausgaben nach Bereichen dar. | The graphic shows spending by area. | این نمودار هزینه‌ها را به تفکیک بخش‌ها نشان می‌دهد.
+Zuwachs | m | growth, gain | رشد | Der Verein freut sich über einen Zuwachs an Mitgliedern. | The club is pleased about a growth in membership. | باشگاه از رشد تعداد اعضا خوشحال است.
+erheblich | adj | considerable | چشمگیر، قابل‌توجه | Zwischen Stadt und Land gibt es erhebliche Unterschiede. | There are considerable differences between town and country. | میان شهر و روستا تفاوت‌های چشمگیری وجود دارد.
+Verhältnis | n | ratio, proportion | نسبت | Das Verhältnis von Frauen zu Männern ist ausgeglichen. | The ratio of women to men is balanced. | نسبت زنان به مردان متعادل است.
+entfallen auf | verb | to be accounted for by, to go to | تعلق گرفتن به، سهم داشتن | Auf das Auto entfällt ein großer Teil der Ausgaben. | A large part of spending goes on the car. | بخش بزرگی از هزینه‌ها سهم خودرو است.
+Schwankung | f | fluctuation | نوسان | Die Schwankungen beim Ölpreis sind groß. | The fluctuations in the oil price are large. | نوسان قیمت نفت زیاد است.
+im Gegensatz zu | expr | in contrast to | برخلاف | Im Gegensatz zu den Städten verlieren Dörfer Einwohner. | In contrast to cities, villages are losing inhabitants. | برخلاف شهرها، روستاها جمعیت از دست می‌دهند.
+verzeichnen | verb | to record, to register | ثبت کردن (رشد یا افت) | Die Branche kann ein leichtes Plus verzeichnen. | The industry can record a slight gain. | این صنعت رشد اندکی ثبت کرده است.
+Tiefstand | m | low point | پایین‌ترین سطح | Die Geburtenzahl hat einen neuen Tiefstand erreicht. | The number of births has reached a new low. | شمار تولدها به پایین‌ترین سطح تازه‌ای رسیده است.
+sich verdreifachen | verb | to triple | سه برابر شدن | Der Onlinehandel hat sich fast verdreifacht. | Online retail has almost tripled. | تجارت آنلاین تقریباً سه برابر شده است.
+knapp die Hälfte | expr | just under half | کمی کمتر از نصف | Knapp die Hälfte aller Teilnehmer ist unter dreißig. | Just under half of all participants are under thirty. | کمی کمتر از نصف شرکت‌کنندگان زیر سی سال‌اند.
+gleichbleibend | adj | constant, unchanging | ثابت، یکنواخت | Die Qualität ist seit Jahren gleichbleibend gut. | The quality has been consistently good for years. | کیفیت سال‌هاست به‌طور ثابت خوب است.
+Vergleichszeitraum | m | comparison period | دورهٔ مقایسه | Im Vergleichszeitraum waren es noch deutlich weniger. | In the comparison period there were still considerably fewer. | در دورهٔ مقایسه هنوز به‌مراتب کمتر بود.
+sich belaufen auf | verb | to amount to | بالغ شدن بر | Die Kosten belaufen sich auf rund drei Millionen Euro. | The costs amount to around three million euros. | هزینه‌ها به حدود سه میلیون یورو می‌رسد.
+Balkendiagramm | n | bar chart | نمودار میله‌ای | Ein Balkendiagramm eignet sich gut für Vergleiche. | A bar chart is well suited for comparisons. | نمودار میله‌ای برای مقایسه مناسب است.
+rückläufig | adj | declining | رو به کاهش | Die Verkaufszahlen sind seit Monaten rückläufig. | Sales figures have been declining for months. | آمار فروش ماه‌هاست که رو به کاهش است.
+Kreisdiagramm | n | pie chart | نمودار دایره‌ای | Das Kreisdiagramm zeigt die Verteilung der Stimmen. | The pie chart shows the distribution of votes. | نمودار دایره‌ای توزیع آرا را نشان می‌دهد.
+Gesamtzahl | f | total number | تعداد کل | Die Gesamtzahl der Anmeldungen steht noch nicht fest. | The total number of registrations is not yet known. | تعداد کل ثبت‌نام‌ها هنوز مشخص نیست.
+sich verringern | verb | to decrease, to diminish | کم شدن | Durch die neue Regel hat sich der Müll verringert. | Thanks to the new rule, the amount of rubbish has decreased. | با قانون جدید حجم زباله کم شده است.
+Spitzenreiter | m | frontrunner, leader | پیشتاز، رتبهٔ اول | Bei den Reisezielen ist Spanien der Spitzenreiter. | Among holiday destinations, Spain is the frontrunner. | در میان مقصدهای سفر، اسپانیا پیشتاز است.

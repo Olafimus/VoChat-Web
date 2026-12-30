@@ -1,0 +1,31 @@
+{"id":"dake-shika-sae","topic":"particle",
+"title":{"de":"Nur, sogar, gerade: ～だけ, ～しか, ～さえ, ～こそ","en":"Only, even, precisely: ～だけ, ～しか, ～さえ, ～こそ"},
+"summary":{"de":"Du kannst einschränken und betonen: nur, nicht mehr als, sogar, gerade.","en":"You can limit and emphasise: only, no more than, even, precisely."},
+"blocks":[
+{"type":"text","text":{"de":"**だけ** und **しか** heißen beide „nur“. **だけ** ist neutral. **しか** steht immer mit **Verneinung** und klingt nach „leider nicht mehr“.","en":"**だけ** and **しか** both mean „only“. **だけ** is neutral. **しか** always takes a **negative** verb and suggests „sadly no more“."}},
+{"type":"text","text":{"de":"**さえ** = **sogar / nicht einmal** (ein Extrembeispiel). **さえ～ば** = wenn nur … , das genügt. **こそ** betont: **gerade, genau das**. は und が fallen dabei weg.","en":"**さえ** = **even / not even** (an extreme example). **さえ～ば** = as long as, that is all it takes. **こそ** emphasises: **precisely, this very one**. は and が are dropped."}},
+{"type":"table","head":[{"de":"Partikel","en":"Particle"},{"de":"Bedeutung","en":"Meaning"},{"de":"Beispiel","en":"Example"}],"rows":[
+["だけ",{"de":"nur","en":"only"},"一つだけある"],
+["しか～ない",{"de":"nur (wenig)","en":"only, no more than"},"一つしかない"],
+["さえ",{"de":"sogar, nicht einmal","en":"even, not even"},"名前さえ書けない"],
+["さえ～ば",{"de":"wenn nur","en":"as long as"},"お金さえあれば"],
+["こそ",{"de":"gerade","en":"precisely"},"今年こそ"]]},
+{"type":"examples","items":[
+{"text":"朝はコーヒー**だけ**飲みます。","reading":"あさはコーヒーだけのみます。","de":"Morgens trinke ich nur Kaffee.","en":"In the morning I only drink coffee."},
+{"text":"財布に百円**しか**ありません。","reading":"さいふにひゃくえんしかありません。","de":"Ich habe nur hundert Yen im Portemonnaie.","en":"I only have a hundred yen in my wallet."},
+{"text":"忙しくて、寝る時間**さえ**ありません。","reading":"いそがしくて、ねるじかんさえありません。","de":"Ich habe so viel zu tun, dass ich nicht einmal schlafen kann.","en":"I'm so busy I don't even have time to sleep."},
+{"text":"天気**さえ**よけれ**ば**、行きます。","reading":"てんきさえよければ、いきます。","de":"Wenn nur das Wetter gut ist, gehe ich.","en":"As long as the weather is good, I'll go."},
+{"text":"今年**こそ**、試験に合格します。","reading":"ことしこそ、しけんにごうかくします。","de":"Dieses Jahr bestehe ich die Prüfung aber!","en":"This year for sure I will pass the exam."}]},
+{"type":"tip","text":{"de":"Nach **しか** kommt nie eine bejahte Form: 一つしかある ist falsch. Richtig: 一つ**しかない**.","en":"**しか** never takes an affirmative verb: 一つしかある is wrong. Correct: 一つ**しかない**."}}],
+"exercises":[
+{"type":"choice","q":"教室には学生が二人___いませんでした。","options":["だけ","しか","こそ","ばかり"],"answer":1,"tr":{"de":"Im Klassenzimmer waren nur zwei Studenten.","en":"There were only two students in the classroom."},"why":{"de":"Verneinung: しか.","en":"Negative verb: しか."}},
+{"type":"choice","q":"一度___いいから、富士山に登りたいです。","options":["だけで","しかで","こそで","さえば"],"answer":0,"tr":{"de":"Ich möchte wenigstens ein einziges Mal auf den Fuji.","en":"I want to climb Fuji, even if only once."}},
+{"type":"choice","q":"この漢字は難しくて、先生___読めません。","options":["ばかり","こそ","さえ","だけに"],"answer":2,"why":{"de":"Sogar der Lehrer nicht.","en":"Not even the teacher."}},
+{"type":"choice","q":"こちら___、よろしくお願いします。","options":["しか","さえ","だけ","こそ"],"answer":3,"why":{"de":"Feste Wendung: こちらこそ.","en":"Set phrase: こちらこそ."}},
+{"type":"choice","q":"薬を飲みさえ___、すぐ治ります。","options":["すれば","したら","しても","するな"],"answer":0,"why":{"de":"Verbstamm + さえすれば.","en":"Verb stem + さえすれば."}},
+{"type":"choice","q":"好きなものを好きな___食べてください。","options":["しか","こそ","だけ","さえ"],"answer":2,"why":{"de":"好きなだけ = so viel man will.","en":"好きなだけ = as much as you like."}},
+{"type":"type","q":"時間がないので、十分___寝られませんでした。","answers":["しか"],"tr":{"de":"Ich konnte nur zehn Minuten schlafen.","en":"I could only sleep ten minutes."}},
+{"type":"type","q":"お金___あれば、幸せになれるのでしょうか。","answers":["さえ"],"tr":{"de":"Wird man glücklich, wenn man nur Geld hat?","en":"Is money all you need to be happy?"}},
+{"type":"order","parts":["日本語は","少し","しか","話せません"],"tr":{"de":"Ich spreche nur ein wenig Japanisch.","en":"I can speak only a little Japanese."}},
+{"type":"order","parts":["失敗したから","こそ","成功の","大切さが分かります"],"tr":{"de":"Gerade weil man gescheitert ist, weiß man, wie wertvoll Erfolg ist.","en":"It is precisely because you failed that you know the value of success."}}
+]}

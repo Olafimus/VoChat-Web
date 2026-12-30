@@ -1,0 +1,28 @@
+{"id":"monoda-kotoda","topic":"mood",
+"title":{"de":"Urteil und Rat: ～ものだ, ～ことだ, ～というものではない","en":"Judgement and advice: ～ものだ, ～ことだ, ～というものではない"},
+"summary":{"de":"Du kannst allgemeine Wahrheiten, Erinnerungen, Ratschläge und Einschränkungen ausdrücken.","en":"You can express general truths, memories, advice and reservations."},
+"blocks":[
+{"type":"text","text":{"de":"**～ものだ** nennt, was allgemein so ist oder sich gehört. **V た + ものだ** erinnert wehmütig an früher. **～ことだ** ist ein persönlicher Rat („am besten …“). **～というものではない** heißt „es ist nicht so, dass … allein genügt“.","en":"**～ものだ** states how things generally are or ought to be. **V た + ものだ** looks back fondly on the past. **～ことだ** is personal advice ('the thing to do is …'). **～というものではない** means 'it is not simply that …'."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Beispiel","en":"Example"},{"de":"Funktion","en":"Function"}],"rows":[
+["V る + ものだ","親は心配するものだ",{"de":"allgemeine Wahrheit","en":"general truth"}],
+["V た + ものだ","よく遊んだものだ",{"de":"Erinnerung","en":"memory"}],
+["V る・ない + ことだ","よく寝ることだ",{"de":"Rat","en":"advice"}],
+["～というものではない","多ければいいというものではない",{"de":"Einschränkung","en":"reservation"}]]},
+{"type":"examples","items":[
+{"text":"人の話は最後まで聞く**ものだ**。","reading":"ひとのはなしはさいごまできくものだ。","de":"Man lässt andere ausreden.","en":"You should hear people out."},
+{"text":"子どものころは、この川でよく泳いだ**ものだ**。","reading":"こどものころは、このかわでよくおよいだものだ。","de":"Als Kind bin ich immer in diesem Fluss geschwommen.","en":"As a child I used to swim in this river."},
+{"text":"上手になりたければ、毎日練習する**ことだ**。","reading":"じょうずになりたければ、まいにちれんしゅうすることだ。","de":"Wer besser werden will, sollte täglich üben.","en":"If you want to improve, practise every day."},
+{"text":"風邪のときは、無理をしない**ことだ**。","reading":"かぜのときは、むりをしないことだ。","de":"Bei Erkältung sollte man sich schonen.","en":"When you have a cold, do not overdo it."},
+{"text":"長く勉強すればいい**というものではない**。","reading":"ながくべんきょうすればいいというものではない。","de":"Lange zu lernen ist nicht an sich schon gut.","en":"Studying longer is not automatically better."}]},
+{"type":"tip","text":{"de":"**ことだ** gibt man als Rat an andere, nicht an sich selbst. Gesprochen wird ものだ oft zu **もんだ**, ものではない heißt „das tut man nicht“.","en":"**ことだ** is advice for others, not for yourself. In speech ものだ often becomes **もんだ**; ものではない means 'one does not do that'."}}],
+"exercises":[
+{"type":"choice","q":"学生のころは、朝まで友達と話した___。","options":["ことだ","ものだ","はずだ","わけだ"],"answer":1,"tr":{"de":"Als Student habe ich oft bis zum Morgen mit Freunden geredet.","en":"As a student I would often talk with friends until morning."},"why":{"de":"た + ものだ = Erinnerung.","en":"た + ものだ = memory."}},
+{"type":"choice","q":"やせたいなら、甘い物を食べない___。","options":["ことだ","ものの","ところだ","次第だ"],"answer":0,"tr":{"de":"Wenn du abnehmen willst, iss besser nichts Süßes.","en":"If you want to lose weight, do not eat sweets."}},
+{"type":"choice","q":"値段が高ければ品質がいいという___ではない。","options":["こと","わけに","もの","ばかり"],"answer":2,"tr":{"de":"Teuer heißt nicht automatisch gut.","en":"A high price does not simply mean high quality."}},
+{"type":"choice","q":"赤ちゃんは泣く___だから、気にしないで。","options":["こと","はめ","かぎり","もの"],"answer":3,"tr":{"de":"Babys weinen nun einmal, machen Sie sich nichts daraus.","en":"Babies do cry, so do not worry."}},
+{"type":"choice","q":"お年寄りには席を譲る___だ。","options":["よう","もの","まま","ほど"],"answer":1,"tr":{"de":"Älteren macht man Platz.","en":"One gives up one's seat to the elderly."}},
+{"type":"choice","q":"練習は時間が長ければいい___。","options":["ことだ","に違いない","というものではない","に決まっている"],"answer":2,"tr":{"de":"Beim Üben kommt es nicht nur auf die Dauer an.","en":"Longer practice is not necessarily good practice."}},
+{"type":"type","q":"日本語を覚えたければ、たくさん話す___だ。","answers":["こと","事"],"tr":{"de":"Wenn du Japanisch lernen willst, sprich viel.","en":"If you want to learn Japanese, speak a lot."}},
+{"type":"type","q":"昔はこの公園でよく遊んだ___だ。","answers":["もの","もん","物"],"tr":{"de":"Früher habe ich oft in diesem Park gespielt.","en":"I used to play in this park a lot."}},
+{"type":"order","parts":["わからないことは","早めに","先生に","聞く","ことだ。"],"also":[[0,2,1,3,4],[2,0,1,3,4]],"tr":{"de":"Was du nicht verstehst, fragst du am besten bald den Lehrer.","en":"If you do not understand something, ask the teacher early."}},
+{"type":"order","parts":["何でも","安ければ","いいと","いうものでは","ない。"],"tr":{"de":"Billig allein ist nicht alles.","en":"Cheap is not always best."}}]}

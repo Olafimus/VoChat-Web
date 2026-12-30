@@ -1,0 +1,51 @@
+title: Technik und Bauen | Engineering and construction | فناوری و ساخت‌وساز
+description: Du kannst über Bauarbeiten, Wartung, Fertigung und technische Anlagen sprechen. | You can talk about construction work, maintenance, manufacturing and technical equipment. | شما می‌توانید دربارهٔ کارهای ساختمانی، تعمیر و نگهداری، تولید و تجهیزات فنی صحبت کنید.
+== sentences
+古い橋を点検して、破損した部分を補修します。 | Wir inspizieren die alte Brücke und bessern die beschädigten Stellen aus. | We will inspect the old bridge and repair the damaged parts.
+停電の後、電源と回路を調べました。 | Nach dem Stromausfall haben wir Stromquelle und Schaltkreis überprüft. | After the power cut, we checked the power supply and the circuit.
+下請けの会社が配管と配線の工事をします。 | Ein Subunternehmen führt die Rohr- und Elektroinstallation durch. | A subcontractor will do the plumbing and wiring work.
+この建物は耐震の改修を終えたばかりです。 | Dieses Gebäude wurde gerade erst erdbebensicher umgebaut. | This building has just been retrofitted against earthquakes.
+試作を重ねて改良し、ようやく量産を始めました。 | Nach vielen Prototypen und Verbesserungen haben wir endlich die Serienfertigung begonnen. | After repeated prototypes and improvements, we finally began mass production.
+新しい機械はコンピューターで制御されています。 | Die neue Maschine wird per Computer gesteuert. | The new machine is controlled by computer.
+== words
+電源 | でんげん | noun | Stromquelle, Netzschalter | power supply, power switch | منبع برق | 使わないときは電源を切ってください。 | Schalten Sie bei Nichtgebrauch bitte den Strom ab. | Please turn off the power when not in use.
+着工 | ちゃっこう | noun | Baubeginn | start of construction | آغاز عملیات ساختمانی | 新しい駅は来年の春に着工します。 | Der Bau des neuen Bahnhofs beginnt im nächsten Frühjahr. | Construction of the new station starts next spring.
+規格 | きかく | noun | Norm, Standard | standard, specification | استاندارد | 紙の大きさには国際的な規格があります。 | Für Papierformate gibt es internationale Normen. | There are international standards for paper sizes.
+溶接 | ようせつ | noun | Schweißen | welding | جوشکاری | 鉄の管を溶接してつなぎます。 | Die Eisenrohre werden durch Schweißen verbunden. | The iron pipes are joined by welding.
+点検 | てんけん | noun | Inspektion, Überprüfung | inspection, check | بازرسی فنی | エレベーターは毎月点検しています。 | Der Aufzug wird jeden Monat überprüft. | The lift is inspected every month.
+堤防 | ていぼう | noun | Deich, Damm | embankment, levee | خاکریز، سیل‌بند | 大雨で川の堤防が壊れました。 | Durch den Starkregen ist der Flussdeich gebrochen. | The river embankment broke in the heavy rain.
+精密 | せいみつ | adj | präzise, fein | precise, detailed | دقیق | これは精密な機械なので、丁寧に扱ってください。 | Das ist ein Präzisionsgerät, gehen Sie bitte sorgsam damit um. | This is a precision machine, so please handle it with care.
+起動 | きどう | noun | Start, Hochfahren | startup, boot | راه‌اندازی | パソコンの起動に時間がかかります。 | Der Computer braucht lange zum Hochfahren. | The computer takes a long time to boot.
+仕様 | しよう | noun | Spezifikation, Ausführung | specification | مشخصات فنی | 製品の仕様は予告なく変わることがあります。 | Die Produktspezifikationen können sich ohne Ankündigung ändern. | Product specifications may change without notice.
+土台 | どだい | noun | Fundament, Grundlage | foundation, base | پی، شالوده | まず家の土台をしっかり作ります。 | Zuerst wird ein solides Fundament für das Haus gelegt. | First we build a solid foundation for the house.
+据え付ける | すえつける | verb | fest installieren, aufstellen | to install, to mount | نصب کردن | 工場に大きな機械を据え付けました。 | In der Fabrik wurde eine große Maschine aufgestellt. | A large machine was installed in the factory.
+燃料 | ねんりょう | noun | Brennstoff, Treibstoff | fuel | سوخت | 飛行機の燃料を入れています。 | Das Flugzeug wird gerade betankt. | The plane is being refuelled.
+量産 | りょうさん | noun | Massenproduktion, Serienfertigung | mass production | تولید انبوه | 電気自動車の量産が始まりました。 | Die Serienfertigung des Elektroautos hat begonnen. | Mass production of the electric car has begun.
+配線 | はいせん | noun | Verkabelung, Leitungen | wiring | سیم‌کشی | 机の後ろの配線を整理しました。 | Ich habe die Kabel hinter dem Schreibtisch geordnet. | I tidied up the wiring behind the desk.
+竣工 | しゅんこう | noun | Fertigstellung (eines Baus) | completion of construction | اتمام ساخت | 新しい市役所が三月に竣工しました。 | Das neue Rathaus wurde im März fertiggestellt. | The new city hall was completed in March.
+目盛り | めもり | noun | Skalenstrich, Skala | scale, graduation | درجه‌بندی | カップの目盛りを見て水を入れます。 | Ich fülle das Wasser nach der Skala am Becher ein. | I pour in water according to the marks on the cup.
+耐久 | たいきゅう | noun | Haltbarkeit, Ausdauer | durability, endurance | دوام | この材料は耐久性に優れています。 | Dieses Material ist besonders haltbar. | This material is highly durable.
+支柱 | しちゅう | noun | Stützpfeiler, Stütze | prop, support post | ستون نگه‌دارنده | テントの支柱が一本折れました。 | Eine Zeltstange ist gebrochen. | One of the tent poles broke.
+搭載 | とうさい | noun | Einbau, Ausstattung (in Fahrzeugen, Geräten) | being equipped with, mounting | مجهز بودن | この車は最新のカメラを搭載しています。 | Dieses Auto ist mit neuesten Kameras ausgestattet. | This car is equipped with the latest cameras.
+土木 | どぼく | noun | Tiefbau, Bauingenieurwesen | civil engineering | مهندسی عمران | 父は土木の仕事をしています。 | Mein Vater arbeitet im Tiefbau. | My father works in civil engineering.
+計器 | けいき | noun | Messinstrument, Anzeige | gauge, instrument | ابزار اندازه‌گیری | 操縦士は計器を確認しました。 | Der Pilot prüfte die Instrumente. | The pilot checked the instruments.
+復旧 | ふっきゅう | noun | Wiederherstellung, Instandsetzung | restoration, recovery | بازسازی و از سرگیری | 水道の復旧には三日かかりました。 | Die Wiederherstellung der Wasserversorgung dauerte drei Tage. | Restoring the water supply took three days.
+網羅 | もうら | noun | vollständige Erfassung | comprehensive coverage | دربرگرفتن همهٔ موارد | この辞書は専門の言葉を網羅しています。 | Dieses Wörterbuch deckt die Fachbegriffe vollständig ab. | This dictionary covers the technical terms comprehensively.
+下請け | したうけ | noun | Subunternehmen, Unterauftrag | subcontracting, subcontractor | پیمانکاری دست دوم | 父の工場は大手企業の下請けをしています。 | Die Fabrik meines Vaters arbeitet als Zulieferer für einen Großkonzern. | My father's factory does subcontract work for a major company.
+加工 | かこう | noun | Verarbeitung, Bearbeitung | processing | فراوری | この町には金属を加工する工場が多いです。 | In dieser Stadt gibt es viele Metallverarbeitungsbetriebe. | There are many metal-processing factories in this town.
+制御 | せいぎょ | noun | Steuerung, Regelung | control | کنترل | 温度は自動で制御されています。 | Die Temperatur wird automatisch geregelt. | The temperature is controlled automatically.
+補修 | ほしゅう | noun | Ausbesserung, Reparatur | repair | مرمت | 道路の補修工事で車線が減っています。 | Wegen Ausbesserungsarbeiten an der Straße gibt es weniger Fahrspuren. | Road repairs have reduced the number of lanes.
+動力 | どうりょく | noun | Antriebskraft | motive power | نیروی محرکه | この船は風を動力にしています。 | Dieses Schiff wird vom Wind angetrieben. | This ship is powered by the wind.
+稼働 | かどう | noun | Betrieb (von Anlagen) | operation, running | فعال بودن دستگاه | 工場は二十四時間稼働しています。 | Die Fabrik läuft rund um die Uhr. | The factory operates around the clock.
+耐震 | たいしん | noun | Erdbebensicherheit | earthquake resistance | مقاومت در برابر زلزله | 古い学校の耐震工事が進んでいます。 | Die alten Schulen werden nach und nach erdbebensicher gemacht. | Earthquake-proofing of old schools is progressing.
+装備 | そうび | noun | Ausrüstung, Ausstattung | equipment, gear | تجهیزات | 冬の山には十分な装備が必要です。 | Für die Berge im Winter braucht man eine gute Ausrüstung. | Winter mountains require proper equipment.
+改修 | かいしゅう | noun | Umbau, Sanierung | renovation, repair work | نوسازی | 図書館は改修のため休みです。 | Die Bibliothek ist wegen Sanierung geschlossen. | The library is closed for renovation.
+操る | あやつる | verb | bedienen, lenken, beherrschen | to operate, to manipulate | هدایت کردن | 彼は大きなクレーンを上手に操ります。 | Er bedient den großen Kran geschickt. | He handles the large crane skilfully.
+回路 | かいろ | noun | Schaltkreis | circuit | مدار الکتریکی | 授業で簡単な回路を作りました。 | Im Unterricht haben wir einen einfachen Schaltkreis gebaut. | We built a simple circuit in class.
+試作 | しさく | noun | Versuchsfertigung, Prototyp | prototype, trial production | ساخت نمونهٔ آزمایشی | 新しい椅子を三つ試作しました。 | Wir haben drei Prototypen des neuen Stuhls gefertigt. | We made three prototypes of the new chair.
+骨組み | ほねぐみ | noun | Gerüst, Rahmenkonstruktion | framework, skeleton | اسکلت | ビルの骨組みができあがりました。 | Das Tragwerk des Hochhauses steht. | The framework of the building is complete.
+互換性 | ごかんせい | noun | Kompatibilität | compatibility | سازگاری | この部品は古い型と互換性があります。 | Dieses Bauteil ist mit dem alten Modell kompatibel. | This part is compatible with the old model.
+改良 | かいりょう | noun | Verbesserung (technisch) | improvement | بهینه‌سازی | エンジンに改良を加えました。 | Wir haben den Motor verbessert. | We made improvements to the engine.
+破損 | はそん | noun | Beschädigung, Bruch | damage, breakage | آسیب‌دیدگی | 荷物の破損がないか確かめてください。 | Prüfen Sie bitte, ob das Gepäck beschädigt ist. | Please check the luggage for damage.
+配管 | はいかん | noun | Rohrleitungen, Rohrverlegung | piping, plumbing | لوله‌کشی | 古い配管から水が漏れています。 | Aus den alten Rohrleitungen tritt Wasser aus. | Water is leaking from the old pipes.
+照明 | しょうめい | noun | Beleuchtung | lighting | روشنایی | この部屋は照明が少し暗いです。 | Die Beleuchtung in diesem Zimmer ist etwas schwach. | The lighting in this room is a bit dim.

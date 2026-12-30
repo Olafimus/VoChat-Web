@@ -1,0 +1,50 @@
+title: Planen und Organisieren | Planning and organizing | برنامه‌ریزی و سازمان‌دهی
+description: Du kannst Projekte planen, Risiken benennen und den Fortschritt erläutern. | You can plan projects, name risks and explain progress. | می‌توانید پروژه برنامه‌ریزی کنید، خطرها را نام ببرید و پیشرفت کار را توضیح دهید.
+== sentences
+Vor dem Start ist eine gründliche Bestandsaufnahme sinnvoll. | A thorough stocktaking makes sense before starting. | پیش از شروع، بررسی دقیقِ وضع موجود کار معقولی است.
+Im Vorfeld haben wir den Aufwand und den Zeitrahmen veranschlagt. | We estimated the effort and the time frame in advance. | از قبل حجم کار و بازهٔ زمانی را برآورد کردیم.
+Das Konzept ist durchdacht und langfristig tragfähig. | The concept is well thought out and viable in the long term. | این طرح کلی سنجیده است و در بلندمدت دوام دارد.
+Wegen eines Engpasses geriet das Vorhaben ins Stocken. | Because of a bottleneck the project stalled. | به دلیل یک تنگنا، پروژه دچار وقفه شد.
+Trotz mancher Rückschläge konnten wir den ersten Meilenstein erreichen. | Despite some setbacks we managed to reach the first milestone. | با وجود چند ناکامی، توانستیم به نخستین نقطهٔ عطف برسیم.
+Der Leitfaden beschreibt eine praktikable Vorgehensweise für neue Teams. | The guide describes a practicable procedure for new teams. | این راهنما روشی عملی برای تیم‌های جدید شرح می‌دهد.
+== words
+Vorhaben | n | project, plan | طرح، قصد | Das Vorhaben erfordert sorgfältige Planung. | The project requires careful planning. | این طرح به برنامه‌ریزی دقیق نیاز دارد.
+Aufwand | m | effort, expense | زحمت، هزینه | Der Aufwand ist größer als erwartet. | The effort is greater than expected. | زحمت کار بیشتر از انتظار است.
+konzipieren | verb | to conceive, to design | طرح‌ریزی کردن | Sie hat ein neues Kursangebot konzipiert. | She designed a new course programme. | او برنامهٔ دورهٔ جدیدی طرح‌ریزی کرده است.
+Richtlinie | f | guideline | دستورالعمل | Die Richtlinie gilt für alle Standorte. | The guideline applies to all sites. | این دستورالعمل برای همهٔ شعبه‌ها معتبر است.
+tragfähig | adj | viable, sustainable | پایدار، قابل اتکا | Wir brauchen eine tragfähige Lösung für die nächsten Jahre. | We need a viable solution for the coming years. | برای سال‌های آینده به راه‌حلی پایدار نیاز داریم.
+Meilenstein | m | milestone | نقطهٔ عطف | Die Eröffnung war ein wichtiger Meilenstein. | The opening was an important milestone. | افتتاح، نقطهٔ عطف مهمی بود.
+verwirklichen | verb | to realize | تحقق بخشیدن | Er möchte seinen Traum vom eigenen Laden verwirklichen. | He wants to realize his dream of having his own shop. | او می‌خواهد رؤیای داشتن مغازهٔ خودش را تحقق ببخشد.
+Zielsetzung | f | objective | هدف‌گذاری | Die Zielsetzung des Projekts ist noch unklar. | The objective of the project is still unclear. | هدف‌گذاری پروژه هنوز روشن نیست.
+im Vorfeld | expr | in advance | پیشاپیش | Die Fragen wurden im Vorfeld gesammelt. | The questions were collected in advance. | پرسش‌ها پیشاپیش جمع‌آوری شدند.
+Hindernis | n | obstacle | مانع | Das größte Hindernis ist die fehlende Finanzierung. | The biggest obstacle is the lack of funding. | بزرگ‌ترین مانع نبود بودجه است.
+zielführend | adj | expedient, productive | مؤثر در رسیدن به هدف | Eine weitere Debatte ist jetzt nicht zielführend. | Another debate is not productive now. | ادامهٔ بحث اکنون ما را به هدف نمی‌رساند.
+Entwurf | m | draft | پیش‌نویس | Bis Freitag liegt ein erster Entwurf vor. | A first draft will be ready by Friday. | تا جمعه نخستین پیش‌نویس آماده می‌شود.
+bewerkstelligen | verb | to manage, to accomplish | از عهده برآمدن | Wie sollen wir das ohne zusätzliches Personal bewerkstelligen? | How are we supposed to manage that without extra staff? | بدون نیروی اضافه چطور از عهدهٔ این کار برآییم؟
+Engpass | m | bottleneck | تنگنا، کمبود | Im Sommer kommt es oft zu personellen Engpässen. | In summer there are often staff shortages. | تابستان‌ها اغلب با کمبود نیرو روبه‌رو می‌شویم.
+Wirtschaftlichkeit | f | profitability, cost-effectiveness | صرفهٔ اقتصادی | Zuerst wird die Wirtschaftlichkeit der Anlage geprüft. | First the cost-effectiveness of the plant is examined. | ابتدا صرفهٔ اقتصادی تأسیسات بررسی می‌شود.
+in die Wege leiten | expr | to initiate | ترتیب دادن، آغاز کردن | Die Leitung hat bereits erste Schritte in die Wege geleitet. | The management has already initiated the first steps. | مدیریت نخستین اقدام‌ها را ترتیب داده است.
+Rahmenbedingung | f | framework condition | شرایط کلی | Unter diesen Rahmenbedingungen ist schnelles Handeln schwierig. | Quick action is difficult under these conditions. | در چنین شرایطی اقدام سریع دشوار است.
+priorisieren | verb | to prioritize | اولویت‌بندی کردن | Wir müssen die Aufgaben klar priorisieren. | We have to prioritize the tasks clearly. | باید کارها را به‌روشنی اولویت‌بندی کنیم.
+ins Stocken geraten | expr | to stall | دچار وقفه شدن | Die Verhandlungen sind ins Stocken geraten. | The negotiations have stalled. | مذاکرات دچار وقفه شده است.
+Machbarkeit | f | feasibility | امکان‌پذیری | Eine Studie untersucht die Machbarkeit der Idee. | A study is examining the feasibility of the idea. | پژوهشی امکان‌پذیری این ایده را بررسی می‌کند.
+ausgearbeitet | adj | worked out, elaborated | تدوین‌شده | Ein ausgearbeiteter Plan liegt bereits vor. | A detailed plan already exists. | طرحی تدوین‌شده از پیش موجود است.
+Zeitrahmen | m | time frame | بازهٔ زمانی | Der Zeitrahmen ist ziemlich eng gesetzt. | The time frame is rather tight. | بازهٔ زمانی نسبتاً فشرده است.
+scheitern an | verb | to fail because of | به‌دلیل چیزی شکست خوردن | Das Projekt darf nicht an fehlender Abstimmung scheitern. | The project must not fail due to a lack of coordination. | پروژه نباید به دلیل ناهماهنگی شکست بخورد.
+Konzept | n | concept | طرح کلی | Das Konzept überzeugt durch seine Einfachheit. | The concept is convincing in its simplicity. | این طرح با سادگی‌اش قانع‌کننده است.
+veranschlagen | verb | to estimate, to budget | برآورد کردن | Für den Umbau sind drei Monate veranschlagt. | Three months are budgeted for the renovation. | برای بازسازی سه ماه برآورد شده است.
+Rückschlag | m | setback | ناکامی، عقب‌گرد | Nach einem Rückschlag gab das Team nicht auf. | The team did not give up after a setback. | تیم پس از یک ناکامی تسلیم نشد.
+Kapazität | f | capacity | ظرفیت | Unsere Kapazitäten sind derzeit ausgeschöpft. | Our capacities are currently exhausted. | ظرفیت‌های ما فعلاً تکمیل است.
+in Gang bringen | expr | to get going | به جریان انداختن | Nur ein klarer Auftrag kann die Sache in Gang bringen. | Only a clear mandate can get the matter going. | تنها یک مأموریت روشن می‌تواند کار را به جریان بیندازد.
+Durchführbarkeit | f | practicability | قابلیت اجرا | Die Experten zweifeln an der Durchführbarkeit des Plans. | The experts doubt the practicability of the plan. | کارشناسان در قابلیت اجرای طرح تردید دارند.
+entwerfen | verb | to draft, to design | طراحی کردن | Die Architektin entwirft ein modernes Bürogebäude. | The architect is designing a modern office building. | خانم معمار ساختمان اداری مدرنی طراحی می‌کند.
+Etappe | f | stage, phase | مرحله | Die Sanierung erfolgt in mehreren Etappen. | The refurbishment is carried out in several stages. | نوسازی در چند مرحله انجام می‌شود.
+durchdacht | adj | well thought out | سنجیده | Ihr Vorschlag ist gut durchdacht. | Her proposal is well thought out. | پیشنهاد او خوب سنجیده شده است.
+über die Bühne bringen | expr | to get something done | به انجام رساندن | Wir wollen die Umstellung noch vor Jahresende über die Bühne bringen. | We want to get the changeover done before the end of the year. | می‌خواهیم تغییر را پیش از پایان سال به انجام برسانیم.
+Vorgehensweise | f | procedure | شیوهٔ اقدام | Die Vorgehensweise wurde gemeinsam festgelegt. | The procedure was agreed jointly. | شیوهٔ اقدام به‌طور مشترک تعیین شد.
+im Zuge | expr | in the course of | در جریانِ | Im Zuge der Umbauarbeiten wurde auch das Dach erneuert. | In the course of the renovation the roof was also renewed. | در جریان بازسازی، سقف هم نو شد.
+Bestandsaufnahme | f | stocktaking | بررسی وضع موجود | Am Anfang steht eine ehrliche Bestandsaufnahme. | It starts with an honest stocktaking. | کار با بررسی صادقانهٔ وضع موجود آغاز می‌شود.
+praktikabel | adj | practicable | عملی، قابل اجرا | Dieser Zeitplan ist in der Praxis kaum praktikabel. | This schedule is hardly practicable in reality. | این برنامهٔ زمانی در عمل چندان قابل اجرا نیست.
+Leitfaden | m | guide, manual | راهنما | Der Leitfaden hilft beim Einstieg in neue Aufgaben. | The guide helps with getting started on new tasks. | این راهنما به شروع کارهای تازه کمک می‌کند.
+Herangehensweise | f | approach | رویکرد | Seine Herangehensweise an das Problem ist ungewöhnlich. | His approach to the problem is unusual. | رویکرد او به این مسئله غیرمعمول است.
+Planungssicherheit | f | planning reliability | اطمینان برای برنامه‌ریزی | Langfristige Verträge geben den Betrieben Planungssicherheit. | Long-term contracts give businesses planning reliability. | قراردادهای بلندمدت به کسب‌وکارها اطمینان برای برنامه‌ریزی می‌دهد.

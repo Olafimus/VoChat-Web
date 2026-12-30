@@ -1,0 +1,30 @@
+{"id":"erfahrung-aufzaehlung","topic":"verb",
+"title":{"de":"～たことがある und ～たり～たり","en":"～たことがある and ～たり～たり"},
+"summary":{"de":"Du kannst von Erfahrungen erzählen und Tätigkeiten beispielhaft aufzählen.","en":"You can talk about experiences and list activities as examples."},
+"blocks":[
+{"type":"text","text":{"de":"Mit **た-Form + ことがある** sagst du, dass du etwas schon einmal erlebt hast: „Ich habe schon mal …“. Verneint mit ことがない: noch nie. Es geht um Erfahrung im Leben, nicht um gestern.","en":"**た form + ことがある** says you have experienced something before: “I have … before”. The negative ことがない means never. It is about life experience, not about yesterday."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Beispiel","en":"Example"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+["～たことがある","行ったことがある",{"de":"schon mal dort gewesen","en":"have been there"}],
+["～たことがない","食べたことがない",{"de":"noch nie gegessen","en":"have never eaten"}],
+["～たり～たりする","読んだり書いたりする",{"de":"lesen, schreiben und so","en":"read, write and so on"}],
+["～たり～たりした","見たり買ったりした",{"de":"(Dinge wie) angeschaut und gekauft","en":"looked, bought and so on"}]]},
+{"type":"examples","items":[
+{"text":"富士山に**登ったことがあります**。","reading":"ふじさんにのぼったことがあります。","de":"Ich war schon einmal auf dem Fuji.","en":"I have climbed Mt. Fuji."},
+{"text":"納豆を**食べたことがありません**。","reading":"なっとうをたべたことがありません。","de":"Ich habe noch nie Natto gegessen.","en":"I have never eaten natto."},
+{"text":"日本へ**行ったことがある**？","reading":"にほんへいったことがある？","de":"Warst du schon mal in Japan?","en":"Have you ever been to Japan?"},
+{"text":"日曜日は**掃除したり洗濯したりします**。","reading":"にちようびはそうじしたりせんたくしたりします。","de":"Sonntags putze ich, wasche Wäsche und so weiter.","en":"On Sundays I clean, do laundry and so on."},
+{"text":"昨日は映画を**見たり**、買い物**したりしました**。","reading":"きのうはえいがをみたり、かいものしたりしました。","de":"Gestern habe ich Filme geschaut und eingekauft.","en":"Yesterday I watched films, went shopping and so on."}]},
+{"type":"text","text":{"de":"**たり～たり** nennt nur Beispiele, die Liste ist nicht vollständig und die Reihenfolge egal. Am Ende steht immer する; die Zeit erkennst du nur an diesem する. Mit Gegensätzen heißt es „mal so, mal so“: 暑かったり寒かったり.","en":"**たり～たり** gives examples only; the list is not complete and the order does not matter. It always ends with する, and only that する shows the tense. With opposites it means “sometimes … sometimes”: 暑かったり寒かったり."}},
+{"type":"tip","text":{"de":"Vergiss das する am Ende nicht. Und nach 行ったことがある steht kein genauer Zeitpunkt wie 昨日.","en":"Don't forget the final する. And don't use an exact time like 昨日 with 行ったことがある."}}],
+"exercises":[
+{"type":"choice","q":"わたしは すしを ___ ことがあります。","options":["つくる","つくった","つくって","つくり"],"answer":1,"tr":{"de":"Ich habe schon einmal Sushi gemacht.","en":"I have made sushi before."},"why":{"de":"Erfahrung: た-Form + ことがある.","en":"Experience: た form + ことがある."}},
+{"type":"choice","q":"ゆきを 見た___が ありません。","options":["もの","の","こと","とき"],"answer":2,"tr":{"de":"Ich habe noch nie Schnee gesehen.","en":"I have never seen snow."}},
+{"type":"choice","q":"よるは 本を 読んだり、おんがくを きいたり___。","options":["します","です","あります","います"],"answer":0,"tr":{"de":"Abends lese ich, höre Musik und so.","en":"In the evening I read, listen to music and so on."},"why":{"de":"Die たり-Reihe endet mit する.","en":"The たり series ends with する."}},
+{"type":"choice","q":"パーティーで 歌ったり ___ しました。","options":["おどって","おどる","おどり","おどったり"],"answer":3,"tr":{"de":"Auf der Party haben wir gesungen und getanzt.","en":"At the party we sang and danced."}},
+{"type":"choice","q":"京都に ___ ことがありますか。","options":["いきた","いった","いくた","いって"],"answer":1,"tr":{"de":"Waren Sie schon einmal in Kyoto?","en":"Have you ever been to Kyoto?"},"why":{"de":"行く ist bei der た-Form unregelmäßig: いった.","en":"行く has an irregular た form: いった."}},
+{"type":"choice","q":"さいきんは あつかったり さむかったり___。","options":["あります","います","します","なります"],"answer":2,"tr":{"de":"In letzter Zeit ist es mal heiß, mal kalt.","en":"Lately it's been hot one day and cold the next."}},
+{"type":"type","q":"かぶきを ___ ことがあります。（見る）","answers":["見た","みた"],"tr":{"de":"Ich habe schon einmal Kabuki gesehen.","en":"I have seen kabuki before."}},
+{"type":"type","q":"休みの日は テニスを ___り、およいだりします。（する）","answers":["した"],"tr":{"de":"An freien Tagen spiele ich Tennis, schwimme und so.","en":"On days off I play tennis, swim and so on."}},
+{"type":"type","q":"この 本を ___ ことがありますか。（読む）","answers":["読んだ","よんだ"],"tr":{"de":"Hast du dieses Buch schon mal gelesen?","en":"Have you ever read this book?"}},
+{"type":"order","parts":["一度も","飛行機に","乗った","ことがありません。"],"also":[[1,0,2,3]],"tr":{"de":"Ich bin noch nie geflogen.","en":"I have never been on a plane."}},
+{"type":"order","parts":["週末は","泳いだり","走ったり","しています。"],"tr":{"de":"Am Wochenende schwimme ich, laufe und so.","en":"At weekends I swim, run and so on."},"also":[[0,2,1,3]]}]}

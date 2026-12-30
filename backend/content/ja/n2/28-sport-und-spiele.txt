@@ -1,0 +1,45 @@
+title: Sport und Spiele | Sports and games | ورزش و بازی
+description: Du kannst über Sport, Spiele, Wettkämpfe und Bewegungen sprechen. | You can talk about sports, games, competitions and body movements. | شما می‌توانید دربارهٔ ورزش، بازی، مسابقه و حرکت‌های بدن صحبت کنید.
+== sentences
+テニスコートの周りでランニングをしています。 | Ich jogge rund um den Tennisplatz. | I go running around the tennis court.
+祖父は将棋と碁が大好きです。 | Mein Großvater liebt Shogi und Go. | My grandfather loves shogi and Go.
+勝負は引分けで終わりました。 | Die Partie endete unentschieden. | The match ended in a draw.
+彼女の活躍をみんなで応援しました。 | Wir haben alle ihre Erfolge angefeuert. | We all cheered her on as she excelled.
+マラソンの賞金と賞品が発表されました。 | Preisgeld und Sachpreise des Marathons wurden bekannt gegeben. | The prize money and prizes for the marathon were announced.
+子供たちは海に飛び込んで、深く潜りました。 | Die Kinder sprangen ins Meer und tauchten tief. | The children jumped into the sea and dived deep.
+== words
+相撲 | すもう | noun | Sumo | sumo wrestling | کشتی سومو | テレビで相撲を見るのが好きです。 | Ich sehe gern Sumo im Fernsehen. | I like watching sumo on TV.
+蹴る | ける | verb | treten, kicken | to kick | لگد زدن | 男の子がボールを強く蹴りました。 | Der Junge trat kräftig gegen den Ball. | The boy kicked the ball hard.
+将棋 | しょうぎ | noun | Shogi, japanisches Schach | shogi, Japanese chess | شوگی، شطرنج ژاپنی | 父と将棋をするのが楽しみです。 | Ich freue mich darauf, mit meinem Vater Shogi zu spielen. | I look forward to playing shogi with my father.
+浮かべる | うかべる | verb | auf dem Wasser schwimmen lassen | to float something | روی آب شناور کردن | 子供が池に小さな船を浮かべました。 | Das Kind ließ ein kleines Boot auf dem Teich schwimmen. | The child floated a small boat on the pond.
+マラソン | マラソン | noun | Marathon | marathon | دوی ماراتن | 来年はマラソンに出たいです。 | Nächstes Jahr möchte ich beim Marathon starten. | I want to run a marathon next year.
+じゃんけん | じゃんけん | noun | Schere, Stein, Papier | rock-paper-scissors | سنگ، کاغذ، قیچی | じゃんけんで順番を決めましょう。 | Entscheiden wir die Reihenfolge mit Schere, Stein, Papier. | Let's decide the order with rock-paper-scissors.
+応援 | おうえん | noun | Anfeuern, Unterstützung | cheering, support | تشویق | 好きなチームを応援しています。 | Ich feuere meine Lieblingsmannschaft an. | I support my favourite team.
+跳ねる | はねる | verb | hüpfen | to hop, to bounce | جست‌وخیز کردن | うさぎが庭で跳ねています。 | Ein Kaninchen hüpft im Garten. | A rabbit is hopping in the garden.
+賞品 | しょうひん | noun | Sachpreis, Gewinn | prize | جایزه | 一番の人には賞品があります。 | Der Erste bekommt einen Preis. | There is a prize for the winner.
+背負う | せおう | verb | auf dem Rücken tragen | to carry on one's back | بر پشت حمل کردن | 大きなリュックを背負って歩きます。 | Ich gehe mit einem großen Rucksack auf dem Rücken. | I walk with a big rucksack on my back.
+テニスコート | テニスコート | noun | Tennisplatz | tennis court | زمین تنیس | 学校にはテニスコートが三つあります。 | Die Schule hat drei Tennisplätze. | The school has three tennis courts.
+なぞなぞ | なぞなぞ | noun | Rätsel | riddle | چیستان | 子供たちがなぞなぞを出し合っています。 | Die Kinder geben sich gegenseitig Rätsel auf. | The children are asking each other riddles.
+潜る | もぐる | verb | tauchen, kriechen unter | to dive, to go under | زیرآبی رفتن | 彼は長い時間、水に潜ることができます。 | Er kann lange unter Wasser tauchen. | He can dive underwater for a long time.
+勝敗 | しょうはい | noun | Sieg oder Niederlage, Ausgang | victory or defeat, outcome | برد و باخت | 最後の一点で勝敗が決まりました。 | Der letzte Punkt entschied über Sieg und Niederlage. | The last point decided the outcome.
+つまずく | つまずく | verb | stolpern | to stumble, to trip | سکندری خوردن | 石につまずいて転びました。 | Ich bin über einen Stein gestolpert und gefallen. | I tripped on a stone and fell.
+ステージ | ステージ | noun | Bühne | stage | صحنه | 優勝した選手がステージに上がりました。 | Der Sieger stieg auf die Bühne. | The winning athlete went up on stage.
+かるた | かるた | noun | Karuta, japanisches Kartenspiel | karuta card game | کاروتا، نوعی بازی کارتی | お正月に家族でかるたをしました。 | An Neujahr haben wir in der Familie Karuta gespielt. | We played karuta as a family at New Year.
+跳ぶ | とぶ | verb | springen | to jump | پریدن | 彼は二メートルも跳びました。 | Er ist ganze zwei Meter gesprungen. | He jumped a full two metres.
+競馬 | けいば | noun | Pferderennen | horse racing | اسب‌دوانی | 伯父は週末に競馬を見に行きます。 | Mein Onkel geht am Wochenende zum Pferderennen. | My uncle goes to the horse races at the weekend.
+担ぐ | かつぐ | verb | schultern, auf der Schulter tragen | to carry on the shoulder | روی شانه حمل کردن | 男の人が重い箱を担いでいます。 | Der Mann trägt eine schwere Kiste auf der Schulter. | The man is carrying a heavy box on his shoulder.
+コンクール | コンクール | noun | Wettbewerb | competition, contest | مسابقه | 妹はピアノのコンクールに出ます。 | Meine Schwester nimmt an einem Klavierwettbewerb teil. | My sister is entering a piano competition.
+しゃがむ | しゃがむ | verb | in die Hocke gehen | to squat, to crouch | چمباتمه زدن | 靴のひもを結ぶためにしゃがみました。 | Ich ging in die Hocke, um den Schuh zu binden. | I crouched down to tie my shoelace.
+碁 | ご | noun | Go (Brettspiel) | Go (board game) | گو، بازی تخته‌ای | 公園でお年寄りが碁を打っています。 | Im Park spielen alte Leute Go. | Elderly people are playing Go in the park.
+追い掛ける | おいかける | verb | hinterherlaufen, verfolgen | to chase | دنبال کردن | 犬がボールを追い掛けています。 | Der Hund läuft dem Ball hinterher. | The dog is chasing the ball.
+引分け | ひきわけ | noun | Unentschieden | draw, tie | مساوی | 今日の試合は引分けでした。 | Das Spiel heute ging unentschieden aus. | Today's game was a draw.
+洒落 | しゃれ | noun | Wortspiel, Witz | pun, joke | شوخی کلامی | 父の洒落はあまり面白くありません。 | Die Wortwitze meines Vaters sind nicht besonders lustig. | My father's puns aren't very funny.
+浮く | うく | verb | oben schwimmen, treiben | to float | روی آب ماندن | 木は水に浮きます。 | Holz schwimmt auf Wasser. | Wood floats on water.
+ランニング | ランニング | noun | Laufen, Joggen | running, jogging | دویدن | 朝のランニングは気持ちがいいです。 | Morgendliches Joggen tut gut. | A morning run feels good.
+賞金 | しょうきん | noun | Preisgeld | prize money | جایزهٔ نقدی | 優勝者は百万円の賞金をもらいました。 | Der Sieger bekam eine Million Yen Preisgeld. | The winner received one million yen in prize money.
+逃がす | にがす | verb | freilassen, entkommen lassen | to let go, to set free | رها کردن | 釣った魚を川に逃がしました。 | Ich habe den gefangenen Fisch in den Fluss zurückgesetzt. | I released the fish I caught back into the river.
+飛び込む | とびこむ | verb | hineinspringen | to jump into | شیرجه زدن | 彼は一番にプールに飛び込みました。 | Er sprang als Erster ins Becken. | He was the first to jump into the pool.
+勝負 | しょうぶ | noun | Wettkampf, Kräftemessen | match, contest | رقابت | もう一度勝負しましょう。 | Treten wir noch einmal gegeneinander an. | Let's have another match.
+またぐ | またぐ | verb | über etwas steigen | to step over | از روی چیزی رد شدن | 水たまりをまたいで歩きました。 | Ich bin über die Pfütze hinweggestiegen. | I stepped over the puddle.
+活躍 | かつやく | noun | erfolgreicher Einsatz, Glanzleistung | active role, great performance | درخشش | あの選手は今年とても活躍しました。 | Dieser Spieler hat dieses Jahr geglänzt. | That player performed brilliantly this year.
+浮かぶ | うかぶ | verb | schweben, treiben | to float, to drift | شناور بودن | 青い空に白い雲が浮かんでいます。 | Am blauen Himmel schweben weiße Wolken. | White clouds are floating in the blue sky.

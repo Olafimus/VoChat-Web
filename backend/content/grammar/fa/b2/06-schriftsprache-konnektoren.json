@@ -1,0 +1,30 @@
+{
+"id":"schriftsprache-konnektoren","topic":"syntax",
+"title":{"de":"Verbindungswörter der Schriftsprache","en":"Connectors in written Persian"},
+"summary":{"de":"Du kannst Texte logisch verknüpfen und Nachrichten besser lesen.","en":"You can link ideas logically and follow news texts better."},
+"blocks":[
+{"type":"text","text":{"de":"In Zeitungen und Vorträgen verbinden feste Wörter die Gedanken: **بنابراین** (folglich), **در حالی که** (während, wohingegen), **چنان‌که** (wie), **با این حال** (trotzdem). Sie zeigen dem Leser, wie zwei Aussagen zusammenhängen.","en":"Newspapers and talks use set words to link ideas: **بنابراین** (therefore), **در حالی که** (while, whereas), **چنان‌که** (as), **با این حال** (nevertheless). They show how two statements relate."}},
+{"type":"table","head":[{"de":"Ausdruck","en":"Expression"},{"de":"Umschrift","en":"Transcription"},{"de":"Bedeutung","en":"meaning"}],"rows":[["بنابراین","banābarin",{"de":"deshalb, folglich","en":"therefore"}],["در حالی که","dar hāli ke",{"de":"während, wohingegen","en":"while, whereas"}],["چنان‌که","čonān-ke",{"de":"wie","en":"as"}],["نه تنها … بلکه","na tanhā … balke",{"de":"nicht nur … sondern","en":"not only … but"}],["علاوه بر این","alāve bar in",{"de":"außerdem","en":"moreover"}],["با این حال","bā in hāl",{"de":"trotzdem","en":"nevertheless"}],["مگر اینکه","magar inke",{"de":"es sei denn","en":"unless"}]]},
+{"type":"examples","items":[
+{"text":"هوا آلوده است؛ **بنابراین** مدارس تعطیل است.","reading":"havā ālude ast; banābarin madāres ta'til ast","de":"Die Luft ist verschmutzt; deshalb sind die Schulen geschlossen.","en":"The air is polluted; therefore the schools are closed."},
+{"text":"قیمت‌ها بالا رفت، **در حالی که** حقوق‌ها ثابت ماند.","reading":"qeymathā bālā raft, dar hāli ke hoquqhā sābet mānd","de":"Die Preise stiegen, während die Gehälter gleich blieben.","en":"Prices rose while salaries stayed the same."},
+{"text":"او **نه تنها** فارسی، **بلکه** عربی هم بلد است.","reading":"u na tanhā fārsi, balke arabi ham balad ast","de":"Sie kann nicht nur Persisch, sondern auch Arabisch.","en":"She knows not only Persian but also Arabic."},
+{"text":"**چنان‌که** می‌دانید، جلسه لغو شده است.","reading":"čonān-ke midānid, jalase laqv šode ast","de":"Wie Sie wissen, ist die Sitzung abgesagt worden.","en":"As you know, the meeting has been cancelled."},
+{"text":"نمی‌آیم، **مگر اینکه** کارم زود تمام شود.","reading":"nemiāyam, magar inke kāram zud tamām šavad","de":"Ich komme nicht, es sei denn, ich bin früh fertig.","en":"I won't come unless my work finishes early."}
+]},
+{"type":"tip","text":{"de":"Nach نه تنها folgt بلکه, oft mit هم: … بلکه عربی هم. Nach مگر اینکه steht der Konjunktiv. بلکه allein bedeutet „sondern“ nach einer Verneinung.","en":"نه تنها is completed by بلکه, often with هم: … بلکه عربی هم. مگر اینکه takes the subjunctive. بلکه on its own means “but rather” after a negation."}}
+],
+"exercises":[
+{"type":"choice","q":"باران شدیدی می‌بارید؛ ___ مسابقه لغو شد.","options":["در حالی که","بنابراین","مگر اینکه","بلکه"],"answer":1,"tr":{"de":"Es regnete stark; deshalb wurde das Spiel abgesagt.","en":"It was raining heavily; therefore the match was cancelled."}},
+{"type":"choice","q":"نه تنها خسته بود، ___ گرسنه هم بود.","options":["بلکه","زیرا","بنابراین","اگر"],"answer":0,"tr":{"de":"Er war nicht nur müde, sondern auch hungrig.","en":"He was not only tired but also hungry."}},
+{"type":"choice","q":"من کار می‌کنم، ___ او استراحت می‌کند.","options":["بنابراین","مگر اینکه","در حالی که","چنان‌که"],"answer":2,"tr":{"de":"Ich arbeite, während er sich ausruht.","en":"I work while he rests."}},
+{"type":"choice","q":"فردا به کوه می‌رویم، مگر اینکه هوا بد ___.","options":["است","بود","می‌باشد","باشد"],"answer":3,"tr":{"de":"Morgen gehen wir in die Berge, es sei denn, das Wetter ist schlecht.","en":"We'll go to the mountains tomorrow unless the weather is bad."}},
+{"type":"choice","q":"خانه گران است. ___، خیلی کوچک هم هست.","options":["مگر اینکه","علاوه بر این","در حالی که"],"answer":1,"tr":{"de":"Das Haus ist teuer. Außerdem ist es sehr klein.","en":"The house is expensive. Moreover, it is very small."}},
+{"type":"choice","q":"بسیار تلاش کرد؛ ___ موفق نشد.","options":["بنابراین","زیرا","با این حال"],"answer":2,"tr":{"de":"Er hat sich sehr angestrengt; trotzdem hatte er keinen Erfolg.","en":"He tried very hard; nevertheless he did not succeed."}},
+{"type":"type","q":"او نه ___ شعر می‌گوید، بلکه داستان هم می‌نویسد.","answers":["تنها","فقط"],"tr":{"de":"Er schreibt nicht nur Gedichte, sondern auch Geschichten.","en":"He writes not only poems but also stories."}},
+{"type":"type","q":"مقصر نیست؛ ___ این، او اصلاً آنجا نبود. (دو کلمه، با «علاوه»)","answers":["علاوه بر","افزون بر"],"tr":{"de":"Er ist nicht schuld; außerdem war er gar nicht dort.","en":"He is not to blame; moreover, he wasn't there at all."}},
+{"type":"order","parts":["چنان‌که","گفتم","این","کار","آسان","نیست"],"tr":{"de":"Wie ich sagte, ist diese Aufgabe nicht leicht.","en":"As I said, this task is not easy."}},
+{"type":"order","parts":["او","ثروتمند","است","در","حالی","که","من","چیزی","ندارم"],"tr":{"de":"Er ist reich, während ich nichts habe.","en":"He is rich, whereas I have nothing."}},
+{"type":"order","parts":["دیر","شده","است","بنابراین","باید","برویم"],"tr":{"de":"Es ist spät geworden, also müssen wir gehen.","en":"It's got late, so we must go."}}
+]
+}

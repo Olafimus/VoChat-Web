@@ -1,0 +1,32 @@
+{"id":"ni-und-e","topic":"particle",
+"title":{"de":"に und へ: Ziel und Zeit","en":"に and へ: destination and time"},
+"summary":{"de":"Du kannst sagen, wohin du gehst und wann etwas passiert.","en":"You can say where you are going and when something happens."},
+"blocks":[
+{"type":"text","text":{"de":"Bei Bewegungsverben (いく, くる, かえる) nennen **に** und **へ** (gesprochen e) das Ziel. Beide gehen meist gleich gut. に betont den Ankunftspunkt, へ die Richtung.","en":"With verbs of motion (いく, くる, かえる), **に** and **へ** (pronounced e) mark the destination. Both usually work. に stresses the arrival point, へ the direction."}},
+{"type":"text","text":{"de":"**に** steht auch hinter **genauen Zeitangaben**: Uhrzeit, Datum, Wochentag. Außerdem markiert es die Person, die man trifft oder der man etwas gibt.","en":"**に** also follows **specific times**: clock time, date, weekday. It also marks the person you meet or give something to."}},
+{"type":"table","head":[{"de":"Zeitwort","en":"Time word"},{"de":"mit に?","en":"with に?"},{"de":"Beispiel","en":"Example"}],"rows":[
+[{"de":"Uhrzeit","en":"clock time"},{"de":"ja","en":"yes"},"七時に"],
+[{"de":"Datum","en":"date"},{"de":"ja","en":"yes"},"五月三日に"],
+[{"de":"Wochentag","en":"weekday"},{"de":"ja (kann wegfallen)","en":"yes (optional)"},"月曜日に"],
+["今日・あした・きのう",{"de":"nein","en":"no"},"あした"],
+["毎日・今週・来年",{"de":"nein","en":"no"},"来年"]]},
+{"type":"examples","items":[
+{"text":"学校**に**行きます。","reading":"がっこうにいきます。","de":"Ich gehe zur Schule.","en":"I go to school."},
+{"text":"来年日本**へ**行きます。","reading":"らいねんにほんへいきます。","de":"Nächstes Jahr fahre ich nach Japan.","en":"Next year I'm going to Japan."},
+{"text":"六時**に**起きます。","reading":"ろくじにおきます。","de":"Ich stehe um sechs auf.","en":"I get up at six."},
+{"text":"土曜日**に**友だち**に**会います。","reading":"どようびにともだちにあいます。","de":"Am Samstag treffe ich einen Freund.","en":"On Saturday I'm meeting a friend."},
+{"text":"母**に**花をあげました。","reading":"ははにはなをあげました。","de":"Ich habe meiner Mutter Blumen geschenkt.","en":"I gave my mother flowers."}]},
+{"type":"tip","text":{"de":"„Treffen“ heißt **ともだちに会う**, nicht ともだちを. Und relative Zeitwörter wie あした bekommen kein に.","en":"“To meet” is **ともだちに会う**, not ともだちを. And relative time words like あした take no に."}}
+],
+"exercises":[
+{"type":"choice","q":"しちじ___おきます。","options":["で","に","を"],"answer":1,"tr":{"de":"Ich stehe um sieben auf.","en":"I get up at seven."}},
+{"type":"choice","q":"あしたがっこう___いきます。","options":["へ","を","で"],"answer":0,"tr":{"de":"Morgen gehe ich zur Schule.","en":"Tomorrow I'm going to school."}},
+{"type":"choice","q":"___にほんへいきます。","options":["らいねんに","らいねんで","らいねん"],"answer":2,"why":{"de":"らいねん ist relativ und steht ohne に.","en":"らいねん is relative and takes no に."}},
+{"type":"choice","q":"にちようびにともだち___あいます。","options":["を","で","に"],"answer":2,"tr":{"de":"Am Sonntag treffe ich einen Freund.","en":"On Sunday I'm meeting a friend."}},
+{"type":"choice","q":"ごがつ___くにへかえります。","options":["に","を","で"],"answer":0,"tr":{"de":"Im Mai kehre ich in mein Land zurück.","en":"In May I'm going back to my country."}},
+{"type":"choice","q":"ちち___ネクタイをあげました。","options":["を","に","で"],"answer":1,"tr":{"de":"Ich habe meinem Vater eine Krawatte geschenkt.","en":"I gave my father a tie."}},
+{"type":"type","q":"ぎんこう___いきます。","answers":["へ","に"],"tr":{"de":"Ich gehe zur Bank.","en":"I'm going to the bank."}},
+{"type":"type","q":"じゅうじ___ねます。","answers":["に"],"tr":{"de":"Ich gehe um zehn schlafen.","en":"I go to bed at ten."}},
+{"type":"order","parts":["わたし","は","はちじに","かいしゃへ","いきます"],"also":[[0,1,3,2,4],[2,0,1,3,4]],"tr":{"de":"Ich gehe um acht zur Firma.","en":"I go to work at eight."}},
+{"type":"order","parts":["どようび","に","えいがかん","へ","いきました"],"also":[[2,3,0,1,4]],"tr":{"de":"Am Samstag bin ich ins Kino gegangen.","en":"On Saturday I went to the cinema."}}
+]}

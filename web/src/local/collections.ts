@@ -1,5 +1,5 @@
 import { createCollection } from "@tanstack/db";
-import type { Goal, GlyphProgress, SyncEntity } from "@vochat/shared";
+import type { FormProgress, Goal, GlyphProgress, PracticeRow, SyncEntity } from "@vochat/shared";
 import type { LocalStore, Row } from "./localStore";
 
 /**
@@ -52,6 +52,8 @@ export function createDeviceCollections(store: LocalStore) {
     notes: makeCollection<NoteRow>(store, "notes"),
     goals: makeCollection<GoalRow>(store, "goals"),
     glyphs: makeCollection<GlyphRow>(store, "glyphs"),
+    forms: makeCollection<FormProgressRow>(store, "forms"),
+    practice: makeCollection<PracticeProgressRow>(store, "practice"),
   };
 }
 
@@ -85,6 +87,8 @@ export type CardRow = Row & {
   retention?: number | null;
   pinned?: boolean;
   resetAt?: number | null;
+  /** Im Kennenlern-Modus geschrieben (noch keine Lernantwort). Ältere Zeilen: undefined. */
+  introducedAt?: number | null;
   rank?: number | null;
   origin?: string | null;
   pendingUpdate?: {
@@ -128,6 +132,8 @@ export type MediaCollectionRow = Row & {
   ownerName: string;
   /** Sprache der Bedeutungen in `items`; fehlt oder null bei älteren Sammlungen (unbekannt). */
   glossLang?: string | null;
+  /** Übergeordnete Sammlung (z. B. das Buch zu einer Seite); fehlt oder null = ganz oben. */
+  parentId?: string | null;
   items: { lemma: string; lang: string; lexemeId: number | null; gloss: string | null; glossLang?: string | null; pronunciation?: string | null; cefr: string | null }[];
   createdAt: number;
 };
@@ -146,5 +152,11 @@ export type GoalRow = Row & Omit<Goal, "id" | "updatedAt" | "deleted">;
 
 /** Lernstand eines Zeichens (Kana, Kanji …) – je Fertigkeit „lesen“ und „schreiben“. */
 export type GlyphRow = Row & Omit<GlyphProgress, "id" | "updatedAt" | "deleted">;
+
+/** Lernstand einer Wortform (ich-Form, Plural …) eines Grundworts. */
+export type FormProgressRow = Row & Omit<FormProgress, "id" | "updatedAt" | "deleted">;
+
+/** Übungsstand Grammatik (Lektion, Aufgabe, Artikel, Formenmuster). */
+export type PracticeProgressRow = Row & Omit<PracticeRow, "id" | "updatedAt" | "deleted">;
 
 export type Collections = ReturnType<typeof createDeviceCollections>;

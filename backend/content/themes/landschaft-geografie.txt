@@ -1,0 +1,41 @@
+group: natur
+title: Landschaft und Geografie | Landscape and geography | چشم‌انداز و جغرافیا
+description: Berge, Flüsse, Küsten, Grenzen und Himmelsrichtungen. | Mountains, rivers, coasts, borders and compass points. | کوه‌ها، رودها، ساحل‌ها، مرزها و جهت‌های جغرافیایی.
+langs: de, en, ja
+== words
+Berg | m | A1 | mountain | A1 | کوه | kuh | A1 | 山 | やま | N5
+Hügel | m | B1 | hill | A2 | تپه | tappe | B1 | 丘 | おか | N2
+Gipfel | m | B2 | summit | B2 | قله | qolle | B2 | 頂上 | ちょうじょう | N2
+Tal | n | B1 | valley | B1 | دره | darre | B1 | 谷 | たに | N2
+Gebirge | n | B2 | mountain range | B2 | رشته‌کوه | rešte-kuh | B2 | 山脈 | さんみゃく | N1
+Schlucht | f | C1 | gorge | C1 | تنگه | tange | C2 | 峡谷 | きょうこく | N1
+Höhle | f | B1 | cave | B1 | غار | qār | B1 | 洞窟 | どうくつ | N1
+Vulkan | m | B2 | volcano | B1 | آتشفشان | ātašfešān | B2 | 火山 | かざん | N2
+Gletscher | m | B2 | glacier | C1 | یخچال طبیعی | yaxčāl-e tabi'i | C1 | 氷河 | ひょうが | N1
+Fluss | m | A2 | river | A2 | رودخانه | rudxāne | A2 | 川 | かわ | N5
+Bach | m | B1 | stream | B2 | جویبار | juybār | C1 | 小川 | おがわ | N1
+See | m | A2 | lake | A2 | دریاچه | daryāče | A2 | 湖 | みずうみ | N3
+Teich | m | B2 | pond | B2 | برکه | berke | C1 | 池 | いけ | N4
+Wasserfall | m | B1 | waterfall | B1 | آبشار | ābšār | B1 | 滝 | たき | N1
+Quelle | f | B2 | spring | B2 | چشمه | češme | B2 | 泉 | いずみ | N2
+Mündung | f | C1 | estuary | C2 | دهانه رود | dahāne-ye rud | C2 | 河口 | かこう | N1
+münden | verb | C1 | flow into | C1 | ریختن | rixtan | B1 | 注ぎ込む | そそぎこむ | N1
+Küste | f | B1 | coast | B1 | ساحل | sāhel | B1 | 海岸 | かいがん | N3
+Strand | m | A2 | beach | A2 | ساحل دریا | sāhel-e daryā | A2 | 浜辺 | はまべ | N2
+Bucht | f | C1 | bay | B2 | خلیج کوچک | xalij-e kučak | C1 | 入り江 | いりえ | N1
+Insel | f | A2 | island | A2 | جزیره | jazire | B1 | 島 | しま | N3
+Halbinsel | f | C1 | peninsula | C1 | شبه‌جزیره | šebh-e jazire | C1 | 半島 | はんとう | N1
+Wald | m | A2 | forest | A2 | جنگل | jangal | A2 | 森 | もり | N4
+Wiese | f | B1 | meadow | B2 | چمنزار | čamanzār | C1 | 草原 | そうげん | N1
+Wüste | f | B1 | desert | A2 | بیابان | biyābān | B1 | 砂漠 | さばく | N2
+Moor | n | C1 | swamp | C1 | مرداب | mordāb | B2 | 沼 | ぬま | N1
+Ebene | f | C1 | plain | C1 | دشت | dašt | B2 | 平野 | へいや | N2
+Landschaft | f | B1 | landscape | B1 | منظره طبیعی | manzare-ye tabi'i | B2 | 風景 | ふうけい | N2
+Kontinent | m | B1 | continent | B1 | قاره | qārre | B1 | 大陸 | たいりく | N2
+Grenze | f | B1 | border | B1 | مرز | marz | B1 | 国境 | こっきょう | N2
+Hauptstadt | f | A2 | capital | A2 | پایتخت | pāytaxt | B1 | 首都 | しゅと | N1
+Norden | m | A2 | north | A2 | شمال | šomāl | A2 | 北 | きた | N5
+Süden | m | A2 | south | A2 | جنوب | jonub | A2 | 南 | みなみ | N5
+liegen | verb | A1 | be located | B1 | قرار داشتن | qarār dāštan | B1 | 位置する | いちする | N1
+überqueren | verb | B1 | cross | B1 | رد شدن | rad šodan | A2 | 横断する | おうだんする | N1
+besteigen | verb | C1 | climb | A2 | صعود کردن | so'ud kardan | B2 | 登る | のぼる | N5

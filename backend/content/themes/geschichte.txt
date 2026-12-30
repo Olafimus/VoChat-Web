@@ -1,0 +1,39 @@
+group: kultur
+title: Geschichte | History | تاریخ
+description: Vergangene Zeiten, Herrscher, Kriege und Umbrüche. | Past times, rulers, wars and upheavals. | روزگاران گذشته، فرمانروایان، جنگ‌ها و دگرگونی‌ها.
+langs: de, en, fa, ja
+== words
+Geschichte | f | B1 | history | B1 | تاریخ | tārix | B1 | 歴史 | れきし | N3
+Vergangenheit | f | B1 | past | B1 | گذشته | gozašte | B1 | 過去 | かこ | N3
+Jahrhundert | n | B1 | century | B1 | قرن | qarn | B1 | 世紀 | せいき | N2
+Jahrtausend | n | C1 | millennium | C1 | هزاره | hezāre | C1 | 千年紀 | せんねんき | N1
+Antike | f | C1 | antiquity | C1 | دوران باستان | dowrān-e bāstān | B2 | 古代 | こだい | N1
+Mittelalter | n | B2 | Middle Ages | B2 | قرون وسطی | qorun-e vostā | B2 | 中世 | ちゅうせい | N1
+Neuzeit | f | C1 | modern era | C1 | دوران معاصر | dowrān-e mo'āser | C1 | 近代 | きんだい | N1
+Zivilisation | f | C1 | civilization | B2 | تمدن | tamaddon | B2 | 文明 | ぶんめい | N2
+Reich | n | B2 | empire | B2 | امپراتوری | emperāturi | B2 | 帝国 | ていこく | N1
+König | m | A2 | king | A2 | پادشاه | pādšāh | B1 | 王 | おう | N2
+Königin | f | A2 | queen | A2 | ملکه | maleke | B1 | 女王 | じょおう | N1
+Kaiser | m | B2 | emperor | B2 | امپراتور | emperātur | B2 | 皇帝 | こうてい | N1
+Ritter | m | B1 | knight | B2 | شوالیه | šovāliye | B2 | 騎士 | きし | N1
+Burg | f | B1 | castle | A2 | قلعه | qal'e | B1 | 城 | しろ | N2
+herrschen | verb | C1 | rule | B2 | حکومت کردن | hokumat kardan | B2 | 支配する | しはいする | N1
+regieren | verb | B2 | govern | B2 | فرمانروایی کردن | farmānravāyi kardan | C1 | 治める | おさめる | N1
+Krieg | m | B1 | war | B1 | جنگ | jang | B1 | 戦争 | せんそう | N3
+Schlacht | f | C1 | battle | B2 | نبرد | nabard | B2 | 戦い | たたかい | N2
+kämpfen | verb | B1 | fight | B1 | جنگیدن | jangidan | B1 | 戦う | たたかう | N2
+erobern | verb | C1 | conquer | C1 | فتح کردن | fath kardan | B2 | 征服する | せいふくする | N1
+besiegen | verb | B2 | defeat | B2 | شکست دادن | šekast dādan | B1 | 打ち破る | うちやぶる | N1
+Frieden | m | B1 | peace | B1 | صلح | solh | B1 | 平和 | へいわ | N3
+Vertrag | m | B1 | treaty | C1 | پیمان | peymān | B2 | 条約 | じょうやく | N1
+Revolution | f | B2 | revolution | B2 | انقلاب | enqelāb | B2 | 革命 | かくめい | N1
+stürzen | verb | C1 | overthrow | C1 | سرنگون کردن | sarnegun kardan | C1 | 倒す | たおす | N3
+Unabhängigkeit | f | B2 | independence | B2 | استقلال | esteqlāl | B2 | 独立 | どくりつ | N2
+gründen | verb | B2 | found | B2 | بنیان گذاشتن | bonyān gozāštan | C1 | 建国する | けんこくする | N1
+untergehen | verb | C1 | fall | B1 | سقوط کردن | soqut kardan | B2 | 滅びる | ほろびる | N1
+stattfinden | verb | B1 | take place | B1 | رخ دادن | rox dādan | B2 | 起こる | おこる | N3
+Ereignis | n | B2 | event | B1 | رویداد | ruydād | B2 | 出来事 | できごと | N2
+Denkmal | n | B2 | monument | B2 | بنای یادبود | banā-ye yādbud | C1 | 記念碑 | きねんひ | N1
+Ausgrabung | f | C1 | excavation | C1 | حفاری | haffāri | C1 | 発掘 | はっくつ | N1
+Überlieferung | f | C2 | tradition handed down | C2 | روایت | revāyat | B2 | 言い伝え | いいつたえ | N1
+Zeitzeuge | m | C1 | contemporary witness | C2 | شاهد عینی آن دوران | šāhed-e eyni-ye ān dowrān | C2 | 時代の証人 | じだいのしょうにん | N1

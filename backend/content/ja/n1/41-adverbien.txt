@@ -1,0 +1,52 @@
+title: Adverbien und Verbindungswörter | Adverbs and connectives | قیدها و واژه‌های ربط
+description: Du kannst Haltungen, Grade und logische Bezüge in gehobener Sprache ausdrücken. | You can express attitude, degree and logical links in formal language. | شما می‌توانید نگرش، میزان و پیوندهای منطقی را با زبانی رسمی بیان کنید.
+== sentences
+てっきり中止だと思っていたので、なおさら驚きました。 | Ich hatte fest angenommen, es falle aus, und war deshalb umso überraschter. | I was sure it had been cancelled, so I was all the more surprised.
+ひょっとして、あらかじめ予約が必要ですか。 | Muss man vielleicht vorher reservieren? | Do I by any chance need to book in advance?
+景気は総じて回復していますが、一概に良いとは言えません。 | Die Konjunktur erholt sich im Großen und Ganzen, doch pauschal gut kann man sie nicht nennen. | The economy is recovering on the whole, but you can't simply call it good.
+彼はひたすら練習し、ゆくゆくはプロになりたいと考えています。 | Er übt unablässig und will später einmal Profi werden. | He practises single-mindedly and hopes to turn professional one day.
+何はともあれ、無事で何よりです。 | Wie dem auch sei, Hauptsache, Ihnen ist nichts passiert. | Be that as it may, the main thing is that you're safe.
+詳しい日程は追ってお知らせしますので、何なりとご質問ください。 | Den genauen Termin teilen wir noch mit; fragen Sie uns gern alles. | We will announce the detailed schedule later; please ask us anything.
+== words
+あらかじめ | あらかじめ | adv | im Voraus | in advance | از پیش | 資料はあらかじめ読んでおいてください。 | Bitte lesen Sie die Unterlagen vorher durch. | Please read the materials in advance.
+ことごとく | ことごとく | adv | ausnahmslos, samt und sonders | entirely, every single one | تماماً | 彼の予想はことごとく外れました。 | Seine Prognosen gingen samt und sonders daneben. | Every one of his predictions proved wrong.
+さぞ | さぞ | adv | gewiss (mitfühlend) | surely, no doubt | حتماً (در همدلی) | 長い旅で、さぞお疲れでしょう。 | Nach der langen Reise sind Sie gewiss sehr müde. | You must surely be tired after the long journey.
+もはや | もはや | adv | nunmehr, nicht mehr | already, no longer | دیگر | 携帯電話はもはや生活に欠かせません。 | Das Handy ist inzwischen aus dem Alltag nicht mehr wegzudenken. | The mobile phone is by now indispensable in daily life.
+いっそ | いっそ | adv | lieber gleich | might as well, rather | اصلاً بهتر است | 直すより、いっそ新しいのを買いましょう。 | Statt zu reparieren, kaufen wir lieber gleich ein neues. | Rather than repair it, we might as well buy a new one.
+強いて | しいて | adv | wenn man unbedingt will, gezwungenermaßen | if forced to, by force | اگر ناچار باشم | 強いて言えば、青の方が好きです。 | Wenn ich mich entscheiden muss, mag ich Blau lieber. | If I had to choose, I'd say I like blue better.
+故に | ゆえに | conj | folglich, daher | therefore, hence | ازاین‌رو | 我思う、故に我あり。 | Ich denke, also bin ich. | I think, therefore I am.
+とりわけ | とりわけ | adv | insbesondere | especially, above all | به‌ویژه | 果物の中でも、とりわけ桃が好きです。 | Unter den Früchten mag ich Pfirsiche ganz besonders. | Of all fruit, I especially like peaches.
+やたら | やたら | adv | übermäßig, ständig | excessively, randomly | بیش از اندازه | 今日はやたらとのどが渇きます。 | Heute habe ich ungewöhnlich viel Durst. | I'm unusually thirsty today.
+並びに | ならびに | conj | sowie | and also, as well as | و همچنین | 住所並びに氏名を記入してください。 | Bitte tragen Sie Anschrift sowie Namen ein. | Please enter your address as well as your name.
+かろうじて | かろうじて | adv | gerade noch, mit knapper Not | barely, narrowly | به‌زحمت | かろうじて最後の電車に間に合いました。 | Ich habe mit knapper Not den letzten Zug erreicht. | I barely made the last train.
+さも | さも | adv | ganz so, als ob | as if, seemingly | طوری که انگار | 彼はさも知っているように話しました。 | Er redete ganz so, als wüsste er Bescheid. | He talked as if he really knew.
+断じて | だんじて | adv | auf keinen Fall, entschieden | absolutely (not), decidedly | به هیچ وجه | そんなことは断じて許されません。 | So etwas darf auf keinen Fall geduldet werden. | Such a thing is absolutely not allowed.
+ひたすら | ひたすら | adv | unablässig, einzig und allein | single-mindedly, earnestly | یکسره | 合格の知らせをひたすら待っています。 | Ich warte nur noch sehnlich auf die Zusage. | I am just waiting and waiting for news that I passed.
+いやに | いやに | adv | merkwürdig, auffallend | unusually, strangely | به‌طرز عجیبی | 今日の弟はいやに静かです。 | Mein Bruder ist heute auffallend still. | My brother is strangely quiet today.
+まして | まして | adv | geschweige denn, erst recht | let alone, still more | چه برسد به | 大人でも難しいのに、まして子供には無理です。 | Schon für Erwachsene ist es schwer, für Kinder erst recht unmöglich. | It's hard even for adults, let alone for children.
+一挙に | いっきょに | adv | mit einem Schlag | at a stroke, all at once | یکباره | 新しい機械で問題が一挙に解決しました。 | Mit der neuen Maschine waren die Probleme mit einem Schlag gelöst. | The new machine solved the problems at a stroke.
+且つ | かつ | conj | und zugleich | and also, moreover | و در عین حال | この方法は簡単且つ安全です。 | Diese Methode ist einfach und zugleich sicher. | This method is both simple and safe.
+もっぱら | もっぱら | adv | ausschließlich, vor allem | exclusively, mainly | عمدتاً | 休日はもっぱら本を読んでいます。 | An freien Tagen lese ich fast nur. | On holidays I mostly just read.
+敢えて | あえて | adv | bewusst, absichtlich (trotzdem) | deliberately, daring to | عمداً (با وجود سختی) | 私は敢えて難しい道を選びました。 | Ich habe bewusst den schwierigen Weg gewählt. | I deliberately chose the harder path.
+おのずから | おのずから | adv | von selbst | naturally, of itself | خودبه‌خود | 時間がたてば、答えはおのずから分かります。 | Mit der Zeit ergibt sich die Antwort von selbst. | In time the answer will become clear of itself.
+ないし | ないし | conj | bis, oder | or, from … to | یا، تا | 工事には三日ないし四日かかります。 | Die Arbeiten dauern drei bis vier Tage. | The work takes three to four days.
+てんで | てんで | adv | ganz und gar nicht | (not) at all | اصلاً (نه) | 彼の言うことはてんで分かりません。 | Was er sagt, verstehe ich nicht die Bohne. | I don't understand a word of what he says.
+まさしく | まさしく | adv | wahrhaftig, genau | truly, precisely | به‌راستی | これはまさしく私が探していた本です。 | Das ist genau das Buch, das ich gesucht habe. | This is precisely the book I was looking for.
+とかく | とかく | adv | nur allzu leicht, gern | apt to, tend to | معمولاً (به‌سوی بدی) | 人はとかく自分に甘くなりがちです。 | Man ist nur allzu leicht nachsichtig mit sich selbst. | People are apt to be easy on themselves.
+いたって | いたって | adv | äußerst, durchaus | very, extremely | بسیار | 祖父はいたって元気です。 | Großvater ist ausgesprochen rüstig. | My grandfather is very well indeed.
+一律 | いちりつ | adv | einheitlich, pauschal | uniformly, across the board | یکسان | 参加費は一律五百円です。 | Die Teilnahmegebühr beträgt einheitlich fünfhundert Yen. | The entry fee is a flat five hundred yen.
+つくづく | つくづく | adv | so richtig, zutiefst | deeply, keenly | عمیقاً | 健康は大切だとつくづく思います。 | Mir wird so richtig klar, wie wichtig Gesundheit ist. | I keenly feel how important health is.
+然るに | しかるに | conj | indessen, jedoch (schriftsprachlich) | however, and yet | حال آنکه | 約束は明確だった。然るに、彼は来なかった。 | Die Abmachung war eindeutig. Er indessen erschien nicht. | The agreement was clear. Yet he did not come.
+おおむね | おおむね | adv | im Großen und Ganzen | generally, mostly | کم‌وبیش | 計画はおおむね順調に進んでいます。 | Der Plan läuft im Großen und Ganzen reibungslos. | The plan is going largely smoothly.
+ひいては | ひいては | adv | und damit letztlich auch | and by extension | و در نتیجه حتی | 節電は家計、ひいては地球のためになります。 | Stromsparen nützt der Haushaltskasse und damit letztlich der Erde. | Saving power helps your budget and, by extension, the planet.
+無闇に | むやみに | adv | wahllos, unbedacht | recklessly, indiscriminately | بی‌محابا | 無闇に動物に触らないでください。 | Bitte fassen Sie Tiere nicht unbedacht an. | Please don't touch animals carelessly.
+軒並み | のきなみ | adv | durchweg, auf breiter Front | across the board | همگی پشت سر هم | 野菜の値段が軒並み上がっています。 | Die Gemüsepreise steigen auf breiter Front. | Vegetable prices are rising across the board.
+一概に | いちがいに | adv | pauschal | categorically, sweepingly | به‌طور کلی و یک‌کاسه | 高い物が良いとは一概に言えません。 | Man kann nicht pauschal sagen, Teures sei gut. | You can't say categorically that expensive things are good.
+てっきり | てっきり | adv | ganz sicher (irrtümlich) | surely (mistakenly assumed) | مطمئن بودم (به اشتباه) | てっきり彼は学生だと思っていました。 | Ich hatte fest geglaubt, er sei Student. | I was sure he was a student.
+総じて | そうじて | adv | insgesamt | on the whole | روی هم رفته | 今年の新人は総じてまじめです。 | Die Neuen dieses Jahres sind durchweg fleißig. | This year's newcomers are on the whole diligent.
+ゆくゆく | ゆくゆく | adv | später einmal | eventually, someday | سرانجام در آینده | ゆくゆくは自分の店を持ちたいです。 | Irgendwann möchte ich einen eigenen Laden haben. | Eventually I'd like to have my own shop.
+追って | おって | adv | in Kürze, nachträglich | later, in due course | متعاقباً | 結果は追って連絡します。 | Das Ergebnis teilen wir noch mit. | We will inform you of the result in due course.
+何はともあれ | なにはともあれ | expr | wie dem auch sei, vor allem | at any rate, anyway | به هر حال | 何はともあれ、まず食事にしましょう。 | Wie dem auch sei, essen wir erst einmal. | Anyway, let's eat first.
+ひょっとして | ひょっとして | adv | etwa, womöglich | by any chance, possibly | نکند، احیاناً | ひょっとして、田中さんではありませんか。 | Sind Sie nicht etwa Herr Tanaka? | Are you Mr. Tanaka, by any chance?
+何なり | なんなり | adv | was auch immer | anything at all | هر چه باشد | ご用があれば何なりとお申し付けください。 | Wenn Sie etwas brauchen, sagen Sie es nur. | Whatever you need, just let us know.
+なおさら | なおさら | adv | umso mehr | all the more | بیش‌ازپیش | 雨の日は道がなおさら込みます。 | An Regentagen sind die Straßen noch voller. | On rainy days the roads are even more crowded.

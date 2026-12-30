@@ -1,0 +1,33 @@
+{"id":"anschein-hoerensagen","topic":"mood",
+"title":{"de":"Anschein und Hörensagen: そうだ, ようだ, らしい","en":"Appearance and hearsay: そうだ, ようだ, らしい"},
+"summary":{"de":"Du kannst sagen, wie etwas aussieht, was du vermutest und was du gehört hast.","en":"You can say how something looks, what you guess and what you have heard."},
+"blocks":[
+{"type":"text","text":{"de":"**そうだ** hat zwei Gesichter. An den **Wortstamm** gehängt heißt es „sieht so aus“: おいしそう. An die **schlichte Form** gehängt heißt es „ich habe gehört“: おいしいそうだ.","en":"**そうだ** has two faces. Added to the **stem** it means “looks like”: おいしそう. Added to the **plain form** it means “I hear”: おいしいそうだ."}},
+{"type":"table","head":[{"de":"Bedeutung","en":"Meaning"},{"de":"Form","en":"Form"},{"de":"Beispiel","en":"Example"}],"rows":[
+[{"de":"sieht aus","en":"looks"},{"de":"Stamm + そう","en":"stem + そう"},"雨が降りそう / 高そう"],
+[{"de":"Ausnahme","en":"exception"},"いい → よさそう","よさそう"],
+[{"de":"gehört","en":"I hear"},{"de":"schlicht + そう","en":"plain + そう"},"雨が降るそうだ"],
+[{"de":"scheint (aus Indizien)","en":"seems (from clues)"},{"de":"schlicht + ようだ","en":"plain + ようだ"},"留守のようだ"],
+[{"de":"scheint (locker)","en":"seems (casual)"},{"de":"schlicht + みたい","en":"plain + みたい"},"留守みたい"],
+[{"de":"angeblich","en":"apparently"},{"de":"schlicht + らしい","en":"plain + らしい"},"引っ越すらしい"]]},
+{"type":"examples","items":[
+{"text":"このケーキは**おいしそう**です。","reading":"このケーキはおいしそうです。","de":"Der Kuchen sieht lecker aus.","en":"This cake looks delicious."},
+{"text":"今にも雨が**降りそうだ**。","reading":"いまにもあめがふりそうだ。","de":"Es sieht aus, als würde es gleich regnen.","en":"It looks like rain any moment."},
+{"text":"天気予報によると、明日は雪**だそうです**。","reading":"てんきよほうによると、あしたはゆきだそうです。","de":"Laut Wetterbericht soll es morgen schneien.","en":"According to the forecast, it will snow tomorrow."},
+{"text":"隣の人は留守の**ようです**。","reading":"となりのひとはるすのようです。","de":"Der Nachbar scheint nicht zu Hause zu sein.","en":"The neighbour seems to be out."},
+{"text":"田中さんは風邪**みたい**。","reading":"たなかさんはかぜみたい。","de":"Herr Tanaka scheint erkältet zu sein.","en":"Tanaka seems to have a cold."},
+{"text":"あの店は来月閉まる**らしい**。","reading":"あのみせはらいげつしまるらしい。","de":"Der Laden macht wohl nächsten Monat zu.","en":"Apparently that shop closes next month."}]},
+{"type":"text","text":{"de":"**ようだ** und **みたい** beruhen auf dem, was du selbst beobachtest; **らしい** eher auf dem, was andere sagen. Vor ようだ steht bei Nomen の, vor みたい und らしい direkt das Nomen.","en":"**ようだ** and **みたい** rest on what you observe yourself; **らしい** more on what others say. Before ようだ a noun takes の; みたい and らしい follow the noun directly."}},
+{"type":"tip","text":{"de":"Nicht かわいそう für „sieht süß aus“: かわいそう heißt „arm, bedauernswert“. Sag かわいい direkt.","en":"Don't say かわいそう for “looks cute”: it means “poor thing”. Just say かわいい."}}],
+"exercises":[
+{"type":"choice","q":"このりんごは ___そうです。","options":["おいしい","おいし","おいしくて","おいしかった"],"answer":1,"tr":{"de":"Dieser Apfel sieht lecker aus.","en":"This apple looks delicious."},"why":{"de":"Anschein: い streichen + そう.","en":"Appearance: drop い + そう."}},
+{"type":"choice","q":"ニュースに よると、あしたは ___そうです。","options":["さむ","さむく","さむい","さむくて"],"answer":2,"tr":{"de":"Laut den Nachrichten soll es morgen kalt werden.","en":"According to the news, it will be cold tomorrow."},"why":{"de":"Gehört: schlichte Form + そう.","en":"Hearsay: plain form + そう."}},
+{"type":"choice","q":"あ、ボタンが ___そうですよ。","options":["とれ","とれる","とれて","とれた"],"answer":0,"tr":{"de":"Oh, dein Knopf fällt gleich ab.","en":"Oh, your button is about to come off."},"why":{"de":"Verbstamm + そう = gleich passiert es.","en":"Verb stem + そう = about to happen."}},
+{"type":"choice","q":"でんきが ついていないから、るす___ようです。","options":["な","だ","に","の"],"answer":3,"tr":{"de":"Das Licht ist aus, sie scheinen nicht da zu sein.","en":"The lights are off, they seem to be out."},"why":{"de":"Nomen + の + ようだ.","en":"Noun + の + ようだ."}},
+{"type":"choice","q":"この 本は ___そうですね。","options":["よい","よさ","いい","よく"],"answer":1,"tr":{"de":"Das Buch sieht gut aus.","en":"This book looks good."},"why":{"de":"いい → よさそう.","en":"いい → よさそう."}},
+{"type":"choice","q":"山田さんは けっこん___らしいです。","options":["した","して","しそう","し"],"answer":0,"tr":{"de":"Frau Yamada hat wohl geheiratet.","en":"Apparently Yamada got married."}},
+{"type":"type","q":"そらが くらい。雨が ___そうだ。（ふる・Anschein / looks）","answers":["ふり","降り"],"tr":{"de":"Der Himmel ist dunkel. Es sieht nach Regen aus.","en":"The sky is dark. It looks like rain."}},
+{"type":"type","q":"かれは 学生___そうです。（gehört / hearsay）","answers":["だ"],"tr":{"de":"Er soll Student sein.","en":"I hear he is a student."}},
+{"type":"type","q":"かのじょは ねこが すき___です。（locker „scheint“ / casual “seems”）","answers":["みたい"],"tr":{"de":"Sie scheint Katzen zu mögen.","en":"She seems to like cats."}},
+{"type":"order","parts":["天気予報によると、","週末は","晴れる","そうです。"],"tr":{"de":"Laut Wetterbericht soll es am Wochenende sonnig werden.","en":"According to the forecast, the weekend will be sunny."}},
+{"type":"order","parts":["彼は","とても","忙しい","みたいです。"],"tr":{"de":"Er scheint sehr beschäftigt zu sein.","en":"He seems to be very busy."}}]}

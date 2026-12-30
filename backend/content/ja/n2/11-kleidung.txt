@@ -1,0 +1,47 @@
+title: Kleidung und Mode | Clothing and fashion | لباس و مد
+description: Du kannst Kleidungsstücke, Stoffe, Muster und Stil beschreiben. | You can describe garments, fabrics, patterns and style. | شما می‌توانید لباس‌ها، جنس پارچه، طرح و سبک پوشش را توصیف کنید.
+== sentences
+夏祭りに浴衣を着て、下駄をはきます。 | Zum Sommerfest trage ich einen Yukata und Holzsandalen. | I wear a yukata and wooden sandals to the summer festival.
+このマフラーはウールで、とても暖かいです。 | Dieser Schal ist aus Wolle und sehr warm. | This scarf is wool and very warm.
+姉は派手な服より地味な服が好きです。 | Meine Schwester mag schlichte Kleidung lieber als auffällige. | My sister prefers plain clothes to flashy ones.
+洋品店で無地のブラウスを買いました。 | Ich habe im Bekleidungsgeschäft eine einfarbige Bluse gekauft. | I bought a plain blouse at the clothing shop.
+着替えと寝巻をかばんに入れます。 | Ich packe Wechselkleidung und Nachtzeug in die Tasche. | I put a change of clothes and nightwear in the bag.
+ワンピースにネックレスとブローチを合わせます。 | Zum Kleid kombiniere ich eine Kette und eine Brosche. | I pair the dress with a necklace and a brooch.
+== words
+ウール | ウール | noun | Wolle | wool | پشمی | このセーターはウールです。 | Dieser Pullover ist aus Wolle. | This sweater is made of wool.
+下駄 | げた | noun | japanische Holzsandalen | wooden sandals | صندل چوبی ژاپنی | 下駄は歩くと音がします。 | Holzsandalen klappern beim Gehen. | Wooden sandals make a noise when you walk.
+派手 | はで | adj | auffällig, grell | flashy, showy | پرزرق‌وبرق | 彼はいつも派手なシャツを着ます。 | Er trägt immer auffällige Hemden. | He always wears flashy shirts.
+ストッキング | ストッキング | noun | Strumpfhose, Strümpfe | stockings, tights | جوراب شلواری | ストッキングが破れてしまいました。 | Meine Strumpfhose ist gerissen. | My stockings got a tear.
+着替え | きがえ | noun | Umziehen, Wechselkleidung | change of clothes | لباس عوضی | 旅行には着替えを持って行きます。 | Auf Reisen nehme ich Wechselkleidung mit. | I take a change of clothes on trips.
+風呂敷 | ふろしき | noun | Einschlagtuch | wrapping cloth | بقچه | お弁当を風呂敷で包みます。 | Ich wickle das Lunchpaket in ein Tuch ein. | I wrap the lunch box in a cloth.
+まぶしい | まぶしい | adj | blendend, grell | dazzling | خیره‌کننده | 花嫁の白いドレスがまぶしいです。 | Das weiße Kleid der Braut blendet. | The bride's white dress is dazzling.
+羊毛 | ようもう | noun | Schafwolle | sheep's wool | پشم گوسفند | この地方は羊毛で有名です。 | Diese Gegend ist für Schafwolle bekannt. | This region is famous for wool.
+浴衣 | ゆかた | noun | Yukata (Sommerkimono) | yukata, summer kimono | یوکاتا (کیمونوی تابستانی) | 旅館で浴衣を着ました。 | Im Gasthaus habe ich einen Yukata angezogen. | I wore a yukata at the inn.
+レインコート | レインコート | noun | Regenmantel | raincoat | بارانی | 雨なのでレインコートを着ます。 | Es regnet, also ziehe ich den Regenmantel an. | It is raining, so I put on a raincoat.
+おしゃれ | おしゃれ | noun | Schickmachen, modisches Auftreten | fashionable dressing, stylishness | شیک‌پوشی | 妹はおしゃれに興味があります。 | Meine Schwester interessiert sich für Mode. | My sister is interested in dressing fashionably.
+和服 | わふく | noun | japanische Kleidung | Japanese clothes | لباس سنتی ژاپنی | 正月に母は和服を着ます。 | Zu Neujahr trägt meine Mutter einen Kimono. | My mother wears kimono at New Year.
+はめる | はめる | verb | anziehen (Handschuhe, Ring) | to put on (gloves, ring) | دست کردن (دستکش، انگشتر) | 寒いので手袋をはめます。 | Es ist kalt, also ziehe ich Handschuhe an. | It is cold, so I put on gloves.
+肌着 | はだぎ | noun | Unterwäsche | underwear | لباس زیر | 毎日、肌着を取りかえます。 | Ich wechsle täglich die Unterwäsche. | I change my underwear every day.
+縞 | しま | noun | Streifen | stripes | راه‌راه | 青い縞のシャツを着ています。 | Er trägt ein blau gestreiftes Hemd. | He is wearing a blue striped shirt.
+ナイロン | ナイロン | noun | Nylon | nylon | نایلون | このかばんはナイロンでできています。 | Diese Tasche ist aus Nylon. | This bag is made of nylon.
+草履 | ぞうり | noun | flache japanische Sandalen | Japanese sandals | دمپایی سنتی ژاپنی | 和服に草履を合わせます。 | Zum Kimono trage ich Zori-Sandalen. | I wear zori sandals with kimono.
+カラー | カラー | noun | Kragen | collar | یقه | 制服のカラーが汚れています。 | Der Kragen der Uniform ist schmutzig. | The uniform's collar is dirty.
+毛皮 | けがわ | noun | Pelz | fur | پوست خزدار | 毛皮のコートはとても高いです。 | Pelzmäntel sind sehr teuer. | Fur coats are very expensive.
+パンツ | パンツ | noun | Unterhose, Hose | underpants, trousers | شورت، شلوار | 黒いパンツをはいて仕事に行きます。 | Ich gehe in schwarzer Hose zur Arbeit. | I wear black trousers to work.
+寝間着 | ねまき | noun | Schlafgewand | sleepwear | لباس خواب | 病院で寝間着を借りました。 | Im Krankenhaus habe ich ein Schlafgewand geliehen. | I borrowed sleepwear at the hospital.
+ブローチ | ブローチ | noun | Brosche | brooch | سنجاق سینه | 胸に花のブローチをつけます。 | Ich stecke mir eine Blumenbrosche an die Brust. | I pin a flower brooch on my chest.
+地味 | じみ | adj | schlicht, unauffällig | plain, subdued | ساده و بی‌زرق‌وبرق | 会社へは地味な服で行きます。 | Zur Arbeit gehe ich in schlichter Kleidung. | I go to work in subdued clothes.
+足袋 | たび | noun | Zehentrennsocken | split-toe socks | جوراب دوانگشتی ژاپنی | 草履の時は足袋をはきます。 | Zu Zori-Sandalen trägt man Tabi-Socken. | With zori sandals you wear tabi socks.
+ファスナー | ファスナー | noun | Reißverschluss | zipper | زیپ | かばんのファスナーがこわれました。 | Der Reißverschluss der Tasche ist kaputt. | The bag's zipper broke.
+寝巻 | ねまき | noun | Nachthemd, Schlafanzug | nightclothes | لباس شب خواب | 子どもに寝巻を着せます。 | Ich ziehe dem Kind den Schlafanzug an. | I dress the child in pyjamas.
+ブラウス | ブラウス | noun | Bluse | blouse | بلوز زنانه | 白いブラウスはきれいですね。 | Die weiße Bluse ist hübsch. | The white blouse is pretty.
+飾り | かざり | noun | Schmuck, Verzierung | decoration, ornament | تزیین | 帽子に花の飾りがあります。 | Am Hut ist eine Blumenverzierung. | There is a flower ornament on the hat.
+スカーフ | スカーフ | noun | Halstuch, Kopftuch | scarf | روسری، دستمال‌گردن | 首に赤いスカーフを巻きます。 | Ich binde mir ein rotes Tuch um den Hals. | I tie a red scarf around my neck.
+洋品店 | ようひんてん | noun | Bekleidungsgeschäft | clothing store | فروشگاه پوشاک | 駅前に小さい洋品店があります。 | Vor dem Bahnhof gibt es ein kleines Bekleidungsgeschäft. | There is a small clothing shop by the station.
+手拭い | てぬぐい | noun | Baumwollhandtuch | hand towel | حوله‌ی دستی نخی | 手拭いで汗を拭きます。 | Ich wische mir mit dem Handtuch den Schweiß ab. | I wipe off sweat with a hand towel.
+ワンピース | ワンピース | noun | Kleid | dress | پیراهن زنانه | 夏は薄いワンピースが楽です。 | Im Sommer ist ein leichtes Kleid angenehm. | A light dress is comfortable in summer.
+リボン | リボン | noun | Band, Schleife | ribbon | روبان | プレゼントに青いリボンをかけます。 | Ich binde ein blaues Band um das Geschenk. | I tie a blue ribbon around the present.
+無地 | むじ | noun | einfarbig, ungemustert | plain, unpatterned | ساده (بدون طرح) | 仕事では無地のネクタイを使います。 | Bei der Arbeit trage ich einfarbige Krawatten. | At work I use plain ties.
+マフラー | マフラー | noun | Schal | muffler, scarf | شال‌گردن | 冬はマフラーをして出かけます。 | Im Winter gehe ich mit Schal aus dem Haus. | In winter I go out wearing a muffler.
+着せる | きせる | verb | jemandem anziehen | to dress (someone) | لباس پوشاندن | 寒いので子どもにコートを着せます。 | Es ist kalt, also ziehe ich dem Kind einen Mantel an. | It is cold, so I put a coat on the child.
+ネックレス | ネックレス | noun | Halskette | necklace | گردنبند | 誕生日にネックレスをもらいました。 | Zum Geburtstag habe ich eine Halskette bekommen. | I got a necklace for my birthday.

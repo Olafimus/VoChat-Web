@@ -1,0 +1,40 @@
+group: arbeit
+title: Baustelle und Handwerk | Building site and trades | ساختمان‌سازی و کارهای فنی
+description: Bohren, sägen, streichen und das passende Werkzeug. | Drilling, sawing, painting and the right tool for it. | سوراخ کردن، اره کردن، رنگ زدن و ابزار مناسب.
+langs: de, en, fa, ja
+== words
+Baustelle | f | B1 | building site | B2 | کارگاه ساختمانی | kārgāh-e sāxtemāni | B2 | 工事現場 | こうじげんば | N2
+Handwerker | m | B1 | tradesman | B2 | استادکار | ostādkār | B2 | 職人 | しょくにん | N2
+bauen | verb | A2 | build | A2 | ساختن | sāxtan | A2 | 建てる | たてる | N4
+reparieren | verb | A2 | repair | B1 | تعمیر کردن | ta'mir kardan | A2 | 修理する | しゅうりする | N4
+bohren | verb | B1 | drill | B2 | سوراخ کردن | surāx kardan | B1 | 穴を開ける | あなをあける | N3
+Bohrmaschine | f | B2 | power drill | B2 | دریل | deril | B2 | 電動ドリル | でんどうドリル | N1
+sägen | verb | B2 | saw | B2 | اره کردن | arre kardan | B2 | のこぎりで切る | のこぎりできる | N2
+Säge | f | B2 | handsaw | C1 | اره | arre | B2 | のこぎり | のこぎり | N2
+hämmern | verb | B2 | hammer | B2 | چکش زدن | čakoš zadan | B2 | 打ち付ける | うちつける | N1
+Hammer | m | B1 | claw hammer | B2 | چکش | čakoš | B1 | 金づち | かなづち | N1
+Nagel | m | B1 | nail | B1 | میخ | mix | B1 | 釘 | くぎ | N1
+Schraube | f | B1 | screw | B2 | پیچ | pič | B1 | ねじ | ねじ | N2
+schrauben | verb | B2 | screw in | B2 | پیچ کردن | pič kardan | B2 | ねじを締める | ねじをしめる | N1
+Schraubenzieher | m | B1 | screwdriver | B2 | پیچ‌گوشتی | pičgušti | B1 | ドライバー | ドライバー | N2
+Zange | f | B2 | pliers | B2 | انبردست | ambordast | B2 | ペンチ | ペンチ | N1
+Leiter | f | B1 | ladder | B1 | نردبان | nardebān | B1 | はしご | はしご | N2
+streichen | verb | B1 | paint | A2 | رنگ زدن | rang zadan | A2 | ペンキを塗る | ペンキをぬる | N3
+Pinsel | m | B1 | paintbrush | B2 | قلم‌مو | qalam-mu | B2 | 刷毛 | はけ | N1
+tapezieren | verb | C1 | wallpaper | C1 | کاغذ دیواری چسباندن | kāqaz divāri časbāndan | C1 | 壁紙を貼る | かべがみをはる | N2
+verlegen | verb | C1 | lay | B2 | نصب کردن | nasb kardan | B2 | 敷設する | ふせつする | N1
+Fliese | f | B2 | tile | B2 | کاشی | kāši | B1 | タイル | タイル | N2
+Ziegel | m | B2 | brick | B1 | آجر | ājor | B2 | レンガ | レンガ | N2
+Zement | m | C1 | cement | B2 | سیمان | simān | B2 | セメント | セメント | N1
+mauern | verb | C1 | lay bricks | C1 | آجرچینی کردن | ājorčini kardan | C1 | レンガを積む | レンガをつむ | N1
+schweißen | verb | C1 | weld | C1 | جوشکاری کردن | juškāri kardan | C1 | 溶接する | ようせつする | N1
+messen | verb | A2 | measure | B1 | اندازه گرفتن | andāze gereftan | B1 | 測る | はかる | N3
+Maßband | n | B2 | tape measure | B2 | متر نواری | metr-e navāri | C1 | 巻き尺 | まきじゃく | N1
+Wasserwaage | f | C1 | spirit level | C1 | تراز | tarāz | C1 | 水準器 | すいじゅんき | N1
+Elektriker | m | B1 | electrician | B1 | برقکار | barqkār | B1 | 電気工事士 | でんきこうじし | N1
+Klempner | m | B2 | plumber | B2 | لوله‌کش | lulekeš | B1 | 配管工 | はいかんこう | N1
+Helm | m | B1 | helmet | B1 | کلاه ایمنی | kolāh-e imeni | B2 | ヘルメット | ヘルメット | N2
+Gerüst | n | C1 | scaffolding | C1 | داربست | dārbast | C1 | 足場 | あしば | N1
+Schutzhandschuhe | pl | B2 | work gloves | B2 | دستکش کار | dastkeš-e kār | B1 | 軍手 | ぐんて | N1
+abreißen | verb | B2 | demolish | B2 | تخریب کردن | taxrib kardan | B2 | 取り壊す | とりこわす | N1
+schleifen | verb | B2 | sand | C1 | سمباده زدن | sombāde zadan | C1 | やすりをかける | やすりをかける | N1

@@ -1,0 +1,54 @@
+title: Verbinden und Argumentieren | Connecting and arguing | پیوند دادن و استدلال
+description: Du kannst Sätze verknüpfen, begründen und Gegensätze darstellen. | You can link sentences, give reasons and present contrasts. | شما می‌توانید جمله‌ها را به هم وصل کنید، دلیل بیاورید و تضادها را بیان کنید.
+== sentences
+雨でした。しかも、風も強かったです。 | Es regnete. Außerdem war der Wind stark. | It was raining. On top of that, the wind was strong.
+バスで行きますか。それとも、歩いて行きますか。 | Fahren Sie mit dem Bus? Oder gehen Sie zu Fuß? | Will you take the bus? Or will you walk?
+天気予報によると、午後は晴れるそうです。 | Laut Wettervorhersage soll es am Nachmittag sonnig werden. | According to the weather forecast, it will clear up in the afternoon.
+行きたかったのですが、あいにく仕事がありました。 | Ich wollte gehen, aber leider musste ich arbeiten. | I wanted to go, but unfortunately I had work.
+町は便利です。一方、家賃は高いです。 | Die Stadt ist praktisch. Andererseits sind die Mieten hoch. | The city is convenient. On the other hand, rents are high.
+つまり、この問題は一般の人にも関心があるということです。 | Das heißt also, dass sich auch die Allgemeinheit für das Problem interessiert. | In other words, the general public is also interested in this problem.
+== words
+あいにく | あいにく | adv | leider | unfortunately | متأسفانه | あいにく、今日は満席です。 | Leider ist heute alles besetzt. | Unfortunately, we are fully booked today.
+要素 | ようそ | noun | Element, Bestandteil | element, factor | عنصر, عامل | 信頼は友情の大切な要素です。 | Vertrauen ist ein wichtiger Bestandteil der Freundschaft. | Trust is an important element of friendship.
+そして | そして | conj | und, und dann | and, and then | و, و سپس | 朝起きて、そしてシャワーを浴びました。 | Ich bin aufgestanden und habe dann geduscht. | I got up, and then I took a shower.
+関心 | かんしん | noun | Interesse | interest | علاقه, توجه | 最近、政治に関心があります。 | In letzter Zeit interessiere ich mich für Politik. | Lately I have been interested in politics.
+あらゆる | あらゆる | det | alle, jede Art von | all, every kind of | همه‌جور, هرگونه | あらゆる方法を試しました。 | Ich habe jede nur denkbare Methode ausprobiert. | I have tried every possible method.
+ところが | ところが | conj | doch, aber dann | however, but then | اما (برخلاف انتظار) | 早く寝ました。ところが、朝寝坊しました。 | Ich bin früh schlafen gegangen. Trotzdem habe ich verschlafen. | I went to bed early. Yet I overslept.
+前者 | ぜんしゃ | noun | der Erstere | the former | اولی | 肉と魚なら、私は前者を選びます。 | Bei Fleisch und Fisch wähle ich das Erstere. | Between meat and fish, I choose the former.
+あるいは | あるいは | conj | oder, oder auch | or, alternatively | یا, یا این‌که | 電話、あるいはメールで連絡してください。 | Bitte melden Sie sich telefonisch oder per E-Mail. | Please contact us by phone or by email.
+例 | れい | noun | Beispiel | example | مثال, نمونه | 一つ例を挙げてください。 | Nennen Sie bitte ein Beispiel. | Please give one example.
+だって | だって | conj | denn, aber … doch | because, but | آخه, چون | 食べたくないよ。だって、おいしくないから。 | Ich will das nicht essen. Es schmeckt doch nicht. | I do not want to eat it. Because it does not taste good.
+対象 | たいしょう | noun | Zielgruppe, Gegenstand | target, subject | هدف, مخاطب | この調査は大学生が対象です。 | Diese Umfrage richtet sich an Studierende. | This survey targets university students.
+なぜなら | なぜなら | conj | denn, weil | because | زیرا, چون | 私は春が好きです。なぜなら、花がきれいだからです。 | Ich mag den Frühling, weil die Blumen so schön sind. | I like spring, because the flowers are beautiful.
+及ぼす | およぼす | verb | ausüben, verursachen | to exert, to cause | گذاشتن (اثر), وارد کردن | たばこは体に悪い影響を及ぼします。 | Tabak wirkt sich schädlich auf den Körper aus. | Tobacco has a harmful effect on the body.
+要するに | ようするに | adv | kurz gesagt | in short | خلاصه این‌که | 要するに、お金が足りないのです。 | Kurz gesagt, das Geld reicht nicht. | In short, there is not enough money.
+それぞれ | それぞれ | noun | jeder für sich, jeweils | each, respectively | هر کدام | 人はそれぞれ考え方が違います。 | Jeder Mensch denkt anders. | Each person has their own way of thinking.
+関連 | かんれん | noun | Zusammenhang, Bezug | connection, relation | ارتباط | この二つの事件には関連があります。 | Zwischen diesen beiden Vorfällen besteht ein Zusammenhang. | There is a connection between these two incidents.
+ですから | ですから | conj | deshalb | therefore, so | بنابراین, به همین دلیل | 明日は休みです。ですから、今日は遅くまで起きています。 | Morgen ist frei. Deshalb bleibe ich heute lange auf. | Tomorrow is a day off. So I am staying up late today.
+基づく | もとづく | verb | beruhen auf | to be based on | مبتنی بودن بر | この映画は本当の話に基づいています。 | Dieser Film beruht auf einer wahren Geschichte. | This film is based on a true story.
+ただ | ただ | adv | nur, bloß | only, just | فقط | ただ話を聞いてほしいだけです。 | Ich möchte nur, dass Sie mir zuhören. | I just want you to listen to me.
+これら | これら | noun | diese | these | این‌ها | これらは全部私の本です。 | Das sind alles meine Bücher. | These are all my books.
+しかも | しかも | conj | außerdem, noch dazu | moreover, what is more | علاوه بر این, تازه | この部屋は広くて、しかも安いです。 | Dieses Zimmer ist groß und noch dazu billig. | This room is spacious, and cheap too.
+或る | ある | det | ein gewisser | a certain | یک, فلان | ある日、知らない人から手紙が来ました。 | Eines Tages kam ein Brief von einem Unbekannten. | One day a letter arrived from a stranger.
+要点 | ようてん | noun | Kernpunkt, Hauptpunkt | main point, gist | نکته‌ی اصلی | 話の要点をまとめてください。 | Fassen Sie bitte die Hauptpunkte zusammen. | Please summarise the main points.
+したがって | したがって | conj | folglich, daher | therefore, consequently | در نتیجه, از این رو | 雪が降りました。したがって、試合は中止です。 | Es hat geschneit. Daher fällt das Spiel aus. | It snowed. Therefore the match is cancelled.
+対する | たいする | verb | gegenüber, in Bezug auf | to face, towards | نسبت به, در برابر | お客様に対する言葉には気をつけましょう。 | Achten wir auf unsere Worte gegenüber Kunden. | Let us be careful how we speak to customers.
+いわゆる | いわゆる | det | sogenannt | so-called | به‌اصطلاح | 彼はいわゆる天才です。 | Er ist ein sogenanntes Genie. | He is what you would call a genius.
+ところで | ところで | conj | übrigens | by the way | راستی | ところで、仕事はどうですか。 | Übrigens, wie läuft die Arbeit? | By the way, how is work?
+一方 | いっぽう | noun | andererseits, eine Seite | on the other hand, one side | از سوی دیگر, یک طرف | 兄は静かです。一方、弟はよく話します。 | Der ältere Bruder ist still. Der jüngere dagegen redet viel. | The older brother is quiet. The younger one, on the other hand, talks a lot.
+もしも | もしも | adv | falls, angenommen | if, supposing | اگر, چنانچه | もしも時間があったら、手伝ってください。 | Falls Sie Zeit haben, helfen Sie mir bitte. | If you should have time, please help me.
+言わば | いわば | adv | sozusagen | so to speak | به تعبیری | この犬は言わば家族の一人です。 | Dieser Hund ist sozusagen ein Familienmitglied. | This dog is, so to speak, a member of the family.
+それでも | それでも | conj | trotzdem | even so, still | با این حال | 雨が降っていました。それでも、彼は走りました。 | Es regnete. Trotzdem ging er laufen. | It was raining. Even so, he went running.
+後者 | こうしゃ | noun | der Letztere | the latter | دومی | 海と山では、後者のほうが好きです。 | Bei Meer und Berge ist mir das Letztere lieber. | Between the sea and the mountains, I prefer the latter.
+よると | よると | expr | laut, zufolge | according to | طبقِ, به گفته‌ی | ニュースによると、電車が止まっています。 | Laut den Nachrichten fahren die Züge nicht. | According to the news, the trains have stopped.
+なお | なお | conj | im Übrigen, außerdem | additionally, note that | ضمناً | なお、会場に駐車場はありません。 | Im Übrigen gibt es am Veranstaltungsort keine Parkplätze. | Note also that there is no car park at the venue.
+それとも | それとも | conj | oder (in Fragen) | or | یا | コーヒーにしますか、それともお茶にしますか。 | Möchten Sie Kaffee oder lieber Tee? | Would you like coffee, or tea?
+そこで | そこで | conj | daher, da | so, therefore | از این رو, به همین خاطر | 道が分かりませんでした。そこで、駅員に聞きました。 | Ich kannte den Weg nicht. Also fragte ich einen Bahnangestellten. | I did not know the way. So I asked a station attendant.
+すなわち | すなわち | conj | das heißt, nämlich | that is, namely | یعنی | 日本の首都、すなわち東京は人が多いです。 | In Japans Hauptstadt, also Tokio, leben viele Menschen. | The capital of Japan, that is, Tokyo, is crowded.
+関する | かんする | verb | betreffen, über | to concern, about | مربوط بودن, درباره‌ی | 健康に関する本を借りました。 | Ich habe ein Buch über Gesundheit ausgeliehen. | I borrowed a book about health.
+たとえ | たとえ | adv | selbst wenn | even if | حتی اگر | たとえ雨でも、出かけます。 | Selbst wenn es regnet, gehe ich aus. | Even if it rains, I will go out.
+一般 | いっぱん | noun | das Allgemeine, Öffentlichkeit | general, the public | عموم | この部屋は一般の人は入れません。 | Die Öffentlichkeit darf diesen Raum nicht betreten. | The general public may not enter this room.
+だけど | だけど | conj | aber | but, however | ولی | 行きたい。だけど、お金がない。 | Ich will hin. Aber ich habe kein Geld. | I want to go. But I have no money.
+つまり | つまり | adv | das heißt, also | in other words, so | یعنی, به عبارت دیگر | つまり、会議は来週になったのです。 | Das heißt, die Besprechung ist auf nächste Woche verlegt. | So the meeting has been moved to next week.
+対 | たい | noun | gegen (Verhältnis) | versus, to | در برابر | 試合は三対一で勝ちました。 | Wir haben das Spiel drei zu eins gewonnen. | We won the match three to one.
+なにも | なにも | adv | nichts, gar nicht (brauchen) | nothing, there is no need | هیچ, لازم نیست | そんなに、なにも怒らなくてもいいでしょう。 | Deswegen muss man sich doch nicht so aufregen. | There is no need to get so angry.

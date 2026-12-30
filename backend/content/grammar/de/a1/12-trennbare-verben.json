@@ -1,0 +1,30 @@
+{"id":"trennbare-verben","topic":"verb",
+"title":{"de":"Trennbare Verben","en":"Separable verbs","fa":"فعل‌های جداشدنی"},
+"summary":{"de":"Du kannst deinen Tagesablauf mit Verben wie aufstehen und einkaufen beschreiben.","en":"You can describe your day with verbs like aufstehen and einkaufen.","fa":"می‌توانید روز خود را با فعل‌هایی مثل aufstehen و einkaufen توصیف کنید."},
+"blocks":[
+{"type":"text","text":{"de":"Viele Verben haben einen **trennbaren** Anfang: **auf**stehen, **ein**kaufen, **an**rufen. Im Aussagesatz und in Fragen geht dieser Teil **ans Satzende**.","en":"Many verbs have a **separable** prefix: **auf**stehen, **ein**kaufen, **an**rufen. In statements and questions the prefix moves **to the end**.","fa":"بسیاری از فعل‌ها پیشوند **جداشدنی** دارند: **auf**stehen، **ein**kaufen، **an**rufen. در جملهٔ خبری و پرسشی این پیشوند به **آخر جمله** می‌رود."}},
+{"type":"table","head":[{"de":"Infinitiv","en":"Infinitive","fa":"مصدر"},{"de":"Satz","en":"Sentence","fa":"جمله"}],"rows":[
+["aufstehen","Ich stehe um 7 Uhr auf."],["anrufen","Er ruft seine Mutter an."],["einkaufen","Wir kaufen heute ein."],["anfangen","Der Kurs fängt um 9 Uhr an."],["fernsehen","Sie sieht am Abend fern."],["mitkommen","Kommst du mit?"],["abholen","Ich hole dich ab."],["zumachen","Mach bitte die Tür zu."]]},
+{"type":"examples","items":[
+{"text":"Ich **stehe** früh **auf**.","en":"I get up early.","fa":"من زود بیدار می‌شوم."},
+{"text":"**Rufst** du mich **an**?","en":"Will you call me?","fa":"به من زنگ می‌زنی؟"},
+{"text":"Der Film **fängt** bald **an**.","en":"The film starts soon.","fa":"فیلم به‌زودی شروع می‌شود."},
+{"text":"Wann **kommt** der Zug **an**?","en":"When does the train arrive?","fa":"قطار کِی می‌رسد؟"},
+{"text":"Er **räumt** sein Zimmer **auf**.","en":"He tidies up his room.","fa":"او اتاقش را مرتب می‌کند."}]},
+{"type":"text","text":{"de":"Mit einem Modalverb bleibt das Verb **zusammen** und steht am Ende: **Ich muss früh aufstehen.** Beim Sprechen liegt die Betonung auf dem Anfang: **AUF**stehen.","en":"With a modal verb the verb stays **together** at the end: **Ich muss früh aufstehen.** The stress is on the prefix: **AUF**stehen.","fa":"با فعل وجهی، فعل **یکپارچه** می‌ماند و در آخر می‌آید: **Ich muss früh aufstehen.** تکیهٔ صدا روی پیشوند است: **AUF**stehen."}},
+{"type":"tip","text":{"de":"Nicht trennbar sind Verben mit **be-, ver-, er-, ent-**: **Ich verstehe dich.** (nicht: Ich stehe dich ver.)","en":"Verbs with **be-, ver-, er-, ent-** are not separable: **Ich verstehe dich.**","fa":"فعل‌های دارای پیشوند **be-, ver-, er-, ent-** جدا نمی‌شوند: **Ich verstehe dich.** (منظورت را می‌فهمم.) نه «Ich stehe dich ver»."}}
+],
+"exercises":[
+{"type":"choice","q":"Ich stehe um sechs Uhr ___ .","options":["an","auf","ein"],"answer":1,"tr":{"de":"Ich stehe um sechs Uhr auf.","en":"I get up at six o'clock.","fa":"ساعت شش بیدار می‌شوم."}},
+{"type":"choice","q":"Er kauft im Supermarkt ___ .","options":["ab","mit","ein"],"answer":2,"tr":{"de":"Er kauft im Supermarkt ein.","en":"He does his shopping at the supermarket.","fa":"او در سوپرمارکت خرید می‌کند."}},
+{"type":"choice","q":"Ich rufe dich morgen ___ .","options":["an","auf","zu"],"answer":0,"tr":{"de":"Ich rufe dich morgen an.","en":"I will call you tomorrow.","fa":"فردا به تو زنگ می‌زنم."}},
+{"type":"choice","q":"Sie ___ den ganzen Abend fern.","options":["siehtfern","fernsieht","sieht"],"answer":2},
+{"type":"choice","q":"Wir müssen jetzt ___ .","options":["auf räumen","aufräumen","räumen auf"],"answer":1,"why":{"de":"Mit Modalverb zusammen.","en":"Together with a modal.","fa":"با فعل وجهی یکپارچه می‌ماند."}},
+{"type":"choice","q":"Ich ___ die Frage nicht.","options":["verstehe","stehe ver","ver stehe"],"answer":0,"why":{"de":"ver- ist nicht trennbar.","en":"ver- is inseparable.","fa":"پیشوند ver جدا نمی‌شود."}},
+{"type":"choice","q":"Kommst du heute Abend ___ ?","options":["auf","mit","ein"],"answer":1,"tr":{"de":"Kommst du heute Abend mit?","en":"Are you coming along tonight?","fa":"امشب با ما می‌آیی؟"}},
+{"type":"type","q":"Der Unterricht fängt um neun Uhr ___ .","answers":["an"],"tr":{"de":"Der Unterricht fängt um neun Uhr an.","en":"The lesson starts at nine.","fa":"کلاس ساعت نه شروع می‌شود."}},
+{"type":"type","q":"Mach bitte das Fenster ___ . (zumachen)","answers":["zu"],"tr":{"de":"Mach bitte das Fenster zu.","en":"Please close the window.","fa":"لطفاً پنجره را ببند."}},
+{"type":"order","parts":["Ich","hole","meine","Tochter","ab"],"tr":{"de":"Ich hole meine Tochter ab.","en":"I am picking up my daughter.","fa":"می‌روم دنبال دخترم."}},
+{"type":"order","parts":["Wann","stehst","du","auf"],"tr":{"de":"Wann stehst du auf?","en":"When do you get up?","fa":"کِی بیدار می‌شوی؟"}},
+{"type":"order","parts":["Er","will","seinen","Freund","anrufen"],"tr":{"de":"Er will seinen Freund anrufen.","en":"He wants to call his friend.","fa":"او می‌خواهد به دوستش زنگ بزند."}}
+]}

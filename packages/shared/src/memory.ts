@@ -109,9 +109,11 @@ export interface ReviewInput {
   grade: Grade;
   /** Erkennen zählt weniger als Abrufen (siehe `direction.ts`); fehlt = wie Abrufen. */
   direction?: "recognize" | "produce" | null;
+  /** „Kenne ich schon“: eigene Angabe statt Abfrage, gilt als Nachweis für beide Richtungen. */
+  manual?: boolean;
 }
 
-/** Richtige Erkennen-Antworten: nur ein Teil des Zuwachses (Erkennen ist leichter als Abrufen). */
+/** Richtige Erkennen-Antworten: nur ein Teil des Zuwachses, auch bei der ersten (Erkennen ist leichter als Abrufen). */
 const RECOGNITION_GAIN = 0.6;
 
 /** Ein Schritt der Lernhistorie – genau das, was die Statistik dem Nutzer zeigt. */
@@ -149,6 +151,7 @@ export function replay(reviews: ReviewInput[]): Replay {
   for (const rv of sorted) {
     if (!state || last === null) {
       state = initialState(rv.grade);
+      if (rv.direction === "recognize" && rv.grade !== "again") state = { ...state, stability: state.stability * RECOGNITION_GAIN };
       steps.push({
         at: rv.at,
         grade: rv.grade,
@@ -204,7 +207,7 @@ export function dueAfter(state: MemoryState, lastAt: number, lastGrade: Grade, r
 
 export type CardStatus = "new" | "learning" | "review" | "mastered";
 
-/** Status für die Anzeige: lernend unter 1 Tag Stabilität, „sitzt“ ab 60 Tagen. */
+/** Status allein aus der Stabilität: lernend unter 1 Tag, „sitzt“ ab 60 Tagen. Wortkarten verlangen mehr (siehe `srs.ts`). */
 export function statusFor(state: MemoryState | null, lastGrade: Grade | null): CardStatus {
   if (!state) return "new";
   if (lastGrade === "again" || state.stability < 1) return "learning";

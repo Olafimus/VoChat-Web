@@ -1,0 +1,27 @@
+{"id":"tsutsu-nagara","topic":"verb",
+"title":{"de":"Im Wandel und trotzdem: ～つつある, ～つつ, ～ながらも","en":"In progress and yet: ～つつある, ～つつ, ～ながらも"},
+"summary":{"de":"Du kannst laufende Veränderungen beschreiben und innere Widersprüche ausdrücken.","en":"You can describe ongoing change and express inner contradictions."},
+"blocks":[
+{"type":"text","text":{"de":"**～つつある** heißt „ist dabei zu …“: eine Veränderung läuft gerade. **～つつ(も)** heißt „obwohl man …“ oder schlicht „während“. **～ながら(も)** heißt ebenfalls „obwohl“ und steht auch nach Adjektiven und Nomen.","en":"**～つつある** means 'is in the process of': a change is under way. **～つつ(も)** means 'although one …' or simply 'while'. **～ながら(も)** also means 'although' and can follow adjectives and nouns."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Anschluss","en":"Attaches to"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+["～つつある",{"de":"ます-Stamm","en":"masu-stem"},{"de":"allmählich im Gange","en":"gradually happening"}],
+["～つつ(も)",{"de":"ます-Stamm","en":"masu-stem"},{"de":"obwohl / während","en":"although / while"}],
+["～ながら(も)",{"de":"ます-Stamm, い-Adj., な-Adj., Nomen","en":"masu-stem, i-adj, na-adj, noun"},{"de":"obwohl","en":"although"}]]},
+{"type":"examples","items":[
+{"text":"この町の人口は減り**つつある**。","reading":"このまちのじんこうはへりつつある。","de":"Die Einwohnerzahl der Stadt geht allmählich zurück.","en":"The town's population is gradually declining."},
+{"text":"体に悪いと知り**つつ**、夜食を食べてしまう。","reading":"からだにわるいとしりつつ、やしょくをたべてしまう。","de":"Obwohl ich weiß, dass es schadet, esse ich nachts noch.","en":"Knowing it is bad for me, I still eat late at night."},
+{"text":"お礼を言おうと思い**つつも**、そのままになっている。","reading":"おれいをいおうとおもいつつも、そのままになっている。","de":"Ich will mich schon lange bedanken, habe es aber nicht getan.","en":"I keep meaning to thank them but never have."},
+{"text":"狭い**ながらも**、楽しい我が家。","reading":"せまいながらも、たのしいわがや。","de":"Klein, aber ein fröhliches Zuhause.","en":"Small though it is, a happy home."},
+{"text":"残念**ながら**、今回は参加できません。","reading":"ざんねんながら、こんかいはさんかできません。","de":"Leider kann ich diesmal nicht teilnehmen.","en":"Unfortunately I cannot attend this time."}]},
+{"type":"tip","text":{"de":"**つつある** steht nur bei Veränderungen (増える, 変わる), nicht bei Dauerhandlungen: 本を読みつつある ist unnatürlich, dafür 読んでいる.","en":"**つつある** only goes with changes (増える, 変わる), not with continuing actions: 本を読みつつある is unnatural, use 読んでいる."}}],
+"exercises":[
+{"type":"choice","q":"地球の気温は少しずつ上がり___。","options":["かねる","つつある","ながらも","次第だ"],"answer":1,"tr":{"de":"Die Temperatur der Erde steigt allmählich.","en":"The earth's temperature is gradually rising."}},
+{"type":"choice","q":"勉強しなければと思い___、テレビを見てしまった。","options":["つつも","次第","ばかりに","おかげで"],"answer":0,"tr":{"de":"Obwohl ich lernen wollte, habe ich ferngesehen.","en":"Though I knew I should study, I ended up watching TV."}},
+{"type":"choice","q":"彼は子ども___、しっかりした意見を持っている。","options":["つつも","一方で","ながら","どころか"],"answer":2,"tr":{"de":"Obwohl er ein Kind ist, hat er eine klare Meinung.","en":"Child though he is, he has firm opinions."},"why":{"de":"つつ steht nicht nach Nomen.","en":"つつ does not follow nouns."}},
+{"type":"choice","q":"景気はようやく回復し___ある。","options":["ながら","かけて","がちで","つつ"],"answer":3,"tr":{"de":"Die Wirtschaft erholt sich endlich.","en":"The economy is finally recovering."}},
+{"type":"choice","q":"新しい習慣が若者の間に___つつある。","options":["広がる","広がり","広がって","広がった"],"answer":1,"tr":{"de":"Eine neue Gewohnheit breitet sich unter jungen Leuten aus.","en":"A new habit is spreading among young people."},"why":{"de":"ます-Stamm + つつある.","en":"masu-stem + つつある."}},
+{"type":"choice","q":"残念___、その商品は売り切れました。","options":["つつ","のまま","ながら","どおり"],"answer":2,"tr":{"de":"Leider ist der Artikel ausverkauft.","en":"Unfortunately the item is sold out."}},
+{"type":"type","q":"日本の働き方は変わり___ある。","answers":["つつ"],"tr":{"de":"Die Arbeitsweise in Japan ist im Wandel.","en":"The way of working in Japan is changing."}},
+{"type":"type","q":"彼は事実を知り___、何も言わなかった。","answers":["ながら","ながらも","つつ","つつも"],"tr":{"de":"Obwohl er die Wahrheit kannte, sagte er nichts.","en":"Although he knew the facts, he said nothing."}},
+{"type":"order","parts":["悪いとは","思い","つつも、","約束を","断った。"],"tr":{"de":"Mit schlechtem Gewissen habe ich die Verabredung abgesagt.","en":"Though I felt bad about it, I called off the appointment."}},
+{"type":"order","parts":["この伝統は","今","失われ","つつ","ある。"],"also":[[1,0,2,3,4]],"tr":{"de":"Diese Tradition geht gerade verloren.","en":"This tradition is now being lost."}}]}

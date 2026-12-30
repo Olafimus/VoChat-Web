@@ -1,0 +1,40 @@
+group: gefuehle
+title: Charakter | Personality | شخصیت
+description: Wie Menschen sind: Stärken, Schwächen und Eigenarten. | What people are like: strengths, flaws and quirks. | آدم‌ها چگونه‌اند: نقاط قوت، ضعف‌ها و ویژگی‌ها.
+langs: de, en, fa, ja
+== words
+Charakter | m | B1 | character | B1 | شخصیت | šaxsiyat | B1 | 性格 | せいかく | N3
+nett | adj | A1 | nice | A1 | مهربان | mehrabān | A2 | 親切 | しんせつ | N4
+freundlich | adj | A2 | friendly | A1 | خوش‌برخورد | xoš-barxord | B2 | 愛想がいい | あいそがいい | N1
+lustig | adj | A1 | funny | A2 | بامزه | bāmaze | B1 | 面白い | おもしろい | N5
+ruhig | adj | A2 | calm | B1 | آرام | ārām | A2 | 穏やか | おだやか | N1
+fleißig | adj | B1 | hard-working | B1 | سخت‌کوش | saxt-kuš | B2 | 勤勉 | きんべん | N1
+faul | adj | A2 | lazy | A2 | تنبل | tanbal | A2 | 怠け者 | なまけもの | N1
+ehrlich | adj | B1 | honest | B1 | صادق | sādeq | B1 | 正直 | しょうじき | N3
+zuverlässig | adj | B2 | reliable | B2 | قابل اعتماد | qābel-e e'temād | B2 | 頼もしい | たのもしい | N1
+geduldig | adj | B1 | patient | B1 | صبور | sabur | B1 | 我慢強い | がまんづよい | N2
+ungeduldig | adj | B1 | impatient | B2 | بی‌صبر | bi-sabr | B2 | せっかち | せっかち | N1
+schüchtern | adj | B2 | shy | B1 | خجالتی | xejālati | B1 | 恥ずかしがり屋 | はずかしがりや | N2
+selbstbewusst | adj | B2 | self-confident | B2 | با اعتماد به نفس | bā e'temād be nafs | B2 | 自信がある | じしんがある | N3
+großzügig | adj | B2 | generous | B2 | دست‌ودلباز | dast-o-delbāz | C1 | 気前がいい | きまえがいい | N1
+geizig | adj | B2 | stingy | C1 | خسیس | xasis | B2 | けち | けち | N2
+höflich | adj | B1 | polite | B1 | مؤدب | mo'addab | B1 | 礼儀正しい | れいぎただしい | N2
+frech | adj | B1 | cheeky | B2 | پررو | porru | B1 | 生意気 | なまいき | N1
+neugierig | adj | B1 | curious | B1 | کنجکاو | konjkāv | B2 | 好奇心旺盛 | こうきしんおうせい | N1
+klug | adj | B1 | clever | B1 | باهوش | bāhuš | A2 | 賢い | かしこい | N2
+stur | adj | B2 | stubborn | B2 | لجباز | lajbāz | B2 | 頑固 | がんこ | N1
+eingebildet | adj | C1 | conceited | C2 | خودپسند | xodpasand | C1 | うぬぼれた | うぬぼれた | N1
+bescheiden | adj | C1 | modest | C1 | فروتن | forutan | C1 | 謙虚 | けんきょ | N1
+mutig | adj | B1 | courageous | C1 | نترس | natars | B1 | 勇ましい | いさましい | N1
+feige | adj | C1 | cowardly | C1 | ترسو | tarsu | B1 | 臆病 | おくびょう | N1
+empfindlich | adj | B2 | sensitive | B2 | زودرنج | zudranj | C1 | 敏感 | びんかん | N1
+gelassen | adj | C1 | laid-back | C1 | خونسرد | xunsard | B2 | のんびりした | のんびりした | N3
+launisch | adj | C1 | moody | C1 | دمدمی‌مزاج | damdami-mazāj | C2 | 気まぐれ | きまぐれ | N1
+gewissenhaft | adj | C1 | conscientious | C1 | وظیفه‌شناس | vazife-šenās | C1 | 几帳面 | きちょうめん | N1
+schlampig | adj | C1 | sloppy | C1 | شلخته | šelaxte | C1 | だらしない | だらしない | N1
+offen | adj | B2 | open-minded | B2 | روشنفکر | rowšanfekr | B2 | 心が広い | こころがひろい | N2
+gesellig | adj | C1 | sociable | C1 | اجتماعی | ejtemā'i | B2 | 社交的 | しゃこうてき | N1
+hilfsbereit | adj | B1 | helpful | A2 | کمک‌رسان | komak-resān | C1 | 面倒見がいい | めんどうみがいい | N1
+Humor | m | B1 | sense of humour | B1 | شوخ‌طبعی | šux-tab'i | C1 | ユーモア | ユーモア | N2
+angeben | verb | B2 | show off | B2 | پز دادن | poz dādan | B2 | 自慢する | じまんする | N2
+sich verstellen | verb | C1 | put on an act | C1 | تظاهر کردن | tazāhor kardan | C1 | 猫をかぶる | ねこをかぶる | N1

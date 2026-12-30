@@ -1,0 +1,27 @@
+{"id":"grundlage-rahmen","topic":"form",
+"title":{"de":"Grundlage und Rahmen: ～に基づいて, ～に沿って, ～のもとで","en":"Basis and framework: ～に基づいて, ～に沿って, ～のもとで"},
+"summary":{"de":"Du kannst sagen, worauf etwas beruht, woran es sich hält und unter wessen Leitung es geschieht.","en":"You can say what something is based on, what it follows and under whose guidance it happens."},
+"blocks":[
+{"type":"text","text":{"de":"**～に基づいて** heißt „auf der Grundlage von“ (Daten, Gesetz, Tatsachen). **～に沿って** heißt „entlang / gemäß“ (Linie, Plan, Wunsch). **～のもとで** heißt „unter“ (Anleitung, Aufsicht, Bedingung).","en":"**～に基づいて** means 'based on' (data, law, facts). **～に沿って** means 'along / in line with' (line, plan, wishes). **～のもとで** means 'under' (guidance, supervision, a condition)."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"vor einem Nomen","en":"before a noun"},{"de":"typisch mit","en":"typical with"}],"rows":[
+["N に基づいて","N に基づいた N / に基づく N","データ・法律・事実"],
+["N に沿って","N に沿った N","計画・方針・川"],
+["N のもとで","N のもとでの N","指導・監督・保護"]]},
+{"type":"examples","items":[
+{"text":"調査結果**に基づいて**、計画を立てる。","reading":"ちょうさけっかにもとづいて、けいかくをたてる。","de":"Wir planen auf der Grundlage der Umfrageergebnisse.","en":"We make plans based on the survey results."},
+{"text":"これは事実**に基づいた**映画です。","reading":"これはじじつにもとづいたえいがです。","de":"Das ist ein Film nach wahren Begebenheiten.","en":"This film is based on facts."},
+{"text":"お客様の希望**に沿って**、部屋を設計します。","reading":"おきゃくさまのきぼうにそって、へやをせっけいします。","de":"Wir entwerfen den Raum nach den Wünschen der Kunden.","en":"We design the room according to the client's wishes."},
+{"text":"川**に沿って**、桜の木が並んでいる。","reading":"かわにそって、さくらのきがならんでいる。","de":"Entlang des Flusses stehen Kirschbäume.","en":"Cherry trees line the river."},
+{"text":"有名な先生**のもとで**、ピアノを学んだ。","reading":"ゆうめいなせんせいのもとで、ぴあのをまなんだ。","de":"Ich habe bei einem berühmten Lehrer Klavier gelernt.","en":"I studied piano under a famous teacher."}]},
+{"type":"tip","text":{"de":"**に基づいて** braucht eine Quelle, auf die man sich stützt; **に沿って** eine Richtschnur, der man folgt. Die Kanji sind 基 (Basis) und 沿 (entlang).","en":"**に基づいて** needs a source you rely on; **に沿って** a guideline you follow. The kanji are 基 (base) and 沿 (along)."}}],
+"exercises":[
+{"type":"choice","q":"法律___、処分が決定された。","options":["をめぐって","に基づいて","にわたって","にかけて"],"answer":1,"tr":{"de":"Die Maßnahme wurde auf gesetzlicher Grundlage beschlossen.","en":"The sanction was decided on the basis of the law."}},
+{"type":"choice","q":"線路___、細い道が続いている。","options":["に沿って","に基づいて","のもとで","に応じて"],"answer":0,"tr":{"de":"Entlang der Gleise verläuft ein schmaler Weg.","en":"A narrow path runs along the railway."}},
+{"type":"choice","q":"親の保護___、子どもは安心して育つ。","options":["に沿い","に基づき","のもとで","をもとに"],"answer":2,"tr":{"de":"Unter dem Schutz der Eltern wachsen Kinder geborgen auf.","en":"Under their parents' protection, children grow up secure."}},
+{"type":"choice","q":"経験に___アドバイスは役に立つ。","options":["基づいて","沿って","もとで","基づいた"],"answer":3,"tr":{"de":"Ratschläge, die auf Erfahrung beruhen, sind nützlich.","en":"Advice based on experience is helpful."},"why":{"de":"Vor einem Nomen: に基づいた / に基づく.","en":"Before a noun: に基づいた / に基づく."}},
+{"type":"choice","q":"会社の方針に___、仕事を進めます。","options":["かけて","沿って","とって","よって"],"answer":1,"tr":{"de":"Wir arbeiten gemäß der Firmenlinie.","en":"We proceed in line with company policy."}},
+{"type":"choice","q":"コーチの指導の___、記録が伸びた。","options":["ことで","ところで","もとで","わけで"],"answer":2,"tr":{"de":"Unter Anleitung des Trainers verbesserten sich die Leistungen.","en":"Under the coach's guidance my records improved."}},
+{"type":"type","q":"この小説は実際の事件に___書かれた。","answers":["基づいて","もとづいて","基いて"],"tr":{"de":"Der Roman wurde nach einem echten Vorfall geschrieben.","en":"This novel was written based on a real incident."}},
+{"type":"type","q":"マニュアルに___作業してください。","answers":["沿って","そって","基づいて","もとづいて"],"tr":{"de":"Arbeiten Sie bitte nach dem Handbuch.","en":"Please work according to the manual."}},
+{"type":"order","parts":["アンケートの","結果に","基づいて、","メニューを","変えました。"],"tr":{"de":"Aufgrund der Umfrage haben wir die Speisekarte geändert.","en":"We changed the menu based on the survey."}},
+{"type":"order","parts":["専門家の","指導の","もとで","訓練が","行われた。"],"tr":{"de":"Das Training fand unter fachlicher Anleitung statt.","en":"The training was carried out under expert guidance."}}]}

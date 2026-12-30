@@ -1,0 +1,49 @@
+title: Zeit und Häufigkeit | Time and Frequency | زمان و تکرار
+description: Du kannst genau sagen, wann und wie oft etwas passiert. | You can say when and how often something happens. | می‌توانید بگویید کاری کی و هر چند وقت یک بار انجام می‌شود.
+grammar: adj.te
+== sentences
+久しぶりに会った友だちは、明るくて元気でした。 | Der Freund, den ich lange nicht gesehen hatte, war fröhlich und munter. | The friend I hadn't seen in a long time was cheerful and lively.
+このごろは忙しくて、ほとんど映画を見ません。 | In letzter Zeit bin ich so beschäftigt, dass ich kaum Filme sehe. | These days I'm so busy that I hardly watch movies.
+最初は難しかったですが、やっとすっかり分かりました。 | Am Anfang war es schwer, aber endlich habe ich alles verstanden. | It was hard at first, but I finally understand it completely.
+もうすぐ終わりますから、しばらく待ってください。 | Es ist gleich zu Ende, bitte warten Sie eine Weile. | It will be over soon, so please wait a while.
+さっきまで昼間のように明るかったです。 | Bis eben war es hell wie am Tag. | Until a moment ago it was as bright as daytime.
+将来のために、これから毎日日記を書くつもりです。 | Für die Zukunft will ich von jetzt an jeden Tag Tagebuch schreiben. | For the future, I plan to keep a diary every day from now on.
+== words
+最近 | さいきん | noun | in letzter Zeit | recently | اخیراً | 最近、仕事が忙しいです。 | In letzter Zeit habe ich viel zu tun. | I've been busy at work recently.
+必ず | かならず | adv | unbedingt, auf jeden Fall | without fail | حتماً | 寝る前に必ず歯をみがきます。 | Vor dem Schlafen putze ich mir immer die Zähne. | I always brush my teeth before going to bed.
+昔 | むかし | noun | früher, vor langer Zeit | long ago, the old days | قدیم | 昔、ここは静かな村でした。 | Früher war hier ein stilles Dorf. | Long ago, this was a quiet village.
+そろそろ | そろそろ | adv | allmählich, langsam Zeit | soon, about time | کم‌کم، دیگر | そろそろ帰りましょう。 | Gehen wir allmählich nach Hause. | It's about time we went home.
+日記 | にっき | noun | Tagebuch | diary | دفتر خاطرات | 寝る前に日記をつけています。 | Vor dem Schlafen schreibe ich Tagebuch. | I write in my diary before going to bed.
+たいてい | たいてい | adv | meistens | usually | معمولاً | 朝ご飯はたいていパンです。 | Zum Frühstück gibt es meistens Brot. | Breakfast is usually bread.
+今夜 | こんや | noun | heute Abend | tonight | امشب | 今夜は早く寝ます。 | Heute Abend gehe ich früh ins Bett. | I'm going to bed early tonight.
+ぜんぜん | ぜんぜん | adv | überhaupt nicht | not at all | اصلاً | この問題はぜんぜん分かりません。 | Diese Aufgabe verstehe ich überhaupt nicht. | I don't understand this problem at all.
+時代 | じだい | noun | Zeitalter, Epoche | era, period | دوران | 学生の時代は本当に楽しかったです。 | Die Studienzeit war sehr schön. | My student days were a lot of fun.
+ぜひ | ぜひ | adv | unbedingt, sehr gern | by all means | حتماً (با اشتیاق) | ぜひ家に遊びに来てください。 | Besuch uns unbedingt einmal zu Hause. | Please do come and visit us at home.
+まず | まず | adv | zuerst, zunächst | first of all | اول از همه | まず手を洗ってください。 | Waschen Sie sich zuerst die Hände. | First of all, please wash your hands.
+今度 | こんど | noun | nächstes Mal, diesmal | next time, this time | دفعهٔ بعد | 今度、一緒に食事をしましょう。 | Lass uns demnächst zusammen essen gehen. | Let's have a meal together next time.
+終わり | おわり | noun | Ende, Schluss | end | پایان | 映画の終わりはとてもよかったです。 | Das Ende des Films war sehr gut. | The end of the movie was very good.
+もうすぐ | もうすぐ | adv | bald, gleich | soon | به‌زودی | もうすぐ夏休みです。 | Bald sind Sommerferien. | Summer vacation is coming soon.
+ずいぶん | ずいぶん | adv | ziemlich, sehr | quite, considerably | خیلی، حسابی | 子どもはずいぶん大きくなりました。 | Das Kind ist ganz schön groß geworden. | The child has grown quite big.
+将来 | しょうらい | noun | Zukunft | future | آینده | 将来は医者になりたいです。 | In Zukunft möchte ich Arzt werden. | I want to be a doctor in the future.
+一度 | いちど | noun | einmal | once | یک بار | 一度、北海道へ行ったことがあります。 | Ich war schon einmal in Hokkaido. | I've been to Hokkaido once.
+さっき | さっき | adv | vorhin, eben | a little while ago | چند لحظه پیش | さっき田中さんから電話がありました。 | Vorhin hat Herr Tanaka angerufen. | Mr. Tanaka called a little while ago.
+決して | けっして | adv | niemals, auf keinen Fall | never, by no means | هرگز | あなたのことは決して忘れません。 | Ich werde dich niemals vergessen. | I will never forget you.
+たまに | たまに | adv | ab und zu | occasionally | گاه‌گاهی | たまに料理を作ります。 | Ab und zu koche ich. | I cook occasionally.
+さ来週 | さらいしゅう | noun | übernächste Woche | the week after next | دو هفتهٔ دیگر | 試験はさ来週の月曜日です。 | Die Prüfung ist übernächste Woche am Montag. | The exam is on Monday the week after next.
+昼間 | ひるま | noun | tagsüber, Tageszeit | daytime | روز (هنگام روشنایی) | 昼間は家にだれもいません。 | Tagsüber ist niemand zu Hause. | Nobody is home during the day.
+とうとう | とうとう | adv | schließlich, am Ende | finally, at last | عاقبت | 古いパソコンがとうとう壊れました。 | Der alte PC ist schließlich kaputtgegangen. | The old computer finally broke down.
+このあいだ | このあいだ | noun | neulich | the other day | چند روز پیش | このあいだは、どうもありがとうございました。 | Vielen Dank noch einmal für neulich. | Thank you very much for the other day.
+最後 | さいご | noun | Letztes, Schluss | last, end | آخر | 最後に部屋を出る人は電気を消してください。 | Wer als Letztes geht, macht bitte das Licht aus. | The last person to leave, please turn off the light.
+大体 | だいたい | adv | ungefähr, im Großen und Ganzen | generally, roughly | تقریباً | 話は大体分かりました。 | Ich habe im Großen und Ganzen verstanden, worum es geht. | I understood roughly what was said.
+しばらく | しばらく | adv | eine Weile | for a while | مدتی | しばらくここで休みます。 | Ich ruhe mich eine Weile hier aus. | I'll rest here for a while.
+ちっとも | ちっとも | adv | kein bisschen | not in the least | ذره‌ای هم نه | この映画はちっともおもしろくないです。 | Dieser Film ist kein bisschen interessant. | This movie isn't interesting in the least.
+日 | ひ | noun | Tag, Sonne | day, sun | روز | 雨の日は本を読みます。 | An Regentagen lese ich Bücher. | On rainy days I read books.
+最初 | さいしょ | noun | Anfang, zuerst | beginning, first | اول، آغاز | 最初の授業は九時からです。 | Die erste Stunde beginnt um neun Uhr. | The first class starts at nine.
+久しぶり | ひさしぶり | noun | nach langer Zeit | after a long time | بعد از مدت‌ها | 久しぶりに母の料理を食べました。 | Nach langer Zeit habe ich wieder das Essen meiner Mutter gegessen. | I ate my mother's cooking for the first time in a long while.
+すっかり | すっかり | adv | völlig, ganz und gar | completely | کاملاً | 約束をすっかり忘れていました。 | Ich hatte die Verabredung völlig vergessen. | I had completely forgotten the appointment.
+さ来月 | さらいげつ | noun | übernächster Monat | the month after next | دو ماه دیگر | さ来月、日本へ引っ越します。 | Übernächsten Monat ziehe ich nach Japan. | I'm moving to Japan the month after next.
+ほとんど | ほとんど | adv | fast alle, fast | mostly, almost all | تقریباً همه | 宿題はほとんど終わりました。 | Die Hausaufgaben sind fast fertig. | The homework is almost finished.
+大分 | だいぶ | adv | erheblich, ziemlich | greatly, considerably | تا حد زیادی | 病気は大分よくなりました。 | Von der Krankheit habe ich mich schon gut erholt. | I've recovered quite a lot from my illness.
+これから | これから | adv | von jetzt an, gleich | from now on | از این به بعد، حالا | これから会議に出ます。 | Ich gehe jetzt gleich in die Besprechung. | I'm going into a meeting now.
+やっと | やっと | adv | endlich | at last | بالاخره | やっと仕事が終わりました。 | Endlich ist die Arbeit fertig. | The work is finally done.
+このごろ | このごろ | noun | neuerdings, heutzutage | these days | این روزها | このごろ、朝は寒いですね。 | Morgens ist es neuerdings kalt, nicht wahr? | The mornings are cold these days, aren't they?

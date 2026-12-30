@@ -7,6 +7,9 @@
       "title": "Farben",
       "mediaType": "topic",
       "description": "Farben als Nomen und Adjektive.",
+      "group": "grundlagen",
+      "titleText": {"en":"Colours","fa":"رنگ‌ها"},
+      "descriptionText": {"en":"Colours as nouns and adjectives.","fa":"رنگ‌ها به‌صورت اسم و صفت."},
       "level": "A1",
       "items": [
         {
@@ -124,6 +127,9 @@
       "title": "Tiere",
       "mediaType": "topic",
       "description": "Haus- und Wildtiere für den Anfang.",
+      "group": "natur",
+      "titleText": {"en":"Animals","fa":"حیوانات"},
+      "descriptionText": {"en":"Pets and wild animals to start with.","fa":"حیوانات خانگی و وحشی برای شروع."},
       "level": "A1",
       "items": [
         {
@@ -257,6 +263,9 @@
       "title": "Wochentage & Monate",
       "mediaType": "topic",
       "description": "Wochentage und Monate – Grundlage für Termine.",
+      "group": "grundlagen",
+      "titleText": {"en":"Weekdays & months","fa":"روزهای هفته و ماه‌ها"},
+      "descriptionText": {"en":"Weekdays and months – the basis for appointments.","fa":"روزهای هفته و ماه‌ها – پایهٔ قرار گذاشتن."},
       "level": "A1",
       "items": [
         {
@@ -386,6 +395,9 @@
       "title": "Jahreszeiten & Wetter",
       "mediaType": "topic",
       "description": "Jahreszeiten und Wetter – Smalltalk-Klassiker.",
+      "group": "natur",
+      "titleText": {"en":"Seasons & weather","fa":"فصل‌ها و آب‌وهوا"},
+      "descriptionText": {"en":"Seasons and weather – classic small talk.","fa":"فصل‌ها و هوا – موضوع همیشگی گپ‌زدن."},
       "level": "A1",
       "items": [
         {
@@ -520,6 +532,9 @@
       "title": "Kleidung",
       "mediaType": "topic",
       "description": "Kleidung zum Einkaufen und Beschreiben.",
+      "group": "alltag",
+      "titleText": {"en":"Clothing","fa":"لباس"},
+      "descriptionText": {"en":"Clothes for shopping and describing.","fa":"لباس برای خرید و توصیف."},
       "level": "A2",
       "items": [
         {
@@ -635,6 +650,9 @@
       "title": "Berufe",
       "mediaType": "topic",
       "description": "Berufe – sagen, was du und andere machen.",
+      "group": "arbeit",
+      "titleText": {"en":"Jobs","fa":"شغل‌ها"},
+      "descriptionText": {"en":"Jobs – say what you and others do.","fa":"شغل‌ها – بگویید خودتان و دیگران چه‌کاره‌اید."},
       "level": "A2",
       "items": [
         {

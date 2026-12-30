@@ -1,0 +1,48 @@
+title: Landschaft und Erde | Landscape and earth | چشم‌انداز و زمین
+description: Du kannst Landschaften, Gewässer und Regionen beschreiben. | You can describe landscapes, bodies of water and regions. | شما می‌توانید چشم‌اندازها، آب‌ها و منطقه‌ها را توصیف کنید.
+== sentences
+峠から盆地と平野が見えます。 | Vom Pass aus sieht man das Becken und die Ebene. | From the pass you can see the basin and the plain.
+この半島の岬からは水平線が見えます。 | Vom Kap dieser Halbinsel aus sieht man den Horizont. | From the cape of this peninsula you can see the horizon.
+火山が噴火して溶岩が流れました。 | Der Vulkan brach aus, und Lava floss. | The volcano erupted and lava flowed.
+日本の列島には森林や火山が多いです。 | Auf der japanischen Inselkette gibt es viele Wälder und Vulkane. | The Japanese archipelago has many forests and volcanoes.
+山の麓は道が凸凹で険しいです。 | Am Fuß des Berges ist der Weg holprig und steil. | At the foot of the mountain the path is bumpy and steep.
+川の流域は地盤が弱い地帯です。 | Das Einzugsgebiet des Flusses ist eine Zone mit weichem Untergrund. | The river basin is a zone with weak ground.
+== words
+平野 | へいや | noun | Ebene | plain | جلگه | この平野では米がよくとれます。 | In dieser Ebene wird viel Reis geerntet. | A lot of rice is harvested on this plain.
+噴火 | ふんか | noun | Vulkanausbruch | eruption | فوران | その山は昔、大きな噴火をしました。 | Der Berg hatte früher einen großen Ausbruch. | That mountain had a big eruption long ago.
+東西 | とうざい | noun | Ost und West | east and west | شرق و غرب | この町は東西に長いです。 | Diese Stadt erstreckt sich lang von Ost nach West. | This town is long from east to west.
+麓 | ふもと | noun | Fuß des Berges | foot of a mountain | دامنه‌ی کوه | 山の麓に小さい村があります。 | Am Fuß des Berges liegt ein kleines Dorf. | There is a small village at the foot of the mountain.
+淡水 | たんすい | noun | Süßwasser | fresh water | آب شیرین | この湖の水は淡水です。 | Das Wasser dieses Sees ist Süßwasser. | The water of this lake is fresh water.
+地帯 | ちたい | noun | Zone, Gürtel | zone, belt | منطقه، کمربند | 駅の北は工業の地帯です。 | Nördlich des Bahnhofs liegt ein Industriegebiet. | North of the station is an industrial zone.
+岬 | みさき | noun | Kap | cape | دماغه | 岬の上に灯台があります。 | Auf dem Kap steht ein Leuchtturm. | There is a lighthouse on the cape.
+森林 | しんりん | noun | Wald | forest | جنگل | 森林は大切な資源です。 | Wälder sind eine wichtige Ressource. | Forests are an important resource.
+欧米 | おうべい | noun | Europa und Amerika, der Westen | Europe and America | اروپا و آمریکا | この習慣は欧米から来ました。 | Dieser Brauch stammt aus dem Westen. | This custom came from the West.
+滝 | たき | noun | Wasserfall | waterfall | آبشار | 山の奥に美しい滝があります。 | Tief in den Bergen ist ein schöner Wasserfall. | There is a beautiful waterfall deep in the mountains.
+地質 | ちしつ | noun | Geologie, Bodenbeschaffenheit | geology | زمین‌شناسی | 工事の前に地質を調べます。 | Vor den Bauarbeiten wird die Bodenbeschaffenheit untersucht. | The geology is surveyed before construction.
+郡 | ぐん | noun | Landkreis | district, county | شهرستان | 私の実家はこの郡にあります。 | Mein Elternhaus liegt in diesem Landkreis. | My parents' home is in this district.
+半島 | はんとう | noun | Halbinsel | peninsula | شبه‌جزیره | 夏休みに半島を車で回りました。 | In den Sommerferien sind wir mit dem Auto um die Halbinsel gefahren. | We drove around the peninsula during the summer break.
+運河 | うんが | noun | Kanal | canal | آبراه | 船が運河を通ります。 | Ein Schiff fährt durch den Kanal. | A ship passes through the canal.
+険しい | けわしい | adj | steil, schroff | steep, rugged | ناهموار و پرشیب | 頂上までは険しい道が続きます。 | Bis zum Gipfel geht es auf steilem Weg weiter. | A steep path continues to the summit.
+南米 | なんべい | noun | Südamerika | South America | آمریکای جنوبی | いつか南米を旅行したいです。 | Irgendwann möchte ich durch Südamerika reisen. | Someday I want to travel in South America.
+盆地 | ぼんち | noun | Becken, Talkessel | basin | فلات پست، حوضه | 京都は盆地なので夏が暑いです。 | Kyoto liegt in einem Becken, daher ist der Sommer heiß. | Kyoto is in a basin, so its summers are hot.
+火口 | かこう | noun | Krater | crater | دهانه‌ی آتشفشان | 火口から煙が出ています。 | Aus dem Krater steigt Rauch auf. | Smoke is rising from the crater.
+地点 | ちてん | noun | Stelle, Ort | spot, point | نقطه، محل | 事故があった地点を地図で確認します。 | Ich prüfe auf der Karte die Unfallstelle. | I check the accident spot on the map.
+海洋 | かいよう | noun | Ozean, Meere | ocean | اقیانوس | 彼は海洋の生物を研究しています。 | Er erforscht Meerestiere. | He studies marine life.
+堀 | ほり | noun | Wassergraben | moat | خندق | 城の堀に白い鳥がいます。 | Im Burggraben schwimmt ein weißer Vogel. | There is a white bird in the castle moat.
+各地 | かくち | noun | verschiedene Gegenden | various places | نقاط مختلف | 全国の各地で祭りがあります。 | In allen Gegenden des Landes gibt es Feste. | There are festivals in places all over the country.
+峠 | とうげ | noun | Bergpass | mountain pass | گردنه | 冬は峠の道が閉まります。 | Im Winter ist die Passstraße gesperrt. | The pass road is closed in winter.
+地下水 | ちかすい | noun | Grundwasser | groundwater | آب زیرزمینی | この町は地下水を飲んでいます。 | Diese Stadt trinkt Grundwasser. | This town drinks groundwater.
+凸凹 | でこぼこ | adj | holprig, uneben | uneven, bumpy | پر از پستی و بلندی | 雨で道が凸凹になりました。 | Durch den Regen ist der Weg holprig geworden. | The rain made the road bumpy.
+水平線 | すいへいせん | noun | Horizont (über dem Meer) | horizon | خط افق | 水平線に船が見えます。 | Am Horizont ist ein Schiff zu sehen. | A ship can be seen on the horizon.
+列島 | れっとう | noun | Inselkette | archipelago | مجمع‌الجزایر | 台風が日本列島に近づいています。 | Ein Taifun nähert sich der japanischen Inselkette. | A typhoon is approaching the Japanese archipelago.
+区域 | くいき | noun | Gebiet, Bezirk | area, zone | محدوده | この区域は車が入れません。 | In dieses Gebiet dürfen keine Autos. | Cars cannot enter this area.
+合流 | ごうりゅう | noun | Zusammenfluss, Zusammentreffen | confluence, joining | پیوستن، تلاقی | 二つの川はここで合流します。 | Die beiden Flüsse fließen hier zusammen. | The two rivers join here.
+山林 | さんりん | noun | Bergwald | mountain forest | جنگل کوهستانی | 祖父は山林を持っています。 | Mein Großvater besitzt Bergwald. | My grandfather owns mountain forest land.
+南北 | なんぼく | noun | Nord und Süd | north and south | شمال و جنوب | 日本は南北に長い国です。 | Japan ist ein Land, das sich lang von Nord nach Süd zieht. | Japan is a country stretching long from north to south.
+溶岩 | ようがん | noun | Lava | lava | گدازه | 黒い溶岩の上を歩きました。 | Wir sind über schwarze Lava gelaufen. | We walked on black lava.
+流域 | りゅういき | noun | Einzugsgebiet eines Flusses | river basin | حوضه‌ی رودخانه | 大雨で川の流域に被害が出ました。 | Der Starkregen richtete im Einzugsgebiet des Flusses Schäden an. | Heavy rain caused damage in the river basin.
+地名 | ちめい | noun | Ortsname | place name | نام جغرافیایی | この地名は読み方が難しいです。 | Dieser Ortsname ist schwer zu lesen. | This place name is hard to read.
+火山 | かざん | noun | Vulkan | volcano | آتشفشان | 富士山は火山です。 | Der Fuji ist ein Vulkan. | Mount Fuji is a volcano.
+東洋 | とうよう | noun | Orient, Ostasien | the East, Orient | مشرق‌زمین | 彼は東洋の文化に興味があります。 | Er interessiert sich für die Kultur des Ostens. | He is interested in Eastern culture.
+地盤 | じばん | noun | Baugrund, Untergrund | ground, foundation | بستر زمین | この辺りは地盤が固いです。 | In dieser Gegend ist der Untergrund fest. | The ground around here is firm.
+関東 | かんとう | noun | Kanto-Region | Kanto region | منطقه‌ی کانتو | 明日は関東で雨が降るそうです。 | Morgen soll es in der Kanto-Region regnen. | They say it will rain in the Kanto region tomorrow.

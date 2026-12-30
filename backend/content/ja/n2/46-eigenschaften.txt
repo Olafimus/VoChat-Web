@@ -1,0 +1,43 @@
+title: Adjektive und Zustände | Adjectives and states | صفت‌ها و حالت‌ها
+description: Du kannst Eigenschaften, Sinneseindrücke und Zustände genauer beschreiben. | You can describe qualities, sensations and states more precisely. | شما می‌توانید ویژگی‌ها، حس‌ها و حالت‌ها را دقیق‌تر توصیف کنید.
+== sentences
+今日は波が荒いので、泳がないでください。 | Die Wellen sind heute rau, gehen Sie bitte nicht schwimmen. | The waves are rough today, so please don't swim.
+赤い看板は遠くからでも目立ちます。 | Ein rotes Schild fällt auch von Weitem auf. | A red sign stands out even from a distance.
+庭には夏草が茂っています。 | Im Garten wuchert das Sommergras. | The summer grass grows thick in the garden.
+手伝ってくれて、本当に助かりました。 | Danke für die Hilfe, das war eine große Erleichterung. | Thank you for helping; it was a real relief.
+味噌汁が匂うほうへ、猫が歩いて行きました。 | Die Katze lief dorthin, wo es nach Misosuppe duftete. | The cat walked toward the smell of miso soup.
+出発の時間が迫っているので、急ぎましょう。 | Die Abfahrtszeit rückt näher, beeilen wir uns. | Departure time is drawing near, so let's hurry.
+== words
+荒い | あらい | adj | wild, rau, heftig | rough, wild | خشن | 彼は言葉が少し荒いです。 | Seine Ausdrucksweise ist etwas grob. | His language is a bit rough.
+匂う | におう | verb | duften, riechen | to smell, to be fragrant | بو دادن | 庭の花がほのかに匂っています。 | Die Blumen im Garten duften ganz zart. | The flowers in the garden give off a faint fragrance.
+補う | おぎなう | verb | ergänzen, ausgleichen | to supplement, to make up for | جبران کردن | 野菜を食べて、ビタミンを補いましょう。 | Ergänzen wir die Vitamine, indem wir Gemüse essen. | Let's eat vegetables to supplement our vitamins.
+青白い | あおじろい | adj | bläulich-blass, fahl | pale, bluish-white | رنگ‌پریده | 病気の弟は青白い顔をしています。 | Mein kranker Bruder sieht ganz blass aus. | My sick brother looks pale.
+空っぽ | からっぽ | adj | ganz leer | completely empty | خالی خالی | 財布の中は空っぽです。 | Mein Portemonnaie ist völlig leer. | My wallet is completely empty.
+預かる | あずかる | verb | in Verwahrung nehmen | to take care of, to keep | امانت گرفتن | 旅行の間、友達の猫を預かります。 | Während der Reise nehme ich die Katze meines Freundes in Obhut. | I will look after my friend's cat while they travel.
+緩い | ゆるい | adj | locker, lose, sanft | loose, gentle | شل | このズボンは少し緩いです。 | Diese Hose sitzt etwas locker. | These trousers are a bit loose.
+通用 | つうよう | noun | Gültigkeit, Geltung | being accepted, validity | رایج بودن | その考えは今の社会では通用しません。 | Mit dieser Ansicht kommt man heute nicht mehr durch. | That way of thinking is no longer accepted in today's society.
+煙い | けむい | adj | verraucht, qualmig | smoky | پردود | 部屋が煙いので、窓を開けてください。 | Im Zimmer ist es verraucht, machen Sie bitte das Fenster auf. | The room is smoky, so please open the window.
+挙げる | あげる | verb | anführen, heben | to give (examples), to raise | برشمردن | いくつか例を挙げて説明します。 | Ich erkläre es anhand einiger Beispiele. | I will explain by giving some examples.
+鈍い | にぶい | adj | stumpf, träge | dull, slow | کُند | 寒いと体の動きが鈍くなります。 | Bei Kälte werden die Bewegungen träge. | Your movements become sluggish when it is cold.
+鉢 | はち | noun | Topf, Schale | pot, bowl | گلدان، کاسه | 花を大きい鉢に植え替えました。 | Ich habe die Blume in einen größeren Topf umgepflanzt. | I moved the flower into a bigger pot.
+物凄い | ものすごい | adj | gewaltig, ungeheuer | tremendous, terrific | وحشتناک زیاد | 外で物凄い音がしました。 | Draußen gab es einen gewaltigen Knall. | There was a tremendous noise outside.
+含める | ふくめる | verb | einschließen, mitzählen | to include | شامل کردن | 私を含めて、五人が参加します。 | Mich eingeschlossen nehmen fünf Leute teil. | Five people including me will take part.
+醜い | みにくい | adj | hässlich | ugly | زشت | 兄弟が財産を争うのは醜いことです。 | Wenn Geschwister ums Erbe streiten, ist das hässlich. | It is ugly when siblings fight over an inheritance.
+馴れる | なれる | verb | zahm werden, zutraulich werden | to become tame | رام شدن | この鳥は人によく馴れています。 | Dieser Vogel ist sehr zutraulich. | This bird is very tame with people.
+静まる | しずまる | verb | still werden, sich legen | to calm down, to quiet | آرام شدن | 夜になって、風が静まりました。 | Am Abend hat sich der Wind gelegt. | The wind died down in the evening.
+力強い | ちからづよい | adj | kraftvoll, ermutigend | powerful, reassuring | پرقدرت | 監督の力強い言葉に励まされました。 | Die kraftvollen Worte des Trainers haben mir Mut gemacht. | I was encouraged by the coach's powerful words.
+採る | とる | verb | einstellen, sammeln, annehmen | to adopt, to hire, to gather | استخدام کردن | 今年は新しい社員を十人採る予定です。 | Dieses Jahr sollen zehn neue Leute eingestellt werden. | We plan to hire ten new employees this year.
+軟らかい | やわらかい | adj | weich, zart | soft, tender | نرم | この肉はとても軟らかいです。 | Dieses Fleisch ist sehr zart. | This meat is very tender.
+明き | あき | noun | Lücke, freier Raum | opening, gap, room | جای خالی | 本棚にはもう明きがありません。 | Im Regal ist kein Platz mehr frei. | There is no more room on the bookshelf.
+なす | なす | verb | tun, vollbringen | to do, to accomplish | انجام دادن | 突然の地震に、なすすべがありませんでした。 | Gegen das plötzliche Beben konnte man nichts tun. | There was nothing we could do against the sudden earthquake.
+清い | きよい | adj | klar, rein | clear, pure | پاک | 山には清い水が流れています。 | Im Gebirge fließt klares Wasser. | Pure water flows in the mountains.
+配る | くばる | verb | verteilen | to distribute | پخش کردن | 先生はテストの紙を配りました。 | Der Lehrer hat die Testblätter ausgeteilt. | The teacher handed out the test papers.
+気配 | けはい | noun | Anzeichen, Gespür von Anwesenheit | sign, presence | نشانه | 後ろに人の気配を感じました。 | Ich spürte, dass jemand hinter mir war. | I sensed someone behind me.
+足る | たる | verb | genügen, wert sein | to be enough, to be worthy | کافی بودن | 彼は信じるに足る人です。 | Er ist ein Mensch, dem man vertrauen kann. | He is a person worthy of trust.
+目立つ | めだつ | verb | auffallen | to stand out | به چشم آمدن | 白い服は汚れが目立ちます。 | Auf weißer Kleidung sieht man den Schmutz sofort. | Dirt shows up easily on white clothes.
+気を付ける | きをつける | verb | aufpassen | to be careful | مواظب بودن | 車に気を付けて帰ってください。 | Passen Sie auf dem Heimweg auf die Autos auf. | Watch out for cars on your way home.
+粗い | あらい | adj | grob, rau (Struktur) | coarse | زبر، درشت | この布は目が粗いです。 | Dieser Stoff ist grob gewebt. | This cloth has a coarse weave.
+帰す | かえす | verb | nach Hause schicken | to send home | به خانه فرستادن | 熱があったので、生徒を早く帰しました。 | Der Schüler hatte Fieber, deshalb wurde er früh heimgeschickt. | The student had a fever, so we sent him home early.
+茂る | しげる | verb | dicht wachsen | to grow thick | انبوه شدن | 夏になると、木の葉が茂ります。 | Im Sommer wird das Laub dicht. | In summer the leaves grow thick.
+助かる | たすかる | verb | gerettet werden, eine Hilfe sein | to be saved, to be helpful | نجات یافتن | 事故に遭った人は全員助かりました。 | Alle Unfallopfer konnten gerettet werden. | Everyone in the accident survived.
+迫る | せまる | verb | näher rücken, drängen | to approach, to press | نزدیک شدن | 締め切りが明日に迫っています。 | Der Abgabetermin ist schon morgen. | The deadline is coming up tomorrow.

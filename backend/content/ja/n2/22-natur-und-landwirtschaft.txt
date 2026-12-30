@@ -1,0 +1,47 @@
+title: Pflanzen, Tiere und Landwirtschaft | Plants, animals and farming | گیاهان، جانوران و کشاورزی
+description: Du kannst über Pflanzen, Tiere, Anbau und Fischerei sprechen. | You can talk about plants, animals, farming and fishing. | شما می‌توانید درباره‌ی گیاهان، جانوران، کشاورزی و ماهیگیری صحبت کنید.
+== sentences
+農村では春に田を耕して種を蒔きます。 | Im Bauerndorf pflügt man im Frühling die Felder und sät. | In farming villages people till the fields and sow seeds in spring.
+温室で野菜がよく実りました。 | Im Gewächshaus hat das Gemüse gut getragen. | The vegetables bore well in the greenhouse.
+水をやらないと植木が枯れます。 | Ohne Wasser gehen die Topfbäume ein. | The potted plants will wither without water.
+漁師の家では水産の仕事をしています。 | Die Fischerfamilie arbeitet in der Fischwirtschaft. | The fisherman's family works in the fishing industry.
+並木の下を犬がしっぽを振って歩きます。 | Unter der Baumallee läuft ein Hund mit wedelndem Schwanz. | A dog walks along the tree-lined street wagging its tail.
+この産地の農産物は農薬が少ないです。 | Die Erzeugnisse aus diesem Anbaugebiet enthalten wenig Pflanzenschutzmittel. | Produce from this region uses few pesticides.
+== words
+農村 | のうそん | noun | Bauerndorf, ländlicher Raum | farming village | روستای کشاورزی | 祖父は農村で育ちました。 | Mein Großvater ist in einem Bauerndorf aufgewachsen. | My grandfather grew up in a farming village.
+金魚 | きんぎょ | noun | Goldfisch | goldfish | ماهی قرمز | 子供が金魚にえさをやります。 | Das Kind füttert den Goldfisch. | The child feeds the goldfish.
+耕す | たがやす | verb | pflügen, bestellen | to till, to cultivate | شخم زدن | 春になると畑を耕します。 | Im Frühling bestellen wir das Feld. | We till the field in spring.
+群れ | むれ | noun | Herde, Schwarm | flock, herd | گله، دسته | 鳥の群れが南へ飛んでいきます。 | Ein Vogelschwarm fliegt nach Süden. | A flock of birds is flying south.
+枯れる | かれる | verb | verdorren, absterben | to wither | خشک شدن | 暑さで花が枯れました。 | Die Blumen sind in der Hitze verdorrt. | The flowers withered in the heat.
+貝 | かい | noun | Muschel | shellfish, shell | صدف | 海で貝を拾いました。 | Ich habe am Meer Muscheln gesammelt. | I gathered shells at the sea.
+農産物 | のうさんぶつ | noun | landwirtschaftliche Erzeugnisse | farm produce | محصولات کشاورزی | この店は地元の農産物を売っています。 | Dieser Laden verkauft Erzeugnisse aus der Region. | This shop sells local farm produce.
+竹 | たけ | noun | Bambus | bamboo | خیزران | 竹で箸を作ります。 | Aus Bambus werden Essstäbchen gemacht. | Chopsticks are made from bamboo.
+蚊 | か | noun | Mücke | mosquito | پشه | 夜、蚊に三か所も刺されました。 | Nachts hat mich eine Mücke gleich dreimal gestochen. | A mosquito bit me in three places during the night.
+生える | はえる | verb | wachsen, sprießen | to grow, to sprout | روییدن | 庭に草がたくさん生えました。 | Im Garten ist viel Unkraut gewachsen. | Lots of weeds have grown in the garden.
+牧場 | ぼくじょう | noun | Weide, Viehhof | ranch, pasture | دامداری، چراگاه | 牧場で牛の世話をします。 | Auf dem Viehhof versorge ich die Kühe. | I look after the cows on the ranch.
+杉 | すぎ | noun | Japanische Zeder | Japanese cedar | سرو ژاپنی | この山には杉がたくさんあります。 | Auf diesem Berg stehen viele Zedern. | There are many cedars on this mountain.
+散る | ちる | verb | (Blüten) abfallen | to fall, to scatter | ریختن (گلبرگ) | 風で桜が散りました。 | Der Wind hat die Kirschblüten verweht. | The cherry blossoms fell in the wind.
+農薬 | のうやく | noun | Pflanzenschutzmittel, Pestizid | pesticide, agricultural chemicals | سم کشاورزی | この米は農薬を使っていません。 | Bei diesem Reis wurden keine Pestizide verwendet. | No pesticides were used on this rice.
+しっぽ | しっぽ | noun | Schwanz | tail | دم | 猫のしっぽは長いです。 | Der Schwanz der Katze ist lang. | The cat's tail is long.
+田植え | たうえ | noun | Reispflanzen | rice planting | نشای برنج | 五月に田植えをします。 | Im Mai wird der Reis gepflanzt. | Rice is planted in May.
+園芸 | えんげい | noun | Gartenbau, Gärtnern | gardening, horticulture | باغبانی | 母の趣味は園芸です。 | Das Hobby meiner Mutter ist Gärtnern. | My mother's hobby is gardening.
+漁業 | ぎょぎょう | noun | Fischerei | fishery, fishing industry | صنعت ماهیگیری | この町は漁業が盛んです。 | In dieser Stadt blüht die Fischerei. | Fishing thrives in this town.
+実る | みのる | verb | reifen, Früchte tragen | to ripen, to bear fruit | به بار نشستن | 秋になると稲が実ります。 | Im Herbst reift der Reis. | The rice ripens in autumn.
+羽根 | はね | noun | Feder, Flügel(blatt) | feather, blade | پَر، پره | 道に鳥の羽根が落ちています。 | Auf dem Weg liegt eine Vogelfeder. | A bird's feather is lying on the path.
+しぼむ | しぼむ | verb | welken, erschlaffen | to wither, to deflate | پژمردن | この花は夕方にはしぼみます。 | Diese Blume welkt gegen Abend. | This flower closes up and wilts by evening.
+産地 | さんち | noun | Anbaugebiet, Herkunftsort | producing area | محل تولید | 野菜の産地を確認して買います。 | Beim Gemüsekauf achte ich auf die Herkunft. | I check where vegetables come from before buying.
+這う | はう | verb | kriechen | to crawl | خزیدن | 赤ちゃんが床を這っています。 | Das Baby krabbelt über den Boden. | The baby is crawling on the floor.
+耕地 | こうち | noun | Ackerland | arable land | زمین زراعی | この国は耕地が少ないです。 | Dieses Land hat wenig Ackerland. | This country has little arable land.
+大木 | たいぼく | noun | großer Baum | large tree | درخت تنومند | 神社に古い大木があります。 | Am Schrein steht ein alter großer Baum. | There is an old great tree at the shrine.
+蒔く | まく | verb | säen | to sow | کاشتن (بذر) | 庭に花の種を蒔きました。 | Ich habe im Garten Blumensamen gesät. | I sowed flower seeds in the garden.
+水産 | すいさん | noun | Fischwirtschaft, Meeresprodukte | marine products, fisheries | شیلات | 兄は水産の会社で働いています。 | Mein älterer Bruder arbeitet bei einer Fischereifirma. | My older brother works for a fisheries company.
+飢饉 | ききん | noun | Hungersnot | famine | قحطی | 雨が降らないと飢饉になることがあります。 | Bleibt der Regen aus, kann es zu einer Hungersnot kommen. | If it does not rain, famine can result.
+植木 | うえき | noun | Gartenpflanze, Topfbaum | garden plant, potted tree | درختچه | 父は毎朝、植木に水をやります。 | Mein Vater gießt jeden Morgen die Pflanzen. | My father waters the plants every morning.
+殻 | から | noun | Schale, Gehäuse | shell, husk | پوسته | 卵の殻をごみ箱に捨てます。 | Ich werfe die Eierschalen in den Mülleimer. | I throw the eggshells into the bin.
+田んぼ | たんぼ | noun | Reisfeld | rice field | شالیزار | 田んぼでかえるが鳴いています。 | Im Reisfeld quaken die Frösche. | Frogs are croaking in the rice field.
+漁師 | りょうし | noun | Fischer | fisherman | ماهیگیر | 漁師は朝早く海へ出ます。 | Fischer fahren früh morgens aufs Meer hinaus. | Fishermen go out to sea early in the morning.
+温室 | おんしつ | noun | Gewächshaus | greenhouse | گلخانه | 冬は温室でいちごを育てます。 | Im Winter ziehen wir Erdbeeren im Gewächshaus. | In winter we grow strawberries in the greenhouse.
+生る | なる | verb | (Früchte) wachsen | to bear (fruit) | میوه دادن | この木にはりんごが生ります。 | An diesem Baum wachsen Äpfel. | Apples grow on this tree.
+牧畜 | ぼくちく | noun | Viehzucht | livestock farming | دامپروری | この地方は牧畜が中心です。 | In dieser Gegend steht die Viehzucht im Vordergrund. | Livestock farming is central in this region.
+並木 | なみき | noun | Baumreihe, Allee | row of trees | ردیف درختان | 駅前にいちょうの並木があります。 | Vor dem Bahnhof steht eine Ginkgoallee. | There is a row of ginkgo trees in front of the station.
+原産 | げんさん | noun | Ursprung(sland) | origin, native to | خاستگاه | じゃがいもは南米が原産です。 | Die Kartoffel stammt ursprünglich aus Südamerika. | The potato is native to South America.

@@ -1,0 +1,51 @@
+title: Freizeit und Hobbys | Leisure and hobbies | اوقات فراغت و سرگرمی‌ها
+description: Du kannst ausführlich über deine Hobbys und Verabredungen erzählen. | You can talk in detail about your hobbies and plans with others. | شما می‌توانید مفصل درباره‌ی سرگرمی‌ها و قرارهای خود صحبت کنید.
+grammar: past.3p
+== sentences
+In ihrer Freizeit nähten und strickten sie viel. | In their free time they sewed and knitted a lot. | آن‌ها در اوقات فراغت‌شان زیاد خیاطی و بافتنی می‌کردند.
+Am Sonntag unternahmen sie oft etwas zusammen. | On Sundays they often did something together. | آن‌ها یکشنبه‌ها اغلب با هم کاری می‌کردند.
+Die Großeltern spielten abends Schach und Karten. | The grandparents played chess and cards in the evenings. | پدربزرگ و مادربزرگ عصرها شطرنج و ورق بازی می‌کردند.
+Die Kinder bastelten und zeichneten den ganzen Nachmittag. | The children did crafts and drew all afternoon. | بچه‌ها تمام بعدازظهر کاردستی و نقاشی می‌کردند.
+Früher verabredeten sich die Freunde immer am Brunnen. | In the past the friends always met up at the fountain. | قدیم‌ها دوستان همیشه کنار فواره قرار می‌گذاشتند.
+Manche sangen im Chor, andere spielten ein Instrument. | Some sang in a choir, others played an instrument. | بعضی‌ها در گروه کُر می‌خواندند و بعضی ساز می‌زدند.
+== words
+Freizeit | f | leisure, free time | اوقات فراغت | In meiner Freizeit lese ich gern Romane. | In my free time I like reading novels. | در اوقات فراغتم دوست دارم رمان بخوانم.
+stricken | verb | to knit | بافتنی کردن, بافتن | Meine Oma strickt mir einen Schal. | My grandma is knitting me a scarf. | مادربزرگم برایم شال می‌بافد.
+Schach | n | chess | شطرنج | Wir spielen oft zusammen Schach. | We often play chess together. | ما اغلب با هم شطرنج بازی می‌کنیم.
+sich beschäftigen | verb | to occupy oneself, to deal with | مشغول شدن, سرگرم شدن | Er beschäftigt sich gern mit alten Autos. | He likes to busy himself with old cars. | او دوست دارد خودش را با خودروهای قدیمی سرگرم کند.
+Aufnahme | f | recording, photo | ضبط, عکس‌برداری | Diese Aufnahme ist wirklich sehr gelungen. | This recording turned out really well. | این ضبط واقعاً خیلی خوب از کار درآمده.
+angeln | verb | to fish (with a rod) | ماهیگیری کردن | Sonntags angelt mein Onkel am See. | On Sundays my uncle fishes at the lake. | عمویم یکشنبه‌ها کنار دریاچه ماهی می‌گیرد.
+Chor | m | choir | گروه کُر | Sie singt seit zwei Jahren im Chor. | She has been singing in a choir for two years. | او دو سال است در گروه کُر می‌خواند.
+Gemälde | n | painting | تابلوی نقاشی | Das Gemälde hängt über dem Sofa. | The painting hangs above the sofa. | تابلوی نقاشی بالای مبل آویزان است.
+verabreden | verb | to arrange (to meet) | قرار گذاشتن | Wir haben uns für Samstag verabredet. | We have arranged to meet on Saturday. | ما برای شنبه قرار گذاشته‌ایم.
+Interesse | n | interest | علاقه | Er hat großes Interesse an Musik. | He has a great interest in music. | او به موسیقی علاقه‌ی زیادی دارد.
+Brettspiel | n | board game | بازی رومیزی | Unser liebstes Brettspiel dauert zwei Stunden. | Our favourite board game takes two hours. | بازی رومیزی محبوب‌مان دو ساعت طول می‌کشد.
+gärtnern | verb | to garden | باغبانی کردن | Im Frühling gärtnern wir jeden Samstag. | In spring we garden every Saturday. | بهار هر شنبه باغبانی می‌کنیم.
+Zeichnung | f | drawing | طرح, نقاشی خطی | Die Zeichnung zeigt unser altes Haus. | The drawing shows our old house. | این طرح خانه‌ی قدیمی ما را نشان می‌دهد.
+Rätsel | n | puzzle, riddle | معما | Sie löst jeden Morgen ein Rätsel. | She solves a puzzle every morning. | او هر صبح یک معما حل می‌کند.
+Klavier | n | piano | پیانو | Meine Tochter lernt seit September Klavier. | My daughter has been learning piano since September. | دخترم از سپتامبر پیانو یاد می‌گیرد.
+Ausgleich | m | balance, counterbalance | تعادل, جبران | Sport ist für mich ein guter Ausgleich. | Sport is a good counterbalance for me. | ورزش برایم توازن خوبی ایجاد می‌کند.
+Fotografie | f | photography | عکاسی | Die Fotografie ist seit Jahren mein Hobby. | Photography has been my hobby for years. | عکاسی سال‌هاست سرگرمی من است.
+Leidenschaft | f | passion | شور و اشتیاق | Kochen ist ihre große Leidenschaft. | Cooking is her great passion. | آشپزی علاقه‌ی پرشور اوست.
+zeichnen | verb | to draw | طراحی کردن | Ich zeichne gern Tiere mit dem Bleistift. | I like drawing animals in pencil. | دوست دارم با مداد حیوانات را طراحی کنم.
+Würfel | m | dice, die | تاس | Wirf den Würfel noch einmal. | Throw the dice again. | دوباره تاس بینداز.
+Orchester | n | orchestra | ارکستر | Er spielt in einem kleinen Orchester. | He plays in a small orchestra. | او در یک ارکستر کوچک ساز می‌زند.
+sich amüsieren | verb | to have fun | خوش گذراندن | Auf der Party haben wir uns sehr amüsiert. | We had a great time at the party. | در مهمانی خیلی به ما خوش گذشت.
+Sammlung | f | collection | مجموعه, کلکسیون | Seine Sammlung alter Münzen ist sehr wertvoll. | His collection of old coins is very valuable. | مجموعه‌ی سکه‌های قدیمی او خیلی باارزش است.
+jagen | verb | to hunt, to chase | شکار کردن, دنبال کردن | In diesem Wald darf niemand jagen. | No one is allowed to hunt in this forest. | در این جنگل هیچ‌کس اجازه‌ی شکار ندارد.
+Geige | f | violin | ویولن | Die Geige braucht neue Saiten. | The violin needs new strings. | ویولن به سیم‌های نو نیاز دارد.
+Verabredung | f | appointment, date | قرار ملاقات | Ich habe heute Abend eine Verabredung. | I have a date this evening. | امشب قرار دارم.
+basteln | verb | to do handicrafts | کاردستی درست کردن | Die Kinder basteln Sterne aus Papier. | The children are making paper stars. | بچه‌ها ستاره‌های کاغذی درست می‌کنند.
+Beschäftigung | f | activity, occupation | سرگرمی, مشغولیت | Gartenarbeit ist eine entspannende Beschäftigung. | Gardening is a relaxing activity. | باغبانی سرگرمی آرامش‌بخشی است.
+Karte | f | (playing) card | کارت, ورق | Du hast eine gute Karte bekommen. | You got a good card. | ورق خوبی گیرت آمد.
+vorhaben | verb | to plan, to intend | قصد داشتن | Was hast du am Wochenende vor? | What are you planning for the weekend? | آخر هفته چه برنامه‌ای داری؟
+Instrument | n | instrument | ساز | Welches Instrument möchtest du lernen? | Which instrument would you like to learn? | دوست داری چه سازی یاد بگیری؟
+sich interessieren | verb | to be interested in | علاقه داشتن | Sie interessiert sich sehr für Geschichte. | She is very interested in history. | او به تاریخ خیلی علاقه دارد.
+nähen | verb | to sew | دوختن, خیاطی کردن | Meine Mutter näht mir ein Kleid. | My mother is sewing me a dress. | مادرم برایم پیراهن می‌دوزد.
+aufnehmen | verb | to record | ضبط کردن | Wir nehmen das Konzert mit dem Handy auf. | We are recording the concert on our phone. | کنسرت را با گوشی ضبط می‌کنیم.
+Schlagzeug | n | drums, drum kit | درام, طبل‌ها | Mein Bruder spielt laut Schlagzeug. | My brother plays the drums loudly. | برادرم بلند درام می‌نوازد.
+üblicherweise | adv | usually | معمولاً | Üblicherweise treffen wir uns am Freitag. | We usually meet on Fridays. | ما معمولاً جمعه‌ها همدیگر را می‌بینیم.
+Kamera | f | camera | دوربین | Zum Geburtstag bekam er eine neue Kamera. | He got a new camera for his birthday. | برای تولدش دوربین تازه‌ای گرفت.
+raten | verb | to guess | حدس زدن | Rate mal, wen ich getroffen habe. | Guess who I met. | حدس بزن چه کسی را دیدم.
+ausgehen | verb | to go out | بیرون رفتن | Am Samstag gehen wir abends aus. | We are going out on Saturday evening. | شنبه‌شب بیرون می‌رویم.
+unternehmen | verb | to do (an activity) | کاری کردن, برنامه‌ای انجام دادن | Sollen wir heute etwas unternehmen? | Shall we do something today? | امروز برنامه‌ای بچینیم؟

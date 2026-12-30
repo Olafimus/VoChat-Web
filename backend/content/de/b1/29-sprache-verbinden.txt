@@ -1,0 +1,50 @@
+title: Sätze verbinden und genauer sagen | Linking sentences and being precise | پیوند جمله‌ها و بیان دقیق‌تر
+description: Du kannst Sätze geschickt verbinden und Bezüge genau ausdrücken. | You can link sentences skilfully and express references precisely. | شما می‌توانید جمله‌ها را روان به هم پیوند دهید و ارتباط‌ها را دقیق بیان کنید.
+== sentences
+Trotz des Regens gingen beide ohne Schirm spazieren. | Despite the rain, both went for a walk without an umbrella. | با وجود باران، هر دو بدون چتر به پیاده‌روی رفتند.
+Entweder wir fahren sofort, oder wir bleiben hier. | Either we leave right away, or we stay here. | یا همین الان راه می‌افتیم یا همین‌جا می‌مانیم.
+Sie spricht sowohl Deutsch als auch Persisch. | She speaks both German and Persian. | او هم آلمانی و هم فارسی صحبت می‌کند.
+Wegen der Bauarbeiten ist die Straße außerhalb gesperrt. | Because of roadworks, the road outside town is closed. | به خاطر تعمیرات، جادهٔ بیرون شهر بسته است.
+Worüber habt ihr gesprochen und wofür braucht ihr Geld? | What did you talk about and what do you need money for? | دربارهٔ چه چیزی حرف زدید و پول را برای چه می‌خواهید؟
+Anstatt zu klagen, sollten wir irgendwann etwas dafür tun. | Instead of complaining, we should do something about it sometime. | به جای گله کردن، باید بالاخره روزی کاری برایش بکنیم.
+== words
+weder ... noch | conj | neither ... nor | نه ... و نه | Er trinkt weder Kaffee noch Tee. | He drinks neither coffee nor tea. | او نه قهوه می‌نوشد و نه چای.
+trotz | prep | despite | با وجود | Trotz der Kälte schwimmt sie im See. | Despite the cold she swims in the lake. | با وجود سرما در دریاچه شنا می‌کند.
+worüber | adv | about what | دربارهٔ چه | Worüber lachst du denn so? | What are you laughing about like that? | به چه چیزی این‌طور می‌خندی؟
+dabei | adv | while doing so, with it | در این حین, همراه | Er kochte und sang dabei ein Lied. | He cooked and sang a song while doing so. | آشپزی می‌کرد و در همان حین آواز می‌خواند.
+einschließlich | prep | including | از جمله, با احتساب | Der Preis beträgt einschließlich Frühstück achtzig Euro. | The price is eighty euros including breakfast. | قیمت با احتساب صبحانه هشتاد یورو است.
+entweder ... oder | conj | either ... or | یا ... یا | Du kannst entweder Reis oder Nudeln haben. | You can have either rice or noodles. | می‌توانی یا برنج بخوری یا ماکارونی.
+dessen | pron | whose | که ... اش | Der Mann, dessen Auto hier steht, ist Arzt. | The man whose car is here is a doctor. | مردی که ماشینش اینجاست پزشک است.
+seit wann | expr | since when | از کی | Seit wann wohnst du schon in Köln? | Since when have you been living in Cologne? | از کی در کلن زندگی می‌کنی؟
+außerhalb | prep | outside | بیرون از | Wir wohnen etwas außerhalb der Stadt. | We live a bit outside the town. | ما کمی بیرون از شهر زندگی می‌کنیم.
+darauf | adv | on it, for it | روی آن, برای آن | Das Konzert ist morgen, ich freue mich darauf. | The concert is tomorrow, I'm looking forward to it. | کنسرت فرداست و خیلی منتظرش هستم.
+beide | pron | both | هر دو | Beide Kinder gehen schon zur Schule. | Both children already go to school. | هر دو بچه دیگر مدرسه می‌روند.
+nicht nur ... sondern auch | conj | not only ... but also | نه‌تنها ... بلکه ... هم | Sie ist nicht nur klug, sondern auch nett. | She is not only clever but also kind. | او نه‌تنها باهوش بلکه مهربان هم هست.
+wegen | prep | because of | به خاطر | Wegen des Streiks fährt heute kein Zug. | Because of the strike no train is running today. | به خاطر اعتصاب امروز هیچ قطاری حرکت نمی‌کند.
+womit | adv | with what | با چه | Womit kann ich Ihnen helfen? | How can I help you? | در چه کاری می‌توانم کمکتان کنم؟
+irgendwann | adv | sometime, at some point | بالاخره روزی, یک وقتی | Irgendwann möchte ich Japan besuchen. | Some day I'd like to visit Japan. | دلم می‌خواهد روزی به ژاپن سفر کنم.
+ab | prep | from (a time) | از ... به بعد | Ab Montag habe ich wieder Zeit. | From Monday I have time again. | از دوشنبه به بعد دوباره وقت دارم.
+anstatt | conj | instead of | به جای این‌که | Anstatt zu lernen, spielt er am Handy. | Instead of studying he plays on his phone. | به جای درس خواندن با گوشی بازی می‌کند.
+davon | adv | of it, about it | از آن, دربارهٔ آن | Von der Feier weiß ich nichts, erzähl mir davon! | I know nothing about the party, tell me about it! | از آن جشن خبر ندارم، برایم تعریف کن!
+sowohl ... als auch | conj | both ... and | هم ... و هم | Der Kurs ist sowohl interessant als auch nützlich. | The course is both interesting and useful. | این دوره هم جالب است و هم مفید.
+bis dahin | expr | until then, by then | تا آن موقع | Die Prüfung ist im Mai, bis dahin lerne ich viel. | The exam is in May; until then I'll study a lot. | امتحان در ماه مه است و تا آن موقع زیاد درس می‌خوانم.
+befürworten | verb | to support, to be in favour of | موافق بودن با, پشتیبانی کردن از | Viele Eltern befürworten längere Pausen. | Many parents are in favour of longer breaks. | خیلی از والدین موافق زنگ تفریح طولانی‌تر هستند.
+aufgrund | prep | owing to, on account of | به دلیلِ | Aufgrund des Wetters wurde das Spiel abgesagt. | Owing to the weather the match was cancelled. | به دلیل وضع هوا مسابقه لغو شد.
+wofür | adv | what for | برای چه | Wofür brauchst du so viele Taschen? | What do you need so many bags for? | این همه کیف را برای چه می‌خواهی؟
+derselbe | det | the same | همان | Seit Jahren unterrichtet uns derselbe Lehrer. | The same teacher has been teaching us for years. | سال‌هاست همان معلم به ما درس می‌دهد.
+statt | prep | instead of | به جای | Statt eines Autos kaufte er ein Fahrrad. | Instead of a car he bought a bike. | به جای ماشین یک دوچرخه خرید.
+irgendwie | adv | somehow | یک‌جوری | Wir schaffen das schon irgendwie. | We'll manage it somehow. | بالاخره یک‌جوری از پسش برمی‌آییم.
+pro | prep | per | هر, در هر | Der Eintritt kostet fünf Euro pro Person. | Admission costs five euros per person. | ورودی برای هر نفر پنج یورو است.
+ohne dass | conj | without (someone doing) | بدون این‌که | Er ging, ohne dass jemand es bemerkte. | He left without anyone noticing. | او رفت بدون این‌که کسی متوجه شود.
+deren | pron | whose (fem./plural) | که ... اش | Die Frau, deren Hund bellt, ist meine Nachbarin. | The woman whose dog is barking is my neighbour. | زنی که سگش پارس می‌کند همسایهٔ من است.
+dazu | adv | with it, in addition | همراهش, علاوه بر آن | Es gibt Suppe und dazu frisches Brot. | There is soup and fresh bread with it. | سوپ داریم و همراهش نان تازه.
+innerhalb | prep | within | ظرفِ, در داخل | Sie bekommen die Antwort innerhalb einer Woche. | You will get the answer within a week. | پاسخ را ظرف یک هفته دریافت می‌کنید.
+worauf | adv | for what, on what | منتظر چه, روی چه | Worauf wartest du eigentlich? | What are you actually waiting for? | راستی منتظر چه هستی؟
+je | adv | each | هر کدام, هر یک | Die Karten kosten je zehn Euro. | The tickets cost ten euros each. | بلیت‌ها هر کدام ده یورو هستند.
+anstelle | prep | in place of | به‌جای, به نیابت از | Anstelle des Chefs kam seine Vertreterin. | His deputy came in place of the boss. | به جای رئیس جانشینش آمد.
+irgendein | det | some, any | یک ... یا هر ... | Nimm einfach irgendein Glas. | Just take any glass. | همین‌طوری یک لیوان بردار.
+darüber | adv | about it, above it | دربارهٔ آن, بالای آن | Das Problem ist ernst, wir müssen darüber reden. | The problem is serious, we have to talk about it. | مشکل جدی است و باید درباره‌اش حرف بزنیم.
+seinerzeit | adv | back then, at that time | آن زمان, آن وقت‌ها | Seinerzeit gab es noch kein Internet. | Back then there was no internet yet. | آن زمان هنوز اینترنت نبود.
+außer | prep | except | به جز | Außer meinem Bruder sind alle gekommen. | Everyone came except my brother. | به جز برادرم همه آمدند.
+gegenüber von | prep | opposite | روبه‌روی | Die Apotheke liegt gegenüber von der Post. | The pharmacy is opposite the post office. | داروخانه روبه‌روی پست است.
+sämtlich | det | all, every one of | تمامی, همهٔ | Sie hat sämtliche Bücher des Autors gelesen. | She has read all of the author's books. | او تمامی کتاب‌های این نویسنده را خوانده است.

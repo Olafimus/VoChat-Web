@@ -1,0 +1,39 @@
+group: alltag
+title: Hochzeit | Wedding | عروسی
+description: Vom Antrag über das Jawort bis zum Fest und den Flitterwochen. | From the proposal and the vows to the party and the honeymoon. | از خواستگاری و عقد تا جشن و ماه عسل.
+langs: de, en, fa, ja
+== words
+heiraten | verb | A2 | marry | B1 | ازدواج کردن | ezdevāj kardan | B1 | 結婚する | けっこんする | N5
+sich verloben | verb | B2 | get engaged | B2 | نامزد کردن | nāmzad kardan | B1 | 婚約する | こんやくする | N2
+einen Heiratsantrag machen | verb | B2 | propose | B2 | خواستگاری کردن | xāstegāri kardan | B2 | プロポーズする | プロポーズする | N2
+trauen | verb | C1 | officiate | C2 | عقد کردن | aqd kardan | B2 | 結婚式を執り行う | けっこんしきをとりおこなう | N1
+tanzen | verb | A1 | dance | A2 | رقصیدن | raqsidan | A2 | 踊る | おどる | N4
+gratulieren | verb | A2 | congratulate | B2 | تبریک گفتن | tabrik goftan | A2 | お祝いする | おいわいする | N3
+sich scheiden lassen | verb | B2 | get divorced | B2 | طلاق گرفتن | talāq gereftan | B1 | 離婚する | りこんする | N2
+Hochzeit | f | A2 | wedding | A2 | عروسی | arusi | A2 | 結婚式 | けっこんしき | N4
+Braut | f | B1 | bride | B1 | عروس | arus | A2 | 花嫁 | はなよめ | N2
+Bräutigam | m | B2 | groom | B2 | داماد | dāmād | A2 | 花婿 | はなむこ | N1
+Trauung | f | C1 | wedding ceremony | B2 | مراسم عقد | marāsem-e aqd | B2 | 挙式 | きょしき | N1
+Standesamt | n | B2 | registry office | C1 | دفتر ازدواج | daftar-e ezdevāj | B2 | 役所 | やくしょ | N2
+Kirche | f | A2 | church | A2 | کلیسا | kelisā | B1 | 教会 | きょうかい | N4
+Trauzeuge | m | C1 | wedding witness | C1 | شاهد عقد | šāhed-e aqd | B2 | 立会人 | たちあいにん | N1
+Verlobungsring | m | B2 | engagement ring | B2 | حلقه‌ی نامزدی | halqe-ye nāmzadi | B2 | 婚約指輪 | こんやくゆびわ | N2
+Ehering | m | B1 | wedding ring | B1 | حلقه‌ی ازدواج | halqe-ye ezdevāj | B1 | 結婚指輪 | けっこんゆびわ | N3
+Brautkleid | n | B1 | wedding dress | B1 | لباس عروس | lebās-e arus | A2 | ウェディングドレス | ウェディングドレス | N3
+Schleier | m | C1 | veil | C1 | تور عروس | tur-e arus | B2 | ベール | ベール | N1
+Brautstrauß | m | C1 | bridal bouquet | C1 | دسته‌گل عروس | daste-gol-e arus | B1 | ブーケ | ブーケ | N1
+Jawort | n | C2 | wedding vow | C1 | بله گفتن | bale goftan | B1 | 誓いの言葉 | ちかいのことば | N1
+Ehe | f | B1 | marriage | B1 | زندگی زناشویی | zendegi-ye zanāšuyi | C1 | 結婚生活 | けっこんせいかつ | N3
+Ehemann | m | A2 | husband | A2 | شوهر | šowhar | A2 | 夫 | おっと | N3
+Ehefrau | f | A2 | wife | A2 | همسر | hamsar | A2 | 妻 | つま | N3
+Verlobte | f | B2 | fiancée | C1 | نامزد | nāmzad | B1 | 婚約者 | こんやくしゃ | N2
+Schwiegereltern | pl | B1 | parents-in-law | B2 | پدر و مادر همسر | pedar va mādar-e hamsar | B1 | 義理の両親 | ぎりのりょうしん | N2
+Hochzeitsgast | m | B1 | wedding guest | B1 | مهمان عروسی | mehmān-e arusi | A2 | 参列者 | さんれつしゃ | N1
+Sitzordnung | f | C1 | seating plan | C1 | چیدمان مهمان‌ها | čidemān-e mehmān-hā | C1 | 席次表 | せきじひょう | N1
+Trauringtausch | m | C2 | exchange of rings | C2 | رد و بدل کردن حلقه | radd-o-badal kardan-e halqe | C1 | 指輪交換 | ゆびわこうかん | N1
+Hochzeitsreise | f | B1 | honeymoon | B2 | ماه عسل | māh-e asal | B1 | 新婚旅行 | しんこんりょこう | N3
+Mitgift | f | C2 | dowry | C2 | جهیزیه | jahiziye | B2 | 持参金 | じさんきん | N1
+Brautgeld | n | C2 | bride price | C2 | مهریه | mehriye | B2 | 結納金 | ゆいのうきん | N1
+feierlich | adj | C1 | solemn | C1 | باشکوه | bā-šokuh | B2 | 厳かな | おごそかな | N1
+ledig | adj | B1 | single | A2 | مجرد | mojarrad | B1 | 独身の | どくしんの | N3
+verheiratet | adj | A2 | married | A2 | متأهل | mota'ahhel | B1 | 既婚の | きこんの | N2

@@ -1,0 +1,51 @@
+title: Gefühle und Charakter | Feelings and character | احساسات و شخصیت
+description: Du kannst sagen, wie du dich fühlst, und Menschen beschreiben. | You can say how you feel and describe people. | شما می‌توانید بگویید چه احساسی دارید و آدم‌ها را توصیف کنید.
+grammar: comparative, superlative
+== sentences
+Meine neue Nachbarin ist freundlicher als die alte. | My new neighbour is friendlier than the old one. | همسایه‌ی جدیدم از قبلی مهربان‌تر است.
+Er ist der fleißigste Schüler in der Klasse. | He is the most hard-working pupil in the class. | او سخت‌کوش‌ترین دانش‌آموز کلاس است.
+Vor der Prüfung war ich sehr nervös. | I was very nervous before the exam. | قبل از امتحان خیلی مضطرب بودم.
+Sie lachte, obwohl sie Angst hatte. | She laughed although she was afraid. | او با اینکه می‌ترسید خندید.
+Ich möchte mich für den Ärger entschuldigen. | I would like to apologise for the trouble. | می‌خواهم بابت دردسر عذرخواهی کنم.
+Guten Freunden kann man vertrauen. | You can trust good friends. | به دوستان خوب می‌شود اعتماد کرد.
+== words
+Gefühl | n | feeling | احساس | Ich habe ein gutes Gefühl dabei. | I have a good feeling about it. | احساس خوبی نسبت به آن دارم.
+nett | adj | nice | خوب, مهربان | Die Leute in diesem Haus sind sehr nett. | The people in this building are very nice. | آدم‌های این ساختمان خیلی خوب‌اند.
+weinen | verb | to cry | گریه کردن | Das Baby weint, weil es Hunger hat. | The baby is crying because it is hungry. | بچه چون گرسنه است گریه می‌کند.
+Angst | f | fear | ترس | Mein Sohn hat Angst im Dunkeln. | My son is afraid in the dark. | پسرم در تاریکی می‌ترسد.
+fleißig | adj | hard-working, diligent | سخت‌کوش, کوشا | Sie ist fleißiger als ihre Geschwister. | She is more hard-working than her siblings. | او از خواهر و برادرهایش سخت‌کوش‌تر است.
+überrascht | adj | surprised | متعجب, غافلگیر | Wir waren von seinem Besuch sehr überrascht. | We were very surprised by his visit. | از آمدنش خیلی غافلگیر شدیم.
+sich ärgern | verb | to be annoyed | عصبانی شدن, حرص خوردن | Ich ärgere mich oft über den Lärm. | I often get annoyed about the noise. | من اغلب از سروصدا حرص می‌خورم.
+Freude | f | joy, pleasure | شادی, خوشحالی | Das Geschenk hat mir große Freude gemacht. | The present gave me great pleasure. | این هدیه مرا خیلی خوشحال کرد.
+höflich | adj | polite | مؤدب | Der junge Mann ist immer sehr höflich. | The young man is always very polite. | آن مرد جوان همیشه خیلی مؤدب است.
+wütend | adj | angry, furious | خشمگین, عصبانی | Er war wütend auf seinen Bruder. | He was angry with his brother. | او از دست برادرش عصبانی بود.
+lächeln | verb | to smile | لبخند زدن | Die Verkäuferin lächelt immer freundlich. | The shop assistant always gives a friendly smile. | خانم فروشنده همیشه با مهربانی لبخند می‌زند.
+Sorge | f | worry, concern | نگرانی | Meine größte Sorge ist die Wohnung. | My biggest worry is the flat. | بزرگ‌ترین نگرانی من خانه است.
+klug | adj | clever | باهوش, دانا | Deine Schwester ist wirklich sehr klug. | Your sister is really very clever. | خواهرت واقعاً خیلی باهوش است.
+trösten | verb | to comfort | دلداری دادن | Die Mutter tröstet ihr weinendes Kind. | The mother comforts her crying child. | مادر بچه‌ی گریانش را دلداری می‌دهد.
+zufrieden | adj | satisfied, content | راضی | Ich bin mit meiner Arbeit zufrieden. | I am satisfied with my work. | من از کارم راضی هستم.
+Liebe | f | love | عشق, محبت | Die Liebe zu seinen Kindern ist groß. | His love for his children is great. | محبت او به بچه‌هایش زیاد است.
+faul | adj | lazy | تنبل | Am Sonntag bin ich am liebsten faul. | On Sundays I like being lazy best. | یکشنبه‌ها بیشتر از همه دوست دارم تنبلی کنم.
+aufgeregt | adj | excited, agitated | هیجان‌زده | Die Kinder sind vor der Reise aufgeregt. | The children are excited before the trip. | بچه‌ها قبل از سفر هیجان‌زده‌اند.
+hoffen | verb | to hope | امیدوار بودن | Wir hoffen auf besseres Wetter. | We are hoping for better weather. | امیدواریم هوا بهتر شود.
+freundlich | adj | friendly | خوش‌برخورد, مهربان | Die Ärztin war freundlich und ruhig. | The doctor was friendly and calm. | خانم دکتر خوش‌برخورد و آرام بود.
+ernst | adj | serious | جدی | Warum schaust du heute so ernst? | Why are you looking so serious today? | چرا امروز این‌قدر جدی به نظر می‌رسی؟
+Ärger | m | trouble, annoyance | دردسر, ناراحتی | Mit dem Vermieter gab es viel Ärger. | There was a lot of trouble with the landlord. | با صاحبخانه دردسر زیادی داشتیم.
+sich entschuldigen | verb | to apologise | عذرخواهی کردن | Du solltest dich bei ihr entschuldigen. | You should apologise to her. | باید از او عذرخواهی کنی.
+neugierig | adj | curious | کنجکاو | Die Katze ist neugieriger als der Hund. | The cat is more curious than the dog. | گربه از سگ کنجکاوتر است.
+geduldig | adj | patient | صبور | Eine gute Lehrerin muss geduldig sein. | A good teacher has to be patient. | معلم خوب باید صبور باشد.
+Glück | n | luck, happiness | خوشبختی, شانس | Wir hatten Glück mit der neuen Wohnung. | We were lucky with the new flat. | در مورد خانه‌ی جدید شانس آوردیم.
+unfreundlich | adj | unfriendly | بداخلاق, بی‌ادب | Der Mann am Schalter war sehr unfreundlich. | The man at the counter was very unfriendly. | مرد پشت باجه خیلی بداخلاق بود.
+lustig | adj | funny | بامزه, خنده‌دار | Mein Onkel erzählt die lustigsten Geschichten. | My uncle tells the funniest stories. | عمویم بامزه‌ترین داستان‌ها را تعریف می‌کند.
+vertrauen | verb | to trust | اعتماد کردن | Ich vertraue meiner besten Freundin. | I trust my best friend. | من به بهترین دوستم اعتماد دارم.
+nervös | adj | nervous | مضطرب, عصبی | Vor dem Gespräch wurde ich immer nervöser. | I got more and more nervous before the interview. | قبل از مصاحبه مدام مضطرب‌تر می‌شدم.
+dumm | adj | stupid | احمق, احمقانه | Das war eine ziemlich dumme Idee. | That was a rather stupid idea. | فکر نسبتاً احمقانه‌ای بود.
+sympathisch | adj | likeable, nice | دوست‌داشتنی, خوش‌مشرب | Deine neuen Kollegen wirken sehr sympathisch. | Your new colleagues seem very likeable. | همکارهای جدیدت خیلی دوست‌داشتنی به نظر می‌رسند.
+danken | verb | to thank | تشکر کردن | Ich danke Ihnen für die schnelle Hilfe. | Thank you for the quick help. | از کمک سریعتان تشکر می‌کنم.
+böse | adj | angry, evil | عصبانی, بد | Bist du mir noch böse? | Are you still angry with me? | هنوز از دستم عصبانی هستی؟
+ehrlich | adj | honest | صادق, روراست | Sag mir bitte ehrlich deine Meinung. | Please tell me your honest opinion. | لطفاً نظرت را صادقانه به من بگو.
+sich sorgen | verb | to worry | نگران بودن | Die Eltern sorgen sich um ihre Tochter. | The parents are worried about their daughter. | پدر و مادر نگران دخترشان هستند.
+unzufrieden | adj | dissatisfied | ناراضی | Viele Mieter sind mit der Heizung unzufrieden. | Many tenants are dissatisfied with the heating. | خیلی از مستأجرها از شوفاژ ناراضی‌اند.
+lachen | verb | to laugh | خندیدن | Über diesen Witz mussten alle lachen. | Everyone had to laugh at this joke. | همه به این جوک خندیدند.
+gelassen | adj | calm, relaxed | خونسرد, آرام | Auch bei Stress bleibt er gelassen. | He stays calm even under stress. | حتی زیر فشار هم خونسرد می‌ماند.
+fühlen | verb | to feel | حس کردن | Ich fühle die Wärme der Sonne. | I feel the warmth of the sun. | گرمای آفتاب را حس می‌کنم.

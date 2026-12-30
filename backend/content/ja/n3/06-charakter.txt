@@ -1,0 +1,50 @@
+title: Charakter und Verhalten | Character and behaviour | شخصیت و رفتار
+description: Du kannst Eigenschaften, Fähigkeiten und Verhalten beschreiben. | You can describe traits, abilities and behaviour. | می‌توانید ویژگی‌ها، توانایی‌ها و رفتار افراد را توصیف کنید.
+== sentences
+彼は正直で真面目な性格です。 | Er ist ehrlich und gewissenhaft. | He has an honest and serious character.
+努力すれば、能力は伸びます。 | Wer sich anstrengt, baut seine Fähigkeiten aus. | If you make an effort, your abilities grow.
+冗談を言う人は態度も明るいです。 | Wer gern scherzt, tritt auch heiter auf. | People who joke also have a cheerful manner.
+妹は料理が得意ですが、掃除は苦手です。 | Meine Schwester kocht gut, aber Putzen liegt ihr nicht. | My sister is good at cooking but bad at cleaning.
+子供は親の行動を真似します。 | Kinder ahmen das Verhalten der Eltern nach. | Children imitate their parents' behaviour.
+わがままを言わないで、慎重に考えてください。 | Seien Sie nicht eigensinnig und überlegen Sie sorgfältig. | Don't be selfish, and think carefully.
+== words
+性格 | せいかく | noun | Charakter | personality | شخصیت | 兄弟でも性格は全然違います。 | Auch Brüder haben ganz verschiedene Charaktere. | Even brothers have completely different personalities.
+正直 | しょうじき | adj | ehrlich | honest | صادق | 正直な意見を聞かせてください。 | Sagen Sie mir bitte Ihre ehrliche Meinung. | Please tell me your honest opinion.
+冗談 | じょうだん | noun | Scherz, Witz | joke | شوخی | それは冗談ですから、怒らないでください。 | Das war nur ein Scherz, seien Sie nicht böse. | It was just a joke, so don't be angry.
+能力 | のうりょく | noun | Fähigkeit | ability | توانایی | この仕事には高い能力が必要です。 | Diese Arbeit erfordert große Fähigkeiten. | This job requires great ability.
+癖 | くせ | noun | Angewohnheit | habit, quirk | عادت | 私には爪をかむ癖があります。 | Ich habe die Angewohnheit, an den Nägeln zu kauen. | I have a habit of biting my nails.
+賢い | かしこい | adj | klug | clever, wise | باهوش | この犬はとても賢いです。 | Dieser Hund ist sehr klug. | This dog is very clever.
+怠ける | なまける | verb | faulenzen | to be lazy | تنبلی کردن | 練習を怠けると、下手になります。 | Wer beim Üben faulenzt, wird schlechter. | If you slack off on practice, you get worse.
+立派 | りっぱ | adj | großartig, ansehnlich | splendid, admirable | عالی، شایسته | 息子は立派な大人になりました。 | Der Sohn ist ein prächtiger Erwachsener geworden. | My son has grown into a fine adult.
+態度 | たいど | noun | Haltung, Benehmen | attitude | رفتار، برخورد | 店員の態度がよくありません。 | Das Benehmen des Verkäufers ist nicht gut. | The clerk's attitude is not good.
+知恵 | ちえ | noun | Weisheit, Einfallsreichtum | wisdom | خرد | 皆で知恵を出して解決しました。 | Mit vereinten Ideen haben wir es gelöst. | We solved it by putting our heads together.
+けち | けち | adj | geizig | stingy | خسیس | 彼はお金があるのにけちです。 | Er hat Geld, ist aber geizig. | He has money but he is stingy.
+真似 | まね | noun | Nachahmung | imitation | تقلید | 弟は先生の真似が上手です。 | Mein Bruder kann den Lehrer gut nachmachen. | My brother is good at imitating the teacher.
+器用 | きよう | adj | geschickt | dexterous, skillful | ماهر، دست‌چابک | 母は手が器用で、服も作ります。 | Mutter ist handwerklich geschickt und näht auch Kleider. | Mother is good with her hands and even makes clothes.
+性 | せい | noun | Geschlecht, -keit (Eigenschaft) | sex, nature | جنسیت، ویژگی | 性による差別をなくしましょう。 | Schaffen wir die Diskriminierung nach Geschlecht ab. | Let's end discrimination based on sex.
+積極的 | せっきょくてき | adj | aktiv, zupackend | proactive | فعال | 授業で積極的に発言します。 | Im Unterricht melde ich mich aktiv zu Wort. | I actively speak up in class.
+行儀 | ぎょうぎ | noun | Benehmen, Manieren | manners | آداب رفتار | あの子は行儀がいいです。 | Das Kind hat gute Manieren. | That child has good manners.
+ユーモア | ユーモア | noun | Humor | humor | شوخ‌طبعی | 父はユーモアのある人です。 | Mein Vater ist ein humorvoller Mensch. | My father has a good sense of humor.
+才能 | さいのう | noun | Talent | talent | استعداد | 彼女には音楽の才能があります。 | Sie hat musikalisches Talent. | She has a talent for music.
+馬鹿 | ばか | adj | dumm | stupid, foolish | احمق | 馬鹿なことをしてしまいました。 | Ich habe etwas Dummes gemacht. | I did something stupid.
+慎重 | しんちょう | adj | vorsichtig, bedacht | careful, cautious | محتاط | 大事なことは慎重に決めます。 | Wichtiges entscheide ich mit Bedacht. | I decide important matters carefully.
+得意 | とくい | adj | gut in etwas, Stärke | good at | ماهر در | 兄は数学が得意です。 | Mein Bruder ist gut in Mathe. | My brother is good at math.
+素 | す | noun | ungeschminkte Art, wahres Ich | one's true self | ذات واقعی | 友達の前では素の自分でいられます。 | Vor Freunden kann ich ganz ich selbst sein. | With friends I can be my true self.
+有能 | ゆうのう | adj | fähig, tüchtig | capable | کاردان | 新しい部長は有能な人です。 | Der neue Abteilungsleiter ist ein fähiger Mann. | The new department head is a capable person.
+いたずら | いたずら | noun | Streich | prank, mischief | شیطنت | 子供がいたずらをして叱られました。 | Das Kind hat einen Streich gespielt und wurde geschimpft. | The child was scolded for playing a prank.
+偉大 | いだい | adj | großartig, bedeutend | great | بزرگ، برجسته | 彼は偉大な科学者でした。 | Er war ein bedeutender Wissenschaftler. | He was a great scientist.
+苦手 | にがて | adj | schwach in etwas, ungern | bad at, not fond of | ضعیف در | 人の前で話すのは苦手です。 | Vor Leuten zu reden liegt mir nicht. | I am not good at speaking in front of people.
+よい | よい | adj | gut | good | خوب | 早く寝るのはよいことです。 | Früh schlafen zu gehen ist gut. | Going to bed early is a good thing.
+能 | のう | noun | Können, Fähigkeit | ability, talent | هنر، قابلیت | 働くだけが能ではありません。 | Nur zu arbeiten ist keine Kunst. | Working is not the only thing that matters.
+真剣 | しんけん | adj | ernsthaft | serious, earnest | جدی | 彼は真剣な顔で話を聞きました。 | Er hörte mit ernster Miene zu. | He listened with a serious face.
+わざと | わざと | adv | absichtlich | on purpose | عمداً | わざと負けたのではありません。 | Ich habe nicht absichtlich verloren. | I did not lose on purpose.
+優秀 | ゆうしゅう | adj | hervorragend | excellent | ممتاز | 彼は優秀な成績で卒業しました。 | Er hat mit hervorragenden Noten abgeschlossen. | He graduated with excellent grades.
+わがまま | わがまま | adj | eigensinnig, egoistisch | selfish, willful | خودخواه | わがままな子供で困っています。 | Das eigensinnige Kind macht mir Sorgen. | I am having trouble with the selfish child.
+利口 | りこう | adj | gescheit, brav | bright, smart | زرنگ | 利口な子はすぐに覚えます。 | Ein gescheites Kind lernt schnell. | A bright child learns quickly.
+努力 | どりょく | noun | Anstrengung, Mühe | effort | تلاش | 長い努力がやっと実りました。 | Die lange Mühe hat sich endlich gelohnt. | The long effort finally paid off.
+粗末 | そまつ | adj | schäbig, nachlässig | shabby, careless | بی‌ارزش، با بی‌توجهی | 食べ物を粗末にしてはいけません。 | Mit Essen darf man nicht achtlos umgehen. | You must not waste food.
+知能 | ちのう | noun | Intelligenz | intelligence | هوش | 猿は知能が高い動物です。 | Affen sind sehr intelligente Tiere. | Monkeys are highly intelligent animals.
+真面目 | まじめ | adj | fleißig, gewissenhaft | serious, diligent | سخت‌کوش، متعهد | 彼女は真面目に働いています。 | Sie arbeitet gewissenhaft. | She works diligently.
+優れる | すぐれる | verb | hervorragen | to excel | برتر بودن | この車は安全の点で優れています。 | Dieses Auto ist bei der Sicherheit hervorragend. | This car excels in safety.
+粗 | あら | noun | Fehler, Schwäche | flaws, faults | عیب | 人の粗を探すのはやめましょう。 | Suchen wir nicht nach Fehlern bei anderen. | Let's stop looking for other people's faults.
+行動 | こうどう | noun | Handeln, Verhalten | action, behavior | عمل، رفتار | 言うより行動する方が大切です。 | Handeln ist wichtiger als Reden. | Action is more important than words.

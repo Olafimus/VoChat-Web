@@ -1,0 +1,40 @@
+group: gesellschaft
+title: Wirtschaft | The economy | اقتصاد
+description: Markt, Preise, Handel, Geld und Arbeit. | Markets, prices, trade, money and work. | بازار، قیمت‌ها، تجارت، پول و کار.
+langs: de, en, ja
+== words
+Wirtschaft | f | B1 | economy | B1 | اقتصاد | eqtesād | B1 | 経済 | けいざい | N3
+Markt | m | A2 | market | A2 | بازار | bāzār | A2 | 市場 | しじょう | N2
+Handel | m | B2 | trade | B2 | تجارت | tejārat | B2 | 貿易 | ぼうえき | N2
+Unternehmen | n | B1 | company | A2 | شرکت | šerkat | A2 | 企業 | きぎょう | N2
+Industrie | f | B1 | industry | B1 | صنعت | san'at | B2 | 産業 | さんぎょう | N2
+herstellen | verb | B1 | manufacture | B2 | تولید کردن | towlid kardan | B1 | 製造する | せいぞうする | N1
+exportieren | verb | B2 | export | B2 | صادر کردن | sāder kardan | B2 | 輸出する | ゆしゅつする | N2
+importieren | verb | B2 | import | B2 | وارد کردن | vāred kardan | B2 | 輸入する | ゆにゅうする | N2
+Angebot | n | B1 | supply | B2 | عرضه | arze | C1 | 供給 | きょうきゅう | N1
+Nachfrage | f | B2 | demand | B2 | تقاضا | taqāzā | B2 | 需要 | じゅよう | N1
+Preis | m | A1 | price | A2 | قیمت | qeymat | A2 | 値段 | ねだん | N4
+teurer werden | expr | B1 | become more expensive | B1 | گران شدن | gerān šodan | A2 | 値上がりする | ねあがりする | N1
+Inflation | f | B2 | inflation | B2 | تورم | tavarrom | B2 | インフレ | インフレ | N1
+Arbeitslosigkeit | f | B2 | unemployment | B2 | بیکاری | bikāri | B1 | 失業 | しつぎょう | N1
+Einkommen | n | B1 | income | B2 | درآمد | darāmad | B1 | 収入 | しゅうにゅう | N2
+Steuer | f | B1 | tax | B1 | مالیات | māliyāt | B1 | 税金 | ぜいきん | N2
+Haushaltsdefizit | n | C1 | budget deficit | C1 | کسری بودجه | kasri-ye budje | C1 | 財政赤字 | ざいせいあかじ | N1
+Schulden | pl | B2 | debts | B2 | بدهی | bedehi | B2 | 借金 | しゃっきん | N2
+Kredit | m | B1 | loan | B2 | وام | vām | B1 | 融資 | ゆうし | N1
+Zinsen | pl | B2 | interest | B2 | بهره | bahre | B2 | 利子 | りし | N1
+Aktie | f | C1 | share of stock | C1 | سهام | sahām | B2 | 株 | かぶ | N1
+Börse | f | B2 | stock exchange | B2 | بورس | burs | B2 | 証券取引所 | しょうけんとりひきじょ | N1
+investieren | verb | B2 | invest | B2 | سرمایه‌گذاری کردن | sarmāyegozāri kardan | B2 | 投資する | とうしする | N1
+Gewinn | m | B2 | profit | B2 | سود | sud | B1 | 利益 | りえき | N1
+Verlust | m | B2 | loss | B2 | زیان | ziyān | C1 | 損失 | そんしつ | N1
+Umsatz | m | C1 | turnover | C1 | فروش | foruš | B1 | 売上 | うりあげ | N1
+pleitegehen | verb | C1 | go bankrupt | C1 | ورشکست شدن | varšekast šodan | B2 | 倒産する | とうさんする | N1
+Wachstum | n | B2 | growth | B2 | رشد | rošd | B2 | 成長 | せいちょう | N2
+Konjunktur | f | C1 | economic cycle | C1 | رونق اقتصادی | rownaq-e eqtesādi | C1 | 景気 | けいき | N1
+Währung | f | B2 | currency | B2 | ارز | arz | B2 | 通貨 | つうか | N1
+Wechselkurs | m | C1 | exchange rate | C1 | نرخ ارز | nerx-e arz | B2 | 為替レート | かわせレート | N1
+Gewerkschaft | f | C1 | trade union | C1 | اتحادیه کارگری | ettehādiye-ye kārgari | C1 | 労働組合 | ろうどうくみあい | N1
+streiken | verb | B2 | go on strike | C1 | اعتصاب کردن | e'tesāb kardan | B2 | ストライキをする | ストライキをする | N1
+Verbraucher | m | B2 | consumer | B2 | مصرف‌کننده | masrafkonande | B2 | 消費者 | しょうひしゃ | N1
+sparen | verb | A2 | save money | B1 | پس‌انداز کردن | pasandāz kardan | B1 | 貯金する | ちょきんする | N3

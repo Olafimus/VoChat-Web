@@ -1,0 +1,54 @@
+title: Kunst, Theater und Literatur | Art, theatre and literature | هنر، تئاتر و ادبیات
+description: Du kannst über Kunstwerke, Aufführungen und deinen Eindruck davon sprechen. | You can talk about artworks, performances and your impressions of them. | شما می‌توانید دربارهٔ آثار هنری، اجراها و برداشت خود از آن‌ها صحبت کنید.
+== sentences
+この画家の作品は博物館にあります。 | Die Werke dieses Malers hängen im Museum. | This painter's works are in the museum.
+劇場の舞台で女優がすばらしい演技を見せました。 | Auf der Theaterbühne zeigte die Schauspielerin eine großartige Leistung. | The actress gave a wonderful performance on the theatre stage.
+演奏が終わると、観客は大きな拍手をしました。 | Als die Aufführung endete, applaudierte das Publikum laut. | When the performance ended, the audience applauded loudly.
+このドラマは評判がよくて、注目されています。 | Diese Serie hat einen guten Ruf und findet Beachtung. | This drama is well received and attracting attention.
+独特な模様と雰囲気が印象的でした。 | Das eigenwillige Muster und die Atmosphäre haben mich beeindruckt. | The unique pattern and atmosphere were impressive.
+歌手はクラシックの曲も上手に歌います。 | Der Sänger singt auch klassische Stücke gut. | The singer also sings classical pieces well.
+== words
+芸術 | げいじゅつ | noun | Kunst | art | هنر | 秋は芸術を楽しむ季節です。 | Der Herbst ist die Zeit, Kunst zu genießen. | Autumn is the season for enjoying art.
+拍手 | はくしゅ | noun | Applaus | applause | تشویق, کف زدن | 歌が終わると、みんなが拍手しました。 | Als das Lied zu Ende war, klatschten alle. | When the song ended, everyone clapped.
+画家 | がか | noun | Maler | painter | نقاش | 彼は有名な画家になりたいです。 | Er möchte ein berühmter Maler werden. | He wants to become a famous painter.
+格好 | かっこう | noun | Aufmachung, Aussehen | appearance, outfit | سر و وضع | そんな格好で劇場へ行くのですか。 | Gehen Sie in diesem Aufzug ins Theater? | Are you going to the theatre dressed like that?
+雰囲気 | ふんいき | noun | Atmosphäre | atmosphere | حال و هوا | この喫茶店は雰囲気がいいです。 | Dieses Café hat eine schöne Atmosphäre. | This café has a nice atmosphere.
+作曲 | さっきょく | noun | Komposition | composition | آهنگسازی | 彼女は映画の音楽を作曲しました。 | Sie hat die Filmmusik komponiert. | She composed the music for the film.
+観客 | かんきゃく | noun | Zuschauer, Publikum | audience, spectators | تماشاگران | 会場には千人の観客がいました。 | Im Saal waren tausend Zuschauer. | There were a thousand spectators in the hall.
+描く | えがく | verb | zeichnen, darstellen | to draw, to depict | کشیدن, ترسیم کردن | この絵は冬の村を描いています。 | Dieses Bild zeigt ein Dorf im Winter. | This picture depicts a village in winter.
+評価 | ひょうか | noun | Bewertung | evaluation, rating | ارزیابی | 彼の作品は高い評価を受けました。 | Seine Arbeit wurde hoch bewertet. | His work was highly rated.
+劇 | げき | noun | Theaterstück | play, drama | نمایش | 学校の祭りで劇をしました。 | Beim Schulfest haben wir ein Stück aufgeführt. | We put on a play at the school festival.
+柄 | がら | noun | Muster | pattern, design | طرح | この着物は花の柄です。 | Dieser Kimono hat ein Blumenmuster. | This kimono has a flower pattern.
+妙 | みょう | adj | seltsam, eigenartig | strange, odd | عجیب | この絵には妙な感じがします。 | Dieses Bild hat etwas Seltsames. | There is something odd about this picture.
+歌手 | かしゅ | noun | Sänger | singer | خواننده | 私の好きな歌手が町に来ます。 | Mein Lieblingssänger kommt in die Stadt. | My favorite singer is coming to town.
+スター | スター | noun | Star | star | ستاره | 彼は映画のスターになりました。 | Er wurde ein Filmstar. | He became a movie star.
+印象 | いんしょう | noun | Eindruck | impression | برداشت, تأثیر | 最後の場面が強い印象を残しました。 | Die letzte Szene hat einen starken Eindruck hinterlassen. | The last scene left a strong impression.
+芝居 | しばい | noun | Schauspiel, Theater | play, theatre | تئاتر | 週末に母と芝居を見に行きます。 | Am Wochenende gehe ich mit meiner Mutter ins Theater. | I am going to see a play with my mother this weekend.
+ダンス | ダンス | noun | Tanz | dance | رقص | 妹はダンスを習っています。 | Meine Schwester lernt tanzen. | My sister is taking dance lessons.
+典型 | てんけい | noun | Typus, Musterbeispiel | typical example | نمونهٔ بارز | この寺は古い建物の典型です。 | Dieser Tempel ist ein typisches altes Bauwerk. | This temple is a typical example of old architecture.
+輝く | かがやく | verb | glänzen, strahlen | to shine, to sparkle | درخشیدن | 舞台の上で彼女は輝いていました。 | Auf der Bühne strahlte sie. | She shone on the stage.
+批評 | ひひょう | noun | Kritik, Rezension | criticism, review | نقد | 新聞で映画の批評を読みました。 | Ich habe eine Filmkritik in der Zeitung gelesen. | I read a film review in the newspaper.
+絵画 | かいが | noun | Gemälde, Malerei | painting | نقاشی | この部屋には古い絵画があります。 | In diesem Raum hängen alte Gemälde. | There are old paintings in this room.
+様 | よう | noun | Art, Aussehen | manner, appearance | گونه, حالت | 町の様子は昔の様ではありません。 | Die Stadt sieht nicht mehr so aus wie früher. | The town is not the way it used to be.
+舞台 | ぶたい | noun | Bühne | stage | صحنهٔ نمایش | 子供たちが舞台で歌いました。 | Die Kinder haben auf der Bühne gesungen. | The children sang on the stage.
+連想 | れんそう | noun | Assoziation | association of ideas | تداعی | 青い色から海を連想します。 | Bei Blau denke ich ans Meer. | Blue makes me think of the sea.
+記念 | きねん | noun | Andenken, Gedenken | commemoration, memento | یادبود | 記念に博物館の前で写真を撮りました。 | Zur Erinnerung habe ich vor dem Museum ein Foto gemacht. | I took a photo in front of the museum as a memento.
+演技 | えんぎ | noun | Schauspielleistung | acting, performance | بازیگری, اجرا | その俳優の演技は自然でした。 | Das Spiel dieses Schauspielers war natürlich. | That actor's acting was natural.
+バイオリン | バイオリン | noun | Violine | violin | ویولن | 娘は毎日バイオリンを練習します。 | Meine Tochter übt jeden Tag Geige. | My daughter practices the violin every day.
+特徴 | とくちょう | noun | Merkmal | feature, characteristic | ویژگی | この画家の特徴は明るい色です。 | Das Merkmal dieses Malers sind helle Farben. | This painter is characterized by bright colors.
+幕 | まく | noun | Vorhang, Akt | curtain, act | پرده | ゆっくりと幕が開きました。 | Langsam öffnete sich der Vorhang. | The curtain slowly rose.
+注目 | ちゅうもく | noun | Aufmerksamkeit | attention | توجه | 若い作曲家が注目を集めています。 | Ein junger Komponist zieht Aufmerksamkeit auf sich. | A young composer is attracting attention.
+博物館 | はくぶつかん | noun | Museum | museum | موزه | 雨の日は博物館に行きます。 | An Regentagen gehe ich ins Museum. | On rainy days I go to the museum.
+独特 | どくとく | adj | eigentümlich, einzigartig | unique, distinctive | منحصربه‌فرد | この果物は独特な味がします。 | Diese Frucht hat einen eigenen Geschmack. | This fruit has a distinctive taste.
+俳優 | はいゆう | noun | Schauspieler | actor | بازیگر | 兄は俳優になるために勉強しています。 | Mein Bruder studiert, um Schauspieler zu werden. | My brother is studying to become an actor.
+模様 | もよう | noun | Muster, Verzierung | pattern, design | نقش | 皿に青い模様があります。 | Auf dem Teller ist ein blaues Muster. | There is a blue pattern on the plate.
+演奏 | えんそう | noun | Aufführung (Musik), Spiel | musical performance | اجرای موسیقی | ピアノの演奏を聞きに行きました。 | Ich war bei einem Klaviervortrag. | I went to hear a piano performance.
+心理 | しんり | noun | Psyche, Psychologie | psychology, mentality | روان‌شناسی | この小説は人の心理をよく書いています。 | Dieser Roman schildert die Psyche des Menschen gut. | This novel portrays human psychology well.
+クラシック | クラシック | noun | Klassik | classical music | موسیقی کلاسیک | 寝る前にクラシックを聞きます。 | Vor dem Schlafen höre ich Klassik. | I listen to classical music before bed.
+女優 | じょゆう | noun | Schauspielerin | actress | بازیگر زن | あの女優は舞台にも出ています。 | Diese Schauspielerin steht auch auf der Bühne. | That actress also performs on stage.
+批判 | ひはん | noun | Kritik | criticism | انتقاد | その作品は多くの批判を受けました。 | Das Werk erntete viel Kritik. | The work received a lot of criticism.
+ドラマ | ドラマ | noun | Fernsehserie, Drama | TV drama | سریال | 毎晩、同じドラマを見ています。 | Jeden Abend sehe ich dieselbe Serie. | I watch the same drama every night.
+劇場 | げきじょう | noun | Theater (Gebäude) | theatre | سالن تئاتر | 駅の近くに新しい劇場ができました。 | In Bahnhofsnähe ist ein neues Theater entstanden. | A new theatre opened near the station.
+スタイル | スタイル | noun | Stil | style | سبک | 彼は自分のスタイルを持っています。 | Er hat seinen eigenen Stil. | He has his own style.
+作品 | さくひん | noun | Werk | work, piece | اثر | これは彼の最初の作品です。 | Das ist sein erstes Werk. | This is his first work.
+評判 | ひょうばん | noun | Ruf, Resonanz | reputation | شهرت, آوازه | その劇は評判がとてもいいです。 | Das Stück hat einen sehr guten Ruf. | The play has a very good reputation.

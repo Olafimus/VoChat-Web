@@ -1,0 +1,28 @@
+{"id":"modal-konjunktiv","topic":"mood",
+"title":{"de":"Wollen, müssen, können + Konjunktiv","en":"Want, must, can + subjunctive"},
+"summary":{"de":"Du sagst, was du willst, musst oder kannst.","en":"You say what you want to, must or can do."},
+"blocks":[
+{"type":"text","text":{"de":"Nach **خواستن** (wollen), **باید** (müssen) und **توانستن** (können) steht das zweite Verb im **Konjunktiv**: بـ + Präsensstamm + Endung. Beide Verben werden an die Person angepasst, nur باید bleibt immer gleich.","en":"After **خواستن** (to want), **باید** (must) and **توانستن** (can) the second verb is in the **subjunctive**: بـ + present stem + ending. Both verbs agree with the person, only باید never changes."}},
+{"type":"table","caption":{"de":"Ich will/muss/kann gehen","en":"I want to/must/can go"},"head":[{"de":"Person","en":"Person"},{"de":"wollen","en":"want"},{"de":"Konjunktiv","en":"Subjunctive"},{"de":"Umschrift","en":"Romanization"}],"rows":[["من","می‌خواهم","بروم","mixāham beravam"],["تو","می‌خواهی","بروی","mixāhi beravi"],["او","می‌خواهد","برود","mixāhad beravad"],["ما","می‌خواهیم","برویم","mixāhim beravim"],["شما","می‌خواهید","بروید","mixāhid beravid"],["آنها","می‌خواهند","بروند","mixāhand beravand"]]},
+{"type":"text","text":{"de":"**باید** (bāyad): باید بروم (ich muss gehen). **می‌توانم** (mitavānam): می‌توانم بروم. Verneint wird meist das erste Wort: نمی‌خواهم بروم, نباید بروی (du darfst nicht). Von بودن heißt der Konjunktiv **باشم**.","en":"**باید** (bāyad): باید بروم (I must go). **می‌توانم** (mitavānam): می‌توانم بروم. Negation usually goes on the first word: نمی‌خواهم بروم, نباید بروی (you must not). The subjunctive of بودن is **باشم**."}},
+{"type":"examples","items":[
+{"text":"من **می‌خواهم** آب **بخورم**.","reading":"man mixāham āb boxoram","de":"Ich möchte Wasser trinken.","en":"I want to drink water."},
+{"text":"تو **باید** زود **بخوابی**.","reading":"to bāyad zud bexābi","de":"Du musst früh schlafen.","en":"You must go to bed early."},
+{"text":"او **می‌تواند** فارسی **بخواند**.","reading":"u mitavānad fārsi bexānad","de":"Er kann Persisch lesen.","en":"He can read Persian."},
+{"text":"**می‌توانم** کمکتان **کنم**؟","reading":"mitavānam komaketān konam?","de":"Kann ich Ihnen helfen?","en":"Can I help you?"},
+{"text":"**نمی‌خواهم** دیر **باشم**.","reading":"nemixāham dir bāšam","de":"Ich möchte nicht zu spät sein.","en":"I don't want to be late."}]},
+{"type":"tip","text":{"de":"Bei zusammengesetzten Verben fällt بـ meist weg: می‌خواهم کار کنم. Nicht den Infinitiv verwenden: nicht می‌خواهم رفتن.","en":"In compound verbs بـ is usually dropped: می‌خواهم کار کنم. Do not use the infinitive: not می‌خواهم رفتن."}}
+],
+"exercises":[
+{"type":"choice","q":"من می‌خواهم به ایران ___.","options":["می‌روم","رفتم","رفتن","بروم"],"answer":3,"tr":{"de":"Ich will in den Iran reisen (gehen).","en":"I want to go to Iran."},"why":{"de":"Nach می‌خواهم folgt der Konjunktiv.","en":"The subjunctive follows می‌خواهم."}},
+{"type":"choice","q":"تو باید زود ___.","options":["خوابیدی","می‌خوابی","بخوابی","خوابیدن"],"answer":2,"tr":{"de":"Du musst früh schlafen.","en":"You must sleep early."}},
+{"type":"choice","q":"او نمی‌تواند ___.","options":["آمدن","بیاید","می‌آید","آمد"],"answer":1,"tr":{"de":"Er kann nicht kommen.","en":"He cannot come."}},
+{"type":"choice","q":"ما می‌خواهیم فیلم ___.","options":["می‌بینیم","ببینیم","ببینند","دیدیم"],"answer":1,"tr":{"de":"Wir wollen einen Film sehen.","en":"We want to watch a film."}},
+{"type":"choice","q":"___ امشب کار کنم.","options":["می‌روند","دارم","باید","بودم"],"answer":2,"tr":{"de":"Ich muss heute Abend arbeiten.","en":"I have to work tonight."}},
+{"type":"choice","q":"من می‌توانم فارسی حرف ___.","options":["بزنم","بزنی","می‌زنم","زدم"],"answer":0,"tr":{"de":"Ich kann Persisch sprechen.","en":"I can speak Persian."}},
+{"type":"choice","q":{"de":"«Du darfst nicht gehen» heißt ___.","en":"«You must not go» is ___."},"options":["نخواهی رفت","نباید بروی","باید نرفت","نمی‌باید رفتی"],"answer":1,"tr":{"de":"Du darfst nicht gehen.","en":"You must not go."}},
+{"type":"type","q":"من می‌خواهم چای ___. (خوردن)","answers":["بخورم"],"tr":{"de":"Ich möchte Tee trinken.","en":"I would like to drink tea."}},
+{"type":"type","q":"شما می‌توانید کمک ___؟ (کردن)","answers":["کنید","بکنید"],"tr":{"de":"Können Sie helfen?","en":"Can you help?"}},
+{"type":"order","parts":["من","می‌خواهم","فارسی","بخوانم"],"tr":{"de":"Ich will Persisch lernen.","en":"I want to study Persian."}},
+{"type":"order","parts":["تو","باید","امروز","به","خانه","بروی"],"also":[[0,2,1,3,4,5],[2,0,1,3,4,5]],"tr":{"de":"Du musst heute nach Hause gehen.","en":"You must go home today."}}
+]}

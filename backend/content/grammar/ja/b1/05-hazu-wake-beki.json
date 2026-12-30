@@ -1,0 +1,30 @@
+{"id":"hazu-wake-beki","topic":"mood",
+"title":{"de":"Erwartung, Schlussfolgerung, Pflicht: ～はず, ～わけ, ～べき","en":"Expectation, conclusion, duty: ～はず, ～わけ, ～べき"},
+"summary":{"de":"Du kannst sagen, was eigentlich so sein müsste, was logisch folgt und was man tun sollte.","en":"You can say what ought to be the case, what logically follows and what one should do."},
+"blocks":[
+{"type":"text","text":{"de":"**はず** = müsste eigentlich so sein. Du hast einen Grund dafür, weißt es aber nicht sicher. **はずがない** = kann unmöglich sein.","en":"**はず** = should be the case. You have a reason to think so but are not certain. **はずがない** = cannot possibly be."}},
+{"type":"text","text":{"de":"**わけ** = das erklärt es, also. Man zieht den Schluss aus einer bekannten Tatsache. **べき** = man **sollte** (moralisch, Ratschlag). Bei する geht するべき und すべき.","en":"**わけ** = that explains it, so. You draw a conclusion from a known fact. **べき** = one **should** (moral duty, advice). With する both するべき and すべき work."}},
+{"type":"table","head":[{"de":"Davor steht","en":"What comes before"},"はず","わけ","べき"],"rows":[
+[{"de":"Verb","en":"verb"},"来るはず","来るわけ","行くべき"],
+[{"de":"い-Adjektiv","en":"い-adjective"},"高いはず","高いわけ","—"],
+[{"de":"な-Adjektiv","en":"な-adjective"},"静かなはず","静かなわけ","—"],
+[{"de":"Nomen","en":"noun"},"休みのはず","休みなわけ","—"]]},
+{"type":"examples","items":[
+{"text":"荷物は明日届く**はず**です。","reading":"にもつはあしたとどくはずです。","de":"Das Paket müsste morgen ankommen.","en":"The parcel should arrive tomorrow."},
+{"text":"彼が知らない**はずがありません**。","reading":"かれがしらないはずがありません。","de":"Er kann es unmöglich nicht wissen.","en":"There is no way he doesn't know."},
+{"text":"十年住んでいたから、上手な**わけ**です。","reading":"じゅうねんすんでいたから、じょうずなわけです。","de":"Er hat zehn Jahre dort gewohnt, kein Wunder, dass er es gut kann.","en":"He lived there for ten years, so no wonder he is good."},
+{"text":"約束は守る**べき**です。","reading":"やくそくはまもるべきです。","de":"Versprechen sollte man halten.","en":"One should keep promises."},
+{"text":"そんなことは言う**べきではありません**。","reading":"そんなことはいうべきではありません。","de":"So etwas sollte man nicht sagen.","en":"You should not say such a thing."}]},
+{"type":"tip","text":{"de":"Die Verneinung von べき steht **hinten**: 言うべきではない, nicht 言わないべき.","en":"べき is negated **at the end**: 言うべきではない, not 言わないべき."}}],
+"exercises":[
+{"type":"choice","q":"田中さんは今日休みの___ですが、会社にいました。","options":["べき","はず","ため","まま"],"answer":1,"why":{"de":"Erwartung, die nicht zutrifft.","en":"An expectation that proved wrong."}},
+{"type":"choice","q":"学生はもっと本を読む___です。","options":["べき","わけ","ところ","ばかり"],"answer":0,"tr":{"de":"Studenten sollten mehr Bücher lesen.","en":"Students ought to read more books."}},
+{"type":"choice","q":"A：ヒーターがついていませんよ。B：だから寒い___ですね。","options":["べき","まま","わけ","ために"],"answer":2,"why":{"de":"Jetzt ist der Grund klar.","en":"Now the reason is clear."}},
+{"type":"choice","q":"あんなに勉強した彼が、落ちる___がない。","options":["べき","ばかり","よう","はず"],"answer":3,"why":{"de":"はずがない = unmöglich.","en":"はずがない = impossible."}},
+{"type":"choice","q":"人の手紙を読む___ではありません。","options":["べき","はず","まま","うち"],"answer":0,"tr":{"de":"Man sollte fremde Briefe nicht lesen.","en":"You shouldn't read other people's letters."}},
+{"type":"choice","q":"この辺は駅から遠いから、静か___はずです。","options":["の","だ","な","に"],"answer":2,"why":{"de":"な-Adjektiv + な + はず.","en":"な-adjective + な + はず."}},
+{"type":"type","q":"会議は三時からの___です。","answers":["はず"],"tr":{"de":"Die Besprechung müsste um drei beginnen.","en":"The meeting should start at three."}},
+{"type":"type","q":"悪いと思ったら、すぐ謝る___です。","answers":["べき"],"tr":{"de":"Wenn man Unrecht hat, sollte man sich sofort entschuldigen.","en":"If you think you were wrong, you should apologise at once."}},
+{"type":"order","parts":["彼は","もう","着いている","はずです"],"also":[[1,0,2,3]],"tr":{"de":"Er müsste schon angekommen sein.","en":"He should have arrived by now."}},
+{"type":"order","parts":["ルールは","みんなが","守る","べきです"],"also":[[1,0,2,3]],"tr":{"de":"Regeln sollten alle einhalten.","en":"Everyone should follow the rules."}}
+]}

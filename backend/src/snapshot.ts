@@ -38,7 +38,8 @@ interface TableSpec {
 /** Reihenfolge = Einspiel-Reihenfolge (Fremdschlüssel zuerst). */
 const TABLES: TableSpec[] = [
   { table: "categories" },
-  { table: "lexemes", range: "id" },
+  // listed/glossed leiten Trigger aus den Daten ab (auch beim Einspielen).
+  { table: "lexemes", range: "id", omit: ["listed", "glossed"] },
   { table: "lexeme_forms", range: "lexeme_id" },
   { table: "senses", range: "lexeme_id" },
   { table: "examples", range: "lexeme_id" },
@@ -119,6 +120,17 @@ export async function dictionaryIsEmpty(db: Db): Promise<boolean> {
   return !(await db.get("SELECT 1 AS ok FROM lexemes LIMIT 1"));
 }
 
+/** Stand der zuletzt eingespielten Initial-Datenbank (`createdAt` der Datei). Fehlt, wenn das Wörterbuch anders entstanden ist. */
+const KEY = "content_snapshot";
+
+export async function installedSnapshot(db: Db): Promise<number | null> {
+  const row = await db.get<{ value: string }>("SELECT value FROM app_settings WHERE key = ?", [KEY]);
+  return row ? Number(row.value) : null;
+}
+export async function rememberSnapshot(db: Db, createdAt: number): Promise<void> {
+  await db.run("INSERT INTO app_settings (key, value) VALUES (?, ?) ON CONFLICT (key) DO UPDATE SET value = excluded.value", [KEY, String(createdAt)]);
+}
+
 export type SnapshotImportResult = { schema: string | null; createdAt: number; tables: Record<string, number> };
 
 /**
@@ -186,6 +198,9 @@ export async function importSnapshot(db: Db, lines: AsyncIterable<string>, log: 
         if (header.schema && current && header.schema > current) {
           throw new Error(`Snapshot stammt von einer neueren Version (Schema ${header.schema}, Server ${current}) – erst den Server aktualisieren.`);
         }
+        // Die Zeilen-Trigger für listed/glossed würden je Wort die noch unanalysierte Tabelle durchsuchen (Stunden statt
+        // Minuten); deriveListed holt das am Ende in einem Rutsch nach.
+        if (t.dialect === "postgres") for (const tb of TRIGGER_TABLES) await t.exec(`ALTER TABLE ${tb} DISABLE TRIGGER USER`);
         await ensureSystemUser(t, now); // Eigentümer der öffentlichen Sammlungen
         continue;
       }
@@ -226,12 +241,25 @@ export async function importSnapshot(db: Db, lines: AsyncIterable<string>, log: 
     if (!done) throw new Error("Datei ist unvollständig (Endmarke fehlt) – nichts übernommen.");
 
     if (t.dialect === "postgres") {
+      await deriveListed(t);
       for (const tb of ID_TABLES) {
         await t.run(`SELECT setval(pg_get_serial_sequence('${tb}', 'id'), COALESCE((SELECT MAX(id) FROM ${tb}), 0) + 1, false)`);
       }
     }
+    await rememberSnapshot(t, header.createdAt);
     return { schema: header.schema, createdAt: header.createdAt, tables };
   });
+}
+
+const TRIGGER_TABLES = ["lexemes", "senses"];
+
+/** listed/glossed wie in Migration 0015 für alle Wörter berechnen und die Trigger wieder einschalten (Postgres). */
+async function deriveListed(t: Db): Promise<void> {
+  await t.exec("ANALYZE lexemes; ANALYZE senses;");
+  await t.exec(`UPDATE lexemes SET
+      listed = CASE WHEN hidden <> 0 OR (base_id IS NOT NULL AND base_own <> 1 AND EXISTS (SELECT 1 FROM lexemes b WHERE b.id = lexemes.base_id AND b.hidden = 0)) THEN 0 ELSE 1 END,
+      glossed = CASE WHEN EXISTS (SELECT 1 FROM senses s WHERE s.lexeme_id = lexemes.id AND s.hidden = 0) THEN 1 ELSE 0 END`);
+  for (const tb of TRIGGER_TABLES) await t.exec(`ALTER TABLE ${tb} ENABLE TRIGGER USER`);
 }
 
 /** Systemkonto, dem die öffentlichen VoChat-Sammlungen gehören (Anmeldung unmöglich: ungültiger Passwort-Hash). */

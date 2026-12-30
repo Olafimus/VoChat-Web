@@ -1,0 +1,35 @@
+{"id":"ort-richtung","topic":"preposition",
+"title":{"de":"Ort und Richtung: in, zu, nach, aus, bei","en":"Place and direction: in, zu, nach, aus, bei","fa":"مکان و جهت: in، zu، nach، aus، bei"},
+"summary":{"de":"Du kannst sagen, wo du bist, woher du kommst und wohin du gehst.","en":"You can say where you are, where you are from and where you are going.","fa":"می‌توانید بگویید کجا هستید، اهل کجایید و به کجا می‌روید."},
+"blocks":[
+{"type":"text","text":{"de":"Frage **Wo?** (Ort), **Wohin?** (Richtung) und **Woher?** (Herkunft). Zu jeder Frage passen andere Präpositionen.","en":"Ask **Wo?** (place), **Wohin?** (direction) and **Woher?** (origin). Each question takes different prepositions.","fa":"سه پرسش داریم: **Wo?** (کجا)، **Wohin?** (به کجا) و **Woher?** (از کجا). هر کدام حرف اضافهٔ خودش را دارد. در فارسی «به» برای بیشتر مقصدها کافی است، اما آلمانی بین **nach**، **zu** و **in** فرق می‌گذارد."}},
+{"type":"table","head":[{"de":"Frage","en":"Question","fa":"پرسش"},{"de":"Präposition","en":"Preposition","fa":"حرف اضافه"},{"de":"Beispiel","en":"Example","fa":"مثال"}],"rows":[
+["Wohin?",{"de":"nach: Städte, Länder ohne Artikel","en":"nach: towns, countries without article","fa":"nach: شهرها و کشورهای بدون حرف تعریف"},"nach Berlin, nach Iran"],
+["Wohin?",{"de":"zu: Personen, Gebäude","en":"zu: people, buildings","fa":"zu: آدم‌ها و ساختمان‌ها"},"zum Arzt, zur Schule"],
+["Wohin?",{"de":"in: hinein","en":"in: into","fa":"in: به داخل"},"ins Kino, in die Stadt"],
+["Wo?",{"de":"in: drinnen","en":"in: inside","fa":"in: داخل"},"in Berlin, im Kino"],
+["Wo?",{"de":"bei: Person, Firma","en":"bei: with a person, at a company","fa":"bei: نزد کسی یا در شرکتی"},"bei Anna, beim Arzt"],
+["Woher?",{"de":"aus: Stadt, Land, Haus","en":"aus: out of a town, country, house","fa":"aus: از شهر، کشور، خانه"},"aus Iran, aus Köln"]]},
+{"type":"examples","items":[
+{"text":"Ich komme **aus** Iran und wohne **in** Köln.","en":"I come from Iran and live in Cologne.","fa":"من اهل ایرانم و در کلن زندگی می‌کنم."},
+{"text":"Wir fliegen **nach** Teheran.","en":"We are flying to Tehran.","fa":"ما به تهران پرواز می‌کنیم."},
+{"text":"Er geht **zum** Arzt.","en":"He is going to the doctor.","fa":"او پیش دکتر می‌رود."},
+{"text":"Ich bin **bei** meiner Freundin.","en":"I am at my friend's place.","fa":"پیش دوستم هستم."},
+{"text":"Gehen wir heute **ins** Kino?","en":"Shall we go to the cinema today?","fa":"امروز برویم سینما؟"}]},
+{"type":"text","text":{"de":"Kurzformen: **in dem = im**, **in das = ins**, **zu dem = zum**, **zu der = zur**, **bei dem = beim**. Zu Hause sagt man: **zu Hause** (dort) und **nach Hause** (dorthin).","en":"Short forms: **in dem = im**, **in das = ins**, **zu dem = zum**, **zu der = zur**, **bei dem = beim**. For home: **zu Hause** (at home), **nach Hause** (homewards).","fa":"شکل‌های کوتاه: **in dem = im**، **in das = ins**، **zu dem = zum**، **zu der = zur**، **bei dem = beim**. برای خانه: **zu Hause** یعنی در خانه و **nach Hause** یعنی به خانه."}},
+{"type":"tip","text":{"de":"Nicht „Ich gehe nach der Schule“ (Richtung), sondern **zur Schule**. **nach der Schule** bedeutet zeitlich: nach dem Unterricht.","en":"Say **Ich gehe zur Schule** (to school), not “nach der Schule”, which means “after school”.","fa":"برای «به مدرسه می‌روم» بگویید **Ich gehe zur Schule**. عبارت **nach der Schule** یعنی «بعد از مدرسه»."}}
+],
+"exercises":[
+{"type":"choice","q":"Ich komme ___ Iran.","options":["nach","aus","bei"],"answer":1},
+{"type":"choice","q":"Morgen fahren wir ___ München.","options":["in","zu","nach"],"answer":2},
+{"type":"choice","q":"Ich bin krank. Ich gehe ___ Arzt.","options":["zum","nach","zur"],"answer":0},
+{"type":"choice","q":"Am Abend bin ich ___ Hause.","options":["nach","zu","in"],"answer":1,"why":{"de":"Ort: zu Hause.","en":"Location: zu Hause.","fa":"مکان: zu Hause."}},
+{"type":"choice","q":"Ich bin müde, ich gehe ___ Hause.","options":["zu","in","nach"],"answer":2},
+{"type":"choice","q":"Meine Tochter geht ___ Schule.","options":["zur","zum","nach"],"answer":0},
+{"type":"choice","q":"Er arbeitet ___ einer Bank.","options":["nach","bei","aus"],"answer":1},
+{"type":"choice","q":"Heute Abend gehen wir ___ Kino.","options":["im","nach","ins"],"answer":2,"why":{"de":"Wohin: in das = ins.","en":"Where to: in das = ins.","fa":"به کجا: in das = ins."}},
+{"type":"type","q":"Wir wohnen ___ Hamburg.","answers":["in"],"tr":{"de":"Wir wohnen in Hamburg.","en":"We live in Hamburg.","fa":"ما در هامبورگ زندگی می‌کنیم."}},
+{"type":"type","q":"Ich bin ___ Kino. (in + dem)","answers":["im"],"tr":{"de":"Ich bin im Kino.","en":"I am at the cinema.","fa":"من در سینما هستم."}},
+{"type":"order","parts":["Ich","komme","aus","Teheran"],"tr":{"de":"Ich komme aus Teheran.","en":"I am from Tehran.","fa":"من اهل تهرانم."}},
+{"type":"order","parts":["Wohin","gehst","du","heute"],"tr":{"de":"Wohin gehst du heute?","en":"Where are you going today?","fa":"امروز کجا می‌روی؟"}}
+]}

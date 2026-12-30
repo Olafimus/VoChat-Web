@@ -1,3 +1,4 @@
+import { msg } from "@vochat/shared";
 import { prefs } from "./prefs";
 
 export type Theme = "system" | "light" | "dark";
@@ -26,14 +27,14 @@ export function setTheme(theme: Theme): void {
 
 /** Vorgefertigte Hauptfarben. Die erste ist der Standard (ohne gespeicherten Wert). */
 export const ACCENT_PRESETS = [
-  { name: "Violett", color: "#5b3df5" },
-  { name: "Ozean", color: "#1d6fe0" },
-  { name: "Petrol", color: "#0f8a8a" },
-  { name: "Smaragd", color: "#16924f" },
-  { name: "Bernstein", color: "#d4790b" },
-  { name: "Koralle", color: "#e5484d" },
-  { name: "Rose", color: "#d6338a" },
-  { name: "Graphit", color: "#5c5f66" },
+  { name: msg("Violett"), color: "#5b3df5" },
+  { name: msg("Ozean"), color: "#1d6fe0" },
+  { name: msg("Petrol"), color: "#0f8a8a" },
+  { name: msg("Smaragd"), color: "#16924f" },
+  { name: msg("Bernstein"), color: "#d4790b" },
+  { name: msg("Koralle"), color: "#e5484d" },
+  { name: msg("Rose"), color: "#d6338a" },
+  { name: msg("Graphit"), color: "#5c5f66" },
 ] as const;
 
 export const DEFAULT_ACCENT = ACCENT_PRESETS[0].color;

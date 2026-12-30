@@ -3,6 +3,7 @@ import { CEFR_LEVELS, LANG_CODES } from "./languages.js";
 import { lemmaKey } from "./keys.js";
 import { goalSchema } from "./goals.js";
 import { glyphSchema } from "./glyphs.js";
+import { formProgressSchema } from "./forms.js";
 
 export const langSchema = z.enum(LANG_CODES as [string, ...string[]]);
 export const cefrSchema = z.enum(CEFR_LEVELS);
@@ -50,6 +51,8 @@ export const cardSchema = z.object({
   pinned: z.boolean().default(false),
   /** Fortschritt zurückgesetzt: Antworten davor zählen für das Gedächtnismodell nicht mehr. */
   resetAt: timestamp.nullable().default(null),
+  /** Wann das Wort im Kennenlern-Modus einmal selbst geschrieben wurde; zählt nicht als Lernantwort. */
+  introducedAt: timestamp.nullable().default(null),
   /** Häufigkeitsrang aus dem Wörterbuch (kleiner = wichtiger). */
   rank: z.number().int().positive().nullable().default(null),
   /**
@@ -111,6 +114,8 @@ export type Review = z.infer<typeof reviewSchema>;
 
 export const MEDIA_TYPES = ["topic", "book", "song", "film", "series", "other"] as const;
 
+const localTextSchema = z.object({ de: z.string().max(2000), en: z.string().max(2000).optional(), fa: z.string().max(2000).optional() });
+
 /** Lernpfad oder Medien-Wortschatz (Buch, Lied, Film …). Kann öffentlich geteilt werden. */
 export const collectionSchema = z.object({
   id: z.string().min(8).max(64),
@@ -118,12 +123,18 @@ export const collectionSchema = z.object({
   mediaType: z.enum(MEDIA_TYPES).nullable(),
   title: z.string().min(1).max(160),
   description: z.string().max(2000),
+  /** VoChat-Sammlungen: Titel und Beschreibung in allen Sprachen, Gruppe (`COLLECTION_GROUPS`). */
+  titleText: localTextSchema.optional(),
+  descriptionText: localTextSchema.optional(),
+  group: z.string().max(40).optional(),
   lang: langSchema,
   level: cefrSchema.nullable(),
   visibility: z.enum(["private", "public"]),
   ownerName: z.string().max(100),
   /** Sprache der Bedeutungen in `items` (sofern nicht je Wort angegeben); null = unbekannt (ältere Sammlungen). */
   glossLang: langSchema.nullable().default(null),
+  /** Übergeordnete Sammlung, z. B. das Buch zu einer Seite; null = ganz oben. */
+  parentId: z.string().min(8).max(64).nullable().default(null),
   items: z
     .array(
       z.object({
@@ -135,6 +146,8 @@ export const collectionSchema = z.object({
         glossLang: langSchema.nullable().default(null),
         pronunciation: z.string().max(200).nullable().default(null),
         cefr: cefrSchema.nullable(),
+        /** Kuratierte Bedeutungen je Sprache (VoChat-Sammlungen). */
+        glosses: z.partialRecord(z.enum(["de", "en", "fa", "ja"]), z.string().max(500)).optional(),
       }),
     )
     .max(3000),
@@ -179,7 +192,7 @@ export type Note = z.infer<typeof noteSchema>;
 /** Schlüssel eines Wortes für Verweise und Abgleich: gleiche Sprache und gleiche normalisierte Schreibung. */
 export const wordRefKey = (lang: string, lemma: string): string => `${lang}:${lemmaKey(lemma)}`;
 
-export const SYNC_ENTITIES = ["cards", "messages", "reviews", "collections", "notes", "goals", "glyphs"] as const;
+export const SYNC_ENTITIES = ["cards", "messages", "reviews", "collections", "notes", "goals", "glyphs", "forms", "practice"] as const;
 export { goalSchema, glyphSchema };
 export type SyncEntity = (typeof SYNC_ENTITIES)[number];
 

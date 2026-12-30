@@ -1,0 +1,6 @@
+/* Auswahlzeilen (Art, Gruppe, Stufe): einzeilig, seitlich scrollbar. */
+.chip-scroll { display: flex; gap: 0.35rem; min-width: 0; overflow-x: auto; padding-block: 2px; scrollbar-width: thin; }
+.chip-scroll > .chip { flex: none; min-height: 40px; white-space: nowrap; display: inline-flex; align-items: center; gap: 0.35rem; }
+.collection-title { min-width: 0; overflow-wrap: anywhere; }
+.collection-meta { margin-block-start: 0.25rem; min-height: 1.6rem; }
+.level-tags { display: inline-flex; flex-wrap: wrap; gap: 0.25rem; }

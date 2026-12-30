@@ -1,0 +1,28 @@
+{"id":"imperfekt","topic":"tense",
+"title":{"de":"Imperfekt: früher, immer, gerade","en":"Imperfect: used to, was doing"},
+"summary":{"de":"Du erzählst von Gewohnheiten und von laufenden Handlungen in der Vergangenheit.","en":"You talk about past habits and ongoing actions."},
+"blocks":[
+{"type":"text","text":{"de":"Das Imperfekt ist **می‌** + **Vergangenheitsstamm** + Endung. Es sagt, was **regelmäßig** geschah oder **gerade lief**, als etwas anderes passierte.","en":"The imperfect is **می‌** + **past stem** + ending. It says what happened **regularly** or was **in progress** when something else happened."}},
+{"type":"table","head":[{"de":"Person","en":"Person"},{"de":"einfache Vergangenheit","en":"Simple past"},{"de":"Imperfekt","en":"Imperfect"},{"de":"Umschrift","en":"Romanization"}],"rows":[["من","رفتم","می‌رفتم","miraftam"],["تو","رفتی","می‌رفتی","mirafti"],["او","رفت","می‌رفت","miraft"],["ما","رفتیم","می‌رفتیم","miraftim"],["شما","رفتید","می‌رفتید","miraftid"],["آنها","رفتند","می‌رفتند","miraftand"]]},
+{"type":"text","text":{"de":"**بودن** und **داشتن** haben normalerweise **kein می‌**: بودم, داشتم. Verneinung: نمی‌رفتم.","en":"**بودن** and **داشتن** normally take **no می‌**: بودم, داشتم. Negation: نمی‌رفتم."}},
+{"type":"examples","items":[
+{"text":"بچه که بودم، هر روز **بازی می‌کردم**.","reading":"bačče ke budam, har ruz bāzi mikardam","de":"Als Kind habe ich jeden Tag gespielt.","en":"As a child I used to play every day."},
+{"text":"وقتی زنگ زدی، من **می‌خوابیدم**.","reading":"vaqti zang zadi, man mixābidam","de":"Als du anriefst, schlief ich gerade.","en":"When you called, I was sleeping."},
+{"text":"او قبلاً در شیراز **زندگی می‌کرد**.","reading":"u qablan dar širāz zendegi mikard","de":"Sie wohnte früher in Schiras.","en":"She used to live in Shiraz."},
+{"text":"ما هر تابستان به شمال **می‌رفتیم**.","reading":"mā har tābestān be šomāl miraftim","de":"Jeden Sommer fuhren wir in den Norden.","en":"Every summer we used to go north."},
+{"text":"من **نمی‌دانستم**.","reading":"man nemidānestam","de":"Ich wusste es nicht.","en":"I didn't know."}]},
+{"type":"tip","text":{"de":"Einmal geschehen: دیروز رفتم. Immer wieder: هر روز می‌رفتم. Signalwörter: همیشه (immer), هر روز, وقتی که.","en":"Once: دیروز رفتم. Repeatedly: هر روز می‌رفتم. Signal words: همیشه (always), هر روز, وقتی که."}}
+],
+"exercises":[
+{"type":"choice","q":"بچه که بودم، هر روز فوتبال ___.","options":["بازی کردم","بازی می‌کردم","بازی می‌کنم","بازی کنم"],"answer":1,"tr":{"de":"Als Kind habe ich jeden Tag Fußball gespielt.","en":"As a child I used to play football every day."},"why":{"de":"Gewohnheit in der Vergangenheit.","en":"A past habit."}},
+{"type":"choice","q":"دیروز یک بار به بازار ___.","options":["می‌رفتم","می‌روم","رفتم","بروم"],"answer":2,"tr":{"de":"Gestern bin ich einmal zum Basar gegangen.","en":"Yesterday I went to the bazaar once."}},
+{"type":"choice","q":"وقتی تو آمدی، من کتاب ___.","options":["خواهم خواند","می‌خوانم","بخوانم","می‌خواندم"],"answer":3,"tr":{"de":"Als du kamst, las ich gerade ein Buch.","en":"When you came, I was reading a book."}},
+{"type":"choice","q":"او در آن زمان ماشین ___.","options":["داشتم","می‌داشت","داشت","می‌دارد"],"answer":2,"tr":{"de":"Damals hatte er ein Auto.","en":"At that time he had a car."},"why":{"de":"داشتن bekommt kein می‌.","en":"داشتن takes no می‌."}},
+{"type":"choice","q":"ما همیشه با هم شام ___.","options":["خوردیم","می‌خوردیم","می‌خوردم","خورده"],"answer":1,"tr":{"de":"Wir aßen immer zusammen zu Abend.","en":"We always had dinner together."}},
+{"type":"choice","q":"من دیروز خیلی خسته ___.","options":["بودم","می‌باشم","می‌بودم","هستم"],"answer":0,"tr":{"de":"Gestern war ich sehr müde.","en":"Yesterday I was very tired."}},
+{"type":"choice","q":"او فارسی را خوب ___.","options":["نفهمیده","نمی‌فهمید","نفهمید","نمی‌فهمد"],"answer":1,"tr":{"de":"Er verstand Persisch damals nicht gut.","en":"Back then he did not understand Persian well."}},
+{"type":"type","q":"من هر روز ساعت شش ___. (بیدار شدن)","answers":["بیدار می‌شدم","بیدار میشدم","بیدار می شدم"],"tr":{"de":"Früher stand ich jeden Tag um sechs auf. (wachte auf)","en":"I used to wake up at six every day."}},
+{"type":"type","q":"آنها در تهران زندگی ___. (کردن)","answers":["می‌کردند","میکردند","می کردند"],"tr":{"de":"Sie lebten früher in Teheran.","en":"They used to live in Tehran."}},
+{"type":"order","parts":["ما","هر","تابستان","به","شمال","می‌رفتیم"],"also":[[1,2,0,3,4,5]],"tr":{"de":"Jeden Sommer fuhren wir in den Norden.","en":"Every summer we used to go north."}},
+{"type":"order","parts":["من","آن","را","نمی‌دانستم"],"tr":{"de":"Ich wusste das nicht.","en":"I didn't know that."}}
+]}

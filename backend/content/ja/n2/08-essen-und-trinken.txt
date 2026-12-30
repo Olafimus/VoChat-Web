@@ -1,0 +1,48 @@
+title: Essen, Trinken und Gäste | Food, drink and guests | خوردن، نوشیدن و مهمانی
+description: Du kannst über Speisen, Geschirr und Einladungen sprechen. | You can talk about dishes, tableware and invitations. | شما می‌توانید درباره‌ی غذاها، ظرف‌ها و مهمانی حرف بزنید.
+== sentences
+昼はランチのうどんか蕎麦を食べます。 | Mittags esse ich Udon oder Soba als Mittagsmenü. | At noon I have udon or soba for lunch.
+客間でお客さんに御馳走を出します。 | Ich serviere den Gästen im Empfangszimmer ein Festessen. | I serve the guests a feast in the guest room.
+送別の宴会は駅前の酒場で開きます。 | Die Abschiedsfeier findet in der Kneipe am Bahnhof statt. | The farewell party will be at the pub by the station.
+子どもがお茶をこぼして、箸を落としました。 | Das Kind hat Tee verschüttet und die Stäbchen fallen lassen. | The child spilled tea and dropped the chopsticks.
+おやつに果実やガムを持参しました。 | Als Snack habe ich Früchte und Kaugummi mitgebracht. | I brought fruit and gum as a snack.
+丼と茶碗は瀬戸物です。 | Die große Schale und die Reisschale sind aus Keramik. | The large bowl and the rice bowl are china.
+== words
+うどん | うどん | noun | Udon-Nudeln | udon noodles | اودون (رشته‌ی ژاپنی) | 寒い日はうどんがおいしいです。 | An kalten Tagen schmecken Udon gut. | Udon tastes good on cold days.
+食器 | しょっき | noun | Geschirr | tableware | ظرف غذا | 食事の後で食器を洗います。 | Nach dem Essen spüle ich das Geschirr. | After the meal I wash the dishes.
+酔っ払い | よっぱらい | noun | Betrunkener | drunk person | آدم مست | 駅に酔っ払いがいました。 | Am Bahnhof war ein Betrunkener. | There was a drunk at the station.
+おかず | おかず | noun | Beilage zum Reis | side dish | خورش کنار برنج | 今晩のおかずは魚です。 | Als Beilage gibt es heute Abend Fisch. | Tonight's side dish is fish.
+すっぱい | すっぱい | adj | sauer | sour | ترش | このみかんはすっぱいです。 | Diese Mandarine ist sauer. | This mandarin is sour.
+缶詰 | かんづめ | noun | Konserve | canned food | کنسرو | 魚の缶詰を開けます。 | Ich öffne eine Fischkonserve. | I open a can of fish.
+茶碗 | ちゃわん | noun | Reisschale, Teeschale | rice bowl, tea bowl | کاسه‌ی برنج، پیاله | 茶碗にご飯を入れます。 | Ich fülle Reis in die Schale. | I put rice in the bowl.
+お代わり | おかわり | noun | Nachschlag | second helping | یک پرس دیگر | ご飯のお代わりをください。 | Bitte noch einmal Reis. | Another bowl of rice, please.
+宴会 | えんかい | noun | Festessen, Gelage | banquet, party | ضیافت | 会社の宴会は金曜日です。 | Die Firmenfeier ist am Freitag. | The company party is on Friday.
+刺身 | さしみ | noun | Sashimi | sashimi | ساشیمی (ماهی خام) | 新しい魚の刺身はおいしいです。 | Sashimi aus frischem Fisch ist köstlich. | Sashimi of fresh fish is delicious.
+こぼす | こぼす | verb | verschütten | to spill | ریختن (از دست) | 服にコーヒーをこぼしました。 | Ich habe Kaffee auf meine Kleidung geschüttet. | I spilled coffee on my clothes.
+蕎麦 | そば | noun | Soba-Nudeln | buckwheat noodles | سوبا (رشته‌ی گندم سیاه) | 年の終わりに蕎麦を食べます。 | Zum Jahresende essen wir Soba. | We eat soba at the end of the year.
+匙 | さじ | noun | Löffel | spoon | قاشق | 匙で砂糖を一杯入れます。 | Ich gebe einen Löffel Zucker hinein. | I add one spoonful of sugar.
+メニュー | メニュー | noun | Speisekarte | menu | منو | メニューを見せてください。 | Zeigen Sie mir bitte die Speisekarte. | Please show me the menu.
+湯飲み | ゆのみ | noun | Teebecher | teacup | استکان چای | 湯飲みにお茶を入れます。 | Ich schenke Tee in den Becher. | I pour tea into the cup.
+塩辛い | しおからい | adj | salzig | salty | شور | このスープは少し塩辛いです。 | Diese Suppe ist etwas salzig. | This soup is a bit salty.
+衣食住 | いしょくじゅう | noun | Kleidung, Nahrung und Wohnung | food, clothing and shelter | خوراک و پوشاک و مسکن | 衣食住は生活の基本です。 | Kleidung, Essen und Wohnen sind die Grundlage des Lebens. | Food, clothing and shelter are the basics of life.
+餅 | もち | noun | Reiskuchen | rice cake | کیک برنجی | 正月には餅を食べます。 | Zu Neujahr isst man Reiskuchen. | We eat rice cakes at New Year.
+瓶詰 | びんづめ | noun | Eingemachtes im Glas | bottled food | خوراک شیشه‌ای | 果物の瓶詰をもらいました。 | Ich habe ein Glas eingemachtes Obst bekommen. | I received a jar of preserved fruit.
+しゃぶる | しゃぶる | verb | lutschen | to suck on | مکیدن | 赤ちゃんが指をしゃぶっています。 | Das Baby lutscht am Finger. | The baby is sucking its finger.
+客間 | きゃくま | noun | Gästezimmer, Empfangszimmer | guest room, drawing room | اتاق پذیرایی | お客さんを客間に案内します。 | Ich führe den Gast ins Empfangszimmer. | I show the guest to the drawing room.
+碗 | わん | noun | Schale (Porzellan) | china bowl | کاسه‌ی چینی | 白い碗にスープを入れます。 | Ich fülle die Suppe in eine weiße Schale. | I pour the soup into a white bowl.
+ランチ | ランチ | noun | Mittagessen, Mittagsmenü | lunch | ناهار | 友達とランチに行きます。 | Ich gehe mit einer Freundin zum Mittagessen. | I am going to lunch with a friend.
+注す | さす | verb | nachgießen, hineingeben | to pour in, to add (liquid) | ریختن، اضافه کردن (مایع) | お茶に水を注します。 | Ich gieße etwas Wasser in den Tee. | I add some water to the tea.
+果実 | かじつ | noun | Frucht | fruit | میوه | 秋には果実が赤くなります。 | Im Herbst werden die Früchte rot. | In autumn the fruit turns red.
+丼 | どんぶり | noun | große Schale | large bowl | کاسه‌ی بزرگ | 丼にうどんを入れます。 | Ich gebe die Udon in die große Schale. | I put the udon in a large bowl.
+かじる | かじる | verb | knabbern, abbeißen | to gnaw, to nibble | گاز زدن | りんごを丸ごとかじります。 | Ich beiße in den ganzen Apfel. | I bite into the whole apple.
+送別 | そうべつ | noun | Verabschiedung | farewell | بدرقه، خداحافظی | 先生の送別の会をします。 | Wir geben eine Abschiedsfeier für den Lehrer. | We will hold a farewell party for the teacher.
+御馳走 | ごちそう | noun | Festessen, Einladung zum Essen | feast, treat | غذای مفصل، مهمان کردن | 昨日は御馳走になりました。 | Danke, dass ich gestern bei Ihnen essen durfte. | Thank you for treating me yesterday.
+ガム | ガム | noun | Kaugummi | chewing gum | آدامس | 運転中はガムをかみます。 | Beim Fahren kaue ich Kaugummi. | I chew gum while driving.
+椀 | わん | noun | Holzschale (Suppe) | wooden soup bowl | کاسه‌ی چوبی | 椀にみそ汁を入れます。 | Ich fülle Misosuppe in die Holzschale. | I ladle miso soup into the bowl.
+酌む | くむ | verb | einschenken, zusammen trinken | to pour (sake), to share a drink | پیاله‌ریختن و با هم نوشیدن | 古い友達と酒を酌みます。 | Ich trinke mit einem alten Freund Sake. | I share sake with an old friend.
+持参 | じさん | noun | Mitbringen | bringing along | همراه آوردن | 弁当は各自で持参してください。 | Bringen Sie bitte selbst ein Lunchpaket mit. | Please bring your own lunch.
+おやつ | おやつ | noun | Zwischenmahlzeit, Snack | snack | عصرانه | 三時のおやつを食べます。 | Um drei esse ich meinen Snack. | I have my three o'clock snack.
+瀬戸物 | せともの | noun | Keramikgeschirr | china, pottery | ظرف سفالی و چینی | 瀬戸物は落とすと割れます。 | Keramik zerbricht, wenn sie herunterfällt. | China breaks if you drop it.
+酒場 | さかば | noun | Kneipe | bar, pub | میخانه | その酒場は夜おそくまで開いています。 | Die Kneipe hat bis spät in die Nacht offen. | That pub is open late into the night.
+こぼれる | こぼれる | verb | überlaufen, verschüttet werden | to spill over | سرریز شدن، ریختن | コップから水がこぼれました。 | Wasser ist aus dem Glas geschwappt. | Water spilled from the glass.
+箸 | はし | noun | Essstäbchen | chopsticks | چوب غذاخوری | 箸の使い方が上手ですね。 | Sie können gut mit Stäbchen umgehen. | You use chopsticks well.

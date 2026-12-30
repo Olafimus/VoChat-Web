@@ -7,6 +7,8 @@
       "title": "ちょうちょう (Schmetterling)",
       "mediaType": "song",
       "description": "Gemeinfreies Kinderlied. Wörter aus dem Lied, mit Bedeutung.",
+      "group": "lieder",
+      "descriptionText": {"en":"A public-domain children's song. Words from the song, with meanings.","fa":"ترانهٔ کودکانه با مالکیت عمومی. واژه‌های ترانه همراه با معنی."},
       "level": "A1",
       "items": [
         {
@@ -48,6 +50,8 @@
       "title": "さくら さくら (Kirschblüte)",
       "mediaType": "song",
       "description": "Gemeinfreies traditionelles Lied über Kirschblüten. Wörter aus dem Lied, mit Bedeutung.",
+      "group": "lieder",
+      "descriptionText": {"en":"A public-domain traditional song about cherry blossoms. Words from the song, with meanings.","fa":"ترانهٔ سنتی با مالکیت عمومی دربارهٔ شکوفه‌های گیلاس. واژه‌های ترانه همراه با معنی."},
       "level": "A2",
       "items": [
         {
@@ -97,6 +101,8 @@
       "title": "secret base ~君がくれたもの~ (ZONE)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von ZONE (2001): nur die vorkommenden Wörter in Grundform, alphabetisch sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by ZONE (2001): only the words that occur, in their base form, in alphabetical order, without lyrics.","fa":"واژگان ترانهٔ ZONE (2001): فقط واژه‌های به‌کاررفته در شکل پایه، به ترتیب الفبا، بدون متن ترانه."},
       "level": "A2",
       "items": [
         {
@@ -556,6 +562,8 @@
       "title": "すずめ (RADWIMPS)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von RADWIMPS (Suzume): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by RADWIMPS (Suzume): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ RADWIMPS (Suzume): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B1",
       "items": [
         {
@@ -875,6 +883,8 @@
       "title": "猫 (DISH//)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von DISH// (Cover von Aimyon): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by DISH// (Cover von Aimyon): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ DISH// (Cover von Aimyon): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "A2",
       "items": [
         {
@@ -1384,6 +1394,8 @@
       "title": "言って。 (ヨルシカ)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von ヨルシカ (Say It): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by ヨルシカ (Say It): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ ヨルシカ (Say It): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B1",
       "items": [
         {
@@ -1723,6 +1735,8 @@
       "title": "ミカヅキ (さユり)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von さユり (Opening von 乱歩奇譚 Game of Laplace): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by さユり (opening of 乱歩奇譚 Game of Laplace): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ さユり (تیتراژ آغازین 乱歩奇譚 Game of Laplace): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B1",
       "items": [
         {
@@ -2127,6 +2141,8 @@
       "title": "Lemon (米津玄師)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von 米津玄師 (Lemon, 2018): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by 米津玄師 (Lemon, 2018): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ 米津玄師 (Lemon، 2018): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B1",
       "items": [
         {
@@ -2566,6 +2582,8 @@
       "title": "打上花火 (DAOKO × 米津玄師)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von DAOKO × 米津玄師 (2017): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by DAOKO × 米津玄師 (2017): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ DAOKO × 米津玄師 (2017): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B1",
       "items": [
         {
@@ -2955,6 +2973,8 @@
       "title": "かかってこいよ (NakamuraEmi)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von NakamuraEmi (2018, Ending von メガロボクス): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by NakamuraEmi (2018, ending of メガロボクス): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ NakamuraEmi (2018، تیتراژ پایانی メガロボクス): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B2",
       "items": [
         {
@@ -3379,6 +3399,8 @@
       "title": "前前前世 (RADWIMPS)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von RADWIMPS (2016, 「君の名は。」): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by RADWIMPS (2016, 「君の名は。」): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ RADWIMPS (2016، 「君の名は。」): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B1",
       "items": [
         {
@@ -3938,6 +3960,8 @@
       "title": "アイドル (YOASOBI)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von YOASOBI (2023, Opening von 【推しの子】): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by YOASOBI (2023, opening of 【推しの子】): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ YOASOBI (2023، تیتراژ آغازین 【推しの子】): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B2",
       "items": [
         {
@@ -4532,6 +4556,8 @@
       "title": "光るなら (Goose house)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von Goose house (2014, Opening von 四月は君の嘘): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by Goose house (2014, opening of 四月は君の嘘): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ Goose house (2014، تیتراژ آغازین 四月は君の嘘): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B1",
       "items": [
         {
@@ -4976,6 +5002,8 @@
       "title": "オトノケ (Creepy Nuts)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von Creepy Nuts (2024, Opening von ダンダダン): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by Creepy Nuts (2024, opening of ダンダダン): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ Creepy Nuts (2024، تیتراژ آغازین ダンダダン): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B2",
       "items": [
         {
@@ -5535,6 +5563,8 @@
       "title": "Bling-Bang-Bang-Born (Creepy Nuts)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von Creepy Nuts (2024, Opening von マッシュル): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by Creepy Nuts (2024, opening of マッシュル): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ Creepy Nuts (2024، تیتراژ آغازین マッシュル): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B2",
       "items": [
         {
@@ -6134,6 +6164,8 @@
       "title": "秋が少し顔を出す午後 / Autumn Glow (YUI)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von YUI (2025): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by YUI (2025): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ YUI (2025): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "A2",
       "items": [
         {
@@ -6358,6 +6390,8 @@
       "title": "again (YUI)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von YUI (2009, Opening von 鋼の錬金術師 FULLMETAL ALCHEMIST): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by YUI (2009, opening of 鋼の錬金術師 FULLMETAL ALCHEMIST): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ YUI (2009، تیتراژ آغازین 鋼の錬金術師 FULLMETAL ALCHEMIST): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B1",
       "items": [
         {
@@ -6952,6 +6986,8 @@
       "title": "紅蓮華 (LiSA)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von LiSA (2019, Opening von 鬼滅の刃): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by LiSA (2019, opening of 鬼滅の刃): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ LiSA (2019، تیتراژ آغازین 鬼滅の刃): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B2",
       "items": [
         {
@@ -7416,6 +7452,8 @@
       "title": "炎 (LiSA)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von LiSA (2020, 劇場版「鬼滅の刃」無限列車編): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by LiSA (2020, 劇場版「鬼滅の刃」無限列車編): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ LiSA (2020، 劇場版「鬼滅の刃」無限列車編): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B1",
       "items": [
         {
@@ -7850,6 +7888,8 @@
       "title": "crossing field (LiSA)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von LiSA (2012, Opening von ソードアート・オンライン): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by LiSA (2012, opening of ソードアート・オンライン): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ LiSA (2012، تیتراژ آغازین ソードアート・オンライン): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B1",
       "items": [
         {
@@ -8284,6 +8324,8 @@
       "title": "心臓を捧げよ！ (Linked Horizon)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von Linked Horizon (2017, Opening von 進撃の巨人 Season 2): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by Linked Horizon (2017, opening of 進撃の巨人 Season 2): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ Linked Horizon (2017، تیتراژ آغازین 進撃の巨人 Season 2): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "C1",
       "items": [
         {
@@ -8863,6 +8905,8 @@
       "title": "Anytime Anywhere (milet)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von milet (2023, Ending von 葬送のフリーレン): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by milet (2023, ending of 葬送のフリーレン): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ milet (2023، تیتراژ پایانی 葬送のフリーレン): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B1",
       "items": [
         {
@@ -9227,6 +9271,8 @@
       "title": "inside you (milet)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von milet (2019, Opening von スキャンダル専門弁護士 QUEEN): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by milet (2019, opening of スキャンダル専門弁護士 QUEEN): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ milet (2019، تیتراژ آغازین スキャンダル専門弁護士 QUEEN): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B1",
       "items": [
         {
@@ -9511,6 +9557,8 @@
       "title": "絆ノ奇跡 (MAN WITH A MISSION × milet)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von MAN WITH A MISSION × milet (2023, Opening von 鬼滅の刃 刀鍛冶の里編): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by MAN WITH A MISSION × milet (2023, opening of 鬼滅の刃 刀鍛冶の里編): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ MAN WITH A MISSION × milet (2023، تیتراژ آغازین 鬼滅の刃 刀鍛冶の里編): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B2",
       "items": [
         {
@@ -9955,6 +10003,8 @@
       "title": "コイコガレ (milet × MAN WITH A MISSION)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von milet × MAN WITH A MISSION (2023, Ending von 鬼滅の刃 刀鍛冶の里編): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by milet × MAN WITH A MISSION (2023, ending of 鬼滅の刃 刀鍛冶の里編): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ milet × MAN WITH A MISSION (2023، تیتراژ پایانی 鬼滅の刃 刀鍛冶の里編): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B2",
       "items": [
         {
@@ -10354,6 +10404,8 @@
       "title": "小さきものたち (MAN WITH A MISSION)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von MAN WITH A MISSION (2021, NHK みんなのうた): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by MAN WITH A MISSION (2021, NHK みんなのうた): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ MAN WITH A MISSION (2021، NHK みんなのうた): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B1",
       "items": [
         {
@@ -10808,6 +10860,8 @@
       "title": "ないものねだり (KANA-BOON)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von KANA-BOON (2013, auch als Zusammenarbeit mit ネクライトーキー bekannt): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by KANA-BOON (2013, also known as a collaboration with ネクライトーキー): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ KANA-BOON (2013، که همکاری با آن نیز شناخته می‌شود: ネクライトーキー): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "A2",
       "items": [
         {
@@ -11037,6 +11091,8 @@
       "title": "明け星 (LiSA)",
       "mediaType": "song",
       "description": "Wortschatz aus dem Lied von LiSA (2021, Opening von 鬼滅の刃 無限列車編): nur die vorkommenden Wörter in Grundform, nach Lesung sortiert, ohne Liedtext.",
+      "group": "lieder",
+      "descriptionText": {"en":"Vocabulary from the song by LiSA (2021, opening of 鬼滅の刃 無限列車編): only the words that occur, in their base form, sorted by reading, without lyrics.","fa":"واژگان ترانهٔ LiSA (2021، تیتراژ آغازین 鬼滅の刃 無限列車編): فقط واژه‌های به‌کاررفته در شکل پایه، مرتب بر اساس تلفظ، بدون متن ترانه."},
       "level": "B2",
       "items": [
         {

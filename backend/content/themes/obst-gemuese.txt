@@ -1,0 +1,42 @@
+group: essen
+title: Obst und Gemüse | Fruit and vegetables | میوه و سبزیجات
+description: Sorten, Reifegrad und was man damit in der Küche macht. | Varieties, ripeness and what you do with them in the kitchen. | انواع میوه و سبزی، میزان رسیدگی و کارهایی که با آن‌ها می‌کنیم.
+langs: de, en, ja
+== words
+Apfel | m | A1 | apple | A1 | سیب | sib | A1 | りんご | りんご | N5
+Birne | f | A2 | pear | B1 | گلابی | golābi | A2 | 梨 | なし | N2
+Banane | f | A1 | banana | A1 | موز | mowz | A1 | バナナ | バナナ | N5
+Orange | f | A1 | orange | A1 | پرتقال | porteqāl | A1 | オレンジ | オレンジ | N4
+Zitrone | f | A2 | lemon | A2 | لیمو ترش | limu torš | A2 | レモン | レモン | N4
+Erdbeere | f | A2 | strawberry | A2 | توت‌فرنگی | tutfarangi | A2 | いちご | いちご | N3
+Kirsche | f | B1 | cherry | B1 | گیلاس | gilās | A2 | さくらんぼ | さくらんぼ | N2
+Traube | f | B1 | grape | B1 | انگور | angur | A2 | ぶどう | ぶどう | N3
+Pfirsich | m | B1 | peach | B1 | هلو | holu | A2 | 桃 | もも | N2
+Aprikose | f | B2 | apricot | B2 | زردآلو | zardālu | B1 | あんず | あんず | N1
+Pflaume | f | B2 | plum | B2 | آلو | ālu | B1 | プラム | プラム | N1
+Wassermelone | f | B1 | watermelon | B1 | هندوانه | hendavāne | A2 | すいか | すいか | N3
+Granatapfel | m | C1 | pomegranate | C1 | انار | anār | A2 | ざくろ | ざくろ | N1
+Quitte | f | C2 | quince | C2 | به | beh | B2 | かりん | かりん | N1
+Feige | f | C1 | fig | C1 | انجیر | anjir | B1 | いちじく | いちじく | N1
+Tomate | f | A1 | tomato | A1 | گوجه‌فرنگی | gojefarangi | A1 | トマト | トマト | N5
+Gurke | f | A2 | cucumber | A2 | خیار | xiyār | A2 | きゅうり | きゅうり | N3
+Kartoffel | f | A1 | potato | A1 | سیب‌زمینی | sibzamini | A1 | じゃがいも | じゃがいも | N3
+Zwiebel | f | A2 | onion | A2 | پیاز | piyāz | A2 | 玉ねぎ | たまねぎ | N3
+Knoblauch | m | B1 | garlic | B1 | سیر | sir | B1 | にんにく | にんにく | N2
+Karotte | f | A2 | carrot | A2 | هویج | havij | A2 | にんじん | にんじん | N4
+Paprika | f | B1 | bell pepper | B1 | فلفل دلمه‌ای | felfel-e dolme'i | B1 | ピーマン | ピーマン | N3
+Aubergine | f | B1 | aubergine | B2 | بادمجان | bādemjān | A2 | なす | なす | N2
+Zucchini | f | B2 | courgette | B2 | کدو سبز | kadu sabz | B1 | ズッキーニ | ズッキーニ | N1
+Spinat | m | B1 | spinach | B2 | اسفناج | esfenāj | B1 | ほうれん草 | ほうれんそう | N2
+Brokkoli | m | B1 | broccoli | B1 | کلم بروکلی | kalam-e brokoli | B1 | ブロッコリー | ブロッコリー | N2
+Kohl | m | B2 | cabbage | B1 | کلم | kalam | B1 | キャベツ | キャベツ | N3
+Pilz | m | B1 | mushroom | B1 | قارچ | qārč | B1 | きのこ | きのこ | N2
+Obst | n | A1 | fruit | A1 | میوه | mive | A1 | 果物 | くだもの | N4
+Gemüse | n | A1 | vegetables | A1 | سبزیجات | sabzijāt | A2 | 野菜 | やさい | N5
+Kern | m | B2 | stone | C1 | هسته | haste | B2 | 種 | たね | N3
+Schale | f | B2 | peel | B2 | پوست | pust | A2 | 皮 | かわ | N3
+reif | adj | B2 | ripe | B2 | رسیده | reside | B1 | 熟した | じゅくした | N1
+unreif | adj | C1 | unripe | B2 | نارس | nāras | B2 | 熟していない | じゅくしていない | N1
+faulen | verb | C1 | rot | B2 | گندیدن | gandidan | C1 | 腐る | くさる | N2
+entkernen | verb | C2 | pit | C2 | هسته گرفتن | haste gereftan | C1 | 種を取る | たねをとる | N3
+auspressen | verb | C1 | squeeze | B2 | آب میوه گرفتن | āb-e mive gereftan | B1 | 果汁を搾る | かじゅうをしぼる | N1

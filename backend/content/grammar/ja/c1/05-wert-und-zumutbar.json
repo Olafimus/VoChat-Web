@@ -1,0 +1,28 @@
+{"id":"wert-und-zumutbar","topic":"form",
+"title":{"de":"Wert oder unerträglich: ～に堪えない, ～に足る, ～に値する","en":"Worthy or unbearable: ～に堪えない, ～に足る, ～に値する"},
+"summary":{"de":"Du kannst bewerten, ob etwas Lob, Vertrauen oder Beachtung verdient oder kaum auszuhalten ist.","en":"You can judge whether something deserves praise, trust or attention, or is hard to bear."},
+"blocks":[
+{"type":"text","text":{"de":"**～に堪えない** hat zwei Bedeutungen. Nach Verben wie 見る, 聞く, 読む heißt es „so schlimm, dass man es nicht … kann“. Nach Gefühlsnomen wie 感謝 oder 喜び betont es das Gefühl sehr förmlich: „ich bin zutiefst …“.","en":"**～に堪えない** has two meanings. After verbs like 見る, 聞く, 読む it means 'too awful to …'. After nouns of feeling like 感謝 or 喜び it emphasises the feeling very formally: 'I am deeply …'."}},
+{"type":"text","text":{"de":"**～に足る** heißt „genügt, um … zu verdienen“. **～に値する** heißt „ist … wert“. Das Gegenteil ist **～に足りない** (nicht der Rede wert) und **～に値しない**.","en":"**～に足る** means 'sufficient to deserve'. **～に値する** means 'is worth'. The opposites are **～に足りない** (not worth mentioning) and **～に値しない**."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Anschluss","en":"Attaches to"},{"de":"Beispiel","en":"Example"}],"rows":[
+["～に堪えない",{"de":"見る, 聞く, 読む / Gefühlsnomen","en":"見る, 聞く, 読む / noun of feeling"},"聞くに堪えない"],
+["～に足る",{"de":"Verb (Wörterbuchform) oder する-Nomen","en":"dictionary form or する-noun"},"信頼するに足る"],
+["～に値する",{"de":"Nomen oder Wörterbuchform","en":"noun or dictionary form"},"称賛に値する"]]},
+{"type":"examples","items":[
+{"text":"その映像は見る**に堪えない**ものだった。","reading":"そのえいぞうはみるにたえないものだった。","de":"Die Aufnahmen waren kaum mit anzusehen.","en":"The footage was unbearable to watch."},
+{"text":"ご支援をいただき、感謝**に堪えません**。","reading":"ごしえんをいただき、かんしゃにたえません。","de":"Für Ihre Unterstützung bin ich Ihnen zutiefst dankbar.","en":"I am profoundly grateful for your support."},
+{"text":"彼は信頼する**に足る**人物だ。","reading":"かれはしんらいするにたるじんぶつだ。","de":"Er ist ein Mensch, der Vertrauen verdient.","en":"He is a person worthy of trust."},
+{"text":"彼女の勇気は称賛**に値する**。","reading":"かのじょのゆうきはしょうさんにあたいする。","de":"Ihr Mut verdient Anerkennung.","en":"Her courage deserves praise."},
+{"text":"そんなうわさは取る**に足りない**。","reading":"そんなうわさはとるにたりない。","de":"Solche Gerüchte sind nicht der Rede wert.","en":"Such rumours are not worth bothering about."}]},
+{"type":"tip","text":{"de":"**堪える** (たえる, aushalten) nicht mit **絶える** (たえる, aufhören) verwechseln. Ohne Verneinung heißt 鑑賞に堪える: gut genug, um betrachtet zu werden.","en":"Do not confuse **堪える** (to endure) with **絶える** (to cease), both read たえる. Without negation, 鑑賞に堪える means 'good enough to be appreciated'."}}],
+"exercises":[
+{"type":"choice","q":"彼の悪口は聞くに___。","options":["足りない","値しない","堪えない","すぎない"],"answer":2,"tr":{"de":"Seine Lästereien sind nicht anzuhören.","en":"His abuse is unbearable to listen to."}},
+{"type":"choice","q":"この本は一読に___。","options":["値する","堪えない","かたくない","至る"],"answer":0,"tr":{"de":"Dieses Buch ist es wert, einmal gelesen zu werden.","en":"This book is worth reading once."}},
+{"type":"choice","q":"政府の説明は国民を納得させる___ものではなかった。","options":["に至る","に足る","に反する","に先立つ"],"answer":1,"tr":{"de":"Die Erklärung der Regierung reichte nicht aus, die Bevölkerung zu überzeugen.","en":"The government's explanation was not sufficient to convince the public."}},
+{"type":"choice","q":"このような盛大な会を開いていただき、喜びに___。","options":["足りません","値しません","たまりません","堪えません"],"answer":3,"tr":{"de":"Ich freue mich außerordentlich über diese großartige Feier.","en":"I am overjoyed that you have held such a splendid gathering."},"why":{"de":"喜びに堪えない = überaus erfreut (förmlich).","en":"喜びに堪えない = overjoyed (formal)."}},
+{"type":"choice","q":"最近の番組は、見るに___内容のものが多い。","options":["堪えない","堪えて","値し","足り"],"answer":0,"tr":{"de":"Viele Sendungen sind heute inhaltlich kaum zu ertragen.","en":"Many recent programmes are unbearably poor."}},
+{"type":"choice","q":"彼の意見は、取る___小さな問題だ。","options":["に堪えない","に足りない","に先立つ","に相違ない"],"answer":1,"tr":{"de":"Seine Ansicht ist eine nebensächliche Kleinigkeit.","en":"His opinion is a trivial matter not worth considering."},"why":{"de":"取るに足りない = unbedeutend.","en":"取るに足りない = insignificant."}},
+{"type":"type","q":"彼の努力は尊敬に___。(値)","answers":["値する","値します","あたいする","あたいします"],"tr":{"de":"Seine Mühe verdient Respekt.","en":"His effort deserves respect."}},
+{"type":"type","q":"事故現場は見るに___ありさまだった。","answers":["堪えない","たえない","耐えない"],"tr":{"de":"Der Unfallort bot einen unerträglichen Anblick.","en":"The accident scene was too terrible to look at."}},
+{"type":"order","parts":["彼には","リーダーと","呼ぶ","に足る","実力がある。"],"tr":{"de":"Er hat das Können, das es rechtfertigt, ihn eine Führungskraft zu nennen.","en":"He has ability enough to be called a leader."}},
+{"type":"order","parts":["今回の","発見は","注目","に値する。"],"tr":{"de":"Diese Entdeckung verdient Beachtung.","en":"This discovery deserves attention."}}]}

@@ -1,0 +1,39 @@
+group: grundlagen
+title: Tiere | Animals | حیوانات
+description: Haustiere, Tiere draußen und was sie so machen. | Pets, animals outdoors and what they get up to. | حیوانات خانگی، جانوران بیرون و کارهایی که می‌کنند.
+langs: de, en
+== words
+Tier | n | A1 | animal | A1 | حیوان | heyvān | A1 | 動物 | どうぶつ | N5
+Haustier | n | A2 | pet | A2 | حیوان خانگی | heyvān-e xānegi | A2 | ペット | ペット | N4
+Hund | m | A1 | dog | A1 | سگ | sag | A1 | 犬 | いぬ | N5
+Katze | f | A1 | cat | A1 | گربه | gorbe | A1 | 猫 | ねこ | N5
+Pferd | n | A1 | horse | A1 | اسب | asb | A1 | 馬 | うま | N4
+Kuh | f | A2 | cow | A1 | گاو | gāv | A2 | 牛 | うし | N4
+Schaf | n | A2 | sheep | A2 | گوسفند | gusfand | A2 | 羊 | ひつじ | N2
+Ziege | f | B1 | goat | B1 | بز | boz | A2 | ヤギ | ヤギ | N1
+Huhn | n | A2 | chicken | A1 | مرغ | morq | A1 | 鶏 | にわとり | N2
+Vogel | m | A1 | bird | A1 | پرنده | parande | A2 | 鳥 | とり | N5
+Fisch | m | A1 | fish | A1 | ماهی | māhi | A1 | 魚 | さかな | N5
+Maus | f | A2 | mouse | A2 | موش | muš | A2 | ネズミ | ネズミ | N2
+Löwe | m | A2 | lion | A2 | شیر | šir | A2 | ライオン | ライオン | N4
+Bär | m | A2 | bear | A2 | خرس | xers | B1 | 熊 | くま | N2
+Wolf | m | B1 | wolf | B1 | گرگ | gorg | B1 | オオカミ | オオカミ | N1
+Fuchs | m | B1 | fox | B1 | روباه | rubāh | B1 | キツネ | キツネ | N1
+Eichhörnchen | n | B2 | squirrel | B2 | سنجاب | sanjāb | B2 | リス | リス | N1
+Igel | m | B2 | hedgehog | C1 | جوجه‌تیغی | juje-tiqi | C1 | ハリネズミ | ハリネズミ | N1
+Schmetterling | m | B1 | butterfly | B1 | پروانه | parvāne | B1 | 蝶 | ちょう | N1
+Biene | f | B1 | bee | B1 | زنبور | zanbur | B1 | 蜂 | はち | N1
+Mücke | f | B1 | mosquito | B1 | پشه | paše | B1 | 蚊 | か | N2
+Spinne | f | B1 | spider | B1 | عنکبوت | ankabut | B1 | クモ | クモ | N1
+Schildkröte | f | B1 | tortoise | B2 | لاک‌پشت | lākpošt | B1 | 亀 | かめ | N1
+füttern | verb | B1 | feed | B1 | غذا دادن | qazā dādan | A2 | えさをやる | えさをやる | N2
+Gassi gehen | verb | B2 | walk the dog | B1 | سگ را بیرون بردن | sag rā birun bordan | B2 | 犬の散歩をする | いぬのさんぽをする | N4
+streicheln | verb | B2 | stroke | B2 | نوازش کردن | navāzeš kardan | B2 | なでる | なでる | N1
+bellen | verb | B1 | bark | B2 | پارس کردن | pārs kardan | B1 | 吠える | ほえる | N1
+miauen | verb | B2 | meow | B2 | میومیو کردن | miyu miyu kardan | B2 | ニャーと鳴く | ニャーとなく | N3
+kratzen | verb | B1 | scratch | B2 | چنگ زدن | čang zadan | B2 | 引っかく | ひっかく | N1
+beißen | verb | B1 | bite | B1 | گاز گرفتن | gāz gereftan | B1 | かむ | かむ | N2
+stechen | verb | B1 | sting | B2 | نیش زدن | niš zadan | B2 | 刺す | さす | N2
+Fell | n | B2 | fur | B2 | پشم | pašm | B2 | 毛皮 | けがわ | N1
+Schwanz | m | B1 | tail | B1 | دم | dom | B1 | しっぽ | しっぽ | N1
+Pfote | f | B2 | paw | C1 | پنجه | panje | B2 | 足先 | あしさき | N1

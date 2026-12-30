@@ -1,0 +1,48 @@
+title: Gefühle: Sorgen und Ärger | Feelings: worries and anger | احساسات: نگرانی و عصبانیت
+description: Du kannst Sorgen, Ärger und Enttäuschung ausdrücken. | You can express worries, anger and disappointment. | می‌توانید نگرانی، عصبانیت و دلسردی خود را بیان کنید.
+== sentences
+試験の前は不安で緊張します。 | Vor Prüfungen bin ich unsicher und nervös. | Before exams I feel anxious and tense.
+隣の音がうるさくて、いらいらします。 | Der Lärm von nebenan nervt mich. | The noise from next door irritates me.
+失望しても、諦めないでください。 | Auch wenn Sie enttäuscht sind, geben Sie bitte nicht auf. | Even if you are disappointed, please don't give up.
+ご迷惑をかけて、本当にすみません。 | Entschuldigen Sie bitte die Umstände. | I am truly sorry for the trouble.
+苦労している友人がかわいそうです。 | Mein Freund hat es schwer, er tut mir leid. | I feel sorry for my friend who is struggling.
+一人で悩むより、誰かに話した方がいいです。 | Besser mit jemandem reden, als allein zu grübeln. | It is better to talk to someone than to worry alone.
+== words
+不安 | ふあん | adj | unsicher, besorgt | anxious, uneasy | نگران | 一人の生活は少し不安です。 | Das Leben allein macht mir etwas Sorge. | Living alone makes me a bit anxious.
+がっかり | がっかり | adv | enttäuscht | disappointed | دلسرد | 旅行が中止になってがっかりしました。 | Ich war enttäuscht, dass die Reise ausfiel. | I was disappointed that the trip was cancelled.
+苦労 | くろう | noun | Mühe, Not | hardship, trouble | زحمت، سختی | 母は苦労して子供を育てました。 | Mutter hat die Kinder unter großen Mühen großgezogen. | Mother went through hardship to raise her children.
+うるさい | うるさい | adj | laut, lästig | noisy, annoying | پرسروصدا | 工事の音がうるさいです。 | Der Baulärm ist laut. | The construction noise is loud.
+恐怖 | きょうふ | noun | Angst, Schrecken | fear, terror | وحشت | 地震の時は恐怖を感じました。 | Beim Erdbeben hatte ich große Angst. | I felt terror during the earthquake.
+迷惑 | めいわく | noun | Belästigung, Umstände | nuisance, trouble | مزاحمت | 人に迷惑をかけてはいけません。 | Man darf anderen keine Umstände machen. | You must not cause trouble to others.
+悲しむ | かなしむ | verb | trauern, betrübt sein | to grieve, to be sad | غمگین شدن | 祖母の死を家族は悲しみました。 | Die Familie trauerte um die Großmutter. | The family grieved over grandmother's death.
+腹 | はら | noun | Bauch, Ärger | belly, anger | شکم، خشم | 彼の言い方に腹が立ちました。 | Über seine Art zu reden habe ich mich geärgert. | The way he spoke made me angry.
+厄介 | やっかい | adj | lästig, schwierig | troublesome | دردسرساز | 厄介な問題が起きました。 | Ein lästiges Problem ist aufgetreten. | A troublesome problem has come up.
+かわいそう | かわいそう | adj | bedauernswert, arm | pitiful, poor | طفلک | 雨の中の子犬はかわいそうです。 | Der Welpe im Regen tut mir leid. | I feel sorry for the puppy in the rain.
+緊張 | きんちょう | noun | Anspannung, Nervosität | tension, nervousness | استرس | 面接では緊張しました。 | Beim Vorstellungsgespräch war ich nervös. | I was nervous at the interview.
+苦しい | くるしい | adj | qualvoll, schwer | painful, hard | سخت، دشوار | 走りすぎて、息が苦しいです。 | Ich bin zu viel gelaufen und bekomme kaum Luft. | I ran too much and can hardly breathe.
+いらいら | いらいら | adv | gereizt, nervös | irritated | کلافه | 道が混んで、いらいらしました。 | Der Stau hat mich gereizt gemacht. | The traffic jam irritated me.
+悲劇 | ひげき | noun | Tragödie | tragedy | تراژدی، فاجعه | 戦争は大きな悲劇です。 | Krieg ist eine große Tragödie. | War is a great tragedy.
+我慢 | がまん | noun | Geduld, Aushalten | patience, endurance | تحمل | 歯が痛いのを我慢しました。 | Ich habe die Zahnschmerzen ausgehalten. | I put up with the toothache.
+びっくり | びっくり | adv | erschrocken, überrascht | surprised, startled | جا خوردن، غافلگیر | 大きな音にびっくりしました。 | Ich bin bei dem lauten Knall erschrocken. | I was startled by the loud noise.
+機嫌 | きげん | noun | Laune, Stimmung | mood | حال و حوصله | 今日の父は機嫌がいいです。 | Vater hat heute gute Laune. | Father is in a good mood today.
+苦しむ | くるしむ | verb | leiden | to suffer | رنج کشیدن | 多くの人が病気に苦しんでいます。 | Viele Menschen leiden an Krankheiten. | Many people suffer from illness.
+邪魔 | じゃま | noun | Störung, Hindernis | hindrance, disturbance | مزاحم | 勉強の邪魔をしないでください。 | Stören Sie mich bitte nicht beim Lernen. | Please don't disturb my studying.
+気の毒 | きのどく | adj | bedauerlich, leidtuend | pitiable, unfortunate | مایهٔ تأسف | 事故にあった人は気の毒です。 | Die Unfallopfer tun mir leid. | I feel sorry for the accident victims.
+飽きる | あきる | verb | überdrüssig werden | to get tired of | خسته شدن از | 毎日同じ料理では飽きます。 | Jeden Tag dasselbe Essen wird langweilig. | You get tired of the same food every day.
+恐ろしい | おそろしい | adj | furchtbar, schrecklich | terrifying | ترسناک | 昨日、恐ろしい夢を見ました。 | Gestern hatte ich einen schrecklichen Traum. | I had a terrible dream yesterday.
+覚悟 | かくご | noun | innere Bereitschaft, Entschlossenheit | readiness, resolve | آمادگی ذهنی | 失敗は覚悟しています。 | Auf einen Misserfolg bin ich gefasst. | I am prepared to fail.
+苦痛 | くつう | noun | Qual, Schmerz | pain, agony | رنج | 長い会議は苦痛です。 | Lange Sitzungen sind eine Qual. | Long meetings are painful.
+不満 | ふまん | noun | Unzufriedenheit | dissatisfaction | نارضایتی | 客はサービスに不満を持っています。 | Die Kunden sind mit dem Service unzufrieden. | The customers are dissatisfied with the service.
+震える | ふるえる | verb | zittern | to tremble | لرزیدن | 寒くて体が震えます。 | Vor Kälte zittere ich am ganzen Körper. | I am shivering with cold.
+駄目 | だめ | adj | schlecht, nicht erlaubt | no good, not allowed | بد، ممنوع | ここで写真を撮っては駄目です。 | Hier darf man nicht fotografieren. | You are not allowed to take photos here.
+哀れ | あわれ | adj | elend, erbärmlich | pitiful, wretched | رقت‌انگیز | 捨てられた犬の哀れな声がしました。 | Man hörte die elende Stimme eines ausgesetzten Hundes. | We heard the pitiful cry of an abandoned dog.
+悩む | なやむ | verb | sich den Kopf zerbrechen, sich sorgen | to worry, to agonize | دغدغه داشتن | 進む道について悩んでいます。 | Ich grüble über meinen weiteren Weg. | I am worried about which path to take.
+面倒 | めんどう | adj | mühsam, lästig | bothersome | زحمت‌دار | 料理をするのが面倒です。 | Kochen ist mir zu mühsam. | Cooking is a bother.
+恩 | おん | noun | Dankesschuld, Wohltat | kindness owed, favor | منت، لطف | 先生の恩は忘れません。 | Ich vergesse nie, was ich dem Lehrer verdanke. | I will never forget what I owe my teacher.
+不幸 | ふこう | noun | Unglück | misfortune | بدبختی | あの家には不幸が続きました。 | Die Familie traf ein Unglück nach dem anderen. | That family suffered one misfortune after another.
+諦める | あきらめる | verb | aufgeben | to give up | دست کشیدن | 雨なので、山登りを諦めました。 | Wegen des Regens haben wir das Bergsteigen aufgegeben. | Because of the rain, we gave up the climb.
+失望 | しつぼう | noun | Enttäuschung | disappointment | ناامیدی | 結果を聞いて失望しました。 | Das Ergebnis hat mich enttäuscht. | I was disappointed by the result.
+たまらない | たまらない | adj | unerträglich, nicht auszuhalten | unbearable | طاقت‌فرسا | 今年の夏は暑くてたまらないです。 | Dieses Jahr ist der Sommer unerträglich heiß. | This summer is unbearably hot.
+気味 | きみ | noun | Gefühl, unheimliches Empfinden | feeling, creepiness | حس، احساس چندش | 夜の古い家は気味が悪いです。 | Das alte Haus ist nachts unheimlich. | The old house is creepy at night.
+きつい | きつい | adj | hart, eng | tough, tight | طاقت‌فرسا، تنگ | 新しい靴は少しきついです。 | Die neuen Schuhe sind etwas eng. | The new shoes are a bit tight.
+狂う | くるう | verb | durcheinandergeraten, verrückt werden | to go wrong, to go mad | به‌هم ریختن | 雪で電車の時間が狂いました。 | Der Schnee hat den Fahrplan durcheinandergebracht. | The snow threw the train schedule off.

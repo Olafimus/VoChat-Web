@@ -1,0 +1,29 @@
+{"id":"negation","topic":"syntax",
+"title":{"de":"Verneinen: nicht und kein","en":"Negation: nicht and kein","fa":"نفی: nicht و kein"},
+"summary":{"de":"Du kannst Sätze richtig verneinen.","en":"You can make sentences negative correctly.","fa":"می‌توانید جمله‌ها را درست منفی کنید."},
+"blocks":[
+{"type":"text","text":{"de":"**kein** verneint ein Nomen mit **ein** oder **ohne Artikel**: Ich habe **ein** Auto. → Ich habe **kein** Auto. **nicht** verneint Verben, Adjektive, Orte und Nomen mit **der** oder **mein**.","en":"**kein** negates a noun with **ein** or **no article**: Ich habe **ein** Auto. → Ich habe **kein** Auto. **nicht** negates verbs, adjectives, places and nouns with **der** or **mein**.","fa":"**kein** اسمی را منفی می‌کند که **ein** دارد یا **بدون حرف تعریف** است: Ich habe **ein** Auto. → Ich habe **kein** Auto. **nicht** فعل، صفت، مکان و اسم‌های دارای **der** یا **mein** را منفی می‌کند."}},
+{"type":"table","head":[{"de":"Positiv","en":"Positive","fa":"مثبت"},{"de":"Negativ","en":"Negative","fa":"منفی"}],"rows":[
+["Ich habe Zeit.","Ich habe keine Zeit."],["Das ist ein Hund.","Das ist kein Hund."],["Das ist gut.","Das ist nicht gut."],["Er arbeitet.","Er arbeitet nicht."],["Das ist mein Buch.","Das ist nicht mein Buch."],["Ich komme aus Berlin.","Ich komme nicht aus Berlin."]]},
+{"type":"text","text":{"de":"**nicht** steht meist vor dem, was verneint wird: **nicht schön, nicht in Rom, nicht heute**. Verneinst du den ganzen Satz, geht **nicht** ans Ende, aber vor ein zweites Verb oder eine Vorsilbe.","en":"**nicht** usually goes before what it negates: **nicht schön, nicht in Rom, nicht heute**. To negate the whole sentence, **nicht** goes to the end, but before a second verb or prefix.","fa":"**nicht** معمولاً پیش از چیزی می‌آید که منفی می‌شود: **nicht schön، nicht in Rom، nicht heute**. اگر کل جمله منفی شود، **nicht** به آخر می‌رود، اما پیش از فعل دوم یا پیشوند جداشده قرار می‌گیرد."}},
+{"type":"examples","items":[
+{"text":"Ich verstehe das **nicht**.","en":"I do not understand that.","fa":"این را نمی‌فهمم."},
+{"text":"Er kann **nicht** kommen.","en":"He cannot come.","fa":"او نمی‌تواند بیاید."},
+{"text":"Sie steht **nicht** auf.","en":"She does not get up.","fa":"او بلند نمی‌شود."},
+{"text":"Wir haben **keine** Kinder.","en":"We have no children.","fa":"ما بچه نداریم."},
+{"text":"Ich bin **nicht** müde.","en":"I am not tired.","fa":"خسته نیستم."}]},
+{"type":"tip","text":{"de":"Auf eine verneinte Frage antwortet man positiv mit **doch**: Kommst du nicht? – **Doch**, ich komme.","en":"To say yes to a negative question use **doch**: Kommst du nicht? – **Doch**, ich komme.","fa":"برای پاسخ مثبت به پرسش منفی از **doch** استفاده می‌شود: Kommst du nicht? – **Doch**, ich komme. (چرا، می‌آیم.) مانند «چرا» در فارسی."}}
+],
+"exercises":[
+{"type":"choice","q":"Ich habe ___ Geld.","options":["nicht","kein","keine"],"answer":1,"why":{"de":"das Geld: kein.","en":"das Geld: kein.","fa":"das Geld → kein."}},
+{"type":"choice","q":"Das Wetter ist ___ schön.","options":["kein","keine","nicht"],"answer":2},
+{"type":"choice","q":"Er kommt heute ___ .","options":["nicht","kein","keinen"],"answer":0},
+{"type":"choice","q":"Wir haben ___ Zeit.","options":["nicht","keine","kein"],"answer":1},
+{"type":"choice","q":"Das ist ___ mein Schlüssel.","options":["kein","keinen","nicht"],"answer":2,"why":{"de":"Vor mein steht nicht.","en":"Use nicht before mein.","fa":"پیش از mein از nicht استفاده می‌شود."}},
+{"type":"choice","q":"Er trinkt ___ Kaffee.","options":["keinen","keine","kein"],"answer":0,"why":{"de":"der Kaffee, Akkusativ: keinen.","en":"Masculine accusative: keinen.","fa":"مفعولی مذکر: keinen."}},
+{"type":"choice","q":"Kommst du nicht? – ___, ich komme.","options":["Ja","Nein","Doch"],"answer":2},
+{"type":"type","q":"Ich habe ___ Schwester. (kein/keine)","answers":["keine"],"tr":{"de":"Ich habe keine Schwester.","en":"I have no sister.","fa":"من خواهر ندارم."}},
+{"type":"type","q":"Ich wohne ___ in Hamburg.","answers":["nicht"],"tr":{"de":"Ich wohne nicht in Hamburg.","en":"I do not live in Hamburg.","fa":"من در هامبورگ زندگی نمی‌کنم."}},
+{"type":"order","parts":["Ich","kann","nicht","schwimmen"],"tr":{"de":"Ich kann nicht schwimmen.","en":"I cannot swim.","fa":"من شنا بلد نیستم."}},
+{"type":"order","parts":["Er","versteht","die","Frage","nicht"],"tr":{"de":"Er versteht die Frage nicht.","en":"He does not understand the question.","fa":"او سؤال را نمی‌فهمد."}}
+]}

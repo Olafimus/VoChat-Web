@@ -1,0 +1,28 @@
+{"id":"praeteritum","topic":"tense",
+"title":{"de":"Einfache Vergangenheit","en":"Simple past"},
+"summary":{"de":"Du erzählst, was geschehen ist: ich ging, ich aß.","en":"You tell what happened: I went, I ate."},
+"blocks":[
+{"type":"text","text":{"de":"Der **Vergangenheitsstamm** ist der Infinitiv ohne ـن: رفتن → رفت. Daran kommen die Endungen. Ein می‌ braucht man nicht. Die dritte Person Einzahl (او) hat **keine Endung**.","en":"The **past stem** is the infinitive without ـن: رفتن → رفت. The endings are added to it. No می‌ is needed. The third person singular (او) has **no ending**."}},
+{"type":"table","caption":{"de":"رفتن (gehen)","en":"رفتن (to go)"},"head":[{"de":"Person","en":"Person"},{"de":"Form","en":"Form"},{"de":"Umschrift","en":"Romanization"}],"rows":[["من","رفتم","raftam"],["تو","رفتی","rafti"],["او","رفت","raft"],["ما","رفتیم","raftim"],["شما","رفتید","raftid"],["آنها","رفتند","raftand"]]},
+{"type":"text","text":{"de":"Von بودن heißt es **بودم** (ich war), von داشتن **داشتم** (ich hatte). Verneinung: نـ vorne, **نرفتم** (naraftam), نبودم. Vor آ wird daraus نیا: نیامدم.","en":"From بودن you get **بودم** (I was), from داشتن **داشتم** (I had). Negation: نـ in front, **نرفتم** (naraftam), نبودم. Before آ it becomes نیا: نیامدم."}},
+{"type":"examples","items":[
+{"text":"دیروز به سینما **رفتم**.","reading":"diruz be sinamā raftam","de":"Gestern bin ich ins Kino gegangen.","en":"Yesterday I went to the cinema."},
+{"text":"او نان **خرید**.","reading":"u nān xarid","de":"Er kaufte Brot.","en":"He bought bread."},
+{"text":"ما فیلم **دیدیم**.","reading":"mā film didim","de":"Wir haben einen Film gesehen.","en":"We watched a film."},
+{"text":"تو کجا **بودی**؟","reading":"to kojā budi?","de":"Wo warst du?","en":"Where were you?"},
+{"text":"من دیشب **نخوابیدم**.","reading":"man dišab naxābidam","de":"Ich habe letzte Nacht nicht geschlafen.","en":"I did not sleep last night."}]},
+{"type":"tip","text":{"de":"Zeitwörter helfen: دیروز (gestern), دیشب (gestern Abend), پارسال (letztes Jahr). Im Deutschen nimmt man oft das Perfekt, im Persischen diese einfache Form.","en":"Time words help: دیروز (yesterday), دیشب (last night), پارسال (last year)."}}
+],
+"exercises":[
+{"type":"choice","q":"دیروز من به خانه ___.","options":["رفت","رفتم","می‌روم","رفتند"],"answer":1,"tr":{"de":"Gestern bin ich nach Hause gegangen.","en":"Yesterday I went home."}},
+{"type":"choice","q":"او نان ___.","options":["خریدیم","خریدم","خریدی","خرید"],"answer":3,"tr":{"de":"Sie hat Brot gekauft.","en":"She bought bread."}},
+{"type":"choice","q":"ما فیلم ___.","options":["دیدند","دیدیم","دیدم","دید"],"answer":1,"tr":{"de":"Wir haben einen Film gesehen.","en":"We watched a film."}},
+{"type":"choice","q":"تو کجا ___؟","options":["بودید","بودی","بودم","بودند"],"answer":1,"tr":{"de":"Wo warst du?","en":"Where were you?"}},
+{"type":"choice","q":"من دیشب ___.","options":["نخوابیدم","نمی‌خوابم","نخوابید","خوابیدم"],"answer":0,"tr":{"de":"Ich habe letzte Nacht nicht geschlafen.","en":"I did not sleep last night."}},
+{"type":"choice","q":{"de":"Der Vergangenheitsstamm von خوردن ist ___.","en":"The past stem of خوردن is ___."},"options":["خورده","خور","خوردن","خورد"],"answer":3,"tr":{"de":"Stamm zu خوردن (essen)","en":"Stem of خوردن (to eat)"}},
+{"type":"choice","q":"آنها دیر ___.","options":["آمدند","آمد","آمدم","آمدی"],"answer":0,"tr":{"de":"Sie sind spät gekommen.","en":"They came late."}},
+{"type":"type","q":"من چای ___. (خوردن)","answers":["خوردم"],"tr":{"de":"Ich habe Tee getrunken.","en":"I drank tea."}},
+{"type":"type","q":"او اینجا ___. (بودن)","answers":["نبود"],"tr":{"de":"Er war nicht hier.","en":"He was not here."}},
+{"type":"order","parts":["من","دیروز","کتاب","خواندم"],"also":[[1,0,2,3]],"tr":{"de":"Ich habe gestern ein Buch gelesen.","en":"I read a book yesterday."}},
+{"type":"order","parts":["ما","به","بازار","رفتیم"],"tr":{"de":"Wir sind zum Basar gegangen.","en":"We went to the bazaar."}}
+]}

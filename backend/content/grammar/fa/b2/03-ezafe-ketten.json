@@ -1,0 +1,31 @@
+{
+"id":"ezafe-ketten","topic":"noun",
+"title":{"de":"Ezafe-Ketten und Adjektivfolgen","en":"Ezafe chains and strings of adjectives"},
+"summary":{"de":"Du kannst lange Nominalgruppen richtig bauen und verstehen.","en":"You can build and understand long noun phrases."},
+"blocks":[
+{"type":"text","text":{"de":"Die **Ezafe** (-e / -ye) verbindet ein Nomen mit allem, was es näher beschreibt. Mehrere Glieder bilden eine Kette: کتابِ قدیمیِ پدرم „das alte Buch meines Vaters“. Die Reihenfolge ist: **Nomen – Adjektive – Besitzer**.","en":"The **ezafe** (-e / -ye) links a noun to everything that describes it. Several items form a chain: کتابِ قدیمیِ پدرم “my father's old book”. The order is **noun – adjectives – owner**."}},
+{"type":"table","head":[{"de":"vor dem Nomen (ohne Ezafe)","en":"before the noun (no ezafe)"},{"de":"nach dem Nomen (mit Ezafe)","en":"after the noun (with ezafe)"}],"rows":[["این / آن",{"de":"Eigenschaft: بزرگ","en":"quality: بزرگ"}],["سه / چند / هر",{"de":"Stoff und Art: چوبی، ایرانی","en":"material and kind: چوبی، ایرانی"}],["بزرگ‌ترین / بهترین",{"de":"Besitzer: علی، من","en":"owner: علی، من"}],["اولین",{"de":"Ordnungszahl auf ـم: دوم","en":"ordinal in ـم: دوم"}]]},
+{"type":"examples","items":[
+{"text":"**ماشینِ قرمزِ کوچکِ** برادرم خراب است.","reading":"māšin-e qermez-e kučak-e barādaram xarāb ast","de":"Das kleine rote Auto meines Bruders ist kaputt.","en":"My brother's small red car is broken."},
+{"text":"**بلندترین کوهِ** ایران دماوند است.","reading":"bolandtarin kuh-e Irān Damāvand ast","de":"Der höchste Berg Irans ist der Damavand.","en":"The highest mountain in Iran is Damavand."},
+{"text":"آن **سه دانشجویِ خارجی** را می‌شناسی؟","reading":"ān se dānešju-ye xāreji rā mišenāsi?","de":"Kennst du diese drei ausländischen Studenten?","en":"Do you know those three foreign students?"},
+{"text":"او **تاریخِ ادبیاتِ معاصرِ** ایران را درس می‌دهد.","reading":"u tārix-e adabiyāt-e mo'āser-e Irān rā dars midehad","de":"Er unterrichtet die Geschichte der zeitgenössischen Literatur Irans.","en":"He teaches the history of contemporary Iranian literature."},
+{"text":"**خانهٔ قدیمیِ** مادربزرگم را خیلی دوست داشتم.","reading":"xāne-ye qadimi-ye mādarbozorgam rā xeyli dust dāštam","de":"Ich habe das alte Haus meiner Großmutter sehr geliebt.","en":"I loved my grandmother's old house very much."}
+]},
+{"type":"text","text":{"de":"**را** und die Besitzendung stehen ganz am **Ende** der Gruppe: کیفِ چرمیِ سیاه**م** „meine schwarze Ledertasche“. Nach ا und و schreibt man die Ezafe als **ی** (هوایِ سرد), nach stummem ه als **‌ی** oder **ٔ**, sonst meist gar nicht.","en":"**را** and the possessive ending come at the very **end** of the group: کیفِ چرمیِ سیاه**م** “my black leather bag”. After ا and و the ezafe is written **ی** (هوایِ سرد), after silent ه as **‌ی** or **ٔ**, otherwise usually not at all."}},
+{"type":"tip","text":{"de":"Unbestimmt („ein“): کتابِ جالبی oder کتابی جالب. Nach dem ـی von کتابی steht **keine** Ezafe.","en":"Indefinite (“a”): کتابِ جالبی or کتابی جالب. There is **no** ezafe after the ـی of کتابی."}}
+],
+"exercises":[
+{"type":"choice","q":{"de":"Das neue Haus meines Freundes: ___","en":"My friend's new house: ___"},"options":["خانهٔ دوستِ من نو","نو خانهٔ دوستم","خانهٔ نوِ دوستم","دوستم نوِ خانه"],"answer":2,"why":{"de":"Nomen – Adjektiv – Besitzer.","en":"Noun – adjective – owner."}},
+{"type":"choice","q":"تهران ___ ایران است.","options":["بزرگ‌ترین شهرِ","شهرِ بزرگ‌ترینِ","بزرگ‌ترینِ شهرِ"],"answer":0,"tr":{"de":"Teheran ist die größte Stadt Irans.","en":"Tehran is the largest city in Iran."}},
+{"type":"choice","q":"___ را خواندم.","options":["کتابِ را جدیدِ او","کتابِ او جدید","کتابِ جدیدِ او"],"answer":2,"tr":{"de":"Ich habe sein neues Buch gelesen.","en":"I read his new book."}},
+{"type":"choice","q":"دیروز ___ دیدم.","options":["فیلمیِ جالب","فیلمی جالب","جالب فیلمی"],"answer":1,"tr":{"de":"Gestern habe ich einen interessanten Film gesehen.","en":"Yesterday I saw an interesting film."}},
+{"type":"choice","q":"___ روی میز است.","options":["دو آن لیوانِ","لیوانِ آن دو","آن دو لیوان"],"answer":2,"tr":{"de":"Die zwei Gläser dort stehen auf dem Tisch.","en":"Those two glasses are on the table."}},
+{"type":"choice","q":"___ کجاست؟","options":["ساعتِ طلاییِ پدرم","ساعتِ پدرمِ طلایی","طلاییِ ساعتِ پدرم"],"answer":0,"tr":{"de":"Wo ist die goldene Uhr meines Vaters?","en":"Where is my father's gold watch?"}},
+{"type":"type","q":"هوا___ سردِ زمستان را دوست ندارم.","answers":["ی","یِ"],"tr":{"de":"Ich mag die kalte Winterluft nicht.","en":"I don't like the cold winter air."},"why":{"de":"Die Ezafe nach ا wird als ی geschrieben.","en":"Ezafe after ا is written ی."}},
+{"type":"type","q":"این کیفِ چرمیِ سیاه___ است. (مالِ من: پسوند)","answers":["م"],"tr":{"de":"Das ist meine schwarze Ledertasche.","en":"This is my black leather bag."}},
+{"type":"order","parts":["دخترِ","کوچکِ","همسایهٔ","ما","مریض","است"],"tr":{"de":"Die kleine Tochter unseres Nachbarn ist krank.","en":"Our neighbour's little daughter is ill."}},
+{"type":"order","parts":["اولین","روزِ","کارِ","جدیدم","خیلی","خوب","بود"],"tr":{"de":"Der erste Tag in meiner neuen Arbeit war sehr gut.","en":"The first day of my new job was very good."}},
+{"type":"order","parts":["ما","یک","فرشِ","دستبافِ","ایرانی","خریدیم"],"tr":{"de":"Wir haben einen handgeknüpften persischen Teppich gekauft.","en":"We bought a hand-woven Persian carpet."}}
+]
+}

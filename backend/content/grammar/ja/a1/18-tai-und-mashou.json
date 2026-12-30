@@ -1,0 +1,32 @@
+{"id":"tai-und-mashou","topic":"mood",
+"title":{"de":"～たい, ～ましょう und ～ませんか","en":"～たい, ～ましょう and ～ませんか"},
+"summary":{"de":"Du kannst Wünsche äußern, etwas vorschlagen und einladen.","en":"You can express wishes, make suggestions and invite someone."},
+"blocks":[
+{"type":"text","text":{"de":"Alle drei Formen hängen am **ます-Stamm** (ます weglassen). **～たいです** heißt „ich möchte … tun“. **～ましょう** heißt „lass uns …“, **～ませんか** ist eine höfliche Einladung.","en":"All three attach to the **ます stem** (drop ます). **～たいです** means “I want to …”. **～ましょう** means “let's …”, **～ませんか** is a polite invitation."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Beispiel","en":"Example"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+["～たいです","行きたいです",{"de":"möchte gehen","en":"want to go"}],
+["～たくないです","行きたくないです",{"de":"möchte nicht gehen","en":"don't want to go"}],
+["～ましょう","行きましょう",{"de":"gehen wir","en":"let's go"}],
+["～ませんか","行きませんか",{"de":"wollen wir nicht gehen?","en":"won't you go?"}],
+["～ましょうか","手伝いましょうか",{"de":"soll ich helfen?","en":"shall I help?"}]]},
+{"type":"examples","items":[
+{"text":"日本へ**行きたい**です。","reading":"にほんへいきたいです。","de":"Ich möchte nach Japan.","en":"I want to go to Japan."},
+{"text":"水が**飲みたい**です。","reading":"みずがのみたいです。","de":"Ich möchte Wasser trinken.","en":"I want to drink water."},
+{"text":"一緒に昼ご飯を**食べませんか**。","reading":"いっしょにひるごはんをたべませんか。","de":"Wollen wir zusammen zu Mittag essen?","en":"Would you like to have lunch together?"},
+{"text":"ちょっと**休みましょう**。","reading":"ちょっとやすみましょう。","de":"Machen wir kurz Pause.","en":"Let's take a short break."},
+{"text":"窓を**開けましょうか**。","reading":"まどをあけましょうか。","de":"Soll ich das Fenster öffnen?","en":"Shall I open the window?"}]},
+{"type":"tip","text":{"de":"**たい** verhält sich wie ein い-Adjektiv: たくない, たかった. Frage Höherstehende nicht mit ～たいですか, das klingt direkt. Für Wünsche nach Dingen gilt **ほしい**, nicht たい.","en":"**たい** behaves like an い-adjective: たくない, たかった. Don't ask superiors with ～たいですか, it sounds blunt. To want a thing, use **ほしい**, not たい."}}
+],
+"exercises":[
+{"type":"choice","q":"にほんへ___です。","options":["いくたい","いきたい","いってたい"],"answer":1,"tr":{"de":"Ich möchte nach Japan.","en":"I want to go to Japan."}},
+{"type":"choice","q":"いっしょにえいがを___。","options":["みませんか","みたいです","みました"],"answer":0,"tr":{"de":"Wollen wir zusammen einen Film sehen?","en":"Would you like to watch a film together?"}},
+{"type":"choice","q":"つかれましたね。すこし___。","options":["やすみたくないです","やすみませんでした","やすみましょう"],"answer":2,"tr":{"de":"Wir sind müde. Machen wir eine Pause.","en":"We're tired. Let's take a break."}},
+{"type":"choice","q":"きょうはなにも___です。","options":["たべたい","たべたく","たべたくない"],"answer":2,"tr":{"de":"Heute möchte ich nichts essen.","en":"I don't want to eat anything today."}},
+{"type":"choice","q":"おもそうですね。___。","options":["もちましょうか","もちたいです","もちませんでした"],"answer":0,"tr":{"de":"Das sieht schwer aus. Soll ich es tragen?","en":"That looks heavy. Shall I carry it?"}},
+{"type":"choice","q":"こどものとき、いしゃに___です。","options":["なるたい","なりたかった","なりたいでした"],"answer":1,"tr":{"de":"Als Kind wollte ich Arzt werden.","en":"As a child I wanted to be a doctor."}},
+{"type":"type","q":"つめたいみずが___です。(のむ)","answers":["のみたい","飲みたい"],"tr":{"de":"Ich möchte kaltes Wasser trinken.","en":"I want to drink cold water."}},
+{"type":"type","q":"じゃあ、___。(いく)","answers":["いきましょう","行きましょう"],"tr":{"de":"Also, gehen wir.","en":"Well then, let's go."}},
+{"type":"type","q":"いっしょにテニスを___。(する)","answers":["しませんか"],"tr":{"de":"Wollen wir zusammen Tennis spielen?","en":"Would you like to play tennis together?"}},
+{"type":"order","parts":["あたらしい","パソコン","を","かいたい","です"],"tr":{"de":"Ich möchte einen neuen Computer kaufen.","en":"I want to buy a new computer."}},
+{"type":"order","parts":["いっしょに","コーヒーを","のみ","ませんか"],"also":[[1,0,2,3]],"tr":{"de":"Wollen wir zusammen Kaffee trinken?","en":"Would you like to have coffee together?"}}
+]}

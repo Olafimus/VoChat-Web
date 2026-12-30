@@ -1,0 +1,50 @@
+title: Internationale Politik und Konflikte | International politics and conflicts | سیاست بین‌الملل و مناقشه‌ها
+description: Du kannst Nachrichten über Diplomatie, Krisen und Konflikte verfolgen und kommentieren. | You can follow and comment on news about diplomacy, crises and conflicts. | می‌توانید خبرهای دیپلماسی، بحران‌ها و مناقشه‌ها را دنبال و دربارهٔ آن‌ها نظر بدهید.
+== sentences
+Die Botschafter bereiten das Gipfeltreffen sorgfältig vor. | The ambassadors are carefully preparing the summit meeting. | سفیران اجلاس سران را با دقت آماده می‌کنند.
+Nach mehreren Verhandlungsrunden wurde ein Waffenstillstand vereinbart. | After several rounds of negotiations, a ceasefire was agreed. | پس از چند دور مذاکره، آتش‌بس توافق شد.
+Die Annexion gilt als völkerrechtswidrig und löste Sanktionen aus. | The annexation is considered contrary to international law and triggered sanctions. | این الحاق خلاف حقوق بین‌الملل شمرده می‌شود و تحریم‌هایی در پی داشت.
+Der Bürgerkrieg führte zu Vertreibung und einem Flüchtlingsstrom. | The civil war led to expulsion and a stream of refugees. | جنگ داخلی به کوچ اجباری و موج پناهجویان انجامید.
+Das Bündnis will zwischen den Staaten vermitteln und die Lage deeskalieren. | The alliance wants to mediate between the states and de-escalate the situation. | این ائتلاف می‌خواهد میان دولت‌ها میانجی‌گری کند و از تنش بکاهد.
+Nach dem Putsch setzte das Regime auf Unterdrückung. | After the coup, the regime relied on repression. | پس از کودتا، رژیم به سرکوب روی آورد.
+== words
+Staatengemeinschaft | f | community of nations | جامعهٔ جهانی | Die Staatengemeinschaft verurteilt die Gewalt. | The international community condemns the violence. | جامعهٔ جهانی خشونت را محکوم می‌کند.
+Embargo | n | embargo | تحریم تجاری | Gegen das Land wurde ein Embargo verhängt. | An embargo was imposed on the country. | بر آن کشور تحریم تجاری وضع شد.
+ratifizieren | verb | to ratify | به تصویب رساندن (پیمان) | Das Parlament muss den Vertrag noch ratifizieren. | Parliament still has to ratify the treaty. | مجلس هنوز باید پیمان را به تصویب برساند.
+Bündnis | n | alliance | ائتلاف | Die beiden Länder schlossen ein militärisches Bündnis. | The two countries formed a military alliance. | دو کشور ائتلافی نظامی تشکیل دادند.
+Putsch | m | coup | کودتا | Der Putsch überraschte die ganze Welt. | The coup surprised the whole world. | کودتا همهٔ دنیا را غافلگیر کرد.
+zwischenstaatlich | adj | intergovernmental | بین دولت‌ها | Es handelt sich um ein zwischenstaatliches Projekt. | It is an intergovernmental project. | این پروژه‌ای میان دولت‌هاست.
+Unabhängigkeit | f | independence | استقلال | Das Volk kämpfte lange für seine Unabhängigkeit. | The people fought long for their independence. | مردم مدت‌ها برای استقلال خود جنگیدند.
+Sanktion | f | sanction | تحریم | Die Sanktionen treffen die Wirtschaft schwer. | The sanctions hit the economy hard. | تحریم‌ها به اقتصاد ضربهٔ سنگینی می‌زنند.
+eskalieren | verb | to escalate | شدت گرفتن | Der Konflikt droht zu eskalieren. | The conflict threatens to escalate. | خطر آن است که مناقشه شدت بگیرد.
+Völkerrecht | n | international law | حقوق بین‌الملل | Das Völkerrecht schützt auch Zivilisten im Krieg. | International law also protects civilians in war. | حقوق بین‌الملل از غیرنظامیان در جنگ هم حمایت می‌کند.
+Aufrüstung | f | arms build-up | تقویت تسلیحات | Die Aufrüstung bereitet den Nachbarn Sorgen. | The arms build-up worries the neighbours. | افزایش تسلیحات همسایگان را نگران کرده است.
+Besatzung | f | occupation | اشغال | Die Besatzung dauerte mehrere Jahre. | The occupation lasted several years. | اشغال چند سال طول کشید.
+brisant | adj | explosive, sensitive | حساس و جنجالی | Das Thema ist politisch brisant. | The topic is politically sensitive. | این موضوع از نظر سیاسی حساس است.
+Diplomatie | f | diplomacy | دیپلماسی | Nur durch Diplomatie lässt sich der Streit lösen. | The dispute can only be resolved through diplomacy. | این اختلاف تنها از راه دیپلماسی حل می‌شود.
+Friedensmission | f | peace mission | مأموریت صلح | Die Friedensmission wird um ein Jahr verlängert. | The peace mission is being extended by a year. | مأموریت صلح یک سال تمدید می‌شود.
+verhängen über | verb | to impose on | برقرار کردن بر | Die Regierung verhängte über die Region den Ausnahmezustand. | The government imposed a state of emergency on the region. | دولت در آن منطقه وضعیت اضطراری برقرار کرد.
+Souveränität | f | sovereignty | حاکمیت ملی | Die Souveränität des Staates muss geachtet werden. | The sovereignty of the state must be respected. | به حاکمیت ملی آن دولت باید احترام گذاشت.
+Flüchtlingsstrom | m | stream of refugees | موج پناهجویان | Der Flüchtlingsstrom stellte die Städte vor Probleme. | The stream of refugees posed problems for the cities. | موج پناهجویان شهرها را با مشکل روبه‌رو کرد.
+vertreiben | verb | to expel, to drive out | بیرون راندن | Viele Menschen wurden aus ihrer Heimat vertrieben. | Many people were driven out of their homeland. | بسیاری از مردم از سرزمین خود رانده شدند.
+Gipfeltreffen | n | summit meeting | اجلاس سران | Das Gipfeltreffen findet in der Hauptstadt statt. | The summit takes place in the capital. | اجلاس سران در پایتخت برگزار می‌شود.
+völkerrechtswidrig | adj | contrary to international law | مغایر با حقوق بین‌الملل | Der Angriff war eindeutig völkerrechtswidrig. | The attack was clearly contrary to international law. | آن حمله آشکارا خلاف حقوق بین‌الملل بود.
+Streitkräfte | pl | armed forces | نیروهای مسلح | Die Streitkräfte wurden in Alarmbereitschaft versetzt. | The armed forces were put on alert. | نیروهای مسلح به حالت آماده‌باش درآمدند.
+entmachten | verb | to strip of power | از قدرت برکنار کردن | Der Präsident wurde über Nacht entmachtet. | The president was stripped of power overnight. | رئیس‌جمهور یک‌شبه از قدرت برکنار شد.
+Waffenstillstand | m | ceasefire | آتش‌بس | Der Waffenstillstand hält bisher. | The ceasefire has held so far. | آتش‌بس تاکنون برقرار مانده است.
+Regime | n | regime | رژیم | Das Regime ließ die Zeitungen schließen. | The regime had the newspapers shut down. | رژیم روزنامه‌ها را تعطیل کرد.
+unterdrücken | verb | to oppress, to suppress | سرکوب کردن | Die Regierung unterdrückt jede Opposition. | The government suppresses all opposition. | دولت هر مخالفتی را سرکوب می‌کند.
+Abrüstung | f | disarmament | خلع سلاح | Die Gespräche zur Abrüstung wurden wieder aufgenommen. | The disarmament talks were resumed. | گفت‌وگوهای خلع سلاح از سر گرفته شد.
+Verhandlungsrunde | f | round of negotiations | دور مذاکرات | Die nächste Verhandlungsrunde beginnt im Frühjahr. | The next round of negotiations starts in spring. | دور بعدی مذاکرات در بهار آغاز می‌شود.
+annektieren | verb | to annex | ضمیمهٔ خاک خود کردن | Die Großmacht annektierte das kleine Gebiet. | The great power annexed the small territory. | قدرت بزرگ آن سرزمین کوچک را ضمیمهٔ خاک خود کرد.
+Verteidigung | f | defence | دفاع | Die Verteidigung des Landes kostet viel Geld. | Defending the country costs a lot of money. | دفاع از کشور هزینهٔ زیادی دارد.
+Aufstand | m | uprising | قیام | Der Aufstand wurde blutig niedergeschlagen. | The uprising was bloodily crushed. | قیام خونین سرکوب شد.
+deeskalieren | verb | to de-escalate | تنش‌زدایی کردن | Die Vermittler versuchen, die Lage zu deeskalieren. | The mediators are trying to de-escalate the situation. | میانجی‌ها می‌کوشند از تنش بکاهند.
+Abkommen | n | agreement, accord | توافق‌نامه | Das Abkommen wurde feierlich unterzeichnet. | The agreement was signed ceremonially. | توافق‌نامه طی مراسمی امضا شد.
+Waffenlieferung | f | arms delivery | ارسال سلاح | Die Waffenlieferungen sind innenpolitisch umstritten. | The arms deliveries are controversial at home. | ارسال سلاح در سیاست داخلی محل اختلاف است.
+Botschafter | m | ambassador | سفیر | Der Botschafter wurde ins Außenministerium bestellt. | The ambassador was summoned to the foreign ministry. | سفیر به وزارت امور خارجه احضار شد.
+Vertreibung | f | expulsion, displacement | کوچ اجباری | Die Vertreibung der Bevölkerung wurde weltweit verurteilt. | The expulsion of the population was condemned worldwide. | کوچ اجباری مردم در سراسر جهان محکوم شد.
+diplomatisch | adj | diplomatic | دیپلماتیک | Das Land bricht die diplomatischen Beziehungen ab. | The country is breaking off diplomatic relations. | آن کشور روابط دیپلماتیک را قطع می‌کند.
+vermitteln zwischen | verb | to mediate between | میانجی‌گری کردن میان | Ein neutraler Staat soll zwischen den Parteien vermitteln. | A neutral state is to mediate between the parties. | قرار است دولتی بی‌طرف میان طرفین میانجی‌گری کند.
+Bürgerkrieg | m | civil war | جنگ داخلی | Der Bürgerkrieg hat das Land verwüstet. | The civil war devastated the country. | جنگ داخلی کشور را ویران کرده است.
+Unterdrückung | f | oppression | سرکوب | Die Menschen protestieren gegen die Unterdrückung. | People are protesting against oppression. | مردم علیه سرکوب اعتراض می‌کنند.

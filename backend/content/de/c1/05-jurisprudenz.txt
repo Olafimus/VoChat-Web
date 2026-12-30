@@ -1,0 +1,50 @@
+title: Recht vertieft | Law in depth | حقوق (سطح پیشرفته)
+description: Du kannst Gerichtsberichte verstehen und über Straf- und Vertragsrecht sprechen. | You can understand court reports and talk about criminal and contract law. | می‌توانید گزارش‌های دادگاه را بفهمید و دربارهٔ حقوق کیفری و قراردادها صحبت کنید.
+== sentences
+Bis zum Urteil gilt die Unschuldsvermutung. | Until the verdict, the presumption of innocence applies. | تا صدور حکم، اصل برائت برقرار است.
+Der Kläger verlangt Schadensersatz wegen Vertragsbruchs. | The plaintiff demands damages for breach of contract. | خواهان به دلیل نقض قرارداد خسارت مطالبه می‌کند.
+Das Gutachten der Sachverständigen belegt Fahrlässigkeit. | The expert's report proves negligence. | گزارش کارشناسی سهل‌انگاری را ثابت می‌کند.
+Nach dem Plädoyer des Verteidigers folgte ein Freispruch. | The defence counsel's closing speech was followed by an acquittal. | پس از دفاعیهٔ وکیل مدافع، حکم تبرئه صادر شد.
+Gegen ihn liegt ein Haftbefehl vor, und die Polizei fahndet nach ihm. | There is an arrest warrant against him, and the police are searching for him. | برای او حکم جلب صادر شده و پلیس در پی اوست.
+Die Verhältnismäßigkeit ist in der Rechtsprechung ein zentrales Prinzip. | Proportionality is a central principle in case law. | تناسب در رویهٔ قضایی اصلی محوری است.
+== words
+Rechtsprechung | f | case law, jurisdiction | رویهٔ قضایی | Die Rechtsprechung zu diesem Thema hat sich gewandelt. | Case law on this topic has changed. | رویهٔ قضایی در این موضوع دگرگون شده است.
+Indiz | n | circumstantial evidence | قرینه | Die Fingerabdrücke sind ein wichtiges Indiz. | The fingerprints are an important piece of evidence. | اثر انگشت قرینهٔ مهمی است.
+plädieren | verb | to plead | تقاضا کردن در دادگاه | Die Verteidigung plädierte auf Freispruch. | The defence pleaded for an acquittal. | وکیل مدافع درخواست تبرئه کرد.
+Grundrecht | n | basic right | حق اساسی | Die Meinungsfreiheit ist ein Grundrecht. | Freedom of expression is a basic right. | آزادی بیان یک حق اساسی است.
+Notwehr | f | self-defence | دفاع از خود | Er habe in Notwehr gehandelt, sagte der Angeklagte. | The defendant said he had acted in self-defence. | متهم گفت که در دفاع از خود عمل کرده است.
+vorsätzlich | adj | intentional | عمدی | Es handelt sich um eine vorsätzliche Körperverletzung. | It is a case of intentional bodily harm. | مورد، ضرب‌وجرح عمدی است.
+Haftung | f | liability | مسئولیت قانونی | Die Haftung für Schäden ist vertraglich ausgeschlossen. | Liability for damages is excluded by contract. | مسئولیت خسارت‌ها طبق قرارداد سلب شده است.
+beschlagnahmen | verb | to confiscate | توقیف کردن | Die Polizei beschlagnahmte mehrere Computer. | The police confiscated several computers. | پلیس چند رایانه را توقیف کرد.
+Vorsatz | m | intent | قصد عمدی | Ein Vorsatz konnte nicht nachgewiesen werden. | Intent could not be proven. | وجود قصد عمدی ثابت نشد.
+Präzedenzfall | m | precedent | سابقهٔ قضایی | Mit diesem Urteil wurde ein Präzedenzfall geschaffen. | This ruling set a precedent. | این رأی سابقه‌ای قضایی ایجاد کرد.
+Alibi | n | alibi | مدرک غیبت از محل جرم | Für die Tatzeit hat er kein Alibi. | He has no alibi for the time of the crime. | برای زمان وقوع جرم دلیلی بر غیبت خود ندارد.
+veruntreuen | verb | to embezzle | اختلاس کردن | Der Buchhalter soll hohe Summen veruntreut haben. | The accountant is said to have embezzled large sums. | گفته می‌شود حسابدار مبالغ زیادی اختلاس کرده است.
+Menschenwürde | f | human dignity | کرامت انسانی | Die Menschenwürde ist unantastbar. | Human dignity is inviolable. | کرامت انسانی خدشه‌ناپذیر است.
+Haftbefehl | m | arrest warrant | حکم جلب | Gegen den Verdächtigen wurde ein Haftbefehl erlassen. | An arrest warrant was issued against the suspect. | برای مظنون حکم جلب صادر شد.
+Klausel | f | clause | بند قرارداد | Diese Klausel ist unwirksam. | This clause is invalid. | این بند باطل است.
+Gutachten | n | expert opinion | نظر کارشناسی | Das Gericht holte ein psychologisches Gutachten ein. | The court obtained a psychological expert opinion. | دادگاه نظر کارشناسی روان‌شناختی گرفت.
+fahrlässig | adj | negligent | از روی بی‌احتیاطی | Das war äußerst fahrlässig von ihm. | That was extremely negligent of him. | این کار او بی‌احتیاطی بزرگی بود.
+Verjährung | f | limitation period | مرور زمان | Wegen Verjährung wurde die Klage abgewiesen. | The claim was dismissed because it was time-barred. | دعوا به دلیل مرور زمان رد شد.
+Kläger | m | plaintiff | خواهان | Der Kläger bekam in allen Punkten recht. | The plaintiff was upheld on all points. | خواهان در همهٔ موارد حق داشت.
+fahnden | verb | to search for (police) | تحت تعقیب قرار دادن | Die Polizei fahndet nach zwei Männern. | The police are searching for two men. | پلیس در پی دو مرد است.
+Verhältnismäßigkeit | f | proportionality | تناسب | Die Verhältnismäßigkeit der Maßnahme ist fraglich. | The proportionality of the measure is questionable. | تناسب این اقدام محل تردید است.
+Freiheitsentzug | m | deprivation of liberty | سلب آزادی | Ein Freiheitsentzug ist nur auf gesetzlicher Grundlage erlaubt. | Deprivation of liberty is only permitted on a legal basis. | سلب آزادی تنها بر پایهٔ قانون مجاز است.
+Rechtsgrundlage | f | legal basis | مبنای قانونی | Für diese Gebühr fehlt die Rechtsgrundlage. | There is no legal basis for this fee. | این عوارض مبنای قانونی ندارد.
+bestechen | verb | to bribe | رشوه دادن | Er versuchte, einen Beamten zu bestechen. | He tried to bribe an official. | او کوشید به یک کارمند رشوه بدهد.
+Tatbestand | m | elements of an offence | ارکان جرم | Der Tatbestand des Betrugs ist erfüllt. | The elements of the offence of fraud are met. | ارکان جرم کلاهبرداری محقق است.
+Bewährung | f | probation | تعلیق مجازات | Die Strafe wurde zur Bewährung ausgesetzt. | The sentence was suspended on probation. | مجازات به حالت تعلیق درآمد.
+Vertragsbruch | m | breach of contract | نقض قرارداد | Die Firma wirft dem Lieferanten Vertragsbruch vor. | The company accuses the supplier of breach of contract. | شرکت تأمین‌کننده را به نقض قرارداد متهم می‌کند.
+Sachverständige | m | expert witness | کارشناس رسمی | Ein Sachverständiger wurde vor Gericht befragt. | An expert was questioned in court. | یک کارشناس رسمی در دادگاه مورد پرسش قرار گرفت.
+vollstrecken | verb | to enforce, to execute | اجرا کردن حکم | Das Urteil wird in wenigen Wochen vollstreckt. | The judgment will be enforced in a few weeks. | حکم تا چند هفتهٔ دیگر اجرا می‌شود.
+Geständnis | n | confession | اعتراف | Der Verdächtige legte ein Geständnis ab. | The suspect made a confession. | مظنون اعتراف کرد.
+Untersuchungshaft | f | pre-trial detention | بازداشت موقت | Er sitzt seit drei Monaten in Untersuchungshaft. | He has been in pre-trial detention for three months. | او سه ماه است در بازداشت موقت است.
+Beklagte | m | defendant | خوانده | Der Beklagte bestreitet alle Vorwürfe. | The defendant denies all accusations. | خوانده همهٔ اتهام‌ها را رد می‌کند.
+einklagbar | adj | enforceable by law | قابل مطالبه از راه دادگاه | Dieser Anspruch ist nicht einklagbar. | This claim is not enforceable in court. | این ادعا از طریق دادگاه قابل مطالبه نیست.
+Fahrlässigkeit | f | negligence | سهل‌انگاری | Der Unfall geschah aus grober Fahrlässigkeit. | The accident happened through gross negligence. | حادثه بر اثر سهل‌انگاری فاحش رخ داد.
+Schadensersatz | m | damages, compensation | غرامت خسارت | Sie fordert Schadensersatz in beträchtlicher Höhe. | She is claiming considerable damages. | او غرامت قابل توجهی مطالبه می‌کند.
+Freispruch | m | acquittal | تبرئه | Am Ende gab es einen Freispruch aus Mangel an Beweisen. | In the end there was an acquittal for lack of evidence. | در پایان به دلیل نبود دلیل، حکم تبرئه داده شد.
+Plädoyer | n | closing speech | دفاعیهٔ پایانی | Ihr Plädoyer dauerte fast eine Stunde. | Her closing speech lasted almost an hour. | دفاعیهٔ او نزدیک به یک ساعت طول کشید.
+Unschuldsvermutung | f | presumption of innocence | اصل برائت | Die Unschuldsvermutung wird oft vergessen. | The presumption of innocence is often forgotten. | اصل برائت اغلب فراموش می‌شود.
+Rechtsbeugung | f | perversion of justice | تحریف قانون از سوی قاضی | Dem Richter wird Rechtsbeugung vorgeworfen. | The judge is accused of perverting the course of justice. | قاضی به تحریف قانون متهم است.
+im Zweifel für den Angeklagten | expr | in doubt, for the accused | در موارد تردید به سود متهم | Das Gericht entschied nach dem Grundsatz „im Zweifel für den Angeklagten“. | The court decided on the principle "in doubt, for the accused". | دادگاه بر پایهٔ اصل «در موارد تردید به سود متهم» حکم داد.

@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { GLYPH_SIZE, pathToPoints, strokeLength } from "@vochat/shared";
+import { t } from "../../lib/i18n";
 import { IconReset } from "../icons";
 
 /**
@@ -24,7 +25,7 @@ export function GlyphAnimation({
 }) {
   const [run, setRun] = useState(0);
   const timeline = useMemo(() => {
-    let t = 0.15;
+    let at = 0.15;
     return strokes.map((d) => {
       const pts = pathToPoints(d);
       const len = strokeLength(pts);
@@ -35,15 +36,15 @@ export function GlyphAnimation({
       const dx = start.x - next.x;
       const dy = start.y - next.y;
       const n = Math.hypot(dx, dy) || 1;
-      const item = { d, delay: t, dur, nx: start.x + (dx / n) * 5, ny: start.y + (dy / n) * 5 };
-      t += dur + 0.12 / speed;
+      const item = { d, delay: at, dur, nx: start.x + (dx / n) * 5, ny: start.y + (dy / n) * 5 };
+      at += dur + 0.12 / speed;
       return item;
     });
   }, [strokes, speed]);
 
   return (
     <div className="glyph-anim" style={size ? { width: size } : undefined}>
-      <svg viewBox={`0 0 ${GLYPH_SIZE} ${GLYPH_SIZE}`} role="img" aria-label={label ?? `Strichreihenfolge, ${strokes.length} Striche`} key={run}>
+      <svg viewBox={`0 0 ${GLYPH_SIZE} ${GLYPH_SIZE}`} role="img" aria-label={label ?? t("Strichreihenfolge, {n} Striche", { n: strokes.length })} key={run}>
         <rect className="sb-frame" x="1" y="1" width={GLYPH_SIZE - 2} height={GLYPH_SIZE - 2} rx="6" />
         <path className="sb-grid" d={`M${GLYPH_SIZE / 2} 4V${GLYPH_SIZE - 4}M4 ${GLYPH_SIZE / 2}H${GLYPH_SIZE - 4}`} />
         {animate && strokes.map((d, i) => <path key={`o${i}`} d={d} className="sb-outline" />)}
@@ -72,7 +73,7 @@ export function GlyphAnimation({
           ))}
       </svg>
       {animate && (
-        <button className="ga-replay small-btn" onClick={() => setRun((r) => r + 1)} title="Noch einmal abspielen" aria-label="Noch einmal abspielen">
+        <button className="ga-replay small-btn" onClick={() => setRun((r) => r + 1)} title={t("Noch einmal abspielen")} aria-label={t("Noch einmal abspielen")}>
           <IconReset size={15} aria-hidden />
         </button>
       )}

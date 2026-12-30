@@ -1,0 +1,42 @@
+group: essen
+title: Lebensmittel und Vorräte | Groceries and staples | مواد غذایی
+description: Was man einkauft, lagert und wie es schmeckt oder verdirbt. | What you buy, store, and how it tastes or goes off. | چیزهایی که می‌خریم و نگه می‌داریم، و مزه یا خراب شدن آن‌ها.
+langs: de, en, fa, ja
+== words
+Brot | n | A1 | bread | A1 | نان | nān | A1 | パン | パン | N5
+Reis | m | A1 | rice | A1 | برنج | berenj | A1 | 米 | こめ | N3
+Nudeln | pl | A1 | pasta | A2 | ماکارونی | mākāroni | A2 | パスタ | パスタ | N4
+Mehl | n | B1 | flour | B1 | آرد | ārd | B1 | 小麦粉 | こむぎこ | N2
+Zucker | m | A2 | sugar | A2 | شکر | šekar | A2 | 砂糖 | さとう | N5
+Salz | n | A2 | salt | A2 | نمک | namak | A2 | 塩 | しお | N5
+Pfeffer | m | B1 | pepper | A2 | فلفل | felfel | A2 | こしょう | こしょう | N3
+Gewürz | n | B1 | spice | B1 | ادویه | advie | B1 | 香辛料 | こうしんりょう | N1
+Öl | n | A2 | oil | A2 | روغن | rowqan | A2 | 油 | あぶら | N3
+Essig | m | B1 | vinegar | B2 | سرکه | serke | B1 | 酢 | す | N2
+Honig | m | B1 | honey | A2 | عسل | asal | A2 | はちみつ | はちみつ | N2
+Marmelade | f | A2 | jam | A2 | مربا | morabbā | A2 | ジャム | ジャム | N3
+Butter | f | A1 | butter | A1 | کره | kare | A2 | バター | バター | N5
+Käse | m | A1 | cheese | A1 | پنیر | panir | A1 | チーズ | チーズ | N4
+Joghurt | m | A2 | yoghurt | A2 | ماست | māst | A2 | ヨーグルト | ヨーグルト | N3
+Sahne | f | B1 | cream | B1 | خامه | xāme | B1 | 生クリーム | なまクリーム | N2
+Ei | n | A1 | egg | A1 | تخم‌مرغ | toxm-e morq | A1 | 卵 | たまご | N5
+Fleisch | n | A1 | meat | A1 | گوشت | gušt | A1 | 肉 | にく | N5
+Hackfleisch | n | B2 | minced meat | B2 | گوشت چرخ‌کرده | gušt-e čarxkarde | B1 | ひき肉 | ひきにく | N2
+Hähnchen | n | A2 | chicken | A1 | مرغ | morq | A2 | 鶏肉 | とりにく | N4
+Linsen | pl | B2 | lentils | B2 | عدس | adas | B1 | レンズ豆 | レンズまめ | N1
+Bohnen | pl | B1 | beans | B1 | لوبیا | lubiyā | A2 | 豆 | まめ | N3
+Nüsse | pl | B1 | nuts | B1 | آجیل | ājil | B1 | ナッツ | ナッツ | N2
+Konserve | f | C1 | tinned food | C1 | کنسرو | konserv | B1 | 缶詰 | かんづめ | N2
+Tiefkühlkost | f | C1 | frozen food | B2 | غذای منجمد | qazā-ye monjamed | B2 | 冷凍食品 | れいとうしょくひん | N2
+Vorrat | m | B2 | stock | C1 | آذوقه | āzuqe | C1 | 買い置き | かいおき | N1
+Zutat | f | B2 | ingredient | B1 | مواد لازم | mavādd-e lāzem | B2 | 材料 | ざいりょう | N3
+Haltbarkeitsdatum | n | C1 | best-before date | B2 | تاریخ انقضا | tārix-e enqezā | B2 | 賞味期限 | しょうみきげん | N1
+frisch | adj | A2 | fresh | A2 | تازه | tāze | A2 | 新鮮な | しんせんな | N3
+verdorben | adj | B2 | spoiled | B2 | فاسد | fāsed | B2 | 傷んだ | いたんだ | N2
+abgelaufen | adj | B2 | expired | B2 | تاریخ‌گذشته | tārixgozašte | B2 | 期限切れ | きげんぎれ | N2
+schimmeln | verb | C1 | go mouldy | B2 | کپک زدن | kapak zadan | B2 | カビが生える | カビがはえる | N2
+würzen | verb | B2 | season | B2 | ادویه زدن | advie zadan | B1 | 味付けする | あじつけする | N2
+salzig | adj | B1 | salty | B1 | شور | šur | A2 | しょっぱい | しょっぱい | N2
+scharf | adj | A2 | spicy | B1 | تند | tond | A2 | 辛い | からい | N5
+knusprig | adj | C1 | crispy | B2 | ترد | tord | B2 | サクサクした | サクサクした | N2
+aufbewahren | verb | B2 | store | B2 | نگه داشتن | negah dāštan | A2 | 保存する | ほぞんする | N2

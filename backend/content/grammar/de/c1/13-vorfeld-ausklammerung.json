@@ -1,0 +1,29 @@
+{"id":"vorfeld-ausklammerung","topic":"syntax",
+"title":{"de":"Satzstellung und Hervorhebung","en":"Word order and emphasis","fa":"ترتیب واژه‌ها و تأکید"},
+"summary":{"de":"Du kannst mit Vorfeld, Ausklammerung und es-Sätzen Akzente setzen.","en":"You can use the first position, extraposition and es-sentences to add emphasis.","fa":"می‌توانید با جایگاه نخست، بیرون‌گذاری و جمله‌های es تأکید ایجاد کنید."},
+"blocks":[
+{"type":"text","text":{"de":"Vor dem konjugierten Verb steht in der Regel genau **ein** Satzteil: das **Vorfeld**. Was dort steht, wird zum Thema oder wird betont: **Diesen Film** habe ich schon gesehen. Das Verb bleibt an zweiter Stelle.","en":"As a rule exactly **one** element comes before the conjugated verb. Putting something there makes it the topic or stresses it. The verb stays second.","fa":"معمولاً پیش از فعل صرف‌شده دقیقاً **یک** جزء جمله می‌آید. هرچه آنجا قرار گیرد موضوع یا تأکیدی می‌شود. فعل در جایگاه دوم می‌ماند."}},
+{"type":"table","head":[{"de":"Mittel","en":"Device","fa":"شیوه"},{"de":"Beispiel","en":"Example","fa":"مثال"}],
+"rows":[[{"de":"Objekt im Vorfeld","en":"object first","fa":"مفعول در آغاز"},"Den Schlüssel habe ich nicht gesehen."],[{"de":"Teil der Satzklammer vorn","en":"participle first","fa":"بخشی از فعل در آغاز"},"Gelesen habe ich das Buch nicht."],[{"de":"Ausklammerung","en":"extraposition","fa":"بیرون‌گذاری"},"Er ist größer geworden als sein Vater."],[{"de":"Vorfeld-es","en":"placeholder es","fa":"es جانگهدار"},"Es kamen viele Gäste."],[{"de":"es als Hinweis","en":"es announcing a clause","fa":"es پیش‌نما"},"Es freut mich, dass du da bist."]]},
+{"type":"examples","items":[
+{"text":"**Mit diesem Ergebnis** hatte niemand gerechnet.","en":"Nobody had expected this result.","fa":"هیچ‌کس انتظار این نتیجه را نداشت."},
+{"text":"Ich habe lange gewartet **auf diesen Moment**.","en":"I have waited a long time for this moment.","fa":"مدت‌ها منتظر این لحظه بوده‌ام."},
+{"text":"**Es** liegt ein Brief für dich auf dem Tisch.","en":"There is a letter for you on the table.","fa":"نامه‌ای برای تو روی میز است."},
+{"text":"**Dass er kommt**, ist sicher.","en":"That he is coming is certain.","fa":"اینکه می‌آید قطعی است."},
+{"text":"Er hat mehr verdient **als früher**.","en":"He earned more than before.","fa":"بیشتر از قبل درآمد داشته است."}]},
+{"type":"text","text":{"de":"**Ausklammern** heißt: Ein Teil steht **hinter** dem Verbende. Das ist normal bei Vergleichen mit **als / wie** und bei langen Angaben oder Relativsätzen. Das **Vorfeld-es** ist nur ein Platzhalter: Steht etwas anderes vorn, verschwindet es (Viele Gäste kamen).","en":"**Extraposition** places a part after the final verb, normal with **als / wie** and long phrases. The **placeholder es** disappears when something else comes first.","fa":"**بیرون‌گذاری** یعنی بخشی **پس** از فعل پایانی بیاید؛ در مقایسه با **als / wie** و عبارت‌های بلند عادی است. **es** جانگهدار وقتی چیز دیگری در آغاز بیاید حذف می‌شود."}},
+{"type":"tip","text":{"de":"Typischer Fehler: zwei Teile vor dem Verb. Falsch: **Heute ich gehe** ins Kino. Richtig: **Heute gehe ich** ins Kino.","en":"Typical mistake: two elements before the verb. Correct: **Heute gehe ich** ins Kino.","fa":"خطای رایج: دو جزء پیش از فعل. درست: **Heute gehe ich** ins Kino."}}
+],
+"exercises":[
+{"type":"choice","q":"Diesen Fehler ___ nicht noch einmal machen.","options":["ich werde","werde ich","ich","wird ich"],"answer":1},
+{"type":"choice","q":"___ fehlen noch drei Unterschriften.","options":["Das","Er","Es","Sie"],"answer":2,"why":{"de":"Platzhalter „es“; das Verb richtet sich nach „Unterschriften“.","en":"Placeholder „es“; the verb agrees with „Unterschriften“.","fa":"es جانگهدار؛ فعل با «Unterschriften» مطابقت دارد."}},
+{"type":"choice","q":"Gestern ___ viele Leute gekommen.","options":["es sind","sind","ist es"],"answer":1,"why":{"de":"„Gestern“ besetzt das Vorfeld, „es“ fällt weg.","en":"„Gestern“ fills the first position, so „es“ disappears.","fa":"«Gestern» جایگاه نخست را پر کرده و «es» حذف می‌شود."}},
+{"type":"choice","q":"Er hat schneller reagiert ___.","options":["als ich","ich als","als ich habe reagiert"],"answer":0},
+{"type":"choice","q":"___, dass du gekommen bist.","options":["Mich freut","Freut mich es","Es freut mich","Es mich freut"],"answer":2},
+{"type":"choice","q":"Geschlafen ___ letzte Nacht kaum.","options":["ich habe","habe ich","ich"],"answer":1},
+{"type":"choice","q":"Dass er lügt, ___.","options":["weiß jeder","jeder weiß","es weiß jeder"],"answer":0,"why":{"de":"Der Nebensatz steht im Vorfeld, danach folgt sofort das Verb.","en":"The clause fills the first position, so the verb follows.","fa":"جملهٔ پیرو جایگاه نخست را پر کرده و فعل بلافاصله می‌آید."}},
+{"type":"type","q":"___ wurde bis spät in die Nacht getanzt.","answers":["Es"]},
+{"type":"type","q":"Er ist heute früher aufgestanden ___ gestern.","answers":["als"]},
+{"type":"order","parts":["Mit dieser Antwort","hatte","ich","wirklich","nicht gerechnet."],"also":[[2,1,0,3,4]],"tr":{"de":"Diese Antwort kam völlig unerwartet.","en":"I really had not expected this answer.","fa":"واقعاً انتظار این پاسخ را نداشتم."}},
+{"type":"order","parts":["Es","warten","schon","viele","Menschen","vor der Tür."],"also":[[0,1,2,5,3,4],[0,1,3,4,2,5]],"tr":{"de":"Vor der Tür stehen schon viele Menschen und warten.","en":"There are already many people waiting at the door.","fa":"افراد زیادی از همین حالا پشت در منتظرند."}}
+]}

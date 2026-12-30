@@ -2,7 +2,7 @@
  * Seed-Aufgaben von der Kommandozeile – dieselben, die der Admin-Bereich unter „Daten“ startet.
  *
  *   npm run seed -- initial                      # alles in der richtigen Reihenfolge (wie „Wörterbuch und Inhalte aufbauen“)
- *   npm run seed -- supplement                   # einzelne Aufgabe: starter | jmdict | kaikki | translations | supplement | frequency | public-collections | snapshot
+ *   npm run seed -- supplement                   # einzelne Aufgabe: starter | jmdict | kaikki | translations | wiktionary-de | supplement | course | frequency | public-collections | snapshot
  *   npm run seed -- initial --db data/build.db   # in eine andere Datenbank (z. B. um einen Snapshot zu bauen)
  *
  * Optionen: --db <ziel> (Standard: DATABASE_URL oder data/vochat.db), --force (JMdict trotz gleicher Version neu importieren).
@@ -11,6 +11,7 @@
  */
 import { resolve } from "node:path";
 import { openDatabase } from "../src/db/index.js";
+import { markPending, publishAndLog } from "../src/packs.js";
 import { backendDir, parseArgs } from "../src/seeds/dictionary.js";
 import { SEED_TASKS } from "../src/seeds/jobs.js";
 
@@ -25,7 +26,9 @@ async function main() {
   const started = Date.now();
   try {
     console.log(`▶ ${task.title}`);
+    await markPending(db, "*");
     await task.run(db, console.log, { force: "force" in flags });
+    await publishAndLog(db, console.log);
     console.log(`fertig in ${((Date.now() - started) / 1000).toFixed(1)}s`);
   } finally {
     await db.close();

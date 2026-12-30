@@ -1,0 +1,45 @@
+title: Wetter, Jahreszeiten und Natur | Weather, seasons and nature | آب‌وهوا، فصل‌ها و طبیعت
+description: Du kannst über das Wetter, die Jahreszeiten, Ausflüge und Tiere sprechen. | You can talk about the weather, seasons, outings and animals. | شما می‌توانید درباره‌ی هوا، فصل‌ها، گردش و حیوانات صحبت کنید.
+== sentences
+春は暖かくて、公園にいろいろな花が咲きます。 | Der Frühling ist warm, und im Park blühen allerlei Blumen. | Spring is warm, and all kinds of flowers bloom in the park.
+今日はいい天気ですから、犬と散歩します。 | Heute ist schönes Wetter, deshalb gehe ich mit dem Hund spazieren. | The weather is nice today, so I will take a walk with the dog.
+夏休みに海で泳いで、山に登りました。 | In den Sommerferien bin ich im Meer geschwommen und auf einen Berg gestiegen. | During the summer holidays I swam in the sea and climbed a mountain.
+冬は寒くて、雪がよく降ります。 | Der Winter ist kalt, und es schneit oft. | Winter is cold, and it often snows.
+朝は曇りでしたが、午後は晴れました。 | Am Morgen war es bewölkt, aber nachmittags klarte es auf. | It was cloudy in the morning, but it cleared up in the afternoon.
+秋の風は涼しいです。 | Der Herbstwind ist angenehm kühl. | The autumn wind is cool.
+== words
+天気 | てんき | noun | Wetter | weather | هوا، آب‌وهوا | 今日はいい天気ですね。 | Schönes Wetter heute, nicht wahr? | Nice weather today, isn't it?
+山 | やま | noun | Berg | mountain | کوه | 日曜日に山へ行きます。 | Am Sonntag gehe ich in die Berge. | On Sunday I am going to the mountains.
+降る | ふる | verb | fallen (Regen, Schnee) | to fall (rain, snow) | باریدن | 午後から雨が降ります。 | Ab Nachmittag regnet es. | It will rain from the afternoon.
+犬 | いぬ | noun | Hund | dog | سگ | うちの犬は三さいです。 | Unser Hund ist drei Jahre alt. | Our dog is three years old.
+春 | はる | noun | Frühling | spring | بهار | 春に大学へ入ります。 | Im Frühling fange ich an der Universität an. | I enter university in spring.
+花 | はな | noun | Blume, Blüte | flower | گل | 母に花をあげました。 | Ich habe meiner Mutter Blumen geschenkt. | I gave my mother flowers.
+寒い | さむい | adj | kalt (Wetter) | cold (weather) | سرد | 今朝はとても寒いです。 | Heute Morgen ist es sehr kalt. | It is very cold this morning.
+川 | かわ | noun | Fluss | river | رودخانه | 町の中に川があります。 | Mitten durch die Stadt fließt ein Fluss. | There is a river in the town.
+雪 | ゆき | noun | Schnee | snow | برف | 山に白い雪があります。 | Auf dem Berg liegt weißer Schnee. | There is white snow on the mountain.
+動物 | どうぶつ | noun | Tier | animal | حیوان | どんな動物が好きですか。 | Welche Tiere mögen Sie? | What animals do you like?
+晴れ | はれ | noun | heiteres Wetter | clear weather | هوای آفتابی | あしたは晴れです。 | Morgen ist es heiter. | Tomorrow will be sunny.
+登る | のぼる | verb | hinaufsteigen | to climb | بالا رفتن | 子どもが木に登ります。 | Das Kind klettert auf einen Baum. | The child climbs a tree.
+暖かい | あたたかい | adj | warm | warm | گرم و مطبوع | 今日は暖かいですね。 | Heute ist es schön warm. | It is warm today.
+鳥 | とり | noun | Vogel | bird | پرنده | 木の上で鳥が歌っています。 | Im Baum singt ein Vogel. | A bird is singing in the tree.
+吹く | ふく | verb | wehen | to blow | وزیدن | 北から風が吹きます。 | Der Wind weht von Norden. | The wind blows from the north.
+秋 | あき | noun | Herbst | autumn | پاییز | 秋は食べ物がおいしいです。 | Im Herbst schmeckt das Essen besonders gut. | Food is delicious in autumn.
+泳ぐ | およぐ | verb | schwimmen | to swim | شنا کردن | プールで少し泳ぎます。 | Ich schwimme ein wenig im Schwimmbad. | I swim a little in the pool.
+曇り | くもり | noun | bewölktes Wetter | cloudy weather | هوای ابری | きのうは一日曇りでした。 | Gestern war es den ganzen Tag bewölkt. | It was cloudy all day yesterday.
+猫 | ねこ | noun | Katze | cat | گربه | 猫はいすの下にいます。 | Die Katze ist unter dem Stuhl. | The cat is under the chair.
+夏休み | なつやすみ | noun | Sommerferien | summer holidays | تعطیلات تابستان | 夏休みは七月からです。 | Die Sommerferien beginnen im Juli. | The summer holidays start in July.
+風 | かぜ | noun | Wind | wind | باد | 海の風は気持ちがいいです。 | Der Seewind ist angenehm. | The sea breeze feels good.
+咲く | さく | verb | blühen | to bloom | شکفتن، گل دادن | にわに赤い花が咲きました。 | Im Garten sind rote Blumen aufgeblüht. | Red flowers have bloomed in the garden.
+冬 | ふゆ | noun | Winter | winter | زمستان | 冬はコートを着ます。 | Im Winter trage ich einen Mantel. | In winter I wear a coat.
+海 | うみ | noun | Meer | sea | دریا | 私の家は海の近くです。 | Mein Haus ist in der Nähe des Meeres. | My house is near the sea.
+曇る | くもる | verb | sich bewölken | to become cloudy | ابری شدن | 午後は空が曇ります。 | Am Nachmittag bewölkt sich der Himmel. | The sky will cloud over in the afternoon.
+ペット | ペット | noun | Haustier | pet | حیوان خانگی | このアパートではペットはだめです。 | In diesem Wohnhaus sind Haustiere verboten. | Pets are not allowed in this apartment building.
+雨 | あめ | noun | Regen | rain | باران | 雨の日は家にいます。 | An Regentagen bleibe ich zu Hause. | On rainy days I stay at home.
+木 | き | noun | Baum | tree | درخت | 大きな木の下で休みます。 | Ich ruhe mich unter einem großen Baum aus. | I rest under a big tree.
+暑い | あつい | adj | heiß (Wetter) | hot (weather) | گرم، داغ | 日本の夏は暑いです。 | Der Sommer in Japan ist heiß. | Summer in Japan is hot.
+鳴く | なく | verb | rufen, Laute geben (Tier) | to cry (animal) | صدا کردن (حیوانات) | 夜、猫が鳴いています。 | Nachts miaut eine Katze. | A cat is meowing at night.
+空 | そら | noun | Himmel | sky | آسمان | 空に星がたくさんあります。 | Am Himmel stehen viele Sterne. | There are many stars in the sky.
+夏 | なつ | noun | Sommer | summer | تابستان | 夏はよくアイスを食べます。 | Im Sommer esse ich oft Eis. | I often eat ice cream in summer.
+晴れる | はれる | verb | aufklaren | to clear up | آفتابی شدن | あしたの午後は晴れるでしょう。 | Morgen Nachmittag wird es wohl aufklaren. | It will probably clear up tomorrow afternoon.
+散歩 | さんぽ | noun | Spaziergang | walk, stroll | پیاده‌روی، قدم زدن | 毎朝、公園を散歩します。 | Jeden Morgen gehe ich im Park spazieren. | I take a walk in the park every morning.
+涼しい | すずしい | adj | angenehm kühl | cool | خنک | 夜は涼しいです。 | Abends ist es angenehm kühl. | It is cool in the evening.

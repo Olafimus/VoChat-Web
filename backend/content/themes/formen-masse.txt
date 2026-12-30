@@ -1,0 +1,38 @@
+group: grundlagen
+title: Formen und Maße | Shapes and measurements | شکل‌ها و اندازه‌ها
+description: Formen, Längen und Gewichte beschreiben, messen und wiegen. | Describing shapes, lengths and weights, measuring and weighing. | توصیف شکل‌ها، طول و وزن و اندازه‌گیری.
+langs: de, en, fa, ja
+== words
+Form | f | A2 | shape | B1 | شکل | šekl | A2 | 形 | かたち | N3
+Kreis | m | A2 | circle | A2 | دایره | dāyere | B1 | 丸 | まる | N4
+Quadrat | n | B1 | square | A2 | مربع | morabba' | B1 | 正方形 | せいほうけい | N1
+Dreieck | n | B1 | triangle | B1 | مثلث | mosallas | B1 | 三角 | さんかく | N2
+Rechteck | n | B1 | rectangle | B1 | مستطیل | mostatil | B2 | 長方形 | ちょうほうけい | N1
+Kugel | f | B2 | sphere | C1 | کره | kore | B2 | 球 | きゅう | N1
+Würfel | m | B1 | cube | B2 | مکعب | moka''ab | B2 | 立方体 | りっぽうたい | N1
+Linie | f | B1 | line | A2 | خط | xat | A2 | 線 | せん | N3
+Ecke | f | A2 | corner | B1 | گوشه | guše | B1 | 角 | かど | N4
+Kante | f | B2 | edge | B2 | لبه | labe | B2 | 縁 | ふち | N1
+rund | adj | A2 | round | A2 | گرد | gerd | B1 | 丸い | まるい | N4
+eckig | adj | B1 | angular | C1 | زاویه‌دار | zāviye-dār | C1 | 四角い | しかくい | N3
+gebogen | adj | B2 | curved | B2 | خمیده | xamide | B2 | 曲がった | まがった | N3
+gerade | adj | B1 | straight | A2 | مستقیم | mostaqim | A2 | まっすぐ | まっすぐ | N5
+schief | adj | B2 | crooked | C1 | کج | kaj | B1 | 斜め | ななめ | N2
+Länge | f | B1 | length | B1 | طول | tul | B1 | 長さ | ながさ | N4
+Breite | f | B1 | width | B2 | عرض | arz | B2 | 幅 | はば | N2
+Höhe | f | B1 | height | B1 | ارتفاع | ertefā' | B2 | 高さ | たかさ | N4
+Tiefe | f | B2 | depth | B2 | عمق | omq | B2 | 深さ | ふかさ | N3
+Gewicht | n | B1 | weight | B1 | وزن | vazn | B1 | 重さ | おもさ | N4
+Größe | f | A2 | size | A2 | اندازه | andāze | A2 | 大きさ | おおきさ | N4
+Zentimeter | m | A2 | centimetre | A2 | سانتی‌متر | sāntimetr | A2 | センチ | センチ | N5
+Meter | m | A1 | metre | A2 | متر | metr | A2 | メートル | メートル | N5
+Kilo | n | A1 | kilogram | A2 | کیلو | kilu | A1 | キロ | キロ | N5
+Liter | m | A2 | litre | A2 | لیتر | litr | A2 | リットル | リットル | N4
+Fläche | f | B2 | surface area | B2 | مساحت | masāhat | B2 | 面積 | めんせき | N2
+Abstand | m | B1 | distance | B1 | فاصله | fāsele | B1 | 間隔 | かんかく | N2
+Maßband | n | C1 | tape measure | C1 | متر خیاطی | metr-e xayyāti | C1 | 巻尺 | まきじゃく | N1
+messen | verb | B1 | measure | B1 | اندازه گرفتن | andāze gereftan | B1 | 測る | はかる | N3
+wiegen | verb | B1 | weigh | B1 | وزن کردن | vazn kardan | B1 | 重さを量る | おもさをはかる | N3
+falten | verb | B2 | fold | B1 | تا کردن | tā kardan | B1 | 折りたたむ | おりたたむ | N2
+biegen | verb | B2 | bend | B2 | خم کردن | xam kardan | B2 | 曲げる | まげる | N3
+ungefähr gleich groß | expr | B1 | about the same size | B2 | تقریباً هم‌اندازه | taqriban ham-andāze | B2 | 同じくらいの大きさ | おなじくらいのおおきさ | N4

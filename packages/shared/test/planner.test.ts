@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { DAY_MS } from "../src/memory.js";
-import { buildPlan, DEFAULT_PLANNER, type PlannerCard } from "../src/planner.js";
+import { buildPlan, DEFAULT_PLANNER, needsIntro, shuffleSession, type PlannerCard, type PlanKind } from "../src/planner.js";
 import { computeStats } from "../src/stats.js";
 
 const now = 100 * DAY_MS + 12 * 3600_000;
@@ -67,6 +67,36 @@ describe("planner", () => {
     expect(plan.newAllowed).toBe(0);
   });
 
+  it("does not count words marked as known against the daily limit", () => {
+    const plan = buildPlan(
+      [fresh("a"), fresh("b"), card("c"), card("d")],
+      [
+        { cardId: "c", at: today + 1000, mode: "manual" },
+        { cardId: "c", at: today + 2000, mode: "flip" },
+        { cardId: "d", at: today + 3000, mode: "flip" },
+      ],
+      { ...DEFAULT_PLANNER, newPerDay: 2 },
+      now,
+      today,
+    );
+    expect(plan.newIntroducedToday).toBe(1);
+    expect(plan.newAllowed).toBe(1);
+  });
+
+  it("asks already introduced words first among the new ones", () => {
+    const plan = buildPlan([fresh("common", { rank: 5 }), fresh("met", { rank: 40000, introducedAt: now - 1000 })], [], { ...DEFAULT_PLANNER, newPerDay: 1 }, now, today);
+    expect(plan.items.map((i) => i.cardId)).toEqual(["met"]);
+    expect(plan.items[0].reasons[0]).toBe("schon kennengelernt – jetzt zum ersten Mal abfragen");
+  });
+
+  it("needs an introduction only for words never seen", () => {
+    expect(needsIntro({})).toBe(true);
+    expect(needsIntro({ lastReviewAt: null, introducedAt: null })).toBe(true);
+    expect(needsIntro({ lastReviewAt: now })).toBe(false);
+    expect(needsIntro({ introducedAt: now })).toBe(false);
+    expect(needsIntro({ ignored: true })).toBe(false);
+  });
+
   it("holds back new words when reviews pile up", () => {
     const due = Array.from({ length: 20 }, (_, i) => card(`d${i}`));
     const plan = buildPlan([...due, fresh("n1"), fresh("n2")], [], { ...DEFAULT_PLANNER, maxReviewsPerDay: 20 }, now, today);
@@ -78,6 +108,33 @@ describe("planner", () => {
     const due = Array.from({ length: 6 }, (_, i) => card(`d${i}`));
     const plan = buildPlan([...due, fresh("n1"), fresh("n2")], [], DEFAULT_PLANNER, now, today);
     expect(plan.items[3].kind).toBe("new");
+  });
+});
+
+describe("shuffleSession", () => {
+  /** Einfacher, wiederholbarer Zufall. */
+  const seeded = (seed: number) => () => (seed = (seed * 48271) % 2147483647) / 2147483647;
+  const make = (kinds: PlanKind[]) => kinds.map((kind, i) => ({ cardId: String(i), kind }));
+
+  it("keeps the pattern of kinds and every card", () => {
+    const items = make(["relearn", "review", "review", "review", "new", "review", "new", "new"]);
+    const mixed = shuffleSession(items, seeded(1));
+    expect(mixed.map((i) => i.kind)).toEqual(items.map((i) => i.kind));
+    expect(mixed.map((i) => i.cardId).sort()).toEqual(items.map((i) => i.cardId).sort());
+  });
+
+  it("never puts original neighbours next to each other in order", () => {
+    for (let seed = 1; seed <= 200; seed++) {
+      for (const size of [4, 5, 20]) {
+        const mixed = shuffleSession(make(Array<PlanKind>(size).fill("new")), seeded(seed)).map((i) => Number(i.cardId));
+        expect(mixed.filter((n, i) => mixed[i + 1] === n + 1)).toEqual([]);
+      }
+    }
+  });
+
+  it("handles empty and tiny portions", () => {
+    expect(shuffleSession([])).toEqual([]);
+    expect(shuffleSession(make(["new"]))).toHaveLength(1);
   });
 });
 

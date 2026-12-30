@@ -1,0 +1,38 @@
+group: haushalt
+title: Werkzeug und Reparieren | Tools and repairs | ابزار و تعمیرات
+description: Bohren, schrauben, streichen und kleine Schäden selbst beheben. | Drilling, screwing, painting and fixing small damage yourself. | دریل کردن، پیچ کردن، رنگ زدن و تعمیر خرابی‌های کوچک.
+langs: de, en, fa, ja
+== words
+reparieren | verb | A2 | repair | B1 | تعمیر کردن | ta'mir kardan | A2 | 修理する | しゅうりする | N4
+bohren | verb | B1 | drill | B2 | سوراخ کردن | surāx kardan | B1 | 穴を開ける | あなをあける | N3
+schrauben | verb | B2 | screw in | B2 | پیچ کردن | pič kardan | B2 | ねじで留める | ねじでとめる | N1
+festziehen | verb | B2 | tighten | B2 | سفت کردن | seft kardan | B1 | 締める | しめる | N3
+lockern | verb | C1 | loosen | B2 | شل کردن | šol kardan | B1 | 緩める | ゆるめる | N2
+hämmern | verb | B2 | drive in | C1 | چکش زدن | čakkoš zadan | B2 | 打ち込む | うちこむ | N2
+sägen | verb | B2 | saw | B2 | اره کردن | arre kardan | B2 | のこぎりで切る | のこぎりできる | N2
+schleifen | verb | C1 | sand | C1 | سنباده زدن | sombāde zadan | C1 | やすりをかける | やすりをかける | N1
+streichen | verb | B1 | paint | A2 | رنگ زدن | rang zadan | A2 | ペンキを塗る | ペンキをぬる | N3
+kleben | verb | B1 | stick | A2 | چسباندن | časbāndan | A2 | 接着する | せっちゃくする | N1
+messen | verb | B1 | measure | B1 | اندازه گرفتن | andāze gereftan | A2 | 測る | はかる | N3
+abdichten | verb | C1 | seal | C1 | آب‌بندی کردن | ābbandi kardan | C1 | 隙間をふさぐ | すきまをふさぐ | N1
+kaputtgehen | verb | B1 | break down | B1 | خراب شدن | xarāb šodan | A2 | 壊れる | こわれる | N4
+austauschen | verb | B2 | replace | B1 | عوض کردن | avaz kardan | A2 | 交換する | こうかんする | N3
+Werkzeug | n | B1 | tool | B1 | ابزار | abzār | B1 | 工具 | こうぐ | N2
+Werkzeugkasten | m | B2 | toolbox | B2 | جعبه ابزار | ja'be-ye abzār | B1 | 工具箱 | こうぐばこ | N2
+Hammer | m | B1 | hammer | B1 | چکش | čakkoš | B1 | 金づち | かなづち | N1
+Nagel | m | B1 | nail | B2 | میخ | mix | B1 | 釘 | くぎ | N1
+Schraube | f | B2 | screw | B2 | پیچ | pič | B1 | ねじ | ねじ | N2
+Mutter | f | C1 | nut | C1 | مهره | mohre | B2 | ナット | ナット | N1
+Schraubenzieher | m | B2 | screwdriver | B2 | پیچ‌گوشتی | pičgušti | B1 | ドライバー | ドライバー | N2
+Zange | f | B2 | pliers | C1 | انبردست | ambordast | B2 | ペンチ | ペンチ | N1
+Schraubenschlüssel | m | C1 | spanner | B2 | آچار | āčār | B1 | スパナ | スパナ | N1
+Bohrmaschine | f | B2 | electric drill | B2 | دریل | deril | B1 | 電気ドリル | でんきドリル | N2
+Säge | f | B2 | handsaw | C1 | اره | arre | B2 | のこぎり | のこぎり | N2
+Dübel | m | C1 | wall plug | C2 | رول‌پلاک | rulplāk | C1 | アンカープラグ | アンカープラグ | N1
+Maßband | n | B2 | tape measure | B2 | متر | metr | B1 | 巻き尺 | まきじゃく | N1
+Leiter | f | B1 | ladder | B1 | نردبان | nardebān | B1 | はしご | はしご | N2
+Pinsel | m | B2 | paintbrush | B2 | قلم‌مو | qalammu | B2 | 刷毛 | はけ | N1
+Farbe | f | A1 | wall paint | B2 | رنگ | rang | A1 | ペンキ | ペンキ | N3
+Klebstoff | m | B2 | glue | B1 | چسب | časb | A2 | 接着剤 | せっちゃくざい | N1
+Klebeband | n | B2 | adhesive tape | B2 | نوار چسب | navār-e časb | B1 | ガムテープ | ガムテープ | N2
+Handwerker | m | B1 | tradesman | B2 | تعمیرکار | ta'mirkār | B1 | 修理業者 | しゅうりぎょうしゃ | N2

@@ -1,0 +1,29 @@
+{"id":"konnektoren-gehoben","topic":"syntax",
+"title":{"de":"Gehobene Konnektoren","en":"Advanced connectors","fa":"حروف ربط سطح بالا"},
+"summary":{"de":"Du kannst sofern, wohingegen, insofern als, geschweige denn und es sei denn richtig verwenden.","en":"You can use sofern, wohingegen, insofern als, geschweige denn and es sei denn correctly.","fa":"می‌توانید sofern، wohingegen، insofern als، geschweige denn و es sei denn را درست به کار ببرید."},
+"blocks":[
+{"type":"text","text":{"de":"Diese Wörter verbinden Gedanken genauer als „wenn“, „aber“ oder „und“. Du findest sie in Verträgen, Zeitungen und Vorträgen. Wichtig ist jeweils die **Wortstellung** danach.","en":"These words link ideas more precisely than „wenn“, „aber“ or „und“. Watch the **word order** after each one.","fa":"این واژه‌ها اندیشه‌ها را دقیق‌تر از «wenn»، «aber» یا «und» به هم پیوند می‌دهند. به **ترتیب واژه‌ها** پس از هرکدام توجه کنید."}},
+{"type":"table","head":[{"de":"Konnektor","en":"Connector","fa":"حرف ربط"},{"de":"Bedeutung","en":"Meaning","fa":"معنا"},{"de":"Danach","en":"Followed by","fa":"پس از آن"}],
+"rows":[["sofern",{"de":"falls, unter der Bedingung","en":"provided that","fa":"به شرط اینکه"},{"de":"Verb am Ende","en":"verb at the end","fa":"فعل در پایان"}],["wohingegen",{"de":"während dagegen (Gegensatz)","en":"whereas","fa":"در حالی که برعکس"},{"de":"Verb am Ende","en":"verb at the end","fa":"فعل در پایان"}],["insofern … als",{"de":"in dem Punkt, dass","en":"insofar as","fa":"از این جهت که"},{"de":"Verb am Ende","en":"verb at the end","fa":"فعل در پایان"}],["geschweige denn",{"de":"erst recht nicht","en":"let alone","fa":"چه برسد به"},{"de":"meist nur ein Satzteil, nach Verneinung","en":"usually a phrase, after a negative","fa":"معمولاً یک جزء جمله، پس از نفی"}],["es sei denn",{"de":"außer wenn","en":"unless","fa":"مگر اینکه"},{"de":"Hauptsatz (Verb Position 2) oder dass / wenn","en":"main clause, or dass / wenn","fa":"جملهٔ اصلی، یا dass / wenn"}]]},
+{"type":"examples","items":[
+{"text":"**Sofern** nichts dazwischenkommt, sind wir um acht da.","en":"Provided nothing comes up, we'll be there at eight.","fa":"اگر کاری پیش نیاید، ساعت هشت آنجاییم."},
+{"text":"Er ist sparsam, **wohingegen** seine Frau gern Geld ausgibt.","en":"He is thrifty, whereas his wife likes spending money.","fa":"او صرفه‌جوست، در حالی که همسرش دوست دارد پول خرج کند."},
+{"text":"Das ist **insofern** wichtig, **als** viele Menschen betroffen sind.","en":"This is important in that many people are affected.","fa":"این از آن جهت مهم است که بسیاری از مردم درگیرند."},
+{"text":"Ich kann kaum gehen, **geschweige denn** tanzen.","en":"I can hardly walk, let alone dance.","fa":"به زور راه می‌روم، چه برسد به رقصیدن."},
+{"text":"Wir fahren morgen, **es sei denn**, es schneit stark.","en":"We're leaving tomorrow unless it snows heavily.","fa":"فردا راه می‌افتیم، مگر اینکه برف سنگینی ببارد."}]},
+{"type":"text","text":{"de":"**geschweige denn** steigert eine Verneinung: Was schon für den kleinen Schritt nicht gilt, gilt für den großen erst recht nicht. Auch **kaum** und **nicht einmal** reichen als Verneinung.","en":"**geschweige denn** intensifies a negative. **kaum** and **nicht einmal** also count as negation.","fa":"**geschweige denn** نفی را تقویت می‌کند. **kaum** و **nicht einmal** هم نفی به شمار می‌آیند."}},
+{"type":"tip","text":{"de":"Nach **es sei denn** ohne „dass“ oder „wenn“ steht das Verb an zweiter Stelle: es sei denn, er **ruft** an. Nicht: es sei denn, er anruft.","en":"After **es sei denn** without „dass/wenn“ the verb is in second position: es sei denn, er **ruft** an.","fa":"پس از **es sei denn** بدون «dass/wenn» فعل در جایگاه دوم است: es sei denn, er **ruft** an."}}
+],
+"exercises":[
+{"type":"choice","q":"Du bekommst das Geld zurück, ___ du die Quittung hast.","options":["wohingegen","sofern","geschweige denn","es sei denn"],"answer":1},
+{"type":"choice","q":"Im Norden regnet es, ___ im Süden die Sonne scheint.","options":["sofern","insofern","wohingegen","geschweige denn"],"answer":2},
+{"type":"choice","q":"Er hat nicht einmal angerufen, ___ uns besucht.","options":["geschweige denn","es sei denn","wohingegen","sofern"],"answer":0},
+{"type":"choice","q":"Ich komme um sechs, ___, der Zug hat Verspätung.","options":["sofern","es sei denn","wohingegen","insofern als"],"answer":1},
+{"type":"choice","q":"Die Studie ist insofern interessant, ___ sie alte Annahmen widerlegt.","options":["wie","ob","als","denn"],"answer":2},
+{"type":"choice","q":"Wir bleiben hier, es sei denn, du ___ lieber nach Hause.","options":["gehen willst","willst gehen","gehen wolltest"],"answer":1,"tr":{"de":"außer wenn du lieber heimgehst","en":"unless you would rather go home","fa":"مگر اینکه ترجیح بدهی به خانه بروی"},"why":{"de":"Hauptsatzstellung: Verb an Position 2.","en":"Main clause order: verb second.","fa":"ترتیب جملهٔ اصلی: فعل در جایگاه دوم."}},
+{"type":"choice","q":"Sofern Sie einverstanden ___, beginnen wir sofort.","options":["sind","seid","werden","ist"],"answer":0},
+{"type":"type","q":"Er kann kaum lesen, geschweige ___ schreiben.","answers":["denn"]},
+{"type":"type","q":"Ich gehe zu Fuß, es ___ denn, es regnet.","answers":["sei"]},
+{"type":"order","parts":["Sofern","das Wetter","gut","ist,","grillen","wir","im Garten."],"tr":{"de":"Wenn das Wetter gut ist, grillen wir im Garten.","en":"Provided the weather is good, we'll have a barbecue in the garden.","fa":"اگر هوا خوب باشد، در حیاط کباب می‌کنیم."}},
+{"type":"order","parts":["Er ist laut,","wohingegen","sein Bruder","sehr","ruhig","ist."],"tr":{"de":"Er ist laut, aber sein Bruder ist sehr ruhig.","en":"He is loud, whereas his brother is very quiet.","fa":"او پرسروصداست، در حالی که برادرش بسیار آرام است."}}
+]}

@@ -1,0 +1,39 @@
+group: grundlagen
+title: Uhrzeit und Kalender | Time and calendar | ساعت و تقویم
+description: Zeiten nennen, Termine planen und pünktlich sein. | Telling the time, planning appointments and being punctual. | گفتن ساعت، برنامه‌ریزی قرارها و سر وقت بودن.
+langs: de, en
+== words
+Uhr | f | A1 | clock | A1 | ساعت | sā'at | A1 | 時計 | とけい | N5
+Minute | f | A1 | minute | A1 | دقیقه | daqiqe | A1 | 分 | ふん | N5
+Sekunde | f | A2 | second | A2 | ثانیه | sāniye | B1 | 秒 | びょう | N3
+Viertel nach | expr | A2 | quarter past | A2 | و ربع | va rob' | A2 | 十五分過ぎ | じゅうごふんすぎ | N3
+halb | adv | A1 | half past | A2 | و نیم | va nim | A1 | 半 | はん | N5
+Mittag | m | A1 | midday | B1 | ظهر | zohr | A2 | 昼 | ひる | N5
+Mitternacht | f | B1 | midnight | B1 | نیمه‌شب | nimešab | B1 | 真夜中 | まよなか | N2
+Morgengrauen | n | C1 | dawn | C1 | سپیده‌دم | sepide-dam | C1 | 夜明け | よあけ | N2
+Woche | f | A1 | week | A1 | هفته | hafte | A1 | 週 | しゅう | N4
+Wochenende | n | A1 | weekend | A1 | آخر هفته | āxar-e hafte | A2 | 週末 | しゅうまつ | N4
+Monat | m | A1 | month | A1 | ماه | māh | A1 | 月 | つき | N5
+Jahrhundert | n | B1 | century | B1 | قرن | qarn | B1 | 世紀 | せいき | N3
+Feiertag | m | B1 | public holiday | B2 | تعطیل رسمی | ta'til-e rasmi | B1 | 祝日 | しゅくじつ | N2
+Kalender | m | A2 | calendar | A2 | تقویم | taqvim | B1 | カレンダー | カレンダー | N5
+Termin | m | A2 | appointment | B1 | قرار | qarār | A2 | 予約 | よやく | N4
+Frist | f | B2 | deadline | B2 | مهلت | mohlat | B2 | 締め切り | しめきり | N2
+übermorgen | adv | A2 | the day after tomorrow | B1 | پس‌فردا | pasfardā | A2 | 明後日 | あさって | N5
+vorgestern | adv | A2 | the day before yesterday | B1 | پریروز | pariruz | A2 | 一昨日 | おととい | N5
+neulich | adv | B2 | the other day | B2 | چند روز پیش | čand ruz piš | A2 | この間 | このあいだ | N4
+pünktlich | adj | A2 | punctual | B2 | سر وقت | sar-e vaqt | A2 | 時間通り | じかんどおり | N3
+früh | adj | A1 | early | A1 | زود | zud | A1 | 早い | はやい | N5
+spät | adj | A1 | late | A1 | دیر | dir | A1 | 遅い | おそい | N5
+sich verspäten | verb | B1 | run late | B1 | دیر کردن | dir kardan | A2 | 遅れる | おくれる | N4
+verschieben | verb | B1 | postpone | B2 | عقب انداختن | aqab andāxtan | B2 | 延期する | えんきする | N2
+absagen | verb | A2 | cancel | B1 | لغو کردن | laqv kardan | B1 | 中止する | ちゅうしする | N3
+vereinbaren | verb | B2 | arrange | B1 | قرار گذاشتن | qarār gozāštan | B1 | 約束する | やくそくする | N4
+dauern | verb | A2 | last | B1 | طول کشیدن | tul kešidan | A2 | かかる | かかる | N5
+aufwachen | verb | A2 | wake up | A2 | بیدار شدن | bidār šodan | A2 | 目が覚める | めがさめる | N3
+verschlafen | verb | B1 | oversleep | B2 | خواب ماندن | xāb māndan | B1 | 寝坊する | ねぼうする | N4
+sich beeilen | verb | A2 | hurry up | B1 | عجله کردن | ajale kardan | A2 | 急ぐ | いそぐ | N4
+die Uhr stellen | verb | B1 | set the clock | B2 | ساعت کوک کردن | sā'at kuk kardan | B2 | 目覚ましをかける | めざましをかける | N2
+vorgehen | verb | B2 | run fast | C1 | جلو بودن | jelow budan | B2 | 時計が進む | とけいがすすむ | N2
+rechtzeitig | adv | B1 | in time | B1 | به موقع | be mowqe' | B1 | 間に合うように | まにあうように | N3
+ab und zu | adv | B1 | now and then | B2 | گاهی | gāhi | A2 | 時々 | ときどき | N5

@@ -1,0 +1,29 @@
+{"id":"kaum-passiert","topic":"verb",
+"title":{"de":"Kaum …, schon …: ～が早いか, ～や否や, ～なり, ～そばから","en":"No sooner … than: ～が早いか, ～や否や, ～なり, ～そばから"},
+"summary":{"de":"Du kannst schildern, dass etwas unmittelbar auf etwas anderes folgt oder sofort wieder zunichtegemacht wird.","en":"You can describe something following instantly or being undone again right away."},
+"blocks":[
+{"type":"text","text":{"de":"**～が早いか** und **～や否や** (kurz ～や) heißen „kaum …, schon …“. Sie schildern etwas, das man beobachtet hat, und stehen nicht vor Bitten, Befehlen oder Vorsätzen.","en":"**～が早いか** and **～や否や** (short ～や) mean 'no sooner … than'. They report something observed and cannot precede requests, commands or intentions."}},
+{"type":"text","text":{"de":"**～なり** heißt „kaum …, da“: Dieselbe Person tut gleich darauf etwas Unerwartetes. **～そばから** heißt „sobald …, gleich wieder“: Etwas wiederholt sich, und die Mühe verpufft.","en":"**～なり** means 'the moment …': the same person then does something unexpected. **～そばから** means 'as fast as …': it happens repeatedly and the effort is wasted."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Anschluss","en":"Attaches to"},{"de":"Besonderheit","en":"Feature"}],"rows":[
+["～が早いか",{"de":"Wörterbuchform","en":"dictionary form"},{"de":"blitzschnell danach","en":"in a flash"}],
+["～や否や / ～や",{"de":"Wörterbuchform","en":"dictionary form"},{"de":"schriftsprachlich, auch Reaktion anderer","en":"literary, also others' reaction"}],
+["～なり",{"de":"Wörterbuchform","en":"dictionary form"},{"de":"gleiches Subjekt, überraschend","en":"same subject, surprising"}],
+["～そばから",{"de":"Wörterbuchform oder た-Form","en":"dictionary or た-form"},{"de":"wiederholt, vergeblich","en":"repeated, in vain"}]]},
+{"type":"examples","items":[
+{"text":"ベルが鳴る**が早いか**、生徒たちは教室を飛び出した。","reading":"べるがなるがはやいか、せいとたちはきょうしつをとびだした。","de":"Kaum klingelte es, stürmten die Schüler aus der Klasse.","en":"No sooner had the bell rung than the pupils rushed out."},
+{"text":"そのニュースが伝わる**や否や**、電話が殺到した。","reading":"そのにゅーすがつたわるやいなや、でんわがさっとうした。","de":"Sobald die Nachricht bekannt wurde, liefen die Telefone heiß.","en":"As soon as the news spread, calls came flooding in."},
+{"text":"彼は帰る**なり**、寝込んでしまった。","reading":"かれはかえるなり、ねこんでしまった。","de":"Kaum zu Hause, fiel er in tiefen Schlaf.","en":"The moment he got home, he fell fast asleep."},
+{"text":"母は手紙を読む**なり**泣き出した。","reading":"はははてがみをよむなりなきだした。","de":"Kaum hatte meine Mutter den Brief gelesen, brach sie in Tränen aus.","en":"My mother burst into tears the moment she read the letter."},
+{"text":"単語は覚える**そばから**忘れてしまう。","reading":"たんごはおぼえるそばからわすれてしまう。","de":"Die Vokabeln vergesse ich so schnell, wie ich sie lerne.","en":"I forget words as fast as I learn them."}]},
+{"type":"tip","text":{"de":"Für die eigene Zukunft nimm **～たらすぐ**: 着いたらすぐ電話します. 着くが早いか電話します ist falsch.","en":"For your own future actions use **～たらすぐ**: 着いたらすぐ電話します. 着くが早いか電話します is wrong."}}],
+"exercises":[
+{"type":"choice","q":"彼女は私の顔を見る___、逃げてしまった。","options":["そばから","かたわら","なり","ながら"],"answer":2,"tr":{"de":"Kaum sah sie mein Gesicht, lief sie weg.","en":"The moment she saw my face, she ran off."},"why":{"de":"Einmaliges, überraschendes Verhalten: なり.","en":"A one-off surprising action: なり."}},
+{"type":"choice","q":"片づける___子どもが散らかすので、部屋はきれいにならない。","options":["そばから","が早いか","なり","ついでに"],"answer":0,"tr":{"de":"Sobald ich aufräume, macht das Kind schon wieder Unordnung.","en":"As fast as I tidy up, the child messes things up again."},"why":{"de":"Wiederholt und vergeblich: そばから.","en":"Repeated and futile: そばから."}},
+{"type":"choice","q":"店のドアが開くや___、客がどっと入ってきた。","options":["いなり","否や","いなか","早いか"],"answer":1,"tr":{"de":"Kaum ging die Ladentür auf, strömten die Kunden herein.","en":"As soon as the shop door opened, customers poured in."}},
+{"type":"choice","q":"空港に着き___、すぐ連絡してください。","options":["が早いか","や否や","なり","次第"],"answer":3,"tr":{"de":"Bitte melden Sie sich, sobald Sie am Flughafen ankommen.","en":"Please contact us as soon as you arrive at the airport."},"why":{"de":"Vor einer Bitte geht nur 次第 (nach ます-Stamm).","en":"Before a request only 次第 (after the masu-stem) works."}},
+{"type":"choice","q":"犯人は警官の姿を___が早いか、走り出した。","options":["見て","見る","見よう","見ず"],"answer":1,"tr":{"de":"Kaum sah der Täter den Polizisten, rannte er los.","en":"No sooner had the culprit seen the officer than he ran."},"why":{"de":"Wörterbuchform + が早いか.","en":"Dictionary form + が早いか."}},
+{"type":"choice","q":"父は注意した___、また同じことをする。","options":["なり","が早いか","そばから","や否や"],"answer":2,"tr":{"de":"Kaum habe ich meinen Vater ermahnt, macht er schon wieder dasselbe.","en":"No sooner have I warned my father than he does the same thing again."},"why":{"de":"また同じこと zeigt die vergebliche Wiederholung: そばから.","en":"また同じこと signals futile repetition: そばから."}},
+{"type":"type","q":"彼はいすに座るや___や、いびきをかき始めた。","answers":["否","いな"],"tr":{"de":"Kaum saß er auf dem Stuhl, begann er zu schnarchen.","en":"No sooner had he sat down than he started snoring."}},
+{"type":"type","q":"給料をもらう___から使ってしまうので、貯金ができない。","answers":["そば","側","傍"],"tr":{"de":"Ich gebe den Lohn aus, sobald ich ihn bekomme, und kann nichts sparen.","en":"I spend my pay as soon as I get it, so I cannot save."}},
+{"type":"order","parts":["彼は","電話を","切る","なり、","部屋を","出て行った。"],"tr":{"de":"Kaum hatte er aufgelegt, verließ er das Zimmer.","en":"As soon as he hung up, he left the room."}},
+{"type":"order","parts":["幕が","下りる","や否や、","大きな拍手が","起こった。"],"tr":{"de":"Kaum fiel der Vorhang, brandete großer Applaus auf.","en":"No sooner had the curtain fallen than loud applause broke out."}}]}

@@ -1,0 +1,31 @@
+{
+"id":"wortbildung","topic":"word",
+"title":{"de":"Wortbildung: Vor- und Nachsilben","en":"Word building: prefixes and suffixes"},
+"summary":{"de":"Du kannst neue Wörter aus bekannten Teilen erschließen.","en":"You can work out new words from familiar parts."},
+"blocks":[
+{"type":"text","text":{"de":"Persisch setzt viele Wörter aus Stamm und Silbe zusammen. **بی‌** heißt „ohne“ (بی‌کار „arbeitslos“), **نا** „un-“ (ناامید „hoffnungslos“). Die Nachsilbe **ـانه** (-āne) macht Wörter für die Art und Weise: دوستانه „freundschaftlich“.","en":"Persian builds many words from a stem and an affix. **بی‌** means “without” (بی‌کار “unemployed”), **نا** means “un-” (ناامید “hopeless”). The suffix **ـانه** (-āne) makes words of manner: دوستانه “friendly”."}},
+{"type":"table","head":[{"de":"Silbe","en":"Affix"},{"de":"Bedeutung","en":"meaning"},{"de":"Beispiel","en":"example"},{"de":"Umschrift","en":"Transcription"}],"rows":[["ـگر",{"de":"jemand, der etwas tut","en":"someone who does"},"بازیگر","bāzigar"],["ـچی",{"de":"Beruf","en":"occupation"},"پستچی","postči"],["ـستان",{"de":"Ort, Land, Jahreszeit","en":"place, land, season"},"بیمارستان","bimārestān"],["ـگاه",{"de":"Ort","en":"place"},"فروشگاه","forušgāh"],["ـدان",{"de":"Behälter","en":"container"},"گلدان","goldān"],["ـمند",{"de":"mit, -voll","en":"having, -ful"},"ثروتمند","servatmand"]]},
+{"type":"examples","items":[
+{"text":"برادرم چند ماه **بی‌کار** بود.","reading":"barādaram čand māh bikār bud","de":"Mein Bruder war einige Monate arbeitslos.","en":"My brother was unemployed for a few months."},
+{"text":"**متأسفانه** نمی‌توانم بیایم.","reading":"mota'assefāne nemitavānam biyāyam","de":"Leider kann ich nicht kommen.","en":"Unfortunately I can't come."},
+{"text":"پدرش **آهنگر** بود.","reading":"pedaraš āhangar bud","de":"Sein Vater war Schmied.","en":"His father was a blacksmith."},
+{"text":"مادرش در **بیمارستان** کار می‌کند.","reading":"mādaraš dar bimārestān kār mikonad","de":"Ihre Mutter arbeitet im Krankenhaus.","en":"Her mother works at the hospital."},
+{"text":"این جواب **نادرست** است.","reading":"in javāb nādorost ast","de":"Diese Antwort ist falsch.","en":"This answer is incorrect."}
+]},
+{"type":"text","text":{"de":"Mit der Endung **ـی** wird aus einem Eigenschaftswort das passende Nomen: بی‌کار → بی‌کاری (Arbeitslosigkeit), ناامید → ناامیدی (Hoffnungslosigkeit).","en":"The ending **ـی** turns an adjective into the matching noun: بی‌کار → بی‌کاری (unemployment), ناامید → ناامیدی (hopelessness)."}},
+{"type":"tip","text":{"de":"بی‌ und نا sind nicht austauschbar. Als Faustregel steht بی‌ vor Nomen (بی‌ادب, بی‌فایده), نا vor Eigenschaftswörtern und Verbstämmen (نادرست, نادان). Neue Wörter nicht selbst erfinden.","en":"بی‌ and نا are not interchangeable. As a rule of thumb بی‌ goes before nouns (بی‌ادب, بی‌فایده), نا before adjectives and verb stems (نادرست, نادان). Don't invent new words."}}
+],
+"exercises":[
+{"type":"choice","q":"او چیزی نمی‌خورد و ___ است.","options":["نااشتها","بی‌اشتها","اشتهاگر"],"answer":1,"tr":{"de":"Er isst nichts und hat keinen Appetit.","en":"He eats nothing and has no appetite."}},
+{"type":"choice","q":"در ___ گل می‌گذاریم.","options":["گلدان","گلستان","گلگر","گلچی"],"answer":0,"tr":{"de":"In eine Vase stellen wir Blumen.","en":"We put flowers in a vase."}},
+{"type":"choice","q":"کسی که در فیلم بازی می‌کند ___ است.","options":["بازیچه","بازیگاه","بازیگر","بازیمند"],"answer":2,"tr":{"de":"Wer in einem Film spielt, ist Schauspieler.","en":"Someone who acts in a film is an actor."}},
+{"type":"choice","q":"ما خیلی ___ با هم حرف زدیم.","options":["دوست‌گر","دوستستان","دوستدان","دوستانه"],"answer":3,"tr":{"de":"Wir haben sehr freundschaftlich miteinander geredet.","en":"We talked in a very friendly way."}},
+{"type":"choice","q":"من به موسیقی ___ هستم.","options":["علاقه‌گر","علاقه‌مند","علاقه‌دان","علاقه‌گاه"],"answer":1,"tr":{"de":"Ich interessiere mich für Musik.","en":"I am interested in music."}},
+{"type":"choice","q":"هواپیما در ___ می‌نشیند.","options":["فرودمند","فرودگر","فرودگاه"],"answer":2,"tr":{"de":"Das Flugzeug landet am Flughafen.","en":"The plane lands at the airport."}},
+{"type":"type","q":"این کار ___فایده است. (بدون)","answers":["بی‌","بی"],"tr":{"de":"Diese Sache ist nutzlos.","en":"This is useless."}},
+{"type":"type","q":"از شنیدنِ خبر ___راحت شدم.","answers":["نا"],"tr":{"de":"Die Nachricht hat mich betrübt.","en":"The news upset me."}},
+{"type":"type","q":"خوشبخت___ ماشین خراب نشد.","answers":["انه"],"tr":{"de":"Zum Glück ging das Auto nicht kaputt.","en":"Fortunately the car didn't break down."}},
+{"type":"order","parts":["بی‌کاری","یکی","از","مشکلاتِ","جوانان","است"],"tr":{"de":"Arbeitslosigkeit ist eines der Probleme junger Menschen.","en":"Unemployment is one of young people's problems."}},
+{"type":"order","parts":["کارگرها","ساعت","هفت","به","کارخانه","می‌روند"],"also":[[1,2,0,3,4,5]],"tr":{"de":"Die Arbeiter gehen um sieben in die Fabrik.","en":"The workers go to the factory at seven."}}
+]
+}

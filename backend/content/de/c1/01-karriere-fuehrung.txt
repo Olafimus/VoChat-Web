@@ -1,0 +1,50 @@
+title: Führung und Unternehmenskultur | Leadership and company culture | رهبری و فرهنگ سازمانی
+description: Du kannst über Führung, Mitbestimmung und Konflikte im Betrieb differenziert sprechen. | You can talk in detail about leadership, co-determination and conflicts at work. | می‌توانید دربارهٔ رهبری، مشارکت کارکنان و اختلاف‌های محیط کار با دقت صحبت کنید.
+== sentences
+Ein guter Führungsstil verbessert das Betriebsklima spürbar. | A good leadership style noticeably improves the working atmosphere. | سبک رهبری خوب فضای کاری را به‌طور محسوسی بهتر می‌کند.
+Die Belegschaftsvertretung will den Personalabbau verhindern. | The staff representatives want to prevent the job cuts. | نمایندگان کارکنان می‌خواهند از تعدیل نیرو جلوگیری کنند.
+Nach langen Tarifverhandlungen wurde ein neuer Tarifvertrag ausgehandelt. | After long collective bargaining, a new collective agreement was negotiated. | پس از مذاکرات طولانی دستمزد، قرارداد جمعی جدیدی توافق شد.
+Sie ist mit der Personalplanung betraut und hat große Entscheidungsbefugnis. | She is entrusted with staff planning and has considerable decision-making authority. | برنامه‌ریزی نیروی انسانی به او سپرده شده و اختیار تصمیم‌گیری زیادی دارد.
+Wer Eigeninitiative zeigt, kann sich in der Firma profilieren. | Those who show initiative can make a name for themselves in the company. | کسی که ابتکار عمل نشان دهد، می‌تواند در شرکت خودی نشان دهد.
+Im Mitarbeitergespräch wurde eine neue Zielvereinbarung besprochen. | A new target agreement was discussed in the employee review. | در گفت‌وگوی ارزیابی کارکنان، توافق‌نامهٔ اهداف جدیدی مطرح شد.
+== words
+Führungsstil | m | leadership style | سبک رهبری | Sein Führungsstil ist offen und vertrauensvoll. | His leadership style is open and trusting. | سبک رهبری او باز و مبتنی بر اعتماد است.
+Kurzarbeit | f | short-time work | کار با ساعت کاهش‌یافته | Wegen fehlender Aufträge wurde Kurzarbeit eingeführt. | Short-time work was introduced because of a lack of orders. | به دلیل نبود سفارش، کار با ساعت کاهش‌یافته برقرار شد.
+bevollmächtigen | verb | to authorize | اختیار دادن، وکالت دادن | Die Geschäftsführung bevollmächtigte ihn, den Vertrag zu unterzeichnen. | The management authorized him to sign the contract. | مدیریت به او اختیار داد قرارداد را امضا کند.
+Personalwesen | n | human resources | امور کارکنان | Sie arbeitet seit Jahren im Personalwesen. | She has worked in human resources for years. | او سال‌هاست در بخش امور کارکنان کار می‌کند.
+kompetent | adj | competent | کاردان، باصلاحیت | Die Beraterin wirkt sehr kompetent und gut vorbereitet. | The consultant seems very competent and well prepared. | خانم مشاور بسیار کاردان و آماده به نظر می‌رسد.
+Abfindung | f | severance pay | مبلغ تسویه، غرامت اخراج | Er erhielt beim Ausscheiden eine hohe Abfindung. | He received a large severance payment when he left. | او هنگام جدایی مبلغ تسویهٔ زیادی دریافت کرد.
+das Sagen haben | expr | to call the shots | حرف آخر را زدن | In dieser Abteilung hat eindeutig die neue Chefin das Sagen. | The new boss clearly calls the shots in this department. | در این بخش معلوم است که حرف آخر را رئیس جدید می‌زند.
+Hierarchie | f | hierarchy | سلسله‌مراتب | In kleinen Firmen ist die Hierarchie meist flach. | In small companies the hierarchy is usually flat. | در شرکت‌های کوچک سلسله‌مراتب معمولاً کم است.
+rekrutieren | verb | to recruit | جذب نیرو کردن | Das Unternehmen rekrutiert Fachkräfte auch im Ausland. | The company also recruits skilled workers abroad. | شرکت نیروهای متخصص را از خارج هم جذب می‌کند.
+Schlichtung | f | arbitration | حکمیت، میانجی‌گری | Nach dem gescheiterten Gespräch begann die Schlichtung. | Arbitration began after the talks failed. | پس از شکست گفت‌وگو، حکمیت آغاز شد.
+weisungsgebunden | adj | bound by instructions | ملزم به اطاعت از دستور | Als Angestellte ist sie weisungsgebunden. | As an employee she is bound by instructions. | او به‌عنوان کارمند ملزم به پیروی از دستور است.
+Verhandlungsgeschick | n | negotiating skill | مهارت مذاکره | Mit viel Verhandlungsgeschick erreichte er einen guten Kompromiss. | With great negotiating skill he reached a good compromise. | او با مهارت مذاکرهٔ فراوان به مصالحهٔ خوبی رسید.
+Untergebene | m | subordinate | زیردست | Ein Untergebener sollte offen Kritik äußern dürfen. | A subordinate should be allowed to voice criticism openly. | یک زیردست باید بتواند آشکارا انتقاد کند.
+federführend | adj | in charge, leading | مسئول اصلی | Unsere Abteilung ist bei diesem Projekt federführend. | Our department is in charge of this project. | بخش ما مسئول اصلی این پروژه است.
+Kündigungsschutz | m | protection against dismissal | حمایت در برابر اخراج | Schwangere genießen einen besonderen Kündigungsschutz. | Pregnant women enjoy special protection against dismissal. | زنان باردار از حمایت ویژه‌ای در برابر اخراج برخوردارند.
+schlichten | verb | to mediate, to settle | فیصله دادن | Eine neutrale Person soll den Streit schlichten. | A neutral person is supposed to settle the dispute. | قرار است فردی بی‌طرف اختلاف را فیصله دهد.
+Entscheidungsbefugnis | f | decision-making authority | اختیار تصمیم‌گیری | Für größere Ausgaben fehlt ihm die Entscheidungsbefugnis. | He lacks the authority to decide on larger expenses. | برای هزینه‌های بزرگ‌تر اختیار تصمیم‌گیری ندارد.
+entlohnen | verb | to remunerate, to pay | دستمزد دادن | Überstunden müssen angemessen entlohnt werden. | Overtime must be paid appropriately. | برای اضافه‌کاری باید دستمزد مناسب داده شود.
+Betriebsklima | n | working atmosphere | فضای کاری | Das Betriebsklima hat sich deutlich verbessert. | The working atmosphere has improved considerably. | فضای کاری به‌طور چشمگیری بهتر شده است.
+Durchsetzungsvermögen | n | assertiveness | توان پیشبرد نظر خود | Für diese Stelle braucht man Durchsetzungsvermögen. | You need assertiveness for this position. | برای این سمت باید توان پیشبرد نظر خود را داشت.
+sich profilieren | verb | to make one's mark | خودی نشان دادن | Er versucht, sich mit neuen Ideen zu profilieren. | He tries to make his mark with new ideas. | او می‌کوشد با ایده‌های تازه خودی نشان دهد.
+Arbeitskampf | m | industrial action | مبارزهٔ کارگری | Der Arbeitskampf dauerte mehrere Wochen. | The industrial action lasted several weeks. | مبارزهٔ کارگری چند هفته طول کشید.
+beauftragen | verb | to commission, to instruct | مأمور کردن | Wir haben eine externe Firma mit der Prüfung beauftragt. | We commissioned an external company to carry out the audit. | ما یک شرکت بیرونی را مأمور بررسی کرده‌ایم.
+Mitarbeiterbindung | f | employee retention | حفظ کارکنان | Flexible Arbeitszeiten stärken die Mitarbeiterbindung. | Flexible working hours strengthen employee retention. | ساعت کاری انعطاف‌پذیر به حفظ کارکنان کمک می‌کند.
+unentbehrlich | adj | indispensable | ضروری، غیرقابل‌جایگزین | Ihre Erfahrung ist für das Team unentbehrlich. | Her experience is indispensable to the team. | تجربهٔ او برای تیم ضروری است.
+fungieren als | verb | to act as | نقش چیزی را داشتن | Der Sprecher fungiert als Bindeglied zwischen Leitung und Team. | The spokesperson acts as a link between management and team. | سخنگو نقش رابط میان مدیریت و تیم را دارد.
+Personalabbau | m | job cuts | تعدیل نیرو | Der Konzern kündigte einen umfangreichen Personalabbau an. | The group announced extensive job cuts. | این هلدینگ از تعدیل گستردهٔ نیرو خبر داد.
+freistellen | verb | to release from duty | از کار معاف کردن | Er wurde bis zum Vertragsende bezahlt freigestellt. | He was released from duty with pay until his contract ended. | او تا پایان قرارداد با حقوق از کار معاف شد.
+Tarifvertrag | m | collective agreement | قرارداد جمعی | Der Tarifvertrag sieht dreißig Urlaubstage vor. | The collective agreement provides for thirty days of leave. | قرارداد جمعی سی روز مرخصی پیش‌بینی کرده است.
+Eigeninitiative | f | initiative | ابتکار عمل | In diesem Job wird viel Eigeninitiative erwartet. | A lot of initiative is expected in this job. | در این شغل ابتکار عمل زیادی انتظار می‌رود.
+anleiten | verb | to instruct, to guide | راهنمایی کردن | Erfahrene Kollegen leiten die Neuen geduldig an. | Experienced colleagues patiently guide the newcomers. | همکاران باتجربه با حوصله تازه‌واردها را راهنمایی می‌کنند.
+die Weichen stellen | expr | to set the course | مسیر آینده را تعیین کردن | Mit dieser Entscheidung stellt die Firma die Weichen für die Zukunft. | With this decision the company sets the course for the future. | شرکت با این تصمیم مسیر آینده را تعیین می‌کند.
+Belegschaftsvertretung | f | staff representation | نمایندگی کارکنان | Die Belegschaftsvertretung wurde neu gewählt. | The staff representation was newly elected. | نمایندگی کارکنان دوباره انتخاب شد.
+leistungsorientiert | adj | performance-oriented | مبتنی بر عملکرد | Das Gehaltssystem ist stark leistungsorientiert. | The pay system is strongly performance-oriented. | نظام حقوق به‌شدت مبتنی بر عملکرد است.
+Weisungsrecht | n | right to give instructions | حق صدور دستور | Der Arbeitgeber hat ein Weisungsrecht gegenüber den Beschäftigten. | The employer has the right to give employees instructions. | کارفرما حق صدور دستور به کارکنان را دارد.
+aushandeln | verb | to negotiate | با مذاکره به توافق رسیدن | Beide Seiten haben bessere Bedingungen ausgehandelt. | Both sides negotiated better conditions. | دو طرف با مذاکره به شرایط بهتری رسیدند.
+Zielvereinbarung | f | target agreement | توافق‌نامهٔ اهداف | Die Zielvereinbarung gilt für das kommende Jahr. | The target agreement applies to the coming year. | توافق‌نامهٔ اهداف برای سال آینده اعتبار دارد.
+betraut sein mit | verb | to be entrusted with | مسئولیت کاری را بر عهده داشتن | Sie ist mit der Leitung der Filiale betraut. | She is entrusted with managing the branch. | مدیریت شعبه به او سپرده شده است.
+Tarifverhandlung | f | collective bargaining | مذاکرهٔ دستمزد | Die Tarifverhandlung wurde ohne Ergebnis vertagt. | The collective bargaining was adjourned without a result. | مذاکرهٔ دستمزد بدون نتیجه به تعویق افتاد.
+Mitarbeitergespräch | n | employee review | گفت‌وگوی ارزیابی کارمند | Im Mitarbeitergespräch wurde über Weiterbildung gesprochen. | Further training was discussed in the employee review. | در گفت‌وگوی ارزیابی دربارهٔ آموزش تکمیلی صحبت شد.

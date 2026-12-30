@@ -88,6 +88,26 @@ describe("content snapshot", () => {
     expect(next!.id).toBeGreaterThan(9);
   });
 
+  it("derives listed and glossed and keeps their triggers working afterwards", async () => {
+    // Grundwort nach seiner Form (höhere ID), ein ausgeblendetes Grundwort und eine ausgeblendete Bedeutung
+    const forms = [await addLexeme(src, { lang: "fa", lemma: "کردم" }), await addLexeme(src, { lang: "fa", lemma: "رفتم" })];
+    const bases = [await addLexeme(src, { lang: "fa", lemma: "کردن" }), await addLexeme(src, { lang: "fa", lemma: "رفتن" })];
+    for (let i = 0; i < 2; i++) await src.run("UPDATE lexemes SET base_id = ? WHERE id = ?", [bases[i], forms[i]]);
+    await addGloss(src, bases[0], "de", "machen");
+    await addGloss(src, bases[1], "de", "gehen");
+    await src.run("UPDATE lexemes SET hidden = 1 WHERE id = ?", [bases[1]]);
+    await src.run("UPDATE senses SET hidden = 1 WHERE lexeme_id = ?", [bases[1]]);
+    const flags = (db: Db) => db.all("SELECT id, listed, glossed FROM lexemes ORDER BY id");
+    await importSnapshot(dst, fromArray(await collect(src)));
+    expect(await flags(dst)).toEqual(await flags(src));
+    for (const db of [src, dst]) {
+      await db.run("UPDATE lexemes SET hidden = 0 WHERE id = ?", [bases[1]]);
+      await db.run("DELETE FROM senses WHERE lexeme_id = ?", [bases[0]]);
+    }
+    expect(await flags(dst)).toEqual(await flags(src));
+    expect((await flags(dst)).map((r) => [Number(r.listed), Number(r.glossed)])).toEqual([[0, 0], [0, 0], [1, 0], [1, 0]]);
+  });
+
   it("refuses a non-empty dictionary and incomplete files, without partial writes", async () => {
     await fill(src);
     const lines = await collect(src);
@@ -100,6 +120,31 @@ describe("content snapshot", () => {
       await expect(importSnapshot(fresh, fromArray(lines.slice(0, -1)))).rejects.toThrow(/unvollständig/);
       expect(await fresh.get("SELECT 1 AS ok FROM lexemes")).toBeUndefined();
       await expect(importSnapshot(fresh, fromArray(['{"hello":1}\n']))).rejects.toThrow(/Keine VoChat-Inhaltsdatei/);
+    } finally {
+      await fresh.close();
+    }
+  });
+
+  it("carries collection groups and texts, and still imports snapshots without these columns", async () => {
+    await fill(src);
+    const texts = JSON.stringify({ title: { de: "Tiere", en: "Animals" } });
+    await src.run("UPDATE public_collections SET group_key = 'natur', texts = ? WHERE id = 'seed-tiere'", [texts]);
+    const lines = await collect(src);
+    const stored = "SELECT title, group_key, texts FROM public_collections WHERE id = 'seed-tiere'";
+    await importSnapshot(dst, fromArray(lines));
+    expect(await dst.get(stored)).toEqual({ title: "Tiere", group_key: "natur", texts });
+
+    // Älterer Stand: die Spalten fehlen in Kopf- und Datenzeile.
+    const old = [...lines];
+    const start = old.findIndex((l) => l.includes('"table":"public_collections"'));
+    const head = JSON.parse(old[start]) as { table: string; columns: string[] };
+    const keep = (_: unknown, i: number) => !["group_key", "texts"].includes(head.columns[i]);
+    old[start] = JSON.stringify({ ...head, columns: head.columns.filter(keep) }) + "\n";
+    old[start + 1] = JSON.stringify((JSON.parse(old[start + 1]) as unknown[]).filter(keep)) + "\n";
+    const fresh = await testDb();
+    try {
+      await importSnapshot(fresh, fromArray(old));
+      expect(await fresh.get(stored)).toEqual({ title: "Tiere", group_key: null, texts: null });
     } finally {
       await fresh.close();
     }
@@ -137,6 +182,18 @@ describe("auto import on start", () => {
       expect(await dst.get("SELECT source FROM import_runs WHERE source = 'snapshot'")).toEqual({ source: "snapshot" });
       // zweiter Start: Wörterbuch nicht mehr leer → nichts passiert
       expect(await autoImportSnapshot(dst, () => {})).toBeNull();
+      // Neues Image mit neuerem Stand: das Wörterbuch wird aktualisiert, danach ist wieder Ruhe.
+      await addLexeme(src, { lang: "ja", lemma: "鳥", pos: "noun" });
+      const newer: string[] = [];
+      for await (const l of snapshotLines(src, 1_800_000_000_000)) newer.push(l);
+      writeFileSync(file, gzipSync(newer.join("")));
+      const update = await autoImportSnapshot(dst, () => {});
+      for (let i = 0; i < 500 && getSeedJob(update!.id)?.status === "running"; i++) await new Promise((r) => setTimeout(r, 10));
+      expect(getSeedJob(update!.id)).toMatchObject({ status: "done", error: null });
+      expect(Number((await dst.get<{ n: number }>("SELECT COUNT(*) AS n FROM lexemes"))!.n)).toBe(3);
+      expect(await autoImportSnapshot(dst, () => {})).toBeNull();
+      // Anders entstandenes Wörterbuch (Entwicklung): nie automatisch überschreiben.
+      expect(await autoImportSnapshot(src, () => {})).toBeNull();
     } finally {
       resetSeeds();
       rmSync(dir, { recursive: true, force: true });

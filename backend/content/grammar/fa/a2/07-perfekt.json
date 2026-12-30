@@ -1,0 +1,28 @@
+{"id":"perfekt","topic":"tense",
+"title":{"de":"Perfekt: habe gemacht","en":"Present perfect"},
+"summary":{"de":"Du sagst, was du schon erlebt oder gemacht hast.","en":"You say what you have already experienced or done."},
+"blocks":[
+{"type":"text","text":{"de":"Das Perfekt verbindet Vergangenes mit jetzt. Man bildet das **Partizip** (Vergangenheitsstamm + ـه) und hängt die kurzen Formen von sein an: رفته + ‌ام = **رفته‌ام**.","en":"The perfect links the past to now. Form the **participle** (past stem + ـه) and add the short forms of to be: رفته + ‌ام = **رفته‌ام**."}},
+{"type":"table","head":[{"de":"Person","en":"Person"},{"de":"Form","en":"Form"},{"de":"Umschrift","en":"Romanization"},{"de":"verneint","en":"negative"}],"rows":[["من","رفته‌ام","rafte-am","نرفته‌ام"],["تو","رفته‌ای","rafte-i","نرفته‌ای"],["او","رفته است","rafte ast","نرفته است"],["ما","رفته‌ایم","rafte-im","نرفته‌ایم"],["شما","رفته‌اید","rafte-id","نرفته‌اید"],["آنها","رفته‌اند","rafte-and","نرفته‌اند"]]},
+{"type":"text","text":{"de":"Typisch ist das Perfekt mit **تا حالا** (bisher, schon einmal), **هنوز** (noch nicht) und **قبلاً** (schon früher). Für einen bestimmten Zeitpunkt (دیروز) nimmt man die einfache Vergangenheit.","en":"Typical with **تا حالا** (ever, so far), **هنوز** (not yet) and **قبلاً** (before). For a specific point in time (دیروز) use the simple past."}},
+{"type":"examples","items":[
+{"text":"تا حالا ایران **رفته‌ای**؟","reading":"tā hālā irān rafte-i?","de":"Warst du schon einmal im Iran?","en":"Have you ever been to Iran?"},
+{"text":"من این فیلم را **دیده‌ام**.","reading":"man in film rā dide-am","de":"Ich habe diesen Film gesehen.","en":"I have seen this film."},
+{"text":"او هنوز **نیامده است**.","reading":"u hanuz nayāmade ast","de":"Er ist noch nicht gekommen.","en":"He has not come yet."},
+{"text":"ما غذای ایرانی **خورده‌ایم**.","reading":"mā qazā-ye irāni xorde-im","de":"Wir haben schon persisch gegessen.","en":"We have eaten Iranian food."},
+{"text":"آنها **رفته‌اند**.","reading":"ānhā rafte-and","de":"Sie sind (schon) gegangen.","en":"They have left."}]},
+{"type":"tip","text":{"de":"Im Gesprochenen klingt die Endung zusammengezogen: رفتم statt رفته‌ام, mit anderer Betonung. Geschrieben bleibt رفته‌ام.","en":"In speech the ending contracts: رفتم for رفته‌ام, with different stress. In writing it stays رفته‌ام."}}
+],
+"exercises":[
+{"type":"choice","q":"تا حالا ایران ___؟","options":["رفته‌ای","رفته است","رفته‌اند","رفته‌ام"],"answer":0,"tr":{"de":"Warst du schon einmal im Iran?","en":"Have you ever been to Iran?"}},
+{"type":"choice","q":"من این کتاب را ___.","options":["خوانده است","خوانده‌ام","خوانده‌ایم","خوانده‌ای"],"answer":1,"tr":{"de":"Ich habe dieses Buch gelesen.","en":"I have read this book."}},
+{"type":"choice","q":"او هنوز ___.","options":["نیامده‌ای","نیامده‌اند","نیامده است","نیامده‌ام"],"answer":2,"tr":{"de":"Er ist noch nicht gekommen.","en":"He has not come yet."}},
+{"type":"choice","q":{"de":"Das Partizip von دیدن ist ___.","en":"The past participle of دیدن is ___."},"options":["دیده","دیدن","دید","بین"],"answer":0,"tr":{"de":"Partizip zu دیدن (sehen)","en":"Participle of دیدن (to see)"}},
+{"type":"choice","q":"ما قبلاً این غذا را ___.","options":["خورده‌اند","خورده است","خورده‌ام","خورده‌ایم"],"answer":3,"tr":{"de":"Wir haben dieses Essen schon gegessen.","en":"We have had this food before."}},
+{"type":"choice","q":"دیروز ساعت سه به خانه ___.","options":["آمدم","بیایم","آمده‌ام","می‌آیم"],"answer":0,"tr":{"de":"Gestern um drei bin ich nach Hause gekommen.","en":"Yesterday at three I came home."},"why":{"de":"Fester Zeitpunkt: einfache Vergangenheit.","en":"A specific time: simple past."}},
+{"type":"choice","q":"آنها غذا ___.","options":["نمی‌خورند","نخورده‌ام","نخورده‌اند","نخورده است"],"answer":2,"tr":{"de":"Sie haben noch nicht gegessen.","en":"They have not eaten yet."}},
+{"type":"type","q":{"de":"من تهران را ___. (دیدن, Perfekt)","en":"من تهران را ___. (دیدن, present perfect)"},"answers":["دیده‌ام","دیدهام","دیده ام"],"tr":{"de":"Ich habe Teheran gesehen.","en":"I have seen Tehran."}},
+{"type":"type","q":{"de":"تو این فیلم را ___؟ (دیدن, Perfekt)","en":"تو این فیلم را ___؟ (دیدن, present perfect)"},"answers":["دیده‌ای","دیدهای","دیده ای"],"tr":{"de":"Hast du diesen Film gesehen?","en":"Have you seen this film?"}},
+{"type":"order","parts":["من","هنوز","ناهار","نخورده‌ام"],"also":[[1,0,2,3]],"tr":{"de":"Ich habe noch nicht zu Mittag gegessen.","en":"I have not had lunch yet."}},
+{"type":"order","parts":["ما","این","شهر","را","دیده‌ایم"],"tr":{"de":"Wir haben diese Stadt gesehen.","en":"We have seen this city."}}
+]}

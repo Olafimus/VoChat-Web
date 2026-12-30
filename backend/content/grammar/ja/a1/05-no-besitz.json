@@ -1,0 +1,32 @@
+{"id":"no-besitz","topic":"particle",
+"title":{"de":"の – Zugehörigkeit und Besitz","en":"の – belonging and possession"},
+"summary":{"de":"Du kannst zwei Nomen verbinden: mein Buch, japanisches Auto, Lehrer an der Uni.","en":"You can link two nouns: my book, a Japanese car, a teacher at the university."},
+"blocks":[
+{"type":"text","text":{"de":"**の** verbindet zwei Nomen. Das erste beschreibt das zweite näher: **私の本** = mein Buch. Die Hauptsache steht immer **hinten**.","en":"**の** links two nouns. The first one describes the second: **私の本** = my book. The main thing always comes **last**."}},
+{"type":"table","head":[{"de":"Beziehung","en":"Relation"},{"de":"Beispiel","en":"Example"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+[{"de":"Besitz","en":"possession"},"友だちの車",{"de":"das Auto eines Freundes","en":"a friend's car"}],
+[{"de":"Herkunft","en":"origin"},"日本のお茶",{"de":"Tee aus Japan","en":"tea from Japan"}],
+[{"de":"Zugehörigkeit","en":"affiliation"},"大学の先生",{"de":"Lehrer an der Uni","en":"university teacher"}],
+[{"de":"Thema","en":"subject"},"日本語の本",{"de":"Japanischbuch","en":"Japanese-language book"}],
+[{"de":"Ort","en":"location"},"机の上",{"de":"auf dem Tisch","en":"on the desk"}]]},
+{"type":"examples","items":[
+{"text":"これは私**の**かばんです。","reading":"これはわたしのかばんです。","de":"Das ist meine Tasche.","en":"This is my bag."},
+{"text":"母**の**料理はおいしいです。","reading":"ははのりょうりはおいしいです。","de":"Das Essen meiner Mutter ist lecker.","en":"My mother's cooking is delicious."},
+{"text":"日本語**の**先生は山田さんです。","reading":"にほんごのせんせいはやまださんです。","de":"Die Japanischlehrkraft ist Frau Yamada.","en":"The Japanese teacher is Ms. Yamada."},
+{"text":"その傘はだれ**の**ですか。","reading":"そのかさはだれのですか。","de":"Wem gehört der Schirm?","en":"Whose umbrella is that?"},
+{"text":"赤いの**の**ほうが好きです。","reading":"あかいののほうがすきです。","de":"Den roten mag ich lieber.","en":"I like the red one better."}]},
+{"type":"tip","text":{"de":"Die Reihenfolge ist anders als im Deutschen „das Buch von mir“: erst der Besitzer, dann die Sache. Ist die Sache klar, darf sie wegfallen: **私のです** (das ist meins).","en":"The order is “owner first, then the thing”. If the thing is clear it can be dropped: **私のです** (it's mine)."}},
+{"type":"text","text":{"de":"Mehrere の hintereinander sind normal: **私の友だちの車** (das Auto meines Freundes).","en":"Several の in a row are normal: **私の友だちの車** (my friend's car)."}}
+],
+"exercises":[
+{"type":"choice","q":"これはわたし___ほんです。","options":["は","の","を"],"answer":1,"tr":{"de":"Das ist mein Buch.","en":"This is my book."}},
+{"type":"choice","q":"これは___です。","options":["にほんごのほん","ほんのにほんご","にほんごはほん"],"answer":0,"tr":{"de":"Das ist ein Japanischbuch.","en":"This is a Japanese textbook."},"why":{"de":"Die Hauptsache (ほん) steht hinten.","en":"The main noun (ほん) comes last."}},
+{"type":"choice","q":"A：このくつはだれ___ですか。 B：ちちのです。","options":["が","は","の"],"answer":2,"tr":{"de":"Wem gehören diese Schuhe?","en":"Whose shoes are these?"}},
+{"type":"choice","q":"あのひとはだいがく___せんせいです。","options":["の","を","か"],"answer":0,"tr":{"de":"Die Person dort lehrt an der Uni.","en":"That person teaches at a university."}},
+{"type":"choice","q":"A：これはあなたのかぎですか。 B：はい、___です。","options":["のわたし","わたしの","わたしは"],"answer":1,"tr":{"de":"Ja, das ist meiner.","en":"Yes, it is mine."}},
+{"type":"choice","q":"ねこはつくえの___にいます。","options":["のうえ","をうえ","うえ"],"answer":2,"tr":{"de":"Die Katze ist auf dem Schreibtisch.","en":"The cat is on the desk."},"why":{"de":"の steht schon vor der Lücke.","en":"の already stands before the gap."}},
+{"type":"type","q":"ともだち___くるまはあかいです。","answers":["の"],"tr":{"de":"Das Auto meines Freundes ist rot.","en":"My friend's car is red."}},
+{"type":"type","q":"A：そのじしょはせんせいのですか。 B：いいえ、___です。","answers":["わたしの","私の","ぼくの","僕の"],"tr":{"de":"Nein, es ist meins.","en":"No, it is mine."}},
+{"type":"order","parts":["これ","は","にほん","の","おかし","です"],"tr":{"de":"Das sind Süßigkeiten aus Japan.","en":"These are sweets from Japan."}},
+{"type":"order","parts":["わたしの","あねの","なまえ","は","ゆきです"],"tr":{"de":"Meine ältere Schwester heißt Yuki.","en":"My older sister's name is Yuki."}}
+]}

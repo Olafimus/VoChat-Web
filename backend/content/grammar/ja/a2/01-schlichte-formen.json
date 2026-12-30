@@ -1,0 +1,33 @@
+{"id":"schlichte-formen","topic":"form",
+"title":{"de":"Schlichte Formen und Umgangssprache","en":"Plain forms and casual speech"},
+"summary":{"de":"Du kannst Verben, Adjektive und です in die schlichte Form setzen und locker mit Freunden sprechen.","en":"You can put verbs, adjectives and です into the plain form and talk casually with friends."},
+"blocks":[
+{"type":"text","text":{"de":"Neben der höflichen ます-Form gibt es die **schlichte Form**. Freunde und Familie benutzen sie beim Sprechen, und viele Grammatikmuster brauchen sie auch in höflichen Sätzen. Sie hat vier Grundformen: jetzt, verneint, Vergangenheit und verneinte Vergangenheit.","en":"Besides the polite ます form there is the **plain form**. Friends and family use it when talking, and many grammar patterns need it even inside polite sentences. It has four basic forms: present, negative, past and negative past."}},
+{"type":"table","head":[{"de":"Gruppe","en":"Group"},{"de":"Wörterbuch","en":"Dictionary"},{"de":"nicht","en":"not"},{"de":"Vergangenheit","en":"Past"},{"de":"nicht (Vergangenheit)","en":"Past negative"}],"rows":[
+[{"de":"u-Verb","en":"u-verb"},"書く","書かない","書いた","書かなかった"],
+[{"de":"ru-Verb","en":"ru-verb"},"食べる","食べない","食べた","食べなかった"],
+[{"de":"unregelmäßig","en":"irregular"},"する","しない","した","しなかった"],
+[{"de":"unregelmäßig","en":"irregular"},"来る (くる)","来ない (こない)","来た (きた)","来なかった (こなかった)"],
+[{"de":"い-Adjektiv","en":"i-adjective"},"高い","高くない","高かった","高くなかった"],
+[{"de":"な-Adjektiv / Nomen","en":"na-adjective / noun"},"学生だ","学生じゃない","学生だった","学生じゃなかった"]]},
+{"type":"text","text":{"de":"Die た-Form bildest du wie die て-Form, nur mit た oder だ: 飲んで → 飲んだ, 行って → 行った. Bei der ない-Form wechselt der u-Laut zur a-Reihe: 飲む → 飲まない. Endet ein Verb auf う, wird daraus わ: 買う → 買わない. Sonderfall: ある → ない.","en":"You build the た form like the て form, just with た or だ: 飲んで → 飲んだ, 行って → 行った. For the ない form the u sound moves to the a row: 飲む → 飲まない. Verbs ending in う take わ: 買う → 買わない. Special case: ある → ない."}},
+{"type":"examples","items":[
+{"text":"毎朝、コーヒーを**飲む**。","reading":"まいあさ、コーヒーをのむ。","de":"Ich trinke jeden Morgen Kaffee.","en":"I drink coffee every morning."},
+{"text":"昨日は**行かなかった**。","reading":"きのうはいかなかった。","de":"Gestern bin ich nicht gegangen.","en":"I didn't go yesterday."},
+{"text":"この映画、**おもしろかった**ね。","reading":"このえいが、おもしろかったね。","de":"Der Film war gut, oder?","en":"That film was good, wasn't it?"},
+{"text":"明日、**暇**？","reading":"あした、ひま？","de":"Hast du morgen Zeit?","en":"Are you free tomorrow?"},
+{"text":"ううん、**忙しい**んだ。","reading":"ううん、いそがしいんだ。","de":"Nein, ich habe viel zu tun.","en":"No, I'm busy."}]},
+{"type":"text","text":{"de":"In der Umgangssprache fallen oft Partikeln wie を und は weg. Fragen brauchen kein か: die Stimme geht einfach hoch. Bei Nomen und な-Adjektiven lässt man in Fragen das だ weg. ている wird zu てる: 何してる？","en":"In casual speech particles like を and は are often dropped. Questions need no か: your voice just rises. With nouns and na-adjectives, だ is dropped in questions. ている becomes てる: 何してる？"}},
+{"type":"tip","text":{"de":"Typischer Fehler: だ nach い-Adjektiven. Es heißt 高い, nie 高いだ.","en":"Common mistake: adding だ after i-adjectives. It is 高い, never 高いだ."}}],
+"exercises":[
+{"type":"choice","q":"あした は 学校に ___。","options":["いかない","いくない","いきない","いかくない"],"answer":0,"tr":{"de":"Morgen gehe ich nicht zur Schule.","en":"I won't go to school tomorrow."},"why":{"de":"行く: く → か + ない.","en":"行く: く → か + ない."}},
+{"type":"choice","q":"きのう パンを ___。","options":["かうた","かった","かいた","かんだ"],"answer":1,"tr":{"de":"Gestern habe ich Brot gekauft.","en":"I bought bread yesterday."},"why":{"de":"Verben auf う bilden die Vergangenheit mit った.","en":"Verbs ending in う form the past with った."}},
+{"type":"choice","q":"さっき ジュースを ___。","options":["のみた","のった","のんだ","のむた"],"answer":2,"tr":{"de":"Ich habe vorhin Saft getrunken.","en":"I drank juice just now."},"why":{"de":"む → んだ.","en":"む → んだ."}},
+{"type":"choice","q":"あの 店は ___。","options":["たかいだ","たかいじゃない","たかいだった","たかくない"],"answer":3,"tr":{"de":"Der Laden ist nicht teuer.","en":"That shop isn't expensive."},"why":{"de":"い-Adjektiv: い → くない.","en":"i-adjective: い → くない."}},
+{"type":"choice","q":"子どもの とき、やさいが ___。","options":["すきじゃなかった","すきくなかった","すきなかった","すきないだった"],"answer":0,"tr":{"de":"Als Kind mochte ich kein Gemüse.","en":"As a child I didn't like vegetables."},"why":{"de":"好き ist ein な-Adjektiv.","en":"好き is a na-adjective."}},
+{"type":"choice","q":"お金が ___。","options":["あらない","ない","あない","ありない"],"answer":1,"tr":{"de":"Ich habe kein Geld.","en":"I have no money."},"why":{"de":"Sonderfall: ある → ない.","en":"Special case: ある → ない."}},
+{"type":"type","q":"先週は テレビを ___。（見る）","answers":["見なかった","みなかった"],"tr":{"de":"Letzte Woche habe ich nicht ferngesehen.","en":"I didn't watch TV last week."}},
+{"type":"type","q":"友だちが うちに ___。（来る・Vergangenheit / past）","answers":["来た","きた"],"tr":{"de":"Ein Freund ist zu mir gekommen.","en":"A friend came to my place."}},
+{"type":"type","q":"わたしは たばこを ___。（すう・nicht / not）","answers":["すわない","吸わない"],"tr":{"de":"Ich rauche nicht.","en":"I don't smoke."},"why":{"de":"う → わ + ない.","en":"う → わ + ない."}},
+{"type":"order","parts":["きのうは","どこにも","行かなかった。"],"also":[[1,0,2]],"tr":{"de":"Gestern bin ich nirgendwohin gegangen.","en":"I didn't go anywhere yesterday."}},
+{"type":"order","parts":["今日は","あまり","寒く","ないね。"],"tr":{"de":"Heute ist es nicht so kalt, oder?","en":"It's not very cold today, is it?"}}]}

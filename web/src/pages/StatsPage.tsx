@@ -3,11 +3,12 @@ import type { ReactNode } from "react";
 import { useMemo } from "react";
 import { Link } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
-import { buildPlan, computeInsights, computeStats, LANGUAGES, type Cefr, type LangCode } from "@vochat/shared";
+import { buildPlan, computeInsights, computeStats, type Cefr } from "@vochat/shared";
 import { AreaChart, BarChart, Heatmap, Meter } from "../components/charts";
 import { AutoAdvanceSelect } from "../components/AutoAdvanceSelect";
 import { useSession } from "../session";
 import { useActiveLang } from "../lib/lang";
+import { langName, num, t, tn, tx, uiLocale } from "../lib/i18n";
 import type { CardRow, ReviewRow } from "../local/collections";
 import {
   DEFAULT_LEARNING,
@@ -22,9 +23,11 @@ import {
   type LearningSettings,
 } from "../lib/learning";
 
-const pct = (x: number | null) => (x === null ? "–" : `${Math.round(x * 100)} %`);
-const WEEKDAY = new Intl.DateTimeFormat("de-DE", { weekday: "short" });
-const DAY = new Intl.DateTimeFormat("de-DE", { day: "numeric", month: "numeric" });
+const pct = (x: number | null) => (x === null ? "–" : t("{n} %", { n: Math.round(x * 100) }));
+/** Eine feste Nachkommastelle in der Schreibweise der Sprache. */
+const dec = (x: number) => x.toLocaleString(uiLocale(), { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const WEEKDAY = new Intl.DateTimeFormat(uiLocale(), { weekday: "short" });
+const DAY = new Intl.DateTimeFormat(uiLocale(), { day: "numeric", month: "numeric" });
 
 /** Statistik und Lern-Einstellungen – macht sichtbar, wie der Planer entscheidet. */
 export function StatsPage() {
@@ -48,7 +51,7 @@ export function StatsPage() {
         langCards.map((c) => ({ ...toStatsCard(c), lemma: c.lemma, cefr: c.cefr, difficulty: c.difficulty, lapses: c.lapses })),
         langReviews.map(toStatsReview),
         today,
-        (t) => new Date(t).getHours(),
+        (at) => new Date(at).getHours(),
         371,
       ),
     };
@@ -60,79 +63,79 @@ export function StatsPage() {
   return (
     <div className="stack">
       <div className="row">
-        <h1 style={{ margin: 0 }}>Statistik{learning.length > 1 ? ` · ${LANGUAGES[lang].name}` : ""}</h1>
+        <h1 style={{ margin: 0 }}>{t("Statistik")}{learning.length > 1 ? ` · ${langName(lang)}` : ""}</h1>
       </div>
 
       <div className="tiles">
-        <Tile accent icon={<IconCards size={17} />} label="Heute dran" value={`${plan.relearn + plan.due + plan.newAllowed}`} hint={`${plan.due + plan.relearn} Wiederholungen · ${plan.newAllowed} neu · ≈ ${plan.minutes} Min.`} />
-        <Tile tone="qt-lime" icon={<IconStreak size={17} />} label="Serie" value={`${stats.streakDays}`} hint="Tage in Folge gelernt" />
-        <Tile icon={<IconShield size={17} />} label="Sitzt sicher" value={`${stats.safeNow}`} hint="Erinnerung jetzt ≥ 90 %" />
-        <Tile tone="qt-coral" icon={<IconAlert size={17} />} label="Gefährdet" value={`${stats.atRisk}`} hint="Erinnerung unter 70 %" />
-        <Tile icon={<IconTarget size={17} />} label="Behaltensquote" value={pct(stats.retention.rate)} hint={`nach ≥ 1 Tag Pause · Ziel ${pct(settings.retention)} · ${stats.retention.n} Antworten`} />
-        <Tile tone="qt-lime" icon={<IconCheck size={17} />} label="Heute" value={`${stats.today.reviews}`} hint={`Antworten · ${stats.today.correct} richtig · ${stats.today.minutes} Min.`} />
+        <Tile accent icon={<IconCards size={17} />} label={t("Heute dran")} value={num(plan.relearn + plan.due + plan.newAllowed)} hint={`${tn(plan.due + plan.relearn, "{n} Wiederholung", "{n} Wiederholungen")} · ${t("{n} neu", { n: plan.newAllowed })} · ≈ ${t("{n} Min.", { n: plan.minutes })}`} />
+        <Tile tone="qt-lime" icon={<IconStreak size={17} />} label={t("Serie")} value={num(stats.streakDays)} hint={t("Tage in Folge gelernt")} />
+        <Tile icon={<IconShield size={17} />} label={t("Sitzt sicher")} value={num(stats.safeNow)} hint={t("mehrfach gewusst, hält ≥ 3 Wochen")} />
+        <Tile tone="qt-coral" icon={<IconAlert size={17} />} label={t("Gefährdet")} value={num(stats.atRisk)} hint={t("Erinnerung unter 70 %")} />
+        <Tile icon={<IconTarget size={17} />} label={t("Behaltensquote")} value={pct(stats.retention.rate)} hint={`${t("nach ≥ 1 Tag Pause")} · ${t("Ziel {value}", { value: pct(settings.retention) })} · ${t("{n} Antworten", { n: stats.retention.n })}`} />
+        <Tile tone="qt-lime" icon={<IconCheck size={17} />} label={t("Heute")} value={num(stats.today.reviews)} hint={`${t("Antworten")} · ${t("{n} richtig", { n: stats.today.correct })} · ${t("{n} Min.", { n: stats.today.minutes })}`} />
       </div>
       {plan.notes.length > 0 && <div className="muted small">{plan.notes.join(" ")}</div>}
       <div className="row">
-        <Link to="/learn" className="button primary">Lernblock starten</Link>
+        <Link to="/learn" className="button primary">{t("Lernblock starten")}</Link>
       </div>
 
       <section className="card stack">
         <div className="row">
-          <h3>Aktivität</h3>
+          <h3>{t("Aktivität")}</h3>
           <span className="spacer" />
-          <span className="muted small">letzte Wochen</span>
+          <span className="muted small">{t("letzte Wochen")}</span>
         </div>
         <Heatmap days={insights.heatmap} />
       </section>
 
       <div className="stats-grid">
         <section className="card stack">
-          <h3>Wortschatz-Wachstum</h3>
-          <p className="muted small">Gelernte Wörter insgesamt (ab der ersten Antwort), letzte 90 Tage.</p>
-          <AreaChart points={insights.growth} label="Gelernte Wörter" unit="Wörter" />
+          <h3>{t("Wortschatz-Wachstum")}</h3>
+          <p className="muted small">{t("Gelernte Wörter insgesamt (ab der ersten Antwort), letzte 90 Tage.")}</p>
+          <AreaChart points={insights.growth} label={t("Gelernte Wörter")} unit={t("Wörter")} />
         </section>
 
         <section className="card stack">
-          <h3>Fällige Wiederholungen</h3>
-          <p className="muted small">Nächste 14 Tage – heute inklusive Rückstand.</p>
+          <h3>{t("Fällige Wiederholungen")}</h3>
+          <p className="muted small">{t("Nächste 14 Tage – heute inklusive Rückstand.")}</p>
           <BarChart
-            label="Fällige Wiederholungen je Tag"
+            label={t("Fällige Wiederholungen je Tag")}
             data={plan.forecast.map((n, i) => {
               const day = today + i * 86_400_000;
-              return { label: i === 0 ? "heute" : WEEKDAY.format(day), value: n, tip: i === 0 ? "Heute" : `${WEEKDAY.format(day)} ${DAY.format(day)}` };
+              return { label: i === 0 ? t("heute") : WEEKDAY.format(day), value: n, tip: i === 0 ? t("Heute") : `${WEEKDAY.format(day)} ${DAY.format(day)}` };
             })}
             highlight={0}
           />
         </section>
 
         <section className="card stack">
-          <h3>Wie fest sitzen deine Wörter?</h3>
-          <p className="muted small">Stabilität: so lange behältst du ein Wort mit 90 % Wahrscheinlichkeit.</p>
-          <BarChart label="Wörter je Stabilität" data={insights.stability.map((b) => ({ label: b.label, value: b.count }))} format={(n) => `${n} Wörter`} />
+          <h3>{t("Wie fest sitzen deine Wörter?")}</h3>
+          <p className="muted small">{t("Stabilität: so lange behältst du ein Wort mit 90 % Wahrscheinlichkeit.")}</p>
+          <BarChart label={t("Wörter je Stabilität")} data={insights.stability.map((b) => ({ label: t(b.label), value: b.count }))} format={(n) => tn(n, "{n} Wort", "{n} Wörter")} />
         </section>
 
         <section className="card stack">
-          <h3>Wann du lernst</h3>
+          <h3>{t("Wann du lernst")}</h3>
           {(() => {
             const best = insights.hours.filter((h) => h.reviews >= 10).sort((a, b) => b.correct / b.reviews - a.correct / a.reviews)[0];
             return (
               <p className="muted small">
-                Antworten je Uhrzeit.
-                {best ? ` Am sichersten um ${best.hour} Uhr (${Math.round((best.correct / best.reviews) * 100)} % richtig).` : ""}
-                {insights.avgResponseSec !== null ? ` Ø Antwortzeit ${insights.avgResponseSec.toFixed(1).replace(".", ",")} s.` : ""}
+                {t("Antworten je Uhrzeit.")}
+                {best ? ` ${t("Am sichersten um {hour} Uhr ({pct} % richtig).", { hour: best.hour, pct: Math.round((best.correct / best.reviews) * 100) })}` : ""}
+                {insights.avgResponseSec !== null ? ` ${t("Ø Antwortzeit {sec} s.", { sec: dec(insights.avgResponseSec) })}` : ""}
               </p>
             );
           })()}
           <BarChart
-            label="Antworten je Stunde"
-            data={insights.hours.map((h) => ({ label: `${h.hour}`, value: h.reviews, tip: `${h.hour}–${h.hour + 1} Uhr${h.reviews ? `, ${Math.round((h.correct / h.reviews) * 100)} % richtig` : ""}` }))}
+            label={t("Antworten je Stunde")}
+            data={insights.hours.map((h) => ({ label: num(h.hour), value: h.reviews, tip: `${t("{from}–{to} Uhr", { from: h.hour, to: h.hour + 1 })}${h.reviews ? `, ${t("{n} % richtig", { n: Math.round((h.correct / h.reviews) * 100) })}` : ""}` }))}
             height={100}
           />
         </section>
 
         {insights.levels.length > 0 && (
           <section className="card stack">
-            <h3>Nach Niveau</h3>
+            <h3>{t("Nach Niveau")}</h3>
             {insights.levels.map((l) => (
               <Meter key={l.level} label={l.level} value={l.known} total={l.total} />
             ))}
@@ -140,74 +143,71 @@ export function StatsPage() {
         )}
 
         <section className="card stack">
-          <h3>Schwierigste Wörter</h3>
+          <h3>{t("Schwierigste Wörter")}</h3>
           {insights.hardest.length === 0 ? (
-            <p className="muted small">Noch keine – gut so!</p>
+            <p className="muted small">{t("Noch keine – gut so!")}</p>
           ) : (
             <ol className="hardest">
               {insights.hardest.map((h) => (
                 <li key={h.id}>
                   <b>{h.lemma}</b>
                   <span className="muted small">
-                    {h.lapses}× vergessen · Schwierigkeit {h.difficulty.toFixed(1).replace(".", ",")}
+                    {t("{n}× vergessen", { n: h.lapses })} · {t("Schwierigkeit {value}", { value: dec(h.difficulty) })}
                   </span>
                 </li>
               ))}
             </ol>
           )}
-          <Link to="/vocab" className="small">Im Wortschatz ansehen, ignorieren oder öfter üben →</Link>
+          <Link to="/vocab" className="small">{t("Im Wortschatz ansehen, ignorieren oder öfter üben →")}</Link>
         </section>
       </div>
 
       <section className="card stack">
-        <h3>Antworten – letzte 30 Tage</h3>
+        <h3>{t("Antworten – letzte 30 Tage")}</h3>
         <BarChart
-          label="Antworten je Tag"
-          data={stats.daily.map((d) => ({ label: DAY.format(d.day), value: d.reviews, tip: `${DAY.format(d.day)} – ${d.correct} richtig` }))}
+          label={t("Antworten je Tag")}
+          data={stats.daily.map((d) => ({ label: DAY.format(d.day), value: d.reviews, tip: `${DAY.format(d.day)} – ${t("{n} richtig", { n: d.correct })}` }))}
           height={90}
         />
         <div className="muted small">
-          Karten: {stats.cards.new} neu · {stats.cards.learning} lernend · {stats.cards.review} in Wiederholung · {stats.cards.mastered} sitzen
-          (Stabilität ≥ 60 Tage) · {stats.cards.ignored} ignoriert
-          {stats.medianStability !== null && ` · typische Stabilität ${formatDays(stats.medianStability)}`}
+          {t("Karten: {new} neu · {learning} lernend · {review} in Wiederholung · {mastered} sitzen (Stabilität ≥ 60 Tage) · {ignored} ignoriert", { new: stats.cards.new, learning: stats.cards.learning, review: stats.cards.review, mastered: stats.cards.mastered, ignored: stats.cards.ignored })}
+          {stats.medianStability !== null && ` · ${t("typische Stabilität {time}", { time: formatDays(stats.medianStability) })}`}
         </div>
       </section>
 
       <section className="card stack">
-        <h3>Passt das Modell zu dir?</h3>
+        <h3>{t("Passt das Modell zu dir?")}</h3>
         <p className="muted small">
-          Vor jeder Antwort sagt das Modell voraus, wie wahrscheinlich du das Wort noch weißt. Hier steht, wie oft du dann tatsächlich
-          richtig lagst. Liegen die Werte nah beieinander, sind die Abstände gut gewählt. Antworten am selben Tag zählen nicht mit
-          (dort: {pct(stats.sameDay.rate)} richtig bei {stats.sameDay.n} Antworten).
+          {t("Vor jeder Antwort sagt das Modell voraus, wie wahrscheinlich du das Wort noch weißt. Hier steht, wie oft du dann tatsächlich richtig lagst. Liegen die Werte nah beieinander, sind die Abstände gut gewählt. Antworten am selben Tag zählen nicht mit (dort: {rate} richtig bei {n} Antworten).", { rate: pct(stats.sameDay.rate), n: stats.sameDay.n })}
         </p>
         <div className="calibration">
           {stats.calibration.filter((b) => b.n > 0).map((b) => (
-            <div key={b.label} className="calib-row" role="img" aria-label={`${b.label}: vorhergesagt ${pct(b.predicted)}, tatsächlich ${pct(b.actual)} bei ${b.n} Antworten`}>
-              <span className="calib-label small">{b.label}</span>
+            <div key={b.label} className="calib-row" role="img" aria-label={t("{label}: vorhergesagt {predicted}, tatsächlich {actual} bei {n} Antworten", { label: t(b.label), predicted: pct(b.predicted), actual: pct(b.actual), n: b.n })}>
+              <span className="calib-label small">{t(b.label)}</span>
               <span className="calib-track">
                 <span className="calib-actual" style={{ width: `${b.actual * 100}%` }} />
-                <span className="calib-pred" style={{ left: `${b.predicted * 100}%` }} title={`Vorhersage ${pct(b.predicted)}`} />
+                <span className="calib-pred" style={{ insetInlineStart: `${b.predicted * 100}%` }} title={t("Vorhersage {value}", { value: pct(b.predicted) })} />
               </span>
               <span className="small">{pct(b.actual)}</span>
             </div>
           ))}
-          {stats.calibration.every((b) => b.n === 0) && <p className="muted small">Noch zu wenige Wiederholungen nach mindestens einem Tag Pause.</p>}
-          <div className="muted small">Balken = tatsächlich richtig · Strich = Vorhersage des Modells</div>
+          {stats.calibration.every((b) => b.n === 0) && <p className="muted small">{t("Noch zu wenige Wiederholungen nach mindestens einem Tag Pause.")}</p>}
+          <div className="muted small">{t("Balken = tatsächlich richtig · Strich = Vorhersage des Modells")}</div>
         </div>
         <details className="small">
-          <summary>Als Tabelle</summary>
+          <summary>{t("Als Tabelle")}</summary>
         <div className="table-scroll">
           <table className="history-table">
             <thead>
-              <tr><th>Bereich</th><th>Ø Modell</th><th>Richtig</th><th>Anz.</th></tr>
+              <tr><th>{t("Bereich")}</th><th>{t("Ø Modell")}</th><th>{t("Richtig")}</th><th>{t("Anz.")}</th></tr>
             </thead>
             <tbody>
               {stats.calibration.map((b) => (
                 <tr key={b.label}>
-                  <td>{b.label}</td>
+                  <td>{t(b.label)}</td>
                   <td>{b.n ? pct(b.predicted) : "–"}</td>
                   <td>{b.n ? pct(b.actual) : "–"}</td>
-                  <td>{b.n}</td>
+                  <td>{num(b.n)}</td>
                 </tr>
               ))}
             </tbody>
@@ -217,85 +217,96 @@ export function StatsPage() {
       </section>
 
       <section className="card stack">
-        <h3>Einstellungen</h3>
+        <h3>{t("Einstellungen")}</h3>
         <label>
-          Zielquote: {pct(settings.retention)}
+          {t("Zielquote: {value}", { value: pct(settings.retention) })}
           <input type="range" min={0.8} max={0.97} step={0.01} value={settings.retention} onChange={(e) => update({ retention: Number(e.target.value) })} />
           <span className="muted small">
-            Höher = du weißt mehr sicher, wiederholst aber deutlich öfter. 90 % ist ein guter Mittelweg. Gilt für künftige Antworten; einzelne
-            Wörter kannst du im Wortschatz auf „öfter“ oder „seltener“ stellen.
+            {t("Höher = du weißt mehr sicher, wiederholst aber deutlich öfter. 90 % ist ein guter Mittelweg. Gilt für künftige Antworten; einzelne Wörter kannst du im Wortschatz auf „öfter“ oder „seltener“ stellen.")}
           </span>
         </label>
         <div className="row wrap">
           <label className="inline">
-            Neue Wörter pro Tag
+            {t("Neue Wörter pro Tag")}
             <input type="number" min={0} max={100} value={settings.newPerDay} onChange={(e) => update({ newPerDay: clampInt(e.target.value, 0, 100) })} style={{ width: "5rem" }} />
           </label>
           <label className="inline">
-            Lernblock
+            {t("Lernblock")}
             <input type="number" min={5} max={100} value={settings.blockSize} onChange={(e) => update({ blockSize: clampInt(e.target.value, 5, 100) })} style={{ width: "5rem" }} />
           </label>
           <label className="inline">
-            Keine neuen ab
+            {t("Keine neuen ab")}
             <input type="number" min={20} max={1000} value={settings.maxReviewsPerDay} onChange={(e) => update({ maxReviewsPerDay: clampInt(e.target.value, 20, 1000) })} style={{ width: "5rem" }} />
-            Wiederholungen
+            {t("Wiederholungen")}
           </label>
         </div>
         <div className="row wrap">
           <label className="inline">
-            Richtung
+            {t("Richtung")}
             <select value={settings.direction} onChange={(e) => update({ direction: e.target.value as LearningSettings["direction"] })}>
-              <option value="auto">Auto (empfohlen)</option>
-              <option value="recognize">{LANGUAGES[lang].name} → {LANGUAGES[user.nativeLang as LangCode]?.name ?? "Deutsch"}</option>
-              <option value="produce">{LANGUAGES[user.nativeLang as LangCode]?.name ?? "Deutsch"} → {LANGUAGES[lang].name}</option>
+              <option value="auto">{t("Auto (empfohlen)")}</option>
+              <option value="recognize">{t("{from} → {to}", { from: langName(lang), to: langName(user.nativeLang) })}</option>
+              <option value="produce">{t("{from} → {to}", { from: langName(user.nativeLang), to: langName(lang) })}</option>
             </select>
           </label>
           <label className="inline">
-            Antwort
+            {t("Antwort")}
             <select value={settings.typing ? "type" : "card"} onChange={(e) => update({ typing: e.target.value === "type" })}>
-              <option value="card">Karteikarte (aufdecken)</option>
-              <option value="type">Tippen</option>
+              <option value="card">{t("Karteikarte (aufdecken)")}</option>
+              <option value="type">{t("Tippen")}</option>
             </select>
           </label>
           <label className="inline">
-            Bei richtiger Antwort
+            {t("Umfang")}
+            <select value={settings.scope} onChange={(e) => update({ scope: e.target.value as LearningSettings["scope"] })}>
+              <option value="block">{t("Lernblock")}</option>
+              <option value="all">{t("Alles für heute")}</option>
+            </select>
+          </label>
+          <label className="inline">
+            {t("Bei richtiger Antwort")}
             <AutoAdvanceSelect value={settings.autoAdvanceMs} onChange={(autoAdvanceMs) => update({ autoAdvanceMs })} />
           </label>
         </div>
         <span className="muted small">
-          Auto: Neue Wörter fragt die App erst vom Fremdwort zur Bedeutung ab, bei Wiederholungen auch andersherum – vor allem in der Richtung,
-          die bei dem Wort schwächer ist. Auf der Lernseite kannst du das für die laufende Runde umstellen.
+          {t("Auto: Neue Wörter fragt die App erst vom Fremdwort zur Bedeutung ab, bei Wiederholungen auch andersherum – vor allem in der Richtung, die bei dem Wort schwächer ist. Auf der Lernseite kannst du Richtung, Antwort und Umfang auch direkt umstellen, beides ist dieselbe Einstellung.")}
         </span>
-        <button className="small-btn" onClick={() => writeLearning(DEFAULT_LEARNING)}>Standard wiederherstellen</button>
+        <div className="row wrap">
+          <label className="inline">
+            <input type="checkbox" checked={settings.forms} onChange={(e) => update({ forms: e.target.checked })} />
+            {t("Formen mitlernen")}
+          </label>
+          <label className="inline">
+            {t("Neue Formen pro Tag")}
+            <input type="number" min={0} max={50} disabled={!settings.forms} value={settings.newFormsPerDay} onChange={(e) => update({ newFormsPerDay: clampInt(e.target.value, 0, 50) })} style={{ width: "5rem" }} />
+          </label>
+        </div>
+        <span className="muted small">
+          {t("Sitzt ein Grundwort, kommen nach und nach seine Formen dazu (ich-Form, Präteritum, Plural …), jede mit eigenem Lernstand. 0 = keine neuen Formen.")}
+        </span>
+        <button className="small-btn" onClick={() => writeLearning(DEFAULT_LEARNING)}>{t("Standard wiederherstellen")}</button>
       </section>
 
       <section className="card stack small">
-        <h3>So entscheidet der Planer</h3>
+        <h3>{t("So entscheidet der Planer")}</h3>
         <ol className="explain">
           <li>
-            <b>Gedächtnismodell (FSRS):</b> Jedes Wort hat eine <i>Stabilität</i> (nach so vielen Tagen weißt du es noch zu 90 %) und eine{" "}
-            <i>Schwierigkeit</i>. Beide werden aus allen deinen Antworten berechnet.
+            <b>{t("Gedächtnismodell (FSRS):")}</b> {tx("Jedes Wort hat eine {stability} (nach so vielen Tagen weißt du es noch zu 90 %) und eine {difficulty}. Beide werden aus allen deinen Antworten berechnet.", { stability: <i>{t("Stabilität")}</i>, difficulty: <i>{t("Schwierigkeit")}</i> })}
           </li>
           <li>
-            <b>Zeitlicher Abstand zählt:</b> Eine richtige Antwort bringt umso mehr, je eher du das Wort schon hättest vergessen können. Richtig
-            nach einer Woche Pause lässt die Stabilität stark wachsen, richtig fünf Sekunden nach einem Fehler fast gar nicht.
+            <b>{t("Zeitlicher Abstand zählt:")}</b> {t("Eine richtige Antwort bringt umso mehr, je eher du das Wort schon hättest vergessen können. Richtig nach einer Woche Pause lässt die Stabilität stark wachsen, richtig fünf Sekunden nach einem Fehler fast gar nicht.")}
           </li>
           <li>
-            <b>Wiederholen:</b> Ein Wort ist fällig, wenn seine Erinnerung unter deine Zielquote fällt. Was am ehesten vergessen ist, kommt zuerst;
-            falsch Beantwortetes kommt nach ein paar Minuten noch einmal.
+            <b>{t("Wiederholen:")}</b> {t("Ein Wort ist fällig, wenn seine Erinnerung unter deine Zielquote fällt. Was am ehesten vergessen ist, kommt zuerst; falsch Beantwortetes kommt nach ein paar Minuten noch einmal.")}
           </li>
           <li>
-            <b>Richtung zählt:</b> Ein Wort zu erkennen ist leichter, als es selbst abzurufen. Richtige Antworten vom Fremdwort zur Bedeutung
-            lassen die Stabilität deshalb weniger wachsen. Für jedes Wort wird getrennt gezählt, wie oft du es in welcher Richtung richtig
-            oder falsch hattest – „Auto“ übt dann die schwächere Richtung.
+            <b>{t("Richtung zählt:")}</b> {t("Ein Wort zu erkennen ist leichter, als es selbst abzurufen. Richtige Antworten vom Fremdwort zur Bedeutung lassen die Stabilität deshalb weniger wachsen. Für jedes Wort wird getrennt gezählt, wie oft du es in welcher Richtung richtig oder falsch hattest – „Auto“ übt dann die schwächere Richtung.")}
           </li>
           <li>
-            <b>Neue Wörter:</b> nach Wichtigkeit – häufige Wörter, passendes Niveau, Wörter aus laufenden Challenges und selbst gefundene zuerst.
-            Begrenzt pro Tag und gebremst, wenn sich Wiederholungen stauen.
+            <b>{t("Neue Wörter:")}</b> {t("nach Wichtigkeit – häufige Wörter, passendes Niveau, Wörter aus laufenden Challenges und selbst gefundene zuerst. Begrenzt pro Tag und gebremst, wenn sich Wiederholungen stauen.")}
           </li>
           <li>
-            <b>Du entscheidest mit:</b> Im Wortschatz kannst du Wörter ignorieren, als bekannt markieren, vorziehen, öfter oder seltener
-            wiederholen oder zurücksetzen. Beim Lernen zeigt „warum?“ die Gründe für jede Karte.
+            <b>{t("Du entscheidest mit:")}</b> {t("Im Wortschatz kannst du Wörter ignorieren, als bekannt markieren, vorziehen, öfter oder seltener wiederholen oder zurücksetzen. Beim Lernen zeigt „warum?“ die Gründe für jede Karte.")}
           </li>
         </ol>
       </section>

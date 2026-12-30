@@ -1,0 +1,52 @@
+title: Katakana: Beruf und Gesellschaft | Katakana: work and society | کاتاکانا: کار و جامعه
+description: Du kannst Lehnwörter aus Arbeitsleben, Medien und Gesellschaft sicher verstehen und verwenden. | You can confidently understand and use loanwords from work, media and society. | شما می‌توانید وام‌واژه‌های دنیای کار، رسانه و جامعه را با اطمینان بفهمید و به کار ببرید.
+== sentences
+会社は社員にアンケートを取り、ニーズを調べました。 | Die Firma befragte die Angestellten und ermittelte den Bedarf. | The company surveyed its employees to find out their needs.
+このシステムには、メリットもデメリットもあります。 | Dieses System hat Vorteile und auch Nachteile. | This system has advantages as well as disadvantages.
+マスコミの報道が、会社のトラブルを大きくしました。 | Die Medienberichte verschlimmerten den Ärger der Firma. | The media coverage made the company's trouble worse.
+チームワークがよければ、ノルマの達成も難しくありません。 | Bei gutem Teamgeist ist auch die Vorgabe leicht zu erfüllen. | With good teamwork, meeting the quota isn't hard either.
+コストを下げるアプローチについて、コメントをください。 | Geben Sie bitte Ihre Meinung zum Ansatz der Kostensenkung ab. | Please comment on the approach to cutting costs.
+リストラに反対して、組合はストライキを行いました。 | Aus Protest gegen den Stellenabbau streikte die Gewerkschaft. | The union went on strike in protest against the job cuts.
+== words
+アプローチ | アプローチ | noun | Herangehensweise, Ansatz | approach | رویکرد | 別のアプローチで問題を考えてみましょう。 | Betrachten wir das Problem mit einem anderen Ansatz. | Let's look at the problem with a different approach.
+メディア | メディア | noun | Medien | media | رسانه | インターネットは大きなメディアになりました。 | Das Internet ist zu einem großen Medium geworden. | The internet has become a major medium.
+カルテ | カルテ | noun | Patientenakte | medical record | پروندهٔ پزشکی | 医者はカルテに症状を書きました。 | Die Ärztin trug die Symptome in die Patientenakte ein. | The doctor noted the symptoms in the medical record.
+キャリア | キャリア | noun | Berufslaufbahn, Berufserfahrung | career | سابقهٔ کاری | 彼女は海外でキャリアを積みました。 | Sie hat im Ausland Berufserfahrung gesammelt. | She built up her career abroad.
+インフレ | インフレ | noun | Inflation | inflation | تورم | インフレで生活が苦しくなっています。 | Durch die Inflation wird das Leben schwerer. | Inflation is making life harder.
+タイミング | タイミング | noun | Zeitpunkt, Timing | timing | زمان‌بندی | 話を切り出すタイミングが難しいです。 | Den richtigen Moment für das Thema zu finden ist schwer. | It's hard to time when to bring the subject up.
+ボランティア | ボランティア | noun | Freiwillige, Ehrenamt | volunteer, volunteering | داوطلب | 週末は公園の掃除のボランティアをしています。 | Am Wochenende helfe ich ehrenamtlich beim Parkputz. | At weekends I volunteer to clean the park.
+カテゴリー | カテゴリー | noun | Kategorie | category | دسته | 商品を三つのカテゴリーに分けました。 | Ich habe die Waren in drei Kategorien eingeteilt. | I divided the goods into three categories.
+セクハラ | セクハラ | noun | sexuelle Belästigung | sexual harassment | آزار جنسی | 会社はセクハラの防止に取り組んでいます。 | Die Firma geht gegen sexuelle Belästigung vor. | The company is working to prevent sexual harassment.
+タイトル | タイトル | noun | Titel | title | عنوان | この本のタイトルは覚えやすいです。 | Der Titel dieses Buches ist leicht zu merken. | The title of this book is easy to remember.
+ボイコット | ボイコット | noun | Boykott | boycott | تحریم | 消費者はその商品のボイコットを始めました。 | Die Verbraucher begannen, die Ware zu boykottieren. | Consumers began to boycott the product.
+インフォメーション | インフォメーション | noun | Information, Auskunftsschalter | information, information desk | اطلاعات | 一階のインフォメーションで聞いてください。 | Fragen Sie bitte an der Auskunft im Erdgeschoss. | Please ask at the information desk on the first floor.
+ニュアンス | ニュアンス | noun | Nuance | nuance | ظرافت معنایی | 翻訳では細かいニュアンスが失われます。 | Bei der Übersetzung gehen feine Nuancen verloren. | Subtle nuances are lost in translation.
+タレント | タレント | noun | Fernsehpersönlichkeit | TV personality | چهرهٔ تلویزیونی | 彼はテレビで人気のタレントです。 | Er ist eine beliebte Fernsehpersönlichkeit. | He is a popular TV personality.
+コンセンサス | コンセンサス | noun | Konsens | consensus | اجماع | まず社内のコンセンサスを得る必要があります。 | Zuerst muss in der Firma Einigkeit erzielt werden. | First we need to reach a consensus within the company.
+データベース | データベース | noun | Datenbank | database | پایگاه داده | 顧客の情報をデータベースに登録します。 | Wir erfassen die Kundendaten in der Datenbank. | We register customer information in the database.
+オリエンテーション | オリエンテーション | noun | Einführungsveranstaltung | orientation | جلسهٔ آشنایی | 新入生のオリエンテーションは明日です。 | Die Einführung für die Erstsemester ist morgen. | The orientation for new students is tomorrow.
+ストライキ | ストライキ | noun | Streik | strike | اعتصاب | 鉄道のストライキで電車が止まりました。 | Wegen des Bahnstreiks standen die Züge still. | The trains stopped because of the railway strike.
+シナリオ | シナリオ | noun | Drehbuch, Szenario | scenario, screenplay | سناریو | 映画のシナリオを書いています。 | Ich schreibe ein Drehbuch für einen Film. | I'm writing a screenplay for a film.
+ベース | ベース | noun | Grundlage, Basis | base, basis | پایه | 事実をベースにした小説です。 | Es ist ein Roman auf der Grundlage von Tatsachen. | It is a novel based on facts.
+プライバシー | プライバシー | noun | Privatsphäre | privacy | حریم خصوصی | 個人のプライバシーを守ることは大切です。 | Es ist wichtig, die Privatsphäre zu schützen. | It is important to protect people's privacy.
+カリキュラム | カリキュラム | noun | Lehrplan | curriculum | برنامهٔ درسی | 来年から学校のカリキュラムが変わります。 | Ab nächstem Jahr ändert sich der Lehrplan der Schule. | The school curriculum will change from next year.
+ポジション | ポジション | noun | Position, Posten | position | جایگاه | 彼は会社で重要なポジションにいます。 | Er hat in der Firma eine wichtige Position. | He holds an important position in the company.
+デモンストレーション | デモンストレーション | noun | Vorführung, Demonstration | demonstration | نمایش عملی | 店で新製品のデモンストレーションがありました。 | Im Laden wurde das neue Produkt vorgeführt. | There was a demonstration of the new product at the shop.
+ノイローゼ | ノイローゼ | noun | Neurose, nervliche Zerrüttung | neurosis | روان‌رنجوری | 仕事の悩みでノイローゼになりそうです。 | Die Sorgen bei der Arbeit machen mich noch nervenkrank. | Worries at work are driving me to a nervous breakdown.
+スローガン | スローガン | noun | Motto, Parole | slogan | شعار | 今年のスローガンは「安全第一」です。 | Das diesjährige Motto lautet „Sicherheit zuerst“. | This year's slogan is "Safety first".
+セクション | セクション | noun | Abteilung, Abschnitt | section | بخش | 私は別のセクションに移りました。 | Ich bin in eine andere Abteilung gewechselt. | I moved to a different section.
+キャンペーン | キャンペーン | noun | Kampagne, Werbeaktion | campaign | کارزار | 今月は割引のキャンペーンをしています。 | Diesen Monat läuft eine Rabattaktion. | We're running a discount campaign this month.
+マスコミ | マスコミ | noun | Massenmedien, Presse | mass media | رسانه‌های جمعی | 事件はマスコミで大きく取り上げられました。 | Die Presse hat den Vorfall groß aufgegriffen. | The mass media gave the incident extensive coverage.
+ビジネス | ビジネス | noun | Geschäft, Geschäftsleben | business | کسب‌وکار | 彼は新しいビジネスを始めました。 | Er hat ein neues Geschäft gegründet. | He started a new business.
+ニーズ | ニーズ | noun | Bedarf, Bedürfnisse | needs | نیازها | お客様のニーズに合った商品を作ります。 | Wir stellen Waren her, die dem Kundenbedarf entsprechen. | We make products that meet customers' needs.
+トラブル | トラブル | noun | Ärger, Störung | trouble, problem | دردسر | 旅行先でホテルのトラブルがありました。 | Auf der Reise gab es Ärger mit dem Hotel. | There was trouble with the hotel on the trip.
+コメント | コメント | noun | Kommentar, Stellungnahme | comment | اظهارنظر | 大臣はコメントを控えました。 | Der Minister enthielt sich eines Kommentars. | The minister declined to comment.
+ベストセラー | ベストセラー | noun | Bestseller | bestseller | پرفروش | この小説は今年のベストセラーになりました。 | Dieser Roman wurde zum Bestseller des Jahres. | This novel became this year's bestseller.
+メリット | メリット | noun | Vorteil | merit, advantage | مزیت | 在宅勤務には大きなメリットがあります。 | Homeoffice hat große Vorteile. | Working from home has big advantages.
+チームワーク | チームワーク | noun | Zusammenarbeit im Team | teamwork | کار گروهی | このクラブはチームワークがいいです。 | In diesem Klub stimmt die Zusammenarbeit. | This club has good teamwork.
+デメリット | デメリット | noun | Nachteil | demerit, disadvantage | عیب | この方法には時間がかかるというデメリットがあります。 | Diese Methode hat den Nachteil, dass sie Zeit kostet. | This method has the disadvantage of taking time.
+ノルマ | ノルマ | noun | Arbeitspensum, Vorgabe | quota | سهمیهٔ کاری | 今月のノルマはまだ終わっていません。 | Das Soll für diesen Monat ist noch nicht erfüllt. | This month's quota isn't finished yet.
+システム | システム | noun | System | system | سیستم | 会社の新しいシステムはまだ不便です。 | Das neue System der Firma ist noch umständlich. | The company's new system is still inconvenient.
+リストラ | リストラ | noun | Stellenabbau, Entlassung | layoffs, restructuring | تعدیل نیرو | 父は会社のリストラで仕事を失いました。 | Mein Vater verlor durch den Stellenabbau seine Arbeit. | My father lost his job in the company's layoffs.
+コスト | コスト | noun | Kosten | cost | هزینه | 輸送のコストが上がっています。 | Die Transportkosten steigen. | Transport costs are rising.
+アンケート | アンケート | noun | Umfrage, Fragebogen | questionnaire, survey | نظرسنجی | アンケートにご協力をお願いします。 | Bitte nehmen Sie an der Umfrage teil. | Please take part in our survey.

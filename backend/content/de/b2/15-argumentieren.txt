@@ -1,0 +1,50 @@
+title: Argumentieren und Diskutieren | Arguing and discussing | استدلال و بحث
+description: Du kannst deine Meinung begründen, Einwände vorbringen und auf andere eingehen. | You can justify your opinion, raise objections and respond to others. | شما می‌توانید برای نظر خود دلیل بیاورید، اعتراض مطرح کنید و به دیگران پاسخ دهید.
+== sentences
+Meines Erachtens ist diese Begründung nicht besonders stichhaltig. | In my opinion, this justification is not particularly sound. | به نظر من این استدلال چندان محکم نیست.
+Bevor wir ein Fazit ziehen, sollten wir beide Gesichtspunkte abwägen. | Before we draw a conclusion, we should weigh up both points of view. | پیش از نتیجه‌گیری بهتر است هر دو دیدگاه را بسنجیم.
+Die Befürworter betonen die Vorteile, doch die Gegenposition wird kaum erwähnt. | The supporters stress the advantages, but the opposing position is hardly mentioned. | موافقان بر مزایا تأکید می‌کنند، اما به موضع مخالف تقریباً اشاره‌ای نمی‌شود.
+Möchte noch jemand zu diesem Streitpunkt Stellung nehmen? | Would anyone else like to comment on this point of contention? | آیا کس دیگری می‌خواهد دربارهٔ این موضوع اختلافی اظهارنظر کند؟
+Ihr Einwand ist nachvollziehbar, aber ich möchte etwas entgegnen. | Your objection is understandable, but I would like to reply. | اعتراض شما قابل‌درک است، اما می‌خواهم پاسخی بدهم.
+Nach einer langen Auseinandersetzung kam es schließlich zu einer Einigung. | After a long dispute, an agreement was finally reached. | بعد از یک کشمکش طولانی سرانجام توافق حاصل شد.
+== words
+Auffassung | f | view, opinion | دیدگاه، برداشت | Ich teile Ihre Auffassung in diesem Punkt nicht. | I do not share your view on this point. | در این مورد با دیدگاه شما موافق نیستم.
+begründen | verb | to justify, to give reasons for | دلیل آوردن برای | Können Sie Ihre Meinung auch begründen? | Can you also give reasons for your opinion? | می‌توانید برای نظرتان دلیل هم بیاورید؟
+einleuchtend | adj | plausible, clear | قانع‌کننده، روشن | Das ist eine einleuchtende Erklärung. | That is a plausible explanation. | این توضیح قانع‌کننده‌ای است.
+Einwand | m | objection | اعتراض، ایراد | Gegen den Plan gibt es einen wichtigen Einwand. | There is an important objection to the plan. | به این طرح ایراد مهمی وارد است.
+erörtern | verb | to discuss (in detail) | به تفصیل بررسی کردن | Im Aufsatz sollen wir Vor- und Nachteile erörtern. | In the essay we are to discuss advantages and disadvantages. | در انشا باید مزایا و معایب را به تفصیل بررسی کنیم.
+Fazit | n | conclusion, bottom line | جمع‌بندی، نتیجه | Als Fazit lässt sich sagen, dass beide Seiten recht haben. | In conclusion, one can say that both sides are right. | در جمع‌بندی می‌توان گفت هر دو طرف حق دارند.
+fragwürdig | adj | questionable | محل تردید | Die Methode halte ich für ziemlich fragwürdig. | I consider the method rather questionable. | به نظرم این روش نسبتاً محل تردید است.
+Gegenargument | n | counterargument | استدلال مخالف | Mir fällt sofort ein Gegenargument ein. | A counterargument immediately occurs to me. | فوراً یک استدلال مخالف به ذهنم می‌رسد.
+abwägen | verb | to weigh up | سبک‌سنگین کردن | Man muss Kosten und Nutzen genau abwägen. | One has to weigh up costs and benefits carefully. | باید هزینه و فایده را دقیق سنجید.
+Aspekt | m | aspect | جنبه | Diesen Aspekt haben wir noch gar nicht bedacht. | We have not considered this aspect at all yet. | هنوز اصلاً به این جنبه فکر نکرده‌ایم.
+entgegnen | verb | to reply, to retort | در پاسخ گفتن | Darauf entgegnete sie, dass die Zahlen veraltet seien. | To that she replied that the figures were out of date. | او در پاسخ گفت که آمار قدیمی است.
+Kernfrage | f | core question | پرسش اصلی | Die Kernfrage bleibt, wer das bezahlen soll. | The core question remains who is to pay for it. | پرسش اصلی همچنان این است که چه کسی باید هزینه‌اش را بدهد.
+unbestritten | adj | undisputed | مسلم، بی‌چون‌وچرا | Ihre Fachkenntnis ist unbestritten. | Her expertise is undisputed. | تخصص او جای بحث ندارد.
+Begründung | f | justification, reason | دلیل، توجیه | Die Begründung für die Absage war sehr knapp. | The justification for the rejection was very brief. | دلیل ردّ درخواست خیلی کوتاه بود.
+in Frage stellen | expr | to call into question | زیر سؤال بردن | Niemand will deine Erfahrung in Frage stellen. | Nobody wants to question your experience. | هیچ‌کس نمی‌خواهد تجربهٔ تو را زیر سؤال ببرد.
+Schlussfolgerung | f | conclusion, inference | استنتاج، نتیجه‌گیری | Aus diesen Daten ziehe ich eine andere Schlussfolgerung. | I draw a different conclusion from these data. | من از این داده‌ها نتیجهٔ دیگری می‌گیرم.
+betonen | verb | to emphasise | تأکید کردن | Ich möchte betonen, dass niemand schuld ist. | I would like to emphasise that nobody is to blame. | می‌خواهم تأکید کنم که هیچ‌کس مقصر نیست.
+meines Erachtens | expr | in my opinion | به نظر من | Das ist meines Erachtens die beste Lösung. | In my opinion, this is the best solution. | به نظر من این بهترین راه‌حل است.
+Gesichtspunkt | m | point of view, consideration | نکته، دیدگاه | Unter diesem Gesichtspunkt sieht die Sache anders aus. | From this point of view the matter looks different. | از این دیدگاه موضوع طور دیگری است.
+anzweifeln | verb | to doubt, to dispute | تردید کردن در | Mehrere Experten zweifeln die Ergebnisse an. | Several experts dispute the results. | چند کارشناس در درستی نتایج تردید دارند.
+sich äußern zu | verb | to comment on | اظهارنظر کردن دربارهٔ | Der Sprecher wollte sich zu dem Vorwurf nicht äußern. | The spokesperson did not want to comment on the accusation. | سخنگو نخواست دربارهٔ این اتهام اظهارنظر کند.
+Streitpunkt | m | point of contention | موضوع مورد اختلاف | Der wichtigste Streitpunkt ist die Finanzierung. | The most important point of contention is funding. | مهم‌ترین موضوع اختلاف تأمین مالی است.
+verdeutlichen | verb | to make clear, to illustrate | روشن کردن | Ein Beispiel soll das Problem verdeutlichen. | An example should make the problem clear. | یک مثال باید مشکل را روشن کند.
+widersprüchlich | adj | contradictory | متناقض | Die Aussagen der Zeugen sind widersprüchlich. | The witnesses' statements are contradictory. | گفته‌های شاهدان متناقض است.
+Auseinandersetzung | f | dispute, debate | کشمکش، مجادله | Es kam zu einer heftigen Auseinandersetzung im Verein. | A fierce dispute broke out in the club. | در باشگاه مجادلهٔ شدیدی درگرفت.
+einwenden | verb | to object | ایراد گرفتن | Dagegen lässt sich wenig einwenden. | There is little to object to in that. | ایراد چندانی به آن نمی‌توان گرفت.
+überzeugend | adj | convincing | قانع‌کننده | Sein Vortrag war klar und überzeugend. | His talk was clear and convincing. | سخنرانی او روشن و قانع‌کننده بود.
+Diskussionsbeitrag | m | contribution to a discussion | سهم در بحث، اظهارنظر | Vielen Dank für Ihren interessanten Diskussionsbeitrag. | Thank you very much for your interesting contribution. | از اظهارنظر جالب شما بسیار سپاسگزارم.
+stichhaltig | adj | sound, valid | محکم، مستدل | Er hat dafür keine stichhaltigen Beweise. | He has no sound evidence for it. | او برای این مدرک محکمی ندارد.
+Befürworter | m | supporter, advocate | موافق، حامی | Die Befürworter des Projekts sind in der Mehrheit. | The supporters of the project are in the majority. | موافقان طرح در اکثریت‌اند.
+zur Diskussion stehen | expr | to be up for discussion | مورد بحث بودن | Heute steht der neue Arbeitsplan zur Diskussion. | Today the new work schedule is up for discussion. | امروز برنامهٔ کاری جدید مورد بحث است.
+Einigung | f | agreement | توافق | Beide Seiten hoffen auf eine baldige Einigung. | Both sides are hoping for an early agreement. | هر دو طرف امیدوارند زود به توافق برسند.
+nachvollziehbar | adj | understandable, comprehensible | قابل‌درک | Ihre Entscheidung ist für mich gut nachvollziehbar. | I can well understand her decision. | تصمیم او برایم کاملاً قابل‌درک است.
+Gegenposition | f | opposing position | موضع مخالف | Er vertritt in der Debatte die Gegenposition. | He takes the opposing position in the debate. | او در مناظره از موضع مخالف دفاع می‌کند.
+Stellung nehmen | expr | to take a stand, to comment | اظهارنظر کردن، موضع خود را گفتن | Die Stadt will morgen zu der Kritik Stellung nehmen. | The city intends to respond to the criticism tomorrow. | شهرداری می‌خواهد فردا دربارهٔ انتقادها اظهارنظر کند.
+sachkundig | adj | knowledgeable, expert | آگاه، کاربلد | Wir wurden sehr sachkundig beraten. | We were given very knowledgeable advice. | به ما مشاورهٔ بسیار کارشناسانه‌ای دادند.
+Meinungsverschiedenheit | f | difference of opinion | اختلاف نظر | Bei uns gibt es selten Meinungsverschiedenheiten. | We rarely have differences of opinion. | ما به‌ندرت اختلاف نظر داریم.
+dagegenhalten | verb | to counter, to argue against | در مقابل استدلال کردن | Die Gegner halten dagegen, dass das viel zu teuer sei. | The opponents counter that this is far too expensive. | مخالفان در مقابل می‌گویند که این خیلی گران است.
+Position beziehen | expr | to take a position | موضع گرفتن | In dieser Frage muss die Partei klar Position beziehen. | On this question the party has to take a clear position. | حزب باید در این مسئله موضع روشنی بگیرد.
+zustimmungsfähig | adj | acceptable, capable of winning support | قابل‌قبول، درخور موافقت | Erst der zweite Entwurf war für alle zustimmungsfähig. | Only the second draft was acceptable to everyone. | تنها پیش‌نویس دوم برای همه قابل‌قبول بود.

@@ -1,0 +1,29 @@
+{"id":"modalverben","topic":"verb",
+"title":{"de":"Modalverben: können, müssen, wollen","en":"Modal verbs: können, müssen, wollen","fa":"فعل‌های کمکی وجهی: können، müssen، wollen"},
+"summary":{"de":"Du kannst sagen, was du kannst, musst, willst, darfst oder möchtest.","en":"You can say what you can, must, want, may or would like to do.","fa":"می‌توانید بگویید چه کاری بلدید، باید، می‌خواهید یا اجازه دارید انجام دهید."},
+"blocks":[
+{"type":"text","text":{"de":"Modalverben stehen mit einem zweiten Verb. Das Modalverb ist auf Position 2 und wird gebeugt. Das zweite Verb steht **im Infinitiv am Satzende**: **Ich kann gut kochen.**","en":"Modal verbs go with a second verb. The modal is conjugated in position 2. The second verb is an **infinitive at the end**: **Ich kann gut kochen.**","fa":"فعل‌های وجهی همراه فعل دومی می‌آیند. فعل وجهی صرف می‌شود و در جایگاه دوم است؛ فعل دوم به صورت **مصدر در آخر جمله** می‌آید: **Ich kann gut kochen.** (در فارسی: «می‌توانم خوب آشپزی کنم» که فعل دوم صرف می‌شود.)"}},
+{"type":"table","head":["","können","müssen","wollen","dürfen","möchten"],"rows":[
+["ich","kann","muss","will","darf","möchte"],["du","kannst","musst","willst","darfst","möchtest"],["er / sie / es","kann","muss","will","darf","möchte"],["wir","können","müssen","wollen","dürfen","möchten"],["ihr","könnt","müsst","wollt","dürft","möchtet"],["sie / Sie","können","müssen","wollen","dürfen","möchten"]]},
+{"type":"examples","items":[
+{"text":"Ich **kann** Auto **fahren**.","en":"I can drive a car.","fa":"من رانندگی بلدم."},
+{"text":"Wir **müssen** heute **arbeiten**.","en":"We have to work today.","fa":"امروز باید کار کنیم."},
+{"text":"Er **will** in München **studieren**.","en":"He wants to study in Munich.","fa":"او می‌خواهد در مونیخ درس بخواند."},
+{"text":"Hier **darf** man nicht **rauchen**.","en":"You are not allowed to smoke here.","fa":"اینجا سیگار کشیدن مجاز نیست."},
+{"text":"Ich **möchte** einen Tee **trinken**.","en":"I would like to drink a tea.","fa":"دلم می‌خواهد یک چای بنوشم."}]},
+{"type":"text","text":{"de":"**ich** und **er** haben bei Modalverben **keine Endung**: ich kann, er kann. **möchten** ist höflicher als **wollen** und passt beim Bestellen.","en":"With modals **ich** and **er** take **no ending**: ich kann, er kann. **möchten** is more polite than **wollen** and fits ordering.","fa":"در فعل‌های وجهی **ich** و **er** **شناسه نمی‌گیرند**: ich kann، er kann. **möchten** مؤدبانه‌تر از **wollen** است و برای سفارش دادن مناسب است."}},
+{"type":"tip","text":{"de":"**nicht dürfen** heißt: verboten. **nicht müssen** heißt: nicht nötig. Du **darfst nicht** parken. Du **musst nicht** kommen.","en":"**nicht dürfen** means forbidden. **nicht müssen** means not necessary. Du **darfst nicht** parken (you must not). Du **musst nicht** kommen (you need not).","fa":"**nicht dürfen** یعنی «اجازه نداری»، اما **nicht müssen** یعنی «لازم نیست». Du **darfst nicht** parken (نباید پارک کنی). Du **musst nicht** kommen (لازم نیست بیایی)."}}
+],
+"exercises":[
+{"type":"choice","q":"Ich ___ gut schwimmen.","options":["kannst","kann","können"],"answer":1},
+{"type":"choice","q":"Du ___ jetzt schlafen.","options":["muss","müssen","musst"],"answer":2},
+{"type":"choice","q":"Wir wollen heute Pizza ___ .","options":["essen","isst","esst"],"answer":0,"why":{"de":"Infinitiv am Ende.","en":"Infinitive at the end.","fa":"مصدر در آخر جمله."}},
+{"type":"choice","q":"Hier ___ man nicht parken. (verboten)","options":["muss","darf","möchte"],"answer":1},
+{"type":"choice","q":"Er ___ keinen Kaffee trinken.","options":["willst","wollt","will"],"answer":2},
+{"type":"choice","q":"Ihr ___ morgen kommen.","options":["könnt","können","kannst"],"answer":0},
+{"type":"choice","q":"Am Sonntag ___ ich nicht arbeiten. (Es ist nicht nötig.)","options":["darf","muss","will"],"answer":1,"why":{"de":"nicht müssen = nicht nötig.","en":"nicht müssen = need not.","fa":"nicht müssen یعنی لازم نیست."}},
+{"type":"type","q":"Ich ___ einen Saft, bitte. (möchten)","answers":["möchte"],"tr":{"de":"Ich möchte einen Saft, bitte.","en":"I would like a juice, please.","fa":"لطفاً یک آبمیوه می‌خواستم."}},
+{"type":"type","q":"___ du mir helfen? (können)","answers":["Kannst"],"tr":{"de":"Kannst du mir helfen?","en":"Can you help me?","fa":"می‌توانی کمکم کنی؟"}},
+{"type":"order","parts":["Ich","muss","heute","Deutsch","lernen"],"also":[[2,1,0,3,4],[3,1,0,2,4]],"tr":{"de":"Ich muss heute Deutsch lernen.","en":"I have to study German today.","fa":"امروز باید آلمانی بخوانم."}},
+{"type":"order","parts":["Kannst","du","das","bitte","wiederholen"],"also":[[0,1,3,2,4]],"tr":{"de":"Kannst du das bitte wiederholen?","en":"Can you repeat that, please?","fa":"می‌شود لطفاً تکرارش کنی؟"}}
+]}

@@ -6,6 +6,7 @@
  *  - wählt „Auto“ je Karte die Richtung, die gerade am meisten bringt: neue und gerade vergessene
  *    Wörter erst erkennen, sobald das sitzt abrufen, danach die schwächere Richtung üben.
  */
+import { t } from "./i18n.js";
 import type { Grade } from "./memory.js";
 import type { Mode } from "./review.js";
 
@@ -56,22 +57,22 @@ const rate = (s: DirectionStats) => (s.right + 1) / (s.n + 2);
 
 /** Richtung für die nächste Abfrage einer Karte – mit lesbarem Grund. */
 export function pickDirection(history: DirectionReview[], pref: DirectionPref): { direction: Direction; reason: string } {
-  if (pref !== "auto") return { direction: pref, reason: "fest eingestellt" };
+  if (pref !== "auto") return { direction: pref, reason: t("fest eingestellt") };
   const s = directionStats(history);
-  if (s.recognize.n + s.produce.n === 0) return { direction: "recognize", reason: "neues Wort – erst erkennen" };
-  if (s.recognize.lastRight === false) return { direction: "recognize", reason: "zuletzt nicht erkannt – erst wieder erkennen" };
-  if (s.produce.lastRight === false && s.recognize.lastRight) return { direction: "produce", reason: "zuletzt nicht abgerufen – nochmal aktiv" };
-  if (s.produce.right === 0 && s.recognize.right > 0) return { direction: "produce", reason: "erkennst du schon – jetzt aktiv abrufen" };
+  if (s.recognize.n + s.produce.n === 0) return { direction: "recognize", reason: t("neues Wort – erst erkennen") };
+  if (s.recognize.lastRight === false) return { direction: "recognize", reason: t("zuletzt nicht erkannt – erst wieder erkennen") };
+  if (s.produce.lastRight === false && s.recognize.lastRight) return { direction: "produce", reason: t("zuletzt nicht abgerufen – nochmal aktiv") };
+  if (s.produce.right === 0 && s.recognize.right > 0) return { direction: "produce", reason: t("erkennst du schon – jetzt aktiv abrufen") };
   const rr = rate(s.recognize);
   const rp = rate(s.produce);
   if (Math.abs(rr - rp) >= 0.1) {
     return rr < rp
-      ? { direction: "recognize", reason: "Erkennen ist bei diesem Wort die schwächere Richtung" }
-      : { direction: "produce", reason: "Abrufen ist bei diesem Wort die schwächere Richtung" };
+      ? { direction: "recognize", reason: t("Erkennen ist bei diesem Wort die schwächere Richtung") }
+      : { direction: "produce", reason: t("Abrufen ist bei diesem Wort die schwächere Richtung") };
   }
   // Beide gleich gut: abwechseln, Abrufen leicht bevorzugt (bringt mehr).
   const last = (s.produce.lastAt ?? 0) >= (s.recognize.lastAt ?? 0) ? "produce" : "recognize";
   return last === "produce" && s.recognize.n * 2 < s.produce.n
-    ? { direction: "recognize", reason: "abwechseln – mal wieder erkennen" }
-    : { direction: "produce", reason: "aktiv abrufen festigt am stärksten" };
+    ? { direction: "recognize", reason: t("abwechseln – mal wieder erkennen") }
+    : { direction: "produce", reason: t("aktiv abrufen festigt am stärksten") };
 }

@@ -1,0 +1,32 @@
+{"id":"kausativ-sugiru","topic":"verb",
+"title":{"de":"Kausativ, ～すぎる, ～やすい, ～にくい","en":"Causative, ～すぎる, ～やすい, ～にくい"},
+"summary":{"de":"Du kannst sagen, wen du etwas tun lässt und was zu viel, leicht oder schwer ist.","en":"You can say whom you make or let do something, and what is too much, easy or hard."},
+"blocks":[
+{"type":"text","text":{"de":"Der **Kausativ** heißt „machen lassen“ oder „erlauben“: 子どもに野菜を食べさせる = das Kind Gemüse essen lassen. Die Person, die handelt, bekommt に (bei Verben ohne Objekt oft を). Ob Zwang oder Erlaubnis, zeigt der Zusammenhang.","en":"The **causative** means “make” or “let” do: 子どもに野菜を食べさせる = make the child eat vegetables. The person doing it takes に (often を if the verb has no object). Context shows whether it is force or permission."}},
+{"type":"table","head":[{"de":"Gruppe","en":"Group"},{"de":"Wörterbuch","en":"Dictionary"},{"de":"Kausativ","en":"Causative"}],"rows":[
+[{"de":"u-Verb (u → a + せる)","en":"u-verb (u → a + せる)"},"行く","行かせる"],
+[{"de":"u-Verb","en":"u-verb"},"読む","読ませる"],
+[{"de":"ru-Verb","en":"ru-verb"},"食べる","食べさせる"],
+[{"de":"unregelmäßig","en":"irregular"},"する","させる"],
+[{"de":"unregelmäßig","en":"irregular"},"来る (くる)","来させる (こさせる)"]]},
+{"type":"examples","items":[
+{"text":"母は子どもに野菜を**食べさせます**。","reading":"はははこどもにやさいをたべさせます。","de":"Die Mutter lässt das Kind Gemüse essen.","en":"The mother makes her child eat vegetables."},
+{"text":"父は弟を一人で**行かせた**。","reading":"ちちはおとうとをひとりでいかせた。","de":"Mein Vater ließ meinen Bruder allein gehen.","en":"My father let my brother go alone."},
+{"text":"昨日は**食べすぎました**。","reading":"きのうはたべすぎました。","de":"Gestern habe ich zu viel gegessen.","en":"I ate too much yesterday."},
+{"text":"この靴は**大きすぎます**。","reading":"このくつはおおきすぎます。","de":"Diese Schuhe sind zu groß.","en":"These shoes are too big."},
+{"text":"このペンは**書きやすい**。","reading":"このペンはかきやすい。","de":"Mit dem Stift schreibt man leicht.","en":"This pen is easy to write with."},
+{"text":"字が小さくて**読みにくい**。","reading":"じがちいさくてよみにくい。","de":"Die Schrift ist klein und schwer lesbar.","en":"The letters are small and hard to read."}]},
+{"type":"text","text":{"de":"**すぎる** (zu viel), **やすい** (leicht zu) und **にくい** (schwer zu) hängen an den Verbstamm (食べ, 書き). Bei い-Adjektiven fällt い weg: 高すぎる. すぎる verhält sich wie ein ru-Verb, やすい und にくい wie い-Adjektive.","en":"**すぎる** (too much), **やすい** (easy to) and **にくい** (hard to) attach to the verb stem (食べ, 書き). い-adjectives drop い: 高すぎる. すぎる behaves like a ru-verb, やすい and にくい like い-adjectives."}},
+{"type":"tip","text":{"de":"いい wird zu よすぎる. Und に bei Kausativ nicht vergessen: 子どもに本を読ませる.","en":"いい becomes よすぎる. Don't forget に with the causative: 子どもに本を読ませる."}}],
+"exercises":[
+{"type":"choice","q":"先生は 学生に 本を ___。","options":["よまれます","よませます","よみさせます","よめせます"],"answer":1,"tr":{"de":"Die Lehrerin lässt die Schüler ein Buch lesen.","en":"The teacher has the students read a book."},"why":{"de":"よむ → よませる.","en":"よむ → よませる."}},
+{"type":"choice","q":"母は 子ども___ へやを そうじさせました。","options":["を","で","に","が"],"answer":2,"tr":{"de":"Die Mutter ließ das Kind das Zimmer putzen.","en":"The mother made the child clean the room."},"why":{"de":"Mit Objekt: Person mit に.","en":"With an object the person takes に."}},
+{"type":"choice","q":"ゆうべ おさけを ___すぎました。","options":["のみ","のむ","のんで","のま"],"answer":0,"tr":{"de":"Gestern Abend habe ich zu viel getrunken.","en":"I drank too much last night."},"why":{"de":"Verbstamm + すぎる.","en":"Verb stem + すぎる."}},
+{"type":"choice","q":"この かばんは ___すぎます。","options":["おもい","おもく","おもくて","おも"],"answer":3,"tr":{"de":"Diese Tasche ist zu schwer.","en":"This bag is too heavy."},"why":{"de":"い-Adjektiv ohne い.","en":"i-adjective without い."}},
+{"type":"choice","q":"この じしょは 字が 大きくて、見___です。","options":["にくい","やすい","すぎる","させる"],"answer":1,"tr":{"de":"Das Wörterbuch hat große Schrift und ist gut lesbar.","en":"This dictionary has big print and is easy to read."}},
+{"type":"choice","q":"この 肉は かたくて、食べ___です。","options":["やすい","させ","にくい","られ"],"answer":2,"tr":{"de":"Das Fleisch ist zäh und schwer zu essen.","en":"This meat is tough and hard to eat."}},
+{"type":"type","q":"ちちは わたしを アメリカへ ___ました。（行く・Kausativ / causative）","answers":["行かせ","いかせ"],"tr":{"de":"Mein Vater ließ mich nach Amerika gehen.","en":"My father let me go to America."}},
+{"type":"type","q":"このくつは あるき___です。（leicht zu / easy to）","answers":["やすい"],"tr":{"de":"In diesen Schuhen läuft man leicht.","en":"These shoes are easy to walk in."}},
+{"type":"type","q":"テレビを ___すぎて、目が いたい。（見る）","answers":["見","み"],"tr":{"de":"Ich habe zu viel ferngesehen, die Augen tun weh.","en":"I watched too much TV, my eyes hurt."}},
+{"type":"order","parts":["母は","弟に","牛乳を","飲ませました。"],"also":[[1,0,2,3]],"tr":{"de":"Die Mutter ließ meinen Bruder Milch trinken.","en":"Mother made my little brother drink milk."}},
+{"type":"order","parts":["この町は","静かで、","とても","住みやすいです。"],"tr":{"de":"Diese Stadt ist ruhig und sehr angenehm zum Wohnen.","en":"This town is quiet and very easy to live in."}}]}

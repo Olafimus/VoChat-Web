@@ -1,0 +1,31 @@
+{"id":"wo-und-de","topic":"particle",
+"title":{"de":"を (Objekt) und で (Ort, Mittel)","en":"を (object) and で (place, means)"},
+"summary":{"de":"Du kannst sagen, was du tust, wo du es tust und womit.","en":"You can say what you do, where you do it and with what."},
+"blocks":[
+{"type":"text","text":{"de":"**を** (gesprochen o) markiert das Objekt, also **was** von der Handlung betroffen ist. **で** nennt den **Ort einer Handlung** oder das **Mittel**, mit dem man etwas tut.","en":"**を** (pronounced o) marks the object, i.e. **what** the action affects. **で** gives the **place of an action** or the **means** used to do it."}},
+{"type":"table","head":[{"de":"Partikel","en":"Particle"},{"de":"Funktion","en":"Function"},{"de":"Beispiel","en":"Example"}],"rows":[
+["を",{"de":"Objekt","en":"object"},"パンを食べる"],
+["で",{"de":"Ort der Handlung","en":"place of action"},"図書館で勉強する"],
+["で",{"de":"Verkehrsmittel","en":"transport"},"電車で行く"],
+["で",{"de":"Werkzeug","en":"tool"},"はしで食べる"],
+["で",{"de":"Sprache","en":"language"},"日本語で話す"]]},
+{"type":"examples","items":[
+{"text":"水**を**飲みます。","reading":"みずをのみます。","de":"Ich trinke Wasser.","en":"I drink water."},
+{"text":"レストラン**で**昼ご飯**を**食べます。","reading":"レストランでひるごはんをたべます。","de":"Ich esse im Restaurant zu Mittag.","en":"I have lunch at a restaurant."},
+{"text":"バス**で**学校へ行きます。","reading":"バスでがっこうへいきます。","de":"Ich fahre mit dem Bus zur Schule.","en":"I go to school by bus."},
+{"text":"ペン**で**名前**を**書きます。","reading":"ペンでなまえをかきます。","de":"Ich schreibe meinen Namen mit einem Stift.","en":"I write my name with a pen."},
+{"text":"うち**で**音楽**を**聞きます。","reading":"うちでおんがくをききます。","de":"Zu Hause höre ich Musik.","en":"I listen to music at home."}]},
+{"type":"tip","text":{"de":"で ist nur für Orte, an denen etwas **passiert**. Wo etwas einfach **ist** (あります, います), steht に.","en":"で is only for places where something **happens**. Where something simply **is** (あります, います), use に."}}
+],
+"exercises":[
+{"type":"choice","q":"まいあさコーヒー___のみます。","options":["で","を","に"],"answer":1,"tr":{"de":"Jeden Morgen trinke ich Kaffee.","en":"I drink coffee every morning."}},
+{"type":"choice","q":"としょかん___べんきょうします。","options":["で","を","が"],"answer":0,"tr":{"de":"Ich lerne in der Bibliothek.","en":"I study at the library."}},
+{"type":"choice","q":"でんしゃ___かいしゃへいきます。","options":["を","へ","で"],"answer":2,"tr":{"de":"Ich fahre mit der Bahn zur Firma.","en":"I go to work by train."}},
+{"type":"choice","q":"はし___すしをたべます。","options":["を","に","で"],"answer":2,"tr":{"de":"Ich esse Sushi mit Stäbchen.","en":"I eat sushi with chopsticks."}},
+{"type":"choice","q":"デパートでくつ___かいました。","options":["を","で","へ"],"answer":0,"tr":{"de":"Ich habe im Kaufhaus Schuhe gekauft.","en":"I bought shoes at the department store."}},
+{"type":"choice","q":"にほんご___てがみをかきます。","options":["を","で","へ"],"answer":1,"tr":{"de":"Ich schreibe den Brief auf Japanisch.","en":"I write the letter in Japanese."}},
+{"type":"type","q":"こうえん___サッカーをします。","answers":["で"],"tr":{"de":"Ich spiele im Park Fußball.","en":"I play football in the park."}},
+{"type":"type","q":"よるはほん___よみます。","answers":["を"],"tr":{"de":"Abends lese ich Bücher.","en":"In the evening I read books."}},
+{"type":"order","parts":["うちで","ばんごはんを","たべます"],"also":[[1,0,2]],"tr":{"de":"Ich esse zu Hause zu Abend.","en":"I have dinner at home."}},
+{"type":"order","parts":["わたし","は","バス","で","かえります"],"also":[[2,3,0,1,4]],"tr":{"de":"Ich fahre mit dem Bus nach Hause.","en":"I go home by bus."}}
+]}

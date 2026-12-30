@@ -1,0 +1,39 @@
+group: reisen
+title: Berge und Wandern | Mountains and hiking | کوه و پیاده‌روی
+description: Aufsteigen, sich verlaufen, rasten und den Gipfel erreichen. | Climb, get lost, take a break and reach the summit. | بالا رفتن، گم شدن، استراحت و رسیدن به قله.
+langs: de, en, fa, ja
+== words
+wandern | verb | A2 | hike | B1 | کوه‌پیمایی کردن | kuhpeymāyi kardan | B2 | ハイキングする | ハイキングする | N3
+klettern | verb | B1 | climb | B1 | صخره‌نوردی کردن | saxrenavardi kardan | C1 | よじ登る | よじのぼる | N1
+aufsteigen | verb | B2 | ascend | C1 | بالا رفتن | bālā raftan | A2 | 登る | のぼる | N4
+absteigen | verb | B2 | descend | B2 | پایین آمدن | pāyin āmadan | A2 | 下山する | げざんする | N1
+sich verlaufen | verb | B1 | get lost | A2 | گم شدن | gom šodan | A2 | 道に迷う | みちにまよう | N3
+rasten | verb | C1 | take a rest | B1 | استراحت کردن | esterāhat kardan | A2 | 休憩する | きゅうけいする | N3
+ausrutschen | verb | B2 | slip | B2 | سر خوردن | sor xordan | B1 | 滑る | すべる | N2
+stolpern | verb | B2 | trip over | B2 | سکندری خوردن | sekandari xordan | C1 | つまずく | つまずく | N1
+umkehren | verb | B2 | turn back | B1 | برگشتن | bargaštan | A2 | 引き返す | ひきかえす | N1
+schwitzen | verb | B1 | sweat | B1 | عرق کردن | araq kardan | B1 | 汗をかく | あせをかく | N3
+außer Atem sein | expr | B2 | be out of breath | B2 | از نفس افتادن | az nafas oftādan | B2 | 息が切れる | いきがきれる | N1
+die Aussicht genießen | expr | B1 | enjoy the view | B1 | از منظره لذت بردن | az manzare lezzat bordan | B1 | 景色を楽しむ | けしきをたのしむ | N3
+Berg | m | A1 | mountain | A1 | کوه | kuh | A1 | 山 | やま | N5
+Gipfel | m | B2 | summit | B2 | قله | qolle | B1 | 山頂 | さんちょう | N2
+Tal | n | B1 | valley | B1 | دره | darre | B1 | 谷 | たに | N2
+Wanderweg | m | B1 | hiking trail | B2 | مسیر پیاده‌روی | masir-e piyāderavi | B1 | 登山道 | とざんどう | N1
+Wegweiser | m | C1 | signpost | B2 | تابلوی راهنما | tāblo-ye rāhnamā | B1 | 道標 | どうひょう | N1
+Abkürzung | f | B2 | shortcut | B1 | میان‌بر | miyānbor | B2 | 近道 | ちかみち | N2
+Steigung | f | C1 | incline | C1 | سربالایی | sarbālāyi | B2 | 上り坂 | のぼりざか | N2
+Abhang | m | C1 | slope | B2 | شیب | šib | B2 | 斜面 | しゃめん | N1
+Felsen | m | B2 | rock | B1 | صخره | saxre | B2 | 岩 | いわ | N2
+Höhle | f | B2 | cave | B1 | غار | qār | B1 | 洞窟 | どうくつ | N1
+Wasserfall | m | B1 | waterfall | B1 | آبشار | ābšār | B1 | 滝 | たき | N1
+Bach | m | B1 | stream | B2 | جوی آب | juy-e āb | B2 | 小川 | おがわ | N2
+Wald | m | A2 | forest | A2 | جنگل | jangal | A2 | 森 | もり | N4
+Hütte | f | B1 | mountain hut | B2 | پناهگاه کوهستانی | panāhgāh-e kuhestāni | B2 | 山小屋 | やまごや | N1
+Seilbahn | f | B2 | cable car | B2 | تله‌کابین | telekābin | B1 | ロープウェイ | ロープウェイ | N1
+Wanderschuhe | pl | B1 | hiking boots | B1 | کفش کوه | kafš-e kuh | B1 | 登山靴 | とざんぐつ | N2
+Rucksack | m | A2 | backpack | A2 | کوله‌پشتی | kulepošti | B1 | リュックサック | リュックサック | N3
+Proviant | m | C1 | provisions | C1 | توشه | tuše | C1 | 行動食 | こうどうしょく | N1
+Blase | f | B2 | blister | B2 | تاول | tāvol | B2 | 靴ずれ | くつずれ | N1
+Höhenangst | f | B2 | fear of heights | B2 | ترس از ارتفاع | tars az ertefā' | B2 | 高所恐怖症 | こうしょきょうふしょう | N1
+steil | adj | B1 | steep | B1 | پرشیب | poršib | B2 | 急な坂の | きゅうなさかの | N3
+Nebel | m | B1 | fog | B1 | مه | meh | B1 | 霧 | きり | N2

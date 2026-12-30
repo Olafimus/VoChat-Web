@@ -1,0 +1,28 @@
+{"id":"objekt-ra","topic":"case",
+"title":{"de":"Der Objektmarker را","en":"The object marker را"},
+"summary":{"de":"Du markierst ein bestimmtes Objekt richtig mit را.","en":"You mark a specific object correctly with را."},
+"blocks":[
+{"type":"text","text":{"de":"**را** (rā) kommt nach dem Objekt, wenn es **bestimmt** ist: eine konkrete Sache, die beide kennen, ein Name oder ein Pronomen. Es hat keine eigene Übersetzung, sondern zeigt nur: Das ist das Objekt.","en":"**را** (rā) follows the object when it is **definite**: a specific known thing, a name or a pronoun. It has no translation of its own; it only marks the object."}},
+{"type":"table","head":[{"de":"Persisch","en":"Persian"},{"de":"Umschrift","en":"Romanization"},{"de":"Bedeutung","en":"Meaning"}],"rows":[["کتاب می‌خوانم","ketāb mixānam",{"de":"ich lese (irgendein) Buch","en":"I read a book"}],["کتاب را می‌خوانم","ketāb rā mixānam",{"de":"ich lese das Buch","en":"I read the book"}],["علی را دیدم","ali rā didam",{"de":"ich habe Ali gesehen","en":"I saw Ali"}],["این را می‌خواهم","in rā mixāham",{"de":"ich möchte das","en":"I want this"}]]},
+{"type":"text","text":{"de":"Bei Pronomen verschmilzt manches: من + را = **مرا** (ma-rā), تو + را = **تو را**. Auch nach einer Ezafe-Gruppe steht را ganz am Ende: کتابِ من را.","en":"With pronouns some forms merge: من + را = **مرا** (ma-rā), تو + را = **تو را**. After an ezafe group را goes at the very end: کتابِ من را."}},
+{"type":"examples","items":[
+{"text":"در **را** ببند.","reading":"dar rā beband","de":"Mach die Tür zu.","en":"Close the door."},
+{"text":"من این فیلم **را** دیدم.","reading":"man in film rā didam","de":"Ich habe diesen Film gesehen.","en":"I saw this film."},
+{"text":"تو **مرا** می‌شناسی؟","reading":"to marā mišenāsi?","de":"Kennst du mich?","en":"Do you know me?"},
+{"text":"کلیدِ خانه **را** پیدا کردم.","reading":"kelid-e xāne rā peydā kardam","de":"Ich habe den Hausschlüssel gefunden.","en":"I found the house key."},
+{"text":"من هر روز روزنامه می‌خوانم.","reading":"man har ruz ruznāme mixānam","de":"Ich lese jeden Tag Zeitung. (allgemein, ohne را)","en":"I read the newspaper every day. (general, no را)"}]},
+{"type":"tip","text":{"de":"Faustregel: Würdest du im Deutschen „der/die/das“ sagen (bekannt), dann را. Bei „ein“ oder allgemeinem Stoff meist ohne را.","en":"Rule of thumb: if you would say “the” (known), use را. With “a” or a general substance usually no را."}}
+],
+"exercises":[
+{"type":"choice","q":"من این کتاب ___ خواندم.","options":["به","و","از","را"],"answer":3,"tr":{"de":"Ich habe dieses Buch gelesen.","en":"I read this book."},"why":{"de":"این kennzeichnet ein bestimmtes Objekt.","en":"این marks a specific object."}},
+{"type":"choice","q":"علی ___ دیدم.","options":["را","از","در","با"],"answer":0,"tr":{"de":"Ich habe Ali gesehen.","en":"I saw Ali."},"why":{"de":"Namen sind bestimmt.","en":"Names are definite."}},
+{"type":"choice","q":"من هر روز ___ می‌خورم.","options":["سیب آن","را سیب","سیب","سیب را"],"answer":2,"tr":{"de":"Ich esse jeden Tag einen Apfel / Äpfel (allgemein).","en":"I eat apples every day (in general)."},"why":{"de":"Allgemeines Objekt bekommt kein را.","en":"A general object takes no را."}},
+{"type":"choice","q":"در ___ ببند.","options":["را","و","از","به"],"answer":0,"tr":{"de":"Mach die Tür zu.","en":"Close the door."}},
+{"type":"choice","q":{"de":"«mich» (als Objekt) heißt ___.","en":"«me» (as an object) is ___."},"options":["مرا","منِ","به من","منی"],"answer":0,"tr":{"de":"mich","en":"me"}},
+{"type":"choice","q":"کلید ___ پیدا کردم.","options":["را","تا","با","ی"],"answer":0,"tr":{"de":"Ich habe den Schlüssel gefunden.","en":"I found the key."}},
+{"type":"choice","q":"من ___ می‌خواهم.","options":["را این","این از","را از","این را"],"answer":3,"tr":{"de":"Ich möchte das.","en":"I want this."}},
+{"type":"type","q":"فیلم ___ دیدی؟","answers":["را","رو"],"tr":{"de":"Hast du den Film gesehen?","en":"Did you see the film?"}},
+{"type":"type","q":"تو ___ می‌شناسی؟","answers":["مرا","من را"],"tr":{"de":"Kennst du mich?","en":"Do you know me?"}},
+{"type":"order","parts":["من","آن","خانه","را","دیدم"],"tr":{"de":"Ich habe jenes Haus gesehen.","en":"I saw that house."}},
+{"type":"order","parts":["ما","فیلم","را","دوست","داریم"],"tr":{"de":"Wir mögen den Film.","en":"We like the film."}}
+]}

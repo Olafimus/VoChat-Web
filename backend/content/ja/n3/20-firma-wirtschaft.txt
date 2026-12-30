@@ -1,0 +1,51 @@
+title: Firma und Wirtschaft | Companies and the economy | شرکت و اقتصاد
+description: Du kannst über Firmen, Handel, Preise und Geld sprechen. | You can talk about companies, trade, prices and money. | شما می‌توانید درباره‌ی شرکت، تجارت، قیمت‌ها و پول صحبت کنید.
+== sentences
+景気が悪くて、商品があまり売れません。 | Die Konjunktur ist schlecht, und die Waren verkaufen sich kaum. | The economy is bad and goods are not selling well.
+この企業は製品の製造と販売をしています。 | Dieses Unternehmen stellt Produkte her und verkauft sie. | This company manufactures and sells products.
+物価が上がると、支出も増えます。 | Wenn die Preise steigen, wachsen auch die Ausgaben. | When prices rise, spending increases too.
+借金があるので、貯金ができません。 | Ich habe Schulden und kann deshalb nicht sparen. | I have debts, so I cannot save.
+需要と供給で商品の値段が決まります。 | Angebot und Nachfrage bestimmen den Warenpreis. | Supply and demand determine the price of goods.
+信用がなければ、商売は続きません。 | Ohne Vertrauen hat ein Geschäft keinen Bestand. | Without trust a business cannot last.
+== words
+企業 | きぎょう | noun | Unternehmen | enterprise, company | بنگاه اقتصادی, شرکت | 若い人は大きい企業で働きたがります。 | Junge Leute wollen oft bei großen Unternehmen arbeiten. | Young people tend to want to work for big companies.
+無料 | むりょう | noun | kostenlos | free of charge | رایگان | この地図は無料でもらえます。 | Diesen Stadtplan bekommt man gratis. | You can get this map for free.
+需要 | じゅよう | noun | Nachfrage | demand | تقاضا | 夏は氷の需要が増えます。 | Im Sommer steigt die Nachfrage nach Eis. | Demand for ice rises in summer.
+収入 | しゅうにゅう | noun | Einkommen | income | درآمد | 仕事を変えて収入が増えました。 | Durch den Jobwechsel ist mein Einkommen gestiegen. | My income rose after changing jobs.
+株 | かぶ | noun | Aktie | stock, share | سهام | 叔父は会社の株を買いました。 | Mein Onkel hat Aktien der Firma gekauft. | My uncle bought shares in the company.
+商人 | しょうにん | noun | Händler, Kaufmann | merchant | بازرگان, تاجر | 昔、この町には多くの商人がいました。 | Früher gab es in dieser Stadt viele Kaufleute. | In the past there were many merchants in this town.
+豊か | ゆたか | adj | reich, wohlhabend | rich, abundant | غنی, پربار | この国は水と緑が豊かです。 | Dieses Land ist reich an Wasser und Grün. | This country is rich in water and greenery.
+価格 | かかく | noun | Preis (amtlich, Markt) | price | نرخ, قیمت | 米の価格が少し下がりました。 | Der Reispreis ist etwas gesunken. | The price of rice has fallen a little.
+経営 | けいえい | noun | Betriebsführung | management (of a business) | اداره‌ی کسب‌وکار | 両親は小さい旅館を経営しています。 | Meine Eltern führen ein kleines Gasthaus. | My parents run a small inn.
+損 | そん | noun | Verlust, Nachteil | loss | ضرر | 安い時に売って損をしました。 | Ich habe beim niedrigen Kurs verkauft und Verlust gemacht. | I sold when it was cheap and lost money.
+売れる | うれる | verb | sich verkaufen | to sell, to be sold | فروش رفتن | 寒くなると、コートがよく売れます。 | Wenn es kalt wird, verkaufen sich Mäntel gut. | When it gets cold, coats sell well.
+金融 | きんゆう | noun | Finanzwesen | finance | امور مالی | 姉は金融の会社に勤めています。 | Meine ältere Schwester arbeitet bei einer Finanzfirma. | My older sister works for a finance company.
+支店 | してん | noun | Filiale | branch office | شعبه | 来月から大阪の支店で働きます。 | Ab nächstem Monat arbeite ich in der Filiale in Osaka. | From next month I will work at the Osaka branch.
+貧しい | まずしい | adj | arm | poor | فقیر | 祖父の家はとても貧しかったそうです。 | Die Familie meines Großvaters soll sehr arm gewesen sein. | I hear my grandfather's family was very poor.
+製品 | せいひん | noun | Produkt, Erzeugnis | product | محصول تولیدی | この工場の製品は質がいいです。 | Die Produkte dieser Fabrik sind von guter Qualität. | This factory's products are of good quality.
+利益 | りえき | noun | Gewinn | profit | سود | 今年は会社の利益が増えました。 | Dieses Jahr ist der Firmengewinn gestiegen. | The company's profit grew this year.
+契約 | けいやく | noun | Vertrag | contract | قرارداد | 部屋を借りる契約をしました。 | Ich habe den Mietvertrag für das Zimmer abgeschlossen. | I signed a contract to rent the room.
+得る | える | verb | erlangen, gewinnen | to obtain, to gain | به دست آوردن | この旅行で多くのことを得ました。 | Von dieser Reise habe ich viel mitgenommen. | I gained a lot from this trip.
+商売 | しょうばい | noun | Handel, Geschäft | trade, business | کاسبی | 父は魚を売る商売をしています。 | Mein Vater handelt mit Fisch. | My father is in the fish trade.
+物価 | ぶっか | noun | Preisniveau | consumer prices | سطح قیمت‌ها | 東京は物価が高いです。 | In Tokio ist das Leben teuer. | Prices are high in Tokyo.
+発行 | はっこう | noun | Ausstellung, Herausgabe | issue, publication | صدور, انتشار | カードの発行には一週間かかります。 | Die Ausstellung der Karte dauert eine Woche. | Issuing the card takes a week.
+市場 | しじょう | noun | Markt (Wirtschaft) | market | بازار اقتصادی | この会社は海外の市場を広げています。 | Diese Firma erschließt ausländische Märkte. | This company is expanding its overseas markets.
+貯金 | ちょきん | noun | Erspartes, Sparen | savings | پس‌انداز | 旅行のために貯金をしています。 | Ich spare für eine Reise. | I am saving for a trip.
+景気 | けいき | noun | Konjunktur, Wirtschaftslage | economic climate | رونق اقتصادی | 最近は景気があまりよくありません。 | In letzter Zeit läuft die Wirtschaft nicht besonders. | The economy has not been very good lately.
+値 | ね | noun | Preis, Wert | price | بها | 野菜の値が上がって困ります。 | Die Gemüsepreise steigen, das ist ein Problem. | Rising vegetable prices are a problem.
+供給 | きょうきゅう | noun | Angebot, Versorgung | supply | عرضه | 雨が少なくて、水の供給が心配です。 | Wegen des wenigen Regens sorgt man sich um die Wasserversorgung. | With so little rain, the water supply is a worry.
+営業 | えいぎょう | noun | Geschäftsbetrieb, Vertrieb | business operation, sales | فعالیت کاری, بازاریابی | この店は夜十時まで営業しています。 | Dieser Laden hat bis zweiundzwanzig Uhr geöffnet. | This shop is open until ten at night.
+高価 | こうか | adj | teuer, kostbar | expensive | گران‌بها | 高価な時計をもらって驚きました。 | Ich war überrascht, eine teure Uhr zu bekommen. | I was surprised to receive an expensive watch.
+マーケット | マーケット | noun | Markt, Einkaufsmarkt | market | بازار | 駅前のマーケットで果物を買いました。 | Ich habe auf dem Markt am Bahnhof Obst gekauft. | I bought fruit at the market by the station.
+損害 | そんがい | noun | Schaden | damage, loss | خسارت | 台風で農家は大きい損害を受けました。 | Der Taifun hat den Bauern großen Schaden zugefügt. | Farmers suffered great damage from the typhoon.
+価値 | かち | noun | Wert | value | ارزش | この本は読む価値があります。 | Dieses Buch ist es wert, gelesen zu werden. | This book is worth reading.
+借金 | しゃっきん | noun | Schulden | debt | بدهی | 父はやっと借金を全部返しました。 | Mein Vater hat endlich alle Schulden zurückgezahlt. | My father finally paid off all his debts.
+製造 | せいぞう | noun | Herstellung | manufacture | تولید | この町では車の部品を製造しています。 | In dieser Stadt werden Autoteile hergestellt. | Car parts are manufactured in this town.
+資本 | しほん | noun | Kapital | capital | سرمایه | 店を始めるには資本が必要です。 | Um einen Laden zu eröffnen, braucht man Kapital. | You need capital to start a shop.
+収める | おさめる | verb | erzielen, verstauen | to obtain, to put away | به دست آوردن, جا دادن | チームは大きい成功を収めました。 | Die Mannschaft hat einen großen Erfolg erzielt. | The team achieved great success.
+値段 | ねだん | noun | Preis (im Laden) | price | قیمت | このかばんの値段はいくらですか。 | Was kostet diese Tasche? | How much is this bag?
+販売 | はんばい | noun | Verkauf | sales | فروش | 切符の販売は十時からです。 | Der Kartenverkauf beginnt um zehn. | Ticket sales start at ten.
+破産 | はさん | noun | Konkurs, Bankrott | bankruptcy | ورشکستگی | 不景気で多くの会社が破産しました。 | In der Flaute sind viele Firmen pleitegegangen. | Many companies went bankrupt in the recession.
+商品 | しょうひん | noun | Ware, Artikel | goods, merchandise | کالا | 店には新しい商品が並んでいます。 | Im Laden liegen neue Waren aus. | New goods are on display in the shop.
+支出 | ししゅつ | noun | Ausgaben | expenditure | هزینه, مخارج | 今月は支出が多すぎました。 | Diesen Monat waren die Ausgaben zu hoch. | I spent too much this month.
+信用 | しんよう | noun | Vertrauen, Kredit | trust, credit | اعتبار, اعتماد | あの人の言うことは信用できます。 | Was er sagt, dem kann man trauen. | You can trust what that person says.

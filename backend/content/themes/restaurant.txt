@@ -1,0 +1,39 @@
+group: essen
+title: Im Restaurant | At the restaurant | در رستوران
+description: Reservieren, bestellen, reklamieren und bezahlen. | Book, order, complain and pay. | رزرو کردن، سفارش دادن، شکایت کردن و حساب کردن.
+langs: de, en, fa, ja
+== words
+reservieren | verb | A2 | reserve | B1 | رزرو کردن | rezerv kardan | A2 | 予約する | よやくする | N4
+bestellen | verb | A1 | order | A2 | سفارش دادن | sefāreš dādan | A2 | 注文する | ちゅうもんする | N4
+empfehlen | verb | B1 | recommend | B1 | پیشنهاد کردن | pišnahād kardan | B1 | おすすめする | おすすめする | N3
+servieren | verb | B1 | serve | B1 | سرو کردن | serv kardan | B2 | 料理を出す | りょうりをだす | N3
+bezahlen | verb | A1 | pay | A1 | پرداخت کردن | pardāxt kardan | A2 | 支払う | しはらう | N3
+getrennt zahlen | expr | B1 | split the bill | B2 | دُنگی حساب کردن | dongi hesāb kardan | B2 | 割り勘にする | わりかんにする | N2
+Trinkgeld geben | expr | A2 | tip | B1 | انعام دادن | an'ām dādan | B1 | チップを渡す | チップをわたす | N2
+sich beschweren | verb | B1 | complain | B1 | شکایت کردن | šekāyat kardan | B1 | 苦情を言う | くじょうをいう | N2
+zurückgehen lassen | expr | C1 | send back | B2 | پس فرستادن | pas ferestādan | B2 | 料理を下げてもらう | りょうりをさげてもらう | N2
+anstoßen | verb | B2 | clink glasses | C1 | به سلامتی زدن | be salāmati zadan | B2 | 乾杯する | かんぱいする | N3
+satt | adj | A2 | full | A2 | سیر | sir | A2 | お腹がいっぱい | おなかがいっぱい | N4
+Kellner | m | A2 | waiter | A2 | پیشخدمت | pišxedmat | B1 | ウェイター | ウェイター | N3
+Koch | m | A2 | chef | A2 | سرآشپز | sarāšpaz | B1 | シェフ | シェフ | N3
+Gast | m | A2 | guest | A2 | مهمان | mehmān | A1 | お客さん | おきゃくさん | N4
+Speisekarte | f | A2 | menu | A2 | منو | meno | A1 | メニュー | メニュー | N4
+Vorspeise | f | B1 | starter | B1 | پیش‌غذا | piš-qazā | B1 | 前菜 | ぜんさい | N1
+Hauptgericht | n | B1 | main course | B1 | غذای اصلی | qazā-ye asli | B1 | メインディッシュ | メインディッシュ | N2
+Nachtisch | m | A2 | dessert | A2 | دسر | deser | A2 | デザート | デザート | N4
+Beilage | f | B2 | side dish | B2 | مخلفات | moxallafāt | B2 | 付け合わせ | つけあわせ | N1
+Getränk | n | A2 | drink | A1 | نوشیدنی | nušidani | A2 | 飲み物 | のみもの | N5
+Rechnung | f | A2 | bill | A2 | صورت‌حساب | surathesāb | B1 | お会計 | おかいけい | N3
+Besteck | n | B1 | cutlery | B2 | قاشق و چنگال | qāšoq va čangāl | A2 | カトラリー | カトラリー | N1
+Serviette | f | B1 | napkin | B2 | دستمال سفره | dastmāl-e sofre | B1 | ナプキン | ナプキン | N2
+Untersetzer | m | C1 | coaster | C1 | زیرلیوانی | zirlivāni | B2 | コースター | コースター | N1
+Essstäbchen | pl | B2 | chopsticks | B1 | چوب غذاخوری | čub-e qazāxori | B2 | 箸 | はし | N5
+Strohhalm | m | B2 | straw | B2 | نی | ney | B1 | ストロー | ストロー | N2
+Mittagsmenü | n | B1 | lunch special | B2 | غذای روز | qazā-ye ruz | B2 | 日替わりランチ | ひがわりランチ | N2
+Leitungswasser | n | B2 | tap water | B1 | آب شیر | āb-e šir | B1 | 水道水 | すいどうすい | N2
+Allergie | f | B1 | allergy | B1 | حساسیت | hassāsiyat | B1 | アレルギー | アレルギー | N3
+vegetarisch | adj | A2 | vegetarian | B1 | گیاهی | giāhi | B1 | ベジタリアン向け | ベジタリアンむけ | N2
+durchgebraten | adj | C1 | well done | B2 | کاملاً پخته | kāmelan poxte | B2 | よく焼き | よくやき | N2
+zum Mitnehmen | expr | A2 | to go | A2 | بیرون‌بر | birunbar | B1 | 持ち帰り | もちかえり | N4
+ausgebucht | adj | B2 | fully booked | B2 | تکمیل | takmil | B2 | 満席 | まんせき | N2
+Ich lade dich ein | expr | B1 | it's my treat | B2 | مهمان من باش | mehmān-e man bāš | B1 | ご馳走する | ごちそうする | N3

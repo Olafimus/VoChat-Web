@@ -1,0 +1,38 @@
+group: haushalt
+title: Baby und Kinder | Babies and children | نوزاد و کودک
+description: Wickeln, trösten, vorlesen und der Alltag mit kleinen Kindern. | Changing nappies, comforting, reading aloud and life with little ones. | پوشک عوض کردن، دلداری دادن، کتاب خواندن و زندگی با بچه‌ها.
+langs: de, en, fa, ja
+== words
+Baby | n | A1 | baby | A1 | نوزاد | nowzād | B1 | 赤ちゃん | あかちゃん | N4
+Kleinkind | n | B2 | toddler | B2 | کودک نوپا | kudak-e nowpā | C1 | 幼児 | ようじ | N1
+Windel | f | B2 | nappy | B2 | پوشک | pušak | B1 | おむつ | おむつ | N2
+Schnuller | m | C1 | dummy | C1 | پستانک | pestānak | B2 | おしゃぶり | おしゃぶり | N1
+Fläschchen | n | B2 | baby bottle | B2 | شیشه شیر | šiše-ye šir | B1 | 哺乳瓶 | ほにゅうびん | N1
+Lätzchen | n | C1 | bib | C1 | پیش‌بند | pišband | B2 | よだれかけ | よだれかけ | N1
+Kinderwagen | m | B1 | pram | B2 | کالسکه | kāleske | B1 | ベビーカー | ベビーカー | N2
+Kinderbett | n | B1 | cot | B2 | تخت بچه | taxt-e bačče | B1 | ベビーベッド | ベビーベッド | N2
+Kindersitz | m | B2 | car seat | B2 | صندلی کودک | sandali-ye kudak | B1 | チャイルドシート | チャイルドシート | N2
+Spielzeug | n | A2 | toy | A2 | اسباب‌بازی | asbābbāzi | A2 | おもちゃ | おもちゃ | N3
+Kuscheltier | n | B2 | soft toy | B2 | عروسک پارچه‌ای | arusak-e pārče'i | B2 | ぬいぐるみ | ぬいぐるみ | N2
+Puppe | f | B1 | doll | B1 | عروسک | arusak | A2 | 人形 | にんぎょう | N3
+Bauklötze | pl | C1 | building blocks | B2 | مکعب‌های خانه‌سازی | moka''abhā-ye xānesāzi | B2 | 積み木 | つみき | N1
+Schaukel | f | B2 | swing | B1 | تاب | tāb | B1 | ブランコ | ブランコ | N2
+Rutsche | f | B2 | slide | B2 | سرسره | sorsore | B2 | 滑り台 | すべりだい | N1
+Spielplatz | m | B1 | playground | B1 | زمین بازی | zamin-e bāzi | A2 | 公園の遊び場 | こうえんのあそびば | N3
+Kindergarten | m | A2 | kindergarten | A2 | مهدکودک | mahd-e kudak | A2 | 幼稚園 | ようちえん | N3
+Babysitter | m | B1 | babysitter | B1 | پرستار بچه | parastār-e bačče | B1 | ベビーシッター | ベビーシッター | N2
+Schlaflied | n | C1 | lullaby | C1 | لالایی | lālāyi | B2 | 子守歌 | こもりうた | N1
+wickeln | verb | B2 | change a nappy | B2 | پوشک عوض کردن | pušak avaz kardan | B1 | おむつを替える | おむつをかえる | N2
+stillen | verb | C1 | breastfeed | C1 | شیر دادن | šir dādan | B1 | 授乳する | じゅにゅうする | N1
+trösten | verb | B2 | comfort | B2 | دلداری دادن | deldāri dādan | B2 | 慰める | なぐさめる | N1
+vorlesen | verb | B1 | read aloud | B1 | برای کسی کتاب خواندن | barā-ye kasi ketāb xāndan | B1 | 読み聞かせる | よみきかせる | N2
+ins Bett bringen | expr | B1 | put to bed | B1 | خواباندن | xābāndan | B1 | 寝かしつける | ねかしつける | N1
+erziehen | verb | B2 | bring up | B2 | تربیت کردن | tarbiyat kardan | B2 | しつける | しつける | N1
+aufpassen | verb | A2 | look after | B1 | مراقبت کردن | morāqebat kardan | B1 | 面倒を見る | めんどうをみる | N3
+weinen | verb | B1 | cry | A2 | گریه کردن | gerye kardan | A2 | 泣く | なく | N4
+quengeln | verb | C2 | whine | C1 | نق زدن | neq zadan | C1 | ぐずる | ぐずる | N1
+krabbeln | verb | C1 | crawl | B2 | چهار دست و پا رفتن | čahār dast o pā raftan | C1 | はいはいする | はいはいする | N1
+zahnen | verb | C2 | teethe | C2 | دندان درآوردن | dandān dar āvardan | B2 | 歯が生える | はがはえる | N2
+toben | verb | C1 | romp | C2 | ورجه‌وورجه کردن | varje vurje kardan | C1 | はしゃぐ | はしゃぐ | N1
+brav | adj | B1 | well-behaved | B2 | حرف‌شنو | harfšeno | C1 | いい子 | いいこ | N4
+trotzig | adj | C1 | defiant | C1 | لجباز | lajbāz | B2 | 反抗的な | はんこうてきな | N1

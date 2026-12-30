@@ -1,0 +1,49 @@
+title: Glaube, Bräuche und Feste | Faith, customs and festivals | ایمان، آیین‌ها و جشن‌ها
+description: Du kannst über Glauben, Feste und große Fragen des Lebens sprechen. | You can talk about faith, festivals and the big questions of life. | شما می‌توانید دربارهٔ ایمان، جشن‌ها و پرسش‌های بزرگ زندگی صحبت کنید.
+== sentences
+神を信じるかどうかは人生の大きい問題です。 | Ob man an Gott glaubt, ist eine große Lebensfrage. | Whether you believe in God is a big question in life.
+祭りの日に神社で願いをします。 | Am Festtag spreche ich im Schrein einen Wunsch aus. | On the festival day I make a wish at the shrine.
+古い墓には不思議な話があります。 | Zu dem alten Grab gibt es eine seltsame Geschichte. | There is a mysterious story about the old grave.
+名人でも勝ちと負けを経験します。 | Auch Meister erleben Sieg und Niederlage. | Even masters experience winning and losing.
+理想を持って正しく生きたいです。 | Ich möchte mit Idealen und rechtschaffen leben. | I want to live rightly, with ideals.
+クリスマスと別れの季節は冬です。 | Weihnachten und die Zeit der Abschiede fallen in den Winter. | Winter is the season of Christmas and farewells.
+== words
+神 | かみ | noun | Gott, Gottheit | god | خدا | 彼は神を信じています。 | Er glaubt an Gott. | He believes in God.
+別れ | わかれ | noun | Abschied, Trennung | parting, farewell | جدایی, خداحافظی | 駅で友達との別れがつらかったです。 | Der Abschied von meinem Freund am Bahnhof war schwer. | Parting from my friend at the station was hard.
+永遠 | えいえん | noun | Ewigkeit | eternity | ابدیت | 二人は永遠の愛を約束しました。 | Die beiden versprachen sich ewige Liebe. | The two promised each other eternal love.
+鬼 | おに | noun | Dämon, Oger | ogre, demon | دیو | 子供のころ、鬼の話が怖かったです。 | Als Kind hatte ich Angst vor Geschichten über Oger. | As a child, stories about ogres scared me.
+意識 | いしき | noun | Bewusstsein | consciousness, awareness | آگاهی, هوشیاری | けがをした人は意識がありました。 | Der Verletzte war bei Bewusstsein. | The injured person was conscious.
+祭り | まつり | noun | Fest, Festival | festival | جشنواره | 夏には町の祭りがあります。 | Im Sommer gibt es ein Stadtfest. | In summer there is a town festival.
+正 | せい | noun | positiv, richtig | positive, right | مثبت, درست | この数字は正の数です。 | Diese Zahl ist positiv. | This number is positive.
+墓 | はか | noun | Grab | grave | قبر | 毎年、家族で祖父の墓へ行きます。 | Jedes Jahr besucht die Familie Großvaters Grab. | Every year the family visits my grandfather's grave.
+願う | ねがう | verb | wünschen, erbitten | to wish, to hope | آرزو کردن | みんなの健康を願っています。 | Ich wünsche allen Gesundheit. | I wish everyone good health.
+思想 | しそう | noun | Gedankengut, Denken | thought, ideology | اندیشه | この本は古い思想を説明しています。 | Dieses Buch erklärt ein altes Denken. | This book explains an old school of thought.
+いけない | いけない | adj | nicht erlaubt, schlecht | not allowed, bad | بد, نادرست | うそをつくのはいけないことです。 | Lügen ist etwas Schlechtes. | Telling lies is a bad thing.
+仏 | ほとけ | noun | Buddha | Buddha | بودا | この寺には古い仏の像があります。 | In diesem Tempel steht eine alte Buddhastatue. | There is an old Buddha statue in this temple.
+謎 | なぞ | noun | Rätsel | mystery, riddle | معما | 宇宙にはまだ多くの謎があります。 | Im All gibt es noch viele Rätsel. | Space still holds many mysteries.
+勝ち | かち | noun | Sieg | win, victory | برد | 今日の試合は私の勝ちです。 | Das heutige Spiel geht an mich. | Today's game is my win.
+道徳 | どうとく | noun | Moral | morals | اخلاق | 学校で道徳の時間があります。 | In der Schule gibt es Ethikunterricht. | There is a moral education class at school.
+人生 | じんせい | noun | Leben, Lebensweg | life | زندگی | 旅行は人生を豊かにします。 | Reisen bereichert das Leben. | Travel enriches life.
+伺う | うかがう | verb | besuchen, fragen (höflich) | to visit, to ask (humble) | خدمت رسیدن, پرسیدن | 明日、三時にお宅へ伺います。 | Ich komme morgen um drei bei Ihnen vorbei. | I will visit your home at three tomorrow.
+唯一 | ゆいいつ | noun | einzig | only, sole | تنها, یگانه | これは町で唯一の古い寺です。 | Das ist der einzige alte Tempel der Stadt. | This is the only old temple in town.
+悪魔 | あくま | noun | Teufel | devil | شیطان | 映画の中で悪魔が出てきます。 | Im Film taucht ein Teufel auf. | A devil appears in the movie.
+式 | しき | noun | Zeremonie, Feier | ceremony | مراسم | 結婚の式は春に行います。 | Die Trauung findet im Frühling statt. | The wedding ceremony will be held in spring.
+善 | ぜん | noun | das Gute | good, virtue | نیکی | 宗教は善と悪について教えます。 | Religionen lehren über Gut und Böse. | Religions teach about good and evil.
+永久 | えいきゅう | noun | Dauerhaftigkeit, für immer | permanence, eternity | همیشگی | この会員の資格は永久に使えます。 | Diese Mitgliedschaft gilt für immer. | This membership is valid forever.
+信仰 | しんこう | noun | Glaube | faith, belief | ایمان | 祖母は深い信仰を持っています。 | Meine Großmutter hat einen tiefen Glauben. | My grandmother has a deep faith.
+奇妙 | きみょう | adj | merkwürdig, sonderbar | strange, odd | عجیب | 夜中に奇妙な音が聞こえました。 | Mitten in der Nacht hörte ich ein merkwürdiges Geräusch. | I heard a strange noise in the middle of the night.
+名人 | めいじん | noun | Meister, Könner | master, expert | استاد | 父は料理の名人です。 | Mein Vater ist ein Meisterkoch. | My father is a master at cooking.
+願い | ねがい | noun | Wunsch, Bitte | wish, request | آرزو, خواهش | 私の願いは家族が元気でいることです。 | Mein Wunsch ist, dass die Familie gesund bleibt. | My wish is for my family to stay healthy.
+末 | すえ | noun | Ende | end | پایان | 来月の末に国へ帰ります。 | Ende nächsten Monats fahre ich in die Heimat. | I will return home at the end of next month.
+意志 | いし | noun | Wille | will | اراده | 彼女は強い意志を持っています。 | Sie hat einen starken Willen. | She has a strong will.
+負け | まけ | noun | Niederlage | defeat, loss | باخت | 彼はすぐに負けを認めました。 | Er hat seine Niederlage sofort eingestanden. | He admitted defeat right away.
+不正 | ふせい | noun | Unrecht, Betrug | injustice, fraud | تقلب, نادرستی | 選挙で不正があったそうです。 | Bei der Wahl soll es Betrug gegeben haben. | I heard there was fraud in the election.
+クリスマス | クリスマス | noun | Weihnachten | Christmas | کریسمس | クリスマスに家族でケーキを食べます。 | An Weihnachten essen wir mit der Familie Kuchen. | At Christmas the family eats cake.
+名 | な | noun | Name, Ruf | name, fame | نام, شهرت | その山は美しさで名が知られています。 | Der Berg ist für seine Schönheit bekannt. | The mountain is known for its beauty.
+理想 | りそう | noun | Ideal | ideal | آرمان | 理想と現実は違います。 | Ideal und Wirklichkeit sind verschieden. | Ideals and reality differ.
+万一 | まんいち | adv | für den Fall, dass | just in case, by any chance | خدای‌نکرده, اگر احیاناً | 万一、雨なら式は中で行います。 | Sollte es regnen, findet die Feier drinnen statt. | If it should rain, the ceremony will be held indoors.
+意思 | いし | noun | Absicht, Willenserklärung | intention, wishes | قصد, نظر | 本人の意思を大切にします。 | Wir achten den Wunsch der betroffenen Person. | We respect the person's own wishes.
+不思議 | ふしぎ | adj | wunderlich, rätselhaft | mysterious, wondrous | شگفت‌انگیز | 昨日、不思議な夢を見ました。 | Gestern hatte ich einen seltsamen Traum. | Yesterday I had a mysterious dream.
+絶対 | ぜったい | adv | unbedingt, absolut | absolutely, definitely | حتماً, قطعاً | この約束は絶対に忘れません。 | Dieses Versprechen vergesse ich auf keinen Fall. | I will definitely not forget this promise.
+精神 | せいしん | noun | Geist, Psyche | mind, spirit | روح, روان | 運動は体と精神にいいです。 | Sport tut Körper und Geist gut. | Exercise is good for body and mind.
+唯 | ただ | adv | nur, bloß | only, merely | فقط | 唯、無事を祈るだけです。 | Ich bete nur, dass alles gut geht. | I can only pray that all is well.

@@ -1,0 +1,50 @@
+title: Meinung äußern und argumentieren | Giving opinions and arguing | بیان نظر و استدلال
+description: Du kannst deine Meinung begründen, widersprechen und Vor- und Nachteile abwägen. | You can justify your opinion, disagree and weigh up pros and cons. | شما می‌توانید نظرتان را توجیه کنید، مخالفت کنید و مزایا و معایب را بسنجید.
+== sentences
+Einerseits ist der Vorschlag gut, andererseits ist er teuer. | On the one hand the proposal is good, on the other it is expensive. | از یک طرف پیشنهاد خوب است، از طرف دیگر گران است.
+Ich bezweifle, dass dieses Argument alle überzeugt. | I doubt that this argument convinces everyone. | تردید دارم این استدلال همه را قانع کند.
+Er behauptet das zwar, aber er hat keine Beweise. | He does claim that, but he has no evidence. | درست است که او این را ادعا می‌کند، اما مدرکی ندارد.
+Je länger wir diskutieren, desto klarer wird mein Standpunkt. | The longer we discuss, the clearer my position becomes. | هر چه بیشتر بحث می‌کنیم، موضعم روشن‌تر می‌شود.
+Der Plan hat Nachteile, dennoch lehne ich ihn nicht ab. | The plan has disadvantages, yet I don't reject it. | این طرح معایبی دارد، با این حال ردش نمی‌کنم.
+Sobald wir die Ursache kennen, finden wir eine Lösung. | As soon as we know the cause, we will find a solution. | همین که علت را بدانیم، راه‌حلی پیدا می‌کنیم.
+== words
+Ansicht | f | view, opinion | نظر, دیدگاه | Meiner Ansicht nach ist das falsch. | In my view that is wrong. | به نظر من این اشتباه است.
+überzeugen | verb | to convince | قانع کردن | Du hast mich mit deiner Idee überzeugt. | You've convinced me with your idea. | تو با ایده‌ات مرا قانع کردی.
+jedoch | adv | however | با این حال, اما | Das Essen war gut, jedoch sehr teuer. | The food was good, but very expensive. | غذا خوب بود، اما خیلی گران.
+Vorteil | m | advantage | مزیت | Ein Vorteil der Wohnung ist die Lage. | One advantage of the flat is its location. | یکی از مزیت‌های این آپارتمان موقعیتش است.
+widersprechen | verb | to contradict, to disagree | مخالفت کردن | Da muss ich dir leider widersprechen. | I'm afraid I have to disagree with you there. | متأسفانه در این مورد باید با تو مخالفت کنم.
+damit | conj | so that | تا, تا اینکه | Ich erkläre es noch einmal, damit alle es verstehen. | I'll explain it again so that everyone understands. | دوباره توضیح می‌دهم تا همه متوجه شوند.
+Zweifel | m | doubt | تردید, شک | Daran habe ich große Zweifel. | I have serious doubts about that. | در این مورد خیلی تردید دارم.
+einerseits | adv | on the one hand | از یک طرف | Einerseits möchte ich reisen, aber ich muss sparen. | On the one hand I want to travel, but I have to save. | از یک طرف دلم می‌خواهد سفر کنم، اما باید پس‌انداز کنم.
+loben | verb | to praise | تعریف کردن, ستودن | Der Chef hat ihre Arbeit sehr gelobt. | The boss praised her work highly. | رئیس خیلی از کارش تعریف کرد.
+Argument | n | argument | استدلال | Das ist ein starkes Argument. | That is a strong argument. | این استدلال محکمی است.
+falls | conj | if, in case | اگر, در صورتی که | Falls es regnet, bleiben wir zu Hause. | If it rains, we'll stay at home. | اگر باران ببارد، در خانه می‌مانیم.
+Behauptung | f | claim, assertion | ادعا | Diese Behauptung ist einfach nicht wahr. | This claim is simply not true. | این ادعا اصلاً درست نیست.
+akzeptieren | verb | to accept | پذیرفتن | Ich akzeptiere deine Entscheidung. | I accept your decision. | تصمیم تو را می‌پذیرم.
+allerdings | adv | though, however | البته, ولی | Ich komme gern, allerdings erst später. | I'd like to come, though only later. | با کمال میل می‌آیم، البته دیرتر.
+Ursache | f | cause | علت | Die Ursache des Feuers ist noch unbekannt. | The cause of the fire is still unknown. | علت آتش‌سوزی هنوز معلوم نیست.
+andererseits | adv | on the other hand | از طرف دیگر | Die Stelle ist interessant, andererseits sehr weit weg. | The job is interesting; on the other hand it's very far away. | این شغل جالب است، از طرف دیگر خیلی دور است.
+Folge | f | consequence | پیامد, نتیجه | Das hat ernste Folgen für die Umwelt. | That has serious consequences for the environment. | این کار برای محیط زیست پیامدهای جدی دارد.
+solange | conj | as long as | تا وقتی که | Solange er krank ist, bleibt er daheim. | As long as he is ill, he'll stay at home. | تا وقتی که مریض است در خانه می‌ماند.
+Standpunkt | m | standpoint, position | موضع | Ich verstehe deinen Standpunkt gut. | I understand your standpoint well. | موضع تو را خوب می‌فهمم.
+kritisieren | verb | to criticise | انتقاد کردن | Viele kritisieren den neuen Plan. | Many criticise the new plan. | خیلی‌ها از طرح جدید انتقاد می‌کنند.
+zwar | adv | admittedly | درست است که, گرچه | Die Wohnung ist zwar klein, aber gemütlich. | The flat may be small, but it's cosy. | درست است که آپارتمان کوچک است، اما دنج است.
+Nachteil | m | disadvantage | عیب, نقطه‌ضعف | Der einzige Nachteil ist der hohe Preis. | The only disadvantage is the high price. | تنها عیبش قیمت بالاست.
+argumentieren | verb | to argue | استدلال کردن | Sie argumentiert immer sehr sachlich. | She always argues very objectively. | او همیشه خیلی منطقی استدلال می‌کند.
+daher | adv | therefore | از این رو, بنابراین | Er war krank und konnte daher nicht kommen. | He was ill and therefore couldn't come. | مریض بود و بنابراین نتوانست بیاید.
+Ablehnung | f | rejection | رد, مخالفت | Sein Vorschlag stieß auf Ablehnung. | His proposal met with rejection. | پیشنهادش با مخالفت روبه‌رو شد.
+indem | conj | by (doing) | با (انجام کاری) | Man spart Geld, indem man selbst kocht. | You save money by cooking yourself. | با آشپزی کردن می‌شود پول پس‌انداز کرد.
+Lob | n | praise | تعریف, تمجید | Über das Lob hat er sich gefreut. | He was pleased about the praise. | از این تعریف خوشحال شد.
+behaupten | verb | to claim | ادعا کردن | Er behauptet, alles gewusst zu haben. | He claims to have known everything. | او ادعا می‌کند که همه‌چیز را می‌دانسته است.
+dennoch | adv | nevertheless | با وجود این | Es war kalt, dennoch gingen wir schwimmen. | It was cold, nevertheless we went swimming. | هوا سرد بود، با وجود این رفتیم شنا.
+Zweck | m | purpose | هدف, منظور | Welchen Zweck hat diese Übung? | What is the purpose of this exercise? | هدف این تمرین چیست؟
+ablehnen | verb | to reject, to refuse | رد کردن | Der Chef hat meine Bitte abgelehnt. | The boss rejected my request. | رئیس درخواستم را رد کرد.
+folglich | adv | consequently | در نتیجه | Er hat nicht gelernt, folglich fiel er durch. | He didn't study, consequently he failed. | درس نخوانده بود، در نتیجه رد شد.
+Lösungsvorschlag | m | proposed solution | راه‌حل پیشنهادی | Hat jemand einen Lösungsvorschlag? | Does anyone have a proposed solution? | کسی راه‌حلی پیشنهاد می‌کند؟
+zweifeln | verb | to doubt | شک داشتن, تردید کردن | Ich zweifle nicht an deinen Worten. | I don't doubt your words. | من به حرف‌هایت شک ندارم.
+sodass | conj | so that (result) | به‌طوری که | Es schneite stark, sodass kein Bus fuhr. | It snowed heavily, so that no bus ran. | برف سنگینی آمد، به‌طوری که هیچ اتوبوسی حرکت نکرد.
+überzeugt | adj | convinced | متقاعد, مطمئن | Ich bin von seiner Idee überzeugt. | I am convinced of his idea. | من به درستی ایده‌اش مطمئنم.
+Widerspruch | m | contradiction, objection | تناقض, مخالفت | Zwischen den Aussagen gibt es einen Widerspruch. | There is a contradiction between the statements. | بین این دو گفته تناقضی هست.
+sobald | conj | as soon as | همین که | Ich rufe an, sobald ich angekommen bin. | I'll call as soon as I've arrived. | همین که برسم زنگ می‌زنم.
+bezweifeln | verb | to doubt, to question | مورد تردید قرار دادن | Das möchte ich stark bezweifeln. | I very much doubt that. | من جداً در این باره تردید دارم.
+je ... desto | conj | the ... the | هر چه ... تر | Je früher du kommst, desto besser. | The earlier you come, the better. | هر چه زودتر بیایی، بهتر است.

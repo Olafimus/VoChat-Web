@@ -1,0 +1,50 @@
+title: Geld, Bank und Versicherung | Money, banking and insurance | پول، بانک و بیمه
+description: Du kannst Bankgeschäfte erledigen und über Steuern und Versicherungen sprechen. | You can handle banking and talk about taxes and insurance. | شما می‌توانید کارهای بانکی را انجام دهید و دربارهٔ مالیات و بیمه صحبت کنید.
+== sentences
+Die Miete wird monatlich per Dauerauftrag überwiesen. | The rent is transferred monthly by standing order. | اجاره هر ماه با دستور پرداخت دائمی واریز می‌شود.
+Auf dem Kontoauszug sehe ich eine falsche Lastschrift. | I see a wrong direct debit on the bank statement. | در صورت‌حساب بانکی یک برداشت مستقیم اشتباه می‌بینم.
+Ich habe die Geheimzahl vergessen und die Karte gesperrt. | I forgot the PIN and blocked the card. | رمز کارت را فراموش کردم و کارت را مسدود کردم.
+Nach der Steuererklärung erstattet das Finanzamt manchmal Geld. | After the tax return the tax office sometimes refunds money. | بعد از اظهارنامهٔ مالیاتی، ادارهٔ مالیات گاهی پول برمی‌گرداند.
+Bei einem Schadensfall sollte man die Versicherung sofort informieren. | In case of damage you should inform the insurer immediately. | در صورت خسارت باید فوراً به بیمه خبر داد.
+Wer sparsam lebt, kann jährlich eine große Summe zurücklegen. | Those who live thriftily can put aside a large sum each year. | کسی که صرفه‌جو باشد، هر سال می‌تواند مبلغ زیادی پس‌انداز کند.
+== words
+Einkommen | n | income | درآمد | Ihr Einkommen reicht gerade für die Familie. | Her income is just enough for the family. | درآمد او فقط برای خانواده کفایت می‌کند.
+Münze | f | coin | سکه | Hast du eine Münze für den Automaten? | Do you have a coin for the machine? | برای دستگاه سکه داری؟
+sperren | verb | to block | مسدود کردن | Bitte sperren Sie sofort meine Karte. | Please block my card immediately. | لطفاً فوراً کارتم را مسدود کنید.
+Zinsen | pl | interest | سود بانکی, بهره | Die Zinsen sind wieder gestiegen. | Interest rates have gone up again. | نرخ سود دوباره بالا رفته است.
+Steuer | f | tax | مالیات | Auf diese Waren zahlt man hohe Steuern. | These goods are highly taxed. | برای این کالاها مالیات زیادی پرداخت می‌شود.
+arm | adj | poor | فقیر | Die Familie war damals sehr arm. | The family was very poor back then. | آن خانواده آن زمان خیلی فقیر بود.
+Girokonto | n | current account | حساب جاری | Das Gehalt geht auf mein Girokonto. | My salary goes into my current account. | حقوقم به حساب جاری‌ام واریز می‌شود.
+einzahlen | verb | to pay in, to deposit | واریز کردن | Ich möchte hundert Euro einzahlen. | I would like to deposit a hundred euros. | می‌خواهم صد یورو واریز کنم.
+Betrag | m | amount | مبلغ | Überweisen Sie den Betrag bis Freitag. | Transfer the amount by Friday. | مبلغ را تا جمعه حواله کنید.
+Währung | f | currency | ارز, واحد پول | In welcher Währung kann ich zahlen? | In which currency can I pay? | با کدام ارز می‌توانم پرداخت کنم؟
+Kosten | pl | costs | هزینه‌ها | Die Kosten für Energie sind hoch. | Energy costs are high. | هزینهٔ انرژی بالاست.
+versichern | verb | to insure | بیمه کردن | Das Fahrrad ist gegen Diebstahl versichert. | The bike is insured against theft. | دوچرخه در برابر سرقت بیمه شده است.
+monatlich | adj | monthly | ماهانه | Die monatliche Gebühr ist sehr niedrig. | The monthly fee is very low. | کارمزد ماهانه خیلی کم است.
+Kontonummer | f | account number | شمارهٔ حساب | Geben Sie hier Ihre Kontonummer ein. | Enter your account number here. | شمارهٔ حساب خود را اینجا وارد کنید.
+Mahnung | f | reminder (to pay) | اخطار پرداخت | Wir haben eine Mahnung bekommen. | We received a payment reminder. | ما یک اخطار پرداخت دریافت کردیم.
+Schein | m | banknote | اسکناس | Er zahlte mit einem großen Schein. | He paid with a large note. | او با یک اسکناس درشت پرداخت کرد.
+Vermögen | n | wealth, fortune | ثروت, دارایی | Er hat sein ganzes Vermögen verloren. | He lost his entire fortune. | او تمام دارایی‌اش را از دست داد.
+melden | verb | to report | گزارش دادن, اطلاع دادن | Den Unfall muss man der Versicherung melden. | The accident must be reported to the insurer. | تصادف را باید به بیمه اطلاع داد.
+Sparkonto | n | savings account | حساب پس‌انداز | Jeden Monat lege ich etwas aufs Sparkonto. | Every month I put something into my savings account. | هر ماه مقداری به حساب پس‌انداز می‌ریزم.
+Zahlung | f | payment | پرداخت | Die Zahlung ist noch nicht eingegangen. | The payment has not arrived yet. | پرداخت هنوز به حساب نرسیده است.
+Finanzamt | n | tax office | ادارهٔ مالیات | Das Finanzamt hat einen Brief geschickt. | The tax office has sent a letter. | ادارهٔ مالیات نامه‌ای فرستاده است.
+auszahlen | verb | to pay out | پرداخت کردن (به کسی) | Das Guthaben wird Ende Juni ausgezahlt. | The credit balance is paid out at the end of June. | موجودی آخر ژوئن پرداخت می‌شود.
+reich | adj | rich | ثروتمند | Reich ist er nicht, aber zufrieden. | He is not rich, but content. | ثروتمند نیست، اما راضی است.
+Frist | f | deadline | مهلت | Die Frist endet am Monatsende. | The deadline is at the end of the month. | مهلت آخر ماه تمام می‌شود.
+Geheimzahl | f | PIN | رمز کارت | Verrate niemandem deine Geheimzahl. | Don't tell anyone your PIN. | رمز کارتت را به هیچ‌کس نگو.
+Haftpflichtversicherung | f | liability insurance | بیمهٔ مسئولیت | Eine Haftpflichtversicherung ist wirklich sinnvoll. | Liability insurance really makes sense. | بیمهٔ مسئولیت واقعاً کار عاقلانه‌ای است.
+Summe | f | sum, total | جمع, مبلغ کل | Die Summe auf der Rechnung stimmt nicht. | The total on the bill is wrong. | مبلغ کل صورت‌حساب درست نیست.
+wechseln | verb | to exchange, to change (money) | تبدیل کردن, خرد کردن | Kannst du mir fünfzig Euro wechseln? | Can you change fifty euros for me? | می‌توانی پنجاه یورو برایم خرد کنی؟
+Kontoauszug | m | bank statement | صورت‌حساب بانکی | Der Kontoauszug kommt online. | The bank statement comes online. | صورت‌حساب بانکی آنلاین می‌آید.
+erstatten | verb | to reimburse, to refund | بازپرداخت کردن | Die Firma erstattet mir die Fahrkosten. | The company reimburses my travel costs. | شرکت هزینهٔ رفت‌وآمدم را پس می‌دهد.
+Beitrag | m | contribution, premium | حق بیمه, سهم | Der Beitrag wird jedes Jahr etwas höher. | The premium rises a little every year. | حق بیمه هر سال کمی بیشتر می‌شود.
+Lastschrift | f | direct debit | برداشت مستقیم از حساب | Der Strom wird per Lastschrift bezahlt. | Electricity is paid by direct debit. | پول برق با برداشت مستقیم پرداخت می‌شود.
+jährlich | adj | yearly, annual | سالانه | Das Fest findet jährlich im Mai statt. | The festival takes place annually in May. | جشنواره هر سال در ماه مه برگزار می‌شود.
+Bargeld | n | cash | پول نقد | Ich habe kaum Bargeld dabei. | I hardly have any cash with me. | تقریباً پول نقد همراهم نیست.
+Schadensfall | m | claim, case of damage | مورد خسارت | Im Schadensfall hilft unsere Hotline. | Our hotline helps in case of damage. | در صورت خسارت، خط تلفنی ما کمک می‌کند.
+sparsam | adj | thrifty, economical | صرفه‌جو | Meine Großeltern lebten sehr sparsam. | My grandparents lived very frugally. | پدربزرگ و مادربزرگم خیلی صرفه‌جو بودند.
+Erstattung | f | refund, reimbursement | بازپرداخت | Die Erstattung dauert etwa zwei Wochen. | The refund takes about two weeks. | بازپرداخت حدود دو هفته طول می‌کشد.
+Dauerauftrag | m | standing order | دستور پرداخت دائمی | Für die Miete habe ich einen Dauerauftrag. | I have a standing order for the rent. | برای اجاره دستور پرداخت دائمی دارم.
+insgesamt | adv | altogether, in total | در مجموع | Insgesamt kostet das vierhundert Euro. | Altogether that costs four hundred euros. | در مجموع چهارصد یورو می‌شود.
+Steuererklärung | f | tax return | اظهارنامهٔ مالیاتی | Die Steuererklärung mache ich am Wochenende. | I'll do my tax return at the weekend. | اظهارنامهٔ مالیاتی را آخر هفته پر می‌کنم.

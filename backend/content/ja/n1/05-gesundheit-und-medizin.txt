@@ -1,0 +1,51 @@
+title: Gesundheit und Medizin | Health and medicine | سلامت و پزشکی
+description: Du kannst über Krankheiten, Behandlung und Pflege sprechen. | You can talk about illnesses, treatment and care. | شما می‌توانید دربارهٔ بیماری، درمان و مراقبت صحبت کنید.
+== sentences
+過労で体が衰弱し、しばらく静養することになりました。 | Durch Überarbeitung war ich geschwächt und musste mich eine Weile erholen. | Overwork weakened me, and I had to rest for a while.
+負傷した人に応急の手当てをして、担架で運びました。 | Wir leisteten dem Verletzten Erste Hilfe und trugen ihn auf einer Trage. | We gave the injured person first aid and carried him on a stretcher.
+感染を防ぐには、衛生に気をつけることが大切です。 | Um Ansteckung zu vermeiden, ist auf Hygiene zu achten. | To prevent infection, it is important to pay attention to hygiene.
+持病の発作が起きたので、すぐ診療を受けました。 | Weil mein chronisches Leiden einen Anfall auslöste, ging ich sofort zum Arzt. | My chronic condition caused an attack, so I saw a doctor right away.
+母は祖父の介護をしながら働いています。 | Meine Mutter arbeitet und pflegt nebenbei meinen Großvater. | My mother works while caring for my grandfather.
+全快するまで、家で安静にしてください。 | Bleiben Sie zu Hause in Ruhe, bis Sie ganz gesund sind. | Please rest at home until you have fully recovered.
+== words
+診療 | しんりょう | noun | ärztliche Behandlung, Sprechstunde | medical consultation | معاینه و درمان | この病院は土曜日も診療しています。 | Diese Klinik hat auch samstags Sprechstunde. | This hospital also sees patients on Saturdays.
+発作 | ほっさ | noun | Anfall | attack, fit | حملهٔ بیماری | 夜中にぜんそくの発作が起きました。 | Mitten in der Nacht bekam ich einen Asthmaanfall. | I had an asthma attack in the middle of the night.
+麻酔 | ますい | noun | Narkose, Betäubung | anesthesia | بیهوشی | 歯を抜く前に麻酔をしました。 | Vor dem Zahnziehen wurde betäubt. | I was given an anesthetic before the tooth was pulled.
+下痢 | げり | noun | Durchfall | diarrhea | اسهال | 昨日から下痢が続いています。 | Seit gestern habe ich Durchfall. | I have had diarrhea since yesterday.
+小児科 | しょうにか | noun | Kinderheilkunde, Kinderarzt | pediatrics | بخش اطفال | 熱を出した娘を小児科に連れて行きました。 | Ich brachte meine fiebernde Tochter zum Kinderarzt. | I took my feverish daughter to the pediatrician.
+再発 | さいはつ | noun | Rückfall | recurrence, relapse | عود | 病気の再発を防ぐために薬を飲みます。 | Ich nehme Medikamente, um einen Rückfall zu verhindern. | I take medicine to prevent a relapse.
+介抱 | かいほう | noun | Betreuung (eines Kranken) | nursing, looking after | پرستاری و رسیدگی | 友達が酔った私を介抱してくれました。 | Ein Freund hat sich um mich gekümmert, als ich betrunken war. | A friend looked after me when I was drunk.
+結核 | けっかく | noun | Tuberkulose | tuberculosis | سل | 昔は結核で亡くなる人が多かったです。 | Früher starben viele Menschen an Tuberkulose. | In the past many people died of tuberculosis.
+腫れる | はれる | verb | anschwellen | to swell | ورم کردن | ぶつけた足首が腫れています。 | Der angestoßene Knöchel ist geschwollen. | The ankle I bumped is swollen.
+近視 | きんし | noun | Kurzsichtigkeit | nearsightedness | نزدیک‌بینی | 近視なので、眼鏡をかけています。 | Ich bin kurzsichtig und trage eine Brille. | I am nearsighted, so I wear glasses.
+治療 | ちりょう | noun | Behandlung | medical treatment | درمان | 早く治療を始めたほうがいいです。 | Man sollte früh mit der Behandlung beginnen. | It is better to start treatment early.
+窒息 | ちっそく | noun | Ersticken | suffocation | خفگی | もちによる窒息に注意してください。 | Passen Sie auf, dass niemand an Mochi erstickt. | Beware of choking on rice cakes.
+看護 | かんご | noun | Krankenpflege | nursing | پرستاری | 姉は大学で看護を学んでいます。 | Meine Schwester studiert Krankenpflege. | My sister studies nursing at university.
+がん | がん | noun | Krebs | cancer | سرطان | 検査で早くがんが見つかりました。 | Bei der Untersuchung wurde der Krebs früh entdeckt. | The cancer was found early during a checkup.
+解剖 | かいぼう | noun | Sektion, Anatomie | dissection, autopsy | کالبدشکافی | 医学生は人体の解剖を学びます。 | Medizinstudenten lernen die Sektion des Körpers. | Medical students learn human dissection.
+手当て | てあて | noun | Versorgung (einer Wunde) | treatment, first aid | پانسمان و مراقبت | 先生が傷の手当てをしてくれました。 | Die Lehrerin hat die Wunde versorgt. | The teacher treated the wound.
+過労 | かろう | noun | Überarbeitung | overwork | خستگی مفرط کاری | 父は過労で倒れました。 | Mein Vater ist vor Überarbeitung zusammengebrochen. | My father collapsed from overwork.
+中毒 | ちゅうどく | noun | Vergiftung, Sucht | poisoning, addiction | مسمومیت، اعتیاد | 古い牡蠣を食べて中毒になりました。 | Von alten Austern bekam ich eine Vergiftung. | I got poisoned from eating old oysters.
+眼科 | がんか | noun | Augenarzt, Augenheilkunde | ophthalmology, eye clinic | چشم‌پزشکی | 目がかゆいので、眼科に行きました。 | Weil meine Augen juckten, ging ich zum Augenarzt. | My eyes were itchy, so I went to the eye doctor.
+発病 | はつびょう | noun | Ausbruch einer Krankheit | onset of illness | بروز بیماری | 感染しても発病しない人もいます。 | Manche erkranken trotz Ansteckung nicht. | Some people do not become ill even when infected.
+衛生 | えいせい | noun | Hygiene | hygiene | بهداشت | 台所の衛生には気をつけています。 | Ich achte auf Hygiene in der Küche. | I pay attention to hygiene in the kitchen.
+切開 | せっかい | noun | operativer Schnitt | incision | برش جراحی | 医師は傷口を切開して、膿を出しました。 | Der Arzt schnitt die Wunde auf und ließ den Eiter ab. | The doctor cut the wound open and drained the pus.
+安静 | あんせい | noun | Bettruhe, Schonung | rest | استراحت مطلق | 手術の後は安静が必要です。 | Nach der Operation ist Ruhe nötig. | Rest is necessary after surgery.
+処置 | しょち | noun | Maßnahme, Versorgung | treatment, measure | اقدام درمانی | 看護師がすぐに適切な処置をしました。 | Die Pflegekraft ergriff sofort die richtige Maßnahme. | The nurse immediately gave the appropriate treatment.
+麻痺 | まひ | noun | Lähmung | paralysis | فلج، بی‌حسی | 寒さで指が麻痺しています。 | Vor Kälte sind meine Finger taub. | My fingers are numb from the cold.
+耳鼻科 | じびか | noun | HNO-Arzt | ear, nose and throat clinic | گوش و حلق و بینی | 耳が痛くて、耳鼻科で診てもらいました。 | Wegen Ohrenschmerzen ging ich zum HNO-Arzt. | My ear hurt, so I went to the ENT doctor.
+療養 | りょうよう | noun | Genesungszeit, Kur | recuperation | دوران نقاهت | 祖母は温泉地で療養しています。 | Meine Großmutter erholt sich in einem Kurort. | My grandmother is recuperating at a hot spring resort.
+応急 | おうきゅう | noun | Not-, Sofortmaßnahme | emergency, stopgap | فوری و اضطراری | まず応急の処置をしてから病院へ行きます。 | Erst leistet man Erste Hilfe, dann fährt man ins Krankenhaus. | First give emergency treatment, then go to hospital.
+出血 | しゅっけつ | noun | Blutung | bleeding | خونریزی | 傷口を押さえて出血を止めます。 | Man drückt auf die Wunde, um die Blutung zu stoppen. | Press on the wound to stop the bleeding.
+病む | やむ | verb | erkranken, leiden | to be ill, to suffer | بیمار بودن | 彼は長い間、心を病んでいました。 | Er litt lange seelisch. | He suffered from mental illness for a long time.
+全快 | ぜんかい | noun | vollständige Genesung | complete recovery | بهبود کامل | 全快おめでとうございます。 | Herzlichen Glückwunsch zur vollständigen Genesung. | Congratulations on your full recovery.
+聴診器 | ちょうしんき | noun | Stethoskop | stethoscope | گوشی پزشکی | 医者が聴診器を胸に当てました。 | Der Arzt setzte das Stethoskop auf die Brust. | The doctor placed the stethoscope on my chest.
+感染 | かんせん | noun | Ansteckung, Infektion | infection | عفونت، سرایت | 手を洗うと感染の予防になります。 | Händewaschen beugt Infektionen vor. | Washing your hands helps prevent infection.
+持病 | じびょう | noun | chronisches Leiden | chronic illness | بیماری مزمن | 祖父には腰痛の持病があります。 | Mein Großvater hat chronische Rückenschmerzen. | My grandfather suffers from chronic back pain.
+担架 | たんか | noun | Trage | stretcher | برانکارد | けが人は担架で救急車に運ばれました。 | Der Verletzte wurde auf einer Trage zum Krankenwagen gebracht. | The injured man was carried to the ambulance on a stretcher.
+産婦人科 | さんふじんか | noun | Frauenheilkunde und Geburtshilfe | obstetrics and gynecology | زنان و زایمان | 姉は産婦人科で出産しました。 | Meine Schwester hat auf der Entbindungsstation geboren. | My sister gave birth at the maternity clinic.
+静養 | せいよう | noun | Erholung in Ruhe | quiet rest | استراحت و تجدید قوا | 退院後は自宅で静養しています。 | Seit der Entlassung erhole ich mich zu Hause. | Since leaving hospital I have been resting at home.
+衰弱 | すいじゃく | noun | Entkräftung | weakening, debility | ضعف شدید | 保護された猫はひどく衰弱していました。 | Die gerettete Katze war stark entkräftet. | The rescued cat was very weak.
+負傷 | ふしょう | noun | Verletzung | injury | مجروحیت | 事故で三人が負傷しました。 | Bei dem Unfall wurden drei Menschen verletzt. | Three people were injured in the accident.
+介護 | かいご | noun | Altenpflege | nursing care | مراقبت از سالمند | 高齢者の介護をする仕事をしています。 | Ich arbeite in der Altenpflege. | I work caring for elderly people.
+処方箋 | しょほうせん | noun | Rezept | prescription | نسخه | 処方箋を持って薬局へ行きました。 | Ich ging mit dem Rezept zur Apotheke. | I took the prescription to the pharmacy.

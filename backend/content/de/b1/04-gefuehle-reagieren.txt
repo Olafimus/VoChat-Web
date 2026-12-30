@@ -1,0 +1,51 @@
+title: Gefühle ausdrücken und reagieren | Expressing feelings and reacting | بیان احساسات و واکنش نشان دادن
+description: Du kannst Gefühle benennen und passend darauf reagieren. | You can name feelings and react to them appropriately. | شما می‌توانید احساسات را بیان کنید و به آن‌ها واکنش مناسب نشان دهید.
+grammar: subjunctive2.1s
+== sentences
+Ich wäre so erleichtert, wenn alles gut ginge. | I would be so relieved if everything went well. | اگر همه چیز خوب پیش برود، خیالم خیلی راحت می‌شود.
+An deiner Stelle würde ich mich nicht aufregen. | If I were you, I wouldn't get upset. | من اگر جای تو بودم، عصبانی نمی‌شدم.
+Ich hätte nie erwartet, ihn so enttäuscht zu sehen. | I would never have expected to see him so disappointed. | هیچ‌وقت انتظار نداشتم او را این‌قدر ناامید ببینم.
+Wie schade, dass du die Überraschung verpasst hast. | What a pity that you missed the surprise. | چه حیف که آن غافلگیری را از دست دادی.
+Gott sei Dank haben wir uns schnell beruhigt. | Thank goodness we calmed down quickly. | خدا را شکر که زود آرام شدیم.
+Ich würde gern den Abend einfach genießen. | I would like to simply enjoy the evening. | دلم می‌خواهد فقط از این شب لذت ببرم.
+== words
+Stimmung | f | mood, atmosphere | حال‌وهوا, جو | Die Stimmung auf der Feier war toll. | The atmosphere at the party was great. | حال‌وهوای مهمانی عالی بود.
+befürchten | verb | to fear | بیم داشتن, ترسیدن | Ich befürchte, wir kommen zu spät. | I fear we will be late. | می‌ترسم دیر برسیم.
+stolz | adj | proud | مغرور, مفتخر | Die Eltern sind stolz auf ihre Tochter. | The parents are proud of their daughter. | پدر و مادر به دخترشان افتخار می‌کنند.
+Überraschung | f | surprise | غافلگیری | Zum Geburtstag gab es eine Überraschung. | There was a surprise for the birthday. | برای تولد یک غافلگیری در کار بود.
+sich schämen | verb | to be ashamed | خجالت کشیدن | Du musst dich nicht schämen. | You don't need to be ashamed. | لازم نیست خجالت بکشی.
+Wut | f | anger, rage | خشم | Vor Wut schlug er die Tür zu. | In anger he slammed the door. | او از عصبانیت در را محکم کوبید.
+erleichtert | adj | relieved | آسوده‌خاطر | Nach dem Anruf war ich erleichtert. | After the call I was relieved. | بعد از آن تماس خیالم راحت شد.
+genießen | verb | to enjoy | لذت بردن | Im Urlaub genieße ich die Ruhe. | On holiday I enjoy the peace. | در تعطیلات از آرامش لذت می‌برم.
+Enttäuschung | f | disappointment | ناامیدی, دلسردی | Die Absage war eine große Enttäuschung. | The rejection was a big disappointment. | آن جواب رد ناامیدی بزرگی بود.
+Mitleid | n | pity, sympathy | دلسوزی | Ich habe Mitleid mit dem kranken Tier. | I feel sorry for the sick animal. | دلم برای آن حیوان مریض می‌سوزد.
+beruhigen | verb | to calm (someone) down | آرام کردن | Die Mutter beruhigt das weinende Kind. | The mother calms the crying child. | مادر بچهٔ گریان را آرام می‌کند.
+Scham | f | shame | شرم | Vor Scham wurde er ganz rot. | He went bright red with shame. | او از شرم کاملاً سرخ شد.
+begeistern | verb | to enthuse, to thrill | به وجد آوردن | Das Konzert konnte alle begeistern. | The concert managed to thrill everyone. | آن کنسرت توانست همه را به وجد بیاورد.
+schade | adj | a pity, a shame | حیف | Es ist schade, dass du gehst. | It's a pity that you're leaving. | حیف است که می‌روی.
+Hoffnung | f | hope | امید | Wir geben die Hoffnung nicht auf. | We are not giving up hope. | ما امیدمان را از دست نمی‌دهیم.
+erschrecken | verb | to get a fright, to startle | ترسیدن, جا خوردن | Bei dem Knall bin ich erschrocken. | The bang gave me a fright. | از صدای انفجار جا خوردم.
+enttäuschen | verb | to disappoint | ناامید کردن | Ich möchte dich nicht enttäuschen. | I don't want to disappoint you. | نمی‌خواهم تو را ناامید کنم.
+Laune | f | mood, temper | خلق, حوصله | Heute hat er richtig gute Laune. | He is in a really good mood today. | امروز خیلی سرحال است.
+Neid | m | envy | حسادت (رشک) | Ihr Erfolg weckte bei manchen Neid. | Her success aroused envy in some people. | موفقیت او رشک بعضی‌ها را برانگیخت.
+peinlich | adj | embarrassing | خجالت‌آور | Die Situation war mir sehr peinlich. | The situation was very embarrassing for me. | آن موقعیت برایم خیلی خجالت‌آور بود.
+sich aufregen | verb | to get upset | عصبانی شدن | Er regt sich über jede Kleinigkeit auf. | He gets upset about every little thing. | او سر هر چیز کوچکی عصبانی می‌شود.
+Wie schade! | expr | What a pity! | چه حیف! | Du kannst nicht kommen? Wie schade! | You can't come? What a pity! | نمی‌توانی بیایی؟ چه حیف!
+hassen | verb | to hate | متنفر بودن | Ich hasse es, lange zu warten. | I hate waiting a long time. | از انتظار طولانی متنفرم.
+verzweifelt | adj | desperate | مستأصل, درمانده | Sie suchte verzweifelt nach ihrem Pass. | She searched desperately for her passport. | او با درماندگی دنبال گذرنامه‌اش می‌گشت.
+Begeisterung | f | enthusiasm | شور و شوق | Er erzählte mit großer Begeisterung davon. | He told us about it with great enthusiasm. | او با شور و شوق زیاد از آن تعریف کرد.
+aushalten | verb | to stand, to endure | تاب آوردن, تحمل کردن | Diese Hitze halte ich kaum aus. | I can hardly stand this heat. | این گرما را به‌سختی تحمل می‌کنم.
+überraschen | verb | to surprise | غافلگیر کردن | Wir wollen Oma zum Geburtstag überraschen. | We want to surprise Grandma on her birthday. | می‌خواهیم مادربزرگ را در تولدش غافلگیر کنیم.
+Eifersucht | f | jealousy | حسادت (عاشقانه) | Eifersucht kann eine Beziehung zerstören. | Jealousy can destroy a relationship. | حسادت می‌تواند رابطه را نابود کند.
+bedauern | verb | to regret | متأسف بودن | Wir bedauern den Fehler sehr. | We very much regret the mistake. | ما از این اشتباه بسیار متأسفیم.
+gerührt | adj | moved, touched | متأثر | Bei der Rede war sie sehr gerührt. | She was very moved by the speech. | او از آن سخنرانی خیلی متأثر شد.
+zum Glück | expr | luckily, fortunately | خوشبختانه | Zum Glück ist niemandem etwas passiert. | Luckily nothing happened to anyone. | خوشبختانه برای هیچ‌کس اتفاقی نیفتاد.
+sich beruhigen | verb | to calm down | آرام شدن | Setz dich und beruhige dich erst. | Sit down and calm down first. | بنشین و اول آرام شو.
+begeistert | adj | enthusiastic, thrilled | ذوق‌زده, مشتاق | Die Kinder waren vom Zoo begeistert. | The children were thrilled by the zoo. | بچه‌ها از باغ‌وحش ذوق‌زده بودند.
+Hass | m | hate, hatred | نفرت | Hass löst keine Probleme. | Hatred solves no problems. | نفرت هیچ مشکلی را حل نمی‌کند.
+leiden | verb | to suffer | رنج بردن | Viele leiden unter dem Lärm. | Many people suffer from the noise. | خیلی‌ها از سروصدا رنج می‌برند.
+sich wundern | verb | to be surprised, to wonder | تعجب کردن | Ich wundere mich über seine Antwort. | I am surprised at his answer. | از جوابش تعجب می‌کنم.
+neidisch | adj | envious | حسود | Sei nicht neidisch auf sein Auto. | Don't be envious of his car. | به ماشینش حسودی نکن.
+aufregen | verb | to upset, to annoy | عصبی کردن | Diese Nachricht wird ihn aufregen. | This news will upset him. | این خبر او را عصبی می‌کند.
+Gott sei Dank | expr | thank goodness | خدا را شکر | Gott sei Dank, du bist gesund. | Thank goodness, you're well. | خدا را شکر، سالم هستی.
+enttäuscht | adj | disappointed | ناامید, دلخور | Er war vom Ergebnis enttäuscht. | He was disappointed with the result. | او از نتیجه ناامید شد.

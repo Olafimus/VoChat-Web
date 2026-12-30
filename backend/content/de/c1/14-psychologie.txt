@@ -1,0 +1,50 @@
+title: Psychologie und Verhalten | Psychology and behaviour | روان‌شناسی و رفتار
+description: Du kannst Verhalten, Wesenszüge und seelische Vorgänge beschreiben. | You can describe behaviour, traits and mental processes. | می‌توانید رفتار، ویژگی‌های شخصیتی و فرایندهای روانی را توصیف کنید.
+== sentences
+Frühe Erlebnisse prägen oft unbewusst unser späteres Verhalten. | Early experiences often shape our later behaviour unconsciously. | تجربه‌های اولیه اغلب ناخودآگاه رفتار بعدی ما را شکل می‌دهند.
+Wer ein geringes Selbstwertgefühl hat, neigt dazu, sich zu unterschätzen. | People with low self-esteem tend to underestimate themselves. | کسی که عزت‌نفس پایینی دارد، معمولاً خودش را دست‌کم می‌گیرد.
+Aus Gruppenzwang tun Jugendliche manchmal Dinge, die sie nicht wollen. | Because of peer pressure teenagers sometimes do things they do not want to. | نوجوانان گاهی به‌خاطر فشار گروه کارهایی می‌کنند که نمی‌خواهند.
+Ich musste über meinen eigenen Schatten springen und um Hilfe bitten. | I had to overcome my own inhibitions and ask for help. | مجبور شدم بر خودم غلبه کنم و کمک بخواهم.
+Er ist eher introvertiert und braucht nach Feiern viel Ruhe. | He is rather introverted and needs a lot of quiet after parties. | او بیشتر درون‌گراست و بعد از مهمانی به آرامش زیادی نیاز دارد.
+Dauernde Reizüberflutung kann die Belastbarkeit deutlich verringern. | Constant sensory overload can noticeably reduce resilience to stress. | تحریک حسیِ دائمی می‌تواند تحمل فشار را به‌طور محسوس کم کند.
+== words
+Wahrnehmung | f | perception | ادراک | Schlafmangel kann die Wahrnehmung stark verzerren. | Lack of sleep can severely distort perception. | کم‌خوابی می‌تواند ادراک را به‌شدت تحریف کند.
+impulsiv | adj | impulsive | تکانشی, عجول | Sie hat sehr impulsiv gekündigt und es später bereut. | She quit very impulsively and regretted it later. | او خیلی عجولانه استعفا داد و بعداً پشیمان شد.
+Trieb | m | drive, urge | سائق, غریزه | Der Trieb nach Nahrung ist bei allen Tieren stark. | The drive for food is strong in all animals. | سائق غذا در همه‌ی حیوانات قوی است.
+Temperament | n | temperament | خلق‌وخو | Die Geschwister haben ein ganz unterschiedliches Temperament. | The siblings have completely different temperaments. | خلق‌وخوی خواهر و برادرها کاملاً متفاوت است.
+prägen | verb | to shape, to leave a mark on | شکل دادن | Die Kindheit auf dem Land hat ihn sehr geprägt. | His childhood in the countryside shaped him greatly. | کودکی در روستا تأثیر عمیقی بر او گذاشته است.
+Phobie | f | phobia | فوبیا, هراس | Ihre Phobie vor Spinnen wird jetzt behandelt. | Her phobia of spiders is now being treated. | هراس او از عنکبوت حالا درمان می‌شود.
+Selbstwertgefühl | n | self-esteem | عزت‌نفس | Ehrliches Lob stärkt das Selbstwertgefühl. | Honest praise strengthens self-esteem. | تعریفِ صادقانه عزت‌نفس را تقویت می‌کند.
+verinnerlichen | verb | to internalize | درونی کردن | Die Regeln haben die Kinder längst verinnerlicht. | The children internalized the rules long ago. | بچه‌ها قوانین را مدت‌هاست درونی کرده‌اند.
+Gewohnheitstier | n | creature of habit | آدمِ پایبند به عادت | Als Gewohnheitstier sitzt er immer am selben Platz. | Being a creature of habit, he always sits in the same place. | چون آدمِ عادت است، همیشه همان جا می‌نشیند.
+Trauma | n | trauma | آسیب روانی | Das Trauma nach dem Unfall wirkt noch immer nach. | The trauma from the accident still has an effect. | آسیب روانیِ بعد از تصادف هنوز اثر دارد.
+extrovertiert | adj | extroverted | برون‌گرا | Meine Schwester ist extrovertiert und liebt große Runden. | My sister is extroverted and loves large gatherings. | خواهرم برون‌گراست و جمع‌های بزرگ را دوست دارد.
+Größenwahn | m | megalomania | خودبزرگ‌بینی | Nach dem ersten Erfolg packte ihn der Größenwahn. | After his first success, megalomania took hold of him. | بعد از اولین موفقیت دچار خودبزرگ‌بینی شد.
+Unterbewusstsein | n | subconscious | ضمیر ناخودآگاه | Manche Ängste sitzen tief im Unterbewusstsein. | Some fears are deeply rooted in the subconscious. | برخی ترس‌ها در ضمیر ناخودآگاه ریشه‌ی عمیقی دارند.
+kompensieren | verb | to compensate for | جبران کردن | Er versucht, seine Unsicherheit durch Lautstärke zu kompensieren. | He tries to compensate for his insecurity by being loud. | او سعی می‌کند ناامنی‌اش را با بلند حرف زدن جبران کند.
+Charakterzug | m | character trait | ویژگی شخصیتی | Geduld ist ein schöner Charakterzug. | Patience is a fine character trait. | صبر ویژگی شخصیتیِ زیبایی است.
+Zwang | m | compulsion | وسواس, اجبار | Der Zwang, alles zu kontrollieren, belastet sie sehr. | The compulsion to control everything weighs heavily on her. | وسواسِ کنترل همه‌چیز او را بسیار آزار می‌دهد.
+sich überschätzen | verb | to overestimate oneself | خود را دست‌بالا گرفتن | Junge Fahrer überschätzen sich oft. | Young drivers often overestimate themselves. | رانندگان جوان اغلب خود را دست‌بالا می‌گیرند.
+Instinkt | m | instinct | غریزه | Mein Instinkt sagte mir, dass etwas nicht stimmt. | My instinct told me that something was wrong. | غریزه‌ام به من می‌گفت چیزی درست نیست.
+Verdrängung | f | repression | سرکوب (روانی) | Verdrängung hilft nur kurz, nicht auf Dauer. | Repression only helps briefly, not in the long run. | سرکوب فقط کوتاه‌مدت کمک می‌کند، نه همیشه.
+neurotisch | adj | neurotic | روان‌رنجور | Sein neurotisches Verhalten strengt die Kollegen an. | His neurotic behaviour wears out his colleagues. | رفتار روان‌رنجورانه‌ی او همکاران را خسته می‌کند.
+Veranlagung | f | disposition, predisposition | استعداد ذاتی | Er hat eine Veranlagung zur Schwermut. | He has a predisposition to melancholy. | او استعداد ذاتی افسرده‌خویی دارد.
+sich hineinsteigern | verb | to work oneself up into | خود را درگیرِ چیزی کردن | Du darfst dich nicht in diese Sorge hineinsteigern. | You must not work yourself up into this worry. | نباید بیش از حد خودت را درگیر این نگرانی کنی.
+Bewusstsein | n | consciousness, awareness | آگاهی, هوشیاری | Nach dem Sturz verlor er kurz das Bewusstsein. | After the fall he briefly lost consciousness. | بعد از افتادن مدت کوتاهی بیهوش شد.
+Selbsttäuschung | f | self-deception | خودفریبی | Zu glauben, alles werde von selbst gut, ist Selbsttäuschung. | Believing everything will sort itself out is self-deception. | باور به این‌که همه‌چیز خودبه‌خود درست می‌شود، خودفریبی است.
+unbewusst | adj | unconscious | ناخودآگاه | Unbewusst ahmen wir oft die Gesten anderer nach. | We often imitate other people's gestures unconsciously. | ما اغلب ناخودآگاه حرکات دیگران را تقلید می‌کنیم.
+Prägung | f | imprinting, formative influence | تأثیر شکل‌دهنده | Seine religiöse Prägung merkt man ihm noch an. | You can still notice his religious upbringing. | تأثیر تربیت دینی‌اش هنوز در او پیداست.
+konditionieren | verb | to condition | شرطی کردن | Man kann Hunde auf ein Geräusch konditionieren. | Dogs can be conditioned to respond to a sound. | می‌توان سگ‌ها را به یک صدا شرطی کرد.
+Wesensart | f | nature, disposition | سرشت, طبیعت | Ihre ruhige Wesensart schätzen alle sehr. | Everyone greatly values her calm nature. | همه سرشتِ آرام او را بسیار ارج می‌نهند.
+Minderwertigkeitskomplex | m | inferiority complex | عقده‌ی حقارت | Hinter seiner Prahlerei steckt ein Minderwertigkeitskomplex. | Behind his boasting there is an inferiority complex. | پشت لاف‌زدن‌هایش عقده‌ی حقارت نهفته است.
+triebhaft | adj | driven by instinct | غریزی, مهارنشده | Sein triebhaftes Verhalten hat alle erschreckt. | His uncontrolled, instinct-driven behaviour shocked everyone. | رفتار غریزی و مهارنشده‌اش همه را ترساند.
+Belastbarkeit | f | resilience under stress | تحمل فشار | In diesem Beruf ist große Belastbarkeit gefragt. | This job requires great resilience under stress. | این شغل تحمل فشار زیادی می‌طلبد.
+Verhaltensmuster | n | behaviour pattern | الگوی رفتاری | Alte Verhaltensmuster lassen sich nur schwer ändern. | Old behaviour patterns are hard to change. | الگوهای رفتاریِ قدیمی را سخت می‌شود تغییر داد.
+introvertiert | adj | introverted | درون‌گرا | Introvertierte Menschen denken oft lange nach, bevor sie reden. | Introverted people often think long before speaking. | آدم‌های درون‌گرا اغلب پیش از حرف زدن زیاد فکر می‌کنند.
+sublimieren | verb | to sublimate | والایش دادن, تعالی بخشیدن | Manche Künstler sublimieren ihren Schmerz in ihren Werken. | Some artists sublimate their pain in their works. | برخی هنرمندان رنج خود را در آثارشان والایش می‌دهند.
+Geltungsbedürfnis | n | need for recognition | نیاز به مورد توجه بودن | Sein Geltungsbedürfnis stört in jeder Besprechung. | His need for recognition is a nuisance in every meeting. | نیازش به جلب توجه در هر جلسه‌ای آزاردهنده است.
+sich unterschätzen | verb | to underestimate oneself | خود را دست‌کم گرفتن | Du unterschätzt dich, die Aufgabe schaffst du locker. | You underestimate yourself, you can easily manage the task. | خودت را دست‌کم می‌گیری، این کار را راحت انجام می‌دهی.
+Widerstandsfähigkeit | f | resilience | تاب‌آوری | Gute Freundschaften stärken die seelische Widerstandsfähigkeit. | Good friendships strengthen mental resilience. | دوستی‌های خوب تاب‌آوری روانی را تقویت می‌کنند.
+Reizüberflutung | f | sensory overload | تحریک بیش از حدِ حواس | Im Kaufhaus leidet das Kind unter Reizüberflutung. | In the department store the child suffers from sensory overload. | کودک در فروشگاه بزرگ از تحریک بیش از حد حواس رنج می‌برد.
+Gruppenzwang | m | peer pressure | فشار گروهی | Er raucht nur wegen des Gruppenzwangs. | He only smokes because of peer pressure. | او فقط به‌خاطر فشار گروهی سیگار می‌کشد.
+über den eigenen Schatten springen | expr | to overcome one's inhibitions | بر خود غلبه کردن | Manchmal muss man über den eigenen Schatten springen. | Sometimes you have to overcome your own inhibitions. | گاهی باید بر خود غلبه کرد.

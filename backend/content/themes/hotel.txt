@@ -1,0 +1,38 @@
+group: reisen
+title: Im Hotel | At the hotel | در هتل
+description: Ankommen, um Handtücher bitten, auschecken. | Arrive, ask for towels, check out. | رسیدن، حوله خواستن و تحویل دادن اتاق.
+langs: de, en, fa, ja
+== words
+buchen | verb | A2 | book | A2 | جا رزرو کردن | jā rezerv kardan | A2 | 予約する | よやくする | N4
+stornieren | verb | B2 | cancel | B1 | لغو کردن | laqv kardan | B1 | キャンセルする | キャンセルする | N3
+einchecken | verb | A2 | check in | B1 | اتاق تحویل گرفتن | otāq tahvil gereftan | B1 | チェックインする | チェックインする | N3
+auschecken | verb | B1 | check out | B1 | اتاق را تحویل دادن | otāq rā tahvil dādan | B1 | チェックアウトする | チェックアウトする | N3
+übernachten | verb | A2 | stay overnight | B1 | شب ماندن | šab māndan | A2 | 泊まる | とまる | N4
+auspacken | verb | B1 | unpack | B2 | چمدان را باز کردن | čamedān rā bāz kardan | B1 | 荷ほどきする | にほどきする | N1
+wecken | verb | B1 | wake somebody up | B1 | بیدار کردن | bidār kardan | A2 | 起こす | おこす | N4
+aufräumen | verb | A2 | tidy up | B1 | مرتب کردن | morattab kardan | A2 | 片付ける | かたづける | N4
+nicht stören | expr | A2 | do not disturb | B1 | مزاحم نشوید | mozāhem našavid | B1 | 起こさないでください | おこさないでください | N4
+Unterkunft | f | B1 | accommodation | B1 | محل اقامت | mahall-e eqāmat | B2 | 宿泊先 | しゅくはくさき | N2
+Rezeption | f | A2 | reception | B1 | پذیرش | paziresh | B1 | フロント | フロント | N3
+Zimmer | n | A1 | room | A1 | اتاق | otāq | A1 | 部屋 | へや | N5
+Einzelzimmer | n | A2 | single room | B1 | اتاق یک‌نفره | otāq-e yeknafare | A2 | シングルルーム | シングルルーム | N3
+Doppelzimmer | n | A2 | double room | B1 | اتاق دونفره | otāq-e donafare | A2 | ダブルルーム | ダブルルーム | N3
+Schlüsselkarte | f | B1 | key card | B1 | کارت ورود اتاق | kārt-e vorud-e otāq | B2 | カードキー | カードキー | N2
+Fahrstuhl | m | B1 | lift | A2 | آسانسور | āsānsor | A2 | エレベーター | エレベーター | N4
+Erdgeschoss | n | A2 | ground floor | B1 | طبقه‌ی همکف | tabaqe-ye hamkaf | B1 | 一階 | いっかい | N5
+Handtuch | n | A2 | towel | A2 | حوله | howle | A2 | タオル | タオル | N4
+Bettwäsche | f | B1 | bed linen | B2 | ملحفه | malhafe | B1 | シーツ | シーツ | N2
+Kopfkissen | n | B1 | pillow | B1 | بالش | bāleš | A2 | 枕 | まくら | N2
+Decke | f | A2 | blanket | A2 | پتو | patu | A2 | 毛布 | もうふ | N2
+Kleiderbügel | m | B2 | coat hanger | C1 | چوب‌لباسی | čublebāsi | B1 | ハンガー | ハンガー | N2
+Dusche | f | A2 | shower | A2 | دوش | duš | A2 | シャワー | シャワー | N4
+Haartrockner | m | B2 | hair dryer | B1 | سشوار | sešovār | B1 | ドライヤー | ドライヤー | N2
+Klimaanlage | f | B1 | air conditioning | B1 | کولر | kuler | A2 | エアコン | エアコン | N4
+Halbpension | f | B2 | half board | C1 | صبحانه و شام | sobhāne va šām | A2 | 二食付き | にしょくつき | N2
+Kurtaxe | f | C1 | tourist tax | C1 | عوارض گردشگری | avārez-e gardešgari | C1 | 宿泊税 | しゅくはくぜい | N1
+Kaution | f | B2 | deposit | B2 | ودیعه | vadi'e | B2 | 保証金 | ほしょうきん | N1
+Zimmerservice | m | B2 | room service | B1 | سرویس اتاق | servis-e otāq | B2 | ルームサービス | ルームサービス | N3
+Meerblick | m | B1 | sea view | B1 | دید به دریا | did be daryā | B1 | オーシャンビュー | オーシャンビュー | N2
+hellhörig | adj | C1 | poorly soundproofed | C2 | بدون عایق صدا | bedun-e āyeq-e sedā | C1 | 壁が薄い | かべがうすい | N3
+belegt | adj | B1 | occupied | B2 | پر | por | A2 | 使用中 | しようちゅう | N3
+kostenlos | adj | A2 | free of charge | B1 | رایگان | rāygān | B1 | 無料 | むりょう | N4

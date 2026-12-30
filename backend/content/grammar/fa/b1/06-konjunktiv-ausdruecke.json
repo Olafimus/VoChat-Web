@@ -1,0 +1,32 @@
+{
+"id":"konjunktiv-ausdruecke","topic":"mood",
+"title":{"de":"Konjunktiv nach Verben und Ausdrücken","en":"Subjunctive after verbs and expressions"},
+"summary":{"de":"Du kannst Möglichkeit, Wunsch, Pflicht und Hoffnung ausdrücken.","en":"You can express possibility, wishes, obligation and hope."},
+"blocks":[
+{"type":"text","text":{"de":"Der persische Konjunktiv (بـ + Gegenwartsstamm + Endung, z. B. بروم) steht für alles, was noch nicht Tatsache ist. Er folgt auf Ausdrücke wie **شاید** (vielleicht), **ممکن است** (möglicherweise), **امیدوارم** (ich hoffe), **باید** (müssen) und **بهتر است** (es ist besser).","en":"The Persian subjunctive (بـ + present stem + ending, e.g. بروم) is used for everything that is not yet a fact. It follows expressions such as **شاید** (perhaps), **ممکن است** (it is possible), **امیدوارم** (I hope), **باید** (must) and **بهتر است** (it is better)."}},
+{"type":"table","head":[{"de":"Verb","en":"Verb"},{"de":"Konjunktiv (من)","en":"Subjunctive (من)"},{"de":"verneint","en":"negative"}],"rows":[["رفتن","بروم","نروم"],["آمدن","بیایم","نیایم"],["کار کردن","کار کنم","کار نکنم"],["بودن","باشم","نباشم"],["داشتن","داشته باشم","نداشته باشم"]]},
+{"type":"examples","items":[
+{"text":"شاید امشب **بیایم**.","reading":"šāyad emšab biyāyam","de":"Vielleicht komme ich heute Abend.","en":"Maybe I'll come tonight."},
+{"text":"ممکن است او دیر **برسد**.","reading":"momken ast u dir beresad","de":"Vielleicht kommt er spät an.","en":"He might arrive late."},
+{"text":"امیدوارم حالت خوب **باشد**.","reading":"omidvāram hālat xub bāšad","de":"Ich hoffe, es geht dir gut.","en":"I hope you are well."},
+{"text":"باید بیشتر تمرین **کنیم**.","reading":"bāyad bištar tamrin konim","de":"Wir müssen mehr üben.","en":"We need to practise more."},
+{"text":"بهتر است امروز بیرون **نروی**.","reading":"behtar ast emruz birun naravi","de":"Du gehst heute besser nicht raus.","en":"You'd better not go out today."},
+{"text":"می‌توانی در را **ببندی**؟","reading":"mitavāni dar rā bebandi?","de":"Kannst du die Tür schließen?","en":"Can you close the door?"}
+]},
+{"type":"text","text":{"de":"بودن und داشتن haben eigene Formen: **باشم** und **داشته باشم** (nie ببوم oder بدارم). Bei zusammengesetzten Verben mit کردن oder شدن fällt بـ meistens weg: کار کنم, آماده شوم.","en":"بودن and داشتن have their own forms: **باشم** and **داشته باشم**. In compound verbs with کردن or شدن, بـ is usually dropped: کار کنم, آماده شوم."}},
+{"type":"tip","text":{"de":"باید, شاید und ممکن است bleiben unverändert. Nur das Verb danach zeigt die Person: باید بروم, باید بروی, باید بروند.","en":"باید, شاید and ممکن است never change. Only the following verb shows the person: باید بروم, باید بروی, باید بروند."}}
+],
+"exercises":[
+{"type":"choice","q":"شاید فردا باران ___.","options":["ببارد","بارید","باریدن","باریده"],"answer":0,"tr":{"de":"Vielleicht regnet es morgen.","en":"It may rain tomorrow."}},
+{"type":"choice","q":"امیدوارم سفر خوبی ___.","options":["داری","بداری","داشته باشی","داشتن"],"answer":2,"tr":{"de":"Ich hoffe, du hast eine gute Reise.","en":"I hope you have a good trip."}},
+{"type":"choice","q":"من باید زود ___.","options":["می‌روم","بروم","بروی","رفتن"],"answer":1,"tr":{"de":"Ich muss früh gehen.","en":"I have to leave early."}},
+{"type":"choice","q":"ممکن است او در خانه ___.","options":["است","بود","می‌باشند","نباشد"],"answer":3,"tr":{"de":"Vielleicht ist er nicht zu Hause.","en":"He might not be at home."}},
+{"type":"choice","q":"بهتر است شما با دکتر مشورت ___.","options":["می‌کنید","کنید","کردید"],"answer":1,"tr":{"de":"Sie sollten besser einen Arzt fragen.","en":"You had better consult a doctor."}},
+{"type":"choice","q":"نمی‌خواهم دیر ___.","options":["برسیم","رسیدم","برسم","می‌رسم"],"answer":2,"tr":{"de":"Ich will nicht zu spät kommen.","en":"I don't want to be late."},"why":{"de":"Gleiche Person wie می‌خواهم: erste Person Einzahl.","en":"Same person as می‌خواهم: first person singular."}},
+{"type":"type","q":"شما باید این دارو را ___. (خوردن)","answers":["بخورید"],"tr":{"de":"Sie müssen dieses Medikament einnehmen.","en":"You must take this medicine."}},
+{"type":"type","q":"امیدوارم فردا هوا خوب ___. (بودن)","answers":["باشد"],"tr":{"de":"Ich hoffe, morgen ist schönes Wetter.","en":"I hope the weather is nice tomorrow."}},
+{"type":"type","q":"شاید ما امسال به ایران ___. (رفتن)","answers":["برویم"],"tr":{"de":"Vielleicht fahren wir dieses Jahr in den Iran.","en":"Maybe we'll go to Iran this year."}},
+{"type":"order","parts":["می‌توانم","اینجا","عکس","بگیرم"],"also":[[1,0,2,3]],"tr":{"de":"Kann ich hier fotografieren?","en":"Can I take pictures here?"}},
+{"type":"order","parts":["ممکن","است","قطار","تأخیر","داشته","باشد"],"tr":{"de":"Der Zug hat vielleicht Verspätung.","en":"The train may be delayed."}}
+]
+}

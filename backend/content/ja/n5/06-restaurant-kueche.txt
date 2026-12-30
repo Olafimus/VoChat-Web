@@ -1,0 +1,48 @@
+title: Im Restaurant und in der Küche | At the restaurant and in the kitchen | در رستوران و آشپزخانه
+description: Du kannst um Geschirr bitten, vom Kochen erzählen und bis zehntausend zählen. | You can ask for tableware, talk about cooking and count to ten thousand. | شما می‌توانید ظرف بخواهید، از آشپزی بگویید و تا ده‌هزار بشمارید.
+grammar: mashita
+== sentences
+昨日、友達とレストランで食べました。 | Gestern habe ich mit einem Freund im Restaurant gegessen. | Yesterday I ate at a restaurant with a friend.
+母は台所で料理を作りました。 | Meine Mutter hat in der Küche gekocht. | My mother cooked in the kitchen.
+すみません、フォークとナイフをください。 | Entschuldigung, Gabel und Messer, bitte. | Excuse me, a fork and knife, please.
+冷蔵庫に冷たい飲み物があります。 | Im Kühlschrank sind kalte Getränke. | There are cold drinks in the fridge.
+ここでたばこを吸いません。 | Hier rauche ich nicht. | I don't smoke here.
+お皿を六まい、テーブルに出しました。 | Ich habe sechs Teller auf den Tisch gestellt. | I put six plates on the table.
+== words
+レストラン | レストラン | noun | Restaurant | restaurant | رستوران | 駅の近くのレストランに行きました。 | Ich war in einem Restaurant nahe dem Bahnhof. | I went to a restaurant near the station.
+料理 | りょうり | noun | Kochen, Gericht | cooking, dish | آشپزی، غذا | 父の料理はおいしいです。 | Das Essen meines Vaters ist lecker. | My father's cooking is delicious.
+六 | ろく | num | sechs | six | شش | 六時に食事をします。 | Ich esse um sechs Uhr. | I have my meal at six o'clock.
+お皿 | おさら | noun | Teller | plate | بشقاب | お皿を洗いました。 | Ich habe die Teller gespült. | I washed the plates.
+熱い | あつい | adj | heiß (Dinge) | hot (to the touch) | داغ | このスープは熱いです。 | Diese Suppe ist heiß. | This soup is hot.
+台所 | だいどころ | noun | Küche | kitchen | آشپزخانه | 台所は一階にあります。 | Die Küche ist im Erdgeschoss. | The kitchen is on the ground floor.
+はし | はし | noun | Essstäbchen | chopsticks | چوب غذاخوری | はしで魚を食べます。 | Ich esse den Fisch mit Stäbchen. | I eat the fish with chopsticks.
+六つ | むっつ | num | sechs Stück | six things | شش تا | 卵を六つ使いました。 | Ich habe sechs Eier verwendet. | I used six eggs.
+作る | つくる | verb | machen, zubereiten | to make, to cook | درست کردن، پختن | 姉はケーキを作ります。 | Meine Schwester backt Kuchen. | My sister makes cakes.
+コップ | コップ | noun | Glas, Becher | glass, tumbler | لیوان | コップに水を入れます。 | Ich gieße Wasser ins Glas. | I pour water into the glass.
+七 | なな | num | sieben | seven | هفت | 私の家は七番です。 | Mein Haus hat die Nummer sieben. | My house is number seven.
+喫茶店 | きっさてん | noun | Café | coffee shop | کافه | 喫茶店でコーヒーを飲みました。 | Ich habe im Café Kaffee getrunken. | I drank coffee at a coffee shop.
+冷たい | つめたい | adj | kalt (Dinge) | cold (to the touch) | سرد، خنک | 冷たい牛乳を飲みました。 | Ich habe kalte Milch getrunken. | I drank cold milk.
+スプーン | スプーン | noun | Löffel | spoon | قاشق | スプーンでカレーを食べます。 | Ich esse Curry mit dem Löffel. | I eat curry with a spoon.
+切る | きる | verb | schneiden | to cut | بریدن، خرد کردن | ナイフで肉を切ります。 | Ich schneide das Fleisch mit dem Messer. | I cut the meat with a knife.
+七つ | ななつ | num | sieben Stück | seven things | هفت تا | お菓子が七つあります。 | Es sind sieben Süßigkeiten da. | There are seven sweets.
+食堂 | しょくどう | noun | Kantine, Speisesaal | cafeteria, dining hall | غذاخوری، سالن غذا | 学校の食堂は安いです。 | Die Schulmensa ist günstig. | The school cafeteria is cheap.
+テーブル | テーブル | noun | Tisch | table | میز | テーブルの上にパンがあります。 | Auf dem Tisch liegt Brot. | There is bread on the table.
+八 | はち | num | acht | eight | هشت | 八時に店が開きます。 | Um acht Uhr öffnet der Laden. | The shop opens at eight.
+カップ | カップ | noun | Tasse | cup | فنجان | 白いカップを二つ買いました。 | Ich habe zwei weiße Tassen gekauft. | I bought two white cups.
+冷蔵庫 | れいぞうこ | noun | Kühlschrank | refrigerator | یخچال | 肉は冷蔵庫にあります。 | Das Fleisch ist im Kühlschrank. | The meat is in the fridge.
+入れる | いれる | verb | hineintun | to put in | ریختن، گذاشتن داخل | コーヒーに砂糖を入れました。 | Ich habe Zucker in den Kaffee getan. | I put sugar in the coffee.
+八つ | やっつ | num | acht Stück | eight things | هشت تا | りんごを八つ買いました。 | Ich habe acht Äpfel gekauft. | I bought eight apples.
+フォーク | フォーク | noun | Gabel | fork | چنگال | フォークを落としました。 | Ich habe die Gabel fallen lassen. | I dropped the fork.
+たばこ | たばこ | noun | Zigarette, Tabak | cigarette, tobacco | سیگار | 父はたばこをやめました。 | Mein Vater hat mit dem Rauchen aufgehört. | My father quit smoking.
+九 | きゅう | num | neun | nine | نه | 店は九時に閉まります。 | Der Laden schließt um neun. | The shop closes at nine.
+温い | ぬるい | adj | lauwarm | lukewarm | ولرم | このお茶はもう温いです。 | Dieser Tee ist schon lauwarm. | This tea is already lukewarm.
+ナイフ | ナイフ | noun | Messer | knife | چاقو | このナイフは新しいです。 | Dieses Messer ist neu. | This knife is new.
+吸う | すう | verb | rauchen, einatmen | to smoke, to inhale | کشیدن (سیگار)، تنفس کردن | 兄はたばこを吸いません。 | Mein Bruder raucht nicht. | My brother doesn't smoke.
+九つ | ここのつ | num | neun Stück | nine things | نه تا | 卵は九つあります。 | Es sind neun Eier da. | There are nine eggs.
+ちゃわん | ちゃわん | noun | Reisschale, Teeschale | rice bowl, tea bowl | کاسه | ちゃわんに御飯を入れます。 | Ich fülle Reis in die Schale. | I put rice in the bowl.
+十 | じゅう | num | zehn | ten | ده | 料理は十分でできます。 | Das Essen ist in zehn Minuten fertig. | The food is ready in ten minutes.
+灰皿 | はいざら | noun | Aschenbecher | ashtray | زیرسیگاری | 灰皿はありますか。 | Haben Sie einen Aschenbecher? | Do you have an ashtray?
+万 | まん | num | zehntausend | ten thousand | ده‌هزار | このテーブルは一万円でした。 | Dieser Tisch hat zehntausend Yen gekostet. | This table was ten thousand yen.
+マッチ | マッチ | noun | Streichholz | match | کبریت | マッチで火をつけました。 | Ich habe mit einem Streichholz Feuer gemacht. | I lit a fire with a match.
+零 | れい | num | null | zero | صفر | テストは零点でした。 | Im Test hatte ich null Punkte. | I got zero points on the test.
+ゼロ | ゼロ | num | Null | zero | صفر | 番号はゼロから始まります。 | Die Nummer beginnt mit einer Null. | The number starts with a zero.

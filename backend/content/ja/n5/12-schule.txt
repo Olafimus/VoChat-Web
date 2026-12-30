@@ -1,0 +1,53 @@
+title: Schule und Lernen | School and learning | مدرسه و یادگیری
+description: Du kannst über Unterricht, Hausaufgaben und dein eigenes Lernen sprechen. | You can talk about classes, homework and your own studies. | شما می‌توانید درباره‌ی کلاس، تکلیف و درس خواندن خودتان صحبت کنید.
+grammar: adj.past
+== sentences
+きのうのテストは難しかったです。 | Der Test gestern war schwer. | Yesterday's test was difficult.
+宿題は易しかったですが、長かったです。 | Die Hausaufgabe war leicht, aber lang. | The homework was easy, but long.
+分からない言葉は辞書でしらべて、ノートに書きます。 | Unbekannte Wörter schlage ich im Wörterbuch nach und schreibe sie ins Heft. | I look up words I don't know in the dictionary and write them in my notebook.
+先生、もう一度ゆっくりと話してください。 | Frau Lehrerin, sprechen Sie bitte noch einmal langsam. | Teacher, please say it once more slowly.
+授業のあとで、教室で漢字を練習しました。 | Nach dem Unterricht habe ich im Klassenzimmer Kanji geübt. | After class I practiced kanji in the classroom.
+大学の勉強は楽しかったです。 | Das Studium an der Universität hat Spaß gemacht. | Studying at university was fun.
+== words
+学校 | がっこう | noun | Schule | school | مدرسه | 学校は八時半からです。 | Die Schule beginnt um halb neun. | School starts at half past eight.
+読む | よむ | verb | lesen | to read | خواندن | 毎晩、本を読みます。 | Jeden Abend lese ich ein Buch. | I read a book every evening.
+宿題 | しゅくだい | noun | Hausaufgabe | homework | تکلیف | 今日の宿題は多かったです。 | Heute gab es viele Hausaufgaben. | There was a lot of homework today.
+鉛筆 | えんぴつ | noun | Bleistift | pencil | مداد | 鉛筆で名前を書いてください。 | Schreiben Sie den Namen bitte mit Bleistift. | Please write your name in pencil.
+分かる | わかる | verb | verstehen | to understand | فهمیدن | 日本語が少し分かります。 | Ich verstehe ein wenig Japanisch. | I understand a little Japanese.
+クラス | クラス | noun | Klasse | class | کلاس (گروه درسی) | 私のクラスは二十人です。 | In meiner Klasse sind zwanzig Leute. | There are twenty people in my class.
+難しい | むずかしい | adj | schwer, schwierig | difficult | سخت | この問題は難しかったです。 | Diese Aufgabe war schwierig. | This question was difficult.
+言葉 | ことば | noun | Wort, Sprache | word, language | کلمه، زبان | この言葉を知っていますか。 | Kennen Sie dieses Wort? | Do you know this word?
+書く | かく | verb | schreiben | to write | نوشتن | ノートに漢字を書きます。 | Ich schreibe Kanji ins Heft. | I write kanji in my notebook.
+大学 | だいがく | noun | Universität | university | دانشگاه | 姉は大学で英語を勉強しています。 | Meine ältere Schwester studiert an der Uni Englisch. | My older sister studies English at university.
+覚える | おぼえる | verb | sich merken, auswendig lernen | to memorize | به خاطر سپردن | 毎日、漢字を五つ覚えます。 | Jeden Tag merke ich mir fünf Kanji. | I memorize five kanji every day.
+辞書 | じしょ | noun | Wörterbuch | dictionary | فرهنگ لغت | 新しい辞書を買いました。 | Ich habe ein neues Wörterbuch gekauft. | I bought a new dictionary.
+教える | おしえる | verb | lehren, beibringen | to teach | درس دادن، یاد دادن | 母は中学校で国語を教えています。 | Meine Mutter unterrichtet Japanisch an einer Mittelschule. | My mother teaches Japanese at a middle school.
+作文 | さくぶん | noun | Aufsatz | composition, essay | انشا | 作文は長くなかったです。 | Der Aufsatz war nicht lang. | The essay was not long.
+ボールペン | ボールペン | noun | Kugelschreiber | ballpoint pen | خودکار | このボールペンは安かったです。 | Dieser Kugelschreiber war billig. | This ballpoint pen was cheap.
+聞く | きく | verb | hören, fragen | to hear, to ask | شنیدن، پرسیدن | 分からないときは先生に聞きます。 | Wenn ich etwas nicht verstehe, frage ich den Lehrer. | When I don't understand, I ask the teacher.
+問題 | もんだい | noun | Aufgabe, Problem | question, problem | سؤال، مسئله | テストの問題は十でした。 | Der Test hatte zehn Aufgaben. | The test had ten questions.
+易しい | やさしい | adj | leicht, einfach | easy | آسان | はじめの問題は易しかったです。 | Die erste Aufgabe war leicht. | The first question was easy.
+忘れる | わすれる | verb | vergessen | to forget | فراموش کردن | 宿題を忘れました。 | Ich habe die Hausaufgabe vergessen. | I forgot my homework.
+教室 | きょうしつ | noun | Klassenzimmer | classroom | کلاس (اتاق) | 教室には、まどが四つあります。 | Das Klassenzimmer hat vier Fenster. | The classroom has four windows.
+ゆっくりと | ゆっくりと | adv | langsam, in Ruhe | slowly | آهسته | 先生はゆっくりと話しました。 | Der Lehrer sprach langsam. | The teacher spoke slowly.
+勉強 | べんきょう | noun | Lernen, Studium | study | درس خواندن، مطالعه | 夜は日本語を勉強します。 | Abends lerne ich Japanisch. | In the evening I study Japanese.
+意味 | いみ | noun | Bedeutung | meaning | معنی | この言葉の意味は何ですか。 | Was bedeutet dieses Wort? | What is the meaning of this word?
+ノート | ノート | noun | Heft, Notizbuch | notebook | دفتر | 青いノートを二さつ買いました。 | Ich habe zwei blaue Hefte gekauft. | I bought two blue notebooks.
+言う | いう | verb | sagen | to say | گفتن | 名前をもう一度言ってください。 | Sagen Sie bitte noch einmal Ihren Namen. | Please say your name again.
+習う | ならう | verb | lernen (von jemandem) | to learn, to take lessons | یاد گرفتن (از کسی) | 私は田中先生に日本語を習いました。 | Ich habe bei Herrn Tanaka Japanisch gelernt. | I learned Japanese from Mr. Tanaka.
+漢字 | かんじ | noun | Kanji, chinesisches Schriftzeichen | kanji, Chinese character | کانجی | この漢字は読み方が二つあります。 | Dieses Kanji hat zwei Lesungen. | This kanji has two readings.
+テスト | テスト | noun | Test, Prüfung | test | امتحان | 金曜日にテストがあります。 | Am Freitag gibt es einen Test. | There is a test on Friday.
+もう一度 | もういちど | adv | noch einmal | once more | یک بار دیگر | もう一度お願いします。 | Noch einmal, bitte. | Once more, please.
+ペン | ペン | noun | Stift, Feder | pen | قلم | ペンを貸してください。 | Leihen Sie mir bitte einen Stift. | Please lend me a pen.
+質問 | しつもん | noun | Frage | question | پرسش | 何か質問はありますか。 | Gibt es noch Fragen? | Are there any questions?
+話す | はなす | verb | sprechen | to speak | صحبت کردن | 友だちと日本語で話します。 | Ich spreche mit einem Freund Japanisch. | I speak Japanese with a friend.
+ページ | ページ | noun | Seite (im Buch) | page | صفحه | 十二ページを見てください。 | Schauen Sie bitte auf Seite zwölf. | Please look at page twelve.
+答える | こたえる | verb | antworten | to answer | جواب دادن | 学生は大きい声で答えました。 | Der Student antwortete mit lauter Stimme. | The student answered in a loud voice.
+字引 | じびき | noun | Wörterbuch (altmodisch) | dictionary (old-fashioned) | لغت‌نامه | そふの字引はとても古いです。 | Das Wörterbuch meines Großvaters ist sehr alt. | My grandfather's dictionary is very old.
+知る | しる | verb | wissen, kennen | to know | دانستن، شناختن | あの先生を知っていますか。 | Kennen Sie den Lehrer dort? | Do you know that teacher?
+授業 | じゅぎょう | noun | Unterricht | class, lesson | درس، ساعت کلاس | 午後の授業は長かったです。 | Der Unterricht am Nachmittag war lang. | The afternoon class was long.
+万年筆 | まんねんひつ | noun | Füllfederhalter | fountain pen | خودنویس | 父の万年筆は高かったです。 | Der Füller meines Vaters war teuer. | My father's fountain pen was expensive.
+コピーする | コピーする | verb | kopieren | to copy | کپی کردن | このページをコピーしてください。 | Kopieren Sie bitte diese Seite. | Please copy this page.
+話 | はなし | noun | Geschichte, Gespräch | story, talk | حرف، داستان | 先生の話はおもしろかったです。 | Die Erzählung des Lehrers war interessant. | The teacher's story was interesting.
+練習 | れんしゅう | noun | Übung | practice | تمرین | 毎日、会話を練習します。 | Jeden Tag übe ich Gespräche. | I practice conversation every day.
+文章 | ぶんしょう | noun | Text, Satz | text, writing | متن، نوشته | この文章は少し難しいです。 | Dieser Text ist etwas schwierig. | This text is a bit difficult.

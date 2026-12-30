@@ -1,0 +1,50 @@
+title: Volkswirtschaft und Globalisierung | Economics and globalization | اقتصاد کلان و جهانی‌شدن
+description: Du kannst Wirtschaftsnachrichten verstehen und über Handel und Geldpolitik diskutieren. | You can understand economic news and discuss trade and monetary policy. | می‌توانید خبرهای اقتصادی را بفهمید و دربارهٔ تجارت و سیاست پولی بحث کنید.
+== sentences
+Die Notenbank hebt den Leitzins an, um die Nachfrage zu drosseln. | The central bank is raising the key interest rate to curb demand. | بانک مرکزی برای مهار تقاضا، نرخ بهرهٔ پایه را بالا می‌برد.
+Ein hohes Haushaltsdefizit vergrößert die Staatsverschuldung. | A high budget deficit increases public debt. | کسری بودجهٔ بالا بدهی دولت را افزایش می‌دهد.
+Zollschranken und Protektionismus belasten den Außenhandel. | Tariff barriers and protectionism burden foreign trade. | موانع گمرکی و حمایت‌گرایی بر تجارت خارجی فشار می‌آورند.
+Ein starker Wechselkurs kann Exporte verteuern. | A strong exchange rate can make exports more expensive. | نرخ ارز قوی می‌تواند صادرات را گران‌تر کند.
+Nach der Wirtschaftsflaute steigt das Bruttoinlandsprodukt langsam wieder. | After the economic slump, gross domestic product is slowly rising again. | پس از رکود اقتصادی، تولید ناخالص داخلی آرام‌آرام دوباره بالا می‌رود.
+Störungen in der Lieferkette treffen vor allem Schwellenländer. | Disruptions in the supply chain mainly affect emerging economies. | اختلال در زنجیرهٔ تأمین بیش از همه به کشورهای نوظهور آسیب می‌زند.
+== words
+Volkswirtschaft | f | national economy | اقتصاد ملی | Die Volkswirtschaft wächst seit mehreren Jahren. | The national economy has been growing for several years. | اقتصاد ملی چند سال است که رشد می‌کند.
+Kartell | n | cartel | کارتل | Die Behörde hat ein Kartell aufgedeckt. | The authority uncovered a cartel. | سازمان مربوط یک کارتل را کشف کرد.
+abwerten | verb | to devalue | ارزش پول را کاهش دادن | Das Land musste seine Währung abwerten. | The country had to devalue its currency. | آن کشور ناچار شد ارزش پول خود را کاهش دهد.
+Wechselkurs | m | exchange rate | نرخ ارز | Der Wechselkurs schwankt stark. | The exchange rate fluctuates strongly. | نرخ ارز نوسان شدیدی دارد.
+Verstaatlichung | f | nationalization | ملی‌سازی | Die Verstaatlichung der Banken war umstritten. | The nationalization of the banks was controversial. | ملی‌سازی بانک‌ها محل اختلاف بود.
+lukrativ | adj | lucrative | پرسود | Das Geschäft erwies sich als äußerst lukrativ. | The business proved extremely lucrative. | این کسب‌وکار بسیار پرسود از آب درآمد.
+Deflation | f | deflation | تورم منفی | Bei einer Deflation sinken die Preise dauerhaft. | With deflation, prices fall persistently. | در تورم منفی قیمت‌ها به‌طور مداوم پایین می‌آیند.
+Bruttoinlandsprodukt | n | gross domestic product | تولید ناخالص داخلی | Das Bruttoinlandsprodukt ist leicht gestiegen. | Gross domestic product has risen slightly. | تولید ناخالص داخلی اندکی افزایش یافته است.
+Subvention | f | subsidy | یارانه | Viele Bauern sind auf Subventionen angewiesen. | Many farmers depend on subsidies. | بسیاری از کشاورزان به یارانه وابسته‌اند.
+drosseln | verb | to curb, to throttle | کم کردن، مهار کردن | Der Konzern will die Produktion drosseln. | The group wants to curb production. | این هلدینگ می‌خواهد تولید را کم کند.
+Außenhandel | m | foreign trade | تجارت خارجی | Der Außenhandel ist für das Land lebenswichtig. | Foreign trade is vital for the country. | تجارت خارجی برای آن کشور حیاتی است.
+Schwellenland | n | emerging economy | کشور نوظهور | Das Schwellenland zieht viele Investoren an. | The emerging economy attracts many investors. | آن کشور نوظهور سرمایه‌گذاران زیادی جذب می‌کند.
+marktbeherrschend | adj | market-dominating | مسلط بر بازار | Das Unternehmen hat eine marktbeherrschende Stellung. | The company has a market-dominating position. | این شرکت جایگاهی مسلط بر بازار دارد.
+Leitzins | m | key interest rate | نرخ بهرهٔ پایه | Die Zentralbank senkte den Leitzins. | The central bank lowered the key interest rate. | بانک مرکزی نرخ بهرهٔ پایه را پایین آورد.
+Privatisierung | f | privatization | خصوصی‌سازی | Die Privatisierung der Bahn wird diskutiert. | The privatization of the railway is being discussed. | خصوصی‌سازی راه‌آهن محل بحث است.
+Haushaltsdefizit | n | budget deficit | کسری بودجه | Das Haushaltsdefizit soll nächstes Jahr sinken. | The budget deficit is supposed to fall next year. | قرار است کسری بودجه سال آینده کاهش یابد.
+subventionieren | verb | to subsidize | یارانه دادن | Der Staat subventioniert den öffentlichen Verkehr. | The state subsidizes public transport. | دولت به حمل‌ونقل عمومی یارانه می‌دهد.
+Anleihe | f | bond | اوراق قرضه | Die Stadt gibt neue Anleihen aus. | The city is issuing new bonds. | شهر اوراق قرضهٔ جدیدی منتشر می‌کند.
+Handelsabkommen | n | trade agreement | توافق‌نامهٔ تجاری | Beide Staaten unterzeichneten ein Handelsabkommen. | Both states signed a trade agreement. | دو کشور یک توافق‌نامهٔ تجاری امضا کردند.
+Kaufkraftverlust | m | loss of purchasing power | کاهش قدرت خرید | Die Inflation führt zu einem Kaufkraftverlust. | Inflation leads to a loss of purchasing power. | تورم باعث کاهش قدرت خرید می‌شود.
+defizitär | adj | loss-making, in deficit | زیان‌ده | Der Betrieb ist seit Jahren defizitär. | The business has been loss-making for years. | این بنگاه سال‌هاست زیان‌ده است.
+Überschuss | m | surplus | مازاد | Die Gemeinde erzielte einen kleinen Überschuss. | The municipality achieved a small surplus. | شهرداری مازاد کمی به دست آورد.
+Protektionismus | m | protectionism | حمایت‌گرایی | Protektionismus kann den Welthandel schwächen. | Protectionism can weaken world trade. | حمایت‌گرایی می‌تواند تجارت جهانی را تضعیف کند.
+verstaatlichen | verb | to nationalize | ملی کردن | Die Regierung will die Energieversorgung verstaatlichen. | The government wants to nationalize the energy supply. | دولت می‌خواهد تأمین انرژی را ملی کند.
+Rendite | f | return, yield | بازده | Die Anlage verspricht eine hohe Rendite. | The investment promises a high return. | این سرمایه‌گذاری بازده بالایی وعده می‌دهد.
+Lieferkette | f | supply chain | زنجیرهٔ تأمین | Die Lieferkette war monatelang unterbrochen. | The supply chain was interrupted for months. | زنجیرهٔ تأمین ماه‌ها قطع بود.
+Entwicklungshilfe | f | development aid | کمک توسعه | Ein Teil des Geldes fließt in die Entwicklungshilfe. | Part of the money goes into development aid. | بخشی از پول صرف کمک‌های توسعه می‌شود.
+volkswirtschaftlich | adj | macroeconomic | از نظر اقتصاد ملی | Die Folgen sind volkswirtschaftlich erheblich. | The consequences are significant for the economy as a whole. | پیامدها از نظر اقتصاد ملی قابل توجه است.
+Geldpolitik | f | monetary policy | سیاست پولی | Die Geldpolitik soll die Preise stabil halten. | Monetary policy is meant to keep prices stable. | سیاست پولی باید قیمت‌ها را ثابت نگه دارد.
+Spekulation | f | speculation | سفته‌بازی | Spekulationen trieben die Immobilienpreise nach oben. | Speculation drove property prices up. | سفته‌بازی قیمت املاک را بالا برد.
+privatisieren | verb | to privatize | خصوصی‌سازی کردن | Die Stadt möchte die Wasserwerke privatisieren. | The city wants to privatize the waterworks. | شهرداری می‌خواهد تأسیسات آب را خصوصی کند.
+Zollschranke | f | tariff barrier | مانع گمرکی | Zwischen den Ländern fallen die Zollschranken weg. | The tariff barriers between the countries are being removed. | موانع گمرکی میان کشورها برداشته می‌شود.
+Wirtschaftsflaute | f | economic slump | رکود اقتصادی | Während der Wirtschaftsflaute sanken die Aufträge. | Orders fell during the economic slump. | در دوران رکود اقتصادی سفارش‌ها کم شد.
+einträglich | adj | profitable, rewarding | درآمدزا | Die Vermietung ist ein einträgliches Geschäft. | Renting out property is a profitable business. | اجاره‌دادن ملک کاسبی درآمدزایی است.
+Monopol | n | monopoly | انحصار | Lange hatte die Post ein Monopol. | For a long time the postal service had a monopoly. | پست مدت‌ها انحصار داشت.
+aufwerten | verb | to upgrade, to revalue | ارزش چیزی را بالا بردن | Ein neuer Park würde das Viertel deutlich aufwerten. | A new park would considerably upgrade the neighbourhood. | یک پارک جدید ارزش محله را بسیار بالا می‌برد.
+Staatsverschuldung | f | public debt | بدهی دولت | Die Staatsverschuldung ist auf Rekordhöhe. | Public debt is at a record high. | بدهی دولت به بالاترین حد خود رسیده است.
+Handelsbilanz | f | balance of trade | تراز تجاری | Die Handelsbilanz weist einen Überschuss auf. | The trade balance shows a surplus. | تراز تجاری مازاد نشان می‌دهد.
+Wertschöpfung | f | value creation | ارزش افزوده | Die Industrie trägt viel zur Wertschöpfung bei. | Industry contributes a great deal to value creation. | صنعت سهم زیادی در ایجاد ارزش افزوده دارد.
+Binnenmarkt | m | single market, internal market | بازار داخلی مشترک | Der europäische Binnenmarkt erleichtert den Handel. | The European single market makes trade easier. | بازار داخلی مشترک اروپا تجارت را آسان‌تر می‌کند.

@@ -1,0 +1,31 @@
+{"id":"kotogaaru-tabini","topic":"syntax",
+"title":{"de":"Manchmal und jedes Mal: ～ことがある, ～たびに, ～ごとに","en":"Sometimes and every time: ～ことがある, ～たびに, ～ごとに"},
+"summary":{"de":"Du kannst sagen, was gelegentlich vorkommt und was sich regelmäßig wiederholt.","en":"You can say what happens occasionally and what repeats regularly."},
+"blocks":[
+{"type":"text","text":{"de":"**Wörterbuchform + ことがある** = es kommt **manchmal** vor. Nicht verwechseln: **た-Form + ことがある** = ich habe es schon einmal erlebt.","en":"**Dictionary form + ことがある** = it happens **sometimes**. Do not confuse with **た-form + ことがある** = I have experienced it before."}},
+{"type":"text","text":{"de":"**たびに** = **jedes Mal, wenn** (nach Verb in Wörterbuchform oder Nomen + の). **ごとに** = **alle …** oder **jeweils je** (nach Zeitangaben, Zahlen, Nomen), ohne の.","en":"**たびに** = **every time** (after a dictionary-form verb or noun + の). **ごとに** = **every …** or **for each** (after times, numbers, nouns), without の."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Bedeutung","en":"Meaning"},{"de":"Beispiel","en":"Example"}],"rows":[
+["V-る / V-ない + ことがある",{"de":"manchmal","en":"sometimes"},"遅れることがある"],
+["V-た + ことがある",{"de":"schon einmal","en":"have ever"},"行ったことがある"],
+["V-る + たびに",{"de":"jedes Mal, wenn","en":"every time"},"会うたびに"],
+["N + の + たびに",{"de":"bei jedem","en":"at each"},"旅行のたびに"],
+["N / Zahl + ごとに",{"de":"alle, je","en":"every, each"},"四年ごとに"]]},
+{"type":"examples","items":[
+{"text":"忙しいと、朝ご飯を食べない**ことがあります**。","reading":"いそがしいと、あさごはんをたべないことがあります。","de":"Wenn viel los ist, frühstücke ich manchmal nicht.","en":"When I'm busy I sometimes skip breakfast."},
+{"text":"富士山に登った**ことがあります**。","reading":"ふじさんにのぼったことがあります。","de":"Ich war schon einmal auf dem Fuji.","en":"I have climbed Mount Fuji."},
+{"text":"この歌を聞く**たびに**、学生時代を思い出します。","reading":"このうたをきくたびに、がくせいじだいをおもいだします。","de":"Jedes Mal, wenn ich das Lied höre, denke ich an meine Studienzeit.","en":"Every time I hear this song, I remember my student days."},
+{"text":"旅行の**たびに**、お土産を買います。","reading":"りょこうのたびに、おみやげをかいます。","de":"Bei jeder Reise kaufe ich ein Mitbringsel.","en":"I buy a souvenir on every trip."},
+{"text":"オリンピックは四年**ごとに**開かれます。","reading":"オリンピックはよねんごとにひらかれます。","de":"Die Olympischen Spiele finden alle vier Jahre statt.","en":"The Olympics are held every four years."}]},
+{"type":"tip","text":{"de":"Für ganz alltägliche Dinge passt **たびに** nicht. Man sagt nicht „jedes Mal beim Aufstehen“, wenn nichts Besonderes folgt; dann eher 毎朝.","en":"**たびに** does not suit completely routine things with nothing noteworthy following; use 毎朝 and the like instead."}}],
+"exercises":[
+{"type":"choice","q":"この道は、朝___ことがあります。","options":["込んだり","込む","込んで","込み"],"answer":1,"tr":{"de":"Diese Straße ist morgens manchmal voll.","en":"This road is sometimes crowded in the morning."}},
+{"type":"choice","q":"いいえ、一度もすしを___ことがありません。","options":["食べた","食べる","食べて","食べ"],"answer":0,"why":{"de":"Erfahrung: た-Form.","en":"Experience: た-form."}},
+{"type":"choice","q":"バスは十分___来ます。","options":["のたびに","たびの","ごとに","ことに"],"answer":2,"why":{"de":"Zeitabstand: ごとに.","en":"Interval: ごとに."}},
+{"type":"choice","q":"兄は出張の___、おいしい物を買ってきます。","options":["ごとを","ことに","ばかり","たびに"],"answer":3,"why":{"de":"N + のたびに.","en":"N + のたびに."}},
+{"type":"choice","q":"彼に___たびに、元気になります。","options":["会う","会った","会って","会い"],"answer":0,"why":{"de":"Vor たびに steht die Wörterbuchform.","en":"The dictionary form precedes たびに."}},
+{"type":"choice","q":"クラス___写真を撮ります。","options":["たびに","のたび","ごとに","ことに"],"answer":2,"tr":{"de":"Wir machen je Klasse ein Foto.","en":"We take a photo of each class."}},
+{"type":"type","q":"日本へ行った___があります。","answers":["こと","事"],"tr":{"de":"Ich war schon einmal in Japan.","en":"I have been to Japan."}},
+{"type":"type","q":"この写真を見る___に、旅行を思い出します。","answers":["たび","度"],"tr":{"de":"Jedes Mal, wenn ich dieses Foto sehe, denke ich an die Reise.","en":"Every time I see this photo, I remember the trip."}},
+{"type":"order","parts":["たまに","約束を","忘れる","ことがあります"],"also":[[1,0,2,3]],"tr":{"de":"Manchmal vergesse ich eine Verabredung.","en":"I occasionally forget an appointment."}},
+{"type":"order","parts":["一雨","ごとに","暖かく","なります"],"tr":{"de":"Mit jedem Regen wird es wärmer.","en":"With each rain it gets warmer."}}
+]}

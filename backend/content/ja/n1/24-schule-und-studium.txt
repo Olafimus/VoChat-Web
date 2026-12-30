@@ -1,0 +1,50 @@
+title: Schule, Studium und Forschung | School, studies and research | مدرسه، تحصیل و پژوهش
+description: Du kannst über Bildungsweg, Unterricht und Forschung sprechen. | You can talk about education, classes and research. | شما می‌توانید دربارهٔ سوابق تحصیلی، کلاس‌ها و پژوهش صحبت کنید.
+== sentences
+日本の義務教育は九年間です。 | Die Schulpflicht in Japan dauert neun Jahre. | Compulsory education in Japan lasts nine years.
+大学で法学の必修科目を履修しています。 | An der Uni belege ich Pflichtfächer in Jura. | I am taking compulsory law courses at university.
+兄は考古学の修士課程を修了しました。 | Mein älterer Bruder hat den Master in Archäologie abgeschlossen. | My older brother completed a master's in archaeology.
+母校の教員になるのが夢です。 | Mein Traum ist es, Lehrkraft an meiner alten Schule zu werden. | My dream is to become a teacher at my old school.
+塾の講習で暗算を練習しました。 | Beim Kurs der Nachhilfeschule habe ich Kopfrechnen geübt. | I practised mental arithmetic in a course at the cram school.
+独学で勉強して試験に受かりました。 | Ich habe im Selbststudium gelernt und die Prüfung bestanden. | I studied on my own and passed the exam.
+== words
+義務教育 | ぎむきょういく | noun | Schulpflicht | compulsory education | آموزش اجباری | 義務教育は無料で受けられます。 | Die Pflichtschulbildung ist kostenlos. | Compulsory education is free.
+塾 | じゅく | noun | private Nachhilfeschule | cram school | آموزشگاه تقویتی | 娘は週に二回、塾に通っています。 | Meine Tochter besucht zweimal pro Woche eine Nachhilfeschule. | My daughter goes to cram school twice a week.
+学説 | がくせつ | noun | wissenschaftliche Theorie | academic theory | نظریهٔ علمی | その学説には多くの反対があります。 | Gegen diese Theorie gibt es viel Widerspruch. | There is much opposition to that theory.
+朝礼 | ちょうれい | noun | Morgenappell | morning assembly | مراسم صبحگاه | 毎週月曜日に校庭で朝礼があります。 | Jeden Montag findet auf dem Schulhof ein Morgenappell statt. | There is a morning assembly in the schoolyard every Monday.
+教材 | きょうざい | noun | Lehrmaterial | teaching materials | مواد آموزشی | 先生が自分で教材を作りました。 | Die Lehrerin hat das Lehrmaterial selbst erstellt. | The teacher made the teaching materials herself.
+退学 | たいがく | noun | Schulabbruch, Studienabbruch | leaving school | ترک تحصیل | 彼は病気のために退学しました。 | Er brach wegen Krankheit die Schule ab. | He left school because of illness.
+聴講 | ちょうこう | noun | Gasthören | auditing a lecture | حضور آزاد در کلاس | 哲学の授業を聴講しています。 | Ich höre als Gast eine Philosophievorlesung. | I am auditing a philosophy class.
+修学 | しゅうがく | noun | Lernen, Studium (an einer Schule) | pursuit of studies | تحصیل | 奨学金は学生の修学を支えています。 | Stipendien unterstützen die Ausbildung der Studierenden. | Scholarships support students in their studies.
+考察 | こうさつ | noun | Erörterung, Untersuchung | consideration, analysis | بررسی و تأمل | 最後の章で結果を考察します。 | Im letzten Kapitel werden die Ergebnisse erörtert. | The results are discussed in the final chapter.
+度忘れ | どわすれ | noun | plötzlicher Aussetzer | momentary lapse of memory | فراموشی لحظه‌ای | 先生の名前を度忘れしてしまいました。 | Mir ist plötzlich der Name des Lehrers entfallen. | The teacher's name suddenly slipped my mind.
+履修 | りしゅう | noun | Belegen (eines Fachs) | taking a course | گذراندن درس | この科目を履修するには申し込みが必要です。 | Um dieses Fach zu belegen, muss man sich anmelden. | You need to register to take this course.
+教職 | きょうしょく | noun | Lehrberuf | teaching profession | شغل معلمی | 姉は教職を目指して勉強しています。 | Meine ältere Schwester studiert, um Lehrerin zu werden. | My older sister is studying to become a teacher.
+工学 | こうがく | noun | Ingenieurwissenschaft | engineering | مهندسی | 弟は大学で工学を学んでいます。 | Mein jüngerer Bruder studiert Ingenieurwissenschaften. | My younger brother studies engineering at university.
+登校 | とうこう | noun | Schulweg, Zur-Schule-Gehen | going to school | رفتن به مدرسه | 台風のため、今日は登校しなくていいです。 | Wegen des Taifuns muss man heute nicht zur Schule. | Because of the typhoon there is no need to go to school today.
+学士 | がくし | noun | Bachelor | bachelor's degree | کارشناسی | 四年間学んで学士の資格を得ました。 | Nach vier Jahren Studium erhielt ich den Bachelor. | After four years of study I earned a bachelor's degree.
+出題 | しゅつだい | noun | Stellen von Prüfungsfragen | setting questions | طرح سؤال امتحان | この章からは毎年出題されます。 | Aus diesem Kapitel werden jedes Jahr Fragen gestellt. | Questions come from this chapter every year.
+必修 | ひっしゅう | noun | Pflichtfach | compulsory subject | درس اجباری | この大学では英語が必修です。 | An dieser Universität ist Englisch Pflicht. | English is compulsory at this university.
+研鑽 | けんさん | noun | eifriges Studium | diligent study | ممارست علمی | 医師たちは日々研鑽を積んでいます。 | Die Ärzte bilden sich tagtäglich gewissenhaft weiter. | The doctors work diligently every day to improve their knowledge.
+休学 | きゅうがく | noun | Studienunterbrechung, Urlaubssemester | leave of absence from school | مرخصی تحصیلی | 一年間休学して海外で働きました。 | Ich habe ein Jahr pausiert und im Ausland gearbeitet. | I took a year off from university and worked abroad.
+教科 | きょうか | noun | Schulfach | school subject | مادهٔ درسی | 一番好きな教科は歴史です。 | Mein Lieblingsfach ist Geschichte. | My favourite subject is history.
+母校 | ぼこう | noun | alte Schule, Alma Mater | alma mater | مدرسه یا دانشگاه پیشین خود | 十年ぶりに母校を訪ねました。 | Nach zehn Jahren habe ich meine alte Schule besucht. | I visited my old school for the first time in ten years.
+合否 | ごうひ | noun | Bestehen oder Nichtbestehen | pass or fail | قبولی یا ردی | 試験の合否は来週発表されます。 | Ob man bestanden hat, wird nächste Woche bekannt gegeben. | The exam results, pass or fail, will be announced next week.
+教習 | きょうしゅう | noun | Schulung (z. B. Fahrschule) | training, instruction | آموزش عملی | 車の運転の教習を受けています。 | Ich nehme Fahrstunden. | I am taking driving lessons.
+探究 | たんきゅう | noun | Erforschung, Ergründen | inquiry, pursuit | کندوکاو | 科学は真理を探究する学問です。 | Die Wissenschaft ergründet die Wahrheit. | Science is a discipline that pursues truth.
+共学 | きょうがく | noun | Koedukation | coeducation | مدرسهٔ مختلط | この高校は去年から共学になりました。 | Diese Oberschule ist seit letztem Jahr gemischt. | This high school has been coeducational since last year.
+専修 | せんしゅう | noun | Spezialisierung (Studienfach) | specialization | تخصص تحصیلی | 大学では心理学を専修しました。 | An der Universität habe ich mich auf Psychologie spezialisiert. | I specialized in psychology at university.
+課外 | かがい | noun | außerhalb des Unterrichts | extracurricular | فوق‌برنامه | 生徒は放課後、課外の活動に参加します。 | Nach dem Unterricht nehmen die Schüler an Aktivitäten außerhalb des Lehrplans teil. | After school the pupils take part in extracurricular activities.
+修士 | しゅうし | noun | Master | master's degree | کارشناسی ارشد | 修士の論文を書いているところです。 | Ich schreibe gerade meine Masterarbeit. | I am writing my master's thesis.
+受かる | うかる | verb | bestehen (Prüfung) | to pass an exam | قبول شدن | 第一希望の大学に受かりました。 | Ich bin an meiner Wunschuniversität angenommen worden. | I got into my first-choice university.
+教員 | きょういん | noun | Lehrkraft | teacher, instructor | کادر آموزشی | この学校には教員が三十人います。 | An dieser Schule gibt es dreißig Lehrkräfte. | There are thirty teachers at this school.
+学歴 | がくれき | noun | Bildungsweg, Abschlüsse | educational background | سوابق تحصیلی | この仕事は学歴に関係なく応募できます。 | Auf diese Stelle kann man sich unabhängig vom Abschluss bewerben. | You can apply for this job regardless of your education.
+演習 | えんしゅう | noun | Übung, Seminar | seminar, exercise | تمرین عملی | 午後は経済学の演習があります。 | Nachmittags habe ich eine Übung in Wirtschaftswissenschaft. | I have an economics seminar in the afternoon.
+考古学 | こうこがく | noun | Archäologie | archaeology | باستان‌شناسی | 子供の頃から考古学に興味があります。 | Seit meiner Kindheit interessiere ich mich für Archäologie. | I have been interested in archaeology since childhood.
+講習 | こうしゅう | noun | Kurs, Lehrgang | course, class | دورهٔ آموزشی | 救急の講習に参加しました。 | Ich habe an einem Erste-Hilfe-Kurs teilgenommen. | I attended a first-aid course.
+転校 | てんこう | noun | Schulwechsel | changing schools | انتقال به مدرسهٔ دیگر | 父の仕事の都合で転校しました。 | Wegen der Arbeit meines Vaters habe ich die Schule gewechselt. | I changed schools because of my father's job.
+学芸 | がくげい | noun | Wissenschaft und Künste | arts and sciences | علم و هنر | 新聞の学芸の欄に記事が載りました。 | Der Artikel erschien im Kulturteil der Zeitung. | The article appeared in the arts and sciences section of the newspaper.
+修了 | しゅうりょう | noun | Abschluss (eines Kurses) | completion of a course | به پایان رساندن دوره | 研修を修了した人には証明書を渡します。 | Wer die Fortbildung abschließt, erhält eine Bescheinigung. | Those who complete the training receive a certificate.
+法学 | ほうがく | noun | Rechtswissenschaft | law, jurisprudence | علم حقوق | 弁護士になるために法学を学びます。 | Um Anwalt zu werden, studiere ich Jura. | I am studying law to become a lawyer.
+暗算 | あんざん | noun | Kopfrechnen | mental arithmetic | حساب ذهنی | 祖父は暗算がとても速いです。 | Mein Großvater rechnet sehr schnell im Kopf. | My grandfather is very quick at mental arithmetic.
+独学 | どくがく | noun | Selbststudium | self-study | خودآموزی | 彼は独学で三つの言語を身につけました。 | Er hat sich drei Sprachen selbst beigebracht. | He taught himself three languages.

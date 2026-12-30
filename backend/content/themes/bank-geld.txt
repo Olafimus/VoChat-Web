@@ -1,0 +1,39 @@
+group: arbeit
+title: Bank und Geld | Banking and money | بانک و پول
+description: Konto eröffnen, Geld abheben, überweisen und sparen. | Open an account, withdraw, transfer and save. | باز کردن حساب، برداشت پول، حواله و پس‌انداز.
+langs: de, en, fa, ja
+== words
+Geld | n | A1 | money | A1 | پول | pul | A1 | お金 | おかね | N5
+Konto | n | A2 | account | B1 | حساب بانکی | hesāb-e bānki | A2 | 口座 | こうざ | N2
+Konto eröffnen | expr | B1 | open an account | B1 | حساب باز کردن | hesāb bāz kardan | A2 | 口座を開く | こうざをひらく | N2
+Bankkarte | f | A2 | bank card | B1 | کارت بانکی | kārt-e bānki | A2 | キャッシュカード | キャッシュカード | N2
+Geldautomat | m | A2 | cash machine | B1 | خودپرداز | xodpardāz | B1 | 現金自動預払機 | げんきんじどうあずけばらいき | N1
+abheben | verb | B1 | withdraw | B1 | برداشت کردن | bardāšt kardan | B1 | 引き出す | ひきだす | N2
+einzahlen | verb | B1 | deposit | B2 | واریز کردن | vāriz kardan | B1 | 預ける | あずける | N3
+überweisen | verb | B1 | transfer | B1 | حواله کردن | havāle kardan | B2 | 振り込む | ふりこむ | N1
+Überweisung | f | B1 | bank transfer | B2 | حواله | havāle | B2 | 振込 | ふりこみ | N1
+Dauerauftrag | m | B2 | standing order | C1 | دستور پرداخت دائمی | dastur-e pardāxt-e dāemi | C1 | 定期送金 | ていきそうきん | N1
+Lastschrift | f | B2 | direct debit | C1 | برداشت خودکار | bardāšt-e xodkār | C1 | 口座引き落とし | こうざひきおとし | N1
+Kontostand | m | B1 | balance | B2 | موجودی | mowjudi | B1 | 残高 | ざんだか | N1
+Kontoauszug | m | B2 | bank statement | B2 | صورتحساب بانکی | surathesāb-e bānki | B2 | 利用明細 | りようめいさい | N1
+Bargeld | n | A2 | cash | A2 | پول نقد | pul-e naqd | A2 | 現金 | げんきん | N3
+Münze | f | A2 | coin | B1 | سکه | sekke | B1 | 小銭 | こぜに | N2
+Geldschein | m | B1 | banknote | B1 | اسکناس | eskenās | B1 | お札 | おさつ | N3
+wechseln | verb | A2 | exchange | B1 | عوض کردن | avaz kardan | A2 | 両替する | りょうがえする | N3
+Wechselkurs | m | B2 | exchange rate | B2 | نرخ ارز | nerx-e arz | B2 | 為替レート | かわせレート | N1
+sparen | verb | A2 | save up | B1 | پس‌انداز کردن | pasandāz kardan | B1 | 貯金する | ちょきんする | N3
+ausgeben | verb | A2 | spend | A2 | خرج کردن | xarj kardan | A2 | 使う | つかう | N5
+verdienen | verb | A2 | earn | B1 | درآمد داشتن | darāmad dāštan | B1 | 稼ぐ | かせぐ | N2
+leihen | verb | A2 | lend | B1 | قرض دادن | qarz dādan | B1 | 貸す | かす | N5
+Schulden | pl | B1 | debts | B2 | بدهی | bedehi | B1 | 借金 | しゃっきん | N2
+Kredit | m | B1 | loan | B1 | وام | vām | B1 | ローン | ローン | N2
+Zinsen | pl | B2 | interest | B2 | بهره | bahre | B2 | 利息 | りそく | N1
+Gebühr | f | B1 | fee | B1 | کارمزد | kārmozd | B2 | 手数料 | てすうりょう | N2
+bezahlen | verb | A1 | pay | A1 | پرداخت کردن | pardāxt kardan | A2 | 払う | はらう | N5
+kontaktlos | adj | B2 | contactless | B2 | غیرتماسی | qeyr-e tamāsi | C1 | 非接触 | ひせっしょく | N1
+Geheimzahl | f | B1 | PIN | B1 | رمز کارت | ramz-e kārt | B1 | 暗証番号 | あんしょうばんごう | N2
+sperren | verb | B2 | block | B2 | مسدود کردن | masdud kardan | B2 | 利用停止する | りようていしする | N1
+Betrag | m | B1 | amount | B1 | مبلغ | mablaq | B1 | 金額 | きんがく | N2
+Aktie | f | C1 | share | B2 | سهام | sahām | B2 | 株 | かぶ | N1
+pleite | adj | B2 | broke | B2 | بی‌پول | bipul | B1 | 一文無し | いちもんなし | N1
+Raten zahlen | expr | B2 | pay in instalments | C1 | قسطی پرداخت کردن | qesti pardāxt kardan | B2 | 分割払いする | ぶんかつばらいする | N1

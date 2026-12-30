@@ -1,0 +1,38 @@
+group: hobbys
+title: Lesen & Bücher | Reading and books | کتاب و کتاب‌خوانی
+description: Schmökern, ausleihen und über Lieblingsbücher sprechen. | Browsing, borrowing and talking about favourite books. | ورق زدن، امانت گرفتن و حرف زدن درباره‌ی کتاب‌های محبوب.
+langs: de, en, fa, ja
+== words
+Buch | n | A1 | book | A1 | کتاب | ketāb | A1 | 本 | ほん | N5
+lesen | verb | A1 | read | A1 | خواندن | xāndan | A1 | 読む | よむ | N5
+vorlesen | verb | B1 | read aloud | B1 | بلند خواندن | boland xāndan | B1 | 読み聞かせる | よみきかせる | N1
+schmökern | verb | C1 | browse through a book | C1 | غرق مطالعه شدن | qarq-e motāle'e šodan | C1 | 読みふける | よみふける | N1
+überfliegen | verb | B2 | skim | C1 | سرسری خواندن | sarsari xāndan | C1 | 斜め読みする | ななめよみする | N1
+blättern | verb | B2 | leaf through | C1 | ورق زدن | varaq zadan | B2 | ページをめくる | ページをめくる | N1
+Seite | f | A1 | page | A2 | صفحه | safhe | A2 | ページ | ページ | N4
+Kapitel | n | B1 | chapter | B1 | فصل کتاب | fasl-e ketāb | B1 | 章 | しょう | N2
+Lesezeichen | n | B2 | bookmark | B2 | چوق‌الف | čuq-alef | C1 | しおり | しおり | N1
+Roman | m | B1 | novel | B1 | رمان | român | B1 | 小説 | しょうせつ | N3
+Kurzgeschichte | f | B2 | short story | B1 | داستان کوتاه | dāstān-e kutāh | B1 | 短編小説 | たんぺんしょうせつ | N1
+Gedicht | n | B1 | poem | B1 | شعر | še'r | A2 | 詩 | し | N2
+Märchen | n | B1 | fairy tale | B1 | قصه | qesse | B1 | 童話 | どうわ | N1
+Sachbuch | n | B2 | non-fiction book | C1 | کتاب غیرداستانی | ketāb-e qeyr-e dāstāni | C1 | 実用書 | じつようしょ | N1
+Comic | m | A2 | comic | B1 | کتاب مصور | ketāb-e mosavvar | B2 | 漫画 | まんが | N5
+Zeitschrift | f | A2 | magazine | A2 | مجله | majalle | A2 | 雑誌 | ざっし | N5
+Autor | m | B1 | author | B1 | نویسنده | nevisande | A2 | 作家 | さっか | N3
+Verlag | m | B2 | publisher | B2 | انتشارات | entešārāt | B2 | 出版社 | しゅっぱんしゃ | N2
+Ausgabe | f | B2 | edition | B2 | چاپ | čāp | B2 | 版 | はん | N1
+Einband | m | C1 | binding | C1 | جلد کتاب | jeld-e ketāb | B1 | 表紙 | ひょうし | N2
+Taschenbuch | n | B2 | paperback | B2 | کتاب جیبی | ketāb-e jibi | B2 | 文庫本 | ぶんこぼん | N1
+Bücherei | f | A2 | library | A2 | کتابخانه | ketābxāne | A2 | 図書館 | としょかん | N5
+Buchhandlung | f | A2 | bookshop | A2 | کتاب‌فروشی | ketāb-foruši | A2 | 本屋 | ほんや | N5
+Bücherregal | n | B1 | bookshelf | B1 | قفسه‌ی کتاب | qafase-ye ketāb | B1 | 本棚 | ほんだな | N4
+ausleihen | verb | B1 | borrow | A2 | امانت گرفتن | amānat gereftan | B1 | 借りる | かりる | N5
+zurückbringen | verb | A2 | return | A2 | پس دادن | pas dādan | A2 | 返却する | へんきゃくする | N2
+verlängern | verb | B1 | renew | B2 | تمدید کردن | tamdid kardan | B2 | 延長する | えんちょうする | N2
+Handlung | f | B2 | storyline | C1 | خط داستان | xatt-e dāstān | C1 | 筋書き | すじがき | N1
+Hörbuch | n | B2 | audiobook | B2 | کتاب صوتی | ketāb-e sowti | B2 | オーディオブック | オーディオブック | N1
+Leseratte | f | C1 | bookworm | C1 | خوره‌ی کتاب | xore-ye ketāb | C1 | 本の虫 | ほんのむし | N1
+fesselnd | adj | C1 | gripping | C1 | گیرا | girā | C1 | 引き込まれる | ひきこまれる | N1
+empfehlen | verb | B1 | recommend | B1 | پیشنهاد دادن | pišnahād dādan | B1 | 勧める | すすめる | N2
+zu Ende lesen | verb | B1 | finish reading | B1 | تمام کردن کتاب | tamām kardan-e ketāb | A2 | 読み終える | よみおえる | N3

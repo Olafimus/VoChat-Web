@@ -1,0 +1,55 @@
+title: Reihenfolge und Häufigkeit | Order and frequency | ترتیب و تکرار
+description: Du kannst erzählen, in welcher Reihenfolge, wie oft und wie plötzlich etwas geschieht. | You can tell in what order, how often and how suddenly things happen. | شما می‌توانید بگویید کارها به چه ترتیبی، چند وقت یک‌بار و چقدر ناگهانی رخ می‌دهند.
+== sentences
+先ず名前を書いて、順番を待ちます。 | Zuerst schreibt man den Namen auf und wartet, bis man an der Reihe ist. | First you write your name and wait for your turn.
+突然、雨が降り、直ちに試合が止まりました。 | Plötzlich regnete es, und das Spiel wurde sofort unterbrochen. | Suddenly it rained, and the match was stopped at once.
+いつか再びあの町で時間を過ごしたいです。 | Irgendwann möchte ich wieder Zeit in jener Stadt verbringen. | Someday I want to spend time in that town again.
+仕事は順調で、徐々に慣れてきました。 | Die Arbeit läuft gut, und ich gewöhne mich allmählich ein. | Work is going well, and I am gradually getting used to it.
+彼はたびたび遅刻して、結局注意されました。 | Er kam oft zu spät und wurde schließlich ermahnt. | He was often late and in the end got a warning.
+同時に二つの事件が起こるのは珍しいです。 | Dass zwei Vorfälle gleichzeitig geschehen, ist selten. | It is rare for two incidents to happen at the same time.
+== words
+いつか | いつか | adv | irgendwann | someday | روزی | いつか日本の北を旅行したいです。 | Irgendwann möchte ich durch Nordjapan reisen. | Someday I want to travel around northern Japan.
+順番 | じゅんばん | noun | Reihenfolge, Reihe | turn, order | نوبت | 順番に並んでください。 | Bitte stellen Sie sich der Reihe nach an. | Please line up in order.
+突然 | とつぜん | adv | plötzlich | suddenly | ناگهان | 突然、電気が消えました。 | Plötzlich ging das Licht aus. | Suddenly the lights went out.
+常に | つねに | adv | stets, immer | always, constantly | همواره | 父は常に家族を大切にします。 | Meinem Vater ist die Familie immer wichtig. | My father always puts family first.
+起こる | おこる | verb | geschehen, sich ereignen | to happen, to occur | رخ دادن | この道ではよく事故が起こります。 | Auf dieser Straße passieren oft Unfälle. | Accidents often happen on this road.
+しまい | しまい | noun | Schluss, Ende | end | پایان | 今日の仕事はこれでおしまいです。 | Damit ist die Arbeit für heute zu Ende. | That is the end of today's work.
+結局 | けっきょく | adv | schließlich, letzten Endes | after all, in the end | در نهایت | 結局、旅行には行きませんでした。 | Letzten Endes bin ich nicht verreist. | In the end I did not go on the trip.
+ふと | ふと | adv | zufällig, unversehens | suddenly, by chance | بی‌اختیار, ناگهان | ふと窓の外を見ると、雪でした。 | Als ich zufällig aus dem Fenster sah, schneite es. | I happened to look out the window and it was snowing.
+再び | ふたたび | adv | erneut, wieder | again | دوباره | 二人は十年後、再び会いました。 | Zehn Jahre später trafen sich die beiden wieder. | Ten years later the two met again.
+順 | じゅん | noun | Reihenfolge | order | ترتیب | 名前は年の順に書いてあります。 | Die Namen stehen nach Alter geordnet da. | The names are written in order of age.
+一瞬 | いっしゅん | noun | ein Augenblick | an instant | یک آن | 一瞬、何も見えなくなりました。 | Einen Augenblick lang konnte ich nichts sehen. | For an instant I could not see anything.
+そのうち | そのうち | adv | bald, irgendwann einmal | before long, one of these days | به همین زودی | そのうち雨もやむでしょう。 | Der Regen wird schon noch aufhören. | The rain will stop before long.
+次々 | つぎつぎ | adv | einer nach dem anderen | one after another | پشت سر هم | 店に客が次々と入ってきます。 | Ein Kunde nach dem anderen kommt in den Laden. | Customers come into the shop one after another.
+遅刻 | ちこく | noun | Zuspätkommen | being late | تأخیر | 電車が止まって、学校に遅刻しました。 | Der Zug stand, und ich kam zu spät zur Schule. | The train stopped and I was late for school.
+遂に | ついに | adv | endlich, schließlich | at last, finally | سرانجام | 長い工事が遂に終わりました。 | Die lange Baustelle ist endlich fertig. | The long construction work is finally finished.
+ずっと | ずっと | adv | die ganze Zeit, durchgehend | all along, the whole time | تمام مدت | 朝からずっと勉強しています。 | Ich lerne seit dem Morgen ununterbrochen. | I have been studying since morning.
+度 | たび | noun | jedes Mal | every time | هر بار | この歌を聞く度に家を思い出します。 | Jedes Mal, wenn ich das Lied höre, denke ich an zu Hause. | Every time I hear this song I think of home.
+先ず | まず | adv | zuerst | first of all | اول | 帰ったら、先ず手を洗います。 | Wenn ich heimkomme, wasche ich zuerst die Hände. | When I get home, I first wash my hands.
+しばしば | しばしば | adv | häufig | often | غالباً | この地方ではしばしば地震があります。 | In dieser Region gibt es häufig Erdbeben. | Earthquakes occur often in this region.
+直に | じかに | adv | direkt, unmittelbar | directly | مستقیم | 本物の絵を直に見たいです。 | Ich möchte das Original unmittelbar sehen. | I want to see the real painting in person.
+一時 | いちじ | adv | vorübergehend, eine Zeit lang | temporarily, for a time | موقتاً | 事故で電車が一時止まりました。 | Wegen eines Unfalls stand der Zug eine Zeit lang. | The train stopped for a while due to an accident.
+順調 | じゅんちょう | adj | reibungslos, gut laufend | going well, smooth | روبه‌راه | 工事は順調に進んでいます。 | Die Bauarbeiten gehen gut voran. | The construction is progressing smoothly.
+やがて | やがて | adv | bald darauf, mit der Zeit | before long, in time | کم‌کم, چندی بعد | 日が落ちて、やがて暗くなりました。 | Die Sonne ging unter, und bald wurde es dunkel. | The sun set, and before long it grew dark.
+経つ | たつ | verb | vergehen | to pass, to elapse | گذشتن | 日本に来て三年が経ちました。 | Seit ich in Japan bin, sind drei Jahre vergangen. | Three years have passed since I came to Japan.
+直 | じき | adv | gleich, in Kürze | soon, shortly | الساعه, به‌زودی | 母は直に帰ってきます。 | Mama kommt gleich zurück. | Mom will be back soon.
+しきりに | しきりに | adv | immer wieder, unablässig | repeatedly, incessantly | پی‌درپی | 犬がしきりに外でほえています。 | Draußen bellt unablässig ein Hund. | A dog keeps barking outside.
+来 | らい | prefix | nächster, kommender | next, coming | آینده, بعدی | 来学期から新しい授業が始まります。 | Ab dem nächsten Semester beginnt ein neuer Kurs. | A new class starts next semester.
+いつでも | いつでも | adv | jederzeit | anytime | هر وقت | 困ったら、いつでも聞いてください。 | Fragen Sie jederzeit, wenn Sie Hilfe brauchen. | If you have trouble, ask me anytime.
+連続 | れんぞく | noun | Folge, hintereinander | consecutive, succession | پیاپی | 三日連続で雨が降りました。 | Es hat drei Tage hintereinander geregnet. | It rained three days in a row.
+途端 | とたん | noun | genau in dem Moment | just as, the instant | به محض اینکه | 家を出た途端、雨が降り始めました。 | Kaum war ich aus dem Haus, begann es zu regnen. | The moment I left home, it started raining.
+次第 | しだい | noun | sobald, je nach | as soon as, depending on | به محض, بسته به | 駅に着き次第、電話します。 | Sobald ich am Bahnhof bin, rufe ich an. | I will call as soon as I get to the station.
+ますます | ますます | adv | immer mehr | more and more | بیش از پیش | これからますます寒くなります。 | Von jetzt an wird es immer kälter. | It will get colder and colder from now on.
+始まり | はじまり | noun | Anfang, Beginn | beginning | آغاز | 春は新しい生活の始まりです。 | Der Frühling ist der Beginn eines neuen Lebensabschnitts. | Spring is the beginning of a new life.
+いつまでも | いつまでも | adv | für immer, endlos | forever | تا ابد | この日をいつまでも忘れません。 | Diesen Tag werde ich nie vergessen. | I will remember this day forever.
+直ちに | ただちに | adv | unverzüglich | immediately | فوراً | 火事の時は直ちに外へ出てください。 | Gehen Sie bei Feuer sofort nach draußen. | In case of fire, go outside immediately.
+たびたび | たびたび | adv | oft, wiederholt | often, repeatedly | بارها | この問題はたびたび起こります。 | Dieses Problem tritt wiederholt auf. | This problem occurs repeatedly.
+既に | すでに | adv | bereits, schon | already | پیشاپیش, دیگر | 店は既に閉まっていました。 | Der Laden war schon geschlossen. | The shop was already closed.
+過ごす | すごす | verb | verbringen | to spend (time) | گذراندن | 休みは家族と過ごします。 | Die Ferien verbringe ich mit der Familie. | I spend my holidays with my family.
+ばったり | ばったり | adv | zufällig (begegnen), plötzlich | by chance, unexpectedly | اتفاقی | 駅で昔の先生にばったり会いました。 | Am Bahnhof bin ich zufällig meinem früheren Lehrer begegnet. | I ran into my old teacher at the station.
+未だ | まだ | adv | noch (nicht) | still, not yet | هنوز | その理由は未だに分かりません。 | Der Grund ist immer noch unbekannt. | The reason is still unknown.
+いずれ | いずれ | adv | früher oder später | sooner or later | دیر یا زود | いずれ本当のことが分かります。 | Früher oder später kommt die Wahrheit heraus. | The truth will come out sooner or later.
+一度に | いちどに | adv | auf einmal | all at once | یک‌دفعه | 一度にたくさんは覚えられません。 | Man kann nicht so viel auf einmal behalten. | You cannot memorize a lot all at once.
+徐々に | じょじょに | adv | allmählich | gradually | به‌تدریج | 体の調子は徐々に良くなりました。 | Mein Befinden wurde allmählich besser. | My condition gradually improved.
+あと | あと | adv | noch, danach | more, later | دیگر, بعد | あと五分で映画が始まります。 | In fünf Minuten beginnt der Film. | The movie starts in five more minutes.
+同時 | どうじ | noun | gleichzeitig | simultaneous, same time | همزمان | 二人は同時に立ちました。 | Die beiden standen gleichzeitig auf. | The two stood up at the same time.

@@ -1,0 +1,38 @@
+group: hobbys
+title: Computerspiele | Video games | بازی‌های کامپیوتری
+description: Zocken, speichern, aufleveln: Wörter für Spielabende allein oder online. | Gaming, saving and levelling up: words for playing alone or online. | بازی کردن، ذخیره کردن و بالا بردن سطح: واژه‌هایی برای بازی تنها یا آنلاین.
+langs: de, en, fa, ja
+== words
+Computerspiel | n | A2 | video game | A2 | بازی کامپیوتری | bāzi-ye kāmpyuteri | A2 | ゲーム | ゲーム | N5
+zocken | verb | B2 | game | B2 | گیم زدن | geym zadan | B2 | ゲームをする | ゲームをする | N5
+Spielkonsole | f | B1 | console | B1 | کنسول بازی | konsol-e bāzi | B1 | ゲーム機 | ゲームき | N3
+Controller | m | B1 | controller | B1 | دسته‌ی بازی | daste-ye bāzi | B1 | コントローラー | コントローラー | N2
+Tastatur | f | A2 | keyboard | A2 | صفحه‌کلید | safhe-kelid | B1 | キーボード | キーボード | N3
+Maus | f | A2 | mouse | A2 | موس | mows | A2 | マウス | マウス | N3
+Kopfhörer | pl | A2 | headphones | A2 | هدفون | hedfon | A2 | ヘッドホン | ヘッドホン | N3
+Bildschirm | m | B1 | screen | B1 | صفحه‌نمایش | safhe-namāyeš | B1 | 画面 | がめん | N3
+Spielfigur | f | B2 | character | B1 | شخصیت بازی | šaxsiyat-e bāzi | B1 | キャラクター | キャラクター | N2
+Gegner | m | B1 | opponent | B1 | حریف | harif | B2 | 敵 | てき | N2
+Level | n | A2 | level | A2 | مرحله | marhale | A2 | ステージ | ステージ | N3
+starten | verb | A2 | start | A1 | شروع کردن | šoru' kardan | A2 | 始める | はじめる | N5
+speichern | verb | A2 | save | B1 | ذخیره کردن | zaxire kardan | B1 | セーブする | セーブする | N2
+laden | verb | B1 | load | B1 | بارگذاری کردن | bārgozāri kardan | B2 | ロードする | ロードする | N1
+installieren | verb | B1 | install | B1 | نصب کردن | nasb kardan | B1 | インストールする | インストールする | N2
+aktualisieren | verb | B2 | update | B1 | به‌روزرسانی کردن | be-ruz-resāni kardan | B2 | アップデートする | アップデートする | N2
+abstürzen | verb | B2 | crash | B2 | هنگ کردن | hang kardan | B1 | フリーズする | フリーズする | N1
+ruckeln | verb | C1 | lag | B2 | لگ داشتن | lag dāštan | B2 | カクつく | カクつく | N1
+springen | verb | A2 | jump | A2 | پریدن | paridan | A2 | ジャンプする | ジャンプする | N4
+zielen | verb | B2 | aim | B2 | نشانه گرفتن | nešāne gereftan | B2 | 狙う | ねらう | N2
+besiegen | verb | B2 | defeat | B2 | شکست دادن | šekast dādan | B1 | 倒す | たおす | N3
+freischalten | verb | B2 | unlock | B2 | باز کردن قفل | bāz kardan-e qofl | B1 | アンロックする | アンロックする | N1
+aufleveln | verb | C1 | level up | B2 | لول‌آپ کردن | levelāp kardan | B2 | レベルアップする | レベルアップする | N2
+Punktestand | m | B2 | score | B1 | امتیاز | emtiyāz | B1 | 得点 | とくてん | N2
+Bestenliste | f | C1 | leaderboard | C1 | جدول رده‌بندی | jadval-e rade-bandi | B2 | ランキング | ランキング | N2
+Mitspieler | m | B1 | fellow player | B1 | هم‌بازی | ham-bāzi | B2 | 仲間 | なかま | N3
+Endgegner | m | C1 | final boss | B2 | غول مرحله‌ی آخر | qul-e marhale-ye āxar | B2 | ラスボス | ラスボス | N1
+Quest | f | C1 | quest | B2 | مأموریت | ma'muriyat | B1 | クエスト | クエスト | N1
+Ausrüstung | f | B2 | equipment | B1 | تجهیزات | tajhizāt | B2 | 装備 | そうび | N1
+Fehler | m | A2 | bug | B1 | باگ | bāg | B2 | バグ | バグ | N1
+online | adj | A2 | online | A2 | آنلاین | ānlāyn | A2 | オンライン | オンライン | N3
+süchtig | adj | B2 | addicted | B2 | معتاد | mo'tād | B2 | 依存している | いぞんしている | N1
+Spaß machen | verb | A2 | be fun | A2 | کیف دادن | keyf dādan | B1 | 楽しい | たのしい | N5

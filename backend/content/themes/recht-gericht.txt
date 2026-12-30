@@ -1,0 +1,39 @@
+group: gesellschaft
+title: Recht und Gericht | Law and court | حقوق و دادگاه
+description: Verträge, Klagen, Prozesse und Urteile. | Contracts, lawsuits, trials and verdicts. | قرارداد، شکایت، محاکمه و حکم.
+langs: de, en, fa, ja
+== words
+Recht | n | B1 | right | B1 | حق | haqq | B1 | 権利 | けんり | N2
+Gesetz | n | B1 | law | B1 | قانون | qānun | B1 | 法律 | ほうりつ | N3
+Gericht | n | B2 | court | B2 | دادگاه | dādgāh | B2 | 裁判所 | さいばんしょ | N1
+Richter | m | B2 | judge | B2 | قاضی | qāzi | B2 | 裁判官 | さいばんかん | N1
+Anwältin | f | B1 | lawyer | B1 | وکیل | vakil | B1 | 弁護士 | べんごし | N2
+Staatsanwalt | m | C1 | prosecutor | C1 | دادستان | dādsetān | C1 | 検察官 | けんさつかん | N1
+Zeuge | m | B2 | witness | B2 | شاهد | šāhed | B2 | 証人 | しょうにん | N1
+Angeklagte | m | C1 | defendant | C1 | متهم | mottaham | B2 | 被告人 | ひこくにん | N1
+Klage | f | C1 | lawsuit | C1 | شکایت | šekāyat | B1 | 訴訟 | そしょう | N1
+verklagen | verb | C1 | sue | C1 | شکایت کردن | šekāyat kardan | B1 | 訴える | うったえる | N1
+anzeigen | verb | B2 | report to the police | B2 | گزارش دادن به پلیس | gozāreš dādan be polis | B2 | 警察に届ける | けいさつにとどける | N3
+Prozess | m | B2 | trial | B2 | محاکمه | mohākeme | C1 | 裁判 | さいばん | N1
+aussagen | verb | B2 | testify | C1 | شهادت دادن | šahādat dādan | B2 | 証言する | しょうげんする | N1
+schwören | verb | B2 | swear | B2 | قسم خوردن | qasam xordan | B1 | 誓う | ちかう | N1
+Beweis | m | B2 | evidence | B2 | مدرک | madrak | B1 | 証拠 | しょうこ | N2
+beweisen | verb | B1 | prove | B2 | ثابت کردن | sābet kardan | B1 | 証明する | しょうめいする | N2
+verteidigen | verb | B2 | defend | B2 | دفاع کردن | defā' kardan | B1 | 弁護する | べんごする | N1
+Urteil | n | B2 | verdict | B2 | حکم | hokm | B2 | 判決 | はんけつ | N1
+verurteilen | verb | B2 | sentence | C1 | محکوم کردن | mahkum kardan | B2 | 有罪にする | ゆうざいにする | N1
+freisprechen | verb | C1 | acquit | C1 | تبرئه کردن | tabre'e kardan | C1 | 無罪にする | むざいにする | N1
+Strafe | f | B1 | punishment | B2 | مجازات | mojāzāt | B2 | 刑罰 | けいばつ | N1
+Bußgeld | n | B2 | fine | B2 | جریمه | jarime | B1 | 罰金 | ばっきん | N1
+Gefängnis | n | B1 | prison | B1 | زندان | zendān | B1 | 刑務所 | けいむしょ | N1
+Vertrag | m | B1 | contract | B1 | قرارداد | qarārdād | B1 | 契約 | けいやく | N2
+unterschreiben | verb | A2 | sign | B1 | امضا کردن | emzā kardan | A2 | 署名する | しょめいする | N1
+kündigen | verb | B1 | terminate a contract | B2 | فسخ کردن | fasx kardan | C1 | 解約する | かいやくする | N1
+Einspruch einlegen | expr | C1 | lodge an objection | C1 | اعتراض کردن | e'terāz kardan | B1 | 異議を申し立てる | いぎをもうしたてる | N1
+Berufung | f | C1 | appeal | C1 | تجدیدنظر | tajdid-e nazar | C1 | 控訴 | こうそ | N1
+Testament | n | B2 | will | B2 | وصیت‌نامه | vasiyatnāme | B2 | 遺言書 | ゆいごんしょ | N1
+erben | verb | B2 | inherit | B2 | ارث بردن | ers bordan | B2 | 相続する | そうぞくする | N1
+Haftung | f | C1 | liability | C1 | مسئولیت قانونی | mas'uliyat-e qānuni | C1 | 法的責任 | ほうてきせきにん | N1
+schuldig | adj | B2 | guilty | B2 | گناهکار | gonāhkār | B2 | 有罪の | ゆうざいの | N1
+unschuldig | adj | B2 | innocent | B2 | بی‌گناه | bigonāh | B1 | 無実の | むじつの | N1
+verbieten | verb | B1 | forbid | B1 | ممنوع کردن | mamnu' kardan | B1 | 禁止する | きんしする | N2

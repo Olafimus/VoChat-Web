@@ -4,7 +4,7 @@ const path = require("node:path");
 // Chat-Test: zwei Konten, 5000 Nachrichten (virtualisiert), Echtzeit, Antworten, Reaktionen, Korrektur,
 // Bild, Sprachnachricht, Links und Skript-Injektion. Misst DOM-Größe, Ladezeit und Bildrate.
 // Voraussetzung: Backend (MEDIA_DRIVER=local, :41787) und Web laufen. BASE_URL z. B. http://localhost:41740 (Preview).
-const BASE = process.env.BASE_URL || "http://localhost:417400";
+const BASE = process.env.BASE_URL || "http://localhost:41730";
 const API = process.env.API_URL || "http://localhost:41787";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
 const COUNT = Number(process.env.COUNT || 5000);
@@ -53,11 +53,11 @@ const overflow = (page) =>
   const report = [];
   const origPush = report.push.bind(report);
   report.push = (...x) => (console.log(...x), origPush(...x));
-  const browser = (global.__browser = await chromium.launch({ args: ["--use-fake-ui-for-media-stream", "--use-fake-device-for-media-stream"] }));
+  const browser = (global.__browser = await chromium.launch({ channel: "chrome", args: ["--use-fake-ui-for-media-stream", "--use-fake-device-for-media-stream"] }));
 
   // ---- Anna (Desktop) und Ben (Handy) gleichzeitig -------------------------------
-  const ctxA = await browser.newContext({ viewport: { width: 1280, height: 800 }, permissions: ["microphone"] });
-  const ctxB = await browser.newContext({ viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true, permissions: ["microphone"] });
+  const ctxA = await browser.newContext({ locale: "de-DE", viewport: { width: 1280, height: 800 }, permissions: ["microphone"] });
+  const ctxB = await browser.newContext({ locale: "de-DE", viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true, permissions: ["microphone"] });
   const a = await ctxA.newPage();
   const b = await ctxB.newPage();
   const errors = [];
@@ -218,7 +218,7 @@ const overflow = (page) =>
   await b.screenshot({ path: `${SHOTS}/chat-mobile.png` });
   report.push("mobil " + ((await overflow(b)) || "ohne Überlauf"));
   await a.screenshot({ path: `${SHOTS}/chat-desktop.png` });
-  const ctxT = await browser.newContext({ viewport: { width: 768, height: 1024 }, colorScheme: "dark" });
+  const ctxT = await browser.newContext({ locale: "de-DE", viewport: { width: 768, height: 1024 }, colorScheme: "dark" });
   const tb = await ctxT.newPage();
   await login(tb, ben.email);
   await tb.goto(`${BASE}/chat/${conv}`);

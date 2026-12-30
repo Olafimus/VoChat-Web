@@ -1,0 +1,50 @@
+title: Gesellschaft und Zusammenleben | Society and living together | جامعه و زندگی مشترک
+description: Du kannst über das Zusammenleben, soziale Fragen und ehrenamtliche Hilfe sprechen. | You can talk about living together, social issues and volunteering. | شما می‌توانید دربارهٔ زندگی مشترک، مسائل اجتماعی و کمک داوطلبانه صحبت کنید.
+== sentences
+In unserer Gesellschaft ist Vielfalt ganz normal. | In our society diversity is completely normal. | در جامعهٔ ما تنوع کاملاً عادی است.
+Viele Bürger spenden für Menschen in Armut. | Many citizens donate to people living in poverty. | خیلی از شهروندان به افراد فقیر کمک مالی می‌کنند.
+Sie engagiert sich freiwillig im Altersheim. | She volunteers at the retirement home. | او داوطلبانه در خانهٔ سالمندان فعالیت می‌کند.
+Niemand sollte wegen seiner Herkunft diskriminiert werden. | No one should be discriminated against because of their origin. | هیچ‌کس نباید به خاطر اصل و نسبش مورد تبعیض قرار بگیرد.
+Während der Elternzeit bekommen wir weiterhin Kindergeld. | During parental leave we still receive child benefit. | در دوران مرخصی والدین همچنان کمک‌هزینهٔ فرزند می‌گیریم.
+Diese alte Tradition verbindet die ganze Gemeinschaft. | This old tradition connects the whole community. | این سنت قدیمی تمام اهالی را به هم پیوند می‌دهد.
+== words
+Gesellschaft | f | society | جامعه | Unsere Gesellschaft verändert sich schnell. | Our society is changing quickly. | جامعهٔ ما به‌سرعت تغییر می‌کند.
+Spende | f | donation | کمک مالی, اعانه | Die Schule freut sich über jede Spende. | The school is happy about every donation. | مدرسه از هر کمک مالی خوشحال می‌شود.
+Einwohner | m | inhabitant | ساکن, جمعیت | Die Stadt hat rund fünfzigtausend Einwohner. | The town has about fifty thousand inhabitants. | این شهر حدود پنجاه هزار نفر جمعیت دارد.
+gerecht | adj | just, fair | عادلانه, منصف | Ein gerechter Lohn ist wichtig. | A fair wage is important. | دستمزد عادلانه مهم است.
+Tradition | f | tradition | سنت | Das Fest hat bei uns eine lange Tradition. | The festival has a long tradition here. | این جشن نزد ما سنتی دیرینه دارد.
+Minderheit | f | minority | اقلیت | Auch eine Minderheit hat ihre Rechte. | A minority has its rights too. | اقلیت هم حقوق خودش را دارد.
+unterstützen | verb | to support | حمایت کردن | Meine Eltern unterstützen mich beim Studium. | My parents support me in my studies. | پدر و مادرم در تحصیل از من حمایت می‌کنند.
+Rente | f | pension | مستمری بازنشستگی | Mein Opa bekommt nur eine kleine Rente. | My grandpa only gets a small pension. | پدربزرگم فقط مستمری کمی می‌گیرد.
+Vorurteil | n | prejudice | پیش‌داوری | Viele Vorurteile entstehen durch Unwissen. | Many prejudices arise from ignorance. | خیلی از پیش‌داوری‌ها از ناآگاهی پیدا می‌شوند.
+Bevölkerung | f | population | جمعیت, مردم | Die Bevölkerung in Deutschland wird älter. | The population in Germany is getting older. | جمعیت آلمان رو به پیری است.
+sich engagieren | verb | to get involved, to be active | فعالیت داوطلبانه کردن | Er will sich für den Tierschutz engagieren. | He wants to get involved in animal protection. | او می‌خواهد برای حمایت از حیوانات فعالیت کند.
+Armut | f | poverty | فقر | Viele Kinder leben in Armut. | Many children live in poverty. | بچه‌های زیادی در فقر زندگی می‌کنند.
+gleichberechtigt | adj | having equal rights | دارای حقوق برابر | In der Familie sind beide Partner gleichberechtigt. | In the family both partners have equal rights. | در خانواده هر دو طرف حقوق برابر دارند.
+Jugendamt | n | youth welfare office | ادارهٔ امور جوانان | Das Jugendamt berät Eltern und Kinder. | The youth welfare office advises parents and children. | ادارهٔ امور جوانان به والدین و بچه‌ها مشاوره می‌دهد.
+Integration | f | integration | ادغام در جامعه | Sprache ist wichtig für die Integration. | Language is important for integration. | زبان برای ادغام در جامعه مهم است.
+Brauch | m | custom | رسم | Zu Ostern Eier zu suchen ist ein Brauch. | Looking for eggs at Easter is a custom. | پیدا کردن تخم‌مرغ در عید پاک یک رسم است.
+Bürger | m | citizen | شهروند | Jeder Bürger darf seine Meinung sagen. | Every citizen may express their opinion. | هر شهروندی حق دارد نظرش را بگوید.
+Diskriminierung | f | discrimination | تبعیض | Die Diskriminierung von Frauen ist verboten. | Discrimination against women is forbidden. | تبعیض علیه زنان ممنوع است.
+Wohlstand | m | prosperity | رفاه | Nicht alle Menschen leben im Wohlstand. | Not all people live in prosperity. | همهٔ مردم در رفاه زندگی نمی‌کنند.
+Kinderbetreuung | f | childcare | نگهداری از کودکان | In unserer Stadt fehlt die Kinderbetreuung. | Childcare is lacking in our town. | در شهر ما امکان نگهداری از کودکان کم است.
+Mehrheit | f | majority | اکثریت | Die Mehrheit ist mit dem Plan einverstanden. | The majority agrees with the plan. | اکثریت با این طرح موافق است.
+freiwillig | adj | voluntary | داوطلبانه | Die Teilnahme am Kurs ist freiwillig. | Participation in the course is voluntary. | شرکت در دوره اختیاری است.
+Obdachlose | pl | homeless people | بی‌خانمان‌ها | Im Winter brauchen Obdachlose besonders viel Hilfe. | In winter homeless people need especially much help. | در زمستان بی‌خانمان‌ها به کمک خیلی بیشتری نیاز دارند.
+sich integrieren | verb | to integrate oneself | در جامعه جا افتادن | Sie hat sich schnell im Dorf integriert. | She integrated quickly into the village. | او زود در روستا جا افتاد.
+Gerechtigkeit | f | justice | عدالت | Die Menschen wünschen sich mehr Gerechtigkeit. | People want more justice. | مردم خواهان عدالت بیشتری هستند.
+Senior | m | senior citizen | سالمند | Senioren zahlen im Museum weniger. | Senior citizens pay less at the museum. | سالمندان در موزه کمتر پول می‌دهند.
+spenden | verb | to donate | اهدا کردن, کمک مالی کردن | Wir spenden alte Kleidung an Bedürftige. | We donate old clothes to people in need. | لباس‌های کهنه را به نیازمندان اهدا می‌کنیم.
+Gemeinschaft | f | community | جمع, اجتماع | Im Verein fühlt man sich als Gemeinschaft. | In the club you feel like a community. | در باشگاه آدم خود را عضو یک جمع حس می‌کند.
+ungerecht | adj | unfair, unjust | ناعادلانه | Ich finde diese Regel ungerecht. | I think this rule is unfair. | به نظرم این قانون ناعادلانه است.
+Kindergeld | n | child benefit | کمک‌هزینهٔ فرزند | Das Kindergeld wird jeden Monat überwiesen. | The child benefit is transferred every month. | کمک‌هزینهٔ فرزند هر ماه واریز می‌شود.
+Verantwortung übernehmen | expr | to take responsibility | مسئولیت پذیرفتن | Junge Leute wollen früh Verantwortung übernehmen. | Young people want to take responsibility early. | جوان‌ها می‌خواهند زود مسئولیت بپذیرند.
+Vielfalt | f | diversity, variety | تنوع | Die kulturelle Vielfalt macht die Stadt bunt. | Cultural diversity makes the city colourful. | تنوع فرهنگی شهر را رنگارنگ می‌کند.
+Sozialhilfe | f | social welfare | کمک اجتماعی | Ohne Arbeit bekam er vorübergehend Sozialhilfe. | Without work he temporarily received social welfare. | چون کار نداشت مدتی کمک اجتماعی دریافت کرد.
+Gleichberechtigung | f | equal rights | برابری حقوق | Die Frauen haben lange für Gleichberechtigung gekämpft. | Women fought for equal rights for a long time. | زنان مدت‌ها برای برابری حقوق مبارزه کردند.
+Unterstützung | f | support | حمایت | Danke für deine Unterstützung beim Umzug. | Thanks for your support with the move. | ممنون که در اسباب‌کشی کمکم کردی.
+diskriminieren | verb | to discriminate against | تبعیض قائل شدن | Man darf niemanden wegen seines Alters diskriminieren. | You must not discriminate against anyone because of their age. | نباید به خاطر سن علیه کسی تبعیض قائل شد.
+Elternzeit | f | parental leave | مرخصی والدین | Mein Kollege nimmt drei Monate Elternzeit. | My colleague is taking three months of parental leave. | همکارم سه ماه مرخصی والدین می‌گیرد.
+Rassismus | m | racism | نژادپرستی | Die Schule macht ein Projekt gegen Rassismus. | The school is doing a project against racism. | مدرسه پروژه‌ای علیه نژادپرستی اجرا می‌کند.
+Engagement | n | commitment, involvement | مشارکت, تلاش داوطلبانه | Vielen Dank für Ihr großes Engagement. | Thank you very much for your great commitment. | از تلاش و مشارکت فراوان شما بسیار سپاسگزاریم.
+Altersheim | n | retirement home | خانهٔ سالمندان | Meine Uroma wohnt im Altersheim. | My great-grandma lives in a retirement home. | مادر مادربزرگم در خانهٔ سالمندان زندگی می‌کند.

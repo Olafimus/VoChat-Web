@@ -1,0 +1,52 @@
+title: Haus und Wohnen | House and living | خانه و مسکن
+description: Du kannst Wohnformen, Teile des Hauses und den Umzug beschreiben. | You can describe types of housing, parts of a house and moving. | شما می‌توانید نوع مسکن، بخش‌های خانه و اسباب‌کشی را توصیف کنید.
+== sentences
+今の住まいは古い団地ですが、来月引越しします。 | Jetzt wohne ich in einer alten Wohnsiedlung, ziehe aber nächsten Monat um. | I live in an old housing complex now, but I am moving next month.
+座敷には床の間と障子があります。 | Im Tatami-Zimmer gibt es eine Ziernische und Papierschiebetüren. | The tatami room has an alcove and paper screens.
+寝台にシーツを敷いて、枕を置きます。 | Ich beziehe das Bett mit einem Laken und lege das Kissen darauf. | I put a sheet on the bed and set down the pillow.
+断水で、蛇口から水が出ません。 | Wegen der Wassersperre kommt kein Wasser aus dem Hahn. | The water is cut off, so nothing comes out of the tap.
+裏口から出て、梯子を物置に運びます。 | Ich gehe zur Hintertür hinaus und trage die Leiter in den Schuppen. | I go out the back door and carry the ladder to the shed.
+家主は高層マンションに住んでいます。 | Der Vermieter wohnt in einem Wohnhochhaus. | The landlord lives in a high-rise apartment.
+== words
+家屋 | かおく | noun | Haus, Gebäude | house, building | خانه، ساختمان مسکونی | 台風で多くの家屋がこわれました。 | Durch den Taifun wurden viele Häuser zerstört. | The typhoon damaged many houses.
+座布団 | ざぶとん | noun | Sitzkissen | floor cushion | تشکچه | お客さんに座布団を出します。 | Ich biete dem Gast ein Sitzkissen an. | I offer the guest a floor cushion.
+番地 | ばんち | noun | Hausnummer | lot number, house number | پلاک | 手紙に番地を書き忘れました。 | Ich habe auf dem Brief die Hausnummer vergessen. | I forgot to write the house number on the letter.
+襖 | ふすま | noun | Schiebetür (undurchsichtig) | sliding door | در کشویی ژاپنی | 襖を開けて隣の部屋へ行きます。 | Ich öffne die Schiebetür und gehe ins Nebenzimmer. | I open the sliding door and go to the next room.
+便所 | べんじょ | noun | Abort, Klo | toilet, lavatory | مستراح | 古い家の便所は外にありました。 | In alten Häusern war das Klo draußen. | In old houses the toilet was outside.
+住居 | じゅうきょ | noun | Wohnung, Wohnsitz | dwelling, residence | محل سکونت | 会社の近くに住居をさがします。 | Ich suche eine Wohnung in der Nähe der Firma. | I am looking for a place to live near the company.
+たんす | たんす | noun | Kommode, Kleiderschrank | chest of drawers | کمد کشودار | シャツをたんすにしまいます。 | Ich räume die Hemden in die Kommode. | I put the shirts away in the chest of drawers.
+正門 | せいもん | noun | Haupttor | main gate | در اصلی | 学校の正門で会いましょう。 | Treffen wir uns am Haupttor der Schule. | Let's meet at the school's main gate.
+蛇口 | じゃぐち | noun | Wasserhahn | tap, faucet | شیر آب | 蛇口をしっかり閉めてください。 | Drehen Sie den Hahn bitte fest zu. | Please turn the tap off tightly.
+別荘 | べっそう | noun | Ferienhaus | holiday home, villa | ویلا | 夏は山の別荘で過ごします。 | Den Sommer verbringen wir im Ferienhaus in den Bergen. | We spend the summer at our mountain villa.
+枕 | まくら | noun | Kopfkissen | pillow | بالش | この枕は高すぎます。 | Dieses Kissen ist zu hoch. | This pillow is too high.
+引越し | ひっこし | noun | Umzug | moving house | اسباب‌کشی | 引越しの荷物をまとめます。 | Ich packe die Sachen für den Umzug. | I pack my things for the move.
+煙突 | えんとつ | noun | Schornstein | chimney | دودکش | 煙突から白い煙が出ています。 | Aus dem Schornstein kommt weißer Rauch. | White smoke is coming from the chimney.
+貸間 | かしま | noun | Zimmer zur Miete | room to let | اتاق اجاره‌ای | 駅の近くに貸間があります。 | In Bahnhofsnähe gibt es ein Zimmer zu mieten. | There is a room to let near the station.
+シーツ | シーツ | noun | Bettlaken | bed sheet | ملحفه | 週に一度、シーツを洗います。 | Einmal pro Woche wasche ich das Laken. | I wash the sheets once a week.
+垣根 | かきね | noun | Zaun, Hecke | fence, hedge | پرچین | 庭の垣根に花がさきました。 | An der Gartenhecke sind Blüten aufgegangen. | Flowers have bloomed on the garden hedge.
+井戸 | いど | noun | Brunnen | well | چاه آب | この村では井戸の水を使います。 | In diesem Dorf benutzt man Brunnenwasser. | This village uses well water.
+腰掛ける | こしかける | verb | sich setzen | to sit down | نشستن (روی نیمکت) | ベンチに腰掛けて休みます。 | Ich setze mich auf die Bank und ruhe aus. | I sit down on the bench and rest.
+マンション | マンション | noun | Wohnung in größerem Wohnhaus | apartment (condominium) | آپارتمان | 兄は新しいマンションを買いました。 | Mein Bruder hat eine neue Eigentumswohnung gekauft. | My brother bought a new apartment.
+雨戸 | あまど | noun | Regenladen | storm shutter | کرکره‌ی ضد باران | 台風の前に雨戸を閉めます。 | Vor dem Taifun schließe ich die Regenläden. | I close the shutters before a typhoon.
+下水 | げすい | noun | Abwasser, Kanalisation | sewage, drain | فاضلاب | 下水の工事が始まりました。 | Die Kanalarbeiten haben begonnen. | The sewage work has begun.
+戸棚 | とだな | noun | Wandschrank | cupboard | قفسه‌ی دردار | 皿は戸棚にあります。 | Die Teller sind im Schrank. | The plates are in the cupboard.
+貸家 | かしや | noun | Miethaus | house for rent | خانه‌ی اجاره‌ای | 庭のある貸家をさがしています。 | Ich suche ein Miethaus mit Garten. | I am looking for a rental house with a garden.
+腰掛け | こしかけ | noun | Sitz, Hocker | seat, stool | نیمکت، چهارپایه | 玄関に小さい腰掛けを置きます。 | Ich stelle einen kleinen Hocker in den Eingang. | I put a small stool in the entrance.
+敷地 | しきち | noun | Grundstück | site, grounds | زمین ملک | この大学の敷地はとても広いです。 | Das Gelände dieser Universität ist sehr weitläufig. | This university's grounds are very large.
+じゅうたん | じゅうたん | noun | Teppich | carpet | فرش | 居間に赤いじゅうたんを敷きます。 | Ich lege im Wohnzimmer einen roten Teppich aus. | I lay a red carpet in the living room.
+会館 | かいかん | noun | Halle, Gemeindehaus | hall, assembly building | تالار | 市の会館でコンサートがあります。 | Im städtischen Saal gibt es ein Konzert. | There is a concert in the city hall building.
+移転 | いてん | noun | Verlegung, Umzug (Betrieb) | relocation | انتقال (محل) | 会社は来年、移転します。 | Die Firma zieht nächstes Jahr um. | The company will relocate next year.
+瓦 | かわら | noun | Dachziegel | roof tile | سفال بام | 地震で屋根の瓦が落ちました。 | Beim Erdbeben fielen Ziegel vom Dach. | Tiles fell from the roof in the earthquake.
+手洗い | てあらい | noun | Toilette, Händewaschen | toilet, hand washing | دستشویی | 手洗いはどこですか。 | Wo ist die Toilette? | Where is the restroom?
+出入口 | でいりぐち | noun | Ein- und Ausgang | entrance and exit | در ورودی و خروجی | 出入口に物を置かないでください。 | Stellen Sie bitte nichts in den Eingang. | Please do not leave things in the doorway.
+床の間 | とこのま | noun | Ziernische | alcove | تاقچه‌ی تزیینی | 床の間に花をかざります。 | Ich schmücke die Ziernische mit Blumen. | I decorate the alcove with flowers.
+寝台 | しんだい | noun | Bett, Liegeplatz | bed, berth | تخت خواب | 夜行列車の寝台で眠りました。 | Ich habe im Liegewagen des Nachtzugs geschlafen. | I slept in a berth on the night train.
+裏口 | うらぐち | noun | Hintereingang | back door | در پشتی | 猫は裏口から入ります。 | Die Katze kommt durch die Hintertür herein. | The cat comes in through the back door.
+団地 | だんち | noun | Wohnsiedlung | housing complex | شهرک مسکونی | 団地の中に公園があります。 | In der Siedlung gibt es einen Park. | There is a park within the housing complex.
+座敷 | ざしき | noun | Tatami-Gästezimmer | tatami room | اتاق تاتامی مهمان | 祖父は座敷でお茶を飲んでいます。 | Mein Großvater trinkt Tee im Tatami-Zimmer. | My grandfather is drinking tea in the tatami room.
+住まい | すまい | noun | Wohnung, Wohnort | home, residence | منزل | お住まいはどちらですか。 | Wo wohnen Sie? | Where do you live?
+家主 | やぬし | noun | Vermieter | landlord | صاحبخانه | 家主に家賃を払います。 | Ich zahle dem Vermieter die Miete. | I pay the rent to the landlord.
+断水 | だんすい | noun | Wassersperre | water outage | قطع آب | 明日は午後から断水します。 | Morgen wird ab Nachmittag das Wasser abgestellt. | The water will be cut off from tomorrow afternoon.
+梯子 | はしご | noun | Leiter | ladder | نردبان | 梯子に登って屋根を直します。 | Ich steige auf die Leiter und repariere das Dach. | I climb the ladder and fix the roof.
+障子 | しょうじ | noun | Papierschiebetür | paper sliding screen | در کشویی کاغذی | 子どもが障子に穴を開けました。 | Das Kind hat ein Loch in die Papiertür gemacht. | The child made a hole in the paper screen.
+高層 | こうそう | noun | Hochhaus-, große Höhe | high-rise | بلندمرتبه | 駅前に高層ビルが建ちました。 | Vor dem Bahnhof ist ein Hochhaus entstanden. | A high-rise building went up by the station.

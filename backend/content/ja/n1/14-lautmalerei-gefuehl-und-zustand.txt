@@ -1,0 +1,51 @@
+title: Lautmalerei: Befinden | Mimetic words: feelings and states | واژه‌های آوایی: حال و احساس
+description: Du kannst mit lautmalerischen Wörtern sagen, wie es dir körperlich und seelisch geht. | You can say with mimetic words how you feel physically and emotionally. | شما می‌توانید با واژه‌های آوایی بگویید از نظر جسمی و روحی چه حالی دارید.
+== sentences
+朝から何も食べていないので、おなかがぺこぺこです。 | Ich habe seit dem Morgen nichts gegessen und habe einen Bärenhunger. | I haven't eaten since morning, so I'm starving.
+残業続きでへとへとになり、電車でうとうとしました。 | Nach lauter Überstunden war ich völlig erledigt und döste im Zug ein. | Worn out from constant overtime, I dozed off on the train.
+明日の旅行を考えると、わくわくしてそわそわします。 | Wenn ich an die Reise morgen denke, bin ich voller Vorfreude und zappelig. | Thinking of tomorrow's trip, I'm excited and restless.
+のどがひりひりして、頭もずきずきします。 | Mein Hals brennt, und auch mein Kopf pocht. | My throat stings, and my head is throbbing too.
+いつまでもくよくよせず、ゆったり休んでください。 | Grübeln Sie nicht ewig, sondern ruhen Sie sich gemütlich aus. | Don't keep fretting; take a relaxed rest.
+無事だと聞いて、ほっとして思わずにこにこしました。 | Als ich hörte, dass alles gut ist, war ich erleichtert und musste lächeln. | Hearing that all was well, I was relieved and couldn't help smiling.
+== words
+うんざり | うんざり | adv | die Nase voll, überdrüssig | fed up | به‌ستوه‌آمده | 毎日同じ話を聞かされて、うんざりです。 | Jeden Tag dieselbe Geschichte zu hören, hängt mir zum Hals heraus. | I'm fed up with hearing the same story every day.
+ぺこぺこ | ぺこぺこ | adv | sehr hungrig, unterwürfig buckelnd | starving, bowing servilely | گرسنهٔ گرسنه | 子供たちはおなかがぺこぺこです。 | Die Kinder haben einen Riesenhunger. | The children are starving.
+わくわく | わくわく | adv | voller Vorfreude | excited, thrilled | ذوق‌زده | 新しい旅を前に、胸がわくわくします。 | Vor der neuen Reise schlägt mein Herz voller Vorfreude. | My heart is full of excitement before the new journey.
+ぐったり | ぐったり | adv | schlapp, völlig entkräftet (Hitze oder Krankheit) | limp, exhausted (heat or illness) | بی‌حال | 犬は暑さでぐったりしています。 | Der Hund liegt von der Hitze schlapp da. | The dog is limp from the heat.
+じろじろ | じろじろ | adv | aufdringlich starrend | staring rudely | خیره و بی‌ادبانه | 知らない人をじろじろ見てはいけません。 | Man soll Fremde nicht anstarren. | You shouldn't stare at strangers.
+めそめそ | めそめそ | adv | weinerlich, leise vor sich hin weinend | whimpering, weepy | زارزار و آهسته | いつまでもめそめそしないでください。 | Hören Sie auf, ewig herumzuheulen. | Don't keep on snivelling.
+もやもや | もやもや | adv | mit ungutem, unklarem Gefühl | hazy, unsettled feeling | با دلی ناآرام و مبهم | 理由が分からず、気持ちがもやもやします。 | Ich kenne den Grund nicht und habe ein ungutes Gefühl. | Not knowing the reason, I feel unsettled.
+くたくた | くたくた | adv | hundemüde, ausgelaugt | dead tired | له و لورده | 一日中歩いて、もうくたくたです。 | Ich bin den ganzen Tag gelaufen und jetzt hundemüde. | I walked all day and I'm dead tired.
+へとへと | へとへと | adv | völlig erschöpft (nach Anstrengung) | exhausted, worn out | از پا افتاده | 引っ越しの手伝いでへとへとになりました。 | Nach der Hilfe beim Umzug war ich völlig erschöpft. | I was worn out after helping with the move.
+ひそひそ | ひそひそ | adv | flüsternd, tuschelnd | in whispers | پچ‌پچ‌کنان | 二人は部屋の隅でひそひそ話しています。 | Die beiden tuscheln in einer Zimmerecke. | The two are whispering in a corner of the room.
+はらはら | はらはら | adv | bange (beim Zusehen) | nervously (while watching) | دلواپس | 子供の演技をはらはらしながら見ました。 | Ich habe den Auftritt meines Kindes mit Bangen verfolgt. | I watched my child's performance with my heart in my mouth.
+くらくら | くらくら | adv | schwindlig | dizzy | دچار سرگیجه | 急に立つと、頭がくらくらします。 | Wenn ich plötzlich aufstehe, wird mir schwindlig. | When I stand up suddenly, I feel dizzy.
+おどおど | おどおど | adv | verschüchtert, ängstlich | timidly, nervously | ترسان و دستپاچه | 新人はおどおどした様子で挨拶しました。 | Der Neue grüßte verschüchtert. | The newcomer greeted us timidly.
+にやにや | にやにや | adv | grinsend (anzüglich oder selbstgefällig) | grinning, smirking | با نیشخند | 彼は写真を見てにやにやしています。 | Er grinst, während er das Foto ansieht. | He is smirking as he looks at the photo.
+ずきずき | ずきずき | adv | pochend (Schmerz) | throbbing (pain) | تیرکشان | 虫歯がずきずき痛みます。 | Der faule Zahn pocht vor Schmerz. | My bad tooth is throbbing.
+しょんぼり | しょんぼり | adv | bedrückt, mit hängendem Kopf | dejectedly, downcast | پکر | 叱られた子がしょんぼり座っています。 | Das ausgeschimpfte Kind sitzt geknickt da. | The scolded child is sitting there downcast.
+ぶらぶら | ぶらぶら | adv | schlendernd, untätig | strolling, idling | پرسه‌زنان | 休日は駅の周りをぶらぶらします。 | An freien Tagen schlendere ich um den Bahnhof. | On days off I stroll around the station.
+ぞくぞく | ぞくぞく | adv | fröstelnd, schaudernd (Fieber oder Spannung) | shivering, with chills | دچار لرز | 熱があるのか、背中がぞくぞくします。 | Vielleicht habe ich Fieber, mir läuft es kalt über den Rücken. | Maybe I have a fever; I have chills down my back.
+ちやほや | ちやほや | adv | umschmeichelnd, verhätschelnd | fussing over, pampering | با ناز و نوازش | 末の子は皆にちやほやされています。 | Das jüngste Kind wird von allen verhätschelt. | The youngest child is fussed over by everyone.
+むずむず | むずむず | adv | kribbelnd, juckend (Nase oder Ungeduld) | itchy, tingling | خارش‌دار | 花粉のせいで鼻がむずむずします。 | Wegen der Pollen kribbelt meine Nase. | My nose is itchy because of the pollen.
+がやがや | がやがや | adv | lärmend durcheinander (viele Stimmen) | noisily (many voices) | با همهمهٔ بلند | 教室は生徒の声でがやがやしています。 | Im Klassenzimmer herrscht Stimmengewirr. | The classroom is noisy with pupils' voices.
+げっそり | げっそり | adv | abgemagert, ausgezehrt | haggard, gaunt | تکیده | 病気の後、彼はげっそりやせました。 | Nach der Krankheit war er völlig abgemagert. | After his illness he was gaunt and thin.
+そわそわ | そわそわ | adv | zappelig, unruhig | restless, fidgety | بی‌قرار | 発表の前で、皆そわそわしています。 | Vor der Bekanntgabe sind alle unruhig. | Everyone is restless before the announcement.
+きょろきょろ | きょろきょろ | adv | sich suchend umschauend | looking around restlessly | این‌سو و آن‌سو نگاه‌کنان | 観光客がきょろきょろ周りを見ています。 | Die Touristen schauen sich suchend um. | The tourists are looking all around.
+ゆったり | ゆったり | adv | gemütlich, entspannt oder weit (Kleidung) | relaxed, roomy (clothes) | آسوده و جادار | 温泉でゆったり過ごしました。 | Ich habe mich im Thermalbad entspannt. | I relaxed at the hot spring.
+ひりひり | ひりひり | adv | brennend (Haut oder Schärfe) | stinging, smarting | سوزناک | 日焼けした肩がひりひりします。 | Die sonnenverbrannten Schultern brennen. | My sunburnt shoulders sting.
+くよくよ | くよくよ | adv | grübelnd, sich grämend | brooding, fretting | غصه‌خوران | 小さな失敗でくよくよしないでください。 | Grämen Sie sich nicht wegen kleiner Fehler. | Don't fret over small mistakes.
+うとうと | うとうと | adv | dösend, einnickend | dozing | چرت‌زنان | こたつでうとうとしてしまいました。 | Ich bin am Heiztisch eingenickt. | I dozed off at the kotatsu.
+さばさば | さばさば | adv | unbekümmert, geradlinig (Art) | frank and easygoing | بی‌تکلف و رک | 彼女はさばさばした性格です。 | Sie hat eine unkomplizierte, direkte Art. | She has a frank, easygoing personality.
+びくびく | びくびく | adv | ängstlich zitternd (vor Entdeckung) | nervously, in fear | ترس‌ولرزان | しかられないかと、びくびくしていました。 | Ich hatte Angst, geschimpft zu werden. | I was nervous that I might be scolded.
+ふらふら | ふらふら | adv | taumelnd, wackelig | unsteady, staggering | تلوتلوخوران | 熱で足がふらふらします。 | Vom Fieber sind meine Beine wackelig. | My legs are unsteady from the fever.
+しげしげ | しげしげ | adv | eingehend betrachtend | intently, closely (looking) | با دقت و خیره | 彼は古い地図をしげしげと眺めました。 | Er betrachtete die alte Karte eingehend. | He studied the old map intently.
+ざわざわ | ざわざわ | adv | raunend, rauschend (Menge oder Blätter) | murmuring, rustling | پرهمهمه | 風で木の葉がざわざわ鳴っています。 | Die Blätter rauschen im Wind. | The leaves are rustling in the wind.
+うずうず | うずうず | adv | darauf brennend, etwas zu tun | itching to do something | بی‌تاب | 弟は外で遊びたくてうずうずしています。 | Mein Bruder brennt darauf, draußen zu spielen. | My brother is itching to play outside.
+ほっと | ほっと | adv | erleichtert | relieved | آسوده‌خاطر | 試験が終わって、ほっとしました。 | Nach der Prüfung war ich erleichtert. | I was relieved when the exam was over.
+むしゃくしゃ | むしゃくしゃ | adv | gereizt, voller Frust | irritated, frustrated | کلافه و عصبی | むしゃくしゃした時は、走りに行きます。 | Wenn ich gefrustet bin, gehe ich laufen. | When I'm frustrated, I go for a run.
+ぽかんと | ぽかんと | adv | verdutzt, mit offenem Mund | blankly, open-mouthed | هاج‌وواج | 突然の話に、皆ぽかんとしていました。 | Bei der plötzlichen Mitteilung waren alle völlig verdutzt. | Everyone stared blankly at the sudden news.
+おずおず | おずおず | adv | zaghaft, schüchtern | hesitantly, timidly | با تردید و خجالت | 少年はおずおずと手を挙げました。 | Der Junge hob zaghaft die Hand. | The boy timidly raised his hand.
+かんかん | かんかん | adv | stinkwütend, sengend (Sonne) | furious, blazing (sun) | آتشی | 約束を忘れたので、母はかんかんです。 | Weil ich die Abmachung vergessen habe, ist meine Mutter stinkwütend. | Mother is furious because I forgot our arrangement.
+にこにこ | にこにこ | adv | freundlich lächelnd | smiling cheerfully | خندان | 店の人はいつもにこにこしています。 | Die Leute im Laden lächeln immer freundlich. | The people in the shop are always smiling.
+けろりと | けろりと | adv | als wäre nichts gewesen | as if nothing had happened | انگارنه‌انگار | 泣いていた子が、けろりと笑っています。 | Das eben noch weinende Kind lacht, als wäre nichts gewesen. | The child who was crying is laughing as if nothing had happened.

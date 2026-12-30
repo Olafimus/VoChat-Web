@@ -1,0 +1,49 @@
+title: Küche und Kochen | Kitchen and cooking | آشپزخانه و آشپزی
+description: Du kannst Kochschritte, Küchengeräte und Gewürze benennen. | You can name cooking steps, kitchen tools and seasonings. | شما می‌توانید مراحل پخت، وسایل آشپزخانه و چاشنی‌ها را نام ببرید.
+== sentences
+野菜を刻んで、フライパンに入れます。 | Ich schneide das Gemüse klein und gebe es in die Pfanne. | I chop the vegetables and put them in the frying pan.
+卵をゆでて、冷まします。 | Ich koche die Eier und lasse sie abkühlen. | I boil the eggs and let them cool.
+醤油と酢を混ぜて、汁を作ります。 | Ich mische Sojasoße und Essig und mache eine Brühe. | I mix soy sauce and vinegar to make the broth.
+ご飯を炊いて、魚を煮ます。 | Ich koche Reis und gare den Fisch in Soße. | I cook rice and simmer the fish.
+エプロンをして、今日の献立を考えます。 | Ich binde die Schürze um und überlege den heutigen Speiseplan. | I put on an apron and think about today's menu.
+冷凍した肉は、ゆっくり加熱します。 | Gefrorenes Fleisch erhitze ich langsam. | I heat the frozen meat slowly.
+== words
+あぶる | あぶる | verb | über offener Flamme rösten | to toast over a flame | روی شعله برشته کردن | のりを軽くあぶります。 | Ich röste die Noriblätter leicht an. | I lightly toast the nori.
+庖丁 | ほうちょう | noun | Küchenmesser | kitchen knife | کارد آشپزخانه | この庖丁はよく切れます。 | Dieses Küchenmesser schneidet gut. | This kitchen knife cuts well.
+冷やす | ひやす | verb | kühlen | to chill | خنک کردن | ビールを冷やしておきます。 | Ich stelle schon einmal Bier kalt. | I will chill the beer in advance.
+調味料 | ちょうみりょう | noun | Würzmittel | seasoning | چاشنی | 台所にいろいろな調味料があります。 | In der Küche gibt es allerlei Würzmittel. | There are various seasonings in the kitchen.
+蒸す | むす | verb | dämpfen | to steam | بخارپز کردن | 野菜を蒸すと甘くなります。 | Gedämpftes Gemüse wird süß. | Vegetables become sweet when steamed.
+薬缶 | やかん | noun | Wasserkessel | kettle | کتری | 薬缶でお湯をわかします。 | Ich koche Wasser im Kessel. | I boil water in the kettle.
+焦げる | こげる | verb | anbrennen | to burn, to get scorched | ته گرفتن، سوختن | 魚が焦げるにおいがします。 | Es riecht nach verbranntem Fisch. | I smell fish burning.
+胡椒 | こしょう | noun | Pfeffer | pepper | فلفل | スープに胡椒を少し入れます。 | Ich gebe etwas Pfeffer in die Suppe. | I add a little pepper to the soup.
+煮る | にる | verb | in Flüssigkeit garen, schmoren | to simmer, to stew | آب‌پز کردن، پختن | 弱い火で豆を煮ます。 | Ich koche die Bohnen bei schwacher Hitze. | I simmer the beans over low heat.
+盛る | もる | verb | anrichten, auftun | to dish up, to heap | کشیدن (غذا) | 料理をきれいに皿に盛ります。 | Ich richte das Essen schön auf dem Teller an. | I arrange the food nicely on the plate.
+薄める | うすめる | verb | verdünnen | to dilute | رقیق کردن | ジュースを水で薄めます。 | Ich verdünne den Saft mit Wasser. | I dilute the juice with water.
+エプロン | エプロン | noun | Schürze | apron | پیش‌بند | 料理の時はエプロンをします。 | Beim Kochen trage ich eine Schürze. | I wear an apron when cooking.
+剥く | むく | verb | schälen | to peel | پوست کندن | りんごの皮を剥きます。 | Ich schäle den Apfel. | I peel the apple.
+醤油 | しょうゆ | noun | Sojasoße | soy sauce | سس سویا | 刺身に醤油をつけます。 | Ich tunke das Sashimi in Sojasoße. | I dip the sashimi in soy sauce.
+炊事 | すいじ | noun | Kochen, Küchenarbeit | cooking, kitchen work | آشپزی | 寮では炊事は自分でします。 | Im Wohnheim kocht man selbst. | In the dorm you do your own cooking.
+揚げる | あげる | verb | frittieren | to deep-fry | سرخ کردن (در روغن زیاد) | 油でとり肉を揚げます。 | Ich frittiere das Hähnchen in Öl. | I deep-fry the chicken in oil.
+オイル | オイル | noun | Öl | oil | روغن | サラダにオイルをかけます。 | Ich gieße Öl über den Salat. | I pour oil over the salad.
+熱する | ねっする | verb | erhitzen | to heat | داغ کردن | まずフライパンを熱します。 | Zuerst erhitze ich die Pfanne. | First I heat the frying pan.
+溶く | とく | verb | verquirlen, auflösen | to beat, to dissolve | هم زدن، حل کردن | ボウルで卵を溶きます。 | Ich verquirle die Eier in der Schüssel. | I beat the eggs in a bowl.
+釜 | かま | noun | großer Kochkessel, Reistopf | pot, cauldron | دیگ | 大きな釜でご飯を炊きます。 | Ich koche den Reis in einem großen Topf. | I cook rice in a large pot.
+刻む | きざむ | verb | fein hacken | to chop finely | خرد کردن | ねぎを細かく刻みます。 | Ich hacke den Lauch fein. | I chop the leeks finely.
+献立 | こんだて | noun | Speiseplan | menu | برنامه‌ی غذایی | 一週間の献立を決めます。 | Ich lege den Speiseplan für die Woche fest. | I decide the menu for the week.
+ゆでる | ゆでる | verb | in Wasser kochen | to boil | در آب جوشاندن | たっぷりのお湯でパスタをゆでます。 | Ich koche die Nudeln in reichlich Wasser. | I boil the pasta in plenty of water.
+フライパン | フライパン | noun | Bratpfanne | frying pan | ماهیتابه | フライパンで卵を焼きます。 | Ich brate ein Ei in der Pfanne. | I fry an egg in the pan.
+冷める | さめる | verb | kalt werden | to get cold | سرد شدن | スープが冷めないうちに飲んでください。 | Essen Sie die Suppe, bevor sie kalt wird. | Please eat the soup before it gets cold.
+混ぜる | まぜる | verb | vermischen | to mix | مخلوط کردن | 砂糖と卵をよく混ぜます。 | Ich verrühre Zucker und Ei gut. | I mix the sugar and eggs well.
+食塩 | しょくえん | noun | Speisesalz | table salt | نمک خوراکی | 食塩を少し加えてください。 | Geben Sie bitte etwas Salz dazu. | Please add a little salt.
+炊く | たく | verb | (Reis) kochen | to cook (rice) | پختن (برنج) | 毎朝、ご飯を炊きます。 | Ich koche jeden Morgen Reis. | I cook rice every morning.
+こしらえる | こしらえる | verb | zubereiten, anfertigen | to make, to prepare | درست کردن | 母がお弁当をこしらえてくれました。 | Meine Mutter hat mir ein Lunchpaket gemacht. | My mother made me a boxed lunch.
+酢 | す | noun | Essig | vinegar | سرکه | この料理には酢を使います。 | Für dieses Gericht nimmt man Essig. | This dish uses vinegar.
+焦がす | こがす | verb | anbrennen lassen | to scorch, to burn | سوزاندن | 話していて、肉を焦がしました。 | Beim Reden habe ich das Fleisch anbrennen lassen. | I burned the meat while talking.
+煮える | にえる | verb | gar werden | to be boiled, to be cooked | پخته شدن | 大根がやわらかく煮えました。 | Der Rettich ist weich gekocht. | The radish has cooked until soft.
+冷凍 | れいとう | noun | Einfrieren | freezing | انجماد | 残った肉は冷凍します。 | Das übrige Fleisch friere ich ein. | I freeze the leftover meat.
+汁 | しる | noun | Saft, Brühe | juice, soup | آب، سوپ | この汁は味がうすいです。 | Diese Brühe schmeckt fad. | This soup tastes bland.
+交ぜる | まぜる | verb | untermischen | to mix in | قاطی کردن | 白い米に豆を交ぜます。 | Ich mische Bohnen unter den weißen Reis. | I mix beans into the white rice.
+加熱 | かねつ | noun | Erhitzen | heating | حرارت دادن | この肉は十分に加熱してください。 | Erhitzen Sie dieses Fleisch bitte gründlich. | Please heat this meat thoroughly.
+浸ける | つける | verb | einlegen, einweichen | to soak | خیساندن | 豆を一晩、水に浸けます。 | Ich weiche die Bohnen über Nacht ein. | I soak the beans in water overnight.
+冷ます | さます | verb | abkühlen lassen | to cool | خنک کردن (چیز داغ) | 熱いお茶を冷まして飲みます。 | Ich lasse den heißen Tee abkühlen und trinke ihn. | I cool the hot tea and drink it.
+煎る | いる | verb | trocken rösten | to roast, to parch | بو دادن | ごまをフライパンで煎ります。 | Ich röste den Sesam in der Pfanne. | I toast sesame seeds in a pan.

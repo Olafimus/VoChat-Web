@@ -1,0 +1,52 @@
+title: Landschaft und Wetter | Landscape and weather | چشم‌انداز و آب‌وهوا
+description: Du kannst Landschaften, Wetterlagen und Naturgewalten genau beschreiben. | You can describe landscapes, weather conditions and natural forces precisely. | شما می‌توانید چشم‌اندازها، وضعیت هوا و نیروهای طبیعت را دقیق توصیف کنید.
+== sentences
+夕焼けの中、遠くに山脈がそびえています。 | Im Abendrot ragt in der Ferne ein Gebirgszug auf. | In the sunset glow, a mountain range towers in the distance.
+津波の恐れがあるので、沿岸の住民は避難してください。 | Es droht ein Tsunami, die Küstenbewohner sollen sich in Sicherheit bringen. | There is a risk of a tsunami, so coastal residents should evacuate.
+春は高原の雪が解けて、雪崩が起きやすくなります。 | Im Frühling schmilzt der Schnee auf der Hochebene, und Lawinen gehen leichter ab. | In spring the snow on the highlands melts and avalanches occur more easily.
+この地形は起伏が多く、斜面に田園が広がっています。 | Das Gelände ist sehr hügelig, und an den Hängen dehnen sich Felder aus. | The terrain is very uneven, and fields spread over the slopes.
+寒気の影響で、晴天のち暴風になるでしょう。 | Durch die Kaltluft wird es nach Sonnenschein stürmisch werden. | Because of the cold air, fair weather will give way to a gale.
+河川の水源は、海抜の高い山の中にあります。 | Die Quelle des Flusses liegt in hochgelegenen Bergen. | The river's source lies in mountains high above sea level.
+== words
+丘陵 | きゅうりょう | noun | Hügelland | hills | تپه‌ماهور | 町の西には丘陵が続いています。 | Westlich der Stadt zieht sich Hügelland hin. | Hills stretch out to the west of the town.
+稲光 | いなびかり | noun | Wetterleuchten, Blitz | flash of lightning | برق آسمان | 遠くの空で稲光がしました。 | Am fernen Himmel zuckte ein Blitz. | Lightning flashed in the distant sky.
+峰 | みね | noun | Gipfel, Bergspitze | peak, summit | قله | 雲の上に高い峰が見えます。 | Über den Wolken sieht man hohe Gipfel. | High peaks can be seen above the clouds.
+津波 | つなみ | noun | Tsunami, Flutwelle | tsunami | سونامی | 地震の後、津波が来ました。 | Nach dem Beben kam ein Tsunami. | A tsunami came after the earthquake.
+浜辺 | はまべ | noun | Strand, Ufer | beach, seashore | ساحل شنی | 朝の浜辺を散歩しました。 | Ich bin am Morgen am Strand spazieren gegangen. | I took a walk on the beach in the morning.
+気象 | きしょう | noun | Wetterverhältnisse, Meteorologie | weather, meteorology | وضعیت جوی | この地方は気象の変化が激しいです。 | In dieser Gegend ändert sich das Wetter stark. | The weather in this region changes drastically.
+崖 | がけ | noun | Klippe, Steilhang | cliff | پرتگاه | 崖の上には近づかないでください。 | Bitte gehen Sie nicht an die Klippe heran. | Please don't go near the edge of the cliff.
+日向 | ひなた | noun | sonnige Stelle | sunny spot | آفتاب‌گیر | 猫が日向で寝ています。 | Die Katze schläft in der Sonne. | The cat is sleeping in the sun.
+渦 | うず | noun | Strudel, Wirbel | whirlpool, vortex | گرداب | 海に大きな渦ができています。 | Im Meer hat sich ein großer Strudel gebildet. | A large whirlpool has formed in the sea.
+山腹 | さんぷく | noun | Berghang | mountainside | دامنهٔ کوه | 山腹に小さな寺があります。 | Am Berghang steht ein kleiner Tempel. | There is a small temple on the mountainside.
+降水 | こうすい | noun | Niederschlag | precipitation | بارش | 今年の夏は降水が少ないです。 | Diesen Sommer gibt es wenig Niederschlag. | There is little precipitation this summer.
+海峡 | かいきょう | noun | Meerenge | strait, channel | تنگه | 船が狭い海峡を通ります。 | Das Schiff fährt durch eine schmale Meerenge. | The ship passes through a narrow strait.
+霞む | かすむ | verb | im Dunst verschwimmen | to grow hazy | مه‌آلود شدن | 春は遠くの山が霞んで見えます。 | Im Frühling wirken die fernen Berge dunstig. | In spring the distant mountains look hazy.
+山岳 | さんがく | noun | Gebirge, Bergwelt | mountains | کوهستان | 彼は山岳の写真を撮っています。 | Er fotografiert die Bergwelt. | He photographs mountains.
+夕暮れ | ゆうぐれ | noun | Abenddämmerung | dusk, evening | غروب | 夕暮れの公園は静かです。 | In der Abenddämmerung ist der Park still. | The park is quiet at dusk.
+洪水 | こうずい | noun | Überschwemmung, Hochwasser | flood | سیل | 大雨で洪水が起きました。 | Der Starkregen verursachte eine Überschwemmung. | The heavy rain caused a flood.
+内陸 | ないりく | noun | Binnenland | inland | مناطق داخلی | 内陸は夏と冬の気温の差が大きいです。 | Im Binnenland ist der Temperaturunterschied zwischen Sommer und Winter groß. | Inland, the temperature gap between summer and winter is large.
+雨天 | うてん | noun | Regenwetter | rainy weather | هوای بارانی | 雨天の場合、試合は中止です。 | Bei Regen fällt das Spiel aus. | In case of rain, the match is cancelled.
+沼 | ぬま | noun | Sumpf, Teich | swamp, marsh | مرداب | この沼には珍しい鳥がいます。 | An diesem Sumpf leben seltene Vögel. | There are rare birds at this marsh.
+そびえる | そびえる | verb | emporragen | to tower, to soar | سر به آسمان کشیدن | 町の北に高い山がそびえています。 | Im Norden der Stadt ragt ein hoher Berg empor. | A high mountain towers to the north of the town.
+潮 | しお | noun | Gezeiten, Flut | tide | جزرومد | 潮が引くと、島まで歩けます。 | Bei Ebbe kann man zur Insel laufen. | When the tide is out, you can walk to the island.
+地形 | ちけい | noun | Geländeform, Topografie | terrain, topography | ناهمواری‌های زمین | この辺りは地形が複雑です。 | Das Gelände hier ist kompliziert. | The terrain around here is complex.
+雪崩 | なだれ | noun | Lawine | avalanche | بهمن | 雪崩で道が通れなくなりました。 | Durch eine Lawine wurde die Straße unpassierbar. | An avalanche made the road impassable.
+水源 | すいげん | noun | Quelle, Wasserquelle | water source | سرچشمه | この湖は町の大切な水源です。 | Dieser See ist eine wichtige Wasserquelle der Stadt. | This lake is an important water source for the town.
+西日 | にしび | noun | tiefe Nachmittagssonne | afternoon sun | آفتاب عصر | 私の部屋は西日が強いです。 | In mein Zimmer scheint abends die Sonne stark hinein. | My room gets strong afternoon sun.
+高原 | こうげん | noun | Hochebene | highlands, plateau | فلات مرتفع | 夏は高原で過ごすと涼しいです。 | Auf der Hochebene ist der Sommer angenehm kühl. | It's cool if you spend the summer in the highlands.
+暴風 | ぼうふう | noun | Sturm | storm, gale | تندباد | 暴風で看板が倒れました。 | Der Sturm hat das Schild umgeworfen. | The storm knocked the sign over.
+起伏 | きふく | noun | Unebenheit, Auf und Ab | undulation, ups and downs | پستی‌وبلندی | この道は起伏が少なくて歩きやすいです。 | Dieser Weg ist eben und leicht zu gehen. | This path is fairly level and easy to walk.
+風土 | ふうど | noun | Klima und Landesart | natural features, climate | اقلیم و خصوصیات بومی | この土地の風土が独特の文化を生みました。 | Klima und Landschaft hier haben eine eigene Kultur hervorgebracht. | The natural features of this land produced a unique culture.
+寒気 | かんき | noun | Kaltluft, Kälte | cold air | هوای سرد | 今週は強い寒気が南に下ります。 | Diese Woche zieht kräftige Kaltluft nach Süden. | Strong cold air is moving south this week.
+天災 | てんさい | noun | Naturkatastrophe | natural disaster | بلای طبیعی | 天災に備えて、水を用意しています。 | Für Naturkatastrophen halte ich Wasser bereit. | I keep water ready in case of a natural disaster.
+斜面 | しゃめん | noun | Hang, Schräge | slope | شیب | 南の斜面でみかんを育てています。 | Am Südhang werden Mandarinen angebaut. | They grow mandarins on the southern slope.
+原っぱ | はらっぱ | noun | Wiese, freie Fläche | open field | زمین باز و علفی | 子供たちは原っぱで遊んでいます。 | Die Kinder spielen auf der Wiese. | The children are playing in the field.
+海流 | かいりゅう | noun | Meeresströmung | ocean current | جریان دریایی | 暖かい海流が魚を運んできます。 | Die warme Meeresströmung bringt Fische mit. | The warm current brings fish.
+夕焼け | ゆうやけ | noun | Abendrot | sunset glow | سرخی غروب | 夕焼けがとてもきれいですね。 | Das Abendrot ist wirklich schön. | The sunset glow is very beautiful, isn't it?
+河川 | かせん | noun | Flüsse, Wasserläufe | rivers | رودخانه‌ها | 県は河川の工事を進めています。 | Die Präfektur treibt den Flussausbau voran. | The prefecture is proceeding with river works.
+海抜 | かいばつ | noun | Höhe über dem Meeresspiegel | height above sea level | ارتفاع از سطح دریا | この町は海抜が低いです。 | Diese Stadt liegt nur wenig über dem Meeresspiegel. | This town is not far above sea level.
+晴天 | せいてん | noun | heiteres Wetter | fine weather | هوای آفتابی | 運動会は晴天に恵まれました。 | Beim Sportfest hatten wir herrliches Wetter. | We were blessed with fine weather for the sports day.
+田園 | でんえん | noun | ländliche Gegend, Felder | countryside, rural fields | دشت و کشتزار | 窓から美しい田園の風景が見えます。 | Vom Fenster sieht man eine schöne ländliche Gegend. | You can see beautiful rural scenery from the window.
+山脈 | さんみゃく | noun | Gebirgszug | mountain range | رشته‌کوه | この山脈は南北に長く伸びています。 | Dieser Gebirgszug erstreckt sich weit von Nord nach Süd. | This mountain range stretches far from north to south.
+沿岸 | えんがん | noun | Küstengebiet | coast, shore | کرانه | 沿岸の町は漁業が盛んです。 | In den Küstenorten blüht die Fischerei. | Fishing thrives in the coastal towns.
+気流 | きりゅう | noun | Luftströmung | air current | جریان هوا | 気流が悪くて、飛行機が揺れました。 | Wegen unruhiger Luftströmungen wackelte das Flugzeug. | The plane shook because of rough air currents.

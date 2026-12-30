@@ -1,0 +1,28 @@
+{"id":"anfang-und-schluss","topic":"form",
+"title":{"de":"Schluss und Auftakt: ～をもって, ～を限りに, ～を皮切りに","en":"Ending and kicking off: ～をもって, ～を限りに, ～を皮切りに"},
+"summary":{"de":"Du kannst förmlich ankündigen, wann etwas endet oder womit eine Reihe von Ereignissen beginnt.","en":"You can formally announce when something ends or what starts a series of events."},
+"blocks":[
+{"type":"text","text":{"de":"**～をもって** nennt förmlich den Zeitpunkt, ab dem etwas gilt, meist ein Ende: 本日をもって. **～を限りに** betont, dass es das letzte Mal ist: Danach geht es nicht mehr weiter. Beide hört man in Ansagen und offiziellen Schreiben.","en":"**～をもって** formally states the point at which something takes effect, usually an ending: 本日をもって. **～を限りに** stresses that this is the last time: it will not continue afterwards. Both are used in announcements and official letters."}},
+{"type":"text","text":{"de":"**～を皮切りに(して)** bedeutet „beginnend mit …“. Danach folgen weitere Ereignisse derselben Art, oft eine erfolgreiche Reihe.","en":"**～を皮切りに(して)** means 'starting with …'. More events of the same kind follow, often a successful series."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Bedeutung","en":"Meaning"},{"de":"Beispiel","en":"Example"}],"rows":[
+["N + をもって",{"de":"mit Wirkung zum …","en":"as of …"},"三月末をもって"],
+["N + を限りに",{"de":"zum letzten Mal mit …","en":"for the last time with …"},"今年度を限りに"],
+["N + を皮切りに",{"de":"beginnend mit …","en":"starting with …"},"東京公演を皮切りに"]]},
+{"type":"examples","items":[
+{"text":"当店は本日**をもって**閉店いたします。","reading":"とうてんはほんじつをもってへいてんいたします。","de":"Unser Geschäft schließt mit dem heutigen Tag.","en":"Our shop will close as of today."},
+{"text":"以上**をもって**、式を終わります。","reading":"いじょうをもって、しきをおわります。","de":"Damit ist die Feier beendet.","en":"With this, the ceremony is concluded."},
+{"text":"彼は今季**を限りに**引退する。","reading":"かれはこんきをかぎりにいんたいする。","de":"Er tritt mit dem Ende dieser Saison zurück.","en":"He will retire at the end of this season."},
+{"text":"今日**を限りに**、タバコをやめます。","reading":"きょうをかぎりに、たばこをやめます。","de":"Ab heute ist Schluss mit dem Rauchen.","en":"After today I am quitting smoking."},
+{"text":"大阪**を皮切りに**、全国で展覧会が開かれる。","reading":"おおさかをかわきりに、ぜんこくでてんらんかいがひらかれる。","de":"Von Osaka ausgehend findet die Ausstellung im ganzen Land statt.","en":"Starting in Osaka, the exhibition will be held nationwide."}]},
+{"type":"tip","text":{"de":"**を皮切りに** verlangt eine Fortsetzung: Ein einzelnes Ereignis reicht nicht. Und **をもって** kann auch „mittels“ heißen: 書面をもって通知する (schriftlich mitteilen).","en":"**を皮切りに** needs a continuation: a single event is not enough. Note that **をもって** can also mean 'by means of': 書面をもって通知する (notify in writing)."}}],
+"exercises":[
+{"type":"choice","q":"このサービスは今月末___終了させていただきます。","options":["を皮切りに","をもって","をめぐって","をよそに"],"answer":1,"tr":{"de":"Dieser Dienst wird zum Ende dieses Monats eingestellt.","en":"This service will end as of the end of this month."},"why":{"de":"をもって nennt den Zeitpunkt des Endes.","en":"をもって marks the point of termination."}},
+{"type":"choice","q":"ニューヨーク___、彼の作品展は各国を回った。","options":["を限りに","をもって","を皮切りに","を問わず"],"answer":2,"tr":{"de":"Beginnend in New York wanderte seine Werkschau durch viele Länder.","en":"Starting in New York, his exhibition toured many countries."}},
+{"type":"choice","q":"今回___、この大会は開催しないことになった。","options":["を限りに","を皮切りに","を通じて","をもとに"],"answer":0,"tr":{"de":"Dieses Turnier war das letzte; danach wird es nicht mehr veranstaltet.","en":"This was the last tournament; it will not be held again."},"why":{"de":"を限りに = dies ist das letzte Mal.","en":"を限りに = this is the last time."}},
+{"type":"choice","q":"第一号店の成功を___、次々に新しい店ができた。","options":["限りに","もって","問わず","皮切りに"],"answer":3,"tr":{"de":"Nach dem Erfolg der ersten Filiale entstand ein neues Geschäft nach dem anderen.","en":"Beginning with the success of the first branch, new shops opened one after another."}},
+{"type":"choice","q":"当選者の発表は、賞品の発送___かえさせていただきます。","options":["を限りに","をもって","を皮切りに","をこめて"],"answer":1,"tr":{"de":"Statt einer Bekanntgabe gilt der Versand des Preises als Benachrichtigung der Gewinner.","en":"Winners are notified by the dispatch of the prize itself."},"why":{"de":"Hier heißt をもって „mittels“.","en":"Here をもって means 'by means of'."}},
+{"type":"choice","q":"彼は声を___、助けを呼んだ。","options":["皮切りに","もって","限りに","通して"],"answer":2,"tr":{"de":"Er rief aus Leibeskräften um Hilfe.","en":"He shouted for help at the top of his voice."},"why":{"de":"声を限りに = so laut man kann (feste Wendung).","en":"声を限りに = at the top of one's voice (set phrase)."}},
+{"type":"type","q":"本日の営業は、午後八時を___終了いたします。","answers":["もって","限りに","かぎりに"],"tr":{"de":"Wir beenden den heutigen Geschäftsbetrieb um 20 Uhr.","en":"Today's business closes at 8 p.m."}},
+{"type":"type","q":"彼の発言を___りに、多くの意見が出た。(皮を切る)","answers":["皮切","かわき"],"tr":{"de":"Ausgehend von seiner Wortmeldung kamen viele Meinungen auf.","en":"Starting with his remark, many opinions were voiced."}},
+{"type":"order","parts":["当社は","三月末","をもって","解散","いたします。"],"tr":{"de":"Unsere Firma wird zum Ende März aufgelöst.","en":"Our company will be dissolved as of the end of March."}},
+{"type":"order","parts":["京都公演","を皮切りに、","全国ツアーが","始まる。"],"tr":{"de":"Mit den Auftritten in Kyoto beginnt die landesweite Tournee.","en":"The national tour begins with the Kyoto performances."}}]}

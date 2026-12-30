@@ -1,14 +1,15 @@
 import { useState } from "react";
 import { prefs } from "../../lib/prefs";
+import { t } from "../../lib/i18n";
 
 const CATEGORIES: { label: string; icon: string; emojis: string }[] = [
-  { label: "Smileys", icon: "😀", emojis: "😀 😃 😄 😁 😆 😅 😂 🤣 😊 😇 🙂 🙃 😉 😌 😍 🥰 😘 😗 😙 😚 😋 😛 😝 😜 🤪 🤨 🧐 🤓 😎 🥸 🤩 🥳 😏 😒 😞 😔 😟 😕 🙁 😣 😖 😫 😩 🥺 😢 😭 😤 😠 😡 🤯 😳 🥵 🥶 😱 😨 😰 😥 😓 🤗 🤔 🫣 🤭 🤫 🤥 😶 😐 😑 😬 🙄 😯 😦 😧 😮 😲 🥱 😴 🤤 😪 😵 🤐 🥴 🤢 🤮 🤧 😷 🤒 🤕" },
-  { label: "Gesten", icon: "👍", emojis: "👍 👎 👌 🤌 🤏 ✌️ 🤞 🫶 🤟 🤘 🤙 👈 👉 👆 👇 ☝️ 👋 🤚 🖐️ ✋ 🖖 👏 🙌 👐 🤲 🙏 ✍️ 💪 🧠 👀 👂 👃 👄 💋" },
-  { label: "Herzen", icon: "❤️", emojis: "❤️ 🧡 💛 💚 💙 💜 🖤 🤍 🤎 💔 ❣️ 💕 💞 💓 💗 💖 💘 💝 💯 💢 💥 💫 💦 💨 🔥 ✨ ⭐ 🌟 🎉 🎊 🎈 🎁 🏆 🥇 🥈 🥉" },
-  { label: "Lernen", icon: "📚", emojis: "📚 📖 📝 ✏️ 🖊️ 📌 📎 🔖 🗂️ 📅 ⏰ ⏳ 💡 🔍 🎯 ✅ ☑️ ❌ ❓ ❗ ⚠️ 🔤 🔠 🗣️ 💬 💭 🌍 🌎 🌏 🗺️ 🇩🇪 🇬🇧 🇺🇸 🇪🇸 🇮🇷 🇯🇵 🇦🇹 🇨🇭" },
-  { label: "Essen", icon: "🍕", emojis: "🍎 🍐 🍊 🍋 🍌 🍉 🍇 🍓 🫐 🍒 🍑 🥭 🍍 🥥 🥝 🍅 🥑 🥦 🥕 🌽 🥔 🍞 🥐 🥨 🧀 🥚 🍳 🥞 🥓 🍗 🍔 🍟 🍕 🌭 🥪 🌮 🍜 🍣 🍱 🍰 🎂 🍫 🍩 🍪 ☕ 🍵 🧃 🍺 🍷" },
-  { label: "Natur", icon: "🌸", emojis: "🐶 🐱 🐭 🐹 🐰 🦊 🐻 🐼 🐨 🐯 🦁 🐮 🐷 🐸 🐵 🐔 🐧 🐦 🦆 🦉 🐝 🦋 🐢 🐍 🐙 🐬 🐳 🌸 🌼 🌻 🌹 🌷 🌱 🌳 🍀 🍁 🌈 ☀️ 🌙 ⛅ 🌧️ ❄️ ⚡" },
-  { label: "Dinge", icon: "⚽", emojis: "⚽ 🏀 🏈 ⚾ 🎾 🏐 🎮 🎲 🧩 🎨 🎬 🎤 🎧 🎵 🎶 🎸 🎹 📱 💻 ⌚ 📷 🎥 📺 📻 🚗 🚕 🚌 🚲 ✈️ 🚀 🏠 🏫 🏥 ⛺ 🏖️ 🗽 🗼 🕌" },
+  { label: t("Smileys"), icon: "😀", emojis: "😀 😃 😄 😁 😆 😅 😂 🤣 😊 😇 🙂 🙃 😉 😌 😍 🥰 😘 😗 😙 😚 😋 😛 😝 😜 🤪 🤨 🧐 🤓 😎 🥸 🤩 🥳 😏 😒 😞 😔 😟 😕 🙁 😣 😖 😫 😩 🥺 😢 😭 😤 😠 😡 🤯 😳 🥵 🥶 😱 😨 😰 😥 😓 🤗 🤔 🫣 🤭 🤫 🤥 😶 😐 😑 😬 🙄 😯 😦 😧 😮 😲 🥱 😴 🤤 😪 😵 🤐 🥴 🤢 🤮 🤧 😷 🤒 🤕" },
+  { label: t("Gesten"), icon: "👍", emojis: "👍 👎 👌 🤌 🤏 ✌️ 🤞 🫶 🤟 🤘 🤙 👈 👉 👆 👇 ☝️ 👋 🤚 🖐️ ✋ 🖖 👏 🙌 👐 🤲 🙏 ✍️ 💪 🧠 👀 👂 👃 👄 💋" },
+  { label: t("Herzen"), icon: "❤️", emojis: "❤️ 🧡 💛 💚 💙 💜 🖤 🤍 🤎 💔 ❣️ 💕 💞 💓 💗 💖 💘 💝 💯 💢 💥 💫 💦 💨 🔥 ✨ ⭐ 🌟 🎉 🎊 🎈 🎁 🏆 🥇 🥈 🥉" },
+  { label: t("Lernen"), icon: "📚", emojis: "📚 📖 📝 ✏️ 🖊️ 📌 📎 🔖 🗂️ 📅 ⏰ ⏳ 💡 🔍 🎯 ✅ ☑️ ❌ ❓ ❗ ⚠️ 🔤 🔠 🗣️ 💬 💭 🌍 🌎 🌏 🗺️ 🇩🇪 🇬🇧 🇺🇸 🇪🇸 🇮🇷 🇯🇵 🇦🇹 🇨🇭" },
+  { label: t("Essen"), icon: "🍕", emojis: "🍎 🍐 🍊 🍋 🍌 🍉 🍇 🍓 🫐 🍒 🍑 🥭 🍍 🥥 🥝 🍅 🥑 🥦 🥕 🌽 🥔 🍞 🥐 🥨 🧀 🥚 🍳 🥞 🥓 🍗 🍔 🍟 🍕 🌭 🥪 🌮 🍜 🍣 🍱 🍰 🎂 🍫 🍩 🍪 ☕ 🍵 🧃 🍺 🍷" },
+  { label: t("Natur"), icon: "🌸", emojis: "🐶 🐱 🐭 🐹 🐰 🦊 🐻 🐼 🐨 🐯 🦁 🐮 🐷 🐸 🐵 🐔 🐧 🐦 🦆 🦉 🐝 🦋 🐢 🐍 🐙 🐬 🐳 🌸 🌼 🌻 🌹 🌷 🌱 🌳 🍀 🍁 🌈 ☀️ 🌙 ⛅ 🌧️ ❄️ ⚡" },
+  { label: t("Dinge"), icon: "⚽", emojis: "⚽ 🏀 🏈 ⚾ 🎾 🏐 🎮 🎲 🧩 🎨 🎬 🎤 🎧 🎵 🎶 🎸 🎹 📱 💻 ⌚ 📷 🎥 📺 📻 🚗 🚕 🚌 🚲 ✈️ 🚀 🏠 🏫 🏥 ⛺ 🏖️ 🗽 🗼 🕌" },
 ];
 const RECENT_KEY = "vochat.emojiRecent";
 
@@ -30,10 +31,10 @@ export function EmojiPicker({ onPick, onClose }: { onPick: (emoji: string) => vo
   const [tab, setTab] = useState(recent.length ? -1 : 0);
   const list = tab === -1 ? recent : CATEGORIES[tab].emojis.split(" ");
   return (
-    <div className="emoji-picker" role="dialog" aria-label="Emoji auswählen" onKeyDown={(e) => e.key === "Escape" && onClose()}>
+    <div className="emoji-picker" role="dialog" aria-label={t("Emoji auswählen")} onKeyDown={(e) => e.key === "Escape" && onClose()}>
       <div className="emoji-tabs" role="tablist">
         {recent.length > 0 && (
-          <button type="button" role="tab" aria-selected={tab === -1} className={tab === -1 ? "on" : ""} onClick={() => setTab(-1)} title="Zuletzt">
+          <button type="button" role="tab" aria-selected={tab === -1} className={tab === -1 ? "on" : ""} onClick={() => setTab(-1)} title={t("Zuletzt")}>
             🕘
           </button>
         )}

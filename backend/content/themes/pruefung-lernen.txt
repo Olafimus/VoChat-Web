@@ -1,0 +1,39 @@
+group: arbeit
+title: Lernen und Prüfungen | Studying and exams | یادگیری و امتحان
+description: Üben, büffeln, merken, vergessen und die Prüfung bestehen. | Practise, cram, remember, forget and pass the exam. | تمرین، درس خواندن فشرده، به خاطر سپردن، فراموش کردن و قبول شدن.
+langs: de, en, fa, ja
+== words
+lernen | verb | A1 | learn | A1 | یاد گرفتن | yād gereftan | A1 | 勉強する | べんきょうする | N5
+üben | verb | A2 | practise | A2 | تمرین کردن | tamrin kardan | A2 | 練習する | れんしゅうする | N4
+büffeln | verb | C1 | cram | C1 | خرخوانی کردن | xar-xāni kardan | C1 | 詰め込み勉強をする | つめこみべんきょうをする | N1
+wiederholen | verb | A2 | revise | B1 | مرور کردن | morur kardan | B1 | 復習する | ふくしゅうする | N3
+vorbereiten | verb | B1 | prepare | B1 | آماده کردن | āmāde kardan | A2 | 準備する | じゅんびする | N4
+Prüfung | f | A2 | exam | B1 | امتحان | emtehān | A2 | 試験 | しけん | N4
+Prüfung ablegen | expr | B2 | sit an exam | B2 | امتحان دادن | emtehān dādan | A2 | 受験する | じゅけんする | N2
+bestehen | verb | B1 | pass | A2 | قبول شدن | qabul šodan | B1 | 受かる | うかる | N3
+durchfallen | verb | B1 | fail | B1 | رد شدن | rad šodan | B1 | 落ちる | おちる | N4
+sich merken | verb | B1 | memorise | B2 | به خاطر سپردن | be xāter sepordan | B2 | 覚える | おぼえる | N5
+sich erinnern | verb | B1 | remember | A2 | به یاد آوردن | be yād āvardan | B1 | 思い出す | おもいだす | N4
+vergessen | verb | A2 | forget | A2 | فراموش کردن | farāmuš kardan | A2 | 忘れる | わすれる | N5
+verstehen | verb | A1 | understand | A1 | فهمیدن | fahmidan | A1 | 理解する | りかいする | N3
+nachschlagen | verb | B2 | look up | B1 | در فرهنگ لغت گشتن | dar farhang-e loqat gaštan | C1 | 辞書で調べる | じしょでしらべる | N3
+Wörterbuch | n | A2 | dictionary | A2 | واژه‌نامه | vāženāme | B1 | 辞書 | じしょ | N5
+Vokabel | f | A2 | vocabulary word | B1 | لغت | loqat | A2 | 単語 | たんご | N3
+Karteikarte | f | B2 | flashcard | B1 | فلش‌کارت | feleš-kārt | B1 | 単語カード | たんごカード | N2
+Lernplan | m | B1 | study plan | B2 | برنامه‌ی مطالعه | barnāme-ye motāle'e | B2 | 学習計画 | がくしゅうけいかく | N2
+Aussprache | f | B1 | pronunciation | B1 | تلفظ | talaffoz | B1 | 発音 | はつおん | N2
+nachsprechen | verb | B1 | say after someone | B2 | تکرار بعد از گوینده | tekrār ba'd az guyande | C1 | 後について言う | あとについていう | N3
+Fehler machen | expr | A2 | make a mistake | A2 | اشتباه کردن | eštebāh kardan | A2 | 間違える | まちがえる | N4
+verbessern | verb | B1 | improve | B1 | بهتر کردن | behtar kardan | A2 | 向上させる | こうじょうさせる | N2
+korrigieren | verb | B1 | correct | B1 | تصحیح کردن | tashih kardan | B2 | 訂正する | ていせいする | N2
+Fortschritte machen | expr | B1 | make progress | B1 | پیشرفت کردن | pišraft kardan | B1 | 上達する | じょうたつする | N2
+sich konzentrieren | verb | B1 | concentrate | B1 | تمرکز کردن | tamarkoz kardan | B2 | 集中する | しゅうちゅうする | N2
+aufgeben | verb | B1 | give up | B1 | دست کشیدن | dast kešidan | B2 | 諦める | あきらめる | N2
+aufschieben | verb | C1 | procrastinate | C1 | پشت گوش انداختن | pošt-e guš andāxtan | C1 | 先延ばしにする | さきのばしにする | N1
+Spickzettel | m | C1 | cheat sheet | B2 | تقلب‌نامه | taqallob-nāme | C1 | カンニングペーパー | カンニングペーパー | N1
+schummeln | verb | B2 | cheat | B1 | تقلب کردن | taqallob kardan | B1 | 不正行為をする | ふせいこういをする | N1
+Prüfungsangst | f | B2 | exam nerves | C1 | استرس امتحان | esteres-e emtehān | B2 | 試験の緊張 | しけんのきんちょう | N2
+die Daumen drücken | expr | B2 | keep one's fingers crossed | B2 | آرزوی موفقیت کردن | ārezu-ye movaffaqiyat kardan | B2 | 成功を祈る | せいこうをいのる | N2
+Zertifikat | n | B1 | certificate | B1 | گواهی | govāhi | B2 | 資格証明 | しかくしょうめい | N1
+Sprachkurs | m | A2 | language course | A2 | کلاس زبان | kelās-e zabān | A2 | 語学講座 | ごがくこうざ | N1
+Ergebnis | n | B1 | result | B1 | نتیجه | natije | B1 | 結果 | けっか | N3

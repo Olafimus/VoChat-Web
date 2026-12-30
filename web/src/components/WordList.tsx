@@ -1,25 +1,29 @@
-import { useEffect, useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
-import { coverage, MEDIA_TYPES, type CatalogCollection, type Cefr, type LangCode } from "@vochat/shared";
-import { api } from "../api/client";
+import { useEffect, useMemo, useState } from "react";
+import { useLiveQuery } from "@tanstack/react-db";
+import { useLocation, useNavigate } from "react-router-dom";
+import { coverage, focusEntries, MEDIA_TYPES, needsIntro, type CatalogCollection, type Cefr, type LangCode } from "@vochat/shared";
+import { dict } from "../lib/dict";
 import { useSession } from "../session";
 import { setActiveLang } from "../lib/lang";
 import { addCard, hasCardWord } from "../lib/cards";
+import { createFocus, type FocusList } from "../lib/focus";
+import { localText, num, t, tn } from "../lib/i18n";
+import { useLearningSettings } from "../lib/learning";
 import { commonGlossLang, newMediaCollection } from "../lib/collections";
 import type { CardRow } from "../local/collections";
 import { GlossLangTag } from "./ui";
 import { WordView } from "./WordView";
 import { IconBack, IconCheck, IconPlay, IconStar } from "./icons";
 
-/** Bausteine für Wortlisten aus Lernpfaden und Sammlungen: Abdeckung, Liste, „fehlende lernen“. */
+/** Bausteine für Wortlisten aus Lernpfaden und Sammlungen: Abdeckung, Liste, „Jetzt lernen“. */
 
 export const MEDIA_LABEL: Record<(typeof MEDIA_TYPES)[number], string> = {
-  topic: "Thema",
-  book: "Buch",
-  song: "Lied",
-  film: "Film",
-  series: "Serie",
-  other: "Sonstiges",
+  topic: t("Thema"),
+  book: t("Buch"),
+  song: t("Lied"),
+  film: t("Film"),
+  series: t("Serie"),
+  other: t("Sonstiges"),
 };
 
 export function CatalogDetail({ id, lang, native, onBack, cards }: { id: string; lang: LangCode; native: LangCode; onBack: () => void; cards: CardRow[] }) {
@@ -28,11 +32,13 @@ export function CatalogDetail({ id, lang, native, onBack, cards }: { id: string;
   const [copied, setCopied] = useState(false);
 
   useEffect(() => {
-    api.pathDetail(id, native).then(setDetail).catch(() => setDetail(null));
-  }, [id, native]);
+    dict.pathDetail(lang, id, native).then(setDetail).catch(() => setDetail(null));
+  }, [lang, id, native]);
 
-  if (!detail?.items) return <div className="muted">Lade …</div>;
+  if (!detail?.items) return <div className="muted">{t("Lade …")}</div>;
   const detailItems = detail.items;
+  const title = localText(detail.titleText ?? detail.title);
+  const description = localText(detail.descriptionText ?? detail.description);
   const cov = coverage(detailItems, cards);
   const missing = cov.missing;
 
@@ -40,8 +46,8 @@ export function CatalogDetail({ id, lang, native, onBack, cards }: { id: string;
     const row = newMediaCollection({
       kind: "path",
       mediaType: null,
-      title: detail.title,
-      description: detail.description,
+      title,
+      description,
       lang,
       level: detail.level,
       visibility: "private",
@@ -55,13 +61,13 @@ export function CatalogDetail({ id, lang, native, onBack, cards }: { id: string;
 
   return (
     <div className="stack">
-      <button onClick={onBack}><IconBack size={16} aria-hidden /> Zurück</button>
+      <button onClick={onBack}><IconBack size={16} className="flip-rtl" aria-hidden /> {t("Zurück")}</button>
       <div className="card stack">
-        <h2>{detail.title}</h2>
-        <p className="muted">{detail.description}</p>
+        <h2>{title}</h2>
+        <p className="muted">{description}</p>
         {detail.sentences && detail.sentences.length > 0 && (
           <div className="stack-tight">
-            <span className="small"><b>Damit kannst du sagen:</b></span>
+            <span className="small"><b>{t("Damit kannst du sagen:")}</b></span>
             <ul className="sentence-list">
               {detail.sentences.map((s) => (
                 <li key={s.text}>
@@ -74,8 +80,8 @@ export function CatalogDetail({ id, lang, native, onBack, cards }: { id: string;
         )}
         <Coverage ratio={cov.ratio} known={cov.known} learning={cov.learning} total={cov.total} />
         <div className="row">
-          <button className="primary" onClick={copyToOwn} disabled={copied}>{copied ? "Übernommen" : "Als eigene Liste übernehmen"}</button>
-          <LearnMissing missing={missing} lang={lang} />
+          <button className="primary" onClick={copyToOwn} disabled={copied}>{copied ? t("Übernommen") : t("Als eigene Liste übernehmen")}</button>
+          <LearnList items={detailItems} missing={missing} lang={lang} title={title} />
         </div>
       </div>
       <ItemList items={detailItems} lang={lang} cards={cards} />
@@ -85,8 +91,8 @@ export function CatalogDetail({ id, lang, native, onBack, cards }: { id: string;
 
 
 /** Karte aus einem Listenwort; die Bedeutung behält ihre Sprache (`glossLang` des Wortes, sonst `fallbackLang`). */
-export function addCardOf(collections: Parameters<typeof addCard>[0], i: { lang: string; lemma: string; lexemeId?: number | null; gloss: string | null; glossLang?: string | null; pronunciation?: string | null; cefr: string | null; rank?: number | null }, fallbackLang: LangCode) {
-  addCard(collections, { lang: i.lang as LangCode, lemma: i.lemma, lexemeId: i.lexemeId ?? null, gloss: i.gloss, glossLang: i.glossLang ?? fallbackLang, pronunciation: i.pronunciation ?? null, cefr: (i.cefr as Cefr | null) ?? null, origin: "collection:", rank: i.rank ?? null });
+export function addCardOf(collections: Parameters<typeof addCard>[0], i: { lang: string; lemma: string; lexemeId?: number | null; gloss: string | null; glossLang?: string | null; pronunciation?: string | null; cefr: string | null; rank?: number | null }, fallbackLang: LangCode, origin = "collection:"): string {
+  return addCard(collections, { lang: i.lang as LangCode, lemma: i.lemma, lexemeId: i.lexemeId ?? null, gloss: i.gloss, glossLang: i.glossLang ?? fallbackLang, pronunciation: i.pronunciation ?? null, cefr: (i.cefr as Cefr | null) ?? null, origin, rank: i.rank ?? null });
 }
 
 /* ---------- Gemeinsame Bausteine ---------- */
@@ -94,41 +100,76 @@ export function addCardOf(collections: Parameters<typeof addCard>[0], i: { lang:
 export type MissingItem = Parameters<typeof addCardOf>[1];
 
 /**
- * Fehlende Wörter übernehmen: „Jetzt lernen“ legt sie an und springt direkt zum Lernen,
- * „Zur Lernliste“ legt sie nur an und bestätigt das sichtbar.
+ * Genau diese Wörter lernen, unabhängig vom automatischen Lernplan und seinem Tageslimit. Sind es mehr als ein
+ * Lernblock, wird vorher gefragt, ob in Blöcken gelernt werden soll.
  */
-export function LearnMissing({ missing, lang }: { missing: MissingItem[]; lang: LangCode }) {
-  const { collections, user } = useSession();
+export function LearnNow({ items, lang, title, back, origin = "collection:", className = "primary" }: { items: MissingItem[]; lang: LangCode; title: string; back?: string; origin?: string; className?: string }) {
+  const { collections } = useSession();
   const navigate = useNavigate();
+  const location = useLocation();
+  const { blockSize } = useLearningSettings();
+  const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
+  const [asking, setAsking] = useState(false);
+  const entries = useMemo(() => focusEntries(items, cards, Date.now()), [items, cards]);
+  const count = entries.length;
+  /** Noch nie gesehene Wörter der Liste. */
+  const unmet = entries.filter((e) => !e.card || needsIntro(e.card)).length;
+
+  const start = (block: number | null, mode?: FocusList["mode"]) => {
+    const focus = createFocus({ title, lang, items, block, origin, mode, back: back ?? location.pathname + location.search });
+    setActiveLang(lang);
+    navigate(`/learn?list=${focus.id}`);
+  };
+
+  if (asking)
+    return (
+      <div className="learn-ask" role="group" aria-label={t("Wie viele Wörter auf einmal?")}>
+        <div><b>{tn(count, "{n} Wort.", "{n} Wörter.")}</b> {t("In Blöcken lernen?")}</div>
+        <div className="row">
+          <button className="primary" autoFocus onClick={() => start(blockSize)}>{t("Ja, je {n} Wörter", { n: blockSize })}</button>
+          <button onClick={() => start(null)}>{t("Nein, alle auf einmal")}</button>
+          <button className="link" onClick={() => setAsking(false)}>{t("Abbrechen")}</button>
+        </div>
+      </div>
+    );
+  return (
+    <>
+      <button className={className} onClick={() => (count > blockSize ? setAsking(true) : start(null))} disabled={count === 0}>
+        <IconPlay size={16} fill="currentColor" aria-hidden /> {t("Jetzt lernen ({n})", { n: count })}
+      </button>
+      {unmet > 0 && (
+        <button className={className.replace(/\bprimary\b/, "").trim()} onClick={() => start(blockSize, "intro")}>
+          {t("Kennenlernen ({n})", { n: unmet })}
+        </button>
+      )}
+    </>
+  );
+}
+
+/** Knöpfe unter einer Wortliste: genau diese Liste lernen oder die fehlenden Wörter nur vormerken. */
+export function LearnList({ missing, ...list }: { missing: MissingItem[] } & Parameters<typeof LearnNow>[0]) {
+  const { collections, user } = useSession();
   const [added, setAdded] = useState<number | null>(null);
   useEffect(() => {
     if (added === null) return;
-    const t = setTimeout(() => setAdded(null), 6000);
-    return () => clearTimeout(t);
+    const timer = setTimeout(() => setAdded(null), 6000);
+    return () => clearTimeout(timer);
   }, [added]);
 
   const addAll = () => {
-    missing.forEach((i) => addCardOf(collections, i, user.nativeLang));
-    return missing.length;
-  };
-  const learnNow = () => {
-    addAll();
-    setActiveLang(lang);
-    navigate("/learn");
+    missing.forEach((i) => addCardOf(collections, i, user.nativeLang, list.origin));
+    setAdded(missing.length);
   };
 
   return (
     <>
-      <button className="primary" onClick={learnNow} disabled={missing.length === 0}>
-        <IconPlay size={16} fill="currentColor" aria-hidden /> Jetzt lernen ({missing.length})
-      </button>
-      <button onClick={() => setAdded(addAll())} disabled={missing.length === 0}>
-        + Zur Lernliste ({missing.length})
+      <LearnNow {...list} />
+      <button onClick={addAll} disabled={missing.length === 0} title={t("Fehlende Wörter vormerken; der Lernplan verteilt sie auf die nächsten Tage")}>
+        {t("+ Zur Lernliste ({n})", { n: missing.length })}
       </button>
       {added !== null && (
         <div className="success-box" role="status">
-          <IconCheck size={16} aria-hidden /> {added} {added === 1 ? "Wort" : "Wörter"} zu deiner Lernliste hinzugefügt.{" "}
-          <Link to="/learn" onClick={() => setActiveLang(lang)}>Jetzt lernen</Link>
+          <IconCheck size={16} aria-hidden /> {tn(added, "{n} Wort zu deiner Lernliste hinzugefügt.", "{n} Wörter zu deiner Lernliste hinzugefügt.")}
         </div>
       )}
     </>
@@ -138,17 +179,20 @@ export function LearnMissing({ missing, lang }: { missing: MissingItem[]; lang: 
 export function Coverage({ ratio, known, learning, total }: { ratio: number; known: number; learning: number; total: number }) {
   const pct = Math.round(ratio * 100);
   return (
-    <div className="coverage" aria-label={`${pct} Prozent bekannt`}>
+    <div className="coverage" aria-label={t("{n} Prozent bekannt", { n: pct })}>
       <div className="bar"><span style={{ width: `${pct}%` }} /></div>
       <div className="small muted">
-        {pct} % bekannt · {known} von {total} Wörtern · {learning} in Arbeit · {total - known - learning} fehlen
+        {t("{n} % bekannt", { n: pct })} · {t("{known} von {total} Wörtern", { known, total })} · {t("{n} in Arbeit", { n: learning })} · {t("{n} fehlen", { n: total - known - learning })}
       </div>
     </div>
   );
 }
 
-/** `defaultGlossLang`: Sprache der Bedeutungen für Wörter ohne eigene Angabe (z. B. `glossLang` der Sammlung). */
-export function ItemList({ items, lang, cards, defaultGlossLang = null }: { items: { lemma: string; lang: string; gloss: string | null; glossLang?: string | null; pronunciation?: string | null; cefr: string | null; lexemeId?: number | null | undefined }[]; lang: LangCode; cards: CardRow[]; defaultGlossLang?: string | null }) {
+/**
+ * `defaultGlossLang`: Sprache der Bedeutungen für Wörter ohne eigene Angabe (z. B. `glossLang` der Sammlung).
+ * `parts`: Teile der Sammlung, in denen das Wort steht (z. B. „Seite 12“).
+ */
+export function ItemList({ items, lang, cards, defaultGlossLang = null }: { items: { lemma: string; lang: string; gloss: string | null; glossLang?: string | null; pronunciation?: string | null; cefr: string | null; lexemeId?: number | null | undefined; parts?: string[] }[]; lang: LangCode; cards: CardRow[]; defaultGlossLang?: string | null }) {
   const { collections, user } = useSession();
   return (
     <ul className="list">
@@ -159,13 +203,19 @@ export function ItemList({ items, lang, cards, defaultGlossLang = null }: { item
         return (
           <li key={`${i.lemma}-${idx}`} className="row card-line">
             <WordView lexemeId={i.lexemeId} lemma={i.lemma} lang={lang} pronunciation={i.pronunciation} gloss={i.gloss} glossLang={i.glossLang} cefr={i.cefr} />
+            {raw.parts && raw.parts.length > 0 && (
+              <span className="word-parts" title={raw.parts.join(", ")}>
+                {raw.parts.slice(0, 3).map((p) => <span key={p} className="badge subtle">{p}</span>)}
+                {raw.parts.length > 3 && <span className="muted small">+{raw.parts.length - 3}</span>}
+              </span>
+            )}
             <span className="spacer" />
             {card?.status === "review" || card?.status === "mastered" ? (
-              <span className="badge">bekannt</span>
+              <span className="badge">{t("bekannt")}</span>
             ) : known ? (
-              <span className="badge subtle">in Arbeit</span>
+              <span className="badge subtle">{t("in Arbeit")}</span>
             ) : (
-              <button className="small-btn" onClick={() => addCardOf(collections, i, user.nativeLang)} title="Zur Lernliste hinzufügen">+ Lernliste</button>
+              <button className="small-btn" onClick={() => addCardOf(collections, i, user.nativeLang)} title={t("Zur Lernliste hinzufügen")}>{t("+ Lernliste")}</button>
             )}
           </li>
         );
@@ -175,13 +225,13 @@ export function ItemList({ items, lang, cards, defaultGlossLang = null }: { item
 }
 
 export function Difficulty({ value, count }: { value: number | null; count: number }) {
-  if (value === null) return <span className="muted small">noch keine Bewertung</span>;
+  if (value === null) return <span className="muted small">{t("noch keine Bewertung")}</span>;
   return (
-    <span className="difficulty" title={`${count} Bewertungen`}>
+    <span className="difficulty" title={tn(count, "{n} Bewertung", "{n} Bewertungen")}>
       {[1, 2, 3, 4, 5].map((d) => (
         <IconStar key={d} size={14} className={d <= Math.round(value) ? "star on" : "star"} fill="currentColor" aria-hidden />
       ))}
-      <span className="muted small"> {value.toFixed(1)} · {count}</span>
+      <span className="muted small"> {num(Math.round(value * 10) / 10)} · {num(count)}</span>
     </span>
   );
 }

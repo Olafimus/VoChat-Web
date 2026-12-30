@@ -1,0 +1,53 @@
+title: Denken, Meinung und Entscheidung | Thinking, opinions and decisions | اندیشه، نظر و تصمیم
+description: Du kannst deine Meinung äußern, etwas abwägen und über Entscheidungen sprechen. | You can give your opinion, weigh things up and talk about decisions. | شما می‌توانید نظرتان را بگویید، چیزها را سبک‌سنگین کنید و از تصمیم‌ها حرف بزنید.
+== sentences
+この提案について、皆さんの考えを聞かせてください。 | Sagen Sie mir bitte, was Sie über diesen Vorschlag denken. | Please tell me what you all think about this proposal.
+よく検討してから、方法を決定しました。 | Nach gründlicher Prüfung haben wir uns für eine Methode entschieden. | After careful consideration, we decided on a method.
+目標を達成するには、基本の知識が必要です。 | Um das Ziel zu erreichen, braucht man Grundwissen. | To reach the goal, you need basic knowledge.
+説明を聞いて、ようやく納得しました。 | Nach der Erklärung war ich endlich überzeugt. | After hearing the explanation, I was finally convinced.
+問題を解決するために、いい案を出し合いました。 | Um das Problem zu lösen, haben wir gute Ideen gesammelt. | We shared good ideas in order to solve the problem.
+旅行の思い出は、今でもよく記憶しています。 | An die Reiseerlebnisse erinnere ich mich noch gut. | I still remember my travel memories well.
+== words
+考え | かんがえ | noun | Gedanke, Meinung | thought, idea | فکر, نظر | それはいい考えですね。 | Das ist eine gute Idee. | That is a good idea.
+提出 | ていしゅつ | noun | Abgabe, Einreichung | submission | تحویل, ارائه | レポートは金曜日までに提出してください。 | Bitte geben Sie den Bericht bis Freitag ab. | Please submit the report by Friday.
+意外 | いがい | adj | unerwartet, überraschend | unexpected, surprising | غیرمنتظره | 意外な人から電話がありました。 | Jemand, von dem ich es nicht erwartet hätte, hat angerufen. | I got a call from an unexpected person.
+基本 | きほん | noun | Grundlage, Basis | basics, foundation | پایه, اصول | まず基本を覚えましょう。 | Lernen wir zuerst die Grundlagen. | Let us learn the basics first.
+解く | とく | verb | lösen (Aufgabe) | to solve | حل کردن | この問題を解くのに一時間かかりました。 | Ich habe eine Stunde gebraucht, um diese Aufgabe zu lösen. | It took me an hour to solve this problem.
+賛成 | さんせい | noun | Zustimmung | agreement, approval | موافقت | 私はあなたの意見に賛成です。 | Ich stimme Ihrer Meinung zu. | I agree with your opinion.
+想像 | そうぞう | noun | Vorstellung, Fantasie | imagination | تصور, تخیل | 百年後の世界を想像してみてください。 | Stellen Sie sich die Welt in hundert Jahren vor. | Try to imagine the world a hundred years from now.
+重視 | じゅうし | noun | Wertlegen, Betonung | emphasis, importance | اهمیت دادن | この会社は経験を重視します。 | Diese Firma legt Wert auf Erfahrung. | This company values experience.
+見解 | けんかい | noun | Ansicht, Standpunkt | view, opinion | دیدگاه | 専門家の見解は分かれています。 | Die Ansichten der Fachleute gehen auseinander. | The experts' views are divided.
+条件 | じょうけん | noun | Bedingung | condition | شرط | この仕事は条件がいいです。 | Diese Stelle bietet gute Bedingungen. | This job has good conditions.
+思い出 | おもいで | noun | Erinnerung, Andenken | memory, recollection | خاطره | 学生時代の思い出を話しました。 | Ich habe von Erinnerungen aus der Studienzeit erzählt. | I talked about memories of my student days.
+解決 | かいけつ | noun | Lösung | solution, resolution | حل, رفع | 話し合いで問題を解決しました。 | Wir haben das Problem im Gespräch gelöst. | We solved the problem by talking it over.
+結論 | けつろん | noun | Schlussfolgerung, Fazit | conclusion | نتیجه‌گیری | 会議でまだ結論が出ません。 | Die Besprechung hat noch zu keinem Ergebnis geführt. | The meeting has not yet reached a conclusion.
+元 | もと | noun | Ursprung, früherer Zustand | origin, original place | اصل, جای قبلی | 使った物は元の場所に戻してください。 | Legen Sie Benutztes bitte an seinen Platz zurück. | Please put things you have used back where they were.
+記憶 | きおく | noun | Gedächtnis, Erinnerung | memory | حافظه, یاد | 祖父の記憶は今もはっきりしています。 | Großvaters Gedächtnis ist noch immer klar. | My grandfather's memory is still clear.
+推薦 | すいせん | noun | Empfehlung | recommendation | توصیه, معرفی | 先生の推薦で、この大学を受けました。 | Auf Empfehlung des Lehrers habe ich mich an dieser Uni beworben. | On my teacher's recommendation I applied to this university.
+比較 | ひかく | noun | Vergleich | comparison | مقایسه | 二つの商品を比較して買いました。 | Ich habe vor dem Kauf zwei Produkte verglichen. | I compared two products before buying.
+決心 | けっしん | noun | Entschluss | resolve, determination | تصمیم قطعی, عزم | 留学する決心をしました。 | Ich habe mich entschlossen, im Ausland zu studieren. | I have made up my mind to study abroad.
+基 | もと | noun | Grundlage | basis | مبنا | 経験を基にして、計画を立てました。 | Ich habe den Plan auf Grundlage meiner Erfahrung erstellt. | I made the plan on the basis of experience.
+見当 | けんとう | noun | Vermutung, Schätzung | guess, estimate | حدس | かぎがどこにあるか、全然見当がつきません。 | Ich habe keine Ahnung, wo der Schlüssel ist. | I have no idea where the key is.
+範囲 | はんい | noun | Bereich, Umfang | range, scope | محدوده | 試験の範囲を教えてください。 | Sagen Sie mir bitte den Prüfungsstoff. | Please tell me what the exam covers.
+考慮 | こうりょ | noun | Berücksichtigung | consideration | در نظر گرفتن | 天気を考慮して、日にちを決めます。 | Wir legen den Tag unter Berücksichtigung des Wetters fest. | We will choose the day taking the weather into account.
+案 | あん | noun | Vorschlag, Entwurf | plan, idea | طرح, پیشنهاد | 何かいい案はありませんか。 | Haben Sie vielleicht eine gute Idee? | Do you have any good ideas?
+否定 | ひてい | noun | Verneinung, Dementi | denial, negation | انکار, رد | 彼はそのうわさを否定しました。 | Er hat das Gerücht dementiert. | He denied the rumour.
+理解 | りかい | noun | Verständnis | understanding | درک, فهم | 文化の違いを理解することは大切です。 | Es ist wichtig, kulturelle Unterschiede zu verstehen. | It is important to understand cultural differences.
+主に | おもに | adv | hauptsächlich | mainly | عمدتاً | この店は主に野菜を売っています。 | Dieses Geschäft verkauft hauptsächlich Gemüse. | This shop mainly sells vegetables.
+決定 | けってい | noun | Entscheidung | decision | تصمیم‌گیری | 旅行の行き先が決定しました。 | Das Reiseziel steht fest. | The travel destination has been decided.
+原 | げん | noun | Ur-, ursprünglich | original | اصلی | 映画より原作のほうが面白いです。 | Die Romanvorlage ist spannender als der Film. | The original book is more interesting than the film.
+問い | とい | noun | Frage | question | پرسش | 次の問いに答えてください。 | Beantworten Sie bitte die folgende Frage. | Please answer the following question.
+無視 | むし | noun | Ignorieren | ignoring, disregard | نادیده گرفتن | 信号を無視してはいけません。 | Man darf die Ampel nicht missachten. | You must not ignore traffic lights.
+提案 | ていあん | noun | Vorschlag | proposal, suggestion | پیشنهاد | 新しいやり方を提案しました。 | Ich habe eine neue Vorgehensweise vorgeschlagen. | I suggested a new way of doing it.
+解ける | とける | verb | sich lösen lassen, aufgehen | to be solved, to come undone | حل شدن, باز شدن | やっとこの問題が解けました。 | Endlich ging die Aufgabe auf. | At last I managed to solve this problem.
+目的 | もくてき | noun | Zweck, Absicht | purpose, aim | هدف, منظور | 日本に来た目的は何ですか。 | Aus welchem Grund sind Sie nach Japan gekommen? | What is the purpose of your visit to Japan?
+知識 | ちしき | noun | Wissen, Kenntnisse | knowledge | دانش | 彼は料理の知識が豊かです。 | Er weiß viel über das Kochen. | He has a wealth of cooking knowledge.
+納得 | なっとく | noun | Einverständnis, Überzeugung | being convinced, consent | قانع شدن | その説明では納得できません。 | Diese Erklärung überzeugt mich nicht. | That explanation does not convince me.
+決まり | きまり | noun | Regel, Abmachung | rule, regulation | قاعده, قرار | 寮にはいろいろな決まりがあります。 | Im Wohnheim gibt es allerlei Regeln. | There are various rules in the dormitory.
+参考 | さんこう | noun | Anhaltspunkt, Orientierung | reference | مرجع, راهنما | ネットの意見を参考にしました。 | Ich habe mich an Meinungen aus dem Netz orientiert. | I used opinions online as a reference.
+論争 | ろんそう | noun | Streit, Kontroverse | controversy, dispute | مناقشه, جدل | その法律について論争が続いています。 | Der Streit um dieses Gesetz dauert an. | The controversy over that law continues.
+方法 | ほうほう | noun | Methode, Art und Weise | method, way | روش | もっと簡単な方法があります。 | Es gibt eine einfachere Methode. | There is an easier method.
+徹底 | てってい | noun | Gründlichkeit, konsequente Durchführung | thoroughness | قاطعیت, رعایت کامل | 手洗いを徹底してください。 | Waschen Sie sich bitte konsequent die Hände. | Please make sure to wash your hands thoroughly.
+目標 | もくひょう | noun | Ziel | goal, target | هدف | 今年の目標は毎日運動することです。 | Mein Ziel für dieses Jahr ist tägliche Bewegung. | My goal this year is to exercise every day.
+制限 | せいげん | noun | Beschränkung | restriction, limit | محدودیت | この道には速度の制限があります。 | Auf dieser Straße gilt eine Geschwindigkeitsbegrenzung. | There is a speed limit on this road.
+検討 | けんとう | noun | Prüfung, Überlegung | examination, consideration | بررسی | ご提案は社内で検討します。 | Wir werden Ihren Vorschlag intern prüfen. | We will consider your proposal within the company.

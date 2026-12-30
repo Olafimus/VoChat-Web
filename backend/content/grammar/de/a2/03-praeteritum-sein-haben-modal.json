@@ -1,0 +1,24 @@
+{"id":"praeteritum-sein-haben-modal","topic":"tense",
+"title":{"de":"Präteritum: war, hatte, konnte","en":"Simple past: war, hatte, konnte","fa":"گذشتهٔ ساده: war، hatte، konnte"},
+"summary":{"de":"Du kannst mit war, hatte und Modalverben über früher sprechen.","en":"You can talk about the past with war, hatte and modal verbs.","fa":"می‌توانید با war، hatte و فعل‌های کمکی وجهی دربارهٔ گذشته حرف بزنید."},
+"blocks":[
+{"type":"text","text":{"de":"Bei **sein**, **haben** und den **Modalverben** (können, müssen, wollen, dürfen, sollen) benutzt man für die Vergangenheit meistens nicht das Perfekt, sondern das **Präteritum**. Das ist eine einzige Form, ohne zweites Verb.","en":"With **sein**, **haben** and the **modal verbs** (können, müssen, wollen, dürfen, sollen), German usually uses the **Präteritum** (simple past) instead of the perfect. It is a single verb form.","fa":"برای **sein**، **haben** و **فعل‌های وجهی** (können، müssen، wollen، dürfen، sollen) در گذشته معمولاً به‌جای Perfekt از **Präteritum** (گذشتهٔ ساده) استفاده می‌شود که فقط یک شکل فعلی است."}},
+{"type":"table","head":[{"de":"Person","en":"Person","fa":"شخص"},"sein","haben","können","müssen"],"rows":[["ich","war","hatte","konnte","musste"],["du","warst","hattest","konntest","musstest"],["er / sie / es","war","hatte","konnte","musste"],["wir","waren","hatten","konnten","mussten"],["ihr","wart","hattet","konntet","musstet"],["sie / Sie","waren","hatten","konnten","mussten"]]},
+{"type":"examples","items":[{"text":"Gestern **war** ich krank.","en":"I was ill yesterday.","fa":"دیروز مریض بودم."},{"text":"Wir **hatten** keine Zeit.","en":"We had no time.","fa":"وقت نداشتیم."},{"text":"Er **musste** am Samstag arbeiten.","en":"He had to work on Saturday.","fa":"او مجبور بود شنبه کار کند."},{"text":"Als Kind **konnte** ich nicht schwimmen.","en":"As a child I couldn't swim.","fa":"بچه که بودم شنا بلد نبودم."},{"text":"**Wart** ihr schon einmal in Wien?","en":"Have you ever been to Vienna?","fa":"تا حالا در وین بوده‌اید؟"}]},
+{"type":"tip","text":{"de":"**ich** und **er/sie/es** haben im Präteritum dieselbe Form und **keine** Endung -t: „er war“, „er konnte“, nicht „er wart“ oder „er konntet“.","en":"**ich** and **er/sie/es** have the same form in the simple past and take **no** -t: “er war”, “er konnte”.","fa":"در گذشتهٔ ساده، شکل **ich** و **er/sie/es** یکی است و پایان -t ندارد: «er war»، «er konnte»."}},
+{"type":"text","text":{"de":"Die Modalverben verlieren im Präteritum den Umlaut. Das zweite Verb steht wie immer im Infinitiv am Ende.","en":"Modal verbs lose the umlaut in the simple past. The second verb stays in the infinitive at the end.","fa":"فعل‌های وجهی در گذشته اوملاوت خود را از دست می‌دهند. فعل دوم مثل همیشه به صورت مصدر در آخر جمله می‌آید."}},
+{"type":"table","head":[{"de":"Infinitiv","en":"Infinitive","fa":"مصدر"},"ich / er","wir / sie"],"rows":[["können","konnte","konnten"],["müssen","musste","mussten"],["dürfen","durfte","durften"],["wollen","wollte","wollten"],["sollen","sollte","sollten"]]}
+],
+"exercises":[
+{"type":"choice","q":"Gestern ___ ich zu Hause.","options":["war","warst","hatte","wart"],"answer":0},
+{"type":"choice","q":"Du ___ gestern Geburtstag, oder?","options":["hatte","hattest","warst","hattet"],"answer":1,"why":{"de":"„Geburtstag haben“; zu „du“ gehört „hattest“.","en":"“Geburtstag haben”; with “du” it is “hattest”.","fa":"می‌گویند «Geburtstag haben»؛ برای du شکل hattest است."}},
+{"type":"choice","q":"Er ___ nicht kommen, er war krank.","options":["konnte","könnte","konntet","gekonnt"],"answer":0,"why":{"de":"Vergangenheit ohne Umlaut: konnte.","en":"Past tense without umlaut: konnte.","fa":"گذشته بدون اوملاوت است: konnte."}},
+{"type":"choice","q":"Als Kind ___ ich nicht lange fernsehen.","options":["darf","durften","durfte","dürfte"],"answer":2},
+{"type":"choice","q":"Wir ___ sehr früh aufstehen.","options":["musste","mussten","musstet","müssten"],"answer":1},
+{"type":"choice","q":"___ ihr letztes Jahr im Urlaub?","options":["Waren","Warst","Wart","War"],"answer":2,"why":{"de":"Zu „ihr“ gehört „wart“.","en":"With “ihr” it is “wart”.","fa":"برای ihr شکل wart است."}},
+{"type":"choice","q":"Ich ___ eigentlich Arzt werden, aber jetzt bin ich Lehrer.","options":["will","wollte","wolltest","gewollt"],"answer":1},
+{"type":"type","q":"Das Wetter ___ gestern schön. (sein)","answers":["war"]},
+{"type":"type","q":"Wir ___ keinen Hunger. (haben)","answers":["hatten"],"tr":{"de":"Vergangenheit: kein Hunger.","en":"We weren't hungry.","fa":"گرسنه نبودیم."}},
+{"type":"order","parts":["Ich","musste","gestern","lange","warten"],"also":[[2,1,0,3,4]],"tr":{"de":"Gestern: eine lange Wartezeit für mich.","en":"I had to wait a long time yesterday.","fa":"دیروز مجبور شدم خیلی منتظر بمانم."}},
+{"type":"order","parts":["Wo","wart","ihr","am Wochenende","?"],"tr":{"de":"Frage an mehrere: der Ort am Wochenende.","en":"Where were you at the weekend?","fa":"آخر هفته کجا بودید؟"}}
+]}

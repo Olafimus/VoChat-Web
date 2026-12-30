@@ -1,0 +1,50 @@
+title: Adverbien und Partikeln, gehoben | Formal adverbs and particles | قیدها و ادات ادبی و رسمی
+description: Du verstehst gehobene Adverbien und setzt feine Nuancen beim Schreiben und Sprechen. | You understand formal adverbs and can express fine nuances in writing and speech. | شما قیدهای رسمی را می‌فهمید و می‌توانید در نوشتار و گفتار ظرافت‌ها را برسانید.
+== sentences
+Sie war beileibe nicht begeistert, stimmte aber notgedrungen zu. | She was by no means enthusiastic but agreed out of necessity. | او به‌هیچ‌وجه مشتاق نبود، اما از روی ناچاری موافقت کرد.
+Der Zug hatte Verspätung, und obendrein begann es zu regnen. | The train was late, and on top of that it started to rain. | قطار تأخیر داشت و تازه باران هم شروع شد.
+Gemeinhin gilt er als schüchtern, doch bisweilen überrascht er alle. | He is generally considered shy, but now and then he surprises everyone. | معمولاً او را خجالتی می‌دانند، اما گاهی همه را غافلگیر می‌کند.
+Sie sprach rundheraus aus, was andere stillschweigend hinnahmen. | She said bluntly what others tacitly accepted. | او بی‌پرده چیزی را گفت که دیگران بی‌صدا پذیرفته بودند.
+Unterdessen wuchs die Unruhe im Saal zusehends. | Meanwhile the unrest in the hall grew visibly. | در این میان ناآرامی در تالار آشکارا بیشتر می‌شد.
+Er hatte wohlweislich keinerlei Versprechen gegeben. | He had very wisely made no promises whatsoever. | او از روی دوراندیشی هیچ قولی نداده بود.
+== words
+allenfalls | adv | at most, at best | حداکثر, در نهایت | Das dauert allenfalls eine Viertelstunde. | That will take a quarter of an hour at most. | این حداکثر یک ربع طول می‌کشد.
+insgeheim | adv | secretly | در نهان, پنهانی | Insgeheim hoffte er auf ein Wiedersehen. | He secretly hoped to meet again. | در دل پنهانی به دیدار دوباره امید داشت.
+fortan | adv | from then on, henceforth | از آن پس, از این پس | Fortan mied er das Glücksspiel. | From then on he avoided gambling. | از آن پس از قمار دوری کرد.
+obendrein | adv | on top of that, into the bargain | علاوه بر آن, تازه | Das Essen war kalt und obendrein versalzen. | The food was cold and over-salted into the bargain. | غذا سرد بود و تازه شور هم بود.
+dereinst | adv | one day (in the future) | روزی در آینده | Dereinst wird man über unsere Sorgen lächeln. | One day people will smile at our worries. | روزی مردم به نگرانی‌های ما لبخند خواهند زد.
+kurzerhand | adv | without further ado, on the spot | بی‌درنگ, بدون معطلی | Als der Bus ausfiel, nahm sie kurzerhand das Rad. | When the bus was cancelled, she simply took her bike. | وقتی اتوبوس نیامد، بی‌معطلی با دوچرخه رفت.
+allemal | adv | in any case, definitely | به‌هر حال, قطعاً | Für zwei Personen reicht der Kuchen allemal. | The cake is definitely enough for two people. | این کیک برای دو نفر قطعاً کافی است.
+schlechthin | adv | par excellence, as such | به معنای واقعی کلمه | Für viele ist er der Komiker schlechthin. | For many he is the comedian par excellence. | از نظر خیلی‌ها او نمونهٔ کامل یک کمدین است.
+hinlänglich | adv | sufficiently, amply | به‌قدر کافی | Die Gründe sind inzwischen hinlänglich bekannt. | The reasons are by now sufficiently well known. | دلایل دیگر به‌قدر کافی شناخته شده است.
+unbesehen | adv | without checking, sight unseen | ندیده و نسنجیده | Diese Behauptung sollte man nicht unbesehen glauben. | One should not believe this claim without checking it. | این ادعا را نباید ندیده و نسنجیده باور کرد.
+bisweilen | adv | now and then, at times | گاه‌گاه | Bisweilen zweifelt selbst der Fachmann. | At times even the expert has doubts. | گاه حتی کارشناس هم دچار تردید می‌شود.
+vergebens | adv | in vain | بیهوده, بی‌نتیجه | Wir haben eine Stunde lang vergebens gewartet. | We waited an hour in vain. | یک ساعت بیهوده منتظر ماندیم.
+tunlichst | adv | if at all possible | تا حد امکان, بهتر است حتماً | Darüber sollten Sie tunlichst schweigen. | You had best keep quiet about that. | بهتر است در این باره حتماً سکوت کنید.
+gleichsam | adv | as it were, so to speak | گویی, به تعبیری | Der Fluss ist gleichsam die Lebensader der Region. | The river is, as it were, the lifeline of the region. | رودخانه گویی شریان حیاتی منطقه است.
+ehedem | adv | formerly, in former days | پیش‌ترها, سابقاً | Wo ehedem Felder lagen, stehen heute Lagerhallen. | Where there were once fields, warehouses stand today. | جایی که پیش‌ترها کشتزار بود، امروز انبار ساخته‌اند.
+nachgerade | adv | downright, positively | به‌راستی, حتی می‌توان گفت | Sein Eifer war nachgerade beängstigend. | His zeal was downright frightening. | شور و اشتیاقش به‌راستی ترسناک بود.
+offenkundig | adj | obvious, evident | آشکار, هویدا | Der Fehler ist für alle offenkundig. | The mistake is obvious to everyone. | این اشتباه برای همه آشکار است.
+wahrhaftig | adv | truly, really | به‌راستی, واقعاً | Das war wahrhaftig keine leichte Entscheidung. | That was truly not an easy decision. | این به‌راستی تصمیم آسانی نبود.
+ehestens | adv | at the earliest | زودتر از همه, دست‌کم | Die Handwerker kommen ehestens nächste Woche. | The workmen will come next week at the earliest. | استادکارها زودتر از هفتهٔ بعد نمی‌آیند.
+keinerlei | det | no whatsoever, not any | هیچ‌گونه | Für diese Vermutung gibt es keinerlei Beweise. | There is no evidence whatsoever for this assumption. | برای این گمان هیچ‌گونه مدرکی وجود ندارد.
+überdies | adv | moreover, besides | افزون بر این | Der Plan ist teuer und überdies riskant. | The plan is expensive and, moreover, risky. | طرح پرهزینه و افزون بر آن پرخطر است.
+landläufig | adj | popular, commonly held | رایج, عامیانه | Nach landläufiger Meinung bringt Schwarz schlechte Laune. | According to popular opinion, black brings on a bad mood. | به باور رایج، رنگ سیاه آدم را بدخلق می‌کند.
+geflissentlich | adv | deliberately, studiously | عمداً, به‌عمد | Meine Frage hat er geflissentlich überhört. | He deliberately ignored my question. | او سؤال مرا عمداً نشنیده گرفت.
+mitnichten | adv | by no means, not at all | به‌هیچ‌وجه | Damit ist der Streit mitnichten beigelegt. | The dispute is by no means settled by this. | با این کار اختلاف به‌هیچ‌وجه حل نشده است.
+vornehmlich | adv | primarily, mainly | عمدتاً, بیش از هر چیز | Das Angebot richtet sich vornehmlich an Berufstätige. | The offer is aimed primarily at working people. | این خدمت عمدتاً برای شاغلان است.
+stillschweigend | adv | tacitly, silently | بی‌صدا, به‌طور ضمنی | Der Vertrag verlängert sich stillschweigend um ein Jahr. | The contract is tacitly extended by one year. | قرارداد به‌طور ضمنی یک سال تمدید می‌شود.
+nichtsahnend | adj | unsuspecting | بی‌خبر از همه‌جا | Nichtsahnend öffnete er die Tür zur Überraschungsfeier. | Unsuspecting, he opened the door to the surprise party. | بی‌خبر از همه‌جا درِ جشن غافلگیرانه را باز کرد.
+beileibe | adv | by no means, certainly (not) | به‌هیچ‌وجه, ابداً | Er ist beileibe kein Anfänger mehr. | He is certainly no beginner any more. | او دیگر ابداً تازه‌کار نیست.
+hernach | adv | afterwards, after that | پس از آن | Erst wurde gegessen und hernach musiziert. | First they ate, and afterwards they made music. | نخست غذا خوردند و پس از آن ساز زدند.
+schlichtweg | adv | simply, quite | اصلاً, به‌کلی | Das ist schlichtweg falsch. | That is simply wrong. | این اصلاً درست نیست.
+zusehends | adv | visibly, noticeably | آشکارا, روزبه‌روز | Die Patientin erholt sich zusehends. | The patient is visibly recovering. | حال بیمار آشکارا رو به بهبود است.
+rundheraus | adv | bluntly, flatly | رک و پوست‌کنده | Sie lehnte den Vorschlag rundheraus ab. | She flatly rejected the proposal. | او پیشنهاد را رک و پوست‌کنده رد کرد.
+leidlich | adv | reasonably, passably | نسبتاً, کم‌وبیش | Er spricht leidlich gut Französisch. | He speaks reasonably good French. | او فرانسوی را نسبتاً خوب حرف می‌زند.
+gemeinhin | adv | generally, commonly | عموماً, معمولاً | Fleiß gilt gemeinhin als Tugend. | Diligence is generally regarded as a virtue. | پشتکار عموماً فضیلت به شمار می‌رود.
+reichlich | adv | amply, rather | فراوان, حسابی | Du kommst reichlich spät zum Essen. | You are coming rather late for dinner. | تو برای شام حسابی دیر آمده‌ای.
+notgedrungen | adv | out of necessity, perforce | از روی ناچاری | Wegen des Streiks gingen wir notgedrungen zu Fuß. | Because of the strike we had no choice but to walk. | به‌خاطر اعتصاب ناچار پیاده رفتیم.
+ausgerechnet | adv | of all (times, people, things) | درست, از قضا | Ausgerechnet heute ist der Aufzug kaputt. | Today of all days the lift is broken. | درست همین امروز آسانسور خراب است.
+unterdessen | adv | meanwhile | در این میان | Ich koche, du kannst unterdessen den Tisch decken. | I'll cook; meanwhile you can set the table. | من آشپزی می‌کنم، تو در این میان میز را بچین.
+wohlweislich | adv | very wisely, for good reason | از روی احتیاط و دوراندیشی | Sie hatte wohlweislich eine Kopie behalten. | She had very wisely kept a copy. | او از روی دوراندیشی نسخه‌ای نگه داشته بود.
+vollends | adv | completely, altogether | به‌کلی, کاملاً | Mit diesem Satz war die Stimmung vollends verdorben. | With that sentence the mood was completely ruined. | با آن جمله حال‌وهوا به‌کلی خراب شد.

@@ -1,0 +1,51 @@
+title: Beziehungen und Kontakte | Relationships and contacts | روابط و آشنایی‌ها
+description: Du kannst über Freundschaft, Liebe, Streit und Versöhnung sprechen. | You can talk about friendship, love, quarrels and reconciliation. | شما می‌توانید دربارهٔ دوستی، عشق، دعوا و آشتی صحبت کنید.
+== sentences
+旧知の友人と、十年ぶりに再会しました。 | Ich habe nach zehn Jahren einen alten Freund wiedergesehen. | I met an old friend again for the first time in ten years.
+些細なことで仲たがいして、すっかり疎遠になりました。 | Wir haben uns wegen einer Kleinigkeit zerstritten und völlig entfremdet. | We fell out over a trifle and drifted completely apart.
+同僚一同で、親睦を深める会を開きました。 | Alle Kollegen haben ein Treffen veranstaltet, um sich näherzukommen. | All of us colleagues held a gathering to get to know each other better.
+祖母はいつも人を思いやる、優しい人です。 | Meine Großmutter ist ein gütiger Mensch, der stets an andere denkt. | My grandmother is a kind person who always thinks of others.
+二人の争いがこじれて、先輩が仲裁に入りました。 | Der Streit der beiden verschärfte sich, und ein älterer Kollege vermittelte. | Their quarrel got worse, and a senior colleague stepped in to mediate.
+困った時に寄り添ってくれた人との絆は強いです。 | Die Bindung zu jemandem, der in der Not beistand, ist stark. | The bond with someone who stood by you in hard times is strong.
+== words
+間柄 | あいだがら | noun | Verhältnis (zwischen Menschen) | relationship, terms | نسبت و رابطه | 彼とは何でも話せる間柄です。 | Zwischen ihm und mir kann man über alles reden. | He and I are on terms where we can talk about anything.
+親しむ | したしむ | verb | vertraut werden, sich beschäftigen mit | to get familiar with, to enjoy | خو گرفتن | 子どものころから自然に親しんできました。 | Seit meiner Kindheit bin ich mit der Natur vertraut. | I have been close to nature since childhood.
+嫉妬 | しっと | noun | Eifersucht | jealousy | حسادت | 彼は友達の成功に嫉妬しています。 | Er ist eifersüchtig auf den Erfolg seines Freundes. | He is jealous of his friend's success.
+義理 | ぎり | noun | gesellschaftliche Verpflichtung | social obligation | دین و وظیفهٔ اجتماعی | 義理で結婚式に出席しました。 | Ich ging aus Pflichtgefühl zur Hochzeit. | I attended the wedding out of obligation.
+社交 | しゃこう | noun | gesellschaftlicher Umgang | social life | معاشرت | 彼女は社交が上手です。 | Sie ist im gesellschaftlichen Umgang gewandt. | She is good at socializing.
+連中 | れんちゅう | noun | die Leute, die Truppe | bunch of people, crowd | جماعت، دار و دسته | 会社の連中と飲みに行きました。 | Ich war mit den Leuten aus der Firma etwas trinken. | I went drinking with the bunch from work.
+片思い | かたおもい | noun | einseitige Liebe | unrequited love | عشق یک‌طرفه | 高校時代はずっと片思いでした。 | In der Oberschulzeit war ich die ganze Zeit unglücklich verliebt. | All through high school my love was unrequited.
+もめる | もめる | verb | sich streiten | to quarrel, to have trouble | بگومگو کردن | 兄弟が遺産のことでもめています。 | Die Brüder streiten sich um das Erbe. | The brothers are fighting over the inheritance.
+面識 | めんしき | noun | persönliche Bekanntschaft | acquaintance | آشنایی قبلی | その人とは面識がありません。 | Diesen Menschen kenne ich nicht persönlich. | I am not acquainted with that person.
+慕う | したう | verb | verehren, sehr anhänglich sein | to adore, to look up to | دلبسته بودن | 学生たちは先生を慕っています。 | Die Studenten hängen sehr an ihrem Lehrer. | The students adore their teacher.
+不和 | ふわ | noun | Zwist, Zerwürfnis | discord | ناسازگاری | 家族の不和に悩んでいます。 | Der Zwist in der Familie macht mir Sorgen. | I am troubled by discord in the family.
+世話好き | せわずき | adj | hilfsbereit, fürsorglich veranlagt | fond of looking after others | اهل رسیدگی به دیگران | 隣のおばさんはとても世話好きです。 | Die Frau von nebenan kümmert sich sehr gern um andere. | The lady next door loves looking after people.
+仲間入り | なかまいり | noun | Aufnahme in einen Kreis | joining a group | پیوستن به جمع | 今年から社会人の仲間入りをします。 | Ab diesem Jahr gehöre ich zu den Berufstätigen. | From this year I join the ranks of working adults.
+いたわる | いたわる | verb | schonend umsorgen | to take care of, to be kind to | دلسوزی و مراعات کردن | 年老いた両親をいたわりましょう。 | Gehen wir fürsorglich mit den alten Eltern um. | Let us take good care of our aging parents.
+浮気 | うわき | noun | Seitensprung, Untreue | cheating, affair | خیانت در عشق | 夫の浮気が原因で別れました。 | Wir haben uns wegen der Untreue meines Mannes getrennt. | We split up because of my husband's affair.
+お節介 | おせっかい | noun | Einmischung, Aufdringlichkeit | meddling | فضولی | お節介かもしれませんが、少し休んでください。 | Es geht mich vielleicht nichts an, aber ruhen Sie sich aus. | It may be none of my business, but please take a rest.
+一同 | いちどう | noun | alle Anwesenden, alle zusammen | all of us, everyone | همگی | 社員一同、心よりお待ちしております。 | Alle Mitarbeiter erwarten Sie herzlich. | All of our staff look forward to seeing you.
+懐く | なつく | verb | zutraulich werden | to become attached to | اُنس گرفتن | この猫は弟によく懐いています。 | Diese Katze hängt sehr an meinem Bruder. | This cat is very attached to my brother.
+破局 | はきょく | noun | Trennung, Scheitern | breakup, collapse | جدایی و فروپاشی | 二人の関係は一年で破局しました。 | Die Beziehung der beiden scheiterte nach einem Jahr. | Their relationship broke up after a year.
+人情 | にんじょう | noun | Mitmenschlichkeit, Herzenswärme | human warmth, compassion | عاطفه و انسان‌دوستی | この町には人情が残っています。 | In diesem Viertel gibt es noch Herzlichkeit. | This neighborhood still has human warmth.
+旧知 | きゅうち | noun | alte Bekanntschaft | old acquaintance | آشنای قدیمی | 二人は旧知の間柄です。 | Die beiden sind alte Bekannte. | The two are old acquaintances.
+ねたむ | ねたむ | verb | beneiden, missgönnen | to envy, to begrudge | رشک بردن | 人の幸せをねたむのはよくないです。 | Anderen ihr Glück zu missgönnen ist nicht gut. | It is not good to envy others' happiness.
+絶交 | ぜっこう | noun | Abbruch der Freundschaft | breaking off a friendship | قطع رابطه | けんかして友達と絶交しました。 | Nach einem Streit habe ich die Freundschaft beendet. | After a fight I broke off with my friend.
+恩返し | おんがえし | noun | Vergeltung einer Wohltat | repaying a kindness | جبران محبت | いつか両親に恩返しがしたいです。 | Irgendwann möchte ich meinen Eltern alles zurückgeben. | Someday I want to repay my parents.
+同士 | どうし | noun | Gleiche unter sich, einander | fellow, among themselves | دو یا چند هم‌سنخ | 子ども同士はすぐに仲良くなります。 | Kinder untereinander freunden sich schnell an. | Children quickly make friends with each other.
+思いやる | おもいやる | verb | mitfühlen, Rücksicht nehmen | to be considerate | ملاحظه و همدلی کردن | 相手の立場を思いやることが大切です。 | Es ist wichtig, sich in die Lage des anderen zu versetzen. | It is important to consider the other person's position.
+復縁 | ふくえん | noun | Versöhnung eines Paares, Wiedervereinigung | getting back together | از سرگیری رابطه | 別れた恋人と復縁しました。 | Ich bin wieder mit meiner früheren Liebe zusammen. | I got back together with my ex.
+こじれる | こじれる | verb | sich verwickeln, sich verschärfen | to get complicated, to sour | بیخ پیدا کردن | 誤解から話がこじれてしまいました。 | Durch ein Missverständnis hat sich die Sache verschärft. | A misunderstanding made things complicated.
+橋渡し | はしわたし | noun | Vermittlung, Brückenschlag | mediation, bridging | میانجی و پل ارتباطی | 彼が二社の橋渡しをしてくれました。 | Er hat zwischen den beiden Firmen vermittelt. | He acted as a bridge between the two companies.
+仲裁 | ちゅうさい | noun | Schlichtung | arbitration, mediation | میانجیگری | 母がけんかの仲裁に入りました。 | Die Mutter schlichtete den Streit. | Mother stepped in to settle the fight.
+恋する | こいする | verb | sich verlieben, lieben | to be in love | عاشق شدن | 彼は同級生に恋しています。 | Er ist in eine Mitschülerin verliebt. | He is in love with a classmate.
+馴れ馴れしい | なれなれしい | adj | plump vertraulich | overly familiar | بیش از حد خودمانی | 初対面なのに、彼は馴れ馴れしいです。 | Obwohl wir uns gerade erst kennen, ist er plump vertraulich. | We just met, yet he is overly familiar.
+同志 | どうし | noun | Gesinnungsgenosse | comrade, like-minded person | هم‌فکر و هم‌رزم | 同志を集めて、新しい会を作りました。 | Ich habe Gleichgesinnte gesammelt und einen Verein gegründet. | I gathered like-minded people and founded a new group.
+親睦 | しんぼく | noun | freundschaftliche Beziehungen | friendship, goodwill | صمیمیت | 社員の親睦のために旅行をします。 | Wir reisen, damit sich die Belegschaft näherkommt. | We take a trip to build friendship among staff.
+疎遠 | そえん | noun | Entfremdung | estrangement | دوری و سردی رابطه | 卒業してから友人と疎遠になりました。 | Seit dem Abschluss haben wir uns auseinandergelebt. | I drifted apart from my friend after graduation.
+仲たがい | なかたがい | noun | Entzweiung, Zerwürfnis | falling-out | قهر و به هم خوردن دوستی | お金が原因で親友と仲たがいしました。 | Wegen Geld habe ich mich mit meinem besten Freund zerstritten. | I fell out with my best friend over money.
+面倒見 | めんどうみ | noun | Fürsorge für andere | willingness to look after others | رسیدگی به زیردستان | 部長は面倒見のいい人です。 | Der Abteilungsleiter kümmert sich gut um seine Leute. | The manager takes good care of his people.
+一別 | いちべつ | noun | Abschied (seit der Trennung) | a parting | وداع | 一別以来、お元気でしたか。 | Ist es Ihnen seit unserem Abschied gut ergangen? | Have you been well since we parted?
+再会 | さいかい | noun | Wiedersehen | reunion | دیدار دوباره | 駅で昔の先生と再会しました。 | Am Bahnhof habe ich meinen früheren Lehrer wiedergesehen. | I ran into my old teacher again at the station.
+寄り添う | よりそう | verb | zur Seite stehen, sich anschmiegen | to stand by, to snuggle up to | کنار کسی ماندن | 看護師は患者の気持ちに寄り添います。 | Die Pflegekraft geht auf die Gefühle der Patienten ein. | The nurse is attentive to the patients' feelings.
+絆 | きずな | noun | enge Bindung | bond | پیوند عاطفی | 試合を通して仲間との絆が深まりました。 | Durch den Wettkampf wurde das Band zum Team enger. | The match deepened the bond with my teammates.

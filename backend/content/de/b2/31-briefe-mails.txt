@@ -1,0 +1,50 @@
+title: Geschäftliche Briefe und Mails | Business letters and emails | نامه‌ها و ایمیل‌های اداری
+description: Du kannst förmliche Anfragen, Bestellungen und Beschwerden schriftlich formulieren. | You can write formal enquiries, orders and complaints. | می‌توانید درخواست، سفارش و شکایت رسمی را به‌صورت کتبی بنویسید.
+== sentences
+Sehr geehrte Damen und Herren, anbei sende ich Ihnen meine Rechnung. | Dear Sir or Madam, please find my invoice attached. | خانم‌ها و آقایان محترم، صورت‌حساب خود را به پیوست می‌فرستم.
+Wir bitten um Verständnis, dass sich der Liefertermin verzögert. | We ask for your understanding that the delivery date is delayed. | از تأخیر در موعد تحویل پوزش می‌خواهیم و از شما درک متقابل داریم.
+Für die Unannehmlichkeiten erhalten Sie eine Gutschrift als Entschädigung. | For the inconvenience you will receive a credit note as compensation. | برای جبران این دردسر، اعتباری به عنوان غرامت دریافت می‌کنید.
+Bei Rückfragen nennen Sie bitte immer Ihre Kundennummer. | If you have any queries, please always quote your customer number. | برای هر پرسشی لطفاً همیشه شماره مشتری خود را ذکر کنید.
+Bitte beanstanden Sie beschädigte Ware unverzüglich nach dem Erhalt. | Please report damaged goods immediately after receipt. | لطفاً کالای آسیب‌دیده را بلافاصله پس از دریافت اعتراض کنید.
+Ich möchte mich nach dem Stand meiner Rückerstattung erkundigen. | I would like to enquire about the status of my refund. | می‌خواهم از وضعیت بازپرداخت پولم خبر بگیرم.
+== words
+Grußformel | f | salutation, closing phrase | عبارت سلام و پایان نامه | Am Ende des Briefes fehlt noch die Grußformel. | The closing phrase is still missing at the end of the letter. | در پایان نامه هنوز عبارت خداحافظی جا افتاده است.
+Liefertermin | m | delivery date | موعد تحویل | Können wir den Liefertermin um eine Woche verschieben? | Can we postpone the delivery date by a week? | می‌توانیم موعد تحویل را یک هفته عقب بیندازیم؟
+beanstanden | verb | to complain about, to object to | ایراد گرفتن, اعتراض کردن | Der Kunde beanstandet die schlechte Qualität der Ware. | The customer is complaining about the poor quality of the goods. | مشتری به کیفیت پایین کالا اعتراض دارد.
+anbei | adv | enclosed, attached | به پیوست | Anbei finden Sie die gewünschten Unterlagen. | Please find the requested documents attached. | مدارک درخواستی را به پیوست ملاحظه می‌فرمایید.
+Kulanz | f | goodwill | حسن نیت فروشنده | Aus Kulanz tauschen wir das Gerät kostenlos um. | As a gesture of goodwill we'll exchange the device free of charge. | از سر حسن نیت دستگاه را رایگان عوض می‌کنیم.
+Kostenvoranschlag | m | cost estimate | برآورد هزینه | Bitte schicken Sie uns vorab einen Kostenvoranschlag. | Please send us a cost estimate in advance. | لطفاً ابتدا برآورد هزینه را برایمان بفرستید.
+mit freundlichen Grüßen | expr | yours sincerely, kind regards | با احترام | Der Brief endet mit freundlichen Grüßen und der Unterschrift. | The letter ends with kind regards and the signature. | نامه با عبارت «با احترام» و امضا تمام می‌شود.
+Rechnungsbetrag | m | invoice amount | مبلغ صورت‌حساب | Bitte überweisen Sie den Rechnungsbetrag innerhalb von zwei Wochen. | Please transfer the invoice amount within two weeks. | لطفاً مبلغ صورت‌حساب را ظرف دو هفته واریز کنید.
+sich erkundigen | verb | to enquire | پرس‌وجو کردن, جویا شدن | Ich erkundige mich nach den Öffnungszeiten der Abteilung. | I'm enquiring about the department's opening hours. | من ساعت کاری بخش را جویا می‌شوم.
+Mängelrüge | f | notice of defects | اعلام کتبی نقص کالا | Die Mängelrüge muss schriftlich beim Verkäufer eingehen. | The notice of defects must reach the seller in writing. | اعلام نقص کالا باید کتبی به دست فروشنده برسد.
+verzögert | adj | delayed | به‌تأخیرافتاده | Die verzögerte Lieferung hat unsere Planung durcheinandergebracht. | The delayed delivery has upset our planning. | تحویل با تأخیر برنامه‌ریزی ما را به هم ریخت.
+Gutschrift | f | credit note, credit | اعلامیه بستانکاری, اعتبار | Für die Rücksendung erhalten Sie eine Gutschrift. | You will receive a credit note for the returned item. | برای کالای برگشتی اعتباری به حساب شما منظور می‌شود.
+diesbezüglich | adv | in this regard | در این خصوص | Haben Sie diesbezüglich noch weitere Fragen? | Do you have any further questions in this regard? | آیا در این خصوص پرسش دیگری دارید؟
+Anliegen | n | request, concern | درخواست, مسئله | Vielen Dank, wir kümmern uns um Ihr Anliegen. | Thank you, we will take care of your request. | سپاسگزاریم، به درخواست شما رسیدگی می‌کنیم.
+beifügen | verb | to enclose | ضمیمه کردن, پیوست کردن | Dem Antrag füge ich eine Kopie meines Ausweises bei. | I am enclosing a copy of my ID with the application. | تصویر کارت شناسایی‌ام را ضمیمه درخواست می‌کنم.
+Zahlungsziel | n | payment deadline | مهلت پرداخت | Auf der Rechnung steht ein Zahlungsziel von dreißig Tagen. | The invoice states a payment deadline of thirty days. | روی صورت‌حساب مهلت پرداخت سی روز نوشته شده است.
+Rückfrage | f | query, follow-up question | پرسش تکمیلی | Bei Rückfragen stehe ich Ihnen gern zur Verfügung. | If you have any queries, I'll be glad to help. | در صورت هرگونه پرسش در خدمت شما هستم.
+Angebot einholen | expr | to obtain a quote | استعلام قیمت گرفتن | Vor dem Umbau sollten wir ein zweites Angebot einholen. | Before the renovation we should obtain a second quote. | پیش از بازسازی باید از جای دیگری هم قیمت بگیریم.
+unverzüglich | adv | immediately, without delay | بی‌درنگ | Bitte informieren Sie uns unverzüglich über jeden Schaden. | Please inform us of any damage immediately. | لطفاً هر خسارتی را بی‌درنگ به ما اطلاع دهید.
+entschädigen | verb | to compensate | غرامت دادن | Die Fluggesellschaft muss die Passagiere entschädigen. | The airline has to compensate the passengers. | شرکت هواپیمایی باید به مسافران غرامت بدهد.
+Lieferschein | m | delivery note | برگه تحویل کالا | Bitte unterschreiben Sie den Lieferschein bei Erhalt der Ware. | Please sign the delivery note on receiving the goods. | لطفاً هنگام دریافت کالا برگه تحویل را امضا کنید.
+Sehr geehrte Damen und Herren | expr | Dear Sir or Madam | خانم‌ها و آقایان محترم | Die Bewerbung beginnt mit „Sehr geehrte Damen und Herren“. | The application begins with "Dear Sir or Madam". | درخواست‌نامه با «خانم‌ها و آقایان محترم» شروع می‌شود.
+Zahlungseingang | m | receipt of payment | دریافت وجه | Nach Zahlungseingang wird die Ware sofort verschickt. | The goods are dispatched immediately after payment is received. | پس از دریافت وجه، کالا فوراً ارسال می‌شود.
+bezugnehmend | adj | with reference to | پیرو, با اشاره به | Bezugnehmend auf unser Telefonat sende ich Ihnen den Vertrag. | With reference to our phone call, I'm sending you the contract. | پیرو گفت‌وگوی تلفنی‌مان، قرارداد را برایتان می‌فرستم.
+Ansprechpartner | m | contact person | مسئول پیگیری, رابط | Wer ist in Ihrer Firma mein Ansprechpartner? | Who is my contact person at your company? | در شرکت شما با چه کسی باید در تماس باشم؟
+zurückerstatten | verb | to refund, to reimburse | پس دادن وجه | Die Gebühr wird Ihnen vollständig zurückerstattet. | The fee will be refunded to you in full. | تمام هزینه به شما پس داده می‌شود.
+Unannehmlichkeit | f | inconvenience | دردسر, زحمت | Wir entschuldigen uns für die entstandenen Unannehmlichkeiten. | We apologise for any inconvenience caused. | بابت زحمتی که پیش آمد پوزش می‌خواهیم.
+nachhaken bei | expr | to follow up with | پیگیری کردن از | Ich werde nächste Woche noch einmal bei der Versicherung nachhaken. | I'll follow up with the insurance company again next week. | هفته بعد دوباره از بیمه پیگیری می‌کنم.
+Beanstandung | f | complaint | اعتراض, شکایت | Ihre Beanstandung haben wir sorgfältig geprüft. | We have carefully examined your complaint. | اعتراض شما را با دقت بررسی کردیم.
+Eingangsbestätigung | f | acknowledgement of receipt | تأییدیه دریافت | Sie erhalten automatisch eine Eingangsbestätigung per E-Mail. | You will automatically receive an acknowledgement of receipt by email. | تأییدیه دریافت به‌طور خودکار برایتان ایمیل می‌شود.
+in Rechnung stellen | expr | to charge, to invoice | در صورت‌حساب منظور کردن | Die Versandkosten werden gesondert in Rechnung gestellt. | The shipping costs are invoiced separately. | هزینه ارسال جداگانه در صورت‌حساب منظور می‌شود.
+entgegenkommend | adj | accommodating, obliging | همراه, با گذشت | Der Vermieter war bei den Kosten sehr entgegenkommend. | The landlord was very accommodating about the costs. | صاحبخانه در مورد هزینه‌ها خیلی همراهی کرد.
+Kundennummer | f | customer number | شماره مشتری | Die Kundennummer steht oben rechts auf der Rechnung. | The customer number is at the top right of the invoice. | شماره مشتری بالای صورت‌حساب سمت راست نوشته شده است.
+Auftragsbestätigung | f | order confirmation | تأییدیه سفارش | Die Auftragsbestätigung geht Ihnen morgen per Post zu. | The order confirmation will reach you by post tomorrow. | تأییدیه سفارش فردا با پست به دستتان می‌رسد.
+bitten um | expr | to ask for | درخواست کردن | Wir bitten um eine schnelle Antwort bis Freitag. | We ask for a prompt reply by Friday. | خواهشمندیم تا جمعه زود پاسخ دهید.
+Rückerstattung | f | refund | بازپرداخت | Die Rückerstattung erfolgt auf dasselbe Konto. | The refund is made to the same account. | بازپرداخت به همان حساب انجام می‌شود.
+Sachverhalt klären | expr | to clarify the facts | روشن کردن موضوع | Zuerst müssen wir den Sachverhalt klären. | First we need to clarify the facts. | اول باید موضوع را روشن کنیم.
+Entschädigung | f | compensation | غرامت | Für die Verspätung steht Ihnen eine Entschädigung zu. | You are entitled to compensation for the delay. | برای این تأخیر به شما غرامت تعلق می‌گیرد.
+Verständnis zeigen | expr | to show understanding | درک و همدلی نشان دادن | Die Kundin hat für die Verzögerung Verständnis gezeigt. | The customer showed understanding for the delay. | مشتری برای تأخیر پیش‌آمده درک نشان داد.
+Sachlage | f | situation, state of affairs | وضعیت امر | Bei dieser Sachlage können wir leider nichts erstatten. | Given this situation, we unfortunately cannot refund anything. | با این وضعیت متأسفانه نمی‌توانیم چیزی پس بدهیم.

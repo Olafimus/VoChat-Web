@@ -1,0 +1,51 @@
+title: Einrichtungen und Leben in der Stadt | Places and Life in the City | امکانات و زندگی در شهر
+description: Du kannst über deine Stadt, Gesellschaft und Wirtschaft sprechen. | You can talk about your town, society and the economy. | می‌توانید دربارهٔ شهرتان، جامعه و اقتصاد صحبت کنید.
+== sentences
+私の町は工業が盛んで、人口も多いです。 | In meiner Stadt blüht die Industrie, und sie hat viele Einwohner. | Industry thrives in my town, and its population is large.
+近所のビルに新しいとこやができました。 | Im Gebäude in der Nachbarschaft hat ein neuer Friseur eröffnet. | A new barber has opened in a building in my neighborhood.
+エスカレーターですりに気をつけてください。 | Passen Sie auf der Rolltreppe auf Taschendiebe auf. | Watch out for pickpockets on the escalator.
+日本は車や技術を輸出しています。 | Japan exportiert Autos und Technik. | Japan exports cars and technology.
+警察は泥棒を捕まえました。 | Die Polizei hat den Dieb gefasst. | The police caught the thief.
+戦争に反対する市民が集まりました。 | Bürger, die gegen den Krieg sind, haben sich versammelt. | Citizens opposed to war gathered.
+== words
+ビル | ビル | noun | Gebäude, Hochhaus | building | ساختمان | 駅の前に高いビルがあります。 | Vor dem Bahnhof steht ein hohes Gebäude. | There is a tall building in front of the station.
+政治 | せいじ | noun | Politik | politics | سیاست | 父はいつも政治の話をします。 | Mein Vater redet immer über Politik. | My father always talks about politics.
+動物園 | どうぶつえん | noun | Zoo | zoo | باغ‌وحش | 子どもたちと動物園へ行きました。 | Ich bin mit den Kindern in den Zoo gegangen. | I went to the zoo with the children.
+輸出 | ゆしゅつ | noun | Export | export | صادرات | この国は車の輸出が多いです。 | Dieses Land exportiert viele Autos. | This country exports many cars.
+近所 | きんじょ | noun | Nachbarschaft | neighborhood | همسایگی، محله | 近所の人にあいさつします。 | Ich grüße die Nachbarn. | I greet the people in the neighborhood.
+客 | きゃく | noun | Gast, Kunde | guest, customer | مهمان، مشتری | この店はいつも客が多いです。 | Dieses Geschäft hat immer viele Kunden. | This shop always has many customers.
+盗む | ぬすむ | verb | stehlen | to steal | دزدیدن | だれかが私の自転車を盗みました。 | Jemand hat mein Fahrrad gestohlen. | Someone stole my bicycle.
+経済 | けいざい | noun | Wirtschaft | economy | اقتصاد | 大学で経済を勉強したいです。 | An der Universität möchte ich Wirtschaft studieren. | I want to study economics at university.
+席 | せき | noun | Sitzplatz | seat | صندلی، جا | 窓のそばの席が空いています。 | Der Platz am Fenster ist frei. | The seat by the window is free.
+市民 | しみん | noun | Bürger, Einwohner | citizen | شهروند | この公園は市民のためのものです。 | Dieser Park ist für die Bürger da. | This park is for the citizens.
+法律 | ほうりつ | noun | Gesetz | law | قانون | 国の法律を守らなければなりません。 | Man muss die Gesetze des Landes befolgen. | You must obey the country's laws.
+とこや | とこや | noun | Friseur (Herren) | barber | آرایشگاه مردانه | 土曜日にとこやへ行きます。 | Am Samstag gehe ich zum Friseur. | I'm going to the barber on Saturday.
+生産 | せいさん | noun | Produktion | production | تولید | この町ではお茶の生産が有名です。 | Diese Stadt ist für ihre Teeproduktion bekannt. | This town is famous for tea production.
+周り | まわり | noun | Umgebung, ringsum | surroundings | اطراف | 学校の周りに木がたくさんあります。 | Rund um die Schule stehen viele Bäume. | There are many trees around the school.
+文化 | ぶんか | noun | Kultur | culture | فرهنگ | 外国の文化に興味があります。 | Ich interessiere mich für fremde Kulturen. | I'm interested in foreign cultures.
+すり | すり | noun | Taschendieb | pickpocket | جیب‌بر | 電車の中ですりに財布をとられました。 | Im Zug hat mir ein Taschendieb die Geldbörse gestohlen. | A pickpocket took my wallet on the train.
+工場 | こうじょう | noun | Fabrik | factory | کارخانه | 母は車の工場で働いています。 | Meine Mutter arbeitet in einer Autofabrik. | My mother works at a car factory.
+輸入 | ゆにゅう | noun | Import | import | واردات | この果物は外国から輸入しています。 | Diese Früchte werden aus dem Ausland importiert. | These fruits are imported from abroad.
+市 | し | noun | Stadt (Gemeinde) | city | شهر | 私は川口市に住んでいます。 | Ich wohne in der Stadt Kawaguchi. | I live in Kawaguchi City.
+騒ぐ | さわぐ | verb | lärmen, Krach machen | to make noise | سر و صدا کردن | 教室で騒がないでください。 | Bitte macht im Klassenzimmer keinen Lärm. | Please don't make noise in the classroom.
+教育 | きょういく | noun | Bildung, Erziehung | education | آموزش و پرورش | 子どもの教育はとても大切です。 | Die Bildung der Kinder ist sehr wichtig. | Children's education is very important.
+裏 | うら | noun | Rückseite, hinten | back, reverse side | پشت | 紙の裏に名前を書いてください。 | Bitte schreiben Sie Ihren Namen auf die Rückseite. | Please write your name on the back of the paper.
+産業 | さんぎょう | noun | Industrie, Wirtschaftszweig | industry | صنعت (بخش اقتصادی) | 観光はこの町の大切な産業です。 | Der Tourismus ist ein wichtiger Wirtschaftszweig dieser Stadt. | Tourism is an important industry in this town.
+場所 | ばしょ | noun | Ort, Platz | place, location | مکان، جا | 会議の場所を教えてください。 | Bitte sagen Sie mir, wo die Besprechung stattfindet. | Please tell me where the meeting is.
+お金持ち | おかねもち | noun | reicher Mensch | rich person | آدم پولدار | おじはお金持ちで、大きい家を持っています。 | Mein Onkel ist reich und hat ein großes Haus. | My uncle is rich and owns a big house.
+捕まえる | つかまえる | verb | fangen, festnehmen | to catch, to seize | گرفتن، دستگیر کردن | 弟は公園で虫を捕まえました。 | Mein kleiner Bruder hat im Park ein Insekt gefangen. | My little brother caught an insect in the park.
+工業 | こうぎょう | noun | Industrie (Fertigung) | manufacturing industry | صنایع تولیدی | この地方は工業で知られています。 | Diese Region ist für ihre Industrie bekannt. | This region is known for its industry.
+習慣 | しゅうかん | noun | Brauch, Gewohnheit | custom, habit | رسم، عادت | 早く起きるのはいい習慣です。 | Früh aufstehen ist eine gute Gewohnheit. | Getting up early is a good habit.
+盛ん | さかん | adj | beliebt, blühend | thriving, popular | پررونق | ここではサッカーが盛んです。 | Hier ist Fußball sehr beliebt. | Soccer is very popular here.
+規則 | きそく | noun | Regel, Vorschrift | rule, regulation | مقررات | 寮の規則は少し厳しいです。 | Die Regeln im Wohnheim sind etwas streng. | The dormitory rules are a bit strict.
+真中 | まんなか | noun | Mitte | middle | وسط | 部屋の真中にテーブルを置きました。 | Ich habe den Tisch mitten ins Zimmer gestellt. | I put the table in the middle of the room.
+競争 | きょうそう | noun | Wettbewerb, Konkurrenz | competition | رقابت | 店と店の競争が激しいです。 | Die Konkurrenz zwischen den Geschäften ist hart. | Competition between the shops is fierce.
+警察 | けいさつ | noun | Polizei | police | پلیس | 財布をなくしたので、警察に行きました。 | Weil ich meine Geldbörse verloren hatte, bin ich zur Polizei gegangen. | I lost my wallet, so I went to the police.
+貿易 | ぼうえき | noun | Außenhandel | trade | تجارت خارجی | 父の会社は貿易の仕事をしています。 | Die Firma meines Vaters ist im Außenhandel tätig. | My father's company is in the trading business.
+人口 | じんこう | noun | Bevölkerung, Einwohnerzahl | population | جمعیت | この市の人口は三十万人です。 | Diese Stadt hat 300.000 Einwohner. | The population of this city is 300,000.
+反対 | はんたい | noun | Gegenteil, Widerspruch | opposite, opposition | مخالفت، برعکس | 両親は私の一人暮らしに反対です。 | Meine Eltern sind dagegen, dass ich allein wohne. | My parents are against my living alone.
+戦争 | せんそう | noun | Krieg | war | جنگ | 祖母は戦争の話をしてくれました。 | Meine Großmutter hat mir vom Krieg erzählt. | My grandmother told me about the war.
+泥棒 | どろぼう | noun | Dieb, Einbrecher | thief, burglar | دزد | 昨夜、となりの家に泥棒が入りました。 | Gestern Nacht ist bei den Nachbarn eingebrochen worden. | A burglar broke into the house next door last night.
+技術 | ぎじゅつ | noun | Technik, Fertigkeit | technology, skill | فناوری، مهارت | 日本の技術はすすんでいます。 | Die japanische Technik ist fortschrittlich. | Japanese technology is advanced.
+エスカレーター | エスカレーター | noun | Rolltreppe | escalator | پله‌برقی | エスカレーターで三階へ上がります。 | Mit der Rolltreppe fahre ich in den zweiten Stock. | I take the escalator up to the third floor.
+表 | おもて | noun | Vorderseite, draußen | front, surface | رو، جلو | はがきの表に住所を書きます。 | Auf die Vorderseite der Karte schreibt man die Adresse. | You write the address on the front of the postcard.

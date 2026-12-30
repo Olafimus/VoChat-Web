@@ -1,0 +1,48 @@
+title: Recht und Verbrechen | Law and crime | قانون و جرم
+description: Du kannst über Gesetze, Straftaten und Ermittlungen berichten. | You can talk about laws, crimes and investigations. | شما می‌توانید دربارهٔ قانون، جرم و تحقیقات صحبت کنید.
+== sentences
+警察は事件の現場を調査しています。 | Die Polizei untersucht den Tatort. | The police are investigating the scene of the incident.
+犯人は強盗の罪で逮捕されました。 | Der Täter wurde wegen Raubes festgenommen. | The offender was arrested for robbery.
+裁判では事実を証明しなければなりません。 | Vor Gericht muss man die Tatsachen beweisen. | In court you have to prove the facts.
+法律に違反すると罰せられます。 | Wer gegen das Gesetz verstößt, wird bestraft. | If you break the law, you are punished.
+許可なく武器を持つことは禁止されています。 | Ohne Erlaubnis Waffen zu tragen ist verboten. | Carrying weapons without permission is prohibited.
+憲法は国民の権利を守っています。 | Die Verfassung schützt die Rechte der Bürger. | The constitution protects the rights of citizens.
+== words
+法 | ほう | noun | Gesetz, Recht | law | قانون | 法の前ではみんな平等です。 | Vor dem Gesetz sind alle gleich. | Everyone is equal before the law.
+犯人 | はんにん | noun | Täter | culprit, offender | مجرم | 警察はまだ犯人を探しています。 | Die Polizei sucht noch den Täter. | The police are still looking for the culprit.
+迷子 | まいご | noun | verirrtes Kind | lost child | بچهٔ گمشده | デパートで子供が迷子になりました。 | Im Kaufhaus hat sich ein Kind verlaufen. | A child got lost in the department store.
+権利 | けんり | noun | Recht, Anspruch | right | حق | 誰にでも学ぶ権利があります。 | Jeder hat das Recht zu lernen. | Everyone has the right to learn.
+撃つ | うつ | verb | schießen | to shoot | شلیک کردن | 男の人が空に向かって銃を撃ちました。 | Der Mann schoss in die Luft. | The man fired his gun into the air.
+許可 | きょか | noun | Erlaubnis, Genehmigung | permission | اجازه, مجوز | 写真を撮るには許可が必要です。 | Zum Fotografieren braucht man eine Erlaubnis. | You need permission to take photos.
+証明 | しょうめい | noun | Nachweis, Beweis | proof, certification | اثبات, گواهی | 年齢を証明するものを見せてください。 | Bitte zeigen Sie einen Altersnachweis. | Please show something that proves your age.
+事件 | じけん | noun | Vorfall, Kriminalfall | incident, case | حادثه, پرونده | 昨夜、駅の近くで事件がありました。 | Gestern Nacht gab es in Bahnhofsnähe einen Vorfall. | There was an incident near the station last night.
+除く | のぞく | verb | ausnehmen, entfernen | to exclude, to remove | استثنا کردن, حذف کردن | 日曜日を除いて毎日働いています。 | Außer sonntags arbeite ich jeden Tag. | I work every day except Sunday.
+裁判 | さいばん | noun | Gerichtsverfahren | trial | محاکمه, دادگاه | その会社は裁判に負けました。 | Die Firma hat den Prozess verloren. | The company lost the trial.
+武器 | ぶき | noun | Waffe | weapon | سلاح | 昔の人は石を武器にしました。 | Die Menschen früher benutzten Steine als Waffen. | People long ago used stones as weapons.
+認める | みとめる | verb | zugeben, anerkennen | to admit, to recognize | پذیرفتن, اعتراف کردن | 彼は自分の間違いを認めました。 | Er hat seinen Fehler zugegeben. | He admitted his mistake.
+罪 | つみ | noun | Verbrechen, Schuld | crime, guilt | جرم, گناه | 男は自分の罪を認めました。 | Der Mann gestand seine Schuld. | The man admitted his crime.
+捕まる | つかまる | verb | gefasst werden | to be caught | دستگیر شدن | 泥棒はすぐに警察に捕まりました。 | Der Dieb wurde schnell von der Polizei gefasst. | The thief was soon caught by the police.
+憲法 | けんぽう | noun | Verfassung | constitution | قانون اساسی | 日本の憲法は一九四七年から使われています。 | Die japanische Verfassung gilt seit 1947. | The Japanese constitution has been in effect since 1947.
+刀 | かたな | noun | Schwert | sword | شمشیر | 博物館で古い刀を見ました。 | Im Museum habe ich ein altes Schwert gesehen. | I saw an old sword at the museum.
+調査 | ちょうさ | noun | Untersuchung, Erhebung | investigation, survey | تحقیق, بررسی | 事故の原因を調査しています。 | Die Unfallursache wird untersucht. | The cause of the accident is being investigated.
+許す | ゆるす | verb | verzeihen, erlauben | to forgive, to allow | بخشیدن, اجازه دادن | 今回だけは許してあげます。 | Nur dieses eine Mal verzeihe ich dir. | I will forgive you just this once.
+違反 | いはん | noun | Verstoß | violation | تخلف | スピード違反で罰金を払いました。 | Wegen zu schnellen Fahrens habe ich ein Bußgeld bezahlt. | I paid a fine for speeding.
+殺す | ころす | verb | töten | to kill | کشتن | 虫を殺さないで外に出しました。 | Ich habe das Insekt nicht getötet, sondern nach draußen gesetzt. | I did not kill the bug but put it outside.
+審判 | しんぱん | noun | Schiedsrichter, Urteil | referee, judgement | داور, داوری | 選手は審判の決定に従います。 | Die Spieler folgen der Entscheidung des Schiedsrichters. | The players follow the referee's decision.
+被害 | ひがい | noun | Schaden | damage, harm | خسارت, آسیب | 台風で大きな被害が出ました。 | Der Taifun hat großen Schaden angerichtet. | The typhoon caused great damage.
+疑問 | ぎもん | noun | Zweifel, offene Frage | doubt, question | تردید, پرسش | その説明には疑問があります。 | An dieser Erklärung habe ich Zweifel. | I have doubts about that explanation.
+銃 | じゅう | noun | Schusswaffe | gun | تفنگ | 日本では普通の人は銃を持てません。 | In Japan dürfen normale Leute keine Schusswaffen besitzen. | In Japan ordinary people cannot own guns.
+禁止 | きんし | noun | Verbot | prohibition | ممنوعیت | この公園ではたばこは禁止です。 | In diesem Park ist Rauchen verboten. | Smoking is prohibited in this park.
+逮捕 | たいほ | noun | Festnahme | arrest | بازداشت | 警察は若い男を逮捕しました。 | Die Polizei hat einen jungen Mann festgenommen. | The police arrested a young man.
+所為 | せい | noun | Schuld, Ursache | fault, cause | تقصیر | 失敗を人の所為にしてはいけません。 | Man soll Misserfolge nicht anderen anlasten. | You should not blame your failures on others.
+判断 | はんだん | noun | Urteil, Entscheidung | judgement, decision | قضاوت, تشخیص | 自分で判断して決めてください。 | Bitte urteilen und entscheiden Sie selbst. | Please use your own judgement and decide.
+弾 | たま | noun | Kugel, Geschoss | bullet, shell | گلوله | 警察は壁の中に弾を見つけました。 | Die Polizei fand eine Kugel in der Wand. | The police found a bullet in the wall.
+強盗 | ごうとう | noun | Raubüberfall, Räuber | robbery, robber | سرقت مسلحانه, دزد | 近くの銀行に強盗が入りました。 | In eine Bank in der Nähe ist ein Räuber eingedrungen. | A robber broke into a nearby bank.
+疑う | うたがう | verb | bezweifeln, verdächtigen | to doubt, to suspect | شک کردن | 私は友達の言葉を疑いません。 | Ich zweifle nicht an den Worten meines Freundes. | I do not doubt my friend's words.
+免許 | めんきょ | noun | Führerschein, Lizenz | license | گواهینامه, پروانه | 十八歳で車の免許を取りました。 | Mit achtzehn habe ich den Führerschein gemacht. | I got my driver's license at eighteen.
+罰する | ばっする | verb | bestrafen | to punish | مجازات کردن | 法律はうそをついた人を罰することがあります。 | Das Gesetz kann Lügner bestrafen. | The law can punish people who lie.
+現場 | げんば | noun | Ort des Geschehens, Tatort | scene, site | صحنه, محل | 記者はすぐに事故の現場へ行きました。 | Der Reporter fuhr sofort zum Unfallort. | The reporter went straight to the accident scene.
+犯罪 | はんざい | noun | Verbrechen, Kriminalität | crime | جرم | この町は犯罪が少ないです。 | In dieser Stadt gibt es wenig Kriminalität. | There is little crime in this town.
+承認 | しょうにん | noun | Genehmigung, Billigung | approval | تأیید, تصویب | この計画には部長の承認が必要です。 | Dieser Plan braucht die Genehmigung des Abteilungsleiters. | This plan needs the manager's approval.
+訴える | うったえる | verb | verklagen, appellieren | to sue, to appeal | شکایت کردن | 客は店を訴えることにしました。 | Der Kunde beschloss, den Laden zu verklagen. | The customer decided to sue the shop.
+事実 | じじつ | noun | Tatsache | fact | واقعیت | そのニュースは事実ではありません。 | Diese Nachricht entspricht nicht den Tatsachen. | That news is not true.

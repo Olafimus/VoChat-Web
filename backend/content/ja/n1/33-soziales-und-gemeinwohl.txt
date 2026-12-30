@@ -1,0 +1,49 @@
+title: Gesellschaft und Soziales | Society and social welfare | جامعه و رفاه اجتماعی
+description: Du kannst über Sozialleistungen, demografischen Wandel und Zusammenleben sprechen. | You can talk about welfare, demographic change and living together in society. | شما می‌توانید دربارهٔ خدمات رفاهی، تغییرات جمعیتی و زندگی اجتماعی صحبت کنید.
+== sentences
+少子化と高齢化で、年金の制度が心配されています。 | Wegen Geburtenrückgang und Überalterung sorgt man sich um das Rentensystem. | The falling birthrate and ageing population raise concerns about the pension system.
+過疎の村では、移住してくる若者を支援しています。 | Entvölkerte Dörfer unterstützen junge Leute, die zuziehen. | Depopulated villages support young people who move there.
+格差が広がり、貧困に苦しむ人が増えています。 | Die Kluft wird größer, und immer mehr Menschen leiden unter Armut. | The gap is widening, and more people are suffering from poverty.
+弱者への偏見をなくすことが大切です。 | Es ist wichtig, Vorurteile gegenüber Schwächeren abzubauen. | It is important to eliminate prejudice against the vulnerable.
+被災地では救援の物資が配給されました。 | Im Katastrophengebiet wurden Hilfsgüter verteilt. | Relief supplies were distributed in the disaster area.
+多様な人が共存する共同体を作りたいです。 | Ich möchte eine Gemeinschaft schaffen, in der ganz verschiedene Menschen zusammenleben. | I want to build a community where diverse people coexist.
+== words
+福祉 | ふくし | noun | Wohlfahrt, Sozialwesen | welfare | رفاه اجتماعی | 大学で福祉を勉強しています。 | Ich studiere an der Universität Sozialwesen. | I am studying social welfare at university.
+庶民 | しょみん | noun | einfache Leute, Normalbürger | common people | مردم عادی | この値段は庶民には高すぎます。 | Dieser Preis ist für Normalbürger zu hoch. | This price is too high for ordinary people.
+過疎 | かそ | noun | Entvölkerung | depopulation | کم‌جمعیتی | 過疎が進んで、学校がなくなりました。 | Durch die fortschreitende Entvölkerung gibt es keine Schule mehr. | As depopulation advanced, the school disappeared.
+支援 | しえん | noun | Unterstützung, Hilfe | support, assistance | پشتیبانی | 市は子育ての支援を始めました。 | Die Stadt hat begonnen, Familien bei der Kindererziehung zu unterstützen. | The city has started offering child-rearing support.
+偏見 | へんけん | noun | Vorurteil | prejudice | پیش‌داوری | 外国人に対する偏見はまだ残っています。 | Vorurteile gegenüber Ausländern gibt es immer noch. | Prejudice against foreigners still remains.
+年金 | ねんきん | noun | Rente, Pension | pension | مستمری بازنشستگی | 父は来年から年金をもらいます。 | Mein Vater bekommt ab nächstem Jahr Rente. | My father will receive a pension from next year.
+秩序 | ちつじょ | noun | Ordnung | order | نظم | 社会の秩序を守ることは大切です。 | Es ist wichtig, die gesellschaftliche Ordnung zu wahren. | It is important to maintain social order.
+救済 | きゅうさい | noun | Abhilfe, Hilfe für Notleidende | relief, redress | دستگیری از نیازمندان | 政府は被害者の救済を急いでいます。 | Die Regierung bemüht sich um rasche Hilfe für die Geschädigten. | The government is rushing to provide relief to the victims.
+虐待 | ぎゃくたい | noun | Misshandlung | abuse | بدرفتاری | 子供の虐待を防ぐ取り組みが必要です。 | Es braucht Maßnahmen gegen Kindesmisshandlung. | Efforts are needed to prevent child abuse.
+大衆 | たいしゅう | noun | breite Masse, Publikum | the masses, general public | تودهٔ مردم | その歌は大衆に広く愛されました。 | Das Lied war beim breiten Publikum sehr beliebt. | The song was widely loved by the general public.
+高齢化 | こうれいか | noun | Überalterung, Alterung der Gesellschaft | population ageing | سالمندی جمعیت | 日本では高齢化が急速に進んでいます。 | In Japan schreitet die Überalterung rasch voran. | Population ageing is advancing rapidly in Japan.
+保育 | ほいく | noun | Kinderbetreuung | childcare | نگهداری از کودکان | 駅の近くに保育園ができました。 | In Bahnhofsnähe wurde eine Kindertagesstätte eröffnet. | A nursery school has opened near the station.
+連帯 | れんたい | noun | Solidarität | solidarity | همبستگی | 労働者の連帯が会社を動かしました。 | Die Solidarität der Arbeiter brachte die Firma zum Handeln. | The workers' solidarity moved the company.
+配給 | はいきゅう | noun | Zuteilung, Verteilung (rationiert) | rationing, distribution | جیره‌بندی | 戦争中、米は配給でした。 | Im Krieg wurde Reis zugeteilt. | Rice was rationed during the war.
+階層 | かいそう | noun | Gesellschaftsschicht, Ebene | social stratum, layer | قشر | この雑誌はいろいろな階層の人に読まれています。 | Diese Zeitschrift wird von Menschen aus verschiedenen Schichten gelesen. | This magazine is read by people from various social strata.
+風潮 | ふうちょう | noun | Zeitgeist, Tendenz | trend, climate of opinion | جو غالب | 何でも早さを求める風潮があります。 | Es herrscht die Tendenz, bei allem Schnelligkeit zu verlangen. | There is a trend of demanding speed in everything.
+扶助 | ふじょ | noun | Beihilfe, Unterstützung (amtlich) | aid, assistance | کمک معیشتی | 生活に困った人は扶助を受けられます。 | Wer in Not gerät, kann Unterstützung erhalten. | People in financial difficulty can receive assistance.
+移住 | いじゅう | noun | Umsiedlung, Zuzug | migration, relocation | کوچ | 定年の後、田舎へ移住するつもりです。 | Nach der Pensionierung will ich aufs Land ziehen. | I plan to move to the countryside after retirement.
+迫害 | はくがい | noun | Verfolgung (Unterdrückter) | persecution | آزار و تعقیب | 彼らは宗教を理由に迫害を受けました。 | Sie wurden wegen ihrer Religion verfolgt. | They were persecuted because of their religion.
+寄与 | きよ | noun | Beitrag | contribution | سهم داشتن | 彼の研究は社会の発展に寄与しました。 | Seine Forschung hat zur Entwicklung der Gesellschaft beigetragen. | His research contributed to the development of society.
+窮乏 | きゅうぼう | noun | Not, Bedürftigkeit | destitution, poverty | تنگدستی | 戦後の人々は窮乏に耐えました。 | Die Menschen der Nachkriegszeit ertrugen große Not. | People in the postwar years endured destitution.
+給付 | きゅうふ | noun | Auszahlung, Leistung (staatlich) | benefit payment | پرداخت کمک‌هزینه | 国から子供のいる家庭に給付があります。 | Familien mit Kindern erhalten staatliche Leistungen. | The government pays benefits to households with children.
+抑圧 | よくあつ | noun | Unterdrückung | oppression, suppression | سرکوب | 人々は長い抑圧から解放されました。 | Die Menschen wurden von langer Unterdrückung befreit. | The people were freed from long oppression.
+定住 | ていじゅう | noun | Niederlassung, Sesshaftwerden | settling permanently | یکجانشینی | 多くの家族がこの町に定住しました。 | Viele Familien haben sich in dieser Stadt niedergelassen. | Many families settled in this town.
+養護 | ようご | noun | Betreuung, Fürsorge | nursing care, protective care | مراقبت و سرپرستی | 母は養護学校で先生をしていました。 | Meine Mutter war Lehrerin an einer Förderschule. | My mother was a teacher at a special needs school.
+階級 | かいきゅう | noun | Klasse, Rang | class, rank | طبقهٔ اجتماعی | 昔の社会には厳しい階級がありました。 | In der früheren Gesellschaft gab es strenge Klassen. | Society in the past had a rigid class system.
+世相 | せそう | noun | Zeitbild, gesellschaftliche Lage | social conditions, the times | اوضاع زمانه | 流行の言葉は世相を映します。 | Modewörter spiegeln den Zustand der Gesellschaft wider. | Buzzwords reflect the mood of the times.
+保護 | ほご | noun | Schutz | protection | حفاظت | 自然の保護に力を入れています。 | Wir setzen uns stark für den Naturschutz ein. | We are putting effort into protecting nature.
+過密 | かみつ | noun | Überfüllung, Übervölkerung | overcrowding | تراکم بیش از حد | 大都市の過密は深刻な問題です。 | Die Überfüllung der Großstädte ist ein ernstes Problem. | Overcrowding in big cities is a serious problem.
+格差 | かくさ | noun | Gefälle, Ungleichheit | gap, disparity | شکاف طبقاتی | 都市と地方の収入の格差は大きいです。 | Das Einkommensgefälle zwischen Stadt und Land ist groß. | The income gap between cities and rural areas is large.
+浸透 | しんとう | noun | Durchdringung, Verbreitung | penetration, spread | رسوخ | 新しい考え方が社会に浸透してきました。 | Die neue Denkweise setzt sich in der Gesellschaft durch. | The new way of thinking has taken root in society.
+共存 | きょうぞん | noun | Koexistenz, Zusammenleben | coexistence | همزیستی | 人と自然の共存を考えましょう。 | Lasst uns über das Zusammenleben von Mensch und Natur nachdenken. | Let us think about how people and nature can coexist.
+奉仕 | ほうし | noun | ehrenamtlicher Dienst | service, volunteering | خدمت داوطلبانه | 休みの日は地域の奉仕活動に参加します。 | An freien Tagen mache ich beim ehrenamtlichen Dienst im Viertel mit. | On days off I take part in community service.
+弱者 | じゃくしゃ | noun | Schwächere, Benachteiligte | the vulnerable, the weak | قشر آسیب‌پذیر | 災害のときは弱者を先に助けます。 | Bei Katastrophen hilft man zuerst den Schwächeren. | In a disaster, the vulnerable are helped first.
+救援 | きゅうえん | noun | Rettungshilfe, Nothilfe | rescue, relief | امداد | 地震の後、すぐに救援の部隊が来ました。 | Nach dem Erdbeben trafen sofort Rettungstrupps ein. | Rescue teams arrived right after the earthquake.
+少子化 | しょうしか | noun | Geburtenrückgang | declining birthrate | کاهش زادوولد | 少子化で子供の数が減り続けています。 | Durch den Geburtenrückgang sinkt die Zahl der Kinder weiter. | With the declining birthrate, the number of children keeps falling.
+貧困 | ひんこん | noun | Armut | poverty | فقر | 教育は貧困をなくす力になります。 | Bildung hilft, Armut zu beseitigen. | Education can help eliminate poverty.
+風俗 | ふうぞく | noun | Sitten und Gebräuche | customs, manners | آداب و رسوم | この本は江戸時代の風俗を紹介しています。 | Dieses Buch stellt die Sitten der Edo-Zeit vor. | This book introduces the customs of the Edo period.
+共同体 | きょうどうたい | noun | Gemeinschaft | community | اجتماع همبسته | 村は一つの共同体として助け合ってきました。 | Das Dorf hat sich als Gemeinschaft stets gegenseitig geholfen. | The village has helped one another as a single community.

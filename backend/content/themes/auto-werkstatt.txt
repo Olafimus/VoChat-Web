@@ -1,0 +1,38 @@
+group: reisen
+title: Auto und Werkstatt | Cars and repairs | خودرو و تعمیرگاه
+description: Tanken, parken, Panne haben und in der Werkstatt erklären, was los ist. | Refuel, park, break down and explain the problem at the garage. | بنزین زدن، پارک کردن، خراب شدن ماشین و توضیح مشکل در تعمیرگاه.
+langs: de, en, fa, ja
+== words
+tanken | verb | A2 | refuel | B1 | بنزین زدن | benzin zadan | B1 | 給油する | きゅうゆする | N1
+parken | verb | A2 | park | A2 | پارک کردن | pārk kardan | A2 | 駐車する | ちゅうしゃする | N3
+bremsen | verb | B1 | brake | B1 | ترمز کردن | tormoz kardan | B1 | ブレーキをかける | ブレーキをかける | N2
+Gas geben | expr | B1 | accelerate | B2 | گاز دادن | gāz dādan | B1 | アクセルを踏む | アクセルをふむ | N2
+überholen | verb | B2 | overtake | B2 | سبقت گرفتن | sebqat gereftan | B2 | 追い越す | おいこす | N2
+abbiegen | verb | B1 | turn off | B1 | پیچیدن | pičidan | B1 | 曲がる | まがる | N4
+abschleppen | verb | C1 | tow | C1 | بکسل کردن | boksel kardan | C1 | 牽引する | けんいんする | N1
+reparieren | verb | A2 | repair | B1 | تعمیر کردن | ta'mir kardan | A2 | 修理する | しゅうりする | N4
+aufpumpen | verb | B2 | inflate | C1 | باد زدن | bād zadan | B2 | 空気を入れる | くうきをいれる | N3
+liegen bleiben | expr | B2 | break down | B2 | خراب شدن ماشین | xarāb šodan-e māšin | B1 | 故障で止まる | こしょうでとまる | N3
+anspringen | verb | C1 | start up | B2 | روشن شدن | rowšan šodan | A2 | エンジンがかかる | エンジンがかかる | N2
+Stau | m | B1 | traffic jam | B1 | ترافیک | terāfik | A2 | 渋滞 | じゅうたい | N2
+Tankstelle | f | A2 | petrol station | B1 | پمپ بنزین | pomp-e benzin | A2 | ガソリンスタンド | ガソリンスタンド | N3
+Werkstatt | f | B1 | garage | B1 | تعمیرگاه | ta'mirgāh | B1 | 整備工場 | せいびこうじょう | N1
+Mechaniker | m | B1 | mechanic | B1 | مکانیک | mekānik | B1 | 整備士 | せいびし | N1
+Panne | f | B1 | breakdown | B2 | نقص فنی | naqs-e fanni | B2 | 故障 | こしょう | N3
+Reifen | m | B1 | tyre | B1 | لاستیک | lāstik | B1 | タイヤ | タイヤ | N3
+Ersatzreifen | m | B2 | spare tyre | B2 | زاپاس | zāpās | B1 | スペアタイヤ | スペアタイヤ | N1
+Motor | m | B1 | engine | B1 | موتور | motor | B1 | エンジン | エンジン | N3
+Motorhaube | f | C1 | bonnet | C1 | کاپوت | kāput | B2 | ボンネット | ボンネット | N1
+Kofferraum | m | B1 | boot | B2 | صندوق عقب | sandoq-e aqab | B1 | トランク | トランク | N2
+Lenkrad | n | B2 | steering wheel | B2 | فرمان | farmān | B1 | ハンドル | ハンドル | N3
+Scheibenwischer | m | C1 | windscreen wiper | C1 | برف‌پاک‌کن | barfpākkon | B2 | ワイパー | ワイパー | N1
+Windschutzscheibe | f | C1 | windscreen | C1 | شیشه‌ی جلو | šiše-ye jelow | B2 | フロントガラス | フロントガラス | N1
+Scheinwerfer | m | B2 | headlight | B2 | چراغ جلو | čerāq-e jelow | B1 | ヘッドライト | ヘッドライト | N2
+Blinker | m | B2 | indicator | B2 | راهنمای ماشین | rāhnamā-ye māšin | B1 | ウインカー | ウインカー | N1
+Auspuff | m | C1 | exhaust pipe | C1 | اگزوز | egzoz | B2 | マフラー | マフラー | N1
+Batterie | f | B1 | battery | B1 | باتری | bātri | A2 | バッテリー | バッテリー | N2
+Ölwechsel | m | C1 | oil change | C1 | تعویض روغن | ta'viz-e rowqan | B2 | オイル交換 | オイルこうかん | N2
+TÜV | m | B2 | vehicle inspection | C1 | معاینه‌ی فنی | mo'āyene-ye fanni | B2 | 車検 | しゃけん | N1
+Führerschein | m | A2 | driving licence | B1 | گواهینامه | govāhināme | B1 | 運転免許証 | うんてんめんきょしょう | N3
+Kratzer | m | B2 | scratch | B2 | خراش | xarāš | B2 | ひっかき傷 | ひっかききず | N1
+Delle | f | C1 | dent | C1 | فرورفتگی بدنه | foruraftegi-ye badane | C1 | へこみ | へこみ | N1

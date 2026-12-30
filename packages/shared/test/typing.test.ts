@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { answerVariants, judgeAnswer, normalizeAnswer, editDistance, splitAnswers } from "../src/typing.js";
+import { answerVariants, judgeAnswer, normalizeAnswer, editDistance, sharedMeaning, splitAnswers } from "../src/typing.js";
 
 describe("splitAnswers", () => {
   it("splits on ; , and spaced slash", () => {
@@ -119,5 +119,16 @@ describe("judgeAnswer", () => {
   it("unifies Arabic and Persian letter variants and drops diacritics", () => {
     expect(normalizeAnswer("كتاب")).toBe(normalizeAnswer("کتاب"));
     expect(judgeAnswer(["کِتاب"], "کتاب").verdict).toBe("correct");
+  });
+});
+
+describe("sharedMeaning", () => {
+  it("finds the meaning two words have in common", () => {
+    expect(sharedMeaning(["danke"], ["dankbar, danke"])).toBe("danke");
+    expect(sharedMeaning(["das Haus; Heim"], ["Haus (Gebäude)"])).toBe("Haus");
+  });
+  it("returns null for words that only look related", () => {
+    expect(sharedMeaning(["danke"], ["bitte", "gern geschehen"])).toBeNull();
+    expect(sharedMeaning([], ["danke"])).toBeNull();
   });
 });

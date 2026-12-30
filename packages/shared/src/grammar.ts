@@ -5,6 +5,7 @@
  * Wiktionary/kaikki ausgeschrieben („present“, „third-person“, „singular“). Beides wird auf
  * einheitliche Tags gebracht, gespeichert als Text mit Leerzeichen, und für die Anzeige gruppiert.
  */
+import { msg, t } from "./i18n.js";
 
 export const FORM_TAGS = [
   // Zeit
@@ -23,6 +24,8 @@ export const FORM_TAGS = [
   "masculine", "feminine", "neuter", "definite", "indefinite",
   // Höflichkeit/Verneinung (z. B. Japanisch, Persisch)
   "formal", "informal", "polite", "negative",
+  // Angehängte Teile (Persisch) und Verbableitungen (vor allem Japanisch)
+  "ezafe", "possessive", "object", "progressive", "passive", "causative", "potential", "volitional", "desiderative", "conjunctive", "provisional",
 ] as const;
 export type FormTag = (typeof FORM_TAGS)[number];
 
@@ -43,6 +46,8 @@ const ALIASES: Record<string, FormTag> = {
   "verbal-noun": "gerund",
   "present-participle": "participle",
   "past-participle": "participle",
+  continuative: "progressive",
+  continuous: "progressive",
 };
 
 /** Kurzschreibweise aus wordhoard (Punkt-getrennt). */
@@ -112,51 +117,63 @@ export const parseTags = (stored: string): FormTag[] => normalizeFormTags(stored
 // ---- Anzeige ---------------------------------------------------------------
 
 const TENSE_LABEL: Partial<Record<FormTag, string>> = {
-  present: "Präsens",
-  past: "Präteritum",
-  imperfect: "Imperfekt",
-  perfect: "Perfekt",
-  pluperfect: "Plusquamperfekt",
-  future: "Futur",
-  "future-perfect": "Futur II",
+  present: msg("Präsens"),
+  past: msg("Präteritum"),
+  imperfect: msg("Imperfekt"),
+  perfect: msg("Perfekt"),
+  pluperfect: msg("Plusquamperfekt"),
+  future: msg("Futur"),
+  "future-perfect": msg("Futur II"),
 };
 const MOOD_LABEL: Partial<Record<FormTag, string>> = {
-  subjunctive: "Konjunktiv",
-  imperative: "Imperativ",
-  conditional: "Konditional",
+  subjunctive: msg("Konjunktiv"),
+  imperative: msg("Imperativ"),
+  conditional: msg("Konditional"),
 };
 const CASE_LABEL: Partial<Record<FormTag, string>> = {
-  nominative: "Nominativ",
-  genitive: "Genitiv",
-  dative: "Dativ",
-  accusative: "Akkusativ",
+  nominative: msg("Nominativ"),
+  genitive: msg("Genitiv"),
+  dative: msg("Dativ"),
+  accusative: msg("Akkusativ"),
 };
 const TAG_LABEL: Partial<Record<FormTag, string>> = {
   ...TENSE_LABEL,
   ...MOOD_LABEL,
   ...CASE_LABEL,
-  indicative: "Indikativ",
-  infinitive: "Infinitiv",
-  participle: "Partizip",
-  gerund: "Gerundium",
-  comparative: "Komparativ",
-  superlative: "Superlativ",
-  singular: "Singular",
-  plural: "Plural",
-  masculine: "maskulin",
-  feminine: "feminin",
-  neuter: "neutral",
-  definite: "bestimmt",
-  indefinite: "unbestimmt",
-  formal: "förmlich",
-  informal: "vertraut",
-  polite: "höflich",
-  negative: "verneint",
+  indicative: msg("Indikativ"),
+  infinitive: msg("Infinitiv"),
+  participle: msg("Partizip"),
+  gerund: msg("Gerundium"),
+  comparative: msg("Komparativ"),
+  superlative: msg("Superlativ"),
+  singular: msg("Singular"),
+  plural: msg("Plural"),
+  masculine: msg("maskulin"),
+  feminine: msg("feminin"),
+  neuter: msg("neutral"),
+  definite: msg("bestimmt"),
+  indefinite: msg("unbestimmt"),
+  formal: msg("förmlich"),
+  informal: msg("vertraut"),
+  polite: msg("höflich"),
+  negative: msg("verneint"),
+  ezafe: msg("Ezafe"),
+  possessive: msg("Possessiv"),
+  object: msg("Objekt"),
+  progressive: msg("Verlaufsform"),
+  passive: msg("Passiv"),
+  causative: msg("Kausativ"),
+  potential: msg("Potential"),
+  volitional: msg("Volitional"),
+  desiderative: msg("Wunschform"),
+  conjunctive: msg("て-Form"),
+  provisional: msg("Bedingung"),
 };
 
 /** Personalpronomen je Sprache für Konjugationstabellen (sonst „1. Sg.“ …). */
 const PRONOUNS: Record<string, Record<string, string>> = {
-  de: { "1s": "ich", "2s": "du", "3s": "er/sie/es", "1p": "wir", "2p": "ihr", "3p": "sie/Sie" },
+  // Pronomen der Lernsprache bleiben unübersetzt.
+  de: { "1s": "ich", "2s": "du", "3s": "er/sie/es", "1p": "wir", "2p": "ihr", "3p": "sie/Sie" }, // i18n-ok
   en: { "1s": "I", "2s": "you", "3s": "he/she/it", "1p": "we", "2p": "you", "3p": "they" },
   es: { "1s": "yo", "2s": "tú", "3s": "él/ella/usted", "1p": "nosotros", "2p": "vosotros", "3p": "ellos/ustedes" },
   fa: { "1s": "من", "2s": "تو", "3s": "او", "1p": "ما", "2p": "شما", "3p": "آن‌ها" },
@@ -178,11 +195,18 @@ export interface FormGroup {
   rows: FormRow[];
 }
 
-const GROUP_ORDER = [
-  "Präsens", "Präteritum", "Imperfekt", "Perfekt", "Plusquamperfekt", "Futur", "Futur II", "Konditional",
-  "Konjunktiv Präsens", "Konjunktiv Präteritum", "Konjunktiv Imperfekt", "Konjunktiv Futur", "Konjunktiv",
-  "Imperativ", "Infinite Formen", "Deklination", "Steigerung", "Formen", "Weitere Formen",
+// Deutsche Überschriften als Schlüssel; übersetzt wird erst bei der Ausgabe.
+const GROUP_ORDER: string[] = [
+  msg("Präsens"), msg("Präteritum"), msg("Imperfekt"), msg("Perfekt"), msg("Plusquamperfekt"), msg("Futur"), msg("Futur II"), msg("Konditional"),
+  msg("Konjunktiv Präsens"), msg("Konjunktiv Präteritum"), msg("Konjunktiv Imperfekt"), msg("Konjunktiv Futur"), msg("Konjunktiv"),
+  msg("Imperativ"), msg("Infinite Formen"), msg("Deklination"), msg("Steigerung"), msg("Formen"), msg("Weitere Formen"),
 ];
+const DECLENSION: Partial<Record<FormTag, [string, string]>> = {
+  nominative: [msg("Nominativ Singular"), msg("Nominativ Plural")],
+  genitive: [msg("Genitiv Singular"), msg("Genitiv Plural")],
+  dative: [msg("Dativ Singular"), msg("Dativ Plural")],
+  accusative: [msg("Akkusativ Singular"), msg("Akkusativ Plural")],
+};
 const ROW_ORDER = ["1s", "2s", "3s", "1p", "2p", "3p"];
 
 /**
@@ -201,26 +225,27 @@ export function groupForms(forms: readonly { form: string; tags: readonly string
 
   for (const f of forms) {
     const tags = new Set<string>(f.tags);
-    const label = (list: FormTag[]) => list.filter((t) => tags.has(t)).map((t) => TAG_LABEL[t]).join(" ");
+    const label = (list: FormTag[]) => list.filter((tag) => tags.has(tag)).map((tag) => (TAG_LABEL[tag] ? t(TAG_LABEL[tag]) : undefined)).join(" ");
     const pk = personKey(tags);
-    const tense = (Object.keys(TENSE_LABEL) as FormTag[]).find((t) => tags.has(t));
-    const mood = (Object.keys(MOOD_LABEL) as FormTag[]).find((t) => tags.has(t));
-    const kase = (Object.keys(CASE_LABEL) as FormTag[]).find((t) => tags.has(t));
+    const tense = (Object.keys(TENSE_LABEL) as FormTag[]).find((tag) => tags.has(tag));
+    const mood = (Object.keys(MOOD_LABEL) as FormTag[]).find((tag) => tags.has(tag));
+    const kase = (Object.keys(CASE_LABEL) as FormTag[]).find((tag) => tags.has(tag));
 
     if (tags.has("participle") || tags.has("gerund") || tags.has("infinitive")) {
-      const kind = tags.has("gerund") ? "Gerundium" : tags.has("infinitive") ? "Infinitiv" : "Partizip";
-      const when = tags.has("past") || tags.has("perfect") ? " Perfekt" : tags.has("present") ? " Präsens" : "";
-      add("Infinite Formen", kind + (kind === "Partizip" ? when : ""), kind === "Infinitiv" ? 0 : kind === "Partizip" ? 1 : 2, f.form);
+      const kind = tags.has("gerund") ? "gerund" : tags.has("infinitive") ? "infinitive" : "participle";
+      const participle = tags.has("past") || tags.has("perfect") ? t("Partizip Perfekt") : tags.has("present") ? t("Partizip Präsens") : t("Partizip");
+      add("Infinite Formen", kind === "participle" ? participle : t(TAG_LABEL[kind]!), kind === "infinitive" ? 0 : kind === "participle" ? 1 : 2, f.form);
     } else if (tags.has("comparative") || tags.has("superlative")) {
-      add("Steigerung", tags.has("comparative") ? "Komparativ" : "Superlativ", tags.has("comparative") ? 0 : 1, f.form);
+      add("Steigerung", tags.has("comparative") ? t("Komparativ") : t("Superlativ"), tags.has("comparative") ? 0 : 1, f.form);
     } else if (kase) {
-      const num = tags.has("plural") ? "Plural" : "Singular";
-      add("Deklination", `${CASE_LABEL[kase]} ${num}`, (tags.has("plural") ? 10 : 0) + ["nominative", "genitive", "dative", "accusative"].indexOf(kase), f.form);
+      add("Deklination", t(DECLENSION[kase]![tags.has("plural") ? 1 : 0]), (tags.has("plural") ? 10 : 0) + ["nominative", "genitive", "dative", "accusative"].indexOf(kase), f.form);
     } else if (mood === "imperative") {
-      add("Imperativ", tags.has("plural") ? (PRONOUNS[lang]?.["2p"] ?? "Plural") : (PRONOUNS[lang]?.["2s"] ?? "Singular"), tags.has("plural") ? 1 : 0, f.form);
+      add("Imperativ", tags.has("plural") ? (PRONOUNS[lang]?.["2p"] ?? t("Plural")) : (PRONOUNS[lang]?.["2s"] ?? t("Singular")), tags.has("plural") ? 1 : 0, f.form);
     } else if (pk && (tense || mood)) {
-      const title = mood && mood !== "conditional" ? `${MOOD_LABEL[mood]}${tense ? ` ${TENSE_LABEL[tense]}` : ""}` : mood === "conditional" ? "Konditional" : TENSE_LABEL[tense!]!;
-      const row = PRONOUNS[lang]?.[pk] ?? `${pk[0]}. ${pk[1] === "s" ? "Sg." : "Pl."}`;
+      // Zusammengesetzte Überschriften stehen als Ganzes in GROUP_ORDER (und so im Katalog).
+      const title = mood && mood !== "conditional" ? [MOOD_LABEL[mood], tense && TENSE_LABEL[tense]].filter(Boolean).join(" ") : mood === "conditional" ? "Konditional" : TENSE_LABEL[tense!]!;
+      const person = { n: Number(pk[0]) };
+      const row = PRONOUNS[lang]?.[pk] ?? (pk[1] === "s" ? t("{n}. Sg.", person) : t("{n}. Pl.", person));
       add(title, row, ROW_ORDER.indexOf(pk), f.form);
     } else if (tags.size > 0 && label([...FORM_TAGS])) {
       add("Formen", label([...FORM_TAGS]), 0, f.form);
@@ -232,7 +257,7 @@ export function groupForms(forms: readonly { form: string; tags: readonly string
   return [...groups.entries()]
     .sort(([a], [b]) => rank(a) - rank(b))
     .map(([title, rows]) => ({
-      title,
+      title: t(title),
       rows: [...rows.entries()].sort(([, a], [, b]) => a.order - b.order).map(([label, r]) => ({ label, forms: r.forms })),
     }));
 }
@@ -248,12 +273,12 @@ export const RELATION_KINDS = ["synonym", "antonym", "related", "derived", "hype
 export type RelationKind = (typeof RELATION_KINDS)[number];
 
 export const RELATION_LABEL: Record<RelationKind, string> = {
-  synonym: "Synonyme",
-  antonym: "Gegenteil",
-  related: "Verwandt",
-  derived: "Abgeleitet",
-  hypernym: "Oberbegriffe",
-  hyponym: "Unterbegriffe",
+  synonym: msg("Synonyme"),
+  antonym: msg("Gegenteil"),
+  related: msg("Verwandt"),
+  derived: msg("Abgeleitet"),
+  hypernym: msg("Oberbegriffe"),
+  hyponym: msg("Unterbegriffe"),
 };
 
 /** Feldnamen in Wiktionary/kaikki je Beziehung. */

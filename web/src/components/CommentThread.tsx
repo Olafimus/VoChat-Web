@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { comments as api, type CommentView } from "../api/client";
 import { useSession } from "../session";
+import { num, t, uiLocale } from "../lib/i18n";
 import { Avatar } from "./Avatar";
 
 /**
@@ -14,7 +15,7 @@ export function CommentThread({ target }: { target: string }) {
 
   const load = () =>
     token
-      ? api.list(token, target).then(setList).catch(() => setError("Kommentare konnten nicht geladen werden."))
+      ? api.list(token, target).then(setList).catch(() => setError(t("Kommentare konnten nicht geladen werden.")))
       : Promise.resolve();
 
   useEffect(() => {
@@ -31,16 +32,16 @@ export function CommentThread({ target }: { target: string }) {
     return map;
   }, [list]);
 
-  if (!token) return <div className="muted small">Kommentare gibt es mit Konto.</div>;
+  if (!token) return <div className="muted small">{t("Kommentare gibt es mit Konto.")}</div>;
   if (error) return <div className="error small">{error}</div>;
-  if (!list) return <div className="muted small">Lade Kommentare …</div>;
+  if (!list) return <div className="muted small">{t("Lade Kommentare …")}</div>;
 
   const act = async (fn: () => Promise<unknown>) => {
     try {
       await fn();
       await load();
     } catch {
-      setError("Aktion fehlgeschlagen.");
+      setError(t("Aktion fehlgeschlagen."));
     }
   };
 
@@ -48,8 +49,8 @@ export function CommentThread({ target }: { target: string }) {
 
   return (
     <div className="stack comments">
-      <Composer onSubmit={(text) => act(() => api.add(token, target, text, null))} placeholder="Kommentar schreiben …" />
-      {list.length === 0 && <div className="muted small">Noch keine Kommentare.</div>}
+      <Composer onSubmit={(text) => act(() => api.add(token, target, text, null))} placeholder={t("Kommentar schreiben …")} />
+      {list.length === 0 && <div className="muted small">{t("Noch keine Kommentare.")}</div>}
       <ul className="comment-list">{(children.get(null) ?? []).map((c) => <CommentNode key={c.id} c={c} depth={0} ctx={ctx} />)}</ul>
     </div>
   );
@@ -71,24 +72,24 @@ function CommentNode({ c, depth, ctx }: { c: CommentView; depth: number; ctx: No
     <li className="comment" style={{ marginInlineStart: depth ? "1rem" : 0 }}>
       <div className="row comment-head">
         {c.author ? <Avatar name={c.author.name} url={c.author.avatarUrl} size={22} /> : null}
-        <b className="small">{c.author?.name ?? "gelöscht"}</b>
+        <b className="small">{c.author?.name ?? t("gelöscht")}</b>
         <span className="muted small">
-          {new Date(c.createdAt).toLocaleString("de-DE", { dateStyle: "short", timeStyle: "short" })}
-          {c.editedAt ? " · bearbeitet" : ""}
+          {new Date(c.createdAt).toLocaleString(uiLocale(), { dateStyle: "short", timeStyle: "short" })}
+          {c.editedAt ? ` · ${t("bearbeitet")}` : ""}
         </span>
       </div>
-      <div className={c.body === null ? "muted small" : ""}>{c.body ?? "Kommentar entfernt"}</div>
+      <div className={c.body === null ? "muted small" : ""} dir="auto">{c.body ?? t("Kommentar entfernt")}</div>
       <div className="row comment-actions">
-        <button className={`link small ${c.myVote === 1 ? "on" : ""}`} disabled={mine || c.body === null} onClick={() => ctx.act(() => api.vote(ctx.token, c.id, c.myVote === 1 ? 0 : 1))} aria-label="Hilfreich">👍</button>
-        <span className="small">{c.score}</span>
-        <button className={`link small ${c.myVote === -1 ? "on" : ""}`} disabled={mine || c.body === null} onClick={() => ctx.act(() => api.vote(ctx.token, c.id, c.myVote === -1 ? 0 : -1))} aria-label="Nicht hilfreich">👎</button>
-        {c.body !== null && <button className="link small" onClick={() => setReplying((v) => !v)}>Antworten</button>}
-        {mine && c.body !== null && <button className="link small danger" onClick={() => ctx.act(() => api.remove(ctx.token, c.id))}>Löschen</button>}
+        <button className={`link small ${c.myVote === 1 ? "on" : ""}`} disabled={mine || c.body === null} onClick={() => ctx.act(() => api.vote(ctx.token, c.id, c.myVote === 1 ? 0 : 1))} aria-label={t("Hilfreich")}>👍</button>
+        <span className="small">{num(c.score)}</span>
+        <button className={`link small ${c.myVote === -1 ? "on" : ""}`} disabled={mine || c.body === null} onClick={() => ctx.act(() => api.vote(ctx.token, c.id, c.myVote === -1 ? 0 : -1))} aria-label={t("Nicht hilfreich")}>👎</button>
+        {c.body !== null && <button className="link small" onClick={() => setReplying((v) => !v)}>{t("Antworten")}</button>}
+        {mine && c.body !== null && <button className="link small danger" onClick={() => ctx.act(() => api.remove(ctx.token, c.id))}>{t("Löschen")}</button>}
       </div>
       {replying && (
         <Composer
           onSubmit={(text) => ctx.act(() => api.add(ctx.token, ctx.target, text, c.id)).then(() => setReplying(false))}
-          placeholder="Antwort …"
+          placeholder={t("Antwort …")}
         />
       )}
       {replies.length > 0 && (
@@ -108,8 +109,8 @@ function Composer({ onSubmit, placeholder }: { onSubmit: (text: string) => Promi
   };
   return (
     <form className="row" onSubmit={submit}>
-      <input value={text} onChange={(e) => setText(e.target.value)} placeholder={placeholder} aria-label={placeholder} maxLength={2000} style={{ flex: 1 }} />
-      <button className="small-btn" disabled={!text.trim()}>Senden</button>
+      <input value={text} onChange={(e) => setText(e.target.value)} placeholder={placeholder} aria-label={placeholder} maxLength={2000} style={{ flex: 1 }} dir="auto" />
+      <button className="small-btn" disabled={!text.trim()}>{t("Senden")}</button>
     </form>
   );
 }

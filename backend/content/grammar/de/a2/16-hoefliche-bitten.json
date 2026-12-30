@@ -1,0 +1,24 @@
+{"id":"hoefliche-bitten","topic":"politeness",
+"title":{"de":"Höflich bitten: könnte, würde, hätte gern","en":"Polite requests: könnte, würde, hätte gern","fa":"خواهش مؤدبانه: könnte، würde، hätte gern"},
+"summary":{"de":"Du kannst höflich um etwas bitten und im Laden bestellen.","en":"You can ask politely and order in shops and cafés.","fa":"می‌توانید مؤدبانه درخواست کنید و در فروشگاه یا کافه سفارش بدهید."},
+"blocks":[
+{"type":"text","text":{"de":"Mit **könnte**, **würde** und **hätte gern** klingt eine Bitte höflicher als mit dem Imperativ. **könnte** und **hätte** sind Formen des Konjunktiv II, also der Höflichkeitsform.","en":"With **könnte**, **würde** and **hätte gern** a request sounds more polite than with the imperative. These are subjunctive (Konjunktiv II) forms.","fa":"با **könnte**، **würde** و **hätte gern** درخواست مؤدبانه‌تر از امر مستقیم است. این‌ها شکل‌های Konjunktiv II هستند که برای ادب به کار می‌روند."}},
+{"type":"table","head":[{"de":"Person","en":"Person","fa":"شخص"},"könnte","würde","hätte"],"rows":[["ich","könnte","würde","hätte"],["du","könntest","würdest","hättest"],["er / sie / es","könnte","würde","hätte"],["wir","könnten","würden","hätten"],["ihr","könntet","würdet","hättet"],["sie / Sie","könnten","würden","hätten"]]},
+{"type":"examples","items":[{"text":"**Könnten** Sie mir bitte helfen?","en":"Could you please help me?","fa":"می‌شود لطفاً به من کمک کنید؟"},{"text":"**Würden** Sie bitte das Fenster schließen?","en":"Would you please close the window?","fa":"ممکن است لطفاً پنجره را ببندید؟"},{"text":"Ich **hätte gern** einen Kaffee.","en":"I'd like a coffee.","fa":"یک قهوه می‌خواستم."},{"text":"**Könntest** du mir den Stift geben?","en":"Could you give me the pen?","fa":"می‌شود خودکار را به من بدهی؟"},{"text":"Ich **würde gern** bezahlen.","en":"I'd like to pay.","fa":"می‌خواستم حساب کنم."}]},
+{"type":"tip","text":{"de":"Der zweite Teil steht als **Infinitiv am Ende**: „Könnten Sie das **wiederholen**?“ Bei **hätte gern** folgt nur ein Nomen: „Ich hätte gern **die Rechnung**.“","en":"The second verb is an **infinitive at the end**: “Könnten Sie das **wiederholen**?” After **hätte gern** comes just a noun.","fa":"فعل دوم به صورت **مصدر در آخر** می‌آید: «Könnten Sie das **wiederholen**?». بعد از **hätte gern** فقط اسم می‌آید: «Ich hätte gern **die Rechnung**»."}},
+{"type":"text","text":{"de":"Noch höflicher wird es mit **bitte** und mit **Sie** bei Fremden. Direkte Sätze wie „Geben Sie mir Wasser!“ wirken im Alltag unfreundlich.","en":"It gets even more polite with **bitte** and with **Sie** for strangers. Direct sentences like “Geben Sie mir Wasser!” sound unfriendly.","fa":"با **bitte** و با **Sie** برای ناآشنایان درخواست مؤدبانه‌تر می‌شود. جمله‌های مستقیمی مثل «Geben Sie mir Wasser!» در زندگی روزمره نامهربان به نظر می‌رسند."}},
+{"type":"table","head":[{"de":"Direkt","en":"Direct","fa":"مستقیم"},{"de":"Höflich","en":"Polite","fa":"مؤدبانه"}],"rows":[["Gib mir das!","Könntest du mir das geben?"],["Ich will Tee.","Ich hätte gern Tee."],["Warten Sie!","Würden Sie bitte warten?"]]}
+],
+"exercises":[
+{"type":"choice","q":"___ Sie mir bitte den Weg zum Bahnhof erklären?","options":["Kannst","Könnten","Könntest","Konnte"],"answer":1,"why":{"de":"Sie → könnten.","en":"Sie → könnten.","fa":"Sie → könnten"}},
+{"type":"choice","q":"Ich ___ gern ein Stück Apfelkuchen.","options":["hatte","habe gehabt","hätte","hättest"],"answer":2},
+{"type":"choice","q":"___ du mir bitte kurz helfen?","options":["Könntest","Könnten","Hättest","Würdet"],"answer":0},
+{"type":"choice","q":"Würden Sie bitte die Tür ___?","options":["schließt","geschlossen","schließen","schließe"],"answer":2},
+{"type":"choice","q":"Im Café: Ich ___ gern bezahlen.","options":["wurde","würde","werde gern","würden"],"answer":1,"why":{"de":"Höflich: würde (mit Umlaut); „wurde“ ist Vergangenheit.","en":"Polite: würde; “wurde” is past tense.","fa":"مؤدبانه: würde (با اوملاوت)؛ «wurde» گذشته است."}},
+{"type":"choice","q":"Am höflichsten ist: ___","options":["Gib mir das Salz!","Könntest du mir bitte das Salz geben?","Ich will das Salz."],"answer":1}
+,{"type":"choice","q":"___ ihr bitte etwas leiser sein?","options":["Könntet","Könnte","Könnten","Konntet"],"answer":0},
+{"type":"type","q":"___ Sie das bitte wiederholen? (können, höflich)","answers":["Könnten"]},
+{"type":"type","q":"Ich ___ gern die Speisekarte. (haben, höflich)","answers":["hätte"]},
+{"type":"order","parts":["Könnten","Sie","bitte","etwas","langsamer","sprechen","?"],"tr":{"de":"Höfliche Bitte: nicht so schnell reden.","en":"Could you please speak a bit more slowly?","fa":"می‌شود لطفاً کمی آهسته‌تر صحبت کنید؟"}},
+{"type":"order","parts":["Ich","hätte","gern","ein Glas","Wasser"],"tr":{"de":"Bestellung: Wasser, ein Glas.","en":"I'd like a glass of water.","fa":"یک لیوان آب می‌خواستم."}}
+]}

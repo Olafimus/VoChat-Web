@@ -1,0 +1,51 @@
+title: Zuhause und Alltag | Home and daily life | خانه و زندگی روزمره
+description: Du kannst über Wohnung, Haushaltskasse und deinen Tagesablauf genauer sprechen. | You can talk in more detail about your home, household budget and daily routine. | شما می‌توانید دقیق‌تر دربارهٔ خانه، دخل و خرج و روزمرهٔ خود صحبت کنید.
+== sentences
+寝る前には必ず戸締りを確かめます。 | Vor dem Schlafen prüfe ich immer, ob alles abgeschlossen ist. | Before going to bed I always check that everything is locked.
+冬の夜は、こたつを囲んで家族団らんを楽しみます。 | An Winterabenden genießen wir das Beisammensein am Kotatsu. | On winter evenings we enjoy time together around the kotatsu.
+日頃から家計のやりくりに気をつけています。 | Ich achte im Alltag darauf, mit dem Haushaltsgeld auszukommen. | I always take care to manage the household budget.
+転居の荷造りは、後回しにしないほうがいいです。 | Das Packen für den Umzug sollte man nicht aufschieben. | You had better not put off packing for the move.
+この住宅地は静かで、暮らしやすいところです。 | In diesem Wohngebiet ist es ruhig, und man lebt dort gut. | This residential area is quiet and easy to live in.
+夜更かしをすると、朝なかなか目覚めません。 | Wenn ich lange aufbleibe, werde ich morgens kaum wach. | If I stay up late, I can hardly wake up in the morning.
+== words
+戸締り | とじまり | noun | Abschließen der Türen und Fenster | locking up | قفل کردن در و پنجره‌ها | 外出する前に戸締りを確認してください。 | Prüfen Sie vor dem Weggehen, ob alles abgeschlossen ist. | Please check that everything is locked before you go out.
+不動産 | ふどうさん | noun | Immobilien | real estate | املاک | 駅前の不動産屋で部屋を探しました。 | Ich habe beim Immobilienmakler am Bahnhof ein Zimmer gesucht. | I looked for a room at the real estate agency by the station.
+団らん | だんらん | noun | gemütliches Beisammensein | happy family time, get-together | دورهمی صمیمانه | 夕食後は家族の団らんの時間です。 | Nach dem Abendessen ist Zeit für das Beisammensein der Familie. | After dinner is time for the family to be together.
+夜更かし | よふかし | noun | langes Aufbleiben | staying up late | شب‌زنده‌داری | 夜更かしは体によくないです。 | Lange aufzubleiben ist nicht gut für den Körper. | Staying up late is bad for your health.
+こたつ | こたつ | noun | Kotatsu (beheizter Tisch) | kotatsu (heated table) | کرسی ژاپنی | こたつに入ってみかんを食べます。 | Ich sitze im Kotatsu und esse Mandarinen. | I sit at the kotatsu and eat mandarins.
+日頃 | ひごろ | noun | Alltag, gewöhnlich | usually, everyday | در زندگی روزمره، همیشه | 日頃の努力が大切です。 | Die tägliche Mühe ist wichtig. | Daily effort is important.
+縁側 | えんがわ | noun | Veranda (am japanischen Haus) | veranda, porch | ایوان | 祖母は縁側でお茶を飲んでいます。 | Meine Großmutter trinkt auf der Veranda Tee. | My grandmother is drinking tea on the veranda.
+家計 | かけい | noun | Haushaltskasse | household budget | دخل و خرج خانواده | 物価が上がって、家計が苦しいです。 | Die Preise sind gestiegen, und das Haushaltsgeld ist knapp. | Prices have risen and the household budget is tight.
+起こす | おこす | verb | wecken, aufrichten | to wake someone, to raise up | بیدار کردن | 明日は七時に起こしてください。 | Wecken Sie mich morgen bitte um sieben. | Please wake me at seven tomorrow.
+手軽 | てがる | adj | einfach, unkompliziert | easy, handy | ساده و بی‌دردسر | 朝は手軽な料理で済ませます。 | Morgens begnüge ich mich mit etwas Einfachem. | In the morning I make do with a simple dish.
+邸宅 | ていたく | noun | Villa, herrschaftliches Haus | mansion, residence | عمارت | 丘の上に立派な邸宅があります。 | Auf dem Hügel steht eine prächtige Villa. | There is a splendid mansion on the hill.
+倹約 | けんやく | noun | Sparsamkeit | thrift, economizing | صرفه‌جویی | 旅行のために食費を倹約しています。 | Für die Reise spare ich beim Essen. | I am cutting back on food costs to save for a trip.
+日々 | ひび | noun | Tage, Tag für Tag | days, day by day | روزها، هر روز | 忙しい日々が続いています。 | Die hektischen Tage gehen weiter. | The busy days continue.
+物置き | ものおき | noun | Abstellraum, Schuppen | storeroom, shed | انباری | 使わない道具は物置きにしまいます。 | Unbenutzte Geräte räume ich in den Schuppen. | I put tools I do not use away in the shed.
+寝付く | ねつく | verb | einschlafen | to fall asleep | به خواب رفتن | 昨夜はなかなか寝付けませんでした。 | Letzte Nacht konnte ich lange nicht einschlafen. | Last night I could not get to sleep for a long time.
+雑貨 | ざっか | noun | Kleinwaren | miscellaneous goods | خرده‌ریز و لوازم کوچک | この店はかわいい雑貨を売っています。 | Dieser Laden verkauft hübsche Kleinigkeiten. | This shop sells cute little goods.
+居住 | きょじゅう | noun | Wohnen, Wohnsitz | residence, dwelling | سکونت | この地区に居住する人が増えています。 | Immer mehr Menschen wohnen in diesem Bezirk. | More and more people are living in this district.
+後回し | あとまわし | noun | Aufschieben | putting off | به تعویق انداختن | 掃除はいつも後回しにしてしまいます。 | Das Putzen schiebe ich immer auf. | I always end up putting off the cleaning.
+浴室 | よくしつ | noun | Badezimmer | bathroom | حمام | 浴室の窓を開けて、湿気を逃がします。 | Ich öffne das Badfenster, damit die Feuchtigkeit abzieht. | I open the bathroom window to let the damp out.
+身の回り | みのまわり | noun | persönliche Dinge, unmittelbare Umgebung | one's personal things, surroundings | وسایل و کارهای شخصی | 息子は身の回りのことが自分でできます。 | Mein Sohn kann sich selbst um seine Dinge kümmern. | My son can look after himself.
+使い道 | つかいみち | noun | Verwendungszweck | use, way of spending | مورد استفاده | ボーナスの使い道を考えています。 | Ich überlege, wofür ich den Bonus ausgebe. | I am thinking about how to use my bonus.
+屋敷 | やしき | noun | Anwesen | estate, large house | خانهٔ بزرگ و قدیمی | 昔の武士の屋敷が残っています。 | Das alte Anwesen eines Samurai ist erhalten. | An old samurai residence still remains.
+光熱費 | こうねつひ | noun | Energiekosten | utility bills | هزینهٔ آب و برق و گاز | 冬は光熱費が高くなります。 | Im Winter steigen die Energiekosten. | Utility bills go up in winter.
+夜更け | よふけ | noun | späte Nacht | late at night | دیروقت شب | 夜更けに電話が鳴りました。 | Spät in der Nacht klingelte das Telefon. | The phone rang late at night.
+間取り | まどり | noun | Raumaufteilung | floor plan, room layout | نقشهٔ داخلی خانه | この部屋は間取りがとてもいいです。 | Diese Wohnung ist sehr gut geschnitten. | This apartment has a very good layout.
+重宝 | ちょうほう | noun | große Nützlichkeit | usefulness, convenience | به‌دردبخور بودن | この小さな鍋は毎日重宝しています。 | Dieser kleine Topf leistet mir täglich gute Dienste. | This little pot comes in handy every day.
+寝かせる | ねかせる | verb | ins Bett bringen, ruhen lassen | to put to bed, to let rest | خواباندن | 母は赤ちゃんを寝かせています。 | Die Mutter bringt das Baby zu Bett. | The mother is putting the baby to bed.
+生計 | せいけい | noun | Lebensunterhalt | livelihood | امرار معاش | 彼は翻訳で生計を立てています。 | Er verdient seinen Lebensunterhalt mit Übersetzen. | He makes his living by translating.
+茶の間 | ちゃのま | noun | Wohnstube | living room (Japanese style) | اتاق نشیمن | 茶の間でみんながテレビを見ています。 | In der Wohnstube sehen alle fern. | Everyone is watching TV in the living room.
+手元 | てもと | noun | zur Hand, bei sich | at hand | دم دست | 今、手元に現金がありません。 | Ich habe gerade kein Bargeld bei mir. | I have no cash on me right now.
+余暇 | よか | noun | Freizeit, Muße | leisure | اوقات فراغت | 余暇には庭の手入れをします。 | In meiner Freizeit pflege ich den Garten. | In my leisure time I tend the garden.
+荷造り | にづくり | noun | Packen | packing | بستن بار و بنه | 引っ越しの荷造りがまだ終わりません。 | Ich bin mit dem Packen für den Umzug noch nicht fertig. | I still have not finished packing for the move.
+流し | ながし | noun | Spüle | sink | سینک ظرف‌شویی | 使った食器は流しに置いてください。 | Stellen Sie benutztes Geschirr bitte in die Spüle. | Please put used dishes in the sink.
+出費 | しゅっぴ | noun | Ausgaben | expense, outlay | خرج | 今月は思わぬ出費がありました。 | Diesen Monat hatte ich unerwartete Ausgaben. | I had unexpected expenses this month.
+目覚める | めざめる | verb | aufwachen | to wake up | از خواب بیدار شدن | 鳥の声で目覚めました。 | Vom Vogelgesang bin ich aufgewacht. | I woke up to the sound of birds.
+暮らし向き | くらしむき | noun | Lebensverhältnisse | living circumstances | وضع معیشت | 以前より暮らし向きがよくなりました。 | Unsere Verhältnisse sind besser als früher. | We are better off than before.
+住宅地 | じゅうたくち | noun | Wohngebiet | residential area | منطقهٔ مسکونی | 駅の北側は住宅地になっています。 | Nördlich des Bahnhofs liegt ein Wohngebiet. | North of the station is a residential area.
+やりくり | やりくり | noun | Auskommen, Haushalten | making do, managing | سر و سامان دادن به دخل و خرج | 少ない給料で何とかやりくりしています。 | Mit dem kleinen Gehalt komme ich irgendwie zurecht. | I somehow get by on a small salary.
+入浴 | にゅうよく | noun | Baden | bathing | استحمام | 熱があるので、今日は入浴を控えます。 | Weil ich Fieber habe, verzichte ich heute aufs Baden. | I have a fever, so I will not take a bath today.
+転居 | てんきょ | noun | Umzug | moving house | نقل‌مکان | 転居した場合は、住所を知らせてください。 | Teilen Sie uns bei einem Umzug bitte die Adresse mit. | Please tell us your address if you move.
+手近 | てぢか | adj | naheliegend, greifbar | close at hand, familiar | نزدیک و دم دست | まず手近な例から説明します。 | Ich erkläre es zuerst an einem naheliegenden Beispiel. | First I will explain it with a familiar example.

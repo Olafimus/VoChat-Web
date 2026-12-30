@@ -1,0 +1,28 @@
+{"id":"imperativ","topic":"mood",
+"title":{"de":"Befehlsform und Verbot","en":"Imperative and prohibition"},
+"summary":{"de":"Du bittest, forderst auf und verbietest.","en":"You ask, instruct and forbid."},
+"blocks":[
+{"type":"text","text":{"de":"Die Befehlsform ist **بـ** + Präsensstamm. An eine Person (du) kommt **keine Endung**, an mehrere Personen oder höflich **ـید**. Höflicher wird es mit لطفاً (bitte).","en":"The imperative is **بـ** + present stem. To one person (you) **no ending**, to several people or politely **ـید**. لطفاً (please) makes it politer."}},
+{"type":"table","head":[{"de":"Infinitiv","en":"Infinitive"},{"de":"du","en":"you (sg)"},{"de":"Sie / ihr","en":"you (pl/formal)"},{"de":"Umschrift","en":"Romanization"}],"rows":[["رفتن","برو","بروید","boro / beravid"],["خوردن","بخور","بخورید","boxor / boxorid"],["آمدن","بیا","بیایید","biā / biāyid"],["دادن","بده","بدهید","bede / bedahid"],["دیدن","ببین","ببینید","bebin / bebinid"],["نشستن","بنشین","بنشینید","benešin / benešinid"]]},
+{"type":"text","text":{"de":"Verbot: **نـ** ersetzt بـ: نرو (geh nicht), نخور. Bei zusammengesetzten Verben lässt man بـ meist weg: **کار کن**, **گوش کن** (hör zu). Von بودن heißt es **باش**: آرام باش.","en":"Prohibition: **نـ** replaces بـ: نرو (don't go), نخور. In compound verbs بـ is usually dropped: **کار کن**, **گوش کن** (listen). From بودن: **باش**: آرام باش."}},
+{"type":"examples","items":[
+{"text":"**بیا** اینجا.","reading":"biā injā","de":"Komm her.","en":"Come here."},
+{"text":"لطفاً **بنشینید**.","reading":"lotfan benešinid","de":"Bitte setzen Sie sich.","en":"Please sit down."},
+{"text":"در را **باز نکن**.","reading":"dar rā bāz nakon","de":"Mach die Tür nicht auf.","en":"Don't open the door."},
+{"text":"**مواظب باش**!","reading":"movāzeb bāš!","de":"Pass auf!","en":"Be careful!"},
+{"text":"آب **بده**.","reading":"āb bede","de":"Gib (mir) Wasser.","en":"Give me water."}]},
+{"type":"tip","text":{"de":"Die Aussprache bo-/be- richtet sich nach dem Vokal: بخور (boxor), برو (boro), بده (bede). Geschrieben ist es immer بـ.","en":"The pronunciation bo-/be- follows the vowel: بخور (boxor), برو (boro), بده (bede). It is always written بـ."}}
+],
+"exercises":[
+{"type":"choice","q":"___ اینجا.","options":["آمدی","می‌آیی","بیایید","بیا"],"answer":3,"tr":{"de":"Komm her.","en":"Come here."}},
+{"type":"choice","q":"لطفاً ___.","options":["بنشین","نشستید","بنشینید","بنشینیم"],"answer":2,"tr":{"de":"Bitte setzen Sie sich.","en":"Please sit down."}},
+{"type":"choice","q":{"de":"«Geh nicht!» (du) heißt ___.","en":"«Don't go!» (to one person) is ___."},"options":["بروی","نمی‌رو","نرود","نرو"],"answer":3,"tr":{"de":"Geh nicht!","en":"Don't go!"}},
+{"type":"choice","q":{"de":"«Iss!» (du) heißt ___.","en":"«Eat!» (to one person) is ___."},"options":["می‌خور","بخورد","بخور","خورد"],"answer":2,"tr":{"de":"Iss!","en":"Eat!"}},
+{"type":"choice","q":"آرام ___.","options":["بود","باشی","هستی","باش"],"answer":3,"tr":{"de":"Sei ruhig.","en":"Be calm."}},
+{"type":"choice","q":"در را باز ___.","options":["نمی‌کن","نکن","نکند","نکنی"],"answer":1,"tr":{"de":"Mach die Tür nicht auf.","en":"Don't open the door."}},
+{"type":"choice","q":"به من ___.","options":["دادی","می‌دهی","بدهم","بده"],"answer":3,"tr":{"de":"Gib mir.","en":"Give me."}},
+{"type":"type","q":"___ مدرسه! (رفتن)","answers":["برو"],"tr":{"de":"Geh zur Schule!","en":"Go to school!"}},
+{"type":"type","q":"لطفاً گوش ___. (کردن)","answers":["کنید"],"tr":{"de":"Bitte hören Sie zu.","en":"Please listen."}},
+{"type":"order","parts":["لطفاً","در","را","ببندید"],"tr":{"de":"Bitte schließen Sie die Tür.","en":"Please close the door."}},
+{"type":"order","parts":["این","غذا","را","نخور"],"tr":{"de":"Iss dieses Essen nicht.","en":"Don't eat this food."}}
+]}

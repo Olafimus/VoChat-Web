@@ -1,0 +1,37 @@
+group: gesundheit
+title: Im Krankenhaus | At the hospital | در بیمارستان
+description: Aufnahme, Station, Operation und Entlassung. | Admission, ward, surgery and discharge. | پذیرش، بخش، عمل جراحی و ترخیص.
+langs: de, en, fa, ja
+== words
+Krankenhaus | n | A1 | hospital | A2 | بیمارستان | bimārestān | A2 | 病院 | びょういん | N5
+Notaufnahme | f | B2 | emergency room | B2 | اورژانس | uržāns | B1 | 救急外来 | きゅうきゅうがいらい | N1
+Krankenpflegerin | f | B1 | nurse | A2 | پرستار | parastār | A2 | 看護師 | かんごし | N3
+Chirurg | m | B2 | surgeon | B2 | جراح | jarrāh | B2 | 外科医 | げかい | N1
+Patient | m | B1 | patient | B1 | بیمار | bimār | A2 | 患者 | かんじゃ | N2
+Station | f | B1 | ward | B2 | بخش بستری | baxš-e bastari | B2 | 病棟 | びょうとう | N1
+Krankenzimmer | n | B1 | hospital room | B1 | اتاق بیمار | otāq-e bimār | B1 | 病室 | びょうしつ | N2
+Intensivstation | f | C1 | intensive care unit | C1 | بخش مراقبت‌های ویژه | baxš-e morāqebathā-ye viže | C1 | 集中治療室 | しゅうちゅうちりょうしつ | N1
+aufnehmen | verb | B2 | admit | C1 | بستری کردن | bastari kardan | B2 | 入院させる | にゅういんさせる | N3
+im Krankenhaus liegen | expr | A2 | be in hospital | B1 | بستری بودن | bastari budan | B1 | 入院している | にゅういんしている | N4
+entlassen | verb | B2 | discharge | C1 | مرخص کردن | moraxxas kardan | B2 | 退院させる | たいいんさせる | N3
+operieren | verb | B1 | operate | B2 | عمل کردن | amal kardan | B1 | 手術する | しゅじゅつする | N3
+Narkose | f | B2 | anesthesia | C1 | بیهوشی | bihuši | B2 | 麻酔 | ますい | N1
+Narbe | f | B2 | scar | B2 | جای زخم | jā-ye zaxm | B1 | 傷跡 | きずあと | N1
+Naht | f | C1 | stitches | B2 | بخیه | baxiye | B2 | 縫合 | ほうごう | N1
+röntgen | verb | B2 | x-ray | B2 | عکس رادیولوژی گرفتن | aks-e rādiyoloži gereftan | B2 | レントゲンを撮る | レントゲンをとる | N2
+Ultraschall | m | B2 | ultrasound | C1 | سونوگرافی | sonogerāfi | B1 | 超音波検査 | ちょうおんぱけんさ | N1
+Blutuntersuchung | f | B2 | blood test | B1 | آزمایش خون | āzmāyeš-e xun | B1 | 血液検査 | けつえきけんさ | N1
+Infusion | f | C1 | drip | B2 | سرم | serom | B1 | 点滴 | てんてき | N1
+Rollstuhl | m | B1 | wheelchair | B2 | ویلچر | vilčer | B1 | 車椅子 | くるまいす | N2
+Trage | f | C1 | stretcher | C1 | برانکارد | barānkārd | C1 | 担架 | たんか | N1
+Besuchszeit | f | B1 | visiting hours | B1 | ساعت ملاقات | sā'at-e molāqāt | B1 | 面会時間 | めんかいじかん | N1
+besuchen | verb | A1 | visit | A2 | عیادت کردن | ayādat kardan | C1 | お見舞いに行く | おみまいにいく | N3
+Geburt | f | B1 | birth | B1 | زایمان | zāymān | B2 | 出産 | しゅっさん | N2
+entbinden | verb | C1 | give birth | B2 | زایمان کردن | zāymān kardan | B2 | 産む | うむ | N3
+Diagnose | f | C1 | diagnosis | C1 | تشخیص | tašxis | B2 | 診断 | しんだん | N1
+Behandlung | f | B2 | treatment | B2 | درمان | darmān | B1 | 治療 | ちりょう | N2
+Krankenversicherung | f | B1 | health insurance | B1 | بیمه درمانی | bime-ye darmāni | B1 | 健康保険 | けんこうほけん | N2
+Bettruhe | f | C1 | bed rest | C1 | استراحت مطلق | esterāhat-e motlaq | C1 | 安静 | あんせい | N1
+klingeln nach der Schwester | expr | B1 | ring for the nurse | B2 | پرستار را صدا زدن | parastār rā sedā zadan | A2 | ナースコールを押す | ナースコールをおす | N2
+Krankenwagen | m | A2 | ambulance | B1 | آمبولانس | āmbulāns | A2 | 救急車 | きゅうきゅうしゃ | N3
+Pflege | f | B2 | nursing care | B2 | مراقبت | morāqebat | B2 | 看護 | かんご | N1

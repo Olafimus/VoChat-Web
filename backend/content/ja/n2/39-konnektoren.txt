@@ -1,0 +1,46 @@
+title: Bindewörter und Redewendungen | Connectors and set phrases | حروف ربط و عبارت‌ها
+description: Du kannst Gedanken verknüpfen, Vermutungen äußern und Verhalten bewerten. | You can link ideas, express guesses and judge behaviour. | شما می‌توانید فکرها را به هم پیوند دهید، حدس بزنید و رفتارها را ارزیابی کنید.
+== sentences
+大雨が降りました。そのため、試合は中止になりました。 | Es hat stark geregnet. Deshalb wurde das Spiel abgesagt. | It rained heavily. Therefore the game was cancelled.
+もしかしたら、やっぱり行けないかもしれません。 | Vielleicht kann ich doch nicht kommen. | Maybe I won't be able to go after all.
+まだ使えるのに捨てるのは、もったいないです。 | Es ist schade, etwas wegzuwerfen, das man noch benutzen kann. | It's a waste to throw away something still usable.
+出かけるついでに、手紙を出してきます。 | Wenn ich schon rausgehe, bringe ich den Brief zur Post. | While I'm out, I'll post the letter.
+そのうわさは、でたらめだと思います。 | Ich glaube, das Gerücht ist völlig aus der Luft gegriffen. | I think that rumour is complete nonsense.
+旅行がきっかけで、日本語を習い始めました。 | Eine Reise war der Anlass, dass ich angefangen habe, Japanisch zu lernen. | A trip was what got me started learning Japanese.
+== words
+そのうえ | そのうえ | conj | außerdem, obendrein | moreover, on top of that | علاوه بر این | この店は安くて、そのうえおいしいです。 | Dieses Lokal ist günstig und obendrein lecker. | This restaurant is cheap, and on top of that the food is good.
+ええと | ええと | intj | äh, also | um, let me see | اِ، راستش | ええと、お名前は何でしたか。 | Äh, wie war noch mal Ihr Name? | Um, what was your name again?
+但し | ただし | conj | allerdings, jedoch | however, provided that | البته | 入場は無料です。但し、予約が必要です。 | Der Eintritt ist frei. Allerdings muss man reservieren. | Admission is free. However, you need a reservation.
+やかましい | やかましい | adj | lärmend, sehr laut | noisy | پرسروصدا | 工事の音がやかましくて、眠れません。 | Der Baulärm ist so laut, dass ich nicht schlafen kann. | The construction noise is so loud that I can't sleep.
+例える | たとえる | verb | vergleichen, veranschaulichen | to compare, to liken | تشبیه کردن | 人生はよく旅に例えられます。 | Das Leben wird oft mit einer Reise verglichen. | Life is often compared to a journey.
+もしかすると | もしかすると | adv | womöglich | possibly, perhaps | چه‌بسا | もしかすると、午後は雪になるかもしれません。 | Womöglich schneit es am Nachmittag. | It might possibly snow in the afternoon.
+もったいない | もったいない | adj | schade drum, verschwenderisch | wasteful, a pity | حیف | 食べ物を残すのはもったいないです。 | Es ist schade, Essen übrig zu lassen. | It's a waste to leave food uneaten.
+あてはまる | あてはまる | verb | zutreffen, passen | to apply, to be true of | صدق کردن | この条件にあてはまる人は少ないです。 | Auf wenige Leute trifft diese Bedingung zu. | Few people meet this condition.
+くどい | くどい | adj | weitschweifig, sich ständig wiederholend | long-winded, repetitive | پرگو | 部長の説明はいつもくどいです。 | Die Erklärungen des Abteilungsleiters sind immer weitschweifig. | The department manager's explanations are always long-winded.
+そのため | そのため | conj | deshalb, deswegen | therefore, for that reason | به همین دلیل | 事故がありました。そのため、電車が遅れています。 | Es gab einen Unfall. Deshalb hat die Bahn Verspätung. | There was an accident. For that reason the train is delayed.
+安易 | あんい | adj | leichtfertig | easygoing, careless | سهل‌انگارانه | 安易な考えで仕事を辞めないでください。 | Kündigen Sie nicht aus einer leichtfertigen Überlegung heraus. | Don't quit your job on a careless whim.
+あたりまえ | あたりまえ | adj | selbstverständlich | natural, obvious | طبیعی | 約束を守るのはあたりまえです。 | Ein Versprechen zu halten ist selbstverständlich. | It is only natural to keep a promise.
+又は | または | conj | oder | or | یا | 黒又は青のペンで書いてください。 | Schreiben Sie bitte mit einem schwarzen oder blauen Stift. | Please write with a black or blue pen.
+くだらない | くだらない | adj | albern, wertlos | silly, worthless | بی‌ارزش | くだらない話はもうやめましょう。 | Hören wir mit dem albernen Gerede auf. | Let's stop this silly talk.
+だいいち | だいいち | adv | erstens, vor allem | first of all, to begin with | اولاً | 旅行には行けません。だいいち、お金がありません。 | Ich kann nicht verreisen. Erstens habe ich kein Geld. | I can't go on a trip. To begin with, I have no money.
+応ずる | おうずる | verb | eingehen auf, entsprechen | to respond to, to accept | پاسخ مثبت دادن | 会社は社員の要求に応ずるつもりです。 | Die Firma will auf die Forderungen der Angestellten eingehen. | The company intends to meet the employees' demands.
+ついで | ついで | noun | Gelegenheit nebenbei | occasion, while at it | سر راه | 駅へ行ったついでに、パンを買いました。 | Als ich am Bahnhof war, habe ich nebenbei Brot gekauft. | While I was at the station, I also bought bread.
+的確 | てきかく | adj | treffend, präzise | accurate, to the point | دقیق | 先生は的確な助言をくれました。 | Der Lehrer gab mir einen treffenden Rat. | The teacher gave me advice that was right on target.
+みっともない | みっともない | adj | unschicklich, peinlich | disgraceful, unsightly | زشت | 人の前でけんかするのはみっともないです。 | Vor anderen zu streiten ist peinlich. | Quarrelling in front of others is unseemly.
+やっぱり | やっぱり | adv | doch, wie erwartet | after all, as expected | بالاخره | いろいろ見ましたが、やっぱりこれにします。 | Ich habe viel angeschaut, aber ich nehme doch das hier. | I looked at many things, but I'll take this one after all.
+因る | よる | verb | abhängen von, beruhen auf | to depend on, to be due to | بستگی داشتن | 値段は大きさに因って違います。 | Der Preis hängt von der Größe ab. | The price differs depending on the size.
+騒がしい | さわがしい | adj | unruhig, laut | noisy, boisterous | شلوغ | 外が騒がしいですが、何かあったのでしょうか。 | Draußen ist es so unruhig, ob etwas passiert ist? | It's noisy outside; I wonder if something happened.
+心得る | こころえる | verb | Bescheid wissen, sich im Klaren sein | to understand, to be aware of | آگاه بودن | 彼は客への接し方をよく心得ています。 | Er weiß genau, wie man mit Kunden umgeht. | He knows well how to deal with customers.
+あいまい | あいまい | adj | vage, unklar | vague, ambiguous | مبهم | あいまいな返事をしないでください。 | Geben Sie bitte keine vage Antwort. | Please don't give a vague answer.
+そのほか | そのほか | adv | außerdem, sonst noch | besides, in addition | به‌جز این | そのほかに何か質問はありますか。 | Haben Sie sonst noch eine Frage? | Do you have any other questions?
+生ずる | しょうずる | verb | entstehen, auftreten | to arise, to occur | پدید آمدن | 計画に大きな問題が生ずるかもしれません。 | Im Plan könnte ein großes Problem auftreten. | A serious problem may arise in the plan.
+ばからしい | ばからしい | adj | unsinnig, lächerlich | absurd, foolish | مسخره | 二時間も待つのはばからしいです。 | Zwei Stunden zu warten ist doch Unsinn. | Waiting two hours is absurd.
+きっかけ | きっかけ | noun | Anlass, Auslöser | trigger, opportunity | انگیزه | 二人は趣味の話をきっかけに仲良くなりました。 | Ein Gespräch über Hobbys war der Anlass, dass die beiden Freunde wurden. | A chat about hobbies led the two to become friends.
+妥当 | だとう | adj | angemessen, vertretbar | reasonable, appropriate | معقول | この値段は妥当だと思います。 | Ich halte diesen Preis für angemessen. | I think this price is reasonable.
+倣う | ならう | verb | dem Vorbild folgen | to follow, to imitate | پیروی کردن | 前の例に倣って書類を作りました。 | Ich habe das Dokument nach dem früheren Muster erstellt. | I drew up the document following the previous example.
+でたらめ | でたらめ | adj | erfunden, unsinnig | nonsense, random | چرت‌وپرت | 彼の言ったことはでたらめでした。 | Was er gesagt hat, war frei erfunden. | What he said was pure nonsense.
+信ずる | しんずる | verb | glauben, vertrauen | to believe, to trust | باور داشتن | 私は彼の成功を信ずる一人です。 | Ich bin einer von denen, die an seinen Erfolg glauben. | I am one of those who believe in his success.
+あてはめる | あてはめる | verb | anwenden auf, übertragen auf | to apply to, to fit into | تطبیق دادن | この規則を全員にあてはめるのは無理です。 | Diese Regel auf alle anzuwenden ist unmöglich. | It's impossible to apply this rule to everyone.
+騒々しい | そうぞうしい | adj | lärmig, turbulent | noisy, turbulent | پرهیاهو | この通りは夜も騒々しいです。 | Diese Straße ist auch nachts voller Lärm. | This street is noisy even at night.
+やむをえない | やむをえない | adj | unvermeidlich | unavoidable | ناگزیر | 台風なので、中止はやむをえないです。 | Bei einem Taifun ist die Absage unvermeidlich. | With the typhoon, cancelling is unavoidable.
+もしかしたら | もしかしたら | adv | vielleicht | maybe | شاید | もしかしたら、彼は道に迷ったのかもしれません。 | Vielleicht hat er sich verlaufen. | Maybe he has got lost.

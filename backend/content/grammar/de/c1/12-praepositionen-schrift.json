@@ -1,0 +1,28 @@
+{"id":"praepositionen-schrift","topic":"preposition",
+"title":{"de":"Präpositionen der Schriftsprache","en":"Prepositions of formal written German","fa":"حروف اضافهٔ زبان نوشتاری"},
+"summary":{"de":"Du kannst angesichts, hinsichtlich, zufolge, mangels und kraft verstehen und verwenden.","en":"You can understand and use angesichts, hinsichtlich, zufolge, mangels and kraft.","fa":"می‌توانید angesichts، hinsichtlich، zufolge، mangels و kraft را بفهمید و به کار ببرید."},
+"blocks":[
+{"type":"text","text":{"de":"In Nachrichten, Briefen von Ämtern und Fachtexten stehen Präpositionen, die man selten spricht. Die meisten verlangen den **Genitiv**. Sie machen Sätze kurz und genau.","en":"News, official letters and technical texts use prepositions rarely heard in speech. Most take the **genitive**.","fa":"در خبرها، نامه‌های اداری و متن‌های تخصصی حروف اضافه‌ای می‌آید که در گفتار کم شنیده می‌شود. بیشترشان **Genitiv** می‌خواهند."}},
+{"type":"table","head":[{"de":"Präposition","en":"Preposition","fa":"حرف اضافه"},{"de":"Kasus","en":"Case","fa":"حالت"},{"de":"Bedeutung","en":"Meaning","fa":"معنا"}],
+"rows":[["angesichts","Genitiv",{"de":"wenn man … sieht","en":"in view of","fa":"با توجه به"}],["hinsichtlich","Genitiv",{"de":"in Bezug auf","en":"with regard to","fa":"از نظرِ، در خصوصِ"}],["mangels","Genitiv",{"de":"weil … fehlt","en":"for lack of","fa":"به علت نبودِ"}],["kraft","Genitiv",{"de":"durch die Macht von","en":"by virtue of","fa":"به موجبِ"}],["ungeachtet","Genitiv",{"de":"ohne Rücksicht auf","en":"regardless of","fa":"صرف‌نظر از"}],["… zufolge",{"de":"Dativ (nachgestellt)","en":"dative (after the noun)","fa":"Dativ (پس از اسم)"},{"de":"nach Angaben von","en":"according to","fa":"به گفتهٔ"}],["gemäß","Dativ",{"de":"entsprechend","en":"in accordance with","fa":"مطابقِ"}]]},
+{"type":"examples","items":[
+{"text":"**Angesichts** der hohen Kosten wurde der Bau gestoppt.","en":"In view of the high costs, construction was halted.","fa":"با توجه به هزینه‌های بالا ساخت متوقف شد."},
+{"text":"**Hinsichtlich** des Termins haben wir noch Fragen.","en":"We still have questions regarding the date.","fa":"در مورد تاریخ هنوز پرسش داریم."},
+{"text":"Einem Bericht **zufolge** steigen die Mieten weiter.","en":"According to a report, rents are still rising.","fa":"طبق یک گزارش، اجاره‌ها همچنان بالا می‌روند."},
+{"text":"**Mangels** eines Beweises wurde er freigesprochen.","en":"He was acquitted for lack of proof.","fa":"به علت نبود مدرک تبرئه شد."},
+{"text":"**Kraft** seines Amtes darf er das entscheiden.","en":"By virtue of his office he may decide this.","fa":"به موجب مقامش حق دارد تصمیم بگیرد."}]},
+{"type":"tip","text":{"de":"**zufolge** steht meist **nach** dem Nomen: **der Polizei zufolge**. Verwechsle **kraft** (Präposition, klein) nicht mit **die Kraft**.","en":"**zufolge** usually follows the noun. Do not confuse the preposition **kraft** with the noun **die Kraft**.","fa":"**zufolge** معمولاً **پس** از اسم می‌آید. حرف اضافهٔ **kraft** را با اسم **die Kraft** اشتباه نگیرید."}}
+],
+"exercises":[
+{"type":"choice","q":"___ der Lage müssen wir sofort handeln.","options":["Mangels","Angesichts","Kraft","Zufolge"],"answer":1,"tr":{"de":"Wenn man die Lage sieht, müssen wir handeln.","en":"In view of the situation we must act at once.","fa":"با توجه به اوضاع باید فوراً اقدام کنیم."}},
+{"type":"choice","q":"Der Polizei ___ wurde niemand verletzt.","options":["angesichts","gemäß","zufolge","mangels"],"answer":2},
+{"type":"choice","q":"___ Nachfrage wurde das Produkt eingestellt.","options":["Kraft","Mangels","Hinsichtlich","Gemäß"],"answer":1,"tr":{"de":"Weil niemand es kaufen wollte.","en":"For lack of demand the product was discontinued.","fa":"به علت نبود تقاضا تولید محصول متوقف شد."}},
+{"type":"choice","q":"Hinsichtlich ___ Preises sind wir uns einig.","options":["der","dem","den","des"],"answer":3},
+{"type":"choice","q":"Gemäß ___ Vertrag beträgt die Frist drei Monate.","options":["dem","den","der"],"answer":0,"why":{"de":"„gemäß“ + Dativ.","en":"„gemäß“ takes the dative.","fa":"«gemäß» با Dativ می‌آید."}},
+{"type":"choice","q":"___ des Gesetzes ist die Polizei dazu berechtigt.","options":["Zufolge","Kraft","Mangels","Ungeachtet"],"answer":1,"tr":{"de":"Das Gesetz gibt ihr die Macht dazu.","en":"The police are entitled to do so by virtue of the law.","fa":"پلیس به موجب قانون این حق را دارد."}},
+{"type":"choice","q":"___ aller Warnungen fuhr er bei Sturm hinaus.","options":["Mangels","Hinsichtlich","Ungeachtet","Zufolge"],"answer":2},
+{"type":"type","q":"Angesichts ___ schwierigen Situation bleibt sie ruhig. (die Situation)","answers":["der"]},
+{"type":"type","q":"Den Angaben der Firma ___ ist die Zahl gestiegen. (= nach Angaben von)","answers":["zufolge"]},
+{"type":"order","parts":["Mangels","ausreichender","Beweise","wurde","das Verfahren","eingestellt."],"tr":{"de":"Weil die Beweise nicht reichten, wurde das Verfahren beendet.","en":"The case was dropped for lack of sufficient evidence.","fa":"به علت نبود مدارک کافی پرونده مختومه شد."}},
+{"type":"order","parts":["Dem Wetterbericht","zufolge","wird","es","morgen","sonnig."],"tr":{"de":"Laut Wetterbericht scheint morgen die Sonne.","en":"According to the forecast it will be sunny tomorrow.","fa":"طبق گزارش هواشناسی فردا آفتابی است."}}
+]}

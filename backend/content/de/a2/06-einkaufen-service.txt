@@ -1,0 +1,51 @@
+title: Einkaufen und Reklamieren | Shopping and complaints | خرید و اعتراض به کالا
+description: Du kannst Waren vergleichen, nach Angeboten fragen und etwas umtauschen oder reklamieren. | You can compare goods, ask about offers and exchange or complain about something. | می‌توانید کالاها را مقایسه کنید، دربارهٔ تخفیف‌ها بپرسید و چیزی را تعویض یا به آن اعتراض کنید.
+grammar: comparative
+== sentences
+Dieser Mantel ist günstiger, aber der andere ist hübscher. | This coat is cheaper, but the other one is prettier. | این پالتو ارزان‌تر است، ولی آن یکی قشنگ‌تر است.
+Im Kaufhaus gibt es heute Sonderangebote mit zwanzig Prozent Rabatt. | The department store has special offers with twenty percent off today. | امروز در فروشگاه بزرگ حراج با بیست درصد تخفیف هست.
+Ohne Kassenbon kann man das Gerät nicht umtauschen. | Without the receipt you can't exchange the appliance. | بدون رسید نمی‌شود این دستگاه را تعویض کرد.
+Die Kundin möchte den engen Anzug zurückgeben. | The customer wants to return the tight suit. | خانم مشتری می‌خواهد کت‌وشلوار تنگ را پس بدهد.
+Die Lieferung nach Hause ist bei uns kostenlos. | Home delivery is free with us. | تحویل در منزل پیش ما رایگان است.
+Ein breiterer Gürtel wäre praktischer als diese Kette. | A wider belt would be more practical than this chain. | یک کمربند پهن‌تر از این زنجیر کاربردی‌تر است.
+== words
+Kaufhaus | n | department store | فروشگاه بزرگ | Das Kaufhaus schließt um acht Uhr. | The department store closes at eight. | فروشگاه بزرگ ساعت هشت تعطیل می‌شود.
+eng | adj | tight, narrow | تنگ | Die Schuhe sind mir zu eng. | The shoes are too tight for me. | این کفش‌ها برایم تنگ‌اند.
+Ring | m | ring | انگشتر, حلقه | Sie trägt einen goldenen Ring. | She is wearing a gold ring. | او یک انگشتر طلا به دست دارد.
+Rabatt | m | discount | تخفیف | Studenten bekommen hier zehn Prozent Rabatt. | Students get a ten percent discount here. | دانشجوها اینجا ده درصد تخفیف می‌گیرند.
+sparen | verb | to save | پس‌انداز کردن, صرفه‌جویی کردن | Ich spare für ein neues Fahrrad. | I'm saving for a new bike. | برای یک دوچرخهٔ نو پس‌انداز می‌کنم.
+Kunde | m | customer | مشتری | Der Kunde wartet an der Kasse. | The customer is waiting at the checkout. | مشتری دم صندوق منتظر است.
+hässlich | adj | ugly | زشت | Die Lampe finde ich hässlich. | I think the lamp is ugly. | به نظرم این چراغ زشت است.
+umtauschen | verb | to exchange | تعویض کردن | Kann ich den Pullover umtauschen? | Can I exchange the sweater? | می‌توانم این پلیور را عوض کنم؟
+Qualität | f | quality | کیفیت | Die Qualität ist wirklich gut. | The quality is really good. | کیفیتش واقعاً خوب است.
+Handschuh | m | glove | دستکش | Ich habe einen Handschuh verloren. | I have lost a glove. | یک لنگه دستکشم را گم کرده‌ام.
+vergleichen | verb | to compare | مقایسه کردن | Vor dem Kauf sollte man die Preise vergleichen. | You should compare prices before buying. | قبل از خرید باید قیمت‌ها را مقایسه کرد.
+Sandale | f | sandal | صندل | Im Sommer trage ich nur Sandalen. | In summer I only wear sandals. | تابستان‌ها فقط صندل می‌پوشم.
+günstig | adj | cheap, good value | ارزان, به‌صرفه | Hier kann man günstig einkaufen. | You can shop cheaply here. | اینجا می‌شود ارزان خرید کرد.
+Garantie | f | guarantee, warranty | ضمانت, گارانتی | Auf den Herd gibt es zwei Jahre Garantie. | There is a two-year warranty on the cooker. | این اجاق دو سال ضمانت دارد.
+Regenschirm | m | umbrella | چتر | Nimm den Regenschirm mit, es regnet. | Take the umbrella, it's raining. | چتر را با خودت ببر، باران می‌آید.
+ausgeben | verb | to spend (money) | خرج کردن | Wie viel willst du dafür ausgeben? | How much do you want to spend on it? | چقدر می‌خواهی برایش خرج کنی؟
+Abteilung | f | department | بخش, قسمت | Die Abteilung für Schuhe ist im zweiten Stock. | The shoe department is on the second floor. | بخش کفش در طبقهٔ دوم است.
+modern | adj | modern | مدرن, امروزی | Sie haben eine sehr moderne Küche. | They have a very modern kitchen. | آشپزخانهٔ خیلی مدرنی دارند.
+Quittung | f | receipt | رسید | Brauchen Sie eine Quittung? | Do you need a receipt? | رسید لازم دارید؟
+liefern | verb | to deliver | تحویل دادن | Wir liefern das Sofa am Freitag. | We'll deliver the sofa on Friday. | مبل را جمعه تحویل می‌دهیم.
+gleich | adj | same, equal | یکسان, همان | Die beiden Jacken haben den gleichen Preis. | The two jackets have the same price. | این دو کاپشن قیمت یکسانی دارند.
+Schmuck | m | jewellery | جواهرات, زیورآلات | Sie verkauft Schmuck auf dem Markt. | She sells jewellery at the market. | او در بازار زیورآلات می‌فروشد.
+reklamieren | verb | to complain about, to make a claim | اعتراض کردن (به کالا) | Ich möchte diese Waschmaschine reklamieren. | I want to make a complaint about this washing machine. | می‌خواهم دربارهٔ این ماشین لباسشویی شکایت کنم.
+praktisch | adj | practical, handy | کاربردی, به‌دردبخور | Die Tasche ist klein, aber praktisch. | The bag is small but practical. | این کیف کوچک ولی کاربردی است.
+Menge | f | quantity, amount | مقدار, تعداد | Bei größeren Mengen wird es billiger. | It gets cheaper with larger quantities. | برای مقدار بیشتر ارزان‌تر می‌شود.
+Gürtel | m | belt | کمربند | Dieser Gürtel passt zu deiner Hose. | This belt goes with your trousers. | این کمربند به شلوارت می‌آید.
+kostenlos | adj | free of charge | رایگان, مجانی | Der Eintritt ist heute kostenlos. | Admission is free today. | ورود امروز رایگان است.
+Kassenbon | m | till receipt | رسید صندوق | Bitte heben Sie den Kassenbon gut auf. | Please keep the till receipt safe. | لطفاً رسید صندوق را نگه دارید.
+altmodisch | adj | old-fashioned | قدیمی, از مد افتاده | Mein Mantel sieht altmodisch aus. | My coat looks old-fashioned. | پالتویم قدیمی به نظر می‌رسد.
+anbieten | verb | to offer | عرضه کردن, پیشنهاد دادن | Der Laden will auch Kaffee anbieten. | The shop also wants to offer coffee. | مغازه می‌خواهد قهوه هم عرضه کند.
+Sonderangebot | n | special offer | فروش ویژه, حراج | Der Käse ist heute im Sonderangebot. | The cheese is on special offer today. | پنیر امروز در فروش ویژه است.
+hübsch | adj | pretty | قشنگ, خوشگل | Das ist aber ein hübsches Kleid. | That is a really pretty dress. | چه پیراهن قشنگی است.
+wählen | verb | to choose | انتخاب کردن | Du kannst zwischen drei Farben wählen. | You can choose between three colours. | می‌توانی بین سه رنگ انتخاب کنی.
+Kette | f | necklace, chain | گردنبند, زنجیر | Zum Geburtstag bekam sie eine silberne Kette. | She got a silver necklace for her birthday. | برای تولدش یک گردنبند نقره گرفت.
+zurückgeben | verb | to return, to give back | پس دادن | Ich möchte die Hose zurückgeben. | I would like to return the trousers. | می‌خواهم این شلوار را پس بدهم.
+anders | adv | different, differently | متفاوت, طور دیگر | Die Farbe sieht zu Hause ganz anders aus. | The colour looks quite different at home. | این رنگ در خانه کاملاً متفاوت به نظر می‌رسد.
+Lieferung | f | delivery | تحویل, ارسال | Die Lieferung kommt erst nächste Woche. | The delivery won't arrive until next week. | ارسال تازه هفتهٔ بعد می‌رسد.
+Anzug | m | suit | کت‌وشلوار | Er trägt heute einen grauen Anzug. | He is wearing a grey suit today. | او امروز کت‌وشلوار خاکستری پوشیده است.
+Kundin | f | customer (female) | مشتری (خانم) | Die Kundin fragt nach einer anderen Größe. | The customer asks for a different size. | خانم مشتری اندازهٔ دیگری می‌خواهد.
+Geldbörse | f | purse, wallet | کیف پول | Meine Geldbörse liegt auf dem Tisch. | My purse is on the table. | کیف پولم روی میز است.

@@ -1,0 +1,52 @@
+title: Familie und Lebensabschnitte | Family and stages of life | خانواده و مراحل زندگی
+description: Du kannst über Verwandtschaft, Erziehung, Heirat und Lebensphasen sprechen. | You can talk about relatives, upbringing, marriage and stages of life. | شما می‌توانید دربارهٔ خویشاوندان، تربیت، ازدواج و مراحل زندگی صحبت کنید.
+== sentences
+甥は思春期に入って、親に反抗するようになりました。 | Mein Neffe ist in der Pubertät und widersetzt sich nun seinen Eltern. | My nephew has reached puberty and started rebelling against his parents.
+共働きの世帯では、育成の時間が限られます。 | In Haushalten mit zwei Verdienern ist die Zeit für die Erziehung knapp. | Dual-income households have limited time for bringing up children.
+見合いで知り合った二人は、今は新婚です。 | Die beiden, die sich bei einem Heiratstreffen kennenlernten, sind jetzt frisch verheiratet. | The two who met at a matchmaking meeting are now newlyweds.
+跡継ぎの息子が、父の店を受け継ぎました。 | Der Sohn hat als Nachfolger den Laden des Vaters übernommen. | The son, as successor, took over his father's shop.
+祖父の還暦を、肉親が集まって祝いました。 | Die engsten Verwandten feierten den sechzigsten Geburtstag meines Großvaters. | Close relatives gathered to celebrate my grandfather's sixtieth birthday.
+産後の姉は、しばらく実家で同居しています。 | Meine Schwester wohnt nach der Geburt eine Weile bei den Eltern. | After giving birth, my sister is living with our parents for a while.
+== words
+世帯 | せたい | noun | Haushalt | household | خانوار | 一人暮らしの世帯が増えています。 | Die Zahl der Einpersonenhaushalte steigt. | The number of single-person households is increasing.
+甘える | あまえる | verb | sich verwöhnen lassen, sich anlehnen | to act spoiled, to depend on | خود را لوس کردن | 末の娘は母によく甘えます。 | Die jüngste Tochter schmiegt sich gern an die Mutter. | The youngest daughter often clings to her mother.
+配偶者 | はいぐうしゃ | noun | Ehepartner | spouse | همسر | 申請書に配偶者の名前を書きます。 | Ich trage den Namen meines Ehepartners in den Antrag ein. | I write my spouse's name on the application.
+戸籍 | こせき | noun | Familienregister | family register | شناسنامهٔ خانوادگی | 結婚して戸籍が変わりました。 | Durch die Heirat hat sich mein Familienregister geändert. | My family register changed when I married.
+縁談 | えんだん | noun | Heiratsangebot | marriage proposal | پیشنهاد ازدواج | 娘にいい縁談がありました。 | Für die Tochter gab es ein gutes Heiratsangebot. | There was a good marriage proposal for our daughter.
+扶養 | ふよう | noun | Unterhalt | support of dependents | تکفل | 両親を扶養しています。 | Ich komme für den Unterhalt meiner Eltern auf. | I support my parents.
+年寄り | としより | noun | alter Mensch | old person | آدم سالخورده | この村は年寄りが多いです。 | In diesem Dorf leben viele alte Menschen. | There are many old people in this village.
+妊娠 | にんしん | noun | Schwangerschaft | pregnancy | بارداری | 姉から妊娠の知らせがありました。 | Meine Schwester hat mir ihre Schwangerschaft mitgeteilt. | My sister told me she is pregnant.
+しつけ | しつけ | noun | Erziehung zu gutem Benehmen | discipline, manners training | ادب‌آموزی | この犬はしつけがよくできています。 | Dieser Hund ist gut erzogen. | This dog is well trained.
+故人 | こじん | noun | der Verstorbene | the deceased | مرحوم | 葬式で故人の思い出を話しました。 | Bei der Beerdigung erzählten wir Erinnerungen an den Verstorbenen. | At the funeral we shared memories of the deceased.
+生い立ち | おいたち | noun | Werdegang in der Kindheit | upbringing, personal history | سرگذشت دوران کودکی | 彼は自分の生い立ちを語りました。 | Er erzählte, wie er aufgewachsen ist. | He talked about his upbringing.
+婿 | むこ | noun | Schwiegersohn, Bräutigam | son-in-law | داماد | 娘の婿は料理が上手です。 | Unser Schwiegersohn kocht gut. | Our son-in-law is a good cook.
+仲人 | なこうど | noun | Heiratsvermittler | matchmaker, go-between | واسطهٔ ازدواج | 上司が二人の仲人をしました。 | Der Vorgesetzte war der Vermittler der beiden. | Their boss acted as go-between for the couple.
+年頃 | としごろ | noun | heiratsfähiges Alter, Alter | age, marriageable age | سن‌وسال، دم بخت | 娘もそろそろ年頃です。 | Auch unsere Tochter ist langsam in dem Alter. | Our daughter is also coming of age.
+家出 | いえで | noun | Ausreißen von zu Hause | running away from home | فرار از خانه | 少年は親とけんかして家出しました。 | Der Junge riss nach einem Streit mit den Eltern von zu Hause aus. | The boy ran away from home after a fight with his parents.
+生育 | せいいく | noun | Wachstum, Gedeihen | growth, development | رشد و نمو | 子どもの生育には愛情が欠かせません。 | Für das Gedeihen eines Kindes ist Liebe unerlässlich. | Love is essential for a child's development.
+せがれ | せがれ | noun | (mein) Sohn, Sprössling | my son (humble) | پسرم، پسر بنده | うちのせがれがお世話になっています。 | Danke, dass Sie sich um meinen Sohn kümmern. | Thank you for looking after my son.
+未婚 | みこん | noun | unverheiratet | unmarried | مجرد (ازدواج‌نکرده) | 調査によると、未婚の人が増えています。 | Laut der Umfrage gibt es immer mehr Unverheiratete. | According to the survey, more people are unmarried.
+先代 | せんだい | noun | Vorgänger, vorige Generation | predecessor, previous generation | صاحب قبلی، نسل پیشین | 先代の味を大切に守っています。 | Wir bewahren sorgsam den Geschmack der vorigen Generation. | We carefully preserve the taste of the previous generation.
+出生 | しゅっしょう | noun | Geburt | birth | تولد | 市役所に出生届を出しました。 | Ich habe im Rathaus die Geburt angemeldet. | I registered the birth at city hall.
+養う | やしなう | verb | ernähren, unterhalten | to support, to feed | نان دادن، خرج دادن | 彼は一人で家族を養っています。 | Er ernährt allein die Familie. | He supports his family on his own.
+別居 | べっきょ | noun | getrenntes Wohnen | living apart | جدا زندگی کردن | 両親は今、別居しています。 | Meine Eltern leben derzeit getrennt. | My parents are currently living apart.
+老衰 | ろうすい | noun | Altersschwäche | old age, senility | کهولت سن | 祖母は老衰で静かに亡くなりました。 | Meine Großmutter starb friedlich an Altersschwäche. | My grandmother died peacefully of old age.
+子息 | しそく | noun | Sohn (höflich) | son (honorific) | فرزند ذکور (محترمانه) | ご子息のご卒業、おめでとうございます。 | Herzlichen Glückwunsch zum Abschluss Ihres Sohnes. | Congratulations on your son's graduation.
+孤児 | こじ | noun | Waise | orphan | یتیم | 戦争で多くの子どもが孤児になりました。 | Durch den Krieg wurden viele Kinder zu Waisen. | Many children were orphaned by the war.
+思春期 | ししゅんき | noun | Pubertät | puberty, adolescence | دوران بلوغ | 思春期の子どもは難しいものです。 | Kinder in der Pubertät sind schwierig. | Adolescent children can be difficult.
+育成 | いくせい | noun | Förderung, Ausbildung | training, nurturing | پرورش | 会社は若い人材の育成に力を入れています。 | Die Firma setzt auf die Förderung junger Kräfte. | The company focuses on developing young talent.
+肉親 | にくしん | noun | Blutsverwandter | blood relative | خویشاوند نزدیک | 肉親を失う悲しみは深いです。 | Die Trauer um einen nahen Verwandten sitzt tief. | The grief of losing a close relative runs deep.
+見合い | みあい | noun | arrangiertes Kennenlernen | arranged marriage meeting | خواستگاری سنتی | 祖父母は見合いで結婚しました。 | Meine Großeltern haben durch Vermittlung geheiratet. | My grandparents married through an arranged meeting.
+既婚 | きこん | noun | verheiratet | married | متأهل | この会社の社員の半分は既婚者です。 | Die Hälfte der Angestellten ist verheiratet. | Half of the employees are married.
+産休 | さんきゅう | noun | Mutterschutzurlaub | maternity leave | مرخصی زایمان | 先輩は来月から産休に入ります。 | Die Kollegin geht ab nächsten Monat in den Mutterschutz. | My senior colleague starts maternity leave next month.
+成年 | せいねん | noun | Volljährigkeit | legal adulthood | سن قانونی | 日本では十八歳で成年になります。 | In Japan ist man mit achtzehn volljährig. | In Japan you come of age at eighteen.
+血縁 | けつえん | noun | Blutsverwandtschaft | blood relationship | نسبت خونی | 二人には血縁はありません。 | Die beiden sind nicht blutsverwandt. | The two are not related by blood.
+反抗期 | はんこうき | noun | Trotzphase | rebellious phase | دوران سرکشی | 息子は今、反抗期です。 | Mein Sohn ist gerade in der Trotzphase. | My son is in his rebellious phase.
+受け継ぐ | うけつぐ | verb | erben, übernehmen | to inherit, to take over | به ارث بردن | 彼女は母の才能を受け継ぎました。 | Sie hat das Talent ihrer Mutter geerbt. | She inherited her mother's talent.
+新婚 | しんこん | noun | Frischverheiratete | newlyweds | تازه‌عروس و داماد | 新婚の二人は沖縄へ旅行しました。 | Das frisch verheiratete Paar ist nach Okinawa gereist. | The newlyweds traveled to Okinawa.
+甥 | おい | noun | Neffe | nephew | برادرزاده یا خواهرزاده (پسر) | 甥に誕生日の贈り物を送りました。 | Ich habe meinem Neffen ein Geburtstagsgeschenk geschickt. | I sent my nephew a birthday present.
+産後 | さんご | noun | Zeit nach der Geburt | after childbirth | دوران پس از زایمان | 産後は無理をしないでください。 | Überanstrengen Sie sich nach der Geburt nicht. | Do not overdo things after giving birth.
+還暦 | かんれき | noun | sechzigster Geburtstag | sixtieth birthday | شصت‌سالگی | 父は今年、還暦を迎えます。 | Mein Vater wird dieses Jahr sechzig. | My father turns sixty this year.
+跡継ぎ | あとつぎ | noun | Nachfolger, Erbe | successor, heir | وارث و جانشین | この旅館には跡継ぎがいません。 | Dieses Ryokan hat keinen Nachfolger. | This inn has no successor.
+同居 | どうきょ | noun | Zusammenwohnen | living together | زندگی زیر یک سقف | 結婚後も親と同居しています。 | Auch nach der Heirat wohne ich bei den Eltern. | I still live with my parents after getting married.
+共働き | ともばたらき | noun | Doppelverdiener sein | both spouses working | شاغل بودن هر دو همسر | 私たちは共働きで、家事を分けています。 | Wir arbeiten beide und teilen uns den Haushalt. | We both work and share the housework.

@@ -1,0 +1,28 @@
+{"id":"komparativ","topic":"adjective",
+"title":{"de":"Komparativ und Superlativ","en":"Comparative and superlative"},
+"summary":{"de":"Du vergleichst: größer als, am größten.","en":"You compare: bigger than, the biggest."},
+"blocks":[
+{"type":"text","text":{"de":"Der Komparativ entsteht mit **‌تر** (-tar): بزرگ → **بزرگ‌تر**. „Als“ heißt **از**: من از تو بزرگ‌ترم. Das Adjektiv bleibt für alle Personen gleich.","en":"The comparative adds **‌تر** (-tar): بزرگ → **بزرگ‌تر**. “Than” is **از**: من از تو بزرگ‌ترم. The adjective is the same for all persons."}},
+{"type":"table","head":[{"de":"Grundform","en":"Base"},{"de":"Komparativ","en":"Comparative"},{"de":"Superlativ","en":"Superlative"},{"de":"Umschrift","en":"Romanization"}],"rows":[["بزرگ","بزرگ‌تر","بزرگ‌ترین","bozorgtar / bozorgtarin"],["کوچک","کوچک‌تر","کوچک‌ترین","kučaktar / kučaktarin"],["گران","گران‌تر","گران‌ترین","gerāntar / gerāntarin"],["خوب","بهتر","بهترین","behtar / behtarin"],["زیاد","بیشتر","بیشترین","bištar / bištarin"]]},
+{"type":"text","text":{"de":"Der Superlativ endet auf **‌ترین** (-tarin) und steht **vor** dem Nomen, ohne Ezafe: بزرگ‌ترین شهر. Der Komparativ steht dagegen nach dem Nomen: خانه‌ی بزرگ‌تر.","en":"The superlative ends in **‌ترین** (-tarin) and stands **before** the noun, without ezafe: بزرگ‌ترین شهر. The comparative follows the noun: خانه‌ی بزرگ‌تر."}},
+{"type":"examples","items":[
+{"text":"تهران از اصفهان **بزرگ‌تر** است.","reading":"tehrān az esfahān bozorgtar ast","de":"Teheran ist größer als Isfahan.","en":"Tehran is bigger than Isfahan."},
+{"text":"این کتاب **بهتر** است.","reading":"in ketāb behtar ast","de":"Dieses Buch ist besser.","en":"This book is better."},
+{"text":"او **جوان‌ترین** دانشجو است.","reading":"u javāntarin dānešju ast","de":"Sie ist die jüngste Studentin.","en":"She is the youngest student."},
+{"text":"من **بیشتر** چای می‌خورم.","reading":"man bištar čāy mixoram","de":"Ich trinke meist Tee.","en":"I mostly drink tea."},
+{"text":"**ارزان‌ترین** بلیت کدام است؟","reading":"arzāntarin belit kodām ast?","de":"Welches ist das billigste Ticket?","en":"Which is the cheapest ticket?"}]},
+{"type":"tip","text":{"de":"خوب hat die Sonderformen بهتر und بهترین. Nicht خوب‌تر sagen, das klingt in der Schriftsprache unüblich.","en":"خوب has the special forms بهتر and بهترین. Avoid خوب‌تر, which is unusual in writing."}}
+],
+"exercises":[
+{"type":"choice","q":"تهران ___ شیراز بزرگ‌تر است.","options":["با","از","به","در"],"answer":1,"tr":{"de":"Teheran ist größer als Schiras.","en":"Tehran is bigger than Shiraz."}},
+{"type":"choice","q":"این خانه ___ است.","options":["کوچکی","کوچک‌ترین","کوچک","کوچک‌تر"],"answer":3,"tr":{"de":"Dieses Haus ist kleiner.","en":"This house is smaller."}},
+{"type":"choice","q":"او ___ دانشجوی کلاس است.","options":["بهترین","بهتر","خوب","خوبی"],"answer":0,"tr":{"de":"Er ist der beste Student der Klasse.","en":"He is the best student in the class."},"why":{"de":"Superlativ steht vor dem Nomen.","en":"The superlative goes before the noun."}},
+{"type":"choice","q":{"de":"«besser» heißt ___.","en":"«better» is ___."},"options":["بهتر","خوب‌ترین","بیشتر","بهترین"],"answer":0,"tr":{"de":"besser","en":"better"}},
+{"type":"choice","q":"کتاب من از کتاب تو ___ است.","options":["گران","گران‌تر","گران‌ترین","گرانی"],"answer":1,"tr":{"de":"Mein Buch ist teurer als deins.","en":"My book is more expensive than yours."}},
+{"type":"choice","q":"دماوند ___ کوه ایران است.","options":["بلند","بلندی","بلندترین","بلندتر"],"answer":2,"tr":{"de":"Der Damawand ist der höchste Berg Irans.","en":"Damavand is the highest mountain in Iran."}},
+{"type":"choice","q":"من ___ چای می‌خورم.","options":["زیادتر‌ین","بهترین","زیادترین","بیشتر"],"answer":3,"tr":{"de":"Ich trinke mehr Tee.","en":"I drink more tea."}},
+{"type":"type","q":"این شهر ___ شهر ایران است. (بزرگ)","answers":["بزرگ‌ترین","بزرگترین","بزرگ ترین"],"tr":{"de":"Diese Stadt ist die größte Stadt Irans.","en":"This city is the largest city in Iran."}},
+{"type":"type","q":"علی ___ من است. (کوچک)","answers":["کوچک‌تر از","کوچکتر از","کوچک تر از"],"tr":{"de":"Ali ist jünger (kleiner) als ich. (Schreibe Adjektiv mit „als“)","en":"Ali is younger (smaller) than me. (Write the adjective with “than”)"}},
+{"type":"order","parts":["تهران","از","شیراز","بزرگ‌تر","است"],"tr":{"de":"Teheran ist größer als Schiras.","en":"Tehran is bigger than Shiraz."}},
+{"type":"order","parts":["این","بهترین","غذای","ایرانی","است"],"tr":{"de":"Das ist das beste iranische Essen.","en":"This is the best Iranian food."}}
+]}

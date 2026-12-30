@@ -1,0 +1,52 @@
+title: Internationales und Konflikte | International affairs and conflicts | روابط بین‌الملل و درگیری‌ها
+description: Du kannst über Diplomatie, Verträge, Krieg und Flucht sprechen. | You can talk about diplomacy, treaties, war and displacement. | شما می‌توانید دربارهٔ دیپلماسی، پیمان‌ها، جنگ و پناهندگی صحبت کنید.
+== sentences
+両国は交渉の末、停戦の協定を結びました。 | Nach Verhandlungen schlossen beide Länder ein Waffenstillstandsabkommen. | After negotiations, the two countries signed a ceasefire agreement.
+紛争を逃れて、多くの難民が国境を越えました。 | Viele Flüchtlinge überquerten auf der Flucht vor dem Konflikt die Grenze. | Many refugees crossed the border to escape the conflict.
+首脳会談は深夜にようやく妥結しました。 | Das Gipfeltreffen führte erst tief in der Nacht zu einer Einigung. | The summit talks did not reach agreement until late at night.
+敵の軍隊は領土を占領した後、撤退しました。 | Die feindliche Armee besetzte das Gebiet und zog später wieder ab. | The enemy army occupied the territory and later withdrew.
+国交の回復は両国の親善に役立ちました。 | Die Wiederaufnahme der diplomatischen Beziehungen förderte die Freundschaft beider Länder. | Restoring diplomatic relations helped build goodwill between the two countries.
+軍事力より対話で解決するべきだという声があります。 | Manche meinen, man solle eher durch Dialog als durch militärische Gewalt eine Lösung finden. | Some argue it should be resolved through dialogue rather than military force.
+== words
+国交 | こっこう | noun | diplomatische Beziehungen | diplomatic relations | روابط دیپلماتیک | 二つの国は国交を結びました。 | Die beiden Länder haben diplomatische Beziehungen aufgenommen. | The two countries established diplomatic relations.
+紛争 | ふんそう | noun | Konflikt, Streit | conflict, dispute | مناقشه | 国境の近くで紛争が起きています。 | In Grenznähe ist ein Konflikt ausgebrochen. | A conflict has broken out near the border.
+兵器 | へいき | noun | Waffe (militärisch) | weapon, arms | جنگ‌افزار | 化学兵器の使用は禁止されています。 | Der Einsatz chemischer Waffen ist verboten. | The use of chemical weapons is banned.
+同盟 | どうめい | noun | Bündnis, Allianz | alliance | اتحاد | 両国は軍事同盟を結んでいます。 | Die beiden Länder sind militärisch verbündet. | The two countries have a military alliance.
+難民 | なんみん | noun | Flüchtling | refugee | آواره | 国連は難民を支援しています。 | Die Vereinten Nationen unterstützen Flüchtlinge. | The United Nations supports refugees.
+交渉 | こうしょう | noun | Verhandlung | negotiation | مذاکره | 貿易の交渉はまだ続いています。 | Die Handelsverhandlungen dauern noch an. | The trade negotiations are still ongoing.
+反乱 | はんらん | noun | Rebellion, Aufstand | rebellion, revolt | شورش | 軍の一部が反乱を起こしました。 | Ein Teil der Armee hat rebelliert. | Part of the army staged a revolt.
+領土 | りょうど | noun | Staatsgebiet, Territorium | territory | قلمرو | 両国は領土の問題で対立しています。 | Die beiden Länder streiten über Territorialfragen. | The two countries are at odds over territorial issues.
+休戦 | きゅうせん | noun | Waffenruhe | truce, armistice | متارکهٔ جنگ | 両軍は一週間の休戦に合意しました。 | Beide Armeen vereinbarten eine einwöchige Waffenruhe. | The two armies agreed to a week-long truce.
+植民地 | しょくみんち | noun | Kolonie | colony | مستعمره | この国は昔、植民地でした。 | Dieses Land war früher eine Kolonie. | This country used to be a colony.
+戦術 | せんじゅつ | noun | Taktik | tactics | تاکتیک | 監督は試合の戦術を変えました。 | Der Trainer änderte die Taktik für das Spiel. | The coach changed the tactics for the match.
+連邦 | れんぽう | noun | Bund, Föderation | federation, union | فدراسیون | ドイツは連邦制の国です。 | Deutschland ist ein Bundesstaat. | Germany is a federal country.
+侵略 | しんりゃく | noun | Aggression, Invasion | invasion, aggression | تجاوز نظامی | 他国への侵略は許されません。 | Ein Angriffskrieg gegen ein anderes Land ist nicht zu dulden. | Invading another country cannot be tolerated.
+協定 | きょうてい | noun | Abkommen | agreement, pact | موافقت‌نامه | 二国間で経済協定が結ばれました。 | Die beiden Staaten haben ein Wirtschaftsabkommen geschlossen. | An economic agreement was concluded between the two countries.
+兵士 | へいし | noun | Soldat | soldier | سرباز | 若い兵士が家族に手紙を書きました。 | Ein junger Soldat schrieb seiner Familie einen Brief. | A young soldier wrote a letter to his family.
+亡命 | ぼうめい | noun | Exil, Asylflucht | exile, defection | پناهندگی سیاسی | その作家は外国へ亡命しました。 | Der Schriftsteller ging ins Exil ins Ausland. | The writer went into exile abroad.
+迎撃 | げいげき | noun | Abfangen (eines Angriffs) | interception | رهگیری | ミサイルの迎撃に成功しました。 | Die Rakete wurde erfolgreich abgefangen. | The missile was successfully intercepted.
+会談 | かいだん | noun | Gespräche, Unterredung | talks, conference | گفت‌وگوی رسمی | 両首脳の会談は二時間続きました。 | Die Unterredung der beiden Regierungschefs dauerte zwei Stunden. | The talks between the two leaders lasted two hours.
+内乱 | ないらん | noun | Bürgerkrieg, innere Unruhen | civil war, internal strife | جنگ داخلی | 長い内乱で国は貧しくなりました。 | Durch den langen Bürgerkrieg verarmte das Land. | The long civil war left the country poor.
+軍備 | ぐんび | noun | Rüstung | armaments | تسلیحات | 多くの国が軍備を増やしています。 | Viele Länder rüsten auf. | Many countries are building up their armaments.
+条項 | じょうこう | noun | Klausel, Vertragsbestimmung | clause, provision | بند قرارداد | 契約にはいくつかの条項が追加されました。 | Dem Vertrag wurden mehrere Klauseln hinzugefügt. | Several clauses were added to the contract.
+敗戦 | はいせん | noun | Kriegsniederlage | defeat in war | شکست در جنگ | 敗戦の後、国は大きく変わりました。 | Nach der Kriegsniederlage veränderte sich das Land stark. | After losing the war, the country changed greatly.
+武装 | ぶそう | noun | Bewaffnung | armament, being armed | مسلح شدن | 武装した兵士が橋を守っています。 | Bewaffnete Soldaten bewachen die Brücke. | Armed soldiers are guarding the bridge.
+連盟 | れんめい | noun | Verband, Liga | league, federation | اتحادیه | 日本は一九三三年に国際連盟を抜けました。 | Japan trat 1933 aus dem Völkerbund aus. | Japan left the League of Nations in 1933.
+封鎖 | ふうさ | noun | Blockade, Sperrung | blockade | محاصره | 軍は港を封鎖しました。 | Das Militär blockierte den Hafen. | The military blockaded the port.
+領海 | りょうかい | noun | Hoheitsgewässer | territorial waters | آب‌های سرزمینی | 外国の船が領海に入りました。 | Ein ausländisches Schiff ist in die Hoheitsgewässer eingedrungen. | A foreign ship entered territorial waters.
+暴動 | ぼうどう | noun | Unruhen, Krawall | riot | آشوب | 物価の上昇がきっかけで暴動が起きました。 | Die Preissteigerungen lösten Krawalle aus. | The rise in prices triggered riots.
+占領 | せんりょう | noun | Besetzung, Besatzung | occupation | اشغال | 町は三年間、敵の占領下にありました。 | Die Stadt stand drei Jahre unter feindlicher Besatzung. | The town was under enemy occupation for three years.
+移民 | いみん | noun | Einwanderung, Migrant | immigration, immigrant | مهاجر | その国は多くの移民を受け入れています。 | Das Land nimmt viele Einwanderer auf. | That country accepts many immigrants.
+親善 | しんぜん | noun | Freundschaft (zwischen Ländern), Verständigung | goodwill, friendship | حسن تفاهم | 両市の親善のために交流会が開かれました。 | Zur Freundschaft beider Städte wurde ein Austauschtreffen veranstaltet. | An exchange event was held to promote goodwill between the two cities.
+軍事 | ぐんじ | noun | Militärwesen, militärische Angelegenheiten | military affairs | امور نظامی | 軍事の予算が年々増えています。 | Der Militäretat wächst von Jahr zu Jahr. | The military budget grows year by year.
+抗争 | こうそう | noun | Machtkampf, Fehde | feud, power struggle | کشمکش | 党内の抗争が激しくなりました。 | Der innerparteiliche Machtkampf hat sich verschärft. | The infighting within the party has intensified.
+原爆 | げんばく | noun | Atombombe | atomic bomb | بمب اتمی | 広島に原爆が落とされました。 | Über Hiroshima wurde eine Atombombe abgeworfen. | An atomic bomb was dropped on Hiroshima.
+征服 | せいふく | noun | Eroberung, Unterwerfung | conquest | فتح و تسخیر | 王は周りの国々を征服しました。 | Der König eroberte die umliegenden Länder. | The king conquered the surrounding countries.
+捕虜 | ほりょ | noun | Kriegsgefangener | prisoner of war | اسیر جنگی | 祖父は戦争中に捕虜になりました。 | Mein Großvater geriet im Krieg in Gefangenschaft. | My grandfather was taken prisoner during the war.
+停戦 | ていせん | noun | Waffenstillstand | ceasefire | آتش‌بس | 停戦はすぐに破られました。 | Der Waffenstillstand wurde sofort gebrochen. | The ceasefire was broken at once.
+戦災 | せんさい | noun | Kriegsschäden, Kriegszerstörung | war damage | ویرانی جنگ | この寺は戦災で焼けました。 | Dieser Tempel brannte durch Kriegseinwirkung nieder. | This temple burned down due to war damage.
+国土 | こくど | noun | Landesfläche, Staatsgebiet | national land | خاک کشور | 日本の国土の約七割は森林です。 | Rund siebzig Prozent der Fläche Japans sind Wald. | About seventy percent of Japan's land is forest.
+撤退 | てったい | noun | Rückzug | withdrawal, retreat | عقب‌نشینی | その企業は海外の市場から撤退しました。 | Das Unternehmen hat sich aus den Auslandsmärkten zurückgezogen. | The company withdrew from overseas markets.
+妥結 | だけつ | noun | Einigung, Abschluss (von Verhandlungen) | settlement, agreement | حصول توافق | 賃金の交渉は昨日妥結しました。 | Die Lohnverhandlungen wurden gestern mit einer Einigung abgeschlossen. | The wage negotiations were settled yesterday.
+武力 | ぶりょく | noun | Waffengewalt | military force | زور نظامی | 武力では問題は解決しません。 | Mit Waffengewalt lässt sich das Problem nicht lösen. | Military force will not solve the problem.
+戦力 | せんりょく | noun | Kampfkraft, Leistungsträger | fighting power, asset | توان رزمی | 新しい社員は大きな戦力になります。 | Der neue Mitarbeiter wird eine große Verstärkung sein. | The new employee will be a great asset.

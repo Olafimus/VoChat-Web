@@ -1,0 +1,39 @@
+group: arbeit
+title: Pflege | Nursing and care | پرستاری و مراقبت
+description: Patienten waschen, lagern, Medikamente geben und Dienst übergeben. | Wash and position patients, give medication and hand over the shift. | شستن و جابه‌جا کردن بیمار، دادن دارو و تحویل شیفت.
+langs: de, en, fa, ja
+== words
+Krankenpfleger | m | B1 | nurse | A2 | پرستار | parastār | A2 | 看護師 | かんごし | N3
+Altenpfleger | m | B2 | care worker | B2 | مراقب سالمندان | morāqeb-e sālmandān | B2 | 介護士 | かいごし | N1
+pflegen | verb | B1 | care for | B1 | پرستاری کردن | parastāri kardan | B1 | 介護する | かいごする | N1
+Patient | m | A2 | patient | B1 | بیمار | bimār | A2 | 患者 | かんじゃ | N3
+Pflegeheim | n | B2 | nursing home | B2 | خانه‌ی سالمندان | xāne-ye sālmandān | B1 | 老人ホーム | ろうじんホーム | N2
+Station | f | B1 | ward | B2 | بخش | baxš | B1 | 病棟 | びょうとう | N1
+Schicht | f | B1 | shift | B1 | شیفت | šift | B1 | シフト | シフト | N2
+Nachtdienst | m | B2 | night shift | B2 | شیفت شب | šift-e šab | B1 | 夜勤 | やきん | N1
+Übergabe | f | C1 | handover | C1 | تحویل شیفت | tahvil-e šift | C1 | 申し送り | もうしおくり | N1
+waschen | verb | A2 | wash | A1 | شستن | šostan | A1 | 洗う | あらう | N5
+anziehen | verb | A2 | dress | B1 | لباس پوشاندن | lebās pušāndan | B2 | 着替えを手伝う | きがえをてつだう | N3
+füttern | verb | B1 | feed | B1 | غذا دادن | qazā dādan | B1 | 食事介助をする | しょくじかいじょをする | N1
+lagern | verb | C1 | reposition | C1 | جابه‌جا کردن | jābejā kardan | B2 | 体位を変える | たいいをかえる | N1
+stützen | verb | B2 | support | B1 | زیر بغل گرفتن | zir-e baqal gereftan | C1 | 支える | ささえる | N2
+Rollstuhl | m | B1 | wheelchair | B2 | ویلچر | vilčer | B2 | 車椅子 | くるまいす | N1
+Rollator | m | C1 | walking frame | C1 | واکر | vāker | C1 | 歩行器 | ほこうき | N1
+Blutdruck messen | expr | B1 | take blood pressure | B2 | فشار خون گرفتن | fešār-e xun gereftan | B1 | 血圧を測る | けつあつをはかる | N2
+Fieber messen | expr | B1 | take someone's temperature | B1 | تب گرفتن | tab gereftan | B2 | 熱を測る | ねつをはかる | N3
+Verband wechseln | expr | B2 | change a dressing | C1 | پانسمان عوض کردن | pānsemān avaz kardan | B2 | 包帯を替える | ほうたいをかえる | N2
+Spritze | f | B1 | injection | B1 | آمپول | āmpul | A2 | 注射 | ちゅうしゃ | N4
+Infusion | f | B2 | drip | B2 | سرم | serom | B1 | 点滴 | てんてき | N1
+Medikament | n | A2 | medication | B1 | دارو | dāru | A2 | 薬 | くすり | N5
+Tablette | f | A2 | tablet | A2 | قرص | qors | A2 | 錠剤 | じょうざい | N1
+verabreichen | verb | C1 | administer | C1 | خوراندن دارو | xorāndan-e dāru | C1 | 投薬する | とうやくする | N1
+Windel wechseln | expr | B2 | change a nappy | B2 | پوشک عوض کردن | pušak avaz kardan | B2 | おむつを替える | おむつをかえる | N1
+Bett beziehen | expr | B1 | make the bed | B1 | ملافه عوض کردن | malāfe avaz kardan | B2 | シーツを交換する | シーツをこうかんする | N2
+Klingel | f | B1 | call button | B2 | زنگ احضار | zang-e ehzār | C1 | ナースコール | ナースコール | N1
+Sturz | m | C1 | fall | B1 | زمین خوردن | zamin xordan | B1 | 転倒 | てんとう | N1
+Schmerzen haben | expr | A2 | be in pain | B1 | درد داشتن | dard dāštan | A2 | 痛みがある | いたみがある | N4
+trösten | verb | B2 | comfort | B2 | دلداری دادن | deldāri dādan | B2 | 慰める | なぐさめる | N1
+geduldig | adj | B1 | patient with people | B2 | صبور | sabur | B1 | 我慢強い | がまんづよい | N2
+Angehörige | pl | B2 | relatives | B1 | بستگان | bastegān | B2 | 家族の方 | かぞくのかた | N4
+dokumentieren | verb | C1 | record | B2 | ثبت کردن | sabt kardan | B2 | 記録する | きろくする | N2
+Desinfektionsmittel | n | B2 | disinfectant | B2 | ماده‌ی ضدعفونی‌کننده | mādde-ye zedd-e ofuni-konande | C1 | 消毒液 | しょうどくえき | N1

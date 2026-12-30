@@ -1,0 +1,32 @@
+{"id":"aida-uchini","topic":"syntax",
+"title":{"de":"Zeiträume und Fristen: ～間(に), ～うちに, ～までに","en":"Time spans and deadlines: ～間(に), ～うちに, ～までに"},
+"summary":{"de":"Du kannst sagen, während welcher Zeit oder bis wann etwas passiert.","en":"You can say during which time or by when something happens."},
+"blocks":[
+{"type":"text","text":{"de":"**間** (あいだ) = die **ganze** Zeit über. **間に** = irgendwann **innerhalb** dieser Zeit, einmal. Vor 間 steht oft ている, いる oder Nomen + の.","en":"**間** (あいだ) = **throughout** the whole period. **間に** = at some point **within** it. 間 usually follows ている, いる or noun + の."}},
+{"type":"text","text":{"de":"**うちに** = solange der Zustand noch gilt, bevor es zu spät ist (熱いうちに). Mit Verneinung: bevor etwas eintritt (忘れないうちに). **まで** = durchgehend bis, **までに** = spätestens bis.","en":"**うちに** = while the state still holds, before it is too late (熱いうちに). With a negative: before something happens (忘れないうちに). **まで** = continuously until, **までに** = by, no later than."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Bedeutung","en":"Meaning"},{"de":"Beispiel","en":"Example"}],"rows":[
+["～間",{"de":"die ganze Zeit während","en":"all the time while"},"夏休みの間"],
+["～間に",{"de":"irgendwann während","en":"at some point while"},"留守の間に"],
+["～うちに",{"de":"solange noch","en":"while still"},"若いうちに"],
+["～ないうちに",{"de":"bevor","en":"before"},"暗くならないうちに"],
+["～まで",{"de":"bis (durchgehend)","en":"until (continuously)"},"五時まで"],
+["～までに",{"de":"bis spätestens","en":"by (deadline)"},"金曜日までに"]]},
+{"type":"examples","items":[
+{"text":"母が料理している**間**、父は掃除していました。","reading":"ははがりょうりしているあいだ、ちちはそうじしていました。","de":"Während meine Mutter kochte, putzte mein Vater die ganze Zeit.","en":"While my mother was cooking, my father was cleaning."},
+{"text":"寝ている**間に**、雪が降りました。","reading":"ねているあいだに、ゆきがふりました。","de":"Während ich schlief, hat es geschneit.","en":"It snowed while I was asleep."},
+{"text":"熱い**うちに**食べてください。","reading":"あついうちにたべてください。","de":"Essen Sie es, solange es heiß ist.","en":"Please eat it while it is hot."},
+{"text":"雨が降らない**うちに**帰りましょう。","reading":"あめがふらないうちにかえりましょう。","de":"Gehen wir heim, bevor es regnet.","en":"Let's go home before it rains."},
+{"text":"月曜日**までに**レポートを出してください。","reading":"げつようびまでにレポートをだしてください。","de":"Reichen Sie den Bericht bis spätestens Montag ein.","en":"Please hand in the report by Monday."}]},
+{"type":"tip","text":{"de":"Faustregel: dauert die zweite Handlung an (待つ), dann **まで / 間**. Passiert sie einmal (出す), dann **までに / 間に**.","en":"Rule of thumb: if the second action lasts (待つ), use **まで / 間**. If it happens once (出す), use **までに / 間に**."}}],
+"exercises":[
+{"type":"choice","q":"三時___、ここで待っています。","options":["までに","まで","うちに","間に"],"answer":1,"why":{"de":"Warten dauert an.","en":"Waiting is continuous."}},
+{"type":"choice","q":"三時___、この仕事を終わらせてください。","options":["までに","まで","の間","うちで"],"answer":0,"why":{"de":"Einmalige Handlung mit Frist.","en":"A one-off action with a deadline."}},
+{"type":"choice","q":"若い___、いろいろな国へ行きたいです。","options":["までに","までは","うちに","あとで"],"answer":2,"why":{"de":"Solange man noch jung ist.","en":"While still young."}},
+{"type":"choice","q":"夏休みの___、ずっと北海道にいました。","options":["うちで","までに","前に","間"],"answer":3,"why":{"de":"ずっと = die ganze Zeit: 間 ohne に.","en":"ずっと = the whole time: 間 without に."}},
+{"type":"choice","q":"留守の___、荷物が届きました。","options":["間に","間","まで","ように"],"answer":0,"why":{"de":"Einmaliges Ereignis innerhalb der Zeit.","en":"A single event within the period."}},
+{"type":"choice","q":"暗くならない___、帰りましょう。","options":["までに","間","うちに","まで"],"answer":2,"why":{"de":"ないうちに = bevor.","en":"ないうちに = before."}},
+{"type":"type","q":"忘れない___、メモしておきます。","answers":["うちに","ように"],"tr":{"de":"Ich notiere es, bevor ich es vergesse.","en":"I will note it down before I forget."}},
+{"type":"type","q":"レポートは金曜日___出してください。","answers":["までに"],"tr":{"de":"Geben Sie den Bericht bis spätestens Freitag ab.","en":"Please submit the report by Friday."}},
+{"type":"order","parts":["子供が","寝ている間に","部屋を","片付けました"],"also":[[1,0,2,3],[1,2,0,3]],"tr":{"de":"Während das Kind schlief, habe ich das Zimmer aufgeräumt.","en":"I tidied the room while the child was sleeping."}},
+{"type":"order","parts":["冷めない","うちに","どうぞ","召し上がってください"],"tr":{"de":"Bitte essen Sie, bevor es kalt wird.","en":"Please eat before it gets cold."}}
+]}

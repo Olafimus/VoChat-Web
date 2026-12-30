@@ -1,0 +1,47 @@
+title: Klima und Energie | Climate and energy | اقلیم و انرژی
+description: Du kannst über Klimawandel, Energieversorgung und Umweltschutz argumentieren. | You can argue about climate change, energy supply and environmental protection. | شما می‌توانید درباره‌ی تغییر اقلیم، تأمین انرژی و حفاظت از محیط زیست استدلال کنید.
+== sentences
+Der Ausstoß von Treibhausgasen treibt die Erderwärmung weiter an. | The emission of greenhouse gases keeps driving global warming. | انتشار گازهای گلخانه‌ای گرمایش زمین را همچنان شدت می‌دهد.
+Mit einer Solaranlage und einer Wärmepumpe sparen wir viel Energie ein. | With a solar system and a heat pump we save a lot of energy. | با سامانه‌ی خورشیدی و پمپ حرارتی انرژی زیادی صرفه‌جویی می‌کنیم.
+Die Energiewende braucht ein starkes Stromnetz. | The energy transition needs a strong power grid. | گذار انرژی به شبکه‌ی برق نیرومندی نیاز دارد.
+Wer Plastikmüll wiederverwertet, schont die Umwelt. | Recycling plastic waste protects the environment. | بازیافت زباله‌ی پلاستیکی به محیط زیست کمک می‌کند.
+Hitzewellen und Unwetter gefährden immer mehr Menschen. | Heatwaves and storms are endangering more and more people. | موج گرما و توفان انسان‌های بیشتری را به خطر می‌اندازد.
+Unsere Stadt will bis 2040 klimaneutral werden. | Our city wants to become climate-neutral by 2040. | شهر ما می‌خواهد تا سال ۲۰۴۰ از نظر اقلیمی خنثی شود.
+== words
+Erderwärmung | f | global warming | گرمایش زمین | Die Erderwärmung lässt den Meeresspiegel steigen. | Global warming is making the sea level rise. | گرمایش زمین سطح دریا را بالا می‌برد.
+schonen | verb | to protect, to conserve | حفظ کردن, کم فشار آوردن به | Wer zu Fuß geht, schont Klima und Geldbeutel. | Walking is easy on the climate and on your wallet. | پیاده رفتن هم به اقلیم کمک می‌کند هم به جیب.
+Stromnetz | n | power grid | شبکه‌ی برق | Das Stromnetz muss dringend ausgebaut werden. | The power grid urgently needs to be expanded. | شبکه‌ی برق باید فوراً گسترش یابد.
+Artensterben | n | species extinction | انقراض گونه‌ها | Das Artensterben betrifft auch heimische Insekten. | Species extinction also affects native insects. | انقراض گونه‌ها حشرات بومی را هم در بر می‌گیرد.
+fossil | adj | fossil | فسیلی | Das Land will von fossilen Brennstoffen unabhängig werden. | The country wants to become independent of fossil fuels. | آن کشور می‌خواهد از سوخت‌های فسیلی بی‌نیاز شود.
+Feinstaub | m | fine particulate matter | ذرات معلق ریز | An Silvester ist die Belastung durch Feinstaub besonders hoch. | On New Year's Eve fine dust pollution is especially high. | در شب سال نو میلادی آلودگی ذرات معلق بسیار زیاد است.
+verschwenden | verb | to waste | هدر دادن | Wir sollten weniger Wasser und Lebensmittel verschwenden. | We should waste less water and food. | باید آب و خوراکی کمتری هدر بدهیم.
+Solaranlage | f | solar power system | سامانه‌ی خورشیدی | Auf dem Schuldach wurde eine Solaranlage installiert. | A solar system was installed on the school roof. | روی بام مدرسه سامانه‌ی خورشیدی نصب شد.
+umweltverträglich | adj | environmentally friendly | سازگار با محیط زیست | Gesucht wird eine umweltverträgliche Alternative zu Streusalz. | An environmentally friendly alternative to road salt is being sought. | دنبال جایگزینی سازگار با محیط زیست برای نمک جاده‌اند.
+Ausstoß | m | emissions, output | انتشار, خروجی | Der Ausstoß an CO2 ist im letzten Jahr gesunken. | CO2 emissions fell last year. | میزان انتشار دی‌اکسید کربن سال گذشته کم شد.
+Kernkraftwerk | n | nuclear power plant | نیروگاه هسته‌ای | Das letzte Kernkraftwerk der Region ist abgeschaltet worden. | The region's last nuclear power plant has been shut down. | آخرین نیروگاه هسته‌ای منطقه خاموش شده است.
+Meeresverschmutzung | f | marine pollution | آلودگی دریاها | Die Meeresverschmutzung bedroht Fische und Vögel. | Marine pollution threatens fish and birds. | آلودگی دریاها ماهی‌ها و پرندگان را تهدید می‌کند.
+gefährden | verb | to endanger | به خطر انداختن | Die Dürre gefährdet die Ernte in ganz Südeuropa. | The drought endangers the harvest all over southern Europe. | خشکسالی محصول سراسر جنوب اروپا را به خطر می‌اندازد.
+Nachhaltigkeit | f | sustainability | پایداری | Unser Betrieb legt großen Wert auf Nachhaltigkeit. | Our company attaches great importance to sustainability. | شرکت ما به پایداری اهمیت زیادی می‌دهد.
+Wärmepumpe | f | heat pump | پمپ حرارتی | Eine Wärmepumpe heizt das Haus ohne Öl und Gas. | A heat pump heats the house without oil or gas. | پمپ حرارتی خانه را بدون نفت و گاز گرم می‌کند.
+Kohleausstieg | m | coal phase-out | کنار گذاشتن زغال‌سنگ | Über den Zeitpunkt des Kohleausstiegs wird heftig gestritten. | There is fierce debate about the timing of the coal phase-out. | بر سر زمان کنار گذاشتن زغال‌سنگ بحث تندی هست.
+belasten | verb | to pollute, to burden | آلوده کردن, فشار آوردن | Der dichte Verkehr belastet die Luft in der Innenstadt. | Heavy traffic pollutes the air in the city centre. | ترافیک سنگین هوای مرکز شهر را آلوده می‌کند.
+unwiderruflich | adj | irrevocable, irreversible | برگشت‌ناپذیر | Manche Schäden an der Natur sind unwiderruflich. | Some damage to nature is irreversible. | برخی آسیب‌ها به طبیعت برگشت‌ناپذیرند.
+Emission | f | emission | آلاینده‌ی منتشرشده, انتشار | Die Fabrik muss ihre Emissionen deutlich senken. | The factory has to cut its emissions considerably. | کارخانه باید آلاینده‌هایش را به‌طور چشمگیر کم کند.
+Unwetter | n | severe storm | توفان و هوای سخت | Nach dem Unwetter standen viele Keller unter Wasser. | After the storm many cellars were flooded. | بعد از توفان خیلی از زیرزمین‌ها را آب گرفت.
+einsparen | verb | to save, to cut | صرفه‌جویی کردن | Durch neue Fenster kann man viel Heizenergie einsparen. | New windows can save a lot of heating energy. | با پنجره‌های نو می‌شود در انرژی گرمایش خیلی صرفه‌جویی کرد.
+erneuerbare Energie | expr | renewable energy | انرژی تجدیدپذیر | Wind und Sonne liefern erneuerbare Energie. | Wind and sun provide renewable energy. | باد و خورشید انرژی تجدیدپذیر فراهم می‌کنند.
+Treibhausgas | n | greenhouse gas | گاز گلخانه‌ای | Methan ist ein besonders starkes Treibhausgas. | Methane is a particularly potent greenhouse gas. | متان گاز گلخانه‌ای بسیار قوی‌ای است.
+Energieverbrauch | m | energy consumption | مصرف انرژی | Alte Geräte haben oft einen hohen Energieverbrauch. | Old appliances often have high energy consumption. | وسایل قدیمی اغلب مصرف انرژی بالایی دارند.
+dämmen | verb | to insulate | عایق‌کاری کردن | Wir lassen im Herbst das Dach dämmen. | We are having the roof insulated in the autumn. | پاییز می‌دهیم سقف را عایق‌کاری کنند.
+Versorgung | f | supply, provision | تأمین | Die Versorgung mit Strom ist auch im Winter gesichert. | The electricity supply is secure even in winter. | تأمین برق حتی در زمستان تضمین شده است.
+wiederverwerten | verb | to recycle | بازیافت کردن | Altglas lässt sich beliebig oft wiederverwerten. | Used glass can be recycled any number of times. | شیشه‌ی مستعمل را می‌شود بارها و بارها بازیافت کرد.
+Klimaschutzziel | n | climate target | هدف حفاظت از اقلیم | Das Klimaschutzziel wird so kaum zu erreichen sein. | At this rate the climate target will hardly be met. | با این روند بعید است به هدف اقلیمی برسیم.
+Ökostrom | m | green electricity | برق سبز | Seit einem Jahr beziehen wir Ökostrom. | We have been getting green electricity for a year. | یک سال است برق سبز می‌گیریم.
+Schadstoff | m | pollutant | ماده‌ی آلاینده | Der Filter hält die meisten Schadstoffe zurück. | The filter holds back most pollutants. | این صافی بیشتر مواد آلاینده را نگه می‌دارد.
+klimaneutral | adj | climate-neutral | بدون اثر بر اقلیم, کربن‌خنثی | Die Firma will ihre Produkte klimaneutral herstellen. | The company wants to make its products climate-neutrally. | شرکت می‌خواهد محصولاتش را کربن‌خنثی تولید کند.
+Naturschutzgebiet | n | nature reserve | منطقه‌ی حفاظت‌شده | Im Naturschutzgebiet muss man auf den Wegen bleiben. | In the nature reserve you have to stay on the paths. | در منطقه‌ی حفاظت‌شده باید روی مسیرها ماند.
+Hitzewelle | f | heatwave | موج گرما | Während der Hitzewelle sollte man viel trinken. | During a heatwave you should drink a lot. | در موج گرما باید زیاد آب نوشید.
+ausstoßen | verb | to emit | منتشر کردن, بیرون دادن | Alte Lastwagen stoßen viel mehr Ruß aus. | Old lorries emit much more soot. | کامیون‌های قدیمی دوده‌ی خیلی بیشتری بیرون می‌دهند.
+Umweltbewusstsein | n | environmental awareness | آگاهی زیست‌محیطی | Bei jungen Menschen ist das Umweltbewusstsein oft groß. | Environmental awareness is often high among young people. | آگاهی زیست‌محیطی در جوانان اغلب بالاست.
+Energiewende | f | energy transition | گذار انرژی | Die Energiewende kostet viel Geld und Zeit. | The energy transition costs a lot of money and time. | گذار انرژی پول و وقت زیادی می‌طلبد.
+Plastikmüll | m | plastic waste | زباله‌ی پلاستیکی | Am Strand lag überall Plastikmüll herum. | Plastic waste was lying all over the beach. | همه‌جای ساحل زباله‌ی پلاستیکی ریخته بود.

@@ -1,0 +1,50 @@
+title: Adverbien und Nuancen | Adverbs and nuances | قیدها و ظرافت‌های معنایی
+description: Du kannst Aussagen abstufen, einschränken und verstärken. | You can grade, qualify and intensify statements. | می‌توانید شدت و دامنه گفته‌های خود را دقیق تنظیم کنید.
+== sentences
+Bislang hat sich keineswegs alles so entwickelt wie erwartet. | So far not everything has developed as expected by any means. | تا این‌جا همه چیز به هیچ وجه طبق انتظار پیش نرفته است.
+Vorerst bleiben wir hier, demnächst ziehen wir vermutlich um. | For the time being we're staying here; we'll probably move soon. | فعلاً همین‌جا می‌مانیم و احتمالاً به‌زودی اسباب‌کشی می‌کنیم.
+Die Preise sind neuerdings geradezu schlagartig gestiegen. | Prices have recently risen almost overnight. | قیمت‌ها اخیراً واقعاً یک‌باره بالا رفته است.
+Das ist durchaus möglich, zumindest unter bestimmten Bedingungen. | That's quite possible, at least under certain conditions. | این کاملاً ممکن است، دست‌کم در شرایطی خاص.
+Schlimmstenfalls müssen wir von vornherein neu planen. | In the worst case we'll have to replan from the very beginning. | در بدترین حالت باید از همان اول دوباره برنامه‌ریزی کنیم.
+Er ist gelegentlich regelrecht unfreundlich, vorwiegend am Morgen. | He is sometimes downright unfriendly, mainly in the morning. | او گاهی واقعاً بداخلاق است، بیشتر هم صبح‌ها.
+== words
+keineswegs | adv | by no means, not at all | به هیچ وجه | Ich bin keineswegs gegen den Vorschlag. | I am by no means against the proposal. | من به هیچ وجه با این پیشنهاد مخالف نیستم.
+seither | adv | since then | از آن زمان | Vor zwei Jahren zog er weg, seither schreibt er selten. | He moved away two years ago and has rarely written since. | دو سال پیش از اینجا رفت و از آن زمان کم می‌نویسد.
+gewissermaßen | adv | in a way, to some extent | تا حدی, به نوعی | Sie ist gewissermaßen die Seele unseres Teams. | She is, in a way, the soul of our team. | او به نوعی روح تیم ماست.
+demnächst | adv | soon, shortly | به‌زودی | Demnächst eröffnet hier eine neue Bäckerei. | A new bakery is opening here soon. | به‌زودی اینجا یک نانوایی تازه باز می‌شود.
+ausnahmslos | adv | without exception | بدون استثنا | Die Regel gilt ausnahmslos für alle Mitglieder. | The rule applies to all members without exception. | این قاعده بدون استثنا برای همه اعضا صدق می‌کند.
+zeitweise | adv | at times, temporarily | گاهی, موقتاً | Die Straße war zeitweise komplett überflutet. | At times the road was completely flooded. | جاده گاهی کاملاً زیر آب بود.
+sozusagen | adv | so to speak | به اصطلاح | Der Hund ist sozusagen ein Familienmitglied. | The dog is a member of the family, so to speak. | سگ به اصطلاح یکی از اعضای خانواده است.
+schlagartig | adv | suddenly, abruptly | ناگهان, یک‌باره | Mit dem Gewitter wurde es schlagartig kalt. | With the thunderstorm it suddenly turned cold. | با رعدوبرق هوا ناگهان سرد شد.
+grundsätzlich | adv | in principle, basically | اساساً, در اصل | Grundsätzlich bin ich mit dem Plan einverstanden. | In principle I agree with the plan. | در اصل با این طرح موافقم.
+womöglich | adv | possibly, perhaps even | چه‌بسا | Womöglich hat er die Nachricht gar nicht bekommen. | Possibly he didn't get the message at all. | چه‌بسا اصلاً پیام به دستش نرسیده باشد.
+vorzugsweise | adv | preferably | ترجیحاً | Wir kaufen vorzugsweise Gemüse aus der Region. | We preferably buy locally grown vegetables. | ما ترجیحاً سبزیجات محلی می‌خریم.
+bislang | adv | so far, up to now | تا کنون | Bislang gibt es keine Antwort von der Versicherung. | So far there's been no reply from the insurance company. | تا کنون از بیمه پاسخی نرسیده است.
+gleichermaßen | adv | equally | به یک اندازه | Das Angebot richtet sich gleichermaßen an Junge und Ältere. | The offer is aimed equally at young and older people. | این پیشنهاد به یک اندازه برای جوانان و سالمندان است.
+unentwegt | adv | incessantly | پیوسته, یک‌بند | Das Kind stellt unentwegt neue Fragen. | The child is incessantly asking new questions. | بچه یک‌بند سؤال‌های تازه می‌پرسد.
+mitunter | adv | now and then, sometimes | گه‌گاه | Die Fahrt dauert mitunter doppelt so lange. | The journey sometimes takes twice as long. | این مسیر گه‌گاه دو برابر طول می‌کشد.
+jüngst | adv | recently, lately | به‌تازگی | Eine jüngst veröffentlichte Studie bestätigt das. | A recently published study confirms this. | پژوهشی که به‌تازگی منتشر شده این را تأیید می‌کند.
+prinzipiell | adv | on principle, in principle | از نظر اصولی | Prinzipiell kann jeder an dem Kurs teilnehmen. | In principle anyone can take part in the course. | از نظر اصولی هر کسی می‌تواند در دوره شرکت کند.
+ausdrücklich | adv | expressly, explicitly | صریحاً | Der Arzt hat ausdrücklich vom Sport abgeraten. | The doctor expressly advised against sport. | پزشک صریحاً از ورزش کردن منع کرد.
+einigermaßen | adv | fairly, reasonably | تا حدی, نسبتاً | Heute fühle ich mich wieder einigermaßen fit. | Today I feel reasonably fit again. | امروز دوباره نسبتاً سرحال هستم.
+nach wie vor | expr | still, as before | همچنان | Die Nachfrage ist nach wie vor sehr hoch. | Demand is still very high. | تقاضا همچنان بسیار بالاست.
+unlängst | adv | not long ago | چندی پیش | Ich habe ihn unlängst auf dem Markt getroffen. | I ran into him at the market not long ago. | چندی پیش او را در بازار دیدم.
+zumindest | adv | at least | دست‌کم | Du hättest zumindest kurz anrufen können. | You could at least have called briefly. | دست‌کم می‌توانستی یک زنگ کوتاه بزنی.
+halbwegs | adv | halfway, more or less | کم‌وبیش | Wenn das Wetter halbwegs gut ist, gehen wir wandern. | If the weather's halfway decent, we'll go hiking. | اگر هوا کم‌وبیش خوب باشد، می‌رویم کوهنوردی.
+neuerdings | adv | recently, as of late | تازگی‌ها | Er trägt neuerdings eine Brille. | He has recently started wearing glasses. | او تازگی‌ها عینک می‌زند.
+von vornherein | expr | from the outset | از همان اول | Das war von vornherein keine gute Idee. | That wasn't a good idea from the outset. | این از همان اول فکر خوبی نبود.
+durchaus | adv | quite, definitely | کاملاً, به‌راستی | Der Film ist durchaus empfehlenswert. | The film is definitely worth recommending. | این فیلم به‌راستی قابل توصیه است.
+allerspätestens | adv | at the very latest | دیگر حداکثر | Die Unterlagen müssen allerspätestens am Montag da sein. | The documents must arrive on Monday at the very latest. | مدارک باید دیگر حداکثر دوشنبه برسد.
+regelrecht | adv | downright, veritably | واقعاً, به‌تمام معنا | Die Leute haben das Geschäft regelrecht gestürmt. | People virtually stormed the shop. | مردم واقعاً به فروشگاه هجوم بردند.
+vorerst | adv | for the time being | فعلاً | Vorerst bleibt alles so, wie es ist. | For the time being everything stays as it is. | فعلاً همه چیز همین‌طور که هست می‌ماند.
+vorwiegend | adv | mainly, predominantly | بیشتر, عمدتاً | In diesem Viertel wohnen vorwiegend Studierende. | Mainly students live in this district. | در این محله بیشتر دانشجویان زندگی می‌کنند.
+umso mehr | expr | all the more | به‌ویژه بیشتر | Ich freue mich umso mehr über deinen Besuch. | I'm all the more pleased about your visit. | به همین دلیل از آمدنت بیشتر خوشحالم.
+bestenfalls | adv | at best | در بهترین حالت | Wir sind bestenfalls gegen Mittag dort. | At best we'll be there around midday. | در بهترین حالت حوالی ظهر آنجا هستیم.
+gelegentlich | adv | occasionally | گاه‌گاهی | Gelegentlich gehe ich nach der Arbeit schwimmen. | I occasionally go swimming after work. | گاه‌گاهی بعد از کار شنا می‌روم.
+zwangsläufig | adv | inevitably, necessarily | ناگزیر | Höhere Kosten führen zwangsläufig zu höheren Preisen. | Higher costs inevitably lead to higher prices. | هزینه بیشتر ناگزیر به قیمت بالاتر می‌انجامد.
+geradezu | adv | virtually, downright | واقعاً, به‌راستی | Die Ruhe hier ist geradezu erholsam. | The quiet here is downright restful. | آرامش اینجا واقعاً آدم را سرحال می‌آورد.
+einstweilen | adv | for now, meanwhile | تا اطلاع بعدی, موقتاً | Einstweilen wohnt sie bei ihrer Schwester. | For now she is living with her sister. | او موقتاً پیش خواهرش زندگی می‌کند.
+vermutlich | adv | presumably | احتمالاً | Der Zug hat vermutlich wieder Verspätung. | The train is presumably late again. | قطار احتمالاً دوباره تأخیر دارد.
+ausgesprochen | adv | decidedly, extremely | فوق‌العاده, بسیار | Die Nachbarn sind ausgesprochen hilfsbereit. | The neighbours are extremely helpful. | همسایه‌ها فوق‌العاده کمک‌رسان‌اند.
+schlimmstenfalls | adv | at worst, in the worst case | در بدترین حالت | Schlimmstenfalls verlieren wir nur ein paar Euro. | At worst we'll only lose a few euros. | در بدترین حالت فقط چند یورو از دست می‌دهیم.
+nebenbei bemerkt | expr | by the way, incidentally | ضمناً | Nebenbei bemerkt war das Essen ausgezeichnet. | By the way, the food was excellent. | ضمناً غذا عالی بود.

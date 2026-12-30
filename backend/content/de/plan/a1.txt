@@ -1,0 +1,50 @@
+## erste-saetze | Erste Sätze
+ich; du; er; sie; sein; haben; heißen; kommen; wohnen; sprechen; das; ein; nicht; kein; was; wer; wo; woher; wie; aus; in; und; oder; aber; ja; nein; hallo; tschüss; danke; bitte; Name; Land; Stadt; Deutschland; Deutsch; hier; gut; auch; der; die
+
+## begruessen-vorstellen | Begrüßen und vorstellen
+wir; ihr; Sie; Guten Morgen; Guten Tag; Guten Abend; Gute Nacht; Auf Wiedersehen; Entschuldigung; Herr; Frau; Vorname; Nachname; Sprache; Iran; Englisch; Persisch; lernen; verstehen; sagen; fragen; antworten; buchstabieren; wiederholen; langsam; laut; leise; noch einmal; ein bisschen; sehr; schön; Wie geht's?; Freut mich; alt; neu; mein; dein; wohin; nach
+
+## familie | Familie und Freunde
+Familie; Mutter; Vater; Eltern; Kind; Sohn; Tochter; Bruder; Schwester; Geschwister; Oma; Opa; Großeltern; Baby; Mann; Junge; Mädchen; Freund; Freundin; Ehemann; Ehefrau; Partner; Partnerin; verheiratet; ledig; geschieden; leben; lieben; kennen; zusammen; allein; groß; klein; jung; unser; euer; Onkel; Tante; Leute; Mensch
+
+## zahlen-angaben | Zahlen und persönliche Angaben
+null; eins; zwei; drei; vier; fünf; sechs; sieben; acht; neun; zehn; elf; zwölf; Zahl; Nummer; Telefonnummer; Handy; Adresse; Straße; Hausnummer; Postleitzahl; E-Mail; Alter; Jahr; Geburtstag; Geburtsort; Formular; ausfüllen; unterschreiben; Unterschrift; anrufen; schreiben; lesen; wie viel; wie viele; richtig; falsch; dies; Ausweis; Pass
+
+## lebensmittel | Essen und Trinken
+essen; trinken; Brot; Brötchen; Butter; Käse; Wurst; Fleisch; Fisch; Ei; Milch; Wasser; Kaffee; Tee; Saft; Bier; Wein; Obst; Gemüse; Apfel; Banane; Orange; Tomate; Kartoffel; Zwiebel; Salat; Reis; Nudel; Zucker; Salz; lecker; gern; lieber; mögen; möchten; Hunger; Durst; frisch; süß; Joghurt
+
+## einkaufen | Einkaufen und Preise
+kaufen; verkaufen; einkaufen; brauchen; kosten; bezahlen; suchen; finden; nehmen; geben; Supermarkt; Bäckerei; Geschäft; Markt; Kasse; Geld; Euro; Cent; Preis; Angebot; Kilo; Gramm; Liter; Flasche; Packung; Dose; Stück; Tüte; teuer; billig; etwas; nichts; alles; noch; schon; nur; viel; wenig; dreizehn; zwanzig
+
+## uhrzeit-tag | Uhrzeit und Tagesablauf
+Uhr; Uhrzeit; Stunde; Minute; Tag; Woche; Vormittag; Mittag; Nachmittag; Abend; Nacht; heute; übermorgen; gestern; jetzt; dann; früh; spät; wann; um; am; von; bis; aufstehen; duschen; frühstücken; arbeiten; anfangen; enden; schlafen; fernsehen; Frühstück; Morgen; Mittagessen; Abendessen; halb; Viertel; pünktlich; immer; nie
+
+## woche-verabredung | Woche und Verabredungen
+Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag; Wochenende; morgen; Termin; Zeit; Kino; Party; Konzert; Café; Restaurant; treffen; besuchen; einladen; mitkommen; können; müssen; wollen; vielleicht; natürlich; leider; gerne; Einladung; frei; besetzt; später; bald; oft; manchmal; mit; ohne; für; zu; Lust; Idee; Okay
+
+## wohnung | Die Wohnung
+Wohnung; Haus; Zimmer; Küche; Bad; Toilette; Wohnzimmer; Schlafzimmer; Kinderzimmer; Flur; Balkon; Garten; Keller; Treppe; Aufzug; Tür; Fenster; Wand; Boden; Möbel; Tisch; Stuhl; Bett; Schrank; Sofa; Regal; Lampe; Herd; Kühlschrank; Waschmaschine; hell; dunkel; Miete; mieten; Vermieter; liegen; stehen; dort; es gibt; dreißig
+
+## alltag-zu-hause | Zu Hause im Alltag
+kochen; putzen; waschen; aufräumen; spülen; öffnen; schließen; machen; tun; holen; bringen; helfen; warten; hören; sehen; Musik; Radio; Fernseher; Computer; Internet; Schlüssel; Teller; Tasse; Glas; Gabel; Messer; Löffel; Handtuch; Seife; sauber; schmutzig; kaputt; fertig; mal; doch; denn; man; es; mich; dich
+
+## freizeit | Freizeit und Hobbys
+Hobby; Sport; Fußball; schwimmen; laufen; tanzen; singen; spielen; malen; fotografieren; reisen; spazieren gehen; Rad fahren; Buch; Zeitung; Film; Spiel; Foto; Gitarre; Schwimmbad; Park; Verein; Mannschaft; Spaß; interessant; langweilig; toll; super; am liebsten; besonders; gefallen; Lieblingsfarbe; Theater; Museum; Ausflug; gemeinsam; gehen; draußen; drinnen; vierzig
+
+## unterwegs | Unterwegs in der Stadt
+fahren; Bus; Zug; Bahn; U-Bahn; S-Bahn; Auto; Fahrrad; Taxi; Haltestelle; Bahnhof; Flughafen; Fahrkarte; einsteigen; aussteigen; umsteigen; abfahren; ankommen; Weg; links; rechts; geradeaus; Ecke; Ampel; Kreuzung; Platz; Zentrum; neben; vor; hinter; zwischen; an; auf; bei; weit; nah; zu Fuß; Apotheke; Bank; Post
+
+## koerper-gesundheit | Körper und Gesundheit
+Körper; Kopf; Auge; Ohr; Nase; Mund; Zahn; Hals; Arm; Hand; Finger; Bein; Fuß; Bauch; Rücken; Herz; Haar; Arzt; Ärztin; Praxis; Krankenhaus; Medikament; Tablette; Rezept; Fieber; Husten; Schnupfen; Schmerz; wehtun; krank; gesund; müde; Gute Besserung; Versichertenkarte; sollen; dürfen; seit; warum; weil; fünfzig
+
+## arbeit-beruf | Arbeit und Beruf
+Arbeit; Beruf; Job; Firma; Büro; Chef; Chefin; Kollege; Kollegin; Lehrer; Lehrerin; Student; Studentin; Schüler; Schülerin; Verkäufer; Verkäuferin; Koch; Köchin; Fahrer; Krankenpfleger; Krankenpflegerin; Ingenieur; Ingenieurin; Friseur; Friseurin; studieren; verdienen; Praktikum; Pause; Urlaub; Kurs; Schule; Universität; Sprachkurs; als; arbeitslos; selbstständig; Stelle; sechzig
+
+## kleidung-farben | Kleidung und Farben
+Kleidung; Hose; Jeans; Hemd; Bluse; T-Shirt; Pullover; Jacke; Mantel; Kleid; Rock; Schuh; Stiefel; Socke; Mütze; Schal; Brille; Tasche; anziehen; ausziehen; tragen; anprobieren; passen; Größe; Farbe; rot; blau; grün; gelb; schwarz; weiß; grau; braun; bunt; lang; kurz; welcher; dieser; zu viel; siebzig
+
+## wetter-jahr | Wetter und Jahreszeiten
+Wetter; Sonne; Regen; Schnee; Wind; Wolke; Himmel; scheinen; regnen; schneien; warm; kalt; heiß; kühl; Grad; Jahreszeit; Frühling; Sommer; Herbst; Winter; Monat; Januar; Februar; März; April; Mai; Juni; Juli; August; September; Oktober; November; Dezember; Datum; im; wieder; ganz; achtzig; neunzig; hundert
+
+## reisen-bitten | Reisen und um Hilfe bitten
+Reise; Hotel; Koffer; Gepäck; Ticket; Flugzeug; Schiff; Meer; Berg; See; Strand; Wald; Natur; Hund; Katze; Tier; Baum; Blume; Information; Hilfe; Problem; Frage; Antwort; Wort; Satz; Beispiel; Seite; Aufgabe; Prüfung; Polizei; Vorsicht; Herzlichen Glückwunsch; Viel Glück; Wie bitte?; Kein Problem; Es tut mir leid; erklären; bedeuten; wissen; tausend

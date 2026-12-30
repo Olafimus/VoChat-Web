@@ -1,0 +1,51 @@
+title: Schule und Weiterbildung | School and further education | مدرسه و آموزش تکمیلی
+description: Du kannst über Unterricht, Prüfungen und dein Lernen sprechen. | You can talk about lessons, exams and your learning. | شما می‌توانید درباره‌ی کلاس، امتحان‌ها و یادگیری خود صحبت کنید.
+grammar: past.1s, past.3s
+== sentences
+Ich war gestern zum ersten Mal im Unterricht. | Yesterday I was in class for the first time. | دیروز برای اولین بار سر کلاس بودم.
+Die Lehrerin schrieb neue Wörter an die Tafel. | The teacher wrote new words on the board. | معلم کلمه‌های جدیدی روی تخته نوشت.
+Er bestand den Test ohne einen einzigen Fehler. | He passed the test without a single mistake. | او امتحان را بدون حتی یک اشتباه قبول شد.
+Nach dem Abschluss begann sie ein Studium. | After graduating she began university studies. | او بعد از فارغ‌التحصیلی تحصیل در دانشگاه را شروع کرد.
+Kannst du mir diesen Text übersetzen? | Can you translate this text for me? | می‌توانی این متن را برایم ترجمه کنی؟
+Die Aussprache übe ich jeden Abend zu Hause. | I practise the pronunciation at home every evening. | تلفظ را هر شب در خانه تمرین می‌کنم.
+== words
+Unterricht | m | lessons, class | کلاس, درس | Der Unterricht beginnt um halb neun. | Class starts at half past eight. | کلاس ساعت هشت و نیم شروع می‌شود.
+Bleistift | m | pencil | مداد | Schreiben Sie bitte mit dem Bleistift. | Please write with the pencil. | لطفاً با مداد بنویسید.
+Fehler | m | mistake | اشتباه, غلط | In meinem Brief war nur ein Fehler. | There was only one mistake in my letter. | در نامه‌ام فقط یک غلط بود.
+Biologie | f | biology | زیست‌شناسی | In Biologie lernen wir viel über Tiere. | In biology we learn a lot about animals. | در درس زیست‌شناسی چیزهای زیادی درباره‌ی حیوانات یاد می‌گیریم.
+Übung | f | exercise | تمرین | Diese Übung machen wir zusammen. | We will do this exercise together. | این تمرین را با هم انجام می‌دهیم.
+merken | verb | to remember, to memorise | به خاطر سپردن | Ich kann mir Zahlen schlecht merken. | I find it hard to remember numbers. | من عددها را سخت به خاطر می‌سپارم.
+Abschluss | m | degree, qualification | مدرک تحصیلی, فارغ‌التحصیلی | Welchen Abschluss hat Ihr Sohn? | What qualification does your son have? | پسرتان چه مدرک تحصیلی‌ای دارد؟
+Zettel | m | slip of paper, note | تکه کاغذ, یادداشت | Er schrieb die Adresse auf einen Zettel. | He wrote the address on a slip of paper. | او نشانی را روی یک تکه کاغذ نوشت.
+leicht | adj | easy | آسان | Die erste Frage war ganz leicht. | The first question was very easy. | سؤال اول خیلی آسان بود.
+Klasse | f | class | کلاس | In meiner Klasse sind zwanzig Personen. | There are twenty people in my class. | در کلاس من بیست نفر هستند.
+Zeugnis | n | report card, certificate | کارنامه | Das Kind zeigt den Eltern sein Zeugnis. | The child shows the parents its report card. | بچه کارنامه‌اش را به پدر و مادرش نشان می‌دهد.
+übersetzen | verb | to translate | ترجمه کردن | Sie übersetzt Briefe aus dem Persischen. | She translates letters from Persian. | او نامه‌ها را از فارسی ترجمه می‌کند.
+Mathematik | f | mathematics | ریاضیات | Mathematik war immer mein bestes Fach. | Mathematics was always my best subject. | ریاضی همیشه بهترین درسم بود.
+Kugelschreiber | m | ballpoint pen | خودکار | Darf ich Ihren Kugelschreiber benutzen? | May I use your ballpoint pen? | می‌توانم از خودکارتان استفاده کنم؟
+durchfallen | verb | to fail (an exam) | رد شدن, مردود شدن | Er ist leider durch die Prüfung durchgefallen. | Unfortunately he failed the exam. | متأسفانه او در امتحان رد شد.
+Grammatik | f | grammar | دستور زبان, گرامر | Die deutsche Grammatik ist nicht immer einfach. | German grammar is not always simple. | دستور زبان آلمانی همیشه ساده نیست.
+Ausbildung | f | vocational training | آموزش حرفه‌ای | Meine Ausbildung dauerte drei Jahre. | My vocational training lasted three years. | دوره‌ی آموزش حرفه‌ای من سه سال طول کشید.
+Heft | n | exercise book | دفتر | Schreiben Sie die Sätze in Ihr Heft. | Write the sentences in your exercise book. | جمله‌ها را در دفترتان بنویسید.
+lösen | verb | to solve | حل کردن | Kannst du diese Aufgabe allein lösen? | Can you solve this task on your own? | می‌توانی این مسئله را تنها حل کنی؟
+Test | m | test | آزمون, امتحان | Morgen schreiben wir einen kurzen Test. | Tomorrow we are having a short test. | فردا یک آزمون کوتاه داریم.
+Bedeutung | f | meaning | معنی | Ich kenne die Bedeutung dieses Wortes nicht. | I don't know the meaning of this word. | معنی این کلمه را نمی‌دانم.
+Tafel | f | board, blackboard | تخته | Der Lehrer wischt die Tafel sauber. | The teacher wipes the board clean. | معلم تخته را پاک می‌کند.
+Fach | n | subject | درس, رشته | Welches Fach magst du am liebsten? | Which subject do you like best? | کدام درس را بیشتر دوست داری؟
+korrigieren | verb | to correct | تصحیح کردن | Die Lehrerin korrigierte unsere Texte am Abend. | The teacher corrected our texts in the evening. | معلم شب متن‌های ما را تصحیح کرد.
+Lehrbuch | n | textbook | کتاب درسی | Das Lehrbuch kostet zwanzig Euro. | The textbook costs twenty euros. | کتاب درسی بیست یورو قیمت دارد.
+Hausaufgabe | f | homework | تکلیف خانه | Hast du deine Hausaufgabe schon gemacht? | Have you done your homework yet? | تکلیفت را انجام داده‌ای؟
+schwierig | adj | difficult | دشوار, سخت | Für mich ist der Artikel besonders schwierig. | For me the article is especially difficult. | برای من حرف تعریف به‌خصوص سخت است.
+Studium | n | studies (at university) | تحصیل دانشگاهی | Während des Studiums arbeitete er in einem Café. | During his studies he worked in a café. | او در دوران تحصیل در یک کافه کار می‌کرد.
+Stift | m | pen, pencil | قلم, مداد | Hast du einen Stift für mich? | Do you have a pen for me? | قلمی برای من داری؟
+Aussprache | f | pronunciation | تلفظ | Ihre Aussprache ist schon sehr gut. | Your pronunciation is already very good. | تلفظ شما همین حالا هم خیلی خوب است.
+bestehen | verb | to pass (an exam) | قبول شدن | Sie bestand die Prüfung beim ersten Mal. | She passed the exam the first time. | او امتحان را همان بار اول قبول شد.
+Thema | n | topic | موضوع | Das Thema der Stunde ist die Familie. | The topic of the lesson is family. | موضوع این جلسه خانواده است.
+Wörterbuch | n | dictionary | فرهنگ لغت | Ich suchte das Wort im Wörterbuch. | I looked up the word in the dictionary. | کلمه را در فرهنگ لغت پیدا کردم.
+üben | verb | to practise | تمرین کردن | Wir üben heute das Sprechen. | Today we are practising speaking. | امروز صحبت کردن را تمرین می‌کنیم.
+Geschichte | f | history | تاریخ | Geschichte finde ich sehr interessant. | I find history very interesting. | تاریخ به نظرم خیلی جالب است.
+Note | f | grade, mark | نمره | Im Test bekam ich eine gute Note. | I got a good mark in the test. | در آزمون نمره‌ی خوبی گرفتم.
+Teilnehmer | m | participant | شرکت‌کننده | Jeder Teilnehmer bekommt am Ende ein Zertifikat. | Every participant receives a certificate at the end. | هر شرکت‌کننده در پایان یک گواهی‌نامه می‌گیرد.
+Lösung | f | solution, answer | راه حل, پاسخ | Die Lösung steht hinten im Buch. | The answer is at the back of the book. | پاسخ در آخر کتاب آمده است.
+Papier | n | paper | کاغذ | Für den Drucker brauchen wir neues Papier. | We need new paper for the printer. | برای چاپگر کاغذ نو لازم داریم.
+Text | m | text | متن | Lesen Sie den Text bitte zweimal. | Please read the text twice. | لطفاً متن را دو بار بخوانید.

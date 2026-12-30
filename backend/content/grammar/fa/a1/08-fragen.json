@@ -1,0 +1,28 @@
+{"id":"fragen","topic":"syntax",
+"title":{"de":"Fragen stellen","en":"Asking questions"},
+"summary":{"de":"Du stellst Ja-Nein-Fragen und Fragen mit wer, was, wo, wann.","en":"You ask yes/no questions and questions with who, what, where, when."},
+"blocks":[
+{"type":"text","text":{"de":"Für eine Ja-Nein-Frage bleibt der Satz gleich. Man hebt nur die Stimme am Ende und setzt das Fragezeichen **؟**. In der Schriftsprache kann **آیا** davor stehen.","en":"For a yes/no question the sentence stays the same. Just raise your voice at the end and write the question mark **؟**. In written language **آیا** can stand in front."}},
+{"type":"table","head":[{"de":"Fragewort","en":"Question word"},{"de":"Umschrift","en":"Romanization"},{"de":"Bedeutung","en":"Meaning"}],"rows":[["چه / چی","če / či",{"de":"was","en":"what"}],["کی","ki",{"de":"wer","en":"who"}],["کِی","key",{"de":"wann","en":"when"}],["کجا","kojā",{"de":"wo, wohin","en":"where"}],["چرا","čerā",{"de":"warum","en":"why"}],["چطور","četowr",{"de":"wie","en":"how"}],["چند","čand",{"de":"wie viele","en":"how many"}]]},
+{"type":"text","text":{"de":"Das Fragewort steht dort, **wo die Antwort stehen würde**, nicht automatisch am Satzanfang. Vergleich: تو کجا می‌روی؟ Ich gehe **nach Hause** (من به خانه می‌روم).","en":"The question word stands **where the answer would stand**, not automatically at the start. Compare: تو کجا می‌روی؟ I am going **home** (من به خانه می‌روم)."}},
+{"type":"examples","items":[
+{"text":"اسم شما **چیست**؟","reading":"esm-e šomā čist?","de":"Wie heißen Sie?","en":"What is your name?"},
+{"text":"تو **کجا** زندگی می‌کنی؟","reading":"to kojā zendegi mikoni?","de":"Wo wohnst du?","en":"Where do you live?"},
+{"text":"**کِی** می‌آیی؟","reading":"key miāyi?","de":"Wann kommst du?","en":"When are you coming?"},
+{"text":"حال شما **چطور** است؟","reading":"hāl-e šomā četowr ast?","de":"Wie geht es Ihnen?","en":"How are you?"},
+{"text":"**آیا** شما دکتر هستید؟","reading":"āyā šomā doktor hastid?","de":"Sind Sie Arzt?","en":"Are you a doctor?"}]},
+{"type":"tip","text":{"de":"کی (ki, wer) und کِی (key, wann) sehen ohne Vokalzeichen gleich aus. Der Zusammenhang entscheidet. چند steht vor der Einzahl: چند کتاب.","en":"کی (ki, who) and کِی (key, when) look the same without vowel marks. Context decides. چند is followed by the singular: چند کتاب."}}
+],
+"exercises":[
+{"type":"choice","q":"تو ___ زندگی می‌کنی؟","options":["چند","کجا","کتاب","هستم"],"answer":1,"tr":{"de":"Wo wohnst du?","en":"Where do you live?"}},
+{"type":"choice","q":"___ می‌آیی؟","options":["چند","کِی","چیست","کجا"],"answer":1,"tr":{"de":"Wann kommst du?","en":"When are you coming?"}},
+{"type":"choice","q":"این ___ است؟","options":["چرا","چه","کجا می‌روی","چند تا"],"answer":1,"tr":{"de":"Was ist das?","en":"What is this?"}},
+{"type":"choice","q":"___ کتاب داری؟","options":["چیست","کی","چند","کجا"],"answer":2,"tr":{"de":"Wie viele Bücher hast du?","en":"How many books do you have?"},"why":{"de":"چند steht vor dem Nomen in der Einzahl.","en":"چند stands before a singular noun."}},
+{"type":"choice","q":"___ شما دانشجو هستید؟","options":["چطور","کجا","آیا","چند"],"answer":2,"tr":{"de":"Sind Sie Student? (formell)","en":"Are you a student? (formal)"}},
+{"type":"choice","q":"حال شما ___ است؟","options":["چند","چطور","کِی","کجا"],"answer":1,"tr":{"de":"Wie geht es Ihnen?","en":"How are you?"}},
+{"type":"choice","q":"___ اینجا است؟","options":["چند","چرا","کجا","کی"],"answer":3,"tr":{"de":"Wer ist hier?","en":"Who is here?"}},
+{"type":"type","q":"تو ___ می‌روی؟","answers":["کجا"],"tr":{"de":"Wohin gehst du?","en":"Where are you going?"}},
+{"type":"type","q":"___ فارسی می‌خوانی؟","answers":["چرا"],"tr":{"de":"Warum lernst du Persisch?","en":"Why are you studying Persian?"}},
+{"type":"order","parts":["اسم","شما","چیست؟"],"tr":{"de":"Wie heißen Sie?","en":"What is your name?"}},
+{"type":"order","parts":["تو","کجا","کار","می‌کنی؟"],"tr":{"de":"Wo arbeitest du?","en":"Where do you work?"}}
+]}

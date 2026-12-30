@@ -1,0 +1,39 @@
+group: arbeit
+title: IT und Programmieren | IT and coding | فناوری و برنامه‌نویسی
+description: Code schreiben, Fehler suchen, Server neu starten und Daten sichern. | Write code, hunt bugs, restart servers and back up data. | نوشتن کد، پیدا کردن خطا، راه‌اندازی مجدد سرور و پشتیبان‌گیری از داده‌ها.
+langs: de, en, fa, ja
+== words
+Rechner | m | B1 | computer | A1 | کامپیوتر | kāmpiyuter | A1 | パソコン | パソコン | N5
+Tastatur | f | A2 | keyboard | A2 | صفحه‌کلید | safhe-kelid | B1 | キーボード | キーボード | N3
+Bildschirm | m | A2 | screen | A2 | صفحه‌نمایش | safhe-namāyeš | B1 | 画面 | がめん | N3
+programmieren | verb | B1 | program | B1 | برنامه‌نویسی کردن | barnāme-nevisi kardan | B1 | プログラミングする | プログラミングする | N2
+Quellcode | m | B2 | source code | B2 | کد منبع | kod-e manba' | B2 | ソースコード | ソースコード | N1
+Programmierer | m | B1 | programmer | B1 | برنامه‌نویس | barnāme-nevis | B1 | プログラマー | プログラマー | N2
+Anwendung | f | B1 | application | B1 | اپلیکیشن | aplikešen | B1 | アプリ | アプリ | N3
+herunterladen | verb | A2 | download | B1 | دانلود کردن | dānlod kardan | A2 | ダウンロードする | ダウンロードする | N3
+hochladen | verb | B1 | upload | B1 | آپلود کردن | āplod kardan | B1 | アップロードする | アップロードする | N2
+installieren | verb | B1 | install | B1 | نصب کردن | nasb kardan | B1 | インストールする | インストールする | N2
+aktualisieren | verb | B2 | update | B1 | به‌روزرسانی کردن | be-ruzresāni kardan | B2 | 更新する | こうしんする | N2
+speichern | verb | A2 | save | A2 | ذخیره کردن | zaxire kardan | A2 | 保存する | ほぞんする | N2
+löschen | verb | A2 | delete | B1 | پاک کردن | pāk kardan | A2 | 削除する | さくじょする | N1
+Daten sichern | expr | B2 | back up data | B2 | پشتیبان گرفتن | poštibān gereftan | B2 | バックアップを取る | バックアップをとる | N2
+wiederherstellen | verb | C1 | restore | B2 | بازیابی کردن | bāzyābi kardan | C1 | 復元する | ふくげんする | N1
+Fehler beheben | expr | B2 | fix a bug | B2 | رفع خطا کردن | raf'-e xatā kardan | C1 | 不具合を直す | ふぐあいをなおす | N2
+Absturz | m | C1 | crash | B2 | کرش | kereš | C1 | フリーズ | フリーズ | N1
+abstürzen | verb | B2 | freeze up | B2 | هنگ کردن | hang kardan | B1 | 固まる | かたまる | N2
+neu starten | expr | B1 | restart | B1 | ریستارت کردن | ristārt kardan | B1 | 再起動する | さいきどうする | N1
+Server | m | B1 | server | B2 | سرور | server | B2 | サーバー | サーバー | N2
+Datenbank | f | B2 | database | B2 | پایگاه داده | pāygāh-e dāde | B2 | データベース | データベース | N1
+Netzwerk | n | B1 | network | B1 | شبکه | šabake | B1 | ネットワーク | ネットワーク | N2
+Schnittstelle | f | C1 | interface | C1 | رابط | rābet | C1 | インターフェース | インターフェース | N1
+Passwort | n | A2 | password | A2 | رمز عبور | ramz-e obur | B1 | パスワード | パスワード | N3
+sich anmelden | verb | A2 | log in | A2 | وارد شدن | vāred šodan | A2 | ログインする | ログインする | N3
+sich abmelden | verb | B1 | log out | B1 | خارج شدن | xārej šodan | A2 | ログアウトする | ログアウトする | N2
+Verschlüsselung | f | C1 | encryption | C1 | رمزگذاری | ramzgozāri | C1 | 暗号化 | あんごうか | N1
+Testlauf | m | C1 | test run | C1 | اجرای آزمایشی | ejrā-ye āzmāyeši | C1 | 試運転 | しうんてん | N1
+debuggen | verb | C1 | debug | B2 | دیباگ کردن | dibāg kardan | C1 | デバッグする | デバッグする | N1
+anklicken | verb | B1 | click | A2 | کلیک کردن | kelik kardan | A2 | クリックする | クリックする | N3
+tippen | verb | B1 | type | B1 | تایپ کردن | tāyp kardan | B1 | 入力する | にゅうりょくする | N2
+einfügen | verb | B2 | paste | B1 | چسباندن | časbāndan | B2 | 貼り付ける | はりつける | N2
+Akku | m | B1 | battery | B1 | باتری | bātri | A2 | バッテリー | バッテリー | N2
+Ladekabel | n | B1 | charger cable | B2 | کابل شارژ | kābl-e šārž | B1 | 充電ケーブル | じゅうでんケーブル | N2

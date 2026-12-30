@@ -1,0 +1,37 @@
+group: hobbys
+title: Schwimmen & Wassersport | Swimming and water sports | شنا و ورزش‌های آبی
+description: Vom Startblock bis zum Surfbrett: schwimmen, tauchen und paddeln. | From the starting block to the surfboard: swimming, diving and paddling. | از سکوی استارت تا تخته‌ی موج‌سواری: شنا، غواصی و پارو زدن.
+langs: de, en, fa, ja
+== words
+schwimmen | verb | A1 | swim | A1 | شنا کردن | šenā kardan | A2 | 泳ぐ | およぐ | N5
+Schwimmbad | n | A2 | swimming pool | A2 | استخر | estaxr | A2 | プール | プール | N5
+tauchen | verb | B1 | dive | B1 | غواصی کردن | qavvāsi kardan | B2 | 潜る | もぐる | N2
+springen | verb | A2 | jump | A2 | شیرجه زدن | širje zadan | B1 | 飛び込む | とびこむ | N2
+planschen | verb | C1 | splash about | C1 | آب‌بازی کردن | āb-bāzi kardan | B1 | 水遊びをする | みずあそびをする | N2
+treiben | verb | B2 | float | B2 | روی آب ماندن | ru-ye āb māndan | B1 | 浮かぶ | うかぶ | N2
+untergehen | verb | B2 | sink | B2 | زیر آب رفتن | zir-e āb raftan | B1 | 沈む | しずむ | N2
+ertrinken | verb | B2 | drown | B2 | غرق شدن | qarq šodan | B1 | 溺れる | おぼれる | N1
+retten | verb | B1 | rescue | B1 | نجات دادن | nejāt dādan | B1 | 救助する | きゅうじょする | N1
+paddeln | verb | B2 | paddle | B2 | پارو زدن | pāru zadan | B2 | 漕ぐ | こぐ | N1
+rudern | verb | B1 | row | B2 | قایق‌رانی کردن | qāyeq-rāni kardan | B2 | ボートを漕ぐ | ボートをこぐ | N1
+segeln | verb | B1 | sail | B1 | قایق‌سواری بادبانی کردن | qāyeq-savāri-ye bādbāni kardan | C1 | 帆走する | はんそうする | N1
+surfen | verb | B1 | surf | B1 | موج‌سواری کردن | mowj-savāri kardan | B1 | サーフィンをする | サーフィンをする | N3
+schnorcheln | verb | B2 | snorkel | B2 | غواصی سطحی کردن | qavvāsi-ye sathi kardan | C1 | シュノーケリングをする | シュノーケリングをする | N1
+Brustschwimmen | n | B2 | breaststroke | B2 | شنای قورباغه | šenā-ye qurbāqe | B1 | 平泳ぎ | ひらおよぎ | N1
+Kraulen | n | C1 | front crawl | C1 | شنای کرال | šenā-ye kerāl | B2 | クロール | クロール | N1
+Rückenschwimmen | n | B2 | backstroke | B2 | شنای پشت | šenā-ye pošt | B1 | 背泳ぎ | せおよぎ | N1
+Bahn | f | B1 | lane | B1 | خط شنا | xatt-e šenā | B2 | コース | コース | N3
+Sprungbrett | n | B2 | diving board | B2 | تخته‌ی شیرجه | taxte-ye širje | B2 | 飛び込み台 | とびこみだい | N1
+Bademeister | m | B2 | lifeguard | B2 | نجات‌غریق | nejāt-qariq | B2 | 監視員 | かんしいん | N1
+Badeanzug | m | B1 | swimsuit | B1 | مایو | māyo | A2 | 水着 | みずぎ | N3
+Badehose | f | B1 | swimming trunks | B1 | شورت شنا | šort-e šenā | B1 | 海水パンツ | かいすいパンツ | N2
+Schwimmbrille | f | B1 | goggles | B2 | عینک شنا | eynak-e šenā | B1 | ゴーグル | ゴーグル | N1
+Badekappe | f | B2 | swimming cap | B2 | کلاه شنا | kolāh-e šenā | B1 | 水泳帽 | すいえいぼう | N1
+Flosse | f | B2 | flipper | C1 | فین غواصی | fin-e qavvāsi | C1 | 足ひれ | あしひれ | N1
+Schwimmflügel | pl | C1 | armbands | C1 | بازوبند شنا | bāzuband-e šenā | B2 | 腕浮き輪 | うでうきわ | N1
+Welle | f | B1 | wave | B1 | موج | mowj | B1 | 波 | なみ | N2
+Strömung | f | C1 | current | B2 | جریان آب | jarayān-e āb | B2 | 流れ | ながれ | N2
+Ufer | n | B1 | shore | B2 | ساحل | sāhel | A2 | 岸 | きし | N2
+See | m | A2 | lake | A2 | دریاچه | daryāče | B1 | 湖 | みずうみ | N3
+nass | adj | A2 | wet | A2 | خیس | xis | A2 | 濡れた | ぬれた | N3
+sich abtrocknen | verb | B1 | dry off | B2 | خود را خشک کردن | xod rā xošk kardan | B1 | 体を拭く | からだをふく | N3

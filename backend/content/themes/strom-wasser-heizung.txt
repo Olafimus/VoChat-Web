@@ -1,0 +1,41 @@
+group: haushalt
+title: Strom, Wasser, Heizung | Electricity, water, heating | برق، آب و گرمایش
+description: Anschalten, Störungen beschreiben und Zählerstände ablesen. | Switching things on, describing faults and reading meters. | روشن کردن وسایل، توضیح خرابی‌ها و خواندن کنتور.
+langs: de, en, fa, ja
+== words
+Strom | m | B1 | electricity | B1 | برق | barq | A2 | 電気 | でんき | N5
+Wasser | n | A1 | water | A1 | آب | āb | A1 | 水 | みず | N5
+Gas | n | B1 | gas | B1 | گاز | gāz | B1 | ガス | ガス | N4
+Heizung | f | A2 | heating | B1 | گرمایش | garmāyeš | B2 | 暖房 | だんぼう | N4
+Heizkörper | m | B2 | radiator | B2 | شوفاژ | šufāž | B1 | ラジエーター | ラジエーター | N1
+Klimaanlage | f | B1 | air conditioner | B1 | کولر | kuler | A2 | エアコン | エアコン | N4
+Ventilator | m | B1 | electric fan | B1 | پنکه | panke | A2 | 扇風機 | せんぷうき | N2
+Steckdose | f | B1 | socket | B1 | پریز | periz | B1 | コンセント | コンセント | N2
+Stecker | m | B1 | plug | B2 | دوشاخه | došāxe | B1 | プラグ | プラグ | N2
+Kabel | n | B1 | cable | B1 | سیم | sim | B1 | ケーブル | ケーブル | N2
+Verlängerungskabel | n | B2 | extension cord | B2 | سیم رابط | sim-e rābet | B2 | 延長コード | えんちょうコード | N2
+Lichtschalter | m | B1 | light switch | B1 | کلید برق | kelid-e barq | A2 | スイッチ | スイッチ | N3
+Glühbirne | f | B2 | light bulb | B1 | لامپ | lāmp | A2 | 電球 | でんきゅう | N2
+Sicherung | f | B2 | fuse | B2 | فیوز | fiyuz | B1 | ヒューズ | ヒューズ | N1
+Batterie | f | A2 | battery | A2 | باتری | bātri | A2 | 電池 | でんち | N3
+Zähler | m | C1 | meter | B2 | کنتور | kontor | B1 | メーター | メーター | N2
+Wasserhahn | m | B1 | tap | B1 | شیر آب | šir-e āb | A2 | 蛇口 | じゃぐち | N1
+Abfluss | m | B2 | drain | B2 | فاضلاب | fāzelāb | B2 | 排水口 | はいすいこう | N1
+Rohr | n | B2 | pipe | B2 | لوله | lule | B1 | 配管 | はいかん | N1
+Boiler | m | C1 | water heater | B2 | آبگرمکن | ābgarmkon | B1 | 給湯器 | きゅうとうき | N1
+Stromausfall | m | B2 | power cut | B2 | قطع برق | qat'-e barq | B1 | 停電 | ていでん | N2
+Kurzschluss | m | C1 | short circuit | C1 | اتصالی برق | ettesāli-ye barq | B2 | ショート | ショート | N1
+Rohrbruch | m | C1 | burst pipe | C1 | ترکیدگی لوله | tarakidegi-ye lule | C1 | 水道管の破裂 | すいどうかんのはれつ | N1
+Verbrauch | m | B2 | consumption | B2 | مصرف | masraf | B1 | 使用量 | しようりょう | N2
+einschalten | verb | A2 | switch on | A2 | روشن کردن | rowšan kardan | A2 | つける | つける | N5
+ausschalten | verb | A2 | switch off | A2 | خاموش کردن | xāmuš kardan | A2 | 消す | けす | N5
+aufdrehen | verb | B1 | turn up | B1 | زیاد کردن | ziyād kardan | A2 | 強くする | つよくする | N4
+herunterdrehen | verb | B2 | turn down | B1 | کم کردن | kam kardan | A2 | 弱くする | よわくする | N4
+einstecken | verb | B1 | plug in | B1 | به برق زدن | be barq zadan | B1 | コンセントに差し込む | コンセントにさしこむ | N2
+ausstecken | verb | B2 | unplug | B2 | از برق کشیدن | az barq kešidan | B1 | コンセントを抜く | コンセントをぬく | N2
+aufladen | verb | B1 | charge | B1 | شارژ کردن | šārž kardan | A2 | 充電する | じゅうでんする | N2
+heizen | verb | B1 | heat | B1 | گرم کردن | garm kardan | A2 | 部屋を暖める | へやをあたためる | N3
+tropfen | verb | B2 | drip | B2 | چکه کردن | čekke kardan | B2 | 水が漏れる | みずがもれる | N2
+verstopft | adj | C1 | clogged | B2 | گرفته | gerefte | B2 | 詰まった | つまった | N2
+sparen | verb | A2 | save | A2 | صرفه‌جویی کردن | sarfejuyi kardan | B1 | 節約する | せつやくする | N3
+ablesen | verb | C1 | read a meter | C1 | خواندن کنتور | xāndan-e kontor | B1 | 検針する | けんしんする | N1

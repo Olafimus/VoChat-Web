@@ -1,0 +1,29 @@
+{"id":"modalverben-vermutung","topic":"mood",
+"title":{"de":"Modalverben für Vermutungen","en":"Modal verbs for assumptions","fa":"فعل‌های وجهی برای حدس و گمان"},
+"summary":{"de":"Du kannst mit müssen, dürfte, können und mögen ausdrücken, wie sicher du dir bist.","en":"You can use müssen, dürfte, können and mögen to say how sure you are.","fa":"می‌توانید با müssen، dürfte، können و mögen میزان اطمینان خود را بیان کنید."},
+"blocks":[
+{"type":"text","text":{"de":"Modalverben haben auch eine **subjektive** Bedeutung: Der Sprecher vermutet etwas. **Er muss krank sein** heißt hier nicht „er ist verpflichtet“, sondern „ich bin fast sicher, dass er krank ist“.","en":"Modal verbs also have a **subjective** meaning: the speaker is guessing. „Er muss krank sein“ means „I am almost sure he is ill“.","fa":"فعل‌های وجهی معنای **ذهنی** هم دارند: گوینده حدس می‌زند. «Er muss krank sein» یعنی «تقریباً مطمئنم که بیمار است»."}},
+{"type":"table","head":[{"de":"Modalverb","en":"Modal verb","fa":"فعل وجهی"},{"de":"Sicherheit","en":"Certainty","fa":"میزان اطمینان"},{"de":"Ähnlich","en":"Similar to","fa":"معادل"}],
+"rows":[["muss",{"de":"fast sicher","en":"almost certain","fa":"تقریباً قطعی"},"ganz bestimmt"],["müsste",{"de":"sehr wahrscheinlich, so erwarte ich es","en":"should, as expected","fa":"طبق انتظار خیلی محتمل"},"eigentlich sicher"],["dürfte",{"de":"wahrscheinlich","en":"probably","fa":"احتمالاً"},"wahrscheinlich"],["könnte / kann",{"de":"möglich","en":"possible","fa":"ممکن"},"vielleicht"],["mag",{"de":"möglich, aber … (Einschränkung)","en":"may well be, but …","fa":"شاید، اما …"},"zwar … aber"],["kann nicht",{"de":"unmöglich","en":"impossible","fa":"ناممکن"},"ausgeschlossen"]]},
+{"type":"examples","items":[
+{"text":"Das Licht brennt, sie **muss** zu Hause sein.","en":"The light is on, she must be at home.","fa":"چراغ روشن است، حتماً خانه است."},
+{"text":"Er **dürfte** etwa vierzig Jahre alt sein.","en":"He is probably about forty.","fa":"احتمالاً حدود چهل سال دارد."},
+{"text":"Der Zug **müsste** jeden Moment kommen.","en":"The train should arrive any moment.","fa":"قطار باید هر لحظه برسد."},
+{"text":"Das **mag** stimmen, aber es ändert nichts.","en":"That may be true, but it changes nothing.","fa":"شاید درست باشد، اما چیزی را عوض نمی‌کند."},
+{"text":"Die Nachricht **kann nicht** wahr sein.","en":"The news cannot be true.","fa":"این خبر نمی‌تواند درست باشد."}]},
+{"type":"text","text":{"de":"Über die **Vergangenheit** vermutet man mit Modalverb im Präsens oder Konjunktiv II + **Partizip II + haben / sein**: Er **muss** den Bus **verpasst haben**. Sie **dürfte** schon **gegangen sein**.","en":"For the **past** use modal + **participle II + haben / sein**.","fa":"برای حدس دربارهٔ **گذشته**: فعل وجهی + **وجه وصفی دوم + haben / sein**."}},
+{"type":"tip","text":{"de":"**Er musste gehen** (Pflicht, objektiv) ist nicht **er muss gegangen sein** (Vermutung). Bei der Vermutung bleibt das Modalverb im Präsens, die Vergangenheit steckt im Infinitiv.","en":"**Er musste gehen** (obligation) differs from **er muss gegangen sein** (assumption): the past is in the infinitive.","fa":"**Er musste gehen** (اجبار) با **er muss gegangen sein** (حدس) فرق دارد: در حدس، گذشته در مصدر نشان داده می‌شود."}}
+],
+"exercises":[
+{"type":"choice","q":"Ich bin ganz sicher: Er ___ den Schlüssel verloren haben.","options":["darf","muss","soll","will"],"answer":1},
+{"type":"choice","q":"Er ___ wahrscheinlich schon im Büro sein.","options":["dürfte","darf","will","möchte"],"answer":0,"tr":{"de":"eine Vermutung","en":"an assumption","fa":"یک حدس"},"why":{"de":"„dürfte“ drückt eine Vermutung aus.","en":"„dürfte“ expresses a probable assumption.","fa":"«dürfte» حدس محتمل را بیان می‌کند."}},
+{"type":"choice","q":"Das ___ nicht sein Auto sein, er hat gar keinen Führerschein.","options":["mag","dürfte","kann","will"],"answer":2,"tr":{"de":"Es ist ausgeschlossen.","en":"That cannot possibly be his car.","fa":"ممکن نیست ماشین او باشد."}},
+{"type":"choice","q":"Er ___ ja klug sein, aber höflich ist er nicht.","options":["mag","darf","kann nicht","muss nicht"],"answer":0,"why":{"de":"„mag … aber“ räumt etwas ein.","en":"„mag … aber“ concedes a point.","fa":"«mag … aber» چیزی را می‌پذیرد و محدود می‌کند."}},
+{"type":"choice","q":"Die Straße ist nass. Es muss ___.","options":["regnen haben","geregnet haben","geregnet sein","regnete"],"answer":1},
+{"type":"choice","q":"Sie dürfte schon nach Hause gegangen ___.","options":["haben","werden","sein","worden"],"answer":2,"why":{"de":"„gehen“ bildet das Perfekt mit „sein“.","en":"„gehen“ takes „sein“.","fa":"«gehen» با «sein» صرف می‌شود."}},
+{"type":"choice","q":"Eine Vermutung ist der Satz: ___","options":["Er muss heute arbeiten, sagt der Chef.","Er muss den Termin vergessen haben.","Er musste lange warten.","Er darf hier nicht parken."],"answer":1},
+{"type":"type","q":"Vielleicht irre ich mich. → Ich ___ mich irren. (können, Konjunktiv II)","answers":["könnte"]},
+{"type":"type","q":"Er hat bestimmt gelogen. → Er ___ gelogen haben. (müssen, Präsens)","answers":["muss"]},
+{"type":"order","parts":["Er","muss","den Zug","verpasst","haben."],"tr":{"de":"Ich bin sicher, dass er den Zug verpasst hat.","en":"He must have missed the train.","fa":"حتماً قطار را از دست داده است."}},
+{"type":"order","parts":["Das","dürfte","nicht","schwer","sein."],"tr":{"de":"Das ist wahrscheinlich nicht schwer.","en":"That probably won't be difficult.","fa":"احتمالاً سخت نیست."}}
+]}

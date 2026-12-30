@@ -1,0 +1,48 @@
+title: Tradition und Religion | Tradition and religion | سنت و دین
+description: Du kannst über Bräuche, Glauben, Geschichte und Schicksalsschläge sprechen. | You can talk about customs, faith, history and misfortune. | شما می‌توانید دربارهٔ آیین‌ها، باورها، تاریخ و پیشامدهای ناگوار صحبت کنید.
+== sentences
+お正月には寺院へお参りに行きます。 | An Neujahr gehen wir zum Beten in den Tempel. | At New Year we go to pray at a temple.
+坊さんが葬式でお経を読みました。 | Der Mönch las bei der Beerdigung Sutren. | The monk recited sutras at the funeral.
+盆は日本に伝わる大切な行事です。 | Obon ist ein wichtiger überlieferter Brauch in Japan. | Obon is an important tradition handed down in Japan.
+昔の人は神様を拝んで、幸せを請いました。 | Früher beteten die Menschen zu den Göttern und baten um Glück. | In the past people prayed to the gods and asked for happiness.
+彼は災難に遭って、家族を亡くしました。 | Er geriet in ein Unglück und verlor seine Familie. | He met with disaster and lost his family.
+中世の武士は主人に忠義を誓いました。 | Die Samurai des Mittelalters schworen ihrem Herrn Treue. | Medieval samurai swore loyalty to their lord.
+== words
+神様 | かみさま | noun | Gott, Gottheit | god, deity | خدا | 試験の前に神様にお願いしました。 | Vor der Prüfung habe ich die Götter um Hilfe gebeten. | I asked the gods for help before the exam.
+祝日 | しゅくじつ | noun | gesetzlicher Feiertag | national holiday | تعطیل رسمی | 来週の月曜日は祝日です。 | Nächsten Montag ist Feiertag. | Next Monday is a national holiday.
+武士 | ぶし | noun | Samurai, Krieger | samurai, warrior | سامورایی | 武士は刀を大切にしました。 | Die Samurai hielten ihr Schwert in Ehren. | Samurai treasured their swords.
+占う | うらなう | verb | wahrsagen | to tell fortunes | فال گرفتن | 星を見て将来を占います。 | Man deutet die Zukunft aus den Sternen. | People tell the future by looking at the stars.
+西暦 | せいれき | noun | westliche Zeitrechnung | Western calendar, AD | تقویم میلادی | 生まれた年は西暦で書いてください。 | Schreiben Sie das Geburtsjahr nach westlicher Zeitrechnung. | Please write your birth year in the Western calendar.
+恵まれる | めぐまれる | verb | gesegnet sein | to be blessed with | برخوردار بودن | この国は自然に恵まれています。 | Dieses Land ist reich mit Natur gesegnet. | This country is blessed with nature.
+死体 | したい | noun | Leiche | dead body | جسد | 川で動物の死体が見つかりました。 | Im Fluss wurde ein Tierkadaver gefunden. | The body of an animal was found in the river.
+盆 | ぼん | noun | Obon, Totengedenkfest | Obon festival | اوبون، جشن یادبود درگذشتگان | 盆には田舎の家に帰ります。 | Zum Obon-Fest fahre ich aufs Land nach Hause. | At Obon I go back to my family home in the country.
+王女 | おうじょ | noun | Prinzessin | princess | شاهدخت | 王女は城で静かに暮らしていました。 | Die Prinzessin lebte still im Schloss. | The princess lived quietly in the castle.
+めでたい | めでたい | adj | glücklich, erfreulich | auspicious, happy | فرخنده | 今日は家族にとってめでたい日です。 | Heute ist ein Freudentag für die Familie. | Today is a happy day for the family.
+誓う | ちかう | verb | schwören, geloben | to swear, to vow | سوگند خوردن | 二人は永遠の愛を誓いました。 | Die beiden schworen sich ewige Liebe. | The two vowed eternal love.
+人命 | じんめい | noun | Menschenleben | human life | جان انسان | 人命を救うことが一番大切です。 | Menschenleben zu retten ist das Wichtigste. | Saving human life is most important.
+寺院 | じいん | noun | Tempel | temple | معبد | この町には古い寺院が多いです。 | In dieser Stadt gibt es viele alte Tempel. | There are many old temples in this town.
+迷信 | めいしん | noun | Aberglaube | superstition | خرافه | それはただの迷信だと思います。 | Ich halte das für bloßen Aberglauben. | I think that's just a superstition.
+天皇 | てんのう | noun | Tenno, Kaiser von Japan | Emperor of Japan | امپراتور ژاپن | 天皇の誕生日は祝日です。 | Der Geburtstag des Kaisers ist ein Feiertag. | The Emperor's birthday is a national holiday.
+蘇る | よみがえる | verb | wieder lebendig werden, zurückkehren | to be revived, to come back | زنده شدن دوباره | 写真を見ると、昔の記憶が蘇ります。 | Beim Ansehen der Fotos werden alte Erinnerungen wach. | Looking at the photos brings back old memories.
+災難 | さいなん | noun | Unglück, Missgeschick | calamity, misfortune | مصیبت | 旅行中に思わぬ災難がありました。 | Auf der Reise passierte ein unerwartetes Unglück. | An unexpected misfortune happened during the trip.
+冠 | かんむり | noun | Krone | crown | تاج | 王様は金の冠をかぶっています。 | Der König trägt eine goldene Krone. | The king wears a golden crown.
+拝む | おがむ | verb | beten zu, anbeten | to pray to, to worship | دعا و نیایش کردن | 山の上で朝日を拝みました。 | Auf dem Berg haben wir die aufgehende Sonne verehrt. | We prayed to the rising sun on the mountaintop.
+原始 | げんし | noun | Urzeit, Ursprung | primitive times, origin | دوران ابتدایی | 原始の人々は火を大切にしました。 | Die Menschen der Urzeit hüteten das Feuer. | Primitive people treasured fire.
+祭日 | さいじつ | noun | Festtag, Feiertag | festival day | روز جشن | 祭日には店が休みになります。 | An Festtagen haben die Läden zu. | Shops are closed on festival days.
+不運 | ふうん | noun | Pech | bad luck | بدشانسی | 不運が続いて、彼は元気がありません。 | Nach einer Pechsträhne ist er niedergeschlagen. | After a run of bad luck he is feeling down.
+おめでたい | おめでたい | adj | erfreulich, festlich (höflich) | happy, joyful (polite) | مبارک | 結婚とはおめでたい話ですね。 | Eine Hochzeit, was für eine erfreuliche Nachricht! | A wedding, what happy news!
+儀式 | ぎしき | noun | Zeremonie, Ritual | ceremony, ritual | آیین | 春に神社で儀式が行われます。 | Im Frühling findet im Schrein eine Zeremonie statt. | A ceremony is held at the shrine in spring.
+国王 | こくおう | noun | König | king | پادشاه | 国王は国民に手を振りました。 | Der König winkte dem Volk zu. | The king waved to the people.
+遡る | さかのぼる | verb | zurückgehen auf, flussaufwärts fahren | to go back, to go upstream | به گذشته برگشتن | この祭りの歴史は千年前に遡ります。 | Die Geschichte dieses Fests reicht tausend Jahre zurück. | The history of this festival goes back a thousand years.
+お参り | おまいり | noun | Tempel- oder Grabbesuch zum Beten | visit to a shrine, temple or grave | زیارت | 祖父のお墓にお参りしました。 | Ich habe das Grab meines Großvaters besucht. | I visited my grandfather's grave.
+恩恵 | おんけい | noun | Wohltat, Segen | benefit, blessing | نعمت | 私たちは自然の恩恵を受けています。 | Wir leben von den Gaben der Natur. | We receive the blessings of nature.
+遭う | あう | verb | erleiden, geraten in | to meet with (something bad) | دچار شدن | 帰り道で事故に遭いました。 | Auf dem Heimweg hatte ich einen Unfall. | I had an accident on the way home.
+中世 | ちゅうせい | noun | Mittelalter | Middle Ages | سده‌های میانه | この城は中世に建てられました。 | Diese Burg wurde im Mittelalter erbaut. | This castle was built in the Middle Ages.
+祭る | まつる | verb | verehren, als Gottheit weihen | to enshrine, to worship | گرامی داشتن در معبد | この神社は学問の神様を祭っています。 | Dieser Schrein ist dem Gott der Gelehrsamkeit geweiht. | This shrine is dedicated to the god of learning.
+亡くす | なくす | verb | durch Tod verlieren | to lose someone | از دست دادن | 彼女は去年、父を亡くしました。 | Sie hat letztes Jahr ihren Vater verloren. | She lost her father last year.
+坊さん | ぼうさん | noun | buddhistischer Mönch, Priester | Buddhist monk | راهب بودایی | 坊さんが朝早く庭を掃いています。 | Der Mönch fegt früh am Morgen den Garten. | The monk sweeps the garden early in the morning.
+伝わる | つたわる | verb | überliefert werden, sich übertragen | to be handed down, to be conveyed | منتقل شدن | この村には古い話が伝わっています。 | In diesem Dorf werden alte Geschichten überliefert. | Old tales have been handed down in this village.
+にわか | にわか | adj | plötzlich | sudden | ناگهانی | にわかには信じられない話です。 | Das ist eine Geschichte, die man nicht so plötzlich glauben kann. | It's a story that is hard to believe right away.
+生存 | せいぞん | noun | Überleben | survival | زنده ماندن | 水は人間の生存に欠かせません。 | Wasser ist für das Überleben des Menschen unverzichtbar. | Water is essential to human survival.
+請う | こう | verb | erbitten, anflehen | to beg, to ask for | تمنا کردن | 彼は皆に許しを請いました。 | Er bat alle um Verzeihung. | He begged everyone for forgiveness.
+葬式 | そうしき | noun | Beerdigung, Trauerfeier | funeral | مراسم خاکسپاری | 昨日は黒い服で葬式に行きました。 | Gestern bin ich in Schwarz zur Beerdigung gegangen. | Yesterday I went to a funeral dressed in black.

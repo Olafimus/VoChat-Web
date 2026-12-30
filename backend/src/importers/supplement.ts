@@ -2,7 +2,8 @@ import { lemmaKey } from "@vochat/shared";
 import type { Db } from "../db/index.js";
 import { addForm, addSense, clearSource, recordRun } from "./common.js";
 import { linkBaseForms } from "./forms.js";
-import { guessLegacyPos } from "./legacy-fa-de.js";
+import { guessLegacyPos } from "./legacy-pos.js";
+import { mergeBareEntries } from "./merge-bare.js";
 
 /**
  * Ergänzungen zum Wörterbuch (`data/sources/supplement-<sprache>.jsonl`): Bedeutungen, die in den freien Quellen
@@ -15,6 +16,8 @@ import { guessLegacyPos } from "./legacy-fa-de.js";
  * Eine Zeile je Eintrag:
  *   {"lemma":"…","pos":"noun","reading":"かな","rom":"…","de":["…"],"en":["…"],"forms":["…"],"create":true}
  * - `lemma` (+ `pos`, bei Japanisch `reading`) bestimmt das Lexem; ohne `create` werden nur vorhandene ergänzt.
+ * - `main`: deutsche Hauptbedeutung. Steht vorn, auch wenn eine Quelle eine seltenere zuerst nennt (گزارش „Bericht“ vor
+ *   „Gutachten“); die übrigen bleiben. Dadurch finden auch doppelte Einträge ohne Wortart zusammen.
  * - `de`/`en`/…: Bedeutungen je Sprache. `rom`: Umschrift, falls noch keine da ist. `forms`: weitere Schreibweisen (suchbar).
  *
  * Danach (nur Persisch) drei regelbasierte Schritte ohne Sprachmodell:
@@ -29,6 +32,7 @@ export interface SupplementEntry {
   rom?: string;
   forms?: string[];
   create?: boolean;
+  main?: string;
   [glossLang: string]: unknown;
 }
 
@@ -36,7 +40,7 @@ const GLOSS_LANGS = ["de", "en", "es", "fa", "ja"] as const;
 /** Quellen, die Lücken füllen und deshalb nicht als „schon vorhanden“ zählen. */
 const FILLER = "(source LIKE 'ai:%' OR source LIKE 'derived:%')";
 
-export type SupplementResult = { entries: number; senses: number; created: number; unmatched: number; derived: number; variants: number; pos: number; linked: number };
+export type SupplementResult = { entries: number; senses: number; created: number; unmatched: number; derived: number; variants: number; pos: number; merged: number; linked: number };
 
 type Candidate = { id: number; lemma: string; pos: string; romanization: string | null };
 
@@ -57,7 +61,7 @@ export async function importSupplement(
 ): Promise<SupplementResult> {
   const { lang } = opts;
   const source = `ai:${lang}`;
-  const result: SupplementResult = { entries: 0, senses: 0, created: 0, unmatched: 0, derived: 0, variants: 0, pos: 0, linked: 0 };
+  const result: SupplementResult = { entries: 0, senses: 0, created: 0, unmatched: 0, derived: 0, variants: 0, pos: 0, merged: 0, linked: 0 };
 
   // Je Lexem und Sprache zählt der erste Eintrag der Datei – ein zweiter (z. B. dasselbe Wort als „neues Wort“ und als
   // Lückenfüller) würde dieselbe Bedeutung nur in anderen Worten wiederholen.
@@ -78,8 +82,9 @@ export async function importSupplement(
       if (!lemma || !key) continue;
       result.entries++;
 
-      const cands = await t.all<Candidate>("SELECT id, lemma, pos, romanization FROM lexemes WHERE lang = ? AND lemma_key = ? ORDER BY id", [lang, key]);
-      let hit = pick(cands.map((c) => ({ ...c, id: Number(c.id) })), { ...e, lemma });
+      const cands = await t.all<Candidate & { hidden: number }>("SELECT id, lemma, pos, romanization, hidden FROM lexemes WHERE lang = ? AND lemma_key = ? ORDER BY id", [lang, key]);
+      // Ausgeblendete (z. B. zusammengeführte) Einträge bekommen nichts mehr.
+      let hit = pick(cands.filter((c) => !Number(c.hidden)).map((c) => ({ ...c, id: Number(c.id) })), { ...e, lemma });
       if (!hit) {
         if (!e.create || cands.length > 0) {
           result.unmatched++;
@@ -107,10 +112,12 @@ export async function importSupplement(
         filled.add(`${id}:${gl}`);
         for (const g of glosses) if (typeof g === "string" && (await addSense(t, id, gl, g, source)) !== null) result.senses++;
       }
+      if (typeof e.main === "string" && e.main.trim() && lang !== "de") result.senses += await putFirst(t, id, e.main.trim(), source);
     }
     if (lang === "fa") {
       result.derived = await deriveGermanFormOf(t, lang);
       result.variants = await addHamzaVariants(t, lang);
+      result.merged = (await mergeBareEntries(t, lang)).merged.length;
       result.pos = await fillLegacyPos(t);
     }
     // Formen unter ihrem Grundwort zusammenfassen (nach den abgeleiteten Verweisen).
@@ -119,10 +126,22 @@ export async function importSupplement(
   });
   opts.log?.(
     `  ${result.entries} Einträge, ${result.senses} Bedeutungen, ${result.created} Wörter neu, ${result.unmatched} ohne passendes Lexem` +
-      (lang === "fa" ? `, ${result.derived} Verweise übersetzt, ${result.variants} Schreibvarianten, ${result.pos} Wortarten ergänzt` : "") +
+      (lang === "fa" ? `, ${result.derived} Verweise übersetzt, ${result.variants} Schreibvarianten, ${result.pos} Wortarten ergänzt, ${result.merged} doppelte Einträge zusammengeführt` : "") +
       `, ${result.linked} Wortformen zugeordnet`,
   );
   return result;
+}
+
+/** Deutsche Hauptbedeutung nach vorn stellen; fehlt sie, wird sie ergänzt. Rückgabe: Anzahl neuer Bedeutungen. */
+async function putFirst(t: Db, id: number, gloss: string, source: string): Promise<number> {
+  const added = (await addSense(t, id, "de", gloss, source)) !== null ? 1 : 0;
+  await t.run(
+    `UPDATE senses SET position = (SELECT MIN(o.position) FROM senses o WHERE o.lexeme_id = ? AND o.gloss_lang = 'de') - 1
+     WHERE lexeme_id = ? AND gloss_lang = 'de' AND gloss = ? AND hidden = 0
+       AND EXISTS (SELECT 1 FROM senses o WHERE o.lexeme_id = ? AND o.gloss_lang = 'de' AND o.hidden = 0 AND o.gloss <> ? AND o.position <= senses.position)`,
+    [id, id, gloss, id, gloss],
+  );
+  return added;
 }
 
 // --- Verweis-Einträge („plural of X“) regelbasiert ins Deutsche ------------------------------------------------
@@ -291,7 +310,7 @@ async function addHamzaVariants(db: Db, lang: string): Promise<number> {
 async function fillLegacyPos(db: Db): Promise<number> {
   const rows = await db.all<{ id: number; lemma: string; gloss: string }>(
     `SELECT l.id, l.lemma, s.gloss FROM lexemes l JOIN senses s ON s.lexeme_id = l.id
-     WHERE l.lang = 'fa' AND l.pos = '' AND s.gloss_lang = 'de' AND s.hidden = 0 AND s.source = 'legacy:fa-de'
+     WHERE l.lang = 'fa' AND l.pos = '' AND l.hidden = 0 AND s.gloss_lang = 'de' AND s.hidden = 0 AND s.source = 'legacy:fa-de'
      ORDER BY l.id, s.position, s.id`,
   );
   const glosses = new Map<number, { lemma: string; de: string[] }>();

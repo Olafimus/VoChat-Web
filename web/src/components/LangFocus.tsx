@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { LANGUAGES } from "@vochat/shared";
 import { useActiveLang } from "../lib/lang";
+import { langName, t } from "../lib/i18n";
 import { IconLanguages } from "./icons";
 
 /**
@@ -36,12 +36,12 @@ export function LangFocus() {
   }, [open]);
 
   if (learning.length === 0) return null;
-  const name = LANGUAGES[lang].name;
+  const name = langName(lang);
 
   // Eine Sprache: reines Label (mobil ausgeblendet, damit die Kopfzeile ruhig bleibt).
   if (learning.length === 1) {
     return (
-      <span className="lang-focus lang-focus-plain" title="Lernsprache">
+      <span className="lang-focus lang-focus-plain" title={t("Lernsprache")}>
         <IconLanguages size={15} aria-hidden /> {name}
       </span>
     );
@@ -54,14 +54,14 @@ export function LangFocus() {
         className="lang-focus-btn"
         aria-haspopup="menu"
         aria-expanded={open}
-        aria-label={`Fokussprache: ${name}. Zum Wechseln öffnen`}
-        title="Fokussprache"
+        aria-label={t("Fokussprache: {name}. Zum Wechseln öffnen", { name })}
+        title={t("Fokussprache")}
         onClick={() => setOpen((v) => !v)}
       >
         <IconLanguages size={15} aria-hidden /> <span>{name}</span>
       </button>
       {open && (
-        <div className="lang-focus-menu" role="menu" aria-label="Fokussprache">
+        <div className="lang-focus-menu" role="menu" aria-label={t("Fokussprache")}>
           {learning.map((l) => (
             <button
               key={l}
@@ -74,11 +74,11 @@ export function LangFocus() {
                 setOpen(false);
               }}
             >
-              {LANGUAGES[l].name}
+              {langName(l)}
             </button>
           ))}
           <Link to="/" role="menuitem" className="menu-item lang-focus-all" onClick={() => setOpen(false)}>
-            Alle Sprachen
+            {t("Alle Sprachen")}
           </Link>
         </div>
       )}

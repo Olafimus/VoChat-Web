@@ -1,0 +1,52 @@
+title: Vorhaben, Entscheiden, Durchsetzen | Planning, deciding, carrying out | برنامه‌ریزی، تصمیم و اجرا
+description: Du kannst über Maßnahmen, Reformen und Verhandlungen in Politik und Beruf sprechen. | You can talk about measures, reforms and negotiations in politics and work. | شما می‌توانید دربارهٔ تدابیر، اصلاحات و مذاکرات در سیاست و کار صحبت کنید.
+== sentences
+政府は新しい構想を発表し、改革に着手しました。 | Die Regierung stellte ein neues Konzept vor und nahm die Reform in Angriff. | The government unveiled a new plan and set about reform.
+事態を打開するには、双方の譲歩と妥協が必要です。 | Um aus der Sackgasse zu kommen, müssen beide Seiten nachgeben und Kompromisse schließen. | Breaking the deadlock requires concessions and compromise from both sides.
+委員会は規制の緩和と古い制度の撤廃を勧告しました。 | Der Ausschuss empfahl, die Vorschriften zu lockern und das alte System abzuschaffen. | The committee recommended easing regulations and abolishing the old system.
+反対があっても、会社は組織の刷新を断行しました。 | Trotz Widerstands setzte die Firma die Neuordnung entschlossen durch. | Despite opposition, the company pushed through a reorganization.
+地域の産業を振興するための方策を検討しています。 | Wir prüfen Wege, die regionale Wirtschaft zu fördern. | We are considering measures to promote local industry.
+専門家の関与なしに、この計画を遂行するのは困難です。 | Ohne Beteiligung von Fachleuten lässt sich dieser Plan schwer durchführen. | It is difficult to carry out this plan without expert involvement.
+== words
+方策 | ほうさく | noun | Mittel und Wege, Strategie | plan, measure | راهکار | 人手不足を解決する方策を考えています。 | Wir überlegen, wie sich der Personalmangel beheben lässt. | We are thinking of ways to solve the labour shortage.
+抑制 | よくせい | noun | Eindämmung | suppression, restraint | مهار | 政府は物価の上昇の抑制を目指しています。 | Die Regierung will den Preisanstieg eindämmen. | The government aims to curb rising prices.
+発足 | ほっそく | noun | Gründung, Start | launch, inauguration | آغاز به کار | 来月、新しい委員会が発足します。 | Nächsten Monat nimmt ein neuer Ausschuss die Arbeit auf. | A new committee will be launched next month.
+妥協 | だきょう | noun | Kompromiss | compromise | سازش | 品質の点では妥協したくありません。 | Bei der Qualität will ich keine Abstriche machen. | I don't want to compromise on quality.
+踏襲 | とうしゅう | noun | Fortführen (des Bisherigen) | following, continuing (a precedent) | دنبال کردن شیوهٔ پیشین | 新しい社長は前の方針を踏襲しました。 | Der neue Chef behielt den bisherigen Kurs bei. | The new president kept to the previous policy.
+措置 | そち | noun | Maßnahme | measure, step | اقدام | 市は安全のために必要な措置を取りました。 | Die Stadt hat die nötigen Sicherheitsmaßnahmen ergriffen. | The city took the necessary safety measures.
+打診 | だしん | noun | Vorfühlen, Sondierung | sounding out | نظرخواهی غیررسمی | 会社から海外勤務を打診されました。 | Die Firma hat vorgefühlt, ob ich ins Ausland gehen würde. | The company sounded me out about working abroad.
+樹立 | じゅりつ | noun | Errichtung, Aufstellen | establishment, setting (a record) | برپایی، ثبت (رکورد) | 彼女は大会で世界記録を樹立しました。 | Sie stellte bei dem Wettkampf einen Weltrekord auf. | She set a world record at the meet.
+削減 | さくげん | noun | Kürzung, Senkung | reduction, cut | کاهش | 会社は経費の削減を進めています。 | Die Firma treibt die Kostensenkung voran. | The company is pressing ahead with cost cuts.
+布石 | ふせき | noun | vorbereitender Schachzug | preparatory move | زمینه‌چینی | この提携は海外進出への布石です。 | Diese Kooperation bereitet den Schritt ins Ausland vor. | This alliance lays the groundwork for expanding abroad.
+介入 | かいにゅう | noun | Eingreifen, Intervention | intervention | مداخله | 政府は市場への介入を控えています。 | Die Regierung hält sich mit Eingriffen in den Markt zurück. | The government is refraining from intervening in the market.
+推進 | すいしん | noun | Vorantreiben | promotion, driving forward | پیشبرد | 市は緑化の推進に力を入れています。 | Die Stadt treibt die Begrünung mit Nachdruck voran. | The city is putting effort into promoting greening.
+企て | くわだて | noun | Vorhaben, Anschlag | scheme, attempt | توطئه، اقدام | 王を倒す企ては失敗に終わりました。 | Das Komplott zum Sturz des Königs scheiterte. | The plot to overthrow the king ended in failure.
+緩和 | かんわ | noun | Lockerung, Linderung | easing, relaxation | تسهیل | この薬は痛みの緩和に役立ちます。 | Dieses Mittel hilft, die Schmerzen zu lindern. | This medicine helps relieve pain.
+移行 | いこう | noun | Übergang, Umstellung | transition, shift | گذار | 新しい制度への移行は順調です。 | Die Umstellung auf das neue System läuft reibungslos. | The transition to the new system is going smoothly.
+阻止 | そし | noun | Verhinderung | obstruction, prevention | جلوگیری | 住民は工事の阻止に立ち上がりました。 | Die Anwohner erhoben sich, um die Bauarbeiten zu verhindern. | Residents rose up to stop the construction.
+着手 | ちゃくしゅ | noun | Inangriffnahme | starting, setting about | دست به کار شدن | 研究チームは調査に着手しました。 | Das Forscherteam hat mit der Untersuchung begonnen. | The research team has started the investigation.
+折衷 | せっちゅう | noun | Mittelweg, Mischung | compromise, blend | تلفیق (حد وسط) | 二つの案を折衷して決めました。 | Wir haben aus beiden Vorschlägen einen Mittelweg gebildet. | We settled on a blend of the two proposals.
+確立 | かくりつ | noun | Etablierung | establishment | تثبیت | 彼は作家としての地位を確立しました。 | Er hat sich als Schriftsteller etabliert. | He established his position as a writer.
+払拭 | ふっしょく | noun | Ausräumen (von Zweifeln) | dispelling, wiping out | زدودن | 説明会で住民の不安の払拭に努めました。 | Auf der Infoveranstaltung bemühten wir uns, die Sorgen der Anwohner auszuräumen. | At the briefing we tried to dispel residents' worries.
+決行 | けっこう | noun | Durchführung (trotz allem) | carrying out, going ahead | برگزاری قطعی | 運動会は小雨でも決行します。 | Das Sportfest findet auch bei Nieselregen statt. | The sports day will go ahead even in light rain.
+要請 | ようせい | noun | Ersuchen, Aufforderung | request, demand | درخواست رسمی | 国は各国に支援を要請しました。 | Das Land hat andere Staaten um Hilfe ersucht. | The country requested aid from other nations.
+奨励 | しょうれい | noun | Ermunterung, Förderung | encouragement | تشویق | 会社は社員に休暇の取得を奨励しています。 | Die Firma ermuntert die Belegschaft, Urlaub zu nehmen. | The company encourages employees to take leave.
+変革 | へんかく | noun | Umbruch, Wandel | transformation, reform | دگرگونی | 社会は大きな変革の時代を迎えました。 | Die Gesellschaft ist in eine Zeit großen Umbruchs eingetreten. | Society has entered an age of great change.
+委託 | いたく | noun | Übertragung an Dritte, Auftrag | consignment, outsourcing | برون‌سپاری | 掃除は専門の会社に委託しています。 | Mit der Reinigung ist eine Fachfirma beauftragt. | Cleaning is contracted out to a specialist firm.
+対処 | たいしょ | noun | Umgang, Bewältigung | dealing with, coping | برخورد و رسیدگی | 急な故障にも冷静に対処しました。 | Auch auf die plötzliche Panne hat er besonnen reagiert. | He dealt calmly even with the sudden breakdown.
+譲歩 | じょうほ | noun | Zugeständnis | concession | امتیاز دادن | 相手は一歩も譲歩しませんでした。 | Die Gegenseite machte keinerlei Zugeständnisse. | The other side did not concede an inch.
+振興 | しんこう | noun | Förderung, Belebung | promotion, development | رونق‌بخشی | 町は観光の振興に取り組んでいます。 | Die Stadt bemüht sich, den Tourismus zu beleben. | The town is working to promote tourism.
+撤廃 | てっぱい | noun | Abschaffung | abolition | لغو | 多くの国が関税の撤廃に合意しました。 | Viele Länder haben sich auf die Abschaffung der Zölle geeinigt. | Many countries agreed to abolish tariffs.
+画策 | かくさく | noun | Ränkeschmieden | scheming, manoeuvring | دسیسه‌چینی | 彼は裏で社長の交代を画策しています。 | Er betreibt hinter den Kulissen einen Chefwechsel. | He is scheming behind the scenes to replace the president.
+改革 | かいかく | noun | Reform | reform | اصلاحات | 教育の改革には時間がかかります。 | Eine Bildungsreform braucht Zeit. | Reforming education takes time.
+促進 | そくしん | noun | Beschleunigung, Förderung | promotion, acceleration | تسریع | 政府は輸出の促進を図っています。 | Die Regierung will den Export ankurbeln. | The government is seeking to boost exports.
+一任 | いちにん | noun | völliges Überlassen | entrusting entirely | واگذاری کامل | 日程は幹事に一任します。 | Den Termin überlassen wir ganz dem Organisator. | We leave the date entirely to the organizer.
+打開 | だかい | noun | Ausweg (aus der Sackgasse) | breakthrough | برون‌رفت | 両国は状況の打開を目指しています。 | Beide Länder suchen einen Ausweg aus der Lage. | The two countries are seeking a breakthrough.
+強行 | きょうこう | noun | gewaltsames Durchsetzen | forcing through | اجرای تحمیلی | 雨の中で試合を強行しました。 | Sie zogen das Spiel trotz Regens durch. | They forced ahead with the match in the rain.
+刷新 | さっしん | noun | Erneuerung, Neuordnung | renovation, overhaul | نوسازی | 店は制服のデザインを刷新しました。 | Das Geschäft hat die Arbeitskleidung neu gestaltet. | The shop overhauled its uniform design.
+構想 | こうそう | noun | Konzept, Entwurf | plan, conception | طرح کلی | 彼は新しい小説の構想を練っています。 | Er feilt am Entwurf eines neuen Romans. | He is working out the plan for a new novel.
+勧告 | かんこく | noun | Empfehlung (amtlich) | recommendation, advice | توصیهٔ رسمی | 市は住民に避難を勧告しました。 | Die Stadt hat den Bewohnern zur Evakuierung geraten. | The city advised residents to evacuate.
+干渉 | かんしょう | noun | Einmischung | interference | دخالت | 親の干渉を嫌う若者は多いです。 | Viele junge Leute mögen keine Einmischung der Eltern. | Many young people dislike parental interference.
+関与 | かんよ | noun | Beteiligung | involvement | دست داشتن | 彼は事件への関与を否定しました。 | Er bestritt, in den Fall verwickelt zu sein. | He denied any involvement in the case.
+遂行 | すいこう | noun | Ausführung, Erfüllung | execution, performance | انجام | 彼は任務の遂行に全力を尽くしました。 | Er setzte alles daran, seinen Auftrag zu erfüllen. | He did his utmost to carry out the mission.
+断行 | だんこう | noun | entschlossene Durchführung | resolute execution | اجرای قاطع | 首相は税制の改革を断行しました。 | Der Premier setzte die Steuerreform entschlossen durch. | The prime minister resolutely carried out tax reform.

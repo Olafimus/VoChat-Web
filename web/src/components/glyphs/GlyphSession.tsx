@@ -1,17 +1,20 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { buildChoices, gradeAttempt, type Grade, type Strictness } from "@vochat/shared";
+import { buildChoices, gradeAttempt, isWritable, type Grade, type Strictness } from "@vochat/shared";
+import { localText, num, t, tn, uiLang, uiLocale } from "../../lib/i18n";
 import { useSession } from "../../session";
-import { formatKun, glyphAnswer, recordGlyphAnswer, recordTrace, useGlyphStrokes, type GlyphInfo } from "../../lib/glyphs";
+import { formatKun, glyphAnswer, glyphLang, markGlyphKnown, recordGlyphAnswer, recordTrace, useGlyphStrokes, type GlyphInfo } from "../../lib/glyphs";
+import { SpeakButton } from "../SpeakButton";
 import { StrokeBoard, type StrokeBoardHandle, type StrokeBoardSummary } from "./StrokeBoard";
 import { GlyphAnimation } from "./GlyphAnimation";
 import { IconBack, IconFlame, IconWhy } from "../icons";
 
-export type GlyphMode = "recognize" | "trace" | "master";
+export type GlyphMode = "intro" | "recognize" | "trace" | "master";
 
 export const MODE_INFO: Record<GlyphMode, { label: string; hint: string }> = {
-  recognize: { label: "Erkennen", hint: "Zeichen sehen, Lesung bzw. Bedeutung wählen" },
-  trace: { label: "Nachzeichnen", hint: "Mit Vorlage in der richtigen Strichreihenfolge schreiben" },
-  master: { label: "Masterclass", hint: "Aus dem Gedächtnis schreiben – Strichreihenfolge und Richtung zählen" },
+  intro: { label: t("Kennenlernen"), hint: t("Neue Zeichen ansehen, hören, nachzeichnen und einmal selbst schreiben") },
+  recognize: { label: t("Erkennen"), hint: t("Zeichen sehen, Lesung bzw. Bedeutung wählen") },
+  trace: { label: t("Nachzeichnen"), hint: t("Mit Vorlage in der richtigen Strichreihenfolge schreiben") },
+  master: { label: t("Masterclass"), hint: t("Aus dem Gedächtnis schreiben – Strichreihenfolge und Richtung zählen") },
 };
 
 export interface SessionItem {
@@ -19,8 +22,8 @@ export interface SessionItem {
   kind: "relearn" | "review" | "new";
 }
 
-const GRADE_LABEL: Record<Grade, string> = { again: "Nochmal", hard: "Schwer", good: "Gut", easy: "Leicht" };
-const KIND_LABEL: Record<SessionItem["kind"], string> = { relearn: "festigen", review: "wiederholen", new: "neu" };
+const GRADE_LABEL: Record<Grade, string> = { again: t("Nochmal"), hard: t("Schwer"), good: t("Gut"), easy: t("Leicht") };
+const KIND_LABEL: Record<SessionItem["kind"], string> = { relearn: t("festigen"), review: t("wiederholen"), new: t("neu") };
 
 /** Ein Lernblock mit Zeichen: Erkennen, Nachzeichnen oder Masterclass. */
 export function GlyphSession({
@@ -71,15 +74,15 @@ export function GlyphSession({
     <div className="glyph-session">
       <div className="row gs-top">
         <button className="small-btn" onClick={onExit}>
-          <IconBack size={15} aria-hidden /> Übersicht
+          <IconBack size={15} className="flip-rtl" aria-hidden /> {t("Übersicht")}
         </button>
         <span className="badge">{MODE_INFO[mode].label}</span>
         <span className="muted small grow">
-          {doneCount}/{total.current}
-          {score.right + score.wrong > 0 && <> · {Math.round((score.right / (score.right + score.wrong)) * 100)} % richtig</>}
+          {num(doneCount)}/{num(total.current)}
+          {score.right + score.wrong > 0 && <> · {t("{n} % richtig", { n: Math.round((score.right / (score.right + score.wrong)) * 100) })}</>}
         </span>
         <span className={`streak ${streak >= 3 ? "hot" : ""}`}>
-          <IconFlame size={16} aria-hidden /> {streak}
+          <IconFlame size={16} aria-hidden /> {num(streak)}
         </span>
       </div>
       <div className="pack-bar" aria-hidden>
@@ -88,16 +91,32 @@ export function GlyphSession({
 
       {!current ? (
         <div className="card center-card">
-          <h2>{score.right + score.wrong > 0 || mode === "trace" ? "Geschafft!" : "Gerade nichts dran"}</h2>
+          <h2>{score.right + score.wrong > 0 || total.current > 0 ? t("Geschafft!") : t("Gerade nichts dran")}</h2>
           <p className="muted">
-            {mode === "trace"
-              ? `${total.current} Zeichen nachgezeichnet.`
+            {mode === "intro"
+              ? total.current > 0 ? t("{n} Zeichen kennengelernt. Frag sie jetzt unter „Erkennen“ ab.", { n: total.current }) : t("Hier kennst du schon alle Zeichen.")
+              : mode === "trace"
+              ? t("{n} Zeichen nachgezeichnet.", { n: total.current })
               : score.right + score.wrong > 0
-                ? `${score.right} richtig · ${score.wrong} falsch.`
-                : "Alles Fällige sitzt. Wähle eine andere Kategorie oder erhöhe die Zahl neuer Zeichen."}
+                ? t("{right} richtig · {wrong} falsch.", { right: score.right, wrong: score.wrong })
+                : t("Alles Fällige sitzt. Wähle eine andere Kategorie oder erhöhe die Zahl neuer Zeichen.")}
           </p>
-          <button className="primary" onClick={onExit}>Zur Übersicht</button>
+          <button className="primary" onClick={onExit}>{t("Zur Übersicht")}</button>
         </div>
+      ) : mode === "intro" ? (
+        <IntroStep
+          key={step}
+          lang={lang}
+          item={current}
+          onDone={() => {
+            recordTrace(collections, lang, current.glyph);
+            next(null);
+          }}
+          onKnown={() => {
+            markGlyphKnown(collections, lang, current.glyph);
+            next(null);
+          }}
+        />
       ) : mode === "recognize" ? (
         <RecognizeStep
           key={step}
@@ -137,11 +156,28 @@ export function GlyphSession({
 
 /** Lesung und Bedeutung eines Zeichens. */
 export function GlyphFacts({ glyph, compact = false }: { glyph: GlyphInfo; compact?: boolean }) {
+  if (glyph.script === "farsi" || glyph.script === "farsi_forms") {
+    return (
+      <div className="glyph-facts">
+        <div className="gf-romaji">{glyph.name}</div>
+        <div className="gf-reading">{t("Laut: {sound}", { sound: glyph.romaji ?? "" })}</div>
+        {!compact && glyph.note && <div className="muted small">{localText(glyph.note)}</div>}
+      </div>
+    );
+  }
+  if (glyph.script === "farsi_digits") {
+    return (
+      <div className="glyph-facts">
+        <div className="gf-romaji">{glyph.romaji}</div>
+        <div className="muted small">{glyph.name}</div>
+      </div>
+    );
+  }
   if (glyph.script !== "kanji") {
     return (
       <div className="glyph-facts">
         <div className="gf-romaji">{glyph.romaji}</div>
-        {!compact && <div className="muted small">{glyph.script === "hiragana" ? "Hiragana" : "Katakana"} · {glyph.strokes} Striche</div>}
+        {!compact && <div className="muted small">{glyph.script === "hiragana" ? t("Hiragana") : t("Katakana")} · {t("{n} Striche", { n: glyph.strokes })}</div>}
       </div>
     );
   }
@@ -160,11 +196,106 @@ export function GlyphFacts({ glyph, compact = false }: { glyph: GlyphInfo; compa
       )}
       {!compact && (
         <div className="muted small">
-          {glyph.strokes} Striche{glyph.jlpt ? ` · JLPT N${glyph.jlpt}` : ""}
-          {glyph.grade && glyph.grade <= 6 ? ` · ${glyph.grade}. Klasse` : glyph.grade === 8 ? " · Mittelstufe" : ""}
-          {glyph.freq ? ` · Häufigkeit #${glyph.freq}` : ""}
+          {t("{n} Striche", { n: glyph.strokes })}{glyph.jlpt ? ` · JLPT N${glyph.jlpt}` : ""}
+          {glyph.grade && glyph.grade <= 6 ? ` · ${t("{n}. Klasse", { n: glyph.grade })}` : glyph.grade === 8 ? ` · ${t("Mittelstufe")}` : ""}
+          {glyph.freq ? ` · ${t("Häufigkeit #{rank}", { rank: glyph.freq.toLocaleString(uiLocale(), { useGrouping: false }) })}` : ""}
         </div>
       )}
+    </div>
+  );
+}
+
+const FORM_LABEL = [t("Am Anfang"), t("In der Mitte"), t("Am Ende")];
+
+/** Persisch: wie der Buchstabe im Wort aussieht, und Wörter damit. */
+export function GlyphWordForms({ glyph }: { glyph: GlyphInfo }) {
+  if (!glyph.forms && !glyph.examples?.length) return null;
+  const native = uiLang() === "de" ? "de" : "en";
+  return (
+    <div className="glyph-word-forms">
+      {glyph.forms && (
+        <dl className="gwf-forms">
+          {glyph.forms.map((f, i) => (
+            <div key={FORM_LABEL[i]}>
+              <dt className="muted small">{FORM_LABEL[i]}</dt>
+              <dd lang="fa" dir="rtl">{f ?? glyph.c}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+      {glyph.forms && !glyph.forms[0] && <p className="muted small">{t("Verbindet sich nicht mit dem nächsten Buchstaben.")}</p>}
+      <ul className="gwf-examples">
+        {glyph.examples?.map((e) => (
+          <li key={e.w}>
+            <b lang="fa" dir="rtl">{e.w}</b> <SpeakButton lang="fa" text={e.w} />
+            <span className="muted">{e.r}{glyph.script === "farsi_digits" ? "" : ` · ${e[native]}`}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+/** Ein neues Zeichen kennenlernen: ansehen, im Wort sehen, nachzeichnen, einmal aus dem Gedächtnis schreiben. Keine Lernpunkte. */
+function IntroStep({ lang, item, onDone, onKnown }: { lang: string; item: SessionItem; onDone: () => void; onKnown: () => void }) {
+  const { glyph } = item;
+  const writable = isWritable(glyph.script);
+  const strokes = useGlyphStrokes(lang, writable ? glyph : null);
+  const inWords = !!glyph.forms || !!glyph.examples?.length;
+  const steps = ["look", ...(inWords ? ["words"] : []), ...(writable ? ["trace", "write"] : [])];
+  const [at, setAt] = useState(0);
+  const [done, setDone] = useState(false);
+  const step = steps[at];
+  const label: Record<string, string> = { look: t("Zeichen"), words: t("Im Wort"), trace: t("Nachzeichnen"), write: t("Schreiben") };
+  const forward = () => {
+    setDone(false);
+    if (at + 1 < steps.length) setAt(at + 1);
+    else onDone();
+  };
+  if (writable && !strokes) return <div className="card center-card muted">{t("Lade Strichdaten …")}</div>;
+  const drawing = step === "trace" || step === "write";
+  return (
+    <div className="card glyph-card glyph-intro" data-glyph-step={step}>
+      <ol className="intro-steps">
+        {steps.map((s, i) => (
+          <li key={s} className={i === at ? "on" : i < at ? "done" : ""} aria-current={i === at ? "step" : undefined}>{label[s]}</li>
+        ))}
+      </ol>
+      <div className="glyph-intro-body">
+        {step === "look" && (
+          <>
+            <div className="glyph-intro-look">
+              <div className="glyph-big" lang={glyphLang(glyph)}>{glyph.c}</div>
+              {strokes && <GlyphAnimation strokes={strokes} label={t("Strichreihenfolge von {char}", { char: glyph.c })} />}
+            </div>
+            <GlyphFacts glyph={glyph} />
+            {glyph.script !== "kanji" && glyph.script !== "farsi_forms" && <div className="glyph-intro-speak"><SpeakButton lang={glyphLang(glyph)} text={glyph.c} /></div>}
+          </>
+        )}
+        {step === "words" && <GlyphWordForms glyph={glyph} />}
+        {drawing && strokes && (
+          <>
+            {step === "write" ? <WritePrompt glyph={glyph} /> : <GlyphFacts glyph={glyph} compact />}
+            <div className="board-pair">
+              <StrokeBoard
+                key={step}
+                strokes={strokes}
+                mode={step === "trace" ? "trace" : "recall"}
+                strictness="relaxed"
+                looseDots={glyphLang(glyph) === "fa"}
+                autoHintAfter={step === "trace" ? 1 : 2}
+                label={label[step!]}
+                onComplete={() => setDone(true)}
+              />
+            </div>
+          </>
+        )}
+      </div>
+      <div className="intro-actions">
+        <button type="button" onClick={() => { setDone(false); setAt(at - 1); }} disabled={at === 0}>{t("Zurück")}</button>
+        <button type="button" className="primary" onClick={forward} disabled={drawing && !done} data-next>{t("Weiter")}</button>
+        <button type="button" className="small-btn intro-known" onClick={onKnown}>{t("Schon bekannt")}</button>
+      </div>
     </div>
   );
 }
@@ -174,7 +305,7 @@ function WritePrompt({ glyph }: { glyph: GlyphInfo }) {
   return (
     <div className="write-prompt">
       <span className="muted small">
-        Schreibe {glyph.script === "kanji" ? "das Kanji für" : glyph.script === "hiragana" ? "das Hiragana" : "das Katakana"}
+        {glyph.script === "farsi" ? t("Schreibe den Buchstaben") : glyph.script === "farsi_digits" ? t("Schreibe die Ziffer") : glyph.script === "kanji" ? t("Schreibe das Kanji für") : glyph.script === "hiragana" ? t("Schreibe das Hiragana") : t("Schreibe das Katakana")}
       </span>
       <GlyphFacts glyph={glyph} compact />
     </div>
@@ -200,7 +331,7 @@ function RecognizeStep({ item, pool, onDone }: { item: SessionItem; pool: GlyphI
   return (
     <div className={`card glyph-card ${picked ? (right ? "fb-right" : "fb-wrong") : ""}`}>
       <span className="badge subtle">{KIND_LABEL[item.kind]}</span>
-      <div className="glyph-big" lang="ja">{glyph.c}</div>
+      <div className="glyph-big" lang={glyphLang(glyph)}>{glyph.c}</div>
       <div className="choice-grid">
         {options.map((o, i) => (
           <button
@@ -216,10 +347,10 @@ function RecognizeStep({ item, pool, onDone }: { item: SessionItem; pool: GlyphI
       {picked && (
         <>
           <div className={`verdict verdict-${right ? "correct" : "wrong"}`} role="status">
-            {right ? "Richtig!" : `Richtig wäre „${correct}“.`}
+            {right ? t("Richtig!") : t("Richtig wäre „{word}“.", { word: correct })}
           </div>
           <GlyphFacts glyph={glyph} />
-          <button className="primary wide" onClick={() => onDone(grade)} autoFocus>Weiter</button>
+          <button className="primary wide" onClick={() => onDone(grade)} autoFocus>{t("Weiter")}</button>
         </>
       )}
       <KeyChoices enabled={!picked} count={options.length} onPick={(i) => setPicked({ value: options[i]!, ms: Date.now() - shownAt.current })} />
@@ -245,7 +376,7 @@ function TraceStep({ lang, item, strictness, onDone }: { lang: string; item: Ses
   const strokes = useGlyphStrokes(lang, item.glyph);
   const [result, setResult] = useState<StrokeBoardSummary | null>(null);
   const [round, setRound] = useState(0);
-  if (!strokes) return <div className="card center-card muted">Lade Strichdaten …</div>;
+  if (!strokes) return <div className="card center-card muted">{t("Lade Strichdaten …")}</div>;
   return (
     <div className="card glyph-card">
       <div className="row center-row">
@@ -259,7 +390,8 @@ function TraceStep({ lang, item, strictness, onDone }: { lang: string; item: Ses
           mode="trace"
           strictness={strictness}
           autoHintAfter={1}
-          label={`Nachzeichnen: ${item.glyph.c}`}
+          looseDots={glyphLang(item.glyph) === "fa"}
+          label={t("Nachzeichnen: {char}", { char: item.glyph.c })}
           onComplete={setResult}
         />
       </div>
@@ -267,12 +399,12 @@ function TraceStep({ lang, item, strictness, onDone }: { lang: string; item: Ses
         <>
           <AttemptLine summary={result} />
           <div className="row center-row">
-            <button onClick={() => { setResult(null); setRound((r) => r + 1); }}>Nochmal</button>
-            <button className="primary" onClick={onDone} autoFocus>Weiter</button>
+            <button onClick={() => { setResult(null); setRound((r) => r + 1); }}>{t("Nochmal")}</button>
+            <button className="primary" onClick={onDone} autoFocus>{t("Weiter")}</button>
           </div>
         </>
       ) : (
-        <p className="muted small text-center">Folge der Vorlage – der Punkt zeigt, wo der nächste Strich beginnt.</p>
+        <p className="muted small text-center">{t("Folge der Vorlage – der Punkt zeigt, wo der nächste Strich beginnt.")}</p>
       )}
     </div>
   );
@@ -296,21 +428,21 @@ function MasterStep({
   const [gaveUp, setGaveUp] = useState(false);
   const board = useRef<StrokeBoardHandle>(null);
 
-  if (!strokes) return <div className="card center-card muted">Lade Strichdaten …</div>;
+  if (!strokes) return <div className="card center-card muted">{t("Lade Strichdaten …")}</div>;
 
   if (phase === "intro") {
     return (
       <div className="card glyph-card">
         <div className="row center-row">
-          <span className="badge">neu</span>
-          <span className="muted small">Sieh dir die Strichreihenfolge an und zeichne einmal nach.</span>
+          <span className="badge">{t("neu")}</span>
+          <span className="muted small">{t("Sieh dir die Strichreihenfolge an und zeichne einmal nach.")}</span>
         </div>
         <GlyphFacts glyph={item.glyph} />
         <div className="board-pair">
-          <GlyphAnimation strokes={strokes} label={`Strichreihenfolge von ${item.glyph.c}`} />
-          <StrokeBoard strokes={strokes} mode="trace" strictness="relaxed" autoHintAfter={1} label="Nachzeichnen" onComplete={() => setTimeout(() => setPhase("recall"), 450)} />
+          <GlyphAnimation strokes={strokes} label={t("Strichreihenfolge von {char}", { char: item.glyph.c })} />
+          <StrokeBoard strokes={strokes} mode="trace" strictness="relaxed" looseDots={glyphLang(item.glyph) === "fa"} autoHintAfter={1} label={t("Nachzeichnen")} onComplete={() => setTimeout(() => setPhase("recall"), 450)} />
         </div>
-        <button className="link small text-center" onClick={() => setPhase("recall")}>Gleich aus dem Gedächtnis schreiben</button>
+        <button className="link small text-center" onClick={() => setPhase("recall")}>{t("Gleich aus dem Gedächtnis schreiben")}</button>
       </div>
     );
   }
@@ -334,33 +466,34 @@ function MasterStep({
           mode={gaveUp ? "trace" : "recall"}
           strictness={strictness}
           autoHintAfter={3}
+          looseDots={glyphLang(item.glyph) === "fa"}
           showNumbers={phase === "result"}
           disabled={phase === "result"}
-          label="Aus dem Gedächtnis schreiben"
+          label={t("Aus dem Gedächtnis schreiben")}
           onComplete={finish}
         />
-        {phase === "result" && <GlyphAnimation strokes={strokes} label={`Lösung: ${item.glyph.c}`} />}
+        {phase === "result" && <GlyphAnimation strokes={strokes} label={t("Lösung: {char}", { char: item.glyph.c })} />}
       </div>
       {phase === "result" && result ? (
         <>
           <div className={`verdict verdict-${result.grade === "again" ? "wrong" : "correct"}`} role="status">
-            <b>{GRADE_LABEL[result.grade]}</b> – <span lang="ja">{item.glyph.c}</span>
+            <b>{GRADE_LABEL[result.grade]}</b> – <span lang={glyphLang(item.glyph)}>{item.glyph.c}</span>
           </div>
           <AttemptLine summary={result.summary} />
-          <button className="primary wide" onClick={() => onDone(result.grade, result.summary.mistakes)} autoFocus>Weiter</button>
+          <button className="primary wide" onClick={() => onDone(result.grade, result.summary.mistakes)} autoFocus>{t("Weiter")}</button>
         </>
       ) : (
         <div className="row center-row">
-          <button className="small-btn" onClick={() => board.current?.hint()} title="Nächsten Strich zeigen (zählt als Hilfe)">
-            <IconWhy size={15} aria-hidden /> Hinweis
+          <button className="small-btn" onClick={() => board.current?.hint()} title={t("Nächsten Strich zeigen (zählt als Hilfe)")}>
+            <IconWhy size={15} aria-hidden /> {t("Hinweis")}
           </button>
           {!gaveUp && (
             <button
               className="small-btn"
               onClick={() => setGaveUp(true)}
-              title="Zählt als falsch; die Vorlage erscheint und du schreibst das Zeichen fertig"
+              title={t("Zählt als falsch; die Vorlage erscheint und du schreibst das Zeichen fertig")}
             >
-              Weiß ich nicht
+              {t("Weiß ich nicht")}
             </button>
           )}
         </div>
@@ -372,10 +505,10 @@ function MasterStep({
 function AttemptLine({ summary }: { summary: StrokeBoardSummary }) {
   return (
     <div className="attempt-line small">
-      <span>Genauigkeit <b>{Math.round(summary.accuracy * 100)} %</b></span>
-      <span>{summary.mistakes === 0 ? "fehlerfrei" : `${summary.mistakes} Fehler`}</span>
-      {summary.hints > 0 && <span>{summary.hints} {summary.hints === 1 ? "Hilfe" : "Hilfen"}</span>}
-      {summary.responseMs !== null && <span>{(summary.responseMs / 1000).toFixed(1)} s</span>}
+      <span>{t("Genauigkeit")} <b>{t("{n} %", { n: Math.round(summary.accuracy * 100) })}</b></span>
+      <span>{summary.mistakes === 0 ? t("fehlerfrei") : t("{n} Fehler", { n: summary.mistakes })}</span>
+      {summary.hints > 0 && <span>{tn(summary.hints, "{n} Hilfe", "{n} Hilfen")}</span>}
+      {summary.responseMs !== null && <span>{t("{n} s", { n: (summary.responseMs / 1000).toFixed(1) })}</span>}
     </div>
   );
 }

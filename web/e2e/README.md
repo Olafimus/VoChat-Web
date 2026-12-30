@@ -15,6 +15,12 @@ SHOTS_DIR=screenshots node web/e2e/viewport-audit.cjs
 
 # Interaktive Abläufe: Chat, Tippen, Sammlungen, Community, Profil
 SHOTS_DIR=screenshots node web/e2e/flows.cjs
+
+# Einzelne Bereiche, z. B. Antworten werten, Buchstaben und Neuigkeiten, Kennenlernen, Grammatik
+SHOTS_DIR=screenshots node web/e2e/learn-answers.cjs
+SHOTS_DIR=screenshots node web/e2e/letters.cjs
+SHOTS_DIR=screenshots node web/e2e/intro.cjs
+SHOTS_DIR=screenshots node web/e2e/grammar.cjs
 ```
 
 Die Skripte melden pro Viewport „ok“ oder die gefundenen Probleme (horizontaler Überlauf,

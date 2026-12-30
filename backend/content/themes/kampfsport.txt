@@ -1,0 +1,38 @@
+group: hobbys
+title: Kampfsport | Martial arts | ورزش‌های رزمی
+description: Boxen, Judo, Karate und Ringen: angreifen, abwehren und sich verbeugen. | Boxing, judo, karate and wrestling: attack, defend and bow. | بوکس، جودو، کاراته و کشتی: حمله، دفاع و تعظیم.
+langs: de, en, fa, ja
+== words
+Kampfsport | m | B1 | martial art | B1 | ورزش رزمی | varzeš-e razmi | B1 | 格闘技 | かくとうぎ | N1
+Boxen | n | B1 | boxing | B1 | بوکس | boks | B1 | ボクシング | ボクシング | N2
+Ringen | n | B2 | wrestling | B2 | کشتی | košti | B1 | レスリング | レスリング | N1
+Judo | n | B1 | judo | B1 | جودو | judo | B1 | 柔道 | じゅうどう | N3
+Karate | n | B1 | karate | B1 | کاراته | kārāte | B1 | 空手 | からて | N3
+Gürtel | m | A2 | belt | A2 | کمربند | kamarband | A2 | 帯 | おび | N2
+Boxhandschuh | m | B2 | boxing glove | B2 | دستکش بوکس | dastkeš-e boks | B1 | グローブ | グローブ | N2
+Sandsack | m | B2 | punching bag | B2 | کیسه‌ی بوکس | kise-ye boks | B2 | サンドバッグ | サンドバッグ | N1
+Matte | f | B1 | mat | B1 | تشک | tošak | B1 | マット | マット | N2
+Ring | m | B1 | ring | B2 | رینگ | ring | B2 | リング | リング | N2
+boxen | verb | B1 | box | B1 | بوکس بازی کردن | boks bāzi kardan | B2 | ボクシングをする | ボクシングをする | N2
+kämpfen | verb | B1 | fight | B1 | مبارزه کردن | mobāreze kardan | B2 | 戦う | たたかう | N2
+schlagen | verb | B1 | punch | B2 | مشت زدن | mošt zadan | B1 | 殴る | なぐる | N2
+treten | verb | B1 | kick | B1 | لگد زدن | lagad zadan | B1 | 蹴る | ける | N2
+werfen | verb | A2 | throw | A2 | زمین زدن | zamin zadan | B2 | 投げる | なげる | N4
+ausweichen | verb | B2 | dodge | B2 | جاخالی دادن | jā-xāli dādan | B2 | 避ける | よける | N2
+abwehren | verb | B2 | block | B2 | دفع کردن | daf' kardan | C1 | 防ぐ | ふせぐ | N2
+angreifen | verb | B2 | attack | B1 | حمله کردن | hamle kardan | B1 | 攻撃する | こうげきする | N2
+sich verteidigen | verb | B2 | defend oneself | B2 | از خود دفاع کردن | az xod defā' kardan | B2 | 身を守る | みをまもる | N3
+festhalten | verb | B1 | hold on to | B2 | محکم گرفتن | mohkam gereftan | B1 | 押さえ込む | おさえこむ | N1
+umklammern | verb | C1 | clinch | C1 | قفل کردن حریف | qofl kardan-e harif | C1 | 組み合う | くみあう | N1
+aufgeben | verb | B1 | give up | B1 | تسلیم شدن | taslim šodan | B2 | 降参する | こうさんする | N1
+sich verbeugen | verb | B2 | bow | B2 | تعظیم کردن | ta'zim kardan | C1 | お辞儀をする | おじぎをする | N3
+Gegner | m | B1 | opponent | B1 | حریف | harif | B2 | 相手 | あいて | N3
+Trainer | m | A2 | coach | B1 | مربی | morabbi | B1 | コーチ | コーチ | N3
+Meister | m | B2 | master | B1 | استاد | ostād | A2 | 師範 | しはん | N1
+Kampfrichter | m | C1 | judge | B2 | داور | dāvar | B1 | 審判 | しんぱん | N2
+Runde | f | B1 | round | B1 | راند | rānd | B2 | ラウンド | ラウンド | N1
+Gewichtsklasse | f | C1 | weight class | C1 | دسته‌ی وزنی | daste-ye vazni | C1 | 階級 | かいきゅう | N1
+Selbstverteidigung | f | B2 | self-defence | B2 | دفاع شخصی | defā'-e šaxsi | B2 | 護身術 | ごしんじゅつ | N1
+Gleichgewicht | n | B2 | balance | B1 | تعادل | ta'ādol | B2 | バランス | バランス | N2
+Selbstbeherrschung | f | C1 | self-control | C1 | خویشتن‌داری | xištan-dāri | C1 | 自制心 | じせいしん | N1
+K.-o.-Schlag | m | C1 | knockout blow | C1 | ضربه‌ی فنی | zarbe-ye fanni | C1 | ノックアウト | ノックアウト | N1

@@ -1,0 +1,29 @@
+{"id":"wortbildung","topic":"word",
+"title":{"de":"Wortbildung: ent-, er-, ver-, zer-, -weise, -mäßig","en":"Word formation: ent-, er-, ver-, zer-, -weise, -mäßig","fa":"واژه‌سازی: ent-، er-، ver-، zer-، -weise، -mäßig"},
+"summary":{"de":"Du kannst neue Wörter anhand ihrer Vor- und Nachsilben verstehen.","en":"You can work out new words from their prefixes and suffixes.","fa":"می‌توانید معنای واژه‌های تازه را از پیشوند و پسوندشان دریابید."},
+"blocks":[
+{"type":"text","text":{"de":"Vorsilben geben Verben eine Richtung. Die Verben mit **ent-, er-, ver-, zer-** sind immer **untrennbar**, das Partizip II hat kein ge-: er hat es **zerbrochen**. Die Bedeutung ist ein Hinweis, keine feste Regel.","en":"Prefixes give verbs a direction. Verbs with **ent-, er-, ver-, zer-** are always **inseparable** and take no ge-. The meaning is a clue, not a strict rule.","fa":"پیشوندها به فعل جهت می‌دهند. فعل‌های دارای **ent-، er-، ver-، zer-** همیشه **جدانشدنی**‌اند و ge- نمی‌گیرند. معنا فقط سرنخ است، نه قاعدهٔ قطعی."}},
+{"type":"table","head":[{"de":"Silbe","en":"Affix","fa":"پیشوند / پسوند"},{"de":"Oft bedeutet es","en":"Often means","fa":"معنای رایج"},{"de":"Beispiele","en":"Examples","fa":"مثال‌ها"}],
+"rows":[["ent-",{"de":"weg, rückgängig","en":"away, reversing","fa":"دور کردن، برگرداندن"},"entfernen, entladen, entkommen"],["er-",{"de":"Ergebnis erreichen oder Beginn","en":"achieving or beginning","fa":"رسیدن به نتیجه یا آغاز"},"erarbeiten, erkämpfen, erblühen"],["ver-",{"de":"falsch; Veränderung; weg","en":"wrongly; change; away","fa":"اشتباه؛ دگرگونی؛ دور شدن"},"sich verfahren, verarmen, verreisen"],["zer-",{"de":"kaputt, in Teile","en":"to pieces","fa":"خرد و تکه‌تکه کردن"},"zerbrechen, zerreißen, zerstören"],["-weise",{"de":"Art und Weise, Bewertung","en":"manner, comment","fa":"شیوه، ارزیابی"},"schrittweise, teilweise, glücklicherweise"],["-mäßig",{"de":"entsprechend, was … betrifft","en":"according to, regarding","fa":"مطابقِ، از نظرِ"},"planmäßig, regelmäßig, verhältnismäßig"]]},
+{"type":"examples","items":[
+{"text":"Bitte **entfernen** Sie die Schutzfolie.","en":"Please remove the protective film.","fa":"لطفاً روکش محافظ را جدا کنید."},
+{"text":"Sie hat sich den Erfolg hart **erarbeitet**.","en":"She worked hard for her success.","fa":"موفقیتش را با زحمت به دست آورده است."},
+{"text":"Wir haben uns in der Altstadt **verlaufen**.","en":"We got lost in the old town.","fa":"در بافت قدیم شهر راه را گم کردیم."},
+{"text":"Er **zerreißt** den alten Brief.","en":"He tears up the old letter.","fa":"نامهٔ قدیمی را پاره می‌کند."},
+{"text":"Die Steuer wird **schrittweise** gesenkt.","en":"The tax will be lowered step by step.","fa":"مالیات گام‌به‌گام کاهش می‌یابد."},
+{"text":"Der Zug kam **planmäßig** an.","en":"The train arrived on schedule.","fa":"قطار طبق برنامه رسید."}]},
+{"type":"tip","text":{"de":"**-weise** macht aus Adjektiven Satzadverbien mit -er-: möglich**erweise**, glücklich**erweise**. Wörter wie **wettermäßig** sind Umgangssprache; in Texten lieber „was das Wetter betrifft“.","en":"**-weise** turns adjectives into sentence adverbs with -er-. Words like **wettermäßig** are colloquial.","fa":"**-weise** با -er- از صفت، قید جمله می‌سازد. واژه‌هایی مانند **wettermäßig** محاوره‌ای‌اند."}}
+],
+"exercises":[
+{"type":"choice","q":"Die Vase ist in hundert Stücke ___.","options":["verbrochen","zerbrochen","entbrochen","erbrochen"],"answer":1},
+{"type":"choice","q":"Ich habe mich mit dem Auto ___.","options":["zerfahren","erfahren","verfahren","entfahren"],"answer":2,"tr":{"de":"Ich bin den falschen Weg gefahren.","en":"I took the wrong way.","fa":"راه را اشتباه رفتم."}},
+{"type":"choice","q":"Die Arbeiter ___ den Lkw.","options":["entladen","erladen","zerladen"],"answer":0},
+{"type":"choice","q":"___ ist bei dem Brand niemand verletzt worden.","options":["Glücklich","Glücksweise","Glücklicherweise","Glücksmäßig"],"answer":2},
+{"type":"choice","q":"Er treibt ___ Sport, dreimal pro Woche.","options":["regelweise","regelmäßig","regelhaftweise"],"answer":1},
+{"type":"choice","q":"Die Straße ist ___ gesperrt, nur eine Spur ist frei.","options":["teilmäßig","teilweise","anteilweise","zerteilt"],"answer":1},
+{"type":"choice","q":"Ein Land, das immer ärmer wird, ___.","options":["entarmt","erarmt","verarmt","zerarmt"],"answer":2},
+{"type":"type","q":"Nach langem Kampf hat sie den Sieg ___kämpft.","answers":["er"]},
+{"type":"type","q":"Der Vogel ist aus dem Käfig ___kommen.","answers":["ent"],"tr":{"de":"Er ist aus dem Käfig geflohen.","en":"The bird has escaped from the cage.","fa":"پرنده از قفس گریخته است."}},
+{"type":"order","parts":["Er","hat","den Vertrag","wütend","zerrissen."],"also":[[0,1,3,2,4]],"tr":{"de":"Er war wütend und hat den Vertrag in Stücke gerissen.","en":"He angrily tore up the contract.","fa":"با عصبانیت قرارداد را پاره کرد."}},
+{"type":"order","parts":["Die Preise","werden","schrittweise","erhöht."],"tr":{"de":"Die Preise steigen in mehreren Schritten.","en":"Prices are being raised step by step.","fa":"قیمت‌ها گام‌به‌گام بالا می‌روند."}}
+]}

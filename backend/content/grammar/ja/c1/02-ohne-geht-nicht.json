@@ -1,0 +1,28 @@
+{"id":"ohne-geht-nicht","topic":"syntax",
+"title":{"de":"Ohne das geht es nicht: ～なくして, ～なしに, ～ことなしに","en":"Not without it: ～なくして, ～なしに, ～ことなしに"},
+"summary":{"de":"Du kannst förmlich sagen, dass etwas ohne eine Voraussetzung nicht möglich ist oder ohne etwas geschieht.","en":"You can formally say that something is impossible without a precondition, or happens without something."},
+"blocks":[
+{"type":"text","text":{"de":"**～なくして(は)** heißt „ohne …“ und steht vor einer verneinten Aussage: Die genannte Sache ist unverzichtbar. Es klingt schriftsprachlich und feierlich.","en":"**～なくして(は)** means 'without …' and comes before a negative statement: the thing mentioned is indispensable. It sounds literary and solemn."}},
+{"type":"text","text":{"de":"**～なしに(は)** ist etwas neutraler. Mit は drückt es eine Bedingung aus (ohne X geht es nicht), ohne は oft nur die Art und Weise: ohne etwas tun. Nach Verben steht **～ことなしに**.","en":"**～なしに(は)** is somewhat more neutral. With は it states a condition (no X, no result); without は it often just describes the manner: doing something without X. After verbs use **～ことなしに**."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Anschluss","en":"Attaches to"},{"de":"Beispiel","en":"Example"}],"rows":[
+["～なくして(は)",{"de":"Nomen","en":"noun"},"努力なくして"],
+["～なしに(は)",{"de":"Nomen","en":"noun"},"許可なしに"],
+["～ことなしに",{"de":"Verb in Wörterbuchform","en":"dictionary form of verb"},"休むことなしに"]]},
+{"type":"examples","items":[
+{"text":"皆さんの協力**なくして**、成功はありえなかった。","reading":"みなさんのきょうりょくなくして、せいこうはありえなかった。","de":"Ohne Ihre Hilfe wäre der Erfolg nicht möglich gewesen.","en":"Without your cooperation, success would have been impossible."},
+{"text":"信頼関係**なくしては**、交渉は進まない。","reading":"しんらいかんけいなくしては、こうしょうはすすまない。","de":"Ohne Vertrauen kommen die Verhandlungen nicht voran.","en":"Without mutual trust, negotiations will not progress."},
+{"text":"この映画は涙**なしには**見られない。","reading":"このえいがはなみだなしにはみられない。","de":"Diesen Film kann man nicht ohne Tränen sehen.","en":"You cannot watch this film without crying."},
+{"text":"断り**なしに**部屋に入らないでください。","reading":"ことわりなしにへやにはいらないでください。","de":"Bitte betreten Sie das Zimmer nicht ungefragt.","en":"Please do not enter the room without asking."},
+{"text":"互いを理解する**ことなしに**、平和は実現できない。","reading":"たがいをりかいすることなしに、へいわはじつげんできない。","de":"Ohne einander zu verstehen, lässt sich kein Frieden schaffen.","en":"Peace cannot be achieved without understanding one another."}]},
+{"type":"tip","text":{"de":"Nach einem Verb nie direkt なしに: nicht 寝るなしに, sondern **寝ることなしに** (oder alltäglich 寝ないで).","en":"Never attach なしに directly to a verb: not 寝るなしに but **寝ることなしに** (or, in everyday speech, 寝ないで)."}}],
+"exercises":[
+{"type":"choice","q":"十分な睡眠___、健康は保てない。","options":["ながら","なくして","ならでは","なりに"],"answer":1,"tr":{"de":"Ohne ausreichend Schlaf kann man nicht gesund bleiben.","en":"Without enough sleep you cannot stay healthy."}},
+{"type":"choice","q":"彼は一度も休む___、走り続けた。","options":["なくして","なしに","ことなしに","ぬきに"],"answer":2,"tr":{"de":"Er lief weiter, ohne ein einziges Mal zu pausieren.","en":"He kept running without resting even once."},"why":{"de":"Nach einem Verb braucht es こと.","en":"A verb needs こと."}},
+{"type":"choice","q":"この研究は先生のご指導___は完成しませんでした。","options":["なしに","ついでに","かたわら","もとで"],"answer":0,"tr":{"de":"Ohne die Betreuung durch meinen Lehrer wäre diese Forschung nicht fertig geworden.","en":"Without my teacher's guidance this research would not have been completed."}},
+{"type":"choice","q":"許可___この資料を持ち出してはいけません。","options":["なくても","ないで","ずに","なしに"],"answer":3,"tr":{"de":"Diese Unterlagen dürfen nicht ohne Erlaubnis mitgenommen werden.","en":"These documents may not be taken out without permission."},"why":{"de":"Nur なしに folgt direkt auf ein Nomen.","en":"Only なしに follows a noun directly here."}},
+{"type":"choice","q":"失敗を経験する___、成長することはできない。","options":["なしに","ことなしに","なくて","ことから"],"answer":1,"tr":{"de":"Ohne Fehlschläge zu erleben, kann man nicht wachsen.","en":"You cannot grow without experiencing failure."}},
+{"type":"choice","q":"愛___、何の人生だろうか。","options":["がちで","ぎみで","なくして","だらけで"],"answer":2,"tr":{"de":"Was wäre das Leben ohne Liebe?","en":"What is life without love?"}},
+{"type":"type","q":"市民の理解なくして___、この計画は実現できない。","answers":["は"],"tr":{"de":"Ohne das Verständnis der Bürger lässt sich dieser Plan nicht verwirklichen.","en":"Without the citizens' understanding this plan cannot be realised."},"why":{"de":"なくしては betont die Bedingung.","en":"なくしては stresses the condition."}},
+{"type":"type","q":"誰にも相談する___なしに、彼は会社を辞めた。","answers":["こと","事"],"tr":{"de":"Ohne mit jemandem zu sprechen, hat er gekündigt.","en":"He quit the company without consulting anyone."}},
+{"type":"order","parts":["努力","なくして","成功は","ありえない。"],"tr":{"de":"Ohne Anstrengung ist Erfolg unmöglich.","en":"Success is impossible without effort."}},
+{"type":"order","parts":["辞書を","使う","ことなしに、","この本は","読めない。"],"also":[[3,0,1,2,4]],"tr":{"de":"Ohne Wörterbuch kann man dieses Buch nicht lesen.","en":"This book cannot be read without using a dictionary."}}]}

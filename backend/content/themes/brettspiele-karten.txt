@@ -1,0 +1,38 @@
+group: hobbys
+title: Brettspiele & Karten | Board and card games | بازی‌های رومیزی و ورق
+description: Mischen, würfeln, ziehen und auch mal schummeln am Spieleabend. | Shuffling, rolling, moving and the odd bit of cheating on game night. | بُر زدن، تاس ریختن، حرکت دادن مهره و گاهی تقلب در شب بازی.
+langs: de, en, fa, ja
+== words
+Brettspiel | n | B1 | board game | B1 | بازی رومیزی | bāzi-ye rumizi | B2 | ボードゲーム | ボードゲーム | N2
+Spielkarte | f | B1 | playing card | B1 | ورق | varaq | B1 | トランプ | トランプ | N3
+Schach | n | B1 | chess | B1 | شطرنج | šatranj | A2 | チェス | チェス | N1
+Backgammon | n | C1 | backgammon | C1 | تخته‌نرد | taxte-nard | B1 | バックギャモン | バックギャモン | N1
+Würfel | m | B1 | dice | B1 | تاس | tās | B1 | さいころ | さいころ | N2
+würfeln | verb | B1 | roll the dice | B1 | تاس ریختن | tās rixtan | B2 | さいころを振る | さいころをふる | N1
+Spielfigur | f | B2 | game piece | B2 | مهره | mohre | B1 | 駒 | こま | N1
+Spielbrett | n | B2 | board | B1 | صفحه‌ی بازی | safhe-ye bāzi | B1 | 盤 | ばん | N1
+Regel | f | A2 | rule | A2 | قانون بازی | qānun-e bāzi | B1 | ルール | ルール | N3
+Spielanleitung | f | B2 | instructions | B1 | راهنمای بازی | rāhnamā-ye bāzi | B1 | 説明書 | せつめいしょ | N2
+mischen | verb | B1 | shuffle | B2 | بُر زدن | bor zadan | B2 | 切る | きる | N3
+austeilen | verb | B2 | deal | B2 | ورق دادن | varaq dādan | B2 | 配る | くばる | N3
+ablegen | verb | B2 | discard | B2 | ورق انداختن | varaq andāxtan | B2 | 捨てる | すてる | N4
+ziehen | verb | A2 | draw | A2 | کشیدن ورق | kešidan-e varaq | B1 | 引く | ひく | N4
+setzen | verb | B1 | move | A2 | حرکت دادن | harekat dādan | B1 | 進める | すすめる | N3
+aussetzen | verb | B2 | miss a turn | B1 | یک دور استراحت کردن | yek dowr esterāhat kardan | B2 | 一回休む | いっかいやすむ | N3
+schummeln | verb | B2 | cheat | B1 | تقلب کردن | taqallob kardan | B1 | ずるをする | ずるをする | N2
+raten | verb | A2 | guess | A2 | حدس زدن | hads zadan | B1 | 当てる | あてる | N3
+überlegen | verb | B1 | think it over | B1 | فکر کردن | fekr kardan | A2 | 考える | かんがえる | N4
+gewinnen | verb | A2 | win | A2 | بردن | bordan | A2 | 勝つ | かつ | N4
+verlieren | verb | A2 | lose | A2 | باختن | bāxtan | A2 | 負ける | まける | N4
+an der Reihe sein | verb | B1 | be one's turn | B1 | نوبت کسی بودن | nowbat-e kasi budan | B1 | 自分の番だ | じぶんのばんだ | N3
+schachmatt | adj | B2 | checkmate | B2 | کیش و مات | kiš-o māt | B2 | 詰み | つみ | N1
+Trumpf | m | C1 | trump card | B2 | حکم | hokm | B1 | 切り札 | きりふだ | N1
+Herz | n | B1 | hearts | B2 | دل | del | B2 | ハート | ハート | N3
+Pik | n | C1 | spades | B2 | پیک | pik | B2 | スペード | スペード | N1
+Karo | n | C1 | diamonds | B2 | خشت | xešt | B2 | ダイヤ | ダイヤ | N1
+Kreuz | n | B2 | clubs | B2 | گشنیز | gešniz | C1 | クラブ | クラブ | N1
+Ass | n | B1 | ace | B1 | آس | ās | B1 | エース | エース | N2
+Joker | m | B2 | joker | B2 | جوکر | joker | B2 | ジョーカー | ジョーカー | N1
+Puzzle | n | A2 | jigsaw puzzle | B1 | پازل | pāzel | A2 | パズル | パズル | N2
+Spielverderber | m | C1 | spoilsport | C1 | ضدحال | zedd-e hāl | C1 | 興ざめな人 | きょうざめなひと | N1
+Revanche | f | C1 | rematch | B2 | بازی برگشت | bāzi-ye bargašt | B2 | 再戦 | さいせん | N1

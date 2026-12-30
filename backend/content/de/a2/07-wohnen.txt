@@ -1,0 +1,50 @@
+title: Wohnen und Umziehen | Housing and moving | مسکن و اسباب‌کشی
+description: Du kannst eine Wohnung suchen, sie beschreiben und über Kosten und Umzug sprechen. | You can look for a flat, describe it and talk about costs and moving. | می‌توانید دنبال خانه بگردید، آن را توصیف کنید و دربارهٔ هزینه‌ها و اسباب‌کشی حرف بزنید.
+== sentences
+Wir haben die Anzeige gesehen und wollen die Wohnung besichtigen. | We saw the advertisement and want to view the flat. | آگهی را دیدیم و می‌خواهیم از آپارتمان بازدید کنیم.
+Die Kaution und die Nebenkosten stehen im Mietvertrag. | The deposit and the service charges are in the tenancy agreement. | ودیعه و هزینه‌های جانبی در اجاره‌نامه نوشته شده است.
+Nach dem Umzug stelle ich den Schreibtisch ans Fenster. | After the move I'll put the desk by the window. | بعد از اسباب‌کشی میز تحریر را کنار پنجره می‌گذارم.
+Im Erdgeschoss ist es ruhig, und die Heizung funktioniert gut. | It is quiet on the ground floor and the heating works well. | طبقهٔ همکف ساکت است و شوفاژ خوب کار می‌کند.
+Bitte mach das Licht aus, wenn du gehst. | Please turn off the light when you leave. | لطفاً وقتی می‌روی چراغ را خاموش کن.
+Mit Teppich, Vorhang und Kissen wird das Zimmer gemütlich. | With a carpet, curtain and cushions the room becomes cosy. | با فرش، پرده و کوسن اتاق دنج می‌شود.
+== words
+umziehen | verb | to move house | اسباب‌کشی کردن | Wir wollen im Herbst umziehen. | We want to move in autumn. | می‌خواهیم در پاییز اسباب‌کشی کنیم.
+Dach | n | roof | بام, سقف | Die Katze sitzt auf dem Dach. | The cat is sitting on the roof. | گربه روی بام نشسته است.
+legen | verb | to lay, to put (flat) | گذاشتن | Leg das Buch bitte auf den Tisch. | Please put the book on the table. | لطفاً کتاب را روی میز بگذار.
+Mietvertrag | m | tenancy agreement | اجاره‌نامه | Morgen unterschreiben wir den Mietvertrag. | We're signing the tenancy agreement tomorrow. | فردا اجاره‌نامه را امضا می‌کنیم.
+Sessel | m | armchair | مبل تک‌نفره | Opa schläft gern im Sessel. | Grandpa likes sleeping in the armchair. | پدربزرگ دوست دارد روی مبل بخوابد.
+Heizung | f | heating | شوفاژ, سیستم گرمایش | Im Winter läuft die Heizung den ganzen Tag. | In winter the heating is on all day. | زمستان‌ها شوفاژ تمام روز روشن است.
+ruhig | adj | quiet, calm | ساکت, آرام | Die Straße ist am Abend sehr ruhig. | The street is very quiet in the evening. | خیابان عصرها خیلی ساکت است.
+Gebäude | n | building | ساختمان | In diesem Gebäude gibt es viele Büros. | There are many offices in this building. | در این ساختمان دفترهای زیادی هست.
+Steckdose | f | socket | پریز برق | Neben dem Bett ist keine Steckdose. | There is no socket next to the bed. | کنار تخت پریز برق نیست.
+kündigen | verb | to give notice | فسخ کردن, استعفا دادن | Wir müssen die alte Wohnung kündigen. | We have to give notice on the old flat. | باید قرارداد آپارتمان قبلی را فسخ کنیم.
+Teppich | m | carpet, rug | فرش | Der Teppich kommt aus Täbris. | The carpet comes from Tabriz. | این فرش از تبریز است.
+einziehen | verb | to move in | نقل مکان کردن (به خانه), ساکن شدن | Nächsten Monat ziehen neue Mieter ein. | New tenants are moving in next month. | ماه بعد مستأجرهای جدید می‌آیند.
+Hochhaus | n | high-rise building | برج, ساختمان بلند | Er wohnt in einem Hochhaus. | He lives in a high-rise. | او در یک برج زندگی می‌کند.
+Strom | m | electricity | برق | Der Strom ist heute teurer geworden. | Electricity has become more expensive today. | برق امروز گران‌تر شده است.
+möbliert | adj | furnished | مبله | Ich suche ein möbliertes Zimmer. | I'm looking for a furnished room. | دنبال یک اتاق مبله می‌گردم.
+Licht | n | light | نور, چراغ | In der Küche brennt noch Licht. | The light is still on in the kitchen. | چراغ آشپزخانه هنوز روشن است.
+Garage | f | garage | گاراژ, پارکینگ | Das Auto steht in der Garage. | The car is in the garage. | ماشین در گاراژ است.
+Nachmieter | m | next tenant | مستأجر بعدی | Wir suchen einen Nachmieter für die Wohnung. | We're looking for a new tenant for the flat. | دنبال مستأجر بعدی برای آپارتمان هستیم.
+Decke | f | blanket, ceiling | پتو, سقف | Mir ist kalt, ich brauche eine Decke. | I'm cold, I need a blanket. | سردم است، پتو لازم دارم.
+hängen | verb | to hang | آویزان کردن | Ich will das Bild an die Wand hängen. | I want to hang the picture on the wall. | می‌خواهم تابلو را به دیوار بزنم.
+Stock | m | floor, storey | طبقه | Meine Wohnung ist im dritten Stock. | My flat is on the third floor. | آپارتمانم در طبقهٔ سوم است.
+Anzeige | f | advertisement | آگهی | Ich habe eine Anzeige im Internet gelesen. | I read an advertisement on the internet. | یک آگهی در اینترنت خواندم.
+Gas | n | gas | گاز | Wir kochen mit Gas. | We cook with gas. | با گاز آشپزی می‌کنیم.
+anmachen | verb | to turn on | روشن کردن | Kannst du bitte das Radio anmachen? | Can you please turn on the radio? | می‌توانی لطفاً رادیو را روشن کنی؟
+Wohnort | m | place of residence | محل سکونت | Bitte geben Sie Ihren Wohnort an. | Please state your place of residence. | لطفاً محل سکونت خود را وارد کنید.
+Kissen | n | cushion, pillow | بالش, کوسن | Auf dem Sofa liegen bunte Kissen. | There are colourful cushions on the sofa. | روی کاناپه کوسن‌های رنگی هست.
+Kaution | f | deposit | ودیعه, پول پیش | Die Kaution beträgt drei Monatsmieten. | The deposit is three months' rent. | ودیعه به اندازهٔ سه ماه اجاره است.
+Schalter | m | switch, counter | کلید (برق), باجه | Der Schalter ist neben der Tür. | The switch is next to the door. | کلید برق کنار در است.
+Lärm | m | noise | سروصدا | Der Lärm von der Straße stört mich. | The noise from the street bothers me. | سروصدای خیابان اذیتم می‌کند.
+Umzug | m | move (house) | اسباب‌کشی | Beim Umzug helfen uns drei Freunde. | Three friends are helping us with the move. | سه دوست در اسباب‌کشی کمکمان می‌کنند.
+Quadratmeter | m | square metre | متر مربع | Die Wohnung hat sechzig Quadratmeter. | The flat is sixty square metres. | آپارتمان شصت متر مربع است.
+ausmachen | verb | to turn off | خاموش کردن | Vergiss nicht, den Herd auszumachen. | Don't forget to turn off the cooker. | یادت نرود اجاق را خاموش کنی.
+Hof | m | yard, courtyard | حیاط | Die Fahrräder stehen im Hof. | The bikes are in the yard. | دوچرخه‌ها در حیاط‌اند.
+Nebenkosten | pl | service charges, extra costs | هزینه‌های جانبی | Die Nebenkosten sind in diesem Jahr gestiegen. | The service charges have gone up this year. | هزینه‌های جانبی امسال بالا رفته است.
+gemütlich | adj | cosy | دنج, راحت | Dein Wohnzimmer ist richtig gemütlich. | Your living room is really cosy. | اتاق نشیمنت واقعاً دنج است.
+Vorhang | m | curtain | پرده | Abends ziehe ich den Vorhang zu. | In the evening I draw the curtain. | شب‌ها پرده را می‌کشم.
+stellen | verb | to put (upright) | گذاشتن, قرار دادن | Stell die Vase auf den Tisch. | Put the vase on the table. | گلدان را روی میز بگذار.
+besichtigen | verb | to view, to visit | بازدید کردن, دیدن | Am Montag können Sie die Wohnung besichtigen. | You can view the flat on Monday. | دوشنبه می‌توانید از آپارتمان بازدید کنید.
+Schreibtisch | m | desk | میز تحریر | Auf meinem Schreibtisch liegen viele Papiere. | There are lots of papers on my desk. | روی میز تحریرم کاغذهای زیادی هست.
+Erdgeschoss | n | ground floor | طبقهٔ همکف | Der Bäcker ist im Erdgeschoss. | The baker's is on the ground floor. | نانوایی در طبقهٔ همکف است.

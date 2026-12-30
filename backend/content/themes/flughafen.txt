@@ -1,0 +1,39 @@
+group: reisen
+title: Am Flughafen | At the airport | در فرودگاه
+description: Einchecken, durch die Kontrolle, boarden und ankommen. | Check in, go through security, board and arrive. | پذیرش پرواز، گذر از بازرسی، سوار شدن و رسیدن.
+langs: de, en, fa, ja
+== words
+fliegen | verb | A1 | fly | A2 | پرواز کردن | parvāz kardan | A2 | 飛行機で行く | ひこうきでいく | N5
+einchecken | verb | A2 | check in | B1 | پذیرش شدن | paziresh šodan | B2 | 搭乗手続きをする | とうじょうてつづきをする | N2
+boarden | verb | B1 | board | B1 | سوار هواپیما شدن | savār-e havāpeymā šodan | A2 | 搭乗する | とうじょうする | N2
+starten | verb | A2 | take off | B1 | بلند شدن هواپیما | boland šodan-e havāpeymā | B1 | 離陸する | りりくする | N1
+landen | verb | A2 | land | B1 | فرود آمدن | forud āmadan | B1 | 着陸する | ちゃくりくする | N1
+umsteigen | verb | A2 | change planes | B1 | عوض کردن پرواز | avaz kardan-e parvāz | B1 | 乗り継ぐ | のりつぐ | N1
+sich anschnallen | verb | B1 | fasten your seatbelt | B1 | کمربند را بستن | kamarband rā bastan | A2 | シートベルトを締める | シートベルトをしめる | N2
+aufgeben | verb | B1 | check a bag | B2 | بار تحویل دادن | bār tahvil dādan | B1 | 荷物を預ける | にもつをあずける | N3
+verspätet | adj | B1 | delayed | B1 | با تأخیر | bā ta'xir | B1 | 遅延した | ちえんした | N2
+gestrichen | adj | B2 | cancelled | B1 | لغو شده | laqv šode | B1 | 欠航 | けっこう | N1
+Durchsage | f | B2 | announcement | B1 | اعلان | e'lān | B2 | アナウンス | アナウンス | N3
+Flug | m | A1 | flight | A2 | پرواز | parvāz | A2 | フライト | フライト | N2
+Flugzeug | n | A1 | plane | A1 | هواپیما | havāpeymā | A1 | 飛行機 | ひこうき | N5
+Abflug | m | A2 | departure | B1 | زمان حرکت پرواز | zamān-e harakat-e parvāz | B1 | 出発 | しゅっぱつ | N4
+Ankunft | f | A2 | arrival | B1 | ورود | vorud | B1 | 到着 | とうちゃく | N3
+Gate | n | B1 | gate | B1 | گیت | geyt | B1 | 搭乗口 | とうじょうぐち | N2
+Schalter | m | B1 | check-in desk | B2 | باجه | bāje | B1 | カウンター | カウンター | N3
+Bordkarte | f | B1 | boarding pass | B1 | کارت پرواز | kārt-e parvāz | B1 | 搭乗券 | とうじょうけん | N1
+Handgepäck | n | B1 | hand luggage | B1 | بار دستی | bār-e dasti | B2 | 手荷物 | てにもつ | N2
+Übergepäck | n | C1 | excess baggage | C1 | اضافه‌بار | ezāfebār | B2 | 超過手荷物 | ちょうかてにもつ | N1
+Gepäckband | n | B2 | baggage carousel | C1 | نقاله‌ی بار | naqqāle-ye bār | C1 | 手荷物受取所 | てにもつうけとりじょ | N1
+Sicherheitskontrolle | f | B1 | security check | B1 | بازرسی امنیتی | bāzresi-ye amniyati | B2 | 保安検査 | ほあんけんさ | N1
+Flüssigkeit | f | B2 | liquid | B1 | مایعات | māye'āt | B2 | 液体 | えきたい | N2
+Fensterplatz | m | B1 | window seat | B1 | صندلی کنار پنجره | sandali-ye kenār-e panjare | B1 | 窓側の席 | まどがわのせき | N3
+Gangplatz | m | B2 | aisle seat | B2 | صندلی کنار راهرو | sandali-ye kenār-e rāhrow | B2 | 通路側の席 | つうろがわのせき | N2
+Gurt | m | B2 | seatbelt | B1 | کمربند ایمنی | kamarband-e imani | B1 | シートベルト | シートベルト | N2
+Kabine | f | B2 | cabin | B2 | کابین | kābin | B1 | 客室 | きゃくしつ | N1
+Flugbegleiter | m | B2 | flight attendant | B2 | مهماندار | mehmāndār | B1 | 客室乗務員 | きゃくしつじょうむいん | N1
+Turbulenzen | pl | C1 | turbulence | C1 | تکان‌های هواپیما | tekānhā-ye havāpeymā | B2 | 乱気流 | らんきりゅう | N1
+Zwischenlandung | f | B2 | stopover | B2 | توقف بین راه | tavaqqof-e beyn-e rāh | C1 | 経由 | けいゆ | N1
+Rollkoffer | m | B1 | wheeled suitcase | B2 | چمدان چرخ‌دار | čamedān-e čarxdār | B1 | キャリーケース | キャリーケース | N2
+den Flug verpassen | expr | A2 | miss your flight | B1 | از پرواز جا ماندن | az parvāz jā māndan | B1 | 飛行機に乗り遅れる | ひこうきにのりおくれる | N3
+Jetlag haben | expr | C1 | be jet-lagged | C1 | پرواززده بودن | parvāzzade budan | C1 | 時差ぼけになる | じさぼけになる | N1
+Flugmodus | m | B1 | flight mode | B2 | حالت پرواز | hālat-e parvāz | B1 | 機内モード | きないモード | N2

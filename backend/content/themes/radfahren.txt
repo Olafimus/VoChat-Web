@@ -1,0 +1,37 @@
+group: hobbys
+title: Radfahren | Cycling | دوچرخه‌سواری
+description: Treten, schalten, bremsen und den Platten selbst flicken. | Pedalling, changing gear, braking and patching your own flat. | رکاب زدن، دنده عوض کردن، ترمز گرفتن و خودِ پنچری گرفتن.
+langs: de, en, fa, ja
+== words
+Fahrrad | n | A1 | bicycle | A1 | دوچرخه | dočarxe | A1 | 自転車 | じてんしゃ | N5
+Rad fahren | verb | A1 | cycle | A2 | دوچرخه‌سواری کردن | dočarxe-savāri kardan | B1 | 自転車に乗る | じてんしゃにのる | N5
+treten | verb | B1 | pedal | B2 | رکاب زدن | rekāb zadan | B2 | ペダルをこぐ | ペダルをこぐ | N1
+bremsen | verb | B1 | brake | B1 | ترمز کردن | tormoz kardan | B1 | ブレーキをかける | ブレーキをかける | N2
+schalten | verb | B2 | change gear | B2 | دنده عوض کردن | dande avaz kardan | B1 | 変速する | へんそくする | N1
+klingeln | verb | A2 | ring the bell | B1 | زنگ زدن | zang zadan | A2 | ベルを鳴らす | ベルをならす | N3
+abbiegen | verb | A2 | turn off | B1 | پیچیدن | pičidan | B1 | 曲がる | まがる | N4
+überholen | verb | B1 | overtake | B2 | سبقت گرفتن | sebqat gereftan | B2 | 追い越す | おいこす | N2
+absteigen | verb | B1 | get off | B1 | پیاده شدن | piyāde šodan | A2 | 降りる | おりる | N5
+aufsteigen | verb | B1 | get on | B1 | سوار شدن | savār šodan | A2 | またがる | またがる | N1
+schieben | verb | B1 | wheel | C1 | هل دادن | hol dādan | B1 | 押して歩く | おしてあるく | N4
+abschließen | verb | A2 | lock | A2 | قفل کردن | qofl kardan | A2 | 鍵をかける | かぎをかける | N4
+aufpumpen | verb | B1 | pump up | B1 | باد زدن | bād zadan | B2 | 空気を入れる | くうきをいれる | N3
+flicken | verb | B2 | patch | B2 | پنچری گرفتن | pančari gereftan | B2 | パンクを直す | パンクをなおす | N2
+Reifen | m | B1 | tyre | B1 | لاستیک | lāstik | B1 | タイヤ | タイヤ | N2
+Schlauch | m | B2 | inner tube | B2 | تیوب | tiyub | B2 | チューブ | チューブ | N1
+platter Reifen | m | B1 | flat tyre | B1 | پنچر | panjar | B1 | パンク | パンク | N2
+Sattel | m | B1 | saddle | B2 | زین | zin | B2 | サドル | サドル | N1
+Lenker | m | B2 | handlebars | B2 | فرمان | farmān | B1 | ハンドル | ハンドル | N3
+Kette | f | B1 | chain | B1 | زنجیر | zanjir | B1 | チェーン | チェーン | N2
+Klingel | f | B1 | bell | A2 | زنگ دوچرخه | zang-e dočarxe | B1 | ベル | ベル | N3
+Licht | n | A2 | light | A2 | چراغ | čerāq | A2 | ライト | ライト | N3
+Schutzblech | n | C1 | mudguard | C1 | گل‌گیر | gelgir | C1 | 泥除け | どろよけ | N1
+Gepäckträger | m | B2 | luggage rack | B2 | ترک‌بند | tarkband | C1 | 荷台 | にだい | N1
+Helm | m | A2 | helmet | B1 | کلاه ایمنی | kolāh-e imeni | B1 | ヘルメット | ヘルメット | N2
+Radweg | m | B1 | cycle path | B1 | مسیر دوچرخه | masir-e dočarxe | B1 | 自転車道 | じてんしゃどう | N2
+Steigung | f | B2 | climb | B2 | سربالایی | sar-bālāyi | B1 | 上り坂 | のぼりざか | N2
+bergab | adv | B1 | downhill | B1 | سرازیر | sarāzir | B2 | 下りで | くだりで | N3
+Gegenwind | m | B2 | headwind | C1 | باد مخالف | bād-e moxālef | B2 | 向かい風 | むかいかぜ | N1
+Radtour | f | B1 | bike tour | B1 | گردش با دوچرخه | gardeš bā dočarxe | B1 | サイクリング | サイクリング | N2
+Rennrad | n | B2 | racing bike | B2 | دوچرخه‌ی کورسی | dočarxe-ye kursi | B2 | ロードバイク | ロードバイク | N1
+stürzen | verb | B1 | fall off | B1 | زمین خوردن | zamin xordan | B1 | 転ぶ | ころぶ | N3

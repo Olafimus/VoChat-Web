@@ -1,0 +1,53 @@
+title: Politik und Demokratie | Politics and democracy | سیاست و دموکراسی
+description: Du kannst Wahlen, Parlamentsarbeit und politisches Engagement beschreiben. | You can describe elections, parliamentary work and political involvement. | شما می‌توانید دربارهٔ انتخابات، کار پارلمان و مشارکت سیاسی توضیح دهید.
+== sentences
+Nach langem Debattieren hat der Bundesrat dem Gesetzentwurf zugestimmt. | After a long debate the Bundesrat approved the draft bill. | بوندسرات پس از بحثی طولانی با لایحه موافقت کرد.
+Die Wahlbeteiligung war diesmal höher als bei der letzten Landtagswahl. | Turnout was higher this time than at the last state election. | مشارکت در انتخابات این بار بیشتر از انتخابات قبلی ایالتی بود.
+Eine Bürgerinitiative setzt sich für mehr Radwege ein. | A citizens' initiative is campaigning for more cycle paths. | یک گروه مردمی برای مسیرهای دوچرخهٔ بیشتر تلاش می‌کند.
+Im Wahlkampf wird viel versprochen, was später schwer durchzusetzen ist. | During election campaigns much is promised that is later hard to implement. | در رقابت انتخاباتی وعده‌های زیادی داده می‌شود که اجرایشان بعداً سخت است.
+Die Fraktion will noch in dieser Woche über die Maßnahme abstimmen. | The parliamentary group wants to vote on the measure this week. | فراکسیون می‌خواهد همین هفته دربارهٔ این اقدام رأی بگیرد.
+Der Ministerpräsident lehnt einen Rücktritt vor Ende der Amtszeit ab. | The state premier refuses to resign before the end of his term. | نخست‌وزیر ایالتی حاضر نیست پیش از پایان دورهٔ مسئولیت استعفا دهد.
+== words
+Bundesrat | m | Bundesrat, Federal Council | مجلس نمایندگان ایالت‌ها (بوندسرات) | Im Bundesrat sind die Regierungen der Länder vertreten. | The state governments are represented in the Bundesrat. | دولت‌های ایالتی در بوندسرات نماینده دارند.
+kandidieren | verb | to stand for election, to run | نامزد شدن | Sie will bei der nächsten Wahl als Bürgermeisterin kandidieren. | She wants to run for mayor at the next election. | او می‌خواهد در انتخابات بعدی نامزد شهرداری شود.
+Kanzler | m | chancellor | صدراعظم | Der Kanzler wird vom Bundestag gewählt. | The chancellor is elected by the Bundestag. | صدراعظم را مجلس فدرال انتخاب می‌کند.
+parteiübergreifend | adj | cross-party | فراحزبی | Der Vorschlag fand parteiübergreifend Zustimmung. | The proposal met with cross-party approval. | این پیشنهاد موافقت فراحزبی به دست آورد.
+Wahlkampf | m | election campaign | مبارزهٔ انتخاباتی | Die Parteien haben ihren Wahlkampf bereits begonnen. | The parties have already started their election campaigns. | احزاب مبارزهٔ انتخاباتی خود را شروع کرده‌اند.
+Bürgerinitiative | f | citizens' initiative | گروه مطالبه‌گر مردمی | Die Bürgerinitiative hat tausend Unterschriften gesammelt. | The citizens' initiative has collected a thousand signatures. | این گروه مردمی هزار امضا جمع کرده است.
+beschließen | verb | to decide, to resolve | تصویب کردن، تصمیم گرفتن | Der Stadtrat hat beschlossen, die Gebühren zu erhöhen. | The city council has decided to raise the fees. | شورای شهر تصویب کرد که عوارض را بالا ببرد.
+Abgeordnete | m | member of parliament, representative | نمایندهٔ مجلس | Jeder Abgeordnete ist nur seinem Gewissen verpflichtet. | Every member of parliament is bound only by their conscience. | هر نمایندهٔ مجلس فقط در برابر وجدان خود مسئول است.
+Stimmzettel | m | ballot paper | برگهٔ رأی | Auf dem Stimmzettel darf man nur ein Kreuz machen. | You may only make one cross on the ballot paper. | روی برگهٔ رأی فقط می‌توان یک علامت زد.
+Fraktion | f | parliamentary group | فراکسیون | Die Fraktion trifft sich jeden Dienstag. | The parliamentary group meets every Tuesday. | فراکسیون هر سه‌شنبه جلسه دارد.
+sich einsetzen für | expr | to campaign for, to stand up for | برای چیزی تلاش کردن، حمایت کردن از | Er will sich für bezahlbare Wohnungen einsetzen. | He wants to campaign for affordable housing. | او می‌خواهد برای مسکن ارزان تلاش کند.
+Wahlbeteiligung | f | voter turnout | میزان مشارکت در انتخابات | Bei Kommunalwahlen ist die Wahlbeteiligung oft niedrig. | Turnout is often low in local elections. | مشارکت در انتخابات شوراها اغلب پایین است.
+konservativ | adj | conservative | محافظه‌کار | In der Familienpolitik vertritt er konservative Ansichten. | On family policy he holds conservative views. | او در سیاست خانواده دیدگاه‌های محافظه‌کارانه دارد.
+Amtszeit | f | term of office | دورهٔ مسئولیت | Die Amtszeit des Präsidenten beträgt fünf Jahre. | The president's term of office is five years. | دورهٔ مسئولیت رئیس‌جمهور پنج سال است.
+Kundgebung | f | rally | تجمع اعتراضی، گردهمایی | Tausende kamen zur Kundgebung auf dem Marktplatz. | Thousands came to the rally in the market square. | هزاران نفر به گردهمایی میدان اصلی آمدند.
+zurücktreten | verb | to resign | استعفا دادن | Nach dem Skandal musste die Ministerin zurücktreten. | After the scandal the minister had to resign. | وزیر پس از آن رسوایی مجبور به استعفا شد.
+Kabinett | n | cabinet | کابینه | Das Kabinett berät am Mittwoch über die Reform. | The cabinet will discuss the reform on Wednesday. | کابینه چهارشنبه دربارهٔ این اصلاحات رایزنی می‌کند.
+Gesetzentwurf | m | draft bill | لایحه | Die Opposition kritisiert den Gesetzentwurf scharf. | The opposition sharply criticises the draft bill. | مخالفان دولت به‌شدت از لایحه انتقاد می‌کنند.
+abstimmen über | expr | to vote on | دربارهٔ چیزی رأی‌گیری کردن | Morgen wird das Parlament über den Haushalt abstimmen. | Tomorrow parliament will vote on the budget. | فردا مجلس دربارهٔ بودجه رأی‌گیری می‌کند.
+Stimmabgabe | f | casting of votes, voting | رأی دادن | Die Stimmabgabe ist bis achtzehn Uhr möglich. | Voting is possible until six p.m. | تا ساعت هجده می‌توان رأی داد.
+durchsetzen | verb | to push through, to enforce | به کرسی نشاندن، عملی کردن | Die Partei konnte ihre Forderungen nicht durchsetzen. | The party could not push through its demands. | حزب نتوانست خواسته‌هایش را به کرسی بنشاند.
+Volksentscheid | m | referendum | همه‌پرسی | Über den Bau wird ein Volksentscheid abgehalten. | A referendum is being held on the construction. | دربارهٔ این ساخت‌وساز همه‌پرسی برگزار می‌شود.
+liberal | adj | liberal | لیبرال | Die Partei gilt wirtschaftlich als liberal. | The party is regarded as liberal on economic matters. | این حزب از نظر اقتصادی لیبرال شناخته می‌شود.
+Rücktritt | m | resignation | استعفا | Die Opposition fordert den Rücktritt des Ministers. | The opposition is calling for the minister's resignation. | مخالفان خواستار استعفای وزیرند.
+verabschieden | verb | to pass (a law) | تصویب کردن (قانون) | Der Bundestag hat das neue Gesetz verabschiedet. | The Bundestag has passed the new law. | مجلس فدرال قانون جدید را تصویب کرد.
+Regierungserklärung | f | government statement, policy statement | بیانیهٔ دولت | Der Kanzler gab eine Regierungserklärung zur Energiekrise ab. | The chancellor delivered a government statement on the energy crisis. | صدراعظم دربارهٔ بحران انرژی بیانیهٔ دولت را قرائت کرد.
+debattieren | verb | to debate | بحث و مناظره کردن | Die Abgeordneten debattieren seit Stunden über die Steuern. | The members have been debating taxes for hours. | نمایندگان ساعت‌هاست دربارهٔ مالیات بحث می‌کنند.
+Beschluss | m | resolution, decision | مصوبه، تصمیم | Der Beschluss wurde mit großer Mehrheit gefasst. | The resolution was adopted by a large majority. | این مصوبه با اکثریت بزرگی تصویب شد.
+innenpolitisch | adj | relating to domestic policy | مربوط به سیاست داخلی | Innenpolitisch steht die Regierung stark unter Druck. | On domestic policy the government is under great pressure. | دولت در سیاست داخلی زیر فشار زیادی است.
+Wahlprogramm | n | election manifesto | برنامهٔ انتخاباتی | Im Wahlprogramm steht wenig über Bildung. | The manifesto says little about education. | در برنامهٔ انتخاباتی مطلب کمی دربارهٔ آموزش آمده است.
+amtieren | verb | to hold office | در مقام خود خدمت کردن | Der jetzige Bürgermeister amtiert seit acht Jahren. | The current mayor has been in office for eight years. | شهردار کنونی هشت سال است بر سر کار است.
+Maßnahme | f | measure | اقدام | Die Maßnahme soll die Mieten begrenzen. | The measure is intended to limit rents. | هدف این اقدام محدود کردن اجاره‌هاست.
+Amtsinhaber | m | incumbent, office holder | مقام فعلی، صاحب منصب | Der Amtsinhaber tritt nicht noch einmal an. | The incumbent is not running again. | مقام فعلی دوباره نامزد نمی‌شود.
+außenpolitisch | adj | relating to foreign policy | مربوط به سیاست خارجی | Außenpolitisch sind sich beide Parteien weitgehend einig. | On foreign policy the two parties largely agree. | دو حزب در سیاست خارجی تا حد زیادی هم‌نظرند.
+Landtag | m | state parliament | مجلس ایالتی | Der Landtag wird alle fünf Jahre neu gewählt. | The state parliament is elected every five years. | مجلس ایالتی هر پنج سال از نو انتخاب می‌شود.
+Volksvertreter | m | representative of the people | نمایندهٔ مردم | Die Bürger erwarten von ihren Volksvertretern Ehrlichkeit. | Citizens expect honesty from their representatives. | شهروندان از نمایندگان خود صداقت می‌خواهند.
+Gemeinderat | m | municipal council, local council | شورای شهر یا بخش | Der Gemeinderat entscheidet über den neuen Spielplatz. | The local council decides on the new playground. | شورای محلی دربارهٔ زمین بازی جدید تصمیم می‌گیرد.
+Wahlversprechen | n | election promise | وعدهٔ انتخاباتی | Viele Wahlversprechen wurden nie eingelöst. | Many election promises were never kept. | به بسیاری از وعده‌های انتخاباتی هرگز عمل نشد.
+Haushaltsdebatte | f | budget debate | بحث بودجه | In der Haushaltsdebatte ging es hoch her. | Things got heated in the budget debate. | در بحث بودجه کار بالا گرفت.
+Ministerpräsident | m | state premier, prime minister | نخست‌وزیر (ایالتی) | Der Ministerpräsident besuchte die überfluteten Orte. | The state premier visited the flooded towns. | نخست‌وزیر ایالتی از مناطق سیل‌زده بازدید کرد.
+Untersuchungsausschuss | m | committee of inquiry | کمیتهٔ تحقیق و تفحص | Ein Untersuchungsausschuss soll die Affäre aufklären. | A committee of inquiry is to clear up the affair. | قرار است کمیتهٔ تحقیق و تفحص این ماجرا را روشن کند.
+Misstrauensvotum | n | vote of no confidence | رأی عدم اعتماد | Die Regierung stürzte durch ein Misstrauensvotum. | The government fell through a vote of no confidence. | دولت با رأی عدم اعتماد سقوط کرد.
+Gesetzgebungsverfahren | n | legislative procedure | روند قانون‌گذاری | Das Gesetzgebungsverfahren kann viele Monate dauern. | The legislative procedure can take many months. | روند قانون‌گذاری ممکن است ماه‌ها طول بکشد.

@@ -1,0 +1,28 @@
+{"id":"haben-dashtan","topic":"verb",
+"title":{"de":"Haben: داشتن","en":"To have: داشتن"},
+"summary":{"de":"Du sagst, was du hast oder nicht hast.","en":"You can say what you have or do not have."},
+"blocks":[
+{"type":"text","text":{"de":"**داشتن** (dāštan) heißt haben. Der Präsensstamm ist **دار** (dār). Anders als die meisten Verben bekommt es **kein می‌**.","en":"**داشتن** (dāštan) means to have. Its present stem is **دار** (dār). Unlike most verbs it takes **no می‌**."}},
+{"type":"table","head":[{"de":"Person","en":"Person"},{"de":"haben","en":"have"},{"de":"nicht haben","en":"not have"},{"de":"Umschrift","en":"Romanization"}],"rows":[["من","دارم","ندارم","dāram / nadāram"],["تو","داری","نداری","dāri / nadāri"],["او","دارد","ندارد","dārad / nadārad"],["ما","داریم","نداریم","dārim / nadārim"],["شما","دارید","ندارید","dārid / nadārid"],["آنها","دارند","ندارند","dārand / nadārand"]]},
+{"type":"text","text":{"de":"Das Gehabte steht vor dem Verb. Viele Gefühle und Zustände sagt man auch mit داشتن: دوست دارم (ich mag), کار دارم (ich habe zu tun). Hunger sagt man aber mit بودن: گرسنه‌ام.","en":"The thing you have stands before the verb. Many feelings and states use داشتن too: دوست دارم (I like), کار دارم (I am busy), but being hungry uses to be (بودن): گرسنه‌ام."}},
+{"type":"examples","items":[
+{"text":"من یک برادر **دارم**.","reading":"man yek barādar dāram","de":"Ich habe einen Bruder.","en":"I have a brother."},
+{"text":"تو ماشین **داری**؟","reading":"to māšin dāri?","de":"Hast du ein Auto?","en":"Do you have a car?"},
+{"text":"او وقت **ندارد**.","reading":"u vaqt nadārad","de":"Er hat keine Zeit.","en":"He has no time."},
+{"text":"ما دو بچه **داریم**.","reading":"mā do bačče dārim","de":"Wir haben zwei Kinder.","en":"We have two children."},
+{"text":"من چای را **دوست دارم**.","reading":"man čāy rā dust dāram","de":"Ich mag Tee.","en":"I like tea."}]},
+{"type":"tip","text":{"de":"Nicht می‌دارم sagen. Die Verneinung ist ein einfaches نـ direkt vorne: ندارم.","en":"Do not say می‌دارم. Negation is simply نـ at the front: ندارم."}}
+],
+"exercises":[
+{"type":"choice","q":"من یک خواهر ___.","options":["دارند","دارید","داری","دارم"],"answer":3,"tr":{"de":"Ich habe eine Schwester.","en":"I have a sister."}},
+{"type":"choice","q":"تو کتاب ___؟","options":["دارد","داری","داریم","دارم"],"answer":1,"tr":{"de":"Hast du ein Buch?","en":"Do you have a book?"}},
+{"type":"choice","q":"او ماشین ___.","options":["دارید","دارند","دارد","دارم"],"answer":2,"tr":{"de":"Er hat ein Auto.","en":"He has a car."}},
+{"type":"choice","q":"ما وقت ___.","options":["ندارد","ندارند","نداریم","ندارم"],"answer":2,"tr":{"de":"Wir haben keine Zeit.","en":"We have no time."},"why":{"de":"نـ verneint, ـیم gehört zu wir.","en":"نـ negates, ـیم belongs to we."}},
+{"type":"choice","q":"شما بچه ___؟","options":["دارید","داری","دارد","داریم"],"answer":0,"tr":{"de":"Haben Sie Kinder?","en":"Do you have children?"}},
+{"type":"choice","q":"آنها خانه‌ی بزرگی ___.","options":["دارند","دارم","دارد","داریم"],"answer":0,"tr":{"de":"Sie haben ein großes Haus.","en":"They have a big house."}},
+{"type":"choice","q":"من قهوه دوست ___.","options":["هستم","ندارم","نیستم","ندارد"],"answer":1,"tr":{"de":"Ich mag keinen Kaffee.","en":"I do not like coffee."},"why":{"de":"دوست داشتن heißt mögen.","en":"دوست داشتن means to like."}},
+{"type":"type","q":"من یک گربه ___.","answers":["دارم"],"tr":{"de":"Ich habe eine Katze.","en":"I have a cat."}},
+{"type":"type","q":"او پول ___.","answers":["ندارد"],"tr":{"de":"Sie hat kein Geld.","en":"She has no money."}},
+{"type":"order","parts":["من","دو","برادر","دارم"],"tr":{"de":"Ich habe zwei Brüder.","en":"I have two brothers."}},
+{"type":"order","parts":["ما","امروز","کلاس","نداریم"],"also":[[1,0,2,3]],"tr":{"de":"Wir haben heute keinen Unterricht.","en":"We have no class today."}}
+]}

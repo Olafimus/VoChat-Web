@@ -1,0 +1,51 @@
+title: Reisen und um Hilfe bitten | Travelling and asking for help | سفر و درخواست کمک
+description: Du kannst verreisen und unterwegs um Hilfe bitten. | You can travel and ask for help on the way. | شما می‌توانید سفر کنید و در راه کمک بخواهید.
+grammar: imperative.2s
+== sentences
+Hilf mir bitte mit dem Koffer! | Please help me with the suitcase! | لطفاً در بردن چمدان کمکم کن!
+Erklär mir bitte das Wort! | Please explain the word to me! | لطفاً این کلمه را برایم توضیح بده!
+Wie bitte? Sprich bitte langsam. | Pardon? Please speak slowly. | ببخشید؟ لطفاً آرام صحبت کن.
+Unser Hotel liegt direkt am Strand. | Our hotel is right on the beach. | هتل ما درست کنار ساحل است.
+Tut mir leid, das weiß ich nicht. | Sorry, I do not know that. | متأسفم، این را نمی‌دانم.
+Ruf bitte schnell die Polizei! | Please call the police quickly! | لطفاً زود به پلیس زنگ بزن!
+== words
+Reise | f | journey, trip | سفر | Die Reise dauert acht Stunden. | The journey takes eight hours. | سفر هشت ساعت طول می‌کشد.
+Meer | n | sea | دریا | Das Meer ist heute ruhig. | The sea is calm today. | دریا امروز آرام است.
+Hilfe | f | help | کمک | Brauchen Sie vielleicht Hilfe? | Do you perhaps need help? | به کمک احتیاج دارید؟
+Hund | m | dog | سگ | Unser Hund läuft gern am Strand. | Our dog likes running on the beach. | سگ ما دوست دارد در ساحل بدود.
+Frage | f | question | سؤال | Ich habe eine kurze Frage. | I have a quick question. | یک سؤال کوتاه دارم.
+Koffer | m | suitcase | چمدان | Pack bitte deinen Koffer! | Please pack your suitcase! | لطفاً چمدانت را ببند!
+erklären | verb | to explain | توضیح دادن | Kannst du mir das erklären? | Can you explain that to me? | می‌توانی این را برایم توضیح بدهی؟
+Baum | m | tree | درخت | Vor dem Hotel steht ein Baum. | There is a tree in front of the hotel. | جلوی هتل یک درخت است.
+Kein Problem | expr | no problem | مشکلی نیست | Kein Problem, ich helfe dir gern. | No problem, I am happy to help you. | مشکلی نیست، با کمال میل کمکت می‌کنم.
+Flugzeug | n | aeroplane | هواپیما | Das Flugzeug landet um elf. | The plane lands at eleven. | هواپیما ساعت یازده می‌نشیند.
+Wort | n | word | کلمه | Was heißt dieses Wort? | What does this word mean? | این کلمه یعنی چه؟
+Berg | m | mountain | کوه | Der Berg ist sehr hoch. | The mountain is very high. | کوه خیلی بلند است.
+Polizei | f | police | پلیس | Die Polizei hilft den Touristen. | The police help the tourists. | پلیس به گردشگران کمک می‌کند.
+Katze | f | cat | گربه | Die Katze schläft auf dem Koffer. | The cat is sleeping on the suitcase. | گربه روی چمدان خوابیده است.
+Antwort | f | answer | جواب | Deine Antwort ist richtig. | Your answer is correct. | جواب تو درست است.
+Hotel | n | hotel | هتل | Das Hotel ist nicht teuer. | The hotel is not expensive. | هتل گران نیست.
+wissen | verb | to know | دانستن | Weißt du die Adresse? | Do you know the address? | آدرس را می‌دانی؟
+Herzlichen Glückwunsch | expr | congratulations | تبریک می‌گویم | Herzlichen Glückwunsch zum Geburtstag! | Happy birthday! | تولدت مبارک!
+Schiff | n | ship | کشتی | Das Schiff fährt nach Schweden. | The ship is going to Sweden. | کشتی به سوئد می‌رود.
+Seite | f | page, side | صفحه | Lies bitte Seite zehn! | Please read page ten! | لطفاً صفحهٔ ده را بخوان!
+Wald | m | forest | جنگل | Wir wandern durch den Wald. | We are hiking through the forest. | ما در جنگل پیاده‌روی می‌کنیم.
+tausend | num | a thousand | هزار | Die Reise kostet tausend Euro. | The trip costs a thousand euros. | سفر هزار یورو هزینه دارد.
+Gepäck | n | luggage | بار, چمدان‌ها | Mein Gepäck ist noch nicht da. | My luggage is not here yet. | بارم هنوز نرسیده است.
+Satz | m | sentence | جمله | Wiederhole bitte den Satz! | Please repeat the sentence! | لطفاً جمله را تکرار کن!
+Blume | f | flower | گل | Diese Blume riecht sehr gut. | This flower smells very good. | این گل بوی خیلی خوبی دارد.
+Vorsicht | f | caution, careful | احتیاط, مواظب باش | Vorsicht, die Treppe ist nass! | Careful, the stairs are wet! | مواظب باشید، پله‌ها خیس‌اند!
+See | m | lake | دریاچه | Wir baden gern im See. | We like swimming in the lake. | دوست داریم در دریاچه آب‌تنی کنیم.
+Prüfung | f | exam | امتحان | Morgen habe ich eine Prüfung. | I have an exam tomorrow. | فردا امتحان دارم.
+Ticket | n | ticket | بلیت | Zeig mir bitte dein Ticket! | Please show me your ticket! | لطفاً بلیتت را نشانم بده!
+Natur | f | nature | طبیعت | Ich liebe die Natur. | I love nature. | من عاشق طبیعت هستم.
+Problem | n | problem | مشکل | Ich habe ein kleines Problem. | I have a small problem. | یک مشکل کوچک دارم.
+Wie bitte? | expr | pardon? | ببخشید؟ چی؟ | Wie bitte? Ich verstehe nicht. | Pardon? I do not understand. | ببخشید؟ متوجه نمی‌شوم.
+Tier | n | animal | حیوان | Welches Tier magst du gern? | Which animal do you like? | کدام حیوان را دوست داری؟
+Aufgabe | f | task, exercise | تمرین, وظیفه | Die Aufgabe ist nicht schwer. | The exercise is not difficult. | تمرین سخت نیست.
+bedeuten | verb | to mean | معنی دادن | Was bedeutet das auf Deutsch? | What does that mean in German? | این به آلمانی چه معنی می‌دهد؟
+Strand | m | beach | ساحل | Der Strand ist heute voll. | The beach is crowded today. | ساحل امروز شلوغ است.
+Es tut mir leid | expr | I am sorry | متأسفم | Es tut mir leid, ich komme spät. | I am sorry, I will be late. | متأسفم، دیر می‌رسم.
+Information | f | information | اطلاعات | Ich brauche eine Information zum Flug. | I need some information about the flight. | دربارهٔ پرواز اطلاعاتی لازم دارم.
+Viel Glück | expr | good luck | موفق باشی | Viel Glück bei der Prüfung! | Good luck with the exam! | در امتحان موفق باشی!
+Beispiel | n | example | مثال | Gib mir bitte ein Beispiel! | Please give me an example! | لطفاً یک مثال بزن!

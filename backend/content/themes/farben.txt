@@ -1,0 +1,40 @@
+group: grundlagen
+title: Farben | Colours | رنگ‌ها
+description: Farbtöne beschreiben, mischen und verändern, von hell bis knallig. | Describing, mixing and changing colours, from pale to bright. | توصیف، ترکیب و تغییر رنگ‌ها، از کم‌رنگ تا تند.
+langs: de, en
+== words
+Farbe | f | A1 | colour | A1 | رنگ | rang | A1 | 色 | いろ | N5
+rot | adj | A1 | red | A1 | قرمز | qermez | A1 | 赤い | あかい | N5
+blau | adj | A1 | blue | A1 | آبی | ābi | A1 | 青い | あおい | N5
+gelb | adj | A1 | yellow | A1 | زرد | zard | A1 | 黄色い | きいろい | N5
+grün | adj | A1 | green | A1 | سبز | sabz | A1 | 緑色 | みどりいろ | N4
+schwarz | adj | A1 | black | A1 | سیاه | siyāh | A1 | 黒い | くろい | N5
+weiß | adj | A1 | white | A1 | سفید | sefid | A1 | 白い | しろい | N5
+grau | adj | A1 | grey | A1 | خاکستری | xākestari | A2 | 灰色 | はいいろ | N3
+braun | adj | A1 | brown | A1 | قهوه‌ای | qahve'i | A2 | 茶色い | ちゃいろい | N4
+rosa | adj | A2 | pink | A1 | صورتی | surati | A2 | ピンク | ピンク | N5
+lila | adj | A2 | purple | A2 | بنفش | banafš | A2 | 紫 | むらさき | N3
+orange | adj | A2 | orange | A2 | نارنجی | nārenji | A2 | オレンジ色 | オレンジいろ | N4
+türkis | adj | B2 | turquoise | B2 | فیروزه‌ای | firuze'i | B2 | 青緑 | あおみどり | N1
+beige | adj | B1 | beige | B2 | بژ | bež | B2 | ベージュ | ベージュ | N2
+dunkelblau | adj | A2 | navy blue | B1 | سرمه‌ای | sorme'i | B1 | 紺色 | こんいろ | N2
+hellblau | adj | A2 | light blue | A2 | آبی روشن | ābi-ye rowšan | A2 | 水色 | みずいろ | N3
+golden | adj | B1 | golden | B1 | طلایی | talāyi | B1 | 金色 | きんいろ | N3
+silbern | adj | B1 | silver | B1 | نقره‌ای | noqre'i | B1 | 銀色 | ぎんいろ | N3
+bunt | adj | A2 | colourful | B1 | رنگارنگ | rangārang | B1 | カラフル | カラフル | N3
+hell | adj | A2 | light | A2 | روشن | rowšan | A2 | 明るい | あかるい | N5
+dunkel | adj | A2 | dark | A2 | تیره | tire | B1 | 暗い | くらい | N5
+blass | adj | B2 | pale | B2 | کم‌رنگ | kamrang | B1 | 薄い | うすい | N4
+knallig | adj | C1 | bright | B1 | تند | tond | B2 | 鮮やか | あざやか | N2
+durchsichtig | adj | B2 | transparent | B2 | شفاف | šaffāf | B2 | 透明 | とうめい | N2
+einfarbig | adj | B2 | plain | B2 | ساده | sāde | B1 | 無地 | むじ | N1
+gestreift | adj | B1 | striped | B2 | راه‌راه | rāhrāh | B2 | 縞模様 | しまもよう | N1
+kariert | adj | B1 | checked | B2 | چهارخانه | čahārxāne | B2 | チェック柄 | チェックがら | N1
+malen | verb | A1 | paint | A2 | نقاشی کردن | naqqāši kardan | A2 | 絵を描く | えをかく | N5
+färben | verb | B1 | dye | B2 | رنگ کردن | rang kardan | A2 | 染める | そめる | N2
+ausmalen | verb | B2 | colour in | B1 | رنگ‌آمیزی کردن | rang-āmizi kardan | B2 | 色を塗る | いろをぬる | N3
+mischen | verb | B1 | mix | B1 | قاطی کردن | qāti kardan | B1 | 混ぜる | まぜる | N3
+verblassen | verb | C1 | fade | C1 | رنگ باختن | rang bāxtan | C1 | 色あせる | いろあせる | N1
+abfärben | verb | B2 | bleed colour | C1 | رنگ پس دادن | rang pas dādan | C1 | 色落ちする | いろおちする | N1
+zusammenpassen | verb | B1 | match | B1 | به هم آمدن | be ham āmadan | B2 | 合う | あう | N4
+Farbton | m | B2 | shade | B2 | ته‌رنگ | tahrang | C1 | 色合い | いろあい | N1

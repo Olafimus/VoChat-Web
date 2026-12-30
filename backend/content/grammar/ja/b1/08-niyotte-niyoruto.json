@@ -1,0 +1,31 @@
+{"id":"niyotte-niyoruto","topic":"particle",
+"title":{"de":"Je nach, durch, laut: ～によって und ～によると","en":"Depending on, by, according to: ～によって and ～によると"},
+"summary":{"de":"Du kannst Unterschiede, Ursachen, Urheber und Informationsquellen angeben.","en":"You can express variation, cause, author and source of information."},
+"blocks":[
+{"type":"text","text":{"de":"**によって** hat mehrere Bedeutungen. 1. **je nach**: 国によって違う. 2. **durch, wegen** (Ursache oder Mittel): 地震によって. 3. **von** im Passiv bei Werken: 漱石によって書かれた.","en":"**によって** has several meanings. 1. **depending on**: 国によって違う. 2. **through, due to** (cause or means): 地震によって. 3. **by** in the passive for works: 漱石によって書かれた."}},
+{"type":"text","text":{"de":"**によると** (auch によれば) heißt **laut** und nennt die Quelle. Der Satz endet dann meist mit **そうだ** oder **らしい**, weil man nur weitergibt, was man gehört hat.","en":"**によると** (also によれば) means **according to** and names the source. The sentence usually ends in **そうだ** or **らしい**, since you are only passing on information."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Bedeutung","en":"Meaning"},{"de":"Beispiel","en":"Example"}],"rows":[
+["～によって",{"de":"je nach","en":"depending on"},"人によって"],
+["～によって",{"de":"durch, wegen","en":"by means of, due to"},"台風によって"],
+["～によって",{"de":"von (Passiv)","en":"by (passive)"},"彼によって"],
+["～による + N",{"de":"durch verursacht","en":"caused by"},"雪による事故"],
+["～によると",{"de":"laut","en":"according to"},"ニュースによると"]]},
+{"type":"examples","items":[
+{"text":"習慣は国**によって**違います。","reading":"しゅうかんはくにによってちがいます。","de":"Bräuche sind je nach Land verschieden.","en":"Customs differ from country to country."},
+{"text":"大雨**によって**、電車が止まりました。","reading":"おおあめによって、でんしゃがとまりました。","de":"Wegen Starkregens standen die Züge still.","en":"The trains stopped due to heavy rain."},
+{"text":"この橋は百年前、町の人**によって**建てられました。","reading":"このはしはひゃくねんまえ、まちのひとによってたてられました。","de":"Diese Brücke wurde vor hundert Jahren von den Bürgern gebaut.","en":"This bridge was built by the townspeople a hundred years ago."},
+{"text":"天気予報**によると**、明日は雪だそうです。","reading":"てんきよほうによると、あしたはゆきだそうです。","de":"Laut Wetterbericht soll es morgen schneien.","en":"According to the forecast it will snow tomorrow."},
+{"text":"雪**による**事故が増えています。","reading":"ゆきによるじこがふえています。","de":"Die Unfälle durch Schnee nehmen zu.","en":"Accidents caused by snow are increasing."}]},
+{"type":"tip","text":{"de":"Verwechsle nicht: **によると** = Quelle (wer sagt das?). **によって** = Abhängigkeit oder Ursache.","en":"Do not confuse: **によると** = source (who says so?). **によって** = dependence or cause."}}],
+"exercises":[
+{"type":"choice","q":"ニュース___、駅の近くで火事があったそうです。","options":["によって","によると","について","にとって"],"answer":1,"why":{"de":"Quelle + そうです.","en":"Source + そうです."}},
+{"type":"choice","q":"値段は季節___変わります。","options":["によって","によると","にとって","として"],"answer":0,"why":{"de":"je nach Jahreszeit","en":"depending on the season"}},
+{"type":"choice","q":"地震___、多くの家が壊れました。","options":["によると","に対して","によって","について"],"answer":2,"why":{"de":"Ursache.","en":"Cause."}},
+{"type":"choice","q":"電話は誰___発明されましたか。","options":["によると","にとって","として","によって"],"answer":3,"why":{"de":"Urheber im Passiv.","en":"Author in a passive sentence."}},
+{"type":"choice","q":"先生の話___、来週はテストがあるらしいです。","options":["によると","によって","による","にとって"],"answer":0},
+{"type":"choice","q":"たばこ___火事が増えています。","options":["によると","によって","による","によれば"],"answer":2,"why":{"de":"Vor einem Nomen: による.","en":"Before a noun: による."}},
+{"type":"type","q":"友達の話___と、あの店はとてもおいしいそうです。","answers":["による"],"tr":{"de":"Laut meinem Freund ist das Lokal sehr gut.","en":"According to my friend that restaurant is very good."}},
+{"type":"type","q":"考え方は人___違います。","answers":["によって"],"tr":{"de":"Die Denkweise ist von Mensch zu Mensch verschieden.","en":"Ways of thinking differ from person to person."}},
+{"type":"order","parts":["この本は","有名な作家に","よって","書かれました"],"tr":{"de":"Dieses Buch wurde von einem berühmten Autor geschrieben.","en":"This book was written by a famous author."}},
+{"type":"order","parts":["新聞によると","今年の","夏は","暑いそうです"],"tr":{"de":"Laut Zeitung soll der Sommer dieses Jahr heiß werden.","en":"According to the newspaper this summer will be hot."}}
+]}

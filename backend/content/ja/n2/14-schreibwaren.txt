@@ -1,0 +1,48 @@
+title: Schreibzeug und Büromaterial | Stationery and office supplies | لوازم‌التحریر و ملزومات اداری
+description: Du kannst Schreibwaren benennen und Briefe und Unterlagen im Büro erledigen. | You can name stationery and handle letters and paperwork at the office. | شما می‌توانید لوازم‌التحریر را نام ببرید و کارهای نامه و مدارک اداری را انجام دهید.
+== sentences
+文房具の店で便箋と糊を買いました。 | Im Schreibwarenladen habe ich Briefpapier und Kleber gekauft. | I bought letter paper and glue at the stationery shop.
+締切の前に原稿をプリントします。 | Ich drucke das Manuskript vor dem Abgabetermin aus. | I will print the manuscript before the deadline.
+この書類は速達で郵送してください。 | Schicken Sie diese Unterlagen bitte per Eilpost. | Please send these documents by express mail.
+手帳に内線の番号を書いておきます。 | Ich schreibe die Durchwahl in meinen Terminkalender. | I will write the extension number in my planner.
+申請の手続きには判子が必要です。 | Für das Antragsverfahren braucht man einen Namensstempel. | You need a personal seal for the application procedure.
+定規を使って表の欄を作成しました。 | Ich habe die Spalten der Tabelle mit dem Lineal erstellt. | I made the columns of the table using a ruler.
+== words
+文房具 | ぶんぼうぐ | noun | Schreibwaren | stationery | لوازم‌التحریر | 駅前の店で文房具を買います。 | Schreibwaren kaufe ich im Laden vor dem Bahnhof. | I buy stationery at the shop in front of the station.
+郵送 | ゆうそう | noun | Postversand | mailing, sending by post | ارسال پستی | 書類は郵送でもいいです。 | Die Unterlagen können auch per Post geschickt werden. | It is also fine to send the documents by post.
+定規 | じょうぎ | noun | Lineal | ruler | خط‌کش | 定規でまっすぐな線を引きます。 | Ich ziehe mit dem Lineal eine gerade Linie. | I draw a straight line with a ruler.
+表紙 | ひょうし | noun | Einband, Titelblatt | cover | جلد | この本の表紙はとてもきれいです。 | Der Einband dieses Buches ist sehr schön. | The cover of this book is very pretty.
+締め切る | しめきる | verb | (Annahme) schließen, Frist beenden | to close (applications) | مهلت را تمام کردن | 申し込みは今日で締め切ります。 | Die Anmeldung wird heute geschlossen. | Applications close today.
+便箋 | びんせん | noun | Briefpapier | letter paper | کاغذ نامه | 便箋に手紙を書きました。 | Ich habe den Brief auf Briefpapier geschrieben. | I wrote the letter on letter paper.
+受話器 | じゅわき | noun | Telefonhörer | telephone receiver | گوشی تلفن | 電話が鳴って、受話器を取りました。 | Das Telefon klingelte, und ich nahm den Hörer ab. | The phone rang and I picked up the receiver.
+書籍 | しょせき | noun | Bücher | books, publications | کتاب | この会社は書籍を販売しています。 | Diese Firma verkauft Bücher. | This company sells books.
+判子 | はんこ | noun | Namensstempel | personal seal | مُهر | ここに判子を押してください。 | Drücken Sie bitte hier Ihren Stempel auf. | Please stamp your seal here.
+枚数 | まいすう | noun | Blattzahl, Stückzahl | number of sheets | تعداد برگ | コピーの枚数を確認してください。 | Prüfen Sie bitte die Zahl der Kopien. | Please check the number of copies.
+墨 | すみ | noun | Tusche | India ink | مرکب | 墨で字を書く練習をします。 | Ich übe, mit Tusche zu schreiben. | I practise writing characters with India ink.
+速達 | そくたつ | noun | Eilpost | express mail | پست پیشتاز | この手紙を速達で出したいです。 | Ich möchte diesen Brief als Eilsendung aufgeben. | I would like to send this letter by express.
+ペンチ | ペンチ | noun | Zange | pliers | انبردست | ペンチで針金を切りました。 | Ich habe den Draht mit der Zange durchtrennt. | I cut the wire with pliers.
+通知 | つうち | noun | Mitteilung, Benachrichtigung | notification | اطلاعیه | 会社から合格の通知が来ました。 | Von der Firma kam die Zusage. | A notification of acceptance came from the company.
+糊 | のり | noun | Kleber | glue, paste | چسب | 写真を糊で紙にはります。 | Ich klebe das Foto mit Kleber aufs Papier. | I stick the photo onto the paper with glue.
+原稿 | げんこう | noun | Manuskript | manuscript, draft | دست‌نوشته | 明日までに原稿を書かなければなりません。 | Ich muss bis morgen das Manuskript schreiben. | I have to write the manuscript by tomorrow.
+名刺 | めいし | noun | Visitenkarte | business card | کارت ویزیت | 初めて会った人に名刺を渡します。 | Wen man zum ersten Mal trifft, dem gibt man seine Visitenkarte. | You give your business card to people you meet for the first time.
+送料 | そうりょう | noun | Versandkosten | shipping fee | هزینه‌ی ارسال | 三千円以上は送料がかかりません。 | Ab dreitausend Yen fallen keine Versandkosten an. | There is no shipping fee for orders over three thousand yen.
+削除 | さくじょ | noun | Löschung | deletion | حذف | 古いデータは削除しました。 | Ich habe die alten Daten gelöscht. | I deleted the old data.
+チョーク | チョーク | noun | Kreide | chalk | گچ | 先生はチョークで黒板に書きました。 | Der Lehrer schrieb mit Kreide an die Tafel. | The teacher wrote on the blackboard with chalk.
+宛名 | あてな | noun | Anschrift, Empfängername | addressee's name and address | نام و نشانی گیرنده | 封筒に宛名をきれいに書きます。 | Ich schreibe die Anschrift sauber auf den Umschlag. | I write the address neatly on the envelope.
+目次 | もくじ | noun | Inhaltsverzeichnis | table of contents | فهرست مطالب | 目次を見れば内容が分かります。 | Am Inhaltsverzeichnis erkennt man den Inhalt. | You can tell the content from the table of contents.
+刷る | する | verb | drucken | to print | چاپ کردن | 案内の紙を百枚刷りました。 | Ich habe hundert Infoblätter gedruckt. | I printed a hundred information sheets.
+手帳 | てちょう | noun | Notizbuch, Terminkalender | pocket notebook, planner | دفترچه‌ی جیبی | 予定は手帳に書いています。 | Meine Termine schreibe ich in den Terminkalender. | I write my appointments in my planner.
+欄 | らん | noun | Spalte, Feld | column, field | ستون، کادر | この欄に名前を書いてください。 | Schreiben Sie bitte Ihren Namen in dieses Feld. | Please write your name in this field.
+船便 | ふなびん | noun | Seepost | sea mail | پست دریایی | 荷物は船便で送ると安いです。 | Pakete per Seepost zu schicken ist billig. | It is cheap to send parcels by sea mail.
+手続き | てつづき | noun | Formalitäten, Verfahren | procedure, formalities | تشریفات اداری | 引っ越しの手続きは市役所でします。 | Die Formalitäten für den Umzug erledigt man im Rathaus. | You handle the moving formalities at city hall.
+物差し | ものさし | noun | Messlatte, Maßstab | measuring stick, yardstick | خط‌کش اندازه‌گیری | 物差しで長さを測ってください。 | Messen Sie bitte die Länge mit dem Maßstab. | Please measure the length with a measuring stick.
+内線 | ないせん | noun | Durchwahl, interne Leitung | extension (phone) | شماره‌ی داخلی | 担当者の内線は何番ですか。 | Welche Durchwahl hat der zuständige Mitarbeiter? | What is the extension of the person in charge?
+活字 | かつじ | noun | gedruckte Schrift, Drucktype | printed type | حروف چاپی | 父は活字を読むのが好きです。 | Mein Vater liest gern Gedrucktes. | My father likes reading printed matter.
+作成 | さくせい | noun | Erstellung | creation, drawing up | تهیه، تنظیم | 会議の資料を作成しています。 | Ich erstelle gerade die Sitzungsunterlagen. | I am preparing the meeting materials.
+書店 | しょてん | noun | Buchhandlung | bookstore | کتاب‌فروشی | その雑誌は近くの書店で売っています。 | Diese Zeitschrift gibt es in der Buchhandlung in der Nähe. | That magazine is sold at a nearby bookstore.
+複写 | ふくしゃ | noun | Kopie, Vervielfältigung | copying, reproduction | رونوشت | この資料の複写はできません。 | Von diesen Unterlagen darf keine Kopie gemacht werden. | These materials cannot be copied.
+書留 | かきとめ | noun | Einschreiben | registered mail | پست سفارشی | 大切な書類は書留で送ります。 | Wichtige Unterlagen schicke ich per Einschreiben. | I send important documents by registered mail.
+締切 | しめきり | noun | Abgabetermin, Frist | deadline | مهلت | レポートの締切は金曜日です。 | Der Abgabetermin für den Bericht ist Freitag. | The deadline for the report is Friday.
+申請 | しんせい | noun | Antrag | application | درخواست رسمی | パスポートを申請しました。 | Ich habe den Reisepass beantragt. | I applied for a passport.
+プリント | プリント | noun | Ausdruck, Arbeitsblatt | printout, handout | برگه‌ی چاپی | 授業でプリントをもらいました。 | Im Unterricht habe ich ein Arbeitsblatt bekommen. | I got a handout in class.
+筆記 | ひっき | noun | Niederschrift, schriftlich | writing, note-taking | کتبی، یادداشت‌برداری | 試験は筆記と面接があります。 | Die Prüfung besteht aus schriftlichem Teil und Gespräch. | The exam has a written part and an interview.

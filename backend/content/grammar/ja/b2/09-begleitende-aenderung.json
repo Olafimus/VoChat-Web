@@ -1,0 +1,27 @@
+{"id":"begleitende-aenderung","topic":"form",
+"title":{"de":"Gemeinsame Veränderung: ～に伴って, ～に応じて, ～とともに","en":"Changing together: ～に伴って, ～に応じて, ～とともに"},
+"summary":{"de":"Du kannst beschreiben, wie sich eine Sache mit oder je nach einer anderen verändert.","en":"You can describe how one thing changes with or according to another."},
+"blocks":[
+{"type":"text","text":{"de":"**～に伴って** heißt „mit (der Veränderung) einhergehend“. **～に応じて** heißt „entsprechend, je nach“: Man passt sich an. **～とともに** heißt „zusammen mit“ oder „während zugleich“.","en":"**～に伴って** means 'along with (a change)'. **～に応じて** means 'in accordance with': something is adjusted. **～とともに** means 'together with' or 'as at the same time'."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Anschluss","en":"Attaches to"},{"de":"Kern","en":"Core idea"}],"rows":[
+["～に伴って","N / V る",{"de":"A ändert sich, also auch B","en":"A changes, so B does too"}],
+["～に応じて","N",{"de":"B richtet sich nach A","en":"B is adjusted to A"}],
+["～とともに","N / V る",{"de":"gleichzeitig, gemeinsam","en":"simultaneously, jointly"}]]},
+{"type":"examples","items":[
+{"text":"人口の増加**に伴って**、ごみも増えた。","reading":"じんこうのぞうかにともなって、ごみもふえた。","de":"Mit der Bevölkerung nahm auch der Müll zu.","en":"As the population grew, so did the rubbish."},
+{"text":"収入**に応じて**、税金が決まる。","reading":"しゅうにゅうにおうじて、ぜいきんがきまる。","de":"Die Steuer richtet sich nach dem Einkommen.","en":"Tax is set according to income."},
+{"text":"予算**に応じた**プランをご紹介します。","reading":"よさんにおうじたぷらんをごしょうかいします。","de":"Wir stellen Ihnen Angebote passend zum Budget vor.","en":"We will suggest plans to suit your budget."},
+{"text":"年をとる**とともに**、体力が落ちてきた。","reading":"としをとるとともに、たいりょくがおちてきた。","de":"Mit dem Alter lässt meine Kraft nach.","en":"As I get older, my stamina is declining."},
+{"text":"家族**とともに**新年を迎えた。","reading":"かぞくとともにしんねんをむかえた。","de":"Ich habe das neue Jahr mit der Familie begrüßt.","en":"I welcomed the New Year with my family."}]},
+{"type":"tip","text":{"de":"**に応じて** drückt kein bloßes Nacheinander aus, sondern Anpassung. Vor einem Nomen: **に応じた** / **に伴う**.","en":"**に応じて** expresses adjustment, not mere succession. Before a noun use **に応じた** / **に伴う**."}}],
+"exercises":[
+{"type":"choice","q":"お客様の年齢___、おすすめの商品が違います。","options":["に伴う","に応じて","とともに","をはじめ"],"answer":1,"tr":{"de":"Je nach Alter des Kunden empfehlen wir andere Produkte.","en":"We recommend different products depending on the customer's age."}},
+{"type":"choice","q":"技術の進歩___、生活が大きく変わった。","options":["に伴って","に反して","にかわって","に限って"],"answer":0,"tr":{"de":"Mit dem technischen Fortschritt hat sich das Leben stark verändert.","en":"With technological progress, life has changed greatly."}},
+{"type":"choice","q":"仲間___目標に向かってがんばる。","options":["に応じて","に伴って","とともに","に沿って"],"answer":2,"tr":{"de":"Gemeinsam mit den Kameraden arbeite ich auf das Ziel hin.","en":"I work towards the goal together with my teammates."}},
+{"type":"choice","q":"能力に___給料を支払う。","options":["伴う","応じる","ともなり","応じた"],"answer":3,"tr":{"de":"Man zahlt ein der Leistung entsprechendes Gehalt.","en":"Salaries are paid according to ability."},"why":{"de":"Vor 給料: に応じた.","en":"Before 給料: に応じた."}},
+{"type":"choice","q":"地震に___火事が発生した。","options":["応じて","伴う","沿って","かけて"],"answer":1,"tr":{"de":"Infolge des Bebens brach ein Brand aus (ein das Beben begleitender Brand).","en":"A fire accompanying the earthquake broke out."},"why":{"de":"地震に伴う火事: etwas geht mit dem Beben einher.","en":"地震に伴う火事: something that accompanies the quake."}},
+{"type":"choice","q":"日が沈む___ともに、気温が下がった。","options":["を","に","と","の"],"answer":2,"tr":{"de":"Mit Sonnenuntergang sank die Temperatur.","en":"As the sun set, the temperature fell."}},
+{"type":"type","q":"季節に___、店の飾りを変えています。","answers":["応じて","おうじて","合わせて","あわせて"],"tr":{"de":"Wir ändern die Ladendekoration je nach Jahreszeit.","en":"We change the shop decorations to match the season."}},
+{"type":"type","q":"経済の発展に___、環境問題も深刻になった。","answers":["伴って","ともなって","伴い","ともない"],"tr":{"de":"Mit der Wirtschaftsentwicklung verschärften sich auch die Umweltprobleme.","en":"As the economy developed, environmental problems grew serious too."}},
+{"type":"order","parts":["利用者の","増加に","伴って、","駅が","広くなった。"],"tr":{"de":"Mit der Zahl der Fahrgäste wurde auch der Bahnhof größer.","en":"As passenger numbers grew, the station was enlarged."}},
+{"type":"order","parts":["体の","調子に","応じて、","運動の量を","調節しましょう。"],"tr":{"de":"Passen Sie das Training Ihrer Verfassung an.","en":"Adjust your exercise to how you feel."}}]}

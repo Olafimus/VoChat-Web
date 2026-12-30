@@ -1,0 +1,39 @@
+group: kultur
+title: Theater und Konzert | Theatre and concerts | تئاتر و کنسرت
+description: Karten besorgen, auftreten, klatschen und mitfiebern. | Getting tickets, performing, clapping and being thrilled. | خرید بلیت، اجرا، دست زدن و هیجان تماشا.
+langs: de, en, fa, ja
+== words
+Theater | n | A2 | theatre | A2 | تئاتر | teātr | A2 | 劇場 | げきじょう | N2
+Konzert | n | A2 | concert | A2 | کنسرت | konsert | A2 | コンサート | コンサート | N4
+Theaterstück | n | B1 | play | B1 | نمایشنامه | namāyešnāme | B2 | 芝居 | しばい | N1
+Oper | f | B1 | opera | B1 | اپرا | operā | B1 | オペラ | オペラ | N1
+Bühne | f | B1 | stage | B1 | صحنه | sahne | B1 | 舞台 | ぶたい | N2
+Vorhang | m | B2 | curtain | B1 | پرده | parde | B1 | 幕 | まく | N2
+auftreten | verb | B2 | perform | B2 | روی صحنه رفتن | ru-ye sahne raftan | B2 | 出演する | しゅつえんする | N1
+Aufführung | f | B2 | performance | B2 | اجرا | ejrā | B2 | 公演 | こうえん | N1
+aufführen | verb | B2 | put on | C1 | اجرا کردن | ejrā kardan | B1 | 上演する | じょうえんする | N1
+Probe | f | B2 | rehearsal | B2 | تمرین | tamrin | A2 | 稽古 | けいこ | N1
+proben | verb | B2 | rehearse | B2 | تمرین کردن | tamrin kardan | A2 | リハーサルをする | リハーサルをする | N1
+Schauspieler | m | A2 | actor | A2 | بازیگر | bāzigar | B1 | 俳優 | はいゆう | N2
+Rolle | f | B1 | role | B1 | نقش | naqš | B1 | 役 | やく | N3
+Regisseur | m | B2 | director | B1 | کارگردان | kārgardān | B1 | 演出家 | えんしゅつか | N1
+Publikum | n | B2 | audience | B1 | تماشاگران | tamāšāgarān | B2 | 観客 | かんきゃく | N1
+Dirigent | m | C1 | conductor | B2 | رهبر ارکستر | rahbar-e orkestr | B2 | 指揮者 | しきしゃ | N1
+dirigieren | verb | C1 | conduct | C1 | رهبری کردن | rahbari kardan | B2 | 指揮する | しきする | N1
+Orchester | n | B1 | orchestra | B1 | ارکستر | orkestr | B1 | オーケストラ | オーケストラ | N1
+Chor | m | B1 | choir | B1 | گروه کر | goruh-e kor | B2 | 合唱団 | がっしょうだん | N1
+singen | verb | A1 | sing | A1 | آواز خواندن | āvāz xāndan | A2 | 歌う | うたう | N5
+spielen | verb | A1 | play music | A2 | نواختن | navāxtan | B1 | 演奏する | えんそうする | N2
+Zugabe | f | C1 | encore | C1 | اجرای اضافه | ejrā-ye ezāfe | C1 | アンコール | アンコール | N1
+Beifall | m | C1 | applause | B2 | تشویق | tašviq | B1 | 拍手 | はくしゅ | N2
+klatschen | verb | B1 | clap | B1 | دست زدن | dast zadan | A2 | 手をたたく | てをたたく | N3
+jubeln | verb | B2 | cheer | B2 | هورا کشیدن | hurā kešidan | B2 | 歓声を上げる | かんせいをあげる | N1
+ausverkauft | adj | B1 | sold out | B1 | تمام‌شده | tamām-šode | B1 | 売り切れ | うりきれ | N3
+Eintrittskarte | f | A2 | ticket | A1 | بلیت | belit | A1 | チケット | チケット | N4
+reservieren | verb | A2 | reserve | B1 | رزرو کردن | rezerv kardan | A2 | 予約する | よやくする | N4
+Sitzplatz | m | B1 | seat | A2 | صندلی | sandali | A1 | 座席 | ざせき | N2
+Reihe | f | A2 | row | B1 | ردیف | radif | B1 | 列 | れつ | N2
+Garderobe | f | B1 | cloakroom | C1 | رخت‌کن | raxtkan | B2 | クローク | クローク | N1
+Pause | f | A1 | interval | B2 | آنتراکت | āntrākt | C1 | 幕間 | まくあい | N1
+Lampenfieber | n | C1 | stage fright | C1 | ترس از صحنه | tars az sahne | C1 | 舞台であがること | ぶたいであがること | N1
+begeistert | adj | B2 | thrilled | B2 | هیجان‌زده | hayajān-zade | B1 | 感激した | かんげきした | N1

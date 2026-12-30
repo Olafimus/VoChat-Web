@@ -1,0 +1,37 @@
+group: gesundheit
+title: Beim Arzt und in der Apotheke | At the doctor's and the pharmacy | نزد پزشک و داروخانه
+description: Termine, Untersuchungen, Rezepte und Medikamente. | Appointments, examinations, prescriptions and medicines. | نوبت، معاینه، نسخه و دارو.
+langs: de, en, ja
+== words
+Arzt | m | A1 | doctor | A1 | پزشک | pezešk | A2 | 医者 | いしゃ | N5
+Apotheke | f | A1 | pharmacy | A2 | داروخانه | dāruxāne | A2 | 薬局 | やっきょく | N3
+Arztpraxis | f | A2 | doctor's office | B1 | مطب | matab | B2 | 診療所 | しんりょうじょ | N1
+Termin | m | A1 | appointment | A2 | نوبت | nowbat | A2 | 予約 | よやく | N4
+Wartezimmer | n | B1 | waiting room | B1 | اتاق انتظار | otāq-e entezār | B1 | 待合室 | まちあいしつ | N2
+Versichertenkarte | f | B1 | health insurance card | B2 | دفترچه بیمه | daftarče-ye bime | B2 | 保険証 | ほけんしょう | N1
+untersuchen | verb | B1 | examine | B1 | معاینه کردن | mo'āyene kardan | B1 | 診察する | しんさつする | N2
+verschreiben | verb | B1 | prescribe | B2 | تجویز کردن | tajviz kardan | B2 | 処方する | しょほうする | N1
+Rezept | n | A2 | prescription | B1 | نسخه | nosxe | B1 | 処方箋 | しょほうせん | N1
+Medikament | n | A2 | medicine | A2 | دارو | dāru | A2 | 薬 | くすり | N5
+Tablette | f | A2 | tablet | B1 | قرص | qors | A2 | 錠剤 | じょうざい | N1
+Salbe | f | B1 | ointment | B2 | پماد | pomād | B1 | 軟膏 | なんこう | N1
+Hustensaft | m | B1 | cough syrup | B1 | شربت سینه | šarbat-e sine | B1 | 咳止めシロップ | せきどめシロップ | N1
+Tropfen | pl | B1 | drops | B1 | قطره | qatre | B1 | 滴剤 | てきざい | N1
+Pflaster | n | A2 | plaster | B1 | چسب زخم | časb-e zaxm | B1 | 絆創膏 | ばんそうこう | N1
+Verband | m | B1 | bandage | B1 | باند | bānd | B1 | 包帯 | ほうたい | N1
+Spritze | f | B1 | injection | B1 | آمپول | āmpul | B1 | 注射 | ちゅうしゃ | N3
+impfen | verb | B1 | vaccinate | B2 | واکسن زدن | vāksan zadan | B1 | 予防接種をする | よぼうせっしゅをする | N1
+Blut abnehmen | expr | B1 | draw blood | B2 | خون گرفتن | xun gereftan | B1 | 採血する | さいけつする | N1
+Blutdruck messen | expr | B1 | take blood pressure | B2 | فشار خون گرفتن | fešār-e xun gereftan | B1 | 血圧を測る | けつあつをはかる | N1
+Fieber messen | expr | A2 | take a temperature | B1 | تب سنجیدن | tab sanjidan | B2 | 熱を測る | ねつをはかる | N3
+Überweisung | f | B1 | referral | B2 | معرفی‌نامه | mo'arrefināme | B2 | 紹介状 | しょうかいじょう | N1
+Facharzt | m | B2 | specialist | B2 | متخصص | motexasses | B1 | 専門医 | せんもんい | N1
+Krankschreibung | f | B2 | sick note | B2 | گواهی پزشکی | govāhi-ye pezeški | B2 | 診断書 | しんだんしょ | N1
+Nebenwirkung | f | B2 | side effect | B2 | عارضه جانبی | āreze-ye jānebi | B2 | 副作用 | ふくさよう | N1
+Packungsbeilage | f | C1 | package leaflet | C1 | بروشور دارو | borošur-e dāru | B2 | 添付文書 | てんぷぶんしょ | N1
+einnehmen | verb | B2 | take medicine | B1 | دارو خوردن | dāru xordan | A2 | 服用する | ふくようする | N1
+auf nüchternen Magen | expr | B2 | on an empty stomach | B2 | ناشتا | nāštā | B2 | 空腹時に | くうふくじに | N2
+rezeptfrei | adj | B2 | over-the-counter | C1 | بدون نسخه | bedun-e nosxe | B1 | 市販の | しはんの | N1
+Sprechstunde | f | B1 | consultation hours | B2 | ساعت ویزیت | sā'at-e vizit | B2 | 診察時間 | しんさつじかん | N2
+die Praxis anrufen | expr | A2 | call the surgery | B1 | به مطب زنگ زدن | be matab zang zadan | B1 | 病院に電話する | びょういんにでんわする | N5
+Beschwerden | pl | B2 | complaints | B2 | ناراحتی | nārāhati | B1 | 症状 | しょうじょう | N2

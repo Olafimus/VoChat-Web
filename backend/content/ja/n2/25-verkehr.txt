@@ -1,0 +1,46 @@
+title: Bahn, Schiff und Verkehr | Trains, ships and traffic | قطار، کشتی و ترافیک
+description: Du kannst über Bahnfahrten, Fahrkarten und Störungen im Verkehr sprechen. | You can talk about train journeys, tickets and traffic disruptions. | شما می‌توانید دربارهٔ سفر با قطار، بلیت و اختلال‌های ترافیکی صحبت کنید.
+== sentences
+毎朝、私鉄で通勤しています。 | Ich pendle jeden Morgen mit einer Privatbahn zur Arbeit. | I commute by private railway every morning.
+新幹線のホームは改札の右側にあります。 | Der Bahnsteig des Shinkansen ist rechts von der Sperre. | The Shinkansen platform is to the right of the ticket gate.
+踏切で事故があって、電車が不通になりました。 | Nach einem Unfall am Bahnübergang fuhren keine Züge mehr. | There was an accident at the level crossing, and train service was suspended.
+終点で乗換をして、バスに乗ります。 | An der Endstation steige ich in den Bus um. | I change to a bus at the terminus.
+ラッシュアワーの電車はとても混んでいます。 | Die Züge sind in der Stoßzeit sehr voll. | Trains are very crowded during rush hour.
+定期券があれば、この区間は何度でも乗れます。 | Mit einer Zeitkarte kann man diese Strecke beliebig oft fahren. | With a commuter pass you can ride this section as often as you like.
+== words
+交通機関 | こうつうきかん | noun | Verkehrsmittel | means of transport | وسیلهٔ حمل‌ونقل | 雪の日は交通機関が乱れます。 | An Schneetagen läuft der Verkehr mit Bus und Bahn durcheinander. | Public transport is disrupted on snowy days.
+新幹線 | しんかんせん | noun | Shinkansen, Hochgeschwindigkeitszug | Shinkansen, bullet train | قطار سریع‌السیر ژاپن | 大阪まで新幹線で行きます。 | Ich fahre mit dem Shinkansen nach Osaka. | I'm going to Osaka by Shinkansen.
+踏切 | ふみきり | noun | Bahnübergang | level crossing | گذرگاه ریل راه‌آهن | 踏切の前で車を止めました。 | Ich hielt das Auto vor dem Bahnübergang an. | I stopped the car before the level crossing.
+回数券 | かいすうけん | noun | Mehrfahrtenkarte | book of tickets, multi-ride ticket | بلیت چندسفره | バスの回数券を買うと、少し安くなります。 | Mit einer Mehrfahrtenkarte wird der Bus etwas billiger. | Buying a book of bus tickets makes it a bit cheaper.
+貨物 | かもつ | noun | Fracht, Güter | freight, cargo | بار | この電車は貨物だけを運びます。 | Dieser Zug befördert nur Fracht. | This train carries only freight.
+乗車 | じょうしゃ | noun | Einsteigen, Mitfahrt | boarding a vehicle | سوار شدن | 乗車する前に切符を買ってください。 | Bitte kaufen Sie vor dem Einsteigen eine Fahrkarte. | Please buy a ticket before boarding.
+カーブ | カーブ | noun | Kurve | curve, bend | پیچ | この先は急なカーブが続きます。 | Ab hier folgen scharfe Kurven aufeinander. | There are a series of sharp curves ahead.
+車掌 | しゃしょう | noun | Schaffner, Zugbegleiter | conductor | مأمور قطار | 車掌に次の駅を聞きました。 | Ich fragte den Schaffner nach dem nächsten Bahnhof. | I asked the conductor about the next station.
+ヘリコプター | ヘリコプター | noun | Hubschrauber | helicopter | بالگرد | けが人はヘリコプターで病院へ運ばれました。 | Der Verletzte wurde mit dem Hubschrauber ins Krankenhaus gebracht. | The injured person was taken to hospital by helicopter.
+上り | のぼり | noun | Zug Richtung Tokio bzw. Zentrum, Fahrt bergauf | inbound train, ascent | مسیر رفت به مرکز | 上りの電車は三番線から出ます。 | Die Züge stadteinwärts fahren von Gleis drei ab. | Inbound trains leave from track three.
+鉄橋 | てっきょう | noun | Eisenbahnbrücke, Stahlbrücke | iron bridge, railway bridge | پل آهنی | 電車が大きな鉄橋を渡っています。 | Der Zug fährt über eine große Eisenbahnbrücke. | The train is crossing a large iron bridge.
+定期券 | ていきけん | noun | Zeitkarte, Monatskarte | commuter pass | کارت اشتراک رفت‌وآمد | 定期券を家に忘れてしまいました。 | Ich habe meine Zeitkarte zu Hause vergessen. | I left my commuter pass at home.
+停車 | ていしゃ | noun | Halt, Anhalten | stop (of a vehicle) | توقف | この特急は次の駅に停車します。 | Dieser Expresszug hält am nächsten Bahnhof. | This express stops at the next station.
+モノレール | モノレール | noun | Einschienenbahn | monorail | قطار تک‌ریلی | 空港までモノレールが便利です。 | Zum Flughafen ist die Einschienenbahn praktisch. | The monorail is convenient for getting to the airport.
+乗換 | のりかえ | noun | Umsteigen | transfer, change of trains | عوض کردن قطار | 次の駅で地下鉄への乗換ができます。 | Am nächsten Bahnhof kann man in die U-Bahn umsteigen. | You can transfer to the subway at the next station.
+通勤 | つうきん | noun | Arbeitsweg, Pendeln | commuting | رفت‌وآمد به محل کار | 通勤には一時間かかります。 | Der Arbeitsweg dauert eine Stunde. | My commute takes an hour.
+標識 | ひょうしき | noun | Verkehrsschild, Zeichen | road sign, marker | تابلوی راهنمایی | この標識は駐車禁止という意味です。 | Dieses Schild bedeutet Parkverbot. | This sign means no parking.
+車庫 | しゃこ | noun | Garage, Depot | garage, depot | گاراژ | 夜、バスは車庫に戻ります。 | Nachts fahren die Busse ins Depot zurück. | At night the buses return to the depot.
+片道 | かたみち | noun | einfache Fahrt | one way | یک‌طرفه | 京都までの片道はいくらですか。 | Was kostet die einfache Fahrt nach Kyoto? | How much is a one-way ticket to Kyoto?
+脱線 | だっせん | noun | Entgleisung | derailment | خروج از ریل | 大雨のため、電車が脱線しました。 | Wegen des Starkregens ist ein Zug entgleist. | A train derailed because of heavy rain.
+夜行 | やこう | noun | Nachtzug, Nachtbus | night train, night bus | قطار یا اتوبوس شبانه | 夜行のバスで東京へ帰ります。 | Ich fahre mit dem Nachtbus nach Tokio zurück. | I'm going back to Tokyo on the night bus.
+改札 | かいさつ | noun | Fahrkartensperre | ticket gate | گیت کنترل بلیت | 駅の改札で友達を待っています。 | Ich warte an der Bahnhofssperre auf einen Freund. | I'm waiting for a friend at the station ticket gate.
+輸送 | ゆそう | noun | Transport, Beförderung | transportation | حمل‌ونقل | 船で石油を輸送しています。 | Öl wird per Schiff transportiert. | Oil is transported by ship.
+下車 | げしゃ | noun | Aussteigen | getting off | پیاده شدن | 次の駅で下車してください。 | Bitte steigen Sie am nächsten Bahnhof aus. | Please get off at the next station.
+追い越す | おいこす | verb | überholen | to overtake, to pass | سبقت گرفتن | 後ろの車が私たちを追い越しました。 | Das Auto hinter uns hat uns überholt. | The car behind overtook us.
+機関車 | きかんしゃ | noun | Lokomotive | locomotive | لوکوموتیو | 博物館で古い機関車を見ました。 | Im Museum habe ich eine alte Lokomotive gesehen. | I saw an old locomotive at the museum.
+直通 | ちょくつう | noun | Direktverbindung, durchgehende Fahrt | direct service | مستقیم | このバスは空港まで直通です。 | Dieser Bus fährt direkt bis zum Flughafen. | This bus goes directly to the airport.
+線路 | せんろ | noun | Gleis, Schienen | railway track | ریل قطار | 線路に入ってはいけません。 | Man darf die Gleise nicht betreten. | You must not go onto the tracks.
+開通 | かいつう | noun | Eröffnung einer Strecke | opening to traffic | افتتاح خط | 来月、新しいトンネルが開通します。 | Nächsten Monat wird der neue Tunnel eröffnet. | The new tunnel will open next month.
+タイヤ | タイヤ | noun | Reifen | tyre | لاستیک | 自転車のタイヤに穴があきました。 | Mein Fahrradreifen hat ein Loch. | My bicycle tyre has a hole in it.
+停止 | ていし | noun | Stopp, Stillstand | stop, suspension | متوقف شدن | 地震でエレベーターが停止しました。 | Durch das Erdbeben blieb der Aufzug stehen. | The lift stopped because of the earthquake.
+終点 | しゅうてん | noun | Endstation | last stop, terminus | ایستگاه آخر | 終点まで寝てしまいました。 | Ich habe bis zur Endstation geschlafen. | I slept until the last stop.
+プラットホーム | プラットホーム | noun | Bahnsteig | platform | سکوی ایستگاه | プラットホームで電車を待ちます。 | Ich warte auf dem Bahnsteig auf den Zug. | I wait for the train on the platform.
+不通 | ふつう | noun | Unterbrechung, Ausfall | suspension of service | قطع بودن | 台風で一部の区間が不通です。 | Wegen des Taifuns ist ein Teilabschnitt gesperrt. | Part of the line is out of service due to the typhoon.
+私鉄 | してつ | noun | Privatbahn | private railway | راه‌آهن خصوصی | 私鉄の料金は少し安いです。 | Die Fahrpreise der Privatbahn sind etwas günstiger. | Private railway fares are a bit cheaper.
+ラッシュアワー | ラッシュアワー | noun | Stoßzeit | rush hour | ساعت شلوغی | ラッシュアワーを避けて出かけます。 | Ich gehe außerhalb der Stoßzeit los. | I go out avoiding rush hour.

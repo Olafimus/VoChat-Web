@@ -1,0 +1,28 @@
+{"id":"sein-budan","topic":"verb",
+"title":{"de":"Sein: هستم und die Kurzformen","en":"To be: هستم and the short forms"},
+"summary":{"de":"Du sagst, wer oder wie jemand ist.","en":"You can say who or how someone is."},
+"blocks":[
+{"type":"text","text":{"de":"Das Verb **بودن** (budan, sein) hat im Präsens zwei Formen: die volle Form (هستم) und die kurze Endung, die direkt am Wort hängt. Die Kurzform ist im Alltag sehr häufig.","en":"The verb **بودن** (budan, to be) has two present forms: the full form (هستم) and a short ending attached to the word. The short form is very common."}},
+{"type":"table","head":[{"de":"Person","en":"Person"},{"de":"volle Form","en":"Full form"},{"de":"Kurzform","en":"Short form"},{"de":"Umschrift","en":"Romanization"}],"rows":[["من","هستم","ـم","hastam / -am"],["تو","هستی","ـی","hasti / -i"],["او","است","است","ast"],["ما","هستیم","ـیم","hastim / -im"],["شما","هستید","ـید","hastid / -id"],["آنها","هستند","ـند","hastand / -and"]]},
+{"type":"text","text":{"de":"Bei ای, او (-ā, -u) kommt ein ی dazwischen: دانشجویم (dānešju-yam). Nach ـه (-e) schreibt man die Endung mit Halbabstand und Alef: خسته‌ام (xaste-am).","en":"After a long ā or u a ی is inserted: دانشجویم (dānešju-yam). After ـه (-e) the ending is written with a half space and alef: خسته‌ام (xaste-am)."}},
+{"type":"examples","items":[
+{"text":"من دانشجو **هستم**.","reading":"man dānešju hastam","de":"Ich bin Student/in.","en":"I am a student."},
+{"text":"من آلمانی**ام**.","reading":"man ālmāni-am","de":"Ich bin Deutsche/r.","en":"I am German."},
+{"text":"تو خیلی **خوبی**.","reading":"to xeyli xubi","de":"Du bist sehr nett.","en":"You are very kind."},
+{"text":"هوا سرد **است**.","reading":"havā sard ast","de":"Das Wetter ist kalt.","en":"The weather is cold."},
+{"text":"ما **خسته‌ایم**.","reading":"mā xaste-im","de":"Wir sind müde.","en":"We are tired."}]},
+{"type":"tip","text":{"de":"Verneinung: نیستم, نیستی, نیست, نیستیم, نیستید, نیستند. Bei او benutzt man im Alltag است, nicht هست, wenn man eine Eigenschaft nennt.","en":"Negation: نیستم, نیستی, نیست, نیستیم, نیستید, نیستند. For he/she use است, not هست, when naming a quality."}}
+],
+"exercises":[
+{"type":"choice","q":"من دانشجو ___.","options":["است","هستم","هستی","هستند"],"answer":1,"tr":{"de":"Ich bin Student.","en":"I am a student."}},
+{"type":"choice","q":"تو خوب ___.","options":["است","هستم","هستید","هستی"],"answer":3,"tr":{"de":"Du bist nett.","en":"You are nice."}},
+{"type":"choice","q":"هوا گرم ___.","options":["است","هستم","هستی","هستید"],"answer":0,"tr":{"de":"Das Wetter ist warm.","en":"The weather is warm."}},
+{"type":"choice","q":"ما معلم ___.","options":["هستند","هستی","هستیم","هستم"],"answer":2,"tr":{"de":"Wir sind Lehrer.","en":"We are teachers."}},
+{"type":"choice","q":"شما دکتر ___؟","options":["هستیم","هستید","هستی","است"],"answer":1,"tr":{"de":"Sind Sie Arzt?","en":"Are you a doctor?"}},
+{"type":"choice","q":"من خسته___.","options":["‌اند","‌اید","‌ام","‌ای"],"answer":2,"tr":{"de":"Ich bin müde.","en":"I am tired."},"why":{"de":"Nach ـه schreibt man ‌ام.","en":"After ـه you write ‌ام."}},
+{"type":"choice","q":"آنها در خانه ___.","options":["هستیم","است","هستم","هستند"],"answer":3,"tr":{"de":"Sie sind zu Hause.","en":"They are at home."}},
+{"type":"type","q":"من خوب ___.","answers":["هستم"],"tr":{"de":"Mir geht es gut. (volle Form von بودن)","en":"I am fine. (full form of بودن)"}},
+{"type":"type","q":"او دانشجو ___.","answers":["است"],"tr":{"de":"Sie ist Studentin.","en":"She is a student."}},
+{"type":"order","parts":["ما","خیلی","خسته","هستیم"],"tr":{"de":"Wir sind sehr müde.","en":"We are very tired."}},
+{"type":"order","parts":["این","کتاب","خوب","است"],"tr":{"de":"Dieses Buch ist gut.","en":"This book is good."}}
+]}

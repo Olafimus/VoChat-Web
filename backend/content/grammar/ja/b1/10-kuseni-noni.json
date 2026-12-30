@@ -1,0 +1,30 @@
+{"id":"kuseni-noni","topic":"syntax",
+"title":{"de":"Obwohl und selbst wenn: ～のに, ～くせに, ～ても","en":"Although and even if: ～のに, ～くせに, ～ても"},
+"summary":{"de":"Du kannst Enttäuschung, Vorwurf und „selbst wenn“ unterschiedlich ausdrücken.","en":"You can express disappointment, reproach and „even if“ in different ways."},
+"blocks":[
+{"type":"text","text":{"de":"**のに** = obwohl, bei Tatsachen. Man ist überrascht oder enttäuscht. **くせに** = obwohl, mit **Vorwurf** an eine Person; es klingt unhöflich. Beide Satzteile haben bei くせに dasselbe Subjekt.","en":"**のに** = although, for facts. You are surprised or disappointed. **くせに** = although, with a **reproach** aimed at a person; it sounds rude. With くせに both halves have the same subject."}},
+{"type":"text","text":{"de":"**ても** (でも) = **selbst wenn / auch wenn**. Es geht auch um Angenommenes. Danach dürfen Wille, Bitte oder Plan stehen, nach のに nicht. Oft mit たとえ oder いくら.","en":"**ても** (でも) = **even if / even though**. It also covers hypothetical cases. An intention, request or plan may follow, which is not possible after のに. Often with たとえ or いくら."}},
+{"type":"table","head":[{"de":"Davor steht","en":"What comes before"},"のに","くせに","ても"],"rows":[
+[{"de":"Verb","en":"verb"},"行くのに","行くくせに","行っても"],
+[{"de":"い-Adjektiv","en":"い-adjective"},"高いのに","高いくせに","高くても"],
+[{"de":"な-Adjektiv","en":"な-adjective"},"暇なのに","暇なくせに","暇でも"],
+[{"de":"Nomen","en":"noun"},"子供なのに","子供のくせに","子供でも"]]},
+{"type":"examples","items":[
+{"text":"薬を飲んだ**のに**、熱が下がりません。","reading":"くすりをのんだのに、ねつがさがりません。","de":"Obwohl ich Medizin genommen habe, sinkt das Fieber nicht.","en":"I took medicine, yet the fever won't go down."},
+{"text":"知っている**くせに**、教えてくれない。","reading":"しっているくせに、おしえてくれない。","de":"Du weißt es doch und sagst es mir nicht!","en":"You know it and still won't tell me!"},
+{"text":"子供の**くせに**、生意気だ。","reading":"こどものくせに、なまいきだ。","de":"So frech, und das als Kind!","en":"Cheeky, and only a child!"},
+{"text":"雨が降っ**ても**、行きます。","reading":"あめがふってもいきます。","de":"Selbst wenn es regnet, gehe ich.","en":"I will go even if it rains."},
+{"text":"いくら高くて**も**、この靴がほしいです。","reading":"いくらたかくても、このくつがほしいです。","de":"Egal wie teuer, ich will diese Schuhe.","en":"However expensive, I want these shoes."}]},
+{"type":"tip","text":{"de":"Verwende **くせに** nicht über dich selbst gegenüber Höheren und nie über Vorgesetzte oder Kunden.","en":"Do not use **くせに** about superiors or customers; it is openly contemptuous."}}],
+"exercises":[
+{"type":"choice","q":"たとえ反対され___、留学します。","options":["のに","ても","くせに","ては"],"answer":1,"why":{"de":"たとえ … ても.","en":"たとえ … ても."}},
+{"type":"choice","q":"せっかく料理を作った___、誰も食べませんでした。","options":["のに","ても","なら","ために"],"answer":0,"why":{"de":"Tatsache mit Enttäuschung.","en":"A fact with disappointment."}},
+{"type":"choice","q":"彼は自分もできない___、人の失敗を笑う。","options":["ても","ように","くせに","ために"],"answer":2,"why":{"de":"Vorwurf an eine Person.","en":"Reproach against a person."}},
+{"type":"choice","q":"いくら___、全然覚えられません。","options":["勉強するのに","勉強するくせに","勉強すれば","勉強しても"],"answer":3,"why":{"de":"いくら … ても.","en":"いくら … ても."}},
+{"type":"choice","q":"今日は日曜日___、会社へ行かなければなりません。","options":["なのに","のくせ","でのに","だのに"],"answer":0,"why":{"de":"Nomen + なのに.","en":"Noun + なのに."}},
+{"type":"choice","q":"明日、雨___、試合はあります。","options":["なのに","のくせに","でも","くても"],"answer":2,"tr":{"de":"Selbst wenn es morgen regnet, findet das Spiel statt.","en":"Even if it rains tomorrow, the match is on."}},
+{"type":"type","q":"約束した___、彼は来ませんでした。","answers":["のに"],"tr":{"de":"Obwohl er es versprochen hatte, kam er nicht.","en":"Although he had promised, he did not come."}},
+{"type":"type","q":"高く___、買います。","answers":["ても"],"tr":{"de":"Selbst wenn es teuer ist, kaufe ich es.","en":"I will buy it even if it is expensive."}},
+{"type":"order","parts":["春なのに","まだ","とても","寒いです"],"tr":{"de":"Obwohl Frühling ist, ist es noch sehr kalt.","en":"It is spring, yet it is still very cold."}},
+{"type":"order","parts":["疲れていても","毎日","走ることに","しています"],"also":[[1,0,2,3]],"tr":{"de":"Auch wenn ich müde bin, laufe ich grundsätzlich jeden Tag.","en":"Even when I am tired, I make it a rule to run every day."}}
+]}

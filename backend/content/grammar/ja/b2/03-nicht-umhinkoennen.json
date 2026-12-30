@@ -1,0 +1,29 @@
+{"id":"nicht-umhinkoennen","topic":"verb",
+"title":{"de":"Nicht anders können: ～ざるを得ない und Verwandte","en":"Having no choice: ～ざるを得ない and relatives"},
+"summary":{"de":"Du kannst äußeren Zwang, soziale Pflicht und unwillkürliche Gefühle ausdrücken.","en":"You can express outside pressure, social obligation and feelings you cannot hold back."},
+"blocks":[
+{"type":"text","text":{"de":"**～ざるを得ない**: Man will eigentlich nicht, muss aber (die Umstände zwingen). **～ないわけにはいかない**: Man kann es aus Anstand oder Pflicht nicht unterlassen. **～ずにはいられない**: Man kann sich nicht zurückhalten (Gefühl, Drang).","en":"**～ざるを得ない**: you do not want to, but circumstances force you. **～ないわけにはいかない**: duty or social reasons do not let you skip it. **～ずにはいられない**: you cannot help doing it (feeling, urge)."}},
+{"type":"table","head":[{"de":"Verb","en":"Verb"},"～ざるを得ない","～ないわけにはいかない","～ずにはいられない"],"rows":[
+["行く","行かざるを得ない","行かないわけにはいかない","行かずにはいられない"],
+["言う","言わざるを得ない","言わないわけにはいかない","言わずにはいられない"],
+["食べる","食べざるを得ない","食べないわけにはいかない","食べずにはいられない"],
+["する","せざるを得ない","しないわけにはいかない","せずにはいられない"],
+["来る","来ざるを得ない","来ないわけにはいかない","来ずにはいられない"]]},
+{"type":"examples","items":[
+{"text":"台風で、旅行は中止**せざるを得ない**。","reading":"たいふうで、りょこうはちゅうしせざるをえない。","de":"Wegen des Taifuns müssen wir die Reise wohl oder übel absagen.","en":"Because of the typhoon we have no choice but to cancel the trip."},
+{"text":"証拠があるので、認め**ざるを得ない**。","reading":"しょうこがあるので、みとめざるをえない。","de":"Da es Beweise gibt, muss man es zugeben.","en":"There is evidence, so one has to admit it."},
+{"text":"上司の招待だから、行か**ないわけにはいかない**。","reading":"じょうしのしょうたいだから、いかないわけにはいかない。","de":"Es ist eine Einladung vom Chef, da kann ich nicht wegbleiben.","en":"It is my boss's invitation, so I can hardly stay away."},
+{"text":"その話を聞いて、笑わ**ずにはいられなかった**。","reading":"そのはなしをきいて、わらわずにはいられなかった。","de":"Als ich die Geschichte hörte, musste ich einfach lachen.","en":"Hearing the story, I could not help laughing."},
+{"text":"甘い物を見ると、食べ**ずにはいられない**。","reading":"あまいものをみると、たべずにはいられない。","de":"Wenn ich Süßes sehe, muss ich es einfach essen.","en":"When I see sweets I cannot resist eating them."}]},
+{"type":"tip","text":{"de":"**する** wird zu **せざる** und **せず**, nie しざる. **～ないではいられない** bedeutet dasselbe wie ～ずにはいられない, klingt aber gesprochener.","en":"**する** becomes **せざる** and **せず**, never しざる. **～ないではいられない** means the same as ～ずにはいられない but sounds more colloquial."}}],
+"exercises":[
+{"type":"choice","q":"お金が足りないので、計画を変更___を得ない。","options":["しざる","せざる","するざる","しないで"],"answer":1,"tr":{"de":"Das Geld reicht nicht, also müssen wir den Plan ändern.","en":"We are short of money, so we have to change the plan."},"why":{"de":"する → せざるを得ない.","en":"する → せざるを得ない."}},
+{"type":"choice","q":"この映画は感動的で、泣か___いられなかった。","options":["ずには","ざるを","ないと","ずとも"],"answer":0,"tr":{"de":"Der Film war so bewegend, dass ich weinen musste.","en":"The film was so moving that I could not help crying."},"why":{"de":"Unwillkürliches Gefühl: ずにはいられない.","en":"Involuntary feeling: ずにはいられない."}},
+{"type":"choice","q":"大事な会議だから、熱があっても出席しない___。","options":["わけがない","わけではない","わけにはいかない","ことはない"],"answer":2,"tr":{"de":"Die Sitzung ist wichtig, ich muss trotz Fieber teilnehmen.","en":"The meeting is important, so I must attend even with a fever."},"why":{"de":"Pflicht: ないわけにはいかない.","en":"Obligation: ないわけにはいかない."}},
+{"type":"choice","q":"雨が強くなったので、試合は中止せざるを___。","options":["いけない","ならない","できない","得ない"],"answer":3,"tr":{"de":"Der Regen wurde stärker, das Spiel musste abgesagt werden.","en":"The rain grew heavier; the match has to be called off."}},
+{"type":"choice","q":"親友の結婚式だから、___わけにはいかない。","options":["行かない","行かず","行かざる","行き"],"answer":0,"tr":{"de":"Es ist die Hochzeit meines besten Freundes, da muss ich hin.","en":"It is my best friend's wedding, so I have to go."}},
+{"type":"choice","q":"あのひどい態度には、一言___にはいられない。","options":["言う","言わず","言わざる","言った"],"answer":1,"tr":{"de":"Bei diesem Benehmen muss ich einfach etwas sagen.","en":"Faced with such behaviour I cannot keep quiet."}},
+{"type":"type","q":"熱が高いので、仕事を休ま___を得ない。","answers":["ざる"],"tr":{"de":"Bei dem hohen Fieber muss ich wohl zu Hause bleiben.","en":"With this high fever I have no choice but to take the day off."}},
+{"type":"type","q":"かわいい猫を見ると、触ら___にはいられない。","answers":["ず"],"tr":{"de":"Wenn ich eine süße Katze sehe, muss ich sie streicheln.","en":"When I see a cute cat I cannot help touching it."}},
+{"type":"order","parts":["約束した","以上、","手伝わない","わけには","いかない。"],"tr":{"de":"Da ich es versprochen habe, kann ich die Hilfe nicht verweigern.","en":"Since I promised, I cannot very well not help."}},
+{"type":"order","parts":["この結果を","見れば、","失敗だったと","言わざるを","得ない。"],"tr":{"de":"Bei diesem Ergebnis muss man von einem Fehlschlag sprechen.","en":"Looking at this result, one has to call it a failure."}}]}

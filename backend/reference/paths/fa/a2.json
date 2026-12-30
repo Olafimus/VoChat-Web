@@ -1,0 +1,406 @@
+{
+  "level": "A2",
+  "estimated": true,
+  "units": [
+    {
+      "id": "wohnen-haushalt",
+      "title": "Wohnen & Haushalt",
+      "description": "Du kannst über deine Wohnung, Miete, Umzug und Arbeiten im Haushalt sprechen.",
+      "grammar": ["possessive", "indefinite"],
+      "sentences": [
+        ["آپارتمانم در طبقه‌ی سوم است.", "Meine Wohnung ist im dritten Stock.", "My flat is on the third floor."],
+        ["دنبال خانه‌ای با بالکن می‌گردیم.", "Wir suchen eine Wohnung mit Balkon.", "We're looking for a place with a balcony."],
+        ["صاحب‌خانه‌مان آدم مهربانی است.", "Unser Vermieter ist ein netter Mensch.", "Our landlord is a kind person."],
+        ["ماشین لباسشویی‌ات خراب است؟", "Ist deine Waschmaschine kaputt?", "Is your washing machine broken?"],
+        ["هفته‌ی گذشته اسباب‌کشی کردیم.", "Letzte Woche sind wir umgezogen.", "We moved house last week."],
+        ["محله‌ی ما شب‌ها خیلی ساکت است.", "Unser Viertel ist nachts sehr ruhig.", "Our neighbourhood is very quiet at night."]
+      ],
+      "words": [
+        "اجاره|ejāre|Miete", "صاحب‌خانه|sāheb-xāne|Vermieter(in)", "محله|mahalle|Stadtviertel", "ساختمان|sāxtemān|Gebäude", "طبقه|tabaqe|Stockwerk", "منزل|manzel|Wohnung, Zuhause (höflich)", "روستا|rustā|Dorf", "محل|mahall|Ort, Stelle",
+        "بالکن|bālkon|Balkon", "کف|kaf|Fußboden", "زمین|zamin|Boden; Erde; Grundstück", "گوشه|guše|Ecke", "وسط|vasat|Mitte", "اطراف|atrāf|Umgebung", "طرف|taraf|Seite, Richtung", "دنبال|dombāl|hinter (jemandem) her, auf der Suche nach",
+        "قفسه|qafase|Regal", "اجاق|ojāq|Herd", "ماشین لباسشویی|māšin-e lebāsšuyi|Waschmaschine", "جاروبرقی|jāru-barqi|Staubsauger", "بالش|bāleš|Kissen", "لحاف|lahāf|Bettdecke", "سبد|sabad|Korb", "جعبه|ja'be|Schachtel, Kiste", "شیشه|šiše|Glas (Material); Glasflasche", "قفل|qofl|Schloss (zum Abschließen)", "وسایل|vasāyel|Sachen, Geräte",
+        "برق|barq|Strom", "گاز|gāz|Gas", "آتش|ātaš|Feuer", "آشغال|āšqāl|Müll",
+        "خالی|xāli|leer", "پر|por|voll", "خراب|xarāb|kaputt", "ساکت|sāket|still, ruhig", "شلوغ|šoluq|voll, belebt; unruhig",
+        "استفاده کردن|estefāde kardan|benutzen", "نگه داشتن|negah dāštan|behalten; anhalten", "روشن کردن|rowšan kardan|einschalten, anzünden", "خاموش کردن|xāmuš kardan|ausschalten, löschen", "تعمیر کردن|ta'mir kardan|reparieren", "اسباب‌کشی کردن|asbābkeši kardan|umziehen (Wohnung)", "گشتن|gaštan|suchen (nach); herumlaufen"
+      ]
+    },
+    {
+      "id": "aussehen-kleidung",
+      "title": "Aussehen & Kleidung",
+      "description": "Du kannst Menschen und Kleidung genauer beschreiben, vergleichen und auswählen.",
+      "grammar": ["comparative", "superlative", "possessive"],
+      "sentences": [
+        ["برادرم از من بلندتر است.", "Mein Bruder ist größer als ich.", "My brother is taller than me."],
+        ["این ژاکت از آن یکی گران‌تر است.", "Diese Strickjacke ist teurer als die andere.", "This cardigan is more expensive than that one."],
+        ["زیباترین روسری را انتخاب کردی.", "Du hast das schönste Kopftuch ausgesucht.", "You chose the most beautiful headscarf."],
+        ["این شلوار برای من تنگ است؛ بزرگ‌ترش را دارید؟", "Diese Hose ist mir zu eng; haben Sie sie größer?", "These trousers are too tight for me; do you have a bigger size?"],
+        ["صدایش شبیه صدای مادرش است.", "Seine/Ihre Stimme ähnelt der seiner/ihrer Mutter.", "His/Her voice is like his/her mother's."],
+        ["قدت چقدر است؟", "Wie groß bist du?", "How tall are you?"]
+      ],
+      "words": [
+        "بلوز|boluz|Bluse, Oberteil", "ژاکت|žāket|Strickjacke, Pullover", "شال‌گردن|šālgardan|Schal", "دستکش|dastkeš|Handschuh(e)", "چکمه|čakme|Stiefel", "کراوات|kerāvāt|Krawatte", "کمربند|kamarband|Gürtel", "روسری|rusari|Kopftuch", "مانتو|mānto|Manto (leichter Mantel für Frauen)", "چادر|čādor|Tschador; Zelt", "لباس زیر|lebās-e zir|Unterwäsche",
+        "طلایی|talāyi|golden", "نقره‌ای|noqre'i|silbern", "سرمه‌ای|sorme'i|dunkelblau", "پررنگ|porrang|kräftig, dunkel (Farbe)", "کم‌رنگ|kamrang|blass, hell (Farbe)",
+        "اندازه|andāze|Größe, Maß", "تنگ|tang|eng", "گشاد|gošād|weit (Kleidung)", "شکل|šekl|Form", "نوع|now'|Art, Sorte", "مختلف|moxtalef|verschieden", "متفاوت|motafāvet|unterschiedlich", "فرق|farq|Unterschied", "شبیه|šabih|ähnlich",
+        "قد|qad|Körpergröße", "لاغر|lāqar|dünn, schlank", "چاق|čāq|dick", "قوی|qavi|stark", "ضعیف|za'if|schwach", "خوشگل|xošgel|hübsch", "زشت|zešt|hässlich", "جذاب|jazzāb|attraktiv", "صدا|sedā|Stimme; Geräusch",
+        "بهتر|behtar|besser", "بدتر|badtar|schlechter, schlimmer", "نگاه|negāh|Blick", "نگاه کردن|negāh kardan|anschauen", "انتخاب کردن|entexāb kardan|auswählen, wählen", "عوض کردن|avaz kardan|wechseln, umtauschen"
+      ]
+    },
+    {
+      "id": "menschen-charakter",
+      "title": "Menschen & Charakter",
+      "description": "Du kannst den Charakter von Menschen beschreiben und über Freundschaften sprechen.",
+      "grammar": ["indefinite", "comparative"],
+      "sentences": [
+        ["او دوستی صادق و صبور است.", "Er/Sie ist ein ehrlicher und geduldiger Freund.", "He/She is an honest and patient friend."],
+        ["برادر کوچکم از من باهوش‌تر است.", "Mein kleiner Bruder ist klüger als ich.", "My little brother is cleverer than me."],
+        ["به رفیقم اعتماد دارم.", "Ich habe Vertrauen zu meinem Kumpel.", "I trust my friend."],
+        ["شخصی با این نام نمی‌شناسم.", "Ich kenne niemanden mit diesem Namen.", "I don't know anyone by that name."],
+        ["بچه‌ی خجالتی‌ای بودم.", "Ich war ein schüchternes Kind.", "I was a shy child."],
+        ["آنها همدیگر را خوب می‌شناسند.", "Sie kennen einander gut.", "They know each other well."]
+      ],
+      "words": [
+        "شخص|šaxs|Person", "شخصیت|šaxsiyat|Persönlichkeit, Charakter", "انسان|ensān|Mensch", "خود|xod|selbst, sich; eigen", "یکی|yeki|jemand; eine(r) von", "نام|nām|Name (gehoben)", "رفیق|rafiq|Kumpel, Freund(in)", "دشمن|došman|Feind(in)", "همدیگر|hamdigar|einander", "رابطه|rābete|Beziehung",
+        "رفتار|raftār|Verhalten", "عادت|ādat|Gewohnheit", "عادت کردن|ādat kardan|sich gewöhnen", "احترام|ehterām|Respekt", "اعتماد|e'temād|Vertrauen", "اعتماد کردن|e'temād kardan|vertrauen", "دروغ|doruq|Lüge", "دروغ گفتن|doruq goftan|lügen", "شوخی|šuxi|Scherz, Witz", "شوخی کردن|šuxi kardan|scherzen",
+        "صبور|sabur|geduldig", "صادق|sādeq|ehrlich", "باهوش|bāhuš|klug, intelligent", "احمق|ahmaq|dumm; Dummkopf", "تنبل|tambal|faul", "جدی|jeddi|ernst", "بامزه|bāmaze|witzig, süß", "خجالتی|xejālati|schüchtern", "حسود|hasud|neidisch, eifersüchtig", "مغرور|maqrur|stolz, eingebildet", "شجاع|šojā'|mutig", "بی‌حوصله|bihowsele|lustlos, ungeduldig",
+        "عجیب|ajib|seltsam, komisch", "معمولی|ma'muli|gewöhnlich, normal", "دیوانه|divāne|verrückt", "مشهور|mašhur|berühmt", "خوشبخت|xošbaxt|glücklich (im Leben)", "بدبخت|badbaxt|unglücklich, arm dran", "موفق|movaffaq|erfolgreich"
+      ]
+    },
+    {
+      "id": "lebenslauf-familie",
+      "title": "Lebensweg & Familie",
+      "description": "Du kannst von Kindheit, Liebe, Hochzeit und wichtigen Ereignissen im Leben erzählen.",
+      "grammar": ["past.neg.1s", "past.neg.3s", "possessive"],
+      "sentences": [
+        ["من در تهران به دنیا آمدم، ولی آنجا بزرگ نشدم.", "Ich bin in Teheran geboren, aber nicht dort aufgewachsen.", "I was born in Tehran, but I didn't grow up there."],
+        ["خواهرم پارسال ازدواج کرد.", "Meine Schwester hat letztes Jahr geheiratet.", "My sister got married last year."],
+        ["عروس و داماد زود به خانه نرفتند.", "Braut und Bräutigam gingen nicht früh nach Hause.", "The bride and groom didn't go home early."],
+        ["پدربزرگم درباره‌ی کودکی‌اش چیزی نگفت.", "Mein Großvater hat nichts über seine Kindheit gesagt.", "My grandfather didn't say anything about his childhood."],
+        ["آن مدت را خوب به یاد دارم.", "An diese Zeit erinnere ich mich gut.", "I remember that time well."],
+        ["اولین بار بود که عاشق شدم.", "Es war das erste Mal, dass ich mich verliebte.", "It was the first time I fell in love."]
+      ],
+      "words": [
+        "متولد|motavalled|geboren", "به دنیا آمدن|be donyā āmadan|geboren werden", "نوزاد|nowzād|Säugling, Neugeborenes", "دوقلو|doqolu|Zwilling(e)", "کودکی|kudaki|Kindheit", "بزرگ شدن|bozorg šodan|aufwachsen, groß werden", "خاطره|xātere|Erinnerung", "یاد|yād|Gedächtnis, Andenken", "به یاد آوردن|be yād āvardan|sich erinnern",
+        "عشق|ešq|Liebe", "عاشق|āšeq|verliebt", "عاشق شدن|āšeq šodan|sich verlieben", "بوسیدن|busidan|küssen", "عزیز|aziz|lieb, teuer", "ازدواج|ezdevāj|Heirat, Ehe", "ازدواج کردن|ezdevāj kardan|heiraten", "عروسی|arusi|Hochzeit", "عروس|arus|Braut; Schwiegertochter", "داماد|dāmād|Bräutigam; Schwiegersohn", "باردار|bārdār|schwanger", "جدا شدن|jodā šodan|sich trennen", "طلاق|talāq|Scheidung", "خویشاوند|xišāvand|Verwandte(r)",
+        "عمر|omr|Leben, Lebenszeit", "زنده|zende|lebendig, am Leben", "مردن|mordan|sterben", "مرگ|marg|Tod",
+        "بار|bār|Mal; Last", "اولین|avvalin|erste(r) (vor dem Nomen)", "بعدی|ba'di|nächste(r)", "مدت|moddat|Dauer, Zeitraum", "گذشتن|gozaštan|vergehen; vorbeigehen", "گذراندن|gozarāndan|verbringen (Zeit)", "ابتدا|ebtedā|zunächst, am Anfang", "بالاخره|bel'axare|endlich, schließlich", "سرانجام|saranjām|schließlich, am Ende", "ناگهان|nāgahān|plötzlich", "که|ke|dass; der, die, das (Relativsatz)"
+      ]
+    },
+    {
+      "id": "schule-lernen",
+      "title": "Schule, Studium & Sprachenlernen",
+      "description": "Du kannst Anweisungen im Unterricht verstehen, nachfragen und über Schule und Studium sprechen.",
+      "grammar": ["imperative.2s", "imperative.2p", "past.neg.2s"],
+      "sentences": [
+        ["لطفاً این جمله را تکرار کنید.", "Bitte wiederholen Sie diesen Satz.", "Please repeat this sentence."],
+        ["دفترت را باز کن و بنویس.", "Schlag dein Heft auf und schreib.", "Open your notebook and write."],
+        ["چرا تمرین‌ها را ننوشتی؟", "Warum hast du die Übungen nicht geschrieben?", "Why didn't you write the exercises?"],
+        ["درس بخوان؛ فردا امتحان داری!", "Lern; du hast morgen eine Prüfung!", "Study; you have an exam tomorrow!"],
+        ["خواهرم در دانشگاه شیراز درس می‌خواند.", "Meine Schwester studiert an der Universität Schiras.", "My sister studies at the University of Shiraz."],
+        ["تلفظ این کلمه درست است؟", "Ist die Aussprache dieses Wortes richtig?", "Is the pronunciation of this word correct?"]
+      ],
+      "words": [
+        "دانشگاه|dānešgāh|Universität", "دبیرستان|dabirestān|Oberschule, Gymnasium", "درس|dars|Lektion, Unterricht, Fach", "رشته|rešte|Studienfach", "تحصیل|tahsil|Studium, Ausbildung", "استاد|ostād|Professor(in); Meister(in)", "شاگرد|šāgerd|Schüler(in), Lehrling", "کتابخانه|ketābxāne|Bibliothek", "مدرک|madrak|Zeugnis, Nachweis, Abschluss", "سطح|sath|Niveau, Stufe; Oberfläche",
+        "امتحان|emtehān|Prüfung", "قبول شدن|qabul šodan|bestehen (Prüfung)", "ثبت‌نام کردن|sabtenām kardan|sich anmelden, einschreiben", "شرکت کردن|šerkat kardan|teilnehmen", "موفقیت|movaffaqiyat|Erfolg", "سعی کردن|sa'y kardan|versuchen, sich bemühen",
+        "تمرین|tamrin|Übung", "تمرین کردن|tamrin kardan|üben", "تکرار کردن|tekrār kardan|wiederholen", "یاد دادن|yād dādan|beibringen", "توضیح|towzih|Erklärung", "توضیح دادن|towzih dādan|erklären", "ترجمه|tarjome|Übersetzung", "ترجمه کردن|tarjome kardan|übersetzen", "تلفظ|talaffoz|Aussprache",
+        "مثال|mesāl|Beispiel", "جمله|jomle|Satz", "حرف|harf|Buchstabe; Wort, Rede", "متن|matn|Text", "خط|xatt|Linie; Schrift", "صفحه|safhe|Seite (im Buch)", "موضوع|mowzu'|Thema", "شعر|še'r|Gedicht",
+        "دفتر|daftar|Heft; Büro", "خودکار|xodkār|Kugelschreiber", "مداد|medād|Bleistift", "درست|dorost|richtig", "غلط|qalat|falsch; Fehler", "شمردن|šomordan|zählen", "اشتباه|eštebāh|Fehler, Irrtum; falsch", "ساده|sāde|einfach, schlicht"
+      ]
+    },
+    {
+      "id": "kochen-kueche",
+      "title": "Kochen & persische Küche",
+      "description": "Du kannst persische Gerichte benennen, Rezepten folgen und beim Kochen Anweisungen geben.",
+      "grammar": ["imperative.2s", "imperative.neg.2s", "imperative.2p"],
+      "sentences": [
+        ["اول پیاز را ببر و در روغن بریز.", "Schneide zuerst die Zwiebel und gib sie ins Öl.", "First cut the onion and put it in the oil."],
+        ["نمک زیاد نریز!", "Gib nicht zu viel Salz dazu!", "Don't put in too much salt!"],
+        ["کمی زعفران به برنج اضافه کنید.", "Geben Sie etwas Safran zum Reis.", "Add a little saffron to the rice."],
+        ["دوغ با کباب خیلی خوشمزه است.", "Dugh schmeckt sehr gut zu Kebab.", "Doogh is very tasty with kebab."],
+        ["غذا آماده است؛ بیا بخوریم!", "Das Essen ist fertig; komm, lass uns essen!", "The food is ready; come, let's eat!"],
+        ["این خورش کمی تند است.", "Dieser Eintopf ist etwas scharf.", "This stew is a bit spicy."]
+      ],
+      "words": [
+        "پلو|polow|Reisgericht, gekochter Reis", "آش|āš|dicke Suppe (Āsch)", "کباب|kabāb|Kebab, Gegrilltes", "خورش|xoreš|Schmorgericht (zu Reis)", "ساندویچ|sāndevič|Sandwich", "پیتزا|pitzā|Pizza", "لوبیا|lubiyā|Bohnen", "بادمجان|bādemjān|Aubergine", "زعفران|za'farān|Safran", "ادویه|adviye|Gewürz(e)", "لیمو|limu|Limette, Zitrone", "خرما|xormā|Dattel(n)", "پسته|peste|Pistazie(n)", "بادام|bādām|Mandel(n)", "توت‌فرنگی|tut-farangi|Erdbeere(n)",
+        "نوشیدنی|nušidani|Getränk", "بطری|botri|Flasche", "بسته|baste|Packung, Paket; geschlossen", "کافه|kāfe|Café", "قابلمه|qāblame|Kochtopf",
+        "آشپزی کردن|āšpazi kardan|kochen (Tätigkeit)", "آماده|āmāde|fertig, bereit", "آماده کردن|āmāde kardan|vorbereiten", "ریختن|rixtan|gießen, schütten", "برداشتن|bardāštan|nehmen, wegnehmen", "اضافه کردن|ezāfe kardan|hinzufügen", "مخلوط کردن|maxlut kardan|mischen", "بریدن|boridan|schneiden", "گرم کردن|garm kardan|aufwärmen", "امتحان کردن|emtehān kardan|ausprobieren, testen",
+        "مزه|maze|Geschmack", "تند|tond|scharf; schnell", "خشک|xošk|trocken", "سرد شدن|sard šodan|kalt werden", "مقدار|meqdār|Menge", "لازم|lāzem|nötig", "نوش جان|nuš-e jān|Guten Appetit, wohl bekomm's", "به سلامتی|be salāmati|Zum Wohl"
+      ]
+    },
+    {
+      "id": "geld-einkaufen",
+      "title": "Geld & Einkaufen",
+      "description": "Du kannst Qualität und Preise vergleichen, handeln und über Geld und Ausgaben sprechen.",
+      "grammar": ["imperative.neg.2p", "comparative", "superlative"],
+      "sentences": [
+        ["این جنس ارزان‌تر است، ولی کیفیتش خوب نیست.", "Diese Ware ist billiger, aber ihre Qualität ist nicht gut.", "This one is cheaper, but its quality isn't good."],
+        ["از این مغازه نخرید؛ خیلی گران است.", "Kaufen Sie nicht in diesem Laden; er ist sehr teuer.", "Don't buy from this shop; it's very expensive."],
+        ["در بازار همیشه چانه می‌زنم.", "Auf dem Basar handle ich immer.", "I always haggle at the bazaar."],
+        ["پولم را گم کردم.", "Ich habe mein Geld verloren.", "I lost my money."],
+        ["بهترین فرش‌های این بازار را اینجا می‌فروشند.", "Die besten Teppiche dieses Basars werden hier verkauft.", "They sell the best carpets of this bazaar here."],
+        ["بقیه‌ی پول را فردا می‌دهم.", "Den Rest des Geldes gebe ich morgen.", "I'll give you the rest of the money tomorrow."]
+      ],
+      "words": [
+        "حساب|hesāb|Konto; Rechnung", "هزینه|hazine|Kosten", "خرج کردن|xarj kardan|ausgeben (Geld)", "پس دادن|pas dādan|zurückgeben", "قرض گرفتن|qarz gereftan|sich leihen", "قرض دادن|qarz dādan|verleihen", "چانه زدن|čāne zadan|handeln, feilschen", "پس‌انداز کردن|pasandāz kardan|sparen (Geld)", "سکه|sekke|Münze", "دلار|dolār|Dollar", "درصد|darsad|Prozent",
+        "جنس|jens|Ware; Material", "محصول|mahsul|Produkt; Ernte", "کیفیت|keyfiyat|Qualität", "مدل|model|Modell", "اصل|asl|echt, original", "لیست|list|Liste", "مجانی|majjāni|kostenlos", "پولدار|puldār|reich", "فقیر|faqir|arm",
+        "طلا|talā|Gold", "نقره|noqre|Silber", "چوب|čub|Holz", "کاغذ|kāqaz|Papier",
+        "تمام|tamām|ganz, alle; fertig", "بقیه|baqiye|Rest, die Übrigen", "تعداد|te'dād|Anzahl", "چندین|čandin|mehrere", "بسیار|besyār|sehr, viel (gehoben)", "بهترین|behtarin|beste(r)", "کم‌کم|kamkam|nach und nach", "سریع|sari'|schnell", "سرعت|sor'at|Geschwindigkeit", "دستگاه|dastgāh|Gerät, Apparat", "گم کردن|gom kardan|verlieren (Sache)"
+      ]
+    },
+    {
+      "id": "gesundheit",
+      "title": "Gesundheit & Unfall",
+      "description": "Du kannst Beschwerden genauer schildern, Ratschläge verstehen und im Notfall Hilfe holen.",
+      "grammar": ["subjunctive.2s", "subjunctive.1s", "imperative.neg.2s"],
+      "sentences": [
+        ["باید بیشتر بخوابی.", "Du musst mehr schlafen.", "You should sleep more."],
+        ["می‌خواهم یک نوبت بگیرم.", "Ich möchte einen Termin vereinbaren.", "I'd like to make an appointment."],
+        ["سیگار نکش؛ برای قلبت بد است!", "Rauch nicht; das ist schlecht für dein Herz!", "Don't smoke; it's bad for your heart!"],
+        ["دیروز سرما خوردم و هنوز گلویم درد می‌کند.", "Ich habe mich gestern erkältet und mein Hals tut noch weh.", "I caught a cold yesterday and my throat still hurts."],
+        ["مواظب باش، چای داغ است!", "Pass auf, der Tee ist heiß!", "Be careful, the tea is hot!"],
+        ["بعد از تصادف به آمبولانس زنگ زدیم.", "Nach dem Unfall haben wir den Krankenwagen gerufen.", "After the accident we called an ambulance."]
+      ],
+      "words": [
+        "بیمار|bimār|krank; Patient(in) (gehoben)", "سلامتی|salāmati|Gesundheit", "سلامت|salāmat|gesund, wohlauf; Gesundheit", "سلامت باشید|salāmat bāšid|Bleiben Sie gesund (auch als Dank)",
+        "لب|lab|Lippe", "گلو|galu|Hals, Kehle", "سینه|sine|Brust", "شانه|šāne|Schulter; Kamm", "بازو|bāzu|Oberarm", "کمر|kamar|Taille, Kreuz", "ناخن|nāxon|Nagel (Finger, Zeh)", "پوست|pust|Haut; Schale", "ابرو|abru|Augenbraue", "خون|xun|Blut", "استخوان|ostoxān|Knochen", "مغز|maqz|Gehirn", "نفس|nafas|Atem", "نفس کشیدن|nafas kešidan|atmen", "وزن|vazn|Gewicht",
+        "درد کردن|dard kardan|wehtun", "سرما خوردن|sarmā xordan|sich erkälten", "خوب شدن|xub šodan|gesund werden, gut werden", "زخم|zaxm|Wunde", "خطر|xatar|Gefahr", "تصادف|tasādof|Unfall", "آمبولانس|āmbulāns|Krankenwagen", "نوبت|nowbat|Termin; Reihe (an der Reihe)", "نسخه|nosxe|Rezept (vom Arzt); Exemplar", "آزمایش|āzmāyeš|Test, Untersuchung", "درمان|darmān|Behandlung, Heilung", "عمل|amal|Operation; Handlung",
+        "استرس|estres|Stress", "خواب|xāb|Schlaf; Traum", "سیگار|sigār|Zigarette", "سیگار کشیدن|sigār kešidan|rauchen", "مواظب|movāzeb|vorsichtig", "مراقب|morāqeb|achtsam, aufmerksam", "ضروری|zaruri|dringend nötig, notwendig"
+      ]
+    },
+    {
+      "id": "reisen",
+      "title": "Reisen",
+      "description": "Du kannst eine Reise planen, Unterkunft und Fahrkarten buchen und dich unterwegs zurechtfinden.",
+      "grammar": ["subjunctive.1p", "subjunctive.2p", "subjunctive.1s"],
+      "sentences": [
+        ["می‌خواهیم در تعطیلات به ساحل برویم.", "Wir wollen in den Ferien an den Strand fahren.", "We want to go to the beach in the holidays."],
+        ["باید گذرنامه‌تان را نشان بدهید.", "Sie müssen Ihren Reisepass zeigen.", "You have to show your passport."],
+        ["می‌توانم یک اتاق دونفره رزرو کنم؟", "Kann ich ein Doppelzimmer reservieren?", "Can I book a double room?"],
+        ["پرواز ما دو ساعت تأخیر دارد.", "Unser Flug hat zwei Stunden Verspätung.", "Our flight is two hours late."],
+        ["بلیت رفت و برگشت می‌خواهید یا یک‌طرفه؟", "Möchten Sie eine Hin- und Rückfahrkarte oder nur eine einfache Fahrt?", "Would you like a return or a one-way ticket?"],
+        ["عجله کن، باید به ایستگاه برسیم!", "Beeil dich, wir müssen zum Bahnhof!", "Hurry up, we have to get to the station!"]
+      ],
+      "words": [
+        "سفر کردن|safar kardan|reisen", "تعطیلات|ta'tilāt|Ferien, Urlaub", "مسافر|mosāfer|Reisende(r), Fahrgast", "گردشگر|gardešgar|Tourist(in)", "تور|tur|Tour, Rundreise; Netz", "مقصد|maqsad|Reiseziel", "مسیر|masir|Strecke, Route", "فاصله|fāsele|Entfernung, Abstand", "طولانی|tulāni|lang (Dauer, Strecke)", "پرواز|parvāz|Flug", "تأخیر|ta'xir|Verspätung",
+        "گذرنامه|gozarnāme|Reisepass", "ویزا|vizā|Visum", "سفارت|sefārat|Botschaft", "مرز|marz|Grenze", "گمرک|gomrok|Zoll", "خارج|xārej|Ausland; außerhalb", "خارجی|xāreji|ausländisch; Ausländer(in)",
+        "چمدان|čamedān|Koffer", "کوله‌پشتی|kulepošti|Rucksack", "مسافرخانه|mosāferxāne|einfache Pension", "رزرو کردن|rezerv kardan|reservieren, buchen", "یک‌طرفه|yektarafe|einfach (nur Hinfahrt); Einbahn-", "رفت و برگشت|raft-o bargašt|Hin- und Rückfahrt", "ورودی|vorudi|Eingang", "خروجی|xoruji|Ausgang; Ausfahrt",
+        "کشتی|kešti|Schiff", "قایق|qāyeq|Boot", "بندر|bandar|Hafen, Hafenstadt", "ساحل|sāhel|Küste, Strand", "موتور|motor|Motorrad; Motor", "جاده|jādde|Landstraße", "بزرگراه|bozorgrāh|Autobahn, Schnellstraße", "ترافیک|terāfik|Stau, Verkehr", "چراغ قرمز|čerāq-e qermez|rote Ampel", "بنزین|benzin|Benzin", "پمپ بنزین|pomp-e benzin|Tankstelle", "رانندگی کردن|rānandegi kardan|Auto fahren", "کیلومتر|kilumetr|Kilometer", "متر|metr|Meter",
+        "نشان دادن|nešān dādan|zeigen", "عکس گرفتن|aks gereftan|fotografieren", "عجله کردن|ajale kardan|sich beeilen", "وارد شدن|vāred šodan|eintreten, hineingehen"
+      ]
+    },
+    {
+      "id": "plaene-wuensche",
+      "title": "Pläne, Wünsche & Entscheidungen",
+      "description": "Du kannst Pläne schmieden, Wünsche äußern, um Erlaubnis bitten und Entscheidungen begründen.",
+      "grammar": ["subjunctive.1s", "subjunctive.3s", "subjunctive.1p"],
+      "sentences": [
+        ["تصمیم گرفتم کارم را عوض کنم.", "Ich habe beschlossen, meine Arbeit zu wechseln.", "I decided to change my job."],
+        ["امیدوارم فردا باران نیاید.", "Ich hoffe, dass es morgen nicht regnet.", "I hope it doesn't rain tomorrow."],
+        ["اجازه می‌دهید اینجا بنشینم؟", "Erlauben Sie, dass ich mich hier hinsetze?", "May I sit here?"],
+        ["ممکن است او دیر برسد.", "Es kann sein, dass er/sie zu spät kommt.", "He/She may arrive late."],
+        ["قرار گذاشتیم ساعت هفت همدیگر را ببینیم.", "Wir haben verabredet, uns um sieben zu treffen.", "We arranged to meet at seven."],
+        ["ان‌شاءالله سال آینده به ایران سفر می‌کنیم.", "So Gott will, reisen wir nächstes Jahr in den Iran.", "God willing, we'll travel to Iran next year."]
+      ],
+      "words": [
+        "تصمیم|tasmim|Entscheidung", "تصمیم گرفتن|tasmim gereftan|beschließen, sich entscheiden", "برنامه‌ریزی کردن|barnāmerizi kardan|planen", "قرار گذاشتن|qarār gozāštan|sich verabreden", "امید|omid|Hoffnung", "امیدوار|omidvār|hoffnungsvoll", "امیدوار بودن|omidvār budan|hoffen", "آرزو|ārezu|Wunsch, Traum", "شانس|šāns|Glück, Chance", "نتیجه|natije|Ergebnis", "شرط|šart|Bedingung", "امکان|emkān|Möglichkeit", "دلیل|dalil|Grund", "تغییر|taqyir|Veränderung", "تغییر دادن|taqyir dādan|ändern", "پیشرفت|pišraft|Fortschritt", "آینده|āyande|Zukunft; nächste(r)",
+        "ممکن|momken|möglich", "مطمئن|motma'en|sicher (überzeugt)", "منتظر|montazer|wartend", "احتمالاً|ehtemālan|wahrscheinlich", "به‌زودی|bezudi|bald", "فعلاً|fe'lan|vorläufig; bis dann", "پس|pas|also, dann", "بنابراین|banābarin|folglich, also", "کامل|kāmel|vollständig", "کاملاً|kāmelan|ganz, völlig",
+        "نیاز|niyāz|Bedarf, Bedürfnis", "نیاز داشتن|niyāz dāštan|brauchen", "علاقه|alāqe|Interesse; Zuneigung", "ترجیح دادن|tarjih dādan|vorziehen, lieber mögen", "اجازه|ejāze|Erlaubnis", "اجازه دادن|ejāze dādan|erlauben", "قول|qowl|Versprechen", "قول دادن|qowl dādan|versprechen", "انجام دادن|anjām dādan|erledigen, ausführen", "ادامه دادن|edāme dādan|weitermachen, fortsetzen", "دعوت|da'vat|Einladung", "ان‌شاءالله|inšāllāh|so Gott will, hoffentlich"
+      ]
+    },
+    {
+      "id": "arbeit",
+      "title": "Arbeit & Bewerbung",
+      "description": "Du kannst über deinen Beruf, Kolleginnen und Kollegen, Aufgaben und eine Bewerbung sprechen.",
+      "grammar": ["subjunctive.3s", "subjunctive.3p", "past.neg.3s"],
+      "sentences": [
+        ["دنبال کار می‌گردم، چون بیکارم.", "Ich suche Arbeit, weil ich arbeitslos bin.", "I'm looking for work because I'm unemployed."],
+        ["رئیسم می‌خواهد گزارش را امروز ببیند.", "Mein Chef will den Bericht heute sehen.", "My boss wants to see the report today."],
+        ["همکارانم باید تا ساعت شش کار کنند.", "Meine Kollegen müssen bis sechs Uhr arbeiten.", "My colleagues have to work until six."],
+        ["مدیر به جلسه نیامد.", "Der Direktor ist nicht zur Besprechung gekommen.", "The manager didn't come to the meeting."],
+        ["برای این کار چه تجربه‌ای دارید؟", "Welche Erfahrung haben Sie für diese Arbeit?", "What experience do you have for this job?"],
+        ["فردا مصاحبه دارم. – موفق باشید!", "Morgen habe ich ein Vorstellungsgespräch. – Viel Erfolg!", "I have an interview tomorrow. – Good luck!"]
+      ],
+      "words": [
+        "مدیر|modir|Direktor(in), Leiter(in)", "رئیس|ra'is|Chef(in), Vorsitzende(r)", "همکار|hamkār|Kollege, Kollegin", "همکاری|hamkāri|Zusammenarbeit", "جلسه|jalase|Besprechung, Sitzung", "پروژه|porože|Projekt", "گزارش|gozāreš|Bericht", "کارخانه|kārxāne|Fabrik", "مصاحبه|mosāhebe|Vorstellungsgespräch, Interview", "رزومه|rezume|Lebenslauf", "قرارداد|qarārdād|Vertrag", "حقوق|hoquq|Gehalt; Rechte", "استخدام|estexdām|Anstellung", "بیکار|bikār|arbeitslos", "تجربه|tajrobe|Erfahrung", "مهارت|mahārat|Fähigkeit", "هدف|hadaf|Ziel", "وظیفه|vazife|Aufgabe, Pflicht", "مسئول|mas'ul|verantwortlich; Zuständige(r)", "فرصت|forsat|Gelegenheit, Chance", "ایده|ide|Idee", "پیشنهاد|pišnahād|Vorschlag, Angebot", "پیشنهاد کردن|pišnahād kardan|vorschlagen", "تلاش کردن|talāš kardan|sich bemühen", "استراحت|esterāhat|Pause, Erholung",
+        "پزشک|pezešk|Arzt, Ärztin (Beruf)", "وکیل|vakil|Rechtsanwalt, Rechtsanwältin", "نویسنده|nevisande|Schriftsteller(in)", "خبرنگار|xabarnegār|Journalist(in)", "مهندسی|mohandesi|Ingenieurwesen", "کشاورز|kešāvarz|Landwirt(in)", "خانه‌دار|xānedār|Hausfrau, Hausmann", "آرایشگر|ārāyešgar|Friseur(in)", "نانوا|nānvā|Bäcker(in)", "نجار|najjār|Tischler(in)", "خیاط|xayyāt|Schneider(in)", "آتش‌نشان|ātašnešān|Feuerwehrmann, Feuerwehrfrau",
+        "خسته نباشید|xaste nabāšid|Gruß an Arbeitende (etwa: gute Arbeit!)", "موفق باشید|movaffaq bāšid|Viel Erfolg"
+      ]
+    },
+    {
+      "id": "natur-tiere",
+      "title": "Natur & Tiere",
+      "description": "Du kannst Landschaften und Tiere beschreiben und vergleichen und über die Umwelt sprechen.",
+      "grammar": ["superlative", "comparative", "plural"],
+      "sentences": [
+        ["دماوند بلندترین کوه ایران است.", "Der Damawand ist der höchste Berg Irans.", "Damavand is the highest mountain in Iran."],
+        ["شتر از اسب آرام‌تر راه می‌رود.", "Das Kamel geht langsamer als das Pferd.", "The camel walks more slowly than the horse."],
+        ["در این جنگل خرس و گرگ زندگی می‌کنند.", "In diesem Wald leben Bären und Wölfe.", "Bears and wolves live in this forest."],
+        ["آب این چشمه از آب رودخانه سردتر است.", "Das Wasser dieser Quelle ist kälter als das Flusswasser.", "The water of this spring is colder than the river water."],
+        ["زیباترین منظره را از بالای تپه دیدیم.", "Die schönste Aussicht hatten wir oben auf dem Hügel.", "We had the most beautiful view from the top of the hill."],
+        ["آلودگی هوا برای گیاهان بد است.", "Luftverschmutzung ist schlecht für Pflanzen.", "Air pollution is bad for plants."]
+      ],
+      "words": [
+        "طبیعت|tabi'at|Natur", "منظره|manzare|Aussicht, Landschaft", "جزیره|jazire|Insel", "دریاچه|daryāče|See", "آبشار|ābšār|Wasserfall", "چشمه|češme|Quelle (Wasser)", "بیابان|biyābān|Wüste", "دشت|dašt|Ebene", "تپه|tappe|Hügel", "قله|qolle|Gipfel", "دره|darre|Tal", "غار|qār|Höhle", "مزرعه|mazra'e|Feld, Bauernhof", "سنگ|sang|Stein", "خاک|xāk|Erde, Boden", "ماسه|māse|Sand", "گیاه|giyāh|Pflanze", "برگ|barg|Blatt", "ریشه|riše|Wurzel", "علف|alaf|Gras",
+        "محیط زیست|mohit-e zist|Umwelt", "آلودگی|āludegi|Verschmutzung", "زلزله|zelzele|Erdbeben", "راه رفتن|rāh raftan|gehen, laufen (zu Fuß)",
+        "خرگوش|xarguš|Hase, Kaninchen", "موش|muš|Maus", "خروس|xorus|Hahn", "اردک|ordak|Ente", "کبوتر|kabutar|Taube", "بز|boz|Ziege", "شتر|šotor|Kamel", "الاغ|olāq|Esel", "خوک|xuk|Schwein", "گرگ|gorg|Wolf", "روباه|rubāh|Fuchs", "خرس|xers|Bär", "ببر|babr|Tiger", "فیل|fil|Elefant", "میمون|meymun|Affe", "مار|mār|Schlange", "قورباغه|qurbāqe|Frosch", "لاک‌پشت|lākpošt|Schildkröte", "آهو|āhu|Gazelle, Reh", "پروانه|parvāne|Schmetterling", "حشره|hašare|Insekt"
+      ]
+    },
+    {
+      "id": "feste-kalender",
+      "title": "Feste, iranischer Kalender & Wetterbericht",
+      "description": "Du kannst die iranischen Monate benennen, über Nowruz erzählen und Zeitangaben genauer machen.",
+      "grammar": ["past.neg.1p", "past.neg.3p", "past.neg.1s"],
+      "sentences": [
+        ["نوروز اول فروردین است.", "Nowruz ist am ersten Farwardin.", "Nowruz is on the first of Farvardin."],
+        ["پارسال برای عید به سفر نرفتیم.", "Letztes Jahr sind wir zum Fest nicht verreist.", "Last year we didn't go on a trip for the New Year."],
+        ["همکارها عید را به ما تبریک نگفتند.", "Die Kollegen haben uns nicht zum Fest gratuliert.", "My colleagues didn't wish us a happy new year."],
+        ["قبل از ظهر دما بیست درجه بود.", "Am Vormittag betrug die Temperatur zwanzig Grad.", "Before noon the temperature was twenty degrees."],
+        ["دیروز پیش‌بینی هوا را ندیدم.", "Gestern habe ich die Wettervorhersage nicht gesehen.", "I didn't see the weather forecast yesterday."],
+        ["سال نو مبارک!", "Frohes neues Jahr!", "Happy New Year!"]
+      ],
+      "words": [
+        "فروردین|farvardin|Farwardin (1. Monat, ab 21. März)", "اردیبهشت|ordibehešt|Ordibehescht (2. Monat, ab April)", "خرداد|xordād|Chordad (3. Monat, ab Mai)", "تیر|tir|Tir (4. Monat, ab Juni); Pfeil", "مرداد|mordād|Mordad (5. Monat, ab Juli)", "شهریور|šahrivar|Schahriwar (6. Monat, ab August)", "مهر|mehr|Mehr (7. Monat, ab September); Zuneigung", "آبان|ābān|Aban (8. Monat, ab Oktober)", "آذر|āzar|Asar (9. Monat, ab November)", "دی|dey|Dey (10. Monat, ab Dezember)", "بهمن|bahman|Bahman (11. Monat, ab Januar); Lawine", "اسفند|esfand|Esfand (12. Monat, ab Februar)",
+        "نوروز|nowruz|Nowruz (iranisches Neujahr)", "عید|eyd|Fest, Feiertag", "سال نو مبارک|sāl-e now mobārak|Frohes neues Jahr", "تبریک گفتن|tabrik goftan|gratulieren", "مراسم|marāsem|Zeremonie, Feier", "سنت|sonnat|Tradition",
+        "آب و هوا|āb-o havā|Klima, Wetter", "پیش‌بینی هوا|pišbini-ye havā|Wettervorhersage", "دما|damā|Temperatur", "درجه|daraje|Grad", "رعد و برق|ra'd-o barq|Gewitter, Blitz und Donner", "رنگین‌کمان|ranginkamān|Regenbogen",
+        "ثانیه|sāniye|Sekunde", "دفعه|daf'e|Mal", "موقع|mowqe'|Zeitpunkt, Zeit", "بعدازظهر|ba'd az zohr|Nachmittag", "نیمه‌شب|nimešab|Mitternacht", "پایان|pāyān|Ende, Abschluss", "پس‌فردا|pasfardā|übermorgen", "پریروز|pariruz|vorgestern", "بعد از|ba'd az|nach (zeitlich)", "قبل از|qabl az|vor (zeitlich)", "به‌تازگی|betāzegi|neulich, vor Kurzem", "چهارم|čahārom|vierte(r)"
+      ]
+    },
+    {
+      "id": "vergangenes-erzaehlen",
+      "title": "Vergangenes erzählen",
+      "description": "Du kannst berichten, was passiert ist und was du schon einmal oder noch nie gemacht hast.",
+      "grammar": ["participle", "perfect.1s", "perfect.3s"],
+      "sentences": [
+        ["هرگز به ایران سفر نکرده‌ام.", "Ich bin noch nie in den Iran gereist.", "I have never travelled to Iran."],
+        ["دزد فرار کرده است.", "Der Dieb ist geflohen.", "The thief has escaped."],
+        ["چه اتفاقی افتاده؟", "Was ist passiert?", "What has happened?"],
+        ["لیوان افتاد و شکست.", "Das Glas ist heruntergefallen und zerbrochen.", "The glass fell and broke."],
+        ["این کتاب را قبلاً خوانده‌ام.", "Dieses Buch habe ich schon gelesen.", "I have already read this book."],
+        ["دیشب خواب ترسناکی دیدم.", "Letzte Nacht hatte ich einen Albtraum.", "I had a scary dream last night."]
+      ],
+      "words": [
+        "هرگز|hargez|niemals", "اتفاق|ettefāq|Ereignis, Vorfall", "اتفاق افتادن|ettefāq oftādan|passieren, geschehen", "قدیم|qadim|alte Zeiten, früher", "زمان|zamān|Zeit", "دوره|dowre|Zeitraum, Epoche; Kurs", "شروع کردن|šoru' kardan|anfangen (mit etwas)", "تمام کردن|tamām kardan|beenden, fertig machen",
+        "دویدن|davidan|rennen, laufen", "پریدن|paridan|springen; fliegen (Vogel)", "زدن|zadan|schlagen; spielen (Instrument)", "انداختن|andāxtan|werfen; fallen lassen", "کشیدن|kešidan|ziehen; zeichnen", "شکستن|šekastan|brechen, zerbrechen", "ساختن|sāxtan|bauen, herstellen", "برنده شدن|barande šodan|gewinnen", "باختن|bāxtan|verlieren (Spiel)", "از دست دادن|az dast dādan|verlieren; verpassen", "صدا کردن|sedā kardan|rufen", "صبر کردن|sabr kardan|warten, Geduld haben", "تعجب کردن|ta'ajjob kardan|sich wundern", "خواب دیدن|xāb didan|träumen", "فرار کردن|farār kardan|fliehen, weglaufen", "دزدیدن|dozdidan|stehlen", "نجات دادن|nejāt dādan|retten",
+        "دزد|dozd|Dieb(in)", "پادشاه|pādešāh|König", "ملکه|maleke|Königin", "قهرمان|qahramān|Held(in); Meister(in) (Sport)", "جنگ|jang|Krieg", "دنیا|donyā|Welt", "سرباز|sarbāz|Soldat(in)", "راز|rāz|Geheimnis",
+        "مجبور|majbur|gezwungen", "بیدار|bidār|wach", "تاریک|tārik|dunkel", "ترسناک|tarsnāk|gruselig, beängstigend", "واقعی|vāqe'i|echt, wirklich"
+      ]
+    },
+    {
+      "id": "gefuehle",
+      "title": "Gefühle",
+      "description": "Du kannst sagen, wie du dich fühlst und warum, und auf die Gefühle anderer reagieren.",
+      "grammar": ["perfect.2s", "perfect.1s", "subjunctive.2s"],
+      "sentences": [
+        ["دلم برایت تنگ شده است.", "Ich vermisse dich.", "I miss you."],
+        ["چرا گریه کرده‌ای؟", "Warum hast du geweint?", "Why have you been crying?"],
+        ["از حرفم ناراحت شدی؟", "Hat dich das, was ich gesagt habe, verletzt?", "Did what I said upset you?"],
+        ["نباید خجالت بکشی.", "Du musst dich nicht schämen.", "You shouldn't be embarrassed."],
+        ["بعد از دعوا زود آشتی کردیم.", "Nach dem Streit haben wir uns schnell wieder versöhnt.", "After the argument we quickly made up."],
+        ["از این سفر خیلی لذت برده‌ام.", "Ich habe diese Reise sehr genossen.", "I have really enjoyed this trip."]
+      ],
+      "words": [
+        "احساس|ehsās|Gefühl", "احساس کردن|ehsās kardan|fühlen, spüren", "حس|hess|Sinn; Gefühl", "دل|del|Herz (Gefühl); Bauch", "شادی|šādi|Freude", "خنده|xande|Lachen", "لبخند|labxand|Lächeln", "هیجان|hayajān|Aufregung", "شوق|šowq|Begeisterung", "لذت|lezzat|Genuss, Vergnügen", "آرامش|ārāmeš|Ruhe, Gelassenheit", "غرور|qorur|Stolz", "حوصله|howsele|Lust, Geduld",
+        "ترس|tars|Angst", "نگرانی|negarāni|Sorge", "غم|qam|Kummer", "تنهایی|tanhāyi|Einsamkeit, Alleinsein", "دلتنگی|deltangi|Sehnsucht", "گریه|gerye|Weinen", "اشک|ašk|Träne", "خجالت|xejālat|Verlegenheit, Scham", "شرم|šarm|Scham", "نفرت|nefrat|Hass", "حسرت|hasrat|Bedauern, Sehnsucht", "دعوا|da'vā|Streit",
+        "هیجان‌زده|hayajānzade|aufgeregt", "دلتنگ|deltang|voller Sehnsucht", "ترسیده|tarside|erschrocken, verängstigt", "پشیمان|pašimān|reumütig", "ناامید|nāomid|hoffnungslos, enttäuscht", "دلخور|delxor|gekränkt",
+        "خوشحال شدن|xošhāl šodan|sich freuen", "ناراحت شدن|nārāhat šodan|traurig werden, gekränkt sein", "عصبانی شدن|asabāni šodan|wütend werden", "خجالت کشیدن|xejālat kešidan|sich schämen", "لذت بردن|lezzat bordan|genießen", "تحمل کردن|tahammol kardan|ertragen, aushalten", "افتخار کردن|eftexār kardan|stolz sein", "دعوا کردن|da'vā kardan|sich streiten", "آشتی کردن|āšti kardan|sich versöhnen"
+      ]
+    },
+    {
+      "id": "meinung",
+      "title": "Meinung & Gespräch",
+      "description": "Du kannst deine Meinung sagen, zustimmen oder widersprechen und Gründe nennen.",
+      "grammar": ["past.neg.2p", "subjunctive.3p", "subjunctive.2p"],
+      "sentences": [
+        ["به نظر من این فیلم عالی بود.", "Ich fand diesen Film großartig.", "In my opinion this film was great."],
+        ["با تو موافقم، ولی مطمئن نیستم.", "Ich stimme dir zu, aber ich bin nicht sicher.", "I agree with you, but I'm not sure."],
+        ["منظورم را نفهمیدید؟", "Haben Sie nicht verstanden, was ich meine?", "Didn't you understand what I meant?"],
+        ["مردم باید حقیقت را بدانند.", "Die Leute müssen die Wahrheit wissen.", "People must know the truth."],
+        ["حق با شماست؛ اشتباه کردم.", "Sie haben recht; ich habe mich geirrt.", "You're right; I made a mistake."],
+        ["به نظر می‌رسد که این مسئله مهم است.", "Diese Frage scheint wichtig zu sein.", "This issue seems to be important."]
+      ],
+      "words": [
+        "نظر|nazar|Meinung", "عقیده|aqide|Überzeugung, Ansicht", "فکر|fekr|Gedanke, Idee", "به نظر رسیدن|be nazar residan|scheinen, wirken", "موافق|movāfeq|einverstanden, dafür", "مخالف|moxālef|dagegen; Gegner(in)", "حق|haqq|Recht", "حقیقت|haqiqat|Wahrheit", "منظور|manzur|Absicht; das Gemeinte", "اهمیت|ahammiyat|Bedeutung, Wichtigkeit", "مسئله|mas'ale|Problem, Frage", "تفاوت|tafāvot|Unterschied", "شک|šakk|Zweifel",
+        "باور کردن|bāvar kardan|glauben (für wahr halten)", "شک کردن|šakk kardan|zweifeln", "حدس زدن|hads zadan|raten, vermuten", "قبول کردن|qabul kardan|annehmen, akzeptieren", "بحث|bahs|Diskussion", "بحث کردن|bahs kardan|diskutieren", "گفتگو|goftogu|Gespräch", "متوجه شدن|motavajjeh šodan|bemerken, verstehen", "توجه کردن|tavajjoh kardan|beachten, aufpassen", "اشتباه کردن|eštebāh kardan|sich irren, einen Fehler machen",
+        "عالی|āli|großartig, ausgezeichnet", "مفید|mofid|nützlich", "مناسب|monāseb|passend, geeignet", "دقیق|daqiq|genau", "مزخرف|mozaxraf|Unsinn; miserabel", "نباید|nabāyad|nicht dürfen, nicht sollen",
+        "همین|hamin|genau dies, derselbe", "همان|hamān|genau jener, derselbe", "این‌طور|intowr|so, auf diese Weise", "همین‌طور|hamintowr|ebenso, genauso", "همچنین|hamčenin|außerdem, ebenfalls", "حتی|hattā|sogar", "اصلاً|aslan|überhaupt (nicht)", "زیرا|zirā|denn, weil (gehoben)", "اگرچه|agarče|obwohl"
+      ]
+    },
+    {
+      "id": "medien-kultur",
+      "title": "Medien, Kultur & Sport",
+      "description": "Du kannst über Nachrichten, Serien, Kunst und Sport sprechen und dich per Telefon und Internet verständigen.",
+      "grammar": ["perfect.3p", "perfect.1p", "perfect.3s"],
+      "sentences": [
+        ["این سریال را هنوز ندیده‌ایم.", "Diese Serie haben wir noch nicht gesehen.", "We haven't seen this series yet."],
+        ["آنها سه پیام فرستاده‌اند.", "Sie haben drei Nachrichten geschickt.", "They have sent three messages."],
+        ["فردا با من تماس بگیر.", "Ruf mich morgen an.", "Get in touch with me tomorrow."],
+        ["تیم ما مسابقه را برده است!", "Unsere Mannschaft hat das Spiel gewonnen!", "Our team has won the match!"],
+        ["الو؟ صدایم را می‌شنوی؟", "Hallo? Hörst du mich?", "Hello? Can you hear me?"],
+        ["این نقاشی را یک هنرمند ایرانی کشیده است.", "Dieses Bild hat ein iranischer Künstler gemalt.", "An Iranian artist painted this picture."]
+      ],
+      "words": [
+        "موبایل|mobāyl|Handy", "گوشی|guši|Handy; Telefonhörer", "الو|alo|Hallo? (am Telefon)", "تماس|tamās|Kontakt; Anruf", "تماس گرفتن|tamās gereftan|anrufen, Kontakt aufnehmen", "پیام|payām|Nachricht", "پیام دادن|payām dādan|schreiben (Nachricht schicken)", "نامه|nāme|Brief", "ایمیل|imeyl|E-Mail", "سایت|sāyt|Website", "دانلود کردن|dānlod kardan|herunterladen", "ویدیو|vide'o|Video", "دوربین|durbin|Kamera; Fernglas", "اطلاعات|ettelā'āt|Informationen",
+        "رسانه|resāne|Medium, Medien", "شبکه|šabake|Netz; Sender (Fernsehen)", "رادیو|rādiyo|Radio", "سریال|seriyāl|Fernsehserie", "مجله|majalle|Zeitschrift", "مقاله|maqāle|Artikel", "رمان|romān|Roman",
+        "هنر|honar|Kunst", "هنرمند|honarmand|Künstler(in)", "نقاشی|naqqāši|Malerei, Gemälde", "نقاشی کردن|naqqāši kardan|malen", "تئاتر|te'ātr|Theater", "کنسرت|konsert|Konzert", "رقص|raqs|Tanz", "آواز|āvāz|Gesang", "گروه|goruh|Gruppe, Band", "جشنواره|jašnvāre|Festival",
+        "مسابقه|mosābeqe|Wettkampf, Spiel", "جایزه|jāyeze|Preis (Auszeichnung)", "پیروزی|piruzi|Sieg", "بازیکن|bāzikon|Spieler(in)", "باشگاه|bāšgāh|Verein; Fitnessstudio", "ورزشگاه|varzešgāh|Stadion", "طرفدار|tarafdār|Fan, Anhänger(in)"
+      ]
+    },
+    {
+      "id": "amt-gesellschaft",
+      "title": "Amt, Stadt & Gesellschaft",
+      "description": "Du kannst einfache Behördengänge erledigen und über Land, Kultur und Gesellschaft sprechen.",
+      "grammar": ["perfect.2p", "imperative.2p", "perfect.3p"],
+      "sentences": [
+        ["این فرم را پر کنید و اینجا امضا کنید.", "Füllen Sie dieses Formular aus und unterschreiben Sie hier.", "Fill in this form and sign here."],
+        ["مدارکتان را آورده‌اید؟", "Haben Sie Ihre Unterlagen mitgebracht?", "Have you brought your documents?"],
+        ["اصفهان مرکز استان اصفهان است.", "Isfahan ist die Hauptstadt der Provinz Isfahan.", "Isfahan is the capital of Isfahan province."],
+        ["اینجا سیگار کشیدن ممنوع است.", "Rauchen ist hier verboten.", "Smoking is forbidden here."],
+        ["به فرهنگ و تاریخ ایران علاقه دارم.", "Ich interessiere mich für die Kultur und Geschichte Irans.", "I'm interested in Iran's culture and history."],
+        ["جمعیت پایتخت خیلی زیاد شده است.", "Die Bevölkerung der Hauptstadt ist stark gewachsen.", "The population of the capital has grown a lot."]
+      ],
+      "words": [
+        "شهرداری|šahrdāri|Rathaus, Stadtverwaltung", "فرم|form|Formular", "پر کردن|por kardan|ausfüllen; füllen", "امضا|emzā|Unterschrift", "امضا کردن|emzā kardan|unterschreiben", "درخواست|darxāst|Antrag, Bitte", "درخواست کردن|darxāst kardan|beantragen, bitten um", "مدارک|madārek|Unterlagen, Dokumente", "بیمه|bime|Versicherung", "کپی|kopi|Kopie", "اعلام کردن|e'lām kardan|bekannt geben",
+        "پایتخت|pāytaxt|Hauptstadt", "استان|ostān|Provinz", "منطقه|mantaqe|Gebiet, Region", "مرکز|markaz|Zentrum", "قسمت|qesmat|Teil", "جمعیت|jam'iyat|Bevölkerung; Menschenmenge", "فرهنگ|farhang|Kultur", "دولت|dowlat|Regierung, Staat", "قانون|qānun|Gesetz", "سیاست|siyāsat|Politik", "جامعه|jāme'e|Gesellschaft", "آزادی|āzādi|Freiheit", "صلح|solh|Frieden", "زندان|zendān|Gefängnis", "قلعه|qal'e|Burg, Festung", "کلیسا|kelisā|Kirche", "خدا|xodā|Gott",
+        "آزاد|āzād|frei", "ممنوع|mamnu'|verboten", "امن|amn|sicher (gefahrlos)", "رسمی|rasmi|offiziell; förmlich", "عمومی|omumi|öffentlich, allgemein", "خصوصی|xosusi|privat", "شخصی|šaxsi|persönlich", "تاریخی|tārixi|historisch", "سنتی|sonnati|traditionell", "جهانی|jahāni|weltweit, Welt-"
+      ]
+    },
+    {
+      "id": "umgangssprache",
+      "title": "Umgangssprache",
+      "description": "Du verstehst, wie im Alltag wirklich gesprochen wird, und kannst selbst locker reagieren.",
+      "grammar": ["object", "possessive"],
+      "sentences": [
+        ["چه خبر؟ – هیچی، سلامتی.", "Was gibt's Neues? – Nichts Besonderes, alles gut.", "What's new? – Nothing much, all good."],
+        ["کتابتو بده، عزیزم.", "Gib mir dein Buch, Schatz.", "Give me your book, dear."],
+        ["یه لحظه صبر کن، الان میام.", "Warte einen Moment, ich komme gleich.", "Wait a second, I'm coming."],
+        ["اون دیگه کیه؟", "Wer ist das denn?", "Who on earth is that?"],
+        ["بی‌خیال بابا، دردسر نساز!", "Ach komm, lass gut sein, mach keinen Ärger!", "Come on, forget it, don't make trouble!"],
+        ["فارسی بلدی؟ – آره، یه کم.", "Kannst du Persisch? – Ja, ein bisschen.", "Can you speak Persian? – Yeah, a little."]
+      ],
+      "words": [
+        "یه|ye|ein(e) (gesprochen für yek)", "اون|un|der, die, das da (gesprochen für ān)", "اونجا|unjā|dort (gesprochen für ānjā)", "خونه|xune|Haus, Zuhause (gesprochen für xāne)", "دیگه|dige|noch, mehr; halt (gesprochen für digar)", "اگه|age|wenn, falls (gesprochen für agar)", "آروم|ārum|ruhig, langsam (gesprochen für ārām)", "واسه|vāse|für (gesprochen)", "همش|hamaš|ständig, die ganze Zeit", "چیه|čiye|was ist (das)? (gesprochen)", "هیچی|hiči|nichts (gesprochen)", "یواش|yavāš|langsam, leise", "یهو|yeho|plötzlich, auf einmal", "آخه|āxe|aber, weil doch (begründend)", "راستش|rāsteš|ehrlich gesagt",
+        "چه خبر|če xabar|Was gibt's Neues?", "چطوری|četori|Wie geht's dir?", "بی‌خیال|bixiyāl|egal, lass gut sein; unbekümmert", "اوکی|okey|okay", "ایول|eyval|super!, klasse!", "عجب|ajab|na so was!, erstaunlich", "وای|vāy|oje!, wow!", "آخ|āx|aua!", "خدایا|xodāyā|mein Gott!", "بس|bas|genug; Schluss!",
+        "عزیزم|azizam|Schatz, meine Liebe, mein Lieber", "جان|jān|Liebe(r) (nach Namen); Seele, Leben", "داداش|dādāš|Bruder; Kumpel (Anrede)", "بچه‌ها|baččehā|Leute! (Anrede); Kinder", "کوچولو|kučulu|klein, winzig; Kleine(r)", "یارو|yāru|Typ, Kerl", "بیچاره|bičāre|arm, bedauernswert", "باحال|bāhāl|cool",
+        "حرف زدن|harf zadan|reden, sprechen", "بلد بودن|balad budan|können (gelernt haben)", "گیر کردن|gir kardan|feststecken", "دردسر|dardesar|Ärger, Scherereien", "اینقدر|inqadr|so viel, so sehr", "مال|māl|gehört zu, von (Besitz)", "وگرنه|vagarna|sonst, andernfalls"
+      ]
+    },
+    {
+      "id": "taarof",
+      "title": "Ta'arof & Höflichkeit",
+      "description": "Du kannst Höflichkeitsformeln deuten, höflich ablehnen und annehmen und dich als guter Gast verhalten.",
+      "grammar": ["imperative.2p", "imperative.neg.2p", "perfect.2p"],
+      "sentences": [
+        ["بفرمایید، تعارف نکنید!", "Greifen Sie zu, nur keine Umstände!", "Please help yourself, don't be shy!"],
+        ["دستتان درد نکند، زحمت کشیدید.", "Vielen Dank, Sie haben sich solche Mühe gemacht.", "Thank you so much, you went to a lot of trouble."],
+        ["چقدر می‌شود؟ – قابلی ندارد.", "Wie viel macht das? – Nicht der Rede wert.", "How much is it? – It's nothing."],
+        ["شما همیشه به ما لطف داشته‌اید.", "Sie sind immer sehr freundlich zu uns gewesen.", "You have always been very kind to us."],
+        ["با اجازه، من دیگر می‌روم.", "Mit Ihrer Erlaubnis, ich gehe dann mal.", "With your permission, I'll be going now."],
+        ["لطفاً به خانواده سلام برسانید.", "Bitte grüßen Sie die Familie.", "Please give my regards to your family."]
+      ],
+      "words": [
+        "تعارف|ta'ārof|Ta'arof (rituelle Höflichkeit)", "تعارف کردن|ta'ārof kardan|aus Höflichkeit anbieten oder ablehnen", "تعارف نکنید|ta'ārof nakonid|Machen Sie keine Umstände, greifen Sie zu", "دستتان درد نکند|dastetān dard nakonad|Danke für Ihre Mühe", "قابلی ندارد|qābeli nadārad|Nicht der Rede wert", "قربان شما|qorbān-e šomā|sehr freundlich (herzliche Erwiderung)", "اختیار دارید|extiyār dārid|Aber nicht doch! (auf Lob oder Dank)", "لطف دارید|lotf dārid|Das ist sehr nett von Ihnen", "لطف|lotf|Freundlichkeit, Gefallen", "ببخشید مزاحم شدم|bebaxšid mozāhem šodam|Entschuldigen Sie die Störung", "ببخشید که دیر کردم|bebaxšid ke dir kardam|Entschuldigung für die Verspätung", "معذرت می‌خواهم|ma'zerat mixāham|Ich bitte um Entschuldigung", "با اجازه|bā ejāze|Mit Ihrer Erlaubnis (z. B. beim Gehen)", "ماشاءالله|māšāllāh|wunderbar! (Bewunderung)", "خوش گذشت|xoš gozašt|Es war schön", "سلام علیکم|salām aleykom|Guten Tag (förmlich)",
+        "زحمت|zahmat|Mühe", "زحمت کشیدن|zahmat kešidan|sich Mühe geben", "خواهش|xāheš|Bitte", "خواهش کردن|xāheš kardan|bitten", "تشکر|tašakkor|Dank", "تشکر کردن|tašakkor kardan|sich bedanken", "سلام رساندن|salām resāndan|Grüße ausrichten", "خداحافظی کردن|xodāhāfezi kardan|sich verabschieden", "معرفی کردن|mo'arrefi kardan|vorstellen, bekannt machen", "آشنا شدن|āšnā šodan|kennenlernen", "عذرخواهی کردن|ozrxāhi kardan|sich entschuldigen", "بخشیدن|baxšidan|verzeihen; schenken", "فرمودن|farmudan|sagen (sehr höflich); befehlen", "تشریف آوردن|tašrif āvardan|kommen (sehr höflich)", "میل داشتن|meyl dāštan|mögen (höflich beim Anbieten)", "اصرار کردن|esrār kardan|darauf bestehen, drängen",
+        "شرمنده|šarmande|beschämt; tut mir leid (höflich)", "مؤدب|mo'addab|höflich, wohlerzogen", "بی‌ادب|biadab|unhöflich, frech", "مهمان‌نواز|mehmānnavāz|gastfreundlich", "میزبان|mizbān|Gastgeber(in)", "جناب|jenāb|sehr geehrter Herr (Anrede)", "رسم|rasm|Brauch, Sitte"
+      ]
+    }
+  ]
+}

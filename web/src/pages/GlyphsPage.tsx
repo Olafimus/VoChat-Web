@@ -3,9 +3,9 @@ import { Link, useSearchParams } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
 import {
   GLYPH_LANGS,
-  LANGUAGES,
   glyphCounts,
   glyphStatus,
+  isWritable,
   planGlyphSession,
   type GlyphProgress,
   type GlyphScript,
@@ -13,17 +13,19 @@ import {
   type LangCode,
   type Strictness,
 } from "@vochat/shared";
+import { langName, num, t, uiLang } from "../lib/i18n";
 import { useSession } from "../session";
 import { useActiveLang } from "../lib/lang";
 import { prefs } from "../lib/prefs";
 import { formatDays } from "../lib/learning";
-import { SCRIPT_LABEL, categoriesFor, resetGlyph, useGlyphIndex, useGlyphProgress, useGlyphStrokes, type GlyphCategory, type GlyphInfo } from "../lib/glyphs";
+import { SCRIPT_LABEL, categoriesFor, glyphAnswer, glyphLang, glyphSeen, resetGlyph, useGlyphIndex, useGlyphProgress, useGlyphStrokes, type GlyphCategory, type GlyphInfo } from "../lib/glyphs";
 import type { CardRow, GlyphRow } from "../local/collections";
 import { PageHeader } from "../components/PageHeader";
 import { Empty } from "../components/ui";
 import { GlyphAnimation } from "../components/glyphs/GlyphAnimation";
-import { GlyphFacts, GlyphSession, MODE_INFO, type GlyphMode, type SessionItem } from "../components/glyphs/GlyphSession";
-import { IconClose, IconLanguages, IconSettings } from "../components/icons";
+import { GlyphFacts, GlyphSession, GlyphWordForms, MODE_INFO, type GlyphMode, type SessionItem } from "../components/glyphs/GlyphSession";
+import { Modal } from "../components/Modal";
+import { IconLanguages, IconSettings } from "../components/icons";
 
 interface GlyphSettings {
   strictness: Strictness;
@@ -32,8 +34,10 @@ interface GlyphSettings {
 }
 const SETTINGS_KEY = "vochat.glyphs.settings";
 const DEFAULTS: GlyphSettings = { strictness: "normal", blockSize: 15, newPerBlock: 5 };
-const STRICTNESS_LABEL: Record<Strictness, string> = { relaxed: "Locker", normal: "Normal", strict: "Streng" };
-const STATUS_LABEL = { new: "neu", learning: "lernend", review: "wiederholen", mastered: "sitzt" } as const;
+const STRICTNESS_LABEL: Record<Strictness, string> = { relaxed: t("Locker"), normal: t("Normal"), strict: t("Streng") };
+const STATUS_LABEL = { new: t("neu"), learning: t("lernend"), review: t("wiederholen"), mastered: t("sitzt") } as const;
+/** Aufzählungszeichen der Oberflächensprache. */
+const list = (parts: string[]) => parts.join(uiLang() === "fa" ? "، " : ", ");
 
 function readSettings(): GlyphSettings {
   try {
@@ -46,8 +50,8 @@ function readSettings(): GlyphSettings {
 const skillOf = (mode: GlyphMode): GlyphSkill => (mode === "recognize" ? "read" : "write");
 
 /**
- * Zeichen lernen: Hiragana, Katakana und Kanji nach Kategorien (JLPT, Häufigkeit, Schuljahr, Kana-Reihen).
- * Drei Formate – Erkennen, Nachzeichnen, Masterclass (aus dem Gedächtnis, Strichreihenfolge zählt).
+ * Zeichen lernen: Hiragana, Katakana und Kanji nach Kategorien (JLPT, Häufigkeit, Schuljahr, Kana-Reihen), persisches
+ * Alphabet mit verbundenen Formen und Ziffern. Formate – Kennenlernen (ohne Lernpunkte), Erkennen, Nachzeichnen, Masterclass (aus dem Gedächtnis, Strichreihenfolge zählt).
  */
 export function GlyphsPage() {
   const [activeLang] = useActiveLang();
@@ -55,7 +59,9 @@ export function GlyphsPage() {
   const langs = Object.keys(GLYPH_LANGS) as LangCode[];
   const lang: LangCode = langs.includes(activeLang) ? activeLang : langs[0]!;
   const scripts = GLYPH_LANGS[lang]!;
-  const script = (scripts.includes(params.get("script") as GlyphScript) ? params.get("script") : prefs.get("vochat.glyphs.script") ?? scripts[0]) as GlyphScript;
+  // Adresse, zuletzt gewählte Schrift (nur wenn sie zur Sprache gehört), sonst die erste.
+  const script = [params.get("script"), prefs.get("vochat.glyphs.script")].find((s): s is GlyphScript => scripts.includes(s as GlyphScript)) ?? scripts[0]!;
+  const writable = isWritable(script);
   const categories = useMemo(() => categoriesFor(script), [script]);
   const catId = params.get("cat") ?? prefs.get(`vochat.glyphs.cat.${script}`) ?? categories[0]!.id;
   const category = categories.find((c) => c.id === catId) ?? categories[0]!;
@@ -64,7 +70,8 @@ export function GlyphsPage() {
   const progress = useGlyphProgress(lang);
   const [settings, setSettingsState] = useState(readSettings);
   const [showSettings, setShowSettings] = useState(false);
-  const [view, setView] = useState<GlyphSkill>("write");
+  const [chosenView, setView] = useState<GlyphSkill>("write");
+  const view: GlyphSkill = writable ? chosenView : "read";
   const [detail, setDetail] = useState<GlyphInfo | null>(null);
   const [session, setSession] = useState<{ mode: GlyphMode; items: SessionItem[]; key: number } | null>(null);
 
@@ -101,6 +108,8 @@ export function GlyphsPage() {
     let items: SessionItem[];
     if (only) {
       items = [{ glyph: only, kind: progress.get(only.c)?.[skillOf(mode)] ? "review" : "new" }];
+    } else if (mode === "intro") {
+      items = inCategory.filter((g) => !glyphSeen(progress.get(g.c))).slice(0, settings.newPerBlock || 5).map((g) => ({ glyph: g, kind: "new" }));
     } else if (mode === "trace") {
       // Nachzeichnen: Zeichen, die in der Masterclass noch nicht sitzen, in Reihenfolge
       const open = inCategory.filter((g) => glyphStatus(progress.get(g.c)?.write) !== "mastered");
@@ -123,12 +132,12 @@ export function GlyphsPage() {
   const header = (
     <PageHeader
       icon={<IconLanguages size={22} />}
-      title="Zeichen"
-      subtitle={`${LANGUAGES[lang].name}: ${scripts.map((s) => SCRIPT_LABEL[s]).join(", ")} – lesen und schreiben`}
+      title={t("Zeichen")}
+      subtitle={t("{lang}: {scripts} – lesen und schreiben", { lang: langName(lang), scripts: list(scripts.map((s) => SCRIPT_LABEL[s])) })}
       tone="qt-coral"
       actions={
-        <button className="small-btn" onClick={() => setShowSettings((v) => !v)} aria-expanded={showSettings} title="Einstellungen">
-          <IconSettings size={16} aria-hidden /> <span className="hide-sm">Einstellungen</span>
+        <button className="small-btn" onClick={() => setShowSettings((v) => !v)} aria-expanded={showSettings} title={t("Einstellungen")}>
+          <IconSettings size={16} aria-hidden /> <span className="hide-sm">{t("Einstellungen")}</span>
         </button>
       }
     />
@@ -160,14 +169,14 @@ export function GlyphsPage() {
       {header}
       {lang !== activeLang && (
         <p className="muted small">
-          Zeichen-Lernen gibt es bisher für {langs.map((l) => LANGUAGES[l].name).join(", ")}. Deine aktive Lernsprache ist {LANGUAGES[activeLang].name}.
+          {t("Zeichen-Lernen gibt es bisher für {langs}. Deine aktive Lernsprache ist {lang}.", { langs: list(langs.map(langName)), lang: langName(activeLang) })}
         </p>
       )}
 
       {showSettings && (
         <div className="card stack glyph-settings">
           <div>
-            <div className="small muted">Strenge beim Schreiben</div>
+            <div className="small muted">{t("Strenge beim Schreiben")}</div>
             <div className="segmented three">
               {(["relaxed", "normal", "strict"] as Strictness[]).map((s) => (
                 <button key={s} className={settings.strictness === s ? "on" : ""} onClick={() => setSettings({ strictness: s })}>
@@ -176,21 +185,21 @@ export function GlyphsPage() {
               ))}
             </div>
             <p className="muted small">
-              Wie genau Form und Lage eines Strichs passen müssen. Reihenfolge und Zugrichtung zählen in der Masterclass immer.
+              {t("Wie genau Form und Lage eines Strichs passen müssen. Reihenfolge und Zugrichtung zählen in der Masterclass immer.")}
             </p>
           </div>
           <label className="row">
-            <span className="grow">Zeichen je Block</span>
+            <span className="grow">{t("Zeichen je Block")}</span>
             <input type="number" min={5} max={60} value={settings.blockSize} onChange={(e) => setSettings({ blockSize: Math.max(5, Math.min(60, Number(e.target.value) || 15)) })} />
           </label>
           <label className="row">
-            <span className="grow">Neue Zeichen je Block</span>
+            <span className="grow">{t("Neue Zeichen je Block")}</span>
             <input type="number" min={0} max={30} value={settings.newPerBlock} onChange={(e) => setSettings({ newPerBlock: Math.max(0, Math.min(30, Number(e.target.value) || 0)) })} />
           </label>
         </div>
       )}
 
-      <div className={`segmented ${scripts.length === 3 ? "three" : ""}`} role="tablist" aria-label="Schrift">
+      <div className={`segmented ${scripts.length === 3 ? "three" : ""}`} role="tablist" aria-label={t("Schrift")}>
         {scripts.map((s) => (
           <button key={s} role="tab" aria-selected={s === script} className={s === script ? "on" : ""} onClick={() => choose({ script: s })}>
             {SCRIPT_LABEL[s]}
@@ -214,22 +223,25 @@ export function GlyphsPage() {
       </div>
 
       {error && <Empty>{error}</Empty>}
-      {!glyphs && !error && <Empty>Lade Zeichen …</Empty>}
+      {!glyphs && !error && <Empty>{t("Lade Zeichen …")}</Empty>}
 
       {glyphs && (
         <>
           <div className="mode-cards">
-            {(["recognize", "trace", "master"] as GlyphMode[]).map((mode) => {
+            {(writable ? (["intro", "recognize", "trace", "master"] as GlyphMode[]) : (["intro", "recognize"] as GlyphMode[])).map((mode) => {
+              const unseen = inCategory.filter((g) => !glyphSeen(progress.get(g.c))).length;
               const counts = mode === "recognize" ? readCounts : writeCounts;
               const fresh = Math.min(settings.newPerBlock, counts.total - counts.seen);
               return (
-                <button key={mode} className={`mode-card mode-${mode}`} onClick={() => start(mode)} disabled={inCategory.length === 0}>
+                <button key={mode} className={`mode-card mode-${mode}`} onClick={() => start(mode)} disabled={mode === "intro" ? unseen === 0 : inCategory.length === 0}>
                   <span className="mc-title">{MODE_INFO[mode].label}</span>
                   <span className="mc-hint small">{MODE_INFO[mode].hint}</span>
                   <span className="mc-count small">
-                    {mode === "trace"
-                      ? `${Math.min(settings.blockSize, inCategory.length)} Zeichen`
-                      : `${counts.due} fällig · ${fresh} neu`}
+                    {mode === "intro"
+                      ? unseen ? t("{n} neue Zeichen", { n: unseen }) : t("alle kennengelernt")
+                      : mode === "trace"
+                      ? t("{n} Zeichen", { n: Math.min(settings.blockSize, inCategory.length) })
+                      : t("{due} fällig · {fresh} neu", { due: counts.due, fresh })}
                   </span>
                 </button>
               );
@@ -238,48 +250,48 @@ export function GlyphsPage() {
 
           <div className="row">
             <div className="glyph-progress grow small">
-              <ProgressBar label="Lesen" counts={readCounts} />
-              <ProgressBar label="Schreiben" counts={writeCounts} />
+              <ProgressBar label={t("Lesen")} counts={readCounts} />
+              {writable && <ProgressBar label={t("Schreiben")} counts={writeCounts} />}
             </div>
-            <div className="segmented" aria-label="Fortschritt anzeigen für">
-              <button className={view === "read" ? "on" : ""} onClick={() => setView("read")}>Lesen</button>
-              <button className={view === "write" ? "on" : ""} onClick={() => setView("write")}>Schreiben</button>
-            </div>
+            {writable && <div className="segmented" aria-label={t("Fortschritt anzeigen für")}>
+              <button className={view === "read" ? "on" : ""} onClick={() => setView("read")}>{t("Lesen")}</button>
+              <button className={view === "write" ? "on" : ""} onClick={() => setView("write")}>{t("Schreiben")}</button>
+            </div>}
           </div>
 
           {category.hint && <p className="muted small">{category.label}: {category.hint}</p>}
           <div className={`glyph-grid ${script === "kanji" ? "is-kanji" : ""}`}>
             {inCategory.map((g) => {
-              const t = progress.get(g.c)?.[view];
-              const status = glyphStatus(t);
+              const track = progress.get(g.c)?.[view];
+              const status = glyphStatus(track);
               return (
                 <button
                   key={g.c}
-                  className={`glyph-tile st-${status} ${t && t.dueAt <= now ? "is-due" : ""}`}
+                  className={`glyph-tile st-${status} ${track && track.dueAt <= now ? "is-due" : ""}`}
                   onClick={() => setDetail(g)}
-                  title={`${g.c} · ${g.script === "kanji" ? (g.meanings?.[0] ?? "") : g.romaji} · ${STATUS_LABEL[status]}`}
+                  title={`${g.c} · ${glyphAnswer(g)} · ${STATUS_LABEL[status]}`}
                 >
-                  <span className="gt-char" lang="ja">{g.c}</span>
-                  <span className="gt-sub">{g.script === "kanji" ? (g.meanings?.[0] ?? "") : g.romaji}</span>
+                  <span className="gt-char" lang={lang}>{g.c}</span>
+                  <span className="gt-sub">{g.name && script !== "farsi_digits" ? g.name : glyphAnswer(g)}</span>
                 </button>
               );
             })}
           </div>
           <div className="row small muted glyph-legend">
-            <span><i className="dot st-new" /> neu</span>
-            <span><i className="dot st-learning" /> lernend</span>
-            <span><i className="dot st-review" /> im Gedächtnis</span>
-            <span><i className="dot st-mastered" /> sitzt</span>
+            <span><i className="dot st-new" /> {t("neu")}</span>
+            <span><i className="dot st-learning" /> {t("lernend")}</span>
+            <span><i className="dot st-review" /> {t("im Gedächtnis")}</span>
+            <span><i className="dot st-mastered" /> {t("sitzt")}</span>
           </div>
           <p className="muted small">
-            Daten:{" "}
+            {t("Daten:")}{" "}
             {sources.map((s, i) => (
               <span key={s.name}>
                 {i > 0 && " · "}
                 <a href={s.url} target="_blank" rel="noreferrer">{s.name}</a> ({s.license})
               </span>
             ))}
-            . JLPT-Stufen sind Schätzungen (seit 2010 gibt es keine offiziellen Listen).
+            .{lang === "ja" && <> {t("JLPT-Stufen sind Schätzungen (seit 2010 gibt es keine offiziellen Listen).")}</>}
           </p>
         </>
       )}
@@ -317,15 +329,15 @@ function CategoryChip({
   progress: Map<string, GlyphRow>;
   onClick: () => void;
 }) {
-  const list = useMemo(() => (glyphs ? cat.pick(glyphs) : []), [glyphs, cat]);
-  const known = list.filter((g) => {
-    const s = glyphStatus(progress.get(g.c)?.write);
+  const items = useMemo(() => (glyphs ? cat.pick(glyphs) : []), [glyphs, cat]);
+  const known = items.filter((g) => {
+    const s = glyphStatus(progress.get(g.c)?.[isWritable(g.script) ? "write" : "read"]);
     return s === "review" || s === "mastered";
   }).length;
   return (
     <button className={`chip ${on ? "on" : ""}`} onClick={onClick} aria-pressed={on} title={cat.hint}>
       {cat.label}
-      {glyphs && <span className="chip-count"> {known > 0 ? `${known}/` : ""}{list.length}</span>}
+      {glyphs && <span className="chip-count"> {known > 0 ? `${num(known)}/` : ""}{num(items.length)}</span>}
     </button>
   );
 }
@@ -333,7 +345,7 @@ function CategoryChip({
 function ProgressBar({ label, counts }: { label: string; counts: ReturnType<typeof glyphCounts> }) {
   const pct = (n: number) => (counts.total ? (n / counts.total) * 100 : 0);
   return (
-    <div className="glyph-pbar" title={`${counts.mastered} sitzen · ${counts.review} im Gedächtnis · ${counts.learning} lernend · ${counts.total - counts.seen} neu`}>
+    <div className="glyph-pbar" title={t("{mastered} sitzen · {review} im Gedächtnis · {learning} lernend · {fresh} neu", { mastered: counts.mastered, review: counts.review, learning: counts.learning, fresh: counts.total - counts.seen })}>
       <span className="gp-label">{label}</span>
       <span className="gp-track">
         <span className="st-mastered" style={{ width: `${pct(counts.mastered)}%` }} />
@@ -341,7 +353,7 @@ function ProgressBar({ label, counts }: { label: string; counts: ReturnType<type
         <span className="st-learning" style={{ width: `${pct(counts.learning)}%` }} />
       </span>
       <span className="gp-num">
-        {counts.review + counts.mastered}/{counts.total}
+        {num(counts.review + counts.mastered)}/{num(counts.total)}
       </span>
     </div>
   );
@@ -361,53 +373,52 @@ function GlyphDetail({
   onPractice: (mode: GlyphMode) => void;
 }) {
   const { collections } = useSession();
-  const strokes = useGlyphStrokes(lang, glyph);
+  const writable = isWritable(glyph.script);
+  const strokes = useGlyphStrokes(lang, writable ? glyph : null);
   const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
   const words = useMemo(
     () => (glyph.script === "kanji" ? cards.filter((c) => !c.deleted && c.lang === lang && c.lemma.includes(glyph.c)).slice(0, 12) : []),
     [cards, glyph, lang],
   );
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [onClose]);
-
   const now = Date.now();
-  const trackLine = (label: string, t: GlyphRow["read"]) => (
+  const trackLine = (label: string, track: GlyphRow["read"]) => (
     <div className="row small">
       <span className="grow">{label}</span>
-      <span className={`badge st-${glyphStatus(t)}`}>{STATUS_LABEL[glyphStatus(t)]}</span>
-      {t && <span className="muted">{t.dueAt <= now ? "fällig" : `in ${formatDays((t.dueAt - now) / 86_400_000)}`} · {t.reps}× geübt</span>}
+      <span className={`badge st-${glyphStatus(track)}`}>{STATUS_LABEL[glyphStatus(track)]}</span>
+      {track && <span className="muted">{track.dueAt <= now ? t("fällig") : t("in {time}", { time: formatDays((track.dueAt - now) / 86_400_000) })} · {t("{n}× geübt", { n: track.reps })}</span>}
     </div>
   );
 
   return (
-    <div className="sheet" onClick={(e) => e.target === e.currentTarget && onClose()} role="dialog" aria-modal="true" aria-label={`Zeichen ${glyph.c}`}>
-      <div className="card stack glyph-detail">
-        <div className="row">
-          <span className="glyph-detail-char" lang="ja">{glyph.c}</span>
-          <div className="grow">
-            <GlyphFacts glyph={glyph} />
-          </div>
-          <button className="small-btn" onClick={onClose} aria-label="Schließen">
-            <IconClose size={16} aria-hidden />
-          </button>
+    <Modal
+      size="lg"
+      className="glyph-detail"
+      label={t("Zeichen {char}", { char: glyph.c })}
+      title={<span className="glyph-detail-char" lang={glyphLang(glyph)}>{glyph.c}</span>}
+      onClose={onClose}
+      footer={
+        <>
+          <button onClick={() => onPractice("recognize")}>{t("Erkennen")}</button>
+          {writable && <button onClick={() => onPractice("trace")}>{t("Nachzeichnen")}</button>}
+          {writable && <button className="primary" onClick={() => onPractice("master")}>{t("Aus dem Gedächtnis schreiben")}</button>}
+        </>
+      }
+    >
+      <div className="glyph-detail-grid">
+        <div>
+        {!writable ? <div className="glyph-big" lang={glyphLang(glyph)}>{glyph.c}</div> : strokes ? <GlyphAnimation strokes={strokes} size="min(240px, 70vw)" label={t("Strichreihenfolge von {char}", { char: glyph.c })} /> : <div className="muted small">{t("Lade Strichdaten …")}</div>}
         </div>
-        {strokes ? <GlyphAnimation strokes={strokes} size="min(240px, 70vw)" label={`Strichreihenfolge von ${glyph.c}`} /> : <div className="muted small">Lade Strichdaten …</div>}
+        <div className="stack glyph-detail-side">
+        <GlyphFacts glyph={glyph} />
+        <GlyphWordForms glyph={glyph} />
         <div className="stack glyph-tracks">
-          {trackLine("Lesen", row?.read ?? null)}
-          {trackLine("Schreiben (Masterclass)", row?.write ?? null)}
-          {!!row?.traces && <div className="muted small">{row.traces}× nachgezeichnet</div>}
-        </div>
-        <div className="row">
-          <button onClick={() => onPractice("trace")}>Nachzeichnen</button>
-          <button className="primary" onClick={() => onPractice("master")}>Aus dem Gedächtnis schreiben</button>
-          <button onClick={() => onPractice("recognize")}>Erkennen</button>
+          {trackLine(t("Lesen"), row?.read ?? null)}
+          {writable && trackLine(t("Schreiben (Masterclass)"), row?.write ?? null)}
+          {!!row?.traces && <div className="muted small">{t("{n}× nachgezeichnet", { n: row.traces })}</div>}
         </div>
         {words.length > 0 && (
           <div>
-            <div className="muted small">In deinem Wortschatz</div>
+            <div className="muted small">{t("In deinem Wortschatz")}</div>
             <div className="chips">
               {words.map((w) => (
                 <Link key={w.id} className="chip" to={`/vocab?card=${w.id}`} lang="ja">
@@ -419,9 +430,10 @@ function GlyphDetail({
           </div>
         )}
         {(row?.read || row?.write || row?.traces) && (
-          <button className="link small danger" onClick={() => resetGlyph(collections, lang, glyph)}>Lernstand zurücksetzen</button>
+          <button className="link small danger" onClick={() => resetGlyph(collections, lang, glyph)}>{t("Lernstand zurücksetzen")}</button>
         )}
+        </div>
       </div>
-    </div>
+    </Modal>
   );
 }

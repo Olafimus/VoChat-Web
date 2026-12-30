@@ -1,0 +1,37 @@
+group: hobbys
+title: Zeichnen & Malen | Drawing and painting | طراحی و نقاشی
+description: Skizzieren, schraffieren, Farben mischen und radieren. | Sketching, hatching, mixing colours and rubbing out. | طرح زدن، هاشور زدن، ترکیب رنگ‌ها و پاک کردن.
+langs: de, en, fa, ja
+== words
+zeichnen | verb | A2 | draw | A2 | طراحی کردن | tarrāhi kardan | B1 | 描く | かく | N3
+malen | verb | A1 | paint | A2 | نقاشی کردن | naqqāši kardan | A2 | 絵を描く | えをかく | N5
+ausmalen | verb | B1 | colour in | B1 | رنگ‌آمیزی کردن | rang-āmizi kardan | B2 | 色を塗る | いろをぬる | N3
+skizzieren | verb | B2 | rough out | B2 | طرح زدن | tarh zadan | B2 | スケッチする | スケッチする | N2
+radieren | verb | B1 | erase | B2 | پاک کردن | pāk kardan | A2 | 消す | けす | N5
+kritzeln | verb | C1 | scribble | C1 | خط‌خطی کردن | xat-xati kardan | B2 | 落書きする | らくがきする | N2
+schraffieren | verb | C1 | hatch | C1 | هاشور زدن | hāšur zadan | C1 | 斜線で陰影をつける | しゃせんでいんえいをつける | N1
+abpausen | verb | C1 | trace | C1 | از روی طرح کشیدن | az ru-ye tarh kešidan | C1 | なぞる | なぞる | N1
+verwischen | verb | C1 | smudge | C1 | محو کردن | mahv kardan | C1 | ぼかす | ぼかす | N1
+mischen | verb | B1 | mix | B1 | ترکیب کردن | tarkib kardan | B1 | 混ぜる | まぜる | N3
+Bild | n | A1 | picture | A1 | تصویر | tasvir | B1 | 絵 | え | N5
+Gemälde | n | B2 | painting | B1 | تابلوی نقاشی | tāblo-ye naqqāši | B1 | 絵画 | かいが | N1
+Zeichnung | f | B1 | drawing | B1 | طرح | tarh | B1 | 図画 | ずが | N1
+Skizze | f | B2 | sketch | B2 | اتود | etud | C1 | 下書き | したがき | N1
+Bleistift | m | A1 | pencil | A2 | مداد | medād | A1 | 鉛筆 | えんぴつ | N5
+Buntstift | m | A2 | coloured pencil | B1 | مداد رنگی | medād rangi | A2 | 色鉛筆 | いろえんぴつ | N3
+Filzstift | m | B1 | felt-tip pen | B2 | ماژیک | māžik | B1 | マジックペン | マジックペン | N2
+Radiergummi | m | A2 | rubber | B1 | پاک‌کن | pāk-kon | A2 | 消しゴム | けしゴム | N4
+Anspitzer | m | B2 | sharpener | B2 | مدادتراش | medād-tarāš | B1 | 鉛筆削り | えんぴつけずり | N2
+Pinsel | m | B1 | brush | B1 | قلم‌مو | qalam-mu | B1 | 筆 | ふで | N2
+Leinwand | f | B2 | canvas | B2 | بوم | bum | B2 | キャンバス | キャンバス | N1
+Staffelei | f | C1 | easel | C1 | سه‌پایه‌ی نقاشی | se-pāye-ye naqqāši | C1 | イーゼル | イーゼル | N1
+Wasserfarbe | f | B1 | watercolour | B2 | آبرنگ | ābrang | B1 | 水彩絵の具 | すいさいえのぐ | N1
+Ölfarbe | f | B2 | oil paint | B2 | رنگ روغن | rang-e rowqan | B1 | 油絵の具 | あぶらえのぐ | N1
+Palette | f | B2 | palette | B2 | پالت | pālet | B2 | パレット | パレット | N1
+Zeichenblock | m | B1 | sketch pad | B2 | دفتر نقاشی | daftar-e naqqāši | A2 | スケッチブック | スケッチブック | N2
+Rahmen | m | B1 | frame | B1 | قاب | qāb | B1 | 額縁 | がくぶち | N1
+Strich | m | B2 | stroke | C1 | خط | xatt | A2 | 線 | せん | N3
+Farbton | m | C1 | shade | B2 | ته‌رنگ | tah-rang | C1 | 色合い | いろあい | N1
+Schattierung | f | C1 | shading | C1 | سایه‌زنی | sāye-zani | C1 | 陰影 | いんえい | N1
+Vorlage | f | B2 | template | B2 | الگو | olgu | B2 | 手本 | てほん | N1
+begabt | adj | B2 | talented | B1 | بااستعداد | bā-este'dād | B1 | 才能がある | さいのうがある | N2

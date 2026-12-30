@@ -1,0 +1,50 @@
+title: Natur und Wetter | Nature and weather | طبیعت و آب‌وهوا
+description: Du kannst Landschaften, Tiere und das Wetter beschreiben. | You can describe landscapes, animals and the weather. | شما می‌توانید منظره‌ها، حیوانات و آب‌وهوا را توصیف کنید.
+== sentences
+Auf der Wiese stehen drei Kühe und ein Pferd. | Three cows and a horse are standing in the meadow. | سه گاو و یک اسب در چمنزار ایستاده‌اند.
+Laut Wettervorhersage gibt es heute Abend ein Gewitter. | According to the weather forecast there will be a thunderstorm tonight. | طبق پیش‌بینی هوا امشب رعدوبرق و باران می‌شود.
+Im Gebirge ist die Luft sehr frisch. | The air in the mountains is very fresh. | هوا در کوهستان خیلی تازه است.
+An der Küste ist es oft windig. | It is often windy on the coast. | ساحل دریا اغلب باد می‌وزد.
+Wir müssen die Umwelt besser schützen. | We have to protect the environment better. | باید از محیط‌زیست بهتر محافظت کنیم.
+Gieß bitte die Pflanzen, die Erde ist trocken. | Please water the plants, the soil is dry. | لطفاً به گیاه‌ها آب بده، خاک خشک است.
+== words
+Umwelt | f | environment | محیط‌زیست | Plastik ist schlecht für die Umwelt. | Plastic is bad for the environment. | پلاستیک برای محیط‌زیست بد است.
+Pferd | n | horse | اسب | Das Pferd läuft über das Feld. | The horse is running across the field. | اسب در مزرعه می‌دود.
+Nebel | m | fog | مه | Am Morgen lag dichter Nebel im Tal. | In the morning there was thick fog in the valley. | صبح مه غلیظی دره را پوشانده بود.
+Landschaft | f | landscape, scenery | منظره, چشم‌انداز | Die Landschaft in Gilan ist sehr grün. | The landscape in Gilan is very green. | طبیعت گیلان خیلی سرسبز است.
+Blatt | n | leaf | برگ | Im Herbst wird jedes Blatt gelb oder rot. | In autumn every leaf turns yellow or red. | در پاییز هر برگی زرد یا سرخ می‌شود.
+sonnig | adj | sunny | آفتابی | Morgen wird es warm und sonnig. | Tomorrow it will be warm and sunny. | فردا هوا گرم و آفتابی می‌شود.
+Welle | f | wave | موج | Eine große Welle erreichte den Strand. | A big wave reached the beach. | موج بزرگی به ساحل رسید.
+Vogel | m | bird | پرنده | Ein kleiner Vogel singt vor dem Fenster. | A small bird is singing outside the window. | پرنده‌ی کوچکی جلوی پنجره آواز می‌خواند.
+Feld | n | field | مزرعه, کشتزار | Der Bauer arbeitet auf dem Feld. | The farmer is working in the field. | کشاورز در مزرعه کار می‌کند.
+Blitz | m | lightning | آذرخش, برق | Ein Blitz hat den alten Baum getroffen. | Lightning struck the old tree. | صاعقه به درخت کهنسال خورد.
+Stein | m | stone | سنگ | Das Kind wirft einen Stein ins Wasser. | The child throws a stone into the water. | بچه سنگی در آب می‌اندازد.
+Schaf | n | sheep | گوسفند | Ein Schaf steht allein auf dem Hügel. | A sheep is standing alone on the hill. | گوسفندی تنها روی تپه ایستاده است.
+gießen | verb | to water, to pour | آب دادن, ریختن | Im Sommer muss ich den Garten täglich gießen. | In summer I have to water the garden daily. | تابستان باید هر روز باغچه را آب بدهم.
+Gewitter | n | thunderstorm | رعدوبرق, طوفان تندری | Während des Gewitters bleiben wir im Haus. | We stay indoors during the thunderstorm. | هنگام رعدوبرق در خانه می‌مانیم.
+Wiese | f | meadow | چمنزار | Die Kinder spielen auf der Wiese. | The children are playing in the meadow. | بچه‌ها در چمنزار بازی می‌کنند.
+nass | adj | wet | خیس | Nach dem Regen ist die Straße nass. | The street is wet after the rain. | بعد از باران خیابان خیس است.
+Huhn | n | chicken, hen | مرغ | Das Huhn legt fast jeden Tag ein Ei. | The hen lays an egg almost every day. | این مرغ تقریباً هر روز تخم می‌گذارد.
+Feuer | n | fire | آتش | Am Abend machen wir ein Feuer. | In the evening we make a fire. | شب آتش روشن می‌کنیم.
+Gebirge | n | mountain range, mountains | کوهستان, رشته‌کوه | Im Gebirge liegt noch viel Schnee. | There is still a lot of snow in the mountains. | در کوهستان هنوز برف زیادی هست.
+Insekt | n | insect | حشره | Die Biene ist ein nützliches Insekt. | The bee is a useful insect. | زنبور عسل حشره‌ی مفیدی است.
+Frost | m | frost | یخبندان | In der Nacht gab es starken Frost. | There was a hard frost during the night. | شب یخبندان شدیدی بود.
+Pflanze | f | plant | گیاه | Diese Pflanze braucht wenig Wasser. | This plant needs little water. | این گیاه آب کمی لازم دارد.
+Küste | f | coast | ساحل | Das Dorf liegt direkt an der Küste. | The village is right on the coast. | این روستا درست در کنار ساحل است.
+windig | adj | windy | پرباد, بادی | Heute ist es zu windig zum Grillen. | It is too windy for a barbecue today. | امروز هوا برای کباب پختن زیادی بادی است.
+Schwein | n | pig | خوک | Auf dem Bauernhof sahen wir ein Schwein. | We saw a pig on the farm. | در مزرعه یک خوک دیدیم.
+Erde | f | soil, earth | خاک, زمین | Die Blumen brauchen frische Erde. | The flowers need fresh soil. | گل‌ها خاک تازه لازم دارند.
+Donner | m | thunder | غرش رعد | Der Hund hat Angst vor dem Donner. | The dog is afraid of thunder. | سگ از صدای رعد می‌ترسد.
+Temperatur | f | temperature | دما | Die Temperatur steigt heute auf dreißig Grad. | The temperature will rise to thirty degrees today. | امروز دما به سی درجه می‌رسد.
+Hügel | m | hill | تپه | Von dem Hügel sieht man die ganze Stadt. | You can see the whole town from the hill. | از روی تپه تمام شهر دیده می‌شود.
+Sturm | m | storm | طوفان | Der Sturm hat viele Bäume umgeworfen. | The storm blew down many trees. | طوفان درخت‌های زیادی را انداخت.
+Luft | f | air | هوا | Auf dem Land ist die Luft sauberer. | The air is cleaner in the countryside. | هوای روستا پاک‌تر است.
+Fliege | f | fly | مگس | Eine Fliege sitzt auf meinem Teller. | A fly is sitting on my plate. | مگسی روی بشقابم نشسته است.
+Gras | n | grass | چمن, علف | Das Gras ist nach dem Regen gewachsen. | The grass has grown after the rain. | چمن بعد از باران بلند شده است.
+bewölkt | adj | cloudy | ابری | Der Himmel ist den ganzen Tag bewölkt. | The sky is cloudy all day. | آسمان تمام روز ابری است.
+Tal | n | valley | دره | Durch das Tal fließt ein kleiner Fluss. | A small river flows through the valley. | رود کوچکی از میان دره می‌گذرد.
+pflanzen | verb | to plant | کاشتن | Im Frühling pflanzen wir Tomaten. | In spring we plant tomatoes. | بهار گوجه‌فرنگی می‌کاریم.
+Kuh | f | cow | گاو | Die Kuh frisst den ganzen Tag Gras. | The cow eats grass all day. | گاو تمام روز علف می‌خورد.
+Sand | m | sand | شن, ماسه | Der Sand am Strand ist ganz heiß. | The sand on the beach is very hot. | ماسه‌ی ساحل خیلی داغ است.
+trocken | adj | dry | خشک | Dieses Jahr war der Sommer sehr trocken. | The summer was very dry this year. | تابستان امسال خیلی خشک بود.
+Wettervorhersage | f | weather forecast | پیش‌بینی هوا | Die Wettervorhersage sagt Regen für morgen. | The weather forecast predicts rain for tomorrow. | پیش‌بینی هوا برای فردا باران اعلام کرده است.

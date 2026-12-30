@@ -1,0 +1,39 @@
+group: arbeit
+title: Universität | University | دانشگاه
+description: Einschreiben, Vorlesungen, Hausarbeit und Abschluss. | Enrolling, lectures, term papers and graduation. | ثبت‌نام، کلاس‌های درس، تحقیق پایان‌ترم و فارغ‌التحصیلی.
+langs: de, en, fa, ja
+== words
+Universität | f | A2 | university | A2 | دانشگاه | dānešgāh | A1 | 大学 | だいがく | N5
+Student | m | A1 | student | A1 | دانشجو | dānešju | A1 | 学生 | がくせい | N5
+studieren | verb | A1 | study | A1 | تحصیل کردن | tahsil kardan | B1 | 大学で学ぶ | だいがくでまなぶ | N4
+sich einschreiben | verb | B2 | enrol | B2 | ثبت‌نام کردن | sabtenām kardan | A2 | 入学手続きをする | にゅうがくてつづきをする | N2
+Studienfach | n | B1 | field of study | B2 | رشته‌ی تحصیلی | rešte-ye tahsili | B1 | 専攻分野 | せんこうぶんや | N1
+Vorlesung | f | B1 | lecture | B1 | سخنرانی درسی | soxanrāni-ye darsi | B2 | 講義 | こうぎ | N2
+Seminar | n | B1 | seminar | B2 | سمینار | seminār | B1 | ゼミ | ゼミ | N1
+Professor | m | A2 | professor | B1 | استاد | ostād | A2 | 教授 | きょうじゅ | N2
+Semester | n | B1 | semester | B1 | ترم | term | B1 | 学期 | がっき | N3
+Mensa | f | B1 | canteen | B1 | سلف دانشگاه | self-e dānešgāh | B1 | 学食 | がくしょく | N2
+Bibliothek | f | A2 | library | A2 | کتابخانه | ketābxāne | A2 | 図書館 | としょかん | N5
+Hörsaal | m | B2 | lecture hall | B2 | آمفی‌تئاتر | āmfi-teātr | C1 | 講堂 | こうどう | N1
+mitschreiben | verb | B1 | take notes | B1 | جزوه نوشتن | jozve neveštan | B2 | ノートを取る | ノートをとる | N3
+Referat halten | expr | B2 | give a presentation | B1 | ارائه دادن | erā'e dādan | B2 | 発表する | はっぴょうする | N3
+Hausarbeit | f | B2 | term paper | B2 | تحقیق پایان‌ترم | tahqiq-e pāyān-term | C1 | レポート | レポート | N3
+Abschlussarbeit | f | B2 | thesis | B2 | پایان‌نامه | pāyānnāme | B2 | 卒業論文 | そつぎょうろんぶん | N1
+Quelle | f | B2 | source | B2 | منبع | manba' | B2 | 出典 | しゅってん | N1
+zitieren | verb | C1 | cite | C1 | نقل قول کردن | naql-e qowl kardan | C1 | 引用する | いんようする | N1
+abschreiben | verb | B1 | plagiarise | C1 | سرقت علمی کردن | serqat-e elmi kardan | C1 | 盗用する | とうようする | N1
+forschen | verb | B2 | do research | B2 | پژوهش کردن | pažuheš kardan | C1 | 研究する | けんきゅうする | N4
+Klausur | f | B1 | written exam | B2 | امتحان کتبی | emtehān-e katbi | B1 | 筆記試験 | ひっきしけん | N2
+bestehen | verb | B1 | pass | B1 | قبول شدن | qabul šodan | B1 | 合格する | ごうかくする | N3
+durchfallen | verb | B1 | fail | B1 | افتادن | oftādan | B1 | 落第する | らくだいする | N1
+Abschluss | m | B1 | degree | B1 | مدرک تحصیلی | madrak-e tahsili | B1 | 学位 | がくい | N1
+promovieren | verb | C1 | do a doctorate | C1 | دکترا گرفتن | doktorā gereftan | B2 | 博士号を取る | はかせごうをとる | N1
+Stipendium | n | B2 | scholarship | B2 | بورسیه | bursiye | B2 | 奨学金 | しょうがくきん | N2
+Studiengebühren | pl | B2 | tuition fees | B2 | شهریه | šahriye | B1 | 学費 | がくひ | N2
+Wohnheim | n | B1 | hall of residence | B2 | خوابگاه | xābgāh | A2 | 学生寮 | がくせいりょう | N2
+Nebenjob | m | B1 | part-time job | B1 | کار پاره‌وقت | kār-e pārevaqt | B1 | アルバイト | アルバイト | N4
+Sprechstunde | f | B2 | office hours | C1 | ساعت مشاوره | sā'at-e mošāvere | B2 | オフィスアワー | オフィスアワー | N1
+Fakultät | f | C1 | faculty | B2 | دانشکده | dāneškade | B1 | 学部 | がくぶ | N2
+Absolvent | m | C1 | graduate | B2 | فارغ‌التحصیل | fāreqottahsil | B1 | 卒業生 | そつぎょうせい | N2
+Vorwissen | n | C1 | prior knowledge | C1 | پیش‌زمینه | pišzamine | C1 | 予備知識 | よびちしき | N1
+abgeben | verb | B1 | hand in | B1 | تحویل دادن | tahvil dādan | B1 | 提出する | ていしゅつする | N2

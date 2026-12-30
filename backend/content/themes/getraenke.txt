@@ -1,0 +1,42 @@
+group: essen
+title: Getränke | Drinks | نوشیدنی‌ها
+description: Bestellen, einschenken, aufbrühen und anstoßen. | Ordering, pouring, brewing and raising a glass. | سفارش دادن، ریختن، دم کردن و به سلامتی گفتن.
+langs: de, en, fa, ja
+== words
+Getränk | n | A2 | beverage | B2 | نوشیدنی | nušidani | A2 | 飲み物 | のみもの | N5
+Leitungswasser | n | B1 | tap water | B1 | آب لوله‌کشی | āb-e lulekeši | B2 | 水道水 | すいどうすい | N2
+Mineralwasser | n | A2 | mineral water | A2 | آب معدنی | āb-e ma'dani | A2 | ミネラルウォーター | ミネラルウォーター | N3
+Sprudel | m | B2 | sparkling water | B2 | آب گازدار | āb-e gāzdār | B2 | 炭酸水 | たんさんすい | N1
+Tee | m | A1 | tea | A1 | چای | čāy | A1 | お茶 | おちゃ | N5
+Kräutertee | m | B1 | herbal tea | B1 | دمنوش | damnuš | B2 | ハーブティー | ハーブティー | N2
+Kaffee | m | A1 | coffee | A1 | قهوه | qahve | A1 | コーヒー | コーヒー | N5
+Milch | f | A1 | milk | A1 | شیر | šir | A1 | 牛乳 | ぎゅうにゅう | N5
+Kakao | m | B1 | hot chocolate | B1 | شیرکاکائو | širkākā'o | B1 | ココア | ココア | N3
+Saft | m | A1 | juice | A1 | آبمیوه | ābmive | A2 | ジュース | ジュース | N4
+Limonade | f | B1 | lemonade | B1 | لیموناد | limonād | B1 | レモネード | レモネード | N2
+Ayran | m | B2 | salted yoghurt drink | C1 | دوغ | duq | A2 | ヨーグルトドリンク | ヨーグルトドリンク | N2
+Sirup | m | B2 | syrup | B2 | شربت | šarbat | B1 | シロップ | シロップ | N2
+Bier | n | A1 | beer | A2 | آبجو | ābejow | B1 | ビール | ビール | N5
+Wein | m | A2 | wine | A2 | شراب | šarāb | B1 | ワイン | ワイン | N4
+Alkohol | m | B1 | alcohol | B1 | الکل | alkol | B1 | お酒 | おさけ | N5
+Eiswürfel | m | B2 | ice cube | B2 | تکه یخ | tekke-ye yax | B1 | 氷 | こおり | N3
+Strohhalm | m | B2 | straw | B2 | نی | ney | B1 | ストロー | ストロー | N2
+Tasse | f | A2 | cup | A1 | فنجان | fenjān | A2 | カップ | カップ | N4
+Becher | m | B1 | mug | B1 | ماگ | māg | B2 | マグカップ | マグカップ | N2
+Trinkglas | n | B1 | drinking glass | B1 | لیوان | livān | A1 | コップ | コップ | N5
+Kanne | f | B2 | pot | B1 | قوری | quri | B1 | ポット | ポット | N3
+Thermoskanne | f | C1 | thermos flask | B2 | فلاسک | felāsk | B1 | 魔法瓶 | まほうびん | N1
+Teebeutel | m | B2 | tea bag | B2 | چای کیسه‌ای | čāy-e kise'i | B1 | ティーバッグ | ティーバッグ | N2
+Kohlensäure | f | C1 | carbonation | C2 | گاز نوشابه | gāz-e nušābe | B2 | 炭酸 | たんさん | N1
+trinken | verb | A1 | drink | A1 | نوشیدن | nušidan | A2 | 飲む | のむ | N5
+einschenken | verb | B2 | pour | B2 | ریختن | rixtan | A2 | 注ぐ | そそぐ | N2
+nachschenken | verb | C1 | top up | C1 | دوباره ریختن | dobāre rixtan | B1 | お代わりを注ぐ | おかわりをつぐ | N1
+aufbrühen | verb | C1 | brew | C1 | دم کردن | dam kardan | B1 | お茶を入れる | おちゃをいれる | N4
+schlürfen | verb | C2 | slurp | C1 | هورت کشیدن | hurt kešidan | C1 | すする | すする | N1
+nippen | verb | C2 | sip | C1 | جرعه‌جرعه نوشیدن | jor'e jor'e nušidan | C1 | ちびちび飲む | ちびちびのむ | N1
+verschütten | verb | B2 | spill | B2 | ریخت و پاش کردن | rixt o pāš kardan | C1 | こぼす | こぼす | N2
+umkippen | verb | B2 | knock over | B2 | چپه کردن | čappe kardan | C1 | 倒す | たおす | N3
+anstoßen | verb | B2 | clink glasses | C1 | به سلامتی نوشیدن | be salāmati nušidan | B2 | 乾杯する | かんぱいする | N3
+durstig | adj | B1 | thirsty | A2 | تشنه | tešne | A2 | 喉が渇いた | のどがかわいた | N4
+erfrischend | adj | C1 | refreshing | B2 | خنک‌کننده | xonakkonande | B2 | さわやか | さわやか | N2
+alkoholfrei | adj | B1 | non-alcoholic | B2 | بدون الکل | bedun-e alkol | B1 | ノンアルコール | ノンアルコール | N2

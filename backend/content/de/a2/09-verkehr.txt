@@ -1,0 +1,50 @@
+title: Verkehr und Mobilität | Traffic and getting around | ترافیک و رفت‌وآمد
+description: Du kannst mit Bus, Bahn und Auto unterwegs sein und über Probleme im Verkehr sprechen. | You can travel by bus, train and car and talk about traffic problems. | می‌توانید با اتوبوس، قطار و ماشین رفت‌وآمد کنید و دربارهٔ مشکلات ترافیک حرف بزنید.
+== sentences
+Wegen der Verspätung habe ich meinen Anschluss verpasst. | Because of the delay I missed my connection. | به خاطر تأخیر، قطار بعدی‌ام را از دست دادم.
+Die Straßenbahn der Linie fünf fährt laut Fahrplan um acht. | According to the timetable the number five tram leaves at eight. | طبق برنامهٔ حرکت، تراموای خط پنج ساعت هشت حرکت می‌کند.
+Auf der Autobahn gibt es einen langen Stau nach einem Unfall. | There is a long traffic jam on the motorway after an accident. | بعد از یک تصادف در بزرگراه ترافیک طولانی شده است.
+Vor der Rückfahrt müssen wir noch tanken. | We still have to fill up before the return journey. | قبل از برگشت هنوز باید بنزین بزنیم.
+Der Schaffner kontrolliert am Bahnsteig die Monatskarte. | The conductor checks the monthly pass on the platform. | مأمور قطار روی سکو بلیت ماهانه را کنترل می‌کند.
+Die Werkstatt repariert die Reifen von meinem Roller. | The garage is repairing the tyres of my scooter. | تعمیرگاه لاستیک‌های اسکوترم را تعمیر می‌کند.
+== words
+Verkehr | m | traffic | ترافیک, رفت‌وآمد | Am Morgen ist der Verkehr sehr stark. | Traffic is very heavy in the morning. | صبح‌ها ترافیک خیلی سنگین است.
+Führerschein | m | driving licence | گواهینامه | Ich habe seit einem Jahr den Führerschein. | I've had my driving licence for a year. | یک سال است که گواهینامه دارم.
+verpassen | verb | to miss | از دست دادن, نرسیدن به | Ich will den Zug nicht verpassen. | I don't want to miss the train. | نمی‌خواهم قطار را از دست بدهم.
+Straßenbahn | f | tram | تراموا | Die Straßenbahn kommt in zwei Minuten. | The tram is coming in two minutes. | تراموا دو دقیقهٔ دیگر می‌رسد.
+Stau | m | traffic jam | راه‌بندان, ترافیک | Wir stehen seit einer Stunde im Stau. | We've been stuck in a traffic jam for an hour. | یک ساعت است که در ترافیک مانده‌ایم.
+tanken | verb | to fill up (with fuel) | بنزین زدن | Ich tanke immer am Freitag. | I always fill up on Fridays. | همیشه جمعه‌ها بنزین می‌زنم.
+Gleis | n | track, platform | خط آهن, سکو | Der Zug fährt heute von Gleis drei. | The train leaves from platform three today. | قطار امروز از سکوی سه حرکت می‌کند.
+Motorrad | n | motorbike | موتورسیکلت | Sein Motorrad ist sehr laut. | His motorbike is very loud. | موتورش خیلی پرسروصداست.
+entwerten | verb | to validate (a ticket) | باطل کردن (بلیت) | Vor der Fahrt muss man die Karte entwerten. | You have to validate the ticket before the journey. | قبل از سفر باید بلیت را باطل کرد.
+Verkehrsmittel | n | means of transport | وسیلهٔ نقلیه | Welches Verkehrsmittel nimmst du zur Arbeit? | Which means of transport do you take to work? | با چه وسیله‌ای سر کار می‌روی؟
+gefährlich | adj | dangerous | خطرناک | Bei Eis ist die Straße gefährlich. | The road is dangerous when it is icy. | وقتی یخ‌بندان است جاده خطرناک است.
+Bahnsteig | m | platform | سکوی قطار | Wir warten auf dem Bahnsteig. | We are waiting on the platform. | روی سکو منتظر می‌مانیم.
+Autobahn | f | motorway | بزرگراه, اتوبان | Auf der Autobahn gibt es eine Baustelle. | There are roadworks on the motorway. | در اتوبان کارگاه راه‌سازی هست.
+einfach | adj | single, simple | ساده, یک‌طرفه | Eine einfache Fahrt kostet drei Euro. | A single journey costs three euros. | مسیر یک‌طرفه سه یورو است.
+Fahrplan | m | timetable | برنامهٔ حرکت | Der Fahrplan hängt an der Haltestelle. | The timetable is posted at the stop. | برنامهٔ حرکت در ایستگاه نصب شده است.
+Unfall | m | accident | تصادف | Er hatte gestern einen kleinen Unfall. | He had a minor accident yesterday. | او دیروز تصادف کوچکی داشت.
+parken | verb | to park | پارک کردن | Hier darf man nicht parken. | You are not allowed to park here. | اینجا پارک ممنوع است.
+Linie | f | line, route | خط | Nehmen Sie die Linie zwei zum Bahnhof. | Take line two to the station. | برای رفتن به ایستگاه راه‌آهن خط دو را سوار شوید.
+Benzin | n | petrol | بنزین | Das Benzin ist wieder teurer. | Petrol is more expensive again. | بنزین دوباره گران‌تر شده است.
+Fahrschule | f | driving school | آموزشگاه رانندگی | Sie geht zweimal pro Woche zur Fahrschule. | She goes to driving school twice a week. | او هفته‌ای دو بار به آموزشگاه رانندگی می‌رود.
+anhalten | verb | to stop | توقف کردن, نگه داشتن | Bitte halten Sie hier an. | Please stop here. | لطفاً اینجا نگه دارید.
+Fahrt | f | journey, ride | سفر, مسیر | Die Fahrt dauert zwanzig Minuten. | The journey takes twenty minutes. | مسیر بیست دقیقه طول می‌کشد.
+Netzplan | m | route map | نقشهٔ خطوط | Am Eingang hängt ein Netzplan der U-Bahn. | There is an underground route map at the entrance. | دم ورودی نقشهٔ خطوط مترو نصب است.
+schnell | adj | fast, quick | سریع | Der Zug ist schneller als der Bus. | The train is faster than the bus. | قطار از اتوبوس سریع‌تر است.
+Lkw | m | lorry, truck | کامیون | Ein großer Lkw blockiert die Straße. | A large lorry is blocking the road. | یک کامیون بزرگ خیابان را بسته است.
+Anschluss | m | connection | قطار بعدی, اتصال | In Köln haben Sie Anschluss nach Bonn. | In Cologne you have a connection to Bonn. | در کلن قطار بعدی به بن دارید.
+reparieren | verb | to repair | تعمیر کردن | Er kann sein Rad selbst reparieren. | He can repair his bike himself. | خودش می‌تواند دوچرخه‌اش را تعمیر کند.
+Roller | m | scooter | اسکوتر | Sie fährt mit dem Roller zur Uni. | She goes to university by scooter. | او با اسکوتر به دانشگاه می‌رود.
+Monatskarte | f | monthly pass | بلیت ماهانه | Die Monatskarte lohnt sich für mich. | The monthly pass is worth it for me. | بلیت ماهانه برای من می‌صرفد.
+aufpassen | verb | to watch out, to be careful | مواظب بودن | Du musst beim Fahren gut aufpassen. | You have to be careful when driving. | هنگام رانندگی باید خیلی مواظب باشی.
+Tankstelle | f | petrol station | پمپ بنزین | Die nächste Tankstelle ist drei Kilometer entfernt. | The next petrol station is three kilometres away. | پمپ بنزین بعدی سه کیلومتر فاصله دارد.
+Verspätung | f | delay | تأخیر | Der Zug hat zehn Minuten Verspätung. | The train is ten minutes late. | قطار ده دقیقه تأخیر دارد.
+Schaffner | m | conductor | مأمور قطار | Der Schaffner fragt nach den Fahrkarten. | The conductor asks for the tickets. | مأمور قطار بلیت‌ها را می‌خواهد.
+Werkstatt | f | garage, workshop | تعمیرگاه | Das Auto steht in der Werkstatt. | The car is in the garage. | ماشین در تعمیرگاه است.
+hin und zurück | expr | there and back, return | رفت‌وبرگشت | Einmal nach Hamburg hin und zurück, bitte. | A return to Hamburg, please. | یک بلیت رفت‌وبرگشت به هامبورگ، لطفاً.
+Fahrgast | m | passenger | مسافر | Alle Fahrgäste müssen hier aussteigen. | All passengers must get off here. | همهٔ مسافرها باید اینجا پیاده شوند.
+sicher | adj | safe | امن, ایمن | Mit Helm fährt man viel sicherer. | It's much safer to ride with a helmet. | با کلاه ایمنی رانندگی خیلی امن‌تر است.
+Reifen | m | tyre | لاستیک | Ein Reifen an meinem Fahrrad ist kaputt. | One tyre on my bike is broken. | یکی از لاستیک‌های دوچرخه‌ام خراب شده است.
+Rückfahrt | f | return journey | برگشت | Die Rückfahrt war sehr lang. | The return journey was very long. | مسیر برگشت خیلی طولانی بود.
+Einzelfahrkarte | f | single ticket | بلیت تک‌سفره | Eine Einzelfahrkarte gibt es am Automaten. | You can get a single ticket from the machine. | بلیت تک‌سفره را از دستگاه می‌شود خرید.

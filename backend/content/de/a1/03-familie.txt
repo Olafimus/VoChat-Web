@@ -1,0 +1,51 @@
+title: Familie und Freunde | Family and friends | خانواده و دوستان
+description: Du kannst über deine Familie und deine Freunde sprechen. | You can talk about your family and friends. | شما می‌توانید درباره خانواده و دوستانتان صحبت کنید.
+grammar: present.1p
+== sentences
+Das ist meine Familie. | This is my family. | این خانواده من است.
+Meine Eltern leben im Iran. | My parents live in Iran. | پدر و مادرم در ایران زندگی می‌کنند.
+Ich habe einen Bruder. | I have a brother. | من یک برادر دارم.
+Seid ihr verheiratet? | Are you married? | شما ازدواج کرده‌اید؟
+Wir wohnen zusammen in Berlin. | We live together in Berlin. | ما با هم در برلین زندگی می‌کنیم.
+Kennst du meine Freundin? | Do you know my girlfriend? | تو دوست دخترم را می‌شناسی؟
+== words
+Familie | f | family | خانواده | Meine Familie ist sehr groß. | My family is very big. | خانواده من خیلی بزرگ است.
+Mutter | f | mother | مادر | Meine Mutter heißt Maryam. | My mother's name is Maryam. | اسم مادرم مریم است.
+groß | adj | big, tall | بزرگ, قدبلند | Dein Bruder ist sehr groß. | Your brother is very tall. | برادرت خیلی قدبلند است.
+Vater | m | father | پدر | Mein Vater spricht Englisch. | My father speaks English. | پدرم انگلیسی صحبت می‌کند.
+kennen | verb | to know | شناختن | Kennst du meinen Vater? | Do you know my father? | تو پدرم را می‌شناسی؟
+Kind | n | child | بچه, کودک | Das Kind ist hier. | The child is here. | بچه اینجاست.
+Sohn | m | son | پسر | Unser Sohn lernt Deutsch. | Our son is learning German. | پسرمان آلمانی یاد می‌گیرد.
+unser | det | our | ما (مال ما) | Unser Vater ist im Iran. | Our father is in Iran. | پدر ما در ایران است.
+Tochter | f | daughter | دختر | Meine Tochter heißt Lena. | My daughter's name is Lena. | اسم دخترم لنا است.
+leben | verb | to live | زندگی کردن | Wir leben in Deutschland. | We live in Germany. | ما در آلمان زندگی می‌کنیم.
+Bruder | m | brother | برادر | Mein Bruder ist auch hier. | My brother is here too. | برادرم هم اینجاست.
+klein | adj | small, little | کوچک | Meine Schwester ist sehr klein. | My sister is very little. | خواهرم خیلی کوچک است.
+Schwester | f | sister | خواهر | Hast du eine Schwester? | Do you have a sister? | تو خواهر داری؟
+Eltern | pl | parents | پدر و مادر, والدین | Die Eltern fragen das Kind. | The parents ask the child. | پدر و مادر از بچه می‌پرسند.
+lieben | verb | to love | دوست داشتن, عاشق بودن | Ich liebe meine Familie. | I love my family. | من خانواده‌ام را دوست دارم.
+Geschwister | pl | siblings | خواهر و برادر | Hast du auch Geschwister? | Do you have siblings too? | تو هم خواهر و برادر داری؟
+Oma | f | grandma | مادربزرگ, مامان‌بزرگ | Meine Oma ist sehr alt. | My grandma is very old. | مادربزرگم خیلی پیر است.
+jung | adj | young | جوان | Deine Mutter ist sehr jung. | Your mother is very young. | مادرت خیلی جوان است.
+Opa | m | grandpa | پدربزرگ, بابابزرگ | Opa wohnt in Hamburg. | Grandpa lives in Hamburg. | پدربزرگ در هامبورگ زندگی می‌کند.
+euer | det | your (plural) | شما (مال شما) | Wie heißt euer Kind? | What is your child's name? | اسم بچه شما چیست؟
+Großeltern | pl | grandparents | پدربزرگ و مادربزرگ | Die Großeltern leben im Iran. | The grandparents live in Iran. | پدربزرگ و مادربزرگ در ایران زندگی می‌کنند.
+Mann | m | man, husband | مرد, شوهر | Der Mann heißt Peter. | The man's name is Peter. | اسم آن مرد پتر است.
+Onkel | m | uncle | عمو, دایی | Mein Onkel wohnt in Bonn. | My uncle lives in Bonn. | عموی من در بن زندگی می‌کند.
+Baby | n | baby | نوزاد | Das Baby ist sehr klein. | The baby is very small. | نوزاد خیلی کوچک است.
+Junge | m | boy | پسر, پسربچه | Der Junge ist sehr klein. | The boy is very little. | آن پسر خیلی کوچک است.
+Tante | f | aunt | عمه, خاله | Meine Tante spricht gut Deutsch. | My aunt speaks German well. | خاله من آلمانی را خوب صحبت می‌کند.
+Mädchen | n | girl | دختر, دختربچه | Das Mädchen heißt Nika. | The girl's name is Nika. | اسم آن دختر نیکا است.
+Freund | m | friend, boyfriend | دوست, دوست پسر | Mein Freund kommt aus Köln. | My friend comes from Cologne. | دوستم اهل کلن است.
+Freundin | f | friend (female), girlfriend | دوست, دوست دختر | Meine Freundin lernt Persisch. | My girlfriend is learning Persian. | دوست دخترم فارسی یاد می‌گیرد.
+Ehemann | m | husband | شوهر, همسر | Mein Ehemann heißt Markus. | My husband's name is Markus. | اسم شوهرم مارکوس است.
+allein | adv | alone | تنها | Ich wohne allein. | I live alone. | من تنها زندگی می‌کنم.
+Ehefrau | f | wife | زن, همسر | Meine Ehefrau ist nicht hier. | My wife is not here. | همسرم اینجا نیست.
+ledig | adj | single, unmarried | مجرد | Mein Onkel ist ledig. | My uncle is single. | عموی من مجرد است.
+Partner | m | partner (male) | شریک زندگی, پارتنر | Ist das dein Partner? | Is that your partner? | این شریک زندگی توست؟
+verheiratet | adj | married | متأهل | Meine Schwester ist verheiratet. | My sister is married. | خواهرم متأهل است.
+Partnerin | f | partner (female) | شریک زندگی, پارتنر | Meine Partnerin heißt Julia. | My partner's name is Julia. | اسم شریک زندگی من یولیا است.
+zusammen | adv | together | با هم | Wir lernen zusammen Deutsch. | We learn German together. | ما با هم آلمانی یاد می‌گیریم.
+geschieden | adj | divorced | طلاق‌گرفته, جداشده | Meine Eltern sind geschieden. | My parents are divorced. | پدر و مادرم از هم جدا شده‌اند.
+Leute | pl | people | مردم, آدم‌ها | Die Leute hier sind jung. | The people here are young. | آدم‌های اینجا جوان‌اند.
+Mensch | m | person, human being | آدم, انسان | Er ist ein guter Mensch. | He is a good person. | او آدم خوبی است.

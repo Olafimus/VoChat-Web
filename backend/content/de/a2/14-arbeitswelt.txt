@@ -1,0 +1,50 @@
+title: Am Arbeitsplatz | At the workplace | در محل کار
+description: Du kannst über deinen Beruf, deine Arbeitszeiten und eine Bewerbung sprechen. | You can talk about your job, your working hours and an application. | شما می‌توانید درباره‌ی شغل خود، ساعت‌های کار و درخواست کار صحبت کنید.
+== sentences
+Meine Arbeitszeit beginnt morgens um sieben Uhr. | My working hours start at seven in the morning. | ساعت کاری من صبح‌ها از ساعت هفت شروع می‌شود.
+Sie hat sich um eine Stelle in Teilzeit beworben. | She has applied for a part-time position. | او برای یک کار پاره‌وقت درخواست داده است.
+Der Elektriker repariert den Drucker in unserem Büro. | The electrician is repairing the printer in our office. | برقکار چاپگر دفتر ما را تعمیر می‌کند.
+Nach Feierabend trinken wir noch einen Kaffee. | After work we have another coffee. | بعد از کار هنوز یک قهوه می‌خوریم.
+Das Team bespricht das neue Projekt. | The team is discussing the new project. | تیم درباره‌ی پروژه‌ی جدید گفت‌وگو می‌کند.
+Schicken Sie uns bitte Ihren Lebenslauf. | Please send us your CV. | لطفاً رزومه‌ی خود را برای ما بفرستید.
+== words
+Arbeitsplatz | m | workplace, job | محل کار | Mein Arbeitsplatz ist direkt am Fenster. | My workplace is right by the window. | محل کار من درست کنار پنجره است.
+Bäcker | m | baker | نانوا | Der Bäcker steht schon sehr früh auf. | The baker gets up very early. | نانوا خیلی زود از خواب بیدار می‌شود.
+Vertrag | m | contract | قرارداد | Ich habe den Vertrag gestern unterschrieben. | I signed the contract yesterday. | دیروز قرارداد را امضا کردم.
+drucken | verb | to print | چاپ کردن, پرینت گرفتن | Können Sie mir diese Seite drucken? | Can you print this page for me? | می‌توانید این صفحه را برایم چاپ کنید؟
+Rentner | m | pensioner, retiree | بازنشسته | Mein Opa ist seit zehn Jahren Rentner. | My grandpa has been a pensioner for ten years. | پدربزرگم ده سال است که بازنشسته است.
+Schicht | f | shift | شیفت | Diese Woche habe ich die späte Schicht. | This week I have the late shift. | این هفته شیفت عصر دارم.
+Erfahrung | f | experience | تجربه | Für diese Arbeit braucht man viel Erfahrung. | You need a lot of experience for this job. | برای این کار تجربه‌ی زیادی لازم است.
+Polizist | m | policeman | پلیس | Der Polizist erklärt uns den Weg. | The policeman explains the way to us. | پلیس راه را به ما نشان می‌دهد.
+Feierabend | m | end of the working day | پایان کار روزانه | Um fünf Uhr mache ich Feierabend. | I finish work at five. | ساعت پنج کارم تمام می‌شود.
+Fabrik | f | factory | کارخانه | Die Fabrik stellt Möbel aus Holz her. | The factory makes furniture out of wood. | این کارخانه مبل و اثاث چوبی تولید می‌کند.
+sich bewerben | verb | to apply (for a job) | درخواست کار دادن | Ich möchte mich als Fahrer bewerben. | I would like to apply as a driver. | می‌خواهم برای کار رانندگی درخواست بدهم.
+Gehalt | n | salary | حقوق | Das Gehalt kommt am Ende des Monats. | The salary arrives at the end of the month. | حقوق آخر ماه واریز می‌شود.
+Mitarbeiter | m | employee, colleague | کارمند | Unser neuer Mitarbeiter kommt aus Isfahan. | Our new employee comes from Isfahan. | کارمند جدید ما اهل اصفهان است.
+Kopierer | m | photocopier | دستگاه کپی | Der Kopierer im Flur ist schon wieder kaputt. | The photocopier in the corridor is broken again. | دستگاه کپی راهرو باز هم خراب است.
+Überstunde | f | hour of overtime | اضافه‌کاری | Gestern habe ich eine Überstunde gemacht. | Yesterday I did an hour of overtime. | دیروز یک ساعت اضافه‌کاری کردم.
+Metzger | m | butcher | قصاب | Das Fleisch kaufen wir beim Metzger. | We buy the meat at the butcher's. | گوشت را از قصابی می‌خریم.
+Besprechung | f | meeting | جلسه | Die Besprechung dauert bis zwölf Uhr. | The meeting lasts until twelve o'clock. | جلسه تا ساعت دوازده طول می‌کشد.
+Hausmann | m | house husband | مرد خانه‌دار | Seit der Geburt ist er Hausmann. | He has been a house husband since the birth. | از زمان تولد بچه او خانه‌داری می‌کند.
+Lohn | m | wage, pay | دستمزد | Für die harte Arbeit ist der Lohn niedrig. | The pay is low for the hard work. | برای این کار سخت دستمزد کم است.
+Handwerker | m | tradesman, craftsman | استادکار, تعمیرکار | Morgen kommt ein Handwerker und repariert das Dach. | A tradesman is coming tomorrow to repair the roof. | فردا یک تعمیرکار می‌آید و سقف را درست می‌کند.
+Kauffrau | f | trained businesswoman, clerk | کارشناس بازرگانی (زن) | Meine Schwester ist Kauffrau für Büromanagement. | My sister is a trained office management clerk. | خواهرم کارشناس امور دفتری است.
+Vollzeit | f | full time | تمام‌وقت | Ab Januar arbeite ich wieder in Vollzeit. | From January I will work full time again. | از ژانویه دوباره تمام‌وقت کار می‌کنم.
+Lebenslauf | m | CV, résumé | رزومه | Im Lebenslauf fehlt noch Ihr Foto. | Your photo is still missing from the CV. | عکس شما هنوز در رزومه نیست.
+Maler | m | painter | نقاش ساختمان | Der Maler streicht heute unsere Küche. | The painter is painting our kitchen today. | نقاش امروز آشپزخانه‌ی ما را رنگ می‌زند.
+Betrieb | m | company, business | شرکت, بنگاه | Der Betrieb hat ungefähr fünfzig Angestellte. | The company has about fifty employees. | این شرکت حدود پنجاه کارمند دارد.
+Mechaniker | m | mechanic | مکانیک | Der Mechaniker prüft die Bremsen am Auto. | The mechanic is checking the car's brakes. | مکانیک ترمزهای ماشین را بررسی می‌کند.
+Projekt | n | project | پروژه | Unser Projekt muss bis März fertig sein. | Our project has to be finished by March. | پروژه‌ی ما باید تا ماه مارس تمام شود.
+Arbeitszeit | f | working hours | ساعت کاری | Meine Arbeitszeit ist acht Stunden am Tag. | My working hours are eight hours a day. | ساعت کاری من روزی هشت ساعت است.
+Kaufmann | m | trained businessman, clerk | کارشناس بازرگانی, تاجر | Er hat eine Ausbildung zum Kaufmann gemacht. | He trained as a business clerk. | او دوره‌ی آموزش کار بازرگانی دیده است.
+kopieren | verb | to copy | کپی کردن | Bitte kopieren Sie meinen Ausweis. | Please copy my ID card. | لطفاً از کارت شناسایی من کپی بگیرید.
+Werk | n | plant, works | کارخانه | Mein Vater arbeitet in einem Werk für Autos. | My father works in a car plant. | پدرم در یک کارخانه‌ی خودروسازی کار می‌کند.
+Hausfrau | f | housewife | زن خانه‌دار | Meine Mutter war früher Hausfrau. | My mother used to be a housewife. | مادرم قبلاً خانه‌دار بود.
+Bewerbung | f | application | درخواست کار | Ich schicke meine Bewerbung per E-Mail. | I am sending my application by email. | درخواست کارم را با ایمیل می‌فرستم.
+Elektriker | m | electrician | برقکار | Wir brauchen dringend einen Elektriker. | We urgently need an electrician. | ما فوراً به برقکار نیاز داریم.
+Team | n | team | تیم | In unserem Team helfen sich alle gegenseitig. | In our team everyone helps each other. | در تیم ما همه به هم کمک می‌کنند.
+Mitarbeiterin | f | female employee, colleague | کارمند (زن) | Eine Mitarbeiterin zeigt mir heute alles. | A colleague is showing me everything today. | امروز یک خانم همکار همه چیز را به من نشان می‌دهد.
+Teilzeit | f | part time | پاره‌وقت | Wegen der Kinder arbeitet er in Teilzeit. | Because of the children he works part time. | او به خاطر بچه‌ها پاره‌وقت کار می‌کند.
+Polizistin | f | policewoman | پلیس (زن) | Die Polizistin kontrolliert unsere Papiere. | The policewoman checks our papers. | خانم پلیس مدارک ما را کنترل می‌کند.
+Aufgabengebiet | n | area of responsibility | حوزه‌ی وظایف | Mein neues Aufgabengebiet ist sehr interessant. | My new area of responsibility is very interesting. | حوزه‌ی کاری جدیدم خیلی جالب است.
+Drucker | m | printer | چاپگر, پرینتر | Der Drucker hat kein Papier mehr. | The printer is out of paper. | کاغذ چاپگر تمام شده است.

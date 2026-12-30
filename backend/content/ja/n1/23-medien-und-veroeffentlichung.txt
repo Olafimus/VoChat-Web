@@ -1,0 +1,51 @@
+title: Medien und Veröffentlichung | Media and publishing | رسانه و انتشار
+description: Du kannst über Presse, Bücher und öffentliche Meinung sprechen. | You can talk about the press, books and public opinion. | شما می‌توانید دربارهٔ مطبوعات، کتاب و افکار عمومی صحبت کنید.
+== sentences
+この雑誌は来月、環境の特集を掲載します。 | Diese Zeitschrift bringt nächsten Monat ein Schwerpunktthema zur Umwelt. | This magazine will run an environmental feature next month.
+記者会見の様子がテレビで中継されました。 | Die Pressekonferenz wurde im Fernsehen live übertragen. | The press conference was broadcast live on television.
+事実と違う報道は大きな物議を醸しました。 | Die falsche Berichterstattung löste eine große Kontroverse aus. | The inaccurate report caused a great controversy.
+有名な作家の著書が絶版になりました。 | Ein Buch eines berühmten Schriftstellers ist vergriffen. | A book by a famous author has gone out of print.
+ネットでの中傷や風評は人を傷つけます。 | Verleumdungen und Gerüchte im Netz verletzen Menschen. | Slander and rumours online hurt people.
+読者の反響を受けて続編が刊行されました。 | Nach dem Echo der Leser erschien eine Fortsetzung. | A sequel was published in response to readers' reactions.
+== words
+刊行 | かんこう | noun | Veröffentlichung, Herausgabe | publication | انتشار | 全集は三年かけて刊行される予定です。 | Die Gesamtausgabe soll über drei Jahre hinweg erscheinen. | The complete works are to be published over three years.
+取材 | しゅざい | noun | Recherche (Presse) | news gathering, reporting | تهیهٔ خبر | 記者が地元の人に取材しています。 | Ein Reporter befragt die Einheimischen für seinen Bericht. | A reporter is interviewing local people for a story.
+世論 | よろん | noun | öffentliche Meinung | public opinion | افکار عمومی | 政府は世論の動きを気にしています。 | Die Regierung achtet auf die Stimmung in der Öffentlichkeit. | The government is concerned about shifts in public opinion.
+版 | はん | noun | Ausgabe, Auflage | edition | ویرایش | 辞書の新しい版が出ました。 | Eine neue Ausgabe des Wörterbuchs ist erschienen. | A new edition of the dictionary has come out.
+映像 | えいぞう | noun | Bild, Videoaufnahmen | video footage | تصاویر ویدیویی | 事故の映像がニュースで流れました。 | In den Nachrichten liefen Aufnahmen vom Unfall. | Footage of the accident was shown on the news.
+誇張 | こちょう | noun | Übertreibung | exaggeration | اغراق | その記事には少し誇張があります。 | Der Artikel übertreibt ein wenig. | The article exaggerates a little.
+創刊 | そうかん | noun | Erstausgabe, Gründung (Zeitschrift) | launch of a publication | آغاز انتشار نشریه | この新聞は百年前に創刊されました。 | Diese Zeitung wurde vor hundert Jahren gegründet. | This newspaper was founded a hundred years ago.
+対談 | たいだん | noun | Gespräch zu zweit | conversation, dialogue | گفت‌وگوی دونفره | 雑誌で二人の作家の対談を読みました。 | In der Zeitschrift las ich ein Gespräch zweier Autoren. | I read a dialogue between two authors in a magazine.
+発信 | はっしん | noun | Senden, Verbreiten | sending, dissemination | ارسال و انتشار | 市は観光の情報を世界に発信しています。 | Die Stadt verbreitet Tourismusinformationen in alle Welt. | The city sends tourist information out to the world.
+検閲 | けんえつ | noun | Zensur | censorship | سانسور | 戦時中は手紙も検閲されました。 | Im Krieg wurden selbst Briefe zensiert. | During the war even letters were censored.
+掲げる | かかげる | verb | hissen, hochhalten, verkünden | to raise, to put up | برافراشتن، مطرح کردن | その党は減税を公約に掲げています。 | Die Partei führt Steuersenkungen als Wahlversprechen an. | The party has made tax cuts a campaign pledge.
+初版 | しょはん | noun | Erstausgabe | first edition | چاپ نخست | この本の初版はとても貴重です。 | Die Erstausgabe dieses Buches ist sehr wertvoll. | The first edition of this book is very valuable.
+暴露 | ばくろ | noun | Enthüllung | exposure, disclosure | افشاگری | 週刊誌が大臣の秘密を暴露しました。 | Ein Wochenmagazin enthüllte das Geheimnis des Ministers. | A weekly magazine exposed the minister's secret.
+受信 | じゅしん | noun | Empfang | reception | دریافت | 山の中では電波の受信がよくありません。 | In den Bergen ist der Empfang schlecht. | Reception is poor in the mountains.
+論説 | ろんせつ | noun | Leitartikel, Kommentar | editorial | سرمقاله | 父は朝、必ず新聞の論説を読みます。 | Mein Vater liest morgens immer den Leitartikel. | My father always reads the editorial in the morning.
+年鑑 | ねんかん | noun | Jahrbuch | yearbook, almanac | سالنامه | 図書館で統計の年鑑を調べました。 | In der Bibliothek habe ich in einem statistischen Jahrbuch nachgeschlagen. | I checked a statistical yearbook at the library.
+報じる | ほうじる | verb | berichten, melden | to report | گزارش دادن | 各社は地震の被害を大きく報じました。 | Alle Medien berichteten ausführlich über die Erdbebenschäden. | All the outlets gave the earthquake damage wide coverage.
+座談会 | ざだんかい | noun | Gesprächsrunde | round-table discussion | میزگرد | 雑誌の座談会に三人の専門家が参加しました。 | An der Gesprächsrunde der Zeitschrift nahmen drei Fachleute teil. | Three experts took part in the magazine's round table.
+偽造 | ぎぞう | noun | Fälschung | forgery, counterfeiting | جعل | 身分証の偽造は重い罪です。 | Das Fälschen von Ausweisen ist eine schwere Straftat. | Forging identity documents is a serious crime.
+書評 | しょひょう | noun | Buchbesprechung | book review | نقد کتاب | 新聞の書評を見て本を買いました。 | Ich kaufte das Buch nach einer Rezension in der Zeitung. | I bought the book after seeing a review in the newspaper.
+季刊 | きかん | noun | Vierteljahresschrift | quarterly publication | فصلنامه | これは季刊の文学雑誌です。 | Das ist eine vierteljährliche Literaturzeitschrift. | This is a quarterly literary magazine.
+沸騰 | ふっとう | noun | Sieden, Aufwallen (der Meinungen) | boiling, heated debate | جوش و خروش | この問題で議論が沸騰しました。 | Über diese Frage entbrannte eine hitzige Debatte. | The debate over this issue became heated.
+掲載 | けいさい | noun | Abdruck, Veröffentlichung | printing, publication | درج در نشریه | 私の意見が新聞に掲載されました。 | Meine Meinung wurde in der Zeitung abgedruckt. | My opinion was printed in the newspaper.
+特派 | とくは | noun | Entsendung als Sonderkorrespondent | special dispatch | اعزام خبرنگار ویژه | 彼はパリに特派された記者です。 | Er ist ein als Sonderkorrespondent nach Paris entsandter Journalist. | He is a journalist sent to Paris as a special correspondent.
+中継 | ちゅうけい | noun | Live-Übertragung | live broadcast | پخش زنده | サッカーの試合を中継で見ました。 | Ich habe das Fußballspiel in der Live-Übertragung gesehen. | I watched the soccer match on a live broadcast.
+言論 | げんろん | noun | Meinungsäußerung | speech, discourse | بیان | 言論の自由は守らなければなりません。 | Die Redefreiheit muss geschützt werden. | Freedom of speech must be protected.
+著書 | ちょしょ | noun | Buch (eines Autors) | book written by someone | تألیف | 教授は多くの著書を出しています。 | Der Professor hat viele Bücher veröffentlicht. | The professor has published many books.
+捏造 | ねつぞう | noun | Erfindung, Fälschung (von Fakten) | fabrication | ساختن دروغ و جعل داده | データの捏造が明らかになりました。 | Die Fälschung der Daten kam ans Licht. | The fabrication of the data came to light.
+購読 | こうどく | noun | Abonnement | subscription | اشتراک نشریه | 経済の新聞を購読しています。 | Ich habe eine Wirtschaftszeitung abonniert. | I subscribe to a business newspaper.
+反響 | はんきょう | noun | Echo, Resonanz | response, reaction | بازتاب | 番組には大きな反響がありました。 | Die Sendung fand große Resonanz. | The programme drew a big response.
+特集 | とくしゅう | noun | Sonderthema, Special | special feature | ویژه‌نامه | 今夜の番組は防災の特集です。 | Die Sendung heute Abend widmet sich dem Katastrophenschutz. | Tonight's programme is a special on disaster prevention.
+披露 | ひろう | noun | Vorstellen, Präsentieren | unveiling, showing | رونمایی | 新しい曲がファンに披露されました。 | Den Fans wurde das neue Lied vorgestellt. | The new song was unveiled to the fans.
+中傷 | ちゅうしょう | noun | Verleumdung | slander | افترا | 彼は根拠のない中傷に苦しみました。 | Er litt unter haltlosen Verleumdungen. | He suffered from baseless slander.
+会見 | かいけん | noun | Pressekonferenz, Unterredung | press conference, interview | نشست خبری | 選手は試合の後に会見を開きました。 | Der Sportler gab nach dem Spiel eine Pressekonferenz. | The athlete held a press conference after the match.
+著名 | ちょめい | adj | namhaft, bekannt | well-known, prominent | سرشناس | 多くの著名な学者が集まりました。 | Viele namhafte Gelehrte kamen zusammen. | Many prominent scholars gathered.
+読者 | どくしゃ | noun | Leser | reader | خواننده | この連載は若い読者に人気があります。 | Diese Serie ist bei jungen Lesern beliebt. | This series is popular with young readers.
+風評 | ふうひょう | noun | Gerede, Gerüchte | rumour, reputation damage | شایعه | 風評のせいで野菜が売れなくなりました。 | Wegen der Gerüchte ließ sich das Gemüse nicht mehr verkaufen. | Because of rumours the vegetables stopped selling.
+絶版 | ぜっぱん | noun | vergriffen, eingestellte Auflage | out of print | توقف چاپ | 探していた本は絶版でした。 | Das gesuchte Buch war vergriffen. | The book I was looking for was out of print.
+物議 | ぶつぎ | noun | öffentliche Kontroverse | controversy | جنجال | 市長の発言が物議を醸しています。 | Die Äußerung des Bürgermeisters sorgt für Aufsehen. | The mayor's remark is causing controversy.
+映写 | えいしゃ | noun | Filmvorführung, Projektion | projection | نمایش فیلم | 公民館で古い映画を映写しました。 | Im Gemeindehaus wurde ein alter Film vorgeführt. | An old film was projected at the community centre.
+報道 | ほうどう | noun | Berichterstattung | news report, coverage | گزارش خبری | 事件の報道は毎日続きました。 | Die Berichterstattung über den Fall ging täglich weiter. | News coverage of the case continued every day.

@@ -1,0 +1,51 @@
+title: Umwelt und Klima | Environment and climate | محیط زیست و اقلیم
+description: Du kannst Umweltprobleme beschreiben und über Lösungen sprechen. | You can describe environmental problems and talk about solutions. | شما می‌توانید مشکلات محیط زیست را شرح دهید و دربارهٔ راه‌حل‌ها صحبت کنید.
+grammar: genitive
+== sentences
+Die Folgen des Klimawandels sind überall sichtbar. | The consequences of climate change are visible everywhere. | پیامدهای تغییر اقلیم همه‌جا دیده می‌شود.
+Die Verschmutzung der Meere durch Plastik nimmt zu. | The pollution of the seas by plastic is increasing. | آلودگی دریاها با پلاستیک بیشتر می‌شود.
+Der Schutz der Umwelt geht uns alle an. | Protecting the environment concerns us all. | حفاظت از محیط زیست به همهٔ ما مربوط است.
+Trotz der Dürre verbrauchen manche Leute viel Wasser. | Despite the drought some people use a lot of water. | با وجود خشکسالی بعضی‌ها آب زیادی مصرف می‌کنند.
+Wir sollten Abfall vermeiden und Dinge wiederverwenden. | We should avoid waste and reuse things. | باید زباله تولید نکنیم و وسایل را دوباره استفاده کنیم.
+Sonnenenergie ist umweltfreundlicher als Kohle oder Erdöl. | Solar energy is more environmentally friendly than coal or oil. | انرژی خورشیدی از زغال‌سنگ یا نفت دوستدارتر محیط زیست است.
+== words
+Klima | n | climate | آب و هوا, اقلیم | Das Klima hier ist mild und feucht. | The climate here is mild and humid. | آب و هوای اینجا معتدل و مرطوب است.
+Plastik | n | plastic | پلاستیک | Im Meer schwimmt leider viel Plastik. | Unfortunately there is a lot of plastic floating in the sea. | متأسفانه پلاستیک زیادی در دریا شناور است.
+schützen | verb | to protect | محافظت کردن | Wir müssen die Wälder besser schützen. | We must protect the forests better. | باید از جنگل‌ها بهتر محافظت کنیم.
+Erdbeben | n | earthquake | زلزله | Das Erdbeben hat viele Häuser beschädigt. | The earthquake damaged many houses. | زلزله به خانه‌های زیادی آسیب زد.
+Energie | f | energy | انرژی | Wir sollten zu Hause Energie sparen. | We should save energy at home. | باید در خانه انرژی صرفه‌جویی کنیم.
+umweltfreundlich | adj | environmentally friendly | دوستدار محیط زیست | Fahrradfahren ist gesund und umweltfreundlich. | Cycling is healthy and environmentally friendly. | دوچرخه‌سواری سالم و دوستدار محیط زیست است.
+Kohle | f | coal | زغال‌سنگ | Viele Länder verbrennen noch immer Kohle. | Many countries still burn coal. | خیلی از کشورها هنوز زغال‌سنگ می‌سوزانند.
+Überschwemmung | f | flood | سیل, آب‌گرفتگی | Nach der Überschwemmung war der Keller voller Schlamm. | After the flood the cellar was full of mud. | بعد از سیل زیرزمین پر از گل‌ولای بود.
+verursachen | verb | to cause | باعث شدن | Autos verursachen viel Lärm in der Stadt. | Cars cause a lot of noise in the city. | ماشین‌ها در شهر سروصدای زیادی ایجاد می‌کنند.
+Abgas | n | exhaust fumes | دود اگزوز, گاز خروجی | Die Abgase der Autos sind schädlich. | The cars' exhaust fumes are harmful. | دود اگزوز ماشین‌ها مضر است.
+Rohstoff | m | raw material | مادهٔ خام | Holz ist ein wichtiger Rohstoff. | Wood is an important raw material. | چوب یک مادهٔ خام مهم است.
+aussterben | verb | to become extinct | منقرض شدن | Viele Tierarten drohen auszusterben. | Many animal species are in danger of becoming extinct. | خیلی از گونه‌های جانوری در خطر انقراض‌اند.
+Umweltschutz | m | environmental protection | حفاظت از محیط زیست | Umweltschutz beginnt schon beim Einkaufen. | Environmental protection starts with shopping. | حفاظت از محیط زیست از همان خرید کردن شروع می‌شود.
+Waldbrand | m | forest fire | آتش‌سوزی جنگل | Wegen der Hitze gab es einen Waldbrand. | There was a forest fire because of the heat. | به خاطر گرما جنگل آتش گرفت.
+Verbrauch | m | consumption | مصرف | Der Verbrauch von Strom ist gestiegen. | The consumption of electricity has risen. | مصرف برق بالا رفته است.
+Recycling | n | recycling | بازیافت | Durch Recycling wird aus altem Papier neues. | Through recycling, old paper becomes new paper. | با بازیافت از کاغذ کهنه کاغذ نو ساخته می‌شود.
+Windkraft | f | wind power | انرژی بادی | An der Küste nutzt man viel Windkraft. | A lot of wind power is used on the coast. | در ساحل از انرژی باد زیاد استفاده می‌کنند.
+zerstören | verb | to destroy | نابود کردن, تخریب کردن | Das Feuer hat den ganzen Wald zerstört. | The fire destroyed the whole forest. | آتش تمام جنگل را نابود کرد.
+Lebensraum | m | habitat | زیستگاه | Der Wald ist der Lebensraum vieler Vögel. | The forest is the habitat of many birds. | جنگل زیستگاه پرندگان زیادی است.
+Erwärmung | f | warming | گرمایش | Die Erwärmung der Erde lässt das Eis schmelzen. | The warming of the earth is melting the ice. | گرمایش زمین یخ‌ها را آب می‌کند.
+Abfall | m | waste, rubbish | زباله, پسماند | Bitte trennen Sie den Abfall richtig. | Please separate the waste correctly. | لطفاً زباله‌ها را درست تفکیک کنید.
+Kraftwerk | n | power station | نیروگاه | Das alte Kraftwerk wird bald geschlossen. | The old power station will be closed soon. | نیروگاه قدیمی به‌زودی تعطیل می‌شود.
+nachhaltig | adj | sustainable | پایدار | Sie versucht, möglichst nachhaltig zu leben. | She tries to live as sustainably as possible. | او سعی می‌کند تا حد ممکن پایدار زندگی کند.
+Hochwasser | n | high water, flooding | طغیان آب, سیلاب | Der Fluss hat im Frühling oft Hochwasser. | The river often floods in spring. | رودخانه در بهار اغلب طغیان می‌کند.
+Erdöl | n | crude oil | نفت | Aus Erdöl stellt man auch Kunststoff her. | Plastic is also made from crude oil. | از نفت پلاستیک هم می‌سازند.
+vermeiden | verb | to avoid | پرهیز کردن, جلوگیری کردن | Beim Einkaufen kann man leicht Müll vermeiden. | When shopping you can easily avoid rubbish. | موقع خرید می‌شود به‌راحتی از تولید زباله جلوگیری کرد.
+Schutz | m | protection | حفاظت, محافظت | Der Schutz der Tiere ist uns wichtig. | The protection of animals is important to us. | حفاظت از حیوانات برای ما مهم است.
+Sonnenenergie | f | solar energy | انرژی خورشیدی | Unser Haus wird mit Sonnenenergie geheizt. | Our house is heated with solar energy. | خانهٔ ما با انرژی خورشیدی گرم می‌شود.
+Dürre | f | drought | خشکسالی | Die lange Dürre schadet der Ernte. | The long drought is damaging the harvest. | خشکسالی طولانی به محصول آسیب می‌زند.
+verschmutzen | verb | to pollute, to dirty | آلوده کردن | Die Fabrik verschmutzt den Fluss. | The factory pollutes the river. | کارخانه رودخانه را آلوده می‌کند.
+Ressource | f | resource | منبع | Wasser ist eine wertvolle Ressource. | Water is a precious resource. | آب منبعی ارزشمند است.
+Klimawandel | m | climate change | تغییر اقلیم | Der Klimawandel betrifft die ganze Welt. | Climate change affects the whole world. | تغییر اقلیم بر کل جهان اثر می‌گذارد.
+Atomkraft | f | nuclear power | انرژی هسته‌ای | Über die Atomkraft wird viel gestritten. | There is a lot of argument about nuclear power. | دربارهٔ انرژی هسته‌ای بحث و جدل زیادی هست.
+reduzieren | verb | to reduce | کاهش دادن | Die Stadt will den Verkehr reduzieren. | The city wants to reduce traffic. | شهر می‌خواهد ترافیک را کم کند.
+Verschmutzung | f | pollution | آلودگی | Die Verschmutzung der Luft ist sehr hoch. | Air pollution is very high. | آلودگی هوا خیلی زیاد است.
+verbrauchen | verb | to consume, to use up | مصرف کردن | Dieses Auto verbraucht wenig Benzin. | This car uses little petrol. | این ماشین بنزین کمی مصرف می‌کند.
+Katastrophe | f | disaster | فاجعه | Die Flut war eine Katastrophe für das Dorf. | The flood was a disaster for the village. | آن سیل برای روستا یک فاجعه بود.
+wiederverwenden | verb | to reuse | دوباره استفاده کردن | Diese Gläser kann man gut wiederverwenden. | These jars can easily be reused. | این شیشه‌ها را می‌شود راحت دوباره استفاده کرد.
+Zerstörung | f | destruction | تخریب, نابودی | Die Zerstörung der Natur muss aufhören. | The destruction of nature must stop. | تخریب طبیعت باید متوقف شود.
+Art und Weise | f | way, manner | شیوه, نحوه | Die Art und Weise unseres Konsums schadet dem Klima. | The way we consume harms the climate. | شیوهٔ مصرف ما به اقلیم آسیب می‌زند.

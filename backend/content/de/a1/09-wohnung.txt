@@ -1,0 +1,50 @@
+title: Die Wohnung | The flat | خانه و آپارتمان
+description: Du kannst deine Wohnung und die Möbel beschreiben. | You can describe your flat and its furniture. | شما می‌توانید خانه و وسایل آن را توصیف کنید.
+== sentences
+Unsere Wohnung hat drei Zimmer. | Our flat has three rooms. | آپارتمان ما سه اتاق دارد.
+In der Küche steht ein Tisch. | There is a table in the kitchen. | در آشپزخانه یک میز هست.
+Das Wohnzimmer ist sehr hell. | The living room is very bright. | اتاق نشیمن خیلی روشن است.
+Gibt es hier einen Aufzug? | Is there a lift here? | اینجا آسانسور هست؟
+Die Miete ist leider teuer. | Unfortunately the rent is expensive. | متأسفانه اجاره گران است.
+Dort stehen ein Bett und ein Schrank. | There are a bed and a wardrobe there. | آنجا یک تخت و یک کمد هست.
+== words
+Wohnung | f | flat, apartment | آپارتمان, خانه | Meine Wohnung ist klein. | My flat is small. | آپارتمان من کوچک است.
+Tisch | m | table | میز | Der Tisch ist neu. | The table is new. | این میز نو است.
+hell | adj | bright, light | روشن | Die Küche ist hell. | The kitchen is bright. | آشپزخانه روشن است.
+Küche | f | kitchen | آشپزخانه | Wir essen in der Küche. | We eat in the kitchen. | ما در آشپزخانه غذا می‌خوریم.
+Stuhl | m | chair | صندلی | Ich brauche noch einen Stuhl. | I need one more chair. | یک صندلی دیگر لازم دارم.
+Haus | n | house | خانه | Das Haus ist sehr alt. | The house is very old. | این خانه خیلی قدیمی است.
+Tür | f | door | در | Wo ist die Tür? | Where is the door? | در کجاست؟
+Zimmer | n | room | اتاق | Mein Zimmer ist sehr schön. | My room is very nice. | اتاق من خیلی قشنگ است.
+Bett | n | bed | تخت, تخت‌خواب | Das Kind schläft im Bett. | The child is sleeping in the bed. | بچه در تخت خوابیده است.
+es gibt | expr | there is, there are | وجود داشتن, هست | Es gibt hier einen Balkon. | There is a balcony here. | اینجا یک بالکن هست.
+Bad | n | bathroom | حمام | Das Bad ist sehr klein. | The bathroom is very small. | حمام خیلی کوچک است.
+Schrank | m | cupboard, wardrobe | کمد | Der Schrank steht im Flur. | The wardrobe is in the hallway. | کمد در راهرو است.
+Toilette | f | toilet | توالت, دستشویی | Entschuldigung, wo ist die Toilette? | Excuse me, where is the toilet? | ببخشید، دستشویی کجاست؟
+stehen | verb | to stand, to be | قرار داشتن, بودن | Das Sofa steht im Wohnzimmer. | The sofa is in the living room. | مبل در اتاق نشیمن است.
+Wohnzimmer | n | living room | اتاق نشیمن, پذیرایی | Wir sehen im Wohnzimmer fern. | We watch TV in the living room. | ما در اتاق نشیمن تلویزیون می‌بینیم.
+Lampe | f | lamp | چراغ, لامپ | Die Lampe ist sehr schön. | The lamp is very nice. | این چراغ خیلی قشنگ است.
+dunkel | adj | dark | تاریک | Der Keller ist dunkel. | The cellar is dark. | زیرزمین تاریک است.
+Schlafzimmer | n | bedroom | اتاق خواب | Das Schlafzimmer ist dunkel. | The bedroom is dark. | اتاق خواب تاریک است.
+Sofa | n | sofa | مبل, کاناپه | Das Sofa ist neu. | The sofa is new. | این مبل نو است.
+Kinderzimmer | n | children's room | اتاق بچه | Im Kinderzimmer ist es laut. | It is loud in the children's room. | اتاق بچه پر سر و صداست.
+Herd | m | cooker, stove | اجاق گاز | Der Herd ist sehr alt. | The cooker is very old. | اجاق گاز خیلی قدیمی است.
+Flur | m | hallway | راهرو | Der Flur ist sehr dunkel. | The hallway is very dark. | راهرو خیلی تاریک است.
+Regal | n | shelf | قفسه | Das Brot liegt im Regal. | The bread is on the shelf. | نان در قفسه است.
+liegen | verb | to lie, to be located | قرار داشتن, واقع بودن | Die Wohnung liegt in Köln. | The flat is in Cologne. | آپارتمان در کلن است.
+Balkon | m | balcony | بالکن | Der Balkon ist sehr schön. | The balcony is very nice. | این بالکن خیلی قشنگ است.
+Kühlschrank | m | fridge | یخچال | Die Milch steht im Kühlschrank. | The milk is in the fridge. | شیر در یخچال است.
+Garten | m | garden | باغ, حیاط | Die Kinder sind im Garten. | The children are in the garden. | بچه‌ها در حیاط هستند.
+dort | adv | there | آنجا | Dort wohnt mein Bruder. | My brother lives there. | برادرم آنجا زندگی می‌کند.
+Keller | m | cellar, basement | زیرزمین, انباری | Die Kartoffeln liegen im Keller. | The potatoes are in the cellar. | سیب‌زمینی‌ها در زیرزمین هستند.
+Fenster | n | window | پنجره | Das Zimmer hat zwei Fenster. | The room has two windows. | این اتاق دو پنجره دارد.
+Waschmaschine | f | washing machine | ماشین لباس‌شویی | Wo steht die Waschmaschine? | Where is the washing machine? | ماشین لباس‌شویی کجاست؟
+Treppe | f | stairs | پله, راه‌پله | Ich nehme die Treppe. | I take the stairs. | من از پله می‌روم.
+Wand | f | wall | دیوار | Die Wand ist sehr dunkel. | The wall is very dark. | دیوار خیلی تیره است.
+Aufzug | m | lift, elevator | آسانسور | Der Aufzug ist sehr langsam. | The lift is very slow. | آسانسور خیلی کند است.
+Miete | f | rent | اجاره, کرایه | Wie viel ist die Miete? | How much is the rent? | اجاره چقدر است؟
+Boden | m | floor | کف, زمین | Der Boden ist neu. | The floor is new. | کف اتاق نو است.
+mieten | verb | to rent | اجاره کردن | Wir mieten eine Wohnung. | We are renting a flat. | ما یک آپارتمان اجاره می‌کنیم.
+Möbel | pl | furniture | اثاثیه, مبلمان | Die Möbel sind neu. | The furniture is new. | اثاثیه نو است.
+Vermieter | m | landlord | صاحبخانه | Der Vermieter wohnt auch hier. | The landlord lives here too. | صاحبخانه هم اینجا زندگی می‌کند.
+dreißig | num | thirty | سی | Das Haus ist dreißig Jahre alt. | The house is thirty years old. | این خانه سی سال قدمت دارد.

@@ -1,0 +1,28 @@
+{"id":"verben-zusammengesetzt","topic":"verb",
+"title":{"de":"Zusammengesetzte Verben","en":"Compound verbs"},
+"summary":{"de":"Du verstehst und bildest Verben wie کار کردن (arbeiten).","en":"You understand and form verbs like کار کردن (to work)."},
+"blocks":[
+{"type":"text","text":{"de":"Viele persische Verben bestehen aus **zwei Teilen**: einem Nomen oder Adjektiv und einem Hilfsverb, meist کردن (machen), aber auch شدن (werden), زدن (schlagen) oder دادن (geben). Nur das Hilfsverb wird gebeugt.","en":"Many Persian verbs have **two parts**: a noun or adjective and a light verb, usually کردن (to do), also شدن (to become), زدن (to hit) or دادن (to give). Only the light verb is conjugated."}},
+{"type":"table","head":[{"de":"Verb","en":"Verb"},{"de":"Umschrift","en":"Romanization"},{"de":"Bedeutung","en":"Meaning"},{"de":"ich …","en":"I …"}],"rows":[["کار کردن","kār kardan",{"de":"arbeiten","en":"to work"},"کار می‌کنم"],["زندگی کردن","zendegi kardan",{"de":"wohnen, leben","en":"to live"},"زندگی می‌کنم"],["بیدار شدن","bidār šodan",{"de":"aufwachen","en":"to wake up"},"بیدار می‌شوم"],["حرف زدن","harf zadan",{"de":"sprechen","en":"to talk"},"حرف می‌زنم"],["درس دادن","dars dādan",{"de":"unterrichten","en":"to teach"},"درس می‌دهم"],["دوش گرفتن","duš gereftan",{"de":"duschen","en":"to shower"},"دوش می‌گیرم"]]},
+{"type":"text","text":{"de":"Die Stämme: کردن → کن, شدن → شو, زدن → زن, دادن → ده, گرفتن → گیر. می‌ und نـ stehen direkt vor dem Hilfsverb, nicht vor dem ganzen Ausdruck.","en":"The stems: کردن → کن, شدن → شو, زدن → زن, دادن → ده, گرفتن → گیر. می‌ and نـ stand directly before the light verb, not before the whole phrase."}},
+{"type":"examples","items":[
+{"text":"من در بانک **کار می‌کنم**.","reading":"man dar bānk kār mikonam","de":"Ich arbeite in einer Bank.","en":"I work in a bank."},
+{"text":"تو فارسی **حرف می‌زنی**؟","reading":"to fārsi harf mizani?","de":"Sprichst du Persisch?","en":"Do you speak Persian?"},
+{"text":"صبح ساعت هفت **بیدار می‌شوم**.","reading":"sobh sā'at-e haft bidār mišavam","de":"Morgens wache ich um sieben auf.","en":"I wake up at seven."},
+{"text":"او دیروز **کار نکرد**.","reading":"u diruz kār nakard","de":"Er hat gestern nicht gearbeitet.","en":"He did not work yesterday."},
+{"text":"ما **تمرین می‌کنیم**.","reading":"mā tamrin mikonim","de":"Wir üben.","en":"We practise."}]},
+{"type":"tip","text":{"de":"Immer نمی‌کنم in der Mitte: کار نمی‌کنم, nicht نمی‌کار کردم. Lerne die Verben als Paar.","en":"Keep نـ in the middle: کار نمی‌کنم. Learn the verbs as pairs."}}
+],
+"exercises":[
+{"type":"choice","q":"من در تهران زندگی ___.","options":["می‌زنم","می‌دهم","می‌شوم","می‌کنم"],"answer":3,"tr":{"de":"Ich wohne in Teheran.","en":"I live in Tehran."}},
+{"type":"choice","q":"او دوش ___.","options":["می‌گیرد","می‌شود","می‌زند","می‌کند"],"answer":0,"tr":{"de":"Sie duscht.","en":"She takes a shower."}},
+{"type":"choice","q":"صبح ساعت هفت بیدار ___.","options":["می‌گیرم","می‌دهم","می‌شوم","می‌کنم"],"answer":2,"tr":{"de":"Morgens um sieben wache ich auf.","en":"I wake up at seven."}},
+{"type":"choice","q":"تو با من حرف ___؟","options":["می‌زنی","می‌کنی","می‌شوی","می‌دهی"],"answer":0,"tr":{"de":"Sprichst du mit mir?","en":"Are you talking to me?"}},
+{"type":"choice","q":{"de":"«Ich arbeite nicht» heißt ___.","en":"«I do not work» is ___."},"options":["نیکار می‌کنم","نمی‌کار می‌کنم","کار نمی‌کنم","کار کنم نه"],"answer":2,"tr":{"de":"Ich arbeite nicht.","en":"I do not work."}},
+{"type":"choice","q":"معلم فارسی درس ___.","options":["می‌زند","می‌شود","می‌دهد","می‌گیرم"],"answer":2,"tr":{"de":"Der Lehrer unterrichtet Persisch.","en":"The teacher teaches Persian."}},
+{"type":"choice","q":"ما هر روز تمرین ___.","options":["می‌کنند","می‌کنیم","می‌شویم","می‌زنیم"],"answer":1,"tr":{"de":"Wir üben jeden Tag.","en":"We practise every day."}},
+{"type":"type","q":"من کار ___. (کردن)","answers":["می‌کنم","میکنم","می کنم"],"tr":{"de":"Ich arbeite.","en":"I work."}},
+{"type":"type","q":"تو کی بیدار ___؟ (شدن)","answers":["می‌شوی","میشوی","می شوی"],"tr":{"de":"Wann wachst du auf?","en":"When do you wake up?"}},
+{"type":"order","parts":["من","در","بانک","کار","می‌کنم"],"tr":{"de":"Ich arbeite in einer Bank.","en":"I work in a bank."}},
+{"type":"order","parts":["تو","فارسی","حرف","می‌زنی؟"],"tr":{"de":"Sprichst du Persisch?","en":"Do you speak Persian?"}}
+]}

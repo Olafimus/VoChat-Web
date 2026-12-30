@@ -1,0 +1,49 @@
+title: Technik und Industrie | Technology and industry | فناوری و صنعت
+description: Du kannst über Erfindungen, Fertigung und die Wartung von Maschinen sprechen. | You can talk about inventions, manufacturing and the maintenance of machines. | شما می‌توانید درباره‌ی اختراع، تولید و نگهداری ماشین‌آلات صحبت کنید.
+== sentences
+Der Erfinder hat seine Innovation als Patent angemeldet. | The inventor has registered his innovation as a patent. | مخترع نوآوری‌اش را به‌عنوان اختراع ثبت کرده است.
+Am Fließband montieren Roboter jedes Bauteil störungsfrei. | On the assembly line robots fit every component without any faults. | ربات‌ها روی خط تولید همه‌ی قطعات را بدون اختلال سوار می‌کنند.
+Ein defekter Sensor hat den Ausfall der Steuerung verursacht. | A faulty sensor caused the control system to fail. | یک حسگر خراب باعث ازکارافتادن سامانه‌ی کنترل شد.
+Bei regelmäßiger Wartung zeigt das Getriebe wenig Verschleiß. | With regular maintenance the gearbox shows little wear. | با سرویس منظم، جعبه‌دنده کمتر فرسوده می‌شود.
+Die Produktionsanlage ist maßgeschneidert und sehr leistungsfähig. | The production plant is tailor-made and very powerful. | خط تولید سفارشی و بسیار پرتوان است.
+In der Massenproduktion werden immer neue Werkstoffe eingesetzt. | New materials are constantly being used in mass production. | در تولید انبوه پیوسته مواد تازه‌ای به کار می‌رود.
+== words
+Erfinder | m | inventor | مخترع | Der Erfinder des Geräts war eigentlich Lehrer. | The inventor of the device was actually a teacher. | مخترع این دستگاه در اصل معلم بود.
+leistungsfähig | adj | powerful, efficient | پرتوان, کارآمد | Der neue Motor ist leistungsfähiger und verbraucht weniger. | The new engine is more powerful and uses less. | موتور جدید پرتوان‌تر است و کمتر مصرف می‌کند.
+Fließband | n | assembly line, conveyor belt | خط تولید, نوار نقاله | Acht Stunden am Fließband zu stehen ist anstrengend. | Standing at the assembly line for eight hours is exhausting. | هشت ساعت ایستادن پای خط تولید خسته‌کننده است.
+Wartung | f | maintenance, servicing | سرویس, نگهداری | Die Wartung des Aufzugs findet zweimal im Jahr statt. | The lift is serviced twice a year. | آسانسور سالی دو بار سرویس می‌شود.
+tüfteln | verb | to tinker, to puzzle over | ور رفتن, با حوصله آزمودن | Er tüftelt jeden Abend an seinem selbstgebauten Roboter. | Every evening he tinkers with his home-made robot. | او هر شب به ربات دست‌سازش ور می‌رود.
+Werkstoff | m | material | ماده‌ی اولیه‌ی ساخت | Carbon ist ein leichter und stabiler Werkstoff. | Carbon is a light and strong material. | کربن ماده‌ای سبک و محکم است.
+Getriebe | n | gearbox, transmission | جعبه‌دنده | Das Getriebe des Wagens macht seltsame Geräusche. | The car's gearbox is making strange noises. | جعبه‌دنده‌ی ماشین صداهای عجیبی می‌دهد.
+montieren | verb | to assemble, to mount | سوار کردن, نصب کردن | Die Monteure montieren heute die neuen Rollläden. | The fitters are installing the new shutters today. | نصاب‌ها امروز کرکره‌های جدید را نصب می‌کنند.
+Sicherheitsvorkehrung | f | safety precaution | تمهید ایمنی | Im Labor gelten strenge Sicherheitsvorkehrungen. | Strict safety precautions apply in the laboratory. | در آزمایشگاه تمهیدات ایمنی سخت‌گیرانه‌ای برقرار است.
+Patent | n | patent | حق اختراع, ثبت اختراع | Auf diese Technik besitzt die Firma ein Patent. | The company holds a patent on this technology. | شرکت حق اختراع این فناوری را دارد.
+stufenlos | adj | continuously variable, stepless | پیوسته و بدون پله | Die Höhe des Schreibtischs lässt sich stufenlos verstellen. | The height of the desk can be adjusted continuously. | ارتفاع میز را می‌شود به‌طور پیوسته تنظیم کرد.
+Schaltung | f | gear shift, circuit | دنده, مدار | Die Schaltung an meinem Fahrrad klemmt. | The gear shift on my bike is stuck. | دنده‌ی دوچرخه‌ام گیر می‌کند.
+antreiben | verb | to drive, to power | به حرکت درآوردن, نیرو دادن | Zwei Elektromotoren treiben das Fahrzeug an. | Two electric motors drive the vehicle. | دو موتور برقی خودرو را به حرکت درمی‌آورند.
+Akkulaufzeit | f | battery life | مدت دوام باتری | Die Akkulaufzeit des Laptops ist beeindruckend. | The laptop's battery life is impressive. | مدت دوام باتری این لپ‌تاپ چشمگیر است.
+Innovation | f | innovation | نوآوری | Ohne Innovation verliert die Branche den Anschluss. | Without innovation the industry will fall behind. | بدون نوآوری این صنعت عقب می‌ماند.
+verschleißen | verb | to wear out | فرسوده شدن, ساییده شدن | Billige Reifen verschleißen deutlich schneller. | Cheap tyres wear out considerably faster. | لاستیک‌های ارزان خیلی زودتر ساییده می‌شوند.
+Bauteil | n | component, part | قطعه | Ein winziges Bauteil war kaputt. | A tiny component was broken. | یک قطعه‌ی ریز خراب شده بود.
+serienmäßig | adj | standard, as standard | به‌صورت استاندارد, کارخانه‌ای | Das Modell hat serienmäßig eine Rückfahrkamera. | The model has a reversing camera as standard. | این مدل به‌طور استاندارد دوربین دنده‌عقب دارد.
+Steuerung | f | control system, controls | سامانه‌ی کنترل, هدایت | Die Steuerung der Heizung funktioniert per App. | The heating is controlled via an app. | کنترل گرمایش با برنامه‌ی گوشی انجام می‌شود.
+Sonderanfertigung | f | custom-made item | ساخت سفارشی | Für unser Dachfenster brauchen wir eine Sonderanfertigung. | For our skylight we need a custom-made one. | برای پنجره‌ی سقفی‌مان نمونه‌ی سفارشی لازم داریم.
+demontieren | verb | to dismantle | پیاده کردن, باز کردن | Vor dem Umbau muss man die alte Anlage demontieren. | Before the conversion the old system has to be dismantled. | پیش از بازسازی باید تأسیسات قدیمی را پیاده کرد.
+Antrieb | m | drive, propulsion | سیستم محرکه | Immer mehr Busse fahren mit elektrischem Antrieb. | More and more buses run on electric drive. | اتوبوس‌های بیشتری با محرکه‌ی برقی کار می‌کنند.
+hitzebeständig | adj | heat-resistant | مقاوم در برابر حرارت | Die Schüssel ist aus hitzebeständigem Glas. | The bowl is made of heat-resistant glass. | این کاسه از شیشه‌ی مقاوم در برابر حرارت است.
+Produktionsanlage | f | production plant | خط تولید, تأسیسات تولیدی | Die neue Produktionsanlage schafft hundert Arbeitsplätze. | The new production plant creates a hundred jobs. | تأسیسات تولیدی جدید صد شغل ایجاد می‌کند.
+steuern | verb | to control, to steer | کنترل کردن, هدایت کردن | Vom Büro aus steuert sie die ganze Anlage. | She controls the whole plant from the office. | او کل تأسیسات را از دفتر کنترل می‌کند.
+Leistungsfähigkeit | f | performance, capacity | توان, کارایی | Hitze verringert die Leistungsfähigkeit der Batterie. | Heat reduces the performance of the battery. | گرما کارایی باتری را کم می‌کند.
+ausgereift | adj | mature, well-developed | پخته, کاملاً آزموده | Die Technik ist noch nicht ganz ausgereift. | The technology is not quite mature yet. | این فناوری هنوز کاملاً پخته نشده است.
+Verschleiß | m | wear and tear | فرسودگی, سایش | Die Bremsen unterliegen einem natürlichen Verschleiß. | Brakes are subject to natural wear and tear. | ترمزها به‌طور طبیعی دچار سایش می‌شوند.
+Massenproduktion | f | mass production | تولید انبوه | Das Gerät geht bald in die Massenproduktion. | The device will soon go into mass production. | این دستگاه به‌زودی به تولید انبوه می‌رسد.
+fertigen | verb | to manufacture, to make | تولید کردن, ساختن | Die Werkstatt fertigt Möbel nach Wunsch. | The workshop makes furniture to order. | کارگاه مبلمان سفارشی می‌سازد.
+Ausfall | m | failure, breakdown | ازکارافتادگی, خرابی | Der Ausfall des Servers legte den Betrieb lahm. | The server failure brought the business to a standstill. | ازکارافتادن سرور کار شرکت را فلج کرد.
+Ingenieurwesen | n | engineering | مهندسی | Meine Schwester studiert Ingenieurwesen in Aachen. | My sister is studying engineering in Aachen. | خواهرم در آخن مهندسی می‌خواند.
+maßgeschneidert | adj | tailor-made | کاملاً سفارشی | Wir bieten für jeden Kunden eine maßgeschneiderte Lösung. | We offer a tailor-made solution for every customer. | ما برای هر مشتری راه‌حلی مخصوص خودش ارائه می‌دهیم.
+Schweißgerät | n | welding machine | دستگاه جوشکاری | Ein Schweißgerät darf man nur mit Schutzmaske benutzen. | A welding machine may only be used with a protective mask. | دستگاه جوشکاری را فقط با ماسک محافظ می‌شود استفاده کرد.
+Verfahrensweise | f | procedure, method | شیوه‌ی کار, روش | Wir sollten uns auf eine einheitliche Verfahrensweise einigen. | We should agree on a uniform procedure. | باید بر سر یک شیوه‌ی کار یکسان توافق کنیم.
+störungsfrei | adj | trouble-free, fault-free | بی‌اشکال, بدون اختلال | Seit der Reparatur läuft die Maschine störungsfrei. | Since the repair the machine has been running without faults. | دستگاه از زمان تعمیر بدون اشکال کار می‌کند.
+Sensor | m | sensor | حسگر | Ein Sensor misst ständig die Temperatur. | A sensor constantly measures the temperature. | یک حسگر پیوسته دما را اندازه می‌گیرد.
+Schaltkreis | m | circuit | مدار الکتریکی | Auf dem Chip sitzen Millionen winziger Schaltkreise. | Millions of tiny circuits sit on the chip. | روی تراشه میلیون‌ها مدار ریز قرار دارد.
+Fertigung | f | manufacturing, production | تولید, ساخت | Die Fertigung der Teile erfolgt vollständig in Deutschland. | The parts are manufactured entirely in Germany. | ساخت قطعات کاملاً در آلمان انجام می‌شود.

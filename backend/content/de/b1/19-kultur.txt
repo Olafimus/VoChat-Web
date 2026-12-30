@@ -1,0 +1,50 @@
+title: Film, Musik und Literatur | Film, music and literature | فیلم، موسیقی و ادبیات
+description: Du kannst über Filme, Bücher und Konzerte erzählen und deine Meinung sagen. | You can talk about films, books and concerts and give your opinion. | شما می‌توانید درباره‌ی فیلم، کتاب و کنسرت صحبت کنید و نظرتان را بگویید.
+== sentences
+Der Roman wurde von einem berühmten Autor geschrieben. | The novel was written by a famous author. | این رمان را نویسنده‌ای مشهور نوشته است.
+Die Schauspielerin hat in der Komödie die Hauptrolle. | The actress has the leading role in the comedy. | این بازیگر زن در این کمدی نقش اصلی را دارد.
+Die Handlung des Krimis war bis zum Ende spannend. | The plot of the crime story was exciting until the end. | داستان این فیلم جنایی تا آخر هیجان‌انگیز بود.
+Beim Festival spielen viele Bands und Sänger. | Many bands and singers perform at the festival. | در جشنواره گروه‌ها و خواننده‌های زیادی اجرا دارند.
+Die Kritik fand die Aufführung sehr beeindruckend. | The critics found the performance very impressive. | منتقدان اجرا را بسیار تأثیرگذار دانستند.
+Den Film zeigen wir im Original mit Untertiteln. | We show the film in the original version with subtitles. | فیلم را به زبان اصلی با زیرنویس نمایش می‌دهیم.
+== words
+Kultur | f | culture | فرهنگ | Ich interessiere mich für die Kultur Irans. | I am interested in the culture of Iran. | من به فرهنگ ایران علاقه دارم.
+Bühne | f | stage | صحنه | Der Chor steht auf der Bühne. | The choir is standing on the stage. | گروه کُر روی صحنه ایستاده است.
+Gedicht | n | poem | شعر | Er liest ein Gedicht von seiner Heimat. | He reads a poem about his homeland. | او شعری درباره‌ی وطنش می‌خواند.
+Regisseur | m | director | کارگردان | Der Regisseur dreht seinen dritten Film. | The director is shooting his third film. | کارگردان سومین فیلمش را می‌سازد.
+spannend | adj | exciting, gripping | هیجان‌انگیز | Das Buch ist so spannend, ich lese weiter. | The book is so exciting that I keep reading. | کتاب آن‌قدر هیجان‌انگیز است که ادامه می‌دهم.
+Sänger | m | singer (male) | خواننده | Der Sänger hat eine warme Stimme. | The singer has a warm voice. | خواننده صدای گرمی دارد.
+Leinwand | f | screen (cinema) | پرده‌ی سینما | Auf der großen Leinwand wirkt der Film besser. | The film looks better on the big screen. | فیلم روی پرده‌ی بزرگ بهتر دیده می‌شود.
+veröffentlichen | verb | to publish, to release | منتشر کردن | Sie veröffentlicht im Mai ihr erstes Buch. | She is publishing her first book in May. | او در ماه مه اولین کتابش را منتشر می‌کند.
+Kunst | f | art | هنر | Moderne Kunst finde ich oft schwierig. | I often find modern art difficult. | هنر مدرن اغلب برایم سخت‌فهم است.
+Märchen | n | fairy tale | قصه‌ی پریان, افسانه | Abends erzählt der Vater ein Märchen. | In the evening the father tells a fairy tale. | پدر شب‌ها قصه تعریف می‌کند.
+Komödie | f | comedy | کمدی | Die Komödie hat mich sehr zum Lachen gebracht. | The comedy made me laugh a lot. | آن کمدی خیلی مرا خنداند.
+Zeichentrickfilm | m | animated film | انیمیشن | Die Kinder schauen einen Zeichentrickfilm. | The children are watching a cartoon. | بچه‌ها کارتون تماشا می‌کنند.
+Schriftsteller | m | writer | نویسنده | Der Schriftsteller lebt seit Jahren in Berlin. | The writer has lived in Berlin for years. | این نویسنده سال‌هاست در برلین زندگی می‌کند.
+Aufführung | f | performance | اجرا, نمایش | Die Aufführung im Theater beginnt um acht. | The performance at the theatre starts at eight. | اجرای تئاتر ساعت هشت شروع می‌شود.
+Lied | n | song | ترانه, آهنگ | Dieses Lied kenne ich aus meiner Kindheit. | I know this song from my childhood. | این ترانه را از بچگی می‌شناسم.
+Drama | n | drama | درام | Das Drama handelt von einer Familie. | The drama is about a family. | این درام درباره‌ی یک خانواده است.
+berühmt | adj | famous | مشهور, معروف | Die Stadt ist für ihre Musik berühmt. | The city is famous for its music. | این شهر به‌خاطر موسیقی‌اش مشهور است.
+Rolle | f | role | نقش | Er spielt die Rolle eines Arztes. | He plays the role of a doctor. | او نقش یک پزشک را بازی می‌کند.
+Kapitel | n | chapter | فصل (کتاب) | Ich habe noch drei Kapitel zu lesen. | I still have three chapters to read. | هنوز سه فصل برای خواندن دارم.
+Melodie | f | melody | ملودی, آهنگ | Die Melodie bleibt lange im Kopf. | The melody stays in your head for a long time. | این ملودی مدت‌ها در ذهن می‌ماند.
+Schauspieler | m | actor | بازیگر | Der Schauspieler lernt seinen Text auswendig. | The actor learns his lines by heart. | بازیگر متن خود را از بر می‌کند.
+Untertitel | m | subtitle | زیرنویس | Mit Untertiteln verstehe ich die Filme besser. | I understand films better with subtitles. | با زیرنویس فیلم‌ها را بهتر می‌فهمم.
+Autor | m | author | نویسنده, مؤلف | Der Autor stellt heute sein neues Buch vor. | The author is presenting his new book today. | نویسنده امروز کتاب تازه‌اش را معرفی می‌کند.
+beeindrucken | verb | to impress | تحت تأثیر قرار دادن | Ihre Stimme hat das ganze Publikum beeindruckt. | Her voice impressed the whole audience. | صدای او همه‌ی تماشاگران را تحت تأثیر قرار داد.
+Vorstellung | f | showing, performance | سانس, اجرا | Die erste Vorstellung im Kino ist ausverkauft. | The first showing at the cinema is sold out. | سانس اول سینما پر شده است.
+Band | f | band (music) | گروه موسیقی | Meine Band probt jeden Donnerstag. | My band rehearses every Thursday. | گروه موسیقی من هر پنج‌شنبه تمرین می‌کند.
+Dokumentarfilm | m | documentary | فیلم مستند | Gestern sah ich einen Dokumentarfilm über Wale. | Yesterday I saw a documentary about whales. | دیروز مستندی درباره‌ی نهنگ‌ها دیدم.
+Erzählung | f | story, narrative | داستان کوتاه, روایت | Die Erzählung ist nur zwanzig Seiten lang. | The story is only twenty pages long. | این داستان فقط بیست صفحه است.
+aufführen | verb | to perform, to stage | اجرا کردن, روی صحنه بردن | Die Schüler führen ein Theaterstück auf. | The pupils are performing a play. | دانش‌آموزان یک نمایش اجرا می‌کنند.
+Festival | n | festival | جشنواره | Im Sommer besuchen wir ein Festival. | In summer we are going to a festival. | تابستان به یک جشنواره می‌رویم.
+Krimi | m | crime novel, thriller | داستان جنایی, فیلم پلیسی | Am Sonntag läuft ein Krimi im Fernsehen. | There is a crime film on TV on Sunday. | یکشنبه یک فیلم پلیسی از تلویزیون پخش می‌شود.
+Künstler | m | artist | هنرمند | Der Künstler zeigt seine Bilder in einer Galerie. | The artist is showing his pictures in a gallery. | هنرمند تابلوهایش را در یک گالری نمایش می‌دهد.
+Sängerin | f | singer (female) | خواننده‌ی زن | Die Sängerin gibt morgen ein Konzert. | The singer is giving a concert tomorrow. | این خواننده فردا کنسرت دارد.
+Handlung | f | plot, storyline | داستان, پیرنگ | Die Handlung des Films ist sehr einfach. | The plot of the film is very simple. | داستان فیلم خیلی ساده است.
+Verlag | m | publishing house | انتشارات | Der Verlag druckt viele Kinderbücher. | The publishing house prints many children's books. | این انتشارات کتاب کودک زیادی چاپ می‌کند.
+Schauspielerin | f | actress | بازیگر زن | Die Schauspielerin bekam dafür einen Preis. | The actress received an award for it. | این بازیگر زن برای آن جایزه گرفت.
+Spannung | f | suspense, tension | هیجان, تعلیق | Der Film hält die Spannung bis zum Schluss. | The film keeps up the suspense until the end. | فیلم تا آخر تعلیق را نگه می‌دارد.
+Kritik | f | review, criticism | نقد | Die Kritik in der Zeitung war positiv. | The review in the newspaper was positive. | نقد روزنامه مثبت بود.
+Roman | m | novel | رمان | Dieser Roman hat mir sehr gefallen. | I really liked this novel. | از این رمان خیلی خوشم آمد.
+beeindruckend | adj | impressive | چشمگیر, تأثیرگذار | Die Ausstellung war wirklich beeindruckend. | The exhibition was really impressive. | نمایشگاه واقعاً چشمگیر بود.

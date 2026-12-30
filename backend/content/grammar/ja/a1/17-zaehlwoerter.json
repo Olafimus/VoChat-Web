@@ -1,0 +1,39 @@
+{"id":"zaehlwoerter","topic":"word",
+"title":{"de":"Zahlen und Zählwörter: つ, 人, 本, 枚","en":"Numbers and counters: つ, 人, 本, 枚"},
+"summary":{"de":"Du kannst Dinge, Personen, lange und flache Gegenstände zählen.","en":"You can count things, people, long objects and flat objects."},
+"blocks":[
+{"type":"text","text":{"de":"Japanisch zählt mit **Zählwörtern**, je nach Art der Sache. **つ** passt für viele kleine Dinge, **人** für Personen, **本** für Langes (Stifte, Flaschen), **枚** für Flaches (Papier, Teller).","en":"Japanese counts with **counters** that depend on the kind of thing. **つ** works for many small items, **人** for people, **本** for long objects (pens, bottles), **枚** for flat ones (paper, plates)."}},
+{"type":"table","head":["","～つ","～人","～本","～枚"],"rows":[
+["1","ひとつ","ひとり","いっぽん","いちまい"],
+["2","ふたつ","ふたり","にほん","にまい"],
+["3","みっつ","さんにん","さんぼん","さんまい"],
+["4","よっつ","よにん","よんほん","よんまい"],
+["5","いつつ","ごにん","ごほん","ごまい"],
+["6","むっつ","ろくにん","ろっぽん","ろくまい"],
+["7","ななつ","ななにん・しちにん","ななほん","ななまい"],
+["8","やっつ","はちにん","はっぽん","はちまい"],
+["9","ここのつ","きゅうにん","きゅうほん","きゅうまい"],
+["10","とお","じゅうにん","じゅっぽん","じゅうまい"],
+["?","いくつ","なんにん","なんぼん","なんまい"]]},
+{"type":"text","text":{"de":"Die Menge steht meist **nach** der Partikel, direkt vor dem Verb: りんごを三つ買います.","en":"The amount usually comes **after** the particle, right before the verb: りんごを三つ買います."}},
+{"type":"examples","items":[
+{"text":"りんごを**三つ**ください。","reading":"りんごをみっつください。","de":"Drei Äpfel, bitte.","en":"Three apples, please."},
+{"text":"子どもが**二人**います。","reading":"こどもがふたりいます。","de":"Ich habe zwei Kinder.","en":"I have two children."},
+{"text":"ビールを**三本**買いました。","reading":"ビールをさんぼんかいました。","de":"Ich habe drei Flaschen Bier gekauft.","en":"I bought three bottles of beer."},
+{"text":"切手を**五枚**ください。","reading":"きってをごまいください。","de":"Fünf Briefmarken, bitte.","en":"Five stamps, please."},
+{"text":"家族は**四人**です。","reading":"かぞくはよにんです。","de":"Wir sind zu viert in der Familie.","en":"There are four in my family."}]},
+{"type":"tip","text":{"de":"Unregelmäßig sind **ひとり, ふたり, よにん** sowie **いっぽん, さんぼん, ろっぽん**. Bei 本 wechselt der Anlaut zwischen ほん, ぼん, ぽん.","en":"Irregular: **ひとり, ふたり, よにん** and **いっぽん, さんぼん, ろっぽん**. With 本 the sound shifts between ほん, ぼん, ぽん."}}
+],
+"exercises":[
+{"type":"choice","q":"がくせいが___います。","options":["ににん","ふたり","ふたつ"],"answer":1,"tr":{"de":"Es sind zwei Studierende da.","en":"There are two students."}},
+{"type":"choice","q":"えんぴつを___かいました。","options":["さんぼん","さんほん","さんぽん"],"answer":0,"tr":{"de":"Ich habe drei Bleistifte gekauft.","en":"I bought three pencils."}},
+{"type":"choice","q":"かみを___ください。","options":["いっぽん","ひとり","いちまい"],"answer":2,"tr":{"de":"Ein Blatt Papier, bitte.","en":"One sheet of paper, please."}},
+{"type":"choice","q":"かぞくは___です。","options":["よんにん","しにん","よにん"],"answer":2,"tr":{"de":"Meine Familie besteht aus vier Personen.","en":"There are four people in my family."}},
+{"type":"choice","q":"ケーキを___たべました。","options":["ふたつ","ふたり","にほん"],"answer":0,"tr":{"de":"Ich habe zwei Stück Kuchen gegessen.","en":"I ate two pieces of cake."}},
+{"type":"choice","q":"おさらが___あります。","options":["ごほん","ごまい","ごにん"],"answer":1,"tr":{"de":"Es sind fünf Teller da.","en":"There are five plates."}},
+{"type":"type","q":"りんごを___ください。(3, つ)","answers":["みっつ","三つ","3つ"],"tr":{"de":"Drei Äpfel, bitte.","en":"Three apples, please."}},
+{"type":"type","q":"かさが___あります。(1, 本)","answers":["いっぽん","一本","1本"],"tr":{"de":"Es ist ein Schirm da.","en":"There is one umbrella."}},
+{"type":"type","q":"こうえんにおとこのこが___います。(1, 人)","answers":["ひとり","一人","1人"],"tr":{"de":"Im Park ist ein Junge.","en":"There is one boy in the park."}},
+{"type":"order","parts":["きって","を","にまい","ください"],"tr":{"de":"Zwei Briefmarken, bitte.","en":"Two stamps, please."}},
+{"type":"order","parts":["きょうしつに","がくせいが","ごにん","います"],"also":[[1,2,0,3]],"tr":{"de":"Im Klassenzimmer sind fünf Studierende.","en":"There are five students in the classroom."}}
+]}

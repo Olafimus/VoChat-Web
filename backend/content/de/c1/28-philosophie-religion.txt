@@ -1,0 +1,50 @@
+title: Philosophie, Religion und Ethik | Philosophy, religion and ethics | فلسفه، دین و اخلاق
+description: Du kannst über Glauben, Werte und philosophische Fragen diskutieren. | You can discuss faith, values and philosophical questions. | می‌توانید دربارهٔ ایمان، ارزش‌ها و پرسش‌های فلسفی بحث کنید.
+== sentences
+Die Aufklärung stellte die Vernunft in den Mittelpunkt. | The Enlightenment placed reason at the centre. | روشنگری عقل را در کانون توجه قرار داد.
+Viele Pilger besuchen jedes Jahr diesen ehrwürdigen Ort. | Many pilgrims visit this venerable place every year. | هر سال زائران زیادی به این مکان محترم می‌آیند.
+Ob es ein Jenseits gibt, weiß niemand mit Sicherheit. | No one knows for certain whether there is an afterlife. | هیچ‌کس با اطمینان نمی‌داند که آیا آخرتی وجود دارد.
+Menschlichkeit und Vergebung sind Werte in vielen Religionen. | Humanity and forgiveness are values in many religions. | انسانیت و بخشش در بسیاری از دین‌ها ارزش به شمار می‌آیند.
+Er bekennt sich offen zu seinem Glauben. | He openly professes his faith. | او آشکارا به ایمانش اقرار می‌کند.
+Die Ethik fragt danach, was gut und richtig ist. | Ethics asks what is good and right. | اخلاق‌شناسی می‌پرسد چه چیزی خوب و درست است.
+== words
+Ethik | f | ethics | اخلاق‌شناسی, اخلاق | In der Medizin spielt die Ethik eine große Rolle. | Ethics plays a major role in medicine. | اخلاق در پزشکی نقش مهمی دارد.
+Gottesdienst | m | church service, worship | مراسم عبادی, مراسم کلیسا | Am Sonntag geht sie zum Gottesdienst. | On Sunday she goes to the church service. | او یکشنبه‌ها به مراسم کلیسا می‌رود.
+Vernunft | f | reason | عقل, خرد | Am Ende hat die Vernunft gesiegt. | In the end reason won. | سرانجام عقل پیروز شد.
+Sünde | f | sin | گناه | In vielen Religionen gilt Neid als Sünde. | In many religions envy is considered a sin. | در بسیاری از دین‌ها حسادت گناه شمرده می‌شود.
+Demut | f | humility | فروتنی, خضوع | Vor der Natur empfand er tiefe Demut. | He felt deep humility before nature. | در برابر طبیعت احساس فروتنی عمیقی داشت.
+Gewissen | n | conscience | وجدان | Mit ruhigem Gewissen kann man gut schlafen. | With a clear conscience one can sleep well. | با وجدان آسوده می‌شود راحت خوابید.
+Pilger | m | pilgrim | زائر | Ein Pilger wandert oft wochenlang zu Fuß. | A pilgrim often walks for weeks on foot. | زائر اغلب هفته‌ها پیاده راه می‌رود.
+beichten | verb | to confess (one's sins) | اعتراف کردن (به گناه) | Er ging in die Kirche, um zu beichten. | He went to church to confess. | او برای اعتراف به کلیسا رفت.
+Aberglaube | m | superstition | خرافه | Dass schwarze Katzen Unglück bringen, ist Aberglaube. | That black cats bring bad luck is superstition. | اینکه گربهٔ سیاه بدشگون است خرافه است.
+Weltbild | n | world view | جهان‌بینی | Die Entdeckung hat unser Weltbild verändert. | The discovery changed our view of the world. | این کشف جهان‌بینی ما را تغییر داد.
+Tugend | f | virtue | فضیلت | Geduld ist eine seltene Tugend. | Patience is a rare virtue. | شکیبایی فضیلتی کمیاب است.
+Wallfahrt | f | pilgrimage | زیارت | Die Familie unternimmt jedes Jahr eine Wallfahrt. | The family goes on a pilgrimage every year. | خانواده هر سال به زیارت می‌رود.
+weltlich | adj | secular, worldly | دنیوی, غیردینی | Neben kirchlichen gibt es auch weltliche Feiertage. | Besides religious holidays there are also secular ones. | در کنار تعطیلات مذهبی، تعطیلات غیردینی هم هست.
+Konfession | f | denomination | مذهب | Die Schule nimmt Kinder jeder Konfession auf. | The school accepts children of every denomination. | مدرسه کودکان هر مذهبی را می‌پذیرد.
+Nihilismus | m | nihilism | پوچ‌گرایی | Der Roman beschäftigt sich mit dem Nihilismus. | The novel deals with nihilism. | رمان به پوچ‌گرایی می‌پردازد.
+Laster | n | vice | رذیلت, عادت بد | Das Rauchen ist sein einziges Laster. | Smoking is his only vice. | سیگار کشیدن تنها عادت بد اوست.
+Verstand | m | intellect, mind | فهم, شعور | Bei dieser Entscheidung sollte man den Verstand benutzen. | One should use one's brain for this decision. | در این تصمیم باید عقل را به کار انداخت.
+Ritual | n | ritual | آیین, مناسک | Der Tee am Abend ist zu einem festen Ritual geworden. | Evening tea has become a fixed ritual. | چای عصرانه به آیینی همیشگی تبدیل شده است.
+büßen | verb | to atone for, to pay for | تاوان دادن | Für diesen Leichtsinn musste er schwer büßen. | He had to pay dearly for this carelessness. | برای این بی‌احتیاطی تاوان سنگینی داد.
+sittlich | adj | moral, ethical | اخلاقی | Der Staat hat eine sittliche Pflicht zu helfen. | The state has a moral duty to help. | دولت وظیفه‌ای اخلاقی برای کمک دارد.
+Schöpfung | f | creation | آفرینش | Gläubige wollen die Schöpfung bewahren. | Believers want to preserve creation. | مؤمنان می‌خواهند از آفرینش پاسداری کنند.
+Skepsis | f | scepticism | شک, تردید | Der Vorschlag stößt auf große Skepsis. | The proposal is met with great scepticism. | این پیشنهاد با تردید زیادی روبه‌رو شده است.
+Vergebung | f | forgiveness | بخشش, آمرزش | Er bat seine Schwester um Vergebung. | He asked his sister for forgiveness. | او از خواهرش طلب بخشش کرد.
+missionieren | verb | to proselytise, to do missionary work | تبلیغ دینی کردن | Mönche zogen durch das Land, um zu missionieren. | Monks travelled through the land to proselytise. | راهبان برای تبلیغ دین در سرزمین می‌گشتند.
+verwerflich | adj | reprehensible | نکوهیده, سزاوار سرزنش | Lügen aus Eigennutz gilt als verwerflich. | Lying out of self-interest is considered reprehensible. | دروغ گفتن برای نفع شخصی نکوهیده است.
+Barmherzigkeit | f | mercy, compassion | رحمت, دلسوزی | Die Geschichte erzählt von Barmherzigkeit gegenüber Fremden. | The story tells of mercy towards strangers. | داستان از دلسوزی در حق غریبه‌ها می‌گوید.
+Glaubensgemeinschaft | f | religious community | جامعهٔ دینی | Die Glaubensgemeinschaft baut ein neues Gemeindehaus. | The religious community is building a new community centre. | جامعهٔ دینی ساختمان تازه‌ای برای اجتماعاتش می‌سازد.
+Dogma | n | dogma | حکم جزمی, اصل مسلم | Die Wissenschaft darf nichts zum Dogma erklären. | Science must not declare anything dogma. | علم نباید هیچ چیز را اصل جزمی اعلام کند.
+Nächstenliebe | f | charity, love of one's neighbour | نوع‌دوستی | Aus Nächstenliebe pflegt sie die alte Nachbarin. | Out of charity she cares for her old neighbour. | او از سر نوع‌دوستی از همسایهٔ پیر پرستاری می‌کند.
+Jenseits | n | the afterlife, the hereafter | آخرت, دنیای دیگر | Viele Menschen glauben an ein Leben im Jenseits. | Many people believe in a life in the hereafter. | خیلی‌ها به زندگی در دنیای دیگر باور دارند.
+gottlos | adj | godless | بی‌خدا, بی‌دین | Früher wurde man schnell als gottlos beschimpft. | In the past one was quickly denounced as godless. | در گذشته زود به آدم انگ بی‌دینی می‌زدند.
+Verantwortungsgefühl | n | sense of responsibility | احساس مسئولیت | Sie hat ein starkes Verantwortungsgefühl für ihre Familie. | She has a strong sense of responsibility for her family. | او نسبت به خانواده‌اش احساس مسئولیت زیادی دارد.
+Sinnsuche | f | search for meaning | جست‌وجوی معنا | Die Reise war für ihn eine Art Sinnsuche. | For him the journey was a kind of search for meaning. | آن سفر برایش نوعی جست‌وجوی معنا بود.
+ehrwürdig | adj | venerable | ارجمند, محترم | Die ehrwürdige Universität wurde vor Jahrhunderten gegründet. | The venerable university was founded centuries ago. | این دانشگاه کهن و ارجمند قرن‌ها پیش تأسیس شد.
+Moral | f | morality, morals | اخلاقیات | Über Geschäfte und Moral wird oft gestritten. | People often argue about business and morality. | دربارهٔ کسب‌وکار و اخلاق بحث زیاد است.
+Menschlichkeit | f | humanity | انسانیت | Die Helfer handelten aus reiner Menschlichkeit. | The helpers acted out of pure humanity. | امدادگران از سر انسانیت محض عمل کردند.
+Erkenntnistheorie | f | epistemology | معرفت‌شناسی | Die Erkenntnistheorie fragt, was wir wissen können. | Epistemology asks what we can know. | معرفت‌شناسی می‌پرسد چه چیزی را می‌توانیم بدانیم.
+Aufklärung | f | Enlightenment | روشنگری | Die Aufklärung forderte Freiheit des Denkens. | The Enlightenment demanded freedom of thought. | روشنگری خواهان آزادی اندیشه بود.
+sich bekennen zu | expr | to profess, to declare support for | اقرار کردن به, پایبندی خود را اعلام کردن | Die Partei will sich klar zur Demokratie bekennen. | The party wants to commit itself clearly to democracy. | حزب می‌خواهد آشکارا پایبندی‌اش را به دموکراسی اعلام کند.
+Seelenheil | n | salvation of the soul | رستگاری روح | Er betete für das Seelenheil der Verstorbenen. | He prayed for the salvation of the dead. | او برای آمرزش روح درگذشتگان دعا کرد.

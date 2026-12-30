@@ -1,0 +1,49 @@
+title: Körper | The body | بدن
+description: Du kannst Körperteile, Sinne und die körperliche Verfassung beschreiben. | You can describe body parts, the senses and physical condition. | شما می‌توانید اعضای بدن، حواس و وضع جسمی را توصیف کنید.
+== sentences
+眉と目つきで、その人の気持ちがわかります。 | An Augenbrauen und Blick erkennt man die Stimmung eines Menschen. | You can tell a person's feelings from their eyebrows and the look in their eyes.
+脂肪を減らすために、毎日歩いています。 | Um Fett abzubauen, gehe ich jeden Tag zu Fuß. | I walk every day to lose fat.
+祖父は年を取っても、とても達者です。 | Mein Großvater ist trotz seines Alters sehr rüstig. | My grandfather is still very fit despite his age.
+夏は裸足で砂の上を歩くのが気持ちいいです。 | Im Sommer ist es angenehm, barfuß über den Sand zu gehen. | In summer it feels good to walk barefoot on the sand.
+大柄な兄に比べて、弟は小柄です。 | Verglichen mit dem großen älteren Bruder ist der jüngere klein. | Compared with his big older brother, the younger one is small.
+健やかな発育には、十分な睡眠が必要です。 | Für ein gesundes Heranwachsen ist ausreichend Schlaf nötig. | Enough sleep is necessary for healthy growth.
+== words
+眉 | まゆ | noun | Augenbraue | eyebrow | ابرو | 彼は驚いて眉を上げました。 | Er hob überrascht die Augenbrauen. | He raised his eyebrows in surprise.
+肺 | はい | noun | Lunge | lung | ریه | たばこは肺に悪いです。 | Rauchen schadet der Lunge. | Smoking is bad for the lungs.
+体格 | たいかく | noun | Körperbau, Statur | physique, build | هیکل | あの選手は立派な体格をしています。 | Der Sportler hat eine stattliche Statur. | That athlete has an impressive physique.
+瞬き | まばたき | noun | Blinzeln | blink | پلک زدن | 画面を見ていると、瞬きが減ります。 | Wenn man auf den Bildschirm schaut, blinzelt man weniger. | You blink less when looking at a screen.
+老ける | ふける | verb | altern, alt aussehen | to age, to look older | پیر نشان دادن | 父は最近急に老けました。 | Mein Vater ist in letzter Zeit plötzlich gealtert. | My father has suddenly aged lately.
+顎 | あご | noun | Kinn, Kiefer | chin, jaw | چانه، فک | 転んで顎を打ちました。 | Ich bin gestürzt und habe mir das Kinn gestoßen. | I fell and hit my chin.
+血管 | けっかん | noun | Blutgefäß | blood vessel | رگ خونی | 寒いと血管が縮みます。 | Bei Kälte ziehen sich die Blutgefäße zusammen. | Blood vessels constrict in the cold.
+裸足 | はだし | noun | barfuß | bare feet | پای برهنه | 子どもが裸足で庭を走っています。 | Das Kind läuft barfuß durch den Garten. | The child is running barefoot in the garden.
+体力 | たいりょく | noun | körperliche Kraft, Ausdauer | physical strength, stamina | توان جسمی | この仕事には体力が必要です。 | Für diese Arbeit braucht man Kraft. | This job requires stamina.
+脈 | みゃく | noun | Puls | pulse | نبض | 看護師が患者の脈を測ります。 | Die Pflegekraft misst den Puls des Patienten. | The nurse takes the patient's pulse.
+左利き | ひだりきき | noun | Linkshänder | left-handed person | چپ‌دست | 私の妹は左利きです。 | Meine Schwester ist Linkshänderin. | My sister is left-handed.
+内臓 | ないぞう | noun | Eingeweide, innere Organe | internal organs | اندام‌های داخلی | お酒の飲み過ぎは内臓に負担をかけます。 | Zu viel Alkohol belastet die inneren Organe. | Drinking too much strains the internal organs.
+聴覚 | ちょうかく | noun | Gehör | sense of hearing | حس شنوایی | 犬は聴覚がとても鋭いです。 | Hunde haben ein sehr scharfes Gehör. | Dogs have a very keen sense of hearing.
+かかと | かかと | noun | Ferse | heel | پاشنه | 新しい靴でかかとが痛くなりました。 | Von den neuen Schuhen tut mir die Ferse weh. | My heel hurts from the new shoes.
+垢 | あか | noun | Hautschmutz, abgestorbene Haut | dirt, grime (on skin) | چرک بدن | お風呂で体の垢を落とします。 | Im Bad schrubbe ich den Schmutz von der Haut. | I scrub the grime off my body in the bath.
+顔つき | かおつき | noun | Gesichtsausdruck, Züge | facial expression, features | قیافه | 彼は真剣な顔つきで話を聞きました。 | Er hörte mit ernster Miene zu. | He listened with a serious expression.
+虚弱 | きょじゃく | adj | schwächlich, anfällig | frail, weak | ضعیف‌بنیه | 子どものころは虚弱な体質でした。 | Als Kind hatte ich eine anfällige Konstitution. | As a child I had a frail constitution.
+腸 | ちょう | noun | Darm | intestine | روده | 発酵食品は腸にいいと言われます。 | Fermentierte Lebensmittel gelten als gut für den Darm. | Fermented foods are said to be good for the intestines.
+視野 | しや | noun | Blickfeld, Horizont | field of view, outlook | میدان دید | 留学して視野が広がりました。 | Durch das Auslandsstudium hat sich mein Horizont erweitert. | Studying abroad broadened my outlook.
+いびき | いびき | noun | Schnarchen | snoring | خروپف | 父のいびきはとても大きいです。 | Das Schnarchen meines Vaters ist sehr laut. | My father's snoring is very loud.
+胴 | どう | noun | Rumpf | torso, trunk | تنه | この犬は胴が長くて、脚が短いです。 | Dieser Hund hat einen langen Rumpf und kurze Beine. | This dog has a long body and short legs.
+生身 | なまみ | noun | lebendiger Leib, aus Fleisch und Blut | living flesh | آدم از گوشت و خون | 彼も生身の人間ですから、疲れます。 | Auch er ist nur ein Mensch aus Fleisch und Blut und wird müde. | He is flesh and blood too, so he gets tired.
+唾 | つば | noun | Speichel | saliva, spit | آب دهان | 緊張して唾を飲み込みました。 | Vor Anspannung schluckte ich. | I swallowed nervously.
+新陳代謝 | しんちんたいしゃ | noun | Stoffwechsel | metabolism | سوخت‌وساز بدن | 運動すると新陳代謝がよくなります。 | Bewegung regt den Stoffwechsel an. | Exercise improves your metabolism.
+股 | また | noun | Schritt, Leiste | crotch | میان دو پا | ズボンの股の部分が破れました。 | Die Hose ist im Schritt gerissen. | My trousers split at the crotch.
+老いる | おいる | verb | alt werden | to grow old | پیر شدن | 人はだれでも老いていきます。 | Jeder Mensch wird älter. | Everyone grows old.
+臓器 | ぞうき | noun | Organ | organ | عضو داخلی بدن | 臓器を提供する意思を示しました。 | Ich habe meine Bereitschaft zur Organspende erklärt. | I registered my wish to donate my organs.
+目つき | めつき | noun | Blick | look in one's eyes | نگاه | その男は鋭い目つきをしていました。 | Der Mann hatte einen stechenden Blick. | The man had a piercing look.
+細胞 | さいぼう | noun | Zelle | cell | سلول | 体はたくさんの細胞でできています。 | Der Körper besteht aus sehr vielen Zellen. | The body is made of many cells.
+健やか | すこやか | adj | gesund und munter | healthy, sound | سالم و سرحال | 子どもが健やかに育つことを願います。 | Ich wünsche, dass das Kind gesund aufwächst. | I hope the child grows up healthy.
+視覚 | しかく | noun | Sehsinn | sense of sight | حس بینایی | この展示は視覚に訴えます。 | Diese Ausstellung spricht den Sehsinn an. | This exhibition appeals to the sense of sight.
+肉体 | にくたい | noun | Körper, Leib | body, flesh | جسم | 建設現場の仕事は肉体的にきついです。 | Die Arbeit auf dem Bau ist körperlich hart. | Construction work is physically tough.
+小柄 | こがら | adj | klein von Statur | small, petite | ریزنقش | 母は小柄ですが、力持ちです。 | Meine Mutter ist klein, aber kräftig. | My mother is petite but strong.
+脂肪 | しぼう | noun | Fett | fat | چربی | この牛乳は脂肪が少ないです。 | Diese Milch ist fettarm. | This milk is low in fat.
+尿 | にょう | noun | Urin | urine | ادرار | 健康診断で尿の検査を受けました。 | Bei der Vorsorge wurde mein Urin untersucht. | I had a urine test at the health check.
+発育 | はついく | noun | Wachstum, Entwicklung | growth, development | رشد | 赤ちゃんの発育は順調です。 | Das Baby entwickelt sich gut. | The baby is developing well.
+大柄 | おおがら | adj | groß gewachsen | large-built | درشت‌اندام | 入口に大柄な男性が立っていました。 | Am Eingang stand ein groß gewachsener Mann. | A large man was standing at the entrance.
+達者 | たっしゃ | adj | rüstig, gewandt | healthy, proficient | سرحال، ماهر | どうぞ、いつまでも達者でいてください。 | Bleiben Sie noch lange gesund und munter. | Please stay healthy for many years.
+体つき | からだつき | noun | Körperform, Figur | figure, build | اندام | 水泳を始めて体つきが変わりました。 | Seit ich schwimme, hat sich meine Figur verändert. | My body shape has changed since I started swimming.

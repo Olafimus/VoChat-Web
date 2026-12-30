@@ -1,0 +1,50 @@
+title: Politik und Verwaltung | Politics and administration | سیاست و ادارهٔ کشور
+description: Du kannst über Regierung, Parlament, Wahlen und Verwaltung sprechen. | You can talk about government, parliament, elections and administration. | شما می‌توانید دربارهٔ دولت، مجلس، انتخابات و امور اداری صحبت کنید.
+== sentences
+与党は法案の採決を急ぎましたが、野党は反対しました。 | Die Regierungspartei drängte auf die Abstimmung über den Gesetzentwurf, doch die Opposition war dagegen. | The ruling party rushed the vote on the bill, but the opposition objected.
+内閣の支持率が下がり、外相が辞任しました。 | Die Zustimmungswerte des Kabinetts sanken, und der Außenminister trat zurück. | The cabinet's approval rating fell, and the foreign minister resigned.
+彼は公約を守れず、次の選挙で落選しました。 | Er konnte sein Wahlversprechen nicht halten und verlor bei der nächsten Wahl. | He failed to keep his campaign pledge and lost the next election.
+議案は衆議院で可決され、参議院に送られました。 | Die Vorlage wurde im Unterhaus angenommen und an das Oberhaus überwiesen. | The bill passed the Lower House and was sent to the Upper House.
+官僚と企業の癒着が汚職を生みました。 | Die Verflechtung von Beamten und Unternehmen führte zu Korruption. | Collusion between bureaucrats and companies bred corruption.
+役場では自治体の新しい職員を公募しています。 | Im Rathaus werden neue Mitarbeiter der Gemeinde öffentlich gesucht. | The town hall is openly recruiting new municipal staff.
+== words
+政権 | せいけん | noun | Regierung, Regierungsmacht | administration, political power | حکومت | 選挙の結果、政権が交代しました。 | Die Wahl führte zu einem Regierungswechsel. | The election led to a change of government.
+衆議院 | しゅうぎいん | noun | Unterhaus (Japan) | House of Representatives | مجلس نمایندگان ژاپن | 衆議院の選挙は来月行われます。 | Die Unterhauswahl findet nächsten Monat statt. | The Lower House election will be held next month.
+当選 | とうせん | noun | Wahlsieg, Gewählt-Werden | being elected | انتخاب شدن | 新人の候補が当選しました。 | Ein neuer Kandidat wurde gewählt. | A first-time candidate was elected.
+官僚 | かんりょう | noun | Ministerialbeamter, Bürokrat | bureaucrat | دیوان‌سالار | 兄は官僚として働いています。 | Mein Bruder arbeitet als Ministerialbeamter. | My brother works as a government bureaucrat.
+否決 | ひけつ | noun | Ablehnung (per Abstimmung) | rejection, voting down | رد کردن در رأی‌گیری | 予算案は反対多数で否決されました。 | Der Haushaltsentwurf wurde mehrheitlich abgelehnt. | The budget proposal was voted down.
+民主 | みんしゅ | noun | Demokratie, Volksherrschaft | democracy | مردم‌سالاری | 民主主義では国民の意見が大切です。 | In der Demokratie zählt die Meinung des Volkes. | In a democracy, the people's opinion matters.
+派閥 | はばつ | noun | parteiinterne Gruppe, Fraktion | faction | جناح | 党の中にはいくつもの派閥があります。 | Innerhalb der Partei gibt es mehrere Flügel. | There are several factions within the party.
+遊説 | ゆうぜい | noun | Wahlkampfreise | election campaign tour | سفر انتخاباتی | 党首は地方を遊説しています。 | Der Parteivorsitzende ist auf Wahlkampfreise in den Regionen. | The party leader is on a campaign tour of the regions.
+審議 | しんぎ | noun | Beratung, Debatte (im Parlament) | deliberation | بررسی و شور | 国会で法律の審議が始まりました。 | Im Parlament hat die Beratung des Gesetzes begonnen. | Deliberation on the law has begun in the Diet.
+役場 | やくば | noun | Gemeindeamt, Rathaus | town hall | دهداری، شهرداری کوچک | 引っ越したので、役場に届けを出しました。 | Nach dem Umzug habe ich mich beim Gemeindeamt gemeldet. | Having moved, I filed a notification at the town hall.
+野党 | やとう | noun | Oppositionspartei | opposition party | حزب مخالف دولت | 野党は政府の説明を求めています。 | Die Opposition verlangt von der Regierung eine Erklärung. | The opposition is demanding an explanation from the government.
+元首 | げんしゅ | noun | Staatsoberhaupt | head of state | رئیس کشور | 各国の元首が式典に出席しました。 | Staatsoberhäupter vieler Länder nahmen an der Feier teil. | Heads of state from various countries attended the ceremony.
+更迭 | こうてつ | noun | Amtsenthebung, Ablösung | dismissal, replacement (of an official) | برکناری | 問題を起こした大臣が更迭されました。 | Der Minister, der den Skandal verursacht hatte, wurde abgelöst. | The minister behind the scandal was replaced.
+法案 | ほうあん | noun | Gesetzentwurf | bill | لایحه | 政府は新しい法案を国会に出しました。 | Die Regierung hat dem Parlament einen neuen Gesetzentwurf vorgelegt. | The government submitted a new bill to the Diet.
+立法 | りっぽう | noun | Gesetzgebung, Legislative | legislation | قانون‌گذاری | 国会は立法の機関です。 | Das Parlament ist das Organ der Gesetzgebung. | The Diet is the legislative body.
+首脳 | しゅのう | noun | Staats- und Regierungschef, Spitze | leader, head | سران | 日米の首脳が電話で話しました。 | Die Regierungschefs Japans und der USA haben telefoniert. | The Japanese and US leaders spoke by phone.
+自治体 | じちたい | noun | Gebietskörperschaft, Kommune | local government, municipality | نهاد ادارهٔ محلی | 自治体によってごみの出し方が違います。 | Je nach Kommune wird der Müll unterschiedlich entsorgt. | Rubbish disposal differs from municipality to municipality.
+支持率 | しじりつ | noun | Zustimmungsrate | approval rating | میزان محبوبیت | 首相の支持率が急に上がりました。 | Die Zustimmungsrate des Premierministers ist plötzlich gestiegen. | The prime minister's approval rating rose suddenly.
+採決 | さいけつ | noun | Abstimmung (im Gremium) | vote, voting | رأی‌گیری | 議長はすぐに採決を行いました。 | Der Vorsitzende ließ sofort abstimmen. | The chair put it to a vote at once.
+内閣 | ないかく | noun | Kabinett | cabinet | هیئت دولت | 来週、新しい内閣が発足します。 | Nächste Woche nimmt das neue Kabinett seine Arbeit auf. | The new cabinet will be formed next week.
+汚職 | おしょく | noun | Korruption, Amtsvergehen | corruption | فساد اداری | 市の職員が汚職事件で逮捕されました。 | Ein städtischer Angestellter wurde in einer Korruptionsaffäre festgenommen. | A city employee was arrested in a corruption case.
+参議院 | さんぎいん | noun | Oberhaus (Japan) | House of Councillors | مجلس مشاوران ژاپن | 参議院の任期は六年です。 | Die Amtszeit im Oberhaus beträgt sechs Jahre. | Upper House members serve six-year terms.
+独裁 | どくさい | noun | Diktatur | dictatorship | دیکتاتوری | 国民は長い独裁に苦しみました。 | Das Volk litt lange unter der Diktatur. | The people suffered under a long dictatorship.
+長官 | ちょうかん | noun | Behördenchef, Generaldirektor | director-general, chief | رئیس کل سازمان | 官房長官が記者会見を開きました。 | Der Chefkabinettssekretär gab eine Pressekonferenz. | The Chief Cabinet Secretary held a press conference.
+公約 | こうやく | noun | Wahlversprechen | campaign pledge | وعدهٔ انتخاباتی | 税金を下げることが彼の公約でした。 | Sein Wahlversprechen war, die Steuern zu senken. | His campaign pledge was to cut taxes.
+議事堂 | ぎじどう | noun | Parlamentsgebäude | parliament building | ساختمان مجلس | 修学旅行で国会議事堂を見学しました。 | Auf der Klassenfahrt haben wir das Parlamentsgebäude besichtigt. | We toured the Diet Building on a school trip.
+改憲 | かいけん | noun | Verfassungsänderung | constitutional amendment | اصلاح قانون اساسی | 改憲については国民の意見が分かれています。 | Über eine Verfassungsänderung ist die Bevölkerung geteilter Meinung. | The public is divided over constitutional amendment.
+行政 | ぎょうせい | noun | Verwaltung, Exekutive | administration | امور اجرایی | 行政の手続きをもっと簡単にしてほしいです。 | Ich wünsche mir einfachere Verwaltungsverfahren. | I wish administrative procedures were simpler.
+落選 | らくせん | noun | Wahlniederlage, Nichtwahl | losing an election | شکست در انتخابات | 有力な候補が落選して、皆驚きました。 | Dass der aussichtsreiche Kandidat nicht gewählt wurde, überraschte alle. | Everyone was surprised when the leading candidate lost.
+多数決 | たすうけつ | noun | Mehrheitsentscheid | majority vote | رأی اکثریت | 意見がまとまらないので、多数決で決めましょう。 | Da wir uns nicht einig werden, entscheiden wir per Mehrheit. | Since we can't agree, let's decide by majority vote.
+辞任 | じにん | noun | Rücktritt (vom Amt) | resignation | استعفا | 社会の批判を受けて、大臣は辞任を決めました。 | Nach öffentlicher Kritik beschloss der Minister zurückzutreten. | Facing public criticism, the minister decided to resign.
+公団 | こうだん | noun | öffentliche Körperschaft | public corporation | شرکت عمومی دولتی | 私は子供のころ公団の住宅に住んでいました。 | Als Kind wohnte ich in einer Siedlung der öffentlichen Wohnungsbaugesellschaft. | As a child I lived in public corporation housing.
+主権 | しゅけん | noun | Souveränität | sovereignty | حاکمیت | この国では主権は国民にあります。 | In diesem Land liegt die Souveränität beim Volk. | In this country, sovereignty rests with the people.
+与党 | よとう | noun | Regierungspartei | ruling party | حزب حاکم | 与党は選挙で多くの議席を失いました。 | Die Regierungspartei verlor bei der Wahl viele Sitze. | The ruling party lost many seats in the election.
+議決 | ぎけつ | noun | Beschluss (eines Gremiums) | resolution, decision by vote | مصوبه | 市の予算には議会の議決が必要です。 | Der Haushalt der Stadt braucht einen Ratsbeschluss. | The city budget requires a resolution of the assembly.
+外相 | がいしょう | noun | Außenminister | foreign minister | وزیر امور خارجه | 外相は来週中国を訪問する予定です。 | Der Außenminister will nächste Woche China besuchen. | The foreign minister is due to visit China next week.
+施政 | しせい | noun | Regierungsführung | governance, administration | کشورداری | 首相が施政の方針を説明しました。 | Der Premierminister erläuterte die Leitlinien seiner Regierungspolitik. | The prime minister explained his administrative policy.
+議案 | ぎあん | noun | Beschlussvorlage, Antrag | bill, agenda item | طرح پیشنهادی | 議員は議案に目を通しています。 | Die Abgeordneten sehen die Vorlage durch. | The members are looking over the proposal.
+癒着 | ゆちゃく | noun | Verfilzung, unlautere Verflechtung | collusion | زدوبند | 政治家と業界の癒着が問題になっています。 | Die Verfilzung von Politikern und Branche steht in der Kritik. | Collusion between politicians and industry has become an issue.
+公募 | こうぼ | noun | öffentliche Ausschreibung | public recruitment, open call | فراخوان عمومی | 市は町の新しいマークを公募しています。 | Die Stadt schreibt ein neues Stadtlogo öffentlich aus. | The city is inviting public entries for a new town logo.

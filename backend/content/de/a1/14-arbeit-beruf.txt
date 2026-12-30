@@ -1,0 +1,50 @@
+title: Arbeit und Beruf | Work and jobs | کار و شغل
+description: Du kannst sagen, was du beruflich machst oder lernst. | You can say what you do for work or study. | شما می‌توانید بگویید شغلتان چیست یا چه می‌خوانید.
+== sentences
+Ich arbeite als Verkäuferin. | I work as a sales assistant. | من به‌عنوان فروشنده کار می‌کنم.
+Mein Bruder studiert an der Universität. | My brother studies at the university. | برادرم در دانشگاه درس می‌خواند.
+Die Chefin ist heute im Büro. | The boss is in the office today. | خانم رئیس امروز در دفتر است.
+Um zwölf machen wir Pause. | We take a break at twelve. | ساعت دوازده استراحت می‌کنیم.
+Er sucht eine neue Stelle. | He is looking for a new job. | او دنبال کار تازه‌ای است.
+Am Abend habe ich Sprachkurs. | I have a language course in the evening. | عصر کلاس زبان دارم.
+== words
+Arbeit | f | work | کار | Meine Arbeit beginnt um acht. | My work starts at eight. | کار من ساعت هشت شروع می‌شود.
+Lehrer | m | teacher | معلم | Unser Lehrer spricht sehr langsam. | Our teacher speaks very slowly. | معلم ما خیلی آرام صحبت می‌کند.
+studieren | verb | to study (at university) | تحصیل کردن (در دانشگاه) | Ich studiere Medizin in Bonn. | I study medicine in Bonn. | من در بن پزشکی می‌خوانم.
+Büro | n | office | دفتر, اداره | Das Büro ist im dritten Stock. | The office is on the third floor. | دفتر در طبقهٔ سوم است.
+Köchin | f | cook (female) | آشپز (زن) | Die Köchin macht eine gute Suppe. | The cook makes a good soup. | خانم آشپز سوپ خوبی می‌پزد.
+Urlaub | m | holiday, leave | مرخصی, تعطیلات | Im August habe ich Urlaub. | I am on holiday in August. | در ماه اوت مرخصی دارم.
+Kollege | m | colleague | همکار | Mein Kollege hilft mir oft. | My colleague often helps me. | همکارم اغلب به من کمک می‌کند.
+verdienen | verb | to earn | درآمد داشتن, حقوق گرفتن | Wie viel verdienst du im Monat? | How much do you earn a month? | ماهی چقدر درآمد داری؟
+Friseur | m | hairdresser | آرایشگر | Der Friseur hat heute keine Zeit. | The hairdresser has no time today. | آرایشگر امروز وقت ندارد.
+Schule | f | school | مدرسه | Die Kinder gehen zur Schule. | The children go to school. | بچه‌ها به مدرسه می‌روند.
+als | conj | as | به‌عنوان | Sie arbeitet als Ärztin. | She works as a doctor. | او به‌عنوان پزشک کار می‌کند.
+Ingenieurin | f | engineer (female) | مهندس (زن) | Meine Mutter ist Ingenieurin. | My mother is an engineer. | مادرم مهندس است.
+Firma | f | company | شرکت | Die Firma ist sehr groß. | The company is very big. | شرکت خیلی بزرگ است.
+Student | m | student (male) | دانشجو | Er ist Student in München. | He is a student in Munich. | او در مونیخ دانشجو است.
+Fahrer | m | driver | راننده | Der Fahrer wartet vor der Tür. | The driver is waiting outside the door. | راننده جلوی در منتظر است.
+arbeitslos | adj | unemployed | بیکار | Mein Onkel ist zurzeit arbeitslos. | My uncle is currently unemployed. | عمویم فعلاً بیکار است.
+Kurs | m | course | دوره, کلاس | Der Kurs dauert drei Monate. | The course lasts three months. | دوره سه ماه طول می‌کشد.
+Chefin | f | boss (female) | رئیس (زن) | Meine Chefin ist sehr nett. | My boss is very nice. | رئیسم خانم خیلی خوبی است.
+Krankenpfleger | m | nurse (male) | پرستار (مرد) | Der Krankenpfleger arbeitet oft nachts. | The nurse often works at night. | آقای پرستار اغلب شب‌ها کار می‌کند.
+Beruf | m | profession | شغل | Was sind Sie von Beruf? | What is your profession? | شغل شما چیست؟
+Schülerin | f | pupil (female) | دانش‌آموز (دختر) | Die Schülerin macht ihre Hausaufgaben. | The pupil is doing her homework. | دانش‌آموز تکالیفش را انجام می‌دهد.
+Verkäufer | m | sales assistant (male) | فروشنده | Der Verkäufer zeigt mir die Schuhe. | The sales assistant shows me the shoes. | فروشنده کفش‌ها را به من نشان می‌دهد.
+selbstständig | adj | self-employed | شغل آزاد | Mein Vater ist selbstständig. | My father is self-employed. | پدرم شغل آزاد دارد.
+Praktikum | n | internship | کارآموزی | Ich mache ein Praktikum im Sommer. | I am doing an internship in summer. | تابستان کارآموزی می‌کنم.
+Lehrerin | f | teacher (female) | معلم (زن) | Die Lehrerin erklärt die Aufgabe. | The teacher explains the exercise. | خانم معلم تمرین را توضیح می‌دهد.
+Koch | m | cook (male) | آشپز | Der Koch arbeitet bis spät. | The cook works until late. | آشپز تا دیروقت کار می‌کند.
+Stelle | f | position, job | موقعیت شغلی | Die Firma hat eine freie Stelle. | The company has a vacancy. | شرکت یک موقعیت شغلی خالی دارد.
+Universität | f | university | دانشگاه | Die Universität ist sehr alt. | The university is very old. | این دانشگاه خیلی قدیمی است.
+Friseurin | f | hairdresser (female) | آرایشگر (زن) | Die Friseurin schneidet mir die Haare. | The hairdresser cuts my hair. | خانم آرایشگر موهایم را کوتاه می‌کند.
+Job | m | job | کار | Er hat einen neuen Job. | He has a new job. | او کار جدیدی دارد.
+Studentin | f | student (female) | دانشجو (زن) | Die Studentin lernt in der Bibliothek. | The student is studying in the library. | دختر دانشجو در کتابخانه درس می‌خواند.
+sechzig | num | sixty | شصت | Die Firma hat sechzig Mitarbeiter. | The company has sixty employees. | شرکت شصت کارمند دارد.
+Ingenieur | m | engineer | مهندس | Der Ingenieur plant eine Brücke. | The engineer is planning a bridge. | مهندس یک پل طراحی می‌کند.
+Kollegin | f | colleague (female) | همکار (زن) | Meine neue Kollegin kommt aus Iran. | My new colleague comes from Iran. | همکار جدیدم اهل ایران است.
+Schüler | m | pupil (male) | دانش‌آموز | Der Schüler stellt eine Frage. | The pupil asks a question. | دانش‌آموز سؤالی می‌پرسد.
+Chef | m | boss | رئیس | Der Chef kommt erst um zehn. | The boss does not come until ten. | رئیس تازه ساعت ده می‌آید.
+Krankenpflegerin | f | nurse (female) | پرستار (زن) | Die Krankenpflegerin bringt die Tabletten. | The nurse brings the tablets. | خانم پرستار قرص‌ها را می‌آورد.
+Sprachkurs | m | language course | دورهٔ زبان | Mein Sprachkurs beginnt am Montag. | My language course starts on Monday. | دورهٔ زبانم دوشنبه شروع می‌شود.
+Verkäuferin | f | sales assistant (female) | فروشنده (زن) | Die Verkäuferin ist sehr freundlich. | The sales assistant is very friendly. | خانم فروشنده خیلی خوش‌برخورد است.
+Pause | f | break | استراحت | Wir machen jetzt eine Pause. | We are taking a break now. | الان کمی استراحت می‌کنیم.

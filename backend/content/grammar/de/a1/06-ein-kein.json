@@ -1,0 +1,31 @@
+{"id":"ein-kein","topic":"article",
+"title":{"de":"ein, eine und kein","en":"ein, eine and kein","fa":"ein، eine و kein"},
+"summary":{"de":"Du kannst etwas Unbekanntes benennen und sagen, dass etwas nicht da ist.","en":"You can name something new and say that something is not there.","fa":"می‌توانید از چیزی ناشناخته نام ببرید و بگویید چیزی وجود ندارد."},
+"blocks":[
+{"type":"text","text":{"de":"**ein / eine** heißt: irgendeines, noch nicht bekannt. **der / die / das** meint etwas Bestimmtes, das man schon kennt. Im Plural gibt es kein „ein“: **Das sind Bücher.**","en":"**ein / eine** means “a”: any one, not known yet. **der / die / das** means “the”: something already known. There is no plural of “ein”: **Das sind Bücher.**","fa":"**ein / eine** شبیه «یک … ی» فارسی است: چیزی که هنوز معرفی نشده. **der / die / das** به چیزی مشخص و شناخته‌شده اشاره می‌کند. در جمع «ein» وجود ندارد: **Das sind Bücher.** (این‌ها کتاب‌اند.)"}},
+{"type":"table","head":["",{"de":"maskulin","en":"masculine","fa":"مذکر"},{"de":"neutral","en":"neuter","fa":"خنثی"},{"de":"feminin","en":"feminine","fa":"مؤنث"},{"de":"Plural","en":"plural","fa":"جمع"}],"rows":[
+[{"de":"bestimmt","en":"definite","fa":"معرفه"},"der","das","die","die"],
+[{"de":"unbestimmt","en":"indefinite","fa":"نکره"},"ein","ein","eine","—"],
+[{"de":"Verneinung","en":"negative","fa":"نفی"},"kein","kein","keine","keine"]]},
+{"type":"examples","items":[
+{"text":"Das ist **ein** Hund. Der Hund heißt Max.","en":"This is a dog. The dog is called Max.","fa":"این یک سگ است. اسم سگ مکس است."},
+{"text":"Hier ist **eine** Apotheke.","en":"There is a pharmacy here.","fa":"اینجا یک داروخانه است."},
+{"text":"Das ist **kein** Problem.","en":"That is no problem.","fa":"مشکلی نیست."},
+{"text":"Das ist **keine** gute Idee.","en":"That is not a good idea.","fa":"این فکر خوبی نیست."},
+{"text":"Das sind **keine** Äpfel, das sind Birnen.","en":"Those are not apples, they are pears.","fa":"این‌ها سیب نیستند، گلابی‌اند."}]},
+{"type":"text","text":{"de":"Berufe und Nationalitäten stehen mit **sein** ohne Artikel: **Ich bin Lehrerin.** **Er ist Deutscher.**","en":"Jobs and nationalities after **sein** take no article: **Ich bin Lehrerin.** **Er ist Deutscher.**","fa":"شغل و ملیت بعد از **sein** بدون حرف تعریف می‌آید: **Ich bin Lehrerin.** (من معلمم.) **Er ist Deutscher.** (او آلمانی است.)"}},
+{"type":"tip","text":{"de":"Vergiss den Artikel nicht: „Das ist Buch“ ist falsch, richtig: **Das ist ein Buch.** Statt „nicht ein“ sagt man **kein**.","en":"Do not forget the article: “Das ist Buch” is wrong, say **Das ist ein Buch.** Instead of “nicht ein” use **kein**.","fa":"چون فارسی حرف تعریف ندارد، آن را از قلم می‌اندازند: «Das ist Buch» غلط است؛ **Das ist ein Buch.** درست است. به‌جای «nicht ein» هم **kein** می‌گویند."}}
+],
+"exercises":[
+{"type":"choice","q":"Das ist ___ Apfel.","options":["eine","ein","einen"],"answer":1,"why":{"de":"der Apfel: ein.","en":"der Apfel: ein.","fa":"der Apfel → ein."}},
+{"type":"choice","q":"Das ist ___ Tasche.","options":["ein","einen","eine"],"answer":2},
+{"type":"choice","q":"Das ist ___ Kind.","options":["ein","eine","einen"],"answer":0},
+{"type":"choice","q":"Das ist ___ Problem.","options":["keine","nicht","keinen","kein"],"answer":3,"why":{"de":"das Problem: kein.","en":"das Problem: kein.","fa":"das Problem → kein."}},
+{"type":"choice","q":"Das sind ___ Stühle.","options":["keinen","keine","kein"],"answer":1,"why":{"de":"Plural: keine.","en":"Plural: keine.","fa":"جمع: keine."}},
+{"type":"choice","q":"Dort steht ein Auto. ___ Auto ist rot.","options":["Ein","Der","Das"],"answer":2,"why":{"de":"Jetzt ist es bekannt: das Auto.","en":"Now it is known: das Auto.","fa":"حالا شناخته‌شده است: das Auto."}},
+{"type":"choice","q":"Mein Vater ist ___ Arzt.","options":["– (nichts)","eine","einen"],"answer":0,"why":{"de":"Beruf ohne Artikel.","en":"No article with jobs.","fa":"شغل بدون حرف تعریف می‌آید."}},
+{"type":"type","q":"Ist das eine Katze? – Nein, das ist ___ Katze, das ist ein Hund.","answers":["keine"],"tr":{"de":"Nein, das ist keine Katze.","en":"No, that is not a cat.","fa":"نه، این گربه نیست."}},
+{"type":"type","q":"Hier ist ___ Supermarkt. (ein / eine)","answers":["ein"],"tr":{"de":"Hier ist ein Supermarkt.","en":"There is a supermarket here.","fa":"اینجا یک سوپرمارکت است."},"why":{"de":"der Supermarkt.","en":"der Supermarkt is masculine.","fa":"der Supermarkt مذکر است."}},
+{"type":"order","parts":["Das","ist","keine","gute","Idee"],"tr":{"de":"Das ist keine gute Idee.","en":"That is not a good idea.","fa":"این فکر خوبی نیست."}},
+{"type":"order","parts":["Ist","das","ein","Geschenk"],"tr":{"de":"Ist das ein Geschenk?","en":"Is that a present?","fa":"این هدیه است؟"}}
+]}

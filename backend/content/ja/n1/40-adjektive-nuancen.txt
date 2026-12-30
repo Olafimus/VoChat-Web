@@ -1,0 +1,51 @@
+title: Adjektive mit feinen Nuancen | Adjectives with fine nuances | صفت‌هایی با ظرایف معنایی
+description: Du kannst Eindrücke, Stimmungen und Mängel fein abgestuft beschreiben. | You can describe impressions, moods and flaws with fine shades of meaning. | شما می‌توانید برداشت‌ها، حال‌وهواها و کاستی‌ها را با ظرافت توصیف کنید.
+== sentences
+厳かな雰囲気の中で、神聖な儀式が行われました。 | In feierlicher Atmosphäre fand eine heilige Zeremonie statt. | A sacred ceremony was held in a solemn atmosphere.
+手続きがややこしいうえに、書類の名前も紛らわしいです。 | Das Verfahren ist kompliziert, und obendrein sind die Formularnamen verwirrend. | The procedure is complicated, and the names of the forms are confusing too.
+長閑な村では、時間が緩やかに流れています。 | Im friedlichen Dorf fließt die Zeit gemächlich dahin. | Time flows gently in the peaceful village.
+彼の服装は渋くて、とても粋に見えます。 | Seine Kleidung ist dezent und wirkt sehr schick. | His clothes are understated and look very stylish.
+華やかな舞台は、あっけないほど早く終わりました。 | Die prächtige Vorstellung war verblüffend schnell vorbei. | The glittering show was over surprisingly quickly.
+緊張して、二人の会話はぎこちなくなりました。 | Vor Aufregung wurde das Gespräch der beiden steif. | Nervousness made their conversation awkward.
+== words
+ややこしい | ややこしい | adj | verzwickt, kompliziert | complicated, tricky | پیچیده | この町の道はややこしくて覚えられません。 | Die Straßen dieser Stadt sind so verzwickt, dass ich sie mir nicht merken kann. | The streets here are so confusing I can't remember them.
+鮮やか | あざやか | adj | leuchtend, meisterhaft | vivid, brilliant | درخشان | 秋の山は鮮やかな赤に染まります。 | Die Berge färben sich im Herbst leuchtend rot. | The mountains turn a vivid red in autumn.
+もろい | もろい | adj | brüchig, zerbrechlich | brittle, fragile | شکننده | この石はもろくて、すぐ割れます。 | Dieser Stein ist brüchig und zerspringt leicht. | This stone is brittle and breaks easily.
+著しい | いちじるしい | adj | erheblich, auffallend | remarkable, considerable | چشمگیر | この十年で技術は著しく進歩しました。 | In den letzten zehn Jahren hat die Technik erhebliche Fortschritte gemacht. | Technology has advanced remarkably in the last ten years.
+清らか | きよらか | adj | klar, lauter | pure, clear | زلال | 山の中に清らかな川が流れています。 | In den Bergen fließt ein kristallklarer Fluss. | A clear, pure stream runs through the mountains.
+窮屈 | きゅうくつ | adj | beengt, einengend | cramped, constrained | تنگ | この上着は少し窮屈です。 | Diese Jacke spannt ein wenig. | This jacket is a bit tight.
+紛らわしい | まぎらわしい | adj | verwechselbar, irreführend | confusing, misleading | گمراه‌کننده | 二つの薬は名前が似ていて紛らわしいです。 | Die beiden Arzneinamen ähneln sich und sind leicht zu verwechseln. | The two medicines have confusingly similar names.
+微か | かすか | adj | schwach, kaum wahrnehmbar | faint, slight | ضعیف (به‌سختی محسوس) | 遠くから微かな音が聞こえます。 | Aus der Ferne hört man ein schwaches Geräusch. | A faint sound can be heard in the distance.
+生臭い | なまぐさい | adj | nach rohem Fisch riechend | fishy, smelling of raw fish | بدبو (مثل ماهی خام) | 魚を切った後は手が生臭くなります。 | Nach dem Fischschneiden riechen die Hände fischig. | Your hands smell fishy after cutting fish.
+目覚ましい | めざましい | adj | glänzend, verblüffend | spectacular, striking | خیره‌کننده | 彼は仕事で目覚ましい成果を上げました。 | Er hat bei der Arbeit glänzende Erfolge erzielt. | He achieved spectacular results at work.
+しなやか | しなやか | adj | geschmeidig, biegsam | supple, graceful | انعطاف‌پذیر | 竹はしなやかで折れにくいです。 | Bambus ist biegsam und bricht nicht leicht. | Bamboo is supple and hard to break.
+見苦しい | みぐるしい | adj | unschön, unwürdig | unsightly, disgraceful | زشت و ناپسند | 言い訳ばかりするのは見苦しいです。 | Ständig Ausreden vorzubringen, macht einen schlechten Eindruck. | Making nothing but excuses is unbecoming.
+乏しい | とぼしい | adj | knapp, dürftig | scarce, meagre | اندک | この国は資源が乏しいです。 | Dieses Land ist arm an Rohstoffen. | This country is poor in natural resources.
+華々しい | はなばなしい | adj | glanzvoll | brilliant, spectacular | پرشکوه | 彼は十八歳で華々しくデビューしました。 | Mit achtzehn gab er ein glanzvolles Debüt. | He made a brilliant debut at eighteen.
+なめらか | なめらか | adj | glatt, geschmeidig | smooth | صاف و نرم | このクリームを塗ると肌がなめらかになります。 | Mit dieser Creme wird die Haut glatt. | This cream makes your skin smooth.
+いやらしい | いやらしい | adj | widerlich, anzüglich | nasty, lewd | چندش‌آور | 彼はいやらしい言い方で人を批判します。 | Er kritisiert andere auf eine widerliche Art. | He criticizes people in a nasty way.
+生々しい | なまなましい | adj | anschaulich frisch, drastisch | vivid, raw | زنده و تکان‌دهنده | 壁には地震の生々しい跡が残っています。 | An der Wand sind die noch frischen Spuren des Bebens zu sehen. | The wall still bears raw traces of the earthquake.
+煌びやか | きらびやか | adj | funkelnd, prunkvoll | dazzling, gorgeous | پرزرق‌وبرق | 彼女は煌びやかな衣装で現れました。 | Sie erschien in einem funkelnden Kostüm. | She appeared in a dazzling costume.
+はかない | はかない | adj | vergänglich, flüchtig | fleeting, transient | ناپایدار | 桜の命ははかないものです。 | Das Leben der Kirschblüte ist vergänglich. | The life of a cherry blossom is fleeting.
+望ましい | のぞましい | adj | wünschenswert | desirable | مطلوب | 全員が参加することが望ましいです。 | Es ist wünschenswert, dass alle teilnehmen. | It is desirable for everyone to attend.
+あくどい | あくどい | adj | skrupellos, übel | unscrupulous, crooked | بی‌شرمانه | あくどい商売をする店には行きません。 | In Läden mit üblen Geschäftsmethoden gehe ich nicht. | I don't go to shops with crooked business practices.
+緩やか | ゆるやか | adj | sanft, gemächlich | gentle, gradual | ملایم | 駅までは緩やかな坂が続きます。 | Bis zum Bahnhof geht es sanft bergauf. | A gentle slope leads to the station.
+おびただしい | おびただしい | adj | ungeheuer viel, zahllos | tremendous (number), vast | بی‌شمار | 川辺におびただしい数の鳥が集まりました。 | Am Ufer versammelten sich unzählige Vögel. | A vast number of birds gathered by the river.
+物足りない | ものたりない | adj | unbefriedigend, nicht ausreichend | unsatisfying, lacking something | ناکافی | この量では少し物足りないです。 | Diese Menge macht mich nicht ganz satt. | This portion leaves me wanting a bit more.
+忌まわしい | いまわしい | adj | abscheulich, unheilvoll | abominable, repugnant | شوم و نفرت‌انگیز | 彼は忌まわしい記憶を忘れられません。 | Er kann die schrecklichen Erinnerungen nicht vergessen. | He cannot forget the dreadful memories.
+露骨 | ろこつ | adj | unverhohlen, unverblümt | blatant, undisguised | آشکار و بی‌پرده | 彼は露骨に嫌な顔をしました。 | Er machte ganz unverhohlen ein angewidertes Gesicht. | He made no effort to hide his displeasure.
+みすぼらしい | みすぼらしい | adj | schäbig, armselig | shabby | مندرس و حقیر | 男はみすぼらしい服を着ていました。 | Der Mann trug schäbige Kleidung. | The man was wearing shabby clothes.
+目まぐるしい | めまぐるしい | adj | schwindelerregend schnell | dizzying, rapidly changing | سرسام‌آور | 世の中は目まぐるしく変化しています。 | Die Welt verändert sich in schwindelerregendem Tempo. | The world is changing at a dizzying pace.
+厳か | おごそか | adj | feierlich, würdevoll | solemn | باوقار و رسمی | 式は厳かに進められました。 | Die Feier verlief würdevoll. | The ceremony proceeded solemnly.
+生ぬるい | なまぬるい | adj | lauwarm, zu lasch | lukewarm, too lenient | ولرم | このビールは生ぬるくておいしくないです。 | Dieses Bier ist lauwarm und schmeckt nicht. | This beer is lukewarm and doesn't taste good.
+好都合 | こうつごう | adj | günstig, gelegen | convenient, favourable | مساعد | 駅の近くに住むのは何かと好都合です。 | Am Bahnhof zu wohnen, ist in vielerlei Hinsicht praktisch. | Living near the station is convenient in many ways.
+汚らわしい | けがらわしい | adj | unrein, widerwärtig | filthy, disgusting | نجس و کثیف | そんな汚らわしい話は聞きたくありません。 | So eine schmutzige Geschichte will ich nicht hören. | I don't want to hear such a filthy story.
+華やか | はなやか | adj | prächtig, glanzvoll | gorgeous, colourful | پرجلوه | 花を飾ると、部屋が華やかになります。 | Mit Blumen wirkt das Zimmer festlich. | Flowers make the room look bright and festive.
+すさまじい | すさまじい | adj | gewaltig, furchtbar | tremendous, fierce | مهیب | すさまじい音を立てて、雷が落ちました。 | Mit gewaltigem Krachen schlug der Blitz ein. | Lightning struck with a tremendous crash.
+渋い | しぶい | adj | herb, dezent elegant | astringent, quietly tasteful | گس | この柿はまだ渋いです。 | Diese Kaki schmeckt noch herb. | This persimmon is still astringent.
+神聖 | しんせい | adj | heilig | sacred, holy | مقدس | この森は神聖な場所とされています。 | Dieser Wald gilt als heiliger Ort. | This forest is regarded as a sacred place.
+あっけない | あっけない | adj | enttäuschend kurz, abrupt | disappointingly quick, abrupt | زودتر از انتظار تمام‌شده | 決勝戦はあっけなく終わりました。 | Das Finale war enttäuschend schnell vorbei. | The final was over all too quickly.
+ぎこちない | ぎこちない | adj | ungelenk, steif | awkward, clumsy | ناشیانه | 彼の動きはまだぎこちないです。 | Seine Bewegungen sind noch ungelenk. | His movements are still awkward.
+長閑 | のどか | adj | friedlich, beschaulich | peaceful, tranquil | آرام و دلنشین | 祖母の家の周りは長閑な所です。 | Rund um Großmutters Haus ist es beschaulich. | The area around my grandmother's house is peaceful.
+物々しい | ものものしい | adj | martialisch, streng bewacht | heavily guarded, imposing | سنگین و پرهیبت | 会場は物々しい警備でした。 | Der Saal war mit einem Großaufgebot gesichert. | The venue was under heavy guard.
+粋 | いき | adj | schick, lässig elegant | chic, stylish | شیک | 彼は着物を粋に着こなしています。 | Er trägt den Kimono mit lässiger Eleganz. | He wears his kimono with style.

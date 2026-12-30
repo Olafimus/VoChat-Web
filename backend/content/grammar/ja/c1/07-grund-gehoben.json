@@ -1,0 +1,28 @@
+{"id":"grund-gehoben","topic":"syntax",
+"title":{"de":"Gründe in gehobenem Stil: ～ゆえに, ～とあって, ～こととて","en":"Reasons in elevated style: ～ゆえに, ～とあって, ～こととて"},
+"summary":{"de":"Du kannst Gründe schriftsprachlich angeben, besondere Anlässe schildern und förmlich um Nachsicht bitten.","en":"You can give reasons in written style, describe special occasions and formally ask for understanding."},
+"blocks":[
+{"type":"text","text":{"de":"**～ゆえ(に)** ist die schriftsprachliche Form von „wegen, weil“. Man findet sie in Aufsätzen und Reden: 若さゆえの過ち (ein Fehler aus Jugend).","en":"**～ゆえ(に)** is the literary way of saying 'because (of)'. You find it in essays and speeches: 若さゆえの過ち (a mistake born of youth)."}},
+{"type":"text","text":{"de":"**～とあって** heißt „weil es ja … ist“: Ein besonderer Umstand erklärt, was man beobachtet; die eigene Absicht steht dort nicht. **～こととて** nennt förmlich den Grund für eine Bitte um Verzeihung.","en":"**～とあって** means 'since it is …': a special circumstance explains what is observed; it is not used for your own intentions. **～こととて** formally gives the reason when asking forgiveness."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Anschluss","en":"Attaches to"},{"de":"Beispiel","en":"Example"}],"rows":[
+["～ゆえ(に)",{"de":"N(の), schlichte Form(が), ～である(が)","en":"N(の), plain form(が), ～である(が)"},"貧しさゆえに"],
+["～とあって",{"de":"Nomen, schlichte Form","en":"noun, plain form"},"連休とあって"],
+["～こととて",{"de":"N + の, Verb + ない / ぬ","en":"N + の, verb + ない / ぬ"},"慣れぬこととて"]]},
+{"type":"examples","items":[
+{"text":"貧しさ**ゆえに**、進学をあきらめた。","reading":"まずしさゆえに、しんがくをあきらめた。","de":"Aus Armut verzichtete er auf die höhere Schule.","en":"Because of poverty he gave up further study."},
+{"text":"彼は正直である**がゆえに**、損をすることも多い。","reading":"かれはしょうじきであるがゆえに、そんをすることもおおい。","de":"Gerade weil er ehrlich ist, zieht er oft den Kürzeren.","en":"Precisely because he is honest, he often loses out."},
+{"text":"三年ぶりの祭り**とあって**、町は人でいっぱいだ。","reading":"さんねんぶりのまつりとあって、まちはひとでいっぱいだ。","de":"Da es das erste Fest seit drei Jahren ist, ist die Stadt voller Menschen.","en":"As it is the first festival in three years, the town is packed."},
+{"text":"人気の作家が来る**とあって**、会場は満席だった。","reading":"にんきのさっかがくるとあって、かいじょうはまんせきだった。","de":"Weil ein beliebter Autor kam, war der Saal ausverkauft.","en":"With a popular author coming, the hall was full."},
+{"text":"慣れぬ**こととて**、ご迷惑をおかけしました。","reading":"なれぬこととて、ごめいわくをおかけしました。","de":"Bitte verzeihen Sie die Umstände, ich bin noch unerfahren.","en":"Please forgive the trouble, as I am still new to this."}]},
+{"type":"tip","text":{"de":"**それゆえ** am Satzanfang heißt „deshalb“. **とあって** nicht für eigene Entscheidungen nehmen: 暇とあって、映画を見るつもりだ klingt falsch.","en":"**それゆえ** at the start of a sentence means 'therefore'. Do not use **とあって** for your own decisions: 暇とあって、映画を見るつもりだ sounds wrong."}}],
+"exercises":[
+{"type":"choice","q":"年に一度のセール___、朝から長い列ができている。","options":["こととて","といえども","とあって","ともなく"],"answer":2,"tr":{"de":"Da es der Ausverkauf ist, der nur einmal im Jahr stattfindet, steht seit dem Morgen eine lange Schlange da.","en":"As it is the once-a-year sale, there has been a long queue since morning."}},
+{"type":"choice","q":"難しい問題である___ゆえに、時間をかけて考えたい。","options":["が","を","に","と"],"answer":0,"tr":{"de":"Gerade weil es ein schwieriges Problem ist, möchte ich mir Zeit nehmen.","en":"Precisely because it is a difficult problem, I want to take my time."},"why":{"de":"～であるがゆえに.","en":"～であるがゆえに."}},
+{"type":"choice","q":"資金が集まらなかった。___、計画は中止となった。","options":["それでは","それなのに","それどころか","それゆえ"],"answer":3,"tr":{"de":"Das Geld kam nicht zusammen. Deshalb wurde der Plan aufgegeben.","en":"The money could not be raised. Therefore the plan was abandoned."},"why":{"de":"それゆえ = deshalb (schriftsprachlich).","en":"それゆえ = therefore (literary)."}},
+{"type":"choice","q":"愛する___、時には厳しくしなければならない。","options":["とあって","がゆえに","こととて","ところを"],"answer":1,"tr":{"de":"Gerade weil man liebt, muss man manchmal streng sein.","en":"Precisely because we love, we must sometimes be strict."}},
+{"type":"choice","q":"有名な俳優が来る___、駅前は大騒ぎだ。","options":["とあって","ゆえの","こととて","なくして"],"answer":0,"tr":{"de":"Weil ein berühmter Schauspieler kommt, herrscht am Bahnhof großer Trubel.","en":"With a famous actor coming, there is a great commotion outside the station."}},
+{"type":"choice","q":"知らぬこと___、失礼をいたしました。","options":["とあり","がゆえ","とて","にて"],"answer":2,"tr":{"de":"Ich wusste es nicht; verzeihen Sie meine Unhöflichkeit.","en":"Not knowing, I was rude to you; please forgive me."},"why":{"de":"～ぬこととて = förmliche Entschuldigung.","en":"～ぬこととて = formal apology."}},
+{"type":"type","q":"若さ___の失敗は、誰にでもある。","answers":["ゆえ","故","がゆえ"],"tr":{"de":"Fehler aus jugendlicher Unerfahrenheit macht jeder.","en":"Everyone makes mistakes born of youth."}},
+{"type":"type","q":"初めての海外旅行と___、息子はとても興奮している。","answers":["あって"],"tr":{"de":"Da es seine erste Auslandsreise ist, ist mein Sohn ganz aufgeregt.","en":"As it is his first trip abroad, my son is very excited."}},
+{"type":"order","parts":["連休","とあって、","空港は","旅行客で","混雑している。"],"tr":{"de":"Weil Feiertagswochenende ist, ist der Flughafen voller Reisender.","en":"It being a holiday period, the airport is crowded with travellers."}},
+{"type":"order","parts":["急な","こととて、","何の用意も","できませんでした。"],"tr":{"de":"Weil alles so plötzlich kam, konnte ich nichts vorbereiten.","en":"As it was so sudden, I could not prepare anything."}}]}

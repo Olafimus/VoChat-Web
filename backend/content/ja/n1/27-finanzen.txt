@@ -1,0 +1,52 @@
+title: Geld und Finanzen | Money and finance | پول و امور مالی
+description: Du kannst über Konten, Steuern und Geldanlage sprechen. | You can talk about accounts, taxes and investments. | شما می‌توانید دربارهٔ حساب بانکی، مالیات و سرمایه‌گذاری صحبت کنید.
+== sentences
+預金の残高を確認してから送金します。 | Ich prüfe den Kontostand und überweise dann das Geld. | I check my account balance before sending money.
+銀行から融資を受け、毎月返済しています。 | Ich habe einen Bankkredit und zahle ihn monatlich zurück. | I took a bank loan and repay it every month.
+今年の決算は黒字になりました。 | Der Jahresabschluss weist dieses Jahr einen Überschuss aus. | This year's accounts closed in the black.
+株式の投資には損をする危険があります。 | Bei Aktienanlagen besteht das Risiko eines Verlusts. | Investing in shares carries a risk of loss.
+税金を滞納すると利子が増えます。 | Wer Steuern nicht rechtzeitig zahlt, muss immer mehr Zinsen zahlen. | If you fall behind on taxes, the interest grows.
+予算案では教育の財源が問題になりました。 | Beim Haushaltsentwurf war die Finanzierung der Bildung strittig. | The funding for education became an issue in the draft budget.
+== words
+預金 | よきん | noun | Bankguthaben, Einlage | bank deposit | سپردهٔ بانکی | 給料の一部を毎月預金しています。 | Ich lege jeden Monat einen Teil meines Gehalts auf dem Konto an. | I deposit part of my salary every month.
+利息 | りそく | noun | Zinsen | interest | سود پول | この口座はほとんど利息が付きません。 | Auf diesem Konto gibt es fast keine Zinsen. | This account earns almost no interest.
+黒字 | くろじ | noun | Überschuss, schwarze Zahlen | surplus, being in the black | مازاد درآمد | 店は三年目にやっと黒字になりました。 | Erst im dritten Jahr schrieb der Laden schwarze Zahlen. | The shop finally turned a profit in its third year.
+小切手 | こぎって | noun | Scheck | cheque | چک | 代金は小切手で支払いました。 | Ich habe den Betrag per Scheck bezahlt. | I paid the amount by cheque.
+納税 | のうぜい | noun | Steuerzahlung | tax payment | پرداخت مالیات | 納税は国民の義務です。 | Steuern zu zahlen ist Bürgerpflicht. | Paying taxes is a citizen's duty.
+残金 | ざんきん | noun | Restbetrag | remaining money, balance due | باقی‌ماندهٔ پول | 残金は品物を受け取る時に払います。 | Den Restbetrag zahle ich bei Erhalt der Ware. | I will pay the balance when I receive the goods.
+投資 | とうし | noun | Investition, Geldanlage | investment | سرمایه‌گذاری | 会社は新しい技術に投資しています。 | Die Firma investiert in neue Technik. | The company is investing in new technology.
+月謝 | げっしゃ | noun | monatliches Unterrichtsgeld | monthly tuition fee | شهریهٔ ماهانه | ピアノ教室の月謝を払いました。 | Ich habe den Monatsbeitrag für den Klavierunterricht bezahlt. | I paid the monthly fee for the piano lessons.
+担保 | たんぽ | noun | Sicherheit, Pfand | collateral, security | وثیقه | 土地を担保にしてお金を借りました。 | Ich habe mit dem Grundstück als Sicherheit Geld geliehen. | I borrowed money using the land as collateral.
+経費 | けいひ | noun | Betriebskosten, Spesen | expenses | هزینه‌های کاری | 出張の交通費は経費になります。 | Die Fahrtkosten einer Dienstreise zählen als Betriebsausgaben. | Travel costs for business trips count as expenses.
+貨幣 | かへい | noun | Geld, Währung | money, currency | پول رایج | 博物館で昔の貨幣を見ました。 | Im Museum habe ich altes Geld gesehen. | I saw old money at the museum.
+利潤 | りじゅん | noun | Gewinn, Profit | profit | سود اقتصادی | 企業は利潤だけを追うべきではありません。 | Unternehmen sollten nicht nur dem Profit nachjagen. | Companies should not pursue profit alone.
+貯蓄 | ちょちく | noun | Ersparnisse, Sparen | savings | پس‌انداز | 老後のために貯蓄をしています。 | Ich spare fürs Alter. | I am saving for my old age.
+赤字 | あかじ | noun | Defizit, rote Zahlen | deficit, being in the red | کسری | 今月の家計は赤字です。 | Diesen Monat ist unsere Haushaltskasse im Minus. | Our household budget is in the red this month.
+配当 | はいとう | noun | Dividende | dividend | سود سهام | 株主には年に一度、配当があります。 | Die Aktionäre erhalten einmal im Jahr eine Dividende. | Shareholders receive a dividend once a year.
+返済 | へんさい | noun | Rückzahlung, Tilgung | repayment | بازپرداخت | 借りたお金の返済は来年終わります。 | Die Rückzahlung des Darlehens endet nächstes Jahr. | The repayment of the loan ends next year.
+外貨 | がいか | noun | Devisen, Fremdwährung | foreign currency | ارز خارجی | 旅行の前に少し外貨を用意しました。 | Vor der Reise habe ich etwas Fremdwährung besorgt. | I got some foreign currency before the trip.
+控除 | こうじょ | noun | Steuerfreibetrag, Abzug | deduction | کسر از مالیات | 病院代は税金の控除を受けられます。 | Krankenhauskosten kann man von der Steuer absetzen. | Hospital bills are eligible for a tax deduction.
+富豪 | ふごう | noun | Millionär, sehr reicher Mensch | wealthy person, magnate | ثروتمند کلان | その町は一人の富豪が作りました。 | Die Stadt wurde von einem einzigen Großmillionär gegründet. | The town was built by a single wealthy magnate.
+収支 | しゅうし | noun | Einnahmen und Ausgaben | income and expenditure | دخل و خرج | 毎月の収支を表にまとめています。 | Ich fasse Einnahmen und Ausgaben jeden Monat in einer Tabelle zusammen. | I summarize my monthly income and expenses in a table.
+募金 | ぼきん | noun | Spendensammlung | fund-raising, donation | جمع‌آوری کمک مالی | 駅前で被災地への募金を行っています。 | Vor dem Bahnhof wird für das Katastrophengebiet gesammelt. | They are collecting donations for the disaster area in front of the station.
+滞納 | たいのう | noun | Zahlungsrückstand | non-payment, arrears | بدهی معوق | 家賃の滞納が三か月続いています。 | Die Miete ist seit drei Monaten im Rückstand. | The rent has been in arrears for three months.
+換算 | かんさん | noun | Umrechnung | conversion | تبدیل ارز و واحد | ユーロを円に換算すると、かなりの額です。 | In Yen umgerechnet ist der Euro-Betrag beträchtlich. | Converted from euros into yen, it is a considerable sum.
+財政 | ざいせい | noun | Finanzlage, Staatsfinanzen | public finances | وضعیت مالی دولت | 市の財政は年々厳しくなっています。 | Die Finanzlage der Stadt wird von Jahr zu Jahr schwieriger. | The city's finances are getting tighter every year.
+月賦 | げっぷ | noun | Ratenzahlung | monthly instalment | قسط ماهانه | 車を月賦で買いました。 | Ich habe das Auto auf Raten gekauft. | I bought the car on monthly instalments.
+負債 | ふさい | noun | Schulden, Verbindlichkeiten | debt, liabilities | بدهی | その会社は多くの負債を抱えています。 | Die Firma hat hohe Schulden. | That company is carrying heavy debts.
+富 | とみ | noun | Reichtum | wealth | ثروت | 富が一部の人に集中しています。 | Der Reichtum konzentriert sich auf wenige Menschen. | Wealth is concentrated in the hands of a few.
+実費 | じっぴ | noun | tatsächliche Kosten, Selbstkosten | actual cost | هزینهٔ واقعی | 材料代は実費だけいただきます。 | Für das Material berechnen wir nur die Selbstkosten. | We charge only the actual cost of the materials.
+融資 | ゆうし | noun | Kredit, Finanzierung | loan, financing | وام | 店を開くために融資を申し込みました。 | Um den Laden zu eröffnen, habe ich einen Kredit beantragt. | I applied for a loan to open the shop.
+投機 | とうき | noun | Spekulation | speculation | سفته‌بازی | 土地への投機で価格が上がりました。 | Durch Bodenspekulation stiegen die Preise. | Speculation in land pushed prices up.
+残高 | ざんだか | noun | Kontostand, Saldo | account balance | موجودی حساب | 口座の残高が足りませんでした。 | Der Kontostand reichte nicht aus. | The account balance was insufficient.
+採算 | さいさん | noun | Rentabilität | profitability | صرفهٔ اقتصادی | この値段では採算が取れません。 | Bei diesem Preis rechnet sich das nicht. | It is not profitable at this price.
+基金 | ききん | noun | Fonds, Stiftungsvermögen | fund | صندوق مالی | 学生を助ける基金が作られました。 | Es wurde ein Fonds zur Unterstützung von Studierenden gegründet. | A fund to help students was set up.
+徴収 | ちょうしゅう | noun | Einziehen (von Gebühren, Steuern) | collection, levy | وصول | 会費は毎月の給料から徴収します。 | Der Mitgliedsbeitrag wird monatlich vom Gehalt einbehalten. | Membership fees are collected from monthly pay.
+資産 | しさん | noun | Vermögen | assets | دارایی | 彼は多くの資産を子供に残しました。 | Er hinterließ seinen Kindern ein großes Vermögen. | He left many assets to his children.
+利子 | りし | noun | Zins (auf Darlehen) | interest (on a loan) | بهره | この奨学金は利子を払う必要がありません。 | Dieses Stipendiendarlehen ist zinsfrei. | You don't have to pay interest on this scholarship loan.
+決算 | けっさん | noun | Jahresabschluss | settlement of accounts | ترازنامهٔ پایان دوره | 三月は決算の仕事で忙しいです。 | Im März ist wegen des Jahresabschlusses viel zu tun. | March is busy with closing the accounts.
+収益 | しゅうえき | noun | Ertrag, Erlös | earnings, proceeds | عایدی | コンサートの収益は寄付されます。 | Der Erlös des Konzerts wird gespendet. | The proceeds from the concert will be donated.
+送金 | そうきん | noun | Geldüberweisung | remittance | حوالهٔ پول | 毎月、国の家族に送金しています。 | Ich schicke meiner Familie in der Heimat jeden Monat Geld. | I send money to my family back home every month.
+株式 | かぶしき | noun | Aktie(n) | shares, stock | سهام | 父は銀行の株式を持っています。 | Mein Vater besitzt Aktien einer Bank. | My father owns shares in a bank.
+財源 | ざいげん | noun | Finanzierungsquelle | source of funds | منبع مالی | 新しい政策には安定した財源が必要です。 | Die neue Maßnahme braucht eine verlässliche Finanzierung. | The new policy needs a stable source of funding.
+予算案 | よさんあん | noun | Haushaltsentwurf | draft budget | لایحهٔ بودجه | 予算案は国会で可決されました。 | Der Haushaltsentwurf wurde vom Parlament angenommen. | The draft budget was passed by the Diet.

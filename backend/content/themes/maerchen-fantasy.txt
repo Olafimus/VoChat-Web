@@ -1,0 +1,39 @@
+group: kultur
+title: Märchen und Fantasy | Fairy tales and fantasy | قصه‌ها و فانتزی
+description: Drachen, Zauber, Helden und was in Geschichten passiert. | Dragons, magic, heroes and what happens in stories. | اژدها، جادو، قهرمان‌ها و ماجراهای داستان‌ها.
+langs: de, en, ja
+== words
+Märchen | n | B1 | fairy tale | B1 | قصه پریان | qesse-ye pariyān | B2 | おとぎ話 | おとぎばなし | N1
+Sage | f | C1 | legend | B2 | افسانه | afsāne | B1 | 伝説 | でんせつ | N1
+erzählen | verb | A2 | tell | A2 | تعریف کردن | ta'rif kardan | B1 | 語る | かたる | N2
+Es war einmal | expr | B1 | once upon a time | B1 | یکی بود یکی نبود | yeki bud yeki nabud | B1 | 昔々 | むかしむかし | N3
+Held | m | B1 | hero | B1 | قهرمان | qahramān | B1 | 英雄 | えいゆう | N1
+Prinz | m | A2 | prince | B1 | شاهزاده | šāhzāde | B1 | 王子 | おうじ | N1
+Prinzessin | f | A2 | princess | B1 | شاهدخت | šāhdoxt | B2 | お姫様 | おひめさま | N2
+Hexe | f | B1 | witch | B1 | جادوگر بدجنس | jādugar-e badjens | B2 | 魔女 | まじょ | N1
+Zauberer | m | B1 | wizard | B1 | جادوگر | jādugar | B1 | 魔法使い | まほうつかい | N1
+Fee | f | B1 | fairy | B1 | پری | pari | B1 | 妖精 | ようせい | N1
+Zwerg | m | B1 | dwarf | B2 | کوتوله | kutule | B2 | 小人 | こびと | N1
+Riese | m | B1 | giant | B1 | غول | qul | B1 | 巨人 | きょじん | N1
+Drache | m | B1 | dragon | B1 | اژدها | eždehā | B1 | 竜 | りゅう | N1
+Ungeheuer | n | C1 | monster | B1 | هیولا | hayulā | B2 | 怪物 | かいぶつ | N1
+Gespenst | n | B2 | ghost | B1 | روح سرگردان | ruh-e sargardān | B2 | 幽霊 | ゆうれい | N1
+Einhorn | n | B1 | unicorn | B2 | تک‌شاخ | tak-šāx | B2 | ユニコーン | ユニコーン | N1
+Elf | m | B2 | elf | B2 | الف | elf | C1 | エルフ | エルフ | N1
+Zauber | m | B2 | magic | B1 | جادو | jādu | B1 | 魔法 | まほう | N1
+zaubern | verb | B1 | do magic | B1 | جادو کردن | jādu kardan | B1 | 魔法をかける | まほうをかける | N1
+Zauberstab | m | B2 | magic wand | B2 | چوب جادو | čub-e jādu | B2 | 魔法の杖 | まほうのつえ | N1
+Zaubertrank | m | C1 | potion | C1 | معجون | ma'jun | C1 | 魔法の薬 | まほうのくすり | N1
+Fluch | m | C1 | curse | B2 | نفرین | nefrin | B2 | 呪い | のろい | N1
+verwandeln | verb | B2 | transform | B2 | تبدیل کردن | tabdil kardan | B1 | 変身させる | へんしんさせる | N1
+verschwinden | verb | B1 | disappear | B1 | ناپدید شدن | nāpadid šodan | B1 | 消える | きえる | N3
+retten | verb | B1 | rescue | B1 | نجات دادن | nejāt dādan | B1 | 救う | すくう | N1
+befreien | verb | B2 | set free | B2 | آزاد کردن | āzād kardan | B1 | 解放する | かいほうする | N1
+Schatz | m | B1 | treasure | B1 | گنج | ganj | B1 | 宝物 | たからもの | N2
+Schwert | n | B2 | sword | B1 | شمشیر | šamšir | B1 | 剣 | けん | N1
+Krone | f | B1 | crown | B1 | تاج | tāj | B1 | 王冠 | おうかん | N1
+Schloss | n | A2 | palace | B1 | کاخ | kāx | B2 | お城 | おしろ | N2
+Königreich | n | B2 | kingdom | B1 | قلمرو پادشاهی | qalamrow-e pādšāhi | C1 | 王国 | おうこく | N1
+böse | adj | A2 | evil | B1 | بدجنس | badjens | B1 | 邪悪 | じゃあく | N1
+tapfer | adj | B2 | brave | B1 | شجاع | šojā' | B1 | 勇敢 | ゆうかん | N1
+Abenteuer | n | B1 | adventure | B1 | ماجراجویی | mājarājuyi | B1 | 冒険 | ぼうけん | N1

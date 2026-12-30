@@ -1,0 +1,31 @@
+{
+"id":"irreale-vergangenheit","topic":"mood",
+"title":{"de":"Hätte ich doch: irreale Vergangenheit","en":"If only I had: the unreal past"},
+"summary":{"de":"Du kannst Bedauern und verpasste Möglichkeiten ausdrücken.","en":"You can express regret and missed opportunities."},
+"blocks":[
+{"type":"text","text":{"de":"Für etwas, das **nicht geschehen ist**, benutzt Persisch Vergangenheitsformen: nach **کاش** (ach, wenn doch) und **اگر** steht meist das Plusquamperfekt (رفته بودم), im Hauptsatz die می-Vergangenheit (می‌رفتم).","en":"For things that **did not happen**, Persian uses past forms: after **کاش** (if only) and **اگر** the past perfect is usual (رفته بودم), while the main clause takes the می-past (می‌رفتم)."}},
+{"type":"table","head":[{"de":"Ausdruck","en":"Expression"},{"de":"Form","en":"Form"},{"de":"Bedeutung","en":"meaning"}],"rows":[["کاش","رفته بودم",{"de":"wäre ich doch gegangen","en":"if only I had gone"}],["باید","می‌رفتم",{"de":"ich hätte gehen sollen","en":"I should have gone"}],["می‌توانستم","بروم",{"de":"ich hätte gehen können","en":"I could have gone"}],["نزدیک بود","بروم",{"de":"fast wäre ich gegangen","en":"I almost went"}]]},
+{"type":"examples","items":[
+{"text":"**کاش** بیشتر درس **خوانده بودم**.","reading":"kāš bištar dars xānde budam","de":"Hätte ich doch mehr gelernt!","en":"If only I had studied more!"},
+{"text":"اگر تو را **دیده بودم**، سلام **می‌کردم**.","reading":"agar to rā dide budam, salām mikardam","de":"Hätte ich dich gesehen, hätte ich gegrüßt.","en":"If I had seen you, I would have said hello."},
+{"text":"تو **باید** زودتر **می‌گفتی**.","reading":"to bāyad zudtar migofti","de":"Du hättest es früher sagen sollen.","en":"You should have said so earlier."},
+{"text":"او **می‌توانست** با ما **بیاید**.","reading":"u mitavānest bā mā biyāyad","de":"Sie hätte mit uns kommen können.","en":"She could have come with us."},
+{"text":"**نزدیک بود** زمین **بخورم**.","reading":"nazdik bud zamin bexoram","de":"Ich wäre fast hingefallen.","en":"I almost fell down."}
+]},
+{"type":"text","text":{"de":"**کاش** mit می-Vergangenheit oder بودم/داشتم wünscht etwas für **jetzt**: کاش اینجا بودی „wärst du doch hier“. Bedingung damals und Folge heute kann man mischen: اگر آن کار را قبول کرده بودم، الان پولدار بودم.","en":"**کاش** with the می-past or بودم/داشتم makes a wish about **now**: کاش اینجا بودی “I wish you were here”. A past condition can have a present result: اگر آن کار را قبول کرده بودم، الان پولدار بودم."}},
+{"type":"tip","text":{"de":"می‌توانستم trägt die Vergangenheit, das zweite Verb steht im Konjunktiv: می‌توانستی بپرسی „du hättest fragen können“. Die Verneinung von باید ist نباید: نباید می‌رفتی „du hättest nicht gehen sollen“.","en":"می‌توانستم carries the past; the second verb is subjunctive: می‌توانستی بپرسی “you could have asked”. The negative of باید is نباید: نباید می‌رفتی “you shouldn't have gone”."}}
+],
+"exercises":[
+{"type":"choice","q":"کاش دیشب زودتر ___!","options":["بخوابم","خوابیده بودم","خواهم خوابید","می‌خوابم"],"answer":1,"tr":{"de":"Wäre ich doch gestern Abend früher schlafen gegangen!","en":"If only I had gone to bed earlier last night!"}},
+{"type":"choice","q":"اگر بلیت خریده بودیم، حتماً ___.","options":["می‌رفتیم","برویم","می‌رویم","رفته باشیم"],"answer":0,"tr":{"de":"Hätten wir Karten gekauft, wären wir bestimmt hingegangen.","en":"If we had bought tickets, we would certainly have gone."}},
+{"type":"choice","q":"تو نباید آن حرف را ___. حالا ناراحت است.","options":["بزنی","زدن","می‌زدی"],"answer":2,"tr":{"de":"Du hättest das nicht sagen sollen. Jetzt ist er gekränkt.","en":"You shouldn't have said that. Now he is upset."}},
+{"type":"choice","q":"چرا پیاده آمدی؟ می‌توانستی تاکسی ___.","options":["گرفتی","گرفتن","بگیری"],"answer":2,"tr":{"de":"Warum bist du zu Fuß gekommen? Du hättest ein Taxi nehmen können.","en":"Why did you walk? You could have taken a taxi."}},
+{"type":"choice","q":"نزدیک بود تصادف ___.","options":["کرده‌ایم","کردن","خواهیم کرد","کنیم"],"answer":3,"tr":{"de":"Wir hätten fast einen Unfall gehabt.","en":"We almost had an accident."}},
+{"type":"choice","q":"کاش الان کنار دریا ___.","options":["باشیم بودیم","بودیم","هستیم"],"answer":1,"tr":{"de":"Wären wir doch jetzt am Meer!","en":"I wish we were at the seaside now!"}},
+{"type":"type","q":"اگر به حرف من گوش داده ___، این‌طور نمی‌شد. (بودن، تو)","answers":["بودی"],"tr":{"de":"Hättest du auf mich gehört, wäre es nicht so gekommen.","en":"If you had listened to me, this wouldn't have happened."}},
+{"type":"type","q":"من باید دیروز این کار را تمام ___. (کردن)","answers":["می‌کردم","میکردم"],"tr":{"de":"Ich hätte diese Arbeit gestern fertig machen sollen.","en":"I should have finished this work yesterday."}},
+{"type":"order","parts":["کاش","آن","خانه","را","نفروخته","بودیم"],"tr":{"de":"Hätten wir das Haus doch nicht verkauft!","en":"If only we hadn't sold that house!"}},
+{"type":"order","parts":["اگر","عجله","کرده","بودی","به","قطار","می‌رسیدی"],"tr":{"de":"Hättest du dich beeilt, hättest du den Zug erreicht.","en":"If you had hurried, you would have caught the train."}},
+{"type":"order","parts":["شما","می‌توانستید","از","من","بپرسید"],"tr":{"de":"Sie hätten mich fragen können.","en":"You could have asked me."}}
+]
+}

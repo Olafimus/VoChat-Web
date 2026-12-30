@@ -1,0 +1,45 @@
+title: In der Stadt und bei der Post | In town and at the post office | در شهر و اداره‌ی پست
+description: Du kannst Orte in der Stadt nennen, etwas verschicken und um etwas bitten. | You can name places in town, send things and ask for favours. | شما می‌توانید جاهای شهر را نام ببرید، چیزی پست کنید و درخواست کنید.
+== sentences
+郵便局で切手を買って、手紙を出します。 | Auf der Post kaufe ich Briefmarken und gebe den Brief auf. | I buy stamps at the post office and mail the letter.
+図書館で本を三さつ借りました。 | In der Bibliothek habe ich drei Bücher ausgeliehen. | I borrowed three books at the library.
+銀行の前で友だちを待っています。 | Ich warte vor der Bank auf einen Freund. | I am waiting for a friend in front of the bank.
+公園の池の前で会いましょう。 | Treffen wir uns vor dem Teich im Park. | Let's meet in front of the pond in the park.
+この町には大きい病院があります。 | In dieser Stadt gibt es ein großes Krankenhaus. | There is a big hospital in this town.
+夜、母に電話をかけます。 | Abends rufe ich meine Mutter an. | In the evening I call my mother.
+== words
+町 | まち | noun | Stadt | town | شهر | この町はしずかです。 | Diese Stadt ist ruhig. | This town is quiet.
+切手 | きって | noun | Briefmarke | postage stamp | تمبر | 八十円の切手をください。 | Bitte eine Briefmarke zu achtzig Yen. | An eighty-yen stamp, please.
+待つ | まつ | verb | warten | to wait | منتظر ماندن | ここで少し待ってください。 | Bitte warten Sie hier kurz. | Please wait here a moment.
+銀行 | ぎんこう | noun | Bank (Geld) | bank | بانک | 銀行は九時からです。 | Die Bank öffnet ab neun Uhr. | The bank is open from nine.
+ポケット | ポケット | noun | Tasche (an der Kleidung) | pocket | جیب | ポケットに百円があります。 | In der Tasche habe ich hundert Yen. | I have a hundred yen in my pocket.
+借りる | かりる | verb | sich leihen | to borrow | قرض گرفتن | 友だちに本を借ります。 | Ich leihe mir ein Buch von einem Freund. | I borrow a book from a friend.
+建物 | たてもの | noun | Gebäude | building | ساختمان | あの高い建物は何ですか。 | Was ist das hohe Gebäude dort? | What is that tall building?
+手紙 | てがみ | noun | Brief | letter | نامه | 国の母に手紙を書きます。 | Ich schreibe meiner Mutter in der Heimat einen Brief. | I write a letter to my mother back home.
+公園 | こうえん | noun | Park | park | پارک | 子どもは公園であそびます。 | Die Kinder spielen im Park. | The children play in the park.
+呼ぶ | よぶ | verb | rufen | to call | صدا کردن | タクシーを呼んでください。 | Rufen Sie bitte ein Taxi. | Please call a taxi.
+病院 | びょういん | noun | Krankenhaus | hospital | بیمارستان | あした病院へ行きます。 | Morgen gehe ich ins Krankenhaus. | I am going to the hospital tomorrow.
+ハンカチ | ハンカチ | noun | Taschentuch (aus Stoff) | handkerchief | دستمال جیبی | 白いハンカチを持っています。 | Ich habe ein weißes Taschentuch dabei. | I have a white handkerchief with me.
+貼る | はる | verb | aufkleben | to stick, to paste | چسباندن | 封筒に切手を貼ります。 | Ich klebe eine Briefmarke auf den Umschlag. | I stick a stamp on the envelope.
+村 | むら | noun | Dorf | village | روستا | そふは小さい村にすんでいます。 | Mein Großvater wohnt in einem kleinen Dorf. | My grandfather lives in a small village.
+会う | あう | verb | treffen | to meet | ملاقات کردن | 日曜日に友だちに会います。 | Am Sonntag treffe ich einen Freund. | I meet a friend on Sunday.
+郵便局 | ゆうびんきょく | noun | Postamt | post office | اداره‌ی پست | 郵便局は駅の近くです。 | Die Post ist in der Nähe des Bahnhofs. | The post office is near the station.
+紙 | かみ | noun | Papier | paper | کاغذ | この紙に名前を書いてください。 | Schreiben Sie bitte Ihren Namen auf dieses Papier. | Please write your name on this paper.
+貸す | かす | verb | verleihen | to lend | قرض دادن | かさを貸してください。 | Leihen Sie mir bitte einen Schirm. | Please lend me an umbrella.
+映画館 | えいがかん | noun | Kino | cinema | سینما | 映画館の前は人が多いです。 | Vor dem Kino sind viele Leute. | There are many people in front of the cinema.
+葉書 | はがき | noun | Postkarte | postcard | کارت‌پستال | 旅行で葉書を三まい書きました。 | Auf der Reise habe ich drei Postkarten geschrieben. | I wrote three postcards on the trip.
+出す | だす | verb | abschicken, herausnehmen | to send, to take out | فرستادن، بیرون آوردن | 午後、手紙を出します。 | Am Nachmittag gebe ich den Brief auf. | I will mail the letter in the afternoon.
+アパート | アパート | noun | Mietwohnung, Wohnhaus | apartment | آپارتمان | 私のアパートは古いです。 | Meine Wohnung ist alt. | My apartment is old.
+電話 | でんわ | noun | Telefon, Anruf | telephone, call | تلفن | 友だちから電話がありました。 | Ein Freund hat angerufen. | There was a call from a friend.
+返す | かえす | verb | zurückgeben | to give back | پس دادن | あした本を返します。 | Morgen gebe ich das Buch zurück. | I will return the book tomorrow.
+図書館 | としょかん | noun | Bibliothek | library | کتابخانه | 図書館で勉強します。 | Ich lerne in der Bibliothek. | I study in the library.
+ポスト | ポスト | noun | Briefkasten | mailbox | صندوق پست | ポストは店の前にあります。 | Der Briefkasten ist vor dem Laden. | The mailbox is in front of the shop.
+頼む | たのむ | verb | bitten, bestellen | to ask, to order | خواهش کردن، سفارش دادن | 兄にそうじを頼みます。 | Ich bitte meinen älteren Bruder zu putzen. | I ask my older brother to do the cleaning.
+エレベーター | エレベーター | noun | Aufzug | elevator | آسانسور | エレベーターで五かいへ行きます。 | Ich fahre mit dem Aufzug in den fünften Stock. | I take the elevator to the fifth floor.
+かける | かける | verb | anrufen, aufhängen | to make a call, to hang | تلفن زدن، آویزان کردن | 先生に電話をかけます。 | Ich rufe den Lehrer an. | I call the teacher.
+池 | いけ | noun | Teich | pond | برکه | 池に魚がいます。 | Im Teich sind Fische. | There are fish in the pond.
+渡す | わたす | verb | überreichen | to hand over | تحویل دادن | この手紙を田中さんに渡してください。 | Geben Sie diesen Brief bitte Herrn Tanaka. | Please give this letter to Mr. Tanaka.
+番号 | ばんごう | noun | Nummer | number | شماره | 電話の番号を教えてください。 | Sagen Sie mir bitte Ihre Telefonnummer. | Please tell me your phone number.
+プール | プール | noun | Schwimmbad | swimming pool | استخر | 夏は毎日プールへ行きます。 | Im Sommer gehe ich jeden Tag ins Schwimmbad. | In summer I go to the pool every day.
+上げる | あげる | verb | heben, geben | to raise, to give | بالا بردن، دادن | 分かる人は手を上げてください。 | Wer es versteht, hebt bitte die Hand. | If you understand, please raise your hand.
+封筒 | ふうとう | noun | Briefumschlag | envelope | پاکت نامه | 封筒に名前を書きます。 | Ich schreibe den Namen auf den Umschlag. | I write the name on the envelope.

@@ -1,0 +1,50 @@
+title: Wohnen und Nachbarschaft | Housing and neighbourhood | مسکن و همسایگی
+description: Du kannst eine Wohnung suchen, Mängel melden und mit Nachbarn reden. | You can look for a flat, report defects and talk to neighbours. | شما می‌توانید دنبال خانه بگردید، خرابی‌ها را گزارش دهید و با همسایه‌ها صحبت کنید.
+== sentences
+Bei der Besichtigung fragte ich nach der Warmmiete. | At the viewing I asked about the rent including heating. | هنگام بازدید دربارهٔ اجاره با هزینهٔ گرمایش پرسیدم.
+Der Vermieter lässt den Schimmel im Bad entfernen. | The landlord is having the mould in the bathroom removed. | صاحب‌خانه می‌دهد کپک حمام را پاک کنند.
+Vor dem Einzug müssen wir die Wände streichen. | Before moving in we have to paint the walls. | قبل از اسباب‌کشی باید دیوارها را رنگ کنیم.
+Laut Hausordnung darf man sonntags nicht bohren. | According to the house rules you may not drill on Sundays. | طبق مقررات ساختمان، یکشنبه‌ها نباید دریل‌کاری کرد.
+Mein Mitbewohner sucht Werkzeug, um das Regal aufzubauen. | My flatmate is looking for tools to put up the shelf. | هم‌خانه‌ام دنبال ابزار است تا قفسه را سر هم کند.
+Die Lage ist ruhig und die Nachbarschaft nett. | The location is quiet and the neighbourhood nice. | موقعیت خانه آرام است و همسایه‌ها خوب‌اند.
+== words
+Wohnraum | m | living space, housing | فضای مسکونی, مسکن | In Großstädten ist Wohnraum knapp. | Housing is scarce in big cities. | در شهرهای بزرگ مسکن کم است.
+Kaltmiete | f | rent without heating | اجارهٔ بدون هزینهٔ گرمایش | Die Kaltmiete beträgt sechshundert Euro. | The rent without heating is six hundred euros. | اجارهٔ بدون هزینهٔ گرمایش ششصد یورو است.
+Hammer | m | hammer | چکش | Gib mir bitte den Hammer. | Please give me the hammer. | لطفاً چکش را به من بده.
+stören | verb | to disturb | مزاحم شدن | Entschuldigung, darf ich kurz stören? | Excuse me, may I disturb you briefly? | ببخشید، می‌توانم لحظه‌ای مزاحم شوم؟
+Besichtigung | f | viewing | بازدید | Die Besichtigung ist am Freitag um fünf. | The viewing is on Friday at five. | بازدید جمعه ساعت پنج است.
+Altbau | m | old building (flat) | ساختمان قدیمی | Im Altbau sind die Decken hoch. | Old buildings have high ceilings. | در ساختمان‌های قدیمی سقف‌ها بلندند.
+Mieter | m | tenant | مستأجر | Der neue Mieter zieht im Mai ein. | The new tenant moves in in May. | مستأجر جدید ماه مه اسباب‌کشی می‌کند.
+Schimmel | m | mould | کپک | An der Wand ist Schimmel. | There is mould on the wall. | روی دیوار کپک زده است.
+sich einrichten | verb | to furnish one's home | خانهٔ خود را چیدن | Wir haben uns gemütlich eingerichtet. | We have furnished our home cosily. | خانه‌مان را دنج چیده‌ایم.
+Hausmeister | m | caretaker, janitor | سرایدار | Der Hausmeister repariert morgen die Tür. | The caretaker will repair the door tomorrow. | سرایدار فردا در را تعمیر می‌کند.
+Nagel | m | nail | میخ | Schlag den Nagel in die Wand. | Hammer the nail into the wall. | میخ را در دیوار بکوب.
+Kündigung | f | notice, termination | فسخ قرارداد, اعلام تخلیه | Die Kündigung muss schriftlich erfolgen. | Notice must be given in writing. | فسخ قرارداد باید کتبی باشد.
+Mitbewohner | m | flatmate | هم‌خانه | Mein Mitbewohner kocht sehr gern. | My flatmate loves cooking. | هم‌خانه‌ام آشپزی را خیلی دوست دارد.
+Eigentum | n | property, ownership | مالکیت, دارایی | Die Wohnung ist unser Eigentum. | The flat is our property. | آن آپارتمان ملک خودمان است.
+Werkzeug | n | tool, tools | ابزار | Im Keller liegt mein ganzes Werkzeug. | All my tools are in the cellar. | همهٔ ابزارهایم در زیرزمین است.
+Ruhezeit | f | quiet hours | ساعت سکوت | Während der Ruhezeit ist Lärm verboten. | Noise is forbidden during quiet hours. | در ساعت سکوت، سروصدا ممنوع است.
+Neubau | m | new building | ساختمان نوساز | Sie wohnen in einem Neubau. | They live in a new building. | آن‌ها در یک ساختمان نوساز زندگی می‌کنند.
+beschädigen | verb | to damage | آسیب رساندن | Beim Umzug haben wir den Schrank beschädigt. | We damaged the cupboard during the move. | هنگام اسباب‌کشی به کمد آسیب زدیم.
+Makler | m | estate agent | مشاور املاک | Der Makler zeigt uns zwei Wohnungen. | The estate agent is showing us two flats. | مشاور املاک دو آپارتمان به ما نشان می‌دهد.
+Mangel | m | defect | نقص, ایراد | Bitte melden Sie jeden Mangel sofort. | Please report every defect immediately. | لطفاً هر ایرادی را فوراً اطلاع دهید.
+bohren | verb | to drill | سوراخ کردن (با دریل) | Wir müssen zwei Löcher in die Decke bohren. | We have to drill two holes in the ceiling. | باید دو سوراخ در سقف ایجاد کنیم.
+Wohngemeinschaft | f | shared flat | خانهٔ اشتراکی | Als Student lebte er in einer Wohngemeinschaft. | As a student he lived in a shared flat. | دوران دانشجویی در یک خانهٔ اشتراکی زندگی می‌کرد.
+Grundstück | n | plot of land | قطعه زمین | Auf dem Grundstück stehen alte Bäume. | There are old trees on the plot. | در این زمین درخت‌های کهنی هست.
+Störung | f | disturbance, fault | اختلال, مزاحمت | Wegen einer Störung fährt der Aufzug nicht. | The lift isn't working because of a fault. | آسانسور به‌خاطر خرابی کار نمی‌کند.
+Kündigungsfrist | f | notice period | مهلت فسخ | Die Kündigungsfrist beträgt drei Monate. | The notice period is three months. | مهلت فسخ سه ماه است.
+renovieren | verb | to renovate | بازسازی کردن | Nächsten Monat renovieren wir die Küche. | Next month we are renovating the kitchen. | ماه آینده آشپزخانه را بازسازی می‌کنیم.
+Schraube | f | screw | پیچ | Diese Schraube ist viel zu lang. | This screw is much too long. | این پیچ خیلی بلند است.
+Einrichtung | f | furnishings, interior | دکوراسیون, اثاثیه | Mir gefällt die moderne Einrichtung. | I like the modern furnishings. | از دکوراسیون مدرنش خوشم می‌آید.
+Wohnungssuche | f | flat hunting | جست‌وجوی خانه | Die Wohnungssuche hat Monate gedauert. | The flat hunt took months. | پیدا کردن خانه ماه‌ها طول کشید.
+Schaden | m | damage | خسارت | Der Sturm hat großen Schaden angerichtet. | The storm caused great damage. | طوفان خسارت زیادی به بار آورد.
+Hausordnung | f | house rules | مقررات ساختمان | Die Hausordnung hängt im Treppenhaus. | The house rules hang in the stairwell. | مقررات ساختمان در راه‌پله نصب شده است.
+Tapete | f | wallpaper | کاغذدیواری | Die alte Tapete muss runter. | The old wallpaper has to come off. | کاغذدیواری قدیمی باید کنده شود.
+Eigentümer | m | owner | مالک | Der Eigentümer wohnt im Erdgeschoss. | The owner lives on the ground floor. | مالک در طبقهٔ همکف زندگی می‌کند.
+streichen | verb | to paint | رنگ زدن | Wir streichen das Zimmer hellgrün. | We are painting the room light green. | اتاق را سبز روشن رنگ می‌کنیم.
+Nachbarschaft | f | neighbourhood | همسایگی | In unserer Nachbarschaft kennt jeder jeden. | Everyone knows everyone in our neighbourhood. | در محلهٔ ما همه همدیگر را می‌شناسند.
+Warmmiete | f | rent including heating | اجاره با هزینهٔ گرمایش | Die Warmmiete ist höher als erwartet. | The rent including heating is higher than expected. | اجاره با هزینهٔ گرمایش بیشتر از حد انتظار است.
+Einfamilienhaus | n | detached family house | خانهٔ تک‌خانواری | Sie träumen von einem kleinen Einfamilienhaus. | They dream of a small family house. | آن‌ها رؤیای یک خانهٔ کوچک تک‌خانواری دارند.
+Renovierung | f | renovation | بازسازی | Die Renovierung war teurer als gedacht. | The renovation was more expensive than expected. | بازسازی گران‌تر از تصور ما شد.
+Lage | f | location | موقعیت | Die Wohnung hat eine zentrale Lage. | The flat is centrally located. | آپارتمان در موقعیتی مرکزی است.
+Nebenkostenabrechnung | f | utility bill statement | صورت‌حساب هزینه‌های جانبی | Die Nebenkostenabrechnung kommt einmal im Jahr. | The utility statement comes once a year. | صورت‌حساب هزینه‌های جانبی سالی یک بار می‌آید.

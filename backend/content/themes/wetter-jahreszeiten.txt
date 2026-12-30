@@ -1,0 +1,40 @@
+group: grundlagen
+title: Wetter und Jahreszeiten | Weather and seasons | آب‌وهوا و فصل‌ها
+description: Über das Wetter reden, vom Nieselregen bis zur Hitzewelle. | Talking about the weather, from drizzle to heatwaves. | صحبت دربارهٔ هوا، از نم‌نم باران تا موج گرما.
+langs: de, en
+== words
+Wetter | n | A1 | weather | A1 | آب‌وهوا | āb-o havā | A2 | 天気 | てんき | N5
+Jahreszeit | f | A2 | season | A2 | فصل | fasl | A2 | 季節 | きせつ | N4
+Frühling | m | A1 | spring | A1 | بهار | bahār | A1 | 春 | はる | N5
+Sommer | m | A1 | summer | A1 | تابستان | tābestān | A1 | 夏 | なつ | N5
+Herbst | m | A1 | autumn | A1 | پاییز | pāyiz | A1 | 秋 | あき | N5
+Winter | m | A1 | winter | A1 | زمستان | zemestān | A1 | 冬 | ふゆ | N5
+Sonne | f | A1 | sun | A1 | خورشید | xoršid | A2 | 太陽 | たいよう | N3
+Schauer | m | B2 | shower | B2 | رگبار | ragbār | B2 | にわか雨 | にわかあめ | N2
+Schneeflocke | f | B1 | snowflake | B2 | دانه برف | dāne-ye barf | B2 | 雪の結晶 | ゆきのけっしょう | N1
+Wind | m | A2 | wind | A2 | باد | bād | A2 | 風 | かぜ | N5
+Wolke | f | A2 | cloud | A2 | ابر | abr | A2 | 雲 | くも | N4
+Nebel | m | B1 | fog | B1 | مه | meh | B1 | 霧 | きり | N2
+Gewitter | n | B1 | thunderstorm | B1 | رعدوبرق | ra'd-o barq | B1 | 雷雨 | らいう | N1
+Regenbogen | m | B1 | rainbow | B1 | رنگین‌کمان | rangin-kamān | B1 | 虹 | にじ | N1
+Nieselregen | m | C1 | drizzle | C1 | نم‌نم باران | nam nam-e bārān | C1 | 霧雨 | きりさめ | N1
+Hagel | m | B2 | hail | B2 | تگرگ | tagarg | B2 | ひょう | ひょう | N1
+Glatteis | n | B2 | black ice | C1 | یخبندان | yaxbandān | B2 | 路面凍結 | ろめんとうけつ | N1
+Pfütze | f | B2 | puddle | B2 | چاله آب | čāle-ye āb | B2 | 水たまり | みずたまり | N1
+Hitzewelle | f | B2 | heatwave | B2 | موج گرما | mowj-e garmā | C1 | 熱波 | ねっぱ | N1
+Wettervorhersage | f | B1 | weather forecast | B1 | پیش‌بینی هوا | pišbini-ye havā | B1 | 天気予報 | てんきよほう | N4
+heiß | adj | A1 | hot | A1 | داغ | dāq | A2 | 暑い | あつい | N5
+kalt | adj | A1 | cold | A1 | سرد | sard | A1 | 寒い | さむい | N5
+kühl | adj | B1 | cool | A2 | خنک | xonak | B1 | 涼しい | すずしい | N5
+schwül | adj | B2 | muggy | C1 | شرجی | šarji | B2 | 蒸し暑い | むしあつい | N3
+bewölkt | adj | A2 | cloudy | A2 | ابری | abri | A2 | 曇り | くもり | N5
+sonnig | adj | A2 | sunny | A2 | آفتابی | āftābi | A2 | 晴れ | はれ | N5
+regnen | verb | A1 | rain | A1 | باران آمدن | bārān āmadan | A2 | 雨が降る | あめがふる | N5
+schneien | verb | A2 | snow | A2 | برف آمدن | barf āmadan | A2 | 雪が降る | ゆきがふる | N5
+wehen | verb | B1 | blow | B1 | وزیدن | vazidan | B2 | 吹く | ふく | N4
+frieren | verb | B1 | freeze | B1 | یخ زدن | yax zadan | B1 | 凍える | こごえる | N1
+schwitzen | verb | B1 | sweat | B1 | عرق کردن | araq kardan | B1 | 汗をかく | あせをかく | N2
+tauen | verb | B2 | thaw | C1 | آب شدن | āb šodan | A2 | 解ける | とける | N2
+sich aufklären | verb | B2 | clear up | B2 | صاف شدن | sāf šodan | B2 | 晴れる | はれる | N4
+nass werden | verb | A2 | get wet | B1 | خیس شدن | xis šodan | B1 | 濡れる | ぬれる | N3
+Schatten | m | B1 | shade | B1 | سایه | sāye | B1 | 日陰 | ひかげ | N2

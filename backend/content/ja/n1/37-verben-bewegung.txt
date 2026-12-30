@@ -1,0 +1,51 @@
+title: Verben: Bewegung und Wandel | Verbs: movement and change | فعل‌ها: حرکت و دگرگونی
+description: Du kannst beschreiben, wie sich etwas bewegt, schwindet oder sich verändert. | You can describe how things move, fade or change. | شما می‌توانید توصیف کنید که چیزها چگونه حرکت می‌کنند، رنگ می‌بازند یا دگرگون می‌شوند.
+== sentences
+知らない町をさまよって、やっと宿にたどり着きました。 | Ich irrte durch die fremde Stadt und erreichte endlich die Unterkunft. | I wandered through the unfamiliar town and finally reached the inn.
+嵐が遠ざかると、空に鳥が舞い始めました。 | Als der Sturm sich entfernte, begannen Vögel am Himmel zu kreisen. | As the storm moved away, birds began to wheel in the sky.
+長い会議で皆の集中力が鈍ってきました。 | In der langen Sitzung ließ bei allen die Konzentration nach. | Everyone's concentration began to dull during the long meeting.
+かつて栄えた町も、今ではすっかり衰えています。 | Die einst blühende Stadt ist heute völlig heruntergekommen. | The town that once flourished has now badly declined.
+雨が降らず、川の水が涸れてしまいました。 | Es hat nicht geregnet, und der Fluss ist ausgetrocknet. | It didn't rain, and the river has run dry.
+荷物が膨れて、ずいぶんかさばるようになりました。 | Das Gepäck ist angeschwollen und jetzt ziemlich sperrig. | The luggage has swelled and become quite bulky.
+== words
+漂う | ただよう | verb | treiben, schweben | to drift, to float | شناور بودن | 部屋にコーヒーの香りが漂っています。 | Im Zimmer hängt ein Duft von Kaffee. | The smell of coffee is drifting through the room.
+栄える | さかえる | verb | blühen, gedeihen | to flourish, to prosper | رونق داشتن | この町は昔、貿易で栄えました。 | Diese Stadt blühte früher durch den Handel. | This town once flourished through trade.
+押し込む | おしこむ | verb | hineinstopfen | to stuff into, to cram | چپاندن | 服をかばんに無理やり押し込みました。 | Ich habe die Kleidung mit Gewalt in die Tasche gestopft. | I forced the clothes into the bag.
+さまよう | さまよう | verb | umherirren | to wander about | سرگردان بودن | 道に迷って、森の中をさまよいました。 | Ich habe mich verlaufen und bin im Wald umhergeirrt. | I got lost and wandered about in the forest.
+滲む | にじむ | verb | verlaufen (Tinte), durchsickern | to blur, to seep | پخش شدن | 雨にぬれて、字が滲んでしまいました。 | Durch den Regen ist die Schrift verlaufen. | The writing has blurred in the rain.
+かさむ | かさむ | verb | sich anhäufen (Kosten) | to mount up | بالا رفتن (هزینه) | 修理が続いて、費用がかさんでいます。 | Wegen ständiger Reparaturen laufen hohe Kosten auf. | Costs are mounting with one repair after another.
+尽きる | つきる | verb | zu Ende gehen | to run out | تمام شدن | 三日目には食料が尽きました。 | Am dritten Tag war der Proviant aufgebraucht. | The food ran out on the third day.
+抜け出す | ぬけだす | verb | sich davonschleichen, herauskommen | to slip out, to break free | جیم شدن | 彼は会議の途中で抜け出しました。 | Er hat sich mitten in der Sitzung davongestohlen. | He slipped out in the middle of the meeting.
+緩める | ゆるめる | verb | lockern | to loosen | شل کردن | 食事の後、ベルトを少し緩めました。 | Nach dem Essen habe ich den Gürtel etwas gelockert. | I loosened my belt a little after the meal.
+舞う | まう | verb | tanzen, wirbeln | to dance, to flutter | رقصیدن در هوا | 風で桜の花びらが舞っています。 | Die Kirschblütenblätter wirbeln im Wind. | Cherry petals are fluttering in the wind.
+滅びる | ほろびる | verb | untergehen | to perish, to fall | نابود شدن | その古い国は戦争で滅びました。 | Dieses alte Reich ist im Krieg untergegangen. | That ancient kingdom fell in a war.
+たどる | たどる | verb | verfolgen, nachgehen | to trace, to follow | دنبال کردن | 地図を見ながら古い道をたどりました。 | Mit der Karte in der Hand folgten wir dem alten Weg. | We followed the old road, looking at the map.
+弱る | よわる | verb | schwach werden | to grow weak | ضعیف شدن | 祖父は病気で足が弱りました。 | Durch die Krankheit sind Großvaters Beine schwach geworden. | My grandfather's legs have grown weak from illness.
+こもる | こもる | verb | sich zurückziehen, sich stauen | to shut oneself in, to be trapped | در خود ماندن | 休みの日はずっと部屋にこもっていました。 | Am freien Tag habe ich mich die ganze Zeit im Zimmer verkrochen. | I stayed shut in my room all day off.
+割り込む | わりこむ | verb | sich dazwischendrängen | to cut in | وسط پریدن | 列に割り込まないでください。 | Bitte drängeln Sie sich nicht vor. | Please don't cut in line.
+潤う | うるおう | verb | befeuchtet werden, profitieren | to be moistened, to benefit | مرطوب شدن | 久しぶりの雨で畑が潤いました。 | Der langersehnte Regen hat die Felder getränkt. | The long-awaited rain moistened the fields.
+途絶える | とだえる | verb | abreißen, abbrechen | to be cut off, to stop | قطع شدن | 去年から彼の連絡が途絶えています。 | Seit letztem Jahr ist der Kontakt zu ihm abgerissen. | We have had no word from him since last year.
+うろつく | うろつく | verb | herumlungern, herumstreunen | to loiter, to prowl | پرسه زدن | 知らない男が家の前をうろついています。 | Ein Unbekannter lungert vor dem Haus herum. | A strange man is loitering in front of the house.
+緩む | ゆるむ | verb | sich lockern, nachlassen | to loosen, to slacken | شل شدن | 長く使っていると、ねじが緩みます。 | Bei langem Gebrauch lockern sich die Schrauben. | Screws come loose after long use.
+紛れる | まぎれる | verb | untertauchen, sich verlieren in | to get mixed into | گم شدن در میان | 犯人は人ごみに紛れて逃げました。 | Der Täter tauchte in der Menge unter und floh. | The culprit slipped into the crowd and got away.
+冴える | さえる | verb | hellwach sein, klar sein | to be clear, to be sharp | هوشیار بودن | コーヒーを飲んで、目が冴えてしまいました。 | Nach dem Kaffee bin ich hellwach. | After the coffee I was wide awake.
+漏れる | もれる | verb | auslaufen, durchsickern | to leak | نشت کردن | 古い管から水が漏れています。 | Aus dem alten Rohr läuft Wasser. | Water is leaking from the old pipe.
+たどり着く | たどりつく | verb | endlich erreichen | to finally reach | سرانجام رسیدن | 五時間歩いて、頂上にたどり着きました。 | Nach fünf Stunden Fußmarsch erreichten wir endlich den Gipfel. | After five hours of walking we finally reached the summit.
+歪む | ゆがむ | verb | sich verziehen, verzerrt werden | to warp, to be distorted | کج شدن | 地震でドアの枠が歪みました。 | Durch das Erdbeben hat sich der Türrahmen verzogen. | The door frame was warped by the earthquake.
+廃れる | すたれる | verb | aus der Mode kommen, verschwinden | to die out, to fall out of use | از رواج افتادن | この習慣は若い人の間で廃れてきました。 | Dieser Brauch kommt bei den jungen Leuten aus der Mode. | This custom has been dying out among young people.
+差し掛かる | さしかかる | verb | sich nähern, erreichen | to approach, to come to | نزدیک شدن | 車はちょうど坂道に差し掛かりました。 | Der Wagen kam gerade an die Steigung. | The car was just coming to the slope.
+垂れる | たれる | verb | herabhängen, tropfen | to hang down, to drip | آویزان بودن | 木の枝が池の上に垂れています。 | Die Zweige hängen über den Teich herab. | The branches hang down over the pond.
+化ける | ばける | verb | sich verwandeln | to transform, to shape-shift | تغییر شکل دادن | 昔話では、きつねが美しい女に化けます。 | Im Märchen verwandelt sich der Fuchs in eine schöne Frau. | In folk tales the fox turns into a beautiful woman.
+衰える | おとろえる | verb | nachlassen, verfallen | to decline, to weaken | رو به ضعف رفتن | 運動しないと、体力が衰えます。 | Ohne Bewegung lässt die körperliche Kraft nach. | Without exercise your strength declines.
+遠ざかる | とおざかる | verb | sich entfernen | to move away, to recede | دور شدن | 電車の音がだんだん遠ざかりました。 | Das Geräusch des Zuges entfernte sich allmählich. | The sound of the train gradually receded.
+染みる | しみる | verb | eindringen, durchdringen | to soak into, to sting | نفوذ کردن | 冷たい水が歯に染みます。 | Kaltes Wasser tut an den Zähnen weh. | Cold water stings my teeth.
+揺らぐ | ゆらぐ | verb | schwanken, wanken | to waver, to sway | متزلزل شدن | その話を聞いて、決心が揺らぎました。 | Als ich das hörte, geriet mein Entschluss ins Wanken. | Hearing that, my resolve wavered.
+縮まる | ちぢまる | verb | kürzer werden, schrumpfen | to shrink, to narrow | کم شدن (فاصله) | 二位との差がだいぶ縮まりました。 | Der Abstand zum Zweiten ist deutlich geschrumpft. | The gap to second place has narrowed considerably.
+滅ぼす | ほろぼす | verb | vernichten | to destroy, to ruin | نابود کردن | 戦争は国を滅ぼすことがあります。 | Ein Krieg kann ein Land zugrunde richten. | War can destroy a nation.
+押し寄せる | おしよせる | verb | heranströmen | to surge, to flock | هجوم آوردن | 週末には観光客が押し寄せます。 | Am Wochenende strömen die Touristen heran. | Tourists flock here at weekends.
+弱まる | よわまる | verb | schwächer werden | to weaken, to subside | فروکش کردن | 夕方には風が弱まるでしょう。 | Am Abend dürfte der Wind nachlassen. | The wind will probably die down in the evening.
+膨れる | ふくれる | verb | anschwellen, sich aufblähen | to swell | باد کردن | 虫に刺されて、指が膨れました。 | Nach dem Insektenstich ist mein Finger angeschwollen. | My finger swelled up after an insect bite.
+絶える | たえる | verb | aufhören, abreißen | to cease, to die out | قطع شدن | この店は一年中、客が絶えません。 | In diesem Laden reißt der Kundenstrom das ganze Jahr nicht ab. | This shop has a constant stream of customers all year.
+鈍る | にぶる | verb | stumpf werden, nachlassen | to become dull | کند شدن | 疲れると、判断力が鈍ります。 | Wenn man müde ist, leidet das Urteilsvermögen. | Fatigue dulls your judgment.
+かさばる | かさばる | verb | sperrig sein | to be bulky | جاگیر بودن | 冬のコートはかさばって運びにくいです。 | Wintermäntel sind sperrig und schwer zu tragen. | Winter coats are bulky and hard to carry.
+涸れる | かれる | verb | versiegen, austrocknen | to dry up | خشک شدن | 長い日照りで井戸が涸れました。 | Durch die lange Dürre ist der Brunnen versiegt. | The well dried up after the long drought.

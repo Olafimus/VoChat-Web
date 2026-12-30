@@ -1,0 +1,55 @@
+title: Menschen und Lebensalter | People and ages of life | انسان‌ها و سنین زندگی
+description: Du kannst über Menschen, ihr Alter und Verwandte sprechen. | You can talk about people, their age and relatives. | می‌توانید دربارهٔ آدم‌ها، سن آن‌ها و خویشاوندان صحبت کنید.
+== sentences
+駅の前で老人と少年が話しています。 | Vor dem Bahnhof unterhalten sich ein alter Mann und ein Junge. | An old man and a boy are talking in front of the station.
+母親と父親はまだ若いです。 | Mutter und Vater sind noch jung. | My mother and father are still young.
+孫に会うのが祖母の楽しみです。 | Meine Großmutter freut sich darauf, die Enkel zu sehen. | Grandmother looks forward to seeing her grandchildren.
+王様には王子と女王がいました。 | Der König hatte einen Prinzen und eine Königin. | The king had a prince and a queen.
+年齢を聞かれたら、本人が答えます。 | Wird nach dem Alter gefragt, antwortet die Person selbst. | If asked about age, the person answers for themselves.
+あの夫婦には双子の女の子がいます。 | Das Ehepaar hat Zwillingsmädchen. | That couple has twin girls.
+== words
+人間 | にんげん | noun | Mensch | human being | انسان | 人間は一人では生きられません。 | Der Mensch kann nicht allein leben. | Humans cannot live alone.
+少年 | しょうねん | noun | Junge, Knabe | boy | پسر نوجوان | 少年が公園で走っています。 | Der Junge läuft im Park. | The boy is running in the park.
+母親 | ははおや | noun | Mutter | mother | مادر | その子は母親によく似ています。 | Das Kind ähnelt seiner Mutter sehr. | The child looks a lot like the mother.
+王 | おう | noun | König | king | پادشاه | 昔、この国に強い王がいました。 | Früher gab es in diesem Land einen starken König. | Long ago there was a strong king in this country.
+独身 | どくしん | noun | ledig, unverheiratet | single, unmarried | مجرد | 兄はまだ独身です。 | Mein älterer Bruder ist noch ledig. | My older brother is still single.
+老人 | ろうじん | noun | alter Mensch | old person | سالمند | 電車で老人に席を譲りました。 | Ich habe im Zug einem alten Menschen meinen Platz angeboten. | I gave my seat to an elderly person on the train.
+親戚 | しんせき | noun | Verwandte | relative | خویشاوند | お正月に親戚が集まります。 | Zu Neujahr kommen die Verwandten zusammen. | Relatives gather at New Year.
+美人 | びじん | noun | schöne Frau | beautiful woman | زن زیبا | 彼女はとても美人です。 | Sie ist eine sehr schöne Frau. | She is very beautiful.
+人類 | じんるい | noun | Menschheit | humankind | بشریت | 人類の歴史は長いです。 | Die Geschichte der Menschheit ist lang. | The history of humankind is long.
+幼い | おさない | adj | sehr jung, kindlich | very young, childish | خردسال | 幼いころ、よく川で遊びました。 | Als kleines Kind habe ich oft am Fluss gespielt. | When I was little, I often played by the river.
+双子 | ふたご | noun | Zwillinge | twins | دوقلو | 私の友達は双子です。 | Mein Freund ist ein Zwilling. | My friend is a twin.
+王子 | おうじ | noun | Prinz | prince | شاهزاده | 王子は森で迷いました。 | Der Prinz verirrte sich im Wald. | The prince got lost in the forest.
+他人 | たにん | noun | Fremde, andere Leute | other people, stranger | غریبه | 他人の手紙を読んではいけません。 | Man darf die Briefe anderer nicht lesen. | You must not read other people's letters.
+女子 | じょし | noun | Mädchen, Frauen | girls, women | دختران | 女子の試合は三時に始まります。 | Das Spiel der Mädchen beginnt um drei Uhr. | The girls' match starts at three.
+父親 | ちちおや | noun | Vater | father | پدر | 父親は毎朝早く出かけます。 | Der Vater geht jeden Morgen früh aus dem Haus. | The father leaves early every morning.
+ハンサム | ハンサム | adj | gut aussehend | handsome | خوش‌قیافه | 彼はハンサムで親切です。 | Er ist gut aussehend und freundlich. | He is handsome and kind.
+孫 | まご | noun | Enkelkind | grandchild | نوه | 祖父は孫を大切にしています。 | Der Großvater hat seine Enkel sehr lieb. | Grandfather cherishes his grandchildren.
+人物 | じんぶつ | noun | Persönlichkeit, Figur | person, character | شخصیت | 彼は歴史上の有名な人物です。 | Er ist eine berühmte historische Persönlichkeit. | He is a famous historical figure.
+年寄 | としより | noun | alte Leute, Senior | elderly person | پیر | 村には年寄が多いです。 | Im Dorf gibt es viele alte Leute. | There are many elderly people in the village.
+姉妹 | しまい | noun | Schwestern | sisters | خواهران | あの姉妹は声がそっくりです。 | Die beiden Schwestern haben eine sehr ähnliche Stimme. | Those sisters have very similar voices.
+我々 | われわれ | pron | wir | we | ما | 我々はこの問題を考える必要があります。 | Wir müssen über dieses Problem nachdenken. | We need to think about this problem.
+青年 | せいねん | noun | junger Mann, Jugendlicher | young man, youth | جوان | 親切な青年が道を教えてくれました。 | Ein netter junger Mann hat mir den Weg erklärt. | A kind young man showed me the way.
+嫁 | よめ | noun | Braut, Schwiegertochter | bride, daughter-in-law | عروس | 娘が嫁に行く日が来ました。 | Der Tag, an dem die Tochter heiratet, ist gekommen. | The day my daughter gets married has come.
+かわいらしい | かわいらしい | adj | niedlich, reizend | cute, lovely | بامزه | かわいらしい赤ちゃんですね。 | Was für ein niedliches Baby. | What a cute baby.
+人種 | じんしゅ | noun | Rasse, Menschenschlag | race | نژاد | 人種による差別はいけません。 | Diskriminierung wegen der Rasse ist nicht erlaubt. | Discrimination based on race is wrong.
+王様 | おうさま | noun | König | king | شاه | 子供が王様の話を読んでいます。 | Das Kind liest eine Geschichte von einem König. | The child is reading a story about a king.
+氏 | し | suffix | Herr, Frau (förmlich) | Mr., Ms. (formal) | آقا، خانم (رسمی) | 会長には田中氏が選ばれました。 | Zum Vorsitzenden wurde Herr Tanaka gewählt. | Mr. Tanaka was chosen as chairman.
+成人 | せいじん | noun | Erwachsener | adult | بزرگسال | 日本では十八歳で成人になります。 | In Japan ist man mit achtzehn volljährig. | In Japan you become an adult at eighteen.
+夫婦 | ふうふ | noun | Ehepaar | married couple | زن و شوهر | 隣の夫婦はとても仲がいいです。 | Das Ehepaar nebenan versteht sich sehr gut. | The couple next door get along very well.
+男子 | だんし | noun | Jungen, Männer | boys, men | پسران | この学校は男子より女子が多いです。 | An dieser Schule gibt es mehr Mädchen als Jungen. | This school has more girls than boys.
+個人 | こじん | noun | Einzelner, Individuum | individual | فرد | これは私個人の意見です。 | Das ist meine persönliche Meinung. | This is my personal opinion.
+従兄弟 | いとこ | noun | Cousin | cousin | پسرعمو، پسرخاله | 夏休みに従兄弟と遊びました。 | In den Sommerferien habe ich mit meinem Cousin gespielt. | I played with my cousin during the summer holidays.
+おまえ | おまえ | pron | du (grob) | you (rough) | تو (خودمانی) | 父は弟に「おまえも来い」と言いました。 | Vater sagte zum Bruder: „Du kommst auch mit.“ | Father told my brother, "You come too."
+女王 | じょおう | noun | Königin | queen | ملکه | 女王が町を訪問しました。 | Die Königin hat die Stadt besucht. | The queen visited the town.
+ママ | ママ | noun | Mama | mom | مامان | ママ、お腹がすきました。 | Mama, ich habe Hunger. | Mom, I'm hungry.
+本人 | ほんにん | noun | die Person selbst | the person himself or herself | خود شخص | 本人に直接聞いてみます。 | Ich frage die Person selbst. | I will ask the person directly.
+婦人 | ふじん | noun | Dame, Frau | lady, woman | بانو | 婦人服の売り場は三階です。 | Die Damenabteilung ist im dritten Stock. | The women's clothing section is on the third floor.
+年齢 | ねんれい | noun | Alter | age | سن | ここに年齢を書いてください。 | Bitte schreiben Sie hier Ihr Alter hin. | Please write your age here.
+少女 | しょうじょ | noun | Mädchen | girl | دختر نوجوان | 少女は花を持って立っていました。 | Das Mädchen stand da mit Blumen in der Hand. | The girl stood holding flowers.
+おじいさん | おじいさん | noun | Großvater, alter Mann | grandfather, old man | پدربزرگ | 隣のおじいさんは毎朝散歩します。 | Der alte Herr nebenan geht jeden Morgen spazieren. | The old man next door takes a walk every morning.
+夫人 | ふじん | noun | Gattin, Frau (höflich) | wife (polite), Mrs. | همسر (مؤدبانه) | 社長の夫人も会に出席しました。 | Auch die Frau des Firmenchefs nahm an der Feier teil. | The president's wife also attended the party.
+彼等 | かれら | pron | sie (Mehrzahl) | they | آن‌ها | 彼等は同じ大学の学生です。 | Sie sind Studenten derselben Universität. | They are students at the same university.
+老い | おい | noun | Alter, Älterwerden | old age | پیری | 父は老いを感じ始めました。 | Mein Vater beginnt, sein Alter zu spüren. | My father has started to feel his age.
+者 | もの | noun | Person | person | شخص | 若い者は元気があります。 | Junge Leute haben viel Energie. | Young people are full of energy.
+男の人 | おとこのひと | noun | Mann | man | مرد | あの男の人は誰ですか。 | Wer ist der Mann dort? | Who is that man?

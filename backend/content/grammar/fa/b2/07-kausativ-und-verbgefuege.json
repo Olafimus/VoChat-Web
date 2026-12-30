@@ -1,0 +1,31 @@
+{
+"id":"kausativ-und-verbgefuege","topic":"verb",
+"title":{"de":"Kausative und zusammengesetzte Verben","en":"Causatives and compound verbs"},
+"summary":{"de":"Du kannst sagen, dass man etwas bewirkt, und häufige Verbverbindungen richtig wählen.","en":"You can say that someone causes an action and pick the right compound verb."},
+"blocks":[
+{"type":"text","text":{"de":"Mit **ـاندن** (-āndan) wird aus „etwas tun“ ein „jemanden etwas tun lassen“: خوابیدن (schlafen) → خواباندن (schlafen legen). Man hängt die Endung an den **Gegenwartsstamm**: رس → رساندن.","en":"**ـاندن** (-āndan) turns “to do” into “to make someone do”: خوابیدن (to sleep) → خواباندن (to put to sleep). The ending is added to the **present stem**: رس → رساندن."}},
+{"type":"table","head":[{"de":"Grundverb","en":"Base verb"},{"de":"Kausativ","en":"Causative"},{"de":"Bedeutung","en":"meaning"}],"rows":[["رسیدن","رساندن",{"de":"hinbringen, mitnehmen","en":"to take, deliver"}],["پوشیدن","پوشاندن",{"de":"anziehen (jemanden), bedecken","en":"to dress, cover"}],["ترسیدن","ترساندن",{"de":"erschrecken","en":"to frighten"}],["خوردن","خوراندن",{"de":"zu essen geben","en":"to feed"}],["خندیدن","خنداندن",{"de":"zum Lachen bringen","en":"to make laugh"}],["نشستن","نشاندن",{"de":"hinsetzen","en":"to seat"}],["برگشتن","برگرداندن",{"de":"zurückgeben","en":"to give back"}]]},
+{"type":"examples","items":[
+{"text":"مادر بچه را **خواباند**.","reading":"mādar bačče rā xābānd","de":"Die Mutter legte das Kind schlafen.","en":"The mother put the child to sleep."},
+{"text":"می‌توانی مرا به ایستگاه **برسانی**؟","reading":"mitavāni marā be istgāh beresāni?","de":"Kannst du mich zum Bahnhof bringen?","en":"Can you give me a lift to the station?"},
+{"text":"فیلم ما را خیلی **خنداند**.","reading":"film mā rā xeyli xandānd","de":"Der Film hat uns sehr zum Lachen gebracht.","en":"The film made us laugh a lot."},
+{"text":"من هر روز با او **تماس می‌گیرم**.","reading":"man har ruz bā u tamās migiram","de":"Ich melde mich jeden Tag bei ihm.","en":"I contact him every day."},
+{"text":"دیروز **سرما خوردم**.","reading":"diruz sarmā xordam","de":"Gestern habe ich mich erkältet.","en":"I caught a cold yesterday."}
+]},
+{"type":"text","text":{"de":"Viele Verben bestehen aus Nomen + leichtem Verb. **زدن** (schlagen): حرف زدن, زنگ زدن, قدم زدن. **خوردن** (essen), oft „etwas erleiden“: زمین خوردن, سرما خوردن, غصه خوردن. **گرفتن** (nehmen): یاد گرفتن (lernen), دوش گرفتن, تصمیم گرفتن. **دادن** (geben): یاد دادن (beibringen), نشان دادن, انجام دادن.","en":"Many verbs consist of a noun plus a light verb. **زدن** (to hit): حرف زدن, زنگ زدن, قدم زدن. **خوردن** (to eat), often “to suffer”: زمین خوردن, سرما خوردن, غصه خوردن. **گرفتن** (to take): یاد گرفتن (learn), دوش گرفتن, تصمیم گرفتن. **دادن** (to give): یاد دادن (teach), نشان دادن, انجام دادن."}},
+{"type":"tip","text":{"de":"Nicht verwechseln: یاد **گرفتن** = lernen, یاد **دادن** = lehren. Nicht jedes Verb hat eine Form auf ـاندن; für andere nimmt man Wendungen wie وادار کردن (zwingen) oder گذاشتن (lassen).","en":"Don't confuse: یاد **گرفتن** = to learn, یاد **دادن** = to teach. Not every verb has an ـاندن form; others use phrases like وادار کردن (to force) or گذاشتن (to let)."}}
+],
+"exercises":[
+{"type":"choice","q":"او با قصه‌هایش بچه‌ها را ___.","options":["خندید","خنداند","خندیدند"],"answer":1,"tr":{"de":"Er brachte die Kinder mit seinen Geschichten zum Lachen.","en":"He made the children laugh with his stories."}},
+{"type":"choice","q":"معلم به ما فارسی یاد ___.","options":["می‌دهد","می‌گیرد","می‌زند","می‌خورد"],"answer":0,"tr":{"de":"Der Lehrer bringt uns Persisch bei.","en":"The teacher teaches us Persian."}},
+{"type":"choice","q":"من از دوستم آشپزی یاد ___.","options":["دادم","زدم","گرفتم","خوردم"],"answer":2,"tr":{"de":"Ich habe von meinem Freund kochen gelernt.","en":"I learned cooking from my friend."}},
+{"type":"choice","q":"پیرمرد روی یخ زمین ___.","options":["زد","داد","گرفت","خورد"],"answer":3,"tr":{"de":"Der alte Mann fiel auf dem Eis hin.","en":"The old man fell on the ice."}},
+{"type":"choice","q":"هر شب نیم ساعت در پارک قدم ___.","options":["می‌خورم","می‌زنم","می‌دهم"],"answer":1,"tr":{"de":"Jeden Abend gehe ich eine halbe Stunde im Park spazieren.","en":"Every evening I walk in the park for half an hour."}},
+{"type":"choice","q":"صدای بلند گربه را ___.","options":["ترسید","ترسیدن","ترساند"],"answer":2,"tr":{"de":"Der laute Ton hat die Katze erschreckt.","en":"The loud noise frightened the cat."}},
+{"type":"type","q":"من شما را به خانه می‌___. (رسیدن، سببی)","answers":["رسانم"],"tr":{"de":"Ich bringe Sie nach Hause.","en":"I'll take you home."}},
+{"type":"type","q":"لطفاً کتاب را تا شنبه برگردان___. (شما)","answers":["ید"],"tr":{"de":"Bitte geben Sie das Buch bis Samstag zurück.","en":"Please return the book by Saturday."}},
+{"type":"type","q":"بالاخره تصمیم ___ که مهاجرت کنیم. (ما، گذشته)","answers":["گرفتیم"],"tr":{"de":"Schließlich beschlossen wir auszuwandern.","en":"In the end we decided to emigrate."}},
+{"type":"order","parts":["مادربزرگ","مهمان‌ها","را","بالای","اتاق","نشاند"],"tr":{"de":"Die Großmutter setzte die Gäste auf den Ehrenplatz.","en":"Grandmother seated the guests in the place of honour."}},
+{"type":"order","parts":["عکس‌هایت","را","به","من","نشان","بده"],"tr":{"de":"Zeig mir deine Fotos.","en":"Show me your photos."}}
+]
+}

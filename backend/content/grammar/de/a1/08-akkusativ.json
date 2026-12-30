@@ -1,0 +1,31 @@
+{"id":"akkusativ","topic":"case",
+"title":{"de":"Der Akkusativ: den, einen, keinen","en":"The accusative: den, einen, keinen","fa":"حالت مفعولی (Akkusativ): den، einen، keinen"},
+"summary":{"de":"Du kannst sagen, was du kaufst, siehst, hast oder brauchst.","en":"You can say what you buy, see, have or need.","fa":"می‌توانید بگویید چه می‌خرید، می‌بینید، دارید یا لازم دارید."},
+"blocks":[
+{"type":"text","text":{"de":"Der **Akkusativ** ist meistens das direkte Objekt, also wen oder was die Handlung betrifft. Nur der **maskuline** Artikel ändert sich. Neutral, feminin und Plural bleiben wie vorher.","en":"The **accusative** is usually the direct object: who or what the action affects. Only the **masculine** article changes. Neuter, feminine and plural stay the same.","fa":"**Akkusativ** معمولاً مفعول مستقیم است، همان چیزی که در فارسی با «را» (یا بدون آن) می‌آید. فقط حرف تعریف **مذکر** تغییر می‌کند؛ خنثی، مؤنث و جمع همان می‌مانند."}},
+{"type":"table","head":["",{"de":"maskulin","en":"masculine","fa":"مذکر"},{"de":"neutral","en":"neuter","fa":"خنثی"},{"de":"feminin","en":"feminine","fa":"مؤنث"},{"de":"Plural","en":"plural","fa":"جمع"}],"rows":[
+[{"de":"Nominativ","en":"nominative","fa":"فاعلی"},"der / ein / kein","das / ein / kein","die / eine / keine","die / – / keine"],
+[{"de":"Akkusativ","en":"accusative","fa":"مفعولی"},"den / einen / keinen","das / ein / kein","die / eine / keine","die / – / keine"]]},
+{"type":"examples","items":[
+{"text":"Ich kaufe **den** Mantel.","en":"I am buying the coat.","fa":"پالتو را می‌خرم."},
+{"text":"Er hat **einen** Bruder.","en":"He has a brother.","fa":"او یک برادر دارد."},
+{"text":"Wir brauchen **keinen** Tisch.","en":"We do not need a table.","fa":"ما میز لازم نداریم."},
+{"text":"Siehst du **das** Haus?","en":"Do you see the house?","fa":"خانه را می‌بینی؟"},
+{"text":"Ich trinke **eine** Cola.","en":"I am drinking a cola.","fa":"من یک کولا می‌نوشم."}]},
+{"type":"text","text":{"de":"Verben mit Akkusativ: **haben, kaufen, sehen, brauchen, suchen, nehmen, essen, trinken**. Auch nach **es gibt** steht der Akkusativ. Nach **sein** dagegen steht der Nominativ: **Das ist ein Hund.**","en":"Verbs with the accusative: **haben, kaufen, sehen, brauchen, suchen, nehmen, essen, trinken**. **es gibt** also takes it. After **sein** use the nominative: **Das ist ein Hund.**","fa":"فعل‌های همراه Akkusativ: **haben, kaufen, sehen, brauchen, suchen, nehmen, essen, trinken**. بعد از **es gibt** (وجود دارد) هم همین حالت می‌آید. اما بعد از **sein** حالت فاعلی می‌آید: **Das ist ein Hund.**"}},
+{"type":"tip","text":{"de":"Frage **Wen oder was?** – Ich sehe **den Mann** (wen?). Das Subjekt bleibt im Nominativ: **Der Mann** sieht den Hund.","en":"Ask **whom or what?** Ich sehe **den Mann**. The subject stays nominative: **Der Mann** sieht den Hund.","fa":"بپرسید **چه کسی را یا چه چیزی را؟**: Ich sehe **den Mann**. فاعل در حالت فاعلی می‌ماند: **Der Mann** sieht den Hund. حرف تعریف است که نقش را نشان می‌دهد، نه ترتیب کلمه‌ها."}}
+],
+"exercises":[
+{"type":"choice","q":"Ich suche ___ Schlüssel.","options":["der","den","das"],"answer":1,"why":{"de":"der Schlüssel, Akkusativ: den.","en":"Masculine accusative: den.","fa":"مذکر در حالت مفعولی: den."}},
+{"type":"choice","q":"Er kauft ___ Computer.","options":["ein","eine","einen"],"answer":2},
+{"type":"choice","q":"Wir haben ___ Katze.","options":["eine","einen","ein"],"answer":0},
+{"type":"choice","q":"Ich brauche ___ Auto.","options":["einen","eine","ein"],"answer":2},
+{"type":"choice","q":"Sie hat ___ Hunger.","options":["kein","keinen","keine"],"answer":1,"why":{"de":"der Hunger: keinen.","en":"der Hunger: keinen.","fa":"der Hunger → keinen."}},
+{"type":"choice","q":"___ Mann liest die Zeitung.","options":["Der","Den","Dem"],"answer":0,"why":{"de":"Subjekt: Nominativ.","en":"Subject: nominative.","fa":"فاعل است: حالت فاعلی."}},
+{"type":"choice","q":"Es gibt hier ___ Park.","options":["ein","eine","einer","einen"],"answer":3},
+{"type":"choice","q":"Das ist ___ Ball.","options":["einen","ein","eine"],"answer":1,"why":{"de":"Nach sein: Nominativ.","en":"After sein: nominative.","fa":"بعد از sein: حالت فاعلی."}},
+{"type":"type","q":"Ich nehme ___ Kaffee. (der)","answers":["den","einen"],"tr":{"de":"Ich nehme den (einen) Kaffee.","en":"I will take the/a coffee.","fa":"یک قهوه می‌خواهم / قهوه را برمی‌دارم."}},
+{"type":"type","q":"Siehst du ___ Frau dort? (die)","answers":["die"],"tr":{"de":"Siehst du die Frau dort?","en":"Do you see the woman over there?","fa":"آن زن را آنجا می‌بینی؟"}},
+{"type":"order","parts":["Ich","habe","einen","Hund"],"tr":{"de":"Ich habe einen Hund.","en":"I have a dog.","fa":"من یک سگ دارم."}},
+{"type":"order","parts":["Er","sucht","den","Bahnhof"],"tr":{"de":"Er sucht den Bahnhof.","en":"He is looking for the station.","fa":"او دنبال ایستگاه قطار می‌گردد."}}
+]}

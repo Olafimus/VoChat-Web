@@ -1,0 +1,55 @@
+title: Wie sehr? Grad und Menge | How much? Degree and amount | چقدر؟ شدت و مقدار
+description: Du kannst ausdrücken, wie stark, wie viel und wie häufig etwas ist. | You can express how strong, how much and how often something is. | شما می‌توانید بگویید چیزی چقدر شدید، چقدر زیاد و هر چند وقت یک‌بار است.
+== sentences
+今日はかなり寒いので、全員コートを着ています。 | Heute ist es ziemlich kalt, deshalb tragen alle einen Mantel. | It is quite cold today, so everyone is wearing a coat.
+この町は最近、随分変わりました。 | Diese Stadt hat sich in letzter Zeit sehr verändert. | This town has changed a great deal lately.
+宿題はほぼ終わりましたが、少々疲れました。 | Die Hausaufgaben sind fast fertig, aber ich bin ein wenig müde. | The homework is almost done, but I am a little tired.
+全国で最も人気があるのはこの店です。 | Im ganzen Land ist dieses Geschäft am beliebtesten. | This shop is the most popular in the whole country.
+日曜日は大抵、一日中家にいます。 | Sonntags bin ich meistens den ganzen Tag zu Hause. | On Sundays I am usually at home all day.
+時間に余裕があるので、そんなに急がなくてもいいです。 | Wir haben genug Zeit, also müssen wir uns nicht so beeilen. | We have time to spare, so we do not need to hurry so much.
+== words
+かなり | かなり | adv | ziemlich, beträchtlich | quite, considerably | نسبتاً زیاد, خیلی | この問題はかなり難しいです。 | Diese Aufgabe ist ziemlich schwierig. | This problem is quite difficult.
+全体 | ぜんたい | noun | das Ganze, Gesamtheit | the whole | کل | クラス全体で旅行の計画を立てました。 | Die ganze Klasse hat die Reise geplant. | The whole class planned the trip.
+少しも | すこしも | adv | überhaupt nicht, kein bisschen | not at all, not a bit | اصلاً, ذره‌ای | 薬を飲んでも、少しもよくなりません。 | Auch mit Medizin wird es kein bisschen besser. | Even with medicine, it does not get better at all.
+随分 | ずいぶん | adv | sehr, erheblich | very, a great deal | خیلی, بسیار | 日本語が随分上手になりましたね。 | Ihr Japanisch ist wirklich viel besser geworden. | Your Japanese has improved a great deal.
+最高 | さいこう | noun | höchste, das Beste | highest, the best | بالاترین, عالی | 今年の夏の最高気温は四十度でした。 | Die Höchsttemperatur diesen Sommer war vierzig Grad. | The highest temperature this summer was forty degrees.
+全員 | ぜんいん | noun | alle (Personen), alle Mitglieder | everyone, all members | همه‌ی افراد | 会議には社員が全員来ました。 | Alle Angestellten kamen zur Besprechung. | All the employees came to the meeting.
+幾つ | いくつ | noun | wie viele, wie alt | how many, how old | چند تا, چند سال | りんごは幾つ必要ですか。 | Wie viele Äpfel brauchen Sie? | How many apples do you need?
+大した | たいした | det | groß, besonders (nennenswert) | great, serious | چندان مهم, قابل‌توجه | 大した問題ではありません。 | Das ist kein großes Problem. | It is not a big problem.
+ほぼ | ほぼ | adv | fast, ungefähr | almost, roughly | تقریباً | 工事はほぼ終わりました。 | Die Bauarbeiten sind fast beendet. | The construction is almost finished.
+限る | かぎる | verb | beschränken, begrenzen | to limit, to restrict | محدود کردن | このサービスは学生に限ります。 | Dieses Angebot ist auf Studierende beschränkt. | This service is limited to students.
+非常 | ひじょう | adj | außerordentlich, äußerst | extreme, extraordinary | فوق‌العاده, بسیار | これは非常に大切な書類です。 | Das ist ein äußerst wichtiges Dokument. | This is an extremely important document.
+多少 | たしょう | adv | etwas, mehr oder weniger | somewhat, more or less | کمی, تا حدی | 英語は多少話せます。 | Ich kann etwas Englisch sprechen. | I can speak some English.
+大半 | たいはん | noun | Großteil, Mehrheit | majority, most | بیشتر, اکثریت | 給料の大半は家賃に使います。 | Den Großteil des Gehalts gebe ich für die Miete aus. | I spend most of my salary on rent.
+幾ら | いくら | noun | wie viel | how much | چقدر | このかばんは幾らですか。 | Wie viel kostet diese Tasche? | How much is this bag?
+全て | すべて | noun | alles, sämtlich | everything, all | همه, همه چیز | 必要な物は全て準備しました。 | Alles Nötige habe ich vorbereitet. | I have prepared everything that is needed.
+大いに | おおいに | adv | sehr, kräftig | greatly, very much | بسیار, حسابی | 今夜は大いに楽しみましょう。 | Lassen wir es uns heute Abend richtig gut gehen. | Let us really enjoy ourselves tonight.
+盛り | さかり | noun | Höhepunkt, Blütezeit | peak, height | اوج | 今は桜の花が盛りです。 | Jetzt stehen die Kirschblüten in voller Blüte. | The cherry blossoms are at their peak now.
+一層 | いっそう | adv | noch mehr | even more, all the more | بیش‌ازپیش, باز هم بیشتر | 雨で道が一層混んでいます。 | Wegen des Regens sind die Straßen noch voller. | Because of the rain the roads are even more crowded.
+やや | やや | adv | ein wenig, etwas | slightly, somewhat | اندکی, کمی | この靴はやや大きいです。 | Diese Schuhe sind ein wenig groß. | These shoes are slightly big.
+程度 | ていど | noun | Grad, Ausmaß, etwa | degree, extent, about | حدود, میزان | 駅まで十分程度かかります。 | Bis zum Bahnhof dauert es etwa zehn Minuten. | It takes about ten minutes to the station.
+全国 | ぜんこく | noun | das ganze Land | the whole country | سراسر کشور | この会社の店は全国にあります。 | Diese Firma hat Geschäfte im ganzen Land. | This company has shops all over the country.
+僅か | わずか | adv | nur, bloß, wenig | only, merely | فقط, اندک | 財布には僅か百円しかありません。 | Im Portemonnaie sind nur hundert Yen. | There are only a hundred yen in the wallet.
+なかなか | なかなか | adv | ziemlich, nicht so leicht (verneint) | quite, not readily | خیلی, به این آسانی (در نفی) | バスがなかなか来ません。 | Der Bus kommt und kommt nicht. | The bus is just not coming.
+大部分 | だいぶぶん | noun | der größte Teil | most, the greater part | بخش عمده | この町の大部分は山です。 | Der größte Teil dieses Ortes ist Gebirge. | Most of this town is mountains.
+全然 | ぜんぜん | adv | überhaupt nicht | not at all | اصلاً, ابداً | この映画は全然面白くないです。 | Dieser Film ist überhaupt nicht interessant. | This film is not interesting at all.
+一番 | いちばん | adv | am meisten, der Erste | the most, number one | از همه بیشتر, اول | 果物の中でいちごが一番好きです。 | Von allem Obst mag ich Erdbeeren am liebsten. | Of all fruit I like strawberries best.
+大抵 | たいてい | adv | meistens, in der Regel | usually, mostly | معمولاً, اغلب | 朝は大抵パンを食べます。 | Morgens esse ich meistens Brot. | In the morning I usually eat bread.
+精々 | せいぜい | adv | höchstens, so gut es geht | at most, at best | حداکثر | 集まっても精々五人でしょう。 | Es werden höchstens fünf Leute kommen. | At most five people will show up.
+大変 | たいへん | adj | schwierig, sehr | tough, very | سخت, بسیار | 引っ越しは本当に大変でした。 | Der Umzug war wirklich anstrengend. | Moving was really hard work.
+限界 | げんかい | noun | Grenze | limit | حد, محدودیت | もう体力の限界です。 | Ich bin körperlich am Ende meiner Kräfte. | I am at my physical limit.
+最低 | さいてい | noun | niedrigste, mindestens | lowest, minimum | کمترین, حداقل | 一日に最低六時間は寝たいです。 | Ich möchte mindestens sechs Stunden am Tag schlafen. | I want to sleep at least six hours a day.
+少々 | しょうしょう | adv | ein wenig, einen Moment | a little, a moment | کمی, اندکی | 少々お待ちください。 | Bitte warten Sie einen Moment. | Please wait a moment.
+あんまり | あんまり | adv | nicht besonders, nicht so sehr | not very, not much | نه چندان | 甘い物はあんまり食べません。 | Süßes esse ich nicht so viel. | I do not eat sweets much.
+相当 | そうとう | adv | beträchtlich, erheblich | considerably, fairly | به‌مراتب, خیلی زیاد | 彼は相当疲れているようです。 | Er scheint ziemlich erschöpft zu sein. | He seems to be considerably tired.
+最も | もっとも | adv | am meisten | most | ترین, بیش از همه | 富士山は日本で最も高い山です。 | Der Fuji ist der höchste Berg Japans. | Mount Fuji is the highest mountain in Japan.
+全く | まったく | adv | völlig, ganz und gar | completely, entirely | کاملاً, اصلاً | その話は全く知りませんでした。 | Davon wusste ich überhaupt nichts. | I knew nothing at all about that.
+急激 | きゅうげき | adj | plötzlich, rasant | sudden, rapid | ناگهانی, سریع | 急激な温度の変化に注意してください。 | Achten Sie auf plötzliche Temperaturwechsel. | Watch out for sudden changes in temperature.
+程 | ほど | noun | Maß, Grad, so sehr | degree, extent | اندازه, حد | 泣きたい程うれしかったです。 | Ich war so froh, dass ich weinen wollte. | I was so happy that I wanted to cry.
+極 | ごく | adv | ganz, äußerst | quite, very | کاملاً, بسیار | これは極普通のやり方です。 | Das ist eine ganz gewöhnliche Methode. | This is a quite ordinary way of doing it.
+最終 | さいしゅう | noun | letzte, End- | last, final | آخرین, نهایی | 最終の電車に間に合いました。 | Ich habe den letzten Zug erwischt. | I made it to the last train.
+一体 | いったい | adv | denn, überhaupt | on earth, ever | آخر, اصلاً | 一体何があったのですか。 | Was ist denn bloß passiert? | What on earth happened?
+およそ | およそ | adv | ungefähr, etwa | about, roughly | تقریباً, در حدود | 参加者はおよそ二百人でした。 | Es waren ungefähr zweihundert Teilnehmer. | There were about two hundred participants.
+余裕 | よゆう | noun | Spielraum, Reserve | leeway, room to spare | فرصت اضافی, وسعت | 今月はお金に余裕がありません。 | Diesen Monat habe ich kein Geld übrig. | I have no money to spare this month.
+更に | さらに | adv | außerdem, noch mehr | furthermore, even more | علاوه بر این, باز هم بیشتر | 午後は風が更に強くなります。 | Am Nachmittag wird der Wind noch stärker. | In the afternoon the wind will get even stronger.
+莫大 | ばくだい | adj | riesig, enorm | enormous, vast | هنگفت, عظیم | 新しい橋には莫大な費用がかかります。 | Die neue Brücke kostet enorm viel Geld. | The new bridge costs an enormous amount.

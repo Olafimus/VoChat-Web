@@ -1,0 +1,39 @@
+group: essen
+title: Bäckerei und Café | Bakery and café | نانوایی و کافه
+description: Brot holen, Kaffee bestellen und am Kuchentresen mitreden. | Buy bread, order coffee and talk at the cake counter. | خرید نان، سفارش قهوه و گپ زدن کنار ویترین کیک.
+langs: de, en, fa, ja
+== words
+Bäckerei | f | A2 | bakery | A2 | نانوایی | nānvāyi | A2 | パン屋 | パンや | N5
+Konditorei | f | C1 | pastry shop | B2 | قنادی | qannādi | B1 | 洋菓子店 | ようがしてん | N1
+Café | n | A1 | café | A1 | کافه | kāfe | A1 | 喫茶店 | きっさてん | N5
+Brot | n | A1 | bread | A1 | نان | nān | A1 | パン | パン | N5
+Brötchen | n | A1 | bread roll | B1 | نان گرد کوچک | nān-e gerd-e kučak | B2 | ロールパン | ロールパン | N2
+Vollkornbrot | n | B1 | wholemeal bread | B2 | نان سبوس‌دار | nān-e sabusdār | B1 | 全粒粉パン | ぜんりゅうふんパン | N1
+Kruste | f | C1 | crust | B2 | پوسته‌ی نان | puste-ye nān | B2 | パンの耳 | パンのみみ | N2
+Krümel | m | B2 | crumb | B2 | خرده‌نان | xorde-nān | B2 | パンくず | パンくず | N1
+Gebäck | n | B2 | pastries | B2 | شیرینی خشک | širini-ye xošk | B1 | 焼き菓子 | やきがし | N2
+Kuchen | m | A1 | cake | A1 | کیک | keyk | A1 | ケーキ | ケーキ | N5
+Torte | f | B1 | layer cake | B2 | کیک خامه‌ای | keyk-e xāme'i | B1 | デコレーションケーキ | デコレーションケーキ | N2
+Croissant | n | A2 | croissant | B1 | کروسان | kerosān | B2 | クロワッサン | クロワッサン | N2
+Keks | m | A2 | biscuit | A2 | بیسکویت | biskuit | A2 | クッキー | クッキー | N4
+Sahne | f | A2 | cream | B1 | خامه | xāme | A2 | 生クリーム | なまクリーム | N3
+Belag | m | B2 | topping | B2 | مواد روی نان | mavād-e ru-ye nān | C1 | 具 | ぐ | N2
+Aufschnitt | m | C1 | cold cuts | C1 | کالباس ورقه‌ای | kālbās-e varaqe'i | B2 | スライスハム | スライスハム | N1
+Kaffee | m | A1 | coffee | A1 | قهوه | qahve | A1 | コーヒー | コーヒー | N5
+Milchschaum | m | C1 | milk foam | B2 | کف شیر | kaf-e šir | B2 | ミルクの泡 | ミルクのあわ | N1
+entkoffeiniert | adj | C1 | decaffeinated | C1 | بدون کافئین | bedun-e kāfein | B2 | カフェイン抜き | カフェインぬき | N2
+Tasse | f | A2 | cup | A1 | فنجان | fenjān | A2 | カップ | カップ | N4
+Untertasse | f | C1 | saucer | B2 | نعلبکی | na'lbaki | B1 | ソーサー | ソーサー | N1
+Teekanne | f | B1 | teapot | B1 | قوری | quri | B1 | 急須 | きゅうす | N1
+ziehen lassen | expr | B2 | let it brew | B2 | دم کشیدن | dam kešidan | B1 | 蒸らす | むらす | N1
+Tee aufbrühen | expr | C1 | brew tea | B2 | چای دم کردن | čāy dam kardan | A2 | お茶を入れる | おちゃをいれる | N4
+nachschenken | verb | C1 | top up | B2 | دوباره ریختن | dobāre rixtan | B2 | お代わりを注ぐ | おかわりをそそぐ | N2
+umkippen | verb | B2 | knock over | B2 | چپه کردن | čape kardan | B2 | ひっくり返す | ひっくりかえす | N3
+verschütten | verb | B2 | spill | B1 | ریختن و کثیف کردن | rixtan va kasif kardan | B1 | こぼす | こぼす | N3
+schlürfen | verb | C1 | slurp | C1 | هورت کشیدن | hurt kešidan | C1 | すする | すする | N1
+naschen | verb | B2 | nibble sweets | C1 | ناخنک زدن | nāxonak zadan | C1 | つまみ食いする | つまみぐいする | N1
+frisch gebacken | expr | B1 | freshly baked | B1 | تازه از تنور | tāze az tanur | B2 | 焼きたて | やきたて | N3
+altbacken | adj | C1 | stale | C1 | بیات | bayāt | B2 | パンが固くなった | パンがかたくなった | N3
+knusprig | adj | B2 | crispy | B2 | ترد | tord | B1 | サクサクの | サクサクの | N2
+Schlange stehen | expr | B1 | queue | B1 | در صف ایستادن | dar saf istādan | B1 | 行列に並ぶ | ぎょうれつにならぶ | N2
+ausverkauft | adj | B1 | sold out | B1 | تمام شده | tamām šode | A2 | 売り切れ | うりきれ | N3

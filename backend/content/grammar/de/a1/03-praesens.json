@@ -1,0 +1,29 @@
+{"id":"praesens","topic":"tense",
+"title":{"de":"Präsens: regelmäßige Verben","en":"Present tense: regular verbs","fa":"زمان حال: فعل‌های باقاعده"},
+"summary":{"de":"Du kannst regelmäßige Verben für jede Person richtig bilden.","en":"You can form regular verbs correctly for every person.","fa":"می‌توانید فعل‌های باقاعده را برای همهٔ شخص‌ها درست صرف کنید."},
+"blocks":[
+{"type":"text","text":{"de":"Im Wörterbuch steht der Infinitiv: **lernen, wohnen, machen**. Nimm das **-en** weg, dann hast du den Stamm (**lern-**). An den Stamm kommt die Endung der Person.","en":"The dictionary shows the infinitive: **lernen, wohnen, machen**. Remove **-en** to get the stem (**lern-**). Then add the ending for the person.","fa":"در واژه‌نامه مصدر فعل می‌آید: **lernen, wohnen, machen**. با برداشتن **-en** بن فعل به دست می‌آید (**lern-**). سپس شناسهٔ هر شخص را به آن اضافه کنید، مثل «ـَم، ـی» در فارسی."}},
+{"type":"table","head":[{"de":"Person","en":"Person","fa":"شخص"},{"de":"Endung","en":"Ending","fa":"شناسه"},"lernen","arbeiten"],"rows":[
+["ich","-e","lerne","arbeite"],["du","-st","lernst","arbeitest"],["er / sie / es","-t","lernt","arbeitet"],["wir","-en","lernen","arbeiten"],["ihr","-t","lernt","arbeitet"],["sie / Sie","-en","lernen","arbeiten"]]},
+{"type":"examples","items":[
+{"text":"Ich **lerne** Deutsch.","en":"I am learning German.","fa":"من آلمانی یاد می‌گیرم."},
+{"text":"Wo **wohnst** du?","en":"Where do you live?","fa":"کجا زندگی می‌کنی؟"},
+{"text":"Meine Mutter **kocht** gern.","en":"My mother likes cooking.","fa":"مادرم آشپزی دوست دارد."},
+{"text":"Wir **spielen** am Abend Karten.","en":"We play cards in the evening.","fa":"عصرها ورق بازی می‌کنیم."},
+{"text":"Ihr **arbeitet** zu viel.","en":"You work too much.","fa":"شماها زیادی کار می‌کنید."}]},
+{"type":"text","text":{"de":"Endet der Stamm auf **-t** oder **-d**, kommt ein **e** dazwischen: du **arbeitest**, er **findet**. Endet er auf **-s, -ß, -z**, bekommt du nur ein **-t**: du **tanzt**, du **heißt**.","en":"If the stem ends in **-t** or **-d**, add an **e**: du **arbeitest**, er **findet**. If it ends in **-s, -ß, -z**, the du form only adds **-t**: du **tanzt**, du **heißt**.","fa":"اگر بن فعل به **-t** یا **-d** ختم شود، یک **e** اضافه می‌شود: du **arbeitest**، er **findet**. اگر به **-s, -ß, -z** ختم شود، برای du فقط **-t** می‌آید: du **tanzt**، du **heißt**."}},
+{"type":"tip","text":{"de":"Deutsch hat keine eigene Verlaufsform. **Ich lese** heißt „ich lese“ und „ich lese gerade“. Auch die nahe Zukunft steht oft im Präsens: Morgen **lerne** ich.","en":"German has no continuous form. **Ich lese** means both “I read” and “I am reading”. The near future often uses the present too: Morgen **lerne** ich.","fa":"آلمانی معادلی برای «دارم می‌خوانم» به‌صورت فعل جداگانه ندارد؛ **ich lese** هم یعنی «می‌خوانم» و هم «دارم می‌خوانم». برای آیندهٔ نزدیک هم زمان حال به کار می‌رود: Morgen **lerne** ich."}}
+],
+"exercises":[
+{"type":"choice","q":"Ich ___ in Berlin.","options":["wohnt","wohne","wohnen"],"answer":1,"tr":{"de":"Ich wohne in Berlin.","en":"I live in Berlin.","fa":"من در برلین زندگی می‌کنم."}},
+{"type":"choice","q":"Du ___ sehr schön.","options":["singe","singt","singst"],"answer":2},
+{"type":"choice","q":"Er ___ bei einer Bank.","options":["arbeitet","arbeitt","arbeitest","arbeiten"],"answer":0,"why":{"de":"Stamm auf -t: ein e dazwischen.","en":"Stem ends in -t: add e.","fa":"بن فعل به t ختم می‌شود: e اضافه می‌شود."}},
+{"type":"choice","q":"Wir ___ heute Pizza.","options":["mache","macht","machst","machen"],"answer":3},
+{"type":"choice","q":"Wie ___ du?","options":["heißst","heißt","heiße"],"answer":1,"why":{"de":"Nach ß nur -t.","en":"After ß only -t.","fa":"بعد از ß فقط t می‌آید."}},
+{"type":"choice","q":"Ihr ___ gut Deutsch.","options":["sprechen","sprichst","sprecht"],"answer":2},
+{"type":"choice","q":"Die Kinder ___ im Garten.","options":["spielen","spielt","spiele"],"answer":0,"why":{"de":"die Kinder = sie (Plural).","en":"die Kinder = they.","fa":"die Kinder جمع است."}},
+{"type":"type","q":"Meine Freundin ___ Medizin. (studieren)","answers":["studiert"],"tr":{"de":"Meine Freundin studiert Medizin.","en":"My girlfriend studies medicine.","fa":"دوست‌دخترم پزشکی می‌خواند."}},
+{"type":"type","q":"Du ___ die Antwort. (finden)","answers":["findest"],"tr":{"de":"Du findest die Antwort.","en":"You will find the answer.","fa":"تو جواب را پیدا می‌کنی."}},
+{"type":"order","parts":["Ich","lerne","jeden","Tag","Deutsch"],"also":[[2,3,1,0,4],[0,1,4,2,3],[4,1,0,2,3]],"tr":{"de":"Ich lerne jeden Tag Deutsch.","en":"I learn German every day.","fa":"من هر روز آلمانی یاد می‌گیرم."}},
+{"type":"order","parts":["Wir","kochen","zusammen"],"also":[[2,1,0]],"tr":{"de":"Wir kochen zusammen.","en":"We cook together.","fa":"ما با هم آشپزی می‌کنیم."}}
+]}

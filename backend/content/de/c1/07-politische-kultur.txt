@@ -1,0 +1,50 @@
+title: Politische Debatte und Haltung | Political debate and attitudes | بحث سیاسی و موضع‌گیری
+description: Du kannst Positionen vertreten und politische Debatten kritisch einordnen. | You can argue positions and assess political debates critically. | می‌توانید از مواضع دفاع کنید و بحث‌های سیاسی را نقادانه بسنجید.
+== sentences
+Populismus und Polarisierung verstärken die Politikverdrossenheit. | Populism and polarization intensify disillusionment with politics. | پوپولیسم و دوقطبی‌شدن، دلزدگی از سیاست را تشدید می‌کنند.
+Die Opposition prangert Korruption und Vetternwirtschaft an. | The opposition denounces corruption and nepotism. | اپوزیسیون فساد و پارتی‌بازی را محکوم می‌کند.
+Der Skandal wurde erst durch einen Enthüllungsbericht bekannt. | The scandal only became known through an exposé. | این رسوایی تنها با یک گزارش افشاگرانه آشکار شد.
+Wer Zivilcourage zeigt, ergreift Partei für die Schwächeren. | Those who show civil courage take sides with the weaker. | کسی که شجاعت مدنی دارد، از ضعیف‌ترها جانبداری می‌کند.
+Die Partei distanzierte sich von den radikalen Äußerungen. | The party distanced itself from the radical remarks. | حزب از آن اظهارات تندرو فاصله گرفت.
+Nach einem heftigen Schlagabtausch verlief die Debatte im Sande. | After a heated exchange, the debate petered out. | پس از مشاجره‌ای شدید، بحث به جایی نرسید.
+== words
+Weltanschauung | f | worldview | جهان‌بینی | Ihre Weltanschauung wurde in der Jugend geprägt. | Her worldview was shaped in her youth. | جهان‌بینی او در جوانی شکل گرفت.
+anprangern | verb | to denounce | آشکارا محکوم کردن | Die Initiative prangert Missstände in der Pflege an. | The initiative denounces abuses in care. | این طرح مردمی نابسامانی‌ها در پرستاری را محکوم می‌کند.
+gemäßigt | adj | moderate | میانه‌رو | Die Partei vertritt gemäßigte Positionen. | The party holds moderate positions. | این حزب مواضع میانه‌روانه دارد.
+Gesinnung | f | convictions, attitude | گرایش فکری | Niemand darf wegen seiner politischen Gesinnung benachteiligt werden. | Nobody may be disadvantaged because of their political convictions. | هیچ‌کس نباید به سبب گرایش سیاسی‌اش در تنگنا قرار گیرد.
+Lobbyismus | m | lobbying | لابی‌گری | Kritiker sehen im Lobbyismus eine Gefahr. | Critics see lobbying as a danger. | منتقدان لابی‌گری را خطری می‌دانند.
+Skandal | m | scandal | رسوایی | Der Skandal kostete den Minister sein Amt. | The scandal cost the minister his office. | این رسوایی به قیمت سمت وزیر تمام شد.
+mündig | adj | mature, responsible (citizen) | آگاه و مسئول | Eine Demokratie braucht mündige Bürger. | A democracy needs responsible citizens. | دموکراسی به شهروندان آگاه و مسئول نیاز دارد.
+Radikalisierung | f | radicalization | تندرو شدن | Die Radikalisierung mancher Gruppen bereitet Sorge. | The radicalization of some groups is causing concern. | تندرو شدن برخی گروه‌ها نگران‌کننده است.
+beschwichtigen | verb | to appease | آرام کردن | Der Sprecher versuchte, die aufgebrachte Menge zu beschwichtigen. | The spokesman tried to appease the angry crowd. | سخنگو کوشید جمعیت خشمگین را آرام کند.
+Ideologie | f | ideology | ایدئولوژی | Eine starre Ideologie lässt wenig Raum für Kompromisse. | A rigid ideology leaves little room for compromise. | ایدئولوژی خشک جای کمی برای مصالحه می‌گذارد.
+Vetternwirtschaft | f | nepotism | پارتی‌بازی | In der Verwaltung gab es offenbar Vetternwirtschaft. | There was apparently nepotism in the administration. | در اداره ظاهراً پارتی‌بازی وجود داشته است.
+radikal | adj | radical | رادیکال، ریشه‌ای | Er fordert eine radikale Reform des Systems. | He demands a radical reform of the system. | او خواستار اصلاحی ریشه‌ای در نظام است.
+Extremismus | m | extremism | افراط‌گرایی | Der Verfassungsschutz beobachtet den Extremismus. | The domestic intelligence agency monitors extremism. | سازمان حفاظت از قانون اساسی افراط‌گرایی را زیر نظر دارد.
+sich distanzieren von | verb | to distance oneself from | فاصله گرفتن از | Der Verein distanzierte sich von den Vorfällen. | The club distanced itself from the incidents. | باشگاه از آن رویدادها فاصله گرفت.
+Affäre | f | affair | ماجرای رسوایی‌آمیز | Die Affäre beschäftigt die Öffentlichkeit seit Wochen. | The affair has occupied the public for weeks. | این ماجرا هفته‌هاست ذهن مردم را مشغول کرده است.
+Populismus | m | populism | پوپولیسم | Der Populismus verspricht einfache Lösungen. | Populism promises simple solutions. | پوپولیسم راه‌حل‌های ساده وعده می‌دهد.
+unter den Teppich kehren | expr | to sweep under the carpet | ماست‌مالی کردن | Die Firma wollte den Fehler unter den Teppich kehren. | The company wanted to sweep the mistake under the carpet. | شرکت می‌خواست اشتباه را ماست‌مالی کند.
+parteiisch | adj | partisan, biased | جانبدار | Der Schiedsrichter wurde als parteiisch kritisiert. | The referee was criticized as biased. | از داور به دلیل جانبداری انتقاد شد.
+Zivilcourage | f | civil courage | شجاعت مدنی | Sie zeigte Zivilcourage und rief sofort Hilfe. | She showed civil courage and immediately called for help. | او شجاعت مدنی نشان داد و فوراً کمک خواست.
+hetzen | verb | to incite, to agitate | نفرت‌پراکنی کردن | Im Netz wird gegen Minderheiten gehetzt. | Online there is agitation against minorities. | در فضای مجازی علیه اقلیت‌ها نفرت‌پراکنی می‌شود.
+Schlagabtausch | m | exchange of blows, clash | مشاجرهٔ لفظی | Im Parlament kam es zu einem scharfen Schlagabtausch. | There was a sharp clash in parliament. | در مجلس مشاجره‌ای تند درگرفت.
+Kurswechsel | m | change of course | تغییر مسیر | Die Regierung vollzog einen überraschenden Kurswechsel. | The government made a surprising change of course. | دولت تغییر مسیری غافلگیرکننده داد.
+legitimieren | verb | to legitimize | مشروعیت بخشیدن | Das Wahlergebnis legitimiert die neue Führung. | The election result legitimizes the new leadership. | نتیجهٔ انتخابات به رهبری جدید مشروعیت می‌بخشد.
+Glaubwürdigkeitsverlust | m | loss of credibility | از دست رفتن اعتبار | Die Lüge führte zu einem großen Glaubwürdigkeitsverlust. | The lie led to a great loss of credibility. | آن دروغ باعث از دست رفتن اعتبار زیادی شد.
+rückschrittlich | adj | regressive, backward | واپس‌گرا | Viele halten das neue Gesetz für rückschrittlich. | Many consider the new law regressive. | بسیاری قانون جدید را واپس‌گرایانه می‌دانند.
+Partei ergreifen | expr | to take sides | طرف‌گیری کردن | In diesem Streit möchte ich keine Partei ergreifen. | I don't want to take sides in this dispute. | در این دعوا نمی‌خواهم طرف کسی را بگیرم.
+Mitbestimmung | f | co-determination, participation | مشارکت در تصمیم‌گیری | Die Jugendlichen fordern mehr Mitbestimmung. | The young people demand more say in decisions. | جوانان خواستار مشارکت بیشتر در تصمیم‌گیری‌اند.
+diffamieren | verb | to defame | بدنام کردن | Die Kampagne diffamiert politische Gegner. | The campaign defames political opponents. | این کارزار مخالفان سیاسی را بدنام می‌کند.
+Zerreißprobe | f | acid test (of unity) | آزمون سخت انسجام | Der Streit wurde zur Zerreißprobe für die Koalition. | The dispute became an acid test for the coalition. | این اختلاف آزمون سختی برای انسجام ائتلاف شد.
+populistisch | adj | populist | پوپولیستی | Solche populistischen Parolen kommen oft gut an. | Such populist slogans often go down well. | چنین شعارهای پوپولیستی اغلب خوشایند می‌افتد.
+Korruption | f | corruption | فساد | Die Bevölkerung protestiert gegen Korruption. | The population is protesting against corruption. | مردم علیه فساد اعتراض می‌کنند.
+mobilisieren | verb | to mobilize | بسیج کردن | Die Gewerkschaft konnte Tausende mobilisieren. | The union managed to mobilize thousands. | اتحادیه توانست هزاران نفر را بسیج کند.
+fortschrittlich | adj | progressive | پیشرو | Die Stadt gilt als besonders fortschrittlich. | The city is considered particularly progressive. | این شهر به‌ویژه پیشرو شناخته می‌شود.
+Stimmungsmache | f | agitation, propaganda | جوسازی | Das ist keine Information, sondern reine Stimmungsmache. | That is not information but pure agitation. | این اطلاع‌رسانی نیست، جوسازی محض است.
+unterwandern | verb | to infiltrate | رخنه کردن در | Extremisten versuchten, den Verein zu unterwandern. | Extremists tried to infiltrate the club. | افراط‌گرایان کوشیدند در انجمن رخنه کنند.
+Legitimation | f | legitimacy | مشروعیت | Dem Gremium fehlt die demokratische Legitimation. | The body lacks democratic legitimacy. | این نهاد مشروعیت دموکراتیک ندارد.
+im Sande verlaufen | expr | to peter out | به جایی نرسیدن | Die Untersuchung ist schließlich im Sande verlaufen. | The investigation eventually petered out. | تحقیقات سرانجام به جایی نرسید.
+Politikverdrossenheit | f | political disillusionment | دلزدگی از سیاست | Die Politikverdrossenheit nimmt unter jungen Menschen zu. | Disillusionment with politics is growing among young people. | دلزدگی از سیاست در میان جوانان رو به افزایش است.
+Polarisierung | f | polarization | دوقطبی‌شدن | Die Polarisierung der Gesellschaft wird stärker. | The polarization of society is increasing. | دوقطبی‌شدن جامعه شدیدتر می‌شود.
+Enthüllungsbericht | m | exposé | گزارش افشاگرانه | Der Enthüllungsbericht löste eine heftige Debatte aus. | The exposé triggered a heated debate. | گزارش افشاگرانه بحثی داغ برانگیخت.

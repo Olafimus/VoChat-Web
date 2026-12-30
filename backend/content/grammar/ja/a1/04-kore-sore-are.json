@@ -1,0 +1,32 @@
+{"id":"kore-sore-are","topic":"pronoun",
+"title":{"de":"これ・それ・あれ und この・その・あの","en":"これ・それ・あれ and この・その・あの"},
+"summary":{"de":"Du kannst auf Dinge zeigen und zwischen „das hier“ und „dieses Buch“ unterscheiden.","en":"You can point at things and tell apart “this one” and “this book”."},
+"blocks":[
+{"type":"text","text":{"de":"Japanisch unterscheidet drei Entfernungen: **こ** nah bei mir, **そ** nah bei dir, **あ** weit von uns beiden. Mit **ど** fragst du danach.","en":"Japanese has three distances: **こ** near me, **そ** near you, **あ** far from both of us. **ど** asks which one."}},
+{"type":"table","head":[{"de":"Ort","en":"Place"},{"de":"allein","en":"on its own"},{"de":"vor Nomen","en":"before a noun"},{"de":"Stelle","en":"location"}],"rows":[
+[{"de":"bei mir","en":"near me"},"これ","この","ここ"],
+[{"de":"bei dir","en":"near you"},"それ","その","そこ"],
+[{"de":"weit weg","en":"far away"},"あれ","あの","あそこ"],
+[{"de":"Frage","en":"question"},"どれ","どの","どこ"]]},
+{"type":"examples","items":[
+{"text":"**これ**は私の本です。","reading":"これはわたしのほんです。","de":"Das ist mein Buch.","en":"This is my book."},
+{"text":"**それ**は何ですか。","reading":"それはなんですか。","de":"Was ist das da bei dir?","en":"What is that near you?"},
+{"text":"**あれ**は富士山です。","reading":"あれはふじさんです。","de":"Das dort drüben ist der Fuji.","en":"That over there is Mt. Fuji."},
+{"text":"**この**店は安いです。","reading":"このみせはやすいです。","de":"Dieser Laden ist billig.","en":"This shop is cheap."},
+{"text":"トイレは**あそこ**です。","reading":"トイレはあそこです。","de":"Die Toilette ist dort drüben.","en":"The toilet is over there."}]},
+{"type":"tip","text":{"de":"**この** braucht immer ein Nomen (この本), **これ** darf nie direkt vor einem Nomen stehen. Falsch: これ本.","en":"**この** always needs a noun (この本), **これ** can never stand directly before a noun. Wrong: これ本."}},
+{"type":"text","text":{"de":"Fragt jemand mit **それ** nach einem Ding in deiner Hand, ist es für dich **これ**. Du wechselst also die Perspektive.","en":"If someone asks with **それ** about a thing in your hand, for you it is **これ**. So you switch perspective."}}
+],
+"exercises":[
+{"type":"choice","q":"A：それはなんですか。B：___はカメラです。","options":["それ","これ","あれ"],"answer":1,"tr":{"de":"B hält das Ding selbst: „Das ist eine Kamera.“","en":"B is holding the item: “This is a camera.”"},"why":{"de":"Was du hältst, ist bei dir: これ.","en":"What you are holding is near you: これ."}},
+{"type":"choice","q":"___ほんはおもしろいです。","options":["この","これ","ここ"],"answer":0,"tr":{"de":"Dieses Buch ist interessant.","en":"This book is interesting."},"why":{"de":"Vor einem Nomen steht この.","en":"Before a noun you use この."}},
+{"type":"choice","q":"___はわたしのかさです。","options":["この","どの","これ"],"answer":2,"tr":{"de":"Das hier ist mein Schirm.","en":"This is my umbrella."}},
+{"type":"choice","q":"___はふじさんです。","options":["これ","それ","あれ"],"answer":2,"tr":{"de":"Der Berg dort drüben, weit weg, ist der Fuji.","en":"That mountain far over there is Mt. Fuji."}},
+{"type":"choice","q":"A：___ひとがたなかさんですか。 B：あのひとです。","options":["どの","どれ","どこ"],"answer":0,"tr":{"de":"Welche Person ist Herr Tanaka?","en":"Which person is Mr. Tanaka?"}},
+{"type":"choice","q":"A：えきは___ですか。 B：あそこです。","options":["どれ","どの","どこ"],"answer":2},
+{"type":"choice","q":"___はいくらですか。","options":["これ","それ","そこ"],"answer":1,"tr":{"de":"Was kostet das da, was du in der Hand hast?","en":"How much is that thing you are holding?"}},
+{"type":"type","q":"___みせのラーメンはおいしいです。","answers":["あの"],"tr":{"de":"Die Ramen in dem Laden da drüben sind lecker.","en":"The ramen at that shop over there is tasty."}},
+{"type":"type","q":"___はなんですか。","answers":["それ"],"tr":{"de":"Was ist das da bei dir?","en":"What is that near you?"}},
+{"type":"order","parts":["この","かばん","は","わたしの","です"],"tr":{"de":"Diese Tasche ist meine.","en":"This bag is mine."}},
+{"type":"order","parts":["あれ","は","がっこう","ですか"],"tr":{"de":"Ist das dort drüben eine Schule?","en":"Is that over there a school?"}}
+]}

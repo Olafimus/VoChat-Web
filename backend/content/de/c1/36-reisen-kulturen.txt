@@ -1,0 +1,49 @@
+title: Kulturen und Begegnungen | Cultures and encounters | فرهنگ‌ها و دیدارها
+description: Du kannst über Fremdheit, Migration und das Ankommen in einer neuen Kultur sprechen. | You can talk about feeling foreign, migration and settling into a new culture. | شما می‌توانید دربارهٔ غربت، مهاجرت و جا افتادن در فرهنگی تازه صحبت کنید.
+== sentences
+Wer die Etikette eines Landes kennt, vermeidet manches Tabu. | Anyone who knows a country's etiquette avoids many a taboo. | کسی که آداب یک کشور را بداند، از خیلی تابوها دور می‌ماند.
+Nach dem Kulturschock folgt oft die Phase, in der man sich eingewöhnt. | After culture shock often comes the phase in which you settle in. | پس از شوک فرهنگی اغلب مرحلهٔ خو گرفتن می‌رسد.
+Gastfreundliche Nachbarn halfen der Familie, in der Fremde Fuß zu fassen. | Hospitable neighbours helped the family find their feet abroad. | همسایگان مهمان‌نواز به خانواده کمک کردند در غربت جا بیفتند.
+Gute Fremdsprachenkenntnisse fördern die Völkerverständigung. | Good foreign language skills promote understanding between peoples. | دانش خوب زبان‌های خارجی به تفاهم میان ملت‌ها کمک می‌کند.
+Während des Asylverfahrens drohte dem jungen Mann die Abschiebung. | During the asylum procedure the young man faced deportation. | در جریان رسیدگی به پناهندگی، خطر اخراج مرد جوان را تهدید می‌کرد.
+Auf der Fernreise machten wir einen Abstecher in die Berge. | On the long-haul trip we made a detour into the mountains. | در سفر دور و دراز، سری هم به کوهستان زدیم.
+== words
+Fremde | f | foreign parts, abroad | غربت, دیار بیگانه | In der Fremde vermisste er das Essen seiner Mutter. | Abroad he missed his mother's cooking. | در غربت دلش برای غذای مادرش تنگ می‌شد.
+einbürgern | verb | to naturalise | تابعیت دادن | Nach acht Jahren wurde sie endlich eingebürgert. | After eight years she was finally naturalised. | پس از هشت سال سرانجام به او تابعیت دادند.
+Tabu | n | taboo | تابو, امر ممنوع | Über Geld zu reden ist dort ein Tabu. | Talking about money is taboo there. | آنجا حرف زدن از پول تابو است.
+befremdlich | adj | strange, disconcerting | عجیب و ناخوشایند | Sein langes Schweigen wirkte etwas befremdlich. | His long silence seemed somewhat strange. | سکوت طولانی او کمی عجیب به نظر می‌رسید.
+Abschiebung | f | deportation | اخراج اجباری | Anwälte versuchen, die Abschiebung noch zu verhindern. | Lawyers are still trying to prevent the deportation. | وکلا می‌کوشند هنوز جلوی اخراج را بگیرند.
+weltoffen | adj | open-minded, cosmopolitan | با دید باز, پذیرای دیگران | Die Hafenstadt gilt als besonders weltoffen. | The port city is considered particularly open-minded. | این شهر بندری به داشتن دید باز مشهور است.
+Sitte | f | custom | رسم | Es ist Sitte, vor dem Betreten die Schuhe auszuziehen. | It is the custom to take off your shoes before entering. | رسم است که پیش از ورود کفش‌ها را درآورند.
+Strapaze | f | strain, exertion | مشقت, خستگی طاقت‌فرسا | Nach den Strapazen der Reise schlief er lange. | After the strains of the journey he slept for a long time. | پس از مشقت سفر مدت زیادی خوابید.
+sich zurechtfinden | verb | to find one's way, to cope | راه خود را پیدا کردن, از عهده برآمدن | Anfangs konnte ich mich in der Großstadt kaum zurechtfinden. | At first I could hardly find my way around the big city. | اوایل در شهر بزرگ به‌سختی راهم را پیدا می‌کردم.
+Leitkultur | f | dominant culture, guiding culture | فرهنگ غالب و مرجع | Über den Begriff Leitkultur wird heftig gestritten. | The term "guiding culture" is hotly disputed. | بر سر مفهوم فرهنگ مرجع اختلاف شدیدی هست.
+Ankömmling | m | newcomer, new arrival | تازه‌وارد | Jeder Ankömmling wurde freundlich begrüßt. | Every newcomer was given a friendly welcome. | به هر تازه‌واردی با مهربانی خوشامد گفتند.
+ortskundig | adj | familiar with the area | آشنا به محل | Ein ortskundiger Führer brachte uns ins Tal. | A guide who knew the area took us into the valley. | راهنمایی آشنا به محل ما را به دره برد.
+Befremden | n | astonishment, displeasure | شگفتی همراه با ناخشنودی | Sein Verhalten löste bei den Gästen Befremden aus. | His behaviour caused consternation among the guests. | رفتار او مایهٔ شگفتی ناخوشایند مهمانان شد.
+Weltoffenheit | f | open-mindedness, openness to the world | جهان‌نگری باز, گشاده‌نظری | Die Universität wirbt mit ihrer Weltoffenheit. | The university promotes its openness to the world. | دانشگاه با گشاده‌نظری خود تبلیغ می‌کند.
+bereisen | verb | to travel through, to tour | سفر کردن در | Sie möchte eines Tages ganz Asien bereisen. | One day she would like to travel all over Asia. | او دوست دارد روزی سراسر آسیا را بگردد.
+Höflichkeitsfloskel | f | polite phrase | تعارف زبانی, عبارت مؤدبانه | „Kommen Sie doch mal vorbei“ ist oft nur eine Höflichkeitsfloskel. | "Do drop by sometime" is often just a polite phrase. | «حتماً سری به ما بزنید» اغلب فقط تعارف است.
+Heimatverbundenheit | f | attachment to one's homeland | دلبستگی به زادگاه | Seine Heimatverbundenheit hat er nie verloren. | He never lost his attachment to his homeland. | او هرگز دلبستگی‌اش به زادگاه را از دست نداد.
+Zuwanderungsgesetz | n | immigration law | قانون مهاجرت | Das neue Zuwanderungsgesetz soll Fachkräfte anlocken. | The new immigration law is meant to attract skilled workers. | قانون تازهٔ مهاجرت قرار است نیروی متخصص جذب کند.
+abschieben | verb | to deport | اخراج کردن از کشور | Die Behörde will die Familie nicht mehr abschieben. | The authority no longer wants to deport the family. | ادارهٔ مربوط دیگر نمی‌خواهد خانواده را اخراج کند.
+Kulturschock | m | culture shock | شوک فرهنگی | In den ersten Wochen erlebte er einen richtigen Kulturschock. | In the first few weeks he experienced real culture shock. | در هفته‌های اول دچار شوک فرهنگی واقعی شد.
+Entfremdung | f | alienation, estrangement | بیگانگی, دور شدن | Die lange Trennung führte zu einer gewissen Entfremdung. | The long separation led to a certain estrangement. | جدایی طولانی به نوعی بیگانگی انجامید.
+Gastgeberrolle | f | role of host | نقش میزبان | Er genießt seine Gastgeberrolle sichtlich. | He is visibly enjoying his role as host. | پیداست که از نقش میزبان لذت می‌برد.
+kosmopolitisch | adj | cosmopolitan | جهان‌وطن | Sie ist in drei Ländern aufgewachsen und denkt kosmopolitisch. | She grew up in three countries and thinks in a cosmopolitan way. | او در سه کشور بزرگ شده و جهان‌وطنانه فکر می‌کند.
+Duldung | f | temporary suspension of deportation | مجوز اقامت موقت و مشروط | Mit einer Duldung darf man nur vorläufig bleiben. | With a toleration permit you may only stay temporarily. | با این مجوز مشروط فقط می‌توان موقتاً ماند.
+Fuß fassen | expr | to gain a foothold, to find one's feet | جا افتادن, پا گرفتن | Ohne Sprachkenntnisse ist es schwer, beruflich Fuß zu fassen. | Without language skills it is hard to get established professionally. | بدون دانستن زبان، جا افتادن در کار دشوار است.
+Aufbruchsstimmung | f | mood of new beginnings | شور و حال آغاز تازه | Im Verein herrschte plötzlich Aufbruchsstimmung. | Suddenly there was a mood of new beginnings in the club. | ناگهان در انجمن شور آغازی تازه حکمفرما شد.
+gastfreundlich | adj | hospitable | مهمان‌نواز | Die Dorfbewohner waren außerordentlich gastfreundlich. | The villagers were extraordinarily hospitable. | اهالی روستا فوق‌العاده مهمان‌نواز بودند.
+Parallelgesellschaft | f | parallel society | جامعهٔ موازی | Manche warnen vor dem Entstehen von Parallelgesellschaften. | Some warn of parallel societies emerging. | برخی دربارهٔ شکل‌گیری جامعه‌های موازی هشدار می‌دهند.
+Abstecher | m | detour, side trip | سر زدن کوتاه در مسیر | Auf dem Heimweg machten sie einen Abstecher ans Meer. | On the way home they made a detour to the sea. | در راه برگشت سری هم به دریا زدند.
+Auswanderung | f | emigration | مهاجرت از کشور | Armut war oft der Grund für die Auswanderung. | Poverty was often the reason for emigration. | فقر اغلب دلیل مهاجرت از وطن بود.
+fremdartig | adj | exotic, unfamiliar | ناآشنا, غریب | Die Musik klang für uns zunächst fremdartig. | At first the music sounded unfamiliar to us. | موسیقی در آغاز برایمان غریب بود.
+Völkerverständigung | f | understanding between nations | تفاهم میان ملت‌ها | Der Schüleraustausch dient der Völkerverständigung. | The school exchange promotes understanding between nations. | تبادل دانش‌آموزان به تفاهم میان ملت‌ها خدمت می‌کند.
+Fernreise | f | long-distance trip | سفر به مقصد دوردست | Vor einer Fernreise sollte man den Impfschutz prüfen. | Before a long-distance trip you should check your vaccinations. | پیش از سفر دوردست باید وضعیت واکسن‌ها را بررسی کرد.
+Asylverfahren | n | asylum procedure | روند رسیدگی به پناهندگی | Manche Asylverfahren ziehen sich über Jahre hin. | Some asylum procedures drag on for years. | بعضی پرونده‌های پناهندگی سال‌ها طول می‌کشد.
+Etikette | f | etiquette | آداب معاشرت | Bei dem Empfang legte man großen Wert auf Etikette. | Great importance was attached to etiquette at the reception. | در آن مهمانی رسمی به آداب معاشرت اهمیت زیادی می‌دادند.
+sich eingewöhnen | verb | to settle in, to get used to | خو گرفتن, جا افتادن | Die Kinder konnten sich schnell in der Schule eingewöhnen. | The children were able to settle in quickly at school. | بچه‌ها توانستند زود به مدرسه خو بگیرند.
+Wurzellosigkeit | f | rootlessness | بی‌ریشگی | Der Roman handelt von Wurzellosigkeit und Heimweh. | The novel is about rootlessness and homesickness. | رمان دربارهٔ بی‌ریشگی و دلتنگی برای وطن است.
+Fremdsprachenkenntnisse | pl | foreign language skills | دانش زبان خارجی | Für die Stelle sind gute Fremdsprachenkenntnisse erforderlich. | Good foreign language skills are required for the job. | برای این شغل دانش خوب زبان خارجی لازم است.
+Fremdenfeindlichkeit | f | xenophobia | بیگانه‌ستیزی | Die Initiative setzt sich gegen Fremdenfeindlichkeit ein. | The initiative campaigns against xenophobia. | این طرح با بیگانه‌ستیزی مبارزه می‌کند.

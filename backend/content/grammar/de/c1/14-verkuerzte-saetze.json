@@ -1,0 +1,29 @@
+{"id":"verkuerzte-saetze","topic":"syntax",
+"title":{"de":"Verkürzte Sätze: Partizipialsätze und Ellipsen","en":"Shortened clauses: participle phrases and ellipses","fa":"جمله‌های کوتاه‌شده: عبارت وصفی و حذف"},
+"summary":{"de":"Du kannst Wendungen wie „im Grunde genommen“ verstehen und Sätze mit Partizipien oder Auslassungen verkürzen.","en":"You can understand phrases like „im Grunde genommen“ and shorten sentences with participles or ellipsis.","fa":"می‌توانید عبارت‌هایی مانند «im Grunde genommen» را بفهمید و جمله را با وجه وصفی یا حذف کوتاه کنید."},
+"blocks":[
+{"type":"text","text":{"de":"Ein **Partizipialsatz** ersetzt einen Nebensatz. Das Partizip steht meist **am Ende** der Gruppe: **Zu Hause angekommen**, rief er an. Danach folgt im Hauptsatz **sofort das Verb**. Das gedachte Subjekt ist dasselbe wie im Hauptsatz.","en":"A **participle phrase** replaces a subordinate clause. The participle usually comes **last**, and the main clause continues with the **verb**. The implied subject is the same as in the main clause.","fa":"**عبارت وصفی** جای جملهٔ پیرو را می‌گیرد. وجه وصفی معمولاً **در پایان** عبارت می‌آید و جملهٔ اصلی بلافاصله با **فعل** ادامه می‌یابد. نهادِ پنهان همان نهاد جملهٔ اصلی است."}},
+{"type":"table","caption":{"de":"Feste Wendungen","en":"Fixed phrases","fa":"عبارت‌های ثابت"},"head":[{"de":"Wendung","en":"Phrase","fa":"عبارت"},{"de":"Bedeutung","en":"Meaning","fa":"معنا"}],
+"rows":[["im Grunde genommen",{"de":"eigentlich","en":"basically","fa":"در اصل"}],["streng genommen",{"de":"wenn man genau ist","en":"strictly speaking","fa":"دقیق‌تر بگوییم"}],["offen gesagt",{"de":"um ehrlich zu sein","en":"to be frank","fa":"رک بگویم"}],["kurz gesagt",{"de":"in wenigen Worten","en":"in short","fa":"خلاصه"}],["abgesehen davon",{"de":"außerdem, davon abgesehen","en":"apart from that","fa":"از این گذشته"}],["vorausgesetzt, (dass)",{"de":"unter der Bedingung","en":"provided that","fa":"به شرط اینکه"}],["verglichen mit",{"de":"im Vergleich zu","en":"compared with","fa":"در مقایسه با"}]]},
+{"type":"examples","items":[
+{"text":"**Im Grunde genommen** hast du recht.","en":"Basically, you are right.","fa":"در اصل حق با توست."},
+{"text":"**Vom Lärm geweckt**, stand sie auf.","en":"Woken by the noise, she got up.","fa":"با صدای سروصدا بیدار شد و برخاست."},
+{"text":"**Laut lachend** verließ er den Raum.","en":"Laughing loudly, he left the room.","fa":"با خندهٔ بلند از اتاق بیرون رفت."},
+{"text":"**Verglichen mit** gestern ist es heute warm.","en":"Compared with yesterday, it's warm today.","fa":"در مقایسه با دیروز امروز گرم است."},
+{"text":"**Wenn möglich**, komme ich früher.","en":"If possible, I'll come earlier.","fa":"اگر بشود، زودتر می‌آیم."}]},
+{"type":"text","text":{"de":"Bei der **Ellipse** fehlen Wörter, die man leicht ergänzen kann: **falls nötig** (= falls es nötig ist), **je früher, desto besser**, **Ende gut, alles gut**. Partizip I drückt Gleichzeitiges aus, Partizip II meist Abgeschlossenes oder Passiv.","en":"In an **ellipsis**, words that are easy to supply are left out. Participle I is simultaneous; participle II usually completed or passive.","fa":"در **حذف**، واژه‌هایی که به‌آسانی فهمیده می‌شوند نمی‌آیند. وجه وصفی اول همزمانی و وجه وصفی دوم معمولاً پایان‌یافته یا مجهول را می‌رساند."}},
+{"type":"tip","text":{"de":"Nicht: „In Berlin angekommen, **regnete es**.“ Es ist nicht der Regen, der ankommt. Richtig: In Berlin angekommen, **sahen wir**, dass es regnete.","en":"Do not write „In Berlin angekommen, regnete es“: the rain did not arrive. The subjects must match.","fa":"ننویسید «In Berlin angekommen, regnete es»؛ باران نرسیده است. نهادها باید یکی باشند."}}
+],
+"exercises":[
+{"type":"choice","q":"___ genommen ist eine Tomate eine Frucht.","options":["Streng","Kurz","Offen","Abgesehen"],"answer":0},
+{"type":"choice","q":"Am Bahnhof ___, suchte er sofort ein Taxi.","options":["ankommt","angekommen","angekommene","anzukommen"],"answer":1},
+{"type":"choice","q":"Vom langen Weg erschöpft, ___.","options":["sie schlief ein","schlief sie ein","dass sie einschlief"],"answer":1,"why":{"de":"Nach dem Partizipialsatz folgt das Verb.","en":"The verb follows the participle phrase.","fa":"پس از عبارت وصفی فعل می‌آید."}},
+{"type":"choice","q":"Fröhlich ___, ging das Kind nach Hause.","options":["gesungen","singt","singend","singende"],"answer":2,"tr":{"de":"Während es sang, ging es nach Hause.","en":"Singing happily, the child went home.","fa":"کودک آوازخوانان به خانه رفت."}},
+{"type":"choice","q":"___ gesagt, ich habe keine Lust.","options":["Streng","Offen","Genommen","Abgesehen"],"answer":1},
+{"type":"choice","q":"Wir grillen morgen, ___, dass es nicht regnet.","options":["abgesehen","verglichen","vorausgesetzt","genommen"],"answer":2},
+{"type":"choice","q":"Grammatisch und logisch richtig: In Berlin angekommen, ___.","options":["regnete es stark","riefen wir ein Taxi","war das Wetter schlecht"],"answer":1},
+{"type":"type","q":"Je früher, ___ besser.","answers":["desto","umso"]},
+{"type":"type","q":"Im Grunde ___ ist die Idee gut.","answers":["genommen"]},
+{"type":"order","parts":["Kurz gesagt,","das Projekt","ist","gescheitert."],"tr":{"de":"Zusammengefasst: Das Projekt ist nicht gelungen.","en":"In short, the project has failed.","fa":"خلاصه اینکه پروژه شکست خورده است."}},
+{"type":"order","parts":["Von Freunden","eingeladen,","fuhr","er","nach Wien."],"tr":{"de":"Weil Freunde ihn eingeladen hatten, fuhr er nach Wien.","en":"Invited by friends, he went to Vienna.","fa":"چون دوستان دعوتش کرده بودند، به وین رفت."}}
+]}

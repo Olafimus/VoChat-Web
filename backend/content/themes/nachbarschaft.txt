@@ -1,0 +1,38 @@
+group: alltag
+title: Nachbarschaft | Neighbourhood | همسایگی
+description: Grüßen, helfen, Pakete annehmen und über Lärm reden. | Greet, help out, take in parcels and talk about noise. | سلام‌علیک، کمک، تحویل گرفتن بسته و صحبت درباره‌ی سروصدا.
+langs: de, en, fa, ja
+== words
+Nachbar | m | A1 | neighbour | A2 | همسایه | hamsāye | A1 | 隣人 | りんじん | N2
+grüßen | verb | A2 | greet | B1 | سلام کردن | salām kardan | A1 | 挨拶する | あいさつする | N4
+klingeln | verb | A2 | ring the bell | B1 | زنگ زدن | zang zadan | A2 | 呼び鈴を鳴らす | よびりんをならす | N2
+sich vorstellen | verb | A2 | introduce oneself | B1 | خود را معرفی کردن | xod rā mo'arrefi kardan | A2 | 自己紹介する | じこしょうかいする | N4
+helfen | verb | A1 | help | A1 | کمک کردن | komak kardan | A1 | 手伝う | てつだう | N5
+ausleihen | verb | B1 | borrow | A2 | قرض گرفتن | qarz gereftan | A2 | 借りる | かりる | N5
+zurückgeben | verb | A2 | give back | A2 | پس دادن | pas dādan | A2 | 返す | かえす | N5
+Paket | n | A2 | parcel | B1 | بسته | baste | A2 | 荷物 | にもつ | N5
+annehmen | verb | B1 | accept | B1 | تحویل گرفتن | tahvil gereftan | B1 | 受け取る | うけとる | N3
+Lärm | m | B1 | noise | B1 | سروصدا | sarosedā | A2 | 騒音 | そうおん | N2
+laut | adj | A1 | loud | A1 | پرسروصدا | porsarosedā | B1 | うるさい | うるさい | N4
+leise | adj | A2 | quiet | A2 | بی‌صدا | bisedā | B1 | 静か | しずか | N5
+stören | verb | B1 | disturb | B1 | مزاحم شدن | mozāhem šodan | B1 | 迷惑をかける | めいわくをかける | N3
+sich beschweren | verb | B1 | complain | B1 | شکایت کردن | šekāyat kardan | B1 | 苦情を言う | くじょうをいう | N2
+sich entschuldigen | verb | A2 | apologize | B1 | عذرخواهی کردن | ozrxāhi kardan | B1 | 謝る | あやまる | N3
+Ruhezeit | f | B2 | quiet hours | C1 | ساعت سکوت | sā'at-e sokut | B2 | 静粛時間 | せいしゅくじかん | N1
+Hausordnung | f | B2 | house rules | B2 | مقررات ساختمان | moqarrarāt-e sāxtemān | B2 | 入居規則 | にゅうきょきそく | N1
+Treppenhaus | n | B2 | stairwell | B2 | راه‌پله | rāhpelle | B1 | 階段 | かいだん | N5
+Hausmeister | m | B1 | caretaker | B2 | سرایدار | sarāydār | B2 | 管理人 | かんりにん | N2
+Briefkasten | m | A2 | letterbox | B1 | صندوق پستی | sanduq-e posti | B1 | 郵便受け | ゆうびんうけ | N1
+Müll rausbringen | expr | A2 | take out the rubbish | B1 | آشغال بیرون بردن | āšqāl birun bordan | A2 | ゴミを出す | ゴミをだす | N4
+Mülltrennung | f | B1 | recycling | B1 | تفکیک زباله | tafkik-e zobāle | B2 | ゴミの分別 | ゴミのぶんべつ | N1
+gießen | verb | B1 | water | B1 | آب دادن | āb dādan | A2 | 水をやる | みずをやる | N3
+auf die Katze aufpassen | expr | B1 | look after the cat | B1 | از گربه مراقبت کردن | az gorbe morāqebat kardan | B1 | 猫の世話をする | ねこのせわをする | N3
+Ersatzschlüssel | m | B2 | spare key | B2 | کلید یدکی | kelid-e yadaki | B2 | 合鍵 | あいかぎ | N1
+einladen | verb | A2 | invite | A2 | دعوت کردن | da'vat kardan | A2 | 招待する | しょうたいする | N4
+Hoffest | n | B2 | courtyard party | C1 | جشن محله | jašn-e mahalle | B2 | 町内の祭り | ちょうないのまつり | N2
+plaudern | verb | B2 | chat | B1 | گپ زدن | gap zadan | B1 | おしゃべりする | おしゃべりする | N3
+tratschen | verb | C1 | gossip | B2 | غیبت کردن | qeybat kardan | B2 | 噂話をする | うわさばなしをする | N2
+Streit | m | B1 | argument | B1 | دعوا | da'vā | B1 | 喧嘩 | けんか | N3
+Rücksicht nehmen | expr | B2 | be considerate | C1 | ملاحظه کردن | molāheze kardan | C1 | 配慮する | はいりょする | N1
+sich vertragen | verb | B2 | get along | B1 | کنار آمدن | kenār āmadan | B2 | 仲良くする | なかよくする | N3
+Viertel | n | B1 | district | B1 | محله | mahalle | A2 | 近所 | きんじょ | N4

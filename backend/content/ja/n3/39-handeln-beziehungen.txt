@@ -1,0 +1,54 @@
+title: Verben: Handeln und Umgang mit anderen | Verbs: acting and dealing with others | فعل‌ها: رفتار و برخورد با دیگران
+description: Du kannst beschreiben, wie du handelst, etwas ausprobierst und mit anderen umgehst. | You can describe how you act, try things out and deal with others. | شما می‌توانید توضیح دهید چگونه عمل می‌کنید، چیزی را امتحان می‌کنید و با دیگران برخورد دارید.
+== sentences
+店員に勧められた靴を試してみました。 | Ich habe die Schuhe anprobiert, die mir der Verkäufer empfohlen hat. | I tried on the shoes the shop assistant recommended.
+困った時は、遠慮しないで友達に頼ってください。 | Wenn Sie in Not sind, verlassen Sie sich ruhig auf Freunde. | When you are in trouble, do not hesitate to rely on your friends.
+誘いを断る時は、直接話したほうがいいです。 | Eine Einladung lehnt man besser persönlich ab. | It is better to decline an invitation in person.
+先生の合図に従って、同じ動詞を繰り返しました。 | Auf das Zeichen der Lehrerin haben wir dasselbe Verb wiederholt. | Following the teacher's signal, we repeated the same verb.
+会員に申し込むと、駅の向かいの店で使えます。 | Wenn man Mitglied wird, kann man das im Geschäft gegenüber dem Bahnhof nutzen. | If you sign up as a member, you can use it at the shop opposite the station.
+忘れ物に気付いて、急いで戻りました。 | Ich habe bemerkt, dass ich etwas vergessen hatte, und bin schnell zurück. | I noticed I had forgotten something and hurried back.
+== words
+扱う | あつかう | verb | behandeln, umgehen mit | to handle, to deal with | به کار بردن, رفتار کردن با | この機械は丁寧に扱ってください。 | Gehen Sie bitte sorgsam mit diesem Gerät um. | Please handle this machine with care.
+断る | ことわる | verb | ablehnen, absagen | to refuse, to decline | رد کردن | 忙しかったので、誘いを断りました。 | Weil ich beschäftigt war, habe ich die Einladung abgelehnt. | I was busy, so I declined the invitation.
+存在 | そんざい | noun | Existenz, Dasein | existence | وجود | 家族は私にとって大切な存在です。 | Die Familie bedeutet mir sehr viel. | My family is very important to me.
+結ぶ | むすぶ | verb | binden, verbinden, schließen | to tie, to link | گره زدن, بستن | くつのひもをしっかり結びました。 | Ich habe die Schnürsenkel fest gebunden. | I tied my shoelaces tightly.
+頼る | たよる | verb | sich verlassen auf | to rely on | تکیه کردن | いつまでも親に頼るわけにはいきません。 | Man kann sich nicht ewig auf die Eltern stützen. | You cannot depend on your parents forever.
+続き | つづき | noun | Fortsetzung | continuation | ادامه | この話の続きは明日します。 | Die Fortsetzung erzähle ich morgen. | I will tell the rest of the story tomorrow.
+試す | ためす | verb | ausprobieren, testen | to try, to test | امتحان کردن | 新しい作り方を試してみました。 | Ich habe ein neues Rezept ausprobiert. | I tried out a new way of making it.
+動詞 | どうし | noun | Verb | verb | فعل (دستور زبان) | この動詞の使い方を教えてください。 | Erklären Sie mir bitte, wie man dieses Verb verwendet. | Please tell me how to use this verb.
+通じる | つうじる | verb | verstanden werden, führen nach | to get through, to lead to | فهمیده شدن, راه داشتن به | 私の日本語は店の人に通じました。 | Mein Japanisch wurde im Geschäft verstanden. | The shop staff understood my Japanese.
+直接 | ちょくせつ | adv | direkt, persönlich | directly | مستقیم, رودررو | 本人に直接聞いてみます。 | Ich frage die Person selbst. | I will ask the person directly.
+勧める | すすめる | verb | empfehlen, raten | to recommend, to advise | توصیه کردن | 友達に勧められて、この本を読みました。 | Ich habe das Buch auf Empfehlung eines Freundes gelesen. | I read this book because a friend recommended it.
+当たる | あたる | verb | treffen, zutreffen, gewinnen | to hit, to come true, to win | خوردن به, درست درآمدن, برنده شدن | 今日の天気予報は当たりました。 | Die Wettervorhersage von heute hat gestimmt. | Today's weather forecast was right.
+用いる | もちいる | verb | verwenden | to use, to make use of | استفاده کردن, به کار گرفتن | 授業では映像を用いて説明します。 | Im Unterricht wird mit Videos erklärt. | In class, videos are used for explanations.
+指す | さす | verb | zeigen auf | to point to | اشاره کردن | 時計の針は三時を指しています。 | Der Uhrzeiger steht auf drei. | The clock hand points to three.
+留める | とめる | verb | befestigen | to fasten | بستن, محکم کردن | 書類をクリップで留めました。 | Ich habe die Unterlagen mit einer Klammer zusammengeheftet. | I fastened the papers with a clip.
+構う | かまう | verb | sich kümmern, etwas ausmachen | to mind, to care about | اهمیت دادن | 少しくらい遅れても構いません。 | Es macht nichts, wenn Sie etwas später kommen. | I do not mind if you are a little late.
+繰り返す | くりかえす | verb | wiederholen | to repeat | تکرار کردن | 同じ間違いを繰り返さないようにします。 | Ich versuche, denselben Fehler nicht zu wiederholen. | I will try not to repeat the same mistake.
+覚ます | さます | verb | wecken, (die Augen) öffnen | to wake | بیدار کردن | 大きな音で目を覚ましました。 | Ich bin von einem lauten Geräusch aufgewacht. | I was woken by a loud noise.
+用心 | ようじん | noun | Vorsicht | care, precaution | احتیاط | 火事にならないように用心してください。 | Seien Sie vorsichtig, damit kein Feuer ausbricht. | Be careful so that no fire breaks out.
+向ける | むける | verb | richten auf, zuwenden | to turn towards, to point | رو کردن به, گرفتن به سمت | 子供にカメラを向けると、笑いました。 | Als ich die Kamera auf das Kind richtete, lachte es. | When I pointed the camera at the child, it laughed.
+合図 | あいず | noun | Zeichen, Signal | signal, sign | علامت, اشاره | 手を上げて友達に合図しました。 | Ich habe die Hand gehoben und meinem Freund ein Zeichen gegeben. | I raised my hand to signal to my friend.
+詰める | つめる | verb | packen, füllen | to pack, to fill | چپاندن, پر کردن | かばんに服を詰めました。 | Ich habe Kleidung in die Tasche gepackt. | I packed clothes into the bag.
+求める | もとめる | verb | verlangen, suchen | to ask for, to seek | خواستن, درخواست کردن | 住民は町に説明を求めています。 | Die Anwohner verlangen von der Stadt eine Erklärung. | Residents are asking the town for an explanation.
+至る | いたる | verb | führen bis, gelangen zu | to reach, to lead to | رسیدن, منتهی شدن | この道は京都に至ります。 | Diese Straße führt bis Kyoto. | This road leads to Kyoto.
+応じる | おうじる | verb | eingehen auf, entsprechen | to respond, to comply | پاسخ دادن, موافقت کردن | 会社は客の要求に応じました。 | Die Firma ist auf die Forderung des Kunden eingegangen. | The company complied with the customer's request.
+調子 | ちょうし | noun | Befinden, Zustand, Ton | condition, shape | حال, وضعیت | 今朝は体の調子がいいです。 | Heute Morgen fühle ich mich gut. | I feel well this morning.
+繋ぐ | つなぐ | verb | verbinden, festbinden | to connect, to tie | وصل کردن, گرفتن (دست) | 子供と手を繋いで歩きます。 | Ich gehe Hand in Hand mit dem Kind. | I walk hand in hand with the child.
+向かい | むかい | noun | gegenüber | opposite side | روبه‌رو | 銀行は病院の向かいにあります。 | Die Bank ist gegenüber dem Krankenhaus. | The bank is opposite the hospital.
+叱る | しかる | verb | schimpfen, tadeln | to scold | دعوا کردن, سرزنش کردن | 遅く帰って、母に叱られました。 | Weil ich spät heimkam, hat meine Mutter mit mir geschimpft. | I got home late and was scolded by my mother.
+示す | しめす | verb | zeigen, angeben | to show, to indicate | نشان دادن | この数字は人口の変化を示しています。 | Diese Zahlen zeigen die Entwicklung der Bevölkerung. | These figures show how the population has changed.
+張る | はる | verb | spannen, aufziehen | to stretch, to set up | کشیدن, برپا کردن | 公園にテントを張りました。 | Wir haben im Park ein Zelt aufgeschlagen. | We pitched a tent in the park.
+構成 | こうせい | noun | Aufbau, Zusammensetzung | composition, structure | ساختار, ترکیب | この本は三つの章で構成されています。 | Dieses Buch besteht aus drei Kapiteln. | This book is made up of three chapters.
+気付く | きづく | verb | bemerken | to notice | متوجه شدن | 間違いに気付いて、すぐに直しました。 | Ich habe den Fehler bemerkt und sofort korrigiert. | I noticed the mistake and corrected it at once.
+通す | とおす | verb | durchlassen, durchziehen | to let through, to pass through | رد کردن, گذراندن | 針に糸を通すのは難しいです。 | Es ist schwer, den Faden durch die Nadel zu fädeln. | It is hard to thread a needle.
+合わせる | あわせる | verb | zusammenlegen, anpassen | to put together, to adjust | جفت کردن, تنظیم کردن | 友達と力を合わせて掃除しました。 | Gemeinsam mit Freunden habe ich geputzt. | My friends and I joined forces to clean.
+止す | よす | verb | bleiben lassen, aufhören | to stop, to quit | دست کشیدن, ول کردن | 冗談は止してください。 | Lassen Sie bitte die Witze. | Please stop joking.
+掛かる | かかる | verb | dauern, kosten | to take, to cost | طول کشیدن, هزینه داشتن | 会社まで一時間掛かります。 | Bis zur Firma dauert es eine Stunde. | It takes an hour to get to the office.
+向く | むく | verb | sich wenden, blicken nach | to face, to turn | رو کردن | 写真を撮るので、こちらを向いてください。 | Ich mache ein Foto, schauen Sie bitte hierher. | I am taking a photo, so please look this way.
+済ませる | すませる | verb | erledigen | to finish, to get done | تمام کردن, به انجام رساندن | 出かける前に朝食を済ませました。 | Vor dem Weggehen habe ich gefrühstückt. | I finished breakfast before going out.
+動かす | うごかす | verb | bewegen | to move | حرکت دادن | 毎日少しでも体を動かしましょう。 | Bewegen wir uns jeden Tag wenigstens ein bisschen. | Let us move our bodies at least a little every day.
+試し | ためし | noun | Versuch, Probe | trial | آزمایش, امتحان | 試しに一つ買ってみました。 | Ich habe zur Probe eines gekauft. | I bought one to try it out.
+しまう | しまう | verb | wegräumen, verstauen | to put away | جمع کردن, سر جا گذاشتن | 冬の服を箱にしまいました。 | Ich habe die Wintersachen in eine Kiste geräumt. | I put the winter clothes away in a box.
+申し込む | もうしこむ | verb | sich anmelden, beantragen | to apply | ثبت‌نام کردن, درخواست دادن | 料理教室に申し込みました。 | Ich habe mich für einen Kochkurs angemeldet. | I signed up for a cooking class.
+従う | したがう | verb | befolgen, gehorchen | to follow, to obey | پیروی کردن, اطاعت کردن | 係の人の指示に従ってください。 | Folgen Sie bitte den Anweisungen des Personals. | Please follow the staff's instructions.

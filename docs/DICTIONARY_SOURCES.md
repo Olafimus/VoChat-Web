@@ -20,6 +20,7 @@ Schritt-für-Schritt für neue Rechner: [SETUP_DICTIONARY_DATA.md](SETUP_DICTION
 | de, en, es | [natema/wordhoard](https://github.com/natema/wordhoard) – vollständiger Datensatz (GitHub Releases, SQLite + CSV) | Alle Lemmata (~70k Deutsch), Formen, CEFR-Schätzung | **nicht erreichbar** (Release-Assets) – Importer nimmt die CSV direkt | CC BY-SA 4.0 |
 | de ↔ en | FreeDict `deu-eng` / `eng-deu` | Zweisprachige Übersetzungswörterbücher | **nicht gefunden** – in `fd-dictionaries` liegen nur manuell gepflegte Wörterbücher; die generierten liegen unter download.freedict.org (nicht erreichbar) | GPL |
 | fa ↔ de | Übersetzungstabellen aus englischem und deutschem Wiktionary (kaikki.org, `kaikki.org-dictionary-English.jsonl.gz`, `dewiktionary/raw-wiktextract-data.jsonl.gz`) | Persisch-Deutsch-Paare nur innerhalb derselben Bedeutungszeile, Wortart beachtet, Mundarten/Eigennamen/Affixe gefiltert; ~6.700 zusätzliche persische Wörter mit deutscher Bedeutung | **importiert** (Seed-Job lädt ~850 MB) | CC BY-SA 4.0 / GFDL |
+| de → en, fa | Deutsches Wiktionary (kaikki.org, `dewiktionary/raw-wiktextract-data.jsonl.gz`, `importers/wiktionary-de.ts`) | Deutsche Grundwörter aus der Häufigkeitsliste und den Kursinhalten: Wortart, Genus, Formen, englische und persische Übersetzungen (keine deutschen Definitionen), kurze Beispielsätze; Quelle `dewiktionary:de` | Seed-Schritt `wiktionary-de` (dieselbe Datei wie oben) | CC BY-SA 4.0 / GFDL |
 | fa ↔ en | FreeDict `eng-fas` / `fas-eng` | Persisch–Englisch | **nicht gefunden** (siehe oben) | GPL |
 | de | GerVLPro (CEFR-Liste produktiven Wortschatzes, 4.015 Einträge) | CEFR-Niveaus | Veröffentlicht (LREC 2026), **kein Download gefunden** | prüfen |
 | es | ELELex / CEFRLex Spanisch (14.290 Einträge, A1–C1) | CEFR-Niveaus, rezeptiv | Download bei UCLouvain CENTAL – **nicht erreichbar** | CC BY-NC? prüfen |
@@ -61,6 +62,19 @@ Neu erzeugen: `node web/scripts/build-glyph-data.mjs` (lädt von raw.githubuserc
 `--kanjivg <entpackter kanji-Ordner> --kanjidata <kanji.json>`. Aufgenommen werden alle Jōyō-Kanji und alle Kanji mit JLPT-Stufe (2.383)
 sowie 71 Hiragana und 71 Katakana. Deutsche Bedeutungen fehlen in KANJIDIC2; angezeigt wird Englisch.
 
+Persisches Alphabet (`web/public/glyphs/fa/`): eigene Strichdaten und Texte, erzeugt mit `node scripts/build-glyphs-fa.mjs`, CC BY-SA 4.0.
+Strichfolge und Hinweise sind maschinell erstellt und noch nicht von Muttersprachlern geprüft.
+
+## Kursinhalte (maschinell erzeugt)
+
+Der Seed-Schritt „Kursinhalte“ (`course`, `importers/course.ts`) bringt die Wörter der Lernpfade
+(`backend/reference/paths/{de,ja}/*.json`) und die Themenbegriffe (`backend/data/seeds/themes.json`, de/en/fa/ja) ins
+Wörterbuch; beides entsteht aus `backend/content/` mit `node backend/scripts/content.mjs build`. Quelle `ai:course`: von
+einem Sprachmodell geschrieben und **nicht von Muttersprachlern geprüft**, Lizenz: eigene Daten des Projekts.
+Bedeutungen der Pfadwörter stehen an erster Stelle; Einträge, an denen Menschen gearbeitet haben, bleiben unberührt.
+Niveau: für Deutsch gilt die Stufe des Lernpfads, für Japanisch und Persisch wird nur Fehlendes ergänzt (Japanisch auch
+aus der JLPT-Liste `reference/levels/ja.json`). Der Lauf ist idempotent und löscht keine Wörter.
+
 ## Ergänzungen (maschinell erzeugt)
 
 Nach allen Importen bleiben Lücken: persische Wörter, die Wiktionary nur englisch erklärt, japanische Grundwörter ohne
@@ -92,6 +106,21 @@ Dafür gibt es `backend/data/sources/supplement-<sprache>.jsonl` und den Seed-Sc
 ```bash
 npm run seed -w backend -- supplement        # nur die Ergänzungen neu einspielen (idempotent)
 ```
+
+### Letzter Schritt für Persisch: Durchsicht (`importers/curate.ts`)
+
+Läuft am Ende der Ergänzungen und lässt sich einzeln starten:
+`npm run import:dictionary -w backend -- curate --lang fa --file data/sources/corrections-fa.jsonl`
+
+1. **Umschrift:** alle Einträge in der Schreibweise der Lernpfade (ā š č ž x q j y v ow ey).
+2. **Korrekturliste** `backend/data/sources/corrections-fa.jsonl`: falsche Bedeutungen entfernen (متر „Erbse“), Hauptbedeutung
+   setzen, Wortart berichtigen, Mundartwörter aus Übersetzungstabellen entfernen. Format siehe Kopf der Datei `curate.ts`.
+3. **Lernpfad-Wörter:** Bedeutung und Umschrift aus dem Lernpfad stehen an erster Stelle (`ai:paths-fa`), fehlende Wörter werden
+   angelegt, doppelte Einträge ohne Wortart zusammengeführt.
+
+IDs bleiben dabei gleich, und Einträge, die Menschen in der App geprüft oder geändert haben, werden nicht angefasst.
+Durchgesehen (vom Sprachmodell, nicht von Muttersprachlern) sind alle Lernpfad-Wörter und -Sätze sowie die Einträge der
+häufigsten 5.000 Wörter aus den freien Quellen; die maschinell ergänzten ab Rang 1.100 nur in Stichproben.
 
 ## Was das für „vollständig“ bedeutet
 
@@ -183,7 +212,10 @@ Dateien `<sprache>.nc.json` sind nur nicht-kommerziell lizenziert. Für einen ko
 Alle Quellen stehen auch in der App unter **Profil → Quellen & Lizenzen** (`web/src/pages/AboutPage.tsx`) – neue Quellen dort mit eintragen.
 
 Kuratierte Inhalte:
-- **Einstiegsschritte** (`backend/src/starter-paths.ts`, Japanisch/Persisch) und **Lernpfad-Stationen** (`ROADMAPS`): eigene Auswahl, von Muttersprachlern gegenzuprüfen.
+- **Einstiegsschritte** (`backend/src/starter-paths.ts`, Japanisch) und **Lernpfad-Stationen** (`ROADMAPS`): eigene Auswahl, von Muttersprachlern gegenzuprüfen.
+- **Niveau-Pfade Persisch** (`backend/reference/paths/fa/a1.json` … `b2.json`): 99 Einheiten mit 4.230 Wörtern, eigene Zusammenstellung auf Grundlage der
+  geschätzten Liste `levels/fa.json`. „Lernstand prüfen“ nutzt dieselben Wörter. Prüfen: `node backend/scripts/check-level-paths.mjs fa`.
+  Von Muttersprachlern gegenzuprüfen.
 - **Themen-Sammlungen** (`backend/data/seeds/public-themes-<sprache>.json`, Anlage mit `npm run seed:songs`): Japanisch gegen JMdict geprüft;
   Wochentage/Monate gegen [Unicode CLDR](https://github.com/unicode-org/cldr-json) (Unicode License v3); Persisch gegen `legacy-fa-de.json`
   (eigene Daten) und en.wiktionary (CC BY-SA 4.0).

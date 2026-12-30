@@ -1,0 +1,31 @@
+{"id":"to-ba","topic":"syntax",
+"title":{"de":"Bedingungen mit と und ば","en":"Conditions with と and ば"},
+"summary":{"de":"Du kannst feste Folgen und Bedingungen ausdrücken.","en":"You can express automatic results and conditions."},
+"blocks":[
+{"type":"text","text":{"de":"**と** verbindet Dinge, die immer so sind: Wege, Maschinen, Naturgesetze. „Wenn man … , dann (immer) …“. Vor と steht die Wörterbuch- oder ない-Form, nie die Vergangenheit.","en":"**と** links things that always happen: directions, machines, nature. “Whenever … then …”. Before と use the dictionary or ない form, never the past."}},
+{"type":"table","head":[{"de":"Wort","en":"Word"},"～と","～ば"],"rows":[
+[{"de":"u-Verb","en":"u-verb"},"行くと","行けば"],
+[{"de":"ru-Verb","en":"ru-verb"},"食べると","食べれば"],
+[{"de":"する / 来る","en":"する / 来る"},"すると / 来ると","すれば / 来れば (くれば)"],
+[{"de":"い-Adjektiv","en":"i-adjective"},"安いと","安ければ"],
+[{"de":"verneint","en":"negative"},"行かないと","行かなければ"]]},
+{"type":"examples","items":[
+{"text":"このボタンを**押すと**、お湯が出ます。","reading":"このボタンをおすと、おゆがでます。","de":"Drückt man den Knopf, kommt heißes Wasser.","en":"If you press this button, hot water comes out."},
+{"text":"春に**なると**、桜が咲きます。","reading":"はるになると、さくらがさきます。","de":"Wenn es Frühling wird, blühen die Kirschen.","en":"When spring comes, the cherry trees bloom."},
+{"text":"右に**曲がると**、銀行があります。","reading":"みぎにまがると、ぎんこうがあります。","de":"Biegst du rechts ab, ist dort die Bank.","en":"Turn right and you'll find the bank."},
+{"text":"**安ければ**、買います。","reading":"やすければ、かいます。","de":"Wenn es billig ist, kaufe ich es.","en":"If it's cheap, I'll buy it."},
+{"text":"よく**読めば**、わかります。","reading":"よくよめば、わかります。","de":"Wenn du genau liest, verstehst du es.","en":"If you read carefully, you'll understand."}]},
+{"type":"text","text":{"de":"**ば** betont die Bedingung: „nur wenn“, „sofern“. Die Form: u-Laut zur e-Reihe + ば, bei い-Adjektiven ければ. Ein beliebter Ausdruck: …ばいいですか (was soll ich …?). Nach と folgt keine Bitte und kein Wunsch.","en":"**ば** stresses the condition: “if only”, “provided that”. Form: u sound to e row + ば, い-adjectives take ければ. A useful phrase: …ばいいですか (what should I …?). と is not followed by requests or wishes."}},
+{"type":"tip","text":{"de":"Bitten und Vorschläge nach „wenn“? Nimm たら: 着いたら電話してください, nicht 着くと電話してください.","en":"A request after “when”? Use たら: 着いたら電話してください, not 着くと電話してください."}}],
+"exercises":[
+{"type":"choice","q":"この 道を まっすぐ ___、えきが あります。","options":["行くと","行ったと","行きと","行くば"],"answer":0,"tr":{"de":"Geht man diese Straße geradeaus, kommt der Bahnhof.","en":"If you go straight along this street, there is the station."},"why":{"de":"Wegbeschreibung: Wörterbuchform + と.","en":"Directions: dictionary form + と."}},
+{"type":"choice","q":"天気が ___、ハイキングに 行きます。","options":["いいば","いければ","よければ","よいれば"],"answer":2,"tr":{"de":"Wenn das Wetter gut ist, gehe ich wandern.","en":"If the weather is good, I'll go hiking."},"why":{"de":"いい → よければ.","en":"いい → よければ."}},
+{"type":"choice","q":"どうやって ___ いいですか。","options":["すると","すれば","したば","しれば"],"answer":1,"tr":{"de":"Wie soll ich das machen?","en":"How should I do it?"},"why":{"de":"する → すれば.","en":"する → すれば."}},
+{"type":"choice","q":"くすりを ___、なおります。","options":["のみば","のむば","のんば","のめば"],"answer":3,"tr":{"de":"Wenn du die Medizin nimmst, wirst du gesund.","en":"If you take the medicine, you'll recover."},"why":{"de":"のむ → のめば.","en":"のむ → のめば."}},
+{"type":"choice","q":"二に 三を たす___、五に なります。","options":["ので","と","のに","なら"],"answer":1,"tr":{"de":"Zwei plus drei ergibt fünf.","en":"Two plus three makes five."},"why":{"de":"Immer gültige Folge: と.","en":"Always true: と."}},
+{"type":"choice","q":"へやに ___と、だれも いませんでした。","options":["入って","入った","入る","入れば"],"answer":2,"tr":{"de":"Als ich ins Zimmer kam, war niemand da.","en":"When I entered the room, nobody was there."},"why":{"de":"Vor と nie die Vergangenheit.","en":"Never use the past before と."}},
+{"type":"type","q":"この レバーを ___と、ドアが 開きます。（引く）","answers":["引く","ひく"],"tr":{"de":"Zieht man den Hebel, geht die Tür auf.","en":"Pull this lever and the door opens."}},
+{"type":"type","q":"時間が ___ば、行きます。（ある）","answers":["あれ"],"tr":{"de":"Wenn ich Zeit habe, gehe ich.","en":"If I have time, I'll go."}},
+{"type":"type","q":"べんきょう ___、じょうずに なりません。（する・nicht / not + と）","answers":["しないと"],"tr":{"de":"Ohne Lernen wird man nicht gut.","en":"If you don't study, you won't get good."}},
+{"type":"order","parts":["ここを","押すと、","ドアが","開きます。"],"tr":{"de":"Drückt man hier, geht die Tür auf.","en":"Press here and the door opens."}},
+{"type":"order","parts":["雨が","降らなければ、","出かけます。"],"tr":{"de":"Wenn es nicht regnet, gehe ich raus.","en":"If it doesn't rain, I'll go out."}}]}

@@ -1,0 +1,50 @@
+title: Technik und Digitales | Technology and digital life | فناوری و دنیای دیجیتال
+description: Du kannst über Geräte, Programme und technischen Fortschritt sprechen. | You can talk about devices, software and technical progress. | شما می‌توانید دربارهٔ دستگاه‌ها، برنامه‌ها و پیشرفت فنی صحبت کنید.
+== sentences
+Ich muss die Software auf meinem Laptop installieren. | I have to install the software on my laptop. | باید نرم‌افزار را روی لپ‌تاپم نصب کنم.
+Ohne Benutzerkonto kann man sich nicht einloggen. | Without a user account you cannot log in. | بدون حساب کاربری نمی‌شود وارد شد.
+Der Roboter arbeitet automatisch und sehr genau. | The robot works automatically and very precisely. | ربات خودکار و بسیار دقیق کار می‌کند.
+Kannst du den Vertrag scannen und dann ausdrucken? | Can you scan the contract and then print it out? | می‌توانی قرارداد را اسکن کنی و بعد چاپ بگیری؟
+Die Entwicklung der digitalen Technik geht schnell voran. | The development of digital technology is moving fast. | توسعهٔ فناوری دیجیتال به‌سرعت پیش می‌رود.
+Mein Smartphone braucht ein Update und ein neues Ladekabel. | My smartphone needs an update and a new charging cable. | گوشی هوشمند من به به‌روزرسانی و کابل شارژ جدید نیاز دارد.
+== words
+Technik | f | technology, technique | فنّاوری, تکنیک | Die moderne Technik erleichtert unseren Alltag. | Modern technology makes our everyday life easier. | فنّاوری مدرن زندگی روزمرهٔ ما را آسان می‌کند.
+Laptop | m | laptop | لپ‌تاپ | Mein Laptop ist schon sehr alt. | My laptop is already very old. | لپ‌تاپ من دیگر خیلی قدیمی است.
+erfinden | verb | to invent | اختراع کردن | Wer hat eigentlich das Telefon erfunden? | Who actually invented the telephone? | راستی چه کسی تلفن را اختراع کرد؟
+Datei | f | file | فایل | Die Datei ist leider zu groß. | Unfortunately the file is too big. | متأسفانه فایل خیلی بزرگ است.
+digital | adj | digital | دیجیتال | Heute bezahlen viele Menschen nur noch digital. | Today many people only pay digitally. | امروزه خیلی‌ها فقط به‌صورت دیجیتال پرداخت می‌کنند.
+Kopfhörer | m | headphones | هدفون | Im Bus höre ich Musik mit Kopfhörern. | On the bus I listen to music with headphones. | در اتوبوس با هدفون موسیقی گوش می‌دهم.
+Maschine | f | machine | ماشین, دستگاه | Diese Maschine verpackt tausend Flaschen pro Stunde. | This machine packs a thousand bottles per hour. | این دستگاه در هر ساعت هزار بطری بسته‌بندی می‌کند.
+installieren | verb | to install | نصب کردن | Ich installiere gerade ein neues Programm. | I am just installing a new program. | دارم یک برنامهٔ جدید نصب می‌کنم.
+Fortschritt | m | progress | پیشرفت | Die Medizin macht große Fortschritte. | Medicine is making great progress. | پزشکی پیشرفت‌های بزرگی می‌کند.
+Ordner | m | folder | پوشه | Speichere die Fotos bitte in diesem Ordner. | Please save the photos in this folder. | لطفاً عکس‌ها را در این پوشه ذخیره کن.
+Mikrofon | n | microphone | میکروفون | Dein Mikrofon ist noch ausgeschaltet. | Your microphone is still switched off. | میکروفون تو هنوز خاموش است.
+Entdeckung | f | discovery | کشف | Die Entdeckung war für die Forschung sehr wichtig. | The discovery was very important for research. | این کشف برای پژوهش بسیار مهم بود.
+Smartphone | n | smartphone | گوشی هوشمند | Ohne mein Smartphone finde ich den Weg nicht. | Without my smartphone I can't find the way. | بدون گوشی هوشمندم راه را پیدا نمی‌کنم.
+bedienen | verb | to operate, to use | کار کردن با, به کار انداختن | Das neue Gerät ist leicht zu bedienen. | The new device is easy to operate. | کار کردن با دستگاه جدید آسان است.
+Benutzerkonto | n | user account | حساب کاربری | Ich habe mein Benutzerkonto gestern gelöscht. | I deleted my user account yesterday. | دیروز حساب کاربری‌ام را پاک کردم.
+Erfindung | f | invention | اختراع | Das Rad war eine geniale Erfindung. | The wheel was a brilliant invention. | چرخ اختراعی نبوغ‌آمیز بود.
+Update | n | update | به‌روزرسانی | Nach dem Update läuft das Handy wieder schneller. | After the update the phone runs faster again. | بعد از به‌روزرسانی گوشی دوباره سریع‌تر کار می‌کند.
+Roboter | m | robot | ربات | Bei uns putzt ein Roboter den Boden. | At our place a robot cleans the floor. | در خانهٔ ما یک ربات کف را تمیز می‌کند.
+scannen | verb | to scan | اسکن کردن | Bitte scannen Sie Ihren Ausweis. | Please scan your ID card. | لطفاً کارت شناسایی خود را اسکن کنید.
+Software | f | software | نرم‌افزار | Die Software kostet im Monat zehn Euro. | The software costs ten euros a month. | این نرم‌افزار ماهی ده یورو هزینه دارد.
+entdecken | verb | to discover | کشف کردن | Forscher haben eine neue Tierart entdeckt. | Researchers have discovered a new animal species. | پژوهشگران گونهٔ جانوری تازه‌ای کشف کرده‌اند.
+Ladekabel | n | charging cable | کابل شارژ | Hast du zufällig ein Ladekabel dabei? | Do you happen to have a charging cable with you? | اتفاقاً کابل شارژ همراهت هست؟
+automatisch | adj | automatic | خودکار | Die Tür öffnet sich automatisch. | The door opens automatically. | در به‌طور خودکار باز می‌شود.
+Menü | n | menu | منو | Du findest die Funktion im Menü oben rechts. | You'll find the function in the menu at the top right. | این قابلیت را در منوی بالا سمت راست پیدا می‌کنی.
+Künstliche Intelligenz | f | artificial intelligence | هوش مصنوعی | Künstliche Intelligenz verändert viele Berufe. | Artificial intelligence is changing many professions. | هوش مصنوعی خیلی از شغل‌ها را تغییر می‌دهد.
+ausdrucken | verb | to print out | چاپ گرفتن, پرینت گرفتن | Ich muss die Fahrkarte noch ausdrucken. | I still have to print out the ticket. | هنوز باید بلیت را چاپ کنم.
+Tablet | n | tablet | تبلت | Die Kinder sehen einen Film auf dem Tablet. | The children are watching a film on the tablet. | بچه‌ها روی تبلت فیلم تماشا می‌کنند.
+entwickeln | verb | to develop | توسعه دادن, ساختن | Unsere Firma entwickelt Apps für Schulen. | Our company develops apps for schools. | شرکت ما برای مدرسه‌ها اپلیکیشن می‌سازد.
+Virenschutz | m | antivirus protection | آنتی‌ویروس, محافظت در برابر ویروس | Auf meinem Computer fehlt noch ein Virenschutz. | My computer still lacks antivirus protection. | کامپیوتر من هنوز آنتی‌ویروس ندارد.
+Automat | m | vending machine, machine | دستگاه خودکار | Der Automat nimmt leider keine Scheine an. | Unfortunately the machine does not accept notes. | متأسفانه دستگاه اسکناس قبول نمی‌کند.
+einloggen | verb | to log in | وارد حساب شدن | Ich kann mich seit heute nicht einloggen. | I haven't been able to log in since today. | از امروز نمی‌توانم وارد حسابم شوم.
+Technologie | f | technology | فنّاوری, تکنولوژی | Diese Technologie spart viel Energie. | This technology saves a lot of energy. | این فنّاوری انرژی زیادی صرفه‌جویی می‌کند.
+Lautsprecher | m | loudspeaker, speaker | بلندگو | Der Lautsprecher klingt wirklich sehr gut. | The speaker really sounds very good. | صدای این بلندگو واقعاً خیلی خوب است.
+Programmierer | m | programmer | برنامه‌نویس | Mein Bruder arbeitet als Programmierer. | My brother works as a programmer. | برادرم برنامه‌نویس است.
+Einstellung | f | setting | تنظیمات | Du kannst die Sprache in den Einstellungen ändern. | You can change the language in the settings. | می‌توانی زبان را در تنظیمات عوض کنی.
+ausloggen | verb | to log out | از حساب خارج شدن | Vergiss nicht, dich am Ende auszuloggen. | Don't forget to log out at the end. | یادت نرود آخرِ کار از حسابت خارج شوی.
+Bedienung | f | operation, handling | طرز کار, کاربری | Die Bedienung der Kamera ist ganz einfach. | Operating the camera is very simple. | کار با دوربین خیلی ساده است.
+Installation | f | installation | نصب | Die Installation dauert nur wenige Minuten. | The installation only takes a few minutes. | نصب فقط چند دقیقه طول می‌کشد.
+programmieren | verb | to program | برنامه‌نویسی کردن | In der Schule lernen wir programmieren. | At school we are learning to program. | در مدرسه برنامه‌نویسی یاد می‌گیریم.
+Entwicklung | f | development | توسعه, پیشرفت | Die Entwicklung des Spiels hat Jahre gedauert. | The development of the game took years. | ساخت این بازی سال‌ها طول کشید.

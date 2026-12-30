@@ -1,0 +1,49 @@
+title: Politik und Staat | Politics and the state | سیاست و دولت
+description: Du kannst Nachrichten über Wahlen, Parlament und Regierung folgen. | You can follow news about elections, parliament and government. | شما می‌توانید خبرهای انتخابات، مجلس و دولت را دنبال کنید.
+== sentences
+首相は国会で政府の考えを説明しました。 | Der Premierminister erläuterte im Parlament die Haltung der Regierung. | The prime minister explained the government's view in parliament.
+国民は投票で議員を選びます。 | Das Volk wählt die Abgeordneten durch Abstimmung. | The people choose lawmakers by voting.
+首都で大きなデモがありました。 | In der Hauptstadt gab es eine große Demonstration. | There was a large demonstration in the capital.
+組合は会社に労働時間の改善を要求しました。 | Die Gewerkschaft forderte von der Firma bessere Arbeitszeiten. | The union demanded that the company improve working hours.
+大統領と首相が外交について議論しました。 | Der Präsident und der Premier diskutierten über Außenpolitik. | The president and the prime minister discussed diplomacy.
+県の知事は地方の制度を変えようとしています。 | Der Gouverneur der Präfektur will das regionale System ändern. | The prefectural governor is trying to change the local system.
+== words
+国家 | こっか | noun | Staat | state, nation | کشور, دولت | 教育は国家の大切な仕事です。 | Bildung ist eine wichtige Aufgabe des Staates. | Education is an important task of the state.
+投票 | とうひょう | noun | Stimmabgabe, Abstimmung | voting | رأی‌گیری | 日曜日に選挙の投票に行きます。 | Am Sonntag gehe ich zur Wahl. | I will go to vote on Sunday.
+世の中 | よのなか | noun | Welt, Gesellschaft | society, the world | جامعه, دنیا | 世の中は急に変わりました。 | Die Welt hat sich plötzlich verändert. | The world changed suddenly.
+議会 | ぎかい | noun | Parlament, Ratsversammlung | assembly, congress | مجلس | 市の議会は来週始まります。 | Die Stadtratssitzung beginnt nächste Woche. | The city assembly starts next week.
+主張 | しゅちょう | noun | Behauptung, Standpunkt | claim, assertion | ادعا, موضع | 彼は自分の主張を変えませんでした。 | Er hat seinen Standpunkt nicht geändert. | He did not change his position.
+知事 | ちじ | noun | Gouverneur | governor | استاندار | 新しい知事は女性です。 | Der neue Gouverneur ist eine Frau. | The new governor is a woman.
+大臣 | だいじん | noun | Minister | minister | وزیر | 大臣は記者の質問に答えました。 | Der Minister beantwortete die Fragen der Reporter. | The minister answered the reporters' questions.
+抵抗 | ていこう | noun | Widerstand | resistance | مقاومت | 住民は新しい計画に抵抗しました。 | Die Anwohner leisteten Widerstand gegen den neuen Plan. | The residents resisted the new plan.
+首都 | しゅと | noun | Hauptstadt | capital city | پایتخت | イランの首都はテヘランです。 | Die Hauptstadt des Iran ist Teheran. | The capital of Iran is Tehran.
+政府 | せいふ | noun | Regierung | government | دولت | 政府は税金を下げると発表しました。 | Die Regierung hat Steuersenkungen angekündigt. | The government announced it will lower taxes.
+組合 | くみあい | noun | Gewerkschaft, Genossenschaft | union, association | اتحادیه | 父は会社の組合に入っています。 | Mein Vater ist in der Betriebsgewerkschaft. | My father belongs to the company union.
+県 | けん | noun | Präfektur | prefecture | استان | 京都の隣の県に住んでいます。 | Ich wohne in der Nachbarpräfektur von Kyoto. | I live in the prefecture next to Kyoto.
+差別 | さべつ | noun | Diskriminierung | discrimination | تبعیض | どんな差別もあってはいけません。 | Es darf keinerlei Diskriminierung geben. | There must be no discrimination of any kind.
+議長 | ぎちょう | noun | Vorsitzender | chairperson | رئیس جلسه | 議長が会議を始めました。 | Der Vorsitzende eröffnete die Sitzung. | The chairperson opened the meeting.
+改善 | かいぜん | noun | Verbesserung | improvement | بهبود | 生活の改善が必要です。 | Die Lebensbedingungen müssen verbessert werden. | Living conditions need to be improved.
+世間 | せけん | noun | Öffentlichkeit, die Leute | the public, society | مردم, جامعه | 彼はまだ世間をよく知りません。 | Er kennt die Welt noch nicht gut. | He does not know much about the world yet.
+制度 | せいど | noun | System, Einrichtung | system | نظام, سیستم | この国の医療制度は便利です。 | Das Gesundheitssystem dieses Landes ist praktisch. | This country's medical system is convenient.
+反抗 | はんこう | noun | Auflehnung, Trotz | rebellion, defiance | سرکشی, مخالفت | 息子は親に反抗するようになりました。 | Mein Sohn lehnt sich neuerdings gegen die Eltern auf. | My son has started to rebel against his parents.
+大使 | たいし | noun | Botschafter | ambassador | سفیر | ドイツの大使が大学を訪問しました。 | Der deutsche Botschafter besuchte die Universität. | The German ambassador visited the university.
+候補 | こうほ | noun | Kandidat | candidate | نامزد | 選挙には三人の候補が出ています。 | Zur Wahl treten drei Kandidaten an. | Three candidates are running in the election.
+州 | しゅう | noun | Bundesstaat | state, province | ایالت | アメリカには五十の州があります。 | Die USA haben fünfzig Bundesstaaten. | America has fifty states.
+主義 | しゅぎ | noun | Prinzip, Ideologie | principle, doctrine | مسلک, اصل | 私は借金をしない主義です。 | Ich mache aus Prinzip keine Schulden. | I make it a principle not to borrow money.
+団体 | だんたい | noun | Organisation, Gruppe | organization, group | سازمان, گروه | 団体で行くと料金が安くなります。 | Als Gruppe wird es billiger. | It is cheaper if you go as a group.
+国会 | こっかい | noun | nationales Parlament | national parliament, Diet | مجلس ملی | 国会で新しい法律が決まりました。 | Im Parlament wurde ein neues Gesetz beschlossen. | A new law was passed in parliament.
+選択 | せんたく | noun | Wahl, Auswahl | choice, selection | انتخاب | 正しい選択だったと思います。 | Ich glaube, es war die richtige Wahl. | I think it was the right choice.
+地区 | ちく | noun | Bezirk, Gebiet | district, area | منطقه, محله | この地区には学校が三つあります。 | In diesem Bezirk gibt es drei Schulen. | There are three schools in this district.
+委員 | いいん | noun | Ausschussmitglied | committee member | عضو کمیته | 母は学校の委員に選ばれました。 | Meine Mutter wurde in den Schulausschuss gewählt. | My mother was chosen as a school committee member.
+首相 | しゅしょう | noun | Premierminister | prime minister | نخست‌وزیر | 首相は来月イギリスを訪問します。 | Der Premier besucht nächsten Monat Großbritannien. | The prime minister will visit Britain next month.
+要求 | ようきゅう | noun | Forderung | demand | مطالبه, خواسته | 会社は私たちの要求を認めました。 | Die Firma hat unsere Forderung akzeptiert. | The company accepted our demand.
+党 | とう | noun | Partei | political party | حزب | その党は若い人に人気があります。 | Diese Partei ist bei jungen Leuten beliebt. | That party is popular with young people.
+外交 | がいこう | noun | Diplomatie, Außenpolitik | diplomacy | دیپلماسی | 平和のためには外交が大切です。 | Für den Frieden ist Diplomatie wichtig. | Diplomacy is important for peace.
+組織 | そしき | noun | Organisation, Struktur | organization | سازمان, تشکیلات | 大きな組織では決定に時間がかかります。 | In großen Organisationen dauern Entscheidungen. | Decisions take time in large organizations.
+国民 | こくみん | noun | Volk, Bürger | citizens, the people | ملت, شهروندان | 政府は国民の声を聞くべきです。 | Die Regierung sollte auf die Stimme des Volkes hören. | The government should listen to the people.
+議員 | ぎいん | noun | Abgeordneter | member of parliament | نماینده | 彼女は市の議員になりました。 | Sie ist Stadträtin geworden. | She became a city council member.
+会 | かい | noun | Treffen, Versammlung | meeting, gathering | جلسه, گردهمایی | 土曜日に地域の会があります。 | Am Samstag gibt es ein Nachbarschaftstreffen. | There is a neighborhood meeting on Saturday.
+地方 | ちほう | noun | Region, Provinz | region, provinces | منطقه, شهرستان | 冬はこの地方に雪がたくさん降ります。 | Im Winter schneit es in dieser Region viel. | It snows a lot in this region in winter.
+デモ | デモ | noun | Demonstration | demonstration | تظاهرات | 学生たちは平和のためのデモをしました。 | Die Studenten demonstrierten für den Frieden. | The students held a demonstration for peace.
+大統領 | だいとうりょう | noun | Präsident | president | رئیس‌جمهور | 来年は大統領の選挙があります。 | Nächstes Jahr ist Präsidentschaftswahl. | There is a presidential election next year.
+議論 | ぎろん | noun | Debatte, Diskussion | debate, discussion | بحث | この問題は長い議論になりました。 | Über dieses Problem gab es eine lange Debatte. | This problem led to a long debate.

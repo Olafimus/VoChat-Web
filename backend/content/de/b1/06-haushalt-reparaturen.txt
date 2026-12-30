@@ -1,0 +1,50 @@
+title: Haushalt und Reparaturen | Household and repairs | کارهای خانه و تعمیرات
+description: Du kannst über Haushaltsarbeiten, Geräte und Defekte sprechen. | You can talk about chores, appliances and faults. | شما می‌توانید دربارهٔ کارهای خانه، وسایل برقی و خرابی‌ها صحبت کنید.
+== sentences
+Der Wasserhahn tropft, und das Rohr ist undicht. | The tap is dripping and the pipe is leaking. | شیر آب چکه می‌کند و لوله نشتی دارد.
+Nach dem Kurzschluss funktionierte die Kaffeemaschine nicht mehr. | After the short circuit the coffee machine no longer worked. | بعد از اتصالی برق، قهوه‌ساز دیگر کار نکرد.
+Bevor ich fege, wische ich den Staub weg. | Before I sweep, I wipe away the dust. | قبل از جارو زدن، گردوغبار را پاک می‌کنم.
+Lies die Anleitung, bevor du das Gerät einschaltest. | Read the instructions before you switch on the device. | قبل از روشن کردن دستگاه، دفترچهٔ راهنما را بخوان.
+Die Flasche hat Pfand, das Altglas nicht. | The bottle has a deposit, the used glass doesn't. | این بطری ودیعه دارد، اما شیشه‌های دورریختنی ندارند.
+Das Fleisch friere ich ein und taue es später auf. | I freeze the meat and thaw it later. | گوشت را فریز می‌کنم و بعداً یخش را باز می‌کنم.
+== words
+Gerät | n | device, appliance | دستگاه | Dieses Gerät braucht sehr wenig Strom. | This appliance uses very little electricity. | این دستگاه خیلی کم برق مصرف می‌کند.
+Wasserhahn | m | tap, faucet | شیر آب | Dreh bitte den Wasserhahn zu. | Please turn off the tap. | لطفاً شیر آب را ببند.
+fegen | verb | to sweep | جارو کردن | Er fegt jeden Morgen den Hof. | He sweeps the yard every morning. | او هر روز صبح حیاط را جارو می‌کند.
+Sicherung | f | fuse | فیوز | Die Sicherung ist schon wieder rausgesprungen. | The fuse has tripped again. | فیوز دوباره پریده است.
+auftauen | verb | to thaw, to defrost | یخ چیزی را آب کردن | Du kannst das Brot im Ofen auftauen. | You can defrost the bread in the oven. | می‌توانی یخ نان را در فر آب کنی.
+Eimer | m | bucket | سطل | Stell den Eimer unter das Rohr. | Put the bucket under the pipe. | سطل را زیر لوله بگذار.
+Gebrauchsanweisung | f | instructions for use | دستورالعمل استفاده | Die Gebrauchsanweisung ist auf Deutsch und Englisch. | The instructions are in German and English. | دستورالعمل استفاده به آلمانی و انگلیسی است.
+verstopft | adj | blocked, clogged | گرفته, مسدود | Der Abfluss in der Küche ist verstopft. | The kitchen drain is blocked. | راه آب آشپزخانه گرفته است.
+Mikrowelle | f | microwave | مایکروویو | Die Suppe wärme ich in der Mikrowelle auf. | I warm up the soup in the microwave. | سوپ را در مایکروویو گرم می‌کنم.
+Batterie | f | battery | باتری | Die Batterie der Uhr ist leer. | The clock's battery is flat. | باتری ساعت تمام شده است.
+lüften | verb | to air (a room) | هوای جایی را عوض کردن | Nach dem Duschen muss man gut lüften. | You need to air the room well after showering. | بعد از دوش گرفتن باید خوب تهویه کرد.
+Dusche | f | shower | دوش | Die Dusche ist heute Morgen kalt. | The shower is cold this morning. | دوش امروز صبح سرد است.
+Haushaltsgerät | n | household appliance | وسیلهٔ خانگی | Der Staubsauger ist ein wichtiges Haushaltsgerät. | The vacuum cleaner is an important household appliance. | جاروبرقی یک وسیلهٔ خانگی مهم است.
+Fleck | m | stain | لکه | Auf dem Teppich ist ein roter Fleck. | There is a red stain on the carpet. | روی فرش یک لکهٔ قرمز هست.
+entsorgen | verb | to dispose of | دور انداختن, دفع کردن | Alte Lampen muss man richtig entsorgen. | Old lamps must be disposed of properly. | لامپ‌های کهنه را باید درست دور انداخت.
+Kabel | n | cable | سیم, کابل | Das Kabel ist leider kaputt. | Unfortunately the cable is broken. | متأسفانه سیم خراب است.
+Schwamm | m | sponge | اسفنج | Wisch den Tisch mit dem Schwamm ab. | Wipe the table with the sponge. | میز را با اسفنج پاک کن.
+heizen | verb | to heat | گرم کردن (خانه) | Im Winter heizen wir nur das Wohnzimmer. | In winter we only heat the living room. | زمستان فقط اتاق نشیمن را گرم می‌کنیم.
+ausfallen | verb | to fail, to break down | از کار افتادن | Gestern ist die Heizung ausgefallen. | The heating failed yesterday. | دیروز شوفاژ از کار افتاد.
+Toaster | m | toaster | توستر | Der Toaster steht neben dem Kühlschrank. | The toaster is next to the fridge. | توستر کنار یخچال است.
+Rohr | n | pipe | لوله | Im Winter kann das Rohr einfrieren und platzen. | In winter the pipe can freeze and burst. | زمستان ممکن است لوله یخ بزند و بترکد.
+Waschmittel | n | detergent | مواد شوینده, پودر لباسشویی | Wir haben kein Waschmittel mehr. | We have no detergent left. | پودر لباسشویی تمام شده است.
+Mülltrennung | f | waste separation | تفکیک زباله | In Deutschland ist Mülltrennung ganz normal. | In Germany waste separation is quite normal. | در آلمان تفکیک زباله کاملاً عادی است.
+Glühbirne | f | light bulb | لامپ | Kannst du die Glühbirne wechseln? | Can you change the light bulb? | می‌توانی لامپ را عوض کنی؟
+selber | pron | oneself, myself | خودم, خودش | Das Regal habe ich selber gebaut. | I built the shelf myself. | این قفسه را خودم ساخته‌ام.
+Gefrierschrank | m | freezer | فریزر | Das Eis liegt im Gefrierschrank. | The ice cream is in the freezer. | بستنی در فریزر است.
+tropfen | verb | to drip | چکه کردن | Die nasse Wäsche tropft auf den Boden. | The wet laundry is dripping onto the floor. | لباس‌های خیس روی زمین چکه می‌کنند.
+Anleitung | f | instructions, guide | راهنما | Ohne Anleitung baue ich das nicht auf. | I won't put it up without instructions. | بدون راهنما آن را سر هم نمی‌کنم.
+Waschbecken | n | washbasin, sink | روشویی | Das Waschbecken muss geputzt werden. | The washbasin needs cleaning. | روشویی باید تمیز شود.
+Kurzschluss | m | short circuit | اتصالی برق | Ein Kurzschluss hat den Brand verursacht. | A short circuit caused the fire. | اتصالی برق باعث آتش‌سوزی شد.
+Pfand | n | deposit | ودیعهٔ بطری | Für die Flasche bekommst du Pfand zurück. | You get a deposit back for the bottle. | برای این بطری ودیعه پس می‌گیری.
+Staub | m | dust | گردوغبار | Auf den Büchern liegt viel Staub. | There is a lot of dust on the books. | روی کتاب‌ها گردوغبار زیادی نشسته است.
+Stecker | m | plug | دوشاخه | Zieh bitte den Stecker aus der Dose. | Please pull the plug out of the socket. | لطفاً دوشاخه را از پریز بکش.
+Toilettenpapier | n | toilet paper | دستمال توالت | Bring bitte Toilettenpapier mit. | Please bring toilet paper. | لطفاً دستمال توالت بیاور.
+funktionieren | verb | to work, to function | کار کردن (دستگاه) | Der Aufzug funktioniert wieder. | The lift is working again. | آسانسور دوباره کار می‌کند.
+Altglas | n | used glass | شیشهٔ بازیافتی | Das Altglas bringe ich zum Container. | I take the used glass to the recycling bin. | شیشه‌های بازیافتی را به سطل مخصوص می‌برم.
+einfrieren | verb | to freeze | فریز کردن | Man kann die Reste gut einfrieren. | The leftovers can easily be frozen. | باقی‌ماندهٔ غذا را می‌شود راحت فریز کرد.
+Badewanne | f | bathtub | وان حمام | Am Abend liege ich gern in der Badewanne. | In the evening I like lying in the bathtub. | عصرها دوست دارم در وان دراز بکشم.
+undicht | adj | leaking | دارای نشتی | Das Fenster ist undicht, es zieht. | The window isn't sealed, there's a draught. | پنجره درز دارد و سوز می‌آید.
+Kaffeemaschine | f | coffee machine | قهوه‌ساز | Die Kaffeemaschine muss entkalkt werden. | The coffee machine needs descaling. | قهوه‌ساز باید رسوب‌زدایی شود.

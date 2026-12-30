@@ -1,0 +1,39 @@
+group: arbeit
+title: Büro | Office | اداره
+description: E-Mails, Meetings, Drucker und alles, was am Schreibtisch passiert. | Emails, meetings, the printer and everything at your desk. | ایمیل، جلسه، چاپگر و هر چه پشت میز اتفاق می‌افتد.
+langs: de, en, fa, ja
+== words
+Schreibtisch | m | A2 | desk | A2 | میز کار | miz-e kār | A2 | 机 | つくえ | N5
+Kollege | m | A2 | colleague | B1 | همکار | hamkār | A2 | 同僚 | どうりょう | N2
+Chef | m | A2 | boss | A2 | رئیس | ra'is | A2 | 上司 | じょうし | N3
+Besprechung | f | B1 | meeting | A2 | جلسه | jalase | B1 | 会議 | かいぎ | N4
+teilnehmen | verb | B1 | attend | B1 | شرکت کردن | šerkat kardan | B1 | 参加する | さんかする | N3
+verschieben | verb | B1 | postpone | B2 | به تعویق انداختن | be ta'viq andāxtan | B2 | 延期する | えんきする | N2
+absagen | verb | B1 | cancel | B1 | لغو کردن | laqv kardan | B1 | 取り消す | とりけす | N2
+E-Mail | f | A1 | email | A1 | ایمیل | imeyl | A1 | メール | メール | N5
+Anhang | m | B1 | attachment | B1 | پیوست | peyvast | B2 | 添付ファイル | てんぷファイル | N1
+weiterleiten | verb | B2 | forward | B2 | فوروارد کردن | forvārd kardan | B2 | 転送する | てんそうする | N1
+beantworten | verb | A2 | answer | A1 | جواب دادن | javāb dādan | A2 | 返信する | へんしんする | N2
+ausdrucken | verb | B1 | print out | B1 | پرینت گرفتن | print gereftan | B1 | 印刷する | いんさつする | N2
+Drucker | m | A2 | printer | B1 | چاپگر | čāpgar | B1 | プリンター | プリンター | N3
+kopieren | verb | A2 | copy | A2 | کپی کردن | kopi kardan | A2 | コピーする | コピーする | N5
+einscannen | verb | B2 | scan | B1 | اسکن کردن | eskan kardan | B1 | スキャンする | スキャンする | N2
+Ordner | m | B1 | folder | B1 | پوشه | puše | B1 | ファイル | ファイル | N4
+ablegen | verb | B2 | file | B2 | بایگانی کردن | bāygāni kardan | C1 | 整理する | せいりする | N3
+Kugelschreiber | m | A1 | ballpoint pen | A2 | خودکار | xodkār | A1 | ボールペン | ボールペン | N5
+Büroklammer | f | B2 | paper clip | B2 | گیره‌ی کاغذ | gire-ye kāqaz | B2 | クリップ | クリップ | N2
+Locher | m | B2 | hole punch | C1 | پانچ | pānč | B2 | 穴あけパンチ | あなあけパンチ | N1
+Tacker | m | B2 | stapler | B2 | منگنه | mangane | B2 | ホッチキス | ホッチキス | N2
+Überstunden machen | expr | B1 | work overtime | B1 | اضافه‌کاری کردن | ezāfekāri kardan | B2 | 残業する | ざんぎょうする | N3
+Feierabend | m | B1 | end of the working day | B2 | پایان ساعت کاری | pāyān-e sā'at-e kāri | B2 | 退社 | たいしゃ | N1
+Feierabend machen | expr | B1 | call it a day | B2 | دست از کار کشیدن | dast az kār kešidan | B2 | 仕事を終える | しごとをおえる | N4
+Homeoffice | n | B1 | working from home | B1 | دورکاری | durkāri | B2 | 在宅勤務 | ざいたくきんむ | N1
+Urlaub | m | A2 | holiday | A2 | مرخصی | moraxxasi | B1 | 休暇 | きゅうか | N3
+sich krankmelden | verb | B1 | call in sick | B2 | مرخصی استعلاجی گرفتن | moraxxasi-ye este'lāji gereftan | C1 | 病欠の連絡をする | びょうけつのれんらくをする | N2
+Aufgabe | f | A2 | task | B1 | وظیفه | vazife | B1 | 業務 | ぎょうむ | N1
+erledigen | verb | B1 | take care of | B1 | انجام دادن | anjām dādan | A2 | 済ませる | すませる | N2
+Protokoll | n | B2 | minutes | C1 | صورتجلسه | suratjalase | C1 | 議事録 | ぎじろく | N1
+Bescheid geben | expr | B1 | let know | A2 | خبر دادن | xabar dādan | A2 | 知らせる | しらせる | N4
+sich abstimmen | verb | C1 | coordinate | B2 | هماهنگ کردن | hamāhang kardan | B2 | 打ち合わせる | うちあわせる | N2
+Kaffeepause | f | A2 | coffee break | B1 | استراحت چای | esterāhat-e čāy | B1 | コーヒー休憩 | コーヒーきゅうけい | N3
+Abteilung | f | B1 | department | B1 | بخش | baxš | B1 | 部署 | ぶしょ | N1

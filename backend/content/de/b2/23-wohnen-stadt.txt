@@ -1,0 +1,48 @@
+title: Wohnen und Stadtentwicklung | Housing and urban development | مسکن و توسعه‌ی شهری
+description: Du kannst über Mieten, Kaufen, Sanieren und die Entwicklung deiner Stadt diskutieren. | You can discuss renting, buying, renovating and the development of your city. | شما می‌توانید درباره‌ی اجاره، خرید، بازسازی و توسعه‌ی شهرتان بحث کنید.
+== sentences
+Bezahlbarer Wohnraum ist in der Innenstadt selten geworden. | Affordable housing has become rare in the city centre. | خانه‌ی مقرون‌به‌صرفه در مرکز شهر کمیاب شده است.
+Die Hausverwaltung will das Gebäude sanieren und die Wärmedämmung erneuern. | The property management wants to refurbish the building and renew the insulation. | مدیریت ساختمان می‌خواهد بنا را بازسازی و عایق‌کاری حرارتی را نو کند.
+Ich suche eine geräumige Wohnung mit guter Verkehrsanbindung. | I am looking for a spacious flat with good transport links. | دنبال آپارتمانی جادار با دسترسی خوب به حمل‌ونقل هستم.
+Der Mieterverein hat uns vor der Kündigung wegen Eigenbedarf beraten. | The tenants' association advised us before the termination for personal use. | انجمن مستأجران پیش از فسخ به دلیل نیاز مالک به ما مشاوره داد.
+Die Anwohner klagen über Lärmbelästigung und wünschen sich mehr Grünflächen. | The residents complain about noise pollution and want more green spaces. | اهالی از آلودگی صوتی شکایت دارند و فضای سبز بیشتری می‌خواهند.
+Bei der Übergabe füllen wir gemeinsam das Übergabeprotokoll aus. | At the handover we fill in the handover report together. | هنگام تحویل، صورت‌جلسه‌ی تحویل را با هم پر می‌کنیم.
+== words
+Mietspiegel | m | rent index | جدول اجاره‌بهای مرجع | Laut Mietspiegel ist unsere Wohnung viel zu teuer. | According to the rent index our flat is far too expensive. | طبق جدول اجاره‌بها آپارتمان ما خیلی گران است.
+geräumig | adj | spacious | جادار, دلباز | Die Küche ist hell und erstaunlich geräumig. | The kitchen is bright and surprisingly spacious. | آشپزخانه روشن و به طرز شگفت‌انگیزی جادار است.
+Anwohner | m | resident, local | اهل محل, ساکن | Ein Anwohner hat sich über die Baustelle beschwert. | A resident has complained about the building site. | یکی از اهالی از کارگاه ساختمانی شکایت کرده است.
+Sanierung | f | refurbishment, renovation | بازسازی, نوسازی | Die Sanierung des Daches dauert mehrere Wochen. | The renovation of the roof takes several weeks. | بازسازی سقف چند هفته طول می‌کشد.
+errichten | verb | to erect, to build | ساختن, برپا کردن | Auf dem alten Fabrikgelände sollen Wohnungen errichtet werden. | Flats are to be built on the old factory site. | قرار است در محوطه‌ی کارخانه‌ی قدیمی آپارتمان بسازند.
+Innenstadt | f | city centre | مرکز شهر | Am Samstag ist die Innenstadt immer überfüllt. | On Saturdays the city centre is always crowded. | مرکز شهر شنبه‌ها همیشه شلوغ است.
+Schimmelbefall | m | mould infestation | کپک‌زدگی | Wegen des Schimmelbefalls im Bad haben wir die Miete gemindert. | Because of the mould in the bathroom we reduced the rent. | به خاطر کپک‌زدگی حمام اجاره را کم کردیم.
+Untermieter | m | subtenant, lodger | مستأجر دست دوم | Für das freie Zimmer suchen sie einen Untermieter. | They are looking for a lodger for the spare room. | برای اتاق خالی دنبال مستأجر دست دوم می‌گردند.
+abgelegen | adj | remote, secluded | دورافتاده | Das Haus liegt so abgelegen, dass man ein Auto braucht. | The house is so remote that you need a car. | خانه آن‌قدر دورافتاده است که ماشین لازم است.
+Grundriss | m | floor plan | نقشه‌ی خانه, پلان | Der Grundriss der Wohnung ist sehr praktisch. | The floor plan of the flat is very practical. | نقشه‌ی این آپارتمان خیلی کاربردی است.
+untervermieten | verb | to sublet | به دیگری اجاره دادن | Während des Auslandsjahres will sie ihr Zimmer untervermieten. | She wants to sublet her room during her year abroad. | می‌خواهد در یک سالی که خارج است اتاقش را به دیگری اجاره بدهد.
+Ballungsraum | m | conurbation, metropolitan area | کلان‌شهر و حومه, منطقه‌ی پرجمعیت | In den großen Ballungsräumen steigen die Mieten besonders schnell. | Rents are rising especially fast in the big conurbations. | در کلان‌شهرهای بزرگ اجاره‌ها به‌ویژه سریع بالا می‌روند.
+städtisch | adj | urban, municipal | شهری, متعلق به شهرداری | Das städtische Schwimmbad wird nächstes Jahr modernisiert. | The municipal swimming pool will be modernized next year. | استخر شهرداری سال آینده نوسازی می‌شود.
+Eigentumswohnung | f | owner-occupied flat, condominium | آپارتمان ملکی | Sie haben ihr Erspartes in eine Eigentumswohnung gesteckt. | They put their savings into a flat of their own. | پس‌اندازشان را صرف خرید آپارتمان کردند.
+abreißen | verb | to demolish, to tear down | خراب کردن, تخریب کردن | Die alte Schule wird im Sommer abgerissen. | The old school will be demolished in the summer. | مدرسه‌ی قدیمی تابستان تخریب می‌شود.
+Verkehrsanbindung | f | transport links | دسترسی حمل‌ونقل | Das Neubaugebiet hat eine schlechte Verkehrsanbindung. | The new development has poor transport links. | شهرک تازه‌ساز دسترسی حمل‌ونقل بدی دارد.
+bezahlbar | adj | affordable | مقرون‌به‌صرفه | Gesucht werden dringend bezahlbare Wohnungen für Familien. | Affordable flats for families are urgently needed. | آپارتمان‌های مقرون‌به‌صرفه برای خانواده‌ها فوراً لازم است.
+Dachgeschoss | n | attic floor, top floor | طبقه‌ی زیر شیروانی | Im Dachgeschoss wird es im Sommer sehr heiß. | It gets very hot on the attic floor in summer. | طبقه‌ی زیر شیروانی تابستان خیلی گرم می‌شود.
+Stadtplanung | f | urban planning | برنامه‌ریزی شهری | Gute Stadtplanung denkt auch an Fußgänger und Radfahrer. | Good urban planning also considers pedestrians and cyclists. | برنامه‌ریزی شهری خوب به فکر پیاده‌ها و دوچرخه‌سواران هم هست.
+renovieren lassen | expr | to have renovated | دادن برای تعمیر و نوسازی | Vor dem Einzug wollen wir das Bad renovieren lassen. | Before moving in we want to have the bathroom renovated. | پیش از اسباب‌کشی می‌خواهیم حمام را بدهیم بازسازی کنند.
+Vorort | m | suburb | حومه | Viele Familien ziehen aus der Stadt in einen Vorort. | Many families move from the city to a suburb. | خیلی از خانواده‌ها از شهر به حومه می‌روند.
+baufällig | adj | dilapidated | فرسوده, در حال ریزش | Die baufällige Brücke wurde für Autos gesperrt. | The dilapidated bridge was closed to cars. | پل فرسوده به روی خودروها بسته شد.
+Immobilie | f | property, real estate | ملک, مستغلات | Eine Immobilie gilt als sichere Geldanlage. | Property is considered a safe investment. | ملک سرمایه‌گذاری امنی به حساب می‌آید.
+Mieterverein | m | tenants' association | انجمن مستأجران | Als Mitglied im Mieterverein bekommt man kostenlose Beratung. | As a member of the tenants' association you get free advice. | عضو انجمن مستأجران مشاوره‌ی رایگان می‌گیرد.
+Erdwärme | f | geothermal heat | گرمای زمین | Unser Neubau wird mit Erdwärme beheizt. | Our new building is heated with geothermal energy. | ساختمان تازه‌ساز ما با گرمای زمین گرم می‌شود.
+sich niederlassen | verb | to settle | ساکن شدن, مستقر شدن | Die junge Ärztin will sich auf dem Land niederlassen. | The young doctor wants to set up in the countryside. | آن پزشک جوان می‌خواهد در روستا ساکن شود.
+Infrastruktur | f | infrastructure | زیرساخت | Die Infrastruktur muss mit der Stadt wachsen. | Infrastructure has to grow with the city. | زیرساخت باید همراه با شهر رشد کند.
+Eigenbedarf | m | personal use (by the owner) | نیاز شخصی مالک | Der Vermieter hat uns wegen Eigenbedarf gekündigt. | The landlord gave us notice because he needs the flat himself. | صاحب‌خانه به دلیل نیاز خودش قرارداد ما را فسخ کرد.
+Wärmedämmung | f | thermal insulation | عایق‌کاری حرارتی | Mit besserer Wärmedämmung sinken die Heizkosten spürbar. | With better insulation heating costs fall noticeably. | با عایق‌کاری بهتر، هزینه‌ی گرمایش محسوس کم می‌شود.
+zentral gelegen | adj | centrally located | در موقعیت مرکزی | Unser Hotel war zentral gelegen und trotzdem ruhig. | Our hotel was centrally located and yet quiet. | هتل ما در مرکز بود و با این حال آرام.
+Zwischenmiete | f | temporary sublet | اجاره‌ی موقت | Für drei Monate habe ich ein Zimmer zur Zwischenmiete gefunden. | I found a room on a temporary sublet for three months. | برای سه ماه یک اتاق اجاره‌ی موقت پیدا کردم.
+sanieren | verb | to refurbish, to redevelop | بازسازی کردن | Die Genossenschaft will alle Altbauten nach und nach sanieren. | The cooperative wants to refurbish all the old buildings bit by bit. | تعاونی می‌خواهد کم‌کم همه‌ی ساختمان‌های قدیمی را بازسازی کند.
+Grünfläche | f | green space | فضای سبز | Zwischen den Häusern soll eine Grünfläche entstehen. | A green space is to be created between the houses. | قرار است میان خانه‌ها فضای سبزی ایجاد شود.
+Heizkostenabrechnung | f | heating bill statement | صورت‌حساب هزینه‌ی گرمایش | Die Heizkostenabrechnung war dieses Jahr eine böse Überraschung. | This year's heating bill was a nasty surprise. | صورت‌حساب گرمایش امسال غافلگیری بدی بود.
+bewohnen | verb | to inhabit, to live in | سکونت داشتن در | Die Familie bewohnt nur das Erdgeschoss des Hauses. | The family only lives on the ground floor of the house. | خانواده فقط در طبقه‌ی همکف خانه سکونت دارد.
+Übergabeprotokoll | n | handover report | صورت‌جلسه‌ی تحویل | Alle Schäden sollten im Übergabeprotokoll stehen. | All damage should be listed in the handover report. | همه‌ی خرابی‌ها باید در صورت‌جلسه‌ی تحویل نوشته شود.
+Lärmbelästigung | f | noise nuisance | آلودگی صوتی, مزاحمت صدا | Die Lärmbelästigung durch den Flughafen ist enorm. | The noise nuisance from the airport is enormous. | مزاحمت صدای فرودگاه بسیار زیاد است.
+Hausverwaltung | f | property management | مدیریت ساختمان | Ich habe den Wasserschaden sofort der Hausverwaltung gemeldet. | I reported the water damage to the property management immediately. | خرابی ناشی از آب را فوراً به مدیریت ساختمان خبر دادم.

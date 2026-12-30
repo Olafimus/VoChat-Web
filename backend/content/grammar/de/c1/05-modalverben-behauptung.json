@@ -1,0 +1,29 @@
+{"id":"modalverben-behauptung","topic":"mood",
+"title":{"de":"sollen und wollen: Behauptungen","en":"sollen and wollen: reported claims","fa":"sollen و wollen برای نقل ادعا"},
+"summary":{"de":"Du kannst mit sollen und wollen zeigen, dass eine Information von anderen stammt und nicht gesichert ist.","en":"You can use sollen and wollen to show that information comes from others and is unconfirmed.","fa":"می‌توانید با sollen و wollen نشان دهید که اطلاع از دیگری است و تأیید نشده."},
+"blocks":[
+{"type":"text","text":{"de":"**sollen** heißt: **Andere sagen das**, ich weiß es nicht selbst. **wollen** heißt: **Die Person sagt es über sich selbst**, und der Sprecher zweifelt daran. Beides begegnet oft in Nachrichten.","en":"**sollen** means **others say so**. **wollen** means **the person claims it about themselves**, and the speaker doubts it.","fa":"**sollen** یعنی **دیگران می‌گویند**. **wollen** یعنی **خود شخص دربارهٔ خودش ادعا می‌کند** و گوینده به آن شک دارد."}},
+{"type":"table","head":[{"de":"Zeit","en":"Time","fa":"زمان"},"sollen","wollen"],
+"rows":[[{"de":"Gegenwart","en":"present","fa":"حال"},"Er soll reich sein.","Er will reich sein."],[{"de":"Vergangenheit (haben)","en":"past (haben)","fa":"گذشته (haben)"},"Er soll das gesagt haben.","Er will nichts gesehen haben."],[{"de":"Vergangenheit (sein)","en":"past (sein)","fa":"گذشته (sein)"},"Sie soll dort gewesen sein.","Sie will dort gewesen sein."]]},
+{"type":"examples","items":[
+{"text":"Das neue Restaurant **soll** sehr gut sein.","en":"The new restaurant is said to be very good.","fa":"می‌گویند رستوران جدید خیلی خوب است."},
+{"text":"Der Minister **soll** Geld angenommen haben.","en":"The minister is alleged to have taken money.","fa":"گفته می‌شود وزیر پول گرفته است."},
+{"text":"Der Zeuge **will** den Täter erkannt haben.","en":"The witness claims to have recognised the culprit.","fa":"شاهد ادعا می‌کند مجرم را شناخته است."},
+{"text":"Er **will** von nichts gewusst haben.","en":"He claims to have known nothing about it.","fa":"ادعا می‌کند از هیچ چیز خبر نداشته."},
+{"text":"Bei dem Unfall **sollen** drei Menschen verletzt worden sein.","en":"Three people are reported to have been injured in the accident.","fa":"گزارش شده که در حادثه سه نفر زخمی شده‌اند."}]},
+{"type":"text","text":{"de":"Die Behauptung in der Vergangenheit bildet man mit **soll / will + Partizip II + haben / sein**. Im Passiv: **soll … worden sein**. Aus dem Zusammenhang erkennt man, ob **wollen** einen Wunsch oder eine Behauptung meint: Der Infinitiv Perfekt zeigt fast immer die Behauptung.","en":"Claims about the past use **soll / will + participle II + haben / sein**. A perfect infinitive almost always signals a claim rather than a wish.","fa":"برای ادعا دربارهٔ گذشته: **soll / will + وجه وصفی دوم + haben / sein**. مصدر گذشته تقریباً همیشه نشان می‌دهد که ادعاست، نه خواسته."}},
+{"type":"tip","text":{"de":"**Er will Arzt sein** bedeutet meist: Er behauptet, Arzt zu sein. Der Wunsch heißt: Er will Arzt **werden**.","en":"**Er will Arzt sein** usually means he claims to be a doctor. The wish is „Er will Arzt **werden**“.","fa":"**Er will Arzt sein** معمولاً یعنی ادعا می‌کند پزشک است. آرزو این است: Er will Arzt **werden**."}}
+],
+"exercises":[
+{"type":"choice","q":"Man erzählt, dass sie sehr gut kocht. Sie ___ sehr gut kochen.","options":["will","soll","darf","möchte"],"answer":1},
+{"type":"choice","q":"Er behauptet, er sei die ganze Nacht zu Hause gewesen. Er ___ die ganze Nacht zu Hause gewesen sein.","options":["soll","muss","will","darf"],"answer":2,"why":{"de":"Er sagt es über sich selbst: „will“.","en":"He claims it about himself: „will“.","fa":"دربارهٔ خودش ادعا می‌کند: «will»."}},
+{"type":"choice","q":"Laut Zeitung ___ das Museum im Mai wieder öffnen.","options":["soll","will sich","möchte sich","mag sich"],"answer":0},
+{"type":"choice","q":"Der Mann soll das Geld gestohlen ___.","options":["sein","haben","werden","worden"],"answer":1},
+{"type":"choice","q":"Die Brücke soll im Jahr 1900 gebaut worden ___.","options":["haben","werden","ist","sein"],"answer":3,"why":{"de":"Passiv Perfekt: worden sein.","en":"Perfect passive infinitive: worden sein.","fa":"مصدر گذشتهٔ مجهول: worden sein."}},
+{"type":"choice","q":"„Sie will das Buch in einer Nacht gelesen haben.“ Das heißt: ___","options":["Sie möchte das Buch bald lesen.","Sie behauptet, sie habe es in einer Nacht gelesen.","Andere sagen, sie habe es gelesen.","Sie musste es in einer Nacht lesen."],"answer":1},
+{"type":"choice","q":"„Er soll sehr streng sein.“ Dass er streng ist, sagt / sagen ___.","options":["er selbst","nur der Sprecher","andere Leute","ausdrücklich niemand"],"answer":2},
+{"type":"type","q":"Angeblich ist der Politiker zurückgetreten. → Der Politiker ___ zurückgetreten sein.","answers":["soll"]},
+{"type":"type","q":"Er behauptet, er habe nichts gehört. → Er ___ nichts gehört haben.","answers":["will"]},
+{"type":"order","parts":["Der Film","soll","sehr","spannend","sein."],"tr":{"de":"Man sagt, der Film sei sehr spannend.","en":"The film is said to be very exciting.","fa":"می‌گویند فیلم خیلی هیجان‌انگیز است."}},
+{"type":"order","parts":["Sie","will","den Unbekannten","noch nie","gesehen","haben."],"also":[[0,1,3,2,4,5]],"tr":{"de":"Sie behauptet, sie habe den Unbekannten noch nie gesehen.","en":"She claims never to have seen the stranger.","fa":"ادعا می‌کند آن ناشناس را هرگز ندیده است."}}
+]}

@@ -1,0 +1,46 @@
+title: Freizeit und Medien | Leisure and media | اوقات فراغت و رسانه
+description: Du kannst über Hobbys, Musik und Medien sprechen und bitten, etwas nicht zu tun. | You can talk about hobbies, music and media and ask someone not to do something. | شما می‌توانید درباره‌ی سرگرمی‌ها، موسیقی و رسانه صحبت کنید و از کسی بخواهید کاری را نکند.
+grammar: nai
+== sentences
+ここで写真を撮らないでください。 | Bitte machen Sie hier keine Fotos. | Please do not take photos here.
+夜はギターを弾かないでください。 | Spielen Sie bitte nachts nicht Gitarre. | Please do not play the guitar at night.
+私はテレビをあまり見ないで、よくラジオを聞きます。 | Ich sehe kaum fern, sondern höre oft Radio. | I don't watch much TV; I often listen to the radio.
+暇な時は、友だちと映画を見たり、歌を歌ったりします。 | In der Freizeit sehe ich mit Freunden Filme oder singe. | In my free time I watch films with friends or sing songs.
+きのうのパーティーは賑やかで楽しかったです。 | Die Party gestern war lebhaft und hat Spaß gemacht. | Yesterday's party was lively and fun.
+図書館は静かですから、遊ばないでください。 | In der Bibliothek ist es ruhig, spielen Sie dort bitte nicht. | The library is quiet, so please don't play there.
+== words
+映画 | えいが | noun | Film | film, movie | فیلم سینمایی | 土曜日に映画を見ます。 | Am Samstag sehe ich einen Film. | I watch a film on Saturday.
+歌う | うたう | verb | singen | to sing | آواز خواندن | 妹はよく歌を歌います。 | Meine kleine Schwester singt oft Lieder. | My little sister often sings songs.
+新聞 | しんぶん | noun | Zeitung | newspaper | روزنامه | 父は毎朝、新聞を読みます。 | Mein Vater liest jeden Morgen Zeitung. | My father reads the newspaper every morning.
+写真 | しゃしん | noun | Foto | photograph | عکس | これは家族の写真です。 | Das ist ein Foto meiner Familie. | This is a photo of my family.
+楽しい | たのしい | adj | vergnüglich, Spaß machend | fun, enjoyable | لذت‌بخش، خوش | 旅行はとても楽しかったです。 | Die Reise hat großen Spaß gemacht. | The trip was great fun.
+ラジオ | ラジオ | noun | Radio | radio | رادیو | 朝はラジオを聞きます。 | Morgens höre ich Radio. | In the morning I listen to the radio.
+上手 | じょうず | adj | geschickt, gut in etwas | good at, skilful | ماهر | 兄は歌が上手です。 | Mein älterer Bruder singt gut. | My older brother is good at singing.
+音楽 | おんがく | noun | Musik | music | موسیقی | 静かな音楽が好きです。 | Ich mag ruhige Musik. | I like quiet music.
+撮る | とる | verb | aufnehmen, fotografieren | to take (a photo) | عکس گرفتن | 公園で花の写真を撮ります。 | Im Park fotografiere ich Blumen. | I take photos of flowers in the park.
+雑誌 | ざっし | noun | Zeitschrift | magazine | مجله | この雑誌は毎月出ます。 | Diese Zeitschrift erscheint jeden Monat. | This magazine comes out every month.
+静か | しずか | adj | ruhig, still | quiet | آرام، ساکت | この町は静かです。 | Diese Stadt ist ruhig. | This town is quiet.
+ギター | ギター | noun | Gitarre | guitar | گیتار | 私のギターは古いです。 | Meine Gitarre ist alt. | My guitar is old.
+つまらない | つまらない | adj | langweilig | boring | کسل‌کننده | その本はつまらなかったです。 | Das Buch war langweilig. | That book was boring.
+テレビ | テレビ | noun | Fernseher, Fernsehen | television | تلویزیون | テレビを見ないで勉強します。 | Ich lerne, ohne fernzusehen. | I study without watching TV.
+遊ぶ | あそぶ | verb | spielen, sich vergnügen | to play, to have fun | بازی کردن | 子どもたちは外で遊びます。 | Die Kinder spielen draußen. | The children play outside.
+絵 | え | noun | Bild, Gemälde | picture, painting | نقاشی | 妹は絵をかくのが好きです。 | Meine kleine Schwester malt gern. | My little sister likes drawing pictures.
+有名 | ゆうめい | adj | berühmt | famous | معروف | この歌は日本で有名です。 | Dieses Lied ist in Japan berühmt. | This song is famous in Japan.
+カメラ | カメラ | noun | Kamera | camera | دوربین | 新しいカメラがほしいです。 | Ich möchte eine neue Kamera. | I want a new camera.
+歌 | うた | noun | Lied | song | ترانه، آواز | この歌を知っていますか。 | Kennen Sie dieses Lied? | Do you know this song?
+見せる | みせる | verb | zeigen | to show | نشان دادن | その写真を見せてください。 | Zeigen Sie mir bitte das Foto. | Please show me that photo.
+テープ | テープ | noun | Kassette, Band | tape | نوار | 古いテープを聞きました。 | Ich habe eine alte Kassette gehört. | I listened to an old tape.
+賑やか | にぎやか | adj | lebhaft, belebt | lively, bustling | شلوغ و پرجنب‌وجوش | 駅の前は賑やかです。 | Vor dem Bahnhof ist viel Leben. | The area in front of the station is lively.
+ラジカセ | ラジカセ | noun | Radiorekorder | radio cassette player | رادیوضبط | 父はまだラジカセを使っています。 | Mein Vater benutzt noch einen Radiorekorder. | My father still uses a radio cassette player.
+下手 | へた | adj | ungeschickt, schlecht in etwas | bad at, unskilful | ناشی، ضعیف (در کاری) | 私は料理が下手です。 | Ich koche schlecht. | I am bad at cooking.
+ニュース | ニュース | noun | Nachrichten | news | خبر، اخبار | 七時のニュースを見ます。 | Ich sehe die Sieben-Uhr-Nachrichten. | I watch the seven o'clock news.
+弾く | ひく | verb | spielen (Saiten, Klavier) | to play (an instrument) | نواختن | 姉はピアノを弾きます。 | Meine ältere Schwester spielt Klavier. | My older sister plays the piano.
+スポーツ | スポーツ | noun | Sport | sports | ورزش | どんなスポーツが好きですか。 | Welchen Sport mögen Sie? | What sports do you like?
+レコード | レコード | noun | Schallplatte | record | صفحه‌ی گرامافون | 父は古いレコードをたくさん持っています。 | Mein Vater hat viele alte Schallplatten. | My father has many old records.
+おもしろい | おもしろい | adj | interessant, lustig | interesting, funny | جالب، بامزه | この映画はおもしろいです。 | Dieser Film ist interessant. | This film is interesting.
+フィルム | フィルム | noun | Film (für die Kamera) | film (for a camera) | فیلم عکاسی | カメラにフィルムを入れます。 | Ich lege den Film in die Kamera ein. | I put film into the camera.
+見る | みる | verb | sehen, anschauen | to see, to watch | دیدن، تماشا کردن | 夜、テレビを見ます。 | Abends sehe ich fern. | In the evening I watch TV.
+暇 | ひま | adj | freie Zeit habend | free, not busy | بیکار، آزاد | あしたは暇ですか。 | Haben Sie morgen Zeit? | Are you free tomorrow?
+パーティー | パーティー | noun | Party | party | مهمانی | 土曜日のパーティーに来てください。 | Kommen Sie bitte am Samstag zur Party. | Please come to the party on Saturday.
+テープレコーダー | テープレコーダー | noun | Tonbandgerät, Kassettenrekorder | tape recorder | ضبط‌صوت | テープレコーダーで声を聞きます。 | Ich höre die Stimme auf dem Kassettenrekorder. | I listen to the voice on the tape recorder.
+りっぱ | りっぱ | adj | prächtig, großartig | splendid, fine | باشکوه، عالی | これはりっぱな絵です。 | Das ist ein prächtiges Gemälde. | This is a splendid painting.

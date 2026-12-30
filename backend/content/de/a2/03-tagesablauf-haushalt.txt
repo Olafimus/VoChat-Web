@@ -1,0 +1,51 @@
+title: Haushalt und Alltagspflichten | Housework and daily duties | کارهای خانه و وظایف روزانه
+description: Du kannst deinen Morgen beschreiben und sagen, welche Arbeiten du im Haushalt erledigt hast. | You can describe your morning and say which chores you have done at home. | می‌توانید صبح خود را توصیف کنید و بگویید چه کارهایی را در خانه انجام داده‌اید.
+grammar: participle
+== sentences
+Heute habe ich gestaubsaugt und die Wäsche aufgehängt. | Today I vacuumed and hung up the washing. | امروز جاروبرقی کشیدم و لباس‌ها را پهن کردم.
+Der Wecker hat um sechs geklingelt, aber ich bin erst spät aufgewacht. | The alarm clock rang at six, but I didn't wake up until late. | ساعت شماطه‌دار ساعت شش زنگ زد، ولی دیر بیدار شدم.
+Ich habe die Spülmaschine ausgeräumt und den Müll weggeworfen. | I emptied the dishwasher and threw out the rubbish. | ماشین ظرفشویی را خالی کردم و زباله‌ها را دور انداختم.
+Er hat sich gewaschen, gekämmt und schnell angezogen. | He washed, combed his hair and quickly got dressed. | دست و صورتش را شست، موهایش را شانه کرد و زود لباس پوشید.
+Meine Mitbewohnerin hat den Boden mit dem Lappen gewischt. | My flatmate wiped the floor with the cloth. | هم‌خانه‌ام کف را با دستمال تمیز کرد.
+Die Bügelwäsche habe ich schon wieder nicht erledigt. | Once again I haven't done the ironing. | باز هم اتو کردن لباس‌ها را انجام نداده‌ام.
+== words
+Haushalt | m | household, housework | خانه‌داری, کارهای خانه | Am Samstag mache ich den Haushalt. | On Saturday I do the housework. | شنبه کارهای خانه را انجام می‌دهم.
+aufwachen | verb | to wake up | بیدار شدن | Ich kann ohne Wecker nicht aufwachen. | I can't wake up without an alarm clock. | بدون ساعت زنگ‌دار نمی‌توانم بیدار شوم.
+Besen | m | broom | جارو | Der Besen steht hinter der Tür. | The broom is behind the door. | جارو پشت در است.
+abwaschen | verb | to wash up | ظرف شستن | Wer muss heute abwaschen? | Who has to wash up today? | امروز نوبت کیست ظرف بشوید؟
+Shampoo | n | shampoo | شامپو | Mein Shampoo ist leer. | My shampoo is empty. | شامپویم تمام شده است.
+bügeln | verb | to iron | اتو کردن | Ich muss noch mein Hemd bügeln. | I still have to iron my shirt. | هنوز باید پیراهنم را اتو کنم.
+Müll | m | rubbish | زباله, آشغال | Bringst du bitte den Müll raus? | Will you please take out the rubbish? | لطفاً زباله‌ها را بیرون می‌بری؟
+sich beeilen | verb | to hurry | عجله کردن | Wir müssen uns beeilen. | We have to hurry. | باید عجله کنیم.
+Zahnbürste | f | toothbrush | مسواک | Ich brauche eine neue Zahnbürste. | I need a new toothbrush. | یک مسواک نو لازم دارم.
+einräumen | verb | to put away, to load | چیدن, جا دادن | Kannst du die Spülmaschine einräumen? | Can you load the dishwasher? | می‌توانی ظرف‌ها را در ماشین ظرفشویی بچینی؟
+Lappen | m | cloth, rag | دستمال, کهنه | Nimm den Lappen und putz den Tisch. | Take the cloth and clean the table. | دستمال را بردار و میز را تمیز کن.
+meistens | adv | mostly, usually | معمولاً, بیشتر وقت‌ها | Meistens koche ich am Abend. | I usually cook in the evening. | معمولاً عصرها آشپزی می‌کنم.
+Staubsauger | m | vacuum cleaner | جاروبرقی | Unser Staubsauger ist sehr laut. | Our vacuum cleaner is very loud. | جاروبرقی ما خیلی پرسروصداست.
+trennen | verb | to separate | جدا کردن | In Deutschland muss man den Müll trennen. | In Germany you have to separate your rubbish. | در آلمان باید زباله‌ها را تفکیک کرد.
+sich kämmen | verb | to comb one's hair | موها را شانه کردن | Vor dem Spiegel kämmt sie sich. | She combs her hair in front of the mirror. | او جلوی آینه موهایش را شانه می‌کند.
+Wäsche | f | laundry, washing | لباس‌های شستنی | Die Wäsche ist noch nass. | The washing is still wet. | لباس‌های شسته هنوز خیس‌اند.
+Föhn | m | hairdryer | سشوار | Der Föhn liegt im Bad. | The hairdryer is in the bathroom. | سشوار در حمام است.
+ausräumen | verb | to empty, to clear out | خالی کردن | Ich räume die Spülmaschine aus. | I'm emptying the dishwasher. | ماشین ظرفشویی را خالی می‌کنم.
+selten | adv | rarely | به‌ندرت | Ich putze die Fenster selten. | I rarely clean the windows. | به‌ندرت پنجره‌ها را تمیز می‌کنم.
+staubsaugen | verb | to vacuum | جاروبرقی کشیدن | Am Freitag muss ich staubsaugen. | On Friday I have to vacuum. | جمعه باید جاروبرقی بکشم.
+Wecker | m | alarm clock | ساعت زنگ‌دار | Mein Wecker klingelt um halb sieben. | My alarm clock goes off at half past six. | ساعتم ساعت شش و نیم زنگ می‌زند.
+Mülltonne | f | dustbin, rubbish bin | سطل زباله (بزرگ) | Die Mülltonne steht im Hof. | The dustbin is in the yard. | سطل بزرگ زباله در حیاط است.
+abtrocknen | verb | to dry (dishes) | خشک کردن | Ich spüle und du kannst abtrocknen. | I'll wash and you can dry. | من می‌شویم و تو می‌توانی خشک کنی.
+sich anziehen | verb | to get dressed | لباس پوشیدن | Die Kinder ziehen sich allein an. | The children get dressed by themselves. | بچه‌ها خودشان لباس می‌پوشند.
+Putzmittel | n | cleaning product | مادهٔ شوینده | Das Putzmittel steht unter der Spüle. | The cleaning product is under the sink. | مادهٔ شوینده زیر ظرفشویی است.
+regelmäßig | adv | regularly | مرتب, منظم | Man sollte regelmäßig lüften. | You should air the rooms regularly. | باید مرتب هوای اتاق را عوض کرد.
+kehren | verb | to sweep | جارو کردن | Im Herbst muss man oft den Hof kehren. | In autumn you often have to sweep the yard. | در پاییز باید اغلب حیاط را جارو کرد.
+Zahnpasta | f | toothpaste | خمیردندان | Wir haben keine Zahnpasta mehr. | We have no toothpaste left. | خمیردندانمان تمام شده است.
+einschlafen | verb | to fall asleep | خواب بردن, به خواب رفتن | Das Baby will nicht einschlafen. | The baby won't fall asleep. | بچه خوابش نمی‌برد.
+aufhängen | verb | to hang up | پهن کردن, آویزان کردن | Ich muss die Wäsche aufhängen. | I have to hang up the washing. | باید لباس‌ها را پهن کنم.
+Spiegel | m | mirror | آینه | Im Flur hängt ein großer Spiegel. | A big mirror hangs in the hall. | در راهرو یک آینهٔ بزرگ آویزان است.
+wegwerfen | verb | to throw away | دور انداختن | Du darfst das Brot nicht wegwerfen. | You mustn't throw the bread away. | نباید نان را دور بیندازی.
+wecken | verb | to wake (someone) | بیدار کردن | Kannst du mich um sieben wecken? | Can you wake me at seven? | می‌توانی ساعت هفت بیدارم کنی؟
+Spülmaschine | f | dishwasher | ماشین ظرفشویی | Die Spülmaschine ist kaputt. | The dishwasher is broken. | ماشین ظرفشویی خراب است.
+schon wieder | expr | yet again | باز هم, دوباره | Ist der Kühlschrank schon wieder leer? | Is the fridge empty yet again? | باز هم یخچال خالی است؟
+sich waschen | verb | to wash (oneself) | خود را شستن | Vor dem Essen wäscht er sich die Hände. | He washes his hands before eating. | او قبل از غذا دست‌هایش را می‌شوید.
+sammeln | verb | to collect | جمع کردن | Wir sammeln das alte Papier in einer Kiste. | We collect the old paper in a box. | کاغذهای باطله را در یک جعبه جمع می‌کنیم.
+Bügeleisen | n | iron | اتو | Vorsicht, das Bügeleisen ist heiß. | Careful, the iron is hot. | مواظب باش، اتو داغ است.
+wischen | verb | to wipe, to mop | پاک کردن, تی کشیدن | Nach dem Kochen wische ich den Boden. | After cooking I mop the floor. | بعد از آشپزی کف را تی می‌کشم.
+erledigen | verb | to get done, to take care of | انجام دادن | Ich muss noch ein paar Sachen erledigen. | I still have a few things to get done. | هنوز باید چند کار انجام بدهم.

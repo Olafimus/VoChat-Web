@@ -1,0 +1,29 @@
+{"id":"adjektive-ohne-artikel-dativ-genitiv","topic":"adjective",
+"title":{"de":"Adjektivendungen: ohne Artikel, Dativ und Genitiv","en":"Adjective endings: without article, dative and genitive","fa":"پایانهٔ صفت‌ها: بدون حرف تعریف، Dativ و Genitiv"},
+"summary":{"de":"Du kannst Adjektive vor Nomen ohne Artikel und im Dativ und Genitiv richtig beugen.","en":"You can inflect adjectives before nouns without an article and in the dative and genitive.","fa":"می‌توانید صفت را پیش از اسم بدون حرف تعریف و در Dativ و Genitiv درست صرف کنید."},
+"blocks":[
+{"type":"text","text":{"de":"**Ohne Artikel** muss das Adjektiv selbst den Fall zeigen. Es bekommt fast die gleichen Endungen wie der bestimmte Artikel: der → **-er**, die → **-e**, das → **-es**, dem → **-em**.","en":"**Without an article** the adjective itself must show the case. It takes almost the same endings as the definite article: der → **-er**, die → **-e**, das → **-es**, dem → **-em**.","fa":"**بدون حرف تعریف**، خود صفت باید حالت را نشان دهد. تقریباً همان پایانه‌های حرف تعریف معین را می‌گیرد: der → **‎-er**، die → **‎-e**، das → **‎-es**، dem → **‎-em**."}},
+{"type":"table","caption":{"de":"Ohne Artikel","en":"Without article","fa":"بدون حرف تعریف"},"head":[{"de":"Fall","en":"Case","fa":"حالت"},{"de":"maskulin","en":"masculine","fa":"مذکر"},{"de":"feminin","en":"feminine","fa":"مؤنث"},{"de":"neutral","en":"neuter","fa":"خنثی"},{"de":"Plural","en":"plural","fa":"جمع"}],"rows":[["Nominativ","-er","-e","-es","-e"],["Akkusativ","-en","-e","-es","-e"],["Dativ","-em","-er","-em","-en"],["Genitiv","-en","-er","-en","-er"]]},
+{"type":"examples","items":[
+{"text":"**Kalter** Kaffee schmeckt mir nicht.","en":"I don't like cold coffee.","fa":"قهوهٔ سرد به من نمی‌چسبد."},
+{"text":"Bei **schönem** Wetter gehen wir raus.","en":"In nice weather we go out.","fa":"در هوای خوب بیرون می‌رویم."},
+{"text":"Ich trinke gern **frische** Milch.","en":"I like drinking fresh milk.","fa":"شیرِ تازه دوست دارم."},
+{"text":"Mit **großer** Freude nehme ich teil.","en":"I take part with great pleasure.","fa":"با کمال میل شرکت می‌کنم."},
+{"text":"Das Zimmer ist voller **alter** Bücher.","en":"The room is full of old books.","fa":"اتاق پر از کتاب‌های قدیمی است."}]},
+{"type":"text","text":{"de":"Nach **dem, der, einem, einer, meinem** steht im Dativ und Genitiv fast immer **-en**: mit dem neuen Auto, die Farbe der alten Tür. Das gilt auch im Plural.","en":"After **dem, der, einem, einer, meinem** the adjective ending in dative and genitive is almost always **-en**: mit dem neuen Auto, die Farbe der alten Tür. This also applies in the plural.","fa":"بعد از **dem, der, einem, einer, meinem** در Dativ و Genitiv تقریباً همیشه پایانه **‎-en** است: mit dem neuen Auto, die Farbe der alten Tür. در جمع هم همین‌طور است."}},
+{"type":"examples","items":[
+{"text":"Ich wohne in einem **kleinen** Dorf.","en":"I live in a small village.","fa":"در یک روستای کوچک زندگی می‌کنم."},
+{"text":"Sie hilft der **alten** Dame.","en":"She helps the old lady.","fa":"او به خانم مسن کمک می‌کند."},
+{"text":"Das ist das Büro meines **neuen** Chefs.","en":"That is my new boss's office.","fa":"این دفترِ رئیس جدیدم است."}]},
+{"type":"tip","text":{"de":"Im Genitiv maskulin/neutral ohne Artikel steht **-en**, nicht -es: „der Duft frisch**en** Brotes“, weil das -s schon am Nomen steht.","en":"In the masculine/neuter genitive without an article the ending is **-en**, not -es: “der Duft frisch**en** Brotes”, because the -s is already on the noun.","fa":"در Genitiv مذکر و خنثی بدون حرف تعریف پایانه **‎-en** است، نه ‎-es: «der Duft frisch**en** Brotes»؛ چون ‎-s روی خود اسم آمده است."}}],
+"exercises":[
+{"type":"choice","q":"___ Brot ist lecker.","options":["Frische","Frisches","Frischer","Frischen"],"answer":1,"why":{"de":"das Brot: -es.","en":"das Brot: -es.","fa":"das Brot: ‎-es."}},
+{"type":"choice","q":"Wir trinken ___ Wein.","options":["roten","roter","rote","rotes"],"answer":0,"why":{"de":"der Wein, Akkusativ: -en.","en":"der Wein, accusative: -en.","fa":"der Wein در Akkusativ: ‎-en."}},
+{"type":"choice","q":"Er spricht mit ___ Stimme.","options":["leise","leisem","leiser","leisen"],"answer":2,"why":{"de":"die Stimme, Dativ: -er.","en":"die Stimme, dative: -er.","fa":"die Stimme در Dativ: ‎-er."}},
+{"type":"choice","q":"Sie wohnt in einer ___ Wohnung.","options":["schönem","schöner","schönes","schönen"],"answer":3,"why":{"de":"nach einer im Dativ: -en.","en":"after einer in the dative: -en.","fa":"بعد از einer در Dativ: ‎-en."}},
+{"type":"choice","q":"Bei ___ Wetter bleiben wir zu Hause.","options":["schlechtes","schlechtem","schlechter","schlechten"],"answer":1,"why":{"de":"das Wetter, Dativ: -em.","en":"das Wetter, dative: -em.","fa":"das Wetter در Dativ: ‎-em."}},
+{"type":"choice","q":"Ich habe ___ Freunde in Berlin.","options":["guten","guter","gute","gutem"],"answer":2,"why":{"de":"Plural ohne Artikel, Akkusativ: -e.","en":"Plural without article, accusative: -e.","fa":"جمع بدون حرف تعریف، Akkusativ: ‎-e."}},
+{"type":"type","q":"Ich fahre mit dem ___ Bus. (neu)","answers":["neuen"],"why":{"de":"nach dem im Dativ: -en.","en":"after dem in the dative: -en.","fa":"بعد از dem در Dativ: ‎-en."}},
+{"type":"type","q":"___ Morgen! (gut, Begrüßung)","answers":["Guten"],"why":{"de":"der Morgen, Akkusativ (Ich wünsche …): -en.","en":"der Morgen, accusative (I wish you …): -en.","fa":"der Morgen در Akkusativ (آرزو می‌کنم): ‎-en."}},
+{"type":"order","parts":["Sie","trägt","ein Kleid","aus","feiner","Seide."],"tr":{"de":"Ein elegantes Kleidungsstück.","en":"She is wearing a dress of fine silk.","fa":"او لباسی از ابریشم نرم پوشیده است."}},
+{"type":"order","parts":["Die Farbe","des","alten","Autos","ist","verblasst."],"tr":{"de":"Der Lack hat gelitten.","en":"The old car's colour has faded.","fa":"رنگِ ماشین قدیمی پریده است."}}]}

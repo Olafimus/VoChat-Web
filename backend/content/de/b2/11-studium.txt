@@ -1,0 +1,52 @@
+title: Studium und Hochschule | University studies | تحصیل و دانشگاه
+description: Du kannst dich im Studienalltag zurechtfinden und über Prüfungen und Formalitäten sprechen. | You can find your way around university life and talk about exams and formalities. | شما می‌توانید از پس زندگی دانشجویی برآیید و دربارهٔ امتحان‌ها و کارهای اداری صحبت کنید.
+== sentences
+Für diesen Studiengang gibt es eine Zulassungsbeschränkung. | There is an admission restriction for this degree programme. | برای این رشته محدودیت پذیرش وجود دارد.
+Nach der Immatrikulation bekommt man auch den Bibliotheksausweis. | After enrolment you also get the library card. | بعد از ثبت‌نام، کارت کتابخانه را هم می‌گیرید.
+Mein Kommilitone schreibt gerade an seiner Abschlussarbeit. | My fellow student is currently writing his final thesis. | هم‌دانشگاهی‌ام الان دارد پایان‌نامه‌اش را می‌نویسد.
+Im Tutorium fassen wir die wichtigsten Punkte der Vorlesung zusammen. | In the tutorial we summarise the most important points of the lecture. | در کلاس حل تمرین نکته‌های اصلی درس را خلاصه می‌کنیم.
+Wer im Ausland ein Modul belegt, sollte vorher das Prüfungsamt fragen. | Anyone taking a module abroad should ask the examinations office beforehand. | هر کس در خارج از کشور واحدی می‌گیرد، بهتر است قبلش از ادارهٔ امتحانات بپرسد.
+In den Semesterferien absolviere ich ein Praktikum und schreibe den Praktikumsbericht. | During the semester break I am doing an internship and writing the internship report. | در تعطیلات بین ترم کارآموزی می‌کنم و گزارش کارآموزی را می‌نویسم.
+== words
+Hochschulzulassung | f | university admission | پذیرش دانشگاه | Mit diesem Zeugnis erhält man die Hochschulzulassung. | With this certificate you get university admission. | با این مدرک پذیرش دانشگاه را می‌گیرید.
+belegen | verb | to enrol in (a course), to take | (درس) گرفتن، برداشتن | Dieses Semester belege ich zwei Sprachkurse. | This semester I am taking two language courses. | این ترم دو دورهٔ زبان برداشته‌ام.
+Klausur | f | written exam | امتحان کتبی | Die Klausur in Statistik findet im Februar statt. | The statistics exam takes place in February. | امتحان کتبی آمار در فوریه برگزار می‌شود.
+akademisch | adj | academic | دانشگاهی، آکادمیک | Sie strebt eine akademische Laufbahn an. | She is aiming for an academic career. | او به دنبال یک مسیر شغلی دانشگاهی است.
+Lehrstuhl | m | chair, professorship | کرسی استادی، گروه استاد | Er arbeitet als Hilfskraft an einem Lehrstuhl. | He works as an assistant at a university chair. | او به‌عنوان دستیار در گروه یک استاد کار می‌کند.
+Studiengang | m | degree programme | رشتهٔ تحصیلی | Der Studiengang dauert sechs Semester. | The degree programme lasts six semesters. | این رشته شش ترم طول می‌کشد.
+mitschreiben | verb | to take notes | یادداشت برداشتن | In der Vorlesung schreibe ich immer am Laptop mit. | In the lecture I always take notes on my laptop. | سر کلاس همیشه با لپ‌تاپ یادداشت برمی‌دارم.
+Leistungsnachweis | m | proof of academic achievement | گواهی گذراندن درس | Für den Leistungsnachweis muss man ein Referat halten. | To get proof of achievement you have to give a presentation. | برای گرفتن گواهی گذراندن درس باید یک ارائه بدهید.
+Semesterferien | pl | semester break | تعطیلات بین ترم | In den Semesterferien jobbe ich in einem Café. | During the semester break I work in a café. | در تعطیلات بین ترم در یک کافه کار می‌کنم.
+Studienordnung | f | study regulations | آیین‌نامهٔ آموزشی | Die Studienordnung legt alle Pflichtfächer fest. | The study regulations specify all compulsory subjects. | آیین‌نامهٔ آموزشی همهٔ درس‌های اجباری را مشخص می‌کند.
+verpflichtend | adj | compulsory, mandatory | اجباری | Die Teilnahme am Einführungskurs ist verpflichtend. | Participation in the introductory course is compulsory. | شرکت در دورهٔ مقدماتی اجباری است.
+Regelstudienzeit | f | standard period of study | مدت استاندارد تحصیل | Nur wenige schließen in der Regelstudienzeit ab. | Only a few graduate within the standard period of study. | تنها عدهٔ کمی در مدت استاندارد فارغ‌التحصیل می‌شوند.
+sich immatrikulieren | verb | to enrol, to register at university | در دانشگاه ثبت‌نام کردن | Bis Ende September muss ich mich immatrikulieren. | I have to enrol by the end of September. | تا پایان سپتامبر باید در دانشگاه ثبت‌نام کنم.
+Fachbereich | m | department, faculty | دانشکده، گروه آموزشی | Unser Fachbereich hat eine eigene Bibliothek. | Our department has its own library. | دانشکدهٔ ما کتابخانهٔ خودش را دارد.
+Modul | n | module | واحد درسی، ماژول | Das Modul besteht aus einer Vorlesung und einer Übung. | The module consists of a lecture and a practical class. | این واحد درسی از یک سخنرانی و یک کلاس تمرین تشکیل می‌شود.
+Prüfungsamt | n | examinations office | ادارهٔ امتحانات | Das Prüfungsamt ist nur vormittags geöffnet. | The examinations office is only open in the mornings. | ادارهٔ امتحانات فقط پیش از ظهر باز است.
+gliedern | verb | to structure, to organise | بخش‌بندی کردن | Ich muss meinen Text noch klarer gliedern. | I still need to structure my text more clearly. | باید متنم را واضح‌تر بخش‌بندی کنم.
+Auslandssemester | n | semester abroad | ترم تحصیلی در خارج | Ihr Auslandssemester hat sie in Spanien verbracht. | She spent her semester abroad in Spain. | او ترم خارج از کشورش را در اسپانیا گذراند.
+Kommilitone | m | fellow student | هم‌دانشگاهی | Ein Kommilitone hat mir seine Notizen geliehen. | A fellow student lent me his notes. | یکی از هم‌دانشگاهی‌ها یادداشت‌هایش را به من قرض داد.
+fakultativ | adj | optional | اختیاری | Der Besuch der Exkursion ist fakultativ. | Attending the field trip is optional. | شرکت در اردوی علمی اختیاری است.
+Leistungspunkt | m | credit point | واحد امتیازی | Für dieses Seminar gibt es fünf Leistungspunkte. | You get five credit points for this seminar. | برای این سمینار پنج واحد امتیازی داده می‌شود.
+Fragestellung | f | research question | پرسش پژوهش | Die Fragestellung Ihrer Arbeit ist noch zu breit. | The research question of your paper is still too broad. | پرسش پژوهش کار شما هنوز زیادی کلی است.
+promovieren | verb | to do a doctorate | دورهٔ دکتری گذراندن | Nach dem Master möchte sie promovieren. | After her master's she would like to do a doctorate. | او می‌خواهد بعد از کارشناسی ارشد دکتری بخواند.
+Bibliotheksausweis | m | library card | کارت کتابخانه | Ohne Bibliotheksausweis kann man keine Bücher ausleihen. | Without a library card you cannot borrow books. | بدون کارت کتابخانه نمی‌توان کتاب امانت گرفت.
+Studierendenwerk | n | student services organisation | سازمان خدمات دانشجویی | Das Studierendenwerk betreibt die Mensa. | The student services organisation runs the canteen. | سازمان خدمات دانشجویی سلف دانشگاه را اداره می‌کند.
+Abschlussarbeit | f | final thesis | پایان‌نامه | Für die Abschlussarbeit hat man drei Monate Zeit. | You have three months for the final thesis. | برای پایان‌نامه سه ماه وقت دارید.
+zusammenfassen | verb | to summarise | خلاصه کردن | Können Sie den Text kurz zusammenfassen? | Can you briefly summarise the text? | می‌توانید متن را کوتاه خلاصه کنید؟
+Wohnheimplatz | m | place in a student hall | جا در خوابگاه | Auf einen Wohnheimplatz wartet man oft lange. | You often wait a long time for a place in a student hall. | برای گرفتن جا در خوابگاه اغلب باید مدت زیادی منتظر ماند.
+Gliederung | f | outline, structure | ساختار، طرح کلی | Zeigen Sie mir zuerst die Gliederung. | Show me the outline first. | اول طرح کلی را به من نشان دهید.
+anspruchsvoll | adj | demanding | دشوار، پرزحمت | Das Seminar ist anspruchsvoll, aber sehr interessant. | The seminar is demanding but very interesting. | سمینار سنگین است، ولی خیلی جالب است.
+Zulassungsbeschränkung | f | admission restriction | محدودیت پذیرش | Wegen der Zulassungsbeschränkung zählt die Abiturnote. | Because of the admission restriction, the school-leaving grade counts. | به‌خاطر محدودیت پذیرش، معدل دیپلم اهمیت دارد.
+Anwesenheitspflicht | f | compulsory attendance | اجبار به حضور | Im Sprachkurs gilt Anwesenheitspflicht. | Attendance is compulsory in the language course. | در کلاس زبان حضور اجباری است.
+absolvieren | verb | to complete | گذراندن | Alle Studierenden müssen ein Praktikum absolvieren. | All students have to complete an internship. | همهٔ دانشجویان باید یک دورهٔ کارآموزی بگذرانند.
+Tutorium | n | tutorial | کلاس حل تمرین | Das Tutorium wird von älteren Studierenden geleitet. | The tutorial is led by more advanced students. | کلاس حل تمرین را دانشجویان سال‌بالایی اداره می‌کنند.
+Praktikumsbericht | m | internship report | گزارش کارآموزی | Den Praktikumsbericht reiche ich nächste Woche ein. | I will submit the internship report next week. | گزارش کارآموزی را هفتهٔ بعد تحویل می‌دهم.
+praxisnah | adj | practice-oriented | کاربردی، عملی | Der Unterricht ist sehr praxisnah. | The teaching is very practice-oriented. | آموزش خیلی کاربردی است.
+Prüfungsordnung | f | examination regulations | آیین‌نامهٔ امتحانات | Laut Prüfungsordnung darf man zweimal wiederholen. | According to the examination regulations, you may repeat twice. | طبق آیین‌نامهٔ امتحانات می‌توان دو بار دوباره امتحان داد.
+Matrikelnummer | f | student registration number | شمارهٔ دانشجویی | Schreiben Sie Ihre Matrikelnummer auf jedes Blatt. | Write your registration number on every sheet. | شمارهٔ دانشجویی‌تان را روی هر برگه بنویسید.
+Immatrikulation | f | enrolment | ثبت‌نام دانشگاه | Für die Immatrikulation braucht man eine Krankenversicherung. | You need health insurance for enrolment. | برای ثبت‌نام دانشگاه به بیمهٔ درمانی نیاز است.
+Thesenpapier | n | position paper, handout | برگهٔ خلاصهٔ دیدگاه‌ها | Zum Referat verteilt er ein kurzes Thesenpapier. | He hands out a short position paper with his presentation. | او همراه ارائه‌اش برگهٔ کوتاهی از دیدگاه‌هایش پخش می‌کند.
+Literaturverzeichnis | n | bibliography | فهرست منابع | Jede zitierte Quelle gehört ins Literaturverzeichnis. | Every quoted source belongs in the bibliography. | هر منبعی که نقل شده باید در فهرست منابع بیاید.
+Exmatrikulation | f | removal from the university register | خروج از دانشگاه، لغو ثبت‌نام | Nach dem Abschluss erfolgt die Exmatrikulation. | After graduation comes removal from the university register. | بعد از فارغ‌التحصیلی نام دانشجو از فهرست دانشگاه خارج می‌شود.

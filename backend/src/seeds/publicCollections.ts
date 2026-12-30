@@ -7,11 +7,13 @@
  */
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { collectionSchema, lemmaKey } from "@vochat/shared";
+import { collectionSchema, lemmaKey, type LocalText } from "@vochat/shared";
 import type { Db } from "../db/index.js";
 import { SYSTEM_USER_ID } from "../catalog.js";
+import { headword, matchLexeme } from "../importers/course.js";
 import { syncPublicCollection } from "../sync.js";
 import { ensureSystemUser } from "../snapshot.js";
+import { loadThemes, themeId, themeLevel, type ThemeLang } from "../themes.js";
 import { backendDir } from "./dictionary.js";
 
 export const SEED_DIR = join(backendDir, "data", "seeds");
@@ -19,8 +21,22 @@ const SYSTEM_ID = SYSTEM_USER_ID;
 const MAX_ALTERNATIVES = 4;
 const MAX_EXTRA_LENGTH = 25;
 
-type SeedItem = { lemma: string; gloss: string; pronunciation?: string };
-type SeedCollection = { id: string; title: string; mediaType: string; description: string; level: string; lang: string; items: SeedItem[] };
+type Glosses = Partial<Record<ThemeLang, string>>;
+type SeedItem = { lemma: string; gloss: string; glossLang?: ThemeLang; glosses?: Glosses; pronunciation?: string; pos?: string; cefr?: string | null };
+type SeedCollection = {
+  id: string;
+  title: string;
+  titleText?: Partial<LocalText>;
+  descriptionText?: Partial<LocalText>;
+  group?: string;
+  mediaType: string;
+  description: string;
+  level: string | null;
+  lang: string;
+  items: SeedItem[];
+  /** Aus themes.json: Bedeutungen sind fertig kuratiert, nichts aus dem Wörterbuch anhängen. */
+  theme?: boolean;
+};
 type Candidate = { id: number; lemma: string; pos: string; romanization: string | null; cefr: string | null; de: number; en: number };
 const NON_CONTENT = new Set(["auxiliary", "suffix", "prefix", "particle", "counter", "copula"]);
 
@@ -37,14 +53,51 @@ export function mergeGloss(curated: string, dictTerms: string[]): { gloss: strin
   return { gloss: extra.length ? [curated, ...extra].join("; ") : curated, added: extra.length };
 }
 
+/** Titel und Beschreibung in allen Sprachen; das Deutsche steht schon in `title`/`description`. */
+const localized = (de: string, rest: Partial<LocalText> | undefined): LocalText | undefined => (rest ? { ...rest, de } : undefined);
+
+const GLOSS_LANGS = ["de", "en", "fa", "ja"] as const;
+
+/** Sammlungen aus themes.json: je Lernsprache eine, die Wörter der anderen Sprachen sind die Bedeutungen. */
+function themeCollections(seedDir: string): SeedCollection[] {
+  return loadThemes(seedDir).flatMap((theme) =>
+    theme.langs.map((lang) => ({
+      id: themeId(theme, lang),
+      lang,
+      title: theme.title.de,
+      titleText: theme.title,
+      description: theme.description.de,
+      descriptionText: theme.description,
+      group: theme.group,
+      mediaType: "topic",
+      level: themeLevel(theme, lang),
+      theme: true,
+      items: theme.words.flatMap((w): SeedItem[] => {
+        const own = w[lang];
+        if (!own) return [];
+        const glosses: Glosses = {};
+        for (const other of GLOSS_LANGS) if (other !== lang && w[other]) glosses[other] = w[other].lemma;
+        // Hauptbedeutung Deutsch; wer Deutsch lernt, bekommt Englisch als Rückfall.
+        const main = GLOSS_LANGS.find((l) => glosses[l]);
+        if (!main) return [];
+        // Schreibung wie im Wörterbuch (Kurs-Import): englische Verben ohne „to“.
+        return [{ lemma: headword(lang, own.lemma, w.pos ?? ""), pronunciation: own.reading, pos: w.pos, cefr: own.cefr, gloss: glosses[main]!, glossLang: main, glosses }];
+      }),
+    })),
+  );
+}
+
 function loadSeed(seedDir: string): SeedCollection[] {
   // Dateien heißen public-songs-<sprache>.json bzw. public-themes-<sprache>.json; die Sprache ergibt sich aus dem Dateinamen.
-  return readdirSync(seedDir).sort().flatMap((file) => {
+  const files = readdirSync(seedDir).sort().flatMap((file) => {
     const m = /^public-(?:songs|themes)-([a-z]{2})\.json$/.exec(file);
     if (!m) return [];
     const parsed = JSON.parse(readFileSync(join(seedDir, file), "utf8")) as { collections: Omit<SeedCollection, "lang">[] };
     return parsed.collections.map((c) => ({ ...c, lang: m[1] }));
   });
+  // Die gepflegten Sammlungen gewinnen gegen gleichnamige Themen.
+  const have = new Set(files.map((c) => c.id));
+  return [...files, ...themeCollections(seedDir).filter((c) => !have.has(c.id))];
 }
 
 export async function seedPublicCollections(
@@ -98,29 +151,51 @@ export async function seedPublicCollections(
     return { id: Number(best.id), lemma: best.lemma, romanization: best.romanization, cefr: best.cefr, terms };
   }
 
-  async function resolveItems(lang: string, items: SeedItem[]) {
-    const out: { lemma: string; lang: string; lexemeId: number | null; gloss: string; pronunciation: string | null; cefr: string | null }[] = [];
+  /** Themenbegriffe wie beim Kurs-Import zuordnen (`importers/course.ts`), damit beide dasselbe Lexem treffen. */
+  async function resolveTerm(lang: string, item: SeedItem) {
+    const rows = await db.all<{ id: number; lemma: string; pos: string; romanization: string | null; cefr: string | null }>(
+      "SELECT id, lemma, pos, romanization, cefr FROM lexemes WHERE lang = ? AND lemma_key = ? AND hidden = 0 ORDER BY id",
+      [lang, lemmaKey(item.lemma)],
+    );
+    const known = rows.filter((r) => r.lemma === item.lemma).map((r) => ({ ...r, id: Number(r.id) }));
+    // Japanisch: Gibt es Schreibung und Wortart nur mit anderer Lesung, hat der Import diesen Eintrag benutzt.
+    const hit = matchLexeme(known, item.pos ?? "", lang === "ja" ? item.pronunciation : undefined) ?? known.find((r) => r.pos === item.pos);
+    return hit ? { ...hit, cefr: known.find((r) => r.id === hit.id)!.cefr, terms: [] as string[] } : null;
+  }
+
+  async function resolveItems(lang: string, items: SeedItem[], theme: boolean) {
+    const out: { lemma: string; lang: string; lexemeId: number | null; gloss: string; glossLang: string | null; glosses?: Glosses; pronunciation: string | null; cefr: string | null }[] = [];
     const seenIds = new Set<number>();
     for (const i of items) {
-      const hit = await resolveItem(lang, i);
+      const hit = theme ? await resolveTerm(lang, i) : await resolveItem(lang, i);
+      const curated = { gloss: i.gloss, glossLang: i.glossLang ?? null, ...(i.glosses ? { glosses: i.glosses } : {}) };
+      const unlinked = { lemma: i.lemma, lang, lexemeId: null, ...curated, pronunciation: i.pronunciation ?? null, cefr: i.cefr ?? null };
       if (!hit) {
         stats.unmatched.push(i.lemma);
-        out.push({ lemma: i.lemma, lang, lexemeId: null, gloss: i.gloss, pronunciation: i.pronunciation ?? null, cefr: null });
+        out.push(unlinked);
         continue;
       }
-      if (seenIds.has(hit.id)) continue;
+      if (seenIds.has(hit.id)) {
+        // Themen zeigen jeden Begriff; der zweite Treffer auf denselben Eintrag bleibt unverknüpft.
+        if (theme) out.push(unlinked);
+        continue;
+      }
       seenIds.add(hit.id);
       stats.linked++;
+      if (theme) {
+        out.push({ ...unlinked, lexemeId: hit.id, pronunciation: i.pronunciation ?? hit.romanization ?? null, cefr: i.cefr ?? hit.cefr });
+        continue;
+      }
       const merged = mergeGloss(i.gloss, hit.terms);
       if (merged.added) stats.extended++;
-      out.push({ lemma: hit.lemma, lang, lexemeId: hit.id, gloss: merged.gloss, pronunciation: i.pronunciation ?? hit.romanization ?? null, cefr: hit.cefr });
+      out.push({ lemma: hit.lemma, lang, lexemeId: hit.id, ...curated, gloss: merged.gloss, pronunciation: i.pronunciation ?? hit.romanization ?? null, cefr: hit.cefr });
     }
     return out;
   }
 
   // Zuordnung vor der Transaktion: nur Lesezugriffe auf das Wörterbuch.
   const resolved = new Map<string, Awaited<ReturnType<typeof resolveItems>>>();
-  for (const c of collections) resolved.set(c.id, await resolveItems(c.lang, c.items));
+  for (const c of collections) resolved.set(c.id, await resolveItems(c.lang, c.items, !!c.theme));
 
   await db.tx(async (t) => {
     await ensureSystemUser(t, now);
@@ -131,11 +206,15 @@ export async function seedPublicCollections(
         mediaType: c.mediaType,
         title: c.title,
         description: c.description,
+        titleText: localized(c.title, c.titleText),
+        descriptionText: localized(c.description, c.descriptionText),
+        group: c.group,
         lang: c.lang,
         level: c.level,
         visibility: "public",
         ownerName: "VoChat",
-        glossLang: "de", // kuratierte Bedeutungen der Seed-Dateien sind deutsch
+        // Kuratierte Bedeutungen sind deutsch, in Themen für Deutschlernende englisch.
+        glossLang: c.theme && c.lang === "de" ? "en" : "de",
         items: resolved.get(c.id)!,
         createdAt: now,
         updatedAt: now,

@@ -1,0 +1,52 @@
+title: Woche und Verabredungen | The week and making plans | هفته و قرار گذاشتن
+description: Du kannst dich verabreden und Einladungen annehmen oder absagen. | You can make plans and accept or decline invitations. | شما می‌توانید قرار بگذارید و دعوت‌ها را بپذیرید یا رد کنید.
+grammar: imperative.2s
+== sentences
+Hast du am Samstag Zeit? | Do you have time on Saturday? | شنبه وقت داری؟
+Komm mit ins Kino! | Come along to the cinema! | با ما بیا سینما!
+Leider kann ich morgen nicht. | Unfortunately I can't make it tomorrow. | متأسفانه فردا نمی‌توانم.
+Wir wollen uns später treffen. | We want to meet later. | می‌خواهیم بعداً همدیگر را ببینیم.
+Ich muss am Montag arbeiten. | I have to work on Monday. | دوشنبه باید کار کنم.
+Danke für die Einladung! | Thank you for the invitation! | ممنون از دعوت!
+== words
+Montag | m | Monday | دوشنبه | Am Montag arbeite ich. | I work on Monday. | دوشنبه کار می‌کنم.
+Zeit | f | time | وقت, زمان | Ich habe heute keine Zeit. | I have no time today. | امروز وقت ندارم.
+treffen | verb | to meet | ملاقات کردن, دیدن | Ich treffe heute meine Freundin. | I am meeting my girlfriend today. | امروز دوست دخترم را می‌بینم.
+Dienstag | m | Tuesday | سه‌شنبه | Am Dienstag habe ich frei. | I have Tuesday off. | سه‌شنبه تعطیلم.
+Kino | n | cinema | سینما | Das Kino ist sehr groß. | The cinema is very big. | این سینما خیلی بزرگ است.
+können | verb | can, to be able to | توانستن | Kannst du am Abend kommen? | Can you come in the evening? | عصر می‌توانی بیایی؟
+mit | prep | with | با | Ich trinke Kaffee mit Milch. | I drink coffee with milk. | من قهوه را با شیر می‌خورم.
+Mittwoch | m | Wednesday | چهارشنبه | Heute ist Mittwoch. | Today is Wednesday. | امروز چهارشنبه است.
+einladen | verb | to invite | دعوت کردن | Ich lade dich zum Essen ein. | I'm inviting you to a meal. | تو را به غذا دعوت می‌کنم.
+Party | f | party | مهمانی, پارتی | Die Party fängt um neun an. | The party starts at nine. | مهمانی ساعت نه شروع می‌شود.
+morgen | adv | tomorrow | فردا | Kommst du morgen? | Are you coming tomorrow? | فردا می‌آیی؟
+Donnerstag | m | Thursday | پنج‌شنبه | Der Termin ist am Donnerstag. | The appointment is on Thursday. | قرار روز پنج‌شنبه است.
+Termin | m | appointment | قرار, وقت ملاقات | Ich habe um zehn einen Termin. | I have an appointment at ten. | ساعت ده وقت ملاقات دارم.
+wollen | verb | to want | خواستن | Wir wollen heute Abend fernsehen. | We want to watch TV this evening. | امشب می‌خواهیم تلویزیون ببینیم.
+vielleicht | adv | maybe, perhaps | شاید | Vielleicht komme ich später. | Maybe I'll come later. | شاید بعداً بیایم.
+Freitag | m | Friday | جمعه | Am Freitag besuche ich Oma. | On Friday I am visiting grandma. | جمعه به دیدن مادربزرگ می‌روم.
+Konzert | n | concert | کنسرت | Das Konzert war sehr schön. | The concert was very nice. | کنسرت خیلی قشنگ بود.
+mitkommen | verb | to come along | همراه آمدن, با کسی آمدن | Kommst du heute Abend mit? | Are you coming along this evening? | امشب همراه ما می‌آیی؟
+müssen | verb | must, to have to | باید, مجبور بودن | Ich muss jetzt arbeiten. | I have to work now. | الان باید کار کنم.
+Samstag | m | Saturday | شنبه | Am Samstag kaufen wir ein. | We go shopping on Saturday. | شنبه خرید می‌کنیم.
+Café | n | café | کافه | Wir treffen uns im Café. | We are meeting at the café. | در کافه همدیگر را می‌بینیم.
+besuchen | verb | to visit | دیدن کردن, سر زدن | Meine Eltern besuchen uns bald. | My parents are visiting us soon. | پدر و مادرم به‌زودی به دیدن ما می‌آیند.
+Sonntag | m | Sunday | یکشنبه | Am Sonntag schlafe ich viel. | On Sunday I sleep a lot. | یکشنبه زیاد می‌خوابم.
+natürlich | adv | of course | البته | Natürlich komme ich mit! | Of course I'm coming along! | البته که همراهتان می‌آیم!
+frei | adj | free, off | آزاد, خالی | Ist der Termin noch frei? | Is the appointment still free? | آن وقت هنوز خالی است؟
+Wochenende | n | weekend | آخر هفته | Am Wochenende habe ich Zeit. | I have time at the weekend. | آخر هفته وقت دارم.
+Restaurant | n | restaurant | رستوران | Das Restaurant ist nicht teuer. | The restaurant is not expensive. | این رستوران گران نیست.
+leider | adv | unfortunately | متأسفانه | Ich habe leider keine Zeit. | Unfortunately I have no time. | متأسفانه وقت ندارم.
+Einladung | f | invitation | دعوت, دعوت‌نامه | Die Einladung ist für dich. | The invitation is for you. | این دعوت‌نامه برای توست.
+für | prep | for | برای | Der Saft ist für die Kinder. | The juice is for the children. | آبمیوه برای بچه‌هاست.
+besetzt | adj | occupied, taken | اشغال, پر | Hier ist leider besetzt. | Sorry, this seat is taken. | متأسفانه اینجا جای کسی است.
+gerne | adv | gladly, with pleasure | با کمال میل, حتماً | Ja, ich komme gerne! | Yes, I'd love to come! | بله، با کمال میل می‌آیم!
+Lust | f | desire, feel like | حوصله, میل | Hast du Lust? Komm mit! | Do you feel like it? Come along! | حوصله‌اش را داری؟ با ما بیا!
+später | adv | later | بعداً | Ich rufe dich später an. | I'll call you later. | بعداً بهت زنگ می‌زنم.
+ohne | prep | without | بدون | Ich komme ohne meinen Mann. | I am coming without my husband. | من بدون شوهرم می‌آیم.
+bald | adv | soon | به‌زودی | Bis bald, Sara! | See you soon, Sara! | به امید دیدار، سارا!
+Idee | f | idea | فکر, ایده | Das ist eine gute Idee! | That is a good idea! | فکر خوبی است!
+zu | prep | to, at | به, پیشِ | Komm morgen zu mir! | Come to my place tomorrow! | فردا بیا پیش من!
+oft | adv | often | اغلب, زیاد | Er besucht mich oft. | He often visits me. | او اغلب به دیدن من می‌آید.
+Okay | intj | okay | باشه, اوکی | Okay, bis morgen! | Okay, see you tomorrow! | باشه، تا فردا!
+manchmal | adv | sometimes | گاهی | Manchmal treffe ich meinen Onkel. | Sometimes I meet my uncle. | گاهی عمویم را می‌بینم.

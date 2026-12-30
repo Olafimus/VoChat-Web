@@ -1,0 +1,31 @@
+{"id":"arimasu-imasu","topic":"verb",
+"title":{"de":"あります und います: es gibt, ist da","en":"あります and います: there is"},
+"summary":{"de":"Du kannst sagen, was oder wer irgendwo ist und was du hast.","en":"You can say what or who is somewhere and what you have."},
+"blocks":[
+{"type":"text","text":{"de":"Für „es gibt / ist da“ hat Japanisch zwei Verben. **います** gilt für Menschen und Tiere, **あります** für Dinge, Pflanzen und Ereignisse.","en":"Japanese has two verbs for “there is”. **います** is for people and animals, **あります** for things, plants and events."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Beispiel","en":"Example"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+["Ort に X が あります","机に本があります",{"de":"Auf dem Tisch ist ein Buch","en":"There is a book on the desk"}],
+["Ort に X が います","庭に犬がいます",{"de":"Im Garten ist ein Hund","en":"There is a dog in the garden"}],
+["X は Ort に あります","本は机にあります",{"de":"Das Buch ist auf dem Tisch","en":"The book is on the desk"}],
+["上 · 下 · 中 · 前","いすの下",{"de":"oben · unten · innen · vor","en":"on · under · inside · in front"}]]},
+{"type":"examples","items":[
+{"text":"駅の前に銀行が**あります**。","reading":"えきのまえにぎんこうがあります。","de":"Vor dem Bahnhof ist eine Bank.","en":"There is a bank in front of the station."},
+{"text":"部屋に猫が**います**。","reading":"へやにねこがいます。","de":"Im Zimmer ist eine Katze.","en":"There is a cat in the room."},
+{"text":"かぎはかばんの中に**あります**。","reading":"かぎはかばんのなかにあります。","de":"Der Schlüssel ist in der Tasche.","en":"The key is in the bag."},
+{"text":"弟が二人**います**。","reading":"おとうとがふたりいます。","de":"Ich habe zwei jüngere Brüder.","en":"I have two younger brothers."},
+{"text":"あしたテストが**あります**。","reading":"あしたテストがあります。","de":"Morgen ist ein Test.","en":"There is a test tomorrow."}]},
+{"type":"tip","text":{"de":"Der Ort, an dem etwas **ist**, bekommt **に**, nicht で. Verneinung: ありません, いません.","en":"The place where something **is** takes **に**, not で. Negatives: ありません, いません."}}
+],
+"exercises":[
+{"type":"choice","q":"こうえんにこどもが___。","options":["あります","います","です"],"answer":1,"tr":{"de":"Im Park sind Kinder.","en":"There are children in the park."}},
+{"type":"choice","q":"つくえのうえにペンが___。","options":["あります","います","いきます"],"answer":0,"tr":{"de":"Auf dem Tisch liegt ein Stift.","en":"There is a pen on the desk."}},
+{"type":"choice","q":"へや___テレビがあります。","options":["で","を","に"],"answer":2,"why":{"de":"Ort des Vorhandenseins: に.","en":"Place of existence: に."}},
+{"type":"choice","q":"いけにさかなが___。","options":["あります","ありません","います"],"answer":2,"tr":{"de":"Im Teich sind (lebende) Fische.","en":"There are (live) fish in the pond."}},
+{"type":"choice","q":"ねこはいすの___にいます。","options":["した","の","で"],"answer":0,"tr":{"de":"Die Katze ist unter dem Stuhl.","en":"The cat is under the chair."}},
+{"type":"choice","q":"わたしはきょうだいが___。","options":["います","いません","じゃありません"],"answer":1,"tr":{"de":"Ich habe keine Geschwister.","en":"I have no siblings."}},
+{"type":"type","q":"にわにいぬが___。","answers":["います","いる"],"tr":{"de":"Im Garten ist ein Hund.","en":"There is a dog in the garden."}},
+{"type":"type","q":"ほんだなにじしょが___。","answers":["あります"],"tr":{"de":"Im Regal steht ein Wörterbuch.","en":"There is a dictionary on the shelf."}},
+{"type":"type","q":"さいふはかばんの___にあります。","answers":["なか","中"],"tr":{"de":"Der Geldbeutel ist in der Tasche.","en":"The wallet is inside the bag."}},
+{"type":"order","parts":["えきの","まえに","ゆうびんきょく","が","あります"],"also":[[2,3,0,1,4]],"tr":{"de":"Vor dem Bahnhof ist ein Postamt.","en":"There is a post office in front of the station."}},
+{"type":"order","parts":["せんせい","は","きょうしつ","に","います"],"also":[[2,3,0,1,4]],"tr":{"de":"Der Lehrer ist im Klassenzimmer.","en":"The teacher is in the classroom."}}
+]}

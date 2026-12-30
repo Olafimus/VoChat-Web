@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
-import { LANGUAGES, lemmaKey, wordRefKey, type LangCode, type NoteLinkType } from "@vochat/shared";
+import { lemmaKey, wordRefKey, type LangCode, type NoteLinkType } from "@vochat/shared";
+import { useCollectionTree } from "../lib/collections";
 import { useSession } from "../session";
 import { useActiveLang } from "../lib/lang";
+import { langName, t, uiLocale } from "../lib/i18n";
 import type { CardRow, MediaCollectionRow, NoteRow } from "../local/collections";
 import { useConversations } from "../lib/useChats";
 import { newId } from "../lib/ids";
@@ -14,7 +16,7 @@ import { IconClose, IconLink, IconNotes, IconPin, IconPlus, IconSearch, IconTras
 
 type NoteLink = NoteRow["links"][number];
 
-const TYPE_LABEL: Record<NoteLinkType, string> = { card: "Wort", collection: "Sammlung", chat: "Chat", note: "Notiz" };
+const TYPE_LABEL: Record<NoteLinkType, string> = { card: t("Wort"), collection: t("Sammlung"), chat: t("Chat"), note: t("Notiz") };
 
 /** Ziel eines Querverweises in der App. */
 export const linkTarget = (l: NoteLink): string =>
@@ -24,7 +26,7 @@ export const linkTarget = (l: NoteLink): string =>
   : `/notes/${encodeURIComponent(l.id)}`;
 
 const preview = (body: string) => body.replace(/\s+/g, " ").trim().slice(0, 140);
-const when = (t: number) => new Date(t).toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit", year: "numeric" });
+const when = (at: number) => new Date(at).toLocaleDateString(uiLocale(), { day: "2-digit", month: "2-digit", year: "numeric" });
 
 /** Allgemeine Notizen: Liste mit Suche; `/notes/:id` bearbeitet eine Notiz, `/notes/new` legt eine an. */
 export function NotesPage() {
@@ -56,30 +58,30 @@ function NoteList() {
       <PageHeader
         icon={<IconNotes size={22} />}
         tone="qt-coral"
-        title="Notizen"
-        subtitle="Eigene Gedanken zu Wörtern, Lernpfaden und Chats – mit Querverweisen"
-        actions={<Link to="/notes/new" className="button primary small-btn"><IconPlus size={16} aria-hidden /> Neu</Link>}
+        title={t("Notizen")}
+        subtitle={t("Eigene Gedanken zu Wörtern, Lernpfaden und Chats – mit Querverweisen")}
+        actions={<Link to="/notes/new" className="button primary small-btn"><IconPlus size={16} aria-hidden /> {t("Neu")}</Link>}
       />
       <div className="toolbar">
-        <input type="search" placeholder="Notizen durchsuchen …" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Notizen durchsuchen" />
+        <input type="search" placeholder={t("Notizen durchsuchen …")} value={q} onChange={(e) => setQ(e.target.value)} aria-label={t("Notizen durchsuchen")} />
         <label className="row small" style={{ gap: 6, whiteSpace: "nowrap" }}>
           <input type="checkbox" checked={allLangs} onChange={(e) => setAllLangs(e.target.checked)} style={{ width: "auto" }} />
-          Alle Sprachen
+          {t("Alle Sprachen")}
         </label>
       </div>
-      {visible.length === 0 && <Empty>{notes.length ? "Keine Notiz gefunden." : "Noch keine Notizen. Halte Grammatik, Eselsbrücken oder Gesprächsideen fest und verlinke sie mit Wörtern und Chats."}</Empty>}
+      {visible.length === 0 && <Empty>{notes.length ? t("Keine Notiz gefunden.") : t("Noch keine Notizen. Halte Grammatik, Eselsbrücken oder Gesprächsideen fest und verlinke sie mit Wörtern und Chats.")}</Empty>}
       <ul className="list">
         {visible.map((n) => (
           <li key={n.id} className="card row-card">
             <Link to={`/notes/${n.id}`} className="note-item">
               <div className="row">
-                {n.pinned && <IconPin size={15} aria-label="angeheftet" />}
-                <b>{n.title || "Ohne Titel"}</b>
-                {n.lang && <span className="badge">{LANGUAGES[n.lang as LangCode]?.name ?? n.lang}</span>}
+                {n.pinned && <IconPin size={15} aria-label={t("angeheftet")} />}
+                <b dir="auto">{n.title || t("Ohne Titel")}</b>
+                {n.lang && <span className="badge">{langName(n.lang)}</span>}
                 <span className="spacer" />
                 <span className="muted small">{when(n.updatedAt)}</span>
               </div>
-              {n.body && <div className="muted small">{preview(n.body)}</div>}
+              {n.body && <div className="muted small" dir="auto">{preview(n.body)}</div>}
               {n.links.length > 0 && (
                 <div className="chips">
                   {n.links.slice(0, 6).map((l) => <span key={`${l.type}:${l.id}`} className="badge subtle">{TYPE_LABEL[l.type]}: {l.label}</span>)}
@@ -137,9 +139,9 @@ function NoteEditor({ id }: { id: string }) {
   if (!isNew && !existing) {
     return (
       <div className="stack">
-        <PageHeader icon={<IconNotes size={22} />} tone="qt-coral" title="Notiz" />
-        <Empty>Diese Notiz gibt es nicht (mehr).</Empty>
-        <Link to="/notes">Zu allen Notizen</Link>
+        <PageHeader icon={<IconNotes size={22} />} tone="qt-coral" title={t("Notiz")} />
+        <Empty>{t("Diese Notiz gibt es nicht (mehr).")}</Empty>
+        <Link to="/notes">{t("Zu allen Notizen")}</Link>
       </div>
     );
   }
@@ -154,9 +156,9 @@ function NoteEditor({ id }: { id: string }) {
       collections.notes.update(existing.id, (d) => {
         Object.assign(d, data, { updatedAt: now });
       });
-      setMsg("Gespeichert.");
+      setMsg(t("Gespeichert."));
     } else {
-      if (!data.title && !data.body.trim()) return setMsg("Titel oder Text fehlt.");
+      if (!data.title && !data.body.trim()) return setMsg(t("Titel oder Text fehlt."));
       const row: NoteRow = { id: newId(), ...data, createdAt: now, updatedAt: now, deleted: false };
       void collections.notes.insert(row);
       navigate(`/notes/${row.id}`, { replace: true });
@@ -164,7 +166,7 @@ function NoteEditor({ id }: { id: string }) {
   };
 
   const remove = () => {
-    if (!existing || !window.confirm("Diese Notiz löschen?")) return;
+    if (!existing || !window.confirm(t("Diese Notiz löschen?"))) return;
     collections.notes.update(existing.id, (d) => {
       d.deleted = true;
       d.updatedAt = Date.now();
@@ -182,50 +184,50 @@ function NoteEditor({ id }: { id: string }) {
       <PageHeader
         icon={<IconNotes size={22} />}
         tone="qt-coral"
-        title={isNew ? "Neue Notiz" : "Notiz"}
-        actions={<Link to="/notes" className="button small-btn">Alle Notizen</Link>}
+        title={isNew ? t("Neue Notiz") : t("Notiz")}
+        actions={<Link to="/notes" className="button small-btn">{t("Alle Notizen")}</Link>}
       />
       <div className="card stack">
         <label>
-          Titel
-          <input value={title} maxLength={200} onChange={(e) => setTitle(e.target.value)} placeholder="z. B. Höflichkeitsformen" />
+          {t("Titel")}
+          <input value={title} maxLength={200} onChange={(e) => setTitle(e.target.value)} placeholder={t("z. B. Höflichkeitsformen")} dir="auto" />
         </label>
         <label>
-          Text
-          <textarea className="note note-body" value={body} maxLength={20000} onChange={(e) => setBody(e.target.value)} placeholder="Grammatik, Eselsbrücken, Gesprächsideen …" />
+          {t("Text")}
+          <textarea className="note note-body" value={body} maxLength={20000} onChange={(e) => setBody(e.target.value)} placeholder={t("Grammatik, Eselsbrücken, Gesprächsideen …")} dir="auto" />
         </label>
         <div className="row">
           <div style={{ flex: 1 }} className="muted small">
-            {lang ? `Sprache: ${LANGUAGES[lang].name}` : "Ohne Sprachbezug"}
+            {lang ? t("Sprache: {language}", { language: langName(lang) }) : t("Ohne Sprachbezug")}
           </div>
           <label className="inline small">
             <input type="checkbox" checked={noLang} onChange={(e) => setNoLang(e.target.checked)} />
-            Ohne Sprachbezug (in allen Sprachen sichtbar)
+            {t("Ohne Sprachbezug (in allen Sprachen sichtbar)")}
           </label>
           <button type="button" className={`small-btn ${pinned ? "on" : ""}`} aria-pressed={pinned} onClick={() => setPinned(!pinned)}>
-            <IconPin size={15} aria-hidden /> {pinned ? "Angeheftet" : "Anheften"}
+            <IconPin size={15} aria-hidden /> {pinned ? t("Angeheftet") : t("Anheften")}
           </button>
         </div>
       </div>
 
       <div className="card stack">
         <div className="row">
-          <h2 style={{ margin: 0 }}>Querverweise</h2>
+          <h2 style={{ margin: 0 }}>{t("Querverweise")}</h2>
           <span className="spacer" />
           <button type="button" className="small-btn" onClick={() => setPicking((p) => !p)} aria-expanded={picking}>
-            <IconLink size={15} aria-hidden /> Verweis hinzufügen
+            <IconLink size={15} aria-hidden /> {t("Verweis hinzufügen")}
           </button>
         </div>
         {picking && <LinkPicker token={token} selfId={id} cards={cards} notes={notes} onPick={addLink} />}
-        {links.length === 0 && !picking && <div className="muted small">Verknüpfe die Notiz mit Wörtern, Sammlungen, Chats oder anderen Notizen.</div>}
+        {links.length === 0 && !picking && <div className="muted small">{t("Verknüpfe die Notiz mit Wörtern, Sammlungen, Chats oder anderen Notizen.")}</div>}
         <ul className="list compact">
           {links.map((l) => (
             <li key={`${l.type}:${l.id}`} className="row">
               <span className="badge subtle">{TYPE_LABEL[l.type]}</span>
               <Link to={linkTarget(l)}>{l.label || l.id}</Link>
-              {l.type === "card" && !resolveCardLink(cards, l) && <span className="muted small">(nicht mehr im Wortschatz)</span>}
+              {l.type === "card" && !resolveCardLink(cards, l) && <span className="muted small">{t("(nicht mehr im Wortschatz)")}</span>}
               <span className="spacer" />
-              <button type="button" className="small-btn" aria-label={`Verweis ${l.label} entfernen`} onClick={() => setLinks(links.filter((x) => !(x.type === l.type && x.id === l.id)))}>
+              <button type="button" className="small-btn" aria-label={t("Verweis {name} entfernen", { name: l.label })} onClick={() => setLinks(links.filter((x) => !(x.type === l.type && x.id === l.id)))}>
                 <IconClose size={14} />
               </button>
             </li>
@@ -233,9 +235,9 @@ function NoteEditor({ id }: { id: string }) {
         </ul>
         {backlinks.length > 0 && (
           <div className="stack">
-            <div className="muted small">Verlinkt von</div>
+            <div className="muted small">{t("Verlinkt von")}</div>
             <div className="chips">
-              {backlinks.map((n) => <Link key={n.id} to={`/notes/${n.id}`} className="badge">{n.title || "Ohne Titel"}</Link>)}
+              {backlinks.map((n) => <Link key={n.id} to={`/notes/${n.id}`} className="badge">{n.title || t("Ohne Titel")}</Link>)}
             </div>
           </div>
         )}
@@ -243,8 +245,8 @@ function NoteEditor({ id }: { id: string }) {
 
       {msg && <div className="muted small" role="status">{msg}</div>}
       <div className="row">
-        <button className="primary">Speichern</button>
-        {existing && <button type="button" className="danger" onClick={remove}><IconTrash size={16} aria-hidden /> Löschen</button>}
+        <button className="primary">{t("Speichern")}</button>
+        {existing && <button type="button" className="danger" onClick={remove}><IconTrash size={16} aria-hidden /> {t("Löschen")}</button>}
       </div>
     </form>
   );
@@ -254,6 +256,7 @@ function NoteEditor({ id }: { id: string }) {
 function LinkPicker({ token, selfId, cards, notes, onPick }: { token: string | null; selfId: string; cards: CardRow[]; notes: NoteRow[]; onPick: (l: NoteLink) => void }) {
   const { collections } = useSession();
   const own = (useLiveQuery(() => collections.collections).data ?? []) as MediaCollectionRow[];
+  const tree = useCollectionTree();
   const { list: chats } = useConversations(token);
   const [type, setType] = useState<NoteLinkType>("card");
   const [q, setQ] = useState("");
@@ -262,33 +265,33 @@ function LinkPicker({ token, selfId, cards, notes, onPick }: { token: string | n
   const options: NoteLink[] = useMemo(() => {
     const all: NoteLink[] =
       type === "card" ? cards.filter((c) => !c.deleted).map((c) => ({ type, id: c.id, label: c.gloss ? `${c.lemma} – ${c.gloss}` : c.lemma, key: wordRefKey(c.lang, c.lemma) }))
-      : type === "collection" ? own.filter((c) => !c.deleted).map((c) => ({ type, id: c.id, label: c.title }))
+      : type === "collection" ? own.filter((c) => !c.deleted).map((c) => ({ type, id: c.id, label: tree.label(c.id).slice(-200) }))
       : type === "chat" ? (chats ?? []).map((c) => ({ type, id: c.id, label: c.title }))
-      : notes.filter((n) => n.id !== selfId).map((n) => ({ type, id: n.id, label: n.title || "Ohne Titel" }));
+      : notes.filter((n) => n.id !== selfId).map((n) => ({ type, id: n.id, label: n.title || t("Ohne Titel") })); // i18n-ok
     return all.filter((o) => !key || lemmaKey(o.label).includes(key)).slice(0, 8);
-  }, [type, key, cards, own, chats, notes, selfId]);
+  }, [type, key, cards, own, tree, chats, notes, selfId]);
 
   return (
     <div className="stack link-picker">
       <div className="chips" role="tablist">
-        {(Object.keys(TYPE_LABEL) as NoteLinkType[]).map((t) => (
-          <button key={t} type="button" role="tab" aria-selected={type === t} className={`chip ${type === t ? "on" : ""}`} onClick={() => setType(t)}>
-            {TYPE_LABEL[t]}
+        {(Object.keys(TYPE_LABEL) as NoteLinkType[]).map((kind) => (
+          <button key={kind} type="button" role="tab" aria-selected={type === kind} className={`chip ${type === kind ? "on" : ""}`} onClick={() => setType(kind)}>
+            {TYPE_LABEL[kind]}
           </button>
         ))}
       </div>
       <label className="admin-search">
         <IconSearch size={18} aria-hidden />
-        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={`${TYPE_LABEL[type]} suchen …`} aria-label="Verweisziel suchen" />
+        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t("{type} suchen …", { type: TYPE_LABEL[type] })} aria-label={t("Verweisziel suchen")} />
       </label>
-      {type === "chat" && !token && <div className="muted small">Chats gibt es nur mit Konto.</div>}
+      {type === "chat" && !token && <div className="muted small">{t("Chats gibt es nur mit Konto.")}</div>}
       <ul className="list compact">
         {options.map((o) => (
           <li key={o.id}>
             <button type="button" className="small-btn wide-left" onClick={() => onPick(o)}>{o.label}</button>
           </li>
         ))}
-        {options.length === 0 && !(type === "chat" && !token) && <li className="muted small">Nichts gefunden.</li>}
+        {options.length === 0 && !(type === "chat" && !token) && <li className="muted small">{t("Nichts gefunden.")}</li>}
       </ul>
     </div>
   );

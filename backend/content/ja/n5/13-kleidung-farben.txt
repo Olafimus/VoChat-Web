@@ -1,0 +1,47 @@
+title: Kleidung und Farben | Clothes and colours | لباس و رنگ
+description: Du kannst sagen, was jemand trägt und welche Farbe es hat. | You can say what someone is wearing and what colour it is. | شما می‌توانید بگویید هر کس چه پوشیده و لباسش چه رنگی است.
+== sentences
+寒いですから、セーターの上にコートを着ます。 | Weil es kalt ist, ziehe ich über den Pullover einen Mantel an. | It is cold, so I put on a coat over my sweater.
+父は白いワイシャツに赤いネクタイを締めます。 | Mein Vater bindet zum weißen Hemd eine rote Krawatte. | My father wears a red tie with a white shirt.
+あの黒い帽子の人はだれですか。 | Wer ist die Person mit dem schwarzen Hut? | Who is the person with the black hat?
+雨の日は傘を差して歩きます。 | An Regentagen gehe ich mit aufgespanntem Schirm. | On rainy days I walk with my umbrella up.
+靴を脱いで、スリッパをはいてください。 | Ziehen Sie bitte die Schuhe aus und die Hausschuhe an. | Please take off your shoes and put on slippers.
+青いスカートはきれいですね。 | Der blaue Rock ist aber hübsch. | The blue skirt is pretty, isn't it?
+== words
+服 | ふく | noun | Kleidung | clothes | لباس | 新しい服がほしいです。 | Ich möchte neue Kleidung. | I want new clothes.
+赤 | あか | noun | Rot | red | رنگ قرمز | 私は赤がすきです。 | Ich mag Rot. | I like red.
+はく | はく | verb | anziehen (Hose, Schuhe) | to put on (trousers, shoes) | پوشیدن (شلوار و کفش) | 今日は黒い靴をはきます。 | Heute ziehe ich schwarze Schuhe an. | Today I will put on black shoes.
+帽子 | ぼうし | noun | Hut, Mütze | hat, cap | کلاه | 夏は帽子をかぶります。 | Im Sommer setze ich einen Hut auf. | In summer I wear a hat.
+白い | しろい | adj | weiß | white | سفید | 白い車を買いました。 | Ich habe ein weißes Auto gekauft. | I bought a white car.
+上着 | うわぎ | noun | Jacke, Sakko | jacket | کت، ژاکت | あついですから、上着を脱ぎます。 | Mir ist heiß, deshalb ziehe ich die Jacke aus. | It is hot, so I take off my jacket.
+ズボン | ズボン | noun | Hose | trousers | شلوار | このズボンは少し長いです。 | Diese Hose ist etwas lang. | These trousers are a bit long.
+色 | いろ | noun | Farbe | colour | رنگ | 何色がすきですか。 | Welche Farbe mögen Sie? | What colour do you like?
+締める | しめる | verb | binden, zumachen (Gürtel, Krawatte) | to tie, to fasten | بستن (کمربند، کراوات) | 車でベルトを締めてください。 | Schnallen Sie sich bitte im Auto an. | Please fasten your seat belt in the car.
+靴下 | くつした | noun | Socken | socks | جوراب | 靴下を三足買いました。 | Ich habe drei Paar Socken gekauft. | I bought three pairs of socks.
+緑 | みどり | noun | Grün | green | رنگ سبز | 山は緑がきれいです。 | Das Grün in den Bergen ist schön. | The green of the mountains is beautiful.
+コート | コート | noun | Mantel | coat | پالتو | 出る前にコートを着てください。 | Ziehen Sie vor dem Hinausgehen den Mantel an. | Please put on your coat before going out.
+黒い | くろい | adj | schwarz | black | سیاه | 友だちの犬は黒いです。 | Der Hund meines Freundes ist schwarz. | My friend's dog is black.
+ボタン | ボタン | noun | Knopf | button | دکمه | シャツのボタンが一つありません。 | Am Hemd fehlt ein Knopf. | A button is missing from the shirt.
+傘 | かさ | noun | Schirm | umbrella | چتر | 傘をわすれました。 | Ich habe den Schirm vergessen. | I forgot my umbrella.
+黄色い | きいろい | adj | gelb | yellow | زرد | 公園に黄色い花があります。 | Im Park sind gelbe Blumen. | There are yellow flowers in the park.
+着る | きる | verb | anziehen (Oberkörper) | to wear, to put on | پوشیدن | 兄は毎日シャツを着ます。 | Mein älterer Bruder trägt jeden Tag ein Hemd. | My older brother wears a shirt every day.
+靴 | くつ | noun | Schuhe | shoes | کفش | この靴はとても軽いです。 | Diese Schuhe sind sehr leicht. | These shoes are very light.
+青 | あお | noun | Blau | blue | رنگ آبی | 青の上着を下さい。 | Die blaue Jacke, bitte. | The blue jacket, please.
+セーター | セーター | noun | Pullover | sweater | پلیور | 母がセーターをくれました。 | Meine Mutter hat mir einen Pullover geschenkt. | My mother gave me a sweater.
+眼鏡 | めがね | noun | Brille | glasses | عینک | 先生は眼鏡をかけています。 | Der Lehrer trägt eine Brille. | The teacher wears glasses.
+茶色 | ちゃいろ | noun | Braun | brown | رنگ قهوه‌ای | この犬は茶色です。 | Dieser Hund ist braun. | This dog is brown.
+脱ぐ | ぬぐ | verb | ausziehen | to take off | درآوردن (لباس) | ここで靴を脱いでください。 | Ziehen Sie hier bitte die Schuhe aus. | Please take off your shoes here.
+きれい | きれい | adj | schön, sauber | pretty, clean | قشنگ، تمیز | このへやはきれいですね。 | Dieses Zimmer ist schön sauber. | This room is nice and clean.
+白 | しろ | noun | Weiß | white | رنگ سفید | 部屋の色は白がいいです。 | Als Zimmerfarbe hätte ich gern Weiß. | I would like white for the room.
+シャツ | シャツ | noun | Hemd, Shirt | shirt | پیراهن | このシャツは千円でした。 | Dieses Shirt hat tausend Yen gekostet. | This shirt cost a thousand yen.
+差す | さす | verb | aufspannen (Schirm) | to hold up (an umbrella) | باز کردن (چتر) | 雨ですから、傘を差します。 | Es regnet, deshalb spanne ich den Schirm auf. | It is raining, so I put up my umbrella.
+背広 | せびろ | noun | Anzug | business suit | کت‌وشلوار | 父は背広を着て会社へ行きます。 | Mein Vater geht im Anzug ins Büro. | My father goes to work in a suit.
+黄色 | きいろ | noun | Gelb | yellow | رنگ زرد | 黄色のかばんを持っています。 | Ich habe eine gelbe Tasche. | I have a yellow bag.
+スリッパ | スリッパ | noun | Hausschuhe | slippers | دمپایی | スリッパは入口にあります。 | Die Hausschuhe stehen am Eingang. | The slippers are at the entrance.
+赤い | あかい | adj | rot | red | قرمز | 妹は赤い靴がすきです。 | Meine kleine Schwester mag rote Schuhe. | My little sister likes red shoes.
+ワイシャツ | ワイシャツ | noun | Oberhemd (zum Anzug) | dress shirt | پیراهن رسمی | ワイシャツを五まい持っています。 | Ich besitze fünf Oberhemden. | I have five dress shirts.
+黒 | くろ | noun | Schwarz | black | رنگ مشکی | 黒の靴はありますか。 | Haben Sie Schuhe in Schwarz? | Do you have shoes in black?
+ネクタイ | ネクタイ | noun | Krawatte | necktie | کراوات | 会社でネクタイを締めます。 | In der Firma binde ich eine Krawatte um. | I wear a tie at the office.
+洋服 | ようふく | noun | westliche Kleidung | Western clothes | لباس غربی | デパートで洋服を買いました。 | Ich habe im Kaufhaus Kleidung gekauft. | I bought clothes at the department store.
+青い | あおい | adj | blau | blue | آبی | 今日の空は青いです。 | Der Himmel ist heute blau. | The sky is blue today.
+スカート | スカート | noun | Rock | skirt | دامن | 姉は短いスカートをはきます。 | Meine ältere Schwester trägt einen kurzen Rock. | My older sister wears a short skirt.

@@ -18,8 +18,12 @@ import { importCommonsAudio } from "../importers/commons.js";
 import { importFreedict } from "../importers/freedict.js";
 import { importJmdict } from "../importers/jmdict.js";
 import { importLegacyFaDe } from "../importers/legacy-fa-de.js";
+import { mergeBareEntries } from "../importers/merge-bare.js";
 import { linkBaseFormsParts } from "../importers/forms.js";
 import { importSupplement } from "../importers/supplement.js";
+import { curateDictionary, readCorrections } from "../importers/curate.js";
+import { importWiktionaryDe } from "../importers/wiktionary-de.js";
+import { courseLemmas, importCourse, readCourseFiles } from "../importers/course.js";
 
 export type Log = (line: string) => void;
 
@@ -27,6 +31,9 @@ const here = dirname(fileURLToPath(import.meta.url));
 export const backendDir = resolve(here, "..", "..");
 export const cacheDir = join(backendDir, "data", "cache");
 export const sourcesDir = join(backendDir, "data", "sources");
+/** Kursinhalte: Lernpfade/Niveaulisten und die gebauten Themen (scripts/content.mjs build). */
+export const referenceDir = join(backendDir, "reference");
+export const themesFile = join(backendDir, "data", "seeds", "themes.json");
 
 export const FREQ_BASE = "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018";
 export const FREEDICT_BASE = "https://raw.githubusercontent.com/freedict/fd-dictionaries/master";
@@ -54,7 +61,12 @@ export const SUPPLEMENT_LANGS = ["fa", "ja"] as const;
 export const supplementFile = (lang: string) => join(sourcesDir, `supplement-${lang}.jsonl`);
 
 /** Ergänzungen: füllen Lücken, die nach allen Wörterbuch-Importen bleiben – deshalb danach, aber vor den Häufigkeiten. */
-export const SUPPLEMENT_STEPS: Step[] = SUPPLEMENT_LANGS.map((lang) => ({ run: "supplement", args: ["--lang", lang, "--file", supplementFile(lang)] }));
+export const correctionsFile = (lang: string) => join(sourcesDir, `corrections-${lang}.jsonl`);
+export const SUPPLEMENT_STEPS: Step[] = [
+  ...SUPPLEMENT_LANGS.map((lang) => ({ run: "supplement", args: ["--lang", lang, "--file", supplementFile(lang)] })),
+  // Persisch zuletzt: geprüfte Lernpfad-Wörter und Korrekturen gehen vor (siehe importers/curate.ts).
+  { run: "curate", args: ["--lang", "fa", "--file", correctionsFile("fa")] },
+];
 
 /** Wortformen unter ihrem Grundwort zusammenfassen (alle Sprachen, ohne Neuimport). */
 export const LINK_FORMS_STEPS: Step[] = ["de", "en", "es", "fa", "ja"].map((lang) => ({ run: "link-forms", args: ["--lang", lang] }));
@@ -187,7 +199,7 @@ export async function readSource(flags: Record<string, string>, log: Log, cache 
 }
 
 export async function runOne(db: Db, command: string, flags: Record<string, string>, log: Log, cache = cacheDir): Promise<void> {
-  const src = command === "legacy-fa-de" || command === "commons-audio" || command === "kaikki" || command === "supplement" || command === "link-forms" ? null : await readSource(flags, log, cache);
+  const src = command === "legacy-fa-de" || command === "commons-audio" || command === "kaikki" || command === "supplement" || command === "curate" || command === "link-forms" || command === "wiktionary-de" || command === "course" ? null : await readSource(flags, log, cache);
   switch (command) {
     case "frequency": {
       const n = await importFrequency(db, flags.lang, src!.text, src!.path, Number(flags.limit ?? 50000));
@@ -231,8 +243,32 @@ export async function runOne(db: Db, command: string, flags: Record<string, stri
       await importSupplement(db, { lang: flags.lang, file: path, text: readFileSync(path, "utf8"), log });
       return;
     }
+    case "curate": {
+      if (!isLangCode(flags.lang)) throw new Error("--lang fehlt oder unbekannt");
+      const path = flags.file ?? correctionsFile(flags.lang);
+      await curateDictionary(db, { lang: flags.lang, corrections: readCorrections(path), file: path, log });
+      return;
+    }
+    case "wiktionary-de": {
+      const location = flags.url ?? flags.file ?? WIKTIONARY_TRANSLATION_SOURCES[1].url;
+      const path = /^https?:\/\//.test(location) ? await downloadToCache(location, log, cache) : location;
+      const list = flags.frequency ?? frequencyUrl("de");
+      const frequency = readFileSync(/^https?:\/\//.test(list) ? await downloadToCache(list, log, cache) : list, "utf8");
+      const files = readCourseFiles(flags.reference ?? referenceDir, flags.themes ?? themesFile);
+      const r = await importWiktionaryDe(db, { file: path, lines: jsonlLines(path), frequency, required: courseLemmas(files, "de"), log });
+      log(`  wiktionary-de: ${r.words} Wörter (${r.created} neu), ${r.senses} Bedeutungen, ${r.forms} Formen`);
+      return;
+    }
+    case "course": {
+      const reference = flags.reference ?? referenceDir;
+      await importCourse(db, { files: readCourseFiles(reference, flags.themes ?? themesFile), file: reference, log });
+      return;
+    }
     case "link-forms": {
       if (!isLangCode(flags.lang)) throw new Error("--lang fehlt oder unbekannt");
+      // Persisch: zuerst Einträge ohne Wortart mit dem passenden zusammenführen.
+      const merged = flags.lang === "fa" ? await db.tx((t) => mergeBareEntries(t, flags.lang)) : null;
+      if (merged) log(`  ${merged.merged.length} von ${merged.pairs} Einträgen ohne Wortart zusammengeführt`);
       const r = await db.tx((t) => linkBaseFormsParts(t, flags.lang));
       log(`  link-forms ${flags.lang}: ${r.byGloss + r.byForm} Wortformen zugeordnet (${r.byGloss} über Verweise, ${r.byForm} über Beugungstabellen, davon ${r.own} mit eigener Bedeutung)`);
       return;

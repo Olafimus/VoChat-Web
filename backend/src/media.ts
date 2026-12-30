@@ -19,6 +19,8 @@ export interface MediaStore {
   put(key: string, body: Uint8Array, contentType: string): Promise<void>;
   get(key: string): Promise<StoredObject | null>;
   delete(key: string): Promise<void>;
+  /** Alle hochgeladenen Dateien löschen (nur lokal; fehlt bei S3). */
+  clear?(): Promise<void>;
 }
 
 export interface MediaConfig {
@@ -38,6 +40,9 @@ export function sniffImage(bytes: Uint8Array): { contentType: string; ext: strin
   if (starts([0x47, 0x49, 0x46, 0x38])) return { contentType: "image/gif", ext: "gif" };
   return null;
 }
+
+/** Ordner, unter denen Uploads liegen (Profilbilder, Chat, Aufnahmen). */
+const MEDIA_PREFIXES = ["avatars", "chat", "recordings"];
 
 export class LocalMediaStore implements MediaStore {
   readonly driver = "local" as const;
@@ -71,6 +76,11 @@ export class LocalMediaStore implements MediaStore {
     const file = this.path(key);
     await rm(file, { force: true });
     await rm(file + ".type", { force: true });
+  }
+
+  /** Nur die eigenen Unterordner – im Verzeichnis kann auch der Cache der Sprachausgabe liegen. */
+  async clear(): Promise<void> {
+    for (const prefix of MEDIA_PREFIXES) await rm(this.path(prefix), { recursive: true, force: true });
   }
 }
 

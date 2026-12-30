@@ -6,6 +6,8 @@ import {
   noteSchema,
   goalSchema,
   glyphSchema,
+  formProgressSchema,
+  practiceSchema,
   reviewSchema,
   type Collection,
   type PullResponse,
@@ -14,7 +16,7 @@ import {
 } from "@vochat/shared";
 import type { Db } from "./db/index.js";
 
-const schemas = { cards: cardSchema, messages: messageSchema, reviews: reviewSchema, collections: collectionSchema, notes: noteSchema, goals: goalSchema, glyphs: glyphSchema } as const;
+const schemas = { cards: cardSchema, messages: messageSchema, reviews: reviewSchema, collections: collectionSchema, notes: noteSchema, goals: goalSchema, glyphs: glyphSchema, forms: formProgressSchema, practice: practiceSchema } as const;
 
 /**
  * Spalten für serverseitige Auswertungen ohne JSON-Funktionen:
@@ -94,12 +96,13 @@ export async function syncPublicCollection(db: Db, userId: string, c: Collection
     return;
   }
   await db.run(
-    `INSERT INTO public_collections (id, user_id, kind, media_type, lang, level, title, title_key, description, owner_name, item_count, items, updated_at, gloss_lang)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+    `INSERT INTO public_collections (id, user_id, kind, media_type, lang, level, title, title_key, description, owner_name, item_count, items, updated_at, gloss_lang, group_key, texts)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
      ON CONFLICT (id) DO UPDATE SET
        kind = excluded.kind, media_type = excluded.media_type, lang = excluded.lang, level = excluded.level,
        title = excluded.title, title_key = excluded.title_key, description = excluded.description,
-       owner_name = excluded.owner_name, item_count = excluded.item_count, items = excluded.items, updated_at = excluded.updated_at, gloss_lang = excluded.gloss_lang
+       owner_name = excluded.owner_name, item_count = excluded.item_count, items = excluded.items, updated_at = excluded.updated_at, gloss_lang = excluded.gloss_lang,
+       group_key = excluded.group_key, texts = excluded.texts
      WHERE public_collections.user_id = excluded.user_id`,
     [
       c.id,
@@ -116,6 +119,8 @@ export async function syncPublicCollection(db: Db, userId: string, c: Collection
       JSON.stringify(c.items),
       c.updatedAt,
       c.glossLang ?? null,
+      c.group ?? null,
+      c.titleText || c.descriptionText ? JSON.stringify({ title: c.titleText, description: c.descriptionText }) : null,
     ],
   );
 }

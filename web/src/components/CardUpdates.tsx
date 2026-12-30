@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
-import { isSubstantialChange, LANGUAGES, type LangCode } from "@vochat/shared";
+import { isSubstantialChange } from "@vochat/shared";
 import { review, type HistoryEntry } from "../api/client";
 import { useSession } from "../session";
+import { langName, t, uiLocale } from "../lib/i18n";
 import type { CardRow } from "../local/collections";
 import { acceptUpdate, cardGlossLang, ignoreUpdate } from "../lib/cards";
 import { updateSignature } from "../lib/linker";
@@ -9,16 +10,16 @@ import { DiffText } from "./DiffText";
 import { WordView } from "./WordView";
 import { IconEdit } from "./icons";
 
-const FIELD_LABEL = { gloss: "Bedeutung", pronunciation: "Aussprache", cefr: "Niveau" } as const;
+const FIELD_LABEL = { gloss: t("Bedeutung"), pronunciation: t("Aussprache"), cefr: t("Niveau") } as const;
 const ACTION_LABEL: Record<string, string> = {
-  "sense.edit": "hat die Bedeutung korrigiert",
-  "sense.hide": "hat eine Bedeutung entfernt",
-  "sense.add": "hat eine Bedeutung ergänzt",
-  "translation.add": "hat eine Übersetzung ergänzt",
-  "translation.hide": "hat eine Übersetzung entfernt",
-  "pronunciation.set": "hat die Aussprache gesetzt",
-  "contribution.verified": "Community-Vorschlag verifiziert",
-  "review.approve": "hat den Eintrag geprüft",
+  "sense.edit": t("hat die Bedeutung korrigiert"),
+  "sense.hide": t("hat eine Bedeutung entfernt"),
+  "sense.add": t("hat eine Bedeutung ergänzt"),
+  "translation.add": t("hat eine Übersetzung ergänzt"),
+  "translation.hide": t("hat eine Übersetzung entfernt"),
+  "pronunciation.set": t("hat die Aussprache gesetzt"),
+  "contribution.verified": t("Community-Vorschlag verifiziert"),
+  "review.approve": t("hat den Eintrag geprüft"),
 };
 
 /** Liste vorgeschlagener Korrekturen für Wörter der eigenen Sammlung – mit Diff und Entscheidung je Wort. */
@@ -27,18 +28,18 @@ export function CardUpdates({ cards }: { cards: CardRow[] }) {
   const { collections } = useSession();
   if (pending.length === 0) return null;
   return (
-    <section className="card stack updates" aria-label="Korrekturen">
+    <section className="card stack updates" aria-label={t("Korrekturen")}>
       <div className="row">
-        <h3 style={{ margin: 0 }} className="icon-title"><IconEdit size={18} aria-hidden /> Korrekturen für deine Wörter ({pending.length})</h3>
+        <h3 style={{ margin: 0 }} className="icon-title"><IconEdit size={18} aria-hidden /> {t("Korrekturen für deine Wörter ({n})", { n: pending.length })}</h3>
         <span className="spacer" />
         {pending.length > 1 && (
           <button className="small-btn" onClick={() => pending.forEach((c) => acceptUpdate(collections, c, { resetLearning: false }))}>
-            Alle übernehmen (Lernstand behalten)
+            {t("Alle übernehmen (Lernstand behalten)")}
           </button>
         )}
       </div>
       <p className="muted small">
-        Das Wörterbuch wurde geändert. Du entscheidest je Wort, ob du die Korrektur übernimmst – und ob dein bisheriger Lernstand bleibt.
+        {t("Das Wörterbuch wurde geändert. Du entscheidest je Wort, ob du die Korrektur übernimmst – und ob dein bisheriger Lernstand bleibt.")}
       </p>
       <ul className="list">
         {pending.map((c) => (
@@ -55,7 +56,6 @@ function UpdateItem({ card }: { card: CardRow }) {
   // Bedeutung wechselt die Sprache (z. B. war nur englisch da, jetzt gibt es sie in der Muttersprache)
   const newLang = fields.gloss ? card.pendingUpdate!.glossLang ?? null : null;
   const langChanged = !!newLang && newLang !== cardGlossLang(card, user.nativeLang);
-  const langName = newLang ? LANGUAGES[newLang as LangCode]?.name ?? newLang : "";
   const meaningChanged = !!fields.gloss && isSubstantialChange(fields.gloss.from, fields.gloss.to);
   const [reset, setReset] = useState(meaningChanged && card.reps > 0);
   const [why, setWhy] = useState<HistoryEntry | null>(null);
@@ -74,9 +74,9 @@ function UpdateItem({ card }: { card: CardRow }) {
         <div key={f} className="small">
           {f === "gloss" && langChanged ? (
             <>
-              <span className="muted">Bedeutung jetzt auf {langName} verfügbar: </span>
+              <span className="muted">{t("Bedeutung jetzt auf {lang} verfügbar:", { lang: langName(newLang!) })} </span>
               <b>{fields[f]!.to}</b>
-              <span className="muted"> (bisher: {fields[f]!.from})</span>
+              <span className="muted"> {t("(bisher: {value})", { value: fields[f]!.from ?? "" })}</span>
             </>
           ) : (
             <>
@@ -88,18 +88,18 @@ function UpdateItem({ card }: { card: CardRow }) {
       ))}
       {why && (
         <div className="muted small">
-          {why.actor?.name ?? "Wörterbuch"} {ACTION_LABEL[why.action] ?? why.action} · {new Date(why.at).toLocaleDateString("de-DE")}
+          {why.actor?.name ?? t("Wörterbuch")} {ACTION_LABEL[why.action] ?? why.action} · {new Date(why.at).toLocaleDateString(uiLocale())}
         </div>
       )}
       {card.reps > 0 && (
         <label className="inline small">
           <input type="checkbox" checked={reset} onChange={(e) => setReset(e.target.checked)} />
-          Lernstand zurücksetzen{meaningChanged ? " (empfohlen: die Bedeutung hat sich geändert)" : ""}
+          {t("Lernstand zurücksetzen")}{meaningChanged ? ` ${t("(empfohlen: die Bedeutung hat sich geändert)")}` : ""}
         </label>
       )}
       <div className="row">
-        <button className="small-btn primary" onClick={() => acceptUpdate(collections, card, { resetLearning: reset })}>Übernehmen</button>
-        <button className="small-btn" onClick={() => ignoreUpdate(collections, card, updateSignature(fields))}>Ignorieren</button>
+        <button className="small-btn primary" onClick={() => acceptUpdate(collections, card, { resetLearning: reset })}>{t("Übernehmen")}</button>
+        <button className="small-btn" onClick={() => ignoreUpdate(collections, card, updateSignature(fields))}>{t("Ignorieren")}</button>
       </div>
     </li>
   );

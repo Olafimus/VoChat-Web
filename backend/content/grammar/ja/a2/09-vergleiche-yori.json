@@ -1,0 +1,32 @@
+{"id":"vergleiche-yori","topic":"adjective",
+"title":{"de":"Vergleiche: より, のほうが, 一番","en":"Comparisons: より, のほうが, 一番"},
+"summary":{"de":"Du kannst Dinge vergleichen und sagen, was du am liebsten magst.","en":"You can compare things and say what you like best."},
+"blocks":[
+{"type":"text","text":{"de":"Japanische Adjektive ändern sich beim Vergleichen nicht. **A は B より** 高い = A ist teurer als B. **より** heißt „als“ und steht hinter dem, womit man vergleicht. Mit **B より A のほうが** betonst du, dass A „gewinnt“.","en":"Japanese adjectives do not change in comparisons. **A は B より** 高い = A is more expensive than B. **より** means “than” and follows the thing compared against. **B より A のほうが** stresses that A wins."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+["A は B より 大きい",{"de":"A ist größer als B","en":"A is bigger than B"}],
+["B より A のほうが 大きい",{"de":"A ist größer als B (A betont)","en":"A is bigger than B (stress on A)"}],
+["A と B と どちらが 大きいですか",{"de":"Was ist größer, A oder B?","en":"Which is bigger, A or B?"}],
+["A のほうが 大きいです",{"de":"A ist größer","en":"A is bigger"}],
+["…の中で A が 一番 大きい",{"de":"A ist am größten von …","en":"A is the biggest of …"}],
+["B ほど 大きくない",{"de":"nicht so groß wie B","en":"not as big as B"}]]},
+{"type":"examples","items":[
+{"text":"バスは電車**より**安いです。","reading":"バスはでんしゃよりやすいです。","de":"Der Bus ist billiger als der Zug.","en":"The bus is cheaper than the train."},
+{"text":"犬**より**猫**のほうが**好きです。","reading":"いぬよりねこのほうがすきです。","de":"Ich mag Katzen lieber als Hunde.","en":"I like cats better than dogs."},
+{"text":"コーヒーとお茶と**どちらが**いいですか。","reading":"コーヒーとおちゃとどちらがいいですか。","de":"Was möchten Sie lieber, Kaffee oder Tee?","en":"Which would you like, coffee or tea?"},
+{"text":"季節の中で秋が**一番**好きです。","reading":"きせつのなかであきがいちばんすきです。","de":"Von den Jahreszeiten mag ich den Herbst am liebsten.","en":"Of the seasons I like autumn best."},
+{"text":"今日は昨日**ほど**寒くないです。","reading":"きょうはきのうほどさむくないです。","de":"Heute ist es nicht so kalt wie gestern.","en":"Today isn't as cold as yesterday."}]},
+{"type":"text","text":{"de":"Bei zwei Dingen fragt man **どちら** (locker どっち), bei drei oder mehr **どれ**, **何**, **だれ** oder **どこ** mit 一番. Die Antwort auf どちら ist …のほうが.","en":"For two things ask **どちら** (casually どっち), for three or more **どれ**, **何**, **だれ** or **どこ** with 一番. Answer どちら with …のほうが."}},
+{"type":"tip","text":{"de":"より steht beim Verlierer: B より A. Wer das vertauscht, sagt das Gegenteil.","en":"より goes with the “loser”: B より A. Swap them and you say the opposite."}}],
+"exercises":[
+{"type":"choice","q":"ひこうきは でんしゃ___ はやいです。","options":["ほど","より","まで","など"],"answer":1,"tr":{"de":"Das Flugzeug ist schneller als der Zug.","en":"The plane is faster than the train."}},
+{"type":"choice","q":"なつより ふゆ___ 好きです。","options":["のほうが","のほどが","よりが","のなかが"],"answer":0,"tr":{"de":"Ich mag den Winter lieber als den Sommer.","en":"I like winter better than summer."}},
+{"type":"choice","q":"にくと さかなと ___が 好きですか。","options":["どれ","なに","どちら","どの"],"answer":2,"tr":{"de":"Magst du lieber Fleisch oder Fisch?","en":"Do you like meat or fish better?"},"why":{"de":"Zwei Dinge: どちら.","en":"Two things: どちら."}},
+{"type":"choice","q":"くだものの 中で 何が ___ 好きですか。","options":["もっと","より","とても","一番"],"answer":3,"tr":{"de":"Welches Obst magst du am liebsten?","en":"Which fruit do you like best?"}},
+{"type":"choice","q":"きょうは きのう___ あつくないです。","options":["ほど","ほう","まで","のほう"],"answer":0,"tr":{"de":"Heute ist es nicht so heiß wie gestern.","en":"Today isn't as hot as yesterday."},"why":{"de":"„nicht so … wie“: ほど + Verneinung.","en":"“not as … as”: ほど + negative."}},
+{"type":"choice","q":"日本___ 中国の ほうが 大きいです。","options":["ほど","より","は","が"],"answer":1,"tr":{"de":"China ist größer als Japan.","en":"China is bigger than Japan."}},
+{"type":"type","q":"かぞくの 中で 父が ___ せが 高いです。","answers":["一番","いちばん"],"tr":{"de":"In der Familie ist mein Vater am größten.","en":"My father is the tallest in the family."}},
+{"type":"type","q":"バスより 電車の___が べんりです。","answers":["ほう","方"],"tr":{"de":"Der Zug ist praktischer als der Bus.","en":"The train is more convenient than the bus."}},
+{"type":"type","q":"この 本は あの 本___ おもしろいです。","answers":["より"],"tr":{"de":"Dieses Buch ist interessanter als jenes.","en":"This book is more interesting than that one."}},
+{"type":"order","parts":["兄は","私より","背が","高いです。"],"tr":{"de":"Mein großer Bruder ist größer als ich.","en":"My older brother is taller than me."}},
+{"type":"order","parts":["スポーツの中で","サッカーが","一番","好きです。"],"also":[[1,0,2,3]],"tr":{"de":"Von allen Sportarten mag ich Fußball am liebsten.","en":"Of all sports I like football best."}}]}

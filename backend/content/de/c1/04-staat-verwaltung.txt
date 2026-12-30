@@ -1,0 +1,50 @@
+title: Staat, Verwaltung und Bürokratie | State, administration and bureaucracy | دولت، اداره و دیوان‌سالاری
+description: Du kannst amtliche Schreiben verstehen und über den Staatsaufbau sprechen. | You can understand official letters and talk about how the state is organized. | می‌توانید نامه‌های رسمی را بفهمید و دربارهٔ ساختار دولت صحبت کنید.
+== sentences
+Die Gewaltenteilung trennt Legislative, Exekutive und Judikative. | The separation of powers divides the legislative, executive and judiciary. | تفکیک قوا، قوهٔ مقننه، مجریه و قضائیه را از هم جدا می‌کند.
+Die Gesetzesnovelle soll das Genehmigungsverfahren deutlich vereinfachen. | The amending act is meant to simplify the approval process considerably. | قرار است قانون اصلاحی روند صدور مجوز را بسیار ساده‌تر کند.
+Gegen den Bescheid kann man ein Rechtsmittel einlegen. | You can lodge an appeal against the decision. | می‌توان به این حکم اداری اعتراض قانونی کرد.
+Manches Amtsdeutsch ist selbst für Muttersprachler schwer verständlich. | Some officialese is hard to understand even for native speakers. | برخی از متن‌های اداری آلمانی حتی برای اهل زبان هم دشوارند.
+Die Behörde ordnete das Verbot an, und es ist inzwischen rechtskräftig. | The authority ordered the ban, and it is now legally binding. | مقام اداری این ممنوعیت را صادر کرد و اکنون قطعی است.
+Die Kommune darf eine eigene Satzung erlassen. | The municipality may issue its own statute. | شهرداری می‌تواند اساسنامهٔ خودش را تصویب کند.
+== words
+Verwaltungsapparat | m | administrative apparatus | دستگاه اداری | Der Verwaltungsapparat gilt als schwerfällig. | The administrative apparatus is considered cumbersome. | دستگاه اداری کند و سنگین شمرده می‌شود.
+Sperrfrist | f | blocking period | مهلت ممنوعیت | Für diese Unterlagen gilt eine Sperrfrist von dreißig Jahren. | A blocking period of thirty years applies to these documents. | برای این اسناد سی سال مهلت محرمانگی در نظر گرفته شده است.
+anordnen | verb | to order | دستور دادن | Das Gericht ordnete eine neue Untersuchung an. | The court ordered a new investigation. | دادگاه دستور تحقیق تازه‌ای داد.
+Legislative | f | legislature | قوهٔ مقننه | Die Legislative beschließt die Gesetze. | The legislature passes the laws. | قوهٔ مقننه قانون‌ها را تصویب می‌کند.
+Föderalismus | m | federalism | نظام فدرالی | Der Föderalismus gibt den Ländern viel Spielraum. | Federalism gives the states a lot of leeway. | نظام فدرالی به ایالت‌ها آزادی عمل زیادی می‌دهد.
+unter Vorbehalt | expr | with reservations | مشروط، با قید احتیاط | Die Zusage gilt nur unter Vorbehalt. | The commitment applies only with reservations. | این موافقت فقط به‌صورت مشروط است.
+obliegen | verb | to be incumbent upon | بر عهدهٔ کسی بودن | Die Aufsicht obliegt der zuständigen Behörde. | Supervision is the responsibility of the competent authority. | نظارت بر عهدهٔ سازمان مسئول است.
+Erlass | m | decree | بخشنامه | Der Erlass des Ministeriums trat sofort in Kraft. | The ministry's decree came into force immediately. | بخشنامهٔ وزارتخانه بی‌درنگ اجرایی شد.
+Gebietskörperschaft | f | territorial authority | نهاد محلی و منطقه‌ای | Auch ein Landkreis ist eine Gebietskörperschaft. | A rural district is also a territorial authority. | بخشداری هم یک نهاد منطقه‌ای است.
+amtlich | adj | official | رسمی | Die amtlichen Ergebnisse werden morgen bekannt gegeben. | The official results will be announced tomorrow. | نتایج رسمی فردا اعلام می‌شود.
+genehmigen | verb | to approve, to permit | تصویب کردن، مجوز دادن | Der Stadtrat hat den Bau genehmigt. | The city council approved the construction. | شورای شهر ساخت‌وساز را تصویب کرد.
+Exekutive | f | executive branch | قوهٔ مجریه | Zur Exekutive gehören Regierung und Polizei. | The government and the police belong to the executive. | دولت و پلیس جزو قوهٔ مجریه‌اند.
+Ermessensspielraum | m | discretionary leeway | دامنهٔ اختیار تشخیص | Die Beamtin hat in diesem Fall einen Ermessensspielraum. | The official has discretionary leeway in this case. | آن کارمند در این مورد اختیار تشخیص دارد.
+rechtskräftig | adj | legally binding | قطعی و لازم‌الاجرا | Das Urteil ist noch nicht rechtskräftig. | The judgment is not yet legally binding. | این رأی هنوز قطعی نشده است.
+Kommune | f | municipality | شهرداری، دهیاری | Viele Kommunen leiden unter knappen Kassen. | Many municipalities suffer from tight budgets. | بسیاری از شهرداری‌ها از کمبود بودجه رنج می‌برند.
+Rechtsmittel | n | legal remedy | راه اعتراض قانونی | Er verzichtete auf alle Rechtsmittel. | He waived all legal remedies. | او از همهٔ راه‌های اعتراض قانونی چشم پوشید.
+beanspruchen | verb | to claim | ادعای مالکیت کردن | Beide Staaten beanspruchen das Gebiet für sich. | Both states claim the territory for themselves. | هر دو کشور این منطقه را از آنِ خود می‌دانند.
+Satzung | f | statutes, bylaws | اساسنامه | Die Satzung des Vereins wurde geändert. | The association's statutes were amended. | اساسنامهٔ انجمن تغییر کرد.
+behördliche Auflage | expr | official requirement | الزام اداری | Die Gaststätte muss eine behördliche Auflage erfüllen. | The restaurant has to meet an official requirement. | رستوران باید یک الزام اداری را برآورده کند.
+Amtsträger | m | public official | مقام رسمی | Amtsträger dürfen keine Geschenke annehmen. | Public officials must not accept gifts. | مقام‌های رسمی نباید هدیه بپذیرند.
+untersagen | verb | to prohibit | منع کردن | Das Rauchen ist im gesamten Gebäude untersagt. | Smoking is prohibited throughout the building. | سیگارکشیدن در سراسر ساختمان ممنوع است.
+Bürokratie | f | bureaucracy | دیوان‌سالاری | Zu viel Bürokratie bremst junge Firmen. | Too much bureaucracy holds back young companies. | دیوان‌سالاری زیاد جلوی شرکت‌های نوپا را می‌گیرد.
+hoheitlich | adj | sovereign, governmental | حاکمیتی | Die Polizei erfüllt hoheitliche Aufgaben. | The police carry out sovereign tasks. | پلیس وظایف حاکمیتی انجام می‌دهد.
+Judikative | f | judiciary | قوهٔ قضائیه | Die Judikative muss unabhängig sein. | The judiciary must be independent. | قوهٔ قضائیه باید مستقل باشد.
+Unbedenklichkeitsbescheinigung | f | clearance certificate | گواهی بلامانع بودن | Für die Ummeldung braucht man eine Unbedenklichkeitsbescheinigung. | You need a clearance certificate for the re-registration. | برای تغییر ثبت به گواهی بلامانع بودن نیاز است.
+erlassen | verb | to enact, to issue | صادر کردن، تصویب کردن | Das Parlament erließ ein neues Gesetz. | Parliament enacted a new law. | مجلس قانون تازه‌ای تصویب کرد.
+Amtshandlung | f | official act | اقدام رسمی | Die erste Amtshandlung des Bürgermeisters war ein Schulbesuch. | The mayor's first official act was a school visit. | نخستین اقدام رسمی شهردار بازدید از یک مدرسه بود.
+Hoheitsgebiet | n | sovereign territory | قلمرو حاکمیت | Das Schiff befand sich im Hoheitsgebiet eines anderen Staates. | The ship was in another state's territory. | کشتی در قلمرو دولت دیگری بود.
+gewähren | verb | to grant | اعطا کردن | Die Behörde gewährte ihm eine Fristverlängerung. | The authority granted him a deadline extension. | اداره به او تمدید مهلت داد.
+Verordnung | f | ordinance, regulation | آیین‌نامه | Die neue Verordnung regelt den Lärmschutz. | The new regulation governs noise protection. | آیین‌نامهٔ جدید مقابله با سروصدا را تنظیم می‌کند.
+von Amts wegen | expr | ex officio | به حکم وظیفه، رأساً | Das Verfahren wird von Amts wegen eingeleitet. | The proceedings are initiated ex officio. | رسیدگی رأساً از سوی مقام مسئول آغاز می‌شود.
+behördlich | adj | official, administrative | اداری | Für die Veranstaltung ist eine behördliche Genehmigung nötig. | The event requires official permission. | برای این برنامه مجوز اداری لازم است.
+anfechten | verb | to contest, to challenge | اعتراض کردن به | Die Mieter wollen den Bescheid anfechten. | The tenants want to challenge the decision. | مستأجران می‌خواهند به حکم اعتراض کنند.
+Genehmigungsverfahren | n | approval process | روند صدور مجوز | Das Genehmigungsverfahren dauert viele Monate. | The approval process takes many months. | روند صدور مجوز ماه‌ها طول می‌کشد.
+versagen | verb | to refuse, to deny | از دادن چیزی خودداری کردن | Dem Antragsteller wurde die Zustimmung versagt. | The applicant was refused consent. | از موافقت با متقاضی خودداری شد.
+Gewaltenteilung | f | separation of powers | تفکیک قوا | Die Gewaltenteilung schützt vor Machtmissbrauch. | The separation of powers protects against abuse of power. | تفکیک قوا از سوءاستفاده از قدرت جلوگیری می‌کند.
+Amtsdeutsch | n | officialese | زبان اداری آلمانی | Das Formular ist voller unverständlichem Amtsdeutsch. | The form is full of incomprehensible officialese. | این فرم پر از زبان اداری نامفهوم است.
+zuwiderhandeln | verb | to contravene | تخلف کردن از | Wer der Anordnung zuwiderhandelt, muss mit einer Strafe rechnen. | Anyone who contravenes the order must expect a penalty. | کسی که از دستور تخلف کند باید منتظر مجازات باشد.
+unanfechtbar | adj | incontestable | غیرقابل اعتراض | Die Entscheidung ist unanfechtbar. | The decision cannot be contested. | این تصمیم غیرقابل اعتراض است.
+Gesetzesnovelle | f | amending act | قانون اصلاحی | Die Gesetzesnovelle tritt im Januar in Kraft. | The amending act comes into force in January. | قانون اصلاحی از ژانویه اجرا می‌شود.

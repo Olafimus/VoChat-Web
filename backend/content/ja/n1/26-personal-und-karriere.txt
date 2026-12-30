@@ -1,0 +1,52 @@
+title: Personal und Karriere | Human resources and career | نیروی انسانی و مسیر شغلی
+description: Du kannst über Bewerbung, Anstellung und Aufstieg sprechen. | You can talk about applications, employment and promotion. | شما می‌توانید دربارهٔ درخواست کار، استخدام و ارتقای شغلی صحبت کنید.
+== sentences
+第一志望の会社から内定をもらいました。 | Ich habe eine Einstellungszusage von meiner Wunschfirma erhalten. | I received a job offer from my first-choice company.
+新人は来月、大阪の支店に配属されます。 | Die Neuen werden nächsten Monat der Filiale in Osaka zugeteilt. | The new recruits will be assigned to the Osaka branch next month.
+上司は部下の査定をしなければなりません。 | Vorgesetzte müssen ihre Mitarbeiter beurteilen. | Superiors have to evaluate their subordinates.
+定年で退職する時に退職金が出ます。 | Beim Ausscheiden mit Erreichen der Altersgrenze gibt es eine Abfindung. | A retirement allowance is paid when you retire at the age limit.
+労働組合は賃金と待遇の改善を求めています。 | Die Gewerkschaft fordert bessere Löhne und Arbeitsbedingungen. | The labour union is demanding better wages and conditions.
+適性と特技を考えて人材を採用します。 | Bei der Einstellung achten wir auf Eignung und besondere Fähigkeiten. | We hire people with their aptitude and special skills in mind.
+== words
+雇用 | こよう | noun | Beschäftigung, Anstellung | employment | اشتغال | 政府は若者の雇用を増やそうとしています。 | Die Regierung will mehr Jobs für junge Menschen schaffen. | The government is trying to increase employment for young people.
+上司 | じょうし | noun | Vorgesetzter | boss, superior | مافوق | 困ったことがあれば上司に相談します。 | Bei Problemen wende ich mich an meinen Vorgesetzten. | If I have a problem, I consult my boss.
+志望 | しぼう | noun | Wunsch (Berufs-/Studienziel) | aspiration, choice | هدف دلخواه | この会社を志望した理由を話しました。 | Ich habe erklärt, warum ich mich bei dieser Firma bewerbe. | I explained why I wanted to join this company.
+賃金 | ちんぎん | noun | Lohn | wages | دستمزد | 物価は上がっても賃金はあまり変わりません。 | Die Preise steigen, doch die Löhne ändern sich kaum. | Prices rise, but wages hardly change.
+転勤 | てんきん | noun | Versetzung an einen anderen Ort | job transfer | انتقال به شهر دیگر | 夫の転勤で福岡に引っ越しました。 | Wegen der Versetzung meines Mannes sind wir nach Fukuoka gezogen. | We moved to Fukuoka because of my husband's transfer.
+選考 | せんこう | noun | Auswahlverfahren | selection, screening | فرایند گزینش | 書類の選考を通れば面接があります。 | Wer die Vorauswahl der Unterlagen besteht, wird zum Gespräch eingeladen. | If you pass the document screening, there is an interview.
+労力 | ろうりょく | noun | Arbeitsaufwand, Mühe | labour, effort | زحمت و نیروی کار | この作業には多くの時間と労力がかかります。 | Diese Arbeit kostet viel Zeit und Mühe. | This task takes a lot of time and effort.
+幹部 | かんぶ | noun | Führungskraft, Führungsebene | executive | مدیر ارشد | 会社の幹部が集まって方針を決めました。 | Die Führungskräfte der Firma trafen sich und legten den Kurs fest. | The company's executives met and decided on the policy.
+辞退 | じたい | noun | Ablehnen (eines Angebots) | declining | انصراف | 別の会社に決めたので、内定を辞退しました。 | Ich hatte mich für eine andere Firma entschieden und die Zusage abgelehnt. | I had chosen another company, so I declined the offer.
+適性 | てきせい | noun | Eignung | aptitude | استعداد و تناسب | 検査で自分の適性を調べました。 | Mit einem Test habe ich meine Eignung geprüft. | I checked my aptitude with a test.
+手当 | てあて | noun | Zulage | allowance | فوق‌العادهٔ حقوق | 家族がいる社員には手当が出ます。 | Angestellte mit Familie erhalten eine Zulage. | Employees with families receive an allowance.
+昇進 | しょうしん | noun | Beförderung | promotion | ارتقای مقام | 彼は三十歳で課長に昇進しました。 | Er wurde mit dreißig zum Sektionsleiter befördert. | He was promoted to section chief at thirty.
+即戦力 | そくせんりょく | noun | sofort einsetzbare Kraft | immediately effective worker | نیروی آمادهٔ کار | 会社は経験のある即戦力を求めています。 | Die Firma sucht erfahrene, sofort einsetzbare Kräfte. | The company wants experienced people who can contribute at once.
+辞職 | じしょく | noun | Rücktritt, Kündigung | resignation | استعفا | 大臣は責任を取って辞職しました。 | Der Minister übernahm die Verantwortung und trat zurück. | The minister took responsibility and resigned.
+採用 | さいよう | noun | Einstellung | hiring, recruitment | استخدام | 今年は十人の新卒を採用しました。 | Dieses Jahr haben wir zehn Hochschulabsolventen eingestellt. | This year we hired ten new graduates.
+部下 | ぶか | noun | Untergebener, Mitarbeiter | subordinate | زیردست | 彼は部下から信頼されています。 | Er genießt das Vertrauen seiner Mitarbeiter. | He is trusted by his subordinates.
+願書 | がんしょ | noun | Bewerbungsformular (Zulassung) | written application | فرم درخواست پذیرش | 大学の願書は今月中に出してください。 | Reichen Sie den Zulassungsantrag für die Uni noch diesen Monat ein. | Please submit your university application this month.
+左遷 | させん | noun | Strafversetzung, Degradierung | demotion, relegation | تنزل و تبعید شغلی | 失敗の責任を問われて地方に左遷されました。 | Wegen des Fehlers wurde er in die Provinz strafversetzt. | He was demoted to a regional post over the failure.
+従業員 | じゅうぎょういん | noun | Beschäftigter, Belegschaft | employee | کارکنان | この店には従業員が八人います。 | Dieses Geschäft hat acht Beschäftigte. | This shop has eight employees.
+兼業 | けんぎょう | noun | Nebentätigkeit | side business | شغل دوم | 父は農業と兼業で働いています。 | Mein Vater arbeitet neben der Landwirtschaft noch in einem zweiten Beruf. | My father combines another job with farming.
+主任 | しゅにん | noun | Gruppenleiter | chief, senior staff | سرپرست | 四月から主任を任されることになりました。 | Ab April soll ich die Gruppenleitung übernehmen. | From April I am to be made chief of the team.
+特技 | とくぎ | noun | besondere Fähigkeit | special skill | مهارت ویژه | 私の特技は料理です。 | Meine besondere Fähigkeit ist das Kochen. | My special skill is cooking.
+出世 | しゅっせ | noun | Karriere, Aufstieg | success in life, promotion | پیشرفت شغلی | 彼は出世よりも家族との時間を大切にします。 | Ihm ist Zeit mit der Familie wichtiger als der Aufstieg. | He values time with his family more than getting ahead.
+異動 | いどう | noun | Versetzung (intern) | personnel transfer | جابه‌جایی سازمانی | 春の異動で営業部に移りました。 | Bei den Versetzungen im Frühjahr kam ich in den Vertrieb. | I moved to the sales department in the spring reshuffle.
+失業保険 | しつぎょうほけん | noun | Arbeitslosenversicherung, -geld | unemployment insurance | بیمهٔ بیکاری | 仕事を辞めた後、失業保険をもらいました。 | Nach der Kündigung habe ich Arbeitslosengeld bezogen. | After leaving my job I received unemployment benefits.
+志願 | しがん | noun | freiwillige Bewerbung | volunteering, application | داوطلب شدن | 彼女は海外の支店を志願しました。 | Sie hat sich freiwillig für die Auslandsfiliale gemeldet. | She volunteered for the overseas branch.
+解雇 | かいこ | noun | Entlassung | dismissal | اخراج | 不況で多くの人が解雇されました。 | Wegen der Rezession wurden viele Menschen entlassen. | Many people were dismissed because of the recession.
+役職 | やくしょく | noun | Amt, Führungsposition | managerial position | سمت | 会社では役職ではなく名前で呼び合います。 | In der Firma reden wir uns mit Namen an, nicht mit Titeln. | At the company we call each other by name, not by title.
+赴任 | ふにん | noun | Antritt einer Stelle auswärts | taking up a post | عزیمت به محل خدمت | 来年から海外に赴任する予定です。 | Ab nächstem Jahr soll ich eine Stelle im Ausland antreten. | I am due to take up a post abroad next year.
+職員 | しょくいん | noun | Mitarbeiter (Behörde, Einrichtung) | staff member | کارمند | 市役所の職員が丁寧に説明してくれました。 | Ein Mitarbeiter des Rathauses hat es mir freundlich erklärt. | A city hall employee explained it to me politely.
+福利厚生 | ふくりこうせい | noun | betriebliche Sozialleistungen | employee benefits | مزایای رفاهی | この会社は福利厚生が充実しています。 | Diese Firma bietet umfangreiche Sozialleistungen. | This company offers generous employee benefits.
+就業 | しゅうぎょう | noun | Arbeit, Erwerbstätigkeit | employment, work | اشتغال به کار | 就業の時間は九時から五時までです。 | Die Arbeitszeit geht von neun bis siebzehn Uhr. | Working hours are from nine to five.
+人材 | じんざい | noun | Fachkräfte, Personal | human resources, talent | نیروی انسانی | 会社は人材を育てることに力を入れています。 | Die Firma legt viel Wert auf die Ausbildung ihres Personals. | The company puts effort into developing its people.
+査定 | さてい | noun | Beurteilung, Bewertung | assessment, appraisal | ارزیابی | 給料は年に一度の査定で決まります。 | Das Gehalt wird bei der jährlichen Beurteilung festgelegt. | Salary is set at the annual appraisal.
+転任 | てんにん | noun | Versetzung (Amt, Schule) | change of post | انتقال به پست دیگر | 担任の先生が別の学校へ転任しました。 | Unser Klassenlehrer wurde an eine andere Schule versetzt. | Our homeroom teacher was transferred to another school.
+待遇 | たいぐう | noun | Arbeitsbedingungen, Behandlung | treatment, working conditions | شرایط و مزایا | 待遇のいい会社に移りたいです。 | Ich möchte zu einer Firma mit besseren Bedingungen wechseln. | I want to move to a company with better conditions.
+新人 | しんじん | noun | Neuling, neuer Mitarbeiter | newcomer | تازه‌وارد | 新人に仕事のやり方を教えています。 | Ich zeige dem neuen Mitarbeiter, wie die Arbeit geht. | I am teaching the newcomer how the work is done.
+内定 | ないてい | noun | Einstellungszusage | informal job offer | پذیرش اولیهٔ استخدام | 友達は二つの会社から内定をもらいました。 | Mein Freund hat Zusagen von zwei Firmen bekommen. | My friend received offers from two companies.
+定年 | ていねん | noun | Altersgrenze, Rentenalter | retirement age | سن بازنشستگی | 父は来年、定年を迎えます。 | Mein Vater erreicht nächstes Jahr das Rentenalter. | My father reaches retirement age next year.
+配属 | はいぞく | noun | Zuteilung (zu einer Abteilung) | assignment to a post | تعیین محل خدمت | 希望の部署に配属されてうれしいです。 | Ich freue mich, in die gewünschte Abteilung gekommen zu sein. | I am glad to have been assigned to the department I wanted.
+退職金 | たいしょくきん | noun | Abfindung beim Ausscheiden | retirement allowance | پاداش پایان خدمت | 退職金で家の借金を返しました。 | Mit der Abfindung habe ich die Schulden für das Haus beglichen. | I paid off the house debt with my retirement allowance.
+労働組合 | ろうどうくみあい | noun | Gewerkschaft | labour union | اتحادیهٔ کارگری | 私は会社の労働組合に入っています。 | Ich bin Mitglied der Betriebsgewerkschaft. | I belong to the company's labour union.

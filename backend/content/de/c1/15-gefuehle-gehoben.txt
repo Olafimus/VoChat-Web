@@ -1,0 +1,50 @@
+title: Gefühle und Stimmungen, gehoben | Feelings and moods, advanced | احساسات و حال‌وهوا، پیشرفته
+description: Du kannst feine Gefühlslagen in gehobener Sprache ausdrücken. | You can express subtle emotional states in elevated language. | می‌توانید حالت‌های ظریف عاطفی را با زبانی فاخر بیان کنید.
+== sentences
+Mit Ehrfurcht und Ergriffenheit standen wir vor dem alten Dom. | We stood before the old cathedral with awe and deep emotion. | با هیبت و تأثری عمیق روبه‌روی کلیسای جامع کهن ایستادیم.
+Die Nachricht löste bei allen Bestürzung und tiefe Anteilnahme aus. | The news caused dismay and deep sympathy among everyone. | این خبر در همه بهت و همدردی عمیقی برانگیخت.
+Er hadert noch immer mit seiner Entscheidung und spürt Reue. | He still struggles with his decision and feels remorse. | او هنوز با تصمیمش کلنجار می‌رود و پشیمان است.
+Im Herbst packt mich oft das Fernweh und eine leise Schwermut. | In autumn I am often seized by wanderlust and a quiet melancholy. | پاییزها اغلب هوای سفر و اندوهی آرام به سراغم می‌آید.
+Ihre unbekümmerte Art konnte selbst den Missmutigsten aufheitern. | Her carefree manner could cheer up even the grumpiest person. | روحیه‌ی بی‌خیالش حتی بدخلق‌ترین آدم را هم سر حال می‌آورد.
+Sie war außer sich vor Freude und dankte überschwänglich. | She was beside herself with joy and thanked them effusively. | از شادی سر از پا نمی‌شناخت و با شور فراوان تشکر کرد.
+== words
+Ergriffenheit | f | deep emotion | تأثر عمیق | Nach dem Konzert herrschte im Saal große Ergriffenheit. | After the concert there was deep emotion in the hall. | پس از کنسرت، تأثری عمیق سالن را فرا گرفت.
+argwöhnisch | adj | suspicious, wary | بدگمان | Der Nachbar beobachtete die Fremden argwöhnisch. | The neighbour watched the strangers suspiciously. | همسایه غریبه‌ها را با بدگمانی زیر نظر داشت.
+Schadenfreude | f | schadenfreude, gloating | شادی از بدبختی دیگران | Er konnte seine Schadenfreude nicht verbergen. | He could not hide his gloating. | نتوانست شادی‌اش از گرفتاری دیگران را پنهان کند.
+frohlocken | verb | to rejoice, to exult | شادمانی کردن | Zu früh frohlockte die Mannschaft über den Sieg. | The team rejoiced over the victory too early. | تیم خیلی زود برای پیروزی شادمانی کرد.
+Beklommenheit | f | uneasiness, anxiety | دلشوره, دلهره | Vor der Prüfung überkam ihn eine seltsame Beklommenheit. | Before the exam a strange uneasiness came over him. | پیش از امتحان دلشوره‌ی عجیبی به سراغش آمد.
+Gleichmut | m | equanimity | متانت, آرامش خاطر | Sie ertrug die Kritik mit erstaunlichem Gleichmut. | She bore the criticism with astonishing equanimity. | او انتقاد را با متانتی شگفت‌انگیز تحمل کرد.
+befremden | verb | to disconcert, to strike as odd | متعجب و آزرده کردن | Sein kühler Ton hat uns alle befremdet. | His cool tone struck us all as odd. | لحن سردش همه‌ی ما را متعجب و آزرده کرد.
+Verdruss | m | annoyance, vexation | دلخوری, رنجش | Die kaputte Heizung bereitete uns viel Verdruss. | The broken heating caused us a lot of annoyance. | خرابی شوفاژ خیلی اسباب دلخوری ما شد.
+wehmütig | adj | wistful, nostalgic | دلتنگ, حسرت‌بار | Wehmütig blickte sie auf die alten Fotos. | She looked wistfully at the old photos. | با حسرت به عکس‌های قدیمی نگاه کرد.
+Überdruss | m | weariness, surfeit | دل‌زدگی | Er hat die Süßigkeiten bis zum Überdruss gegessen. | He ate the sweets until he was sick of them. | آن‌قدر شیرینی خورد که دلش را زد.
+ergründen | verb | to fathom, to get to the bottom of | ریشه‌یابی کردن | Ich versuche zu ergründen, warum er so traurig ist. | I am trying to fathom why he is so sad. | سعی می‌کنم بفهمم چرا این‌قدر غمگین است.
+Torschlusspanik | f | fear of missing one's last chance | ترسِ از دست رفتنِ فرصت | Kurz vor dreißig bekam sie Torschlusspanik und wollte heiraten. | Just before thirty she panicked about time running out and wanted to marry. | نزدیک سی‌سالگی ترسِ از دست رفتن فرصت گرفتش و خواست ازدواج کند.
+Argwohn | m | suspicion | بدگمانی | Sein plötzlicher Reichtum erregte Argwohn. | His sudden wealth aroused suspicion. | ثروت ناگهانی او بدگمانی برانگیخت.
+bestürzt | adj | dismayed | بهت‌زده, پریشان | Die Eltern waren über den Vorfall bestürzt. | The parents were dismayed by the incident. | والدین از آن حادثه بهت‌زده بودند.
+grollen | verb | to bear a grudge | کینه به دل داشتن | Sie grollt ihm noch wegen des Streits. | She still bears him a grudge because of the quarrel. | او هنوز به‌خاطر آن دعوا از او دلگیر است.
+Vorfreude | f | anticipation | شوق انتظار | Die Vorfreude auf den Urlaub ist riesig. | The anticipation of the holiday is huge. | شوقِ رسیدنِ تعطیلات خیلی زیاد است.
+Gram | m | grief, sorrow | غصه, اندوه | Der alte Mann ist vor Gram ganz grau geworden. | The old man has turned quite grey with grief. | پیرمرد از غصه موهایش یکسره سفید شده است.
+überschwänglich | adj | effusive, exuberant | پرشور, اغراق‌آمیز | Die Gäste lobten das Essen überschwänglich. | The guests praised the food effusively. | مهمانان با شور فراوان از غذا تعریف کردند.
+Entsetzen | n | horror | وحشت | Mit Entsetzen sahen sie das brennende Haus. | They saw the burning house with horror. | با وحشت خانه‌ی در حال سوختن را دیدند.
+verunsichern | verb | to unsettle, to make insecure | مردد کردن, سردرگم کردن | Die widersprüchlichen Berichte verunsichern viele Menschen. | The contradictory reports unsettle many people. | گزارش‌های ضدونقیض بسیاری را سردرگم می‌کند.
+Gleichgültigkeit | f | indifference | بی‌تفاوتی | Seine Gleichgültigkeit verletzte sie am meisten. | His indifference hurt her the most. | بی‌تفاوتی او بیش از هر چیز دلش را شکست.
+sich grämen | verb | to grieve, to fret | غصه خوردن | Du musst dich wegen dieses Fehlers nicht grämen. | You need not fret over this mistake. | لازم نیست بابت این اشتباه غصه بخوری.
+Ehrfurcht | f | awe, reverence | هیبت, احترامِ آمیخته به ترس | Vor den hohen Bergen empfand er große Ehrfurcht. | He felt great awe before the high mountains. | در برابر کوه‌های بلند هیبت عظیمی احساس کرد.
+beklommen | adj | uneasy, anxious | دلواپس, مضطرب | Beklommen betrat er das Büro des Chefs. | He entered the boss's office uneasily. | با دلهره وارد دفتر رئیس شد.
+Übermut | m | high spirits, recklessness | سرخوشیِ بی‌احتیاط | Aus lauter Übermut sprang er angezogen in den See. | Out of sheer high spirits he jumped into the lake fully dressed. | از فرط سرخوشی با لباس پرید توی دریاچه.
+hadern | verb | to struggle with, to quarrel with | گله‌مند بودن, کلنجار رفتن | Man sollte nicht ewig mit dem Schicksal hadern. | One should not quarrel with fate forever. | نباید تا ابد از سرنوشت گله داشت.
+Missmut | m | discontent, ill humour | بدخلقی, ناخشنودی | Am Montagmorgen war ihr Missmut deutlich zu spüren. | On Monday morning her ill humour was clearly noticeable. | دوشنبه صبح بدخلقی‌اش کاملاً محسوس بود.
+aufheitern | verb | to cheer up | سر حال آوردن | Ein Anruf von dir würde sie sicher aufheitern. | A call from you would surely cheer her up. | یک تماس از تو حتماً سر حالش می‌آورد.
+Bestürzung | f | dismay, consternation | بهت, پریشانی | Die Entlassungen lösten in der Firma Bestürzung aus. | The redundancies caused dismay in the company. | اخراج‌ها در شرکت بهت و پریشانی ایجاد کرد.
+Genugtuung | f | satisfaction, vindication | رضایت خاطر | Mit Genugtuung hörte er die Entschuldigung. | He heard the apology with satisfaction. | عذرخواهی را با رضایت خاطر شنید.
+Wonne | f | bliss, delight | لذت سرشار, کیف | Die Kinder planschten mit Wonne im Wasser. | The children splashed about in the water with delight. | بچه‌ها با کیف در آب آب‌بازی می‌کردند.
+missmutig | adj | grumpy, sullen | اخمو, بدعنق | Er saß missmutig am Frühstückstisch. | He sat grumpily at the breakfast table. | اخمو سر میز صبحانه نشسته بود.
+Anteilnahme | f | sympathy, compassion | همدردی | Wir möchten Ihnen unsere herzliche Anteilnahme aussprechen. | We would like to express our heartfelt sympathy to you. | مایلیم همدردی صمیمانه‌ی خود را به شما ابراز کنیم.
+unbekümmert | adj | carefree, unconcerned | بی‌خیال, آسوده‌خاطر | Die Kinder spielten unbekümmert auf der Wiese. | The children played carefree on the meadow. | بچه‌ها بی‌خیال روی چمنزار بازی می‌کردند.
+Fernweh | n | wanderlust | هوای سفر | Beim Anblick der Flugzeuge bekomme ich Fernweh. | When I see the planes I get wanderlust. | با دیدن هواپیماها هوای سفر به سرم می‌زند.
+verbittert | adj | embittered | تلخ‌کام, دل‌چرکین | Nach all den Enttäuschungen wirkte er verbittert. | After all the disappointments he seemed embittered. | پس از آن همه سرخوردگی تلخ‌کام به نظر می‌رسید.
+Reue | f | remorse | پشیمانی | Der Angeklagte zeigte keine Reue. | The defendant showed no remorse. | متهم هیچ پشیمانی‌ای نشان نداد.
+Unmut | m | displeasure, resentment | نارضایتی | Die Preiserhöhung sorgte für Unmut unter den Mietern. | The price increase caused displeasure among the tenants. | افزایش قیمت باعث نارضایتی مستأجران شد.
+Schwermut | f | melancholy | اندوه سنگین | Die Schwermut in seinen Gedichten ist deutlich spürbar. | The melancholy in his poems is clearly palpable. | اندوه سنگین در شعرهایش کاملاً محسوس است.
+außer sich sein | expr | to be beside oneself | از خود بی‌خود شدن | Als er das hörte, war er außer sich vor Wut. | When he heard that, he was beside himself with rage. | وقتی آن را شنید، از خشم از خود بی‌خود شد.

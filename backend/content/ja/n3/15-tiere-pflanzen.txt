@@ -1,0 +1,50 @@
+title: Tiere und Pflanzen | Animals and plants | جانوران و گیاهان
+description: Du kannst über Tiere, Pflanzen, Landwirtschaft und Rohstoffe sprechen. | You can talk about animals, plants, farming and raw materials. | شما می‌توانید درباره‌ی جانوران، گیاهان، کشاورزی و مواد خام صحبت کنید.
+== sentences
+農家は牛や馬を飼っています。 | Die Bauernfamilie hält Rinder und Pferde. | The farming family keeps cows and horses.
+春になると桜が咲き、植物が芽を出します。 | Im Frühling blühen die Kirschbäume und die Pflanzen treiben aus. | In spring the cherry trees bloom and plants sprout.
+汚染は生物に大きい影響を与えます。 | Verschmutzung hat große Auswirkungen auf Lebewesen. | Pollution has a great effect on living things.
+秋には田の作物を収穫します。 | Im Herbst erntet man die Früchte der Reisfelder. | In autumn the crops in the paddies are harvested.
+動物園で虎が急に吠えました。 | Im Zoo hat der Tiger plötzlich gebrüllt. | At the zoo the tiger suddenly roared.
+植物は酸素を出しています。 | Pflanzen geben Sauerstoff ab. | Plants give off oxygen.
+== words
+植物 | しょくぶつ | noun | Pflanze | plant | گیاه | 部屋に植物を置くと気持ちがいいです。 | Pflanzen im Zimmer sorgen für Wohlgefühl. | Having plants in the room feels nice.
+象 | ぞう | noun | Elefant | elephant | فیل | 象は鼻で水を飲みます。 | Der Elefant trinkt mit dem Rüssel. | The elephant drinks with its trunk.
+化学 | かがく | noun | Chemie | chemistry | شیمی | 高校で一番好きな科目は化学でした。 | Mein Lieblingsfach in der Oberschule war Chemie. | My favourite subject in high school was chemistry.
+根 | ね | noun | Wurzel | root | ریشه | この木の根はとても深いです。 | Die Wurzeln dieses Baumes reichen sehr tief. | The roots of this tree are very deep.
+兎 | うさぎ | noun | Hase, Kaninchen | rabbit | خرگوش | 兎は長い耳を持っています。 | Der Hase hat lange Ohren. | A rabbit has long ears.
+農業 | のうぎょう | noun | Landwirtschaft | agriculture | کشاورزی | この村の人は農業をしています。 | Die Leute in diesem Dorf betreiben Landwirtschaft. | The people in this village farm.
+鉄 | てつ | noun | Eisen | iron | آهن | この橋は鉄でできています。 | Diese Brücke ist aus Eisen. | This bridge is made of iron.
+餌 | えさ | noun | Futter | feed, bait | غذای حیوان | 毎朝、鳥に餌をやります。 | Ich füttere jeden Morgen die Vögel. | I feed the birds every morning.
+松 | まつ | noun | Kiefer | pine | درخت کاج | 庭に古い松の木があります。 | Im Garten steht eine alte Kiefer. | There is an old pine tree in the garden.
+生地 | きじ | noun | Stoff, Teig | fabric, dough | پارچه, خمیر | この生地はやわらかくて軽いです。 | Dieser Stoff ist weich und leicht. | This fabric is soft and light.
+猿 | さる | noun | Affe | monkey | میمون | 山で猿の家族を見ました。 | In den Bergen habe ich eine Affenfamilie gesehen. | I saw a family of monkeys in the mountains.
+資源 | しげん | noun | Ressourcen, Rohstoffe | resources | منابع | 水は大切な資源です。 | Wasser ist eine wertvolle Ressource. | Water is a precious resource.
+芝生 | しばふ | noun | Rasen | lawn | چمن | 芝生の上で昼ご飯を食べました。 | Wir haben auf dem Rasen zu Mittag gegessen. | We ate lunch on the lawn.
+うなる | うなる | verb | knurren, stöhnen | to growl, to groan | غریدن, خرخر کردن | 知らない人を見ると、犬がうなります。 | Wenn der Hund Fremde sieht, knurrt er. | The dog growls when it sees strangers.
+銀 | ぎん | noun | Silber | silver | نقره | 祖母は銀の指輪を大切にしています。 | Meine Oma hütet ihren Silberring. | My grandmother treasures her silver ring.
+巣 | す | noun | Nest | nest | لانه | 木の上に鳥の巣があります。 | Auf dem Baum ist ein Vogelnest. | There is a bird's nest in the tree.
+収穫 | しゅうかく | noun | Ernte | harvest | برداشت محصول | 今年はりんごの収穫が多いです。 | Dieses Jahr ist die Apfelernte reich. | The apple harvest is large this year.
+電子 | でんし | noun | Elektron, elektronisch | electron, electronic | الکترون, الکترونیک | 通勤中は電子の辞書を使います。 | Auf dem Arbeitsweg benutze ich ein elektronisches Wörterbuch. | I use an electronic dictionary on my commute.
+桜 | さくら | noun | Kirschblüte, Kirschbaum | cherry blossom, cherry tree | شکوفه‌ی گیلاس | 川のそばで桜を見ました。 | Am Fluss haben wir die Kirschblüte angesehen. | We viewed the cherry blossoms by the river.
+馬 | うま | noun | Pferd | horse | اسب | 馬に乗ったことがありますか。 | Sind Sie schon einmal geritten? | Have you ever ridden a horse?
+物理 | ぶつり | noun | Physik | physics | فیزیک | 物理の試験は難しかったです。 | Die Physikprüfung war schwer. | The physics exam was difficult.
+刈る | かる | verb | mähen, schneiden | to mow, to cut | چیدن, کوتاه کردن | 週末に庭の草を刈りました。 | Am Wochenende habe ich im Garten das Gras gemäht. | At the weekend I cut the grass in the garden.
+皮 | かわ | noun | Schale, Haut | peel, skin | پوست | りんごの皮をむいて食べます。 | Ich schäle den Apfel, bevor ich ihn esse. | I peel the apple before eating it.
+生物 | せいぶつ | noun | Lebewesen | living thing, organism | موجود زنده | 海には色々な生物が住んでいます。 | Im Meer leben die verschiedensten Lebewesen. | All kinds of creatures live in the sea.
+虎 | とら | noun | Tiger | tiger | ببر | 虎は一人で暮らす動物です。 | Tiger sind Tiere, die allein leben. | Tigers are animals that live alone.
+エネルギー | エネルギー | noun | Energie | energy | انرژی | 太陽のエネルギーを使う家が増えています。 | Immer mehr Häuser nutzen Sonnenenergie. | More and more houses use solar energy.
+農民 | のうみん | noun | Bauern | farmers, peasants | دهقانان, کشاورزان | 農民は朝早くから働いています。 | Die Bauern arbeiten schon früh am Morgen. | The farmers work from early in the morning.
+芽 | め | noun | Keim, Knospe | sprout, bud | جوانه | 先週まいた種から芽が出ました。 | Die Saat von letzter Woche ist aufgegangen. | The seeds sown last week have sprouted.
+金属 | きんぞく | noun | Metall | metal | فلز | この箱は金属でできています。 | Diese Kiste ist aus Metall. | This box is made of metal.
+鼠 | ねずみ | noun | Maus, Ratte | mouse, rat | موش | 台所で鼠を見て驚きました。 | Ich bin erschrocken, als ich in der Küche eine Maus sah. | I was startled to see a mouse in the kitchen.
+吠える | ほえる | verb | bellen, brüllen | to bark, to roar | پارس کردن, غرش کردن | 隣の犬は夜になると吠えます。 | Der Nachbarhund bellt nachts. | The neighbour's dog barks at night.
+作物 | さくもつ | noun | Feldfrucht | crop | محصول کشاورزی | 雨が少なくて作物が育ちません。 | Es regnet so wenig, dass die Feldfrüchte nicht wachsen. | There is so little rain that the crops do not grow.
+革 | かわ | noun | Leder | leather | چرم | 誕生日に革のかばんをもらいました。 | Zum Geburtstag habe ich eine Ledertasche bekommen. | I got a leather bag for my birthday.
+物質 | ぶっしつ | noun | Stoff, Substanz | substance, matter | ماده | この水には体に悪い物質がありません。 | Dieses Wasser enthält keine schädlichen Stoffe. | This water contains no harmful substances.
+牛 | うし | noun | Rind, Kuh | cow | گاو | 牛が草を食べています。 | Die Kühe fressen Gras. | The cows are eating grass.
+田 | た | noun | Reisfeld | rice paddy | شالیزار | 夏の田は緑でとてもきれいです。 | Im Sommer sind die Reisfelder grün und sehr schön. | In summer the paddies are green and very beautiful.
+汚染 | おせん | noun | Verschmutzung | pollution | آلودگی | 川の汚染が大きい問題になっています。 | Die Verschmutzung des Flusses ist ein großes Problem geworden. | River pollution has become a big problem.
+酸素 | さんそ | noun | Sauerstoff | oxygen | اکسیژن | 高い山では酸素が少なくなります。 | Im Hochgebirge gibt es weniger Sauerstoff. | There is less oxygen on high mountains.
+飼う | かう | verb | halten (Tiere) | to keep (a pet) | نگهداری کردن حیوان | 子供のころから猫を飼っています。 | Seit meiner Kindheit habe ich Katzen. | I have kept cats since childhood.
+農家 | のうか | noun | Bauernfamilie, Bauernhof | farmer, farmhouse | خانواده‌ی کشاورز, کشاورز | 私は農家で生まれました。 | Ich bin in einer Bauernfamilie geboren. | I was born into a farming family.

@@ -1,0 +1,51 @@
+title: Tiere, Pflanzen und Umwelt | Animals, plants and the environment | جانوران، گیاهان و محیط زیست
+description: Du kannst über Tiere, Pflanzen und den Schutz der Natur sprechen. | You can talk about animals, plants and protecting nature. | شما می‌توانید دربارهٔ جانوران، گیاهان و حفاظت از طبیعت صحبت کنید.
+== sentences
+渡り鳥は春に戻って繁殖します。 | Die Zugvögel kehren im Frühling zurück und pflanzen sich fort. | Migratory birds return in spring and breed.
+外来種が増えると生態系が壊れます。 | Wenn gebietsfremde Arten zunehmen, wird das Ökosystem zerstört. | When invasive species increase, the ecosystem is damaged.
+この保護区には多くの野生動物が生息しています。 | In diesem Schutzgebiet leben viele Wildtiere. | Many wild animals live in this protected area.
+庭の花壇に苗と球根を植えました。 | Ich habe Setzlinge und Blumenzwiebeln ins Gartenbeet gepflanzt. | I planted seedlings and bulbs in the flower bed.
+秋には樹木の下が落ち葉でいっぱいになります。 | Im Herbst liegt unter den Bäumen alles voller Laub. | In autumn the ground under the trees is covered with fallen leaves.
+ひなは巣の中でさえずっています。 | Die Küken zwitschern im Nest. | The chicks are chirping in the nest.
+== words
+渡り鳥 | わたりどり | noun | Zugvogel | migratory bird | پرندهٔ مهاجر | 秋になると渡り鳥が南へ飛んでいきます。 | Im Herbst fliegen die Zugvögel nach Süden. | In autumn the migratory birds fly south.
+茎 | くき | noun | Stängel, Stiel | stem, stalk | ساقه | この花は茎が細くて長いです。 | Diese Blume hat einen dünnen, langen Stängel. | This flower has a long, thin stem.
+家畜 | かちく | noun | Nutztier, Vieh | livestock | دام | この村では家畜をたくさん飼っています。 | In diesem Dorf wird viel Vieh gehalten. | Many farm animals are kept in this village.
+つぼみ | つぼみ | noun | Knospe | bud | غنچه | 桜のつぼみが少しずつ膨らんできました。 | Die Kirschblütenknospen werden allmählich dicker. | The cherry buds are gradually swelling.
+生態系 | せいたいけい | noun | Ökosystem | ecosystem | زیست‌بوم | 川の汚染は生態系に大きな影響を与えます。 | Die Verschmutzung der Flüsse wirkt sich stark auf das Ökosystem aus. | River pollution has a major impact on the ecosystem.
+くちばし | くちばし | noun | Schnabel | beak | منقار | この鳥のくちばしは黄色いです。 | Der Schnabel dieses Vogels ist gelb. | This bird's beak is yellow.
+栽培 | さいばい | noun | Anbau | cultivation | کشت | 父は庭でトマトを栽培しています。 | Mein Vater baut im Garten Tomaten an. | My father grows tomatoes in the garden.
+冬眠 | とうみん | noun | Winterschlaf | hibernation | خواب زمستانی | 熊は冬の間、冬眠します。 | Bären halten im Winter Winterschlaf. | Bears hibernate during the winter.
+年輪 | ねんりん | noun | Jahresring | annual ring | حلقهٔ سالانهٔ درخت | 年輪を数えると木の年が分かります。 | Zählt man die Jahresringe, erfährt man das Alter des Baumes. | Counting the rings tells you the tree's age.
+細菌 | さいきん | noun | Bakterien | bacteria | باکتری | 土の中には無数の細菌がいます。 | Im Boden leben unzählige Bakterien. | There are countless bacteria in the soil.
+雄 | おす | noun | Männchen (Tier) | male (animal) | جانور نر | ライオンは雄だけにたてがみがあります。 | Bei Löwen haben nur die Männchen eine Mähne. | Among lions, only the males have a mane.
+花びら | はなびら | noun | Blütenblatt | petal | گلبرگ | 風で桜の花びらが散りました。 | Der Wind hat die Kirschblütenblätter verweht. | The wind scattered the cherry petals.
+捕獲 | ほかく | noun | Fang, Einfangen | capture | به دام انداختن | 町に出た猿の捕獲に成功しました。 | Es gelang, den Affen, der in die Stadt gekommen war, einzufangen. | They managed to capture the monkey that had come into town.
+しなびる | しなびる | verb | welken, schrumpeln | to wither, to shrivel | پلاسیده شدن | 冷蔵庫の野菜がしなびてしまいました。 | Das Gemüse im Kühlschrank ist schrumpelig geworden. | The vegetables in the fridge have shriveled.
+廃棄物 | はいきぶつ | noun | Abfall | waste | پسماند | 工場の廃棄物は正しく処理する必要があります。 | Fabrikabfälle müssen ordnungsgemäß entsorgt werden. | Factory waste has to be disposed of properly.
+さえずる | さえずる | verb | zwitschern | to chirp, to sing | چهچهه زدن | 朝早くから小鳥がさえずっています。 | Seit dem frühen Morgen zwitschern die Vögel. | The little birds have been chirping since early morning.
+穂 | ほ | noun | Ähre | ear (of grain) | خوشه | 稲の穂が重そうに垂れています。 | Die Reisähren hängen schwer herab. | The ears of rice are hanging heavily.
+獣 | けもの | noun | wildes Tier | beast | حیوان وحشی | 雪の上に獣の足跡がありました。 | Im Schnee waren Spuren eines wilden Tieres. | There were animal tracks in the snow.
+落ち葉 | おちば | noun | Falllaub | fallen leaves | برگ‌های ریخته | 庭の落ち葉をほうきで集めました。 | Ich habe das Laub im Garten mit dem Besen zusammengekehrt. | I swept up the fallen leaves in the garden with a broom.
+繁殖 | はんしょく | noun | Fortpflanzung, Vermehrung | breeding, reproduction | تولیدمثل | この魚は春に繁殖します。 | Dieser Fisch pflanzt sich im Frühling fort. | This fish breeds in spring.
+苗 | なえ | noun | Setzling | seedling | نشا | 春になったらきゅうりの苗を植えます。 | Im Frühling pflanze ich Gurkensetzlinge. | In spring I will plant cucumber seedlings.
+生息 | せいそく | noun | Vorkommen, Leben (Tiere) | inhabiting, living | زیستن | この湖には珍しい魚が生息しています。 | In diesem See leben seltene Fische. | Rare fish live in this lake.
+幹 | みき | noun | Baumstamm | tree trunk | تنهٔ درخت | この木の幹は大人三人でも抱えられません。 | Den Stamm dieses Baumes können selbst drei Erwachsene nicht umfassen. | Even three adults cannot get their arms around this trunk.
+脱皮 | だっぴ | noun | Häutung | shedding skin, molting | پوست‌اندازی | 蛇は脱皮をしながら大きくなります。 | Schlangen wachsen, indem sie sich häuten. | Snakes grow by shedding their skin.
+花壇 | かだん | noun | Blumenbeet | flower bed | باغچهٔ گل | 駅前の花壇に赤い花が咲いています。 | Im Blumenbeet vor dem Bahnhof blühen rote Blumen. | Red flowers are blooming in the bed in front of the station.
+獲物 | えもの | noun | Beute | prey | شکار، طعمه | 鷹は空から獲物を狙います。 | Der Falke lauert vom Himmel aus auf Beute. | The hawk targets its prey from the sky.
+発芽 | はつが | noun | Keimung | germination | جوانه زدن | 種をまいて三日で発芽しました。 | Drei Tage nach der Aussaat keimte der Samen. | The seeds sprouted three days after sowing.
+環境保全 | かんきょうほぜん | noun | Umweltschutz | environmental conservation | حفاظت از محیط زیست | その会社は環境保全に力を入れています。 | Die Firma engagiert sich stark für den Umweltschutz. | That company puts a lot of effort into environmental conservation.
+雌 | めす | noun | Weibchen (Tier) | female (animal) | جانور ماده | この虫は雌のほうが雄より大きいです。 | Bei diesem Insekt ist das Weibchen größer als das Männchen. | In this insect the female is larger than the male.
+こずえ | こずえ | noun | Baumwipfel | treetop | سرشاخهٔ درخت | こずえで鳥が鳴いています。 | Im Wipfel ruft ein Vogel. | A bird is calling in the treetop.
+捕鯨 | ほげい | noun | Walfang | whaling | صید نهنگ | 捕鯨については国によって意見が違います。 | Über den Walfang sind die Länder unterschiedlicher Meinung. | Countries have different opinions on whaling.
+ばい菌 | ばいきん | noun | Keime, Bazillen | germs | میکروب | 手を洗ってばい菌を落としましょう。 | Waschen wir uns die Hände, um die Keime zu entfernen. | Let's wash our hands to get rid of germs.
+ひな | ひな | noun | Küken, Jungvogel | chick | جوجه | ツバメのひなが口を大きく開けています。 | Die Schwalbenküken sperren die Schnäbel weit auf. | The swallow chicks are opening their mouths wide.
+球根 | きゅうこん | noun | Blumenzwiebel | bulb | پیاز گل | チューリップの球根は秋に植えます。 | Tulpenzwiebeln pflanzt man im Herbst. | Tulip bulbs are planted in autumn.
+飼育 | しいく | noun | Haltung, Aufzucht | raising, breeding | پرورش | この動物園ではパンダを飼育しています。 | In diesem Zoo werden Pandas gehalten. | This zoo keeps pandas.
+朽ちる | くちる | verb | vermodern, verfallen | to rot, to decay | پوسیدن | 倒れた木はゆっくり朽ちて土になります。 | Umgestürzte Bäume vermodern langsam und werden zu Erde. | Fallen trees slowly rot and turn into soil.
+保護区 | ほごく | noun | Schutzgebiet | protected area | منطقهٔ حفاظت‌شده | この地域は鳥の保護区に指定されました。 | Dieses Gebiet wurde zum Vogelschutzgebiet erklärt. | This area was designated a bird sanctuary.
+群がる | むらがる | verb | sich scharen, wimmeln | to swarm, to flock | ازدحام کردن | 落ちた菓子にありが群がっています。 | Ameisen wimmeln um die heruntergefallene Süßigkeit. | Ants are swarming over the dropped sweet.
+樹木 | じゅもく | noun | Bäume | trees | درختان | 公園の樹木には名前の札が付いています。 | An den Bäumen im Park hängen Namensschilder. | The trees in the park have name tags.
+野生 | やせい | noun | Wildnis, wild lebend | wild | وحشی | 旅行中に野生の象を見ました。 | Auf der Reise habe ich wilde Elefanten gesehen. | On the trip I saw wild elephants.
+外来種 | がいらいしゅ | noun | gebietsfremde Art | invasive species | گونهٔ غیربومی | この池では外来種の亀が増えています。 | In diesem Teich nehmen gebietsfremde Schildkröten zu. | Non-native turtles are increasing in this pond.

@@ -1,0 +1,51 @@
+title: Familie, Verwandte und Anrede | Family, relatives and forms of address | خانواده، خویشاوندان و شیوه‌های خطاب
+description: Du kannst über deine Familie sprechen und andere passend anreden. | You can talk about your family and address others appropriately. | شما می‌توانید دربارهٔ خانواده‌تان صحبت کنید و دیگران را درست خطاب کنید.
+grammar: teiru
+== sentences
+祖父は今も元気に生きています。 | Mein Großvater lebt noch und ist gesund. | My grandfather is still alive and well.
+彼女は一人で子を育てています。 | Sie zieht ihr Kind allein groß. | She is raising her child on her own.
+赤ん坊の世話をしている男性は、私の夫です。 | Der Mann, der sich um das Baby kümmert, ist mein Mann. | The man looking after the baby is my husband.
+親は息子の生活を心配しています。 | Die Eltern machen sich Sorgen um das Leben ihres Sohnes. | The parents are worried about their son's life.
+娘は小鳥と虫をうちでかっています。 | Meine Tochter hält zu Hause einen kleinen Vogel und Insekten. | My daughter keeps a little bird and insects at home.
+御主人は今、お宅にいらっしゃいますか。 | Ist Ihr Mann jetzt bei Ihnen zu Hause? | Is your husband at home now?
+== words
+僕 | ぼく | pron | ich (männlich) | I (male speaker) | من (گویندهٔ مرد) | 僕は来月、二十さいになります。 | Ich werde nächsten Monat zwanzig. | I will turn twenty next month.
+あかちゃん | あかちゃん | noun | Baby | baby | نوزاد | となりの家にあかちゃんが生まれました。 | Im Nachbarhaus wurde ein Baby geboren. | A baby was born in the house next door.
+祖父 | そふ | noun | Großvater | grandfather | پدربزرگ | 祖父は毎朝、町を歩いています。 | Mein Großvater geht jeden Morgen durch die Stadt spazieren. | My grandfather walks around town every morning.
+彼 | かれ | pron | er, fester Freund | he, boyfriend | او (مرد)، دوست‌پسر | 彼は東京の会社で働いています。 | Er arbeitet bei einer Firma in Tokio. | He works at a company in Tokyo.
+住所 | じゅうしょ | noun | Adresse, Anschrift | address | نشانی | ここに名前と住所を書いてください。 | Bitte schreiben Sie hier Ihren Namen und Ihre Adresse hin. | Please write your name and address here.
+親切 | しんせつ | adj | freundlich, hilfsbereit | kind, helpful | مهربان | 店の人はとても親切でした。 | Die Leute im Laden waren sehr freundlich. | The people in the shop were very kind.
+ちゃん | ちゃん | suffix | Verniedlichung nach Namen | affectionate name suffix | پسوند خودمانی بعد از اسم | ゆきちゃん、いっしょに帰りましょう。 | Yuki, lass uns zusammen nach Hause gehen. | Yuki, let's go home together.
+妻 | つま | noun | Ehefrau (die eigene) | wife (one's own) | همسر (زن) | 妻は銀行で働いています。 | Meine Frau arbeitet bei einer Bank. | My wife works at a bank.
+亡くなる | なくなる | verb | sterben, verscheiden | to pass away | درگذشتن | 祖母は去年の冬に亡くなりました。 | Meine Großmutter ist letzten Winter gestorben. | My grandmother passed away last winter.
+君 | きみ | pron | du (vertraut) | you (familiar) | تو | 君の名前は何ですか。 | Wie heißt du? | What is your name?
+人形 | にんぎょう | noun | Puppe | doll | عروسک | 母は古い人形を大切にしています。 | Meine Mutter bewahrt eine alte Puppe sorgfältig auf. | My mother takes good care of an old doll.
+息子 | むすこ | noun | Sohn | son | پسر (فرزند) | 息子は小学校に通っています。 | Mein Sohn geht in die Grundschule. | My son goes to elementary school.
+寂しい | さびしい | adj | einsam | lonely | تنها و دلتنگ | 友だちがいなくて、寂しいです。 | Ich habe keine Freunde hier und bin einsam. | I have no friends here and I'm lonely.
+彼ら | かれら | pron | sie (Mehrzahl) | they | آنها | 彼らは大学の学生です。 | Sie sind Studenten an der Universität. | They are university students.
+御主人 | ごしゅじん | noun | Ihr Ehemann | your husband | همسرتان (آقا) | 御主人はお元気ですか。 | Wie geht es Ihrem Mann? | How is your husband?
+生きる | いきる | verb | leben | to live | زندگی کردن، زنده بودن | 水がないと、人は生きることができません。 | Ohne Wasser kann der Mensch nicht leben. | People cannot live without water.
+虫 | むし | noun | Insekt, Käfer | insect, bug | حشره | 部屋に小さい虫がいます。 | Im Zimmer ist ein kleines Insekt. | There is a small insect in the room.
+祖母 | そぼ | noun | Großmutter | grandmother | مادربزرگ | 祖母の料理はおいしいです。 | Das Essen meiner Großmutter ist lecker. | My grandmother's cooking is delicious.
+女性 | じょせい | noun | Frau | woman | زن، خانم | あの女性は私の先生です。 | Die Frau dort ist meine Lehrerin. | That woman is my teacher.
+留守 | るす | noun | Abwesenheit, nicht zu Hause | absence, being away from home | غیبت، در خانه نبودن | 昼は家族みんなが留守です。 | Tagsüber ist niemand aus der Familie zu Hause. | During the day nobody in the family is home.
+似る | にる | verb | ähneln | to resemble | شبیه بودن | 妹は母によく似ています。 | Meine jüngere Schwester sieht meiner Mutter sehr ähnlich. | My younger sister looks very much like my mother.
+親 | おや | noun | Eltern, Elternteil | parent, parents | والدین | 親に手紙を書きました。 | Ich habe meinen Eltern einen Brief geschrieben. | I wrote a letter to my parents.
+お宅 | おたく | noun | Ihr Haus, Ihr Zuhause | your home | منزل شما | 先生のお宅はどちらですか。 | Wo wohnen Sie, Herr Lehrer? | Where is your home, teacher?
+世話 | せわ | noun | Pflege, Fürsorge | care, looking after | مراقبت، رسیدگی | 毎日、犬の世話をしています。 | Ich kümmere mich jeden Tag um den Hund. | I look after the dog every day.
+娘 | むすめ | noun | Tochter | daughter | دختر (فرزند) | 娘は歌を歌うのが好きです。 | Meine Tochter singt gern. | My daughter likes singing.
+育てる | そだてる | verb | großziehen, aufziehen | to raise, to bring up | بزرگ کردن، پرورش دادن | 両親は私たちを大切に育てました。 | Unsere Eltern haben uns liebevoll großgezogen. | Our parents raised us with care.
+彼女 | かのじょ | pron | sie, feste Freundin | she, girlfriend | او (زن)، دوست‌دختر | 彼女はえいごを教えています。 | Sie unterrichtet Englisch. | She teaches English.
+安心 | あんしん | noun | Erleichterung, Beruhigung | relief, peace of mind | آسودگی خاطر | 母の声を聞いて、安心しました。 | Als ich die Stimme meiner Mutter hörte, war ich beruhigt. | I was relieved to hear my mother's voice.
+小鳥 | ことり | noun | kleiner Vogel | little bird | پرندهٔ کوچک | 朝、小鳥がないています。 | Am Morgen zwitschern die kleinen Vögel. | The little birds are singing in the morning.
+夫 | おっと | noun | Ehemann (der eigene) | husband (one's own) | شوهر | 夫は料理が上手です。 | Mein Mann kann gut kochen. | My husband is good at cooking.
+皆 | みな | pron | alle | everyone | همه | 家族は皆、元気です。 | Der ganzen Familie geht es gut. | Everyone in the family is well.
+別れる | わかれる | verb | sich trennen, Abschied nehmen | to part, to break up | جدا شدن | 駅の前で友だちと別れました。 | Vor dem Bahnhof habe ich mich von meinem Freund verabschiedet. | I parted from my friend in front of the station.
+子 | こ | noun | Kind | child | بچه | あの子は何さいですか。 | Wie alt ist das Kind dort? | How old is that child?
+家内 | かない | noun | meine Frau (bescheiden) | my wife (humble) | خانمم (فروتنانه) | 家内は今、出かけています。 | Meine Frau ist gerade unterwegs. | My wife is out at the moment.
+生活 | せいかつ | noun | Leben, Alltag | daily life, living | زندگی روزمره | 日本の生活にもうなれました。 | Ich habe mich schon an das Leben in Japan gewöhnt. | I have already got used to life in Japan.
+赤ん坊 | あかんぼう | noun | Säugling | infant | شیرخوار | 赤ん坊はよくねています。 | Der Säugling schläft tief. | The infant is sleeping soundly.
+お嬢さん | おじょうさん | noun | Tochter (höflich), junge Dame | (your) daughter, young lady | دخترخانم | お嬢さんは大学生ですか。 | Ist Ihre Tochter Studentin? | Is your daughter a university student?
+心配 | しんぱい | noun | Sorge | worry | نگرانی | 父の体が心配です。 | Ich mache mir Sorgen um die Gesundheit meines Vaters. | I am worried about my father's health.
+男性 | だんせい | noun | Mann | man | مرد | 受付に男性が二人います。 | Am Empfang sind zwei Männer. | There are two men at the reception.
+うち | うち | noun | Zuhause, Familie | home, family | خانه، خانواده | うちは五人家族です。 | Bei uns zu Hause sind wir zu fünft. | There are five of us in my family.

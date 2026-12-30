@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { LANG_CODES, LANGUAGES, levelLabel, levelOptions, type LangCode, type ReviewLexeme, type ReviewSummary } from "@vochat/shared";
+import { LANG_CODES, levelLabel, levelOptions, type LangCode, type ReviewLexeme, type ReviewSummary } from "@vochat/shared";
 import { apiUrl, community, review, type HistoryEntry, type ReviewEntry } from "../api/client";
 import { useSession } from "../session";
 import { useActiveLang } from "../lib/lang";
+import { langName, num, t, tn, translateMessage, tx, uiLocale } from "../lib/i18n";
 import { CommentThread } from "../components/CommentThread";
 import { Empty, Lemma } from "../components/ui";
 import { SpeakButton } from "../components/SpeakButton";
@@ -10,30 +11,32 @@ import { IconAlert, IconCheck, IconPlay } from "../components/icons";
 
 type Filter = "open" | "suspicious" | "needs_fix" | "approved" | "recordings";
 const FILTERS: { key: Filter; label: string }[] = [
-  { key: "open", label: "Offen" },
-  { key: "suspicious", label: "Verdächtig" },
-  { key: "needs_fix", label: "Mit Fehler" },
-  { key: "approved", label: "Geprüft" },
-  { key: "recordings", label: "Aufnahmen" },
+  { key: "open", label: t("Offen") },
+  { key: "suspicious", label: t("Verdächtig") },
+  { key: "needs_fix", label: t("Mit Fehler") },
+  { key: "approved", label: t("Geprüft") },
+  { key: "recordings", label: t("Aufnahmen") },
 ];
-const STATUS: Record<ReviewEntry["status"], string> = { unreviewed: "ungeprüft", approved: "geprüft", needs_fix: "Fehler gemeldet" };
+const STATUS: Record<ReviewEntry["status"], string> = { unreviewed: t("ungeprüft"), approved: t("geprüft"), needs_fix: t("Fehler gemeldet") };
+/** Zahl ohne Tausendertrennung, in den Ziffern der Oberflächensprache (Ränge, kleine Zähler). */
+const plain = (n: number) => n.toLocaleString(uiLocale(), { useGrouping: false });
 
 const ACTION_LABEL: Record<string, string> = {
-  "review.approve": "als geprüft markiert",
-  "review.flag": "Fehler gemeldet",
-  "sense.edit": "Bedeutung korrigiert",
-  "sense.hide": "Bedeutung entfernt",
-  "sense.add": "Bedeutung ergänzt",
-  "translation.add": "Übersetzung ergänzt", // nur noch in alten Protokolleinträgen
-  "translation.hide": "Übersetzung entfernt", // nur noch in alten Protokolleinträgen
-  "pronunciation.set": "Aussprache gesetzt",
-  "recording.add": "Aufnahme hochgeladen",
-  "recording.approve": "Aufnahme freigegeben",
-  "recording.hide": "Aufnahme entfernt",
-  "recording.delete": "Aufnahme gelöscht",
-  "contribution.verified": "Community-Beitrag verifiziert",
-  "contribution.rejected": "Community-Beitrag abgelehnt",
-  "contribution.revoked": "Community-Beitrag widerrufen",
+  "review.approve": t("als geprüft markiert"),
+  "review.flag": t("Fehler gemeldet"),
+  "sense.edit": t("Bedeutung korrigiert"),
+  "sense.hide": t("Bedeutung entfernt"),
+  "sense.add": t("Bedeutung ergänzt"),
+  "translation.add": t("Übersetzung ergänzt"), // nur noch in alten Protokolleinträgen
+  "translation.hide": t("Übersetzung entfernt"), // nur noch in alten Protokolleinträgen
+  "pronunciation.set": t("Aussprache gesetzt"),
+  "recording.add": t("Aufnahme hochgeladen"),
+  "recording.approve": t("Aufnahme freigegeben"),
+  "recording.hide": t("Aufnahme entfernt"),
+  "recording.delete": t("Aufnahme gelöscht"),
+  "contribution.verified": t("Community-Beitrag verifiziert"),
+  "contribution.rejected": t("Community-Beitrag abgelehnt"),
+  "contribution.revoked": t("Community-Beitrag widerrufen"),
 };
 
 /**
@@ -58,32 +61,32 @@ export function ReviewPage() {
     });
   }, [token, active]);
 
-  if (!token) return <Empty>Die Expertenprüfung braucht ein Konto.</Empty>;
-  if (langs === null) return <div className="muted">Lade …</div>;
-  if (langs.length === 0 || !lang) return <Empty>Diese Seite ist für Experten einer Sprache. Experten werden von Admins ernannt.</Empty>;
+  if (!token) return <Empty>{t("Die Expertenprüfung braucht ein Konto.")}</Empty>;
+  if (langs === null) return <div className="muted">{t("Lade …")}</div>;
+  if (langs.length === 0 || !lang) return <Empty>{t("Diese Seite ist für Experten einer Sprache. Experten werden von Admins ernannt.")}</Empty>;
 
   // Die Prüfsprache darf nicht die geprüfte Sprache selbst sein.
   const glossLang: LangCode = glossPick !== lang ? glossPick : user.nativeLang !== lang ? user.nativeLang : "en";
 
   return (
     <div className="stack">
-      <div className="segmented" role="tablist" aria-label="Ansicht">
-        <button role="tab" aria-selected={view === "all"} className={view === "all" ? "on" : ""} onClick={() => setView("all")}>Alle Vokabeln</button>
-        <button role="tab" aria-selected={view === "queue"} className={view === "queue" ? "on" : ""} onClick={() => setView("queue")}>Warteschlange</button>
+      <div className="segmented" role="tablist" aria-label={t("Ansicht")}>
+        <button role="tab" aria-selected={view === "all"} className={view === "all" ? "on" : ""} onClick={() => setView("all")}>{t("Alle Vokabeln")}</button>
+        <button role="tab" aria-selected={view === "queue"} className={view === "queue" ? "on" : ""} onClick={() => setView("queue")}>{t("Warteschlange")}</button>
       </div>
       <div className="review-toolbar">
         {langs.length > 1 && (
-          <select value={lang} onChange={(e) => setLang(e.target.value as LangCode)} aria-label="Sprache">
+          <select value={lang} onChange={(e) => setLang(e.target.value as LangCode)} aria-label={t("Sprache")}>
             {langs.map((l) => (
-              <option key={l} value={l}>{LANGUAGES[l].name}</option>
+              <option key={l} value={l}>{langName(l)}</option>
             ))}
           </select>
         )}
         <label className="inline">
-          <span className="muted small">Übersetzungen in:</span>
-          <select value={glossLang} onChange={(e) => setGlossPick(e.target.value as LangCode)} aria-label="Übersetzungen in">
+          <span className="muted small">{t("Übersetzungen in:")}</span>
+          <select value={glossLang} onChange={(e) => setGlossPick(e.target.value as LangCode)} aria-label={t("Übersetzungen in")}>
             {LANG_CODES.filter((l) => l !== lang).map((l) => (
-              <option key={l} value={l}>{LANGUAGES[l].name}</option>
+              <option key={l} value={l}>{langName(l)}</option>
             ))}
           </select>
         </label>
@@ -100,7 +103,7 @@ export function ReviewPage() {
 /* ---------- Alle Vokabeln ---------- */
 
 const PAGE_ALL = 50;
-const nf = (n: number) => n.toLocaleString("de-DE");
+const nf = (n: number) => num(n);
 
 /** Alle Vokabeln einer Sprache durchsuchen, bewerten und korrigieren (paarweise: Sprache → Prüfsprache). */
 function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; glossLang: LangCode }) {
@@ -121,8 +124,8 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
 
   // Suche verzögert übernehmen (Enter sofort).
   useEffect(() => {
-    const t = setTimeout(() => setQ(qInput.trim()), 300);
-    return () => clearTimeout(t);
+    const timer = setTimeout(() => setQ(qInput.trim()), 300);
+    return () => clearTimeout(timer);
   }, [qInput]);
 
   const params = useCallback(
@@ -149,7 +152,7 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
         setTotal(r.total);
       })
       .catch(() => {
-        if (id === run.current) setError("Die Vokabeln konnten nicht geladen werden.");
+        if (id === run.current) setError(t("Die Vokabeln konnten nicht geladen werden."));
       })
       .finally(() => {
         if (id === run.current) setLoading(false);
@@ -166,7 +169,7 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
         setItems((cur) => [...cur, ...r.items.filter((x) => !cur.some((c) => c.id === x.id))]);
         setTotal(r.total);
       })
-      .catch(() => setError("Weitere Vokabeln konnten nicht geladen werden."))
+      .catch(() => setError(t("Weitere Vokabeln konnten nicht geladen werden.")))
       .finally(() => setLoading(false));
   };
 
@@ -174,7 +177,7 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
   const act = async (item: ReviewLexeme, body: Record<string, unknown>) => {
     try {
       const r = await review.act(token, item.id, body);
-      setMsg(r.suspicious > 0 ? `Gespeichert. ${r.suspicious} ähnliche Einträge wurden zur Prüfung vorgezogen.` : "Gespeichert.");
+      setMsg(savedText(r.suspicious));
       if (body.action === "approve" || body.action === "flag") {
         const next: ReviewLexeme["status"] = body.action === "approve" ? "approved" : "needs_fix";
         const note = typeof body.note === "string" ? body.note : null;
@@ -187,16 +190,16 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
       }
       loadSummary();
     } catch {
-      setMsg("Aktion fehlgeschlagen.");
+      setMsg(t("Aktion fehlgeschlagen."));
     }
   };
 
   const flag = (item: ReviewLexeme) => {
-    const note = window.prompt("Was ist falsch?", item.status === "needs_fix" ? (item.note ?? "") : "");
+    const note = window.prompt(t("Was ist falsch?"), item.status === "needs_fix" ? (item.note ?? "") : "");
     if (note?.trim()) void act(item, { action: "flag", glossLang, note: note.trim() });
   };
 
-  const glossName = LANGUAGES[glossLang].name;
+  const glossName = langName(glossLang);
   const pct = (n: number) => (summary && summary.total > 0 ? (n / summary.total) * 100 : 0);
 
   return (
@@ -204,9 +207,15 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
       {summary && (
         <div className="stack" style={{ gap: "0.4rem" }}>
           <div className="small">
-            <b>{nf(summary.approved)}</b> von {nf(summary.total)} geprüft · {nf(summary.needsFix)} mit Fehler · {nf(summary.missingGloss)} ohne Bedeutung ({glossName})
+            {tx("{approved} von {total} geprüft · {needsFix} mit Fehler · {missing} ohne Bedeutung ({lang})", {
+              approved: <b>{nf(summary.approved)}</b>,
+              total: nf(summary.total),
+              needsFix: nf(summary.needsFix),
+              missing: nf(summary.missingGloss),
+              lang: glossName,
+            })}
           </div>
-          <div className="review-progress" role="progressbar" aria-valuemin={0} aria-valuemax={summary.total} aria-valuenow={summary.approved} aria-label="Fortschritt der Prüfung">
+          <div className="review-progress" role="progressbar" aria-valuemin={0} aria-valuemax={summary.total} aria-valuenow={summary.approved} aria-label={t("Fortschritt der Prüfung")}>
             <span className="ok" style={{ width: `${pct(summary.approved)}%` }} />
             <span className="bad" style={{ width: `${pct(summary.needsFix)}%` }} />
           </div>
@@ -219,32 +228,32 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
           setQ(qInput.trim());
         }}
       >
-        <input type="search" value={qInput} onChange={(e) => setQInput(e.target.value)} placeholder="Suchen: Wort, Aussprache oder Bedeutung" aria-label="Suchen" className="review-search" />
-        <select value={status} onChange={(e) => setStatus(e.target.value)} aria-label="Status">
-          <option value="all">Alle Status</option>
-          <option value="unreviewed">Ungeprüft</option>
-          <option value="approved">Geprüft</option>
-          <option value="needs_fix">Mit Fehler</option>
+        <input type="search" value={qInput} onChange={(e) => setQInput(e.target.value)} placeholder={t("Suchen: Wort, Aussprache oder Bedeutung")} aria-label={t("Suchen")} className="review-search" />
+        <select value={status} onChange={(e) => setStatus(e.target.value)} aria-label={t("Status")}>
+          <option value="all">{t("Alle Status")}</option>
+          <option value="unreviewed">{t("Ungeprüft")}</option>
+          <option value="approved">{t("Geprüft")}</option>
+          <option value="needs_fix">{t("Mit Fehler")}</option>
         </select>
-        <select value={gloss} onChange={(e) => setGloss(e.target.value)} aria-label={`Bedeutung (${glossName})`}>
-          <option value="any">Bedeutung: alle</option>
-          <option value="missing">Bedeutung fehlt</option>
-          <option value="present">Bedeutung vorhanden</option>
+        <select value={gloss} onChange={(e) => setGloss(e.target.value)} aria-label={t("Bedeutung ({lang})", { lang: glossName })}>
+          <option value="any">{t("Bedeutung: alle")}</option>
+          <option value="missing">{t("Bedeutung fehlt")}</option>
+          <option value="present">{t("Bedeutung vorhanden")}</option>
         </select>
-        <select value={level} onChange={(e) => setLevel(e.target.value)} aria-label="Niveau">
-          <option value="">Alle Niveaus</option>
+        <select value={level} onChange={(e) => setLevel(e.target.value)} aria-label={t("Niveau")}>
+          <option value="">{t("Alle Niveaus")}</option>
           {levelOptions(lang).map((o) => (
             <option key={o.value} value={o.value}>{o.label}</option>
           ))}
         </select>
-        <select value={sort} onChange={(e) => setSort(e.target.value)} aria-label="Sortierung">
-          <option value="rank">Nach Häufigkeit</option>
-          <option value="alpha">Alphabetisch</option>
+        <select value={sort} onChange={(e) => setSort(e.target.value)} aria-label={t("Sortierung")}>
+          <option value="rank">{t("Nach Häufigkeit")}</option>
+          <option value="alpha">{t("Alphabetisch")}</option>
         </select>
       </form>
       {msg && <div className="muted small" role="status">{msg}</div>}
       {error && <div className="warn-box small" role="alert">{error}</div>}
-      {!loading && !error && items.length === 0 && <Empty>Keine Einträge für diese Auswahl.</Empty>}
+      {!loading && !error && items.length === 0 && <Empty>{t("Keine Einträge für diese Auswahl.")}</Empty>}
       <ul className="list">
         {items.map((it) => (
           <li key={it.id} className="card stack review-row">
@@ -256,10 +265,10 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
                 {it.pos && <span className="muted small">{it.pos}</span>}
                 {it.cefr && <span className="badge subtle">{levelLabel(it.lang, it.cefr)}</span>}
                 <span className={`badge status-${it.status}`}>{STATUS[it.status]}</span>
-                {it.frequencyRank && <span className="muted small">Rang {it.frequencyRank}</span>}
+                {it.frequencyRank && <span className="muted small">{t("Rang {n}", { n: plain(it.frequencyRank) })}</span>}
               </div>
               <div className="review-chips">
-                {it.senses.length === 0 && <span className="badge danger-badge">Bedeutung fehlt ({glossName})</span>}
+                {it.senses.length === 0 && <span className="badge danger-badge">{t("Bedeutung fehlt ({lang})", { lang: glossName })}</span>}
                 {it.senses.map((s) => (
                   <span key={s.id} className="chip" title={`${s.glossLang} · ${s.source}`}>
                     {s.glossLang !== glossLang && <span className="muted small">({s.glossLang}) </span>}
@@ -267,18 +276,18 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
                   </span>
                 ))}
               </div>
-              {it.status === "needs_fix" && it.note && <div className="muted small">Fehler: {it.note}</div>}
+              {it.status === "needs_fix" && it.note && <div className="muted small">{t("Fehler: {note}", { note: it.note })}</div>}
             </div>
             <div className="row">
               <button className="small-btn primary" onClick={() => act(it, { action: "approve", glossLang })} disabled={it.status === "approved"}>
-                <IconCheck size={15} aria-hidden /> Passt
+                <IconCheck size={15} aria-hidden /> {t("Passt")}
               </button>
               <button className="small-btn" onClick={() => flag(it)}>
-                <IconAlert size={15} aria-hidden /> Fehler melden
+                <IconAlert size={15} aria-hidden /> {t("Fehler melden")}
               </button>
               <span className="spacer" />
               <button className="link small" aria-expanded={open === it.id} onClick={() => setOpen(open === it.id ? null : it.id)}>
-                {open === it.id ? "Schließen" : "Bearbeiten"}
+                {open === it.id ? t("Schließen") : t("Bearbeiten")}
               </button>
             </div>
             {open === it.id && (
@@ -295,12 +304,12 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
           </li>
         ))}
       </ul>
-      {loading && <div className="muted small" role="status">Lade …</div>}
+      {loading && <div className="muted small" role="status">{t("Lade …")}</div>}
       {!error && items.length > 0 && (
         <div className="row review-paging">
-          <span className="muted small">1–{nf(items.length)} von {nf(total)}</span>
+          <span className="muted small">{t("{from}–{to} von {total}", { from: nf(1), to: nf(items.length), total: nf(total) })}</span>
           <span className="spacer" />
-          {items.length < total && <button onClick={more} disabled={loading}>Mehr laden</button>}
+          {items.length < total && <button onClick={more} disabled={loading}>{t("Mehr laden")}</button>}
         </div>
       )}
     </div>
@@ -318,7 +327,7 @@ function QueueView({ token, lang, glossLang }: { token: string; lang: LangCode; 
   const PAGE = 15;
   const load = () => {
     // Nach einer Aktion neu laden, ohne die bereits geöffneten Seiten zu verlieren.
-    review.queue(token, lang, glossLang, filter, 0, PAGE * pages).then(setData).catch(() => setMsg("Warteschlange konnte nicht geladen werden."));
+    review.queue(token, lang, glossLang, filter, 0, PAGE * pages).then(setData).catch(() => setMsg(t("Warteschlange konnte nicht geladen werden.")));
   };
   useEffect(load, [token, lang, glossLang, filter, pages]);
   useEffect(() => setPages(1), [lang, filter]);
@@ -326,10 +335,10 @@ function QueueView({ token, lang, glossLang }: { token: string; lang: LangCode; 
   const act = async (lexemeId: number, body: Record<string, unknown>) => {
     try {
       const r = await review.act(token, lexemeId, body);
-      setMsg(r.suspicious > 0 ? `Gespeichert. ${r.suspicious} ähnliche Einträge wurden zur Prüfung vorgezogen.` : "Gespeichert.");
+      setMsg(savedText(r.suspicious));
       load();
     } catch {
-      setMsg("Aktion fehlgeschlagen.");
+      setMsg(t("Aktion fehlgeschlagen."));
     }
   };
 
@@ -344,21 +353,31 @@ function QueueView({ token, lang, glossLang }: { token: string; lang: LangCode; 
       </div>
       {data && (
         <div className="muted small">
-          {data.stats.approved} geprüft · {data.stats.needsFix} mit Fehler · {data.stats.suspicious} verdächtig · alles andere ungeprüft
+          {t("{approved} geprüft · {needsFix} mit Fehler · {suspicious} verdächtig · alles andere ungeprüft", {
+            approved: plain(data.stats.approved),
+            needsFix: plain(data.stats.needsFix),
+            suspicious: plain(data.stats.suspicious),
+          })}
         </div>
       )}
       {msg && <div className="muted small" role="status">{msg}</div>}
-      {data?.entries.length === 0 && <Empty>Nichts zu prüfen in dieser Ansicht.</Empty>}
+      {data?.entries.length === 0 && <Empty>{t("Nichts zu prüfen in dieser Ansicht.")}</Empty>}
       <ul className="list">
         {data?.entries.map((e) => (
           <ReviewCard key={e.id} entry={e} glossLang={glossLang} onAct={(body) => act(e.id, body)} />
         ))}
       </ul>
       {data && data.entries.length >= PAGE * pages && PAGE * pages < 50 && (
-        <button onClick={() => setPages((p) => p + 1)}>Mehr laden</button>
+        <button onClick={() => setPages((p) => p + 1)}>{t("Mehr laden")}</button>
       )}
     </div>
   );
+}
+
+/** Rückmeldung nach einer Expertenaktion. */
+function savedText(suspicious: number): string {
+  if (suspicious <= 0) return t("Gespeichert.");
+  return tn(suspicious, "Gespeichert. {n} ähnliche Einträge wurden zur Prüfung vorgezogen.", "Gespeichert. {n} ähnliche Einträge wurden zur Prüfung vorgezogen.", { n: plain(suspicious) });
 }
 
 /** Aussprache und Bedeutungen eines Eintrags bearbeiten – gemeinsam für Warteschlange und Gesamtliste. */
@@ -385,34 +404,34 @@ function EntryEditor({
   return (
     <>
       <div className="row">
-        <input value={pron} onChange={(e) => setPron(e.target.value)} placeholder="Aussprache, z. B. āb" aria-label="Aussprache" style={{ flex: 1, minWidth: 0 }} />
-        <button className="small-btn" disabled={pron === (romanization ?? "")} onClick={() => onAct({ action: "setPronunciation", romanization: pron || null })}>Speichern</button>
+        <input value={pron} onChange={(e) => setPron(e.target.value)} placeholder={t("Aussprache, z. B. āb")} aria-label={t("Aussprache")} style={{ flex: 1, minWidth: 0 }} />
+        <button className="small-btn" disabled={pron === (romanization ?? "")} onClick={() => onAct({ action: "setPronunciation", romanization: pron || null })}>{t("Speichern")}</button>
       </div>
       <div className="stack" style={{ gap: "0.3rem" }}>
-        <b className="small">Bedeutungen</b>
-        {senses.length === 0 && <span className="muted small">keine</span>}
+        <b className="small">{t("Bedeutungen")}</b>
+        {senses.length === 0 && <span className="muted small">{t("keine")}</span>}
         {senses.map((s) => (
           <div key={s.id} className="row">
             {editing === s.id ? (
               <>
-                <input value={editText} onChange={(e) => setEditText(e.target.value)} style={{ flex: 1 }} aria-label="Bedeutung korrigieren" />
-                <button className="small-btn primary" disabled={!editText.trim()} onClick={() => { onAct({ action: "editSense", senseId: s.id, gloss: editText.trim() }); setEditing(null); }}>Speichern</button>
-                <button className="small-btn" onClick={() => setEditing(null)}>Abbrechen</button>
+                <input value={editText} onChange={(e) => setEditText(e.target.value)} style={{ flex: 1 }} aria-label={t("Bedeutung korrigieren")} />
+                <button className="small-btn primary" disabled={!editText.trim()} onClick={() => { onAct({ action: "editSense", senseId: s.id, gloss: editText.trim() }); setEditing(null); }}>{t("Speichern")}</button>
+                <button className="small-btn" onClick={() => setEditing(null)}>{t("Abbrechen")}</button>
               </>
             ) : (
               <div className="review-line">
                 <span className="review-text">{s.gloss} <span className="muted small">{s.glossLang} · {s.source}</span></span>
                 <span className="review-actions">
-                  <button className="link small" onClick={() => { setEditing(s.id); setEditText(s.gloss); }}>Korrigieren</button>
-                  <button className="link small danger" onClick={() => onAct({ action: "hideSense", senseId: s.id })}>Entfernen</button>
+                  <button className="link small" onClick={() => { setEditing(s.id); setEditText(s.gloss); }}>{t("Korrigieren")}</button>
+                  <button className="link small danger" onClick={() => onAct({ action: "hideSense", senseId: s.id })}>{t("Entfernen")}</button>
                 </span>
               </div>
             )}
           </div>
         ))}
         <div className="row">
-          <input value={newSense} onChange={(e) => setNewSense(e.target.value)} placeholder={`Bedeutung ergänzen (${addGlossLang})`} style={{ flex: 1 }} aria-label="Bedeutung ergänzen" />
-          <button className="small-btn" disabled={!newSense.trim()} onClick={() => { onAct({ action: "addSense", glossLang: addGlossLang, gloss: newSense.trim() }); setNewSense(""); }}>Hinzufügen</button>
+          <input value={newSense} onChange={(e) => setNewSense(e.target.value)} placeholder={t("Bedeutung ergänzen ({lang})", { lang: addGlossLang })} style={{ flex: 1 }} aria-label={t("Bedeutung ergänzen")} />
+          <button className="small-btn" disabled={!newSense.trim()} onClick={() => { onAct({ action: "addSense", glossLang: addGlossLang, gloss: newSense.trim() }); setNewSense(""); }}>{t("Hinzufügen")}</button>
         </div>
       </div>
     </>
@@ -434,13 +453,13 @@ function ReviewCard({ entry, glossLang, onAct }: { entry: ReviewEntry; glossLang
         <SpeakButton lang={entry.lang} text={entry.lemma} lexemeId={entry.id} />
         {entry.pos && <span className="muted small">{entry.pos}</span>}
         <span className={`badge status-${entry.status}`}>{STATUS[entry.status]}</span>
-        {entry.reviewedBy && <span className="muted small">von {entry.reviewedBy}</span>}
-        {entry.frequencyRank && <span className="muted small">Rang {entry.frequencyRank}</span>}
+        {entry.reviewedBy && <span className="muted small">{t("von {name}", { name: entry.reviewedBy })}</span>}
+        {entry.frequencyRank && <span className="muted small">{t("Rang {n}", { n: plain(entry.frequencyRank) })}</span>}
       </div>
       {entry.suspicions.length > 0 && (
         <div className="warn-box small">
           {entry.suspicions.map((s) => (
-            <div key={s.reason} className="icon-line"><IconAlert size={14} aria-hidden /> {s.reason}</div>
+            <div key={s.reason} className="icon-line"><IconAlert size={14} aria-hidden /> {translateMessage(s.reason)}</div>
           ))}
         </div>
       )}
@@ -453,18 +472,18 @@ function ReviewCard({ entry, glossLang, onAct }: { entry: ReviewEntry; glossLang
       />
       {entry.recordings.length > 0 && (
         <div className="stack" style={{ gap: "0.3rem" }}>
-          <b className="small">Aufnahmen</b>
+          <b className="small">{t("Aufnahmen")}</b>
           {entry.recordings.map((r) => (
             <div key={r.id} className="review-line">
               <span className="review-text">
                 <button className="small-btn" onClick={() => void new Audio(apiUrl(r.url)).play()}><IconPlay size={13} aria-hidden /> {r.speaker ?? "?"}</button>{" "}
-                {r.status === "pending" ? <span className="badge subtle">wartet</span> : <span className="muted small">freigegeben</span>}
+                {r.status === "pending" ? <span className="badge subtle">{t("wartet")}</span> : <span className="muted small">{t("freigegeben")}</span>}
               </span>
               <span className="review-actions">
                 {r.status === "pending" && (
-                  <button className="link small" onClick={() => onAct({ action: "approveRecording", recordingId: r.id })}>Freigeben</button>
+                  <button className="link small" onClick={() => onAct({ action: "approveRecording", recordingId: r.id })}>{t("Freigeben")}</button>
                 )}
-                <button className="link small danger" onClick={() => onAct({ action: "hideRecording", recordingId: r.id })}>Entfernen</button>
+                <button className="link small danger" onClick={() => onAct({ action: "hideRecording", recordingId: r.id })}>{t("Entfernen")}</button>
               </span>
             </div>
           ))}
@@ -478,30 +497,30 @@ function ReviewCard({ entry, glossLang, onAct }: { entry: ReviewEntry; glossLang
         </ul>
       )}
       <div className="row">
-        <button className="small-btn primary" onClick={() => onAct({ action: "approve", glossLang })}><IconCheck size={15} aria-hidden /> Geprüft</button>
+        <button className="small-btn primary" onClick={() => onAct({ action: "approve", glossLang })}><IconCheck size={15} aria-hidden /> {t("Geprüft")}</button>
         <button
           className="small-btn"
           onClick={() => {
-            const note = window.prompt("Was ist falsch?");
+            const note = window.prompt(t("Was ist falsch?"));
             if (note?.trim()) onAct({ action: "flag", glossLang, note: note.trim() });
           }}
         >
-          <IconAlert size={15} aria-hidden /> Fehler melden
+          <IconAlert size={15} aria-hidden /> {t("Fehler melden")}
         </button>
         <span className="spacer" />
-        <button className="link small" onClick={() => setPanel(panel === "history" ? "none" : "history")}>Verlauf</button>
-        <button className="link small" onClick={() => setPanel(panel === "comments" ? "none" : "comments")}>Diskussion</button>
+        <button className="link small" onClick={() => setPanel(panel === "history" ? "none" : "history")}>{t("Verlauf")}</button>
+        <button className="link small" onClick={() => setPanel(panel === "comments" ? "none" : "comments")}>{t("Diskussion")}</button>
       </div>
       {panel === "history" && (
         <ul className="history small">
-          {history === null && <li className="muted">Lade …</li>}
-          {history?.length === 0 && <li className="muted">Noch keine Änderungen.</li>}
+          {history === null && <li className="muted">{t("Lade …")}</li>}
+          {history?.length === 0 && <li className="muted">{t("Noch keine Änderungen.")}</li>}
           {history?.map((h) => (
             <li key={h.id}>
-              <span className="muted">{new Date(h.at).toLocaleString("de-DE", { dateStyle: "short", timeStyle: "short" })}</span>{" "}
-              <b>{h.actor?.name ?? "System"}</b> {ACTION_LABEL[h.action] ?? h.action}
+              <span className="muted">{new Date(h.at).toLocaleString(uiLocale(), { dateStyle: "short", timeStyle: "short" })}</span>{" "}
+              <b>{h.actor?.name ?? t("System")}</b> {ACTION_LABEL[h.action] ?? h.action}
               {h.details && typeof h.details.glossLang === "string" && h.action.startsWith("review.") ? ` (${h.details.glossLang})` : ""}
-              {h.details && "from" in h.details ? ` („${String(h.details.from ?? "–")}“ → „${String(h.details.to ?? "–")}“)` : ""}
+              {h.details && "from" in h.details ? ` ${t("(„{from}“ → „{to}“)", { from: String(h.details.from ?? "–"), to: String(h.details.to ?? "–") })}` : ""}
               {h.details && "note" in h.details && h.details.note ? `: ${String(h.details.note)}` : ""}
             </li>
           ))}

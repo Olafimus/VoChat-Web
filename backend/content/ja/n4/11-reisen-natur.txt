@@ -1,0 +1,50 @@
+title: Reisen und Landschaft | Travel and Scenery | سفر و چشم‌انداز
+description: Du kannst von Reisen, Unterkünften und Landschaften erzählen. | You can talk about trips, places to stay and landscapes. | می‌توانید دربارهٔ سفر، محل اقامت و منظره‌ها صحبت کنید.
+grammar: tara
+== sentences
+旅館を予約したら、知らせてください。 | Wenn du das Ryokan gebucht hast, sag mir bitte Bescheid. | Once you've reserved the inn, please let me know.
+雨が止んだら、神社やお寺を見物しましょう。 | Wenn der Regen aufhört, besichtigen wir Schreine und Tempel. | When the rain stops, let's visit shrines and temples.
+田舎の空気はきれいで、星がよく見えます。 | Auf dem Land ist die Luft sauber, und man sieht die Sterne gut. | The air in the countryside is clean, and you can see the stars well.
+湖の近くに静かな森があります。 | In der Nähe des Sees gibt es einen stillen Wald. | There is a quiet forest near the lake.
+日が暮れたら、海岸は寒くなります。 | Wenn es dunkel wird, wird es am Strand kalt. | When it gets dark, it gets cold on the beach.
+アジアやアフリカなど、世界を旅行したいです。 | Ich möchte die Welt bereisen, etwa Asien und Afrika. | I want to travel the world, for example Asia and Africa.
+== words
+旅館 | りょかん | noun | japanisches Gasthaus | Japanese inn | مسافرخانهٔ سنتی ژاپنی | 温泉のある旅館に行きたいです。 | Ich möchte in ein Ryokan mit Thermalbad. | I want to go to an inn with a hot spring.
+海岸 | かいがん | noun | Küste, Strand | coast, beach | ساحل | 朝、海岸を散歩しました。 | Am Morgen bin ich am Strand spazieren gegangen. | In the morning I took a walk on the beach.
+アジア | アジア | noun | Asien | Asia | آسیا | 日本はアジアの国です。 | Japan ist ein Land in Asien. | Japan is a country in Asia.
+雲 | くも | noun | Wolke | cloud | ابر | 今日は空に雲がありません。 | Heute gibt es keine Wolken am Himmel. | There are no clouds in the sky today.
+予約 | よやく | noun | Reservierung | reservation | رزرو | ホテルの予約は電話でできます。 | Das Hotel kann man telefonisch reservieren. | You can reserve the hotel by phone.
+植える | うえる | verb | pflanzen | to plant | کاشتن | 庭に桜の木を植えました。 | Im Garten habe ich einen Kirschbaum gepflanzt. | I planted a cherry tree in the garden.
+神社 | じんじゃ | noun | Shinto-Schrein | Shinto shrine | معبد شینتو | お正月に神社へ行きます。 | Zu Neujahr gehe ich zum Schrein. | I go to a shrine at New Year.
+砂 | すな | noun | Sand | sand | ماسه | くつの中に砂が入りました。 | Mir ist Sand in die Schuhe gekommen. | Sand got into my shoes.
+世界 | せかい | noun | Welt | world | جهان | この寺は世界で有名です。 | Dieser Tempel ist weltberühmt. | This temple is famous around the world.
+葉 | は | noun | Blatt | leaf | برگ | 秋になると、木の葉が赤くなります。 | Im Herbst werden die Blätter rot. | In autumn the leaves turn red.
+泊まる | とまる | verb | übernachten | to stay overnight | شب ماندن | 今夜は駅の前のホテルに泊まります。 | Heute Nacht übernachte ich im Hotel vor dem Bahnhof. | Tonight I'm staying at the hotel in front of the station.
+島 | しま | noun | Insel | island | جزیره | 船で小さい島に行きました。 | Wir sind mit dem Schiff zu einer kleinen Insel gefahren. | We went to a small island by ship.
+寺 | てら | noun | buddhistischer Tempel | Buddhist temple | معبد بودایی | 京都には古い寺がたくさんあります。 | In Kyoto gibt es viele alte Tempel. | There are many old temples in Kyoto.
+火 | ひ | noun | Feuer | fire | آتش | 寒いので、火の近くに座りました。 | Weil es kalt war, habe ich mich ans Feuer gesetzt. | It was cold, so I sat near the fire.
+アメリカ | アメリカ | noun | Amerika, USA | America, the USA | آمریکا | 姉はアメリカに留学しています。 | Meine ältere Schwester studiert in den USA. | My older sister is studying in the USA.
+季節 | きせつ | noun | Jahreszeit | season | فصل | 私は春の季節がいちばん好きです。 | Den Frühling mag ich am liebsten. | Spring is my favorite season.
+枝 | えだ | noun | Zweig, Ast | branch, twig | شاخه | 鳥が木の枝にとまっています。 | Ein Vogel sitzt auf einem Ast. | A bird is sitting on a tree branch.
+見物 | けんぶつ | noun | Besichtigung | sightseeing | تماشا، گردشگری | 午後は町を見物するつもりです。 | Am Nachmittag will ich die Stadt besichtigen. | I plan to go sightseeing in town in the afternoon.
+都 | と | noun | Hauptstadtpräfektur (Tokio) | metropolis | کلان‌شهر | 東京都には多くの人が住んでいます。 | In der Präfektur Tokio leben viele Menschen. | Many people live in Tokyo Metropolis.
+湖 | みずうみ | noun | See | lake | دریاچه | 湖でボートに乗りました。 | Auf dem See sind wir Boot gefahren. | We rode a boat on the lake.
+光る | ひかる | verb | leuchten, glänzen | to shine, to glitter | درخشیدن | 夜の空に星が光っています。 | Am Nachthimmel leuchten die Sterne. | Stars are shining in the night sky.
+西洋 | せいよう | noun | der Westen, Abendland | the West | مغرب‌زمین، غرب | この建物は西洋のスタイルです。 | Dieses Gebäude ist im westlichen Stil. | This building is in Western style.
+降り出す | ふりだす | verb | zu regnen anfangen | to start raining | شروع به باریدن کردن | 急に雨が降り出しました。 | Plötzlich fing es an zu regnen. | It suddenly started to rain.
+森 | もり | noun | Wald | forest | جنگل | 森の中はすずしくて静かです。 | Im Wald ist es kühl und still. | It is cool and quiet in the forest.
+郊外 | こうがい | noun | Vorort, Stadtrand | suburbs | حومهٔ شهر | 週末は郊外へドライブします。 | Am Wochenende fahren wir ins Umland. | On weekends we drive to the suburbs.
+草 | くさ | noun | Gras, Kraut | grass | علف | 草の上に座って、お弁当を食べました。 | Wir saßen im Gras und aßen unser Lunchpaket. | We sat on the grass and ate our boxed lunch.
+スーツケース | スーツケース | noun | Koffer | suitcase | چمدان | スーツケースが重くて持てません。 | Der Koffer ist so schwer, dass ich ihn nicht tragen kann. | The suitcase is too heavy to carry.
+国際 | こくさい | noun | international | international | بین‌المللی | 成田には国際空港があります。 | In Narita gibt es einen internationalen Flughafen. | There is an international airport in Narita.
+空気 | くうき | noun | Luft | air | هوا | 山の空気はおいしいです。 | Die Bergluft ist herrlich. | The mountain air is delicious.
+暮れる | くれる | verb | dunkel werden | to get dark | تاریک شدن | 冬は日が早く暮れます。 | Im Winter wird es früh dunkel. | In winter it gets dark early.
+景色 | けしき | noun | Landschaft, Aussicht | scenery, view | منظره | 窓から見える景色がすばらしいです。 | Die Aussicht aus dem Fenster ist wunderbar. | The view from the window is wonderful.
+遠く | とおく | noun | Ferne, weit weg | far away, distance | دوردست | 遠くに富士山が見えます。 | In der Ferne sieht man den Fuji. | You can see Mount Fuji in the distance.
+アフリカ | アフリカ | noun | Afrika | Africa | آفریقا | いつかアフリカで動物を見たいです。 | Irgendwann möchte ich in Afrika Tiere sehen. | Someday I want to see animals in Africa.
+星 | ほし | noun | Stern | star | ستاره | 今夜は星がたくさん出ています。 | Heute Nacht sind viele Sterne zu sehen. | There are many stars out tonight.
+林 | はやし | noun | Wäldchen, Hain | woods, grove | بیشه | 家のうしろに小さい林があります。 | Hinter dem Haus ist ein kleines Wäldchen. | There is a small grove behind the house.
+止む | やむ | verb | aufhören (Regen, Wind) | to stop (rain, wind) | بند آمدن | 雨が止んだので、出かけました。 | Der Regen hat aufgehört, also bin ich losgegangen. | The rain stopped, so I went out.
+田舎 | いなか | noun | Land, ländliche Heimat | countryside | روستا | 夏休みは田舎の祖母の家で過ごします。 | Die Sommerferien verbringe ich bei meiner Großmutter auf dem Land. | I spend summer vacation at my grandmother's house in the countryside.
+教会 | きょうかい | noun | Kirche | church | کلیسا | 日曜日の朝は教会の鐘が鳴ります。 | Sonntagmorgens läuten die Kirchenglocken. | The church bells ring on Sunday mornings.
+光 | ひかり | noun | Licht | light | نور | 窓から朝の光が入ります。 | Durch das Fenster fällt Morgenlicht. | Morning light comes in through the window.

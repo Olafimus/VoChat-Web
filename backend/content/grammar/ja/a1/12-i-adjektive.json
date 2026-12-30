@@ -1,0 +1,32 @@
+{"id":"i-adjektive","topic":"adjective",
+"title":{"de":"い-Adjektive","en":"い-adjectives"},
+"summary":{"de":"Du kannst Dinge beschreiben, auch verneint und in der Vergangenheit.","en":"You can describe things, including negative and past."},
+"blocks":[
+{"type":"text","text":{"de":"**い-Adjektive** enden auf い: たかい, おいしい, さむい. Sie stehen direkt vor dem Nomen oder am Satzende mit です. Sie **verändern sich selbst**, です bleibt gleich.","en":"**い-adjectives** end in い: たかい, おいしい, さむい. They stand directly before a noun or at the end with です. **The adjective itself changes**, です stays the same."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Bildung","en":"Formation"},"高い","いい"],"rows":[
+[{"de":"Gegenwart","en":"present"},"～い","高いです","いいです"],
+[{"de":"verneint","en":"negative"},"～くない","高くないです","よくないです"],
+[{"de":"Vergangenheit","en":"past"},"～かった","高かったです","よかったです"],
+[{"de":"verneinte Vergangenheit","en":"negative past"},"～くなかった","高くなかったです","よくなかったです"]]},
+{"type":"examples","items":[
+{"text":"この本は**おもしろいです**。","reading":"このほんはおもしろいです。","de":"Dieses Buch ist interessant.","en":"This book is interesting."},
+{"text":"**新しい**車を買いました。","reading":"あたらしいくるまをかいました。","de":"Ich habe ein neues Auto gekauft.","en":"I bought a new car."},
+{"text":"きょうは**寒くないです**。","reading":"きょうはさむくないです。","de":"Heute ist es nicht kalt.","en":"It's not cold today."},
+{"text":"旅行は**楽しかったです**。","reading":"りょこうはたのしかったです。","de":"Die Reise war schön.","en":"The trip was fun."},
+{"text":"テストは**よくなかったです**。","reading":"テストはよくなかったです。","de":"Der Test lief nicht gut.","en":"The test didn't go well."}]},
+{"type":"tip","text":{"de":"Niemals 楽しいでした. Die Vergangenheit steckt im Adjektiv: **楽しかったです**. Und いい (gut) wird zu **よ**: よくない, よかった.","en":"Never 楽しいでした. The past is inside the adjective: **楽しかったです**. And いい (good) changes to **よ**: よくない, よかった."}},
+{"type":"text","text":{"de":"Statt くないです sagt man sehr höflich auch **くありません**. Vorsicht: きれい und ゆうめい klingen wie い-Adjektive, sind aber な-Adjektive.","en":"A more formal version of くないです is **くありません**. Note: きれい and ゆうめい sound like い-adjectives but are な-adjectives."}}
+],
+"exercises":[
+{"type":"choice","q":"きのうは___です。","options":["あついでした","あつかった","あつくない"],"answer":1,"tr":{"de":"Gestern war es heiß.","en":"It was hot yesterday."}},
+{"type":"choice","q":"このりんごはあまり___です。","options":["おいしくない","おいしいない","おいしじゃない"],"answer":0,"tr":{"de":"Dieser Apfel schmeckt nicht besonders.","en":"This apple doesn't taste very good."}},
+{"type":"choice","q":"きのうはてんきが___です。","options":["いかった","いいでした","よかった"],"answer":2,"tr":{"de":"Gestern war das Wetter gut.","en":"The weather was good yesterday."}},
+{"type":"choice","q":"___くるまをかいました。","options":["あたらしいの","あたらしくて","あたらしい"],"answer":2,"tr":{"de":"Ich habe ein neues Auto gekauft.","en":"I bought a new car."},"why":{"de":"Direkt vor dem Nomen ohne の.","en":"Directly before the noun, without の."}},
+{"type":"choice","q":"えいがは___です。","options":["おもしろくなかった","おもしろいじゃなかった","おもしろなかった"],"answer":0,"tr":{"de":"Der Film war nicht interessant.","en":"The film wasn't interesting."}},
+{"type":"choice","q":"このほんは___です。","options":["たかくの","たかくない","たかいない"],"answer":1,"tr":{"de":"Dieses Buch ist nicht teuer.","en":"This book isn't expensive."}},
+{"type":"type","q":"りょこうは___です。(たのしい)","answers":["たのしかった","楽しかった"],"tr":{"de":"Die Reise war schön.","en":"The trip was fun."}},
+{"type":"type","q":"きょうは___です。(さむい)","answers":["さむくない","寒くない"],"tr":{"de":"Heute ist es nicht kalt.","en":"It's not cold today."}},
+{"type":"type","q":"てんきは___です。(いい)","answers":["よくない"],"tr":{"de":"Das Wetter ist nicht gut.","en":"The weather isn't good."}},
+{"type":"order","parts":["この","みせの","ラーメン","は","おいしいです"],"tr":{"de":"Die Ramen in diesem Laden sind lecker.","en":"The ramen at this shop is tasty."}},
+{"type":"order","parts":["きのう","は","あまり","いそがしく","なかったです"],"tr":{"de":"Gestern war ich nicht besonders beschäftigt.","en":"I wasn't very busy yesterday."}}
+]}

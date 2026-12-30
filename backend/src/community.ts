@@ -2,6 +2,7 @@ import { contributionPayloadSchema, type ContributionPayload, type ContributionS
 import type { Db, Param } from "./db/index.js";
 import { addExample, addSense, upsertLexemeInfo } from "./importers/common.js";
 import { logAudit } from "./audit.js";
+import { markDictionaryDirty } from "./packs.js";
 
 export interface CommunityOptions {
   verifyThreshold: number;
@@ -191,13 +192,22 @@ export async function tally(db: Db, id: number, userId: string | null) {
 
 export type VoteResult = { ok: true; status: ContributionStatus } | { ok: false; status: number; error: string };
 
+/** Entscheidung in einer Transaktion; wurde etwas entschieden, werden die Offline-Pakete der Sprache bald neu veröffentlicht. */
+async function publishing(db: Db, run: (t: Db, touched: (lang: string | undefined) => void) => Promise<VoteResult>): Promise<VoteResult> {
+  let lang: string | undefined;
+  const result = await db.tx((t) => run(t, (l) => (lang = l)));
+  if (result.ok && result.status !== "pending" && lang) markDictionaryDirty(db, lang);
+  return result;
+}
+
 /**
  * Stimme abgeben. Experten der Sprache entscheiden sofort. Andere Nutzer brauchen so viele
  * übereinstimmende Stimmen wie konfiguriert. Eigene Beiträge kann man nicht bewerten.
  */
 export function vote(db: Db, id: number, voterId: string, value: "verify" | "reject", now: number, opts: CommunityOptions): Promise<VoteResult> {
-  return db.tx(async (t): Promise<VoteResult> => {
+  return publishing(db, async (t, touched): Promise<VoteResult> => {
     const c = await loadContribution(t, id);
+    touched(c?.lang);
     if (!c) return { ok: false, status: 404, error: "not found" };
     if (c.author_id === voterId) return { ok: false, status: 403, error: "own contribution" };
     if (c.status !== "pending") return { ok: false, status: 409, error: "already decided" };
@@ -225,8 +235,9 @@ export function vote(db: Db, id: number, voterId: string, value: "verify" | "rej
 
 /** Admin- bzw. Expertenentscheid: verifizieren, ablehnen oder einen angewandten Beitrag widerrufen. */
 export function decide(db: Db, id: number, deciderId: string, decision: "verify" | "reject" | "revoke", now: number): Promise<VoteResult> {
-  return db.tx(async (t): Promise<VoteResult> => {
+  return publishing(db, async (t, touched): Promise<VoteResult> => {
     const c = await loadContribution(t, id);
+    touched(c?.lang);
     if (!c) return { ok: false, status: 404, error: "not found" };
     if (decision === "revoke") {
       // Atomar beanspruchen: nur ein gleichzeitiger Widerruf kommt durch.

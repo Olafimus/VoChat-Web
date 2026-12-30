@@ -1,0 +1,52 @@
+title: Charakter: Stärken | Character: strengths | شخصیت: نقاط قوت
+description: Du kannst die guten Eigenschaften eines Menschen treffend beschreiben. | You can describe a person's good qualities precisely. | شما می‌توانید ویژگی‌های خوب یک نفر را دقیق توصیف کنید.
+== sentences
+先生は温厚で、誰に対しても寛容な人柄です。 | Die Lehrerin ist sanftmütig und allen gegenüber nachsichtig. | The teacher is gentle and tolerant towards everyone.
+彼女は几帳面なだけでなく、機転も利きます。 | Sie ist nicht nur gewissenhaft, sondern auch schlagfertig. | She is not only meticulous but also quick-witted.
+誠実な態度と熱意が、客の信頼を得ました。 | Seine aufrichtige Art und sein Eifer gewannen das Vertrauen der Kunden. | His sincere manner and enthusiasm won the customers' trust.
+明朗で快活な彼がいると、職場が明るくなります。 | Wenn er mit seiner offenen, munteren Art da ist, wird es im Büro heiter. | With his cheerful, lively nature around, the workplace brightens up.
+困難な時こそ、大胆な決断と根気が必要です。 | Gerade in schwierigen Zeiten braucht es mutige Entscheidungen und Ausdauer. | Difficult times in particular call for bold decisions and perseverance.
+祖母は素朴で慎み深い生き方をしてきました。 | Meine Großmutter hat ein schlichtes und bescheidenes Leben geführt. | My grandmother has lived a simple and modest life.
+== words
+几帳面 | きちょうめん | adj | gewissenhaft, penibel | meticulous | دقیق و منظم | 姉は几帳面に家計簿をつけています。 | Meine Schwester führt gewissenhaft ihr Haushaltsbuch. | My sister meticulously keeps her household accounts.
+温和 | おんわ | adj | sanft, mild | gentle, mild | ملایم | 兄は温和な性格で、めったに怒りません。 | Mein Bruder ist von sanftem Wesen und wird selten wütend. | My brother has a gentle nature and rarely gets angry.
+勇敢 | ゆうかん | adj | tapfer, mutig | brave | شجاع | 勇敢な青年が川から子供を助けました。 | Ein tapferer junger Mann rettete ein Kind aus dem Fluss. | A brave young man rescued a child from the river.
+人柄 | ひとがら | noun | Wesen, Persönlichkeit | personality, character | منش | 彼は人柄が良いので、友達が多いです。 | Er hat ein gutes Wesen und deshalb viele Freunde. | He has a good personality, so he has many friends.
+生真面目 | きまじめ | adj | überaus ernsthaft, pflichtbewusst | very serious, earnest | بسیار جدی | 彼は生真面目で、冗談があまり通じません。 | Er ist überaus ernst und versteht Scherze kaum. | He is so earnest that jokes are often lost on him.
+寛容 | かんよう | adj | tolerant, nachsichtig | tolerant | بردبار | 違う意見にも寛容でありたいです。 | Ich möchte auch anderen Meinungen gegenüber tolerant sein. | I want to be tolerant of different opinions too.
+賢明 | けんめい | adj | klug, vernünftig | wise, sensible | خردمندانه | 今は待つのが賢明だと思います。 | Ich halte es für klug, jetzt zu warten. | I think it is wise to wait now.
+意欲 | いよく | noun | Tatendrang, Motivation | motivation, drive | انگیزه | 新人は仕事への意欲にあふれています。 | Der Neue ist voller Tatendrang bei der Arbeit. | The newcomer is full of drive for the job.
+勤勉 | きんべん | adj | fleißig | diligent | سخت‌کوش | 勤勉な学生は毎日図書館に通います。 | Die fleißige Studentin geht jeden Tag in die Bibliothek. | The diligent student goes to the library every day.
+情け深い | なさけぶかい | adj | mitfühlend, barmherzig | compassionate, merciful | دلسوز | 王様は情け深く、貧しい人を助けました。 | Der König war barmherzig und half den Armen. | The king was compassionate and helped the poor.
+気品 | きひん | noun | Vornehmheit, Anmut | elegance, refinement | وقار | その婦人には自然な気品があります。 | Die Dame besitzt eine natürliche Vornehmheit. | The lady has a natural elegance.
+寛大 | かんだい | adj | großmütig, großzügig | generous, lenient | بزرگوار | 社長は寛大な処置を取りました。 | Der Chef ließ Milde walten. | The president took a lenient measure.
+熱意 | ねつい | noun | Eifer, Begeisterung | enthusiasm, zeal | شور و اشتیاق | 彼の熱意に負けて、協力することにしました。 | Von seinem Eifer überzeugt, sagte ich meine Hilfe zu. | Won over by his enthusiasm, I decided to help.
+凛々しい | りりしい | adj | stattlich, schneidig | gallant, dignified | برازنده و مردانه | 制服を着た息子は凛々しく見えます。 | In Uniform sieht mein Sohn stattlich aus. | My son looks gallant in his uniform.
+誠実 | せいじつ | adj | aufrichtig, redlich | sincere, honest | صادق | 結婚するなら、誠実な人がいいです。 | Wenn ich heirate, dann einen aufrichtigen Menschen. | If I marry, I want a sincere person.
+度胸 | どきょう | noun | Mumm, Nervenstärke | guts, nerve | دل و جرئت | 大勢の前で歌うには度胸がいります。 | Um vor vielen Leuten zu singen, braucht man Mut. | It takes nerve to sing in front of a crowd.
+聡明 | そうめい | adj | gescheit, scharfsinnig | intelligent, sagacious | باهوش | 聡明な彼女は問題の本質をすぐ理解しました。 | Scharfsinnig erfasste sie sofort den Kern des Problems. | Being sharp, she grasped the heart of the problem at once.
+良心 | りょうしん | noun | Gewissen | conscience | وجدان | 良心に反することはしたくありません。 | Ich will nichts gegen mein Gewissen tun. | I don't want to act against my conscience.
+気さく | きさく | adj | umgänglich, unkompliziert | friendly, approachable | خوش‌برخورد | 新しい上司は気さくで話しやすいです。 | Der neue Chef ist umgänglich und man kann gut mit ihm reden. | The new boss is approachable and easy to talk to.
+律儀 | りちぎ | adj | pflichttreu, gewissenhaft | conscientious, dutiful | پایبند به وظیفه | 彼は律儀に毎年年賀状を送ってくれます。 | Er schickt mir pflichtbewusst jedes Jahr eine Neujahrskarte. | He dutifully sends me a New Year's card every year.
+根気 | こんき | noun | Ausdauer, Geduld | patience, perseverance | حوصله | 細かい作業には根気が必要です。 | Für feine Arbeiten braucht man Ausdauer. | Detailed work requires patience.
+明朗 | めいろう | adj | heiter, offen | cheerful, bright | گشاده‌رو | 明朗な人を受付に募集しています。 | Für den Empfang wird ein fröhlicher Mensch gesucht. | We are looking for a cheerful person for the reception desk.
+潔い | いさぎよい | adj | aufrecht, ohne Ausflüchte | gracious, manly in admitting | جوانمردانه | 彼は潔く自分の負けを認めました。 | Er gestand aufrecht seine Niederlage ein. | He graciously admitted his defeat.
+器用さ | きようさ | noun | Geschicklichkeit | dexterity, skilfulness | مهارت دست | 職人の器用さには本当に驚きます。 | Die Geschicklichkeit der Handwerker ist wirklich erstaunlich. | The craftsman's dexterity is truly amazing.
+大胆 | だいたん | adj | kühn, gewagt | bold, daring | جسورانه | 彼女は大胆な色の服を選びました。 | Sie wählte Kleidung in einer gewagten Farbe. | She chose clothes in a daring colour.
+しとやか | しとやか | adj | anmutig, sittsam | graceful, demure | متین | 着物の女性がしとやかに歩いています。 | Eine Frau im Kimono schreitet anmutig dahin. | A woman in a kimono is walking gracefully.
+思慮深い | しりょぶかい | adj | besonnen, bedacht | thoughtful, prudent | دوراندیش | 思慮深い人は、すぐに結論を出しません。 | Besonnene Menschen ziehen keine voreiligen Schlüsse. | Thoughtful people don't jump to conclusions.
+品格 | ひんかく | noun | Würde, Format | dignity, class | شخصیت والا | 言葉づかいには人の品格が出ます。 | In der Ausdrucksweise zeigt sich das Format eines Menschen. | A person's dignity shows in the way they speak.
+快活 | かいかつ | adj | munter, lebhaft | lively, cheerful | سرزنده | 快活な笑い声が教室に響きました。 | Munteres Lachen hallte durch das Klassenzimmer. | Cheerful laughter rang through the classroom.
+誠意 | せいい | noun | Aufrichtigkeit, guter Wille | good faith, sincerity | حسن نیت | 会社は誠意を持って対応しました。 | Die Firma hat mit aufrichtigem Bemühen reagiert. | The company responded in good faith.
+凝り性 | こりしょう | noun | Perfektionist, Tüftlernatur | perfectionist streak | وسواس در کار | 父は凝り性で、料理も道具から選びます。 | Mein Vater ist ein Perfektionist und fängt beim Kochen bei den Geräten an. | My father is such a perfectionist that even in cooking he starts with choosing tools.
+慎み深い | つつしみぶかい | adj | bescheiden, zurückhaltend | modest, reserved | فروتن | 彼女は慎み深く、自分の成功を語りません。 | Sie ist bescheiden und spricht nicht über ihre Erfolge. | She is modest and doesn't talk about her success.
+気立て | きだて | noun | Gemüt, Herzensart | disposition, nature | خلق‌وخو | 息子の妻は気立てのいい人です。 | Die Frau meines Sohnes hat ein gutes Gemüt. | My son's wife is a good-natured person.
+しぶとい | しぶとい | adj | zäh, hartnäckig | tenacious, stubbornly persistent | سرسخت | 彼はしぶとく最後まであきらめませんでした。 | Er war zäh und gab bis zum Schluss nicht auf. | He was tenacious and never gave up to the end.
+果敢 | かかん | adj | entschlossen, beherzt | resolute, daring | بی‌باکانه | 若い選手は強い相手に果敢に挑みました。 | Der junge Spieler forderte den starken Gegner beherzt heraus. | The young player boldly challenged the strong opponent.
+良識 | りょうしき | noun | gesunder Menschenverstand, Urteilsvermögen | good sense | شعور و درک | 大人として良識ある行動をしてください。 | Verhalten Sie sich als Erwachsener vernünftig. | Please act with good sense as an adult.
+温厚 | おんこう | adj | gutmütig, ausgeglichen | good-natured, even-tempered | خوش‌خو | 祖父は温厚で、声を荒げたことがありません。 | Mein Großvater ist ausgeglichen und hat nie die Stimme erhoben. | My grandfather is even-tempered and has never raised his voice.
+貫禄 | かんろく | noun | Ausstrahlung, Autorität | presence, dignified air | ابهت | 新しい会長には貫禄があります。 | Der neue Vorsitzende hat Ausstrahlung. | The new chairman has real presence.
+機転 | きてん | noun | Geistesgegenwart | quick wit | حضور ذهن | 店員の機転で、大きな事故を防げました。 | Dank der Geistesgegenwart des Verkäufers wurde ein schwerer Unfall verhindert. | The clerk's quick thinking prevented a serious accident.
+気質 | きしつ | noun | Temperament, Naturell | temperament, disposition | سرشت | 彼には職人の気質があります。 | Er hat das Naturell eines Handwerkers. | He has the temperament of a craftsman.
+無邪気 | むじゃき | adj | unschuldig, arglos | innocent | معصوم | 子供の無邪気な笑顔に癒やされます。 | Das unschuldige Lächeln eines Kindes tut der Seele gut. | A child's innocent smile is soothing.
+素朴 | そぼく | adj | schlicht, ungekünstelt | simple, unaffected | ساده و بی‌آلایش | 村の人たちは素朴で親切でした。 | Die Dorfbewohner waren schlicht und freundlich. | The villagers were unaffected and kind.

@@ -1,0 +1,30 @@
+{
+"id":"arabische-plurale","topic":"noun",
+"title":{"de":"Arabische Plurale und Wortmuster","en":"Arabic plurals and word patterns"},
+"summary":{"de":"Du erkennst gebrochene Plurale und verwandte Wörter aus derselben Wurzel.","en":"You can recognise broken plurals and related words from the same root."},
+"blocks":[
+{"type":"text","text":{"de":"Viele persische Wörter stammen aus dem Arabischen und haben einen **gebrochenen Plural**: Statt eine Endung anzuhängen, ändert sich das Wort innen (کتاب → کتب). Man findet ihn vor allem in Schriftsprache und festen Begriffen. Meist kann man auch persisch **ـها** anhängen.","en":"Many Persian words come from Arabic and have a **broken plural**: instead of adding an ending, the word changes inside (کتاب → کتب). It is common in written language and fixed terms. Usually the Persian ending **ـها** also works."}},
+{"type":"table","head":[{"de":"Einzahl","en":"Singular"},{"de":"Plural","en":"Plural"},{"de":"Umschrift","en":"Transcription"},{"de":"Bedeutung","en":"meaning"}],"rows":[["خبر","اخبار","axbār",{"de":"Nachrichten","en":"news"}],["فرد","افراد","afrād",{"de":"Personen","en":"individuals"}],["علم","علوم","olum",{"de":"Wissenschaften","en":"sciences"}],["حق","حقوق","hoquq",{"de":"Rechte, Gehalt","en":"rights, salary"}],["مدرسه","مدارس","madāres",{"de":"Schulen","en":"schools"}],["منطقه","مناطق","manāteq",{"de":"Gebiete","en":"regions"}],["شاعر","شعرا","šo'arā",{"de":"Dichter","en":"poets"}],["وزیر","وزرا","vozarā",{"de":"Minister","en":"ministers"}]]},
+{"type":"examples","items":[
+{"text":"شب‌ها **اخبار** را گوش می‌کنم.","reading":"šabhā axbār rā guš mikonam","de":"Abends höre ich die Nachrichten.","en":"In the evenings I listen to the news."},
+{"text":"او **علوم** سیاسی می‌خواند.","reading":"u olum-e siyāsi mixānad","de":"Sie studiert Politikwissenschaft.","en":"She studies political science."},
+{"text":"**مدارس** فردا تعطیل است.","reading":"madāres fardā ta'til ast","de":"Die Schulen sind morgen geschlossen.","en":"The schools are closed tomorrow."},
+{"text":"هنوز **مشکلات** زیادی داریم.","reading":"hanuz moškelāt-e ziyādi dārim","de":"Wir haben noch viele Probleme.","en":"We still have many problems."}
+]},
+{"type":"text","text":{"de":"Arabische Wörter beruhen auf einer **Wurzel** aus meist drei Buchstaben. Aus ک‌ت‌ب (schreiben) werden کتاب (Buch), کاتب (Schreiber), مکتوب (Geschriebenes), مکتب (Schule). **مـ** zeigt oft einen Ort, das Muster فاعل den Handelnden. Daneben gibt es die Pluralendungen **ـات** und **ـین**: اطلاعات, مسئولین.","en":"Arabic words rest on a **root** of usually three letters. From ک‌ت‌ب (write) come کتاب (book), کاتب (scribe), مکتوب (something written), مکتب (school). **مـ** often marks a place, the pattern فاعل the doer. There are also the plural endings **ـات** and **ـین**: اطلاعات, مسئولین."}},
+{"type":"tip","text":{"de":"Einen gebrochenen Plural nicht noch einmal in die Mehrzahl setzen: in gutem Stil nicht اخبارها oder مدارس‌ها. Nach Zahlen steht wie immer die Einzahl: سه کتاب.","en":"Don't pluralise a broken plural again: avoid اخبارها or مدارس‌ها in good style. After numbers the singular is used as always: سه کتاب."}}
+],
+"exercises":[
+{"type":"choice","q":"من هر شب ___ ساعت نه را می‌بینم.","options":["خبرین","اخبار","خبرا"],"answer":1,"tr":{"de":"Ich sehe jeden Abend die Neun-Uhr-Nachrichten.","en":"Every evening I watch the nine o'clock news."}},
+{"type":"choice","q":"جمعِ مکسرِ «مسجد» ___ است.","options":["مساجد","اسجاد","مسجود","سجود"],"answer":0,"why":{"de":"Gleiches Muster wie مدرسه → مدارس.","en":"Same pattern as مدرسه → مدارس."}},
+{"type":"choice","q":"«افکار» جمعِ ___ است.","options":["فقیر","فرق","فکر","فرد"],"answer":2,"tr":{"de":"„افکار“ ist der Plural von ___.","en":"“افکار” is the plural of ___."}},
+{"type":"choice","q":"حافظ و سعدی از بزرگ‌ترین ___ ایران هستند.","options":["شاعران‌ها","اشعار","شعر","شعرای"],"answer":3,"tr":{"de":"Hafis und Saadi gehören zu den größten Dichtern Irans.","en":"Hafez and Saadi are among Iran's greatest poets."},"why":{"de":"اشعار = Gedichte, شعرا = Dichter.","en":"اشعار = poems, شعرا = poets."}},
+{"type":"choice","q":"از ریشهٔ ک‌ت‌ب، «کسی که می‌نویسد» ___ است.","options":["مکتوب","کاتب","مکتب","کتب"],"answer":1,"tr":{"de":"Aus der Wurzel ک‌ت‌ب heißt „jemand, der schreibt“ ___.","en":"From the root ک‌ت‌ب, “someone who writes” is ___."},"why":{"de":"Muster فاعل = der Handelnde.","en":"Pattern فاعل = the doer."}},
+{"type":"choice","q":"برای ___ بیشتر به سایت ما مراجعه کنید.","options":["اطلاعِ‌ها","طلوعِ","اطلاعاتِ"],"answer":2,"tr":{"de":"Für weitere Informationen besuchen Sie unsere Website.","en":"For more information, visit our website."}},
+{"type":"type","q":"جمعِ مکسرِ «کتاب»: ___","answers":["کتب"],"tr":{"de":"Gebrochener Plural von „Buch“","en":"Broken plural of “book”"}},
+{"type":"type","q":"جمعِ مکسرِ «حق»: ___","answers":["حقوق"],"tr":{"de":"Gebrochener Plural von „Recht“","en":"Broken plural of “right”"}},
+{"type":"type","q":"جمعِ مکسرِ «منزل»: ___","answers":["منازل"],"tr":{"de":"Gebrochener Plural von „Wohnung“","en":"Broken plural of “residence”"},"why":{"de":"Muster مَفاعِل: manāzel","en":"Pattern مَفاعِل: manāzel"}},
+{"type":"order","parts":["او","دربارهٔ","حقوقِ","زنان","کتاب","می‌نویسد"],"tr":{"de":"Sie schreibt ein Buch über Frauenrechte.","en":"She is writing a book about women's rights."}},
+{"type":"order","parts":["بسیاری","از","افراد","این","خبر","را","شنیده‌اند"],"tr":{"de":"Viele Menschen haben diese Nachricht gehört.","en":"Many people have heard this news."}}
+]
+}

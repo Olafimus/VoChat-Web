@@ -1,0 +1,28 @@
+{"id":"ungeachtet","topic":"form",
+"title":{"de":"Unabhängig davon: ～にかかわらず und ～を問わず","en":"Regardless: ～にかかわらず and ～を問わず"},
+"summary":{"de":"Du kannst sagen, dass etwas unabhängig von Bedingungen wie Alter, Wetter oder Erfahrung gilt.","en":"You can say that something applies regardless of conditions such as age, weather or experience."},
+"blocks":[
+{"type":"text","text":{"de":"**～にかかわらず** heißt „ganz gleich, wie … ist“. Davor steht ein Nomen, das verschieden sein kann (天気, 年齢), oder ein Gegensatzpaar (行く・行かない, 多い少ない).","en":"**～にかかわらず** means 'no matter how … is'. Before it comes a noun that can vary (天気, 年齢) or a pair of opposites (行く・行かない, 多い少ない)."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Beispiel","en":"Example"},{"de":"Bemerkung","en":"Note"}],"rows":[
+["N + にかかわらず","天気にかかわらず",{"de":"gesprochen und geschrieben","en":"spoken and written"}],
+["V + V-ない + にかかわらず","参加する・しないにかかわらず",{"de":"Gegensatzpaar","en":"pair of opposites"}],
+["N + を問わず","年齢を問わず",{"de":"formell, oft in Anzeigen","en":"formal, common in notices"}],
+["N + に関係なく","国籍に関係なく",{"de":"alltäglich","en":"everyday"}]]},
+{"type":"examples","items":[
+{"text":"この大会は天気**にかかわらず**行います。","reading":"このたいかいはてんきにかかわらずおこないます。","de":"Das Turnier findet bei jedem Wetter statt.","en":"The tournament will be held regardless of the weather."},
+{"text":"経験の有無**にかかわらず**、応募できます。","reading":"けいけんのうむにかかわらず、おうぼできます。","de":"Man kann sich mit oder ohne Erfahrung bewerben.","en":"You can apply with or without experience."},
+{"text":"参加するしない**にかかわらず**、返事をください。","reading":"さんかするしないにかかわらず、へんじをください。","de":"Bitte antworten Sie, ob Sie teilnehmen oder nicht.","en":"Please reply whether or not you will attend."},
+{"text":"この店は昼夜**を問わず**混んでいる。","reading":"このみせはちゅうやをとわずこんでいる。","de":"Dieser Laden ist Tag und Nacht voll.","en":"This shop is crowded day and night."},
+{"text":"年齢**を問わず**楽しめるゲームです。","reading":"ねんれいをとわずたのしめるげーむです。","de":"Es ist ein Spiel, das jedes Alter genießen kann.","en":"It is a game people of all ages can enjoy."}]},
+{"type":"tip","text":{"de":"**を問わず** steht nur nach Nomen (年齢, 男女, 昼夜, 国内外). Nicht verwechseln mit **にもかかわらず** (mit も): das heißt „obwohl“.","en":"**を問わず** only follows nouns (年齢, 男女, 昼夜, 国内外). Do not confuse it with **にもかかわらず** (with も), which means 'although'."}}],
+"exercises":[
+{"type":"choice","q":"この保険は年齢___加入できます。","options":["にとって","について","を問わず","をもとに"],"answer":2,"tr":{"de":"Diese Versicherung kann man unabhängig vom Alter abschließen.","en":"You can take out this insurance regardless of age."},"why":{"de":"を問わず = ganz gleich, welches Alter.","en":"を問わず = whatever the age."}},
+{"type":"choice","q":"雨が降る降らない___、試合は行います。","options":["にかかわらず","にもとづいて","に対して","にかけて"],"answer":0,"tr":{"de":"Das Spiel findet statt, ob es regnet oder nicht.","en":"The match will take place whether it rains or not."},"why":{"de":"Nach einem Gegensatzpaar passt にかかわらず.","en":"にかかわらず fits after a pair of opposites."}},
+{"type":"choice","q":"この仕事は学歴に___、能力で評価されます。","options":["かかわって","関係なく","応じて","限って"],"answer":1,"tr":{"de":"Bei dieser Arbeit zählt das Können, unabhängig vom Bildungsabschluss.","en":"In this job you are judged by ability, regardless of education."},"why":{"de":"に関係なく = unabhängig von.","en":"に関係なく = irrespective of."}},
+{"type":"choice","q":"価格の___にかかわらず、品質のいいものを選びます。","options":["高い","高さだけ","高く","高低"],"answer":3,"tr":{"de":"Ob teuer oder billig, ich wähle gute Qualität.","en":"Whether expensive or cheap, I choose good quality."},"why":{"de":"高低 (hoch–niedrig) ist ein Gegensatzpaar.","en":"高低 (high–low) is a pair of opposites."}},
+{"type":"choice","q":"当社は国内外___、優秀な人材を募集しています。","options":["に比べて","を問わず","をはじめて","を中心に"],"answer":1,"tr":{"de":"Unsere Firma sucht fähige Leute im In- und Ausland gleichermaßen.","en":"Our company is looking for talented people, whether in Japan or abroad."}},
+{"type":"choice","q":"距離___かかわらず、料金は同じです。","options":["を","で","に","と"],"answer":2,"tr":{"de":"Der Preis ist unabhängig von der Entfernung gleich.","en":"The fee is the same regardless of distance."},"why":{"de":"Die Form ist N + にかかわらず.","en":"The pattern is N + にかかわらず."}},
+{"type":"type","q":"このプールは季節を___利用できます。","answers":["問わず","とわず"],"tr":{"de":"Dieses Schwimmbad kann man zu jeder Jahreszeit nutzen.","en":"This pool can be used in any season."},"why":{"de":"N + を問わず.","en":"N + を問わず."}},
+{"type":"type","q":"天気に___、毎朝走っています。","answers":["かかわらず","関わらず","関係なく","かんけいなく","拘らず"],"tr":{"de":"Ich laufe jeden Morgen, ganz gleich wie das Wetter ist.","en":"I run every morning whatever the weather."}},
+{"type":"order","parts":["この大会は","性別を","問わず","だれでも","参加できます。"],"tr":{"de":"An diesem Turnier kann jeder teilnehmen, unabhängig vom Geschlecht.","en":"Anyone can join this tournament regardless of gender."}},
+{"type":"order","parts":["出席するか","どうかに","かかわらず、","会費は","必要です。"],"tr":{"de":"Ob Sie kommen oder nicht, der Beitrag ist fällig.","en":"Whether or not you attend, the fee is required."}}]}

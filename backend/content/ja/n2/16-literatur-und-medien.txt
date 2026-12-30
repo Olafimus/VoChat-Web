@@ -1,0 +1,47 @@
+title: Literatur und Medien | Literature and media | ادبیات و رسانه
+description: Du kannst über Bücher, Zeitungen und Medienproduktion sprechen. | You can talk about books, newspapers and media production. | شما می‌توانید درباره‌ی کتاب، روزنامه و تولید رسانه‌ای صحبت کنید.
+== sentences
+この作者は短編と随筆を書いています。 | Dieser Autor schreibt Kurzgeschichten und Essays. | This author writes short stories and essays.
+夕刊の社説を読んで、投書を書きました。 | Ich habe den Leitartikel der Abendausgabe gelesen und einen Leserbrief geschrieben. | I read the editorial in the evening paper and wrote a letter to the editor.
+ジャーナリストが作家にインタビューしました。 | Ein Journalist hat den Schriftsteller interviewt. | A journalist interviewed the writer.
+録音に雑音が入ってしまいました。 | In die Aufnahme sind leider Störgeräusche geraten. | Noise got into the recording.
+編集の人が見出しと題名を決めます。 | Die Redaktion legt Überschrift und Titel fest. | The editors decide the headline and title.
+祖母は子供に神話や童話を話します。 | Die Großmutter erzählt den Kindern Mythen und Märchen. | The grandmother tells the children myths and fairy tales.
+== words
+文芸 | ぶんげい | noun | Literatur, Belletristik | literature, literary arts | ادبیات | 彼は文芸の雑誌を毎月読んでいます。 | Er liest jeden Monat eine Literaturzeitschrift. | He reads a literary magazine every month.
+社説 | しゃせつ | noun | Leitartikel | editorial | سرمقاله | 新聞の社説は少し難しいです。 | Die Leitartikel der Zeitung sind etwas schwierig. | Newspaper editorials are a bit difficult.
+童話 | どうわ | noun | Märchen, Kindergeschichte | children's story, fairy tale | داستان کودکان | 寝る前に子供に童話を読みます。 | Vor dem Schlafengehen lese ich den Kindern ein Märchen vor. | I read the children a story before bed.
+撮影 | さつえい | noun | Aufnahme (Foto, Film) | filming, photography | فیلم‌برداری، عکس‌برداری | ここでは撮影が禁止されています。 | Hier ist das Fotografieren verboten. | Photography is prohibited here.
+作者 | さくしゃ | noun | Autor, Urheber | author | نویسنده، پدیدآور | この絵の作者は分かりません。 | Der Urheber dieses Bildes ist unbekannt. | The creator of this picture is unknown.
+看板 | かんばん | noun | Firmenschild, Werbetafel | signboard | تابلوی مغازه | 店の前に大きい看板があります。 | Vor dem Laden hängt ein großes Schild. | There is a big sign in front of the shop.
+見出し | みだし | noun | Überschrift, Schlagzeile | headline, heading | تیتر | 見出しを見て記事を選びます。 | Ich wähle die Artikel nach der Überschrift aus. | I choose articles by looking at the headline.
+映す | うつす | verb | spiegeln, projizieren | to reflect, to project | نشان دادن، بازتاباندن | 先生は画面に写真を映しました。 | Der Lehrer warf ein Foto auf den Bildschirm. | The teacher projected a photo onto the screen.
+伝記 | でんき | noun | Biografie | biography | زندگی‌نامه | 有名な科学者の伝記を読みました。 | Ich habe die Biografie eines berühmten Wissenschaftlers gelesen. | I read the biography of a famous scientist.
+電波 | でんぱ | noun | Funkwellen, Empfang | radio waves, signal | امواج رادیویی، آنتن | 山の中は電波が弱いです。 | In den Bergen ist der Empfang schwach. | The signal is weak in the mountains.
+名作 | めいさく | noun | Meisterwerk | masterpiece | اثر ماندگار | この映画は昔の名作です。 | Dieser Film ist ein Meisterwerk von früher. | This film is an old masterpiece.
+評論 | ひょうろん | noun | Kritik, Rezension | criticism, review | نقد | 映画の評論を読んでから見ます。 | Ich lese erst die Filmkritik und sehe mir dann den Film an. | I read the film review before watching it.
+俳句 | はいく | noun | Haiku | haiku | هایکو | 春の景色を俳句にしました。 | Ich habe die Frühlingslandschaft in ein Haiku gefasst. | I turned the spring scenery into a haiku.
+宣伝 | せんでん | noun | Werbung | advertising, publicity | تبلیغات | テレビで新しい商品を宣伝しています。 | Im Fernsehen wird für ein neues Produkt geworben. | A new product is being advertised on TV.
+物語る | ものがたる | verb | erzählen von, zeugen von | to tell of, to show | حکایت کردن | 古い建物は町の歴史を物語っています。 | Die alten Gebäude zeugen von der Geschichte der Stadt. | The old buildings tell of the town's history.
+執筆 | しっぴつ | noun | Verfassen, Schreibarbeit | writing (a book) | نگارش | 先生は今、本を執筆しています。 | Der Professor schreibt gerade an einem Buch. | The professor is currently writing a book.
+ポスター | ポスター | noun | Poster, Plakat | poster | پوستر | 駅に映画のポスターがはってあります。 | Im Bahnhof hängt ein Filmplakat. | A film poster is up at the station.
+随筆 | ずいひつ | noun | Essay | essay | جستار | 旅行の思い出を随筆に書きました。 | Ich habe meine Reiseerinnerungen in einem Essay festgehalten. | I wrote an essay about my travel memories.
+夕刊 | ゆうかん | noun | Abendausgabe | evening paper | روزنامه‌ی عصر | その事件は夕刊で知りました。 | Von dem Vorfall habe ich aus der Abendausgabe erfahren. | I learned of the incident from the evening paper.
+傑作 | けっさく | noun | Glanzstück, großartiges Werk | masterpiece | شاهکار | これは彼の一番の傑作です。 | Das ist sein größtes Glanzstück. | This is his greatest masterpiece.
+写る | うつる | verb | auf dem Foto erscheinen | to appear in a photo | در عکس افتادن | この写真には富士山が写っています。 | Auf diesem Foto ist der Fuji zu sehen. | Mount Fuji appears in this photo.
+筆者 | ひっしゃ | noun | Verfasser | writer (of a text) | نگارنده | 筆者の意見は次の段落にあります。 | Die Meinung des Verfassers steht im nächsten Absatz. | The writer's opinion is in the next paragraph.
+アンテナ | アンテナ | noun | Antenne | antenna | آنتن | 屋根の上にアンテナがあります。 | Auf dem Dach ist eine Antenne. | There is an antenna on the roof.
+神話 | しんわ | noun | Mythos | myth | اسطوره | ギリシャの神話は面白いです。 | Die griechischen Mythen sind spannend. | Greek myths are interesting.
+投書 | とうしょ | noun | Leserbrief, Zuschrift | letter to the editor | نامه‌ی خوانندگان | 新聞に投書したことがあります。 | Ich habe schon einmal einen Leserbrief an die Zeitung geschickt. | I once sent a letter to the newspaper.
+短編 | たんぺん | noun | Kurzgeschichte, Kurzwerk | short story, short work | داستان کوتاه | この本には短編が五つあります。 | Dieses Buch enthält fünf Kurzgeschichten. | This book has five short stories.
+録音 | ろくおん | noun | Tonaufnahme | sound recording | ضبط صدا | 会議の内容を録音してもいいですか。 | Darf ich die Sitzung aufnehmen? | May I record the meeting?
+あらすじ | あらすじ | noun | Inhaltsangabe, Handlung | plot summary | خلاصه‌ی داستان | 映画のあらすじを友達に話しました。 | Ich habe einem Freund die Handlung des Films erzählt. | I told a friend the plot of the film.
+ジャーナリスト | ジャーナリスト | noun | Journalist | journalist | روزنامه‌نگار | 彼女は有名なジャーナリストです。 | Sie ist eine bekannte Journalistin. | She is a well-known journalist.
+題名 | だいめい | noun | Titel | title | عنوان | その歌の題名を忘れました。 | Ich habe den Titel des Liedes vergessen. | I forgot the title of the song.
+映る | うつる | verb | sich spiegeln, zu sehen sein | to be reflected, to be shown | منعکس شدن | 水に山が映っています。 | Der Berg spiegelt sich im Wasser. | The mountain is reflected in the water.
+編集 | へんしゅう | noun | Redaktion, Bearbeitung | editing | ویرایش | 雑誌の編集の仕事をしています。 | Ich arbeite in der Redaktion einer Zeitschrift. | I work in magazine editing.
+雑音 | ざつおん | noun | Störgeräusch | noise | پارازیت، نویز | ラジオに雑音が入ります。 | Das Radio rauscht. | There is noise on the radio.
+インタビュー | インタビュー | noun | Interview | interview | مصاحبه | 選手がインタビューに答えました。 | Der Sportler beantwortete Interviewfragen. | The athlete answered interview questions.
+話し中 | はなしちゅう | noun | besetzt (Telefon) | line busy | مشغول بودن خط | 何度かけても話し中です。 | So oft ich auch anrufe, es ist besetzt. | No matter how often I call, the line is busy.
+著す | あらわす | verb | (ein Buch) verfassen | to write, to publish (a book) | تألیف کردن | 博士は多くの本を著しました。 | Der Gelehrte hat viele Bücher verfasst. | The scholar wrote many books.
+リポート | リポート | noun | Bericht, Reportage | report | گزارش | 記者が現場からリポートします。 | Ein Reporter berichtet vom Ort des Geschehens. | A reporter reports from the scene.

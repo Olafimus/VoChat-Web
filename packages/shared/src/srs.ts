@@ -3,8 +3,7 @@
  * Die Karte speichert das Ergebnis (Stabilität, Schwierigkeit, Fälligkeit), damit Listen und Planer
  * nicht ständig neu rechnen müssen; Quelle der Wahrheit ist aber immer die Historie.
  */
-import { dueAfter, replay, statusFor, type CardStatus, type Grade, type ReviewInput } from "./memory.js";
-
+import { DAY_MS, dueAfter, replay, statusFor, type CardStatus, type Grade, type MemoryState, type ReviewInput } from "./memory.js";
 
 export interface Schedule {
   status: CardStatus;
@@ -38,6 +37,67 @@ export const newSchedule = (now: number): Schedule => ({
 
 const easeFor = (difficulty: number) => Math.round((3 - ((difficulty - 1) / 9) * 1.7) * 100) / 100;
 
+/** Zwei richtige Antworten zählen nur dann als zwei Nachweise, wenn mindestens so viel Zeit dazwischen liegt. */
+const EVIDENCE_GAP_MS = DAY_MS / 2;
+/** Wer ein Wort nur erkennt (nie selbst abruft), braucht dafür deutlich mehr: so viele Nachweise … */
+const RECOGNIZE_ONLY_REPS = 4;
+/** … und so viele Tage Stabilität, bis es als gekonnt gilt. */
+const RECOGNIZE_ONLY_STABILITY = 21;
+
+export interface Evidence {
+  /** Richtige Antworten mit Abstand (mindestens ein halber Tag). */
+  spaced: number;
+  /** Davon selbst abgerufen (Bedeutung → Wort). */
+  produced: number;
+  /** Zuletzt selbst als bekannt markiert, seitdem kein Fehler. */
+  manual: boolean;
+}
+
+/** Was in der Historie belegt, dass ein Wort sitzt. Nach einem Fehler zählt höchstens ein früherer Nachweis weiter. */
+export function evidenceOf(reviews: ReviewInput[]): Evidence {
+  let spaced = 0;
+  let produced = 0;
+  let manual = false;
+  let last = Number.NEGATIVE_INFINITY;
+  for (const r of [...reviews].sort((a, b) => a.at - b.at)) {
+    if (r.grade === "again") {
+      spaced = Math.min(spaced, 1);
+      produced = Math.min(produced, 1);
+      manual = false;
+      last = r.at;
+      continue;
+    }
+    if (r.manual) manual = true;
+    // Kurz nach der letzten Antwort steckt das Wort noch im Kurzzeitgedächtnis: kein Nachweis, egal in welcher Richtung.
+    if (r.at - last < EVIDENCE_GAP_MS) continue;
+    last = r.at;
+    spaced++;
+    if (r.direction !== "recognize") produced++;
+  }
+  return { spaced, produced, manual };
+}
+
+/**
+ * Status einer Wortkarte. Eine einzelne richtige Antwort reicht nicht, und Erkennen allein auch nicht:
+ *  - „review“ (gekonnt): zweimal mit Abstand richtig, davon mindestens einmal selbst abgerufen,
+ *  - „mastered“ (sitzt): zusätzlich 60 Tage Stabilität und mindestens zweimal mit Abstand abgerufen.
+ */
+export function cardStatus(state: MemoryState | null, lastGrade: Grade | null, evidence: Evidence): CardStatus {
+  const base = statusFor(state, lastGrade);
+  if (!state || base === "new" || base === "learning") return base;
+  const { spaced, produced, manual } = evidence;
+  const recognized = spaced >= RECOGNIZE_ONLY_REPS && state.stability >= RECOGNIZE_ONLY_STABILITY;
+  if (!manual && !(spaced >= 2 && produced >= 1) && !recognized) return "learning";
+  return base === "mastered" && produced < 2 ? "review" : base;
+}
+
+/** Ab dieser Stabilität (Tage) zählt ein gekonntes Wort als „sitzt sicher“. */
+export const SAFE_STABILITY = 21;
+
+/** „Sitzt sicher“: gekonnt, über Wochen stabil und im Moment noch gut in Erinnerung (`recall`). */
+export const isSafe = (card: Pick<Schedule, "status" | "stability">, recall: number): boolean =>
+  (card.status === "review" || card.status === "mastered") && card.stability >= SAFE_STABILITY && recall >= 0.9;
+
 /** Zeitplan aus der vollständigen Historie einer Karte. */
 export function scheduleFromHistory(reviews: ReviewInput[], opts: { retention?: number; seed?: string; createdAt: number }): Schedule {
   const r = replay(reviews);
@@ -45,7 +105,7 @@ export function scheduleFromHistory(reviews: ReviewInput[], opts: { retention?: 
   const lastGrade = r.steps[r.steps.length - 1].grade;
   const dueAt = dueAfter(r.state, r.lastReviewAt, lastGrade, opts.retention ?? DEFAULT_RETENTION, opts.seed);
   return {
-    status: statusFor(r.state, lastGrade),
+    status: cardStatus(r.state, lastGrade, evidenceOf(reviews)),
     stability: r.state.stability,
     difficulty: r.state.difficulty,
     intervalDays: (dueAt - r.lastReviewAt) / (24 * 60 * 60 * 1000),

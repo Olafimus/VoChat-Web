@@ -1,0 +1,24 @@
+{"id":"adjektiv-unbestimmt","topic":"adjective",
+"title":{"de":"Adjektive nach ein, kein, mein","en":"Adjective endings after ein, kein, mein","fa":"پایان صفت بعد از ein، kein، mein"},
+"summary":{"de":"Du kannst sagen: ein neuer Computer, ein schönes Haus, eine gute Idee.","en":"You can say: ein neuer Computer, ein schönes Haus, eine gute Idee.","fa":"می‌توانید بگویید: ein neuer Computer، ein schönes Haus، eine gute Idee."},
+"blocks":[
+{"type":"text","text":{"de":"**ein** zeigt nicht immer das Genus: „ein“ kann maskulin oder neutral sein. Dann zeigt das **Adjektiv** das Genus: ein neu**er** Tisch, ein neu**es** Bett.","en":"**ein** does not always show the gender. Then the **adjective** shows it: ein neu**er** Tisch, ein neu**es** Bett.","fa":"**ein** همیشه جنس دستوری را نشان نمی‌دهد: می‌تواند مذکر یا خنثی باشد. آن‌وقت **صفت** جنس را نشان می‌دهد: ein neu**er** Tisch، ein neu**es** Bett."}},
+{"type":"table","head":[{"de":"Fall","en":"Case","fa":"حالت"},{"de":"maskulin","en":"masculine","fa":"مذکر"},{"de":"neutral","en":"neuter","fa":"خنثی"},{"de":"feminin","en":"feminine","fa":"مؤنث"},"Plural (meine)"],"rows":[["Nominativ","ein neu**er**","ein neu**es**","eine neu**e**","meine neu**en**"],["Akkusativ","einen neu**en**","ein neu**es**","eine neu**e**","meine neu**en**"],["Dativ","einem neu**en**","einem neu**en**","einer neu**en**","meinen neu**en**"]]},
+{"type":"examples","items":[{"text":"Das ist **ein guter** Film.","en":"That's a good film.","fa":"فیلم خوبی است."},{"text":"Sie hat **ein kleines** Zimmer.","en":"She has a small room.","fa":"او اتاق کوچکی دارد."},{"text":"Ich brauche **einen neuen** Rucksack.","en":"I need a new backpack.","fa":"یک کوله‌پشتی نو لازم دارم."},{"text":"Er wohnt in **einer schönen** Stadt.","en":"He lives in a beautiful town.","fa":"او در شهر زیبایی زندگی می‌کند."},{"text":"**Meine alten** Schuhe sind kaputt.","en":"My old shoes are broken.","fa":"کفش‌های قدیمی‌ام خراب شده‌اند."}]},
+{"type":"tip","text":{"de":"Ohne Artikel im Plural heißt es **-e**: „neu**e** Schuhe“. Mit **keine** oder **meine** heißt es **-en**: „keine neu**en** Schuhe“.","en":"Plural without an article takes **-e**: “neu**e** Schuhe”. With **keine** or **meine** it takes **-en**: “keine neu**en** Schuhe”.","fa":"جمعِ بدون حرف تعریف **-e** می‌گیرد: «neu**e** Schuhe». با **keine** یا **meine** پایان **-en** است: «keine neu**en** Schuhe»."}},
+{"type":"tip","text":{"de":"Frage dich: Zeigt der Artikel das Genus schon (einen, einem, einer)? Dann ist die Adjektivendung einfach **-en** (oder -e bei eine). Zeigt er es nicht (ein), dann zeigt es das Adjektiv (-er, -es).","en":"Ask: does the article already show the gender (einen, einem, einer)? Then the adjective is just **-en** (or -e after eine). If not (ein), the adjective shows it (-er, -es).","fa":"از خود بپرسید: آیا حرف تعریف جنس را نشان می‌دهد (einen، einem، einer)؟ پس پایان صفت معمولاً **-en** است (بعد از eine پایان -e). اگر نشان نمی‌دهد (ein)، صفت نشان می‌دهد (-er، -es)."}}
+],
+"exercises":[
+{"type":"choice","q":"Das ist ein ___ Tisch.","options":["schöne","schöner","schönes","schönen"],"answer":1,"why":{"de":"der Tisch: ein schöner.","en":"der Tisch: ein schöner.","fa":"der Tisch → ein schöner"}},
+{"type":"choice","q":"Wir haben ein ___ Auto.","options":["neuer","neue","neuen","neues"],"answer":3},
+{"type":"choice","q":"Sie ist eine ___ Lehrerin.","options":["gute","guten","gutes","guter"],"answer":0},
+{"type":"choice","q":"Ich suche einen ___ Job.","options":["interessante","interessanter","interessanten","interessantes"],"answer":2},
+{"type":"choice","q":"Er fährt mit einem ___ Fahrrad.","options":["alte","alten","altes","alter"],"answer":1},
+{"type":"choice","q":"Ich habe keine ___ Freunde hier.","options":["alt","alte","alten","alter"],"answer":2,"why":{"de":"Plural nach keine: -en.","en":"Plural after keine: -en.","fa":"جمع بعد از keine: -en."}},
+{"type":"choice","q":"Auf dem Markt gibt es ___ Äpfel.","options":["frisch","frischen","frischer","frische"],"answer":3,"why":{"de":"Plural ohne Artikel: -e.","en":"Plural without article: -e.","fa":"جمع بدون حرف تعریف: -e."}},
+{"type":"choice","q":"Das ist mein ___ Bruder.","options":["großer","große","großes","großen"],"answer":0},
+{"type":"type","q":"Ich habe eine ___ Frage. (kurz)","answers":["kurze"]},
+{"type":"type","q":"Er trinkt ein ___ Wasser. (kalt)","answers":["kaltes"]},
+{"type":"order","parts":["Ich","wohne","in","einer","kleinen","Wohnung"],"tr":{"de":"Mein Zuhause ist eine Wohnung, nicht groß.","en":"I live in a small flat.","fa":"در آپارتمان کوچکی زندگی می‌کنم."}},
+{"type":"order","parts":["Er","hat","einen","neuen","Computer","gekauft"],"tr":{"de":"Ein Computer, ganz neu – sein Einkauf.","en":"He bought a new computer.","fa":"او یک کامپیوتر نو خریده است."}}
+]}

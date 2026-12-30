@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { community } from "../api/client";
 import { useSession } from "../session";
+import { t } from "../lib/i18n";
 import { CommunityPage } from "./CommunityPage";
 import { SocialPage } from "./SocialPage";
 import { ChallengesPage } from "./ChallengesPage";
@@ -28,17 +29,17 @@ export function CommunityHub() {
   }, [token]);
 
   const tabs: { key: Tab; label: string }[] = [
-    { key: "challenges", label: "Challenges" },
-    { key: "freunde", label: "Freunde" },
-    { key: "mitmachen", label: "Mitmachen" },
-    ...(isReviewer ? [{ key: "experten" as Tab, label: "Experten" }] : []),
+    { key: "challenges", label: t("Challenges") },
+    { key: "freunde", label: t("Freunde") },
+    { key: "mitmachen", label: t("Mitmachen") },
+    ...(isReviewer ? [{ key: "experten" as Tab, label: t("Experten") }] : []),
   ];
   return (
     <div className="stack">
-      <PageHeader icon={<IconCommunity size={22} />} tone="qt-coral" title="Community" subtitle="Challenges, Freunde und das gemeinsame Wörterbuch" />
+      <PageHeader icon={<IconCommunity size={22} />} tone="qt-coral" title={t("Community")} subtitle={t("Challenges, Freunde und das gemeinsame Wörterbuch")} />
       <div className={`segmented ${tabs.length === 4 ? "four" : "three"}`} role="tablist">
-        {tabs.map((t) => (
-          <button key={t.key} className={tab === t.key ? "on" : ""} onClick={() => setTab(t.key)}>{t.label}</button>
+        {tabs.map((entry) => (
+          <button key={entry.key} className={tab === entry.key ? "on" : ""} onClick={() => setTab(entry.key)}>{entry.label}</button>
         ))}
       </div>
       {tab === "mitmachen" && <CommunityPage />}

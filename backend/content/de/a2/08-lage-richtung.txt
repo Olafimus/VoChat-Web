@@ -1,0 +1,51 @@
+title: Orte und Wege | Places and directions | مکان‌ها و مسیرها
+description: Du kannst beschreiben, wo etwas ist, und nach dem Weg fragen und ihn erklären. | You can describe where something is, ask the way and give directions. | می‌توانید بگویید چیزی کجاست، مسیر را بپرسید و آن را توضیح دهید.
+grammar: dative
+== sentences
+Das Rathaus steht gegenüber der Kirche in der Fußgängerzone. | The town hall is opposite the church in the pedestrian zone. | ساختمان شهرداری روبه‌روی کلیسا در خیابان پیاده است.
+Gehen Sie über die Brücke und dann am Fluss entlang. | Go over the bridge and then along the river. | از روی پل بروید و بعد در امتداد رودخانه.
+In der Nähe vom Zoo gibt es einen Parkplatz. | There is a car park near the zoo. | نزدیک باغ‌وحش یک پارکینگ هست.
+Der Spielplatz ist hinten, unter den großen Bäumen. | The playground is at the back, under the big trees. | زمین بازی در انتهای آنجا، زیر درخت‌های بزرگ است.
+An der Ecke müssen Sie nach links abbiegen. | You have to turn left at the corner. | سر نبش باید به چپ بپیچید.
+Mit dem Stadtplan findet man in unserem Stadtteil alles. | With the city map you can find everything in our district. | با نقشهٔ شهر همه چیز را در محلهٔ ما می‌شود پیدا کرد.
+== words
+über | prep | over, above, about | روی, بالای, دربارهٔ | Die Lampe hängt über dem Tisch. | The lamp hangs above the table. | چراغ بالای میز آویزان است.
+Brücke | f | bridge | پل | Die alte Brücke ist sehr berühmt. | The old bridge is very famous. | این پل قدیمی خیلی معروف است.
+oben | adv | up, upstairs, at the top | بالا | Mein Zimmer ist oben. | My room is upstairs. | اتاقم بالاست.
+Kirche | f | church | کلیسا | Die Kirche ist vierhundert Jahre alt. | The church is four hundred years old. | این کلیسا چهارصد سال قدمت دارد.
+durch | prep | through | از میان, از داخل | Wir fahren durch den Tunnel. | We drive through the tunnel. | از داخل تونل رد می‌شویم.
+abbiegen | verb | to turn (off) | پیچیدن | Bei der Ampel müssen wir rechts abbiegen. | We have to turn right at the traffic lights. | سر چراغ راهنما باید به راست بپیچیم.
+in der Nähe | expr | nearby, near | در نزدیکی | Gibt es hier in der Nähe eine Apotheke? | Is there a chemist's nearby? | این نزدیکی داروخانه‌ای هست؟
+Dorf | n | village | روستا, ده | Sie wohnt in einem kleinen Dorf. | She lives in a small village. | او در یک روستای کوچک زندگی می‌کند.
+unten | adv | down, downstairs, at the bottom | پایین | Die Kinder spielen unten im Hof. | The children are playing down in the yard. | بچه‌ها پایین در حیاط بازی می‌کنند.
+Moschee | f | mosque | مسجد | Die Moschee ist neben dem Markt. | The mosque is next to the market. | مسجد کنار بازار است.
+entlang | prep | along | در امتداد, کنارِ | Wir spazieren den Strand entlang. | We walk along the beach. | در امتداد ساحل قدم می‌زنیم.
+Richtung | f | direction | مسیر, سمت | Der Bus fährt in Richtung Zentrum. | The bus goes towards the centre. | اتوبوس به سمت مرکز شهر می‌رود.
+gegen | prep | against | به, علیه | Er stellt das Fahrrad gegen die Wand. | He puts the bike against the wall. | دوچرخه را به دیوار تکیه می‌دهد.
+Zoo | m | zoo | باغ‌وحش | Am Sonntag gehen wir in den Zoo. | On Sunday we're going to the zoo. | یکشنبه به باغ‌وحش می‌رویم.
+überall | adv | everywhere | همه‌جا | Im Frühling blühen überall Blumen. | In spring flowers bloom everywhere. | بهار همه‌جا گل‌ها شکوفه می‌دهند.
+hierher | adv | here, to this place | به اینجا | Komm bitte hierher und hilf mir. | Please come here and help me. | لطفاً بیا اینجا و کمکم کن.
+unter | prep | under | زیر | Der Ball liegt unter dem Bett. | The ball is under the bed. | توپ زیر تخت است.
+Turm | m | tower | برج | Vom Turm sieht man die ganze Stadt. | You can see the whole city from the tower. | از بالای برج تمام شهر دیده می‌شود.
+bis zu | prep | up to, as far as | تا | Gehen Sie bis zur nächsten Kreuzung. | Go as far as the next crossroads. | تا چهارراه بعدی بروید.
+Gegend | f | area, region | منطقه, حوالی | Die Gegend hier ist sehr schön. | The area here is very nice. | این منطقه خیلی قشنگ است.
+überqueren | verb | to cross | رد شدن از, عبور کردن | Vorsicht beim Überqueren der Straße! | Be careful when crossing the street! | موقع رد شدن از خیابان مواظب باشید!
+vorne | adv | at the front | جلو | Ich sitze im Bus gern vorne. | I like sitting at the front of the bus. | دوست دارم جلوی اتوبوس بنشینم.
+Fluss | m | river | رودخانه | Der Fluss ist sehr breit. | The river is very wide. | این رودخانه خیلی پهن است.
+irgendwo | adv | somewhere | جایی | Mein Schlüssel muss irgendwo liegen. | My key must be somewhere. | کلیدم باید یک جایی باشد.
+Fußgängerzone | f | pedestrian zone | خیابان پیاده, پیاده‌راه | In der Fußgängerzone darf man nicht fahren. | You are not allowed to drive in the pedestrian zone. | در پیاده‌راه رانندگی ممنوع است.
+gegenüber | prep | opposite | روبه‌روی, مقابل | Die Bank ist gegenüber dem Bahnhof. | The bank is opposite the station. | بانک روبه‌روی ایستگاه است.
+Schloss | n | castle, palace | قصر | Das Schloss liegt auf einem Berg. | The castle stands on a mountain. | قصر روی یک کوه قرار دارد.
+dorthin | adv | there, to that place | به آنجا | Wie komme ich am besten dorthin? | What's the best way to get there? | بهترین راه رفتن به آنجا چیست؟
+Stadtplan | m | city map | نقشهٔ شهر | Ich suche die Straße auf dem Stadtplan. | I'm looking for the street on the city map. | خیابان را روی نقشهٔ شهر می‌گردم.
+in der Mitte | expr | in the middle | در وسط | Der Brunnen steht in der Mitte vom Platz. | The fountain stands in the middle of the square. | آب‌نما وسط میدان است.
+nirgends | adv | nowhere | هیچ‌جا | Ich kann meine Brille nirgends finden. | I can't find my glasses anywhere. | عینکم را هیچ‌جا پیدا نمی‌کنم.
+Rathaus | n | town hall | ساختمان شهرداری | Das Rathaus öffnet um acht Uhr. | The town hall opens at eight. | شهرداری ساعت هشت باز می‌شود.
+Entfernung | f | distance | فاصله, مسافت | Die Entfernung beträgt nur zwei Kilometer. | The distance is only two kilometres. | فاصله فقط دو کیلومتر است.
+hinten | adv | at the back | عقب, پشت | Die Toiletten sind hinten links. | The toilets are at the back on the left. | دستشویی‌ها عقب سمت چپ‌اند.
+Spielplatz | m | playground | زمین بازی | Die Kinder gehen auf den Spielplatz. | The children are going to the playground. | بچه‌ها به زمین بازی می‌روند.
+Stadtteil | m | district (of a city) | محله | Unser Stadtteil ist grün und ruhig. | Our district is green and quiet. | محلهٔ ما سرسبز و آرام است.
+vorbei | adv | past | از کنارِ (رد شدن) | Der Bus fährt am Museum vorbei. | The bus goes past the museum. | اتوبوس از کنار موزه رد می‌شود.
+Parkplatz | m | car park, parking space | پارکینگ, جای پارک | Ich finde hier keinen Parkplatz. | I can't find a parking space here. | اینجا جای پارک پیدا نمی‌کنم.
+Umgebung | f | surroundings | اطراف | In der Umgebung kann man gut wandern. | The surroundings are good for hiking. | در اطراف می‌شود خوب پیاده‌روی کرد.
+zurückgehen | verb | to go back | برگشتن | Lass uns zum Hotel zurückgehen. | Let's go back to the hotel. | بیا به هتل برگردیم.

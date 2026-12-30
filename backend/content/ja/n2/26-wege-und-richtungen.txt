@@ -1,0 +1,50 @@
+title: Wege und Richtungen | Routes and directions | مسیرها و جهت‌ها
+description: Du kannst Wege beschreiben und sagen, wo sich etwas befindet. | You can describe routes and say where something is. | شما می‌توانید مسیر را توضیح دهید و بگویید چیزی کجاست.
+== sentences
+大通りをまっすぐ行くと、四つ角があります。 | Wenn man die Hauptstraße geradeaus geht, kommt eine Kreuzung. | If you go straight along the main street, you'll come to a crossroads.
+突き当たりを右に曲がってください。 | Biegen Sie am Ende der Straße rechts ab. | Please turn right at the end of the street.
+道順が分からないので、矢印を目印にしました。 | Ich kannte den Weg nicht und habe mich an den Pfeilen orientiert. | I didn't know the way, so I used the arrows as a guide.
+都心は人通りが多いです。 | Im Stadtzentrum sind viele Menschen unterwegs. | There are lots of people about in the city centre.
+駅の周辺には広場がいくつかあります。 | Rund um den Bahnhof gibt es mehrere Plätze. | There are several squares around the station.
+通り掛かった人が立ち止まって、道を教えてくれました。 | Ein Passant blieb stehen und erklärte mir den Weg. | A passer-by stopped and told me the way.
+== words
+大通り | おおどおり | noun | Hauptstraße | main street | خیابان اصلی | 大通りに銀行があります。 | An der Hauptstraße ist eine Bank. | There is a bank on the main street.
+目印 | めじるし | noun | Orientierungspunkt, Kennzeichen | landmark, mark | نشانه | 赤い看板を目印にしてください。 | Orientieren Sie sich am roten Schild. | Use the red sign as a landmark.
+下町 | したまち | noun | altes Handwerker- und Geschäftsviertel | old downtown district | محلهٔ قدیمی شهر | 下町には古い店がたくさんあります。 | In der Altstadt gibt es viele alte Läden. | There are many old shops in the old downtown.
+間隔 | かんかく | noun | Abstand, Intervall | interval, spacing | فاصله | 車と車の間隔をあけてください。 | Halten Sie Abstand zwischen den Autos. | Please leave space between the cars.
+突き当たる | つきあたる | verb | ans Ende kommen, auf etwas stoßen | to come to the end of | به انتها رسیدن | この道を行くと、川に突き当たります。 | Folgt man diesem Weg, stößt man auf den Fluss. | If you follow this road, you'll come up against the river.
+外部 | がいぶ | noun | Außenseite, Externe | outside, external | بیرون | 外部の人はここに入れません。 | Außenstehende dürfen hier nicht hinein. | Outsiders cannot enter here.
+逆さ | さかさ | adj | verkehrt herum, auf dem Kopf | upside down | وارونه | 地図が逆さになっていますよ。 | Die Karte steht auf dem Kopf. | The map is upside down.
+通路 | つうろ | noun | Gang, Durchgang | passage, aisle | راهرو | 通路に荷物を置かないでください。 | Stellen Sie bitte kein Gepäck in den Gang. | Please don't put luggage in the aisle.
+方角 | ほうがく | noun | Himmelsrichtung | direction, compass point | جهت جغرافیایی | 太陽を見れば方角が分かります。 | An der Sonne erkennt man die Himmelsrichtung. | You can tell the direction by looking at the sun.
+手前 | てまえ | noun | diesseits, kurz davor | this side, just before | نرسیده به | 信号の手前で降ろしてください。 | Lassen Sie mich bitte kurz vor der Ampel aussteigen. | Please let me off just before the traffic light.
+すれちがう | すれちがう | verb | aneinander vorbeigehen | to pass each other | از کنار هم گذشتن | 廊下で先生とすれちがいました。 | Im Flur bin ich an der Lehrerin vorbeigegangen. | I passed the teacher in the corridor.
+回り道 | まわりみち | noun | Umweg | detour | راه دورتر | 工事のため、回り道をしました。 | Wegen der Bauarbeiten habe ich einen Umweg gemacht. | I took a detour because of the construction work.
+矢印 | やじるし | noun | Pfeil | arrow | فلش | 矢印の方向に進んでください。 | Gehen Sie in Pfeilrichtung weiter. | Please proceed in the direction of the arrow.
+中間 | ちゅうかん | noun | Mitte, Zwischenpunkt | middle, halfway point | میانه | 駅と学校の中間に公園があります。 | Auf halbem Weg zwischen Bahnhof und Schule liegt ein Park. | There is a park halfway between the station and the school.
+屋外 | おくがい | noun | draußen, im Freien | outdoors | فضای باز | 屋外に駐車場があります。 | Draußen gibt es einen Parkplatz. | There is a car park outdoors.
+四つ角 | よつかど | noun | Straßenkreuzung | crossroads | چهارراه | 次の四つ角を左に曲がります。 | An der nächsten Kreuzung biegen wir links ab. | We turn left at the next crossroads.
+針路 | しんろ | noun | Kurs, Fahrtrichtung | course, heading | مسیر حرکت | 船は針路を北に変えました。 | Das Schiff änderte seinen Kurs nach Norden. | The ship changed its course to the north.
+広場 | ひろば | noun | Platz | square, plaza | میدان | 駅前の広場で会いましょう。 | Treffen wir uns auf dem Platz vor dem Bahnhof. | Let's meet in the square in front of the station.
+裏返す | うらがえす | verb | umdrehen, wenden | to turn over | پشت‌ورو کردن | 地図を裏返すと、路線図があります。 | Auf der Rückseite der Karte ist ein Liniennetzplan. | If you turn the map over, there is a route map.
+先頭 | せんとう | noun | Spitze, Anfang einer Reihe | head, front of a line | سرِ صف | 列の先頭に立っているのは兄です。 | Ganz vorne in der Schlange steht mein Bruder. | The one standing at the head of the line is my brother.
+あちらこちら | あちらこちら | adv | hier und dort, überall | here and there | این طرف و آن طرف | あちらこちらを探しましたが、店はありませんでした。 | Ich habe überall gesucht, aber den Laden nicht gefunden. | I looked here and there, but the shop wasn't there.
+人通り | ひとどおり | noun | Passantenverkehr | pedestrian traffic | رفت‌وآمد مردم | 夜はこの道の人通りが少ないです。 | Nachts sind auf diesem Weg wenige Menschen unterwegs. | There are few people on this street at night.
+方面 | ほうめん | noun | Richtung, Gegend | direction, area | سمت | 横浜方面の電車は二番線です。 | Die Züge Richtung Yokohama fahren auf Gleis zwei. | Trains for Yokohama are on track two.
+両側 | りょうがわ | noun | beide Seiten | both sides | دو طرف | 道の両側に桜の木があります。 | Auf beiden Seiten der Straße stehen Kirschbäume. | There are cherry trees on both sides of the road.
+引き返す | ひきかえす | verb | umkehren | to turn back | برگشتن | 忘れ物をしたので、途中で引き返しました。 | Ich hatte etwas vergessen und bin unterwegs umgekehrt. | I had forgotten something, so I turned back halfway.
+付近 | ふきん | noun | Nähe, Umgebung | vicinity | حوالی | この付近に郵便局はありますか。 | Gibt es hier in der Nähe eine Post? | Is there a post office in this vicinity?
+先端 | せんたん | noun | Spitze, äußerstes Ende | tip, end | نوک | 半島の先端に古い町があります。 | An der Spitze der Halbinsel liegt eine alte Stadt. | There is an old town at the tip of the peninsula.
+街角 | まちかど | noun | Straßenecke | street corner | نبش خیابان | 街角に小さな花屋があります。 | An der Straßenecke ist ein kleiner Blumenladen. | There is a little flower shop on the street corner.
+よそ | よそ | noun | anderswo, woanders | somewhere else | جای دیگر | この料理はよそでは食べられません。 | Dieses Gericht kann man anderswo nicht essen. | You can't eat this dish anywhere else.
+立ち止まる | たちどまる | verb | stehen bleiben | to stop walking | ایستادن | 彼は看板の前で立ち止まりました。 | Er blieb vor dem Schild stehen. | He stopped in front of the sign.
+正面 | しょうめん | noun | Vorderseite, gegenüber | front | روبه‌رو | 駅の正面にホテルがあります。 | Direkt vor dem Bahnhof liegt ein Hotel. | There is a hotel right in front of the station.
+周辺 | しゅうへん | noun | Umgebung, Umkreis | surroundings | اطراف | 学校の周辺は静かです。 | Die Umgebung der Schule ist ruhig. | The area around the school is quiet.
+隙間 | すきま | noun | Spalt, Lücke | gap | شکاف | 本と棚の隙間に鍵が落ちました。 | Der Schlüssel ist in den Spalt zwischen Buch und Regal gefallen. | The key fell into the gap between the book and the shelf.
+道順 | みちじゅん | noun | Wegbeschreibung, Route | route, way | مسیر | 駅までの道順を教えてください。 | Erklären Sie mir bitte den Weg zum Bahnhof. | Please tell me the way to the station.
+逆様 | さかさま | adj | verkehrt herum, umgekehrt | upside down, inverted | سروته | 本を逆様に持っていました。 | Ich hielt das Buch verkehrt herum. | I was holding the book upside down.
+通り掛かる | とおりかかる | verb | zufällig vorbeikommen | to happen to pass by | اتفاقی رد شدن | 店の前を通り掛かったら、音楽が聞こえました。 | Als ich am Laden vorbeikam, hörte ich Musik. | As I happened to pass the shop, I heard music.
+突き当たり | つきあたり | noun | Ende eines Gangs oder Wegs | end of a street or corridor | انتهای راهرو | お手洗いは廊下の突き当たりです。 | Die Toilette ist am Ende des Flurs. | The toilet is at the end of the corridor.
+都心 | としん | noun | Stadtzentrum | city centre | مرکز شهر | 都心まで電車で三十分です。 | Ins Stadtzentrum braucht man mit dem Zug dreißig Minuten. | It takes thirty minutes by train to the city centre.
+交差 | こうさ | noun | Kreuzung, Überschneidung | crossing, intersection | تقاطع | ここで二つの道路が交差しています。 | Hier kreuzen sich zwei Straßen. | Two roads cross here.
+箇所 | かしょ | noun | Stelle | spot, place | نقطه | 工事中の箇所は通れません。 | Die Baustellen kann man nicht passieren. | You can't pass through the places under construction.

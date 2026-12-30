@@ -1,0 +1,40 @@
+group: arbeit
+title: Amt und Aufenthalt | Public offices and residence | اداره‌ها و اقامت
+description: Anmeldung, Aufenthaltstitel, Termin, Formulare und Bescheide. | Registration, residence permits, appointments, forms and official letters. | ثبت محل سکونت، اجازه‌ی اقامت، وقت قبلی، فرم‌ها و نامه‌های اداری.
+langs: de, en, fa, ja
+== words
+Amt | n | B1 | public office | B2 | اداره‌ی دولتی | edāre-ye dowlati | B1 | 役所 | やくしょ | N2
+Ausländerbehörde | f | B1 | immigration office | B2 | اداره‌ی مهاجرت | edāre-ye mohājerat | B1 | 入国管理局 | にゅうこくかんりきょく | N1
+Anmeldung | f | A2 | registration | B1 | ثبت محل سکونت | sabt-e mahall-e sokunat | B2 | 転入届 | てんにゅうとどけ | N1
+sich anmelden | verb | A2 | register | B1 | ثبت‌نام کردن | sabtenām kardan | A2 | 登録する | とうろくする | N2
+sich ummelden | verb | B1 | change one's address | B2 | آدرس را تغییر دادن | ādres rā taqyir dādan | B1 | 住所変更をする | じゅうしょへんこうをする | N2
+Aufenthaltstitel | m | B2 | residence permit | B2 | اجازه‌ی اقامت | ejāze-ye eqāmat | B2 | 在留資格 | ざいりゅうしかく | N1
+Aufenthaltsdauer | f | B2 | length of stay | B2 | مدت اقامت | moddat-e eqāmat | B2 | 在留期間 | ざいりゅうきかん | N1
+Visum | n | B1 | visa | B1 | ویزا | vizā | A2 | ビザ | ビザ | N3
+Arbeitserlaubnis | f | B1 | work permit | B2 | اجازه‌ی کار | ejāze-ye kār | B1 | 就労許可 | しゅうろうきょか | N1
+verlängern | verb | B1 | extend | B1 | تمدید کردن | tamdid kardan | B1 | 延長する | えんちょうする | N2
+ablaufen | verb | B1 | expire | B2 | منقضی شدن | monqazi šodan | B2 | 期限が切れる | きげんがきれる | N2
+Reisepass | m | A2 | passport | A2 | گذرنامه | gozarnāme | A2 | パスポート | パスポート | N4
+Personalausweis | m | B1 | identity card | B1 | کارت ملی | kārt-e melli | A2 | 身分証明書 | みぶんしょうめいしょ | N2
+Passfoto | n | B1 | passport photo | B1 | عکس پرسنلی | aks-e personeli | B1 | 証明写真 | しょうめいしゃしん | N2
+Termin | m | A1 | appointment | B1 | وقت قبلی | vaqt-e qabli | A2 | 予約 | よやく | N4
+Wartenummer | f | B1 | queue number | B2 | شماره‌ی نوبت | šomāre-ye nowbat | B1 | 番号札 | ばんごうふだ | N1
+warten | verb | A1 | wait | A1 | منتظر ماندن | montazer māndan | A2 | 待つ | まつ | N5
+Schalter | m | B1 | counter | B2 | باجه | bāje | B1 | 窓口 | まどぐち | N2
+Sachbearbeiter | m | C1 | case worker | C1 | کارشناس پرونده | kāršenās-e parvande | C1 | 担当者 | たんとうしゃ | N2
+Formular | n | A2 | form | A2 | فرم | form | A2 | 申請用紙 | しんせいようし | N2
+ausfüllen | verb | A2 | fill in | A2 | پر کردن | por kardan | A2 | 記入する | きにゅうする | N2
+Antrag | m | B1 | application | B2 | درخواست‌نامه | darxāstnāme | B2 | 申請書 | しんせいしょ | N2
+beantragen | verb | B1 | apply for | B1 | درخواست دادن | darxāst dādan | B1 | 申請する | しんせいする | N2
+Unterlagen nachreichen | expr | B2 | submit documents later | C1 | مدارک تکمیلی فرستادن | madārek-e takmili ferestādan | C1 | 追加書類を出す | ついかしょるいをだす | N1
+Bescheid | m | B2 | official notice | C1 | ابلاغیه | eblāqiye | C1 | 通知書 | つうちしょ | N1
+genehmigen | verb | C1 | approve | B2 | موافقت کردن | movāfeqat kardan | B2 | 許可する | きょかする | N3
+ablehnen | verb | B1 | reject | B1 | رد کردن | rad kardan | B1 | 却下する | きゃっかする | N1
+Widerspruch einlegen | expr | C1 | lodge an appeal | C1 | اعتراض کردن | e'terāz kardan | B2 | 異議を申し立てる | いぎをもうしたてる | N1
+Geburtsurkunde | f | B2 | birth certificate | B2 | گواهی تولد | govāhi-ye tavallod | B1 | 出生証明書 | しゅっしょうしょうめいしょ | N1
+übersetzen | verb | A2 | translate | B1 | ترجمه کردن | tarjome kardan | A2 | 翻訳する | ほんやくする | N3
+beglaubigen | verb | C1 | certify | C1 | تأیید رسمی کردن | ta'yid-e rasmi kardan | C1 | 認証する | にんしょうする | N1
+Einbürgerung | f | B2 | naturalisation | C1 | کسب تابعیت | kasb-e tābe'iyat | C1 | 帰化 | きか | N1
+Staatsangehörigkeit | f | B2 | nationality | B1 | ملیت | melliyat | B1 | 国籍 | こくせき | N2
+Behördengang | m | C1 | trip to the authorities | C1 | کار اداری | kār-e edāri | B2 | 役所の手続き | やくしょのてつづき | N2
+Öffnungszeiten | pl | A2 | opening hours | B1 | ساعت کاری | sā'at-e kāri | A2 | 受付時間 | うけつけじかん | N2

@@ -1,0 +1,50 @@
+title: Literatur und Sprache | Literature and language | ادبیات و زبان
+description: Du kannst über Bücher, Stilmittel und Sprachgebrauch sprechen. | You can talk about books, stylistic devices and language use. | می‌توانید درباره کتاب، آرایه‌های ادبی و کاربرد زبان صحبت کنید.
+== sentences
+Die Neuerscheinung wurde innerhalb weniger Wochen zum Bestseller. | The new release became a bestseller within a few weeks. | کتاب تازه‌منتشرشده ظرف چند هفته پرفروش شد.
+Bei der Lesung hat der Autor eine Kurzgeschichte vorgestellt. | At the reading the author presented a short story. | در جلسه کتاب‌خوانی، نویسنده یک داستان کوتاه خواند.
+Dieses Sprichwort kann man nicht wortwörtlich übersetzen. | You can't translate this proverb literally. | این ضرب‌المثل را نمی‌شود کلمه‌به‌کلمه ترجمه کرد.
+In der Lyrik spielen Reim und Metapher eine große Rolle. | Rhyme and metaphor play a big role in poetry. | در شعر، قافیه و استعاره نقش بزرگی دارند.
+Wer mehrere Sprachen fließend spricht, kann gut dolmetschen lernen. | Anyone who speaks several languages fluently can learn interpreting well. | کسی که چند زبان را روان صحبت می‌کند، می‌تواند ترجمه شفاهی را خوب یاد بگیرد.
+Umgangssprachliche Redewendungen klingen in förmlichen Briefen unpassend. | Colloquial expressions sound inappropriate in formal letters. | اصطلاحات محاوره‌ای در نامه‌های رسمی نامناسب به نظر می‌رسند.
+== words
+Novelle | f | novella | داستان بلند | Im Unterricht lesen wir gerade eine Novelle von Kafka. | In class we're currently reading a novella by Kafka. | در کلاس داریم داستان بلندی از کافکا می‌خوانیم.
+Betonung | f | stress, emphasis | تکیه, تأکید | Bei diesem Wort liegt die Betonung auf der ersten Silbe. | In this word the stress is on the first syllable. | در این کلمه تکیه روی هجای اول است.
+Schauplatz | m | setting, scene | محل رویداد داستان | Der Schauplatz des Romans ist ein Dorf am Meer. | The setting of the novel is a village by the sea. | محل رویداد رمان دهکده‌ای کنار دریاست.
+verfassen | verb | to write, to compose | نگاشتن, نوشتن | Sie hat einen langen Bericht über die Reise verfasst. | She wrote a long report about the trip. | او گزارش مفصلی درباره سفر نوشت.
+Redewendung | f | idiom | اصطلاح | „Daumen drücken“ ist eine bekannte deutsche Redewendung. | "Pressing your thumbs" is a well-known German idiom. | «فشردن شست» اصطلاح معروفی در زبان آلمانی است.
+Taschenbuch | n | paperback | کتاب جیبی | Ich warte, bis der Roman als Taschenbuch erscheint. | I'm waiting until the novel comes out in paperback. | صبر می‌کنم تا رمان با جلد شومیز منتشر شود.
+anschaulich | adj | vivid, clear | روشن, ملموس | Die Lehrerin erklärt die Grammatik sehr anschaulich. | The teacher explains the grammar very clearly. | معلم دستور زبان را خیلی روشن و ملموس توضیح می‌دهد.
+Lyrik | f | poetry | شعر غنایی | Ich lese lieber Romane als moderne Lyrik. | I prefer reading novels to modern poetry. | من رمان را به شعر نو ترجیح می‌دهم.
+Tonfall | m | tone of voice | لحن | An seinem Tonfall merkte man, dass er beleidigt war. | You could tell from his tone that he was offended. | از لحنش معلوم بود که دلخور شده است.
+Erzähler | m | narrator | راوی | Der Erzähler weiß mehr als die Figuren selbst. | The narrator knows more than the characters themselves. | راوی بیشتر از خود شخصیت‌ها می‌داند.
+dolmetschen | verb | to interpret | ترجمه شفاهی کردن | Beim Arzt musste sie für ihre Mutter dolmetschen. | At the doctor's she had to interpret for her mother. | او مجبور شد پیش دکتر برای مادرش ترجمه کند.
+Sprichwort | n | proverb | ضرب‌المثل | Ein Sprichwort sagt: Aller Anfang ist schwer. | A proverb says: every beginning is hard. | ضرب‌المثلی می‌گوید: هر آغازی سخت است.
+Auflage | f | edition, print run | چاپ | Das Buch ist inzwischen in der fünften Auflage erschienen. | The book has now appeared in its fifth edition. | این کتاب تاکنون به چاپ پنجم رسیده است.
+förmlich | adj | formal | رسمی | In E-Mails an Behörden schreibt man eher förmlich. | In emails to authorities you tend to write formally. | در ایمیل به اداره‌ها معمولاً رسمی می‌نویسند.
+Reim | m | rhyme | قافیه | Mir fällt kein passender Reim auf dieses Wort ein. | I can't think of a suitable rhyme for this word. | هیچ قافیه مناسبی برای این کلمه به ذهنم نمی‌رسد.
+Mehrsprachigkeit | f | multilingualism | چندزبانگی | Mehrsprachigkeit ist auf dem Arbeitsmarkt ein großer Vorteil. | Multilingualism is a big advantage on the job market. | چندزبانگی در بازار کار امتیاز بزرگی است.
+schildern | verb | to describe, to recount | شرح دادن | Können Sie bitte schildern, was genau passiert ist? | Could you please describe what exactly happened? | می‌شود لطفاً شرح دهید دقیقاً چه اتفاقی افتاد؟
+Leserschaft | f | readership | خوانندگان | Die Zeitschrift hat eine treue Leserschaft. | The magazine has a loyal readership. | این مجله خوانندگان وفاداری دارد.
+sinngemäß | adj | in essence, paraphrased | به مضمون, نقل به معنی | Er hat sinngemäß gesagt, dass er keine Zeit hat. | What he said was, in essence, that he has no time. | مضمون حرفش این بود که وقت ندارد.
+Mundart | f | dialect | گویش | Meine Großeltern sprechen zu Hause nur in Mundart. | My grandparents speak only dialect at home. | پدربزرگ و مادربزرگم در خانه فقط به گویش محلی حرف می‌زنند.
+Sachbuch | n | non-fiction book | کتاب غیرداستانی | Sie liest gerade ein Sachbuch über den Klimawandel. | She's currently reading a non-fiction book about climate change. | او دارد کتابی غیرداستانی درباره تغییرات اقلیمی می‌خواند.
+Strophe | f | stanza, verse | بند شعر | Wir sollen die erste Strophe auswendig lernen. | We're supposed to learn the first stanza by heart. | باید بند اول شعر را حفظ کنیم.
+aussprechen | verb | to pronounce | تلفظ کردن | Wie spricht man diesen Namen richtig aus? | How do you pronounce this name correctly? | این اسم را چطور درست تلفظ می‌کنند؟
+Gattungsbegriff | m | generic term, genre label | نام گونه | „Roman“ ist ein Gattungsbegriff für lange erzählende Texte. | "Novel" is a genre term for long narrative texts. | «رمان» نام گونه‌ای برای متن‌های روایی بلند است.
+Neuerscheinung | f | new release | کتاب تازه‌منتشرشده | Die Buchhandlung stellt alle Neuerscheinungen ins Schaufenster. | The bookshop puts all the new releases in the window. | کتاب‌فروشی همه کتاب‌های تازه را در ویترین می‌گذارد.
+Ausdrucksweise | f | way of expressing oneself | طرز بیان | Seine Ausdrucksweise ist manchmal ziemlich direkt. | His way of expressing himself is sometimes rather direct. | طرز بیانش گاهی خیلی رک است.
+umgangssprachlich | adj | colloquial | محاوره‌ای | Das Wort „Kohle“ bedeutet umgangssprachlich auch Geld. | Colloquially the word "coal" also means money. | کلمه «زغال» در زبان محاوره‌ای معنی پول هم می‌دهد.
+Stilmittel | n | stylistic device | آرایه ادبی | Die Wiederholung ist ein beliebtes Stilmittel in Reden. | Repetition is a popular stylistic device in speeches. | تکرار آرایه‌ای پرکاربرد در سخنرانی‌هاست.
+sich ausdrücken | verb | to express oneself | منظور خود را بیان کردن | Auf Deutsch kann ich mich inzwischen gut ausdrücken. | I can now express myself well in German. | حالا دیگر می‌توانم به آلمانی منظورم را خوب برسانم.
+Bestseller | m | bestseller | کتاب پرفروش | Ihr erster Krimi war gleich ein Bestseller. | Her very first crime novel was a bestseller. | اولین رمان پلیسی او بلافاصله پرفروش شد.
+Wortschatz | m | vocabulary | دایره واژگان | Durch regelmäßiges Lesen erweitert man seinen Wortschatz. | Reading regularly expands your vocabulary. | با مطالعه منظم دایره واژگان گسترده می‌شود.
+wortwörtlich | adj | literal, word for word | کلمه‌به‌کلمه, تحت‌اللفظی | Du darfst nicht alles wortwörtlich nehmen. | You mustn't take everything literally. | نباید همه چیز را تحت‌اللفظی برداشت کنی.
+Dolmetscher | m | interpreter | مترجم شفاهی | Für das Gespräch beim Amt brauchen wir einen Dolmetscher. | We need an interpreter for the appointment at the authority. | برای گفت‌وگو در اداره به مترجم شفاهی نیاز داریم.
+dichten | verb | to write poetry, to compose verse | شعر سرودن | Zum Geburtstag hat mein Onkel wieder fleißig gedichtet. | For the birthday my uncle was busy writing verses again. | عمویم برای تولد دوباره کلی شعر سرود.
+Metapher | f | metaphor | استعاره | „Ein Meer von Blumen“ ist eine schöne Metapher. | "A sea of flowers" is a lovely metaphor. | «دریایی از گل» استعاره زیبایی است.
+Lesung | f | reading (event) | جلسه کتاب‌خوانی | Morgen findet in der Bibliothek eine Lesung statt. | A reading is taking place in the library tomorrow. | فردا در کتابخانه جلسه کتاب‌خوانی برگزار می‌شود.
+fließend sprechen | verb | to speak fluently | روان صحبت کردن | Nach zwei Jahren konnte er fließend sprechen. | After two years he was able to speak fluently. | بعد از دو سال توانست روان صحبت کند.
+umschreiben | verb | to paraphrase, to describe in other words | با عبارت دیگر توضیح دادن | Wenn mir ein Wort fehlt, umschreibe ich es einfach. | If I'm missing a word, I simply paraphrase it. | وقتی کلمه‌ای یادم نمی‌آید، آن را با عبارت دیگری توضیح می‌دهم.
+Sprachgebrauch | m | language use, usage | کاربرد زبان | Im heutigen Sprachgebrauch ist dieses Wort selten geworden. | In present-day usage this word has become rare. | این کلمه در زبان امروز کم‌کاربرد شده است.
+Kurzgeschichte | f | short story | داستان کوتاه | Die Kurzgeschichte endet völlig überraschend. | The short story ends completely unexpectedly. | داستان کوتاه پایانی کاملاً غافلگیرکننده دارد.

@@ -1,0 +1,48 @@
+title: Bewerten und Beschreiben | Evaluating and describing | ارزیابی و توصیف
+description: Du kannst Dinge und Entwicklungen differenziert bewerten. | You can evaluate things and developments in a nuanced way. | می‌توانید چیزها و روندها را دقیق و سنجیده ارزیابی کنید.
+== sentences
+Für diese Stelle ist Erfahrung wesentlich, ein Studium aber entbehrlich. | For this job experience is essential, but a degree is not needed. | برای این شغل تجربه ضروری است، اما تحصیلات دانشگاهی لازم نیست.
+Die Entwicklung der Mieten ist wirklich besorgniserregend. | The trend in rents is really worrying. | روند اجاره‌بها واقعاً نگران‌کننده است.
+Der neue Ansatz ist vielversprechend, aber nicht in jedem Fall zweckmäßig. | The new approach is promising but not practical in every case. | رویکرد تازه امیدبخش است، اما در همه موارد مناسب نیست.
+Ein angemessener Preis war für unsere Entscheidung ausschlaggebend. | A reasonable price was decisive for our decision. | قیمت مناسب برای تصمیم ما تعیین‌کننده بود.
+Die Folgen sind zum Glück vorhersehbar und unbedenklich. | Fortunately the consequences are predictable and harmless. | خوشبختانه پیامدها قابل پیش‌بینی و بی‌خطرند.
+Ihre umfassende Kenntnis der Sprache ist für das Projekt sehr förderlich. | Her comprehensive knowledge of the language is very beneficial for the project. | تسلط همه‌جانبه او به زبان برای پروژه بسیار سودمند است.
+== words
+angemessen | adj | appropriate, reasonable | مناسب, درخور | Die Miete ist für diese Lage durchaus angemessen. | The rent is quite reasonable for this location. | این اجاره برای چنین محله‌ای کاملاً منصفانه است.
+überflüssig | adj | unnecessary, superfluous | زائد, بیهوده | Dieser Absatz ist überflüssig, du kannst ihn streichen. | This paragraph is superfluous, you can delete it. | این بند زائد است، می‌توانی حذفش کنی.
+eindeutig | adj | clear, unambiguous | روشن, بی‌ابهام | Das Ergebnis der Abstimmung war diesmal eindeutig. | This time the result of the vote was clear. | نتیجه رأی‌گیری این بار کاملاً روشن بود.
+aussichtsreich | adj | promising, with good prospects | دارای چشم‌انداز خوب | Sie ist die aussichtsreichste Kandidatin für das Amt. | She is the most promising candidate for the office. | او خوش‌شانس‌ترین نامزد این مقام است.
+beträchtlich | adj | considerable | قابل توجه, چشمگیر | Durch den Sturm entstand ein beträchtlicher Schaden. | The storm caused considerable damage. | طوفان خسارت قابل توجهی به بار آورد.
+nachteilig | adj | disadvantageous | زیان‌بار, نامساعد | Zu wenig Schlaf wirkt sich nachteilig auf die Konzentration aus. | Too little sleep has a detrimental effect on concentration. | کم‌خوابی اثر منفی بر تمرکز می‌گذارد.
+unumgänglich | adj | unavoidable | گریزناپذیر | Eine Reparatur ist in diesem Fall unumgänglich. | A repair is unavoidable in this case. | در این مورد تعمیر گریزناپذیر است.
+einzigartig | adj | unique | بی‌همتا, منحصربه‌فرد | Von hier oben ist die Aussicht einzigartig. | The view from up here is unique. | منظره از این بالا بی‌نظیر است.
+ausschlaggebend | adj | decisive | تعیین‌کننده | Für meine Wahl war der gute Ruf ausschlaggebend. | The good reputation was decisive for my choice. | برای انتخاب من خوشنامی تعیین‌کننده بود.
+bedenklich | adj | worrying, questionable | نگران‌کننده | Die hohen Werte im Trinkwasser sind bedenklich. | The high levels in the drinking water are worrying. | مقادیر بالا در آب آشامیدنی نگران‌کننده است.
+umfangreich | adj | extensive | گسترده, مفصل | Für die Bewerbung braucht man umfangreiche Unterlagen. | The application requires extensive documentation. | برای درخواست کار مدارک مفصلی لازم است.
+hinderlich | adj | obstructive, a hindrance | دست‌وپاگیر | Beim Klettern ist ein schwerer Rucksack sehr hinderlich. | A heavy rucksack is a real hindrance when climbing. | هنگام صخره‌نوردی کوله سنگین خیلی دست‌وپاگیر است.
+nennenswert | adj | worth mentioning | قابل ذکر | Seit dem Umbau gab es keine nennenswerten Probleme. | There have been no problems worth mentioning since the renovation. | از زمان بازسازی مشکل قابل ذکری پیش نیامده است.
+maßgeblich | adj | significant, decisive | بسیار مؤثر, کلیدی | Er war maßgeblich an der Planung beteiligt. | He played a significant part in the planning. | او نقش کلیدی در برنامه‌ریزی داشت.
+zweideutig | adj | ambiguous | دوپهلو | Seine Antwort war absichtlich zweideutig formuliert. | His answer was deliberately worded ambiguously. | جواب او عمداً دوپهلو بود.
+verhältnismäßig | adj | relative, proportionate | نسبتاً, متناسب | Der Winter war bisher verhältnismäßig mild. | So far the winter has been relatively mild. | زمستان تا اینجا نسبتاً ملایم بوده است.
+erstaunlich | adj | astonishing | شگفت‌انگیز | Es ist erstaunlich, wie schnell Kinder Sprachen lernen. | It's astonishing how quickly children learn languages. | شگفت‌انگیز است که بچه‌ها چقدر سریع زبان یاد می‌گیرند.
+entbehrlich | adj | dispensable | قابل صرف‌نظر | Ein zweites Auto ist in der Stadt entbehrlich. | A second car is dispensable in the city. | در شهر می‌توان از ماشین دوم صرف‌نظر کرد.
+vertretbar | adj | justifiable, acceptable | قابل دفاع, قابل قبول | Die zusätzlichen Kosten sind gerade noch vertretbar. | The additional costs are just about acceptable. | هزینه‌های اضافی هنوز کم‌وبیش قابل قبول است.
+lohnenswert | adj | worthwhile | ارزشمند, به‌دردبخور | Ein Ausflug an den See ist immer lohnenswert. | A trip to the lake is always worthwhile. | گردش کنار دریاچه همیشه می‌ارزد.
+unerlässlich | adj | indispensable | ضروری, اجتناب‌ناپذیر | Gute Deutschkenntnisse sind für diesen Beruf unerlässlich. | Good German skills are indispensable for this profession. | برای این حرفه دانستن خوب آلمانی ضروری است.
+bemerkenswert | adj | remarkable | درخور توجه | Sie hat in kurzer Zeit bemerkenswerte Fortschritte gemacht. | She has made remarkable progress in a short time. | او در مدت کوتاهی پیشرفت چشمگیری کرده است.
+unvorhersehbar | adj | unforeseeable | پیش‌بینی‌ناپذیر | Das Wetter in den Bergen ist oft unvorhersehbar. | The weather in the mountains is often unpredictable. | هوای کوهستان اغلب پیش‌بینی‌ناپذیر است.
+unangemessen | adj | inappropriate | نامناسب, ناشایست | Sein Verhalten bei der Sitzung war völlig unangemessen. | His behaviour at the meeting was completely inappropriate. | رفتار او در جلسه کاملاً نامناسب بود.
+förderlich | adj | beneficial, conducive | سودمند | Bewegung an der frischen Luft ist der Gesundheit förderlich. | Exercise in the fresh air is good for your health. | تحرک در هوای آزاد برای سلامتی سودمند است.
+beachtlich | adj | considerable, impressive | درخور ملاحظه | Der kleine Verein hat beachtliche Erfolge erzielt. | The small club has achieved impressive successes. | این باشگاه کوچک موفقیت‌های درخور ملاحظه‌ای به دست آورده است.
+aussichtslos | adj | hopeless | بی‌فایده, ناامیدکننده | Ohne Unterlagen ist eine Klage fast aussichtslos. | Without documents a lawsuit is almost hopeless. | بدون مدرک، شکایت تقریباً بی‌فایده است.
+vorteilhaft | adj | advantageous, flattering | سودمند, به‌صرفه | Ein früher Kauf der Tickets ist oft vorteilhaft. | Buying tickets early is often advantageous. | خرید زودهنگام بلیت اغلب به‌صرفه است.
+unerheblich | adj | insignificant | ناچیز, بی‌اهمیت | Der Unterschied zwischen beiden Angeboten ist unerheblich. | The difference between the two offers is insignificant. | تفاوت دو پیشنهاد ناچیز است.
+wesentlich | adj | essential, fundamental | اساسی, عمده | Vertrauen ist ein wesentlicher Teil jeder Freundschaft. | Trust is an essential part of every friendship. | اعتماد بخش اساسی هر دوستی است.
+offensichtlich | adj | obvious | آشکار, معلوم | Er hat offensichtlich die falsche Adresse angegeben. | He has obviously given the wrong address. | معلوم است که او نشانی اشتباه داده است.
+vielversprechend | adj | promising | امیدبخش, نویدبخش | Die ersten Ergebnisse der Forschung sind vielversprechend. | The first research results are promising. | نخستین نتایج پژوهش امیدبخش است.
+unbedenklich | adj | harmless, safe | بی‌خطر | Der Arzt hält das Medikament für unbedenklich. | The doctor considers the medicine safe. | پزشک این دارو را بی‌خطر می‌داند.
+gleichwertig | adj | equivalent, of equal value | هم‌ارز | Beide Abschlüsse gelten als gleichwertig. | Both qualifications are considered equivalent. | هر دو مدرک هم‌ارز شمرده می‌شوند.
+besorgniserregend | adj | alarming, worrying | نگران‌کننده | Die Zahl der Unfälle ist besorgniserregend gestiegen. | The number of accidents has risen alarmingly. | تعداد تصادف‌ها به‌طور نگران‌کننده‌ای بالا رفته است.
+zweckmäßig | adj | practical, expedient | کاربردی, به‌جا | Für die Wanderung ist zweckmäßige Kleidung wichtig. | Practical clothing is important for the hike. | برای پیاده‌روی در طبیعت لباس کاربردی مهم است.
+vorhersehbar | adj | predictable | قابل پیش‌بینی | Das Ende des Films war leider vorhersehbar. | Unfortunately the end of the film was predictable. | متأسفانه پایان فیلم قابل پیش‌بینی بود.
+umfassend | adj | comprehensive | جامع, همه‌جانبه | Die Beratung war umfassend und kostenlos. | The advice was comprehensive and free of charge. | مشاوره جامع و رایگان بود.

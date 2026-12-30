@@ -1,0 +1,50 @@
+title: Konsum und Verbraucher | Consumption and consumers | مصرف و مصرف‌کننده
+description: Du kannst bestellen, reklamieren und über Verträge und Ausgaben sprechen. | You can order, complain and talk about contracts and spending. | شما می‌توانید سفارش بدهید، شکایت کنید و دربارهٔ قراردادها و هزینه‌ها صحبت کنید.
+== sentences
+Die Ware ist defekt, deshalb möchte ich sie zurückschicken. | The item is faulty, so I want to send it back. | کالا خراب است، برای همین می‌خواهم آن را پس بفرستم.
+Im Schlussverkauf habe ich ein echtes Schnäppchen gefunden. | I found a real bargain in the end-of-season sale. | در حراج آخر فصل یک جنس واقعاً ارزان پیدا کردم.
+Die Vertragslaufzeit dieses Tarifs beträgt zwei Jahre. | The contract term of this tariff is two years. | مدت قرارداد این تعرفه دو سال است.
+Wir können uns die Raten für das Auto kaum leisten. | We can hardly afford the instalments for the car. | به‌سختی از پس قسط‌های ماشین برمی‌آییم.
+Bitte geben Sie bei der Reklamation die Bestellnummer an. | Please quote the order number with your complaint. | لطفاً هنگام ثبت شکایت شمارهٔ سفارش را بنویسید.
+Er schuldet mir noch Geld, das ich ihm geliehen habe. | He still owes me money that I lent him. | او هنوز پولی را که به او قرض داده‌ام به من بدهکار است.
+== words
+Konsum | m | consumption | مصرف | Der Konsum von Plastik soll sinken. | Plastic consumption is supposed to fall. | مصرف پلاستیک باید کم شود.
+Umtausch | m | exchange (of goods) | تعویض کالا | Ein Umtausch ist nur mit Kassenbon möglich. | Exchange is only possible with a receipt. | تعویض فقط با رسید خرید ممکن است.
+Kredit | m | loan, credit | وام | Für das Haus nehmen sie einen Kredit auf. | They are taking out a loan for the house. | آن‌ها برای خانه وام می‌گیرند.
+Marke | f | brand | مارک, برند | Diese Marke ist ziemlich teuer. | This brand is rather expensive. | این برند خیلی گران است.
+sich lohnen | verb | to be worth it | ارزش داشتن | Der Vergleich der Preise lohnt sich. | Comparing prices is worth it. | مقایسهٔ قیمت‌ها ارزشش را دارد.
+Versand | m | shipping | ارسال | Der Versand ist ab fünfzig Euro kostenlos. | Shipping is free from fifty euros. | ارسال از پنجاه یورو به بالا رایگان است.
+verleihen | verb | to lend out, to rent out | امانت دادن, کرایه دادن | Der Laden verleiht auch Fahrräder. | The shop also rents out bicycles. | این مغازه دوچرخه هم کرایه می‌دهد.
+Verbraucher | m | consumer | مصرف‌کننده | Das neue Gesetz schützt die Verbraucher. | The new law protects consumers. | قانون جدید از مصرف‌کنندگان حمایت می‌کند.
+ausverkauft | adj | sold out | تمام‌شده (در فروش) | Die Karten sind leider ausverkauft. | Unfortunately the tickets are sold out. | متأسفانه بلیت‌ها تمام شده است.
+Rate | f | instalment | قسط | Die erste Rate ist im Juni fällig. | The first instalment is due in June. | قسط اول باید در ژوئن پرداخت شود.
+widerrufen | verb | to revoke, to cancel | لغو کردن, پس گرفتن | Den Vertrag kann man vierzehn Tage lang widerrufen. | You can revoke the contract for fourteen days. | قرارداد را تا چهارده روز می‌توان فسخ کرد.
+Gutschein | m | voucher | کارت هدیه, کوپن | Zum Geburtstag bekam ich einen Gutschein. | I got a voucher for my birthday. | برای تولدم یک کارت هدیه گرفتم.
+Hersteller | m | manufacturer | تولیدکننده | Der Hersteller gibt zwei Jahre Garantie. | The manufacturer gives a two-year guarantee. | تولیدکننده دو سال ضمانت می‌دهد.
+Auswahl | f | selection, choice | تنوع, انتخاب | Der Markt hat eine große Auswahl an Käse. | The market has a wide choice of cheese. | بازار پنیرهای متنوعی دارد.
+Abonnement | n | subscription | اشتراک | Mein Abonnement läuft im Mai aus. | My subscription expires in May. | اشتراکم ماه مه تمام می‌شود.
+leihen | verb | to borrow, to lend | قرض دادن, قرض گرفتن | Kannst du mir zehn Euro leihen? | Can you lend me ten euros? | می‌توانی ده یورو به من قرض بدهی؟
+Schlussverkauf | m | end-of-season sale | حراج آخر فصل | Im Schlussverkauf sind die Mäntel billiger. | Coats are cheaper in the end-of-season sale. | در حراج آخر فصل پالتوها ارزان‌ترند.
+Ausgabe | f | expense, expenditure | خرج, هزینه | Die größte Ausgabe im Monat ist die Miete. | The biggest monthly expense is the rent. | بزرگ‌ترین خرج ماهانه اجاره است.
+Bestellnummer | f | order number | شمارهٔ سفارش | Die Bestellnummer steht in der E-Mail. | The order number is in the email. | شمارهٔ سفارش در ایمیل آمده است.
+Barzahlung | f | cash payment | پرداخت نقدی | Hier ist nur Barzahlung möglich. | Only cash payment is possible here. | اینجا فقط پرداخت نقدی ممکن است.
+abonnieren | verb | to subscribe | مشترک شدن | Ich habe eine Wochenzeitung abonniert. | I have subscribed to a weekly newspaper. | مشترک یک هفته‌نامه شده‌ام.
+Lager | n | warehouse, stock | انبار | Im Lager sind noch zwei Stühle. | There are still two chairs in the warehouse. | هنوز دو صندلی در انبار هست.
+Rücksendung | f | return (of goods) | پس‌فرستادن کالا | Die Rücksendung ist für Sie kostenlos. | Returning the goods is free for you. | پس‌فرستادن کالا برای شما رایگان است.
+Verschuldung | f | debt, indebtedness | بدهکاری | Viele warnen vor einer hohen Verschuldung. | Many warn against high levels of debt. | خیلی‌ها نسبت به بدهی زیاد هشدار می‌دهند.
+Produkt | n | product | محصول | Das Produkt ist seit Montag im Handel. | The product has been on sale since Monday. | این محصول از دوشنبه در بازار است.
+EC-Karte | f | debit card | کارت بانکی | Kann ich mit EC-Karte zahlen? | Can I pay by debit card? | می‌توانم با کارت بانکی پرداخت کنم؟
+Händler | m | dealer, retailer | فروشنده, کاسب | Der Händler hat mir das Geld erstattet. | The retailer refunded my money. | فروشنده پولم را پس داد.
+zurückschicken | verb | to send back | پس فرستادن | Die Schuhe waren zu klein, ich schicke sie zurück. | The shoes were too small, I'm sending them back. | کفش‌ها کوچک بودند، پسشان می‌فرستم.
+vorrätig | adj | in stock | موجود (در انبار) | Die Größe ist im Moment nicht vorrätig. | The size is not in stock at the moment. | این سایز فعلاً موجود نیست.
+Tarif | m | tariff, rate plan | تعرفه | Es gibt einen günstigen Tarif für Studenten. | There is a cheap rate for students. | برای دانشجویان تعرفهٔ ارزانی هست.
+schulden | verb | to owe | بدهکار بودن | Du schuldest mir noch einen Kaffee. | You still owe me a coffee. | هنوز یک قهوه به من بدهکاری.
+Ratenzahlung | f | payment by instalments | پرداخت قسطی | Der Händler bietet auch Ratenzahlung an. | The retailer also offers payment by instalments. | فروشنده پرداخت قسطی هم دارد.
+Reklamation | f | complaint | شکایت (دربارهٔ کالا) | Ihre Reklamation wird gerade geprüft. | Your complaint is being checked. | شکایت شما در حال بررسی است.
+Schnäppchen | n | bargain | جنس ارزان, خرید به‌صرفه | Das Sofa war ein richtiges Schnäppchen. | The sofa was a real bargain. | آن مبل واقعاً خرید به‌صرفه‌ای بود.
+Vertragslaufzeit | f | contract term | مدت قرارداد | Die Vertragslaufzeit endet im Dezember. | The contract term ends in December. | مدت قرارداد در دسامبر تمام می‌شود.
+sich leisten | verb | to afford | از عهدهٔ خرج برآمدن | So eine Reise kann ich mir nicht leisten. | I can't afford a trip like that. | از عهدهٔ خرج چنین سفری برنمی‌آیم.
+Ware | f | goods, merchandise | کالا | Die Ware wird morgen geliefert. | The goods will be delivered tomorrow. | کالا فردا تحویل داده می‌شود.
+Einnahme | f | income, revenue | درآمد, دریافتی | Die Einnahmen des Cafés sind gestiegen. | The café's takings have risen. | درآمد کافه بالا رفته است.
+versenden | verb | to dispatch, to send | ارسال کردن | Wir versenden das Paket noch heute. | We will dispatch the parcel today. | بسته را همین امروز ارسال می‌کنیم.
+Ausverkauf | m | clearance sale | حراج کامل | Wegen Umbaus gibt es einen großen Ausverkauf. | There is a big clearance sale due to renovation. | به‌خاطر تعمیرات، حراج بزرگی برقرار است.

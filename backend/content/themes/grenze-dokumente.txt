@@ -1,0 +1,39 @@
+group: reisen
+title: Grenze und Dokumente | Borders and documents | مرز و مدارک
+description: Visum beantragen, Formulare ausfüllen und durch die Passkontrolle kommen. | Apply for a visa, fill in forms and get through passport control. | درخواست ویزا، پر کردن فرم و گذشتن از کنترل گذرنامه.
+langs: de, en, fa, ja
+== words
+beantragen | verb | B1 | apply for | B1 | درخواست دادن | darxāst dādan | B1 | 申請する | しんせいする | N2
+ausfüllen | verb | A2 | fill in | A2 | فرم پر کردن | form por kardan | A2 | 記入する | きにゅうする | N2
+unterschreiben | verb | A2 | sign | A2 | امضا کردن | emzā kardan | B1 | 署名する | しょめいする | N2
+vorzeigen | verb | B1 | show | A1 | نشان دادن | nešān dādan | A2 | 提示する | ていじする | N1
+verlängern | verb | B1 | extend | B1 | تمدید کردن | tamdid kardan | B2 | 延長する | えんちょうする | N2
+ablaufen | verb | B2 | expire | B2 | منقضی شدن | monqazi šodan | C1 | 期限が切れる | きげんがきれる | N2
+ausreisen | verb | B2 | leave the country | B2 | از کشور خارج شدن | az kešvar xārej šodan | B1 | 出国する | しゅっこくする | N2
+einreisen | verb | B2 | enter the country | B2 | وارد کشور شدن | vāred-e kešvar šodan | B1 | 入国する | にゅうこくする | N2
+verzollen | verb | C1 | declare at customs | C1 | عوارض گمرکی دادن | avārez-e gomroki dādan | C1 | 税関で申告する | ぜいかんでしんこくする | N1
+ablehnen | verb | B1 | refuse | B2 | رد کردن | rad kardan | B2 | 却下する | きゃっかする | N1
+übersetzen lassen | expr | B2 | have something translated | B2 | دادن برای ترجمه | dādan barā-ye tarjome | B2 | 翻訳してもらう | ほんやくしてもらう | N3
+Reisepass | m | A2 | passport | A2 | گذرنامه | gozarnāme | B1 | パスポート | パスポート | N3
+Personalausweis | m | B1 | identity card | B1 | کارت ملی | kārt-e melli | B1 | 身分証明書 | みぶんしょうめいしょ | N2
+Visum | n | B1 | visa | B1 | ویزا | vizā | A2 | ビザ | ビザ | N3
+Grenze | f | B1 | border | B1 | مرز | marz | B1 | 国境 | こっきょう | N2
+Zoll | m | B2 | customs | B2 | گمرک | gomrok | B2 | 税関 | ぜいかん | N1
+Passkontrolle | f | B1 | passport control | B1 | کنترل گذرنامه | kontorol-e gozarnāme | B2 | 出入国審査 | しゅつにゅうこくしんさ | N1
+Botschaft | f | B1 | embassy | B1 | سفارت | sefārat | B1 | 大使館 | たいしかん | N4
+Konsulat | n | B2 | consulate | C1 | کنسولگری | konsulgari | B2 | 領事館 | りょうじかん | N1
+Termin | m | A2 | appointment | B1 | وقت قبلی | vaqt-e qabli | B1 | 予約日 | よやくび | N3
+Formular | n | A2 | form | B1 | فرم | form | A2 | 申請用紙 | しんせいようし | N2
+Unterschrift | f | A2 | signature | B1 | امضا | emzā | B1 | 署名 | しょめい | N2
+Passfoto | n | A2 | passport photo | B1 | عکس پرسنلی | aks-e personeli | B2 | 証明写真 | しょうめいしゃしん | N2
+Stempel | m | B2 | stamp | B1 | مهر | mohr | B1 | スタンプ | スタンプ | N2
+Geburtsurkunde | f | B2 | birth certificate | B2 | شناسنامه | šenāsnāme | B1 | 出生証明書 | しゅっしょうしょうめいしょ | N1
+Aufenthaltserlaubnis | f | B2 | residence permit | C1 | اجازه‌ی اقامت | ejāze-ye eqāmat | B2 | 在留資格 | ざいりゅうしかく | N1
+Staatsangehörigkeit | f | B1 | nationality | B1 | تابعیت | tābe'iyat | C1 | 国籍 | こくせき | N2
+Wohnsitz | m | C1 | place of residence | C1 | نشانی محل سکونت | nešāni-ye mahall-e sokunat | C1 | 居住地 | きょじゅうち | N1
+Bescheinigung | f | B2 | certificate | B1 | گواهی | govāhi | B2 | 証明書 | しょうめいしょ | N2
+Gebühr | f | B2 | fee | B1 | هزینه‌ی پرونده | hazine-ye parvande | B2 | 手数料 | てすうりょう | N2
+Frist | f | B2 | deadline | B1 | مهلت | mohlat | B2 | 締め切り | しめきり | N3
+Einladungsschreiben | n | C1 | letter of invitation | C1 | دعوت‌نامه | da'vatnāme | B2 | 招待状 | しょうたいじょう | N2
+gültig | adj | B1 | valid | B2 | معتبر | mo'tabar | B2 | 有効 | ゆうこう | N2
+gefälscht | adj | C1 | forged | C1 | جعلی | ja'li | B2 | 偽造された | ぎぞうされた | N1

@@ -1,0 +1,40 @@
+group: essen
+title: Gewürze und Geschmack | Spices and flavour | ادویه و مزه
+description: Wie etwas schmeckt und womit man es würzt. | How food tastes and what you season it with. | غذا چه مزه‌ای دارد و با چه چاشنی می‌شود.
+langs: de, en, fa, ja
+== words
+schmecken | verb | A1 | taste | A2 | مزه دادن | maze dādan | B1 | 味がする | あじがする | N3
+probieren | verb | A2 | try food | A2 | چشیدن | češidan | B1 | 味見する | あじみする | N2
+riechen | verb | A2 | smell | A2 | بو دادن | bu dādan | B1 | においがする | においがする | N3
+duften | verb | B2 | smell lovely | B2 | خوش‌بو بودن | xošbu budan | B1 | いい香りがする | いいかおりがする | N2
+salzen | verb | B1 | add salt | B2 | نمک زدن | namak zadan | A2 | 塩を振る | しおをふる | N2
+süßen | verb | B2 | sweeten | B2 | شیرین کردن | širin kardan | A2 | 甘みをつける | あまみをつける | N2
+verfeinern | verb | C1 | refine the flavour | C1 | خوش‌طعم‌تر کردن | xošta'mtar kardan | C1 | 風味を加える | ふうみをくわえる | N1
+süß | adj | A1 | sweet | A1 | شیرین | širin | A1 | 甘い | あまい | N5
+sauer | adj | A2 | sour | A2 | ترش | torš | A2 | 酸っぱい | すっぱい | N3
+salzig | adj | A2 | salty | B1 | شور | šur | A2 | しょっぱい | しょっぱい | N3
+bitter | adj | B1 | bitter | B1 | تلخ | talx | A2 | 苦い | にがい | N4
+scharf | adj | A2 | spicy | B1 | تند | tond | A2 | 辛い | からい | N5
+mild | adj | B1 | mild | B1 | ملایم | molāyem | B1 | まろやか | まろやか | N1
+fad | adj | C1 | bland | C1 | بی‌مزه | bimaze | B1 | 味が薄い | あじがうすい | N4
+herzhaft | adj | B2 | savoury | B2 | غیرشیرین و پرمایه | qeyr-e širin va pormāye | C1 | 食べ応えがある | たべごたえがある | N1
+würzig | adj | B2 | aromatic | B2 | پرادویه | por-advie | B2 | 香ばしい | こうばしい | N1
+lecker | adj | A1 | delicious | A2 | خوشمزه | xošmaze | A1 | おいしい | おいしい | N5
+ekelhaft | adj | B2 | disgusting | B1 | چندش‌آور | čendešāvar | B2 | まずくて無理 | まずくてむり | N3
+Nachgeschmack | m | C1 | aftertaste | C1 | پس‌مزه | pasmaze | C1 | 後味 | あとあじ | N1
+Geschmack | m | B1 | flavour | B1 | مزه | maze | A2 | 味 | あじ | N4
+Gewürz | n | B1 | spice | B1 | ادویه | advie | B1 | 香辛料 | こうしんりょう | N1
+Salz | n | A2 | salt | A1 | نمک | namak | A1 | 塩 | しお | N5
+Pfeffer | m | A2 | pepper | A2 | فلفل | felfel | A2 | こしょう | こしょう | N3
+Zimt | m | B2 | cinnamon | B2 | دارچین | dārčin | B1 | シナモン | シナモン | N1
+Safran | m | C1 | saffron | C1 | زعفران | za'ferān | A2 | サフラン | サフラン | N1
+Kurkuma | f | C1 | turmeric | C1 | زردچوبه | zardčube | B1 | ウコン | ウコン | N1
+Kreuzkümmel | m | C2 | cumin | C1 | زیره | zire | B2 | クミン | クミン | N1
+Kardamom | m | C2 | cardamom | C2 | هل | hel | B1 | カルダモン | カルダモン | N1
+Ingwer | m | B2 | ginger | B2 | زنجبیل | zanjabil | B1 | 生姜 | しょうが | N2
+Knoblauch | m | B1 | garlic | B1 | سیر | sir | A2 | にんにく | にんにく | N3
+Minze | f | B2 | mint | B1 | نعناع | na'nā' | B1 | ミント | ミント | N2
+Petersilie | f | B2 | parsley | B2 | جعفری | ja'fari | B1 | パセリ | パセリ | N2
+Essig | m | B1 | vinegar | B2 | سرکه | serke | B1 | 酢 | す | N2
+Sojasoße | f | B1 | soy sauce | B1 | سس سویا | sos-e soyā | B2 | 醤油 | しょうゆ | N4
+Prise | f | C1 | pinch | C1 | سرانگشت | sarangošt | C1 | ひとつまみ | ひとつまみ | N1

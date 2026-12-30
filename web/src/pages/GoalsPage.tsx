@@ -1,12 +1,12 @@
 import { useMemo, useState, type FormEvent } from "react";
 import { Link } from "react-router-dom";
 import {
+  collectionTree,
   GOAL_DIFFICULTIES,
   GOAL_KIND_LABEL,
   GOAL_KINDS,
   GOAL_TEMPLATES,
   knownWords,
-  LANGUAGES,
   wordsPerDayHint,
   type GoalDifficulty,
   type GoalKind,
@@ -18,6 +18,7 @@ import { useActiveLang } from "../lib/lang";
 import { createGoal, draftFromTemplate, updateGoal, useGoals, type GoalDraft, type GoalView } from "../lib/goals";
 import { startOfToday } from "../lib/learning";
 import { newId } from "../lib/ids";
+import { langName, num, t, tn, tx, uiLocale } from "../lib/i18n";
 import { PageHeader } from "../components/PageHeader";
 import { Empty } from "../components/ui";
 import { IconCheck, IconClose, IconPlus, IconTarget, IconTrash } from "../components/icons";
@@ -25,19 +26,19 @@ import { IconCheck, IconClose, IconPlus, IconTarget, IconTrash } from "../compon
 const DAY = 86_400_000;
 
 const PACE: Record<GoalPace, { label: string; tone: string }> = {
-  reached: { label: "Erreicht", tone: "ok" },
-  ahead: { label: "Voraus", tone: "ok" },
-  on_track: { label: "Im Plan", tone: "accent" },
-  behind: { label: "Hinterher", tone: "warn" },
-  overdue: { label: "Frist vorbei", tone: "danger" },
-  open: { label: "Ohne Frist", tone: "muted" },
+  reached: { label: t("Erreicht"), tone: "ok" },
+  ahead: { label: t("Voraus"), tone: "ok" },
+  on_track: { label: t("Im Plan"), tone: "accent" },
+  behind: { label: t("Hinterher"), tone: "warn" },
+  overdue: { label: t("Frist vorbei"), tone: "danger" },
+  open: { label: t("Ohne Frist"), tone: "muted" },
 };
 
-const DIFFICULTY_LABEL: Record<GoalDifficulty, string> = { leicht: "Leicht", mittel: "Mittel", ambitioniert: "Ambitioniert" };
+const DIFFICULTY_LABEL: Record<GoalDifficulty, string> = { leicht: t("Leicht"), mittel: t("Mittel"), ambitioniert: t("Ambitioniert") };
 
-const fmtDate = (t: number) => new Date(t).toLocaleDateString("de-DE", { day: "numeric", month: "short", year: "numeric" });
-const fmtNum = (n: number) => (n < 10 && n % 1 !== 0 ? n.toFixed(1).replace(".", ",") : String(Math.ceil(n)));
-const toInputDate = (t: number | null) => (t === null ? "" : new Date(t - new Date(t).getTimezoneOffset() * 60_000).toISOString().slice(0, 10));
+const fmtDate = (at: number) => new Date(at).toLocaleDateString(uiLocale(), { day: "numeric", month: "short", year: "numeric" });
+const fmtNum = (n: number) => (n < 10 && n % 1 !== 0 ? n.toLocaleString(uiLocale(), { minimumFractionDigits: 1, maximumFractionDigits: 1 }) : num(Math.ceil(n)));
+const toInputDate = (at: number | null) => (at === null ? "" : new Date(at - new Date(at).getTimezoneOffset() * 60_000).toISOString().slice(0, 10));
 const fromInputDate = (v: string) => (v ? startOfToday(new Date(`${v}T12:00:00`).getTime()) + DAY - 1 : null);
 
 /** Ziele: Vorlagen nach Schwierigkeit, eigene Ziele, Fortschritt und Tempo. */
@@ -53,13 +54,13 @@ export function GoalsPage() {
       <PageHeader
         icon={<IconTarget size={22} />}
         tone="qt-lime"
-        title="Ziele"
-        subtitle="Was willst du bis wann schaffen? Der Fortschritt rechnet sich von selbst."
-        actions={<button className="primary small-btn" onClick={() => setCreating(true)}><IconPlus size={16} aria-hidden /> Neues Ziel</button>}
+        title={t("Ziele")}
+        subtitle={t("Was willst du bis wann schaffen? Der Fortschritt rechnet sich von selbst.")}
+        actions={<button className="primary small-btn" onClick={() => setCreating(true)}><IconPlus size={16} aria-hidden /> {t("Neues Ziel")}</button>}
       />
       {active.length === 0 && (
         <Empty>
-          Noch keine aktiven Ziele. <button className="link" onClick={() => setCreating(true)}>Ziel aus einer Vorlage wählen</button>
+          {tx("Noch keine aktiven Ziele. {choose}", { choose: <button className="link" onClick={() => setCreating(true)}>{t("Ziel aus einer Vorlage wählen")}</button> })}
         </Empty>
       )}
       <ul className="list">
@@ -72,7 +73,7 @@ export function GoalsPage() {
       {finished.length > 0 && (
         <section className="stack">
           <button className="small-btn" aria-expanded={showDone} onClick={() => setShowDone((s) => !s)}>
-            {showDone ? "Erreichte & archivierte ausblenden" : `Erreichte & archivierte anzeigen (${finished.length})`}
+            {showDone ? t("Erreichte & archivierte ausblenden") : t("Erreichte & archivierte anzeigen ({n})", { n: finished.length })}
           </button>
           {showDone && (
             <ul className="list">
@@ -114,10 +115,10 @@ export function GoalCard({ view, compact = false }: { view: GoalView; compact?: 
   };
 
   const meta = [
-    GOAL_KIND_LABEL[goal.kind as GoalKind],
-    goal.lang ? LANGUAGES[goal.lang as LangCode]?.name : null,
-    collectionTitle ? `„${collectionTitle}“` : null,
-    goal.deadline ? `bis ${fmtDate(goal.deadline)}` : null,
+    t(GOAL_KIND_LABEL[goal.kind as GoalKind]),
+    goal.lang ? langName(goal.lang) : null,
+    collectionTitle ? t("„{title}“", { title: collectionTitle }) : null,
+    goal.deadline ? t("bis {date}", { date: fmtDate(goal.deadline) }) : null,
   ].filter(Boolean);
 
   return (
@@ -128,23 +129,23 @@ export function GoalCard({ view, compact = false }: { view: GoalView; compact?: 
         <span className={`badge pace-${pace.tone}`}>{pace.label}</span>
       </div>
       {!compact && <div className="muted small">{meta.join(" · ")}</div>}
-      <div className="goal-bar" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct} aria-label={`${goal.title}: ${pct} %`}>
+      <div className="goal-bar" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct} aria-label={t("{title}: {pct} %", { title: goal.title, pct })}>
         <span style={{ width: `${pct}%` }} />
-        {p.timeRatio !== null && !p.reached && <i style={{ left: `${Math.round(p.timeRatio * 100)}%` }} title="Wo du nach der Zeit stehen solltest" />}
+        {p.timeRatio !== null && !p.reached && <i style={{ insetInlineStart: `${Math.round(p.timeRatio * 100)}%` }} title={t("Wo du nach der Zeit stehen solltest")} />}
       </div>
       <div className="row small goal-numbers">
         <span>
-          <b>{p.current}</b> / {p.target} {p.unit}
+          <b>{num(p.current)}</b> / {num(p.target)} {t(p.unit)}
         </span>
         <span className="spacer" />
         {p.missingCollection ? (
-          <span className="error">Sammlung nicht gefunden</span>
+          <span className="error">{t("Sammlung nicht gefunden")}</span>
         ) : p.reached || goal.completedAt ? (
-          <span className="icon-line"><IconCheck size={14} aria-hidden /> geschafft{goal.completedAt ? ` am ${fmtDate(goal.completedAt)}` : ""}</span>
+          <span className="icon-line"><IconCheck size={14} aria-hidden /> {goal.completedAt ? t("geschafft am {date}", { date: fmtDate(goal.completedAt) }) : t("geschafft")}</span>
         ) : p.daysLeft !== null ? (
           <span className="muted">
-            {p.pace === "overdue" ? "Frist abgelaufen" : `noch ${p.daysLeft} ${p.daysLeft === 1 ? "Tag" : "Tage"}`}
-            {p.perDay !== null && p.pace !== "overdue" && goal.kind !== "streak" && goal.kind !== "checklist" && ` · ≈ ${fmtNum(p.perDay)} ${p.unit === "%" ? "%" : p.unit}/Tag`}
+            {p.pace === "overdue" ? t("Frist abgelaufen") : tn(p.daysLeft, "noch {n} Tag", "noch {n} Tage")}
+            {p.perDay !== null && p.pace !== "overdue" && goal.kind !== "streak" && goal.kind !== "checklist" && ` · ${t("≈ {amount} {unit}/Tag", { amount: fmtNum(p.perDay), unit: p.unit === "%" ? "%" : t(p.unit) })}`}
           </span>
         ) : null}
       </div>
@@ -162,14 +163,14 @@ export function GoalCard({ view, compact = false }: { view: GoalView; compact?: 
           </ul>
           {!goal.archived && (
             <form className="row nowrap" onSubmit={addItem}>
-              <input value={newItem} onChange={(e) => setNewItem(e.target.value)} placeholder="Weiterer Punkt …" aria-label="Punkt hinzufügen" maxLength={200} />
+              <input value={newItem} onChange={(e) => setNewItem(e.target.value)} placeholder={t("Weiterer Punkt …")} aria-label={t("Punkt hinzufügen")} maxLength={200} />
               <button className="small-btn" disabled={!newItem.trim()}><IconPlus size={15} aria-hidden /></button>
             </form>
           )}
         </>
       )}
       {goal.kind === "collection" && !compact && goal.collectionId && (
-        <Link to={`/collections?open=${encodeURIComponent(goal.collectionId)}`} className="small">Fehlende Wörter ansehen</Link>
+        <Link to={`/collections?open=${encodeURIComponent(goal.collectionId)}`} className="small">{t("Fehlende Wörter ansehen")}</Link>
       )}
       {!compact && <GoalActions view={view} />}
     </article>
@@ -198,29 +199,29 @@ function GoalActions({ view }: { view: GoalView }) {
       >
         {goal.kind !== "checklist" && (
           <label>
-            Ziel
+            {t("Ziel")}
             <input type="number" min={1} max={goal.kind === "collection" ? 100 : 100000} value={target} onChange={(e) => setTarget(Number(e.target.value))} />
           </label>
         )}
         <label>
-          Frist
+          {t("Frist")}
           <input type="date" value={deadline} onChange={(e) => setDeadline(e.target.value)} />
         </label>
-        <button className="primary small-btn">Speichern</button>
-        <button type="button" className="small-btn" onClick={() => setEditing(false)}>Abbrechen</button>
+        <button className="primary small-btn">{t("Speichern")}</button>
+        <button type="button" className="small-btn" onClick={() => setEditing(false)}>{t("Abbrechen")}</button>
       </form>
     );
   }
   return (
     <div className="row">
-      <button className="small-btn" onClick={() => setEditing(true)}>Anpassen</button>
+      <button className="small-btn" onClick={() => setEditing(true)}>{t("Anpassen")}</button>
       <button className="small-btn" onClick={() => updateGoal(collections, goal.id, (d) => { d.archived = !d.archived; })}>
-        {goal.archived ? "Wieder aktivieren" : "Archivieren"}
+        {goal.archived ? t("Wieder aktivieren") : t("Archivieren")}
       </button>
       <button
         className="small-btn danger"
-        aria-label={`Ziel ${goal.title} löschen`}
-        onClick={() => window.confirm(`Ziel „${goal.title}“ löschen?`) && updateGoal(collections, goal.id, (d) => { d.deleted = true; })}
+        aria-label={t("Ziel {title} löschen", { title: goal.title })}
+        onClick={() => window.confirm(t("Ziel „{title}“ löschen?", { title: goal.title })) && updateGoal(collections, goal.id, (d) => { d.deleted = true; })}
       >
         <IconTrash size={15} />
       </button>
@@ -243,8 +244,8 @@ function NewGoal({ onDone }: { onDone: () => void }) {
       <PageHeader
         icon={<IconTarget size={22} />}
         tone="qt-lime"
-        title="Neues Ziel"
-        actions={<button className="small-btn" onClick={onDone}><IconClose size={15} aria-hidden /> Abbrechen</button>}
+        title={t("Neues Ziel")}
+        actions={<button className="small-btn" onClick={onDone}><IconClose size={15} aria-hidden /> {t("Abbrechen")}</button>}
       />
       <div className="segmented three" role="tablist">
         {GOAL_DIFFICULTIES.map((d) => (
@@ -254,17 +255,17 @@ function NewGoal({ onDone }: { onDone: () => void }) {
         ))}
       </div>
       <div className="template-grid">
-        {GOAL_TEMPLATES.filter((t) => t.difficulty === difficulty).map((t) => (
-          <button key={t.id} className={`card template-card diff-${t.difficulty}`} onClick={() => setDraft(draftFromTemplate(t, activeLang))}>
-            <b>{t.title}</b>
-            <span className="muted small">{t.description}</span>
-            <span className="badge subtle">{GOAL_KIND_LABEL[t.kind]}{t.days ? ` · ${t.days} Tage` : ""}</span>
+        {GOAL_TEMPLATES.filter((tpl) => tpl.difficulty === difficulty).map((tpl) => (
+          <button key={tpl.id} className={`card template-card diff-${tpl.difficulty}`} onClick={() => setDraft(draftFromTemplate(tpl, activeLang))}>
+            <b>{t(tpl.title)}</b>
+            <span className="muted small">{t(tpl.description)}</span>
+            <span className="badge subtle">{t(GOAL_KIND_LABEL[tpl.kind])}{tpl.days ? ` · ${tn(tpl.days, "{n} Tag", "{n} Tage")}` : ""}</span>
           </button>
         ))}
       </div>
-      <button className="small-btn" onClick={() => setDraft(blank)}><IconPlus size={15} aria-hidden /> Eigenes Ziel ohne Vorlage</button>
-      <div className="muted small">Bekannt zählt ein Wort, sobald es gefestigt ist (Status „wiederholen“ oder „gemeistert“). Dasselbe Wort zählt nur einmal.</div>
-      <div className="muted small">Aktuell kennst du {knownWords(cards, null)} Wörter{activeLang ? `, davon ${knownWords(cards, activeLang)} auf ${LANGUAGES[activeLang].name}` : ""}.</div>
+      <button className="small-btn" onClick={() => setDraft(blank)}><IconPlus size={15} aria-hidden /> {t("Eigenes Ziel ohne Vorlage")}</button>
+      <div className="muted small">{t("Bekannt zählt ein Wort, sobald es gefestigt ist (Status „wiederholen“ oder „gemeistert“). Dasselbe Wort zählt nur einmal.")}</div>
+      <div className="muted small">{activeLang ? t("Aktuell kennst du {n} Wörter, davon {count} auf {lang}.", { n: knownWords(cards, null), count: knownWords(cards, activeLang), lang: langName(activeLang) }) : t("Aktuell kennst du {n} Wörter.", { n: knownWords(cards, null) })}</div>
     </div>
   );
 }
@@ -286,7 +287,10 @@ function GoalForm({
 }) {
   const [d, setD] = useState<GoalDraft>(initial);
   const set = (patch: Partial<GoalDraft>) => setD((x) => ({ ...x, ...patch }));
-  const collectionsOfLang = own.filter((c) => !c.deleted);
+  const collectionsOfLang = useMemo(() => {
+    const tree = collectionTree(own);
+    return tree.roots.flatMap((r) => tree.branch(r.id)).map((c) => ({ id: c.id, label: tree.label(c.id), count: tree.words(c.id).length }));
+  }, [own]);
   const wordGoal = d.kind === "words_new" || d.kind === "words_total" || d.kind === "words_added";
 
   // Einschätzung: nötiges Tempo bis zur Frist
@@ -294,10 +298,10 @@ function GoalForm({
     if (!wordGoal || d.deadline === null) return null;
     const days = Math.max(1, Math.ceil((d.deadline - Date.now()) / DAY));
     const missing = d.kind === "words_total" ? Math.max(0, d.target - knownWords(cards, d.lang)) : d.target;
-    if (missing === 0) return { text: "Das hast du schon geschafft.", level: "leicht" as const };
+    if (missing === 0) return { text: t("Das hast du schon geschafft."), level: "leicht" as const };
     const perDay = missing / days;
     const h = wordsPerDayHint(perDay);
-    return { text: `≈ ${fmtNum(perDay)} Wörter pro Tag – ${h.text}`, level: h.level };
+    return { text: t("≈ {amount} Wörter pro Tag – {hint}", { amount: fmtNum(perDay), hint: h.text }), level: h.level };
   }, [wordGoal, d.deadline, d.kind, d.target, d.lang, cards]);
 
   const valid =
@@ -314,67 +318,67 @@ function GoalForm({
         if (valid) onSave(d);
       }}
     >
-      <PageHeader icon={<IconTarget size={22} />} tone="qt-lime" title={initial.template ? "Vorlage anpassen" : "Eigenes Ziel"} />
+      <PageHeader icon={<IconTarget size={22} />} tone="qt-lime" title={initial.template ? t("Vorlage anpassen") : t("Eigenes Ziel")} />
       <div className="card stack">
         <label>
-          Titel
-          <input required value={d.title} maxLength={160} onChange={(e) => set({ title: e.target.value })} placeholder="z. B. 500 Wörter bis zum Urlaub" />
+          {t("Titel")}
+          <input required value={d.title} maxLength={160} onChange={(e) => set({ title: e.target.value })} placeholder={t("z. B. 500 Wörter bis zum Urlaub")} />
         </label>
         <label>
-          Art
+          {t("Art")}
           <select value={d.kind} onChange={(e) => set({ kind: e.target.value as GoalKind, target: e.target.value === "collection" ? 80 : d.target })}>
-            {GOAL_KINDS.map((k) => <option key={k} value={k}>{GOAL_KIND_LABEL[k]}</option>)}
+            {GOAL_KINDS.map((k) => <option key={k} value={k}>{t(GOAL_KIND_LABEL[k])}</option>)}
           </select>
         </label>
         {d.kind === "collection" && (
           <label>
-            Sammlung oder eigener Lernpfad
+            {t("Sammlung oder eigener Lernpfad")}
             <select value={d.collectionId ?? ""} onChange={(e) => set({ collectionId: e.target.value || null })} required>
-              <option value="">– wählen –</option>
-              {collectionsOfLang.map((c) => <option key={c.id} value={c.id}>{c.title} ({c.items.length} Wörter)</option>)}
+              <option value="">{t("– wählen –")}</option>
+              {collectionsOfLang.map((c) => <option key={c.id} value={c.id}>{c.label} ({tn(c.count, "{n} Wort", "{n} Wörter")})</option>)}
             </select>
-            {collectionsOfLang.length === 0 && <span className="muted small">Noch keine eigene Sammlung. <Link to="/collections">Unter Sammlungen → Meine anlegen</Link>.</span>}
+            {collectionsOfLang.length === 0 && <span className="muted small">{tx("Noch keine eigene Sammlung. {create}.", { create: <Link to="/collections">{t("Unter Sammlungen → Meine anlegen")}</Link> })}</span>}
           </label>
         )}
         <div className="row">
           {d.kind !== "checklist" && (
             <label style={{ flex: 1 }}>
-              {d.kind === "collection" ? "Anteil bekannt (%)" : d.kind === "streak" ? "Tage am Stück" : d.kind === "reviews" ? "Antworten" : "Wörter"}
+              {d.kind === "collection" ? t("Anteil bekannt (%)") : d.kind === "streak" ? t("Tage am Stück") : d.kind === "reviews" ? t("Antworten") : t("Wörter")}
               <input type="number" min={1} max={d.kind === "collection" ? 100 : 100000} value={d.target} onChange={(e) => set({ target: Number(e.target.value) })} />
             </label>
           )}
           {wordGoal && (
             <div className="field" style={{ flex: 1 }}>
-              <label>Sprache</label>
-              <div className="segmented" role="group" aria-label="Sprache des Ziels" style={{ gridTemplateColumns: "repeat(2, minmax(0, 1fr))" }}>
-                <button type="button" className={d.lang === focus ? "on" : ""} aria-pressed={d.lang === focus} onClick={() => set({ lang: focus })}>{LANGUAGES[focus].name}</button>
-                <button type="button" className={d.lang === null ? "on" : ""} aria-pressed={d.lang === null} onClick={() => set({ lang: null })}>Alle Sprachen</button>
+              <label>{t("Sprache")}</label>
+              <div className="segmented" role="group" aria-label={t("Sprache des Ziels")} style={{ gridTemplateColumns: "repeat(2, minmax(0, 1fr))" }}>
+                <button type="button" className={d.lang === focus ? "on" : ""} aria-pressed={d.lang === focus} onClick={() => set({ lang: focus })}>{langName(focus)}</button>
+                <button type="button" className={d.lang === null ? "on" : ""} aria-pressed={d.lang === null} onClick={() => set({ lang: null })}>{t("Alle Sprachen")}</button>
               </div>
             </div>
           )}
           <label style={{ flex: 1 }}>
-            Frist (optional)
+            {t("Frist (optional)")}
             <input type="date" value={toInputDate(d.deadline)} min={toInputDate(Date.now())} onChange={(e) => set({ deadline: fromInputDate(e.target.value) })} />
           </label>
         </div>
-        {d.kind === "words_new" && <div className="muted small">Zählt Wörter, die du ab heute neu sicher kannst (heute bekannt: {knownWords(cards, d.lang)}).</div>}
+        {d.kind === "words_new" && <div className="muted small">{t("Zählt Wörter, die du ab heute neu sicher kannst (heute bekannt: {n}).", { n: knownWords(cards, d.lang) })}</div>}
         {hint && <div className={`small goal-hint level-${hint.level}`}>{hint.text}</div>}
         {d.kind === "checklist" && (
           <div className="field">
-            <div className="row field-head"><label>Punkte</label></div>
+            <div className="row field-head"><label>{t("Punkte")}</label></div>
             {d.items.map((item, i) => (
               <div className="row nowrap" key={i}>
-                <input value={item} aria-label={`Punkt ${i + 1}`} maxLength={200} onChange={(e) => set({ items: d.items.map((x, j) => (j === i ? e.target.value : x)) })} />
-                <button type="button" className="small-btn danger" aria-label="Punkt entfernen" onClick={() => set({ items: d.items.filter((_, j) => j !== i) })}><IconTrash size={15} /></button>
+                <input value={item} aria-label={t("Punkt {n}", { n: i + 1 })} maxLength={200} onChange={(e) => set({ items: d.items.map((x, j) => (j === i ? e.target.value : x)) })} />
+                <button type="button" className="small-btn danger" aria-label={t("Punkt entfernen")} onClick={() => set({ items: d.items.filter((_, j) => j !== i) })}><IconTrash size={15} /></button>
               </div>
             ))}
-            <button type="button" className="small-btn" disabled={d.items.length >= 50} onClick={() => set({ items: [...d.items, ""] })}><IconPlus size={15} aria-hidden /> Punkt</button>
+            <button type="button" className="small-btn" disabled={d.items.length >= 50} onClick={() => set({ items: [...d.items, ""] })}><IconPlus size={15} aria-hidden /> {t("Punkt")}</button>
           </div>
         )}
       </div>
       <div className="row">
-        <button className="primary" disabled={!valid}>Ziel speichern</button>
-        <button type="button" className="small-btn" onClick={onCancel}>Zurück</button>
+        <button className="primary" disabled={!valid}>{t("Ziel speichern")}</button>
+        <button type="button" className="small-btn" onClick={onCancel}>{t("Zurück")}</button>
       </div>
     </form>
   );

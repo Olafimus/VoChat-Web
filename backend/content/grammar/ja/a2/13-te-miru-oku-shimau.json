@@ -1,0 +1,30 @@
+{"id":"te-miru-oku-shimau","topic":"verb",
+"title":{"de":"～てみる, ～ておく, ～てしまう","en":"～てみる, ～ておく, ～てしまう"},
+"summary":{"de":"Du kannst etwas ausprobieren, vorbereiten oder ein Missgeschick ausdrücken.","en":"You can express trying, preparing and finishing or regretting."},
+"blocks":[
+{"type":"text","text":{"de":"Diese drei Verben hängen an die **て-Form** und geben ihr eine neue Nuance. **～てみる**: etwas ausprobieren. **～ておく**: etwas im Voraus tun. **～てしまう**: etwas ganz erledigen oder leider passieren lassen.","en":"These three verbs attach to the **て form** and add a nuance. **～てみる**: try doing. **～ておく**: do in advance. **～てしまう**: finish completely, or something happens unfortunately."}},
+{"type":"table","head":[{"de":"Muster","en":"Pattern"},{"de":"Beispiel","en":"Example"},{"de":"locker","en":"casual"}],"rows":[
+["～てみる","食べてみる",{"de":"食べてみる","en":"食べてみる"}],
+["～ておく","買っておく","買っとく"],
+["～てしまう","忘れてしまう","忘れちゃう"],
+["～でしまう","読んでしまう","読んじゃう"]]},
+{"type":"examples","items":[
+{"text":"この服を**着てみてもいい**ですか。","reading":"このふくをきてみてもいいですか。","de":"Darf ich dieses Kleid anprobieren?","en":"May I try this on?"},
+{"text":"一度日本へ**行ってみたい**です。","reading":"いちどにほんへいってみたいです。","de":"Ich möchte einmal nach Japan reisen (es erleben).","en":"I'd like to try visiting Japan once."},
+{"text":"旅行の前にホテルを**予約しておきます**。","reading":"りょこうのまえにホテルをよやくしておきます。","de":"Vor der Reise buche ich das Hotel im Voraus.","en":"I'll book the hotel before the trip."},
+{"text":"財布を**落としてしまいました**。","reading":"さいふをおとしてしまいました。","de":"Ich habe leider mein Portemonnaie verloren.","en":"I unfortunately dropped my wallet."},
+{"text":"宿題はもう**やってしまいました**。","reading":"しゅくだいはもうやってしまいました。","de":"Die Hausaufgaben habe ich schon ganz erledigt.","en":"I've already finished my homework."}]},
+{"type":"text","text":{"de":"**てしまう** hat zwei Bedeutungen: „fertig!“ (mit もう oder 全部) oder Bedauern („oh nein“). Der Zusammenhang zeigt, welche gemeint ist. Ein **ておく** kann auch „so lassen“ bedeuten: 窓を開けておく.","en":"**てしまう** has two meanings: “done!” (with もう or 全部) or regret (“oh no”). Context shows which. **ておく** can also mean “leave as is”: 窓を開けておく."}},
+{"type":"tip","text":{"de":"みる in ～てみる schreibt man in Kana, nicht 見る: Es hat nichts mit Sehen zu tun.","en":"Write みる in ～てみる in kana, not 見る: it has nothing to do with seeing."}}],
+"exercises":[
+{"type":"choice","q":"おいしそうですね。ちょっと 食べて___。","options":["おきます","みます","いきます","あります"],"answer":1,"tr":{"de":"Sieht lecker aus. Ich probiere mal.","en":"Looks good. I'll try some."},"why":{"de":"Ausprobieren: てみる.","en":"Trying: てみる."}},
+{"type":"choice","q":"パーティーの まえに、のみものを 買って___。","options":["しまいます","みます","おきます","います"],"answer":2,"tr":{"de":"Vor der Party kaufe ich die Getränke schon ein.","en":"I'll buy the drinks before the party."},"why":{"de":"Vorbereiten: ておく.","en":"Preparing: ておく."}},
+{"type":"choice","q":"あ、でんしゃに かさを わすれて___。","options":["しまいました","おきました","みました","きました"],"answer":0,"tr":{"de":"Oh, ich habe den Schirm im Zug vergessen.","en":"Oh, I left my umbrella on the train."},"why":{"de":"Bedauern: てしまう.","en":"Regret: てしまう."}},
+{"type":"choice","q":"この くつを はいて___も いいですか。","options":["おいて","しまって","あって","みて"],"answer":3,"tr":{"de":"Darf ich diese Schuhe anprobieren?","en":"May I try on these shoes?"}},
+{"type":"choice","q":"もう ぜんぶ 読んで___。","options":["しまいました","みました ね","ありません","いきました"],"answer":0,"tr":{"de":"Ich habe schon alles zu Ende gelesen.","en":"I've already read it all."},"why":{"de":"ぜんぶ + てしまう = ganz fertig.","en":"ぜんぶ + てしまう = completely done."}},
+{"type":"choice","q":"しけんの まえに よく 休んで___ください。","options":["しまって","おいて","みて は","あって"],"answer":1,"tr":{"de":"Ruh dich vor der Prüfung schon mal gut aus.","en":"Rest well ahead of the exam."}},
+{"type":"type","q":"ねぼうして、バスに おくれて___。（しまう・ました）","answers":["しまいました"],"tr":{"de":"Ich habe verschlafen und leider den Bus verpasst.","en":"I overslept and unfortunately missed the bus."}},
+{"type":"type","q":"日本の おまつりに 一度 ___みたいです。（行く・て形）","answers":["行って","いって"],"tr":{"de":"Ich möchte einmal ein japanisches Fest erleben.","en":"I'd like to try going to a Japanese festival once."}},
+{"type":"type","q":"あしたの ために べんとうを ___おきます。（作る・て形）","answers":["作って","つくって"],"tr":{"de":"Ich mache schon mal das Lunchpaket für morgen.","en":"I'll make tomorrow's lunch box in advance."}},
+{"type":"order","parts":["この料理を","一度","作って","みたいです。"],"also":[[1,0,2,3]],"tr":{"de":"Ich möchte dieses Gericht einmal selbst kochen.","en":"I'd like to try cooking this dish once."}},
+{"type":"order","parts":["窓を","開けて","おいて","ください。"],"tr":{"de":"Lass bitte das Fenster offen.","en":"Please leave the window open."}}]}

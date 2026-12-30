@@ -1,81 +1,100 @@
 import { Recordings } from "./Recordings";
 import { useEffect, useState } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
-import { groupForms, LANGUAGES, RELATION_KINDS, RELATION_LABEL, type LangCode, type LexemeDetail, type RelationKind } from "@vochat/shared";
+import { groupForms, RELATION_KINDS, RELATION_LABEL, type LangCode, type LexemeDetail, type RelationKind } from "@vochat/shared";
 import { api } from "../api/client";
+import { dict } from "../lib/dict";
 import { useSession } from "../session";
+import { langName, t, translateMessage, tx } from "../lib/i18n";
+import { grammarText } from "../lib/display";
 import type { CardRow } from "../local/collections";
 import { addCardFromLexeme, hasCardWord } from "../lib/cards";
 import { CefrBadge, GlossLangTag, Lemma } from "./ui";
 import { IconPlus } from "./icons";
 
+export type LoadedLexeme = LexemeDetail & { offline?: boolean };
+
+/** Eintrag laden (vom Gerät oder vom Server); `null`, solange er lädt oder ohne `lexemeId`. */
+export function useLexemeDetail(lexemeId: number | null, lang: LangCode): { detail: LoadedLexeme | null; error: string | null } {
+  const { user } = useSession();
+  const [state, setState] = useState<{ id: number; detail: LoadedLexeme | null; error: string | null } | null>(null);
+  useEffect(() => {
+    if (lexemeId === null) return;
+    let alive = true;
+    dict
+      .lexeme(lang, lexemeId, user.nativeLang)
+      .then((detail) => alive && setState({ id: lexemeId, detail, error: null }))
+      .catch(() => alive && setState({ id: lexemeId, detail: null, error: t("Details nicht verfügbar (offline?)") }));
+    return () => {
+      alive = false;
+    };
+  }, [lang, user.nativeLang, lexemeId]);
+  return state && state.id === lexemeId ? state : { detail: null, error: null };
+}
+
+/** Bedeutungen je Sprache; die Muttersprache steht zuerst (die API liefert sie in dieser Reihenfolge). */
+export function groupSenses(detail: LexemeDetail): [string, LexemeDetail["senses"]][] {
+  const groups = new Map<string, LexemeDetail["senses"]>();
+  for (const s of detail.senses) groups.set(s.glossLang, [...(groups.get(s.glossLang) ?? []), s]);
+  return [...groups];
+}
+
+/** „Form von …“ bzw. „Auch: Plural von …“ mit Sprung zum Grundwort. */
+export function FormOf({ detail, lang, onOpen }: { detail: LexemeDetail; lang: LangCode; onOpen: (id: number) => void }) {
+  if (!detail.formOf) return null;
+  const { formOf, formOwn } = detail;
+  return (
+    <div>
+      <button type="button" className="link" onClick={() => onOpen(formOf.lexemeId)}>
+        {formOwn
+          ? tx("Auch: {form} von {word}", { form: formOf.label ? grammarText(formOf.label) : t("Form"), word: <Lemma lang={lang}>{formOf.lemma}</Lemma> })
+          : tx("Form von {word}", { word: <Lemma lang={lang}>{formOf.lemma}</Lemma> })}
+        {formOf.romanization ? ` [${formOf.romanization}]` : ""}
+        {formOf.gloss ? ` – ${formOf.gloss}` : ""}
+      </button>
+      {!formOwn && formOf.label && <div className="muted small">{grammarText(formOf.label)}</div>}
+    </div>
+  );
+}
+
+export const hasDictForms = (d: LexemeDetail) => !!d.forms?.length || !!d.formLexemes?.length;
+
 /** Vollansicht eines Eintrags: Bedeutungen (nach Sprache gruppiert), Beispielsätze, Kategorien. */
 export function LexemeInfo({ lexemeId, lang }: { lexemeId: number; lang: LangCode }) {
   const { user } = useSession();
-  const [detail, setDetail] = useState<LexemeDetail | null>(null);
-  const [error, setError] = useState<string | null>(null);
   // Zu Grundwort oder Form wechseln, ohne die umgebende Ansicht zu verlassen; „zurück“ geht den Weg rückwärts.
   const [trail, setTrail] = useState<number[]>([]);
   const currentId = trail.length > 0 ? trail[trail.length - 1] : lexemeId;
 
   useEffect(() => setTrail([]), [lexemeId]);
 
-  const open = (id: number) => {
-    setDetail(null);
-    setTrail((t) => [...t, id]);
-  };
-  const back = () => {
-    setDetail(null);
-    setTrail((t) => t.slice(0, -1));
-  };
-
-  useEffect(() => {
-    let alive = true;
-    api
-      .lexeme(currentId, user.nativeLang)
-      .then((d) => alive && setDetail(d))
-      .catch(() => alive && setError("Details nicht verfügbar (offline?)"));
-    return () => {
-      alive = false;
-    };
-  }, [user.nativeLang, currentId]);
+  const open = (id: number) => setTrail((prev) => [...prev, id]);
+  const back = () => setTrail((prev) => prev.slice(0, -1));
+  const { detail, error } = useLexemeDetail(currentId, lang);
 
   // Eigene Bedeutung und nur zusätzlich Form eines anderen Worts.
   const formOwn = !!detail?.formOwn;
   const backLink = trail.length > 0 && (
-    <button type="button" className="link small" onClick={back}>‹ zurück</button>
+    <button type="button" className="link small" onClick={back}>{t("‹ zurück")}</button>
   );
   if (error) return <div className="muted small">{error}</div>;
-  if (!detail) return <div className="muted small">{backLink} Lade Details …</div>;
-
-  // Bedeutungen je Sprache; die Muttersprache steht zuerst (die API liefert sie in dieser Reihenfolge).
-  const senseGroups = new Map<string, typeof detail.senses>();
-  for (const s of detail.senses) senseGroups.set(s.glossLang, [...(senseGroups.get(s.glossLang) ?? []), s]);
+  if (!detail) return <div className="muted small">{backLink} {t("Lade Details …")}</div>;
 
   return (
     <div className="info">
       {backLink}
-      {detail.formOf && (
-        <div>
-          <button type="button" className="link" onClick={() => open(detail.formOf!.lexemeId)}>
-            {formOwn ? `Auch: ${detail.formOf.label ?? "Form"} von ` : "Form von "}<Lemma lang={lang}>{detail.formOf.lemma}</Lemma>
-            {detail.formOf.romanization ? ` [${detail.formOf.romanization}]` : ""}
-            {detail.formOf.gloss ? ` – ${detail.formOf.gloss}` : ""}
-          </button>
-          {!formOwn && detail.formOf.label && <div className="muted small">{detail.formOf.label}</div>}
-        </div>
-      )}
+      <FormOf detail={detail} lang={lang} onOpen={open} />
       {(detail.romanization || detail.ipa) && (
         <div className="muted small">
-          Aussprache: {[detail.romanization, detail.ipa ? `IPA ${detail.ipa}` : null].filter(Boolean).join(" · ")}
+          {t("Aussprache: {value}", { value: [detail.romanization, detail.ipa ? `IPA ${detail.ipa}` : null].filter(Boolean).join(" · ") })}
         </div>
       )}
       <Recordings lexemeId={detail.id} lemma={detail.lemma} />
-      {[...senseGroups].map(([glossLang, list]) => (
+      {groupSenses(detail).map(([glossLang, list]) => (
         <div key={glossLang}>
           {glossLang !== user.nativeLang && (
             <div className="small">
-              <GlossLangTag lang={glossLang} /> <span className="muted">{LANGUAGES[glossLang as LangCode]?.name ?? glossLang}</span>
+              <GlossLangTag lang={glossLang} /> <span className="muted">{langName(glossLang)}</span>
             </div>
           )}
           <ol className="senses">
@@ -95,9 +114,7 @@ export function LexemeInfo({ lexemeId, lang }: { lexemeId: number; lang: LangCod
           ))}
         </ul>
       )}
-      {((detail.forms && detail.forms.length > 0) || (detail.formLexemes && detail.formLexemes.length > 0)) && (
-        <Forms key={detail.id} forms={detail.forms ?? []} formLexemes={detail.formLexemes ?? []} rootLemma={detail.formOf?.lemma ?? null} currentId={detail.id} collapsed={formOwn} lang={lang} onOpen={open} />
-      )}
+      <DictForms detail={detail} collapsed={formOwn} lang={lang} onOpen={open} />
       {detail.relations && detail.relations.length > 0 && <Relations relations={detail.relations} lang={lang} />}
       {detail.categories.length > 0 && (
         <div className="chips">
@@ -107,8 +124,14 @@ export function LexemeInfo({ lexemeId, lang }: { lexemeId: number; lang: LangCod
         </div>
       )}
       <CefrBadge level={detail.cefr} lang={lang} />
+      {detail.offline && <div className="muted small">{t("Offline aus den Daten auf diesem Gerät – ohne Beispielsätze.")}</div>}
     </div>
   );
+}
+
+export function DictForms({ detail, collapsed, lang, onOpen }: { detail: LexemeDetail; collapsed: boolean; lang: LangCode; onOpen: (id: number) => void }) {
+  if (!hasDictForms(detail)) return null;
+  return <Forms key={detail.id} forms={detail.forms ?? []} formLexemes={detail.formLexemes ?? []} rootLemma={detail.formOf?.lemma ?? null} currentId={detail.id} collapsed={collapsed} lang={lang} onOpen={onOpen} />;
 }
 
 /**
@@ -140,7 +163,7 @@ function Forms({
   return (
     <details className="forms" open={entries.length > 0 && !collapsed}>
       <summary>
-        Formen{rootLemma && <> von <Lemma lang={lang}>{rootLemma}</Lemma></>} <span className="muted small">({entries.length > 0 ? entries.length : forms.length})</span>
+        {rootLemma ? tx("Formen von {word}", { word: <Lemma lang={lang}>{rootLemma}</Lemma> }) : t("Formen")} <span className="muted small">({entries.length > 0 ? entries.length : forms.length})</span>
       </summary>
       {entries.length > 0 && (
         <ul className="form-lexemes">
@@ -157,7 +180,7 @@ function Forms({
                   {f.romanization ? ` [${f.romanization}]` : ""}
                 </button>
               )}
-              {f.label && <span className="muted small"> – {f.label}</span>}
+              {f.label && <span className="muted small"><span className="form-dash"> – </span>{grammarText(f.label)}</span>}
             </li>
           ))}
         </ul>
@@ -165,12 +188,12 @@ function Forms({
       <div className="form-groups">
         {groups.map((g) => (
           <section key={g.title} className="form-group">
-            <h4>{g.title}</h4>
+            <h4>{grammarText(g.title)}</h4>
             <table>
               <tbody>
                 {g.rows.map((r) => (
                   <tr key={r.label || r.forms.join()}>
-                    {r.label && <th scope="row">{r.label}</th>}
+                    {r.label && <th scope="row">{grammarText(r.label)}</th>}
                     <td colSpan={r.label ? 1 : 2}>
                       <FormList forms={r.forms} lang={lang} />
                     </td>
@@ -194,7 +217,8 @@ function FormList({ forms, lang }: { forms: string[]; lang: LangCode }) {
       <Lemma lang={lang}>{shown.join(", ")}</Lemma>
       {forms.length > 3 && (
         <button type="button" className="link small more-forms" aria-expanded={all} onClick={() => setAll(!all)}>
-          {all ? " weniger" : ` +${forms.length - 3} weitere`}
+          {" "}
+          {all ? t("weniger") : t("+{n} weitere", { n: forms.length - 3 })}
         </button>
       )}
     </>
@@ -202,7 +226,7 @@ function FormList({ forms, lang }: { forms: string[]; lang: LangCode }) {
 }
 
 /** Synonyme, Gegenteile, verwandte Wörter … – mit „+ Lernen“, wenn das Ziel im Wörterbuch steht. */
-function Relations({ relations, lang }: { relations: NonNullable<LexemeDetail["relations"]>; lang: LangCode }) {
+export function Relations({ relations, lang }: { relations: NonNullable<LexemeDetail["relations"]>; lang: LangCode }) {
   const { collections, user } = useSession();
   const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
   const [busy, setBusy] = useState<number | null>(null);
@@ -219,14 +243,14 @@ function Relations({ relations, lang }: { relations: NonNullable<LexemeDetail["r
     <div className="relations stack">
       {byKind.map(([kind, list]) => (
         <div key={kind} className="row relation-row">
-          <span className="muted small relation-kind">{RELATION_LABEL[kind as RelationKind]}</span>
+          <span className="muted small relation-kind">{translateMessage(RELATION_LABEL[kind as RelationKind])}</span>
           {list.map((r) => {
             const have = hasCardWord(cards, lang, r.lemma, r.lexemeId);
             return (
               <span key={r.lemma} className={`chip relation ${have ? "have" : ""}`}>
                 <Lemma lang={lang}>{r.lemma}</Lemma>
                 {r.lexemeId && !have && (
-                  <button type="button" className="chip-x" aria-label={`${r.lemma} lernen`} title="Lernen" disabled={busy === r.lexemeId} onClick={() => learn(r.lexemeId!)}>
+                  <button type="button" className="chip-x" aria-label={t("{word} lernen", { word: r.lemma })} title={t("Lernen")} disabled={busy === r.lexemeId} onClick={() => learn(r.lexemeId!)}>
                     <IconPlus size={13} />
                   </button>
                 )}

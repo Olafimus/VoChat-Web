@@ -1,0 +1,39 @@
+group: hobbys
+title: Fitness & Training | Fitness and workouts | تناسب اندام و تمرین
+description: Aufwärmen, heben, dehnen und schwitzen im Studio oder zu Hause. | Warming up, lifting, stretching and sweating at the gym or at home. | گرم کردن، وزنه زدن، کشش و عرق ریختن در باشگاه یا خانه.
+langs: de, en, fa, ja
+== words
+Fitnessstudio | n | A2 | gym | A2 | باشگاه بدنسازی | bāšgāh-e badansāzi | B1 | ジム | ジム | N3
+trainieren | verb | B1 | work out | B1 | تمرین کردن | tamrin kardan | A2 | トレーニングする | トレーニングする | N3
+sich aufwärmen | verb | B1 | warm up | B1 | گرم کردن | garm kardan | B1 | 準備運動をする | じゅんびうんどうをする | N2
+dehnen | verb | B2 | stretch | B1 | کشش دادن | kešeš dādan | B2 | ストレッチする | ストレッチする | N2
+heben | verb | B1 | lift | B1 | بلند کردن | boland kardan | A2 | 持ち上げる | もちあげる | N3
+drücken | verb | A2 | push | A2 | فشار دادن | fešār dādan | A2 | 押す | おす | N5
+ziehen | verb | A2 | pull | A2 | کشیدن | kešidan | A2 | 引く | ひく | N5
+Liegestütz | m | B2 | push-up | B2 | شنا سوئدی | šenā-ye suedi | B2 | 腕立て伏せ | うでたてふせ | N1
+Kniebeuge | f | C1 | squat | B2 | اسکوات | eskuāt | B2 | スクワット | スクワット | N1
+Klimmzug | m | C1 | pull-up | C1 | بارفیکس | bārfiks | B2 | 懸垂 | けんすい | N1
+Gewicht | n | B1 | weight | A2 | وزنه | vazne | B1 | 重り | おもり | N1
+Hantel | f | B2 | dumbbell | C1 | دمبل | dambel | B2 | ダンベル | ダンベル | N1
+Laufband | n | B2 | treadmill | B2 | تردمیل | terdmil | B2 | ランニングマシン | ランニングマシン | N2
+joggen | verb | A2 | jog | B1 | آهسته دویدن | āheste davidan | B1 | ジョギングする | ジョギングする | N3
+schwitzen | verb | B1 | sweat | B1 | عرق کردن | araq kardan | B1 | 汗をかく | あせをかく | N3
+keuchen | verb | C1 | pant | C1 | نفس‌نفس زدن | nafas-nafas zadan | B2 | 息を切らす | いきをきらす | N1
+einatmen | verb | B2 | breathe in | B1 | دم گرفتن | dam gereftan | B2 | 息を吸う | いきをすう | N3
+ausatmen | verb | B2 | breathe out | B1 | بازدم کردن | bāzdam kardan | C1 | 息を吐く | いきをはく | N2
+Muskel | m | B1 | muscle | B1 | عضله | azole | B2 | 筋肉 | きんにく | N2
+Muskelkater | m | B2 | sore muscles | B2 | کوفتگی عضلات | kuftegi-ye azolāt | C1 | 筋肉痛 | きんにくつう | N1
+Ausdauer | f | B2 | stamina | B2 | استقامت | esteqāmat | B2 | 持久力 | じきゅうりょく | N1
+Kraft | f | B1 | strength | B1 | قدرت | qodrat | B1 | 筋力 | きんりょく | N1
+Übung | f | A1 | exercise | A2 | حرکت ورزشی | harekat-e varzeši | B1 | 運動 | うんどう | N4
+Wiederholung | f | B1 | repetition | B2 | تکرار | tekrār | B1 | 回数 | かいすう | N2
+Trainingsplan | m | B2 | training plan | B1 | برنامه‌ی تمرین | barnāme-ye tamrin | B1 | トレーニングメニュー | トレーニングメニュー | N2
+abnehmen | verb | A2 | lose weight | A2 | وزن کم کردن | vazn kam kardan | A2 | 痩せる | やせる | N3
+zunehmen | verb | A2 | gain weight | B1 | وزن اضافه کردن | vazn ezāfe kardan | B1 | 太る | ふとる | N4
+sich verletzen | verb | B1 | injure oneself | B1 | آسیب دیدن | āsib didan | B1 | 怪我をする | けがをする | N3
+sich ausruhen | verb | B1 | rest | B1 | استراحت کردن | esterāhat kardan | A2 | 休む | やすむ | N5
+fit | adj | A2 | fit | B1 | روی فرم | ru-ye form | B2 | 健康な | けんこうな | N4
+Umkleide | f | B1 | changing room | B1 | رختکن | raxtkan | B2 | 更衣室 | こういしつ | N1
+Handtuch | n | A2 | towel | A2 | حوله | howle | A2 | タオル | タオル | N4
+Trinkflasche | f | B1 | water bottle | B1 | قمقمه | qomqome | B2 | 水筒 | すいとう | N2
+sich überanstrengen | verb | C1 | overexert oneself | C1 | زیاده‌روی کردن | ziyāde-ravi kardan | C1 | 無理をする | むりをする | N3

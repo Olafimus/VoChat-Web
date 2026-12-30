@@ -1,0 +1,51 @@
+title: Zu Hause im Alltag | Everyday life at home | زندگی روزمره در خانه
+description: Du kannst über Hausarbeit und Dinge in deiner Wohnung sprechen. | You can talk about housework and things in your home. | شما می‌توانید دربارهٔ کارهای خانه و وسایل خانه‌تان صحبت کنید.
+grammar: accusative
+== sentences
+Ich putze heute die ganze Küche. | I am cleaning the whole kitchen today. | من امروز تمام آشپزخانه را تمیز می‌کنم.
+Kannst du mir bitte helfen? | Can you please help me? | می‌توانی لطفاً به من کمک کنی؟
+Der Teller ist noch schmutzig. | The plate is still dirty. | بشقاب هنوز کثیف است.
+Ich suche den Schlüssel im Zimmer. | I am looking for the key in the room. | من در اتاق دنبال کلید می‌گردم.
+Abends hören wir gern Radio. | In the evening we like listening to the radio. | عصرها دوست داریم رادیو گوش کنیم.
+Der Fernseher ist leider kaputt. | Unfortunately the TV is broken. | متأسفانه تلویزیون خراب است.
+== words
+kochen | verb | to cook | آشپزی کردن | Heute koche ich eine Suppe. | Today I am cooking a soup. | امروز سوپ می‌پزم.
+Teller | m | plate | بشقاب | Ich brauche einen Teller. | I need a plate. | من یک بشقاب لازم دارم.
+sauber | adj | clean | تمیز | Das Bad ist jetzt sauber. | The bathroom is clean now. | حمام الان تمیز است.
+mich | pron | me | مرا, من را | Er besucht mich am Sonntag. | He visits me on Sunday. | او یکشنبه به دیدن من می‌آید.
+putzen | verb | to clean | تمیز کردن | Am Samstag putze ich das Bad. | On Saturday I clean the bathroom. | شنبه حمام را تمیز می‌کنم.
+Musik | f | music | موسیقی | Ich höre gern ruhige Musik. | I like listening to calm music. | من دوست دارم موسیقی آرام گوش کنم.
+Gabel | f | fork | چنگال | Die Gabel liegt neben dem Teller. | The fork is next to the plate. | چنگال کنار بشقاب است.
+öffnen | verb | to open | باز کردن | Kannst du das Fenster öffnen? | Can you open the window? | می‌توانی پنجره را باز کنی؟
+man | pron | one, you | آدم | Hier darf man nicht rauchen. | You are not allowed to smoke here. | اینجا نباید سیگار کشید.
+Computer | m | computer | کامپیوتر | Mein Computer ist sehr alt. | My computer is very old. | کامپیوتر من خیلی قدیمی است.
+waschen | verb | to wash | شستن | Ich wasche heute meine Hose. | I am washing my trousers today. | امروز شلوارم را می‌شویم.
+Tasse | f | cup | فنجان | Möchtest du eine Tasse Tee? | Would you like a cup of tea? | یک فنجان چای می‌خواهی؟
+mal | part | just (softener) | یه, یک لحظه | Schau mal, das ist schön! | Just look, that is beautiful! | یه نگاه کن، قشنگ است!
+helfen | verb | to help | کمک کردن | Meine Kinder helfen mir gern. | My children like to help me. | بچه‌هایم دوست دارند به من کمک کنند.
+kaputt | adj | broken | خراب | Die Lampe ist seit gestern kaputt. | The lamp has been broken since yesterday. | چراغ از دیروز خراب است.
+schließen | verb | to close | بستن | Bitte schließen Sie die Tür. | Please close the door. | لطفاً در را ببندید.
+Seife | f | soap | صابون | Im Bad ist keine Seife. | There is no soap in the bathroom. | در حمام صابون نیست.
+Schlüssel | m | key | کلید | Wo ist mein Schlüssel? | Where is my key? | کلید من کجاست؟
+aufräumen | verb | to tidy up | مرتب کردن | Ich räume mein Zimmer auf. | I am tidying up my room. | من اتاقم را مرتب می‌کنم.
+es | pron | it | آن, او | Das Kind schläft, es ist müde. | The child is sleeping; it is tired. | بچه خوابیده، او خسته است.
+Messer | n | knife | چاقو | Das Messer ist sehr scharf. | The knife is very sharp. | چاقو خیلی تیز است.
+machen | verb | to do, to make | انجام دادن, کردن | Was machst du heute Abend? | What are you doing this evening? | امشب چه کار می‌کنی؟
+Radio | n | radio | رادیو | Das Radio steht in der Küche. | The radio is in the kitchen. | رادیو در آشپزخانه است.
+denn | part | then (in questions) | مگر, پس | Wo wohnst du denn? | So where do you live? | پس کجا زندگی می‌کنی؟
+spülen | verb | to wash the dishes | ظرف شستن | Nach dem Essen spüle ich. | After the meal I wash the dishes. | بعد از غذا من ظرف می‌شویم.
+Handtuch | n | towel | حوله | Hier ist ein frisches Handtuch. | Here is a fresh towel. | این یک حولهٔ تمیز است.
+warten | verb | to wait | منتظر ماندن | Ich warte zu Hause auf dich. | I am waiting for you at home. | من در خانه منتظرت هستم.
+fertig | adj | ready, finished | آماده, تمام | Das Essen ist gleich fertig. | The food is almost ready. | غذا الان آماده می‌شود.
+tun | verb | to do | کردن | Ich habe heute viel zu tun. | I have a lot to do today. | امروز خیلی کار دارم.
+Glas | n | glass | لیوان | Er trinkt ein Glas Wasser. | He is drinking a glass of water. | او یک لیوان آب می‌نوشد.
+dich | pron | you (accusative) | تو را | Ich rufe dich morgen an. | I will call you tomorrow. | فردا به تو زنگ می‌زنم.
+Internet | n | internet | اینترنت | Das Internet ist heute sehr langsam. | The internet is very slow today. | امروز اینترنت خیلی کند است.
+holen | verb | to fetch | آوردن, رفتن و آوردن | Ich hole schnell die Milch. | I will quickly fetch the milk. | من زود می‌روم شیر را بیاورم.
+schmutzig | adj | dirty | کثیف | Meine Schuhe sind ganz schmutzig. | My shoes are completely dirty. | کفش‌هایم کاملاً کثیف هستند.
+hören | verb | to hear, to listen | شنیدن, گوش کردن | Ich höre dich nicht gut. | I cannot hear you well. | صدایت را خوب نمی‌شنوم.
+Löffel | m | spoon | قاشق | Für die Suppe brauchst du einen Löffel. | You need a spoon for the soup. | برای سوپ یک قاشق لازم داری.
+bringen | verb | to bring | آوردن | Bringst du mir bitte Wasser? | Will you bring me some water, please? | لطفاً برایم آب می‌آوری؟
+Fernseher | m | television | تلویزیون | Der Fernseher steht im Wohnzimmer. | The TV is in the living room. | تلویزیون در اتاق نشیمن است.
+doch | part | just, do (softener) | دیگه, حتماً | Komm doch heute zu uns! | Do come to our place today! | امروز بیا پیش ما دیگه!
+sehen | verb | to see | دیدن | Ohne Brille sehe ich schlecht. | Without glasses I see badly. | بدون عینک خوب نمی‌بینم.

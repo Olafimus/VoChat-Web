@@ -3,7 +3,7 @@ const { execFileSync } = require("node:child_process");
 const path = require("node:path");
 // Foto → Vokabeln (echte OCR), Aussprache-Knopf, Challenges und Expertenseite auf drei Viewports.
 // Voraussetzung: Backend (data/vochat.db) und Web laufen. Ausgabe: SHOTS_DIR (Standard ./e2e-shots)
-const BASE = process.env.BASE_URL || "http://localhost:417400";
+const BASE = process.env.BASE_URL || "http://localhost:41730";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
 const VIEWPORTS = [
   { name: "mobile", width: 375, height: 812, isMobile: true, hasTouch: true },
@@ -17,19 +17,21 @@ const overflow = (page) =>
   });
 
 (async () => {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ channel: "chrome" });
   // Testbild: gedruckter spanischer Text, als PNG fotografiert.
   const img = path.resolve(SHOTS, "scan-input.png");
   {
-    const p = await browser.newPage({ viewport: { width: 900, height: 360 } });
+    const p = await browser.newPage({ locale: "de-DE", viewport: { width: 900, height: 360 } });
     await p.setContent(`<body style="margin:40px;font:34px Georgia;background:#fbf8f0;color:#222">
       <p>Ayer comí pan con mi hermana. Hoy como manzanas en la casa y leo un libro.</p></body>`);
     await p.screenshot({ path: img });
     await p.close();
   }
   for (const vp of VIEWPORTS) {
-    const ctx = await browser.newContext({ viewport: { width: vp.width, height: vp.height }, isMobile: !!vp.isMobile, hasTouch: !!vp.hasTouch });
+    const ctx = await browser.newContext({ locale: "de-DE", viewport: { width: vp.width, height: vp.height }, isMobile: !!vp.isMobile, hasTouch: !!vp.hasTouch });
     const page = await ctx.newPage();
+    // Angebot, die Sprache aufs Gerät zu laden, überspringen (geprüft in packs.cjs).    
+    await page.addInitScript(() => ["es", "fa", "en", "de", "ja"].forEach((l) => localStorage.setItem("vochat.packLater." + l, "1")));    
     const errs = [];
     page.on("pageerror", (e) => errs.push(e.message.slice(0, 120)));
     const shot = (n) => page.screenshot({ path: `${SHOTS}/${vp.name}-${n}.png`, fullPage: true });
@@ -39,7 +41,7 @@ const overflow = (page) =>
       await page.goto(BASE + "/profile", { waitUntil: "load" });
       await page.getByRole("checkbox", { name: "Spanisch", exact: true }).check();
       await page.getByRole("button", { name: "Speichern" }).first().click();
-      const konto = page.locator("section.card");
+      const konto = page.locator("section.card").filter({ has: page.getByRole("heading", { name: "Konto & Sync" }) });
       await konto.locator(".segmented button").nth(1).click();
       await konto.getByLabel("Name", { exact: true }).fill(`Scan ${vp.name}`);
       await konto.getByLabel("E-Mail").fill(email);
@@ -72,7 +74,7 @@ const overflow = (page) =>
       await page.getByRole("button", { name: /anhören/ }).first().click();
       const r = await audioReq;
       report.push(`audio:${r.status()} ${new URL(r.url()).pathname}`);
-      await page.getByRole("button", { name: /ausgewählte lernen/ }).click();
+      await page.getByRole("button", { name: /Zur Lernliste \(/ }).click();
 
       // Challenges + Expertenseite
       await page.goto(BASE + "/community", { waitUntil: "load" });

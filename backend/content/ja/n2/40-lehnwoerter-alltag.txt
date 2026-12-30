@@ -1,0 +1,45 @@
+title: Lehnwörter: Alltag, Ideen und Freizeit | Loanwords: daily life, ideas and leisure | وام‌واژه‌ها: زندگی روزمره، ایده‌ها و اوقات فراغت
+description: Du kannst über Arbeit, Pläne, Ideen und Freizeit mit gängigen Lehnwörtern sprechen. | You can talk about work, plans, ideas and leisure using common loanwords. | شما می‌توانید با وام‌واژه‌های رایج دربارهٔ کار، برنامه، ایده و اوقات فراغت صحبت کنید.
+== sentences
+来週のスケジュールを確認してください。 | Prüfen Sie bitte den Terminplan für nächste Woche. | Please check next week's schedule.
+ボーナスで旅行に行くつもりです。 | Von meinem Bonus will ich verreisen. | I plan to travel with my bonus.
+彼はこの仕事のベテランです。 | Er ist in dieser Arbeit ein alter Hase. | He is a veteran in this job.
+大学のサークルで写真を習っています。 | Ich lerne im Uni-Klub Fotografieren. | I am learning photography in a university club.
+何かいいアイデアがあったら、教えてください。 | Falls Sie eine gute Idee haben, sagen Sie sie mir. | If you have a good idea, please tell me.
+仕事と生活のバランスは大切です。 | Das Gleichgewicht zwischen Arbeit und Leben ist wichtig. | The balance between work and life is important.
+== words
+ウエイトレス | ウエイトレス | noun | Kellnerin | waitress | پیشخدمت زن | 姉は喫茶店でウエイトレスをしています。 | Meine Schwester kellnert in einem Café. | My older sister works as a waitress at a coffee shop.
+スタート | スタート | noun | Start, Beginn | start | آغاز | マラソンは九時にスタートします。 | Der Marathon startet um neun Uhr. | The marathon starts at nine.
+アイデア | アイデア | noun | Idee | idea | ایده | それはおもしろいアイデアですね。 | Das ist aber eine interessante Idee. | That's an interesting idea.
+ダム | ダム | noun | Staudamm | dam | سد | この川の上流に大きなダムがあります。 | Am Oberlauf dieses Flusses gibt es einen großen Staudamm. | There is a large dam upstream on this river.
+サラリーマン | サラリーマン | noun | Büroangestellter | office worker, salaried worker | کارمند | 朝の電車はサラリーマンでいっぱいです。 | Die Bahn ist morgens voller Büroangestellter. | The morning train is full of office workers.
+レベル | レベル | noun | Niveau | level | سطح | このクラスはレベルが高いです。 | Diese Klasse hat ein hohes Niveau. | This class is at a high level.
+チップ | チップ | noun | Trinkgeld | tip | انعام | 日本ではチップを払う必要はありません。 | In Japan muss man kein Trinkgeld geben. | You don't need to tip in Japan.
+エチケット | エチケット | noun | Etikette, Anstand | etiquette, manners | آداب معاشرت | 電車の中では電話をしないのがエチケットです。 | Es gehört zum Anstand, in der Bahn nicht zu telefonieren. | It is good manners not to make calls on the train.
+モダン | モダン | adj | modern | modern | مدرن | 駅前にモダンな建物ができました。 | Vor dem Bahnhof ist ein modernes Gebäude entstanden. | A modern building has gone up in front of the station.
+シーズン | シーズン | noun | Saison | season | فصل | 今は旅行のシーズンです。 | Jetzt ist Reisesaison. | It is the travel season now.
+ストップ | ストップ | noun | Stopp, Stillstand | stop | توقف | 雪のため、バスがストップしました。 | Wegen des Schnees stand der Busverkehr still. | The buses stopped because of the snow.
+テーマ | テーマ | noun | Thema | theme, topic | موضوع | 論文のテーマはもう決まりましたか。 | Steht das Thema Ihrer Abschlussarbeit schon fest? | Have you decided on the topic of your thesis?
+ダイヤモンド | ダイヤモンド | noun | Diamant | diamond | الماس | 彼女はダイヤモンドの指輪をしています。 | Sie trägt einen Diamantring. | She is wearing a diamond ring.
+フリー | フリー | adj | frei, freiberuflich | free, freelance | آزاد | 彼はフリーのカメラマンです。 | Er ist freiberuflicher Fotograf. | He is a freelance photographer.
+レジャー | レジャー | noun | Freizeitaktivität | leisure | تفریح | 最近は近くでレジャーを楽しむ人が多いです。 | Neuerdings verbringen viele ihre Freizeit in der Nähe. | These days many people enjoy their leisure close to home.
+コック | コック | noun | Koch | cook, chef | آشپز | 兄はホテルでコックをしています。 | Mein Bruder arbeitet als Koch in einem Hotel. | My older brother works as a cook at a hotel.
+シリーズ | シリーズ | noun | Serie, Reihe | series | مجموعه | この小説のシリーズは全部読みました。 | Ich habe alle Bände dieser Romanreihe gelesen. | I have read the whole series of these novels.
+ボーナス | ボーナス | noun | Bonus, Sonderzahlung | bonus | پاداش | 冬のボーナスは十二月に出ます。 | Der Winterbonus wird im Dezember ausgezahlt. | The winter bonus is paid in December.
+ショップ | ショップ | noun | Laden, Shop | shop | فروشگاه | 駅の中に花のショップがあります。 | Im Bahnhof gibt es einen Blumenladen. | There is a flower shop inside the station.
+バランス | バランス | noun | Gleichgewicht | balance | تعادل | 片足でバランスを取るのは難しいです。 | Auf einem Bein das Gleichgewicht zu halten ist schwer. | It is hard to keep your balance on one leg.
+スクール | スクール | noun | Schule (für Kurse) | school (for lessons) | آموزشگاه | 週末は料理のスクールに通っています。 | Am Wochenende besuche ich eine Kochschule. | On weekends I attend a cooking school.
+サンプル | サンプル | noun | Muster, Probe | sample | نمونه | 店の前に料理のサンプルが並んでいます。 | Vor dem Lokal stehen Muster der Gerichte. | Samples of the dishes are lined up in front of the restaurant.
+ベテラン | ベテラン | noun | erfahrener Profi | veteran, expert | کارکشته | ベテランの運転手でも事故を起こすことがあります。 | Auch erfahrene Fahrer verursachen manchmal Unfälle. | Even veteran drivers sometimes cause accidents.
+ダブル | ダブル | noun | doppelt, Doppel- | double | دونفره، دوبرابر | ダブルの部屋を一泊予約したいです。 | Ich möchte ein Doppelzimmer für eine Nacht buchen. | I would like to book a double room for one night.
+プログラム | プログラム | noun | Programm | program | برنامه | コンサートのプログラムをもらいました。 | Ich habe das Konzertprogramm bekommen. | I received the concert program.
+スチュワーデス | スチュワーデス | noun | Stewardess | stewardess | مهماندار زن | 母は若いころスチュワーデスでした。 | Meine Mutter war als junge Frau Stewardess. | My mother was a stewardess when she was young.
+サークル | サークル | noun | Klub, Hobbygruppe | club, circle | انجمن | テニスのサークルに入りました。 | Ich bin einem Tennisklub beigetreten. | I joined a tennis club.
+ナンバー | ナンバー | noun | Nummer, Kennzeichen | number, license plate | شماره | 車のナンバーを覚えていますか。 | Erinnern Sie sich an das Autokennzeichen? | Do you remember the car's license plate number?
+スマート | スマート | adj | schlank, elegant | slim, stylish | خوش‌اندام | 彼は背が高くてスマートです。 | Er ist groß und schlank. | He is tall and slim.
+レクリエーション | レクリエーション | noun | Erholung, gemeinsame Freizeit | recreation | سرگرمی | 午後はレクリエーションの時間です。 | Der Nachmittag ist für gemeinsame Freizeit reserviert. | The afternoon is set aside for recreation.
+パターン | パターン | noun | Muster, Schema | pattern | الگو | この問題にはいくつかのパターンがあります。 | Bei diesem Problem gibt es mehrere Muster. | There are several patterns to this problem.
+バック | バック | noun | Rückwärtsgang, Zurücksetzen | backing up, rear | دنده عقب | 車をゆっくりバックさせてください。 | Setzen Sie den Wagen bitte langsam zurück. | Please back the car up slowly.
+コレクション | コレクション | noun | Sammlung | collection | کلکسیون | 父の切手のコレクションはすばらしいです。 | Die Briefmarkensammlung meines Vaters ist großartig. | My father's stamp collection is wonderful.
+ビルディング | ビルディング | noun | Gebäude, Hochhaus | building | ساختمان | あの高いビルディングは銀行です。 | Das hohe Gebäude dort ist eine Bank. | That tall building over there is a bank.
+スケジュール | スケジュール | noun | Terminplan | schedule | برنامهٔ زمانی | 今月はスケジュールがいっぱいです。 | Diesen Monat ist mein Terminplan voll. | My schedule is full this month.

@@ -1,0 +1,30 @@
+{"id":"genitiv","topic":"case",
+"title":{"de":"Der Genitiv","en":"The genitive","fa":"حالت اضافهٔ ملکی (Genitiv)"},
+"summary":{"de":"Du kannst sagen, wem etwas gehört, und häufige Genitiv-Präpositionen benutzen.","en":"You can say whose something is and use common genitive prepositions.","fa":"می‌توانید بگویید چیزی مال کیست و حرف‌های اضافهٔ رایج Genitiv را به کار ببرید."},
+"blocks":[
+{"type":"text","text":{"de":"Der Genitiv zeigt Zugehörigkeit, wie die Ezafe im Persischen: „das Auto **des Mannes**“ = ماشینِ مرد. Die Frage ist „wessen?“. Maskulin und neutral bekommt auch das Nomen ein **-(e)s**.","en":"The genitive shows belonging, like the Persian ezafe: “das Auto **des Mannes**” = the man's car. The question is “wessen?”. Masculine and neuter nouns also add **-(e)s**.","fa":"Genitiv تعلق را نشان می‌دهد، مانند کسرهٔ اضافه: «das Auto **des Mannes**» = ماشینِ مرد. پرسشش «wessen?» (مالِ چه کسی؟) است. اسم‌های مذکر و خنثی پسوند **‎-(e)s‎** هم می‌گیرند."}},
+{"type":"table","head":[{"de":"Genus","en":"Gender","fa":"جنس"},{"de":"bestimmt","en":"definite","fa":"معرفه"},{"de":"unbestimmt","en":"indefinite","fa":"نکره"}],"rows":[[{"de":"maskulin","en":"masculine","fa":"مذکر"},"des Vaters","eines Vaters"],[{"de":"neutral","en":"neuter","fa":"خنثی"},"des Kindes","eines Kindes"],[{"de":"feminin","en":"feminine","fa":"مؤنث"},"der Mutter","einer Mutter"],[{"de":"Plural","en":"plural","fa":"جمع"},"der Eltern","von Eltern"]]},
+{"type":"examples","items":[
+{"text":"Die Farbe **des Autos** gefällt mir.","en":"I like the colour of the car.","fa":"از رنگِ ماشین خوشم می‌آید."},
+{"text":"Das ist das Büro **meiner Chefin**.","en":"That is my boss's office.","fa":"این دفترِ رئیسم است."},
+{"text":"Am Ende **des Monats** bin ich pleite.","en":"At the end of the month I am broke.","fa":"آخرِ ماه پولم تمام می‌شود."},
+{"text":"Die Namen **der Kinder** sind schön.","en":"The children's names are nice.","fa":"اسم‌های بچه‌ها قشنگ است."},
+{"text":"Das ist **Annas** Fahrrad.","en":"That is Anna's bike.","fa":"این دوچرخهٔ آناست."}]},
+{"type":"text","text":{"de":"Einige Präpositionen verlangen den Genitiv: **wegen, trotz, während, statt**. Im Alltag hört man bei wegen und trotz auch den Dativ, in geschriebener Sprache besser Genitiv.","en":"Some prepositions take the genitive: **wegen, trotz, während, statt**. In everyday speech you also hear the dative after wegen and trotz; in writing the genitive is preferred.","fa":"بعضی حرف‌های اضافه Genitiv می‌خواهند: **wegen (به خاطر)، trotz (با وجود)، während (در طول)، statt (به جای)**. در گفتار بعد از wegen و trotz گاهی Dativ می‌شنوید، اما در نوشتار Genitiv بهتر است."}},
+{"type":"examples","items":[
+{"text":"**Wegen des Regens** bleiben wir drinnen.","en":"Because of the rain we stay inside.","fa":"به خاطر باران داخل می‌مانیم."},
+{"text":"**Trotz der Kälte** geht er joggen.","en":"Despite the cold he goes jogging.","fa":"با وجود سرما می‌رود بدود."},
+{"text":"**Während des Essens** telefoniert man nicht.","en":"You don't phone during the meal.","fa":"موقع غذا خوردن تلفن حرف نمی‌زنند."},
+{"text":"**Statt eines Autos** kauft sie ein Rad.","en":"Instead of a car she buys a bike.","fa":"به جای ماشین، دوچرخه می‌خرد."}]},
+{"type":"tip","text":{"de":"Bei Namen steht nur **-s** ohne Apostroph: „Peters Haus“. Einsilbige Nomen oft mit **-es** (des Mannes, des Kindes), Nomen auf -s, -ß, -z immer (des Hauses, des Platzes).","en":"Names take just **-s**, without apostrophe: “Peters Haus”. Short nouns often take **-es** (des Mannes, des Kindes); nouns ending in -s, -ß, -z always do (des Hauses, des Platzes).","fa":"اسم‌های خاص فقط **‎-s‎** می‌گیرند و آپاستروف ندارند: «Peters Haus». اسم‌های کوتاه اغلب **‎-es‎** می‌گیرند (des Mannes) و اسم‌هایی که به s، ß یا z ختم می‌شوند همیشه (des Hauses)."}}],
+"exercises":[
+{"type":"choice","q":"Die Tür ___ Hauses ist rot.","options":["der","des","dem","den"],"answer":1,"why":{"de":"Haus ist neutral: des Hauses.","en":"Haus is neuter: des Hauses.","fa":"Haus خنثی است: des Hauses."}},
+{"type":"choice","q":"Das ist die Tasche ___ Lehrerin.","options":["des","den","dem","der"],"answer":3,"why":{"de":"Feminin: der.","en":"Feminine: der.","fa":"مؤنث: der."}},
+{"type":"choice","q":"Der Name meines ___ ist Ali.","options":["Bruders","Bruder","Bruderes","Brüder"],"answer":0,"why":{"de":"Maskulin: Nomen + s.","en":"Masculine: noun + s.","fa":"مذکر: اسم + s."}},
+{"type":"choice","q":"___ Staus kamen wir zu spät.","options":["Trotz des","Statt des","Wegen des","Während dem"],"answer":2,"why":{"de":"Grund: wegen + Genitiv.","en":"Reason: wegen + genitive.","fa":"دلیل: wegen + Genitiv."}},
+{"type":"choice","q":"Trotz ___ Arbeit ist sie fröhlich.","options":["des vielen","der vielen","dem vielen","die viele"],"answer":1,"why":{"de":"die Arbeit: feminin, Genitiv der.","en":"die Arbeit is feminine: genitive der.","fa":"die Arbeit مؤنث است: der."}},
+{"type":"choice","q":"Die Meinung ___ Kindes ist wichtig.","options":["einer","einem","eines","ein"],"answer":2,"why":{"de":"das Kind: eines Kindes.","en":"das Kind: eines Kindes.","fa":"das Kind: eines Kindes."}},
+{"type":"type","q":"Das Auto ___ Vaters ist neu. (mein)","answers":["meines"],"why":{"de":"Maskulin: meines.","en":"Masculine: meines.","fa":"مذکر: meines."}},
+{"type":"type","q":"Das Ende des ___ war überraschend. (der Film)","answers":["Films","Filmes"],"why":{"de":"Genitiv: des Films.","en":"Genitive: des Films.","fa":"Genitiv: des Films."}},
+{"type":"order","parts":["Die Adresse","meiner","Ärztin","steht","im","Heft."],"tr":{"de":"Wo die Praxis zu finden ist.","en":"My doctor's address is in the notebook.","fa":"آدرس پزشکم در دفترچه نوشته شده."}},
+{"type":"order","parts":["Während","der","Reise","habe","ich","viel","fotografiert."],"also":[[4,3,0,1,2,5,6]],"tr":{"de":"Viele Bilder von unterwegs.","en":"I took a lot of photos during the trip.","fa":"در طول سفر خیلی عکس گرفتم."}}]}

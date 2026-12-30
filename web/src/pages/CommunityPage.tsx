@@ -1,7 +1,8 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { LANGUAGES, LANG_CODES, type LangCode, type LexemeSummary } from "@vochat/shared";
+import { LANG_CODES, type LangCode, type LexemeSummary } from "@vochat/shared";
 import { api, ApiError, community, type CommunityRow } from "../api/client";
 import { useSession } from "../session";
+import { langName, num, t, translateMessage, tx } from "../lib/i18n";
 import { useActiveLang } from "../lib/lang";
 import { CefrBadge, Empty, Lemma } from "../components/ui";
 import { IconCheck } from "../components/icons";
@@ -9,19 +10,19 @@ import { IconCheck } from "../components/icons";
 type Tab = "pruefen" | "vorschlagen" | "meine" | "rollen";
 
 const KIND_LABEL: Record<CommunityRow["kind"], string> = {
-  pronunciation: "Aussprache",
-  lexeme: "Neues Wort",
-  sense: "Bedeutung",
-  example: "Beispielsatz",
-  translation: "Übersetzung (alt)",
-  retract: "Widerruf",
+  pronunciation: t("Aussprache"),
+  lexeme: t("Neues Wort"),
+  sense: t("Bedeutung"),
+  example: t("Beispielsatz"),
+  translation: t("Übersetzung (alt)"),
+  retract: t("Widerruf"),
 };
 
 const STATUS_LABEL: Record<CommunityRow["status"], string> = {
-  pending: "offen",
-  verified: "verifiziert",
-  rejected: "abgelehnt",
-  revoked: "widerrufen",
+  pending: t("offen"),
+  verified: t("verifiziert"),
+  rejected: t("abgelehnt"),
+  revoked: t("widerrufen"),
 };
 
 /** Mitmachen: Beiträge vorschlagen, andere verifizieren oder falsifizieren, Rollen einsehen. */
@@ -31,9 +32,9 @@ export function CommunityPage() {
   if (!token) {
     return (
       <div className="card stack">
-        <h2>Mitmachen</h2>
+        <h2>{t("Mitmachen")}</h2>
         <p className="muted">
-          Für Beiträge und Abstimmungen brauchst du ein Konto. Lege es unter <b>Profil</b> an – deine lokalen Daten bleiben erhalten.
+          {tx("Für Beiträge und Abstimmungen brauchst du ein Konto. Lege es unter {profile} an – deine lokalen Daten bleiben erhalten.", { profile: <b>{t("Profil")}</b> })}
         </p>
       </div>
     );
@@ -41,10 +42,10 @@ export function CommunityPage() {
   return (
     <div className="stack">
       <div className="segmented four" role="tablist">
-        <button className={tab === "pruefen" ? "on" : ""} onClick={() => setTab("pruefen")}>Prüfen</button>
-        <button className={tab === "vorschlagen" ? "on" : ""} onClick={() => setTab("vorschlagen")}>Vorschlag</button>
-        <button className={tab === "meine" ? "on" : ""} onClick={() => setTab("meine")}>Meine</button>
-        <button className={tab === "rollen" ? "on" : ""} onClick={() => setTab("rollen")}>Rollen</button>
+        <button className={tab === "pruefen" ? "on" : ""} onClick={() => setTab("pruefen")}>{t("Prüfen")}</button>
+        <button className={tab === "vorschlagen" ? "on" : ""} onClick={() => setTab("vorschlagen")}>{t("Vorschlag")}</button>
+        <button className={tab === "meine" ? "on" : ""} onClick={() => setTab("meine")}>{t("Meine")}</button>
+        <button className={tab === "rollen" ? "on" : ""} onClick={() => setTab("rollen")}>{t("Rollen")}</button>
       </div>
       {tab === "pruefen" && <ReviewQueue token={token} />}
       {tab === "vorschlagen" && <Suggest token={token} nativeLang={user.nativeLang} />}
@@ -68,7 +69,7 @@ function ReviewQueue({ token }: { token: string }) {
         setRows(r);
         setError(null);
       })
-      .catch(() => setError("Beiträge konnten nicht geladen werden."));
+      .catch(() => setError(t("Beiträge konnten nicht geladen werden.")));
 
   useEffect(() => {
     setRows(null);
@@ -81,7 +82,7 @@ function ReviewQueue({ token }: { token: string }) {
       await community.vote(token, id, vote);
       await load();
     } catch (err) {
-      setError(err instanceof ApiError && err.status === 403 ? "Du kannst deinen eigenen Beitrag nicht bewerten." : "Abstimmen fehlgeschlagen.");
+      setError(err instanceof ApiError && err.status === 403 ? t("Du kannst deinen eigenen Beitrag nicht bewerten.") : t("Abstimmen fehlgeschlagen."));
     }
   };
 
@@ -89,30 +90,30 @@ function ReviewQueue({ token }: { token: string }) {
     <div className="stack">
       <div className="row">
         <label className="inline">
-          Sprache
+          {t("Sprache")}
           <select value={lang} onChange={(e) => setLang(e.target.value)}>
-            <option value="">alle</option>
+            <option value="">{t("alle")}</option>
             {LANG_CODES.map((l) => (
-              <option key={l} value={l}>{LANGUAGES[l].name}</option>
+              <option key={l} value={l}>{langName(l)}</option>
             ))}
           </select>
         </label>
-        <span className="muted small">Experten entscheiden sofort. Sonst entscheiden übereinstimmende Stimmen.</span>
+        <span className="muted small">{t("Experten entscheiden sofort. Sonst entscheiden übereinstimmende Stimmen.")}</span>
       </div>
       {error && <div className="error">{error}</div>}
-      {rows?.length === 0 && <Empty>Keine offenen Beiträge. Schau später wieder vorbei.</Empty>}
+      {rows?.length === 0 && <Empty>{t("Keine offenen Beiträge. Schau später wieder vorbei.")}</Empty>}
       <ul className="list">
         {rows?.map((r) => (
           <li key={r.id} className="card stack">
             <div className="row">
               <span className="badge subtle">{KIND_LABEL[r.kind]}</span>
-              <span className="badge">{LANGUAGES[r.lang as LangCode]?.name ?? r.lang}</span>
-              <span className="muted small">von {r.author}</span>
+              <span className="badge">{langName(r.lang)}</span>
+              <span className="muted small">{t("von {author}", { author: r.author })}</span>
             </div>
             <ContributionBody row={r} />
             <div className="row">
-              <button className="primary small-btn" onClick={() => act(r.id, "verify")}><IconCheck size={15} aria-hidden /> Richtig</button>
-              <button className="danger small-btn" onClick={() => act(r.id, "reject")}>✗ Falsch</button>
+              <button className="primary small-btn" onClick={() => act(r.id, "verify")}><IconCheck size={15} aria-hidden /> {t("Richtig")}</button>
+              <button className="danger small-btn" onClick={() => act(r.id, "reject")}>✗ {t("Falsch")}</button>
             </div>
           </li>
         ))}
@@ -126,18 +127,18 @@ function ContributionBody({ row }: { row: CommunityRow }) {
   const lang = row.lang as LangCode;
   switch (row.kind) {
     case "pronunciation":
-      return <div>Aussprache für Lexem #{String(p.lexemeId)}: <b>[{String(p.romanization)}]</b></div>;
+      return <div>{t("Aussprache für Lexem #{id}:", { id: String(p.lexemeId) })} <b dir="auto">[{String(p.romanization)}]</b></div>;
     case "lexeme":
       return <div><Lemma lang={lang}>{String(p.lemma)}</Lemma> <span className="gloss">= {String(p.gloss)}</span> {p.cefr && <CefrBadge level={String(p.cefr)} lang={lang} />}</div>;
     case "sense":
-      return <div>Bedeutung{p.glossLang ? ` (${String(p.glossLang)})` : ""} zu Lexem #{String(p.lexemeId)}: <b>{String(p.gloss)}</b></div>;
+      return <div>{p.glossLang ? t("Bedeutung ({language}) zu Lexem #{id}:", { language: String(p.glossLang), id: String(p.lexemeId) }) : t("Bedeutung zu Lexem #{id}:", { id: String(p.lexemeId) })} <b dir="auto">{String(p.gloss)}</b></div>;
     case "example":
       return <div><Lemma lang={lang}>{String(p.text)}</Lemma>{p.translation && <div className="muted small">{String(p.translation)}</div>}</div>;
     case "translation":
       // Früher gespeicherte Übersetzungsvorschläge; beim Verifizieren entsteht eine Bedeutung in der Zielsprache.
-      return <div>Bedeutung ({String(p.targetLang)}) zu Lexem #{String(p.lexemeId)}: <b>{String(p.targetLemma)}</b></div>;
+      return <div>{t("Bedeutung ({language}) zu Lexem #{id}:", { language: String(p.targetLang), id: String(p.lexemeId) })} <b dir="auto">{String(p.targetLemma)}</b></div>;
     case "retract":
-      return <div>Widerruf von {String(p.target)} #{String(p.targetId)}: <i>{String(p.reason)}</i></div>;
+      return <div>{t("Widerruf von {target} #{id}:", { target: String(p.target), id: String(p.targetId) })} <i dir="auto">{String(p.reason)}</i></div>;
   }
 }
 
@@ -156,11 +157,11 @@ function Suggest({ token, nativeLang }: { token: string; nativeLang: LangCode })
 
   useEffect(() => {
     if (kind === "lexeme") return;
-    const t = setTimeout(() => {
+    const timer = setTimeout(() => {
       if (query.trim().length < 1) return setHits([]);
       api.search(lang, query, nativeLang).then(setHits).catch(() => setHits([]));
     }, 200);
-    return () => clearTimeout(t);
+    return () => clearTimeout(timer);
   }, [query, lang, kind, nativeLang]);
 
   const submit = async (e: FormEvent) => {
@@ -176,10 +177,10 @@ function Suggest({ token, nativeLang }: { token: string; nativeLang: LangCode })
     };
     try {
       await community.submit(token, payloads[kind]);
-      setMsg("Danke! Dein Vorschlag wartet auf Prüfung.");
+      setMsg(t("Danke! Dein Vorschlag wartet auf Prüfung."));
       setText({ ...text, gloss: "", example: "", translation: "", reason: "", lemma: "", pos: "" });
     } catch (err) {
-      setMsg(err instanceof ApiError && err.status === 429 ? "Du hast schon sehr viele offene Vorschläge." : "Der Vorschlag konnte nicht gespeichert werden.");
+      setMsg(err instanceof ApiError && err.status === 429 ? t("Du hast schon sehr viele offene Vorschläge.") : t("Der Vorschlag konnte nicht gespeichert werden."));
     }
   };
 
@@ -187,9 +188,9 @@ function Suggest({ token, nativeLang }: { token: string; nativeLang: LangCode })
 
   return (
     <form className="card stack" onSubmit={submit}>
-      <h2>Vorschlagen</h2>
+      <h2>{t("Vorschlagen")}</h2>
       <label>
-        Was möchtest du ergänzen?
+        {t("Was möchtest du ergänzen?")}
         <select value={kind} onChange={(e) => setKind(e.target.value as SuggestKind)}>
           {(Object.keys(KIND_LABEL) as CommunityRow["kind"][]).filter((k): k is SuggestKind => k !== "translation").map((k) => (
             <option key={k} value={k}>{KIND_LABEL[k]}</option>
@@ -197,10 +198,10 @@ function Suggest({ token, nativeLang }: { token: string; nativeLang: LangCode })
         </select>
       </label>
       <label>
-        Sprache
+        {t("Sprache")}
         <select value={lang} onChange={(e) => setLang(e.target.value as LangCode)}>
           {LANG_CODES.filter((l) => l !== nativeLang).map((l) => (
-            <option key={l} value={l}>{LANGUAGES[l].name}</option>
+            <option key={l} value={l}>{langName(l)}</option>
           ))}
         </select>
       </label>
@@ -208,51 +209,51 @@ function Suggest({ token, nativeLang }: { token: string; nativeLang: LangCode })
       {needsTarget && kind !== "retract" && (
         <div className="stack">
           <label>
-            Wort suchen
-            <input value={query} onChange={(e) => { setQuery(e.target.value); setTarget(null); }} placeholder="Wort eintippen …" />
+            {t("Wort suchen")}
+            <input value={query} onChange={(e) => { setQuery(e.target.value); setTarget(null); }} placeholder={t("Wort eintippen …")} />
           </label>
           {!target && hits.map((h) => (
             <button key={h.id} type="button" className="lookup-pick" onClick={() => setTarget(h)}>
               <Lemma lang={lang}>{h.lemma}</Lemma> <span className="muted small">{h.gloss ?? ""}</span>
             </button>
           ))}
-          {target && <div className="row">Ausgewählt: <Lemma lang={lang}>{target.lemma}</Lemma> <button type="button" className="small-btn" onClick={() => setTarget(null)}>ändern</button></div>}
+          {target && <div className="row">{t("Ausgewählt:")} <Lemma lang={lang}>{target.lemma}</Lemma> <button type="button" className="small-btn" onClick={() => setTarget(null)}>{t("ändern")}</button></div>}
         </div>
       )}
 
       {kind === "lexeme" && (
         <>
-          <label>Wort<input required value={text.lemma} onChange={(e) => setText({ ...text, lemma: e.target.value })} dir={lang === "fa" ? "rtl" : "ltr"} /></label>
-          <label>Wortart (optional)<input value={text.pos} onChange={(e) => setText({ ...text, pos: e.target.value })} placeholder="noun, verb …" /></label>
-          <label>Bedeutung ({LANGUAGES[nativeLang].name})<input required value={text.gloss} onChange={(e) => setText({ ...text, gloss: e.target.value })} /></label>
+          <label>{t("Wort")}<input required value={text.lemma} onChange={(e) => setText({ ...text, lemma: e.target.value })} dir={lang === "fa" ? "rtl" : "ltr"} /></label>
+          <label>{t("Wortart (optional)")}<input value={text.pos} onChange={(e) => setText({ ...text, pos: e.target.value })} placeholder="noun, verb …" /></label>
+          <label>{t("Bedeutung ({language})", { language: langName(nativeLang) })}<input required value={text.gloss} onChange={(e) => setText({ ...text, gloss: e.target.value })} /></label>
         </>
       )}
       {kind === "sense" && (
         <>
-          <label>Sprache der Bedeutung
+          <label>{t("Sprache der Bedeutung")}
             <select value={glossLang} onChange={(e) => setGlossLang(e.target.value as LangCode)}>
-              {LANG_CODES.filter((l) => l !== lang).map((l) => <option key={l} value={l}>{LANGUAGES[l].name}</option>)}
+              {LANG_CODES.filter((l) => l !== lang).map((l) => <option key={l} value={l}>{langName(l)}</option>)}
             </select>
           </label>
-          <label>Weitere Bedeutung ({LANGUAGES[glossLang].name})<input required disabled={!target} value={text.gloss} onChange={(e) => setText({ ...text, gloss: e.target.value })} /></label>
+          <label>{t("Weitere Bedeutung ({language})", { language: langName(glossLang) })}<input required disabled={!target} value={text.gloss} onChange={(e) => setText({ ...text, gloss: e.target.value })} /></label>
         </>
       )}
       {kind === "example" && (
         <>
-          <label>Beispielsatz<input required disabled={!target} value={text.example} onChange={(e) => setText({ ...text, example: e.target.value })} dir={lang === "fa" ? "rtl" : "ltr"} /></label>
-          <label>Übersetzung (optional)<input disabled={!target} value={text.translation} onChange={(e) => setText({ ...text, translation: e.target.value })} /></label>
+          <label>{t("Beispielsatz")}<input required disabled={!target} value={text.example} onChange={(e) => setText({ ...text, example: e.target.value })} dir={lang === "fa" ? "rtl" : "ltr"} /></label>
+          <label>{t("Übersetzung (optional)")}<input disabled={!target} value={text.translation} onChange={(e) => setText({ ...text, translation: e.target.value })} /></label>
         </>
       )}
       {kind === "retract" && (
         <>
-          <label>Lexem-ID der falschen Angabe<input required type="number" value={target?.id ?? ""} onChange={(e) => setTarget({ id: Number(e.target.value), lemma: "", lang, pos: null, gender: null, cefr: null, frequencyRank: null, gloss: null, glossLang: null, romanization: null })} /></label>
-          <label>Begründung<input required minLength={3} value={text.reason} onChange={(e) => setText({ ...text, reason: e.target.value })} /></label>
+          <label>{t("Lexem-ID der falschen Angabe")}<input required type="number" value={target?.id ?? ""} onChange={(e) => setTarget({ id: Number(e.target.value), lemma: "", lang, pos: null, gender: null, cefr: null, frequencyRank: null, gloss: null, glossLang: null, romanization: null })} /></label>
+          <label>{t("Begründung")}<input required minLength={3} value={text.reason} onChange={(e) => setText({ ...text, reason: e.target.value })} /></label>
         </>
       )}
 
       {msg && <div className="muted small" role="status">{msg}</div>}
-      <button className="primary" disabled={needsTarget && kind !== "retract" && !target}>Vorschlag abschicken</button>
-      <div className="muted small">Vorschläge werden erst nach Prüfung im Wörterbuch sichtbar.</div>
+      <button className="primary" disabled={needsTarget && kind !== "retract" && !target}>{t("Vorschlag abschicken")}</button>
+      <div className="muted small">{t("Vorschläge werden erst nach Prüfung im Wörterbuch sichtbar.")}</div>
     </form>
   );
 }
@@ -262,19 +263,19 @@ function MyContributions({ token }: { token: string }) {
   useEffect(() => {
     community.list(token, { mine: true }).then(setRows).catch(() => setRows([]));
   }, [token]);
-  if (rows === null) return <div className="muted">Lade …</div>;
-  if (rows.length === 0) return <Empty>Du hast noch nichts vorgeschlagen.</Empty>;
+  if (rows === null) return <div className="muted">{t("Lade …")}</div>;
+  if (rows.length === 0) return <Empty>{t("Du hast noch nichts vorgeschlagen.")}</Empty>;
   return (
     <ul className="list">
       {rows.map((r) => (
         <li key={r.id} className="card row-card">
           <div className="row">
             <span className="badge subtle">{KIND_LABEL[r.kind]}</span>
-            <span className="badge">{LANGUAGES[r.lang as LangCode]?.name ?? r.lang}</span>
+            <span className="badge">{langName(r.lang)}</span>
             <span className={`badge status-${r.status}`}>{STATUS_LABEL[r.status]}</span>
           </div>
           <ContributionBody row={r} />
-          {r.decisionReason && <div className="muted small">{r.decisionReason}</div>}
+          {r.decisionReason && <div className="muted small">{translateMessage(r.decisionReason)}</div>}
         </li>
       ))}
     </ul>
@@ -301,51 +302,51 @@ function Roles({ token }: { token: string }) {
     setMsg(null);
     try {
       await community.grant(token, email, role, role === "expert" ? lang : null);
-      setMsg(`Rolle an ${email} vergeben.`);
+      setMsg(t("Rolle an {email} vergeben.", { email }));
       setEmail("");
     } catch (err) {
-      setMsg(err instanceof ApiError && err.status === 404 ? "Diese E-Mail ist nicht registriert." : "Vergeben fehlgeschlagen.");
+      setMsg(err instanceof ApiError && err.status === 404 ? t("Diese E-Mail ist nicht registriert.") : t("Vergeben fehlgeschlagen."));
     }
   };
 
   return (
     <div className="stack">
       <div className="card stack">
-        <h2>Deine Rollen</h2>
-        {roles === null ? <div className="muted">Lade …</div> : roles.length === 0 ? (
-          <div className="muted">Du bist Mitglied der Community. Experten werden für jede Sprache von Admins ernannt.</div>
+        <h2>{t("Deine Rollen")}</h2>
+        {roles === null ? <div className="muted">{t("Lade …")}</div> : roles.length === 0 ? (
+          <div className="muted">{t("Du bist Mitglied der Community. Experten werden für jede Sprache von Admins ernannt.")}</div>
         ) : (
           <div className="chips">
             {roles.map((r) => (
               <span key={`${r.role}-${r.lang}`} className="badge">
-                {r.role === "admin" ? "Admin" : `Experte ${LANGUAGES[r.lang as LangCode]?.name ?? r.lang}`}
+                {r.role === "admin" ? t("Admin") : t("Experte {language}", { language: langName(r.lang) })}
               </span>
             ))}
           </div>
         )}
         <div className="muted small">
-          Deine Beiträge: {Object.entries(counts).map(([k, v]) => `${STATUS_LABEL[k as CommunityRow["status"]] ?? k} ${v}`).join(" · ") || "keine"}
+          {t("Deine Beiträge:")} {Object.entries(counts).map(([k, v]) => `${STATUS_LABEL[k as CommunityRow["status"]] ?? k} ${num(v)}`).join(" · ") || t("keine")}
         </div>
       </div>
       {isAdmin && (
         <form className="card stack" onSubmit={grant}>
-          <h2>Rolle vergeben</h2>
-          <label>E-Mail<input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} /></label>
-          <label>Rolle
+          <h2>{t("Rolle vergeben")}</h2>
+          <label>{t("E-Mail")}<input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} /></label>
+          <label>{t("Rolle")}
             <select value={role} onChange={(e) => setRole(e.target.value as "expert" | "admin")}>
-              <option value="expert">Experte</option>
-              <option value="admin">Admin</option>
+              <option value="expert">{t("Experte")}</option>
+              <option value="admin">{t("Admin")}</option>
             </select>
           </label>
           {role === "expert" && (
-            <label>Sprache
+            <label>{t("Sprache")}
               <select value={lang} onChange={(e) => setLang(e.target.value as LangCode)}>
-                {LANG_CODES.map((l) => <option key={l} value={l}>{LANGUAGES[l].name}</option>)}
+                {LANG_CODES.map((l) => <option key={l} value={l}>{langName(l)}</option>)}
               </select>
             </label>
           )}
           {msg && <div className="muted small" role="status">{msg}</div>}
-          <button className="primary">Vergeben</button>
+          <button className="primary">{t("Vergeben")}</button>
         </form>
       )}
     </div>

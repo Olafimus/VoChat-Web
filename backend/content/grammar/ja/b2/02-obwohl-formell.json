@@ -1,0 +1,28 @@
+{"id":"obwohl-formell","topic":"form",
+"title":{"de":"Obwohl: ～にもかかわらず, ～ものの, ～とはいえ","en":"Although: ～にもかかわらず, ～ものの, ～とはいえ"},
+"summary":{"de":"Du kannst Gegensätze auf N2-Niveau ausdrücken und die Nuancen unterscheiden.","en":"You can express contrasts at N2 level and tell the nuances apart."},
+"blocks":[
+{"type":"text","text":{"de":"**～にもかかわらず** heißt „trotz / obwohl“: Das Ergebnis ist überraschend. **～ものの** heißt „zwar …, aber“: Die Tatsache stimmt, doch die erwartete Folge fehlt. **～とはいえ** heißt „auch wenn man sagt, dass …“ und schränkt ein.","en":"**～にもかかわらず** means 'despite / although': the result is surprising. **～ものの** means 'it is true that …, but': the fact holds, the expected consequence does not. **～とはいえ** means 'even though one says …' and adds a restriction."}},
+{"type":"table","head":[{"de":"Wortart","en":"Word type"},"にもかかわらず","ものの","とはいえ"],"rows":[
+[{"de":"Verb","en":"Verb"},"行ったにもかかわらず","行ったものの","行ったとはいえ"],
+[{"de":"い-Adjektiv","en":"i-adjective"},"高いにもかかわらず","高いものの","高いとはいえ"],
+[{"de":"な-Adjektiv","en":"na-adjective"},"便利なのにもかかわらず","便利なものの","便利とはいえ"],
+[{"de":"Nomen","en":"Noun"},"雨にもかかわらず","学生であるものの","春とはいえ"]]},
+{"type":"examples","items":[
+{"text":"大雨**にもかかわらず**、多くの人が集まった。","reading":"おおあめにもかかわらず、おおくのひとがあつまった。","de":"Trotz des starken Regens kamen viele Leute.","en":"Despite the heavy rain, many people gathered."},
+{"text":"何度も注意した**にもかかわらず**、また遅刻した。","reading":"なんどもちゅういしたにもかかわらず、またちこくした。","de":"Obwohl ich ihn mehrmals ermahnt hatte, kam er wieder zu spät.","en":"Although I warned him repeatedly, he was late again."},
+{"text":"新しい辞書を買った**ものの**、まだ使っていない。","reading":"あたらしいじしょをかったものの、まだつかっていない。","de":"Ich habe zwar ein neues Wörterbuch gekauft, aber noch nicht benutzt.","en":"I did buy a new dictionary, but I have not used it yet."},
+{"text":"春**とはいえ**、朝はまだ寒い。","reading":"はるとはいえ、あさはまださむい。","de":"Zwar ist Frühling, aber morgens ist es noch kalt.","en":"Spring or not, mornings are still cold."},
+{"text":"仕事に慣れた**とはいえ**、まだ失敗も多い。","reading":"しごとになれたとはいえ、まだしっぱいもおおい。","de":"Ich habe mich zwar eingearbeitet, mache aber noch viele Fehler.","en":"I have got used to the job, but I still make many mistakes."}]},
+{"type":"tip","text":{"de":"Nach **ものの** folgt kein Befehl und keine Bitte. Nach **にもかかわらず** ebenso: Beide berichten Tatsachen. **とはいえ** kann auch am Satzanfang stehen: とはいえ、油断はできない。","en":"**ものの** is not followed by commands or requests, and neither is **にもかかわらず**: both report facts. **とはいえ** can also open a sentence: とはいえ、油断はできない。"}}],
+"exercises":[
+{"type":"choice","q":"彼は熱がある___、会社へ行った。","options":["おかげで","にもかかわらず","にしたがって","ばかりでなく"],"answer":1,"tr":{"de":"Obwohl er Fieber hatte, ging er zur Arbeit.","en":"Although he had a fever, he went to work."},"why":{"de":"Überraschendes Ergebnis: にもかかわらず.","en":"Surprising result: にもかかわらず."}},
+{"type":"choice","q":"引き受けた___、どうやればいいかわからない。","options":["ものの","ものだから","ことから","かぎり"],"answer":0,"tr":{"de":"Ich habe zwar zugesagt, weiß aber nicht, wie ich es machen soll.","en":"I did accept, but I have no idea how to do it."},"why":{"de":"ものの = zwar …, aber.","en":"ものの = I did …, but."}},
+{"type":"choice","q":"いくら子ども___、やってはいけないことがある。","options":["につき","ながら","とはいえ","ものの"],"answer":2,"tr":{"de":"Auch wenn es ein Kind ist: Manches darf man nicht tun.","en":"Even if it is a child, there are things one must not do."},"why":{"de":"Nur とはいえ folgt hier direkt auf das Nomen mit diesem Sinn.","en":"Only とはいえ can follow the bare noun with this meaning."}},
+{"type":"choice","q":"この部屋は狭い___、駅に近くて便利だ。","options":["おかげで","うちに","ばかりに","ものの"],"answer":3,"tr":{"de":"Das Zimmer ist zwar eng, liegt aber praktisch nah am Bahnhof.","en":"The room is small, but it is conveniently near the station."}},
+{"type":"choice","q":"努力した___もかかわらず、結果は出なかった。","options":["で","に","の","と"],"answer":1,"tr":{"de":"Trotz aller Mühe blieb das Ergebnis aus.","en":"Despite the effort, there were no results."},"why":{"de":"Die Form ist にもかかわらず.","en":"The form is にもかかわらず."}},
+{"type":"choice","q":"便利な___、この機械はあまり使われていない。","options":["ものの","とはいえの","ので","わりの"],"answer":0,"tr":{"de":"Praktisch ist sie zwar, doch die Maschine wird kaum benutzt.","en":"It is handy, yet this machine is rarely used."},"why":{"de":"な-Adjektiv + な + ものの.","en":"na-adjective + な + ものの."}},
+{"type":"type","q":"日曜日___もかかわらず、父は働いている。","answers":["に"],"tr":{"de":"Obwohl Sonntag ist, arbeitet mein Vater.","en":"Although it is Sunday, my father is working."}},
+{"type":"type","q":"夏休み___いえ、宿題がたくさんある。","answers":["とは"],"tr":{"de":"Zwar sind Sommerferien, aber es gibt viele Hausaufgaben.","en":"It may be summer break, but there is lots of homework."}},
+{"type":"order","parts":["約束した","にもかかわらず、","彼は","来な","かった。"],"tr":{"de":"Obwohl er es versprochen hatte, kam er nicht.","en":"Despite promising, he did not come."}},
+{"type":"order","parts":["免許は","取った","ものの、","運転する","自信が","ない。"],"tr":{"de":"Den Führerschein habe ich zwar, aber ich traue mich nicht zu fahren.","en":"I got my licence, but I lack the confidence to drive."}}]}

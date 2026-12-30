@@ -1,0 +1,51 @@
+title: Wissenschaft und Forschung | Science and research | علم و پژوهش
+description: Du kannst über Studien, Experimente und ihre Ergebnisse berichten. | You can report on studies, experiments and their results. | شما می‌توانید دربارهٔ مطالعات، آزمایش‌ها و نتایج آن‌ها گزارش دهید.
+== sentences
+Für die Studie haben die Forscher tausend Befragte ausgewählt. | For the study, the researchers selected a thousand respondents. | پژوهشگران برای این مطالعه هزار پاسخ‌دهنده انتخاب کردند.
+Die Auswertung der Fragebögen wird mehrere Monate dauern. | Evaluating the questionnaires will take several months. | تحلیل پرسش‌نامه‌ها چند ماه طول می‌کشد.
+Mit einer Versuchsreihe im Labor wollen wir unsere Hypothese überprüfen. | With a series of experiments in the lab we want to test our hypothesis. | می‌خواهیم با یک سلسله آزمایش در آزمایشگاه فرضیهٔ خود را بررسی کنیم.
+Die Ergebnisse weisen auf einen Zusammenhang zwischen Schlaf und Gedächtnis hin. | The results point to a connection between sleep and memory. | نتایج از ارتباط میان خواب و حافظه حکایت دارد.
+Diese bahnbrechende Erkenntnis wurde in einer Fachzeitschrift veröffentlicht. | This groundbreaking finding was published in a specialist journal. | این یافتهٔ پیشگامانه در یک نشریهٔ تخصصی منتشر شد.
+Solange die Datenlage so dünn ist, bleibt die Theorie umstritten. | As long as the data are so thin, the theory remains disputed. | تا وقتی داده‌ها این‌قدر اندک است، این نظریه محل بحث می‌ماند.
+== words
+Studie | f | study | مطالعه، پژوهش | Eine neue Studie untersucht den Einfluss von Lärm. | A new study examines the influence of noise. | یک مطالعهٔ جدید تأثیر سروصدا را بررسی می‌کند.
+erforschen | verb | to research, to explore | پژوهش کردن دربارهٔ | Wissenschaftler erforschen das Leben in der Tiefsee. | Scientists are researching life in the deep sea. | دانشمندان دربارهٔ زندگی در اعماق دریا پژوهش می‌کنند.
+Labor | n | laboratory | آزمایشگاه | Im Labor muss man eine Schutzbrille tragen. | You have to wear safety goggles in the laboratory. | در آزمایشگاه باید عینک ایمنی زد.
+Hypothese | f | hypothesis | فرضیه | Die Daten bestätigen unsere Hypothese nicht. | The data do not confirm our hypothesis. | داده‌ها فرضیهٔ ما را تأیید نمی‌کنند.
+wissenschaftlich | adj | scientific, academic | علمی | Dafür gibt es keinen wissenschaftlichen Beweis. | There is no scientific proof for that. | هیچ اثبات علمی‌ای برای آن وجود ندارد.
+Messung | f | measurement | اندازه‌گیری | Die Messung wird dreimal wiederholt. | The measurement is repeated three times. | اندازه‌گیری سه بار تکرار می‌شود.
+Erhebung | f | survey, data collection | گردآوری داده، آمارگیری | Laut einer Erhebung pendeln immer mehr Menschen. | According to a survey, more and more people are commuting. | طبق یک آمارگیری، افراد بیشتری رفت‌وآمد روزانه دارند.
+widerlegen | verb | to disprove, to refute | رد کردن (با دلیل) | Neue Funde widerlegen die alte Annahme. | New finds disprove the old assumption. | یافته‌های جدید فرض قدیمی را رد می‌کنند.
+Durchbruch | m | breakthrough | دستاورد بزرگ، پیشرفت چشمگیر | Dem Team ist ein Durchbruch in der Krebsforschung gelungen. | The team has achieved a breakthrough in cancer research. | این گروه در پژوهش سرطان به دستاوردی بزرگ رسیده است.
+empirisch | adj | empirical | تجربی، میدانی | Die Arbeit stützt sich auf empirische Daten. | The paper is based on empirical data. | این کار بر داده‌های تجربی تکیه دارد.
+Versuchsreihe | f | series of experiments | سلسله آزمایش | Die zweite Versuchsreihe brachte andere Ergebnisse. | The second series of experiments produced different results. | دومین سلسله آزمایش نتایج دیگری داد.
+beobachten | verb | to observe | مشاهده کردن، زیر نظر گرفتن | Die Biologin beobachtet seit Jahren das Verhalten der Vögel. | The biologist has been observing the birds' behaviour for years. | این زیست‌شناس سال‌هاست رفتار پرندگان را زیر نظر دارد.
+Theorie | f | theory | نظریه | In der Theorie klingt das ganz einfach. | In theory that sounds quite simple. | در تئوری خیلی ساده به نظر می‌رسد.
+Stichprobe | f | sample, random check | نمونهٔ آماری | Die Stichprobe ist für solche Aussagen zu klein. | The sample is too small for such statements. | نمونه برای چنین نتیجه‌گیری‌هایی خیلی کوچک است.
+Wirkung | f | effect | اثر | Die Wirkung des Medikaments hält acht Stunden an. | The effect of the medicine lasts eight hours. | اثر دارو هشت ساعت دوام دارد.
+analysieren | verb | to analyse | تحلیل کردن | Wir analysieren die Proben sehr genau. | We analyse the samples very carefully. | نمونه‌ها را بسیار دقیق تحلیل می‌کنیم.
+Phänomen | n | phenomenon | پدیده | Nordlichter sind ein faszinierendes Phänomen. | The northern lights are a fascinating phenomenon. | شفق قطبی پدیده‌ای شگفت‌انگیز است.
+Experiment | n | experiment | آزمایش | Das Experiment lässt sich leicht in der Schule durchführen. | The experiment can easily be carried out at school. | این آزمایش را می‌توان به‌راحتی در مدرسه انجام داد.
+nachweislich | adj | demonstrably, proven | به‌طور اثبات‌شده | Rauchen schadet nachweislich der Gesundheit. | Smoking demonstrably damages your health. | ثابت شده است که سیگار کشیدن به سلامتی آسیب می‌زند.
+These | f | thesis, claim | تز، ادعا | Der Autor vertritt eine gewagte These. | The author puts forward a bold thesis. | نویسنده ادعای جسورانه‌ای مطرح می‌کند.
+Nachweisbarkeit | f | detectability | قابلیت تشخیص | Die Nachweisbarkeit des Stoffes hängt von der Menge ab. | The detectability of the substance depends on the quantity. | قابلیت تشخیص این ماده به مقدار آن بستگی دارد.
+belegen können | expr | to be able to prove, to substantiate | توانستن با مدرک اثبات کردن | Diese Behauptung kann niemand belegen. | Nobody can substantiate this claim. | هیچ‌کس نمی‌تواند این ادعا را با مدرک اثبات کند.
+Befragte | pl | respondents | پاسخ‌دهندگان، پرسش‌شوندگان | Die meisten Befragten sind mit ihrer Arbeit zufrieden. | Most respondents are satisfied with their work. | بیشتر پاسخ‌دهندگان از کار خود راضی‌اند.
+Auswertung | f | evaluation, analysis | ارزیابی، تحلیل داده‌ها | Die Auswertung der Daten dauert noch eine Woche. | The evaluation of the data will take another week. | ارزیابی داده‌ها هنوز یک هفته طول می‌کشد.
+auswerten | verb | to evaluate, to analyse (data) | ارزیابی کردن (داده‌ها) | Das Programm wertet die Antworten automatisch aus. | The program evaluates the answers automatically. | برنامه پاسخ‌ها را به‌طور خودکار ارزیابی می‌کند.
+Zusammenhang | m | connection, correlation | ارتباط | Zwischen beiden Werten besteht ein klarer Zusammenhang. | There is a clear connection between the two values. | میان این دو مقدار ارتباط روشنی وجود دارد.
+repräsentativ | adj | representative | نماینده، معرف | Die Umfrage ist leider nicht repräsentativ. | Unfortunately, the poll is not representative. | متأسفانه این نظرسنجی معرف کل جامعه نیست.
+Erkenntnis | f | finding, insight | یافته، آگاهی | Die Forschung liefert ständig neue Erkenntnisse. | Research constantly delivers new findings. | پژوهش پیوسته یافته‌های تازه‌ای به دست می‌دهد.
+hinweisen auf | verb | to point to, to indicate | دلالت داشتن بر، اشاره کردن به | Alle Spuren weisen auf eine alte Siedlung hin. | All the traces point to an old settlement. | همهٔ نشانه‌ها به یک سکونتگاه قدیمی دلالت دارند.
+theoretisch | adj | theoretical | نظری | Das Buch beginnt mit einem theoretischen Teil. | The book begins with a theoretical section. | کتاب با یک بخش نظری شروع می‌شود.
+Forschungsprojekt | n | research project | طرح پژوهشی | Die Stiftung finanziert das Forschungsprojekt drei Jahre lang. | The foundation is funding the research project for three years. | بنیاد طرح پژوهشی را سه سال تأمین مالی می‌کند.
+Auswirkung | f | impact, consequence | پیامد | Der Klimawandel hat Auswirkungen auf die Landwirtschaft. | Climate change has an impact on agriculture. | تغییرات اقلیمی بر کشاورزی پیامد دارد.
+überprüfen | verb | to check, to verify | بررسی کردن، صحت‌سنجی کردن | Bitte überprüfen Sie die Zahlen noch einmal. | Please check the figures once again. | لطفاً عددها را یک بار دیگر بررسی کنید.
+Datenlage | f | available data, state of the evidence | وضعیت داده‌ها | Zu dieser Frage ist die Datenlage noch dünn. | The data on this question are still thin. | دربارهٔ این پرسش داده‌ها هنوز اندک است.
+Fragebogen | m | questionnaire | پرسش‌نامه | Das Ausfüllen des Fragebogens dauert zehn Minuten. | Filling in the questionnaire takes ten minutes. | پر کردن پرسش‌نامه ده دقیقه طول می‌کشد.
+zurückführen auf | verb | to attribute to, to trace back to | ناشی دانستن از | Die Forscher führen den Effekt auf Stress zurück. | The researchers attribute the effect to stress. | پژوهشگران این اثر را ناشی از استرس می‌دانند.
+Versuchsperson | f | test subject | آزمودنی | Jede Versuchsperson bekommt eine andere Aufgabe. | Each test subject gets a different task. | هر آزمودنی تکلیف متفاوتی می‌گیرد.
+Messgerät | n | measuring device | دستگاه اندازه‌گیری | Das Messgerät zeigt die Temperatur sehr genau an. | The measuring device shows the temperature very precisely. | دستگاه اندازه‌گیری دما را بسیار دقیق نشان می‌دهد.
+bahnbrechend | adj | groundbreaking | پیشگامانه، تحول‌آفرین | Ihre bahnbrechende Entdeckung hat die Medizin verändert. | Her groundbreaking discovery changed medicine. | کشف پیشگامانهٔ او پزشکی را دگرگون کرد.
+Gelehrte | m | scholar | دانشمند، عالم | Schon die Gelehrten der Antike stellten diese Frage. | Even the scholars of antiquity asked this question. | دانشمندان دوران باستان هم این پرسش را مطرح می‌کردند.
+Fachzeitschrift | f | specialist journal | نشریهٔ تخصصی | Ihr Artikel erschien in einer renommierten Fachzeitschrift. | Her article appeared in a renowned specialist journal. | مقالهٔ او در یک نشریهٔ تخصصی معتبر چاپ شد.

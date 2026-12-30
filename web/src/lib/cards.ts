@@ -50,6 +50,7 @@ export function addCard(collections: Collections, input: NewCard): string {
     retention: null,
     pinned: false,
     resetAt: null,
+    introducedAt: null,
     rank: input.rank ?? null,
     origin: input.origin ?? null,
     createdAt: now,
@@ -305,6 +306,33 @@ export function migrateSchedules(collections: Collections, cards: CardRow[]): nu
     const next = scheduleFor(card, reviews, settings);
     collections.cards.update(card.id, (d) => {
       Object.assign(d, next, { ignored: d.ignored ?? false, pinned: d.pinned ?? false, updatedAt: Date.now() });
+    });
+    n++;
+  }
+  return n;
+}
+
+/**
+ * Karten, die nach älteren, lockereren Regeln schon als gekonnt gespeichert sind, neu einstufen (nur der Status;
+ * Stabilität und Fälligkeit bleiben). Karten mit unvollständiger Historie (Sync läuft noch) bleiben unberührt.
+ */
+export function refreshStatuses(collections: Collections, cards: CardRow[]): number {
+  const known = cards.filter((c) => !c.deleted && c.reps > 0 && !!c.stability && (c.status === "review" || c.status === "mastered"));
+  if (known.length === 0) return 0;
+  const byCard = new Map<string, ReviewRow[]>();
+  for (const r of allReviews(collections)) {
+    const list = byCard.get(r.cardId);
+    if (list) list.push(r);
+    else byCard.set(r.cardId, [r]);
+  }
+  const settings = readLearning();
+  let n = 0;
+  for (const card of known) {
+    const next = scheduleFor(card, byCard.get(card.id) ?? [], settings);
+    if (next.reps < card.reps || next.status === card.status) continue;
+    collections.cards.update(card.id, (d) => {
+      d.status = next.status;
+      d.updatedAt = Date.now();
     });
     n++;
   }

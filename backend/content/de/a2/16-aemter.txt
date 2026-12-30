@@ -1,0 +1,50 @@
+title: Ämter und Papiere | Offices and paperwork | اداره‌ها و مدارک
+description: Du kannst beim Amt und bei der Bank dein Anliegen erklären und Papiere abgeben. | You can explain your request at an office or bank and hand in documents. | شما می‌توانید در اداره و بانک کار خود را توضیح دهید و مدارک تحویل بدهید.
+== sentences
+Ich möchte einen Antrag beim Bürgeramt stellen. | I would like to submit an application at the citizens' office. | می‌خواهم در اداره‌ی شهروندی درخواست بدهم.
+Bringen Sie bitte das Original und eine Kopie mit. | Please bring the original and a copy. | لطفاً اصل مدرک و یک کپی همراه بیاورید.
+Mein Aufenthaltstitel ist nur bis Mai gültig. | My residence permit is only valid until May. | اجازه‌ی اقامتم فقط تا ماه مه معتبر است.
+Ziehen Sie eine Wartenummer und warten Sie hier. | Take a queue number and wait here. | یک شماره‌ی نوبت بگیرید و اینجا منتظر بمانید.
+Die Gebühr können Sie per Überweisung bezahlen. | You can pay the fee by bank transfer. | هزینه را می‌توانید با حواله‌ی بانکی پرداخت کنید.
+Die Ausländerbehörde hat besondere Öffnungszeiten. | The immigration office has special opening hours. | اداره‌ی اتباع خارجی ساعت کاری ویژه‌ای دارد.
+== words
+Amt | n | office, authority | اداره | Heute Vormittag muss ich zum Amt. | I have to go to the office this morning. | امروز صبح باید به اداره بروم.
+Gebühr | f | fee | هزینه, کارمزد | Für den neuen Pass zahlt man eine Gebühr. | You pay a fee for the new passport. | برای گذرنامه‌ی جدید باید هزینه پرداخت.
+verlängern | verb | to extend, to renew | تمدید کردن | Ich muss mein Visum rechtzeitig verlängern. | I have to renew my visa in time. | باید ویزایم را به‌موقع تمدید کنم.
+Antrag | m | application | درخواست, تقاضانامه | Der Antrag hat vier Seiten. | The application form has four pages. | تقاضانامه چهار صفحه است.
+Geldautomat | m | cash machine, ATM | خودپرداز | Am Bahnhof gibt es einen Geldautomaten. | There is a cash machine at the station. | در ایستگاه قطار یک خودپرداز هست.
+Erlaubnis | f | permission, permit | اجازه | Ohne Erlaubnis darf man hier nicht parken. | You may not park here without permission. | بدون اجازه نمی‌شود اینجا پارک کرد.
+abgeben | verb | to hand in | تحویل دادن | Bis wann muss ich das Formular abgeben? | By when do I have to hand in the form? | فرم را تا کی باید تحویل بدهم؟
+Regel | f | rule | قاعده, قانون | In diesem Haus gilt eine wichtige Regel. | There is an important rule in this building. | در این ساختمان یک قاعده‌ی مهم وجود دارد.
+Bürgeramt | n | citizens' office | اداره‌ی امور شهروندان | Das Bürgeramt ist gleich neben dem Rathaus. | The citizens' office is right next to the town hall. | اداره‌ی امور شهروندان درست کنار شهرداری است.
+verboten | adj | forbidden | ممنوع | Rauchen ist im ganzen Gebäude verboten. | Smoking is forbidden in the whole building. | سیگار کشیدن در تمام ساختمان ممنوع است.
+Sachbearbeiter | m | case officer, clerk | کارشناس پرونده | Der Sachbearbeiter prüft gerade meine Unterlagen. | The case officer is checking my documents. | کارشناس دارد مدارک مرا بررسی می‌کند.
+Bescheinigung | f | certificate, confirmation | گواهی | Ich brauche eine Bescheinigung von der Schule. | I need a confirmation from the school. | به یک گواهی از مدرسه نیاز دارم.
+abheben | verb | to withdraw (money) | برداشت کردن | Ich will fünfzig Euro vom Konto abheben. | I want to withdraw fifty euros from the account. | می‌خواهم پنجاه یورو از حساب برداشت کنم.
+Kopie | f | copy | کپی | Machen Sie bitte eine Kopie vom Ausweis. | Please make a copy of the ID card. | لطفاً از کارت شناسایی یک کپی بگیرید.
+Pflicht | f | duty, obligation | وظیفه, اجبار | Die Schule ist für alle Kinder Pflicht. | School is compulsory for all children. | مدرسه رفتن برای همه‌ی بچه‌ها اجباری است.
+Passfoto | n | passport photo | عکس پرسنلی | Für den Ausweis brauche ich ein Passfoto. | I need a passport photo for the ID card. | برای کارت شناسایی به عکس پرسنلی نیاز دارم.
+überweisen | verb | to transfer (money) | واریز کردن, حواله کردن | Bitte überweisen Sie das Geld bis Freitag. | Please transfer the money by Friday. | لطفاً پول را تا جمعه واریز کنید.
+Behörde | f | public authority | اداره‌ی دولتی | Die Behörde antwortet erst nach einigen Wochen. | The authority only replies after a few weeks. | این اداره تازه بعد از چند هفته جواب می‌دهد.
+Warteschlange | f | queue | صف | Vor der Tür steht eine lange Warteschlange. | There is a long queue outside the door. | جلوی در صف طولانی‌ای تشکیل شده است.
+Meldebescheinigung | f | registration certificate | گواهی ثبت نشانی | Die Bank verlangt eine Meldebescheinigung. | The bank requires a registration certificate. | بانک گواهی ثبت نشانی می‌خواهد.
+sich anmelden | verb | to register | ثبت‌نام کردن, نشانی خود را ثبت کردن | Nach dem Umzug müssen Sie sich anmelden. | After moving you have to register. | بعد از اسباب‌کشی باید نشانی خود را ثبت کنید.
+Gesetz | n | law | قانون | Das neue Gesetz gilt ab Januar. | The new law applies from January. | قانون جدید از ژانویه اجرا می‌شود.
+beantragen | verb | to apply for | درخواست دادن | Wo kann ich einen neuen Führerschein beantragen? | Where can I apply for a new driving licence? | کجا می‌توانم برای گواهینامه‌ی جدید درخواست بدهم؟
+Konto | n | account | حساب | Ich möchte bei dieser Bank ein Konto eröffnen. | I would like to open an account at this bank. | می‌خواهم در این بانک حساب باز کنم.
+ankreuzen | verb | to tick (a box) | علامت زدن | Sie müssen hier nur Ja oder Nein ankreuzen. | You only have to tick yes or no here. | اینجا فقط باید بله یا خیر را علامت بزنید.
+Original | n | original | اصل | Das Original bekommen Sie sofort zurück. | You will get the original back immediately. | اصل مدرک را فوراً پس می‌گیرید.
+erlauben | verb | to allow, to permit | اجازه دادن | Der Vermieter erlaubt keine Hunde. | The landlord does not allow dogs. | صاحبخانه اجازه‌ی نگهداری سگ نمی‌دهد.
+Vorschrift | f | regulation | مقررات, آیین‌نامه | Diese Vorschrift gilt für alle Besucher. | This regulation applies to all visitors. | این مقررات برای همه‌ی مراجعه‌کنندگان است.
+Öffnungszeiten | pl | opening hours | ساعت کار | Die Öffnungszeiten stehen an der Tür. | The opening hours are on the door. | ساعت کار روی در نوشته شده است.
+Aufenthaltstitel | m | residence permit | اجازه‌ی اقامت | Sie hat einen neuen Aufenthaltstitel beantragt. | She has applied for a new residence permit. | او برای اجازه‌ی اقامت جدید درخواست داده است.
+Strafe | f | fine, penalty | جریمه | Wer ohne Ticket fährt, zahlt eine Strafe. | Whoever travels without a ticket pays a fine. | هر کس بدون بلیت سوار شود جریمه می‌دهد.
+gültig | adj | valid | معتبر | Ist Ihr Reisepass noch gültig? | Is your passport still valid? | آیا گذرنامه‌ی شما هنوز معتبر است؟
+Unterlagen | pl | documents, papers | مدارک | Alle Unterlagen liegen in dieser Mappe. | All the documents are in this folder. | همه‌ی مدارک در این پوشه است.
+verbieten | verb | to forbid | ممنوع کردن | Die Stadt will das Parken hier verbieten. | The city wants to ban parking here. | شهرداری می‌خواهد پارک کردن در اینجا را ممنوع کند.
+Ausländerbehörde | f | immigration office | اداره‌ی اتباع خارجی | Ich habe einen Termin bei der Ausländerbehörde. | I have an appointment at the immigration office. | در اداره‌ی اتباع خارجی وقت ملاقات دارم.
+Überweisung | f | bank transfer | حواله‌ی بانکی | Die Überweisung dauert meistens einen Tag. | The transfer usually takes one day. | حواله‌ی بانکی معمولاً یک روز طول می‌کشد.
+Dokument | n | document | سند, مدرک | Dieses Dokument muss man unterschreiben. | This document has to be signed. | این مدرک باید امضا شود.
+abholen | verb | to collect, to pick up | تحویل گرفتن | Sie können den Ausweis nächste Woche abholen. | You can collect the ID card next week. | می‌توانید کارت شناسایی را هفته‌ی آینده تحویل بگیرید.
+Wartenummer | f | queue number | شماره‌ی نوبت | Meine Wartenummer erscheint auf dem Bildschirm. | My queue number appears on the screen. | شماره‌ی نوبتم روی صفحه نمایش داده می‌شود.
+Beratung | f | advice, counselling | مشاوره | Die Beratung für neue Einwohner ist kostenlos. | Advice for new residents is free. | مشاوره برای ساکنان جدید رایگان است.

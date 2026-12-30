@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { useEffect, useState, type FormEvent } from "react";
-import { LANGUAGES, LANG_CODES, levelOptions, type Cefr, type LangCode, type UserProfile } from "@vochat/shared";
+import { LANG_CODES, LANGUAGES, levelOptions, type Cefr, type LangCode, type UserProfile } from "@vochat/shared";
 import { api, ApiError, community, media } from "../api/client";
 import { Avatar } from "../components/Avatar";
 import { useSession, useSyncStatus } from "../session";
@@ -9,7 +9,9 @@ import { ACCENT_PRESETS, getAccent, getSecondary, getTheme, setAccent, setSecond
 import { readDisplay, writeDisplay, type DisplayPrefs } from "../lib/display";
 import { WordView } from "../components/WordView";
 import { InstallApp } from "../components/PwaBanner";
-import { IconSpeak } from "../components/icons";
+import { PackSettings } from "../components/LanguagePack";
+import { UiLangSwitch } from "../components/ui";
+import { langName, num, t, tn, translateMessage, tx } from "../lib/i18n";
 
 export function ProfilePage() {
   const { user, token, updateProfile, replaceProfile, connect, disconnect, collections } = useSession();
@@ -30,13 +32,13 @@ export function ProfilePage() {
     try {
       const next = await media.uploadAvatar(token, file);
       replaceProfile(next);
-      setAvatarMsg("Profilbild gespeichert.");
+      setAvatarMsg(t("Profilbild gespeichert."));
     } catch (err) {
       setAvatarMsg(
-        err instanceof ApiError && err.status === 413 ? "Das Bild ist zu groß (max. 2 MB)."
-          : err instanceof ApiError && err.status === 415 ? "Nur PNG, JPEG oder WebP."
-          : err instanceof ApiError && err.status === 503 ? "Bildupload ist auf diesem Server noch nicht eingerichtet."
-          : "Upload fehlgeschlagen.",
+        err instanceof ApiError && err.status === 413 ? t("Das Bild ist zu groß (max. 2 MB).")
+          : err instanceof ApiError && err.status === 415 ? t("Nur PNG, JPEG oder WebP.")
+          : err instanceof ApiError && err.status === 503 ? t("Bildupload ist auf diesem Server noch nicht eingerichtet.")
+          : t("Upload fehlgeschlagen."),
       );
     }
   };
@@ -70,22 +72,41 @@ export function ProfilePage() {
     );
   };
 
+  const store = () => updateProfile({ name, nativeLang, learnLangs: learn, bio, profilePublic, showProgress });
+  const saveError = (err: unknown) =>
+    err instanceof ApiError && err.status === 0 ? t("Offline – nicht gespeichert. Bitte erneut versuchen, sobald du online bist.") : t("Speichern fehlgeschlagen.");
+
   const save = async (e: FormEvent) => {
     e.preventDefault();
     setSaved(null);
     try {
-      await updateProfile({ name, nativeLang, learnLangs: learn, bio, profilePublic, showProgress });
-      setSaved("Gespeichert.");
+      await store();
+      setSaved(t("Gespeichert."));
     } catch (err) {
-      setSaved(err instanceof ApiError && err.status === 0 ? "Offline – nicht gespeichert. Bitte erneut versuchen, sobald du online bist." : "Speichern fehlgeschlagen.");
+      setSaved(saveError(err));
+    }
+  };
+
+  /** Der Sprachwechsel lädt neu: Ungespeichertes vorher speichern, sonst nicht wechseln. */
+  const saveBeforeSwitch = async () => {
+    const dirty =
+      name !== user.name || nativeLang !== user.nativeLang || bio !== user.bio || profilePublic !== user.profilePublic || showProgress !== user.showProgress ||
+      JSON.stringify(learn) !== JSON.stringify(user.learnLangs);
+    if (!dirty) return true;
+    try {
+      await store();
+      return true;
+    } catch (err) {
+      window.alert(saveError(err));
+      return false;
     }
   };
 
   const logout = () => {
     const pending = status.pending;
-    if (pending > 0 && !window.confirm(`${pending} Änderungen sind noch nicht synchronisiert. Trotzdem abmelden?`)) return;
+    if (pending > 0 && !window.confirm(tn(pending, "{n} Änderungen sind noch nicht synchronisiert. Trotzdem abmelden?", "{n} Änderungen sind noch nicht synchronisiert. Trotzdem abmelden?"))) return;
     const clearLocal = window.confirm(
-      "Auch die lokalen Daten dieses Kontos von diesem Gerät löschen?\n\nOK: löschen (empfohlen auf geteilten Geräten)\nAbbrechen: auf dem Gerät behalten",
+      t("Auch die lokalen Daten dieses Kontos von diesem Gerät löschen?\n\nOK: löschen (empfohlen auf geteilten Geräten)\nAbbrechen: auf dem Gerät behalten"),
     );
     void disconnect({ clearLocal });
   };
@@ -93,13 +114,13 @@ export function ProfilePage() {
   return (
     <div className="stack">
       <form className="card stack" onSubmit={save}>
-        <h2>Profil</h2>
+        <h2>{t("Profil")}</h2>
         <label>
-          Name
+          {t("Name")}
           <input value={name} onChange={(e) => setName(e.target.value)} />
         </label>
         <label>
-          Muttersprache
+          {t("Muttersprache")}
           <select value={nativeLang} onChange={(e) => setNativeLang(e.target.value as LangCode)}>
             {LANG_CODES.map((l) => (
               <option key={l} value={l}>{LANGUAGES[l].nativeName}</option>
@@ -107,13 +128,13 @@ export function ProfilePage() {
           </select>
         </label>
         <fieldset>
-          <legend>Sprachen, die ich lerne</legend>
+          <legend>{t("Sprachen, die ich lerne")}</legend>
           {LANG_CODES.filter((l) => l !== nativeLang).map((l) => {
             const entry = learn.find((x) => x.lang === l);
             return (
               <div key={l} className="row">
                 <label className="inline">
-                  <input type="checkbox" checked={!!entry} onChange={() => toggle(l)} /> {LANGUAGES[l].name}
+                  <input type="checkbox" checked={!!entry} onChange={() => toggle(l)} /> {langName(l)}
                 </label>
                 {entry && (
                   <select
@@ -121,11 +142,11 @@ export function ProfilePage() {
                     onChange={(e) =>
                       setLearn((prev) => prev.map((x) => (x.lang === l ? { ...x, level: (e.target.value || null) as Cefr | null } : x)))
                     }
-                    aria-label={`Aktueller Stand ${LANGUAGES[l].name}`}
+                    aria-label={t("Aktueller Stand {lang}", { lang: langName(l) })}
                   >
-                    <option value="">Ganz neu</option>
+                    <option value="">{t("Ganz neu")}</option>
                     {levelOptions(l).map((o) => (
-                      <option key={o.value} value={o.value}>Stand {o.label}</option>
+                      <option key={o.value} value={o.value}>{t("Stand {level}", { level: o.label })}</option>
                     ))}
                   </select>
                 )}
@@ -135,11 +156,11 @@ export function ProfilePage() {
                     onChange={(e) =>
                       setLearn((prev) => prev.map((x) => (x.lang === l ? { ...x, targetCefr: (e.target.value || null) as Cefr | null } : x)))
                     }
-                    aria-label={`Ziel-Niveau ${LANGUAGES[l].name}`}
+                    aria-label={t("Ziel-Niveau {lang}", { lang: langName(l) })}
                   >
-                    <option value="">kein Ziel</option>
+                    <option value="">{t("kein Ziel")}</option>
                     {levelOptions(l).map((o) => (
-                      <option key={o.value} value={o.value}>Ziel {o.label}</option>
+                      <option key={o.value} value={o.value}>{t("Ziel {level}", { level: o.label })}</option>
                     ))}
                   </select>
                 )}
@@ -149,14 +170,16 @@ export function ProfilePage() {
         </fieldset>
         {saved && <div className="muted small" role="status">{saved}</div>}
         <div className="row">
-          <button className="primary">Speichern</button>
-          <Link to="/welcome" className="small">Einführung erneut ansehen</Link>
+          <button className="primary">{t("Speichern")}</button>
+          <Link to="/welcome" className="small">{t("Einführung erneut ansehen")}</Link>
         </div>
       </form>
 
+      <PackSettings />
+
       <section className="card stack">
-        <h2>App</h2>
-        <p className="muted small">VoChat lässt sich wie eine App installieren: eigenes Symbol, startet ohne Browserleiste, funktioniert offline.</p>
+        <h2>{t("App")}</h2>
+        <p className="muted small">{t("VoChat lässt sich wie eine App installieren: eigenes Symbol, startet ohne Browserleiste, funktioniert offline.")}</p>
         <InstallApp />
       </section>
 
@@ -165,71 +188,78 @@ export function ProfilePage() {
       <ReputationCard />
 
       <section className="card stack">
-        <h2>Darstellung</h2>
+        <h2>{t("Darstellung")}</h2>
+        <div className="field">
+          <span className="muted small">{t("Sprache der Oberfläche")}</span>
+          <UiLangSwitch beforeSwitch={saveBeforeSwitch} />
+        </div>
         <label>
-          Farbschema
+          {t("Farbschema")}
           <select value={theme} onChange={(e) => { setTheme(e.target.value as Theme); setThemeState(e.target.value as Theme); }}>
-            <option value="system">wie im System</option>
-            <option value="light">hell</option>
-            <option value="dark">dunkel</option>
+            <option value="system">{t("wie im System")}</option>
+            <option value="light">{t("hell")}</option>
+            <option value="dark">{t("dunkel")}</option>
           </select>
         </label>
         <AccentPicker />
       </section>
 
       <section className="card stack">
-        <h2>Profilbild & Sichtbarkeit</h2>
+        <h2>{t("Profilbild & Sichtbarkeit")}</h2>
         <div className="row">
           <Avatar name={user.name} url={user.avatarUrl} size={64} />
           {token && avatarOn === true && (
             <div className="row">
               <label className="file-btn">
-                Bild hochladen
+                {t("Bild hochladen")}
                 <input type="file" accept="image/png,image/jpeg,image/webp" hidden onChange={(e) => e.target.files?.[0] && uploadAvatar(e.target.files[0])} />
               </label>
-              {user.avatarUrl && <button className="small-btn" onClick={removeAvatar}>Entfernen</button>}
+              {user.avatarUrl && <button className="small-btn" onClick={removeAvatar}>{t("Entfernen")}</button>}
             </div>
           )}
         </div>
-        {!token && <div className="muted small">Profilbilder gibt es mit Konto.</div>}
-        {token && avatarOn === false && <div className="muted small">Profilbilder werden aktiviert, sobald der Server einen Medienspeicher hat.</div>}
+        {!token && <div className="muted small">{t("Profilbilder gibt es mit Konto.")}</div>}
+        {token && avatarOn === false && <div className="muted small">{t("Profilbilder werden aktiviert, sobald der Server einen Medienspeicher hat.")}</div>}
         {avatarMsg && <div className="muted small" role="status">{avatarMsg}</div>}
         <label>
-          Über mich
+          {t("Über mich")}
           <textarea value={bio} onChange={(e) => setBio(e.target.value)} maxLength={500} rows={2} />
         </label>
         <label className="inline">
           <input type="checkbox" checked={profilePublic} onChange={(e) => setProfilePublic(e.target.checked)} />
-          Öffentliches Profil (auffindbar, ohne Zustimmung folgbar)
+          {t("Öffentliches Profil (auffindbar, ohne Zustimmung folgbar)")}
         </label>
         <label className="inline">
           <input type="checkbox" checked={showProgress} onChange={(e) => setShowProgress(e.target.checked)} />
-          Lernfortschritt für Freunde sichtbar machen
+          {t("Lernfortschritt für Freunde sichtbar machen")}
         </label>
       </section>
 
       <section className="card stack">
-        <h2>Konto & Sync</h2>
+        <h2>{t("Konto & Sync")}</h2>
         {token ? (
           <>
-            <div className="muted">Angemeldet als <b>{user.email}</b>. Deine Daten werden zwischen Geräten synchronisiert.</div>
-            {user.id && <a href={`/users/${user.id}`}>Mein öffentliches Profil ansehen</a>}
-            {user.roles?.some((r) => r.role === "admin") && <a href="/admin">Verwaltung: Nutzer, Rollen & E-Mail</a>}
-            <div className="small">Status: {status.error ?? (status.online ? "verbunden" : "offline")} · {status.pending} Änderungen warten</div>
+            <div className="muted">{tx("Angemeldet als {email}. Deine Daten werden zwischen Geräten synchronisiert.", { email: <b dir="ltr">{user.email}</b> })}</div>
+            {user.id && <a href={`/users/${user.id}`}>{t("Mein öffentliches Profil ansehen")}</a>}
+            {user.roles?.some((r) => r.role === "admin") && <a href="/admin">{t("Verwaltung: Nutzer, Rollen & E-Mail")}</a>}
+            <div className="small">
+              {tn(status.pending, "Status: {state} · {n} Änderungen warten", "Status: {state} · {n} Änderungen warten", {
+                state: status.error ? translateMessage(status.error) : status.online ? t("verbunden") : t("offline"),
+              })}
+            </div>
             <div className="row">
-              <button className="danger" onClick={logout}>Abmelden</button>
+              <button className="danger" onClick={logout}>{t("Abmelden")}</button>
             </div>
           </>
         ) : (
           <>
             <div className="muted">
-              Du nutzt VoChat gerade <b>lokal</b> auf diesem Gerät. Alles funktioniert ohne Konto. Mit Konto synchronisierst du
-              Wortschatz, Lernfortschritt und Sammlungen zwischen Geräten und kannst Sammlungen teilen und bewerten.
+              {tx("Du nutzt VoChat gerade {local} auf diesem Gerät. Alles funktioniert ohne Konto. Mit Konto synchronisierst du Wortschatz, Lernfortschritt und Sammlungen zwischen Geräten und kannst Sammlungen teilen und bewerten.", { local: <b>{t("lokal")}</b> })}
             </div>
-            <div className="small muted">Lokal gespeichert: {collections ? "Wortschatz & Fortschritt" : ""}</div>
+            <div className="small muted">{t("Lokal gespeichert: {what}", { what: collections ? t("Wortschatz & Fortschritt") : "" })}</div>
             <AuthForm
-              onAuthenticated={(t, u) => {
-                void connect(t, u);
+              onAuthenticated={(token, u) => {
+                void connect(token, u);
               }}
             />
           </>
@@ -237,7 +267,7 @@ export function ProfilePage() {
       </section>
 
       <section className="card small">
-        <Link to="/about">Quellen & Lizenzen</Link> – woher Wörter, Niveau-Listen, Schrift und Aussprache kommen.
+        {tx("{link} – woher Wörter, Niveau-Listen, Schrift und Aussprache kommen.", { link: <Link to="/about">{t("Quellen & Lizenzen")}</Link> })}
       </section>
     </div>
   );
@@ -260,36 +290,36 @@ function DisplaySettings() {
   );
   return (
     <section className="card stack">
-      <h2>Wortanzeige</h2>
-      <div className="muted small">Gilt überall: Chat, Wortschatz, Lernen, Lernpfade und Sammlungen.</div>
+      <h2>{t("Wortanzeige")}</h2>
+      <div className="muted small">{t("Gilt überall: Chat, Wortschatz, Lernen, Lernpfade und Sammlungen.")}</div>
       <div className="stack" style={{ gap: "0.4rem" }}>
-        {box("pronunciation", "Aussprache anzeigen (Persisch, Japanisch)")}
-        {box("pronunciationInline", "Aussprache neben dem Wort (sonst darunter)")}
-        {box("gloss", "Bedeutung")}
-        {box("cefr", "Niveau (A1–C2)")}
-        {box("gender", "Genus")}
-        {box("pos", "Wortart")}
-        {box("audio", "Aussprache-Knopf zum Anhören")}
-        {box("autoplay", "Beim Lernen automatisch vorlesen")}
+        {box("pronunciation", t("Aussprache anzeigen (Persisch, Japanisch)"))}
+        {box("pronunciationInline", t("Aussprache neben dem Wort (sonst darunter)"))}
+        {box("gloss", t("Bedeutung"))}
+        {box("cefr", t("Niveau (A1–C2)"))}
+        {box("gender", t("Genus"))}
+        {box("pos", t("Wortart"))}
+        {box("audio", t("Aussprache-Knopf zum Anhören"))}
+        {box("autoplay", t("Beim Lernen automatisch vorlesen"))}
       </div>
       <label>
-        Stimme, wenn es keine Aufnahme gibt
+        {t("Stimme, wenn es keine Aufnahme gibt")}
         <select value={d.voice} onChange={(e) => update({ voice: e.target.value as DisplayPrefs["voice"] })}>
-          <option value="auto">automatisch: Aufnahme → Gerätestimme → erzeugt</option>
-          <option value="device">nur Gerätestimme (offline)</option>
-          <option value="generated">immer erzeugte Aussprache (eSpeak NG)</option>
+          <option value="auto">{t("automatisch: Aufnahme → Gerätestimme → erzeugt")}</option>
+          <option value="device">{t("nur Gerätestimme (offline)")}</option>
+          <option value="generated">{t("immer erzeugte Aussprache (eSpeak NG)")}</option>
         </select>
       </label>
       <label>
-        Schriftgröße
+        {t("Schriftgröße")}
         <select value={d.size} onChange={(e) => update({ size: e.target.value as DisplayPrefs["size"] })}>
-          <option value="normal">normal</option>
-          <option value="large">groß</option>
+          <option value="normal">{t("normal")}</option>
+          <option value="large">{t("groß")}</option>
         </select>
       </label>
       <div className="card" style={{ boxShadow: "none" }}>
-        <div className="muted small">Vorschau</div>
-        <WordView lemma="آب" lang="fa" pronunciation="āb" gloss="Wasser" cefr="A1" pos="noun" gender="n" />
+        <div className="muted small">{t("Vorschau")}</div>
+        <WordView lemma="آب" lang="fa" pronunciation="āb" gloss={t("Wasser")} cefr="A1" pos="noun" gender="n" />
       </div>
     </section>
   );
@@ -305,10 +335,14 @@ function ReputationCard() {
   if (!token || !rep) return null;
   return (
     <section className="card stack">
-      <h2>Community-Punkte: {rep.score}</h2>
+      <h2>{t("Community-Punkte: {score}", { score: rep.score })}</h2>
       <div className="muted small">
-        {rep.verifiedContributions} verifizierte Beiträge · {rep.agreeingVotes} passende Bewertungen · Kommentare {rep.commentScore >= 0 ? "+" : ""}
-        {rep.commentScore} · {rep.expertActions} Expertenprüfungen
+        {[
+          tn(rep.verifiedContributions, "{n} verifizierte Beiträge", "{n} verifizierte Beiträge"),
+          tn(rep.agreeingVotes, "{n} passende Bewertungen", "{n} passende Bewertungen"),
+          t("Kommentare {score}", { score: `${rep.commentScore >= 0 ? "+" : ""}${num(rep.commentScore)}` }),
+          tn(rep.expertActions, "{n} Expertenprüfungen", "{n} Expertenprüfungen"),
+        ].join(" · ")}
       </div>
     </section>
   );
@@ -327,12 +361,12 @@ function AccentPicker() {
     setSecondary(color);
     setSecondaryState(color?.toLowerCase() ?? null);
   };
-  const secondaryPresets = ACCENT_PRESETS.filter((p) => p.name !== "Graphit");
+  const secondaryPresets = ACCENT_PRESETS.filter((p) => p.name !== "Graphit"); // i18n-ok: Vergleich mit dem unübersetzten Namen
   const customSecondary = secondary !== null && !secondaryPresets.some((p) => p.color === secondary);
   return (
     <div className="stack">
-      <span className="muted small">Hauptfarbe – Zweitfarbe, Hintergründe und Diagramme passen sich an.</span>
-      <div className="swatches" role="radiogroup" aria-label="Hauptfarbe">
+      <span className="muted small">{t("Hauptfarbe – Zweitfarbe, Hintergründe und Diagramme passen sich an.")}</span>
+      <div className="swatches" role="radiogroup" aria-label={t("Hauptfarbe")}>
         {ACCENT_PRESETS.map((p) => (
           <button
             key={p.color}
@@ -341,20 +375,20 @@ function AccentPicker() {
             aria-checked={accent === p.color}
             className={`swatch ${accent === p.color ? "on" : ""}`}
             style={{ background: p.color }}
-            title={p.name}
-            aria-label={p.name}
+            title={t(p.name)}
+            aria-label={t(p.name)}
             onClick={() => pick(p.color)}
           />
         ))}
-        <label className={`swatch custom ${custom ? "on" : ""}`} title="Eigene Farbe" style={custom ? { background: accent } : undefined}>
+        <label className={`swatch custom ${custom ? "on" : ""}`} title={t("Eigene Farbe")} style={custom ? { background: accent } : undefined}>
           <span aria-hidden>+</span>
-          <input type="color" value={accent} onChange={(e) => pick(e.target.value)} aria-label="Eigene Farbe" />
+          <input type="color" value={accent} onChange={(e) => pick(e.target.value)} aria-label={t("Eigene Farbe")} />
         </label>
       </div>
-      <span className="muted small">Zweitfarbe – für Hervorhebungen, Serien-Abzeichen und Warmtöne. „Auto“ passt sie zur Hauptfarbe an.</span>
-      <div className="swatches" role="radiogroup" aria-label="Zweitfarbe">
-        <button type="button" role="radio" aria-checked={secondary === null} className={`swatch auto ${secondary === null ? "on" : ""}`} onClick={() => pickSecondary(null)} title="Automatisch">
-          Auto
+      <span className="muted small">{t("Zweitfarbe – für Hervorhebungen, Serien-Abzeichen und Warmtöne. „Auto“ passt sie zur Hauptfarbe an.")}</span>
+      <div className="swatches" role="radiogroup" aria-label={t("Zweitfarbe")}>
+        <button type="button" role="radio" aria-checked={secondary === null} className={`swatch auto ${secondary === null ? "on" : ""}`} onClick={() => pickSecondary(null)} title={t("Automatisch")}>
+          {t("Auto")}
         </button>
         {secondaryPresets.map((p) => (
           <button
@@ -364,14 +398,14 @@ function AccentPicker() {
             aria-checked={secondary === p.color}
             className={`swatch ${secondary === p.color ? "on" : ""}`}
             style={{ background: p.color }}
-            title={p.name}
-            aria-label={p.name}
+            title={t(p.name)}
+            aria-label={t(p.name)}
             onClick={() => pickSecondary(p.color)}
           />
         ))}
-        <label className={`swatch custom ${customSecondary ? "on" : ""}`} title="Eigene Farbe" style={customSecondary ? { background: secondary } : undefined}>
+        <label className={`swatch custom ${customSecondary ? "on" : ""}`} title={t("Eigene Farbe")} style={customSecondary ? { background: secondary } : undefined}>
           <span aria-hidden>+</span>
-          <input type="color" value={secondary ?? "#ff6b4a"} onChange={(e) => pickSecondary(e.target.value)} aria-label="Eigene Zweitfarbe" />
+          <input type="color" value={secondary ?? "#ff6b4a"} onChange={(e) => pickSecondary(e.target.value)} aria-label={t("Eigene Zweitfarbe")} />
         </label>
       </div>
     </div>

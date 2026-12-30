@@ -3,18 +3,21 @@ const { execFileSync } = require("node:child_process");
 const path = require("node:path");
 // Korrektur-Benachrichtigung: Wort in der Sammlung, Experte korrigiert die Bedeutung → Lernende sehen den
 // genauen Diff, entscheiden über Übernehmen/Ignorieren und ob der Lernstand bleibt.
-const BASE = process.env.BASE_URL || "http://localhost:417400";
+const BASE = process.env.BASE_URL || "http://localhost:41730";
 const API = process.env.API_URL || "http://localhost:41787";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
+let undo = async () => {};
 (async () => {
-  const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true });
+  const browser = await chromium.launch({ channel: "chrome" });
+  const page = await browser.newPage({ locale: "de-DE", viewport: { width: 390, height: 844 }, isMobile: true });
+  // Angebot, die Sprache aufs Gerät zu laden, überspringen (geprüft in packs.cjs).
+  await page.addInitScript(() => ["es", "fa", "en", "de", "ja"].forEach((l) => localStorage.setItem("vochat.packLater." + l, "1")));
   const log = (...x) => console.log(...x);
   const email = `corr${Date.now()}@example.com`;
   await page.goto(BASE + "/profile", { waitUntil: "load" });
   await page.getByRole("checkbox", { name: "Spanisch", exact: true }).check();
   await page.getByRole("button", { name: "Speichern" }).first().click();
-  const konto = page.locator("section.card");
+  const konto = page.locator("section.card").filter({ has: page.getByRole("heading", { name: "Konto & Sync" }) });
   await konto.locator(".segmented button").nth(1).click();
   await konto.getByLabel("Name", { exact: true }).fill("Korrektur-Test");
   await konto.getByLabel("E-Mail").fill(email);
@@ -28,6 +31,15 @@ const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
   await page.goto(BASE + "/paths?open=builtin:es:top500", { waitUntil: "load" });
   await page.getByRole("button", { name: "+ Lernliste" }).first().click();
   await page.waitForTimeout(600);
+  await page.goto(BASE + "/learn", { waitUntil: "load" });
+  // Erst kennenlernen: ansehen und einmal schreiben
+  const intro = page.locator("[data-intro-step]");
+  const word = (await intro.locator("[lang=es]").first().innerText()).trim();
+  while ((await intro.getAttribute("data-intro-step")) !== "write") await intro.getByRole("button", { name: "Weiter" }).click();
+  await intro.getByLabel("Antwort").fill(word);
+  await intro.getByRole("button", { name: "Prüfen" }).click();
+  await intro.getByRole("button", { name: "Weiter" }).click();
+  await page.waitForTimeout(1500); // Abgleich mit dem Server
   await page.goto(BASE + "/learn", { waitUntil: "load" });
   await page.getByRole("button", { name: "Bedeutung zeigen" }).click();
   await page.locator(".grade").nth(2).click();
@@ -56,6 +68,13 @@ const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
   const r = await fetch(`${API}/review/lexemes/${entry.id}`, { method: "POST", headers: auth, body: JSON.stringify({ action: "editSense", senseId: sense.id, gloss: corrected }) });
   log("Experte korrigiert:", r.status, `„${sense.gloss}“ → „${corrected}“`);
 
+  // Die Korrektur trifft das echte Wörterbuch der Entwicklungsdatenbank: am Ende (auch bei Fehlern) zurücknehmen.
+  undo = async () => {
+    const q = await (await fetch(`${API}/review/lexemes?lang=es&glossLang=en&limit=100&q=${encodeURIComponent(lemma)}`, { headers: auth })).json();
+    const own = q.items?.find((e) => e.id === entry.id)?.senses.find((x) => x.gloss === corrected);
+    const res = own && (await fetch(`${API}/review/lexemes/${entry.id}`, { method: "POST", headers: auth, body: JSON.stringify({ action: "editSense", senseId: own.id, gloss: sense.gloss }) }));
+    log(res?.ok ? "Korrektur zurückgenommen" : `ACHTUNG: „${corrected}“ steht noch im Wörterbuch`);
+  };
   // Lernende: Abgleich → Vorschlag mit Diff
   await page.getByRole("button", { name: "Mit Wörterbuch abgleichen" }).click();
   await page.locator(".updates").waitFor({ timeout: 15000 });
@@ -73,8 +92,10 @@ const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
   log("Panel nach Übernehmen:", (await page.locator(".updates").count()) === 0 ? "weg" : "noch da");
   const glossNow = await page.locator(".word-view .gloss").first().innerText();
   log("Bedeutung jetzt:", glossNow);
+  await undo();
   await browser.close();
-})().catch((e) => {
+})().catch(async (e) => {
+  await undo().catch(() => {});
   console.error("FEHLER", e.message.split("\n").slice(0, 3).join(" / "));
   process.exit(1);
 });

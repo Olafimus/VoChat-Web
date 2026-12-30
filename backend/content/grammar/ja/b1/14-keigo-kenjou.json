@@ -1,0 +1,33 @@
+{"id":"keigo-kenjou","topic":"politeness",
+"title":{"de":"Keigo II: Bescheidenheitssprache (謙譲語)","en":"Keigo II: humble language (謙譲語)"},
+"summary":{"de":"Du kannst eigene Handlungen gegenüber Höhergestellten bescheiden ausdrücken.","en":"You can humbly describe your own actions towards people of higher standing."},
+"blocks":[
+{"type":"text","text":{"de":"**謙譲語** (けんじょうご) macht **die eigene Seite** klein und ehrt damit das Gegenüber. Es gilt für dich selbst und deine Gruppe, etwa Kollegen, wenn du mit Kunden sprichst.","en":"**謙譲語** (けんじょうご) lowers **your own side** and thereby honours the other person. It applies to you and your group, such as colleagues when you talk to customers."}},
+{"type":"text","text":{"de":"Regel: **お + Verbstamm + する** (お持ちします), bei Nomen mit chinesischer Lesung **ご + Nomen + する** (ご案内します). Noch höflicher ist いたす statt する.","en":"Rule: **お + verb stem + する** (お持ちします), with Sino-Japanese nouns **ご + noun + する** (ご案内します). いたす instead of する is even more polite."}},
+{"type":"table","head":[{"de":"Normal","en":"Plain"},{"de":"Bescheidene Form","en":"Humble"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+["行く・来る","まいる",{"de":"gehen, kommen","en":"go, come"}],
+["訪ねる・聞く","うかがう",{"de":"besuchen, fragen","en":"visit, ask"}],
+["いる","おる",{"de":"da sein","en":"be"}],
+["する","いたす",{"de":"tun","en":"do"}],
+["言う","申す",{"de":"sagen, heißen","en":"say, be called"}],
+["食べる・もらう","いただく",{"de":"essen, bekommen","en":"eat, receive"}],
+["見る","拝見する",{"de":"ansehen","en":"look at"}]]},
+{"type":"examples","items":[
+{"text":"お荷物を**お持ちします**。","reading":"おにもつをおもちします。","de":"Ich trage Ihr Gepäck.","en":"Let me carry your luggage."},
+{"text":"駅まで**ご案内いたします**。","reading":"えきまでごあんないいたします。","de":"Ich begleite Sie zum Bahnhof.","en":"I will show you to the station."},
+{"text":"はじめまして。山田と**申します**。","reading":"はじめまして。やまだともうします。","de":"Freut mich, mein Name ist Yamada.","en":"How do you do. My name is Yamada."},
+{"text":"明日、三時に**うかがいます**。","reading":"あした、さんじにうかがいます。","de":"Ich komme morgen um drei zu Ihnen.","en":"I will call on you at three tomorrow."},
+{"text":"お手紙を**拝見しました**。","reading":"おてがみをはいけんしました。","de":"Ich habe Ihren Brief gelesen.","en":"I have read your letter."}]},
+{"type":"tip","text":{"de":"Häufiger Fehler: Kunden gegenüber お待ちして**ください**. Das ist bescheiden und gilt nur für dich. Für den Gast heißt es **お待ちください**.","en":"Common mistake: telling a customer お待ちして**ください**. That is humble and only for you. For the guest say **お待ちください**."}}],
+"exercises":[
+{"type":"choice","q":"そのかばん、私が___。","options":["お持ちになります","お持ちします","お持ちください","持たれます"],"answer":1,"why":{"de":"Eigene Handlung: お … する.","en":"Your own action: お … する."}},
+{"type":"choice","q":"私はドイツから___。","options":["まいりました","いらっしゃいました","おいでになりました","召し上がりました"],"answer":0,"why":{"de":"来る bescheiden: まいる.","en":"Humble 来る: まいる."}},
+{"type":"choice","q":"先生に辞書を___。","options":["召し上がりました","くださいました","いただきました","おっしゃいました"],"answer":2,"why":{"de":"もらう → いただく.","en":"もらう → いただく."}},
+{"type":"choice","q":"私は鈴木と___。","options":["おっしゃいます","いらっしゃいます","なさいます","申します"],"answer":3},
+{"type":"choice","q":"お客様、私がホテルまで___します。","options":["ご送り","お送り","お送りに","送られ"],"answer":1,"why":{"de":"Japanisches Verb: お + Stamm.","en":"Native verb: お + stem."}},
+{"type":"choice","q":"明日は一日中、うちに___。","options":["いらっしゃいます","おいでになります","おります","ご覧になります"],"answer":2,"why":{"de":"いる bescheiden: おる.","en":"Humble いる: おる."}},
+{"type":"type","q":"お写真を___しました。（見る・謙譲語）","answers":["拝見","はいけん"],"tr":{"de":"Ich habe mir Ihr Foto angesehen.","en":"I have looked at your photo."}},
+{"type":"type","q":"後で私からご連絡___ます。","answers":["し","いたし","致し"],"tr":{"de":"Ich melde mich später bei Ihnen.","en":"I will contact you later."}},
+{"type":"order","parts":["私が","町を","ご案内","いたします"],"also":[[1,0,2,3]],"tr":{"de":"Ich zeige Ihnen die Stadt.","en":"I will show you around town."}},
+{"type":"order","parts":["ちょっと","お聞きしたい","ことが","あるんですが"],"tr":{"de":"Ich hätte da eine kurze Frage.","en":"There is something I would like to ask you."}}
+]}

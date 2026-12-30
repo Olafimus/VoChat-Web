@@ -1,0 +1,48 @@
+title: Ein ganz normaler Tag | An ordinary day | یک روز معمولی
+description: Du kannst deinen Tagesablauf mit Zeiten und Häufigkeit erzählen. | You can describe your daily routine with times and frequency. | شما می‌توانید برنامهٔ روزانهٔ خود را با ساعت و دفعات تعریف کنید.
+grammar: te
+== sentences
+毎朝六時に起きて、歯を磨きます。 | Jeden Morgen stehe ich um sechs auf und putze mir die Zähne. | Every morning I get up at six and brush my teeth.
+午前は働いて、午後は休みます。 | Vormittags arbeite ich, nachmittags ruhe ich mich aus. | I work in the morning and rest in the afternoon.
+兄は銀行に勤めています。 | Mein älterer Bruder arbeitet bei einer Bank. | My older brother works at a bank.
+今晩は早く帰って、すぐに寝ます。 | Heute Abend komme ich früh heim und gehe gleich ins Bett. | Tonight I'll come home early and go straight to bed.
+ちょっと待ってください。今、行きます。 | Warte bitte kurz. Ich komme gleich. | Please wait a moment. I'm coming now.
+時々、友達の家へ行きます。 | Manchmal gehe ich zu einem Freund. | Sometimes I go to a friend's house.
+== words
+起きる | おきる | verb | aufstehen, aufwachen | to get up, to wake up | بیدار شدن، بلند شدن | 七時に起きて、朝御飯を食べます。 | Ich stehe um sieben auf und frühstücke. | I get up at seven and eat breakfast.
+朝 | あさ | noun | Morgen | morning | صبح | ここの朝はとても静かです。 | Die Morgen hier sind sehr ruhig. | The mornings here are very quiet.
+行く | いく | verb | gehen, fahren | to go | رفتن | バスで学校へ行きます。 | Ich fahre mit dem Bus zur Schule. | I go to school by bus.
+時間 | じかん | noun | Zeit, Stunde | time, hour | وقت، ساعت | 今日は時間がありません。 | Heute habe ich keine Zeit. | I have no time today.
+歯 | は | noun | Zahn | tooth | دندان | 寝る前に歯を磨いてください。 | Putz dir bitte vor dem Schlafen die Zähne. | Please brush your teeth before bed.
+いつも | いつも | adv | immer | always | همیشه | 母はいつも忙しいです。 | Meine Mutter ist immer beschäftigt. | My mother is always busy.
+働く | はたらく | verb | arbeiten | to work | کار کردن | 姉は病院で働いています。 | Meine Schwester arbeitet im Krankenhaus. | My sister works at a hospital.
+昼 | ひる | noun | Mittag, Tag | noon, daytime | ظهر، روز | 昼は会社で食べます。 | Mittags esse ich in der Firma. | At noon I eat at the office.
+寝る | ねる | verb | schlafen, ins Bett gehen | to sleep, to go to bed | خوابیدن | 子供はもう寝ています。 | Das Kind schläft schon. | The child is already asleep.
+時計 | とけい | noun | Uhr | clock, watch | ساعت | 時計を見てください。 | Schauen Sie bitte auf die Uhr. | Please look at the clock.
+帰る | かえる | verb | heimkehren, zurückgehen | to go home, to return | برگشتن | 六時に家へ帰ります。 | Um sechs gehe ich nach Hause. | I go home at six.
+晩 | ばん | noun | Abend | evening | شب، غروب | 朝から晩まで働きました。 | Ich habe von früh bis spät gearbeitet. | I worked from morning till evening.
+よく | よく | adv | oft, gut | often, well | اغلب، خوب | 日曜日はよく映画を見ます。 | Sonntags sehe ich oft Filme. | I often watch films on Sundays.
+磨く | みがく | verb | putzen, polieren | to brush, to polish | مسواک زدن، برق انداختن | 父は靴を磨いています。 | Mein Vater putzt seine Schuhe. | My father is polishing his shoes.
+午前 | ごぜん | noun | Vormittag | a.m., morning | قبل از ظهر | 午前九時に仕事を始めます。 | Um neun Uhr vormittags beginne ich zu arbeiten. | I start work at nine a.m.
+来る | くる | verb | kommen | to come | آمدن | こちらに来てください。 | Kommen Sie bitte hierher. | Please come this way.
+今 | いま | noun | jetzt | now | الان | 今、本を読んでいます。 | Ich lese gerade ein Buch. | I am reading a book now.
+夕方 | ゆうがた | noun | früher Abend | early evening | عصر | 夕方、犬と散歩します。 | Am frühen Abend gehe ich mit dem Hund spazieren. | In the early evening I walk the dog.
+休む | やすむ | verb | sich ausruhen, fehlen | to rest, to take time off | استراحت کردن، مرخصی گرفتن | 少し休んでください。 | Ruhen Sie sich bitte ein wenig aus. | Please rest a little.
+半 | はん | noun | halb (Uhrzeit) | half past | و نیم | 八時半に会社に行きます。 | Um halb neun gehe ich in die Firma. | I go to the office at half past eight.
+毎朝 | まいあさ | noun | jeden Morgen | every morning | هر صبح | 毎朝新聞を読みます。 | Ich lese jeden Morgen Zeitung. | I read the newspaper every morning.
+出る | でる | verb | hinausgehen, verlassen | to leave, to go out | خارج شدن | 毎朝八時に家を出ます。 | Jeden Morgen verlasse ich um acht das Haus. | I leave home at eight every morning.
+夜 | よる | noun | Nacht, Abend | night | شب | 夜は静かにしてください。 | Seien Sie nachts bitte leise. | Please be quiet at night.
+忙しい | いそがしい | adj | beschäftigt, viel zu tun | busy | پرمشغله، سرشلوغ | 今週はとても忙しいです。 | Diese Woche habe ich sehr viel zu tun. | I am very busy this week.
+午後 | ごご | noun | Nachmittag | p.m., afternoon | بعد از ظهر | 午後は図書館で勉強します。 | Nachmittags lerne ich in der Bibliothek. | In the afternoon I study at the library.
+入る | はいる | verb | hineingehen | to enter | وارد شدن | 部屋に入ってください。 | Treten Sie bitte ins Zimmer ein. | Please come into the room.
+今朝 | けさ | noun | heute Morgen | this morning | امروز صبح | 今朝は早く起きました。 | Heute Morgen bin ich früh aufgestanden. | I got up early this morning.
+休み | やすみ | noun | Pause, freier Tag | break, day off | تعطیلی، استراحت | 明日は仕事が休みです。 | Morgen habe ich frei. | I have the day off tomorrow.
+出かける | でかける | verb | ausgehen, losgehen | to go out | بیرون رفتن | 母は買い物に出かけています。 | Meine Mutter ist gerade einkaufen. | My mother is out shopping.
+今晩 | こんばん | noun | heute Abend | this evening, tonight | امشب | 今晩は何を食べますか。 | Was isst du heute Abend? | What will you eat tonight?
+ちょうど | ちょうど | adv | genau, gerade | exactly, just | دقیقاً | 今、ちょうど十二時です。 | Es ist jetzt genau zwölf Uhr. | It is exactly twelve o'clock now.
+勤める | つとめる | verb | angestellt sein, arbeiten bei | to work for | شاغل بودن، خدمت کردن | 父はこの会社に勤めています。 | Mein Vater ist bei dieser Firma angestellt. | My father works for this company.
+昨夜 | ゆうべ | noun | gestern Abend, letzte Nacht | last night | دیشب | 昨夜はよく寝ました。 | Letzte Nacht habe ich gut geschlafen. | I slept well last night.
+時々 | ときどき | adv | manchmal | sometimes | گاهی | 時々、料理を作ります。 | Manchmal koche ich. | I sometimes cook.
+毎晩 | まいばん | noun | jeden Abend | every evening | هر شب | 毎晩、日記を書いています。 | Ich schreibe jeden Abend Tagebuch. | I write in my diary every evening.
+すぐに | すぐに | adv | sofort, gleich | immediately, soon | فوراً، زود | すぐに帰って来てください。 | Komm bitte gleich nach Hause. | Please come home right away.
+毎日 | まいにち | noun | jeden Tag | every day | هر روز | 毎日、日本語を勉強しています。 | Ich lerne jeden Tag Japanisch. | I study Japanese every day.

@@ -1,0 +1,35 @@
+{"id":"fragen-ka","topic":"syntax",
+"title":{"de":"Fragen mit か und Fragewörtern","en":"Questions with か and question words"},
+"summary":{"de":"Du kannst Ja/Nein-Fragen stellen und nach was, wer, wo, wann und wie viel fragen.","en":"You can ask yes/no questions and ask what, who, where, when and how much."},
+"blocks":[
+{"type":"text","text":{"de":"Für eine Frage hängst du **か** ans Satzende. Die Wortstellung bleibt gleich. Normalerweise schreibt man danach einen Punkt „。“, kein Fragezeichen.","en":"To make a question, add **か** to the end of the sentence. The word order stays the same. Normally a full stop “。” follows, not a question mark."}},
+{"type":"text","text":{"de":"Ein Fragewort steht **an derselben Stelle** wie später die Antwort. Es wandert nicht an den Satzanfang wie im Deutschen.","en":"A question word stands **in the same place** where the answer will be. It does not move to the front as in English."}},
+{"type":"table","head":[{"de":"Fragewort","en":"Question word"},{"de":"Lesung","en":"Reading"},{"de":"Bedeutung","en":"Meaning"}],"rows":[
+["何","なに / なん",{"de":"was","en":"what"}],
+["だれ","だれ",{"de":"wer","en":"who"}],
+["どこ","どこ",{"de":"wo","en":"where"}],
+["いつ","いつ",{"de":"wann","en":"when"}],
+["いくら","いくら",{"de":"wie teuer","en":"how much"}],
+["どう","どう",{"de":"wie","en":"how"}],
+["どうして","どうして",{"de":"warum","en":"why"}]]},
+{"type":"examples","items":[
+{"text":"学生です**か**。","reading":"がくせいですか。","de":"Bist du Student?","en":"Are you a student?"},
+{"text":"これは**何**です**か**。","reading":"これはなんですか。","de":"Was ist das?","en":"What is this?"},
+{"text":"トイレは**どこ**です**か**。","reading":"トイレはどこですか。","de":"Wo ist die Toilette?","en":"Where is the toilet?"},
+{"text":"このかばんは**いくら**です**か**。","reading":"このかばんはいくらですか。","de":"Wie viel kostet diese Tasche?","en":"How much is this bag?"},
+{"text":"誕生日は**いつ**です**か**。","reading":"たんじょうびはいつですか。","de":"Wann ist dein Geburtstag?","en":"When is your birthday?"}]},
+{"type":"tip","text":{"de":"何 liest man **なん** vor です, の und Zählwörtern (なんですか, なんにん), aber **なに** vor を und が (なにを, なにが). Antworte mit はい (ja) oder いいえ (nein).","en":"何 is read **なん** before です, の and counters (なんですか, なんにん), but **なに** before を and が (なにを, なにが). Answer with はい (yes) or いいえ (no)."}}
+],
+"exercises":[
+{"type":"choice","q":"あなたはがくせいです___。","options":["を","に","か"],"answer":2,"tr":{"de":"Bist du Student?","en":"Are you a student?"}},
+{"type":"choice","q":"A：これは___ですか。 B：じしょです。","options":["なん","だれ","どこ"],"answer":0,"why":{"de":"Gefragt wird nach einer Sache: なん.","en":"You ask about a thing: なん."}},
+{"type":"choice","q":"A：えきは___ですか。 B：あそこです。","options":["いつ","どこ","いくら"],"answer":1},
+{"type":"choice","q":"A：テストは___ですか。 B：あしたです。","options":["どこ","だれ","いつ"],"answer":2},
+{"type":"choice","q":"A：このほんは___ですか。 B：ごひゃくえんです。","options":["いくら","いつ","どこ"],"answer":0},
+{"type":"choice","q":"A：あのひとは___ですか。 B：やまださんです。","options":["なん","だれ","どう"],"answer":1},
+{"type":"choice","q":"A：にほんのたべものは___ですか。 B：おいしいです。","options":["どこ","だれ","どう"],"answer":2,"tr":{"de":"Wie ist das japanische Essen?","en":"How is Japanese food?"}},
+{"type":"type","q":"A：がくせいですか。 B：___、がくせいです。","answers":["はい","ええ"],"tr":{"de":"Ja, ich bin Student.","en":"Yes, I am a student."}},
+{"type":"type","q":"それは___ですか。","answers":["なん","何"],"tr":{"de":"Was ist das (bei dir)?","en":"What is that (near you)?"}},
+{"type":"order","parts":["トイレ","は","どこ","ですか"],"tr":{"de":"Wo ist die Toilette?","en":"Where is the toilet?"}},
+{"type":"order","parts":["この","かさ","は","いくら","ですか"],"tr":{"de":"Wie viel kostet dieser Schirm?","en":"How much is this umbrella?"}}
+]}

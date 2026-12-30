@@ -2,7 +2,9 @@
  * Lernstatistik – damit nachvollziehbar ist, was der Planer tut und wie gut das Modell zu dir passt.
  * Alles wird lokal aus Karten und Lernhistorie berechnet.
  */
+import { msg } from "./i18n.js";
 import { DAY_MS, replay, retrievability, type Grade } from "./memory.js";
+import { isSafe } from "./srs.js";
 
 export interface StatsCard {
   id: string;
@@ -33,7 +35,7 @@ export interface CalibrationBin {
 
 export interface LearningStats {
   cards: { total: number; ignored: number; new: number; learning: number; review: number; mastered: number };
-  /** Karten, die jetzt mit ≥ 90 % sitzen bzw. unter 70 % gefährdet sind. */
+  /** Karten, die sicher sitzen (`isSafe`: mehrfach gewusst, stabil, Erinnerung jetzt ≥ 90 %) bzw. unter 70 % gefährdet sind. */
   safeNow: number;
   atRisk: number;
   /** Echte Behaltensquote: Antworten nach mindestens einem Tag Pause. */
@@ -50,11 +52,11 @@ export interface LearningStats {
 }
 
 const BINS: [number, number, string][] = [
-  [0, 0.5, "< 50 %"],
-  [0.5, 0.7, "50–70 %"],
-  [0.7, 0.8, "70–80 %"],
-  [0.8, 0.9, "80–90 %"],
-  [0.9, 1.01, "≥ 90 %"],
+  [0, 0.5, msg("< 50 %")],
+  [0.5, 0.7, msg("50–70 %")],
+  [0.7, 0.8, msg("70–80 %")],
+  [0.8, 0.9, msg("80–90 %")],
+  [0.9, 1.01, msg("≥ 90 %")],
 ];
 
 export function computeStats(cards: StatsCard[], reviews: StatsReview[], now: number, startOfToday: number): LearningStats {
@@ -84,7 +86,7 @@ export function computeStats(cards: StatsCard[], reviews: StatsReview[], now: nu
     counts[c.status]++;
     if (c.lastReviewAt !== null && c.status !== "new") {
       const r = retrievability((now - c.lastReviewAt) / DAY_MS, c.stability);
-      if (r >= 0.9) safeNow++;
+      if (isSafe(c, r)) safeNow++;
       else if (r < 0.7) atRisk++;
       stabilities.push(c.stability);
     }
@@ -185,12 +187,12 @@ export interface Insights {
 }
 
 const STABILITY_BUCKETS: [number, string][] = [
-  [1, "< 1 Tag"],
-  [7, "1–7 Tage"],
-  [30, "1–4 Wochen"],
-  [90, "1–3 Monate"],
-  [365, "3–12 Monate"],
-  [Infinity, "> 1 Jahr"],
+  [1, msg("< 1 Tag")],
+  [7, msg("1–7 Tage")],
+  [30, msg("1–4 Wochen")],
+  [90, msg("1–3 Monate")],
+  [365, msg("3–12 Monate")],
+  [Infinity, msg("> 1 Jahr")],
 ];
 
 export function computeInsights(

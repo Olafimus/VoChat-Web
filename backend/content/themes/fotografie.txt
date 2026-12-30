@@ -1,0 +1,38 @@
+group: hobbys
+title: Fotografie | Photography | عکاسی
+description: Motive suchen, scharfstellen, auslösen und Bilder bearbeiten. | Finding subjects, focusing, shooting and editing pictures. | پیدا کردن سوژه، تنظیم فوکوس، عکس گرفتن و ویرایش تصاویر.
+langs: de, en, fa, ja
+== words
+Foto | n | A1 | photo | A1 | عکس | aks | A1 | 写真 | しゃしん | N5
+fotografieren | verb | A2 | photograph | B1 | عکس گرفتن | aks gereftan | A1 | 写真を撮る | しゃしんをとる | N5
+Kamera | f | A2 | camera | A1 | دوربین | durbin | A2 | カメラ | カメラ | N5
+Objektiv | n | B2 | lens | B2 | لنز | lenz | B1 | レンズ | レンズ | N2
+Stativ | n | C1 | tripod | C1 | سه‌پایه | se-pāye | B2 | 三脚 | さんきゃく | N1
+Blitz | m | B1 | flash | B1 | فلاش | felāš | B1 | フラッシュ | フラッシュ | N2
+Akku | m | B1 | battery | A2 | باتری | bātri | A2 | 電池 | でんち | N4
+aufladen | verb | B1 | charge | B1 | شارژ کردن | šārž kardan | A2 | 充電する | じゅうでんする | N2
+Speicherkarte | f | B1 | memory card | B1 | کارت حافظه | kārt-e hāfeze | B1 | メモリーカード | メモリーカード | N2
+Motiv | n | B2 | subject | B2 | سوژه | suže | B2 | 被写体 | ひしゃたい | N1
+Hintergrund | m | B1 | background | B1 | پس‌زمینه | pas-zamine | B2 | 背景 | はいけい | N2
+Vordergrund | m | B2 | foreground | C1 | پیش‌زمینه | piš-zamine | C1 | 手前 | てまえ | N2
+Belichtung | f | C1 | exposure | C1 | نوردهی | nur-dehi | C1 | 露出 | ろしゅつ | N1
+Blende | f | C1 | aperture | C1 | دیافراگم | diyāfrāgm | C1 | 絞り | しぼり | N1
+scharf | adj | B1 | sharp | B1 | واضح | vāzeh | B1 | 鮮明な | せんめいな | N1
+unscharf | adj | B2 | blurry | B2 | تار | tār | B2 | ぼやけた | ぼやけた | N1
+verwackeln | verb | C1 | shake the camera | B2 | لرزاندن دوربین | larzāndan-e durbin | B2 | 手ぶれする | てぶれする | N1
+scharfstellen | verb | B2 | focus | B2 | فوکوس کردن | fokus kardan | B2 | ピントを合わせる | ピントをあわせる | N1
+auslösen | verb | C1 | release the shutter | C1 | شاتر زدن | šāter zadan | C1 | シャッターを切る | シャッターをきる | N1
+heranzoomen | verb | B2 | zoom in | B1 | زوم کردن | zum kardan | B1 | ズームする | ズームする | N2
+zuschneiden | verb | B2 | crop | B2 | برش دادن | boreš dādan | B2 | トリミングする | トリミングする | N1
+bearbeiten | verb | B1 | edit | B1 | ویرایش کردن | virāyeš kardan | B1 | 編集する | へんしゅうする | N2
+ausdrucken | verb | B1 | print | A2 | چاپ کردن | čāp kardan | B1 | 印刷する | いんさつする | N3
+löschen | verb | A2 | delete | B1 | پاک کردن | pāk kardan | A2 | 削除する | さくじょする | N2
+Schnappschuss | m | C1 | snapshot | C1 | عکس لحظه‌ای | aks-e lahze-i | B2 | スナップ写真 | スナップしゃしん | N1
+Porträt | n | B1 | portrait | B2 | پرتره | portre | B2 | 肖像写真 | しょうぞうしゃしん | N1
+Landschaft | f | B1 | landscape | B1 | منظره | manzare | B1 | 風景 | ふうけい | N2
+Selfie | n | A2 | selfie | A2 | سلفی | selfi | A2 | 自撮り | じどり | N2
+Gegenlicht | n | C1 | backlight | C1 | ضدنور | zedd-e nur | C1 | 逆光 | ぎゃっこう | N1
+Schatten | m | B1 | shadow | B1 | سایه | sāye | B1 | 影 | かげ | N2
+lächeln | verb | A2 | smile | A2 | لبخند زدن | labxand zadan | A2 | ほほえむ | ほほえむ | N2
+stillhalten | verb | B2 | keep still | B2 | تکان نخوردن | tekān naxordan | B1 | じっとする | じっとする | N2
+Ausstellung | f | B1 | exhibition | B1 | نمایشگاه | namāyešgāh | B1 | 展覧会 | てんらんかい | N3

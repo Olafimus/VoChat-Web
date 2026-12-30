@@ -1,0 +1,52 @@
+title: Verben: Bewegen, Legen und Geben | Verbs: moving, putting and giving | فعل‌ها: جابه‌جا کردن، گذاشتن و دادن
+description: Du kannst beschreiben, wie Dinge bewegt, weitergegeben, entfernt und aufbewahrt werden. | You can describe how things are moved, passed on, removed and kept. | شما می‌توانید توضیح دهید چیزها چگونه جابه‌جا، واگذار، برداشته و نگه‌داشته می‌شوند.
+== sentences
+電車でお年寄りに席を譲りました。 | Ich habe in der Bahn einem alten Menschen meinen Platz überlassen. | I gave up my seat to an elderly person on the train.
+机を持ち上げて、窓のそばに移しました。 | Ich habe den Tisch angehoben und ans Fenster gestellt. | I lifted the desk and moved it next to the window.
+友達から荷物を受け取って、お礼を言いました。 | Ich habe das Paket meines Freundes entgegengenommen und mich bedankt. | I received a parcel from my friend and thanked him.
+シャツのボタンが取れたので、付けてもらいました。 | Ein Knopf am Hemd war abgegangen, also habe ich ihn annähen lassen. | A button came off my shirt, so I had it sewn back on.
+日が昇ると、川の流れが光ります。 | Wenn die Sonne aufgeht, glitzert die Strömung des Flusses. | When the sun rises, the river's current glitters.
+料理が残ったら、隠さないで皆に回してください。 | Wenn Essen übrig bleibt, verstecken Sie es nicht, sondern reichen Sie es an alle weiter. | If there is food left over, do not hide it but pass it round to everyone.
+== words
+移す | うつす | verb | verlegen, umsetzen | to move, to transfer | منتقل کردن | 会社は事務所を東京へ移しました。 | Die Firma hat ihr Büro nach Tokio verlegt. | The company moved its office to Tokyo.
+守る | まもる | verb | schützen, einhalten | to protect, to keep | محافظت کردن, رعایت کردن | 約束は必ず守ります。 | Ich halte meine Versprechen immer. | I always keep my promises.
+与える | あたえる | verb | geben, gewähren | to give, to grant | دادن, بخشیدن | 彼の言葉は私に勇気を与えました。 | Seine Worte haben mir Mut gemacht. | His words gave me courage.
+外す | はずす | verb | abnehmen, lösen | to take off, to unfasten | باز کردن, برداشتن | 寝る前に眼鏡を外します。 | Vor dem Schlafen nehme ich die Brille ab. | I take off my glasses before sleeping.
+流れる | ながれる | verb | fließen | to flow | جاری بودن | 町の中を大きな川が流れています。 | Durch die Stadt fließt ein großer Fluss. | A large river flows through the town.
+受け取る | うけとる | verb | entgegennehmen, erhalten | to receive, to accept | دریافت کردن, تحویل گرفتن | 荷物は駅の窓口で受け取れます。 | Das Paket kann man am Bahnhofsschalter abholen. | You can collect the parcel at the station counter.
+隠れる | かくれる | verb | sich verstecken | to hide (oneself) | پنهان شدن | 猫がベッドの下に隠れています。 | Die Katze hat sich unter dem Bett versteckt. | The cat is hiding under the bed.
+交換 | こうかん | noun | Tausch, Austausch | exchange | تعویض, مبادله | サイズが合わないので、交換してもらいました。 | Die Größe passte nicht, also habe ich es umgetauscht. | The size was wrong, so I had it exchanged.
+抜く | ぬく | verb | herausziehen, auslassen | to pull out, to skip | بیرون کشیدن, حذف کردن | 歯医者で歯を一本抜きました。 | Beim Zahnarzt wurde mir ein Zahn gezogen. | I had a tooth pulled at the dentist's.
+残り | のこり | noun | Rest | remainder, the rest | باقی‌مانده | 残りのお金は貯金します。 | Das restliche Geld spare ich. | I will save the rest of the money.
+昇る | のぼる | verb | aufgehen, aufsteigen | to rise | طلوع کردن, بالا رفتن | 太陽は東から昇ります。 | Die Sonne geht im Osten auf. | The sun rises in the east.
+頂く | いただく | verb | bekommen (bescheiden) | to receive (humble) | دریافت کردن (مؤدبانه) | 先生から本を頂きました。 | Ich habe von meinem Lehrer ein Buch bekommen. | I received a book from my teacher.
+回す | まわす | verb | drehen, weitergeben | to turn, to pass around | چرخاندن, دست‌به‌دست کردن | このハンドルを右に回してください。 | Drehen Sie diesen Griff nach rechts. | Turn this handle to the right.
+離れる | はなれる | verb | sich entfernen, verlassen | to leave, to move away | دور شدن, جدا شدن | 危ないので、火から離れてください。 | Es ist gefährlich, halten Sie Abstand vom Feuer. | It is dangerous, so keep away from the fire.
+劣る | おとる | verb | unterlegen sein, nachstehen | to be inferior | ضعیف‌تر بودن | この製品は品質では他に劣りません。 | Dieses Produkt steht anderen in der Qualität nicht nach. | This product is not inferior to others in quality.
+付ける | つける | verb | anbringen, befestigen | to attach, to put on | وصل کردن, زدن | かばんに名札を付けました。 | Ich habe ein Namensschild an die Tasche gehängt. | I attached a name tag to my bag.
+沈む | しずむ | verb | sinken, untergehen | to sink, to set | غرق شدن, غروب کردن | 夕日が海に沈んでいきます。 | Die Abendsonne versinkt im Meer. | The evening sun is sinking into the sea.
+取り上げる | とりあげる | verb | aufgreifen, wegnehmen | to take up, to take away | مطرح کردن, گرفتن | 新聞がこの問題を取り上げました。 | Die Zeitung hat dieses Problem aufgegriffen. | The newspaper took up this issue.
+備える | そなえる | verb | vorsorgen, sich wappnen | to prepare for, to provide | آماده شدن, مهیا کردن | 地震に備えて、水を用意しています。 | Für den Fall eines Erdbebens habe ich Wasser bereit. | I keep water ready in case of an earthquake.
+回 | かい | counter | -mal | time(s) | بار, دفعه | 週に三回走っています。 | Ich laufe dreimal pro Woche. | I run three times a week.
+去る | さる | verb | fortgehen, vergehen | to leave, to pass | رفتن, گذشتن | 冬が去って、春が来ました。 | Der Winter ist vergangen und der Frühling gekommen. | Winter has gone and spring has come.
+贈る | おくる | verb | schenken | to present, to give as a gift | هدیه دادن | 母の日に花を贈りました。 | Zum Muttertag habe ich Blumen geschenkt. | I gave flowers for Mother's Day.
+戻す | もどす | verb | zurücklegen, zurücksetzen | to put back, to return | برگرداندن | 読んだ本は棚に戻してください。 | Stellen Sie gelesene Bücher bitte ins Regal zurück. | Please put the books you have read back on the shelf.
+維持 | いじ | noun | Erhaltung, Aufrechterhaltung | maintenance, preservation | حفظ, نگهداری | 健康を維持するために歩いています。 | Ich gehe zu Fuß, um gesund zu bleiben. | I walk to stay healthy.
+持ち上げる | もちあげる | verb | hochheben | to lift up | بلند کردن | この箱は重くて持ち上げられません。 | Diese Kiste ist so schwer, dass ich sie nicht heben kann. | This box is too heavy to lift.
+溺れる | おぼれる | verb | ertrinken | to drown | غرق شدن (آدم) | 川で溺れた犬を助けました。 | Ich habe einen Hund gerettet, der im Fluss zu ertrinken drohte. | I rescued a dog that was drowning in the river.
+残す | のこす | verb | übrig lassen, hinterlassen | to leave behind | باقی گذاشتن | ご飯を残さないで食べました。 | Ich habe den Reis aufgegessen, ohne etwas übrig zu lassen. | I ate my rice without leaving any.
+被る | かぶる | verb | aufsetzen (Hut) | to put on, to wear (on the head) | بر سر گذاشتن | 暑いので、帽子を被って出かけます。 | Weil es heiß ist, setze ich beim Ausgehen einen Hut auf. | It is hot, so I wear a hat when I go out.
+取れる | とれる | verb | abgehen, sich lösen | to come off | کنده شدن | コートのボタンが取れました。 | Am Mantel ist ein Knopf abgegangen. | A button has come off the coat.
+触れる | ふれる | verb | berühren | to touch | دست زدن, لمس کردن | 展示品に手を触れないでください。 | Bitte berühren Sie die Ausstellungsstücke nicht. | Please do not touch the exhibits.
+貰う | もらう | verb | bekommen | to get, to receive | گرفتن, دریافت کردن | 誕生日に時計を貰いました。 | Zum Geburtstag habe ich eine Uhr bekommen. | I got a watch for my birthday.
+代理 | だいり | noun | Vertretung, Stellvertreter | substitute, representative | نماینده, جانشین | 部長の代理で出席しました。 | Ich habe in Vertretung des Abteilungsleiters teilgenommen. | I attended on behalf of the department head.
+流す | ながす | verb | fließen lassen, spülen | to let flow, to flush | جاری کردن, شستن | 使った油を台所に流さないでください。 | Gießen Sie gebrauchtes Öl nicht in den Ausguss. | Do not pour used oil down the kitchen sink.
+譲る | ゆずる | verb | überlassen, abtreten | to hand over, to give up | واگذار کردن | 使わない家具を友達に譲りました。 | Ich habe Möbel, die ich nicht brauche, einem Freund überlassen. | I passed on furniture I did not use to a friend.
+立ち上がる | たちあがる | verb | aufstehen | to stand up | بلند شدن, برخاستن | 名前を呼ばれて、急に立ち上がりました。 | Als mein Name gerufen wurde, sprang ich auf. | When my name was called, I stood up suddenly.
+換える | かえる | verb | wechseln, eintauschen | to exchange, to change | تبدیل کردن | 円をドルに換えたいです。 | Ich möchte Yen in Dollar wechseln. | I would like to change yen into dollars.
+流れ | ながれ | noun | Strömung, Ablauf | flow, stream | جریان, روند | この川は流れが速いです。 | Dieser Fluss hat eine starke Strömung. | This river has a fast current.
+抜ける | ぬける | verb | ausfallen, herauskommen | to come out, to fall out | ریختن, درآمدن | 最近、髪の毛がよく抜けます。 | In letzter Zeit fallen mir viele Haare aus. | Lately I have been losing a lot of hair.
+隠す | かくす | verb | verstecken | to hide, to conceal | پنهان کردن | 弟はお菓子を引き出しに隠しました。 | Mein kleiner Bruder hat die Süßigkeiten in der Schublade versteckt. | My little brother hid the sweets in the drawer.
+回り | まわり | noun | Umgebung, Umdrehung | surroundings, rotation | دور و بر, گردش | 家の回りに木を植えました。 | Ich habe rund um das Haus Bäume gepflanzt. | I planted trees around the house.
+離す | はなす | verb | trennen, loslassen | to separate, to let go | جدا کردن, رها کردن | 子供から目を離さないでください。 | Lassen Sie die Kinder nicht aus den Augen. | Do not take your eyes off the children.
+替える | かえる | verb | wechseln, ersetzen | to change, to replace | عوض کردن | タオルを新しいものに替えました。 | Ich habe das Handtuch gegen ein frisches ausgetauscht. | I changed the towel for a fresh one.

@@ -1,0 +1,32 @@
+{"id":"vorhaben","topic":"mood",
+"title":{"de":"Volitionalform, ～つもり und ～予定","en":"Volitional, ～つもり and ～予定"},
+"summary":{"de":"Du kannst Vorschläge machen und von Absichten und Plänen erzählen.","en":"You can make suggestions and talk about intentions and plans."},
+"blocks":[
+{"type":"text","text":{"de":"Die **Volitionalform** ist die lockere Form von ～ましょう: 行こう = „gehen wir!“ oder „ich gehe mal“. Mit **と思っている** wird daraus eine Absicht: 行こうと思っている.","en":"The **volitional form** is the casual version of ～ましょう: 行こう = “let's go!” or “I think I'll go”. With **と思っている** it becomes an intention: 行こうと思っている."}},
+{"type":"table","head":[{"de":"Gruppe","en":"Group"},{"de":"Wörterbuch","en":"Dictionary"},{"de":"Volitional","en":"Volitional"}],"rows":[
+[{"de":"u-Verb (u → o + う)","en":"u-verb (u → o + う)"},"行く","行こう"],
+[{"de":"u-Verb","en":"u-verb"},"飲む","飲もう"],
+[{"de":"ru-Verb","en":"ru-verb"},"食べる","食べよう"],
+[{"de":"unregelmäßig","en":"irregular"},"する","しよう"],
+[{"de":"unregelmäßig","en":"irregular"},"来る (くる)","来よう (こよう)"]]},
+{"type":"text","text":{"de":"**～つもりだ** ist eine feste eigene Absicht (ich habe vor). **～予定だ** ist ein Plan, oft mit Termin oder von außen festgelegt. Vor beiden steht die Wörterbuch- oder ない-Form. Nach Nomen: の予定.","en":"**～つもりだ** is a firm personal intention (I mean to). **～予定だ** is a plan, often with a date or set by others. Both follow the dictionary or ない form. After nouns: の予定."}},
+{"type":"examples","items":[
+{"text":"一緒に**帰ろう**。","reading":"いっしょにかえろう。","de":"Gehen wir zusammen nach Hause.","en":"Let's go home together."},
+{"text":"今年は運動を**始めようと思っています**。","reading":"ことしはうんどうをはじめようとおもっています。","de":"Dieses Jahr will ich mit Sport anfangen.","en":"I'm thinking of starting to exercise this year."},
+{"text":"夏休みは北海道へ**行くつもりです**。","reading":"なつやすみはほっかいどうへいくつもりです。","de":"Im Sommer habe ich vor, nach Hokkaido zu fahren.","en":"I intend to go to Hokkaido this summer."},
+{"text":"もう甘い物は**食べないつもりだ**。","reading":"もうあまいものはたべないつもりだ。","de":"Ich habe vor, nichts Süßes mehr zu essen.","en":"I don't intend to eat sweets any more."},
+{"text":"会議は三時に**終わる予定です**。","reading":"かいぎはさんじにおわるよていです。","de":"Die Besprechung soll um drei enden.","en":"The meeting is scheduled to end at three."},
+{"text":"来週は**出張の予定です**。","reading":"らいしゅうはしゅっちょうのよていです。","de":"Nächste Woche ist eine Dienstreise geplant.","en":"A business trip is planned for next week."}]},
+{"type":"tip","text":{"de":"Höflich vorschlagen: 行きましょうか. 行こうか klingt vertraut und gehört zu Freunden.","en":"A polite suggestion: 行きましょうか. 行こうか is familiar and for friends."}}],
+"exercises":[
+{"type":"choice","q":"もう 九時だ。そろそろ ___。","options":["ねよう","ねろう","ねるおう","ねこう"],"answer":0,"tr":{"de":"Schon neun. Langsam gehe ich schlafen.","en":"It's nine already. I'll go to bed soon."},"why":{"de":"ru-Verb: る → よう.","en":"ru-verb: る → よう."}},
+{"type":"choice","q":"すこし ___。つかれた。","options":["やすもよう","やすもう","やすみょう","やすむよう"],"answer":1,"tr":{"de":"Ruhen wir uns kurz aus. Ich bin müde.","en":"Let's rest a bit. I'm tired."},"why":{"de":"む → もう.","en":"む → もう."}},
+{"type":"choice","q":"大学で けいざいを べんきょう___と思っています。","options":["すよう","するよう","しよう","そう"],"answer":2,"tr":{"de":"Ich habe vor, an der Uni Wirtschaft zu studieren.","en":"I'm thinking of studying economics at university."},"why":{"de":"する → しよう.","en":"する → しよう."}},
+{"type":"choice","q":"わたしは たばこを ___つもりです。","options":["すわなくて","すわないで","すいない","すわない"],"answer":3,"tr":{"de":"Ich habe vor, nicht zu rauchen.","en":"I intend not to smoke."},"why":{"de":"Vor つもり: ない-Form.","en":"Before つもり: ない form."}},
+{"type":"choice","q":"らいねん 国へ ___つもりです。","options":["帰る","帰って","帰り","帰ろう"],"answer":0,"tr":{"de":"Nächstes Jahr will ich in mein Land zurück.","en":"I intend to return to my country next year."}},
+{"type":"choice","q":"りょこう___予定は ありますか。","options":["な","の","に","を"],"answer":1,"tr":{"de":"Hast du Reisepläne?","en":"Do you have any travel plans?"},"why":{"de":"Nomen + の + 予定.","en":"Noun + の + 予定."}},
+{"type":"type","q":"あした、いっしょに えいがを ___。（見る・意向形）","answers":["見よう","みよう"],"tr":{"de":"Lass uns morgen zusammen einen Film sehen.","en":"Let's watch a film together tomorrow."}},
+{"type":"type","q":"なつに くるまの めんきょを ___と思っています。（取る・意向形）","answers":["取ろう","とろう"],"tr":{"de":"Ich will im Sommer den Führerschein machen.","en":"I'm thinking of getting my licence this summer."}},
+{"type":"type","q":"わたしは 毎朝 はしる___です。（Absicht / intention）","answers":["つもり"],"tr":{"de":"Ich habe vor, jeden Morgen zu laufen.","en":"I intend to run every morning."}},
+{"type":"order","parts":["私は","日本で","働こうと","思っています。"],"tr":{"de":"Ich habe vor, in Japan zu arbeiten.","en":"I'm thinking of working in Japan."}},
+{"type":"order","parts":["飛行機は","十時に","着く","予定です。"],"also":[[1,0,2,3]],"tr":{"de":"Das Flugzeug soll um zehn landen.","en":"The plane is due to arrive at ten."}}]}

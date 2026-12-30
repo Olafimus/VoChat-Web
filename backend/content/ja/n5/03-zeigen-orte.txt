@@ -1,0 +1,49 @@
+title: Zeigen und Orte: Wo ist was? | Pointing and places: where is what? | اشاره و مکان: چه چیزی کجاست؟
+description: Du kannst auf Dinge zeigen, nach Orten fragen und sagen, wo etwas ist. | You can point at things, ask for places and say where something is. | شما می‌توانید به چیزها اشاره کنید، مکان‌ها را بپرسید و بگویید چیزی کجاست.
+== sentences
+すみません、トイレはどこですか。 | Entschuldigung, wo ist die Toilette? | Excuse me, where is the toilet?
+この本はあの人のです。 | Dieses Buch gehört der Person dort. | This book is that person's.
+机の上に本があります。 | Auf dem Tisch liegt ein Buch. | There is a book on the desk.
+駅の前で友達と会います。 | Ich treffe meinen Freund vor dem Bahnhof. | I will meet my friend in front of the station.
+郵便局は銀行の隣です。 | Die Post ist neben der Bank. | The post office is next to the bank.
+北と南、どちらがいいですか。 | Norden oder Süden, was ist Ihnen lieber? | North or south, which do you prefer?
+== words
+ここ | ここ | pron | hier | here | اینجا | ここは私の部屋です。 | Das hier ist mein Zimmer. | This is my room.
+上 | うえ | noun | oben, auf | top, on | بالا، رو | いすの上に猫がいます。 | Auf dem Stuhl sitzt eine Katze. | There is a cat on the chair.
+この | この | det | dieser, diese, dieses | this | این | この本は高いです。 | Dieses Buch ist teuer. | This book is expensive.
+ある | ある | verb | da sein, es gibt (Dinge) | to be, to exist (things) | بودن، وجود داشتن (اشیا) | ここに本があります。 | Hier ist ein Buch. | There is a book here.
+右 | みぎ | noun | rechts | right | راست | 銀行は右にあります。 | Die Bank ist rechts. | The bank is on the right.
+どこ | どこ | pron | wo | where | کجا | 私のかばんはどこですか。 | Wo ist meine Tasche? | Where is my bag?
+中 | なか | noun | drinnen, Mitte | inside, middle | داخل، تو | かばんの中に本があります。 | In der Tasche ist ein Buch. | There is a book in the bag.
+北 | きた | noun | Norden | north | شمال | 北の国は寒いです。 | Die Länder im Norden sind kalt. | Northern countries are cold.
+その | その | det | der da, dieser dort bei dir | that (near you) | آن (نزدیک شما) | そのかばんは新しいです。 | Die Tasche da ist neu. | That bag is new.
+前 | まえ | noun | vor, vorne | front, before | جلو | 家の前に車があります。 | Vor dem Haus steht ein Auto. | There is a car in front of the house.
+そこ | そこ | pron | da, dort bei dir | there (near you) | آنجا (نزدیک شما) | そこに私のいすがあります。 | Da steht mein Stuhl. | My chair is there.
+で | で | part | in, an (Ort der Handlung), mit | at, in, by means of | در، با | 部屋で本を読みます。 | Ich lese im Zimmer. | I read in my room.
+左 | ひだり | noun | links | left | چپ | 左に大きい店があります。 | Links ist ein großes Geschäft. | There is a big shop on the left.
+どれ | どれ | pron | welches (von mehreren) | which one | کدام یک | あなたのかさはどれですか。 | Welcher Schirm ist deiner? | Which umbrella is yours?
+下 | した | noun | unten, unter | below, under | پایین، زیر | 机の下に猫がいます。 | Unter dem Tisch ist eine Katze. | There is a cat under the desk.
+南 | みなみ | noun | Süden | south | جنوب | 私の町は南にあります。 | Meine Stadt liegt im Süden. | My town is in the south.
+あの | あの | det | jener, der dort | that over there | آن (دورتر) | あの山は高いです。 | Der Berg dort ist hoch. | That mountain is high.
+隣 | となり | noun | nebenan, neben | next to, next door | کنار، همسایه | 隣の人は先生です。 | Die Person nebenan ist Lehrer. | The person next door is a teacher.
+こちら | こちら | pron | hier entlang, diese Person | this way, this person | این طرف، ایشان | こちらは田中さんです。 | Das hier ist Herr Tanaka. | This is Mr. Tanaka.
+外 | そと | noun | draußen | outside | بیرون | 子供は外にいます。 | Das Kind ist draußen. | The child is outside.
+どの | どの | det | welcher, welche, welches | which | کدام | どの本が好きですか。 | Welches Buch magst du? | Which book do you like?
+所 | ところ | noun | Ort, Stelle | place | جا، مکان | 静かな所が好きです。 | Ich mag ruhige Orte. | I like quiet places.
+東 | ひがし | noun | Osten | east | شرق | 駅の東に学校があります。 | Östlich vom Bahnhof ist eine Schule. | There is a school east of the station.
+あそこ | あそこ | pron | dort drüben | over there | آنجا | あそこに駅があります。 | Dort drüben ist der Bahnhof. | The station is over there.
+後ろ | うしろ | noun | hinten, hinter | back, behind | پشت | 先生の後ろに学生がいます。 | Hinter dem Lehrer steht ein Student. | There is a student behind the teacher.
+こんな | こんな | det | so ein | this kind of | چنین، این‌جور | こんな本が欲しいです。 | So ein Buch hätte ich gern. | I want a book like this.
+そば | そば | noun | dicht neben, bei | beside, near | کنار، پیش | 母のそばに子供がいます。 | Das Kind ist bei seiner Mutter. | The child is beside its mother.
+西 | にし | noun | Westen | west | غرب | 西の空は赤いです。 | Der Himmel im Westen ist rot. | The western sky is red.
+そちら | そちら | pron | dort bei Ihnen | over there, your side | آن طرف، آنجا (نزد شما) | そちらは雨ですか。 | Regnet es bei Ihnen? | Is it raining where you are?
+横 | よこ | noun | Seite, neben | side, beside | پهلو، کنار | テレビの横に花があります。 | Neben dem Fernseher stehen Blumen. | There are flowers beside the TV.
+どちら | どちら | pron | welches (von zweien), wo (höflich) | which of two, where | کدام (از دو تا)، کجا | お国はどちらですか。 | Woher kommen Sie? | Where are you from?
+こっち | こっち | pron | hierher, diese Seite | this way (casual) | این‌ور، این طرف | こっちに来てください。 | Komm bitte hierher. | Please come this way.
+近く | ちかく | noun | Nähe | vicinity, nearby | نزدیکی | 家の近くに公園があります。 | In der Nähe meines Hauses ist ein Park. | There is a park near my house.
+あちら | あちら | pron | dort drüben (höflich) | over there (polite) | آن طرف (مؤدبانه) | お手洗いはあちらです。 | Die Toilette ist dort drüben. | The restroom is over there.
+向こう | むこう | noun | drüben, andere Seite | over there, other side | آن‌سو، روبه‌رو | 川の向こうに町があります。 | Jenseits des Flusses liegt eine Stadt. | There is a town across the river.
+そっち | そっち | pron | da bei dir | that way, your side | اون‌ور، سمت تو | そっちは寒いですか。 | Ist es bei dir kalt? | Is it cold where you are?
+辺 | へん | noun | Gegend | area, vicinity | حوالی، اطراف | この辺に銀行はありますか。 | Gibt es hier in der Gegend eine Bank? | Is there a bank around here?
+どっち | どっち | pron | welches von beiden | which of the two | کدومش | コーヒーとお茶、どっちがいいですか。 | Kaffee oder Tee, was möchtest du? | Coffee or tea, which would you like?
+あっち | あっち | pron | da drüben | over there (casual) | اون‌ور | 駅はあっちです。 | Der Bahnhof ist da drüben. | The station is over that way.

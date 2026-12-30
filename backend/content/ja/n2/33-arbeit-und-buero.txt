@@ -1,0 +1,45 @@
+title: Arbeit und Firma | Work and company | کار و شرکت
+description: Du kannst über deinen Arbeitsalltag, Aufgaben und Bewerbungen sprechen. | You can talk about your working day, duties and job applications. | شما می‌توانید دربارهٔ روز کاری، وظیفه‌ها و درخواست شغل صحبت کنید.
+== sentences
+彼は商社に入社して、営業の役目を受け持っています。 | Er ist in ein Handelshaus eingetreten und ist für den Vertrieb zuständig. | He joined a trading company and is in charge of sales.
+出張の前に打合せをします。 | Vor der Dienstreise halten wir eine Besprechung ab. | We hold a meeting before the business trip.
+社員の募集があったので、面接を受けました。 | Es wurden Mitarbeiter gesucht, also hatte ich ein Vorstellungsgespräch. | They were hiring, so I had a job interview.
+窓口の応対は素人には難しいです。 | Die Betreuung am Schalter ist für Laien schwierig. | Handling customers at the counter is hard for an amateur.
+定休日以外は休業しません。 | Außer am Ruhetag haben wir nicht geschlossen. | We don't close except on our regular holiday.
+実績が認められて、給与が上がりました。 | Meine Leistungen wurden anerkannt und mein Gehalt wurde erhöht. | My achievements were recognised and my salary went up.
+== words
+商社 | しょうしゃ | noun | Handelshaus | trading company | شرکت بازرگانی | 兄は大きな商社で働いています。 | Mein Bruder arbeitet bei einem großen Handelshaus. | My brother works for a large trading company.
+面接 | めんせつ | noun | Vorstellungsgespräch | job interview | مصاحبه | 明日は会社の面接があります。 | Morgen habe ich ein Vorstellungsgespräch bei einer Firma. | I have a job interview tomorrow.
+怠る | おこたる | verb | vernachlässigen | to neglect | کوتاهی کردن | 毎日の点検を怠ってはいけません。 | Die tägliche Kontrolle darf man nicht vernachlässigen. | You must not neglect the daily inspection.
+重役 | じゅうやく | noun | Vorstandsmitglied, leitender Angestellter | company executive | مدیر ارشد | 重役の会議は三階で行われます。 | Die Vorstandssitzung findet im dritten Stock statt. | The executives' meeting is held on the third floor.
+仕上がる | しあがる | verb | fertig werden | to be finished | تمام و کامل شدن | 洋服は金曜日に仕上がります。 | Die Kleidung ist am Freitag fertig. | The clothes will be ready on Friday.
+月給 | げっきゅう | noun | Monatsgehalt | monthly salary | حقوق ماهانه | 初めての月給で親にプレゼントを買いました。 | Von meinem ersten Monatsgehalt habe ich meinen Eltern ein Geschenk gekauft. | I bought my parents a present with my first salary.
+出勤 | しゅっきん | noun | zur Arbeit Gehen, Dienstantritt | going to work | رفتن سر کار | 父は毎朝七時に出勤します。 | Mein Vater geht jeden Morgen um sieben zur Arbeit. | My father leaves for work at seven every morning.
+当番 | とうばん | noun | Dienst nach Plan | being on duty | نوبت کاری | 今週は私が掃除の当番です。 | Diese Woche habe ich Putzdienst. | It's my turn to clean this week.
+油断 | ゆだん | noun | Unachtsamkeit | carelessness | غفلت | 少しの油断が事故につながります。 | Schon kurze Unachtsamkeit führt zu Unfällen. | A moment's carelessness can lead to an accident.
+引き受ける | ひきうける | verb | übernehmen | to take on | بر عهده گرفتن | 彼はその仕事を喜んで引き受けました。 | Er hat die Arbeit gern übernommen. | He gladly took on the job.
+身分 | みぶん | noun | Stellung, Status, Identität | status, identity | موقعیت و هویت | 身分を証明する書類を見せてください。 | Bitte zeigen Sie ein Dokument, das Ihre Identität belegt. | Please show a document proving your identity.
+定休日 | ていきゅうび | noun | Ruhetag | regular closing day | روز تعطیل هفتگی | この店の定休日は水曜日です。 | Dieser Laden hat mittwochs Ruhetag. | This shop is closed on Wednesdays.
+打合せ | うちあわせ | noun | Vorbesprechung | preliminary meeting | جلسهٔ هماهنگی | 午後に客との打合せがあります。 | Am Nachmittag habe ich eine Besprechung mit Kunden. | I have a meeting with clients in the afternoon.
+素人 | しろうと | noun | Laie, Amateur | amateur, layperson | آدم ناوارد | 私は料理については素人です。 | Beim Kochen bin ich Laie. | I'm an amateur when it comes to cooking.
+務める | つとめる | verb | ein Amt ausüben, eine Rolle übernehmen | to serve as | سمتی را بر عهده داشتن | 彼女が会議の議長を務めます。 | Sie hat den Vorsitz der Sitzung. | She will serve as chair of the meeting.
+実績 | じっせき | noun | bisherige Leistungen, Erfolge | track record, results | کارنامهٔ کاری | この会社は海外で実績があります。 | Diese Firma hat im Ausland Erfolge vorzuweisen. | This company has a track record overseas.
+応接 | おうせつ | noun | Empfang von Besuchern | reception of visitors | پذیرایی از مراجعان | お客様を応接の部屋に案内しました。 | Ich habe den Gast ins Besucherzimmer geführt. | I showed the guest into the reception room.
+話合い | はなしあい | noun | Aussprache, Beratung | discussion, talks | گفت‌وگو | 話合いの結果、休みの日が決まりました。 | Nach der Aussprache stand der freie Tag fest. | As a result of the discussion, the day off was decided.
+募集 | ぼしゅう | noun | Ausschreibung, Anwerbung | recruitment | فراخوان استخدام | アルバイトを募集しています。 | Wir suchen Aushilfen. | We are looking for part-time workers.
+兼ねる | かねる | verb | zugleich dienen als | to serve also as | هم‌زمان دو نقش داشتن | この部屋は食堂と居間を兼ねています。 | Dieser Raum ist Esszimmer und Wohnzimmer zugleich. | This room serves as both dining and living room.
+出張 | しゅっちょう | noun | Dienstreise | business trip | مأموریت کاری | 部長は大阪へ出張しています。 | Der Abteilungsleiter ist auf Dienstreise in Osaka. | The department manager is on a business trip to Osaka.
+役目 | やくめ | noun | Aufgabe, Rolle | duty, role | وظیفه | 鍵を閉めるのは私の役目です。 | Das Abschließen ist meine Aufgabe. | Locking up is my job.
+功績 | こうせき | noun | Verdienst | meritorious achievement | خدمت ارزشمند | 彼の功績は社内で高く評価されました。 | Seine Verdienste wurden in der Firma hoch geschätzt. | His achievements were highly valued within the company.
+出来上がる | できあがる | verb | fertig sein, vollendet werden | to be completed | آماده شدن | 新しい事務所がもうすぐ出来上がります。 | Das neue Büro ist bald fertig. | The new office will be completed soon.
+応対 | おうたい | noun | Umgang mit Kunden, Bedienung | dealing with people, reception | برخورد با مراجعه‌کننده | 店員の応対はとても丁寧でした。 | Der Verkäufer hat uns sehr höflich bedient. | The clerk dealt with us very politely.
+入社 | にゅうしゃ | noun | Eintritt in eine Firma | joining a company | استخدام در شرکت | 入社してから三年になります。 | Seit meinem Eintritt in die Firma sind drei Jahre vergangen. | It has been three years since I joined the company.
+日課 | にっか | noun | tägliche Routine | daily routine | برنامهٔ روزانه | 朝の散歩が私の日課です。 | Der Morgenspaziergang gehört zu meinem Tagesablauf. | A morning walk is part of my daily routine.
+発揮 | はっき | noun | Entfalten, Zeigen von Fähigkeiten | display of ability | به کار گرفتن توانایی | 新しい職場で力を発揮したいです。 | Am neuen Arbeitsplatz möchte ich mein Können zeigen. | I want to show my abilities at my new workplace.
+窓口 | まどぐち | noun | Schalter | service counter | باجه | 申し込みは一番の窓口でしてください。 | Bitte melden Sie sich an Schalter eins an. | Please apply at counter one.
+受け持つ | うけもつ | verb | zuständig sein für | to be in charge of | مسئولیت چیزی را داشتن | 私は新人の教育を受け持っています。 | Ich bin für die Einarbeitung der Neuen zuständig. | I'm in charge of training new employees.
+司会 | しかい | noun | Moderation, Sitzungsleitung | chairing, hosting | مجری‌گری | 今日の会議の司会は田中さんです。 | Herr Tanaka moderiert die heutige Sitzung. | Mr Tanaka is chairing today's meeting.
+給与 | きゅうよ | noun | Gehalt, Bezüge | pay, salary | دستمزد | 給与は毎月二十五日に払われます。 | Das Gehalt wird jeden Monat am 25. gezahlt. | Salaries are paid on the 25th of each month.
+努める | つとめる | verb | sich bemühen | to make an effort | کوشیدن | 私たちはサービスの向上に努めます。 | Wir bemühen uns, den Service zu verbessern. | We strive to improve our service.
+出来上がり | できあがり | noun | Fertigstellung, Ergebnis | completion, finished result | حاصل کار | 写真の出来上がりは明日になります。 | Die Fotos sind morgen fertig. | The photos will be ready tomorrow.
+休業 | きゅうぎょう | noun | Betriebsruhe, Schließung | suspension of business | تعطیلی کسب‌وکار | 工事のため、今日は休業します。 | Wegen Bauarbeiten bleibt heute geschlossen. | We are closed today due to construction work.

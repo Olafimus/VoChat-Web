@@ -1,0 +1,28 @@
+{"id":"praesens-mi","topic":"tense",
+"title":{"de":"Präsens mit می‌","en":"Present tense with می‌"},
+"summary":{"de":"Du bildest die Gegenwart der häufigsten Verben.","en":"You form the present tense of common verbs."},
+"blocks":[
+{"type":"text","text":{"de":"Das Präsens hat drei Teile: **می‌** + **Präsensstamm** + **Personalendung**. می‌ wird mit einem Halbabstand (ZWNJ) vom Stamm getrennt. Den Stamm muss man oft mitlernen, weil er vom Infinitiv abweicht.","en":"The present has three parts: **می‌** + **present stem** + **personal ending**. می‌ is separated from the stem by a half space (ZWNJ). The stem often has to be learned, as it differs from the infinitive."}},
+{"type":"table","caption":{"de":"رفتن (gehen), Stamm رو","en":"رفتن (to go), stem رو"},"head":[{"de":"Person","en":"Person"},{"de":"Form","en":"Form"},{"de":"Umschrift","en":"Romanization"}],"rows":[["من","می‌روم","miravam"],["تو","می‌روی","miravi"],["او","می‌رود","miravad"],["ما","می‌رویم","miravim"],["شما","می‌روید","miravid"],["آنها","می‌روند","miravand"]]},
+{"type":"table","caption":{"de":"Häufige Stämme","en":"Common stems"},"head":[{"de":"Infinitiv","en":"Infinitive"},{"de":"Stamm","en":"Stem"},{"de":"ich …","en":"I …"},{"de":"Bedeutung","en":"Meaning"}],"rows":[["خوردن","خور","می‌خورم",{"de":"essen, trinken","en":"eat, drink"}],["کردن","کن","می‌کنم",{"de":"machen","en":"do"}],["خواندن","خوان","می‌خوانم",{"de":"lesen","en":"read"}],["دیدن","بین","می‌بینم",{"de":"sehen","en":"see"}],["گفتن","گو","می‌گویم",{"de":"sagen","en":"say"}],["آمدن","آ","می‌آیم",{"de":"kommen","en":"come"}]]},
+{"type":"examples","items":[
+{"text":"من به مدرسه **می‌روم**.","reading":"man be madrese miravam","de":"Ich gehe zur Schule.","en":"I go to school."},
+{"text":"تو چه **می‌خوانی**؟","reading":"to če mixāni?","de":"Was liest du?","en":"What are you reading?"},
+{"text":"او فیلم **می‌بیند**.","reading":"u film mibinad","de":"Er sieht einen Film.","en":"He watches a film."},
+{"text":"ما فارسی **می‌خوانیم**.","reading":"mā fārsi mixānim","de":"Wir lernen Persisch.","en":"We study Persian."},
+{"text":"دوستم فردا **می‌آید**.","reading":"dustam fardā miāyad","de":"Mein Freund kommt morgen.","en":"My friend is coming tomorrow."}]},
+{"type":"tip","text":{"de":"Das Präsens gilt auch für die Zukunft, wenn die Zeit klar ist (فردا). Nach Vokal steht vor der Endung ein ی: می‌آیم, می‌گویم.","en":"The present also covers the future when the time is clear (فردا). After a vowel a ی comes before the ending: می‌آیم, می‌گویم."}}
+],
+"exercises":[
+{"type":"choice","q":"من به خانه ___.","options":["می‌روند","می‌روی","می‌رود","می‌روم"],"answer":3,"tr":{"de":"Ich gehe nach Hause.","en":"I go home."}},
+{"type":"choice","q":"تو چای ___؟","options":["می‌خوری","می‌خورند","می‌خورم","می‌خورد"],"answer":0,"tr":{"de":"Trinkst du Tee?","en":"Do you drink tea?"}},
+{"type":"choice","q":"او کتاب ___.","options":["می‌خواند","می‌خوانم","می‌خوانیم","می‌خوانید"],"answer":0,"tr":{"de":"Sie liest ein Buch.","en":"She reads a book."}},
+{"type":"choice","q":"ما فیلم ___.","options":["می‌بینم","می‌بینیم","می‌بینند","می‌بینی"],"answer":1,"tr":{"de":"Wir sehen einen Film.","en":"We are watching a film."}},
+{"type":"choice","q":{"de":"Der Präsensstamm von دیدن ist ___.","en":"The present stem of دیدن is ___."},"options":["بین","دیدن","دی","دید"],"answer":0,"tr":{"de":"Welcher Stamm gehört zu دیدن (sehen)?","en":"Which stem belongs to دیدن (to see)?"}},
+{"type":"choice","q":"آنها فارسی ___.","options":["می‌خوانی","می‌خوانیم","می‌خواند","می‌خوانند"],"answer":3,"tr":{"de":"Sie lernen Persisch.","en":"They are studying Persian."}},
+{"type":"choice","q":"فردا علی ___.","options":["می‌آیند","می‌آیی","می‌آید","می‌آیم"],"answer":2,"tr":{"de":"Morgen kommt Ali.","en":"Ali is coming tomorrow."}},
+{"type":"type","q":"من کار ___. (کردن)","answers":["می‌کنم","میکنم","می کنم"],"tr":{"de":"Ich arbeite.","en":"I am working."}},
+{"type":"type","q":"شما کجا ___؟ (رفتن)","answers":["می‌روید","میروید","می روید"],"tr":{"de":"Wohin gehen Sie?","en":"Where are you going?"}},
+{"type":"order","parts":["من","هر روز","کتاب","می‌خوانم"],"also":[[1,0,2,3]],"tr":{"de":"Ich lese jeden Tag ein Buch.","en":"I read a book every day."}},
+{"type":"order","parts":["ما","به","مدرسه","می‌رویم"],"tr":{"de":"Wir gehen zur Schule.","en":"We go to school."}}
+]}

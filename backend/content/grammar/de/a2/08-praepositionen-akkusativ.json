@@ -1,0 +1,25 @@
+{"id":"praepositionen-akkusativ","topic":"preposition",
+"title":{"de":"Präpositionen mit Akkusativ","en":"Prepositions with the accusative","fa":"حرف‌های اضافه با Akkusativ"},
+"summary":{"de":"Du kannst für, ohne, gegen, um und durch mit dem Akkusativ benutzen.","en":"You can use für, ohne, gegen, um and durch with the accusative.","fa":"می‌توانید für، ohne، gegen، um و durch را با Akkusativ به کار ببرید."},
+"blocks":[
+{"type":"text","text":{"de":"Nach **für, ohne, gegen, um, durch** steht immer der **Akkusativ**. Nur beim maskulinen Artikel sieht man das deutlich: **der → den**, **ein → einen**.","en":"After **für, ohne, gegen, um, durch** you always use the **accusative**. You see it clearly only in the masculine: **der → den**, **ein → einen**.","fa":"بعد از **für، ohne، gegen، um، durch** همیشه **Akkusativ** می‌آید. تغییر آن فقط در مذکر آشکار است: **der → den** و **ein → einen**."}},
+{"type":"table","head":[{"de":"Genus","en":"Gender","fa":"جنس دستوری"},{"de":"bestimmt","en":"definite","fa":"معرفه"},{"de":"unbestimmt","en":"indefinite","fa":"نکره"}],"rows":[[{"de":"maskulin","en":"masculine","fa":"مذکر"},"für den Sohn","für einen Sohn"],[{"de":"neutral","en":"neuter","fa":"خنثی"},"für das Kind","für ein Kind"],[{"de":"feminin","en":"feminine","fa":"مؤنث"},"für die Tochter","für eine Tochter"],["Plural","für die Kinder","für Kinder"]]},
+{"type":"table","head":[{"de":"Präposition","en":"Preposition","fa":"حرف اضافه"},{"de":"Bedeutung","en":"Meaning","fa":"معنی"},{"de":"Beispiel","en":"Example","fa":"مثال"}],"rows":[["für",{"de":"Empfänger, Zweck","en":"for","fa":"برای"},"für dich"],["ohne",{"de":"nicht mit","en":"without","fa":"بدون"},"ohne Zucker"],["gegen",{"de":"dagegen; ungefähre Zeit","en":"against; around","fa":"علیهِ، حدود ساعتِ"},"gegen den Baum"],["um",{"de":"herum; genaue Uhrzeit","en":"around; at (time)","fa":"دورِ، رأس ساعتِ"},"um acht Uhr"],["durch",{"de":"von einer Seite zur anderen","en":"through","fa":"از میانِ"},"durch den Park"]]},
+{"type":"examples","items":[{"text":"Das Geschenk ist **für meinen** Bruder.","en":"The present is for my brother.","fa":"این هدیه برای برادرم است."},{"text":"Ich trinke Kaffee **ohne** Milch.","en":"I drink coffee without milk.","fa":"قهوه را بدون شیر می‌خورم."},{"text":"Wir laufen **um den** See.","en":"We walk around the lake.","fa":"دور دریاچه پیاده‌روی می‌کنیم."},{"text":"Der Hund rennt **durch den** Garten.","en":"The dog runs through the garden.","fa":"سگ از وسط باغ می‌دود."},{"text":"Er ist **gegen die** Tür gelaufen.","en":"He walked into the door.","fa":"او به در خورد."}]},
+{"type":"tip","text":{"de":"Vor einem Pronomen ebenfalls Akkusativ: **für mich, ohne dich, gegen ihn**. Nicht „für mir“.","en":"Pronouns are accusative too: **für mich, ohne dich, gegen ihn**. Never “für mir”.","fa":"ضمیر هم Akkusativ است: **für mich، ohne dich، gegen ihn**. «für mir» غلط است."}},
+{"type":"tip","text":{"de":"**um** = genaue Uhrzeit („um drei Uhr“), **gegen** = ungefähr („gegen drei“).","en":"**um** = exact time (“um drei Uhr”), **gegen** = approximately (“gegen drei”).","fa":"**um** برای ساعت دقیق است («um drei Uhr») و **gegen** برای حدودی («gegen drei»)."}}
+],
+"exercises":[
+{"type":"choice","q":"Ich habe ein Geschenk für ___ Vater.","options":["der","dem","den","das"],"answer":2},
+{"type":"choice","q":"Ohne ___ Brille kann ich nicht lesen.","options":["meine","meiner","meinem","meinen"],"answer":0,"why":{"de":"die Brille → Akkusativ: meine.","en":"die Brille → accusative: meine.","fa":"die Brille در Akkusativ: meine."}},
+{"type":"choice","q":"Ist das Paket ___ mich?","options":["mit","für","zu","bei"],"answer":1},
+{"type":"choice","q":"Wir gehen ___ den Wald.","options":["durch","mit","aus","seit"],"answer":0},
+{"type":"choice","q":"Der Unterricht beginnt ___ neun Uhr.","options":["für","durch","um","ohne"],"answer":2,"why":{"de":"Genaue Uhrzeit: um.","en":"Exact time: um.","fa":"ساعت دقیق: um."}},
+{"type":"choice","q":"Ich möchte einen Salat ___ Tomaten. Ich mag keine Tomaten.","options":["mit","für","gegen","ohne"],"answer":3},
+{"type":"choice","q":"Das Auto ist ___ einen Baum gefahren.","options":["um","gegen","für","ohne"],"answer":1},
+{"type":"choice","q":"Ich gehe nicht ohne ___ ins Kino.","options":["dir","du","dich","deiner"],"answer":2,"why":{"de":"ohne + Akkusativ: dich.","en":"ohne + accusative: dich.","fa":"ohne با Akkusativ: dich."}},
+{"type":"type","q":"Die Blumen sind für ___ Lehrer. (ein)","answers":["einen"]},
+{"type":"type","q":"Die Kinder sitzen um ___ Tisch. (der)","answers":["den"]},
+{"type":"order","parts":["Er","trinkt","seinen Tee","immer","ohne Zucker"],"also":[[0,1,3,2,4]],"tr":{"de":"Sein Tee hat nie Zucker.","en":"He always drinks his tea without sugar.","fa":"او همیشه چایش را بدون قند می‌خورد."}},
+{"type":"order","parts":["Wir","fahren","mit dem Rad","durch die Stadt"],"also":[[2,1,0,3],[3,1,0,2]],"tr":{"de":"Eine Radtour in der Stadt.","en":"We cycle through the city.","fa":"با دوچرخه از میان شهر می‌گذریم."}}
+]}

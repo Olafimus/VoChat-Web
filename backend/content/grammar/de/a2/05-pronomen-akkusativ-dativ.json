@@ -1,0 +1,24 @@
+{"id":"pronomen-akkusativ-dativ","topic":"pronoun",
+"title":{"de":"mich, dich – mir, dir","en":"Pronouns: accusative and dative","fa":"ضمیرهای Akkusativ و Dativ"},
+"summary":{"de":"Du kannst Personalpronomen im Akkusativ und Dativ benutzen.","en":"You can use personal pronouns in the accusative and dative.","fa":"می‌توانید ضمیرهای شخصی را در Akkusativ و Dativ به کار ببرید."},
+"blocks":[
+{"type":"text","text":{"de":"Pronomen ersetzen Namen und Nomen. Im **Akkusativ** (Wen?/Was?) und im **Dativ** (Wem?) haben sie eigene Formen.","en":"Pronouns replace names and nouns. They have their own forms in the **accusative** (whom? what?) and the **dative** (to whom?).","fa":"ضمیر به‌جای نام و اسم می‌آید. در **Akkusativ** (چه کسی را؟ چه چیزی را؟) و **Dativ** (به چه کسی؟) شکل‌های جداگانه دارد."}},
+{"type":"table","head":["Nominativ","Akkusativ","Dativ"],"rows":[["ich","mich","mir"],["du","dich","dir"],["er","ihn","ihm"],["sie","sie","ihr"],["es","es","ihm"],["wir","uns","uns"],["ihr","euch","euch"],["sie / Sie","sie / Sie","ihnen / Ihnen"]]},
+{"type":"examples","items":[{"text":"Kannst du **mich** hören?","en":"Can you hear me?","fa":"صدای من را می‌شنوی؟"},{"text":"Ich rufe **dich** morgen an.","en":"I'll call you tomorrow.","fa":"فردا به تو زنگ می‌زنم."},{"text":"Der Mantel ist schön. Ich kaufe **ihn**.","en":"The coat is nice. I'll buy it.","fa":"پالتو قشنگ است. می‌خرمش."},{"text":"Kannst du **mir** helfen?","en":"Can you help me?","fa":"می‌توانی به من کمک کنی؟"},{"text":"Wie geht es **Ihnen**?","en":"How are you?","fa":"حال شما چطور است؟"}]},
+{"type":"tip","text":{"de":"Das Pronomen richtet sich nach dem **Genus des Nomens**, nicht danach, ob es ein Mensch ist: der Tisch → **er/ihn**, die Lampe → **sie**. Persisch hat für alle nur او bzw. آن, deshalb übe das gut.","en":"The pronoun follows the **grammatical gender** of the noun: der Tisch → **er/ihn**, die Lampe → **sie**.","fa":"ضمیر از **جنس دستوری اسم** پیروی می‌کند، نه از انسان بودن: der Tisch → **er/ihn**، die Lampe → **sie**. فارسی برای همه فقط «او» یا «آن» دارد، پس این را خوب تمرین کنید."}},
+{"type":"text","text":{"de":"Einige Verben und viele feste Ausdrücke brauchen den Dativ: helfen, danken, gefallen, „Mir ist kalt“, „Es geht mir gut“.","en":"Some verbs and many fixed phrases need the dative: helfen, danken, gefallen, “Mir ist kalt”, “Es geht mir gut”.","fa":"بعضی فعل‌ها و اصطلاح‌ها Dativ می‌خواهند: helfen، danken، gefallen، «Mir ist kalt» (سردم است)، «Es geht mir gut» (حالم خوب است)."}},
+{"type":"examples","items":[{"text":"**Mir** ist kalt.","en":"I'm cold.","fa":"سردم است."},{"text":"Das Kleid gefällt **ihr**.","en":"She likes the dress.","fa":"او از این پیراهن خوشش می‌آید."},{"text":"Wir danken **euch** für die Einladung.","en":"We thank you for the invitation.","fa":"از دعوتتان متشکریم."},{"text":"Ich habe **ihm** eine Nachricht geschrieben.","en":"I wrote him a message.","fa":"برایش پیام نوشتم."}]}
+],
+"exercises":[
+{"type":"choice","q":"Wo ist Paul? Ich suche ___.","options":["ihm","er","ihn","sie"],"answer":2,"why":{"de":"suchen + Akkusativ: ihn.","en":"suchen + accusative: ihn.","fa":"suchen با Akkusativ می‌آید: ihn."}},
+{"type":"choice","q":"Kannst du ___ bitte helfen? Ich verstehe das nicht.","options":["mich","mir","ich","mein"],"answer":1,"why":{"de":"helfen + Dativ.","en":"helfen + dative.","fa":"helfen با Dativ می‌آید."}},
+{"type":"choice","q":"Der Film war gut. Hast du ___ gesehen?","options":["ihn","es","ihm","sie"],"answer":0,"why":{"de":"der Film → ihn.","en":"der Film → ihn.","fa":"der Film → ihn"}},
+{"type":"choice","q":"Das ist Maria. Die Tasche gehört ___.","options":["sie","ihm","ihr","ihnen"],"answer":2},
+{"type":"choice","q":"Guten Tag, Frau Weber. Wie geht es ___?","options":["Sie","Ihnen","Ihr","dich"],"answer":1},
+{"type":"choice","q":"Die Lampe ist kaputt. Ich repariere ___ heute.","options":["es","ihn","sie","ihr"],"answer":2,"why":{"de":"die Lampe → sie.","en":"die Lampe → sie.","fa":"die Lampe → sie"}},
+{"type":"choice","q":"Kinder, ich rufe ___ zum Essen.","options":["euch","ihr","uns","ihnen"],"answer":0},
+{"type":"type","q":"Du bist nett. Ich mag ___. (du)","answers":["dich"]},
+{"type":"type","q":"Das Essen schmeckt ___ sehr gut. (wir)","answers":["uns"]},
+{"type":"order","parts":["Ich","rufe","dich","heute Abend","an"],"also":[[3,1,0,2,4]],"tr":{"de":"Mein Anruf bei dir kommt heute Abend.","en":"I'll call you this evening.","fa":"امشب به تو زنگ می‌زنم."}},
+{"type":"order","parts":["Die Schuhe","gefallen","mir","sehr gut"],"also":[[2,1,0,3]],"tr":{"de":"Ich finde die Schuhe toll.","en":"I like the shoes very much.","fa":"از این کفش‌ها خیلی خوشم می‌آید."}}
+]}

@@ -1,0 +1,29 @@
+{"id":"beki-klassisch","topic":"mood",
+"title":{"de":"Erbe von べし: ～まじき, ～べからず, ～べくもない, ～べく","en":"Heirs of べし: ～まじき, ～べからず, ～べくもない, ～べく"},
+"summary":{"de":"Du kannst Verbotsschilder, scharfe Kritik und schriftsprachliche Zweckangaben verstehen und bilden.","en":"You can understand and form prohibition signs, sharp criticism and literary statements of purpose."},
+"blocks":[
+{"type":"text","text":{"de":"Diese Formen stammen aus der alten Schriftsprache. **～まじき N** heißt „ein …, das nicht sein darf“, meist für eine Rolle: 学生にあるまじき行為. **～べからず** ist ein Verbot auf Schildern; vor Nomen heißt es **～べからざる**.","en":"These forms come from classical written Japanese. **～まじき N** means 'a … that must not be', usually about a role: 学生にあるまじき行為. **～べからず** is a prohibition on signs; before nouns it becomes **～べからざる**."}},
+{"type":"text","text":{"de":"**～べく** heißt „um zu“: ein ernsthaftes Ziel. **～べくもない** heißt „daran ist nicht zu denken“, oft mit 望む oder 知る.","en":"**～べく** means 'in order to': a serious goal. **～べくもない** means 'there is no way one could', often with 望む or 知る."}},
+{"type":"table","head":[{"de":"Form","en":"Form"},{"de":"Anschluss","en":"Attaches to"},{"de":"Beispiel","en":"Example"}],"rows":[
+["～まじき + N",{"de":"Wörterbuchform (meist ある, 許す)","en":"dictionary form (mostly ある, 許す)"},"教師にあるまじき"],
+["～べからず",{"de":"Wörterbuchform (する → すべからず)","en":"dictionary form (する → すべからず)"},"立ち入るべからず"],
+["～べくもない",{"de":"Wörterbuchform","en":"dictionary form"},"望むべくもない"],
+["～べく",{"de":"Wörterbuchform (する → すべく)","en":"dictionary form (する → すべく)"},"解決すべく"]]},
+{"type":"examples","items":[
+{"text":"飲酒運転は警官にある**まじき**行為だ。","reading":"いんしゅうんてんはけいかんにあるまじきこういだ。","de":"Trunkenheit am Steuer ist eines Polizisten unwürdig.","en":"Drink-driving is conduct unbecoming a police officer."},
+{"text":"芝生に入る**べからず**。","reading":"しばふにはいるべからず。","de":"Rasen betreten verboten.","en":"Keep off the grass."},
+{"text":"読書は私の生活に欠く**べからざる**ものだ。","reading":"どくしょはわたしのせいかつにかくべからざるものだ。","de":"Lesen ist aus meinem Leben nicht wegzudenken.","en":"Reading is an indispensable part of my life."},
+{"text":"今の収入では、家を買うことは望む**べくもない**。","reading":"いまのしゅうにゅうでは、いえをかうことはのぞむべくもない。","de":"Bei dem Einkommen ist an einen Hauskauf nicht zu denken.","en":"On my current income, buying a house is out of the question."},
+{"text":"問題を解決す**べく**、委員会が設置された。","reading":"もんだいをかいけつすべく、いいんかいがせっちされた。","de":"Um das Problem zu lösen, wurde ein Ausschuss eingesetzt.","en":"A committee was set up in order to resolve the problem."}]},
+{"type":"tip","text":{"de":"Bei する sind meist die alten Formen üblich: **すべく, すべからず, すまじき** (auch するべく kommt vor). Auf べく folgt keine Bitte.","en":"With する the old forms are usual: **すべく, すべからず, すまじき** (するべく also occurs). No request follows べく."}}],
+"exercises":[
+{"type":"choice","q":"弱い者をいじめるなど、許す___ことだ。","options":["べからず","べく","まじき","まい"],"answer":2,"tr":{"de":"Schwächere zu quälen ist unverzeihlich.","en":"Bullying the weak is something that must never be allowed."}},
+{"type":"choice","q":"ここにごみを捨てる___。","options":["べからず","まじき","べく","べからざる"],"answer":0,"tr":{"de":"Müll abladen verboten! (Schild)","en":"No dumping of rubbish. (sign)"}},
+{"type":"choice","q":"大学に合格する___、毎晩遅くまで勉強した。","options":["まじく","べく","べからず","べくもなく"],"answer":1,"tr":{"de":"Um die Aufnahme an die Uni zu schaffen, lernte ich jeden Abend lange.","en":"In order to get into university, I studied late every night."}},
+{"type":"choice","q":"当時の私には、その真相は知る___。","options":["べからず","まじき","べく","べくもなかった"],"answer":3,"tr":{"de":"Damals konnte ich die Wahrheit unmöglich kennen.","en":"At the time there was no way I could have known the truth."}},
+{"type":"choice","q":"患者の情報を漏らすとは、看護師に___行為だ。","options":["あるべき","あるまじき","あるべからず","あるべく"],"answer":1,"tr":{"de":"Patientendaten weiterzugeben ist für eine Pflegekraft unwürdig.","en":"Leaking patient data is unbecoming a nurse."}},
+{"type":"choice","q":"これは歴史上、忘れる___事実である。","options":["べからず","べく","べからざる","べくもない"],"answer":2,"tr":{"de":"Dies ist eine historische Tatsache, die nicht vergessen werden darf.","en":"This is a historical fact that must not be forgotten."},"why":{"de":"Vor einem Nomen: べからざる.","en":"Before a noun: べからざる."}},
+{"type":"type","q":"新しい市場を開拓す___、海外へ向かった。","answers":["べく"],"tr":{"de":"Um neue Märkte zu erschließen, ging er ins Ausland.","en":"He went abroad in order to open up new markets."}},
+{"type":"type","q":"作者の許可なく撮影する___らず。","answers":["べか"],"tr":{"de":"Fotografieren ohne Erlaubnis des Urhebers verboten.","en":"No photographing without the author's permission."}},
+{"type":"order","parts":["それは","政治家に","ある","まじき","発言だ。"],"tr":{"de":"Eine solche Äußerung steht einem Politiker nicht zu.","en":"That is a remark no politician should make."}},
+{"type":"order","parts":["優勝など","今のチームには","望む","べくもない。"],"also":[[1,0,2,3]],"tr":{"de":"An den Meistertitel ist bei der jetzigen Mannschaft nicht zu denken.","en":"Winning the title is out of the question for the current team."}}]}

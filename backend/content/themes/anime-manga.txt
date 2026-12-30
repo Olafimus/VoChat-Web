@@ -1,0 +1,38 @@
+group: hobbys
+title: Anime und Manga | Anime and manga | انیمه و مانگا
+description: Serien schauen, Manga lesen und über Figuren, Folgen und Conventions reden. | Watching series, reading manga and talking about characters, episodes and conventions. | تماشای سریال، خواندن مانگا و گفت‌وگو درباره‌ی شخصیت‌ها، قسمت‌ها و همایش‌ها.
+langs: de, en, fa, ja
+== words
+Zeichentrickserie | f | B2 | animated series | B2 | سریال کارتونی | seriyāl-e kārtuni | B1 | アニメ | アニメ | N4
+Comic | m | A2 | comic | A2 | کمیک | komik | B1 | 漫画 | まんが | N5
+Folge | f | A2 | episode | B1 | قسمت | qesmat | A2 | 話 | わ | N4
+Staffel | f | B1 | season | B1 | فصل | fasl | B1 | シーズン | シーズン | N2
+Band | m | B1 | volume | B2 | جلد | jeld | B1 | 巻 | かん | N2
+Kapitel | n | B1 | chapter | B1 | بخش | baxš | A2 | 章 | しょう | N2
+Figur | f | B1 | character | B1 | شخصیت | šaxsiyat | B1 | キャラクター | キャラクター | N3
+Held | m | B1 | hero | B1 | قهرمان | qahramān | B1 | 主人公 | しゅじんこう | N2
+Bösewicht | m | B2 | villain | B2 | آدم بد داستان | ādam-bad-e dāstān | B2 | 悪役 | あくやく | N1
+Handlung | f | B1 | plot | B2 | داستان | dāstān | A2 | あらすじ | あらすじ | N1
+Vorspann | m | C1 | opening sequence | C1 | تیتراژ | titrāž | B2 | オープニング | オープニング | N2
+Titellied | n | B2 | theme song | B2 | آهنگ تیتراژ | āhang-e titrāž | B2 | 主題歌 | しゅだいか | N1
+Synchronsprecher | m | C1 | voice actor | B2 | صداپیشه | sedā-piše | B2 | 声優 | せいゆう | N1
+synchronisieren | verb | B2 | dub | C1 | دوبله کردن | duble kardan | B1 | 吹き替える | ふきかえる | N1
+Untertitel | m | B1 | subtitle | B1 | زیرنویس | zirnevis | B1 | 字幕 | じまく | N2
+streamen | verb | B1 | stream | B2 | آنلاین تماشا کردن | ānlāyn tamāšā kardan | B1 | 配信で見る | はいしんでみる | N2
+zeichnen | verb | A2 | draw | A2 | نقاشی کشیدن | naqqāši kešidan | A2 | 描く | かく | N3
+nachzeichnen | verb | B2 | trace | C1 | از روی طرح کشیدن | az ru-ye tarh kešidan | C1 | なぞる | なぞる | N1
+sammeln | verb | A2 | collect | B1 | جمع کردن | jam' kardan | A2 | 集める | あつめる | N4
+mitfiebern | verb | C1 | root for | C1 | هیجان‌زده دنبال کردن | hayajān-zade donbāl kardan | C1 | はらはらしながら見る | はらはらしながらみる | N1
+verfilmen | verb | B2 | adapt for the screen | C1 | اقتباس کردن | eqtebās kardan | C1 | 実写化する | じっしゃかする | N1
+spoilern | verb | B2 | spoil | B2 | داستان را لو دادن | dāstān rā low dādan | B2 | ネタバレする | ネタバレする | N1
+Sammelfigur | f | B2 | collectible figure | C1 | فیگور | figur | B2 | フィギュア | フィギュア | N2
+Zeichner | m | B2 | illustrator | B2 | تصویرگر | tasvirgar | B2 | 漫画家 | まんがか | N3
+Sprechblase | f | C1 | speech bubble | C1 | حباب گفت‌وگو | hobāb-e goftogu | C1 | 吹き出し | ふきだし | N1
+Verkleidung | f | B2 | costume | B1 | لباس مبدل | lebās-e mobaddal | B2 | コスプレ | コスプレ | N2
+Fanmesse | f | C1 | fan convention | C1 | همایش طرفداران | hamāyeš-e tarafdārān | C1 | コミックマーケット | コミックマーケット | N1
+Fortsetzung | f | B2 | sequel | B2 | ادامه | edāme | B1 | 続編 | ぞくへん | N1
+Finale | n | B2 | finale | B2 | قسمت پایانی | qesmat-e pāyāni | B1 | 最終回 | さいしゅうかい | N2
+Lieblingsfigur | f | B1 | favorite character | B1 | شخصیت محبوب | šaxsiyat-e mahbub | B1 | 推し | おし | N1
+spannend | adj | A2 | exciting | A2 | هیجان‌انگیز | hayajān-angiz | B1 | ワクワクする | ワクワクする | N3
+niedlich | adj | B1 | cute | A2 | بامزه | bāmaze | A2 | 可愛い | かわいい | N5
+Verwandlung | f | B2 | transformation | B2 | دگرگونی | degarguni | C1 | 変身 | へんしん | N1

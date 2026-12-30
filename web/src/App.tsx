@@ -19,6 +19,7 @@ import { ReviewPage } from "./pages/ReviewPage";
 import { NotesPage } from "./pages/NotesPage";
 import { GoalsPage } from "./pages/GoalsPage";
 import { GlyphsPage } from "./pages/GlyphsPage";
+import { GrammarPage } from "./pages/GrammarPage";
 import { ResetPasswordPage } from "./pages/ResetPasswordPage";
 import { OnboardingPage } from "./pages/OnboardingPage";
 import { useSession } from "./session";
@@ -44,6 +45,9 @@ export function App() {
           <Route path="vocab" element={<VocabPage />} />
           <Route path="learn" element={<LearnPage />} />
           <Route path="glyphs" element={<GlyphsPage />} />
+          <Route path="grammar" element={<GrammarPage />} />
+          <Route path="grammar/:id" element={<GrammarPage />} />
+          <Route path="grammar/trainer/:trainer" element={<GrammarPage />} />
           <Route path="paths" element={<PathsPage />} />
           <Route path="collections" element={<CollectionsPage />} />
           <Route path="about" element={<AboutPage />} />

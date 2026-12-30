@@ -1,6 +1,7 @@
 import { memo, useState } from "react";
 import { apiUrl } from "../../api/client";
 import type { LocalMessage } from "../../lib/chatStore";
+import { num, t, uiLocale } from "../../lib/i18n";
 import { isEmojiOnly, linkify } from "../../lib/linkify";
 import { DiffText } from "../DiffText";
 import { QUICK_REACTIONS } from "./EmojiPicker";
@@ -19,7 +20,7 @@ export interface BubbleActions {
   retry(m: LocalMessage): void;
 }
 
-const time = (t: number) => new Date(t).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
+const time = (at: number) => new Date(at).toLocaleTimeString(uiLocale(), { hour: "2-digit", minute: "2-digit" });
 const mediaSrc = (m: LocalMessage) => (m.media ? (m.localUrl && m.media.url === m.localUrl ? m.localUrl : apiUrl(m.media.url)) : "");
 
 /**
@@ -47,7 +48,7 @@ export const MessageBubble = memo(function MessageBubble({
   if (m.deleted) {
     return (
       <div className={`msg ${mine ? "mine" : "theirs"}`}>
-        <div className="bubble deleted">Nachricht gelöscht</div>
+        <div className="bubble deleted">{t("Nachricht gelöscht")}</div>
       </div>
     );
   }
@@ -66,47 +67,48 @@ export const MessageBubble = memo(function MessageBubble({
       >
         {m.replyTo && (
           <button type="button" className="reply-quote" onClick={() => actions.jumpTo(m.replyTo!.id)}>
-            {m.replyTo.preview || "…"}
+            {/* i18n-ok: Vergleich mit dem Server-Text */}
+            {m.replyTo.preview === "Nachricht gelöscht" ? t("Nachricht gelöscht") : m.replyTo.preview || "…"}
           </button>
         )}
         {m.kind === "image" && m.media && (
           <button type="button" className="msg-image" style={{ aspectRatio: `${1 / ratio}` }} onClick={() => actions.openImage(mediaSrc(m))}>
-            <img src={mediaSrc(m)} alt={m.body || "Bild"} loading="lazy" decoding="async" width={m.media.width} height={m.media.height} />
+            <img src={mediaSrc(m)} alt={m.body || t("Bild")} loading="lazy" decoding="async" width={m.media.width} height={m.media.height} />
           </button>
         )}
         {m.kind === "voice" && m.media && <VoicePlayer src={mediaSrc(m)} durationMs={m.media.durationMs} />}
-        {m.body && <div className="msg-text">{linkify(m.body)}</div>}
+        {m.body && <div className="msg-text" dir="auto">{linkify(m.body)}</div>}
         {m.correction && (
           <div className="msg-correction">
-            <span className="small muted icon-line"><IconEdit size={13} aria-hidden /> Korrektur{correctorName ? ` von ${correctorName}` : ""}:</span>
-            <div>
+            <span className="small muted icon-line"><IconEdit size={13} aria-hidden /> {correctorName ? t("Korrektur von {name}:", { name: correctorName }) : t("Korrektur:")}</span>
+            <div dir="auto">
               <DiffText before={m.body} after={m.correction.body} />
             </div>
           </div>
         )}
         <div className="msg-meta">
-          {m.editedAt && <span>bearbeitet · </span>}
+          {m.editedAt && <span>{t("bearbeitet")} · </span>}
           <span>{time(m.createdAt)}</span>
           {mine && (
-            <span className="ticks" aria-label={m.pending === "sending" ? "wird gesendet" : m.pending === "failed" ? "nicht gesendet" : read ? "gelesen" : "gesendet"}>
+            <span className="ticks" aria-label={m.pending === "sending" ? t("wird gesendet") : m.pending === "failed" ? t("nicht gesendet") : read ? t("gelesen") : t("gesendet")}>
               {m.pending === "sending" ? <IconClock size={13} /> : m.pending === "failed" ? <IconAlert size={13} /> : read ? <IconCheckCheck size={14} /> : <IconCheck size={14} />}
             </span>
           )}
         </div>
-        <button type="button" className="msg-more" aria-label="Aktionen" onClick={() => setMenu((v) => !v)}>
+        <button type="button" className="msg-more" aria-label={t("Aktionen")} onClick={() => setMenu((v) => !v)}>
           <IconMore size={16} />
         </button>
       </div>
       {m.pending === "failed" && (
         <button type="button" className="link small danger" onClick={() => actions.retry(m)}>
-          Nicht gesendet – erneut versuchen
+          {t("Nicht gesendet – erneut versuchen")}
         </button>
       )}
       {m.reactions.length > 0 && (
         <div className="reactions">
           {m.reactions.map((r) => (
             <button key={r.emoji} type="button" className={`reaction ${r.mine ? "mine" : ""}`} onClick={() => actions.react(m, r.emoji)} aria-pressed={r.mine}>
-              {r.emoji} {r.count > 1 ? r.count : ""}
+              {r.emoji} {r.count > 1 ? num(r.count) : ""}
             </button>
           ))}
         </div>
@@ -122,19 +124,19 @@ export const MessageBubble = memo(function MessageBubble({
                   actions.react(m, e);
                   setMenu(false);
                 }}
-                aria-label={`Mit ${e} reagieren`}
+                aria-label={t("Mit {emoji} reagieren", { emoji: e })}
               >
                 {e}
               </button>
             ))}
           </div>
-          <MenuItem label="Antworten" onClick={() => (actions.reply(m), setMenu(false))} />
-          {m.kind === "text" && <MenuItem label="Kopieren" onClick={() => (void navigator.clipboard?.writeText(m.body), setMenu(false))} />}
-          {m.kind === "text" && <MenuItem label="Wörter lernen" onClick={() => (actions.learn(m), setMenu(false))} />}
-          {!mine && m.kind === "text" && <MenuItem label="Korrigieren" onClick={() => (actions.correct(m), setMenu(false))} />}
-          {mine && m.kind === "text" && <MenuItem label="Bearbeiten" onClick={() => (actions.edit(m), setMenu(false))} />}
-          {mine && <MenuItem label="Löschen" danger onClick={() => (actions.remove(m), setMenu(false))} />}
-          <MenuItem label="Schließen" onClick={() => setMenu(false)} />
+          <MenuItem label={t("Antworten")} onClick={() => (actions.reply(m), setMenu(false))} />
+          {m.kind === "text" && <MenuItem label={t("Kopieren")} onClick={() => (void navigator.clipboard?.writeText(m.body), setMenu(false))} />}
+          {m.kind === "text" && <MenuItem label={t("Wörter lernen")} onClick={() => (actions.learn(m), setMenu(false))} />}
+          {!mine && m.kind === "text" && <MenuItem label={t("Korrigieren")} onClick={() => (actions.correct(m), setMenu(false))} />}
+          {mine && m.kind === "text" && <MenuItem label={t("Bearbeiten")} onClick={() => (actions.edit(m), setMenu(false))} />}
+          {mine && <MenuItem label={t("Löschen")} danger onClick={() => (actions.remove(m), setMenu(false))} />}
+          <MenuItem label={t("Schließen")} onClick={() => setMenu(false)} />
         </div>
       )}
     </div>

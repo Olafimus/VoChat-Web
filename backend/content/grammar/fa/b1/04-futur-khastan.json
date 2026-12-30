@@ -1,0 +1,31 @@
+{
+"id":"futur-khastan","topic":"tense",
+"title":{"de":"Zukunft: Präsens und خواستن","en":"The future: present tense and خواستن"},
+"summary":{"de":"Du kannst über Zukünftiges alltäglich und förmlich sprechen.","en":"You can talk about the future both casually and formally."},
+"blocks":[
+{"type":"text","text":{"de":"Im Alltag nimmt man für die Zukunft einfach das **Präsens** mit einem Zeitwort: فردا می‌آیم „ich komme morgen“. In Nachrichten, förmlicher Sprache oder bei festen Versprechen benutzt man das **Futur** mit خواستن.","en":"In everyday speech the future is simply the **present tense** with a time word: فردا می‌آیم “I'll come tomorrow”. News, formal language and firm promises use the **future** with خواستن."}},
+{"type":"text","text":{"de":"Futur = **خواهـ** + Personalendung (ohne می) + **Vergangenheitsstamm** des Hauptverbs: خواهم رفت. Nur das Hilfsverb ändert sich.","en":"Future = **خواهـ** + personal ending (no می) + **past stem** of the main verb: خواهم رفت. Only the helper verb changes."}},
+{"type":"table","head":[{"de":"Person","en":"Person"},{"de":"Futur","en":"future"},{"de":"verneint","en":"negative"}],"rows":[["من","خواهم رفت","نخواهم رفت"],["تو","خواهی رفت","نخواهی رفت"],["او","خواهد رفت","نخواهد رفت"],["ما","خواهیم رفت","نخواهیم رفت"],["شما","خواهید رفت","نخواهید رفت"],["آن‌ها","خواهند رفت","نخواهند رفت"]]},
+{"type":"examples","items":[
+{"text":"هفتهٔ بعد به اصفهان **می‌رویم**.","reading":"hafte-ye ba'd be Esfahān miravim","de":"Nächste Woche fahren wir nach Isfahan.","en":"We are going to Isfahan next week."},
+{"text":"فردا هوا سرد **خواهد بود**.","reading":"fardā havā sard xāhad bud","de":"Morgen wird das Wetter kalt sein.","en":"Tomorrow the weather will be cold."},
+{"text":"من تو را هرگز فراموش **نخواهم کرد**.","reading":"man to rā hargez farāmuš naxāham kard","de":"Ich werde dich nie vergessen.","en":"I will never forget you."},
+{"text":"نتایج امتحان فردا اعلام **خواهد شد**.","reading":"natāyej-e emtehān fardā e'lām xāhad šod","de":"Die Prüfungsergebnisse werden morgen bekannt gegeben.","en":"The exam results will be announced tomorrow."},
+{"text":"با شما تماس **خواهیم گرفت**.","reading":"bā šomā tamās xāhim gereft","de":"Wir werden uns mit Ihnen in Verbindung setzen.","en":"We will contact you."}
+]},
+{"type":"tip","text":{"de":"Bei zusammengesetzten Verben steht خواهـ direkt vor dem Verbteil: تماس **خواهم** گرفت (nicht: خواهم تماس گرفت). Bei برگشتن: بر **خواهم** گشت.","en":"With compound verbs خواهـ goes directly before the verbal part: تماس **خواهم** گرفت (not خواهم تماس گرفت). With برگشتن: بر **خواهم** گشت."}},
+{"type":"tip","text":{"de":"می‌خواهم بروم heißt „ich will gehen“, nicht „ich werde gehen“. Das Futur hat kein می.","en":"می‌خواهم بروم means “I want to go”, not “I will go”. The future has no می."}}
+],
+"exercises":[
+{"type":"choice","q":"فردا ساعت هشت ___.","options":["آمدم","می‌آیم","آمده بودم","می‌آمدم"],"answer":1,"tr":{"de":"Ich komme morgen um acht.","en":"I'll come tomorrow at eight."}},
+{"type":"choice","q":"رئیس‌جمهور فردا سخنرانی خواهد ___.","options":["کرد","کند","می‌کند","کرده"],"answer":0,"tr":{"de":"Der Präsident wird morgen eine Rede halten.","en":"The president will give a speech tomorrow."},"why":{"de":"Nach خواهد steht der Vergangenheitsstamm.","en":"خواهد is followed by the past stem."}},
+{"type":"choice","q":"ما این روز را هرگز فراموش ___ کرد.","options":["می‌خواهیم","نمی‌خواهیم","نخواهیم"],"answer":2,"tr":{"de":"Wir werden diesen Tag nie vergessen.","en":"We will never forget this day."}},
+{"type":"choice","q":"من می‌خواهم فارسی ___.","options":["خواند","خواندم","خوانده","بخوانم"],"answer":3,"tr":{"de":"Ich will Persisch lernen.","en":"I want to study Persian."},"why":{"de":"می‌خواهم „wollen“ verlangt den Konjunktiv.","en":"می‌خواهم “want” takes the subjunctive."}},
+{"type":"choice","q":"آن‌ها به زودی ___ رسید.","options":["خواهد","خواهند","خواهیم","خواهی"],"answer":1,"tr":{"de":"Sie werden bald ankommen.","en":"They will arrive soon."}},
+{"type":"choice","q":"با شما تماس خواهم ___.","options":["گیرم","می‌گیرم","گرفت","بگیرم"],"answer":2,"tr":{"de":"Ich werde mich bei Ihnen melden.","en":"I will contact you."}},
+{"type":"type","q":"شما نتیجه را به زودی ___ دید. (خواستن)","answers":["خواهید"],"tr":{"de":"Sie werden das Ergebnis bald sehen.","en":"You will see the result soon."}},
+{"type":"type","q":"او به این شهر برنخواهد ___. (گشتن)","answers":["گشت"],"tr":{"de":"Er wird nicht in diese Stadt zurückkehren.","en":"He will not return to this city."}},
+{"type":"order","parts":["جلسه","هفتهٔ","آینده","برگزار","خواهد","شد"],"also":[[1,2,0,3,4,5]],"tr":{"de":"Die Sitzung wird nächste Woche stattfinden.","en":"The meeting will take place next week."}},
+{"type":"order","parts":["من","به","تو","کمک","خواهم","کرد"],"tr":{"de":"Ich werde dir helfen.","en":"I will help you."}}
+]
+}

@@ -1,0 +1,52 @@
+title: Formen, Maße und Gegenstände | Shapes, measures and objects | شکل‌ها، اندازه‌ها و اشیا
+description: Du kannst Formen, Maße, Teile von Dingen und allerlei Gegenstände benennen. | You can name shapes, measurements, parts of things and all kinds of objects. | شما می‌توانید شکل‌ها، اندازه‌ها، بخش‌های چیزها و اشیای گوناگون را نام ببرید.
+== sentences
+この箱は幅も深さもちょうどいいです。 | Diese Kiste ist in Breite und Tiefe genau richtig. | This box is just right in width and depth.
+近頃、中古の品を買う人が増えています。 | In letzter Zeit kaufen immer mehr Leute gebrauchte Waren. | These days more people are buying second-hand goods.
+山の頂上は町の中心からも見えます。 | Den Gipfel sieht man auch vom Stadtzentrum aus. | The summit can be seen even from the town centre.
+料理の材料を台の上に並べました。 | Ich habe die Zutaten auf der Arbeitsfläche ausgebreitet. | I laid out the ingredients on the counter.
+中学の時、大会で走ったことがあります。 | In der Mittelschule bin ich einmal bei einem Wettkampf gelaufen. | In middle school I once ran in a competition.
+何か飲みますか。何でもありますよ。 | Möchten Sie etwas trinken? Wir haben alles. | Would you like something to drink? We have everything.
+== words
+円 | えん | noun | Kreis, Yen | circle, yen | دایره, ین | 紙に大きな円を描きました。 | Ich habe einen großen Kreis auf das Papier gezeichnet. | I drew a large circle on the paper.
+表面 | ひょうめん | noun | Oberfläche | surface | سطح, رویه | 月の表面には穴がたくさんあります。 | Auf der Oberfläche des Mondes gibt es viele Krater. | There are many craters on the surface of the moon.
+秒 | びょう | noun | Sekunde | second | ثانیه | 彼は百メートルを十一秒で走ります。 | Er läuft hundert Meter in elf Sekunden. | He runs a hundred metres in eleven seconds.
+縁 | ふち | noun | Rand, Kante | edge, rim | لبه, کناره | コップの縁が少し欠けています。 | Am Rand des Glases fehlt ein kleines Stück. | The rim of the glass is slightly chipped.
+材料 | ざいりょう | noun | Zutaten, Material | ingredients, materials | مواد لازم | カレーの材料を買いに行きます。 | Ich gehe die Zutaten für Curry kaufen. | I am going to buy the ingredients for curry.
+軒 | けん | counter | Zählwort für Häuser | counter for houses | واحدشمار خانه | この通りにはパン屋が三軒あります。 | In dieser Straße gibt es drei Bäckereien. | There are three bakeries in this street.
+何か | なにか | noun | etwas | something | چیزی | 冷たい物が何か欲しいです。何かありますか。 | Ich hätte gern etwas Kaltes. Haben Sie etwas? | I would like something cold. Do you have anything?
+幅 | はば | noun | Breite | width | پهنا, عرض | この道は幅が狭いです。 | Diese Straße ist schmal. | This road is narrow.
+中学 | ちゅうがく | noun | Mittelschule | junior high school | دوره‌ی راهنمایی | 妹は今年、中学に入りました。 | Meine kleine Schwester ist dieses Jahr in die Mittelschule gekommen. | My little sister started junior high school this year.
+課 | か | counter | Lektion | lesson | درس | 今日は第五課を勉強します。 | Heute lernen wir Lektion fünf. | Today we will study lesson five.
+頂上 | ちょうじょう | noun | Gipfel | summit, peak | قله | やっと山の頂上に着きました。 | Endlich sind wir auf dem Gipfel angekommen. | We finally reached the summit.
+大気 | たいき | noun | Atmosphäre, Luft | atmosphere | جو, هوا | 車は大気を汚す原因の一つです。 | Autos sind eine der Ursachen der Luftverschmutzung. | Cars are one of the causes of air pollution.
+束 | たば | noun | Bündel, Strauß | bundle, bunch | دسته | 花を一束買いました。 | Ich habe einen Strauß Blumen gekauft. | I bought a bunch of flowers.
+頃 | ころ | noun | Zeit, ungefähr um | time, around | هنگام, حوالی | 子供の頃、この川で遊びました。 | Als Kind habe ich an diesem Fluss gespielt. | When I was a child, I played by this river.
+区別 | くべつ | noun | Unterscheidung | distinction | تشخیص, تمایز | 本物と偽物の区別は難しいです。 | Echtes und Falsches zu unterscheiden ist schwer. | It is hard to tell the genuine from the fake.
+量 | りょう | noun | Menge | quantity, amount | مقدار | この店は料理の量が多いです。 | In diesem Lokal sind die Portionen groß. | This restaurant serves large portions.
+泡 | あわ | noun | Schaum, Blase | bubble, foam | کف, حباب | 石けんの泡で手を洗います。 | Ich wasche mir die Hände mit Seifenschaum. | I wash my hands with soap foam.
+何で | なんで | adv | warum | why | چرا | 昨日は何で来なかったの。 | Warum bist du gestern nicht gekommen? | Why did you not come yesterday?
+台 | だい | noun | Gestell, Ablage, Tisch | stand, table | پایه, سکو | テレビを低い台に置きました。 | Ich habe den Fernseher auf ein niedriges Gestell gestellt. | I put the television on a low stand.
+逆 | ぎゃく | noun | Gegenteil, umgekehrt | reverse, opposite | برعکس, وارونه | 靴下を左右逆にはいていました。 | Ich hatte die Socken links und rechts vertauscht an. | I had my left and right socks the wrong way round.
+内 | うち | noun | Inneres, innerhalb | inside, within | درون, ظرف | 一週間の内に返事をください。 | Antworten Sie bitte innerhalb einer Woche. | Please reply within a week.
+下す | おろす | verb | herunterlassen, senken | to let down, to lower | پایین آوردن | 重い荷物をゆっくり下しました。 | Ich habe das schwere Gepäck langsam heruntergelassen. | I slowly lowered the heavy luggage.
+節 | ふし | noun | Knoten (im Holz, Bambus), Gelenk | knot, joint | گره (چوب, نی), بند | 竹には節があります。 | Bambus hat Knoten. | Bamboo has joints.
+土 | つち | noun | Erde, Boden | soil, earth | خاک | 鉢に土を入れて、花を植えました。 | Ich habe Erde in den Topf gefüllt und Blumen gepflanzt. | I put soil in the pot and planted flowers.
+大会 | たいかい | noun | Turnier, große Versammlung | tournament, convention | مسابقات, همایش | 来月、市の水泳大会があります。 | Nächsten Monat gibt es die städtische Schwimmmeisterschaft. | The city swimming tournament is next month.
+輪 | わ | noun | Ring, Kreis | ring, circle | حلقه | 子供たちは輪になって座りました。 | Die Kinder setzten sich im Kreis. | The children sat down in a circle.
+巨大 | きょだい | adj | riesig, gigantisch | huge, gigantic | غول‌پیکر, عظیم | 港に巨大な船が止まっています。 | Im Hafen liegt ein riesiges Schiff. | A gigantic ship is moored in the harbour.
+札 | さつ | noun | Geldschein | banknote | اسکناس | 財布に千円の札が二枚あります。 | Im Portemonnaie sind zwei Tausend-Yen-Scheine. | There are two thousand-yen notes in the wallet.
+底 | そこ | noun | Boden, Grund | bottom | ته, کف | かばんの底に鍵がありました。 | Der Schlüssel lag unten in der Tasche. | The key was at the bottom of the bag.
+宅 | たく | noun | Haus, Wohnung (höflich) | house, home | منزل | 先生のお宅を訪ねました。 | Ich habe den Lehrer zu Hause besucht. | I visited my teacher's home.
+注 | ちゅう | noun | Anmerkung | note, annotation | پانوشت, توضیح | ページの下の注を読んでください。 | Lesen Sie bitte die Anmerkung unten auf der Seite. | Please read the note at the bottom of the page.
+いち | いち | noun | Markt | market, fair | بازار | 毎週日曜日、駅前にいちが立ちます。 | Jeden Sonntag ist vor dem Bahnhof Markt. | Every Sunday there is a market in front of the station.
+中古 | ちゅうこ | noun | gebraucht, Secondhand | second-hand, used | دست‌دوم | 中古の車を安く買いました。 | Ich habe billig ein gebrauchtes Auto gekauft. | I bought a used car cheaply.
+面 | めん | noun | Seite, Aspekt | side, aspect | جنبه, وجه | 彼にはやさしい面もあります。 | Er hat auch eine sanfte Seite. | He has a gentle side too.
+品 | しな | noun | Ware, Artikel | goods, article | کالا, جنس | この店はいい品がそろっています。 | Dieses Geschäft hat ein gutes Warenangebot. | This shop has a good range of goods.
+具体 | ぐたい | noun | Konkretes | concreteness | عینیت, مشخص | もっと具体的な例を教えてください。 | Nennen Sie mir bitte ein konkreteres Beispiel. | Please give me a more concrete example.
+近頃 | ちかごろ | noun | in letzter Zeit, neuerdings | lately, these days | این روزها, اخیراً | 近頃、朝と夜は寒くなりました。 | Neuerdings ist es morgens und abends kalt geworden. | Lately the mornings and evenings have turned cold.
+他 | た | noun | das andere, sonstige | other, the rest | دیگر, سایر | その他に質問はありますか。 | Haben Sie sonst noch Fragen? | Do you have any other questions?
+半ば | なかば | noun | Mitte, halb | middle, halfway | نیمه, اواسط | 来月の半ばに旅行します。 | Mitte nächsten Monats verreise ich. | I am travelling in the middle of next month.
+中心 | ちゅうしん | noun | Zentrum, Mitte | centre, middle | مرکز | 町の中心に大きな公園があります。 | Im Stadtzentrum gibt es einen großen Park. | There is a large park in the centre of town.
+何でも | なんでも | noun | alles, egal was | anything, everything | هر چیزی | 食べ物は何でも好きです。 | Beim Essen mag ich alles. | I like any kind of food.
+跡 | あと | noun | Spur, Überrest | trace, mark | رد, اثر | 雪の上に動物の足の跡があります。 | Im Schnee sind Tierspuren zu sehen. | There are animal tracks in the snow.

@@ -1,0 +1,37 @@
+group: alltag
+title: Smalltalk | Small talk | گپ کوتاه
+description: Wendungen, um ein Gespräch zu beginnen, am Laufen zu halten und zu beenden. | Phrases to start a conversation, keep it going and end it. | عبارت‌هایی برای شروع، ادامه و پایان دادن به گفت‌وگو.
+langs: de, en, fa, ja
+== words
+Wie geht's | expr | A1 | How are you | A1 | حالت چطور است | hālat četowr ast | A1 | お元気ですか | おげんきですか | N5
+Lange nicht gesehen | expr | B1 | Long time no see | B1 | خیلی وقت است ندیدمت | xeyli vaqt ast nadidamat | B2 | お久しぶりです | おひさしぶりです | N4
+Freut mich | expr | A1 | Nice to meet you | A1 | خوشبختم | xošbaxtam | A1 | はじめまして | はじめまして | N5
+Was machst du beruflich | expr | A2 | What do you do for a living | B1 | کارت چیست | kārat čist | A2 | お仕事は何ですか | おしごとはなんですか | N5
+Woher kommst du | expr | A1 | Where are you from | A1 | اهل کجایی | ahl-e kojāyi | A2 | ご出身はどちらですか | ごしゅっしんはどちらですか | N4
+Schönes Wetter heute | expr | A2 | Lovely weather today | B1 | امروز هوا خیلی خوب است | emruz havā xeyli xub ast | A2 | 今日はいい天気ですね | きょうはいいてんきですね | N5
+Wie war dein Wochenende | expr | A2 | How was your weekend | A2 | آخر هفته‌ات چطور بود | āxar-e hafte-at četowr bud | A2 | 週末はどうでしたか | しゅうまつはどうでしたか | N4
+Ach so | intj | A2 | I see | A2 | که این‌طور | ke in-towr | B1 | なるほど | なるほど | N3
+Echt jetzt | intj | B1 | Seriously | B1 | جدی می‌گویی | jeddi miguyi | B1 | 本当に | ほんとうに | N5
+Das klingt gut | expr | A2 | Sounds good | B1 | خوب به نظر می‌رسد | xub be nazar miresad | B1 | いいですね | いいですね | N5
+Keine Ahnung | expr | B1 | No idea | B1 | نمی‌دانم | nemidānam | A1 | さっぱり分かりません | さっぱりわかりません | N3
+Ich muss los | expr | B1 | I have to get going | B2 | باید بروم | bāyad beravam | A2 | そろそろ失礼します | そろそろしつれいします | N3
+Mach's gut | expr | B1 | Take care | B1 | مراقب خودت باش | morāqeb-e xodat bāš | B1 | お気をつけて | おきをつけて | N4
+Bis bald | expr | A1 | See you soon | A2 | به امید دیدار | be omid-e didār | B1 | また近いうちに | またちかいうちに | N3
+Schöne Grüße zu Hause | expr | B2 | Say hello to your family | B2 | به خانواده سلام برسان | be xānevāde salām beresān | B1 | ご家族によろしくお伝えください | ごかぞくによろしくおつたえください | N2
+Ich will dich nicht aufhalten | expr | B2 | I won't keep you | C1 | مزاحمت نمی‌شوم | mozāhemat nemišavam | B2 | お引き止めしてすみません | おひきとめしてすみません | N1
+Ganz meinerseits | expr | C1 | Likewise | B2 | من هم همین‌طور | man ham hamin-towr | B1 | こちらこそ | こちらこそ | N4
+Wie man so hört | expr | C1 | From what I hear | B2 | آن‌طور که شنیده‌ام | ān-towr ke šenide-am | B2 | 聞くところによると | きくところによると | N2
+Apropos | adv | C1 | by the way | B1 | راستی | rāsti | B1 | ところで | ところで | N3
+eigentlich | adv | B1 | actually | B1 | در واقع | dar vāqe' | B1 | 実は | じつは | N3
+übrigens | adv | B1 | incidentally | C1 | ضمناً | zemnan | B2 | ちなみに | ちなみに | N1
+sich unterhalten | verb | B1 | chat | B1 | گپ زدن | gap zadan | B1 | おしゃべりする | おしゃべりする | N3
+sich vorstellen | verb | A2 | introduce oneself | B1 | خود را معرفی کردن | xod rā mo'arrefi kardan | B1 | 自己紹介する | じこしょうかいする | N4
+grüßen | verb | A2 | greet | B1 | سلام کردن | salām kardan | A2 | 挨拶する | あいさつする | N3
+zuhören | verb | A2 | listen | A2 | گوش دادن | guš dādan | A2 | 話を聞く | はなしをきく | N5
+nachfragen | verb | B2 | ask for details | C1 | پرس‌وجو کردن | pors-o-ju kardan | C1 | 聞き返す | ききかえす | N1
+plaudern | verb | B2 | have a chat | B2 | خوش‌وبش کردن | xoš-o-beš kardan | C1 | 世間話をする | せけんばなしをする | N2
+abschweifen | verb | C1 | digress | C2 | از موضوع پرت شدن | az mowzu' part šodan | C1 | 話がそれる | はなしがそれる | N1
+Wetter | n | A1 | weather | A2 | آب‌وهوا | āb-o-havā | B1 | 天気 | てんき | N5
+Gesprächsthema | n | B2 | topic of conversation | B2 | موضوع صحبت | mowzu'-e sohbat | B1 | 話題 | わだい | N2
+Gesprächspause | f | C1 | lull in the conversation | C2 | سکوت در گفت‌وگو | sokut dar goftogu | B2 | 会話の間 | かいわのま | N1
+gesprächig | adj | C1 | talkative | B2 | پرحرف | por-harf | B1 | 話し好きな | はなしずきな | N2

@@ -1,0 +1,215 @@
+{"dropEverywhere":["Gartn","Goatn","Beivogl","Murg'n","Räjeböje","Ragaboga","Schdää","Nocht","bruada","Wöd","kindl","gròs","groos","Brod","Loawe","Bluad","Ant","Ante","Bogn","Gschicht","Feia","Bam","Baam","Baasa","Babbn","Boi","Buab","Draam","Fiisch","Fuaß","Fuss","Goi","Hås","Insl","Jåhr","Johr","Kaas","Kas","Kafää","Oas","Reng","Salettl","Soiz","Språch","Tach","Veedel","Voik","Wiastn","Wimmerl","Woi","Woif","Woikn","Wossa","wassa","bia","fud","fuchzig","fuffzig","haid","haint","jo","kemma","koid","lesn","lütt","mia","ned","nei","niad","oa","oans","sekkant","wissn","zwoa","zeid","Àpfel","èssn","Busserl","Bussi","Stamperl","Schangel","sier","Bembel","Türband","salem","planed"]}
+{"lemma":"زیاد","pos":"verb","setPos":"adj","drop":["es lebe …!","es lebe"]}
+{"lemma":"برجسته","pos":"verb","setPos":"adj"}
+{"lemma":"وی","pos":"pron","drop":["*"],"main":"er, sie (förmlich)"}
+{"lemma":"آره","pos":"intj","drop":["*"],"main":"ja (umgangssprachlich)"}
+{"lemma":"شونزده","rom":"šunzdah"}
+{"lemma":"خارکسه","rom":"xārkose"}
+{"lemma":"وسایل","drop":["Massenmedien"]}
+{"lemma":"خواننده","drop":["Schüler","Schülerin","Schulkind"]}
+{"lemma":"متر","drop":["Erbse"]}
+{"lemma":"چک","drop":["Tscheche","Tschechin","Tschechisch"]}
+{"lemma":"اتصال","drop":["Syzygie","Syzygium"]}
+{"lemma":"پیوند","drop":["Syzygie","Syzygium"]}
+{"lemma":"تعلق","drop":["Valenz","Verbvalenz"]}
+{"lemma":"تصرف","drop":["Entjungferung","Defloration"]}
+{"lemma":"پیشینه","drop":["Gschicht","Anamnese"]}
+{"lemma":"سابقه","drop":["Gschicht","Anamnese"]}
+{"lemma":"اختلاف","drop":["Sorte"]}
+{"lemma":"صاحب","drop":["Besatzer","Besatzerin","Okkupant"]}
+{"lemma":"راهنما","drop":["Hirt","Hirte","Zeichenerklärung"]}
+{"lemma":"آبادی","drop":["Oase"]}
+{"lemma":"حیاتی","drop":["kreuzförmig"]}
+{"lemma":"خصوصیت","drop":["Kriterium"]}
+{"lemma":"سنجیدن","drop":["sinnen","nachdenken"]}
+{"lemma":"جاسوس","drop":["Schnüffler","Spürnase"]}
+{"lemma":"انجامیدن","drop":["aktivieren","freischalten","ausführen","durchführen"]}
+{"lemma":"شتافتن","drop":["beschleunigen"]}
+{"lemma":"بلند کردن","drop":["aufwecken","wecken"]}
+{"lemma":"محفل","drop":["Agora"]}
+{"lemma":"انجمن","drop":["Agora"]}
+{"lemma":"همراه","drop":["Plazenta","Mutterkuchen"]}
+{"lemma":"جمله","drop":["Term"]}
+{"lemma":"سنت","drop":["Cent"]}
+{"lemma":"گوشه","drop":["Trompe"]}
+{"lemma":"تشدید","drop":["Resonanz"]}
+{"lemma":"که","pos":"pron","drop":["*"],"main":"wer (literarisch)"}
+{"lemma":"که","pos":"adj","drop":["*"],"main":"klein, gering"}
+{"lemma":"رو","pos":"noun","drop":["*"],"main":"Gesicht; Oberfläche"}
+{"lemma":"من","pos":"noun","drop":["*"],"main":"Man (Gewichtseinheit)"}
+{"lemma":"تو","pos":"prep","drop":["*"],"main":"in, drin (umgangssprachlich)"}
+{"lemma":"تو","pos":"adv","drop":["*"],"main":"herein, hinein"}
+{"lemma":"می","pos":"noun","drop":["*"],"main":"Wein"}
+{"lemma":"باشه","pos":"noun","drop":["*"],"main":"Sperber"}
+{"lemma":"خیلی","pos":"adj","drop":["*"],"main":"viele von"}
+{"lemma":"خب","pos":"noun","drop":["*"],"main":"Täuschung, Betrug (veraltet)"}
+{"lemma":"کن","pos":"verb","drop":["*"],"main":"Präsensstamm von کردن (machen)"}
+{"lemma":"پس","pos":"noun","drop":["*"],"main":"Rückseite, Hinterteil"}
+{"lemma":"ای","pos":"noun","drop":["*"],"main":"E (englischer Buchstabe)"}
+{"lemma":"بهم","pos":"pron","drop":["*"],"main":"mir, zu mir","rom":"behem"}
+{"lemma":"بعد","pos":"noun","drop":["*"],"main":"Dimension; Entfernung"}
+{"lemma":"دو","pos":"","drop":["*"],"main":"Lauf, Rennen"}
+{"lemma":"است","pos":"noun","drop":["*"],"main":"Knochen (veraltet)"}
+{"lemma":"شاید","pos":"verb","drop":["*"],"main":"es gebührt, es ziemt sich"}
+{"lemma":"روی","pos":"noun","drop":["*"],"main":"Zink; Gesicht"}
+{"lemma":"بر","pos":"noun","drop":["*"],"main":"Brust; Seite"}
+{"lemma":"بر","pos":"prep","drop":["*"],"main":"auf, über"}
+{"lemma":"دور","pos":"noun","drop":["*"],"main":"Runde, Kreis; Umgebung"}
+{"lemma":"دور","pos":"adv","drop":["*"],"main":"weit, weg"}
+{"lemma":"آغا","pos":"noun","drop":["*"],"main":"Eunuch; Herr (Nebenform von آقا)"}
+{"lemma":"باز","pos":"noun","drop":["*"],"main":"Falke, Habicht"}
+{"lemma":"شو","pos":"noun","drop":["*"],"main":"Nacht (mundartlich)"}
+{"lemma":"بالا","pos":"noun","drop":["*"],"main":"Oberteil, Spitze; Körpergröße"}
+{"lemma":"زنگ","pos":"noun","drop":["*"],"main":"Klingel, Glocke; Anruf; Rost"}
+{"lemma":"فرار","pos":"noun","drop":["*"],"main":"Flucht"}
+{"lemma":"باور","pos":"noun","drop":["*"],"main":"Glaube, Überzeugung"}
+{"lemma":"بره","pos":"noun","drop":["*"],"main":"Lamm"}
+{"lemma":"داخل","pos":"noun","drop":["*"],"main":"Inneres"}
+{"lemma":"وارد","pos":"adj","drop":["*"],"main":"eingetreten; bewandert; zutreffend"}
+{"lemma":"دار","pos":"noun","drop":["*"],"main":"Galgen; Baum"}
+{"lemma":"عاشق","pos":"noun","drop":["*"],"main":"Liebhaber(in)"}
+{"lemma":"احمق","pos":"noun","drop":["*"],"main":"Dummkopf"}
+{"lemma":"کل","pos":"noun","drop":["*"],"main":"Gesamtheit, Ganzes"}
+{"lemma":"پر","pos":"noun","drop":["*"],"main":"Feder; Flügel"}
+{"lemma":"کس","pos":"noun","drop":["*"],"main":"Person, jemand; (kos) Fotze (vulgär)","rom":"kas"}
+{"lemma":"ترک","pos":"noun","drop":["*"],"main":"Türke, Türkin; (tarak) Riss; (tark) Verlassen"}
+{"lemma":"غیر","pos":"noun","drop":["*"],"main":"anderer, Fremder"}
+{"lemma":"محافظت","drop":["*"],"main":"Schutz, Bewahrung"}
+{"lemma":"ملاقات","drop":["*"],"main":"Treffen, Besuch"}
+{"lemma":"تیم","pos":"noun","drop":["*"],"main":"Team, Mannschaft"}
+{"lemma":"مواد","pos":"noun","drop":["*"],"main":"Stoffe, Materialien; Drogen"}
+{"lemma":"آزاد","pos":"adv","drop":["*"],"main":"frei"}
+{"lemma":"همراه","pos":"noun","drop":["*"],"main":"Begleiter(in)"}
+{"lemma":"سری","pos":"noun","drop":["*"],"main":"Serie, Reihe","rom":"seri"}
+{"lemma":"سری","pos":"adj","drop":["*"],"main":"geheim"}
+{"lemma":"ان","pos":"noun","drop":["*"],"main":"Kot (vulgär)"}
+{"lemma":"دم","pos":"noun","drop":["*"],"main":"Schwanz; (dam) Atem, Hauch"}
+{"lemma":"ول","pos":"adj","drop":["*"],"main":"lose, frei"}
+{"lemma":"جو","pos":"noun","drop":["*"],"main":"Gerste; (ju) Bach","rom":"jow"}
+{"lemma":"ثابت","pos":"noun","drop":["*"],"main":"Konstante"}
+{"lemma":"عوضی","pos":"adj","drop":["*"],"main":"mies, gemein; falsch"}
+{"lemma":"سم","pos":"noun","drop":["*"],"main":"Gift; (som) Huf","rom":"samm"}
+{"lemma":"روزی","pos":"noun","drop":["*"],"main":"tägliches Brot, Lebensunterhalt"}
+{"lemma":"ذره","pos":"noun","drop":["*"],"main":"Teilchen, Krümel"}
+{"lemma":"عجب","pos":"noun","drop":["*"],"main":"Staunen, Verwunderung"}
+{"lemma":"برابر","pos":"noun","drop":["*"],"main":"-fach (Vielfaches); Gegenüber"}
+{"lemma":"خیال","pos":"noun","drop":["*"],"main":"Vorstellung, Fantasie; Einbildung"}
+{"lemma":"فک","pos":"noun","drop":["*"],"main":"Kiefer; (fok) Robbe","rom":"fakk"}
+{"lemma":"کله","drop":["*"],"main":"Kopf, Schädel"}
+{"lemma":"تحمل","drop":["*"],"main":"Ausdauer, Geduld; Ertragen"}
+{"lemma":"خواسته","drop":["*"],"main":"Wunsch, Forderung"}
+{"lemma":"جنده","drop":["*"],"main":"Hure (vulgär)"}
+{"lemma":"بن","drop":["*"],"main":"Grund, Boden"}
+{"lemma":"تیکه","drop":["*"],"main":"Stück; Bissen"}
+{"lemma":"گه","drop":["*"],"main":"Scheiße (vulgär)"}
+{"lemma":"اضافه","pos":"noun","drop":["*"],"main":"Zusatz, Überschuss; Ezafe (Grammatik)"}
+{"lemma":"اضافه","pos":"adj","drop":["*"],"main":"zusätzlich, überflüssig"}
+{"lemma":"مست","pos":"noun","drop":["*"],"main":"Betrunkene(r)"}
+{"lemma":"گند","pos":"noun","drop":["*"],"main":"Gestank; Mist"}
+{"lemma":"برخورد","pos":"verb","drop":["*"],"main":"Präteritumstamm von برخوردن"}
+{"lemma":"برخورد","pos":"noun","drop":["*"],"main":"Zusammenstoß; Umgang, Verhalten"}
+{"lemma":"حسابی","pos":"adj","drop":["*"],"main":"ordentlich, richtig"}
+{"lemma":"بیان","drop":["*"],"main":"Ausdruck, Darstellung"}
+{"lemma":"شی","pos":"noun","drop":["*"],"main":"Ding, Gegenstand (شیء)","rom":"šey'"}
+{"lemma":"سختی","drop":["*"],"main":"Härte; Schwierigkeit, Not"}
+{"lemma":"پی","pos":"noun","drop":["*"],"main":"Fundament; Sehne; Spur"}
+{"lemma":"پیاده","pos":"noun","drop":["*"],"main":"Fußgänger; Bauer (Schach)"}
+{"lemma":"دیروز","pos":"noun","drop":["*"],"main":"der gestrige Tag, gestern"}
+{"lemma":"عزیز","pos":"noun","drop":["*"],"main":"Liebling, Schatz"}
+{"lemma":"نشان","pos":"noun","drop":["*"],"main":"Zeichen; Abzeichen, Orden; Ziel"}
+{"lemma":"باره","drop":["*"],"main":"Hinsicht, Angelegenheit"}
+{"lemma":"پالاد","drop":["*"],"main":"Ersatzpferd (veraltet)"}
+{"lemma":"بو","pos":"","drop":["*"],"main":"Geruch","rom":"bu"}
+{"lemma":"شن","pos":"noun","drop":["*"],"main":"Sand, Kies"}
+{"lemma":"انگلیسی","pos":"noun","drop":["*"],"main":"Englisch; Engländer(in)"}
+{"lemma":"جین","drop":["*"],"main":"Jeans; Gin"}
+{"lemma":"اخراج","drop":["*"],"main":"Entlassung, Ausweisung, Verweis"}
+{"lemma":"تسلیم","drop":["*"],"main":"Kapitulation, Übergabe"}
+{"lemma":"گی","pos":"noun","drop":["*"],"main":"Schwuler; Ghee (Butterschmalz)"}
+{"lemma":"کون","drop":["*"],"main":"Hintern, Arsch (vulgär)"}
+{"lemma":"باب","drop":["*"],"main":"Kapitel; Tor"}
+{"lemma":"پاره","pos":"noun","drop":["*"],"main":"Stück, Teil"}
+{"lemma":"خیر","pos":"noun","drop":["*"],"main":"Gutes; Wohltätigkeit"}
+{"lemma":"پست","pos":"adj","drop":["*"],"main":"niedrig; gemein, niederträchtig"}
+{"lemma":"اصل","pos":"noun","drop":["*"],"main":"Grundsatz, Prinzip; Ursprung; Original"}
+{"lemma":"پنهان","pos":"adj","drop":["*"],"main":"verborgen, versteckt"}
+{"lemma":"فاحشه","drop":["*"],"main":"Prostituierte, Hure"}
+{"lemma":"بند","pos":"noun","drop":["*"],"main":"Band, Schnur; Absatz (Text); Damm"}
+{"lemma":"آفرین","pos":"noun","drop":["*"],"main":"Lob"}
+{"lemma":"بانو","pos":"noun","drop":["*"],"main":"Dame, Frau"}
+{"lemma":"عین","pos":"noun","drop":["*"],"main":"Wesen, Ebenbild; Auge"}
+{"lemma":"ور","pos":"noun","drop":["*"],"main":"Geschwätz; Seite"}
+{"lemma":"لرد","drop":["*"],"main":"Lord; Bodensatz (lerd)"}
+{"lemma":"خوره","drop":["*"],"main":"Lepra; Freak (Besessener)"}
+{"lemma":"رخ","drop":["*"],"main":"Gesicht; Turm (Schach)"}
+{"lemma":"زور","drop":["*"],"main":"Kraft, Gewalt; Zwang"}
+{"lemma":"ون","drop":["*"],"main":"Kleinbus, Van; Esche"}
+{"lemma":"سرویس","pos":"noun","drop":["*"],"main":"Service, Dienst; Zubringerbus; Toilette"}
+{"lemma":"بارون","drop":["*"],"main":"Regen (gesprochen für باران); Baron"}
+{"lemma":"چرت","drop":["*"],"main":"Nickerchen; Quatsch"}
+{"lemma":"صرف","drop":["*"],"main":"Ausgeben, Aufwenden; Konjugation"}
+{"lemma":"زمینی","pos":"adj","drop":["*"],"main":"irdisch, Land-"}
+{"lemma":"مانند","pos":"prep","drop":["*"],"main":"wie, ähnlich"}
+{"lemma":"سو","pos":"noun","drop":["*"],"main":"Seite, Richtung"}
+{"lemma":"حقه","drop":["*"],"main":"Trick, List","rom":"hoqqe"}
+{"lemma":"دوش","pos":"noun","drop":["*"],"main":"Dusche; Schulter"}
+{"lemma":"داغ","pos":"noun","drop":["*"],"main":"Brandmal; Trauer, Leid"}
+{"lemma":"میل","pos":"noun","drop":["*"],"main":"Neigung, Lust, Wunsch","rom":"meyl"}
+{"lemma":"کش","pos":"noun","drop":["*"],"main":"Gummiband; Achselhöhle"}
+{"lemma":"سالن","pos":"noun","drop":["*"],"main":"Saal, Halle; Salon"}
+{"lemma":"اسباب","drop":["*"],"main":"Sachen, Geräte; Ursachen"}
+{"lemma":"هند","pos":"noun","drop":["*"],"main":"Indien","rom":"hend"}
+{"lemma":"مرا","drop":["*"],"main":"mich"}
+{"lemma":"کول","drop":["*"],"main":"Schulter, Rücken"}
+{"lemma":"ایالت","drop":["*"],"main":"Bundesstaat, Provinz"}
+{"lemma":"گول","pos":"noun","drop":["*"],"main":"Betrug, Täuschung"}
+{"lemma":"سبک","pos":"noun","drop":["*"],"main":"Stil","rom":"sabk"}
+{"lemma":"پارتی","drop":["*"],"main":"Party; Beziehungen (Vitamin B)"}
+{"lemma":"دوری","drop":["*"],"main":"Entfernung, Ferne; Trennung"}
+{"lemma":"سواری","drop":["*"],"main":"Reiten; Pkw"}
+{"lemma":"خلاف","pos":"adj","drop":["*"],"main":"entgegengesetzt; regelwidrig"}
+{"lemma":"بنده","drop":["*"],"main":"Diener, Sklave; ich (bescheiden)"}
+{"lemma":"چت","pos":"noun","drop":["*"],"main":"Chat; (čat) Dach"}
+{"lemma":"بازه","drop":["*"],"main":"Intervall, Zeitraum"}
+{"lemma":"سان","drop":["*"],"main":"Truppenschau; Art, Weise"}
+{"lemma":"لاک","drop":["*"],"main":"Lack, Nagellack; Panzer (Schildkröte)"}
+{"lemma":"سرو","drop":["*"],"main":"Zypresse; Servieren (serv)"}
+{"lemma":"بوس","drop":["*"],"main":"Kuss, Küsschen"}
+{"lemma":"خوشی","drop":["*"],"main":"Freude, Vergnügen"}
+{"lemma":"آزار","drop":["*"],"main":"Belästigung, Quälerei"}
+{"lemma":"کرم","pos":"noun","drop":["*"],"main":"Wurm; (kerem) Creme"}
+{"lemma":"خرد","pos":"adj","drop":["*"],"main":"klein","rom":"xord"}
+{"lemma":"راک","drop":["*"],"main":"Rock (Musik)"}
+{"lemma":"سرکار","drop":["*"],"main":"Vorarbeiter, Aufseher; Anrede an Frauen"}
+{"lemma":"خرده","drop":["*"],"main":"Krümel, Splitter; Kleingeld"}
+{"lemma":"بت","pos":"noun","drop":["*"],"main":"Götze, Idol"}
+{"lemma":"کیر","drop":["*"],"main":"Penis (vulgär)"}
+{"lemma":"خم","pos":"noun","drop":["*"],"main":"Biegung, Kurve"}
+{"lemma":"کنگره","pos":"noun","drop":["*"],"main":"Kongress; Zinne"}
+{"lemma":"بوسه","drop":["*"],"main":"Kuss"}
+{"lemma":"دوک","drop":["*"],"main":"Herzog; Spindel"}
+{"lemma":"بک","drop":["*"],"main":"Frosch (mundartlich)"}
+{"lemma":"جوش","pos":"noun","drop":["*"],"main":"Pickel; Kochen, Sieden; Schweißen"}
+{"lemma":"کونی","drop":["*"],"main":"Schwuchtel (abwertend, vulgär)"}
+{"lemma":"چنگ","drop":["*"],"main":"Klaue, Kralle; Harfe"}
+{"lemma":"گسترش","drop":["*"],"main":"Ausweitung, Verbreitung"}
+{"lemma":"هنگ","drop":["*"],"main":"Regiment"}
+{"lemma":"گو","pos":"noun","drop":["*"],"main":"Go (Brettspiel); Kugel"}
+{"lemma":"نیل","drop":["*"],"main":"Nil; Indigo; Erreichen"}
+{"lemma":"ملک","drop":["*"],"main":"Grundbesitz, Immobilie; (malek) König; (malak) Engel"}
+{"lemma":"ضرب","drop":["*"],"main":"Multiplikation; Schlag"}
+{"lemma":"تحسین","drop":["*"],"main":"Bewunderung, Lob"}
+{"lemma":"تیپ","drop":["*"],"main":"Stil, Aussehen; Typ; Brigade"}
+{"lemma":"تاب","drop":["*"],"main":"Schaukel; Ausdauer; Glanz"}
+{"lemma":"پیوند","pos":"verb","drop":["*"],"main":"Präsensstamm von پیوستن (sich verbinden)"}
+{"lemma":"استخون","drop":["*"],"main":"Knochen (gesprochen für استخوان)"}
+{"lemma":"شایسته","drop":["*"],"main":"würdig, verdient, geeignet"}
+{"lemma":"استون","pos":"","drop":["*"],"main":"Aceton, Nagellackentferner"}
+{"lemma":"پیک","drop":["*"],"main":"Bote, Kurier; Schnapsglas; Pik"}
+{"lemma":"ادب","drop":["*"],"main":"Höflichkeit, Anstand; Literatur"}
+{"lemma":"آلت","drop":["*"],"main":"Werkzeug; Geschlechtsteil"}
+{"lemma":"افتضاح","drop":["*"],"main":"furchtbar, miserabel"}
+{"lemma":"قایم","pos":"","drop":["*"],"main":"versteckt; fest"}
+{"lemma":"اطلاع","drop":["*"],"main":"Information, Kenntnis"}
+{"lemma":"افکار","pos":"","drop":["*"],"main":"Gedanken (Plural von فکر)"}
+{"lemma":"خفه","drop":["*"],"main":"erstickt; stickig; halt den Mund!"}
