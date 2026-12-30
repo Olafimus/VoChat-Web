@@ -1,0 +1,95 @@
+## nuancen-sagen | Feine Unterschiede: sagen und schweigen
+munkeln; raunen; tuscheln; stammeln; lallen; nuscheln; poltern; schwadronieren; faseln; salbadern; lästern; frotzeln; sticheln; witzeln; verlautbaren; einwerfen; erwidern; kontern; herausplatzen; ausplaudern; totschweigen; durchblicken lassen; anklingen lassen; beschönigen; schweigsam; mundfaul; eloquent; wortgewandt; unverblümt; unumwunden; durch die Blume; hinter vorgehaltener Hand; verklausuliert
+
+## nuancen-sehen-denken | Feine Unterschiede: sehen und denken
+erspähen; mustern; beäugen; lugen; stieren; glotzen; blinzeln; überblicken; grübeln; sinnieren; brüten über; durchschauen; dämmern; wähnen; mutmaßen; ahnen; erahnen; aushecken; ausklügeln; sich entsinnen; sich vergegenwärtigen; begriffsstutzig; hellhörig; vorausschauend; weitblickend; kurzsichtig; borniert; verbohrt; Scharfsinn; Weitblick; Geistesblitz; Hirngespinst; ein Licht aufgehen
+
+## nuancen-bewegung | Feine Unterschiede: gehen und bewegen
+schlendern; schlurfen; stapfen; trotten; torkeln; taumeln; humpeln; hinken; huschen; flitzen; hetzen durch; hasten; stolzieren; tänzeln; waten; pirschen; schleichen; kriechen; robben; krabbeln; flanieren; umherirren; streunen; sich sputen; trödeln; straucheln; stolpern über; ausrutschen; hechten; balancieren; schlingern; wanken; schwanken; baumeln; behände; leichtfüßig; schwerfällig; unbeholfen; tapsig; im Schlepptau; auf leisen Sohlen
+
+## stil-register | Stil, Register und Sprachgefühl
+Sprachgefühl; Duktus; Wortwahl; Sprachregister; Fachjargon; Umgangssprache; Schriftsprache; Kauderwelsch; Worthülse; Euphemismus; Neologismus; Anglizismus; Archaismus; Pleonasmus; Füllwort; Schachtelsatz; Stilblüte; geschraubt; gestelzt; salopp; schnodderig; blumig; hochtrabend; nüchtern; süffisant; altertümlich; formulieren; ausschmücken; Zungenbrecher; Phrasendrescherei; Amtsschimmel; Sprachwitz; wortreich; wortgewaltig; schwammig; gekünstelt; hölzern
+
+## ironie-humor | Ironie, Satire und Humor
+Hohn; Sarkasmus; Zynismus; Parodie; Persiflage; Pointe; Seitenhieb; Spitze; Augenzwinkern; Schalk; Galgenhumor; Situationskomik; Kalauer; Lachnummer; spotten; verhöhnen; veralbern; foppen; persiflieren; parodieren; auf die Schippe nehmen; sich lustig machen über; auf den Arm nehmen; zum Besten halten; spöttisch; höhnisch; hämisch; zynisch; sarkastisch; schelmisch; verschmitzt; bissig; scharfzüngig; geistreich; albern; grotesk
+
+## rhetorische-mittel | Rhetorik und Essay
+Allegorie; Anapher; Antithese; Hyperbel; Litotes; Paradoxon; Oxymoron; Analogie; Zuspitzung; Überspitzung; Polemik; Pamphlet; Traktat; Einleitungssatz; Leitgedanke; Kerngedanke; Zwischenfazit; Schlusswort; Appell; Suggestivfrage; Scheinargument; Totschlagargument; Haarspalterei; polemisieren; überspitzen; ausholen; vorwegnehmen; auf etwas anspielen; bildhaft; sinnbildlich; plakativ
+
+## konnektoren-adverbien-c2 | Gehobene Verbindungen und Adverbien
+wiewohl; alldieweil; insofern als; vorbehaltlich; unweit; binnen; ausweislich; nebst; samt; ohnedies; freilich; wohlgemerkt; quasi; durchweg; weitgehend; größtenteils; beizeiten; alsbald; zuweilen; verschiedentlich; stracks; jählings; schier; überaus; ungemein; haushoch; bei Weitem; unversehens; hinterrücks; schlechterdings; andernorts; allerorts
+
+## funktionsverben-c2 | Feste Verbindungen: Amt und Wissenschaft
+in Misskredit bringen; in Augenschein nehmen; zur Disposition stellen; zu Protokoll geben; unter Strafe stellen; Abstand nehmen von; Anstoß nehmen an; Bezug nehmen auf; Rücksicht nehmen auf; Stellung nehmen zu; Einspruch erheben; Kritik üben an; Gefahr laufen; Verzicht leisten; auf der Hand liegen; Vorschub leisten; zur Räson bringen; zu Buche schlagen; zu Wort kommen; zu Rate ziehen; ins Leere laufen; in Einklang bringen; in Schach halten; im Raum stehen; aus dem Weg räumen; außer Frage stehen; Bedenken anmelden; Aufschluss geben über; Partei beziehen; Schule machen; von der Hand weisen
+
+## redewendungen-koerper | Redewendungen: Kopf bis Fuß
+den Kopf in den Sand stecken; jemandem den Kopf waschen; den Kopf verlieren; Kopf und Kragen riskieren; jemanden an der Nase herumführen; die Ohren spitzen; jemandem in den Ohren liegen; sich etwas hinter die Ohren schreiben; ein Auge werfen auf; jemandem Sand in die Augen streuen; mit einem blauen Auge davonkommen; den Mund zu voll nehmen; jemandem Honig um den Bart schmieren; Haare auf den Zähnen haben; an den Haaren herbeigezogen; sich keine grauen Haare wachsen lassen; das Herz auf der Zunge tragen; sich ein Herz fassen; jemandem das Herz brechen; auf Herz und Nieren prüfen; etwas auf die leichte Schulter nehmen; jemandem die kalte Schulter zeigen; jemandem unter die Arme greifen; die Hand ins Feuer legen für; von der Hand in den Mund leben; alle Hände voll zu tun haben; Hand und Fuß haben; jemandem auf die Finger schauen; keinen Finger rühren; sich etwas aus den Fingern saugen; jemandem auf den Zahn fühlen; kalte Füße bekommen; auf eigenen Beinen stehen; jemandem ein Bein stellen; jemandem ein Dorn im Auge sein
+
+## redewendungen-tiere-natur | Redewendungen: Tiere und Natur
+einen Bärendienst erweisen; Krokodilstränen; Eulen nach Athen tragen; mit den Wölfen heulen; Perlen vor die Säue werfen; wie ein Elefant im Porzellanladen; das schwarze Schaf; sein Schäfchen ins Trockene bringen; den Bock zum Gärtner machen; Hahn im Korb; da liegt der Hase im Pfeffer; ein alter Hase; vom Pferd erzählen; das Pferd von hinten aufzäumen; auf dem hohen Ross sitzen; sich mit fremden Federn schmücken; den Vogel abschießen; bekannt sein wie ein bunter Hund; vor die Hunde gehen; schlafende Hunde wecken; das sind kleine Fische; stumm wie ein Fisch; im Trüben fischen; auf Sand gebaut; ein Fels in der Brandung; gegen den Strom schwimmen; ins kalte Wasser springen; jemandem das Wasser reichen können; Wind bekommen von; das Fähnchen nach dem Wind hängen; wie Pilze aus dem Boden schießen; den Wald vor lauter Bäumen nicht sehen
+
+## redewendungen-streit-list | Redewendungen: Streit, List und Risiko
+das Kriegsbeil begraben; mit offenen Karten spielen; schlechte Karten haben; den Spieß umdrehen; jemandem den Wind aus den Segeln nehmen; jemanden hinters Licht führen; jemanden im Stich lassen; jemandem in den Rücken fallen; jemandem einen Strich durch die Rechnung machen; jemanden über den Tisch ziehen; jemandem das Handwerk legen; die Kastanien aus dem Feuer holen; zwischen den Stühlen sitzen; auf Messers Schneide stehen; am seidenen Faden hängen; den Bogen überspannen; das Maß ist voll; jemandem Steine in den Weg legen; auf Granit beißen; mit dem Feuer spielen; klein beigeben; Farbe bekennen; einen Schlussstrich ziehen; das Eis brechen; die Fronten verhärten sich; gute Miene zum bösen Spiel machen; unter einer Decke stecken; jemandem auf den Leim gehen; ein abgekartetes Spiel; Lunte riechen; die Rechnung ohne den Wirt machen
+
+## sprichwoerter | Sprichwörter und Weisheiten
+Aller Anfang ist schwer; Übung macht den Meister; Morgenstund hat Gold im Mund; Wer zuletzt lacht, lacht am besten; Der Apfel fällt nicht weit vom Stamm; Stille Wasser sind tief; Lügen haben kurze Beine; Kleider machen Leute; Hunde, die bellen, beißen nicht; Es ist nicht alles Gold, was glänzt; Reden ist Silber, Schweigen ist Gold; Viele Köche verderben den Brei; Wer A sagt, muss auch B sagen; Wo ein Wille ist, ist auch ein Weg; Eine Hand wäscht die andere; Was du heute kannst besorgen, das verschiebe nicht auf morgen; Jeder ist seines Glückes Schmied; Gegensätze ziehen sich an; Gleich und Gleich gesellt sich gern; Hochmut kommt vor dem Fall; Wie man in den Wald hineinruft, so schallt es heraus; Steter Tropfen höhlt den Stein; Die Zeit heilt alle Wunden; Ende gut, alles gut; Einmal ist keinmal; Aus Schaden wird man klug; Ausnahmen bestätigen die Regel; Der Zweck heiligt die Mittel; Man soll den Tag nicht vor dem Abend loben; Not macht erfinderisch
+
+## tugenden-laster | Tugenden und Schwächen
+Großmut; Langmut; Sanftmut; Anmut; Edelmut; Aufrichtigkeit; Redlichkeit; Besonnenheit; Bescheidenheit; Hochmut; Eitelkeit; Selbstgefälligkeit; Überheblichkeit; Habgier; Geiz; Niedertracht; Heimtücke; Scheinheiligkeit; Wankelmut; Kleinmut; Trägheit; edelmütig; demütig; redlich; integer; hochnäsig; selbstgefällig; habgierig; missgünstig; niederträchtig; heimtückisch; scheinheilig; unbestechlich; hartherzig
+
+## seelenzustaende | Seelenzustände
+Melancholie; Weltschmerz; Beklemmung; Bangigkeit; Verzückung; Glückseligkeit; Ingrimm; Ernüchterung; Zerrissenheit; Weltfremdheit; hadern mit; schwelgen in; schmollen; sich ergötzen an; beseelen; schwermütig; verdrossen; griesgrämig; mürrisch; ausgelassen; entrückt; verzagt; Gänsehaut bekommen; Seelenruhe; Unrast; Lebensüberdruss; Hochstimmung; Seelenqual; untröstlich; niedergeschmettert; selig; rührselig
+
+## schicksal-existenz | Dasein, Schicksal und Vergänglichkeit
+Dasein; Endlichkeit; Ewigkeit; Schicksal; Vorsehung; Bestimmung; Verhängnis; Unheil; Diesseits; Wesenszug; Sinnkrise; Daseinsberechtigung; Freigeist; Willensfreiheit; Determinismus; Metaphysik; Ontologie; Dialektik; Selbstbestimmung; Mündigkeit; verscheiden; ableben; währen; überdauern; vergänglich; endlich; unabwendbar; unausweichlich; schicksalhaft; immanent; transzendent; dem Schicksal trotzen
+
+## sprachwissenschaft | Sprache unter der Lupe
+Linguistik; Semantik; Syntax; Morphologie; Phonetik; Etymologie; Lexik; Pragmatik; Wortstamm; Vorsilbe; Nachsilbe; Beugung; Lautverschiebung; Lehnwort; Fremdwort; Sprachwandel; Sprachverfall; Sprachpflege; Muttersprachler; Zweitspracherwerb; Spracherwerb; Rechtschreibreform; Zeichensetzung; Bindestrich; Gedankenstrich; Anführungszeichen; Wortschatzlücke; entlehnen; eindeutschen; beugen; sinnverwandt; gleichbedeutend; mehrdeutig; mundartlich
+
+## literatur-lyrik | Lyrik und Erzählkunst
+Epik; Sonett; Ode; Elegie; Versmaß; Kehrreim; Endreim; Stabreim; Zeilensprung; Bewusstseinsstrom; Erzählinstanz; Binnenhandlung; Rückblende; Vorausdeutung; Entwicklungsroman; Briefroman; Schlüsselroman; Gesamtausgabe; Erstausgabe; Weltliteratur; Sprachgewalt; reimen auf; vertonen; verfilmen; rezitieren; lyrisch; episch; sprachgewaltig; bildreich; tiefgründig
+
+## musik-buehne | Musik, Bühne und Klang
+Partitur; Tonleiter; Tonart; Dreiklang; Missklang; Wohlklang; Vorspiel; Zwischenspiel; Kapellmeister; Streichquartett; Blechbläser; Kammermusik; Arie; Rezitativ; Libretto; Rampenlicht; Souffleuse; Kulisse; Statist; dirigieren; intonieren; verklingen; ertönen; anstimmen; stimmgewaltig; klangvoll; schrill; virtuos; bühnenreif; sang- und klanglos
+
+## architektur-denkmal | Kunst, Denkmal und Handwerk
+Kuppel; Erker; Sims; Kreuzgang; Wehrgang; Burggraben; Zugbrücke; Restaurierung; Fresko; Mosaik; Stuck; Relief; Steinmetz; Goldschmied; Buchbinder; Instandhaltung; meißeln; schnitzen; vergolden; verputzen; abtragen; prunkvoll; denkmalgeschützt; monumental; filigran; kunstvoll; Sakralbau; Bergfried; Zinne; Mauerwerk; Dachstuhl; Butzenscheibe; Patina; Schnitzerei; töpfern; schmieden
+
+## geschichte-vertieft | Epochen und Umbrüche
+Zeitalter; Umbruch; Blütezeit; Niedergang; Vormachtstellung; Lehnswesen; Adelsgeschlecht; Thronfolge; Abdankung; Machtergreifung; Gleichschaltung; Vergangenheitsbewältigung; Wirtschaftswunder; Geschichtsschreibung; Quellenkritik; Reichstag; Reformation; Völkerwanderung; Pest; Hungersnot; abdanken; einläuten; heraufbeschwören; besiedeln; plündern; brandschatzen; vorchristlich; folgenschwer; Feudalismus; Ständegesellschaft; Hexenverfolgung; Schreckensherrschaft; Trümmerfrau; Zwangsarbeit; Widerstandskämpfer
+
+## amtsdeutsch-vertraege | Verträge und Behördensprache verstehen
+Inkrafttreten; Geltungsbereich; Geschäftsbedingung; Haftungsausschluss; Rücktrittsrecht; Vertragsstrafe; Mahnverfahren; Rechtsbehelfsbelehrung; Nachweispflicht; Mitwirkungspflicht; Meldepflicht; Zustellung; Fristverlängerung; Verwaltungsakt; Ordnungswidrigkeit; Bußgeldbescheid; beurkunden; stattgeben; entrichten; geltend machen; in Verzug geraten; rechtsverbindlich; formlos; gebührenpflichtig; widerrechtlich; zuständigkeitshalber; Schriftform; Unterlassungserklärung; Stichtag; Karenzzeit; hinreichend; anheimstellen; ahnden
+
+## verhandlung-diplomatie | Verhandeln und Diplomatie
+Verhandlungsmasse; Kompromissbereitschaft; Unnachgiebigkeit; Pattsituation; Ultimatum; Drohkulisse; Vermittler; Schlichter; Unterhändler; Hinterzimmer; Machtwort; Lippenbekenntnis; Absichtserklärung; Schulterschluss; Alleingang; Kehrtwende; Gesichtsverlust; Bedenkzeit; Kuhhandel; Eklat; Affront; einlenken; einknicken; ausloten; sondieren; austarieren; unterbreiten; pokern; abschmettern; hinhalten; das Gesicht wahren; auf Augenhöhe; kompromisslos; diskret; ergebnisoffen
+
+## macht-kritik | Macht, Einfluss und Kritik
+Machtgefüge; Machtmissbrauch; Einflussnahme; Seilschaft; Günstling; Strippenzieher; Drahtzieher; Marionette; Handlanger; Mitläufer; Widersacher; Emporkömmling; Klüngel; Pfründe; Gängelung; Obrigkeit; Duckmäuser; Querdenker; Quertreiber; Unruhestifter; gängeln; drangsalieren; vereinnahmen; instrumentalisieren; ausbooten; kaltstellen; aufbegehren; sich auflehnen; sich fügen; willfährig; unterwürfig; aufmüpfig; obrigkeitshörig; selbstherrlich; machtbesessen; herrisch; an den Pranger stellen
+
+## wirtschaft-boerse-c2 | Börse, Krise und Konzern
+Börsengang; Aktienkurs; Kursverfall; Kurssturz; Talfahrt; Höhenflug; Abschwung; Konjunkturflaute; Übernahme; Zerschlagung; Ausgliederung; Dachverband; Vorstandsvorsitz; Insolvenzverwalter; Stellenstreichung; Preisspanne; Absatzmarkt; Verkaufsschlager; ausgliedern; abstoßen; einheimsen; schwarze Zahlen schreiben; krisenfest; gewinnbringend; Mehrheitsbeteiligung; Firmengeflecht; Preisabsprache; Gewinnwarnung; Zinswende; Sparkurs; Planwirtschaft; Briefkastenfirma; verschleudern; ausschütten; unrentabel; hoch verschuldet
+
+## naturgewalten-landschaft | Naturbilder und Wetter in der Literatur
+Morgengrauen; Abenddämmerung; Zwielicht; Morgentau; Nebelschwade; Dunstschleier; Raureif; Windbö; Gewitterfront; Platzregen; Nieselregen; Wetterleuchten; Flaute; Brandung; Gischt; Strömung; Klippe; Abgrund; Gestrüpp; Unterholz; Böschung; Geröll; Gletscherspalte; rauschen; rieseln; plätschern; tosen; lodern; glimmen; schimmern; funkeln; flimmern; verdorren; aufblühen; idyllisch; unwirtlich; üppig
+
+## koerper-medizin-c2 | Körper, Krankheit und Befinden
+Siechtum; Befinden; Unwohlsein; Anfall; Ohnmacht; Taubheitsgefühl; Geschwür; Wucherung; Entzündungsherd; Blutgerinnsel; Gehirnerschütterung; Verrenkung; Schürfwunde; Narbe; Linderung; Ansteckungsgefahr; Früherkennung; Palliativmedizin; erkranken an; erliegen; röcheln; keuchen; würgen; kränklich; todkrank; quicklebendig; Atemnot; Herzrasen; Zerrung; Quetschung; Heilungsprozess; Krankheitsverlauf; siechen; schwindelig; benommen
+
+## alltag-umgangssprache | Lockere Alltagssprache verstehen
+Quatsch; Zoff; Knatsch; Klamotten; Kumpel; Spießer; Angeber; Besserwisser; Nervensäge; Schlaumeier; Trantüte; Dickkopf; Pechvogel; Glückspilz; Faulpelz; Geizhals; Saftladen; Schnapsidee; Katzensprung; Kinderspiel; Schlamassel; labern; quasseln; meckern; motzen; pennen; malochen; schuften; kapieren; vermasseln; verpeilen; abhauen; blechen; klauen; mies; bescheuert; pleite; stinksauer; Bock haben auf
+
+## verben-nuancen-c2 | Verben für genaue Aussagen
+anfachen; anhaften; ausmerzen; aussöhnen; bemänteln; durchkreuzen; einflößen; eingestehen; einschüchtern; entziffern; erschleichen; erzwingen; fristen; geißeln; konterkarieren; mäßigen; nachhallen; schüren; strotzen vor; trotzen; überhäufen; umgarnen; untergraben; vereiteln; verfechten; vergeuden; verprellen; zermürben; aufoktroyieren; auskosten; beherzigen; dahinplätschern; erhaschen; ermatten; pochen auf; schlussfolgern; vergällen; verunglimpfen
+
+## adjektive-nuancen-c2 | Adjektive für genaue Urteile
+abgedroschen; abstrus; anrüchig; banal; beispiellos; bezeichnend; brüchig; desolat; diffus; dürftig; erdrückend; fadenscheinig; gediegen; haarsträubend; halbherzig; heikel; hinfällig; irreführend; kläglich; lückenhaft; makellos; nichtssagend; penibel; schleierhaft; überfällig; ungeschminkt; unhaltbar; verworren; zwiespältig; altklug; aberwitzig; bieder; bravourös; hemdsärmelig; honorig; indifferent; mondän; ominös; profan; ruchlos; saumselig; unverfroren; verfänglich; weltgewandt
+
+## recht-ethik-debatte | Ethische Streitfragen
+Gewissensfrage; Grauzone; Tabubruch; Dammbruch; Doppelmoral; Moralkeule; Moralapostel; Leitbild; Güterabwägung; Zumutbarkeit; Fürsorgepflicht; Selbstjustiz; Sippenhaft; Generalverdacht; Vorverurteilung; Kollektivschuld; Sterbebegleitung; Datenmissbrauch; Überwachungsstaat; moralisieren; gutheißen; ächten; tolerieren; billigend in Kauf nehmen; menschenunwürdig; sittenwidrig; gewissenlos; wertfrei; ethisch; nach bestem Wissen und Gewissen; mit zweierlei Maß messen
+
+## denken-wissen-c2 | Wissen, Lehre und Erkenntnis
+Koryphäe; Autodidakt; Universalgelehrter; Elfenbeinturm; Halbwissen; Allgemeinplatz; Lehrmeinung; Schulmeinung; Denkanstoß; Gedankengang; Gedankenexperiment; Gedankengut; Geisteshaltung; Wissensdurst; Erkenntnisgewinn; Forscherdrang; Versuchsanordnung; Störfaktor; Ausreißer; Schnittmenge; Faustregel; Steckenpferd; Zankapfel; hinterfragen; durchdringen; sich aneignen; sich vertiefen in; versiert; bewandert; belesen; gelehrt; lebensnah; über den Tellerrand schauen; aus dem Stegreif
+
+## kulinarik-genuss-c2 | Genuss, Tafel und Gastlichkeit
+Gaumenfreude; Leckerbissen; Feinschmecker; Gourmet; Festmahl; Leichenschmaus; Henkersmahlzeit; Trinkspruch; Tischsitte; Völlerei; Heißhunger; Bärenhunger; Kostprobe; Beigeschmack; Nachgeschmack; Kochkunst; Garnitur; schlemmen; naschen; schmausen; nippen an; schlürfen; hinunterschlingen; verköstigen; verfeinern; anrichten; munden; auftischen; bekömmlich; deftig; fade; zartbitter; vollmundig; süffig; knusprig; genüsslich; reichhaltig; das Wasser im Mund zusammenlaufen lassen; seinen Senf dazugeben

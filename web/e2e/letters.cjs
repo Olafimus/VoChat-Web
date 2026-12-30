@@ -4,7 +4,7 @@ const { join } = require("node:path");
 // Persisches Alphabet (kennenlernen, malen, erkennen, schon bekannt) und Neuigkeiten. BASE_URL z. B. http://localhost:41730
 const BASE = process.env.BASE_URL || "http://localhost:41730";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
-const strokes = JSON.parse(readFileSync(join(__dirname, "../public/glyphs/fa/strokes/letters.json"), "utf8"));
+const strokes = Object.assign({}, ...["letters", "forms"].map((f) => JSON.parse(readFileSync(join(__dirname, `../public/glyphs/fa/strokes/${f}.json`), "utf8"))));
 const assert = (cond, msg) => {
   if (!cond) throw new Error("FEHLER: " + msg);
   console.log("ok:", msg);
@@ -112,7 +112,17 @@ async function run(browser, vp) {
 
   await page.goto(BASE + "/glyphs?script=farsi_forms", { waitUntil: "load" });
   await page.locator(".glyph-grid button").first().waitFor();
-  assert((await page.getByRole("button", { name: /Nachzeichnen/ }).count()) === 0, `${vp.name}: verbundene Formen nur kennenlernen und erkennen`);
+  await page.getByRole("button", { name: /Nachzeichnen/ }).first().click();
+  await page.locator(".sb-canvas").waitFor();
+  await page.locator(".sb-canvas").scrollIntoViewIfNeeded();
+  const form = await page.evaluate(() => fetch("/glyphs/fa/index.json").then((r) => r.json()).then((d) => d.glyphs.find((g) => g.block === "forms").c));
+  await draw(page, form);
+  await page.locator(".stroke-board.is-complete").waitFor();
+  assert(true, `${vp.name}: verbundene Form ${form} nachgezeichnet`);
+  await shot("form-schreiben");
+  await noOverflow("Form schreiben");
+  await page.goto(BASE + "/glyphs?script=farsi_forms", { waitUntil: "load" });
+  await page.locator(".glyph-grid button").first().waitFor();
   await page.getByRole("button", { name: /Erkennen/ }).first().click();
   await page.locator(".choice-grid button").first().waitFor();
   await shot("erkennen");

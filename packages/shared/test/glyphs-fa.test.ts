@@ -1,12 +1,12 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { applyPractice, isWritable, judgeStroke, prepareGlyph, updateDrift, type GlyphScript, type Point } from "../src/index.js";
+import { applyPractice, judgeStroke, prepareGlyph, updateDrift, type GlyphScript, type Point } from "../src/index.js";
 
 const root = new URL("../../../web/public/glyphs/fa/", import.meta.url);
 const json = <T>(path: string): T => JSON.parse(readFileSync(new URL(path, root), "utf8")) as T;
 interface Entry { c: string; script: GlyphScript; romaji: string; name: string; block?: string; strokes?: number; forms?: (string | null)[] | null }
 const { glyphs } = json<{ glyphs: Entry[] }>("index.json");
-const paths = { ...json<Record<string, string[]>>("strokes/letters.json"), ...json<Record<string, string[]>>("strokes/digits.json") };
+const paths = { ...json<Record<string, string[]>>("strokes/letters.json"), ...json<Record<string, string[]>>("strokes/forms.json"), ...json<Record<string, string[]>>("strokes/digits.json") };
 
 /** Zeichnet alle Striche in der gegebenen Folge und liefert die Urteile. */
 const draw = (c: string, inputs: Point[][], strictness: "relaxed" | "normal") => {
@@ -33,9 +33,8 @@ describe("Persisches Alphabet", () => {
     expect(glyphs.some((g) => /[يك]/.test(g.c))).toBe(false);
   });
 
-  const writable = glyphs.filter((g) => isWritable(g.script));
-  it("jedes schreibbare Zeichen hat Striche und wird leicht verwackelt erkannt", () => {
-    const failed = writable.flatMap((g) => {
+  it("jedes Zeichen hat Striche und wird leicht verwackelt erkannt", () => {
+    const failed = glyphs.flatMap((g) => {
       const ref = prepareGlyph(paths[g.c] ?? []);
       const shaky = ref.map((s) => s.points.map((p, i) => ({ x: p.x + 2 + (i % 2), y: p.y - 2 + (i % 2) })));
       const verdicts = draw(g.c, shaky, "normal");

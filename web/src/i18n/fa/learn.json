@@ -722,7 +722,6 @@
   "Neu: über 100 Themen-Sammlungen, z. B. Haushalt, Reisen und Hobbys": "تازه: بیش از ۱۰۰ مجموعهٔ موضوعی، مانند خانه‌داری، سفر و سرگرمی",
   "Neu: Grammatik-Lektionen mit Übungen": "تازه: درس‌های دستور زبان همراه با تمرین",
   "Neu: Artikel-Trainer für der, die und das": "تازه: تمرین حرف تعریف der، die و das",
-  "Neu: Lernpfad Deutsch von A1 bis C1": "تازه: مسیر یادگیری آلمانی از A1 تا C1",
   "Neu: Lernpfad Japanisch von N5 bis N1": "تازه: مسیر یادگیری ژاپنی از N5 تا N1",
   "Neu: neue Wörter erst kennenlernen, dann abfragen": "تازه: اول با واژه‌های جدید آشنا شو، بعد تمرین کن",
   "Neu: VoChat auf Deutsch, Englisch und Persisch": "تازه: VoChat به آلمانی، انگلیسی و فارسی",
@@ -743,5 +742,10 @@
   "Neue Wörter und Inhalte für {lang} zum Herunterladen": "واژه‌ها و محتوای تازه برای {lang} آمادهٔ دریافت است",
   "Buchstaben lernen": "یادگیری حروف",
   "Zuerst das Alphabet lernen": "اول الفبا را یاد بگیر",
-  "Zuerst die Schrift lernen": "اول خط را یاد بگیر"
+  "Zuerst die Schrift lernen": "اول خط را یاد بگیر",
+  "Schreibe den Buchstaben am Wortanfang": "حرف را به شکل اول کلمه بنویسید",
+  "Schreibe den Buchstaben in der Wortmitte": "حرف را به شکل وسط کلمه بنویسید",
+  "Schreibe den Buchstaben am Wortende": "حرف را به شکل آخر کلمه بنویسید",
+  "Neu: verbundene persische Buchstaben auch selbst schreiben": "تازه: شکل‌های چسبان حروف فارسی را خودتان بنویسید",
+  "Neu: Lernpfad Deutsch von A1 bis C2": "تازه: مسیر یادگیری آلمانی از A1 تا C2"
 }

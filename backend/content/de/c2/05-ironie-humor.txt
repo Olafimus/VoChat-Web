@@ -1,0 +1,46 @@
+title: Ironie, Satire und Humor | Irony, satire and humour | طنز، هجو و شوخ‌طبعی
+description: Du kannst feine Abstufungen von Spott, Ironie und Komik benennen und deuten. | You can name and interpret fine shades of mockery, irony and comedy. | می‌توانید درجه‌های ظریف تمسخر، کنایه و خنده‌داری را بشناسید و تفسیر کنید.
+== sentences
+Hinter dem freundlichen Lob verbarg sich beißender Spott. | Behind the friendly praise lay biting mockery. | پشت آن تعریف دوستانه، تمسخری گزنده پنهان بود.
+Die Satire überzeichnet die Wirklichkeit, um sie kenntlich zu machen. | Satire exaggerates reality in order to expose it. | طنز واقعیت را اغراق‌آمیز نشان می‌دهد تا آن را آشکار کند.
+Wer keine Ironie versteht, nimmt jeden Scherz wörtlich. | Someone who doesn't understand irony takes every joke literally. | کسی که کنایه را نمی‌فهمد، هر شوخی‌ای را جدی می‌گیرد.
+Der Komiker lebt davon, sich selbst nicht zu ernst zu nehmen. | The comedian's art lies in not taking himself too seriously. | هنر کمدین در این است که خودش را زیاد جدی نگیرد.
+Ihr trockener Humor entfaltet seine Wirkung erst beim zweiten Hinhören. | Her dry humour only takes effect on a second listen. | شوخ‌طبعی خشک او تازه بار دوم که گوش می‌دهی اثر می‌کند.
+Nicht jeder Witz auf Kosten anderer ist harmlos gemeint. | Not every joke at others' expense is meant harmlessly. | هر شوخی‌ای به خرج دیگران بی‌غرض نیست.
+== words
+Hohn | m | scorn, derision | ریشخند, تمسخر | Für seine Vorschläge erntete er nur Hohn. | His proposals earned him nothing but scorn. | پیشنهادهایش جز ریشخند چیزی برایش نداشت.
+Sarkasmus | m | sarcasm | طعنه, نیش و کنایه | Ihr Sarkasmus verletzte mehr, als sie ahnte. | Her sarcasm hurt more than she realised. | طعنه‌هایش بیش از آنچه فکر می‌کرد آزاردهنده بود.
+Zynismus | m | cynicism | بدبینیِ گزنده, کلبی‌مسلکی | Aus seinen Worten spricht purer Zynismus. | His words reveal sheer cynicism. | از حرف‌هایش بدبینیِ گزندهٔ محض می‌بارد.
+Parodie | f | parody | نقیضه, تقلید طنزآمیز | Die Sendung zeigte eine gelungene Parodie auf Krimiserien. | The programme showed a successful parody of crime series. | برنامه تقلید طنزآمیز موفقی از سریال‌های جنایی پخش کرد.
+Persiflage | f | spoof, send-up | هجو طنزآمیز, دست‌انداختن | Das Stück ist eine Persiflage auf den Kunstbetrieb. | The play is a send-up of the art world. | این نمایش هجوی طنزآمیز از دنیای هنر است.
+Pointe | f | punchline | نکتهٔ اصلی لطیفه | Er erzählte den Witz und vergaß die Pointe. | He told the joke and forgot the punchline. | لطیفه را تعریف کرد و نکتهٔ اصلی‌اش را فراموش کرد.
+Seitenhieb | m | side swipe, dig | متلک, طعنهٔ ضمنی | Der Redner konnte sich einen Seitenhieb auf die Konkurrenz nicht verkneifen. | The speaker couldn't resist a dig at the competition. | سخنران نتوانست از متلک انداختن به رقبا خودداری کند.
+Spitze | f | barb, pointed remark | نیش, گوشه‌وکنایه | Diese Spitze gegen den Chef hat jeder verstanden. | Everyone got that barb aimed at the boss. | همه آن نیشی را که به رئیس زد فهمیدند.
+Augenzwinkern | n | twinkle in the eye, wink | چشمک | Die Autorin erzählt mit einem Augenzwinkern von ihrer Kindheit. | The author tells of her childhood with a twinkle in her eye. | نویسنده با چاشنی شوخی و چشمک از کودکی‌اش می‌گوید.
+Schalk | m | mischief, roguishness | شیطنت | Dem alten Herrn sitzt der Schalk im Nacken. | The old gentleman is full of mischief. | آن آقای مسن سرش پر از شیطنت است.
+Galgenhumor | m | gallows humour | طنز تلخ | Mit Galgenhumor ertrugen sie die aussichtslose Lage. | They endured the hopeless situation with gallows humour. | با طنزی تلخ آن وضعیت ناامیدکننده را تحمل کردند.
+Situationskomik | f | situation comedy, comedy of the moment | کمدی موقعیت | Der Film lebt vor allem von seiner Situationskomik. | The film thrives above all on its comedy of situation. | جذابیت فیلم بیش از همه از کمدی موقعیت آن است.
+Kalauer | m | corny pun | جناس بی‌مزه, شوخی لوس | Er langweilte die Runde mit seinen ewigen Kalauern. | He bored the company with his endless corny puns. | با جناس‌های بی‌مزهٔ همیشگی‌اش حوصلهٔ جمع را سر برد.
+Lachnummer | f | laughing stock, joke | مضحکه, مایهٔ خنده | Die misslungene Eröffnung wurde zur Lachnummer. | The botched opening became a joke. | افتتاحیهٔ ناموفق مایهٔ خندهٔ همه شد.
+spotten | verb | to mock, to scoff | مسخره کردن | Über fremde Akzente sollte man nicht spotten. | One shouldn't mock other people's accents. | نباید لهجهٔ دیگران را مسخره کرد.
+verhöhnen | verb | to deride, to jeer at | ریشخند کردن | Die Zuschauer verhöhnten den unterlegenen Spieler. | The spectators jeered at the defeated player. | تماشاگران بازیکن شکست‌خورده را ریشخند کردند.
+veralbern | verb | to make fun of, to kid | سربه‌سر گذاشتن | Ihr wollt mich doch nur veralbern. | You're just kidding me. | شما فقط می‌خواهید سربه‌سرم بگذارید.
+foppen | verb | to tease, to hoax | دست انداختن | Die Kinder foppten den Onkel mit einem falschen Anruf. | The children hoaxed their uncle with a fake call. | بچه‌ها با یک تماس الکی عمو را دست انداختند.
+persiflieren | verb | to spoof, to send up | به طنز هجو کردن | Der Kabarettist persifliert die Sprache der Politiker. | The cabaret artist sends up the language of politicians. | طنزپرداز زبان سیاستمداران را به طنز هجو می‌کند.
+parodieren | verb | to parody, to take off | تقلید طنزآمیز کردن | Sie kann ihren Lehrer täuschend echt parodieren. | She can do a deceptively accurate take-off of her teacher. | او می‌تواند ادای معلمش را طوری دربیاورد که با اصل مو نمی‌زند.
+auf die Schippe nehmen | expr | to pull someone's leg | سربه‌سر کسی گذاشتن | Die Kollegen haben den Neuling auf die Schippe genommen. | The colleagues pulled the newcomer's leg. | همکاران سربه‌سر تازه‌وارد گذاشتند.
+sich lustig machen über | expr | to make fun of | مسخره کردن | Er macht sich gern über die Mode der Achtziger lustig. | He likes to make fun of eighties fashion. | او دوست دارد مد دههٔ هشتاد را مسخره کند.
+auf den Arm nehmen | expr | to have someone on | دست انداختن, سر کار گذاشتن | Du willst mich wohl auf den Arm nehmen! | You must be having me on! | نکند می‌خواهی سر کارم بگذاری!
+zum Besten halten | expr | to make a fool of | کسی را مضحکه کردن | Lange merkte er nicht, dass man ihn zum Besten hielt. | For a long time he didn't notice they were making a fool of him. | مدت‌ها متوجه نشد که او را مضحکه کرده‌اند.
+spöttisch | adj | mocking | تمسخرآمیز | Sie antwortete mit einem spöttischen Lächeln. | She answered with a mocking smile. | با لبخندی تمسخرآمیز جواب داد.
+höhnisch | adj | scornful, sneering | تحقیرآمیز, پوزخندآلود | Sein höhnisches Gelächter hallte durch den Flur. | His scornful laughter echoed down the corridor. | قهقههٔ تحقیرآمیزش در راهرو پیچید.
+hämisch | adj | malicious, gloating | بدخواهانه | Die Niederlage wurde mit hämischen Kommentaren bedacht. | The defeat was met with gloating comments. | آن شکست با اظهارنظرهای بدخواهانه روبه‌رو شد.
+zynisch | adj | cynical | بی‌رحمانه و بدبینانه | Angesichts der Opfer klingt diese Bemerkung zynisch. | In view of the victims, this remark sounds cynical. | با توجه به قربانیان، این اظهارنظر بی‌رحمانه و بدبینانه به گوش می‌رسد.
+sarkastisch | adj | sarcastic | طعنه‌آمیز | „Großartige Idee“, sagte er sarkastisch. | "Brilliant idea," he said sarcastically. | با لحنی طعنه‌آمیز گفت: «چه فکر بکری».
+schelmisch | adj | roguish, impish | شیطنت‌آمیز | Der Junge grinste schelmisch und lief davon. | The boy grinned impishly and ran off. | پسرک نیشخندی شیطنت‌آمیز زد و فرار کرد.
+verschmitzt | adj | sly, mischievous | زیرکانه و شیطنت‌بار | Großvater zwinkerte uns verschmitzt zu. | Grandfather gave us a sly wink. | پدربزرگ با شیطنتی زیرکانه به ما چشمک زد.
+bissig | adj | biting, caustic | گزنده, نیش‌دار | Die Kolumne ist für ihre bissigen Kommentare bekannt. | The column is known for its biting comments. | این ستون به اظهارنظرهای گزنده‌اش معروف است.
+scharfzüngig | adj | sharp-tongued | تندزبان | Die scharfzüngige Kritikerin verschonte niemanden. | The sharp-tongued critic spared no one. | آن منتقد تندزبان به هیچ‌کس رحم نکرد.
+geistreich | adj | witty, ingenious | بذله‌گو, نغز | Er ist ein geistreicher Gesprächspartner. | He is a witty conversationalist. | او هم‌صحبتی بذله‌گو و نکته‌سنج است.
+albern | adj | silly | لوس, بچگانه | Nach Mitternacht wurden die Gespräche immer alberner. | After midnight the conversations got sillier and sillier. | بعد از نیمه‌شب حرف‌ها هی لوس‌تر شد.
+grotesk | adj | grotesque, absurd | مضحک و عجیب | Die Szene wirkte geradezu grotesk. | The scene seemed downright grotesque. | آن صحنه واقعاً مضحک و عجیب به نظر می‌رسید.

@@ -272,6 +272,19 @@ export interface ReviewLexeme {
   reviewedAt: number | null;
   /** Sichtbare Bedeutungen in der Prüfsprache; nur wenn es keine gibt, die englischen (zum Übersetzen). */
   senses: { id: number; position: number; glossLang: string; gloss: string; source: string }[];
+  /** Bis zu drei Beispielsätze, wenn möglich mit Übersetzung in die Prüfsprache. */
+  examples: { id: number; text: string; translation: string | null; source: string }[];
+}
+
+/** Prüfstand einer Lektion oder eines Schriftzeichens (GET /review/content); `hash` = geprüfte Fassung. */
+export interface ContentReview {
+  kind: "lesson" | "glyph";
+  itemId: string;
+  status: "approved" | "needs_fix";
+  note: string | null;
+  hash: string;
+  reviewedBy: string | null;
+  reviewedAt: number;
 }
 
 export interface ReviewLexemeList {

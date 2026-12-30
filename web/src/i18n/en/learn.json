@@ -722,7 +722,6 @@
   "Neu: über 100 Themen-Sammlungen, z. B. Haushalt, Reisen und Hobbys": "New: over 100 topic collections, e.g. household, travel and hobbies",
   "Neu: Grammatik-Lektionen mit Übungen": "New: grammar lessons with exercises",
   "Neu: Artikel-Trainer für der, die und das": "New: article trainer for der, die and das",
-  "Neu: Lernpfad Deutsch von A1 bis C1": "New: German learning path from A1 to C1",
   "Neu: Lernpfad Japanisch von N5 bis N1": "New: Japanese learning path from N5 to N1",
   "Neu: neue Wörter erst kennenlernen, dann abfragen": "New: get to know new words first, then get tested",
   "Neu: VoChat auf Deutsch, Englisch und Persisch": "New: VoChat in German, English and Persian",
@@ -743,5 +742,10 @@
   "Neue Wörter und Inhalte für {lang} zum Herunterladen": "New words and content for {lang} to download",
   "Buchstaben lernen": "Learn letters",
   "Zuerst das Alphabet lernen": "Learn the alphabet first",
-  "Zuerst die Schrift lernen": "Learn the script first"
+  "Zuerst die Schrift lernen": "Learn the script first",
+  "Schreibe den Buchstaben am Wortanfang": "Write the letter as it looks at the beginning of a word",
+  "Schreibe den Buchstaben in der Wortmitte": "Write the letter as it looks in the middle of a word",
+  "Schreibe den Buchstaben am Wortende": "Write the letter as it looks at the end of a word",
+  "Neu: verbundene persische Buchstaben auch selbst schreiben": "New: write the joined forms of Persian letters yourself",
+  "Neu: Lernpfad Deutsch von A1 bis C2": "New: German learning path from A1 to C2"
 }

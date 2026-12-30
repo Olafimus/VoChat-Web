@@ -1,0 +1,49 @@
+title: Genuss, Tafel und Gastlichkeit | Pleasure, the table and hospitality | لذت غذا، سفره و مهمان‌نوازی
+description: Du kannst anschaulich über Essen, Genuss und Tischkultur sprechen. | You can talk vividly about food, enjoyment and table culture. | می‌توانید دربارهٔ غذا، لذت خوردن و آداب سفره با بیانی زنده صحبت کنید.
+== sentences
+Zum Jubiläum hatten die Gastgeber ein wahres Festmahl aufgetischt. | For the anniversary the hosts had served up a veritable feast. | میزبانان برای سالگرد ضیافتی واقعی تدارک دیده بودند.
+Schon beim Duft lief mir das Wasser im Mund zusammen. | The mere smell made my mouth water. | همین که بویش به مشامم رسید، دهانم آب افتاد.
+Der Koch versteht es, einfache Zutaten raffiniert zu verfeinern. | The cook knows how to refine simple ingredients with subtlety. | آشپز خوب بلد است مواد ساده را با ظرافت خوش‌طعم‌تر کند.
+Der Wein ist vollmundig und hat einen angenehmen Nachgeschmack. | The wine is full-bodied and has a pleasant aftertaste. | این شراب پرمایه است و پس‌مزه‌ای دلپذیر دارد.
+Nach der langen Wanderung hatten alle einen Bärenhunger. | After the long hike everyone was ravenously hungry. | بعد از پیاده‌روی طولانی، همه از گرسنگی دلشان ضعف می‌رفت.
+Ein kurzer Trinkspruch eröffnete den Abend, dann wurde ausgiebig geschlemmt. | A short toast opened the evening, then everyone feasted lavishly. | شب با یک نطق کوتاه و نوشیدن به سلامتی آغاز شد و بعد همه حسابی دلی از عزا درآوردند.
+== words
+Gaumenfreude | f | culinary delight | لذت چشایی، خوراک لذیذ | Die regionale Küche bietet viele Gaumenfreuden. | The regional cuisine offers many culinary delights. | آشپزی این منطقه لذت‌های چشایی فراوانی دارد.
+Leckerbissen | m | delicacy, titbit | لقمهٔ لذیذ | Geräucherter Fisch gilt hier als besonderer Leckerbissen. | Smoked fish is considered a special delicacy here. | ماهی دودی اینجا خوراک لذیذ ویژه‌ای به شمار می‌آید.
+Feinschmecker | m | food lover, epicure | خوش‌خوراک، غذاشناس | Für Feinschmecker ist der Wochenmarkt ein Paradies. | For food lovers, the weekly market is a paradise. | بازار هفتگی برای آدم‌های خوش‌خوراک بهشت است.
+Gourmet | m | gourmet | خبرهٔ خوراک | Als echter Gourmet erkennt er jedes Gewürz sofort. | As a true gourmet, he recognises every spice at once. | او که خبرهٔ واقعی خوراک است، هر ادویه‌ای را فوراً تشخیص می‌دهد.
+Festmahl | n | feast, banquet | ضیافت | Zur Hochzeit wurde ein üppiges Festmahl serviert. | A sumptuous banquet was served at the wedding. | در عروسی ضیافتی پرنعمت برپا شد.
+Leichenschmaus | m | funeral meal, wake | ناهار مراسم ختم | Nach der Beerdigung traf sich die Familie zum Leichenschmaus. | After the funeral the family met for the funeral meal. | پس از خاکسپاری، خانواده برای صرف غذای مراسم ختم گرد آمد.
+Henkersmahlzeit | f | last meal | آخرین وعدهٔ غذا پیش از رویدادی سخت | Vor der Prüfung genoss er scherzhaft seine Henkersmahlzeit. | Before the exam he jokingly enjoyed his last meal. | پیش از امتحان، به شوخی «آخرین غذای عمرش» را با لذت خورد.
+Trinkspruch | m | toast | نطق کوتاه هنگام نوشیدن به سلامتی | Der Brautvater brachte einen Trinkspruch auf das Paar aus. | The bride's father proposed a toast to the couple. | پدر عروس به سلامتی زوج سخنی گفت و جام بلند کرد.
+Tischsitte | f | table manners, dining custom | آداب سفره | Die Tischsitten unterscheiden sich von Land zu Land. | Table manners differ from country to country. | آداب سفره از کشوری به کشور دیگر فرق می‌کند.
+Völlerei | f | gluttony | شکم‌پرستی، پرخوری | Nach der Völlerei der Feiertage will er nun fasten. | After the gluttony of the holidays he now wants to fast. | او بعد از پرخوری‌های تعطیلات حالا می‌خواهد روزه بگیرد.
+Heißhunger | m | food craving | ولع، هوس شدید غذا | Abends überkommt mich oft ein Heißhunger auf Süßes. | In the evenings I often get a craving for sweets. | شب‌ها اغلب ولع شدیدی به شیرینی پیدا می‌کنم.
+Bärenhunger | m | ravenous hunger | گرسنگی شدید | Mach schnell etwas zu essen, ich habe einen Bärenhunger! | Quick, make something to eat, I'm ravenous! | زود یک چیزی برای خوردن درست کن، دارم از گرسنگی می‌میرم!
+Kostprobe | f | taster, sample | نمونه برای چشیدن | Die Verkäuferin reichte uns eine Kostprobe vom Käse. | The sales assistant offered us a taster of the cheese. | فروشنده تکه‌ای پنیر برای چشیدن به ما تعارف کرد.
+Beigeschmack | m | aftertaste, unpleasant overtone | ته‌مزه | Das Wasser hat einen leicht metallischen Beigeschmack. | The water has a slightly metallic taste. | این آب ته‌مزهٔ فلزی ملایمی دارد.
+Nachgeschmack | m | aftertaste | پس‌مزه | Der Kaffee hinterlässt einen bitteren Nachgeschmack. | The coffee leaves a bitter aftertaste. | این قهوه پس‌مزهٔ تلخی به جا می‌گذارد.
+Kochkunst | f | culinary art, cooking skills | هنر آشپزی | Mit ihrer Kochkunst beeindruckt sie alle Gäste. | She impresses all her guests with her cooking skills. | او با هنر آشپزی‌اش همهٔ مهمانان را تحت تأثیر قرار می‌دهد.
+Garnitur | f | garnish | تزیین غذا | Als Garnitur eignen sich frische Kräuter und Zitronenscheiben. | Fresh herbs and lemon slices make a good garnish. | سبزی تازه و برش‌های لیمو برای تزیین غذا مناسب‌اند.
+schlemmen | verb | to feast | دلی از عزا درآوردن | Im Urlaub wollen wir einfach nur schlemmen und entspannen. | On holiday we just want to feast and relax. | در تعطیلات فقط می‌خواهیم دلی از عزا درآوریم و استراحت کنیم.
+naschen | verb | to nibble sweets, to snack | ناخنک زدن، تنقلات خوردن | Die Kinder haben heimlich vom Kuchen genascht. | The children secretly nibbled at the cake. | بچه‌ها یواشکی به کیک ناخنک زده‌اند.
+schmausen | verb | to eat with relish | با لذت خوردن | Die Gäste schmausten und lachten bis spät in die Nacht. | The guests feasted and laughed late into the night. | مهمانان تا دیروقت شب با لذت خوردند و خندیدند.
+nippen an | verb | to sip at | مزمزه کردن، جرعه‌ای نوشیدن | Sie nippte nur höflich an ihrem Sekt. | She only took a polite sip of her sparkling wine. | او فقط از روی ادب لبی به نوشیدنی‌اش زد.
+schlürfen | verb | to slurp | هورت کشیدن | Er schlürfte genüsslich seine heiße Suppe. | He slurped his hot soup with relish. | او سوپ داغش را با لذت هورت کشید.
+hinunterschlingen | verb | to gobble down, to devour | تندتند بلعیدن | Du solltest dein Essen nicht so hinunterschlingen. | You shouldn't gobble down your food like that. | نباید غذایت را این‌طور تندتند ببلعی.
+verköstigen | verb | to cater for, to feed | غذا دادن، پذیرایی کردن | Die Helfer wurden den ganzen Tag kostenlos verköstigt. | The helpers were fed free of charge all day. | تمام روز از نیروهای کمکی رایگان پذیرایی شد.
+verfeinern | verb | to refine, to enhance | خوش‌طعم‌تر کردن | Mit etwas Sahne lässt sich die Soße verfeinern. | The sauce can be enhanced with a little cream. | با کمی خامه می‌توان سس را خوش‌طعم‌تر کرد.
+anrichten | verb | to arrange food, to plate up | کشیدن و آراستن غذا | Die Köchin richtet den Salat auf großen Tellern an. | The cook arranges the salad on large plates. | آشپز سالاد را در بشقاب‌های بزرگ می‌کشد و می‌آراید.
+munden | verb | to taste good | به مذاق خوش آمدن | Der selbst gebackene Apfelkuchen mundete allen vorzüglich. | Everyone found the home-baked apple cake delicious. | کیک سیب خانگی به مذاق همه بسیار خوش آمد.
+auftischen | verb | to serve up | سر سفره آوردن | Die Großmutter tischte uns alles auf, was die Küche hergab. | Grandmother served us everything the kitchen had to offer. | مادربزرگ هرچه در آشپزخانه بود برایمان سر سفره آورد.
+bekömmlich | adj | digestible, wholesome | زودهضم، سازگار با معده | Gedünstetes Gemüse ist leicht und gut bekömmlich. | Steamed vegetables are light and easy to digest. | سبزیجات بخارپز سبک و زودهضم‌اند.
+deftig | adj | hearty | سنگین و مقوی | Im Winter schmeckt mir ein deftiger Eintopf am besten. | In winter I like a hearty stew best. | در زمستان یک خوراک مقوی بیشتر از هر چیز به من می‌چسبد.
+fade | adj | bland, insipid | بی‌مزه | Ohne Salz und Kräuter schmeckt die Suppe fade. | Without salt and herbs the soup tastes bland. | سوپ بدون نمک و سبزی معطر بی‌مزه است.
+zartbitter | adj | dark, semi-sweet | تلخِ ملایم | Für den Kuchen braucht man zweihundert Gramm Schokolade, am besten zartbitter. | The cake needs two hundred grams of chocolate, preferably dark. | برای این کیک دویست گرم شکلات لازم است، ترجیحاً شکلات تلخ.
+vollmundig | adj | full-bodied | پرمایه، خوش‌طعم و غلیظ | Dieser Traubensaft schmeckt besonders vollmundig und fruchtig. | This grape juice tastes especially full-bodied and fruity. | این آب انگور طعمی بسیار پرمایه و میوه‌ای دارد.
+süffig | adj | very drinkable, smooth | خوش‌نوش | Das helle Bier der kleinen Brauerei ist ausgesprochen süffig. | The pale beer from the small brewery is extremely drinkable. | آبجوی روشن آن کارگاه کوچک بسیار خوش‌نوش است.
+knusprig | adj | crispy, crunchy | ترد، برشته | Das Brot ist außen knusprig und innen weich. | The bread is crispy outside and soft inside. | این نان بیرونش ترد و داخلش نرم است.
+genüsslich | adj | with relish, pleasurable | بالذت | Er lehnte sich zurück und aß genüsslich sein Eis. | He leaned back and ate his ice cream with relish. | او تکیه داد و بستنی‌اش را با لذت خورد.
+reichhaltig | adj | rich, substantial | مفصل، متنوع | Das Hotel bietet ein reichhaltiges Frühstück an. | The hotel offers a substantial breakfast. | هتل صبحانهٔ مفصلی دارد.
+das Wasser im Mund zusammenlaufen lassen | expr | to make one's mouth water | دهان را آب انداختن | Dieser Duft lässt einem das Wasser im Mund zusammenlaufen. | This smell makes your mouth water. | این بو دهان آدم را آب می‌اندازد.
+seinen Senf dazugeben | expr | to put in one's two cents | خود را قاتی بحث کردن | Mein Onkel muss zu jedem Thema seinen Senf dazugeben. | My uncle has to put in his two cents on every topic. | عمویم باید دربارهٔ هر موضوعی اظهار نظر کند.

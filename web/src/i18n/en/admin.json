@@ -253,5 +253,19 @@
   "Kursinhalte": "Course content",
   "Wörter der Lernpfade und Themen ins Wörterbuch: Bedeutungen an erster Stelle, Beispielsätze, Genus und Niveau (maschinell erzeugt, Quelle „ai:course“). Von Menschen geprüfte Einträge bleiben unberührt.": "Adds the words of the learning paths and topics to the dictionary: meanings in first position, example sentences, gender and level (machine-generated, source “ai:course”). Entries checked by people remain untouched.",
   "Lernpfade": "Learning paths",
-  "Themen": "Topics"
+  "Themen": "Topics",
+  "Der Prüfstand konnte nicht geladen werden.": "The review status could not be loaded.",
+  "Inhalt": "Content",
+  "{done} von {total} geprüft": "{done} of {total} reviewed",
+  "geändert seit Prüfung": "changed since review",
+  "Geprüft von {name} am {date}": "Reviewed by {name} on {date}",
+  "Was ist falsch? (nur bei Fehlern)": "What is wrong? (only for errors)",
+  "Stelle und richtige Fassung, z. B. „Aufgabe 3: …“": "Where it is and the correct version, e.g. “Exercise 3: …”",
+  "Aufgaben und Lösungen": "Exercises and solutions",
+  "Herkunft": "Origin",
+  "Herkunft: alle": "Origin: all",
+  "Maschinell erstellt": "Machine-written",
+  "Lektionen": "Lessons",
+  "Mehr Filter": "More filters",
+  "Weniger Filter": "Fewer filters"
 }

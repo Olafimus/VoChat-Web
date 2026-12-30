@@ -1120,6 +1120,13 @@ button.choice.is-wrong { background: color-mix(in srgb, var(--danger) 18%, var(-
 .review-toolbar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; min-width: 0; }
 .review-toolbar select { width: auto; max-width: 100%; }
 .review-toolbar .review-search { flex: 1 1 14rem; min-width: 0; }
+.review-filters { display: contents; }
+.review-more { display: none; }
+@media (max-width: 640px) {
+  .review-more { display: inline-flex; }
+  .review-filters { display: none; }
+  .review-filters.on { display: flex; flex-wrap: wrap; gap: 0.5rem; width: 100%; }
+}
 .review-progress { display: flex; height: 8px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
 .review-progress > span { display: block; height: 100%; }
 .review-progress .ok { background: var(--ok); }
@@ -1132,6 +1139,16 @@ button.choice.is-wrong { background: color-mix(in srgb, var(--danger) 18%, var(-
 .review-chips .chip { min-height: 0; padding: 0.15rem 0.6rem; font-weight: 500; overflow-wrap: anywhere; }
 .review-editor { border-top: 1px solid var(--border); padding-top: 0.6rem; min-width: 0; }
 .review-paging { align-items: center; }
+.review-content-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; width: 100%; min-height: 44px; padding: 0; border: 0; background: none; color: inherit; text-align: start; }
+.review-content-head:is(:hover, :active):not(:disabled) { background: none; box-shadow: none; transform: none; }
+.review-content-head:hover .link { text-decoration: underline; }
+.review-content-title { flex: 1 1 12rem; min-width: 0; font-weight: 650; overflow-wrap: anywhere; }
+.review-glyph { font-size: 1.9rem; line-height: 1.5; }
+.review-glyph:lang(fa) { font-family: "Vazirmatn Variable", var(--font-body); }
+.review-glyph-body { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; }
+.review-glyph-body > .stack { flex: 1 1 14rem; min-width: 0; }
+.review-exercises { display: grid; gap: 0.9rem; margin: 0; padding-inline-start: 1.6rem; }
+.review-exercises > li { min-width: 0; overflow-wrap: anywhere; }
 
 /* Farbthema-Auswahl im Profil */
 .swatches { display: flex; flex-wrap: wrap; gap: 0.6rem; }

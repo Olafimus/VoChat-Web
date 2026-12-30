@@ -1,0 +1,46 @@
+title: Kunst, Denkmal und Handwerk | Art, monuments and crafts | هنر، بناهای تاریخی و پیشه‌وری
+description: Du kannst historische Bauwerke, ihre Erhaltung und altes Handwerk genau beschreiben. | You can describe historic buildings, their preservation and traditional crafts precisely. | شما می‌توانید بناهای تاریخی، نگهداری آن‌ها و پیشه‌های سنتی را دقیق توصیف کنید.
+== sentences
+Die Restaurierung der Fresken in der Kuppel dauert noch Jahre. | The restoration of the frescoes in the dome will take years. | مرمت نقاشی‌های دیواری گنبد هنوز سال‌ها طول می‌کشد.
+Vom Bergfried aus überblickt man Burggraben und Zugbrücke. | From the keep you can see across the moat and drawbridge. | از فراز برج اصلی، خندق و پل متحرک قلعه پیداست.
+Ein Steinmetz meißelt ein filigranes Ornament aus dem Sandstein. | A stonemason chisels a delicate ornament out of the sandstone. | سنگ‌تراشی نقشی ظریف را از ماسه‌سنگ درمی‌آورد.
+Das denkmalgeschützte Haus darf man nicht einfach abtragen. | You cannot simply dismantle the listed building. | خانهٔ ثبت‌شده در فهرست آثار ملی را نمی‌توان به‌سادگی برچید.
+Der prunkvolle Sakralbau ist mit Stuck und Mosaiken geschmückt. | The magnificent sacred building is decorated with stucco and mosaics. | آن بنای مذهبی باشکوه با گچ‌بری و موزاییک آراسته شده است.
+Für die Instandhaltung des Dachstuhls fehlt leider das Geld. | Unfortunately there is no money for maintaining the roof truss. | متأسفانه برای نگهداری اسکلت سقف بودجه‌ای نیست.
+== words
+Kuppel | f | dome | گنبد | Die goldene Kuppel ist schon von Weitem zu sehen. | The golden dome can be seen from far away. | گنبد طلایی از دور پیداست.
+Erker | m | oriel, bay window | ارسی پیش‌آمده, شاه‌نشین | Vom Erker aus kann man die ganze Gasse sehen. | From the oriel you can see the whole lane. | از شاه‌نشین پیش‌آمده می‌توان تمام کوچه را دید.
+Sims | n | ledge, cornice | قرنیز, تاقچه | Auf dem Sims unter dem Fenster nisten Tauben. | Pigeons nest on the ledge below the window. | روی قرنیز زیر پنجره کبوترها لانه کرده‌اند.
+Kreuzgang | m | cloister | رواق صومعه | Im Kreuzgang des Klosters herrscht vollkommene Stille. | Complete silence reigns in the monastery cloister. | در رواق صومعه سکوت کامل حکم‌فرماست.
+Wehrgang | m | wall walk, battlement walk | گذرگاه دفاعی روی بارو | Vom Wehrgang aus beobachteten die Wachen das Tal. | From the wall walk the guards watched over the valley. | نگهبانان از گذرگاه روی بارو دره را زیر نظر داشتند.
+Burggraben | m | moat | خندق قلعه | Der Burggraben ist heute längst ausgetrocknet. | The moat dried up long ago. | خندق قلعه امروزه مدت‌هاست خشک شده است.
+Zugbrücke | f | drawbridge | پل متحرک | Bei Gefahr wurde die Zugbrücke sofort hochgezogen. | In times of danger the drawbridge was raised at once. | هنگام خطر پل متحرک را فوراً بالا می‌کشیدند.
+Restaurierung | f | restoration | مرمت | Die Restaurierung des Altars kostete ein Vermögen. | The restoration of the altar cost a fortune. | مرمت محراب کلیسا هزینهٔ هنگفتی داشت.
+Fresko | n | fresco | فرسک, دیوارنگاره | Unter dem alten Putz kam ein Fresko zum Vorschein. | A fresco came to light beneath the old plaster. | زیر اندود قدیمی دیوارنگاره‌ای نمایان شد.
+Mosaik | n | mosaic | موزاییک, معرق | Das Mosaik im Boden zeigt einen Pfau. | The mosaic in the floor shows a peacock. | موزاییک کف طاووسی را نشان می‌دهد.
+Stuck | m | stucco | گچ‌بری | In den hohen Räumen ist der Stuck noch erhalten. | The stucco is still preserved in the high-ceilinged rooms. | در اتاق‌های بلند گچ‌بری‌ها هنوز سالم مانده‌اند.
+Relief | n | relief | نقش برجسته | Das Relief über dem Portal stellt eine Schlacht dar. | The relief above the portal depicts a battle. | نقش برجستهٔ بالای سردر صحنهٔ نبردی را نشان می‌دهد.
+Steinmetz | m | stonemason | سنگ‌تراش | Der Steinmetz ersetzt die verwitterten Figuren am Turm. | The stonemason is replacing the weathered figures on the tower. | سنگ‌تراش پیکره‌های فرسودهٔ برج را جایگزین می‌کند.
+Goldschmied | m | goldsmith | زرگر | Der Goldschmied fertigt die Ringe noch von Hand. | The goldsmith still makes the rings by hand. | زرگر هنوز انگشترها را با دست می‌سازد.
+Buchbinder | m | bookbinder | صحاف | Ein Buchbinder hat die alte Bibel neu eingebunden. | A bookbinder has rebound the old Bible. | صحافی انجیل کهنه را از نو جلد کرده است.
+Instandhaltung | f | maintenance, upkeep | نگهداری, تعمیر و نگهداشت | Die Instandhaltung der Burg verschlingt jährlich große Summen. | The upkeep of the castle swallows large sums every year. | نگهداری قلعه هر سال مبالغ زیادی می‌بلعد.
+meißeln | verb | to chisel | با قلم تراشیدن, قلم‌زنی کردن | Die Inschrift wurde sorgfältig in den Stein gemeißelt. | The inscription was carefully chiselled into the stone. | کتیبه را با دقت بر سنگ تراشیده‌اند.
+schnitzen | verb | to carve | منبت‌کاری کردن, کنده‌کاری کردن | Mein Großvater schnitzte Tierfiguren aus Lindenholz. | My grandfather carved animal figures from lime wood. | پدربزرگم از چوب زیرفون مجسمهٔ حیوانات می‌تراشید.
+vergolden | verb | to gild | زراندود کردن | Der Rahmen des Gemäldes wurde neu vergoldet. | The frame of the painting was newly gilded. | قاب تابلو را از نو زراندود کردند.
+verputzen | verb | to plaster | گچ کشیدن, اندود کردن | Die Außenwand muss noch verputzt werden. | The outer wall still needs to be plastered. | دیوار بیرونی هنوز باید اندود شود.
+abtragen | verb | to dismantle, to take down | برچیدن, پیاده کردن | Die Mauer wurde Stein für Stein abgetragen. | The wall was dismantled stone by stone. | دیوار را سنگ به سنگ برچیدند.
+prunkvoll | adj | magnificent, sumptuous | باشکوه, مجلل | Der prunkvolle Festsaal stammt aus dem Barock. | The sumptuous ballroom dates from the Baroque period. | تالار مجلل جشن از دورهٔ باروک است.
+denkmalgeschützt | adj | listed, heritage-protected | ثبت‌شده در آثار ملی | Sie wohnen in einem denkmalgeschützten Fachwerkhaus. | They live in a listed half-timbered house. | آن‌ها در خانه‌ای قاب‌چوبی و ثبت‌شده در آثار ملی زندگی می‌کنند.
+monumental | adj | monumental | عظیم, سترگ | Das monumentale Tor beherrscht den ganzen Platz. | The monumental gate dominates the whole square. | دروازهٔ عظیم بر سراسر میدان مسلط است.
+filigran | adj | delicate, filigree | ظریف, ریزنقش | Die filigranen Fenster wirken fast wie Spitze. | The delicate windows look almost like lace. | پنجره‌های ظریف تقریباً مثل تور به نظر می‌رسند.
+kunstvoll | adj | artistic, elaborate | هنرمندانه, استادانه | Die Tür ist mit kunstvollen Beschlägen verziert. | The door is adorned with elaborate metal fittings. | در با یراق‌آلات استادانه تزیین شده است.
+Sakralbau | m | sacred building | بنای مذهبی | Der Dom gilt als bedeutendster Sakralbau der Region. | The cathedral is considered the region's most important sacred building. | کلیسای جامع مهم‌ترین بنای مذهبی منطقه به شمار می‌رود.
+Bergfried | m | keep | برج اصلی قلعه | Der Bergfried bot bei Angriffen die letzte Zuflucht. | The keep offered the last refuge during attacks. | برج اصلی قلعه هنگام حمله آخرین پناهگاه بود.
+Zinne | f | battlement, merlon | کنگره | Hinter jeder Zinne konnte sich ein Schütze verbergen. | An archer could hide behind each merlon. | پشت هر کنگره کمانداری می‌توانست پنهان شود.
+Mauerwerk | n | masonry | دیوارچینی, بنای سنگی یا آجری | Feuchtigkeit hat das alte Mauerwerk stark beschädigt. | Damp has badly damaged the old masonry. | رطوبت به دیوارچینی قدیمی آسیب جدی زده است.
+Dachstuhl | m | roof truss | خرپای سقف, اسکلت سقف | Beim Brand wurde der Dachstuhl vollständig zerstört. | The roof truss was completely destroyed in the fire. | در آتش‌سوزی اسکلت سقف کاملاً از بین رفت.
+Butzenscheibe | f | bull's-eye pane | شیشهٔ گرد ته‌استکانی | Durch die Butzenscheibe fällt nur gedämpftes Licht. | Only dim light comes through the bull's-eye pane. | از شیشهٔ ته‌استکانی فقط نوری ملایم می‌تابد.
+Patina | f | patina | زنگار, جلای کهنگی | Die grüne Patina verleiht dem Kupferdach seinen Reiz. | The green patina gives the copper roof its charm. | زنگار سبز به بام مسی جذابیت می‌بخشد.
+Schnitzerei | f | carving | منبت‌کاری, کنده‌کاری | Die Schnitzerei am Chorgestühl ist erstaunlich gut erhalten. | The carving on the choir stalls is remarkably well preserved. | منبت‌کاری نیمکت‌های همسرایان به‌طرز شگفتی سالم مانده است.
+töpfern | verb | to make pottery | سفالگری کردن | Seit ihrer Pensionierung töpfert sie jeden Mittwoch. | Since retiring she has done pottery every Wednesday. | از وقتی بازنشسته شده، هر چهارشنبه سفالگری می‌کند.
+schmieden | verb | to forge | آهنگری کردن, کوبیدن و ساختن | Der Meister schmiedet das Gitter aus glühendem Eisen. | The master forges the grille from red-hot iron. | استادکار نرده را از آهن گداخته می‌سازد.

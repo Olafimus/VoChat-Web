@@ -4,6 +4,7 @@ import { apiUrl, community, review, type HistoryEntry, type ReviewEntry } from "
 import { useSession } from "../session";
 import { useActiveLang } from "../lib/lang";
 import { langName, num, t, tn, translateMessage, tx, uiLocale } from "../lib/i18n";
+import { ContentReview } from "../components/review/ContentReview";
 import { CommentThread } from "../components/CommentThread";
 import { Empty, Lemma } from "../components/ui";
 import { SpeakButton } from "../components/SpeakButton";
@@ -41,7 +42,7 @@ const ACTION_LABEL: Record<string, string> = {
 
 /**
  * Expertenprüfung: „Alle Vokabeln“ zum Durchsuchen, Bewerten und Korrigieren einer Sprache (paarweise mit der
- * Prüfsprache) und die „Warteschlange“ mit verdächtigen Einträgen. Jede Aktion ist im Verlauf sichtbar.
+ * Prüfsprache), die „Warteschlange“ mit verdächtigen Einträgen und „Lektionen“ für Grammatik und Buchstaben. Jede Aktion ist im Verlauf sichtbar.
  */
 export function ReviewPage() {
   const { token, user } = useSession();
@@ -49,7 +50,7 @@ export function ReviewPage() {
   const [langs, setLangs] = useState<LangCode[] | null>(null);
   const [lang, setLang] = useState<LangCode | null>(null);
   const [glossPick, setGlossPick] = useState<LangCode>(user.nativeLang);
-  const [view, setView] = useState<"all" | "queue">("all");
+  const [view, setView] = useState<"all" | "queue" | "content">("all");
 
   useEffect(() => {
     if (!token) return;
@@ -70,9 +71,10 @@ export function ReviewPage() {
 
   return (
     <div className="stack">
-      <div className="segmented" role="tablist" aria-label={t("Ansicht")}>
+      <div className="segmented three" role="tablist" aria-label={t("Ansicht")}>
         <button role="tab" aria-selected={view === "all"} className={view === "all" ? "on" : ""} onClick={() => setView("all")}>{t("Alle Vokabeln")}</button>
         <button role="tab" aria-selected={view === "queue"} className={view === "queue" ? "on" : ""} onClick={() => setView("queue")}>{t("Warteschlange")}</button>
+        <button role="tab" aria-selected={view === "content"} className={view === "content" ? "on" : ""} onClick={() => setView("content")}>{t("Lektionen")}</button>
       </div>
       <div className="review-toolbar">
         {langs.length > 1 && (
@@ -93,6 +95,8 @@ export function ReviewPage() {
       </div>
       {view === "all" ? (
         <AllView key={`${lang}-${glossLang}`} token={token} lang={lang} glossLang={glossLang} />
+      ) : view === "content" ? (
+        <ContentReview key={`${lang}-${glossLang}`} token={token} lang={lang} glossLang={glossLang} />
       ) : (
         <QueueView key={`${lang}-${glossLang}`} token={token} lang={lang} glossLang={glossLang} />
       )}
@@ -111,6 +115,8 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
   const [q, setQ] = useState("");
   const [status, setStatus] = useState("all");
   const [gloss, setGloss] = useState("any");
+  const [moreFilters, setMoreFilters] = useState(false);
+  const [origin, setOrigin] = useState("any");
   const [level, setLevel] = useState("");
   const [sort, setSort] = useState("rank");
   const [items, setItems] = useState<ReviewLexeme[]>([]);
@@ -129,8 +135,8 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
   }, [qInput]);
 
   const params = useCallback(
-    (offset: number, limit: number) => ({ lang, glossLang, q: q || undefined, status, gloss, level: level || undefined, sort, offset, limit }),
-    [lang, glossLang, q, status, gloss, level, sort],
+    (offset: number, limit: number) => ({ lang, glossLang, q: q || undefined, status, gloss, origin, level: level || undefined, sort, offset, limit }),
+    [lang, glossLang, q, status, gloss, origin, level, sort],
   );
 
   const loadSummary = useCallback(() => {
@@ -235,6 +241,12 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
           <option value="approved">{t("Geprüft")}</option>
           <option value="needs_fix">{t("Mit Fehler")}</option>
         </select>
+        <select value={origin} onChange={(e) => setOrigin(e.target.value)} aria-label={t("Herkunft")}>
+          <option value="any">{t("Herkunft: alle")}</option>
+          <option value="ai">{t("Maschinell erstellt")}</option>
+        </select>
+        <button type="button" className="review-more small-btn" aria-expanded={moreFilters} onClick={() => setMoreFilters(!moreFilters)}>{moreFilters ? t("Weniger Filter") : t("Mehr Filter")}</button>
+        <div className={`review-filters ${moreFilters ? "on" : ""}`}>
         <select value={gloss} onChange={(e) => setGloss(e.target.value)} aria-label={t("Bedeutung ({lang})", { lang: glossName })}>
           <option value="any">{t("Bedeutung: alle")}</option>
           <option value="missing">{t("Bedeutung fehlt")}</option>
@@ -250,6 +262,7 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
           <option value="rank">{t("Nach Häufigkeit")}</option>
           <option value="alpha">{t("Alphabetisch")}</option>
         </select>
+        </div>
       </form>
       {msg && <div className="muted small" role="status">{msg}</div>}
       {error && <div className="warn-box small" role="alert">{error}</div>}
@@ -276,6 +289,13 @@ function AllView({ token, lang, glossLang }: { token: string; lang: LangCode; gl
                   </span>
                 ))}
               </div>
+              {it.examples.length > 0 && (
+                <ul className="examples small">
+                  {it.examples.map((x) => (
+                    <li key={x.id} title={x.source}><Lemma lang={it.lang}>{x.text}</Lemma>{x.translation && <span className="muted"> – <bdi>{x.translation}</bdi></span>}</li>
+                  ))}
+                </ul>
+              )}
               {it.status === "needs_fix" && it.note && <div className="muted small">{t("Fehler: {note}", { note: it.note })}</div>}
             </div>
             <div className="row">

@@ -1,0 +1,54 @@
+title: Adjektive für genaue Urteile | Adjectives for precise judgements | صفت‌هایی برای داوری دقیق
+description: Du kannst Personen, Aussagen und Zustände fein abgestuft bewerten. | You can judge people, statements and situations with fine shades of meaning. | می‌توانید افراد، گفته‌ها و اوضاع را با تفاوت‌های ظریف معنایی ارزیابی کنید.
+== sentences
+Die Begründung wirkt fadenscheinig, und die Beweislage ist erschreckend dürftig. | The justification seems flimsy, and the evidence is alarmingly thin. | این توجیه سست به نظر می‌رسد و شواهد به‌طرز نگران‌کننده‌ای ناچیز است.
+Was er eine neue Idee nennt, ist in Wahrheit längst abgedroschen. | What he calls a new idea is in fact long since hackneyed. | آنچه او ایده‌ای تازه می‌نامد، در واقع مدت‌هاست که کلیشه‌ای شده است.
+Eine Entschuldigung der Behörde ist nach all den Jahren überfällig. | An apology from the authority is overdue after all these years. | پس از این همه سال، عذرخواهی آن اداره بسیار دیر شده است.
+Ihr Verhältnis zu dem berühmten Vater blieb zeitlebens zwiespältig. | Her relationship with her famous father remained ambivalent all her life. | رابطهٔ او با پدر مشهورش تا پایان عمر دوگانه ماند.
+Das Thema ist so heikel, dass niemand es offen ansprechen will. | The topic is so delicate that nobody wants to raise it openly. | این موضوع آن‌قدر حساس است که هیچ‌کس نمی‌خواهد آشکارا آن را مطرح کند.
+Die Zahlen sind lückenhaft, die Schlussfolgerungen daher kaum haltbar. | The figures are incomplete, so the conclusions are hardly tenable. | آمار ناقص است و به همین دلیل نتیجه‌گیری‌ها چندان قابل دفاع نیست.
+== words
+abgedroschen | adj | hackneyed, trite | کلیشه‌ای، نخ‌نما | Seine Rede war voller abgedroschener Phrasen. | His speech was full of hackneyed phrases. | سخنرانی او پر از عبارت‌های کلیشه‌ای بود.
+abstrus | adj | abstruse, absurd | بی‌سروته، نامعقول | Im Netz kursieren die abstrusesten Theorien über den Vorfall. | The most abstruse theories about the incident are circulating online. | در اینترنت بی‌سروته‌ترین نظریه‌ها دربارهٔ این حادثه دست‌به‌دست می‌شود.
+anrüchig | adj | disreputable, dubious | بدنام، مشکوک | Die Firma ist durch anrüchige Geschäfte reich geworden. | The company became rich through dubious deals. | آن شرکت از راه معامله‌های مشکوک ثروتمند شده است.
+banal | adj | banal, commonplace | پیش‌پاافتاده، مبتذل | Die Ursache des Ausfalls war erstaunlich banal. | The cause of the outage was surprisingly banal. | علت قطعی به‌طرز شگفت‌آوری پیش‌پاافتاده بود.
+beispiellos | adj | unprecedented, unparalleled | بی‌سابقه، بی‌نظیر | Die Stadt erlebte eine beispiellose Welle der Hilfsbereitschaft. | The city experienced an unprecedented wave of helpfulness. | شهر موجی بی‌سابقه از یاری‌رسانی را تجربه کرد.
+bezeichnend | adj | telling, revealing | گویا، پرمعنا | Es ist bezeichnend, dass er auf diese Frage schweigt. | It is telling that he is silent on this question. | اینکه او در برابر این پرسش سکوت می‌کند، خود گویاست.
+brüchig | adj | brittle, fragile | شکننده، سست | Der Waffenstillstand bleibt auch nach Wochen brüchig. | The ceasefire remains fragile even after weeks. | آتش‌بس پس از چند هفته هنوز هم شکننده است.
+desolat | adj | dismal, desolate | اسفناک، نابسامان | Die Finanzen des Vereins befinden sich in einem desolaten Zustand. | The club's finances are in a dismal state. | وضع مالی انجمن اسفناک است.
+diffus | adj | vague, diffuse | مبهم، نامشخص | Viele Menschen spüren eine diffuse Angst vor der Zukunft. | Many people feel a vague fear of the future. | بسیاری از مردم ترسی مبهم از آینده دارند.
+dürftig | adj | meagre, poor | ناچیز، ضعیف | Die Ausbeute der wochenlangen Recherche war eher dürftig. | The yield of weeks of research was rather meagre. | حاصل چند هفته تحقیق نسبتاً ناچیز بود.
+erdrückend | adj | overwhelming, crushing | کوبنده، طاقت‌فرسا | Angesichts der erdrückenden Beweise legte er ein Geständnis ab. | Faced with the overwhelming evidence, he confessed. | او در برابر شواهد کوبنده اعتراف کرد.
+fadenscheinig | adj | flimsy, threadbare | سست، آبکی | Unter einem fadenscheinigen Vorwand sagte sie den Termin ab. | She cancelled the appointment under a flimsy pretext. | او به بهانه‌ای آبکی قرار را لغو کرد.
+gediegen | adj | solid, tasteful | آبرومند، باکیفیت | Das Büro ist mit gediegenen Möbeln aus Eichenholz eingerichtet. | The office is furnished with solid oak furniture. | دفتر با مبلمان آبرومند از چوب بلوط چیده شده است.
+haarsträubend | adj | hair-raising, outrageous | تکان‌دهنده، وحشتناک | Der Bericht enthält haarsträubende Fehler. | The report contains hair-raising errors. | این گزارش اشتباه‌های وحشتناکی دارد.
+halbherzig | adj | half-hearted | نیم‌بند، بی‌رغبت | Die halbherzigen Reformen haben an der Lage wenig geändert. | The half-hearted reforms have changed little about the situation. | اصلاحات نیم‌بند وضع را چندان تغییر نداده است.
+heikel | adj | delicate, tricky | حساس، دشوار | Er wurde mit einer heiklen Mission betraut. | He was entrusted with a delicate mission. | مأموریتی حساس به او سپرده شد.
+hinfällig | adj | void, obsolete | بی‌اعتبار، منتفی | Durch die Absage ist unsere ganze Planung hinfällig geworden. | The cancellation has made all our planning void. | با این لغو، تمام برنامه‌ریزی ما منتفی شد.
+irreführend | adj | misleading | گمراه‌کننده | Die Werbung mit dem Wort „natürlich“ ist irreführend. | Advertising with the word "natural" is misleading. | تبلیغ با واژهٔ «طبیعی» گمراه‌کننده است.
+kläglich | adj | pitiful, miserable | مفتضحانه، رقت‌انگیز | Der Versuch, die Kosten zu senken, scheiterte kläglich. | The attempt to cut costs failed miserably. | تلاش برای کاهش هزینه‌ها مفتضحانه شکست خورد.
+lückenhaft | adj | incomplete, patchy | ناقص، پر از خلأ | Die Überlieferung aus dieser Epoche ist äußerst lückenhaft. | The records from this era are extremely patchy. | اسناد به‌جامانده از این دوره بسیار ناقص است.
+makellos | adj | flawless, immaculate | بی‌عیب، بی‌نقص | Nach außen hin führte er ein makelloses Leben. | Outwardly he led an immaculate life. | او در ظاهر زندگی بی‌عیبی داشت.
+nichtssagend | adj | meaningless, bland | توخالی، بی‌محتوا | Auf unsere Anfrage kam nur eine nichtssagende Antwort. | Our enquiry received only a meaningless reply. | به درخواست ما فقط پاسخی توخالی داده شد.
+penibel | adj | meticulous, fastidious | موشکاف، وسواسی | Sie führt penibel Buch über jede einzelne Ausgabe. | She meticulously keeps a record of every single expense. | او هر هزینه‌ای را با وسواس ثبت می‌کند.
+schleierhaft | adj | mysterious, incomprehensible | مبهم، نامعلوم | Wie er das bezahlen will, ist mir völlig schleierhaft. | How he intends to pay for it is a complete mystery to me. | اینکه چطور می‌خواهد پولش را بدهد، برایم کاملاً مبهم است.
+überfällig | adj | overdue | به‌تعویق‌افتاده، دیرشده | Die Sanierung der Brücke ist seit Jahren überfällig. | The renovation of the bridge has been overdue for years. | بازسازی پل سال‌هاست که به تعویق افتاده است.
+ungeschminkt | adj | unvarnished, blunt | بی‌پرده، رک | Der Arzt sagte ihr die ungeschminkte Wahrheit. | The doctor told her the unvarnished truth. | پزشک حقیقت بی‌پرده را به او گفت.
+unhaltbar | adj | untenable, intolerable | غیرقابل دفاع، تحمل‌ناپذیر | Die Zustände in dem Heim sind schlicht unhaltbar. | Conditions in the home are simply intolerable. | اوضاع آن آسایشگاه واقعاً تحمل‌ناپذیر است.
+verworren | adj | confused, muddled | پیچیده، درهم‌وبرهم | Die Lage nach der Wahl ist ziemlich verworren. | The situation after the election is rather muddled. | اوضاع پس از انتخابات نسبتاً درهم‌وبرهم است.
+zwiespältig | adj | ambivalent, mixed | دوگانه، ضدونقیض | Der Film hinterließ bei mir einen zwiespältigen Eindruck. | The film left me with mixed feelings. | فیلم برداشتی دوگانه در من به جا گذاشت.
+altklug | adj | precocious, know-all | زودرس و پرمدعا | Das Mädchen gab eine altkluge Bemerkung von sich. | The girl made a precocious remark. | دخترک حرفی بزرگ‌تر از سنش زد.
+aberwitzig | adj | ludicrous, crazy | جنون‌آمیز، مضحک | Die Firma wuchs in aberwitzigem Tempo. | The company grew at a crazy pace. | شرکت با سرعتی جنون‌آمیز رشد کرد.
+bieder | adj | staid, conventional | ساده و سنتی، کسل‌کننده | Hinter der biederen Fassade verbarg sich ein Betrüger. | Behind the staid façade there was a fraudster. | پشت آن ظاهر ساده و موجه، کلاهبرداری پنهان بود.
+bravourös | adj | brilliant, masterly | درخشان، ماهرانه | Sie meisterte die schwierige Prüfung bravourös. | She mastered the difficult exam brilliantly. | او امتحان دشوار را به شکلی درخشان پشت سر گذاشت.
+hemdsärmelig | adj | informal, rough-and-ready | خودمانی، بی‌تکلف | Der Bürgermeister ist für seine hemdsärmelige Art bekannt. | The mayor is known for his rough-and-ready manner. | شهردار به رفتار خودمانی و بی‌تکلفش معروف است.
+honorig | adj | honourable, respectable | آبرومند، محترم | Die Stiftung wird von honorigen Persönlichkeiten unterstützt. | The foundation is supported by respectable figures. | شخصیت‌های محترمی از این بنیاد حمایت می‌کنند.
+indifferent | adj | indifferent | بی‌تفاوت، بی‌اعتنا | Gegenüber politischen Fragen verhält er sich völlig indifferent. | He is completely indifferent to political questions. | او نسبت به مسائل سیاسی کاملاً بی‌تفاوت است.
+mondän | adj | glamorous, fashionable | شیک و اعیانی | Der einstige Fischerort ist heute ein mondäner Badeort. | The former fishing village is now a fashionable seaside resort. | آن دهکدهٔ ماهیگیری امروز تفرجگاه ساحلی اعیانی شده است.
+ominös | adj | ominous, mysterious | مرموز، مشکوک | Ein ominöser Anrufer verlangte Geld von ihr. | A mysterious caller demanded money from her. | تماس‌گیرنده‌ای مرموز از او پول خواست.
+profan | adj | mundane, profane | معمولی، دنیوی | Der Grund für seine Verspätung war ganz profan. | The reason for his delay was quite mundane. | دلیل تأخیر او کاملاً معمولی بود.
+ruchlos | adj | wicked, nefarious | تبهکارانه، پلید | Die ruchlose Tat erschütterte das ganze Dorf. | The wicked deed shook the whole village. | آن کار پلید تمام روستا را تکان داد.
+saumselig | adj | dilatory, tardy | سهل‌انگار، کندکار | Der saumselige Schuldner wurde schriftlich gemahnt. | The tardy debtor received a written reminder. | به بدهکار سهل‌انگار کتباً تذکر داده شد.
+unverfroren | adj | brazen, impudent | وقیحانه، پررو | Mit unverfrorener Dreistigkeit verlangte er noch eine Belohnung. | With brazen impudence he even demanded a reward. | با وقاحت تمام حتی پاداش هم خواست.
+verfänglich | adj | tricky, compromising | دردسرساز، دوپهلو | Der Journalist stellte ihr eine verfängliche Frage. | The journalist asked her a tricky question. | روزنامه‌نگار سؤالی دردسرساز از او پرسید.
+weltgewandt | adj | urbane, worldly | دنیادیده، آداب‌دان | Als weltgewandte Diplomatin fand sie stets den richtigen Ton. | As an urbane diplomat she always struck the right note. | او دیپلماتی دنیادیده بود و همیشه لحن درست را پیدا می‌کرد.

@@ -1,0 +1,48 @@
+title: Verben für genaue Aussagen | Verbs for precise statements | فعل‌هایی برای بیان دقیق
+description: Du kannst feine Bedeutungsunterschiede mit treffenden, gehobenen Verben ausdrücken. | You can express fine shades of meaning with apt, elevated verbs. | می‌توانید تفاوت‌های ظریف معنایی را با فعل‌های دقیق و ادبی بیان کنید.
+== sentences
+Ein treffendes Verb sagt oft mehr als ein ganzer Nebensatz. | An apt verb often says more than a whole subordinate clause. | یک فعلِ به‌جا اغلب بیش از یک جملهٔ پیرو معنا می‌رساند.
+Die Kritik der Opposition verfehlte ihre Wirkung nicht. | The opposition's criticism did not fail to have an effect. | انتقاد مخالفان دولت بی‌اثر نماند.
+Wer so argumentiert, verkennt den Ernst der Lage. | Anyone who argues like that misjudges the seriousness of the situation. | کسی که این‌گونه استدلال می‌کند، وخامت اوضاع را درست درنمی‌یابد.
+Der Redner verstand es, seine Zuhörer zu fesseln. | The speaker knew how to captivate his audience. | سخنران خوب بلد بود شنوندگانش را مجذوب کند.
+Ihre Worte hallten noch lange in mir nach. | Her words resonated within me for a long time. | سخنانش تا مدت‌ها در وجودم طنین‌انداز بود.
+Man darf den Einfluss solcher Bilder nicht unterschätzen. | One must not underestimate the influence of such images. | نباید تأثیر چنین تصویرهایی را دست‌کم گرفت.
+== words
+anfachen | verb | to fan, to fuel | دامن زدن، شعله‌ور کردن | Die neuen Zahlen fachten den Streit weiter an. | The new figures further fuelled the dispute. | آمار تازه بیش از پیش به نزاع دامن زد.
+anhaften | verb | to cling to, to be inherent in | چسبیدن به، همراه بودن با | Dem Verfahren haftet ein gewisser Makel an. | A certain flaw clings to the procedure. | این روند خالی از عیب نیست و لکه‌ای بر آن مانده است.
+ausmerzen | verb | to eradicate, to weed out | ریشه‌کن کردن | Vor dem Druck wollen wir alle Fehler ausmerzen. | We want to eradicate all errors before printing. | می‌خواهیم پیش از چاپ همهٔ غلط‌ها را ریشه‌کن کنیم.
+aussöhnen | verb | to reconcile | آشتی دادن | Erst im Alter söhnte er sich mit seinem Bruder aus. | Only in old age was he reconciled with his brother. | تازه در پیری با برادرش آشتی کرد.
+bemänteln | verb | to disguise, to gloss over | سرپوش گذاشتن بر | Mit schönen Worten bemäntelte er sein Versagen. | He glossed over his failure with fine words. | با حرف‌های زیبا بر ناکامی‌اش سرپوش گذاشت.
+durchkreuzen | verb | to thwart, to frustrate | نقش بر آب کردن | Der Streik durchkreuzte unsere Reisepläne. | The strike thwarted our travel plans. | اعتصاب برنامهٔ سفرمان را نقش بر آب کرد.
+einflößen | verb | to instil, to inspire | القا کردن، برانگیختن | Seine ruhige Art flößte allen Vertrauen ein. | His calm manner inspired confidence in everyone. | رفتار آرامش در همه اعتماد برمی‌انگیخت.
+eingestehen | verb | to admit, to confess | اعتراف کردن، اذعان کردن | Sie wollte sich ihren Irrtum nicht eingestehen. | She did not want to admit her mistake to herself. | نمی‌خواست حتی پیش خودش به اشتباهش اعتراف کند.
+einschüchtern | verb | to intimidate | مرعوب کردن، ترساندن | Lass dich von seinem Ton nicht einschüchtern. | Don't let his tone intimidate you. | نگذار لحنش تو را مرعوب کند.
+entziffern | verb | to decipher | رمزگشایی کردن، به‌زحمت خواندن | Die verblasste Inschrift konnte niemand entziffern. | Nobody could decipher the faded inscription. | هیچ‌کس نتوانست کتیبهٔ رنگ‌باخته را بخواند.
+erschleichen | verb | to obtain by deceit | با نیرنگ به دست آوردن | Er hatte sich mit falschen Angaben Leistungen erschlichen. | He had obtained benefits by deceit using false information. | او با اطلاعات نادرست، به‌نیرنگ مزایا گرفته بود.
+erzwingen | verb | to force, to compel | به‌زور وادار کردن، تحمیل کردن | Vertrauen lässt sich nicht erzwingen. | Trust cannot be forced. | اعتماد را نمی‌شود به‌زور به دست آورد.
+fristen | verb | to eke out (an existence) | گذراندن (زندگی به‌سختی) | Viele Künstler fristen ein kümmerliches Dasein. | Many artists eke out a meagre existence. | بسیاری از هنرمندان زندگی محقری را به‌سختی می‌گذرانند.
+geißeln | verb | to castigate, to denounce | به‌شدت نکوهش کردن | In seiner Rede geißelte er die Korruption. | In his speech he castigated corruption. | در سخنرانی‌اش فساد را به‌شدت نکوهش کرد.
+konterkarieren | verb | to counteract, to undermine | خنثی کردن، در تضاد قرار گرفتن با | Diese Entscheidung konterkariert alle bisherigen Bemühungen. | This decision counteracts all previous efforts. | این تصمیم همهٔ تلاش‌های تاکنون را خنثی می‌کند.
+mäßigen | verb | to moderate, to restrain | تعدیل کردن، مهار کردن | Bitte mäßigen Sie Ihren Ton. | Please moderate your tone. | لطفاً لحنتان را ملایم‌تر کنید.
+nachhallen | verb | to reverberate, to resonate | طنین افکندن، پژواک یافتن | Der letzte Akkord hallte im Saal lange nach. | The final chord reverberated in the hall for a long time. | آخرین آکورد تا مدتی در تالار طنین داشت.
+schüren | verb | to stir up, to stoke | برانگیختن، دامن زدن | Solche Gerüchte schüren nur die Angst. | Such rumours only stoke fear. | چنین شایعه‌هایی فقط ترس را برمی‌انگیزند.
+strotzen vor | verb | to be bursting with, to be riddled with | سرشار بودن از، پر بودن از | Die Kinder strotzen vor Energie. | The children are bursting with energy. | بچه‌ها سرشار از انرژی‌اند.
+trotzen | verb | to defy, to brave | ایستادگی کردن در برابر | Die alte Eiche trotzt jedem Sturm. | The old oak defies every storm. | بلوط کهنسال در برابر هر توفانی می‌ایستد.
+überhäufen | verb | to shower, to heap on | غرق کردن در | Die Presse überhäufte den jungen Autor mit Lob. | The press showered the young author with praise. | مطبوعات نویسندهٔ جوان را غرق ستایش کردند.
+umgarnen | verb | to ensnare, to woo | دلبری کردن، در دام انداختن | Der Händler umgarnte die Kunden mit Komplimenten. | The dealer wooed the customers with compliments. | فروشنده با تعریف و تمجید مشتریان را خام می‌کرد.
+untergraben | verb | to undermine | تضعیف کردن، سست کردن پایه‌های | Ständige Kritik untergräbt sein Selbstvertrauen. | Constant criticism undermines his self-confidence. | انتقاد مداوم اعتمادبه‌نفسش را تضعیف می‌کند.
+vereiteln | verb | to foil, to prevent | خنثی کردن، ناکام گذاشتن | Die Polizei konnte den Einbruch rechtzeitig vereiteln. | The police managed to foil the break-in in time. | پلیس توانست سرقت را به‌موقع خنثی کند.
+verfechten | verb | to champion, to advocate | دفاع سرسختانه کردن از | Sie verficht seit Jahren die Gleichstellung aller Menschen. | She has championed equality for all people for years. | او سال‌هاست سرسختانه از برابری همهٔ انسان‌ها دفاع می‌کند.
+vergeuden | verb | to waste, to squander | هدر دادن، تلف کردن | Wir sollten keine Zeit mit Nebensachen vergeuden. | We should not waste time on side issues. | نباید وقتمان را سر مسائل فرعی هدر بدهیم.
+verprellen | verb | to alienate, to put off | رنجاندن و فراری دادن | Mit den höheren Preisen verprellt die Firma ihre Stammkunden. | With its higher prices the company is alienating its regular customers. | شرکت با گران‌تر کردن قیمت‌ها مشتریان ثابتش را فراری می‌دهد.
+zermürben | verb | to wear down | فرسوده کردن، از پا انداختن | Das lange Warten zermürbte die Angehörigen. | The long wait wore down the relatives. | انتظار طولانی بستگان را فرسوده کرد.
+aufoktroyieren | verb | to impose, to force upon | تحمیل کردن | Niemand darf anderen seine Meinung aufoktroyieren. | Nobody may impose their opinion on others. | هیچ‌کس حق ندارد نظرش را به دیگران تحمیل کند.
+auskosten | verb | to savour, to relish | تا آخر لذت بردن از | Er kostete den Augenblick des Triumphs aus. | He savoured the moment of triumph. | از لحظهٔ پیروزی تمام‌وکمال لذت برد.
+beherzigen | verb | to take to heart, to heed | به گوش گرفتن، آویزهٔ گوش کردن | Diesen Rat sollte jeder Anfänger beherzigen. | Every beginner should take this advice to heart. | هر تازه‌کاری باید این پند را آویزهٔ گوش کند.
+dahinplätschern | verb | to meander along, to drift on | یکنواخت و بی‌رمق پیش رفتن | Das Gespräch plätscherte den ganzen Abend so dahin. | The conversation just drifted along all evening. | گفت‌وگو تمام شب همین‌طور بی‌رمق پیش رفت.
+erhaschen | verb | to catch (a glimpse of) | به‌سرعت قاپیدن، لحظه‌ای دیدن | Vom Fenster aus erhaschte sie einen Blick auf ihn. | From the window she caught a glimpse of him. | از پنجره لحظه‌ای چشمش به او افتاد.
+ermatten | verb | to tire, to flag | از رمق افتادن، خسته شدن | Nach stundenlangem Schwimmen ermatteten seine Arme. | After hours of swimming his arms grew weary. | پس از ساعت‌ها شنا دست‌هایش از رمق افتاد.
+pochen auf | verb | to insist on | پافشاری کردن بر | Der Mieter pocht auf seine vertraglichen Rechte. | The tenant insists on his contractual rights. | مستأجر بر حقوق قراردادی خود پافشاری می‌کند.
+schlussfolgern | verb | to conclude, to infer | نتیجه گرفتن | Aus den Daten lässt sich nichts Sicheres schlussfolgern. | Nothing certain can be concluded from the data. | از داده‌ها نمی‌شود نتیجهٔ قطعی گرفت.
+vergällen | verb | to spoil, to sour | زهر کردن، تلخ کردن | Der ständige Lärm vergällte uns den Urlaub. | The constant noise spoiled our holiday. | سروصدای مداوم تعطیلات را به ما زهر کرد.
+verunglimpfen | verb | to denigrate, to disparage | بدنام کردن، تحقیر کردن | Im Wahlkampf verunglimpfte er seine Gegner. | During the election campaign he denigrated his opponents. | در مبارزات انتخاباتی رقیبانش را تخریب کرد.

@@ -1,0 +1,49 @@
+title: Lockere Alltagssprache verstehen | Understanding casual everyday language | فهم زبان خودمانی روزمره
+description: Du kannst umgangssprachliche Wörter verstehen und einschätzen, wann sie passen. | You can understand colloquial words and judge when they are appropriate. | می‌توانید واژه‌های عامیانه را بفهمید و تشخیص دهید کِی به‌جا هستند.
+== sentences
+Unter Freunden redet man oft ganz anders als im Büro. | Among friends people often talk quite differently than at the office. | آدم میان دوستان اغلب خیلی متفاوت با محیط اداره حرف می‌زند.
+Sag mal, hast du heute Abend schon etwas vor? | Say, do you have any plans for this evening? | راستی، امشب برنامه‌ای داری؟
+Das ist mir ehrlich gesagt völlig wurscht. | To be honest, I couldn't care less about that. | راستش را بخواهی اصلاً برایم مهم نیست.
+Mach dir nichts draus, so was passiert jedem mal. | Don't worry about it, that sort of thing happens to everyone. | بی‌خیال، از این چیزها برای همه پیش می‌آید.
+Im Vorstellungsgespräch sollte man lieber auf saloppe Ausdrücke verzichten. | In a job interview it is better to avoid slangy expressions. | در مصاحبهٔ شغلی بهتر است از تعبیرهای کوچه‌بازاری پرهیز کرد.
+Er erzählt die Geschichte so lässig, als wäre nichts gewesen. | He tells the story so casually, as if nothing had happened. | ماجرا را چنان بی‌خیال تعریف می‌کند که انگار هیچ اتفاقی نیفتاده.
+== words
+Quatsch | m | nonsense (coll.) | چرت‌وپرت (عامیانه) | Red keinen Quatsch, das glaubt dir keiner. | Don't talk nonsense, nobody will believe you. | چرت‌وپرت نگو، کسی حرفت را باور نمی‌کند.
+Zoff | m | row, trouble (coll.) | دعوا، جنگ‌ودعوا (عامیانه) | Bei den Nachbarn gibt es ständig Zoff. | There are constant rows at the neighbours'. | خانهٔ همسایه‌ها مدام دعواست.
+Knatsch | m | squabble, bad blood (coll.) | بگومگو، دلخوری (عامیانه) | Wegen des Erbes gab es in der Familie Knatsch. | There was squabbling in the family over the inheritance. | سر ارث و میراث در خانواده بگومگو شد.
+Klamotten | pl | clothes, gear (coll.) | لباس، رخت‌ولباس (عامیانه) | Zieh dir lieber alte Klamotten zum Streichen an. | Better put on some old clothes for painting. | برای رنگ‌کاری بهتر است لباس کهنه بپوشی.
+Kumpel | m | mate, buddy (coll.) | رفیق (عامیانه) | Ein alter Kumpel hat mir beim Umzug geholfen. | An old mate helped me move house. | یک رفیق قدیمی در اسباب‌کشی کمکم کرد.
+Spießer | m | square, petty bourgeois (coll.) | آدم خشک و امل (عامیانه) | Sei doch nicht so ein Spießer und feiere mit. | Don't be such a square and join the party. | این‌قدر امل نباش و بیا با ما خوش بگذران.
+Angeber | m | show-off (coll.) | لاف‌زن، قُمپزدرکن (عامیانه) | Dieser Angeber redet nur von seinem neuen Auto. | That show-off only talks about his new car. | این آدم لاف‌زن فقط از ماشین نویش حرف می‌زند.
+Besserwisser | m | know-all (coll.) | عقل کل (عامیانه) | Niemand mag einen Besserwisser, der ständig alle verbessert. | Nobody likes a know-all who keeps correcting everyone. | هیچ‌کس از عقل کلی که مدام از همه ایراد می‌گیرد خوشش نمی‌آید.
+Nervensäge | f | pain in the neck (coll.) | آدم اعصاب‌خردکن، کنه (عامیانه) | Mein kleiner Bruder kann eine echte Nervensäge sein. | My little brother can be a real pain in the neck. | برادر کوچکم گاهی واقعاً اعصاب آدم را خرد می‌کند.
+Schlaumeier | m | smart aleck (coll.) | زرنگ‌خان، بچه‌زرنگ (عامیانه) | Irgendein Schlaumeier hat sich einfach vorgedrängelt. | Some smart aleck simply pushed in. | یک زرنگ‌خانی همین‌طور خودش را جلوی صف انداخت.
+Trantüte | f | slowcoach, dozy person (coll.) | آدم شل‌وول (عامیانه) | Beeil dich endlich, du alte Trantüte! | Hurry up, you old slowcoach! | بجنب دیگر، آدم شل‌وول!
+Dickkopf | m | stubborn person, mule (coll.) | کله‌شق (عامیانه) | Mein Vater ist ein Dickkopf und gibt nie nach. | My father is as stubborn as a mule and never gives in. | پدرم کله‌شق است و هیچ‌وقت کوتاه نمی‌آید.
+Pechvogel | m | unlucky person (coll.) | آدم بدشانس (عامیانه) | Der Pechvogel hat schon wieder seinen Schlüssel verloren. | The unlucky fellow has lost his key yet again. | آن آدم بدشانس باز هم کلیدش را گم کرده.
+Glückspilz | m | lucky devil (coll.) | خوش‌شانس (عامیانه) | Du Glückspilz hast tatsächlich die Reise gewonnen! | You lucky devil have actually won the trip! | ای خوش‌شانس، واقعاً سفر را بردی!
+Faulpelz | m | lazybones (coll.) | تنبل‌خان (عامیانه) | Steh auf, du Faulpelz, es ist schon Mittag. | Get up, you lazybones, it's already midday. | پاشو تنبل‌خان، لنگ ظهر است.
+Geizhals | m | skinflint, miser (coll.) | خسیس، ناخن‌خشک (عامیانه) | Der Geizhals gibt nicht einmal Trinkgeld. | The skinflint doesn't even leave a tip. | آن ناخن‌خشک حتی انعام هم نمی‌دهد.
+Saftladen | m | lousy outfit, dump (coll.) | خراب‌شده، دکان بی‌درو‌پیکر (عامیانه) | In diesem Saftladen funktioniert aber auch gar nichts. | Absolutely nothing works in this lousy outfit. | توی این خراب‌شده هیچ‌چیز کار نمی‌کند.
+Schnapsidee | f | hare-brained idea (coll.) | فکر آبکی، فکر احمقانه (عامیانه) | Mitten im Winter zu zelten war eine Schnapsidee. | Camping in the middle of winter was a hare-brained idea. | چادر زدن وسط زمستان فکر احمقانه‌ای بود.
+Katzensprung | m | stone's throw (coll.) | دو قدم راه (عامیانه) | Zum Bahnhof ist es von hier nur ein Katzensprung. | The station is just a stone's throw from here. | از اینجا تا ایستگاه دو قدم بیشتر راه نیست.
+Kinderspiel | n | child's play, piece of cake (coll.) | مثل آب خوردن (عامیانه) | Mit dem richtigen Werkzeug ist die Reparatur ein Kinderspiel. | With the right tool the repair is child's play. | با ابزار مناسب، این تعمیر مثل آب خوردن است.
+Schlamassel | m | mess, pickle (coll.) | مخمصه، هچل (عامیانه) | Wie kommen wir aus diesem Schlamassel wieder heraus? | How are we going to get out of this mess? | چطور دوباره از این هچل بیرون بیاییم؟
+labern | verb | to blather, to waffle (coll.) | ور زدن (عامیانه) | Er labert stundenlang, ohne etwas zu sagen. | He blathers for hours without saying anything. | ساعت‌ها ور می‌زند بی‌آنکه چیزی بگوید.
+quasseln | verb | to chatter, to natter (coll.) | وراجی کردن (عامیانه) | Die beiden quasseln den ganzen Abend am Telefon. | The two of them natter on the phone all evening. | آن دو تمام شب پای تلفن وراجی می‌کنند.
+meckern | verb | to grumble, to moan (coll.) | غر زدن (عامیانه) | Du hast ständig etwas am Essen zu meckern. | You're always moaning about something in the food. | تو همیشه از غذا ایراد می‌گیری و غر می‌زنی.
+motzen | verb | to grouse, to gripe (coll.) | نق زدن (عامیانه) | Hör auf zu motzen und pack lieber mit an. | Stop griping and lend a hand instead. | این‌قدر نق نزن و به‌جایش کمک کن.
+pennen | verb | to kip, to snooze (coll.) | کپیدن، خوابیدن (عامیانه) | Nach der Feier habe ich bei Freunden gepennt. | After the party I kipped at some friends' place. | بعد از مهمانی خانهٔ دوستانم خوابیدم.
+malochen | verb | to slog, to graft (coll.) | جان کندن (عامیانه) | Mein Großvater hat sein Leben lang auf dem Bau malocht. | My grandfather slogged on building sites all his life. | پدربزرگم یک عمر در کار ساختمان جان کند.
+schuften | verb | to slave away, to toil (coll.) | سگ‌دو زدن، جان کندن (عامیانه) | Sie schuftet bis spät in die Nacht. | She slaves away until late at night. | او تا دیروقت شب جان می‌کند.
+kapieren | verb | to get, to understand (coll.) | دوزاری افتادن، فهمیدن (عامیانه) | Jetzt habe ich endlich kapiert, wie das geht. | Now I've finally got how it works. | حالا بالاخره دوزاری‌ام افتاد که چطور کار می‌کند.
+vermasseln | verb | to mess up, to botch (coll.) | گند زدن (عامیانه) | Ich habe die Prüfung leider total vermasselt. | Unfortunately I completely messed up the exam. | متأسفانه امتحان را حسابی خراب کردم.
+verpeilen | verb | to forget, to space out (coll.) | پاک یادش رفتن (عامیانه) | Sorry, ich habe unseren Termin völlig verpeilt. | Sorry, I completely spaced out about our appointment. | ببخشید، قرارمان را پاک یادم رفت.
+abhauen | verb | to clear off, to scarper (coll.) | جیم شدن، زدن به چاک (عامیانه) | Als die Polizei kam, sind die Jungen abgehauen. | When the police came, the boys scarpered. | پلیس که رسید، پسرها زدند به چاک.
+blechen | verb | to cough up, to fork out (coll.) | سلفیدن (عامیانه) | Für das Falschparken musste er ordentlich blechen. | He had to cough up a fair bit for parking illegally. | برای پارک خلاف مجبور شد حسابی پول بسلفد.
+klauen | verb | to pinch, to nick (coll.) | کش رفتن (عامیانه) | Jemand hat mir das Fahrrad geklaut. | Someone has nicked my bike. | یک نفر دوچرخه‌ام را کش رفته.
+mies | adj | lousy, rotten (coll.) | مزخرف، گند (عامیانه) | Das Wetter war die ganze Woche richtig mies. | The weather was really lousy all week. | هوا تمام هفته واقعاً مزخرف بود.
+bescheuert | adj | daft, stupid (coll.) | خل، احمقانه (عامیانه) | Wer kommt denn auf so eine bescheuerte Regel? | Who on earth comes up with such a daft rule? | آخر چه کسی همچین قانون احمقانه‌ای به فکرش می‌رسد؟
+pleite | adj | broke, skint (coll.) | آس‌وپاس، بی‌پول (عامیانه) | Am Monatsende bin ich meistens pleite. | At the end of the month I'm usually broke. | آخر ماه معمولاً آس‌وپاس هستم.
+stinksauer | adj | livid, fuming (coll.) | کفری، آتشی (عامیانه) | Die Chefin war stinksauer über die Verspätung. | The boss was livid about the delay. | خانم رئیس از تأخیر حسابی کفری بود.
+Bock haben auf | expr | to feel like, to fancy (coll.) | حالِ چیزی را داشتن (عامیانه) | Hast du Bock auf ein Eis? | Do you fancy an ice cream? | حال بستنی داری؟

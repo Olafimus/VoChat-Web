@@ -59,7 +59,9 @@ export function LevelPath({ stations, lang, cards, level: chosen, onLevel, onOpe
 
   // Einsteiger beginnen mit der Schrift: Zeichen-Stationen vor der ersten Einheit sind dran, bis alle Zeichen vorgestellt sind.
   // Wer schon Wörter lernt und die Schrift nie angefangen hat, wird nicht zurückgeschickt.
-  const glyphIndex = useGlyphIndex(lang).glyphs;
+  const { glyphs: glyphIndex, error: glyphError } = useGlyphIndex(lang);
+  // Solange die Zeichen laden, noch nichts als „Als Nächstes“ markieren, sonst springt die Markierung.
+  const glyphsPending = !glyphIndex && !glyphError && stations.some((s) => s.kind === "glyphs");
   const glyphRows = useGlyphProgress(lang);
   const nextGlyphs = useMemo(() => {
     const started = [...progress.totals.values()].some((c) => c.known + c.learning > 0);
@@ -144,7 +146,7 @@ export function LevelPath({ stations, lang, cards, level: chosen, onLevel, onOpe
           const open = l === level;
           const total = progress.totals.get(l)!;
           const list = levels.get(l)!;
-          const next = nextGlyphs && list.includes(nextGlyphs) ? nextGlyphs : list.find((s) => {
+          const next = nextGlyphs && list.includes(nextGlyphs) ? nextGlyphs : glyphsPending ? undefined : list.find((s) => {
             const c = s.kind === "words" ? progress.units.get(s.path.id) : undefined;
             return !!c && (c.known + c.learning) / Math.max(1, c.total) < UNIT_STARTED;
           });

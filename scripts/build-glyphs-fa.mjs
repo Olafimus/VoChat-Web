@@ -34,6 +34,56 @@ const HE = "M56 34C44 42 35 54 38 66C42 77 66 78 71 66C74 53 67 42 56 34";
 const YE = "M84 40C77 27 58 30 58 42C58 54 82 54 82 68C82 85 50 91 34 84C20 77 20 63 26 51";
 const ALEF = "M55 16C55 38 55 62 55 88";
 
+// ---------- Verbundene Formen: Körper am Wortanfang, in der Mitte, am Ende (Zeile bei y = 70) ----------
+const SIN_END = "C81 64 79 57 79 49C79 58 76 64 70 64C63 64 61 57 61 46C63 60 63 71 57 81C50 91 33 92 24 84C17 76 17 66 21 54";
+const TOOTH = ["M66 46C68 58 67 70 56 70C44 70 32 70 18 70", "M94 70C82 70 68 72 62 64C59 58 59 52 59 46C59 60 56 70 44 70C34 70 24 70 14 70"];
+const FORM_BODY = {
+  alef: [null, null, ["M86 80C72 83 60 82 58 70C56 54 56 34 56 16"]],
+  be: [[TOOTH[0]], [TOOTH[1]], ["M105 70C98 70 94 64 92 50C93 62 88 69 76 70C60 73 40 73 28 70C16 66 14 58 18 45"]],
+  nun: [[TOOTH[0]], [TOOTH[1]], ["M105 70C97 70 90 64 86 46C93 64 84 88 58 89C33 90 21 73 25 50"]],
+  ye: [[TOOTH[0]], [TOOTH[1]], ["M104 62C94 62 88 59 80 57C68 55 64 62 72 67C86 74 84 91 56 93C28 94 16 80 25 62"]],
+  jim: [["M34 42C44 34 54 40 66 46C74 50 82 52 90 52C74 56 64 70 46 70C36 70 26 70 14 70"], ["M32 42C42 34 52 40 64 46C74 51 88 60 105 70C88 60 80 53 72 56C62 60 56 70 42 70C32 70 22 70 8 70"], ["M34 38C44 30 54 34 64 40C74 46 88 54 105 58C88 54 74 48 62 52C44 58 33 66 33 76C32 94 58 100 84 92"]],
+  dal: [null, null, ["M98 72C84 72 76 68 69 58C62 49 55 41 47 35C57 43 68 54 69 64C70 74 56 76 32 73"]],
+  re: [null, null, ["M98 56C86 57 74 55 68 43C72 60 66 76 54 84C48 88 40 91 31 91"]],
+  sin: [["M90 46C91 60 88 70 81 70C74 70 72 62 72 52C71 64 68 70 62 70C55 70 53 62 53 48C53 62 50 70 42 70C32 70 24 70 12 70"], ["M105 70C94 70 89 66 87 48C87 62 84 70 78 70C71 70 70 62 70 52C69 64 66 70 60 70C53 70 52 62 51 48C51 62 48 70 40 70C30 70 20 70 6 70"], [`M107 64C100 64 96 58 95 44C97 57 95 64 88 64${SIN_END}`]],
+  sad: [["M52 66C60 50 76 36 88 43C98 50 92 66 78 69C66 71 54 72 49 64C46 58 46 54 46 50C46 62 44 70 34 70C26 70 20 70 10 70"], ["M105 70C88 70 68 70 54 66C62 50 78 36 88 44C97 52 90 68 76 70C66 71 54 72 48 64C45 58 45 54 45 50C45 62 43 70 34 70C26 70 18 70 6 70"], ["M107 64C90 65 70 66 56 61C63 47 78 34 89 41C99 48 93 62 79 64C68 65 57 65 53 60C50 56 49 52 49 47C52 62 51 74 44 83C37 91 24 91 17 83C12 76 12 67 15 57"]],
+  ta: [["M38 66C48 50 66 37 80 43C92 50 87 67 71 69C55 71 34 70 12 70", TA_STEM], ["M105 70C84 70 56 71 38 66C48 50 66 37 80 43C92 50 87 67 71 69C55 71 32 70 6 70", TA_STEM], ["M105 70C84 70 56 71 38 66C48 50 66 37 80 43C92 50 87 67 71 69C55 71 38 71 22 69", TA_STEM]],
+  eyn: [["M70 36C56 30 42 38 45 51C47 60 62 64 80 60C62 64 54 70 40 70C30 70 22 70 12 70"], ["M105 70C86 70 66 60 44 46C54 41 70 41 78 46C70 58 56 70 40 70C30 70 20 70 6 70"], ["M105 58C88 58 70 50 48 36C58 31 72 31 80 36C66 44 35 54 34 73C33 93 58 99 84 90"]],
+  fe: [["M74 62C62 66 52 58 56 48C60 38 76 40 78 54C79 66 68 70 56 70C44 70 30 70 14 70"], ["M105 70C86 70 64 71 58 62C52 52 58 41 67 43C78 45 76 61 66 66C56 70 36 70 6 70"], ["M106 70C94 70 80 68 76 58C73 47 84 42 90 50C95 60 85 70 70 72C52 75 34 75 24 71C14 67 13 59 17 48"]],
+  qaf: [["M74 62C62 66 52 58 56 48C60 38 76 40 78 54C79 66 68 70 56 70C44 70 30 70 14 70"], ["M105 70C86 70 64 71 58 62C52 52 58 41 67 43C78 45 76 61 66 66C56 70 36 70 6 70"], ["M105 62C94 62 78 61 72 53C67 43 78 36 84 45C88 58 82 78 64 86C48 92 30 88 25 76C21 68 22 60 25 51"]],
+  kaf: [["M44 38C56 46 72 56 76 64C78 70 70 70 60 70C46 70 30 70 12 70", KAF_BAR], ["M105 70C92 70 82 70 76 64C70 56 56 46 44 38C56 46 70 56 73 64C72 70 60 70 50 70C36 70 24 70 6 70", KAF_BAR], ["M105 72C94 72 86 71 80 65C72 57 57 46 44 38C58 46 73 57 77 65C76 73 62 73 50 74C38 74 28 74 21 70C12 66 12 58 16 49", KAF_BAR]],
+  lam: [["M56 12C57 32 59 50 57 62C55 70 46 70 38 70C30 70 22 70 14 70"], ["M98 70C84 70 66 73 61 62C58 50 58 30 58 12C58 32 58 48 56 60C54 70 44 70 36 70C28 70 20 70 10 70"], ["M105 70C94 70 82 72 77 60C74 46 74 28 73 12C74 32 76 56 73 70C69 89 44 95 34 82C28 74 29 65 32 55"]],
+  mim: [["M48 70C52 58 60 48 68 52C79 57 75 73 62 71C50 70 34 70 14 70"], ["M105 70C90 70 80 70 78 60C74 47 58 47 54 61C53 69 64 71 74 70C56 70 30 70 6 70"], ["M105 62C94 62 86 60 80 54C72 46 58 50 58 60C58 71 75 70 79 60C68 64 50 58 44 68C40 76 41 88 42 102"]],
+  vav: [null, null, ["M102 60C90 61 72 63 62 56C52 49 56 35 66 38C79 42 75 62 65 74C57 84 46 88 34 91"]],
+  he: [["M50 38C62 43 79 53 77 63C74 73 54 73 50 64C47 55 62 50 66 58C68 67 56 70 44 70C34 70 24 70 12 70"], ["M105 70C86 70 70 62 60 52C54 44 62 36 69 45C74 54 62 66 54 78C48 90 64 94 67 82C68 72 50 70 6 70"], ["M105 70C90 70 76 66 69 54C64 44 58 41 51 46C39 54 35 71 48 73C61 74 66 62 63 46"]],
+};
+/** Punkte je Form: „o“ oben, „u“ unten. Reihenfolge wie bei den Buchstaben: oben rechts, oben links, Spitze. */
+const FORM_DOTS = { ب: "u1", پ: "u3", ت: "o2", ث: "o3", ن: "o1", ی: "u2", ج: "u1", چ: "u3", خ: "o1", ذ: "o1", ز: "o1", ژ: "o3", ش: "o3", ض: "o1", ظ: "o1", غ: "o1", ف: "o1", ق: "o2" };
+/** Mitte der Punkte [Anfang, Mitte, Ende], Höhe der untersten Reihe oben bzw. der obersten unten. */
+const DOT_AT = {
+  be: [[63, 32, 84], [59, 32, 84], [54, 48, 86]], nun: [[63, 32], [59, 32], [55, 48]], ye: [[63, 0, 84], [59, 0, 84]],
+  jim: [[56, 24, 85], [54, 24, 85], [58, 18, 74]], dal: [0, 0, [50, 20]], re: [0, 0, [64, 28]], sin: [[72, 34], [70, 34], [79, 32]],
+  sad: [[72, 25], [72, 26], [74, 24]], ta: [[68, 27], [68, 27], [68, 27]], eyn: [[60, 17], [60, 27], [62, 17]],
+  fe: [[66, 26], [66, 29], [82, 29]], qaf: [[66, 26], [66, 29], [77, 24]],
+};
+const BODY_OF = { ن: "nun", ی: "ye", ق: "qaf", ل: "lam", م: "mim", و: "vav", ه: "he" };
+
+function formStrokes(c, family, pos) {
+  const body = BODY_OF[c] ?? family;
+  const strokes = [...FORM_BODY[body][pos]];
+  if (c === "گ") strokes.push(GAF_BAR);
+  const kind = c === "ی" && pos === 2 ? null : FORM_DOTS[c];
+  if (kind) {
+    const [x, above, below] = DOT_AT[body][pos];
+    const up = kind[0] === "o";
+    const y = up ? above : below;
+    if (kind[1] === "1") strokes.push(dot(x, y));
+    else strokes.push(dot(x + 9, y), dot(x - 9, y));
+    if (kind[1] === "3") strokes.push(dot(x, up ? y - 12 : y + 12));
+  }
+  return strokes;
+}
+
 /** [Zeichen, Name (lateinisch), Laut, Familie, Striche, verbindet nach links?, Hinweis de/en, Beispiele [Wort, Umschrift, de, en]] */
 const LETTERS = [
   ["آ", "alef madde", "ā", "alef", ["M55 32C55 50 55 68 55 90", "M73 20C68 12 61 13 55 17C49 21 42 20 37 12"], 0,
@@ -92,6 +142,7 @@ const DIGITS = [
 const SOURCE = { name: "VoChat (eigene Zeichnung)", url: "/about", license: "CC BY-SA 4.0" };
 const glyphs = [];
 const letterStrokes = {};
+const formStrokeMap = {};
 for (const [c, name, sound, family, strokes, joins, de, en, examples] of LETTERS) {
   glyphs.push({
     c, script: "farsi", romaji: sound, name, row: family, strokes: strokes.length, block: "letters",
@@ -103,7 +154,11 @@ for (const [c, name, sound, family, strokes, joins, de, en, examples] of LETTERS
   letterStrokes[c] = strokes;
 }
 for (const g of glyphs.filter((x) => x.forms)) {
-  g.forms.forEach((f, i) => f && glyphs.push({ c: f, script: "farsi_forms", romaji: g.romaji, name: g.name, row: ["start", "middle", "end"][i], base: g.c, strokes: 0, block: "", note: g.note, examples: g.examples }));
+  g.forms.forEach((f, i) => {
+    if (!f) return;
+    formStrokeMap[f] = formStrokes(g.c, g.row, i);
+    glyphs.push({ c: f, script: "farsi_forms", romaji: g.romaji, name: g.name, row: ["start", "middle", "end"][i], base: g.c, strokes: formStrokeMap[f].length, block: "forms", note: g.note, examples: g.examples });
+  });
 }
 const digitStrokes = {};
 for (const [c, name, value, word, strokes] of DIGITS) {
@@ -115,5 +170,6 @@ const out = new URL("../web/public/glyphs/fa/", import.meta.url);
 mkdirSync(new URL("strokes/", out), { recursive: true });
 writeFileSync(new URL("index.json", out), JSON.stringify({ lang: "fa", sources: [SOURCE], families: FAMILY_FORMS, glyphs }));
 writeFileSync(new URL("strokes/letters.json", out), JSON.stringify(letterStrokes));
+writeFileSync(new URL("strokes/forms.json", out), JSON.stringify(formStrokeMap));
 writeFileSync(new URL("strokes/digits.json", out), JSON.stringify(digitStrokes));
 console.log(`${LETTERS.length} Buchstaben, ${glyphs.filter((g) => g.script === "farsi_forms").length} verbundene Formen, ${DIGITS.length} Ziffern`);

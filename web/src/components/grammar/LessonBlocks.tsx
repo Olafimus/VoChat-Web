@@ -1,32 +1,36 @@
 import { LANGUAGES, type LangCode, type LessonBlock, type LocalText } from "@vochat/shared";
 import { useSession } from "../../session";
+import { explainIn } from "../../lib/grammar";
 import { SpeakButton } from "../SpeakButton";
 import { explain, Rich, Target, translationFor } from "./parts";
 
 /** Erklärteil einer Lektion: Absätze, Tabellen, Beispiele und Merksätze. */
-export function LessonBlocks({ lang, blocks }: { lang: LangCode; blocks: LessonBlock[] }) {
+export function LessonBlocks({ lang, blocks, explainLang }: { lang: LangCode; blocks: LessonBlock[]; /** Erklärsprache, sonst die der Oberfläche. */ explainLang?: LangCode }) {
+  const say: Say = explainLang ? (text) => explainIn(text, explainLang) : explain;
   return (
     <>
       {blocks.map((block, i) => (
-        <Block key={i} lang={lang} block={block} />
+        <Block key={i} lang={lang} block={block} say={say} explainLang={explainLang} />
       ))}
     </>
   );
 }
 
-const Cell = ({ lang, value }: { lang: LangCode; value: string | LocalText }) =>
+type Say = (text: LocalText) => string;
+
+const Cell = ({ lang, value, say }: { lang: LangCode; value: string | LocalText; say: Say }) =>
   typeof value === "string" ? (
     <Target lang={lang}>
       <Rich text={value} />
     </Target>
   ) : (
-    <Rich text={explain(value)} />
+    <Rich text={say(value)} />
   );
 
-function Block({ lang, block }: { lang: LangCode; block: LessonBlock }) {
+function Block({ lang, block, say, explainLang }: { lang: LangCode; block: LessonBlock; say: Say; explainLang?: LangCode }) {
   const { user } = useSession();
   if (block.type === "text" || block.type === "tip") {
-    const paragraphs = explain(block.text).split(/\n\s*\n/).map((p, i) => (
+    const paragraphs = say(block.text).split(/\n\s*\n/).map((p, i) => (
       <p key={i} dir="auto">
         <Rich text={p} />
       </p>
@@ -36,13 +40,13 @@ function Block({ lang, block }: { lang: LangCode; block: LessonBlock }) {
   if (block.type === "table") {
     return (
       <figure className="gr-table">
-        {block.caption && <figcaption>{explain(block.caption)}</figcaption>}
+        {block.caption && <figcaption>{say(block.caption)}</figcaption>}
         <div className="gr-table-wrap">
           <table>
             <thead>
               <tr>
                 {block.head.map((c, i) => (
-                  <th key={i} scope="col"><Cell lang={lang} value={c} /></th>
+                  <th key={i} scope="col"><Cell lang={lang} value={c} say={say} /></th>
                 ))}
               </tr>
             </thead>
@@ -51,9 +55,9 @@ function Block({ lang, block }: { lang: LangCode; block: LessonBlock }) {
                 <tr key={r}>
                   {row.map((c, i) =>
                     i === 0 ? (
-                      <th key={i} scope="row"><Cell lang={lang} value={c} /></th>
+                      <th key={i} scope="row"><Cell lang={lang} value={c} say={say} /></th>
                     ) : (
-                      <td key={i}><Cell lang={lang} value={c} /></td>
+                      <td key={i}><Cell lang={lang} value={c} say={say} /></td>
                     ),
                   )}
                 </tr>
@@ -67,7 +71,7 @@ function Block({ lang, block }: { lang: LangCode; block: LessonBlock }) {
   return (
     <ul className="gr-examples">
       {block.items.map((example, i) => {
-        const translation = translationFor(example, lang, user.nativeLang);
+        const translation = translationFor(example, lang, explainLang ?? user.nativeLang);
         return (
           <li key={i}>
             <SpeakButton lang={lang} text={example.text.replace(/\*\*/g, "")} />

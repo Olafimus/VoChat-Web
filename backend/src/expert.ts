@@ -1,4 +1,4 @@
-import { isLangCode, msg, lemmaKey, type LangCode, type ReviewLexeme, type ReviewSummary } from "@vochat/shared";
+import { isLangCode, msg, lemmaKey, type ContentReview, type LangCode, type ReviewLexeme, type ReviewSummary } from "@vochat/shared";
 import type { Db, Param } from "./db/index.js";
 import { logAudit } from "./audit.js";
 import { addSense } from "./importers/common.js";
@@ -164,6 +164,8 @@ export interface ReviewListOpts {
   q?: string;
   status: "all" | ReviewStatus;
   gloss: "any" | "missing" | "present";
+  /** `ai`: nur Einträge mit maschinell geschriebenen Bedeutungen oder Beispielen. */
+  origin: "any" | "ai";
   level?: string;
   sort: "rank" | "alpha";
   limit: number;
@@ -186,6 +188,10 @@ function listWhere(opts: ReviewListOpts): { where: string[]; params: Param[] } {
   } else if (opts.gloss === "present") {
     where.push(VISIBLE_GLOSS);
     params.push(opts.glossLang);
+  }
+  if (opts.origin === "ai") {
+    where.push(`(EXISTS (SELECT 1 FROM senses s WHERE s.lexeme_id = l.id AND s.hidden = 0 AND s.source LIKE 'ai:%')
+      OR EXISTS (SELECT 1 FROM examples e WHERE e.lexeme_id = l.id AND e.hidden = 0 AND e.source LIKE 'ai:%'))`);
   }
   if (opts.level) {
     where.push("l.cefr = ?");
@@ -235,6 +241,10 @@ export async function reviewLexemes(db: Db, opts: ReviewListOpts): Promise<{ tot
      WHERE hidden = 0 AND gloss_lang IN (?, 'en') AND lexeme_id IN (${marks}) ORDER BY lexeme_id, position, id`,
     [opts.glossLang, ...ids],
   );
+  const examples = await db.all<{ id: number; lexeme_id: number; text: string; translation: string | null; translation_lang: string | null; source: string }>(
+    `SELECT id, lexeme_id, text, translation, translation_lang, source FROM examples WHERE hidden = 0 AND lexeme_id IN (${marks}) ORDER BY lexeme_id, id`,
+    ids,
+  );
   const items = rows.map((r): ReviewLexeme => {
     const id = Number(r.id);
     const mine = senses.filter((s) => Number(s.lexeme_id) === id);
@@ -252,9 +262,59 @@ export async function reviewLexemes(db: Db, opts: ReviewListOpts): Promise<{ tot
       note: r.note,
       reviewedAt: r.reviewed_at === null ? null : Number(r.reviewed_at),
       senses: (inLang.length > 0 ? inLang : mine).map((s) => ({ id: Number(s.id), position: Number(s.position), glossLang: s.gloss_lang, gloss: s.gloss, source: s.source })),
+      examples: pickExamples(examples.filter((e) => Number(e.lexeme_id) === id), opts.glossLang),
     };
   });
   return { total, items };
+}
+
+/** Jeder Satz einmal, mit der Übersetzung in der Prüfsprache; Sätze ohne sie stehen hinten. */
+function pickExamples(rows: { id: number; text: string; translation: string | null; translation_lang: string | null; source: string }[], glossLang: string): ReviewLexeme["examples"] {
+  const fits = (r: (typeof rows)[number]) => r.translation !== null && (r.translation_lang === null || r.translation_lang === glossLang);
+  const seen = new Set<string>();
+  return [...rows.filter(fits), ...rows.filter((r) => !fits(r))]
+    .filter((r) => !seen.has(r.text) && seen.add(r.text))
+    .slice(0, 3)
+    .map((r) => ({ id: Number(r.id), text: r.text, translation: r.translation, source: r.source }));
+}
+
+/* ---------- Lektionen und Schriftzeichen ---------- */
+
+/** Prüfstände aller Lektionen und Zeichen einer Sprache. Die Inhalte selbst liegen als Dateien in der App. */
+export async function contentReviews(db: Db, lang: LangCode, glossLang: LangCode): Promise<ContentReview[]> {
+  const rows = await db.all<{ kind: string; item_id: string; status: string; note: string | null; hash: string; reviewer: string | null; reviewed_at: number }>(
+    `SELECT r.kind, r.item_id, r.status, r.note, r.hash, u.name AS reviewer, r.reviewed_at
+     FROM content_reviews r LEFT JOIN users u ON u.id = r.reviewer_id
+     WHERE r.lang = ? AND r.gloss_lang = ? ORDER BY r.kind, r.item_id`,
+    [lang, glossLang],
+  );
+  return rows.map((r) => ({
+    kind: r.kind as ContentReview["kind"],
+    itemId: r.item_id,
+    status: r.status as ContentReview["status"],
+    note: r.note,
+    hash: r.hash,
+    reviewedBy: r.reviewer,
+    reviewedAt: Number(r.reviewed_at),
+  }));
+}
+
+export async function reviewContent(
+  db: Db,
+  actorId: string,
+  r: { kind: ContentReview["kind"]; lang: LangCode; itemId: string; glossLang: LangCode; status: ContentReview["status"]; note: string | null; hash: string },
+  now: number,
+): Promise<void> {
+  await db.tx(async (t) => {
+    await t.run(
+      `INSERT INTO content_reviews (kind, lang, item_id, gloss_lang, status, note, hash, reviewer_id, reviewed_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+       ON CONFLICT (kind, lang, item_id, gloss_lang) DO UPDATE SET status = excluded.status, note = excluded.note, hash = excluded.hash,
+         reviewer_id = excluded.reviewer_id, reviewed_at = excluded.reviewed_at`,
+      [r.kind, r.lang, r.itemId, r.glossLang, r.status, r.note, r.hash, actorId, now],
+    );
+    const action = r.status === "approved" ? "review.approve" : "review.flag";
+    await logAudit(t, { actorId, action, lang: r.lang, itemType: r.kind, itemId: r.itemId, details: { glossLang: r.glossLang, note: r.note } }, now);
+  });
 }
 
 export async function reviewSummary(db: Db, lang: LangCode, glossLang: LangCode): Promise<ReviewSummary> {

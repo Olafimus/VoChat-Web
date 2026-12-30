@@ -1,0 +1,45 @@
+title: Epochen und Umbrüche | Eras and upheavals | دوران‌ها و دگرگونی‌ها
+description: Du kannst geschichtliche Entwicklungen, Umbrüche und ihre Folgen differenziert erörtern. | You can discuss historical developments, upheavals and their consequences in detail. | شما می‌توانید تحولات تاریخی، دگرگونی‌ها و پیامدهایشان را با دقت بررسی کنید.
+== sentences
+Die Reformation läutete ein neues Zeitalter ein. | The Reformation ushered in a new age. | جنبش اصلاح دینی عصر تازه‌ای را آغاز کرد.
+Auf die Blütezeit des Reiches folgte ein rascher Niedergang. | The empire's heyday was followed by a rapid decline. | پس از دوران شکوفایی امپراتوری، افولی سریع فرارسید.
+Nach der Abdankung des Königs begann ein politischer Umbruch. | After the king's abdication a political upheaval began. | پس از کناره‌گیری پادشاه، دگرگونی سیاسی آغاز شد.
+Ohne gründliche Quellenkritik bleibt jede Geschichtsschreibung fragwürdig. | Without thorough source criticism all historiography remains questionable. | بدون نقد دقیق منابع، هر تاریخ‌نگاری محل تردید است.
+Nach dem Krieg räumten die Trümmerfrauen den Schutt weg. | After the war the "rubble women" cleared away the debris. | پس از جنگ، زنان آواربردار نخاله‌ها را جمع کردند.
+Die Pest und eine Hungersnot entvölkerten ganze Landstriche. | The plague and a famine depopulated entire regions. | طاعون و قحطی مناطق پهناوری را خالی از سکنه کرد.
+== words
+Zeitalter | n | age, era | عصر, دوران | Wir leben im Zeitalter der Digitalisierung. | We live in the age of digitalisation. | ما در عصر دیجیتالی‌شدن زندگی می‌کنیم.
+Umbruch | m | upheaval, radical change | دگرگونی بنیادین | Das Land befindet sich in einem tiefgreifenden Umbruch. | The country is undergoing a profound upheaval. | کشور در حال دگرگونی ژرفی است.
+Blütezeit | f | heyday, golden age | دوران شکوفایی | Ihre Blütezeit erlebte die Stadt im Mittelalter. | The city had its heyday in the Middle Ages. | این شهر دوران شکوفایی خود را در قرون وسطا گذراند.
+Niedergang | m | decline | افول, زوال | Der Niedergang der Industrie traf die Region hart. | The decline of industry hit the region hard. | زوال صنعت ضربهٔ سختی به منطقه زد.
+Vormachtstellung | f | supremacy, hegemony | برتری, سیطره | Beide Staaten kämpften um die Vormachtstellung in Europa. | Both states fought for supremacy in Europe. | هر دو دولت بر سر سیطره بر اروپا می‌جنگیدند.
+Lehnswesen | n | feudal system (fiefdom) | نظام تیول‌داری | Das Lehnswesen beruhte auf gegenseitiger Treue. | The feudal system was based on mutual loyalty. | نظام تیول‌داری بر وفاداری دوسویه استوار بود.
+Adelsgeschlecht | n | noble family, noble house | خاندان اشرافی | Die Burg gehörte jahrhundertelang einem mächtigen Adelsgeschlecht. | For centuries the castle belonged to a powerful noble family. | قلعه قرن‌ها در دست خاندان اشرافی قدرتمندی بود.
+Thronfolge | f | succession to the throne | جانشینی تاج‌وتخت | Die Thronfolge war damals heftig umstritten. | The succession to the throne was fiercely disputed at the time. | جانشینی تاج‌وتخت در آن زمان سخت محل نزاع بود.
+Abdankung | f | abdication | کناره‌گیری از سلطنت | Die Abdankung des Kaisers beendete die Monarchie. | The emperor's abdication ended the monarchy. | کناره‌گیری قیصر به سلطنت پایان داد.
+Machtergreifung | f | seizure of power | قبضه کردن قدرت | Nach der Machtergreifung wurden die Parteien verboten. | After the seizure of power the parties were banned. | پس از قبضه شدن قدرت، احزاب ممنوع شدند.
+Gleichschaltung | f | forced conformity | یکسان‌سازی اجباری | Die Gleichschaltung der Presse erfolgte innerhalb weniger Monate. | The press was forced into line within a few months. | یکسان‌سازی اجباری مطبوعات طی چند ماه انجام شد.
+Vergangenheitsbewältigung | f | coming to terms with the past | کنار آمدن با گذشته | Die Vergangenheitsbewältigung beschäftigt die Gesellschaft bis heute. | Coming to terms with the past still occupies society today. | رویارویی با گذشته تا امروز ذهن جامعه را مشغول کرده است.
+Wirtschaftswunder | n | economic miracle | معجزهٔ اقتصادی | Das Wirtschaftswunder brachte vielen Familien bescheidenen Wohlstand. | The economic miracle brought many families modest prosperity. | معجزهٔ اقتصادی برای بسیاری از خانواده‌ها رفاهی نسبی آورد.
+Geschichtsschreibung | f | historiography | تاریخ‌نگاری | Die Geschichtsschreibung wurde lange von den Siegern geprägt. | Historiography was long shaped by the victors. | تاریخ‌نگاری مدت‌ها زیر تأثیر فاتحان بود.
+Quellenkritik | f | source criticism | نقد منابع | Die Quellenkritik prüft, wer einen Text wann verfasst hat. | Source criticism examines who wrote a text and when. | نقد منابع بررسی می‌کند متن را چه کسی و کی نوشته است.
+Reichstag | m | Reichstag, imperial diet | رایشستاگ, مجلس امپراتوری | Der Reichstag trat zu einer Sondersitzung zusammen. | The Reichstag convened for a special session. | رایشستاگ برای جلسه‌ای فوق‌العاده تشکیل شد.
+Reformation | f | Reformation | اصلاح دینی, نهضت رفرماسیون | Die Reformation spaltete die westliche Kirche. | The Reformation split the Western Church. | اصلاح دینی کلیسای غرب را دو پاره کرد.
+Völkerwanderung | f | Migration Period | دوران کوچ اقوام | Während der Völkerwanderung verlor Rom viele Provinzen. | During the Migration Period Rome lost many provinces. | در دوران کوچ اقوام، روم ولایت‌های بسیاری را از دست داد.
+Pest | f | plague | طاعون | Die Pest raffte einen großen Teil der Bevölkerung dahin. | The plague carried off a large part of the population. | طاعون بخش بزرگی از جمعیت را از پا درآورد.
+Hungersnot | f | famine | قحطی | Nach zwei Missernten brach eine Hungersnot aus. | After two crop failures a famine broke out. | پس از دو سال بدی محصول، قحطی درگرفت.
+abdanken | verb | to abdicate | از سلطنت کناره گرفتن | Der König musste zugunsten seines Sohnes abdanken. | The king had to abdicate in favour of his son. | پادشاه ناچار شد به سود پسرش از سلطنت کناره بگیرد.
+einläuten | verb | to usher in, to herald | سرآغاز چیزی بودن, نوید دادن | Die Erfindung des Buchdrucks läutete eine neue Epoche ein. | The invention of printing ushered in a new epoch. | اختراع چاپ سرآغاز دوره‌ای تازه بود.
+heraufbeschwören | verb | to conjure up, to provoke | برانگیختن, به بار آوردن | Seine Politik beschwor eine schwere Krise herauf. | His policy provoked a serious crisis. | سیاست او بحرانی سخت به بار آورد.
+besiedeln | verb | to settle, to colonise | سکنی گزیدن در, مسکونی کردن | Die Insel wurde erst spät von Menschen besiedelt. | The island was settled by humans only late on. | انسان‌ها دیر در این جزیره ساکن شدند.
+plündern | verb | to plunder, to loot | غارت کردن, چپاول کردن | Feindliche Truppen plünderten die Stadt tagelang. | Enemy troops looted the city for days. | سپاهیان دشمن روزها شهر را غارت کردند.
+brandschatzen | verb | to pillage and burn, to hold to ransom | غارت کردن و به آتش کشیدن, باج گرفتن | Die Söldner zogen brandschatzend durch die Dörfer. | The mercenaries went pillaging and burning through the villages. | مزدوران روستاها را یکی‌یکی غارت کردند و به آتش کشیدند.
+vorchristlich | adj | pre-Christian | پیش از مسیحیت, پیش از میلاد | Die Funde stammen aus vorchristlicher Zeit. | The finds date from pre-Christian times. | این یافته‌ها مربوط به دوران پیش از مسیحیت است.
+folgenschwer | adj | momentous, with grave consequences | پرپیامد, سرنوشت‌ساز | Der Feldherr traf eine folgenschwere Entscheidung. | The general made a momentous decision. | سردار تصمیمی پرپیامد گرفت.
+Feudalismus | m | feudalism | فئودالیسم | Im Feudalismus besaßen wenige Herren fast das ganze Land. | Under feudalism a few lords owned almost all the land. | در فئودالیسم اربابان اندکی تقریباً همهٔ زمین‌ها را در دست داشتند.
+Ständegesellschaft | f | society of estates | جامعهٔ طبقاتی رسته‌ای | In der Ständegesellschaft bestimmte die Geburt den Rang. | In the society of estates birth determined one's rank. | در جامعهٔ طبقاتی رسته‌ای، تبار جایگاه افراد را تعیین می‌کرد.
+Hexenverfolgung | f | witch hunt, witch persecution | جادوگرکشی, تعقیب ساحران | Der Hexenverfolgung fielen Tausende unschuldige Menschen zum Opfer. | Thousands of innocent people fell victim to the witch hunts. | هزاران انسان بی‌گناه قربانی جادوگرکشی شدند.
+Schreckensherrschaft | f | reign of terror | حکومت وحشت | Die Schreckensherrschaft endete mit dem Sturz des Tyrannen. | The reign of terror ended with the overthrow of the tyrant. | حکومت وحشت با سرنگونی آن ستمگر پایان یافت.
+Trümmerfrau | f | woman clearing war rubble | زن آواربردار پس از جنگ | Ihre Großmutter hat als Trümmerfrau Ziegel geklopft. | Her grandmother cleaned bricks as a rubble woman. | مادربزرگ او به‌عنوان زن آواربردار آجرها را پاک می‌کرد.
+Zwangsarbeit | f | forced labour | کار اجباری | Tausende Gefangene mussten in den Fabriken Zwangsarbeit leisten. | Thousands of prisoners had to do forced labour in the factories. | هزاران زندانی ناچار بودند در کارخانه‌ها کار اجباری کنند.
+Widerstandskämpfer | m | resistance fighter | مبارز جنبش مقاومت | Der Widerstandskämpfer versteckte Verfolgte in seinem Keller. | The resistance fighter hid persecuted people in his cellar. | آن مبارز مقاومت تحت‌تعقیب‌ها را در زیرزمین خود پنهان می‌کرد.

@@ -1,0 +1,44 @@
+title: Tugenden und Schwächen | Virtues and weaknesses | فضیلت‌ها و ضعف‌ها
+description: Du kannst menschliche Tugenden und Laster nuanciert benennen und beurteilen. | You can name and judge human virtues and vices with nuance. | می‌توانید فضیلت‌ها و رذیلت‌های انسانی را با ظرافت نام ببرید و ارزیابی کنید.
+== sentences
+Wahre Bescheidenheit ist frei von Eitelkeit und Selbstgefälligkeit. | True modesty is free of vanity and complacency. | فروتنی واقعی از خودنمایی و خودپسندی به دور است.
+Ihre Sanftmut und ihre Aufrichtigkeit haben uns tief beeindruckt. | Her gentleness and sincerity impressed us deeply. | نرم‌خویی و صداقت او ما را عمیقاً تحت تأثیر قرار داد.
+Habgier und Geiz gelten seit jeher als schwere Laster. | Greed and miserliness have always been considered serious vices. | آزمندی و خست از دیرباز رذیلت‌هایی بزرگ به شمار می‌آیند.
+Mit viel Langmut und Besonnenheit schlichtete er den alten Streit. | With great forbearance and prudence he settled the old quarrel. | او با بردباری و سنجیدگی فراوان آن اختلاف کهنه را فیصله داد.
+Wer unbestechlich und redlich handelt, braucht keine Heimtücke zu fürchten. | Whoever acts incorruptibly and honestly need not fear treachery. | کسی که فسادناپذیر و درستکار رفتار کند، لازم نیست از خیانت پنهانی بترسد.
+Hinter seiner Scheinheiligkeit verbarg sich eine erschreckende Niedertracht. | Behind his hypocrisy lay a frightening baseness. | پشت ریاکاری‌اش فرومایگی هولناکی پنهان بود.
+== words
+Großmut | f | magnanimity, generosity | بزرگواری، بلندنظری | Mit erstaunlicher Großmut verzieh sie ihrem früheren Gegner. | With astonishing magnanimity she forgave her former opponent. | او با بزرگواری شگفت‌انگیزی حریف پیشینش را بخشید.
+Langmut | f | forbearance, long-suffering | بردباری، شکیبایی | Die Lehrerin ertrug die Störungen mit großer Langmut. | The teacher bore the disruptions with great forbearance. | خانم معلم مزاحمت‌ها را با بردباری زیادی تحمل کرد.
+Sanftmut | f | gentleness, meekness | نرم‌خویی، ملایمت | Ihre Sanftmut beruhigte selbst die aufgebrachtesten Gäste. | Her gentleness calmed even the most agitated guests. | نرم‌خویی او حتی خشمگین‌ترین مهمانان را هم آرام کرد.
+Anmut | f | grace, gracefulness | وقار، دلربایی | Die Tänzerin bewegte sich mit bezaubernder Anmut. | The dancer moved with enchanting grace. | رقصنده با وقاری دل‌انگیز حرکت می‌کرد.
+Edelmut | m | noble-mindedness, nobility | جوانمردی، والامنشی | Aus reinem Edelmut verzichtete er auf sein Erbe. | Out of pure noble-mindedness he gave up his inheritance. | او از روی جوانمردی محض از ارث خود چشم پوشید.
+Aufrichtigkeit | f | sincerity, honesty | صداقت، یک‌رنگی | An der Aufrichtigkeit ihrer Worte zweifelte niemand. | Nobody doubted the sincerity of her words. | هیچ‌کس در صداقت سخنان او تردید نداشت.
+Redlichkeit | f | integrity, honesty | درستکاری | Seine Redlichkeit als Kaufmann war in der Stadt bekannt. | His integrity as a merchant was well known in the town. | درستکاری او در تجارت در شهر زبانزد بود.
+Besonnenheit | f | prudence, level-headedness | خویشتن‌داری، سنجیدگی | Dank ihrer Besonnenheit brach keine Panik aus. | Thanks to her level-headedness no panic broke out. | به لطف خویشتن‌داری او هیچ وحشتی به پا نشد.
+Bescheidenheit | f | modesty, humility | فروتنی، تواضع | Trotz seines Ruhms hat er seine Bescheidenheit bewahrt. | Despite his fame he has kept his modesty. | با وجود شهرتش فروتنی خود را حفظ کرده است.
+Hochmut | m | arrogance, pride | غرور، تکبر | Ein altes Sprichwort sagt, dass Hochmut vor dem Fall kommt. | An old proverb says that pride comes before a fall. | ضرب‌المثلی قدیمی می‌گوید غرور پیش از سقوط می‌آید.
+Eitelkeit | f | vanity | خودنمایی، خودبینی | Aus Eitelkeit wollte er seine Brille nicht tragen. | Out of vanity he did not want to wear his glasses. | از روی خودبینی نمی‌خواست عینکش را بزند.
+Selbstgefälligkeit | f | complacency, self-satisfaction | خودپسندی، از خود راضی بودن | Die Selbstgefälligkeit, mit der er sprach, stieß alle ab. | The complacency with which he spoke repelled everyone. | خودپسندی‌ای که در حرف زدنش بود همه را دل‌زده کرد.
+Überheblichkeit | f | arrogance, presumption | تکبر، خودبرتربینی | Ihre Überheblichkeit gegenüber den neuen Kollegen war unerträglich. | Her arrogance towards the new colleagues was unbearable. | تکبر او در برابر همکاران تازه‌وارد تحمل‌ناپذیر بود.
+Habgier | f | greed | آزمندی، طمع | Seine Habgier trieb die Firma schließlich in den Ruin. | His greed finally drove the company to ruin. | طمع او سرانجام شرکت را به ورشکستگی کشاند.
+Geiz | m | miserliness, stinginess | خست، خساست | Vor lauter Geiz heizte er nicht einmal im Winter. | He was so stingy that he did not heat even in winter. | از بس خسیس بود، حتی زمستان هم بخاری روشن نمی‌کرد.
+Niedertracht | f | baseness, vileness | فرومایگی، پستی | Mit solcher Niedertracht hatte niemand gerechnet. | Nobody had expected such baseness. | هیچ‌کس انتظار چنین فرومایگی‌ای را نداشت.
+Heimtücke | f | treachery, malice | خیانت پنهانی، بدسگالی | Der Anschlag zeugte von besonderer Heimtücke. | The attack showed particular treachery. | آن سوءقصد نشان از خباثتی ویژه داشت.
+Scheinheiligkeit | f | hypocrisy | ریاکاری، تزویر | Die Scheinheiligkeit mancher Moralprediger ist kaum zu ertragen. | The hypocrisy of some moralizers is hard to bear. | ریاکاری برخی واعظان اخلاق را به‌سختی می‌توان تحمل کرد.
+Wankelmut | m | fickleness, inconstancy | سست‌عهدی، دمدمی‌مزاجی | Der Wankelmut der Wähler überraschte die Parteien. | The fickleness of the voters surprised the parties. | دمدمی‌مزاجی رأی‌دهندگان احزاب را غافلگیر کرد.
+Kleinmut | m | faint-heartedness, timidity | کم‌جرئتی، بی‌همتی | Aus Kleinmut ließ er die große Chance verstreichen. | Out of faint-heartedness he let the great opportunity slip by. | از کم‌جرئتی گذاشت آن فرصت بزرگ از دست برود.
+Trägheit | f | sluggishness, indolence | تنبلی، کاهلی | Nur seine Trägheit hinderte ihn am beruflichen Aufstieg. | Only his indolence kept him from advancing in his career. | تنها کاهلی‌اش مانع پیشرفت شغلی او بود.
+edelmütig | adj | noble-minded, magnanimous | جوانمرد، والامنش | Edelmütig überließ er seinem Rivalen den Vortritt. | He nobly let his rival go first. | جوانمردانه حق تقدم را به رقیبش واگذار کرد.
+demütig | adj | humble, meek | خاضع، فروتن | Demütig bat er seine Eltern um Verzeihung. | He humbly asked his parents for forgiveness. | با خضوع از پدر و مادرش طلب بخشش کرد.
+redlich | adj | honest, upright | درستکار | Sie hat sich ihr Vermögen redlich verdient. | She earned her fortune honestly. | او دارایی‌اش را از راه درست به دست آورده است.
+integer | adj | of integrity, upright | پاک‌دست، درست‌کردار | Alle kannten ihn als integren und verlässlichen Richter. | Everyone knew him as an upright and reliable judge. | همه او را قاضی‌ای پاک‌دست و قابل‌اعتماد می‌شناختند.
+hochnäsig | adj | snooty, stuck-up | پرافاده، ازخودراضی | Seit ihrer Beförderung benimmt sie sich ziemlich hochnäsig. | Since her promotion she has been behaving rather snootily. | از وقتی ترفیع گرفته، خیلی پرافاده رفتار می‌کند.
+selbstgefällig | adj | complacent, smug | خودپسند، ازخودراضی | Selbstgefällig lehnte er sich in seinem Sessel zurück. | He leaned back smugly in his armchair. | با حالتی ازخودراضی به پشتی صندلی‌اش تکیه داد.
+habgierig | adj | greedy | طمعکار، آزمند | Die habgierigen Erben stritten um jedes Möbelstück. | The greedy heirs fought over every piece of furniture. | وارثان طمعکار سر تک‌تک اثاثیه دعوا می‌کردند.
+missgünstig | adj | envious, resentful | بدخواه، تنگ‌نظر | Missgünstige Nachbarn verbreiteten Gerüchte über die Familie. | Envious neighbours spread rumours about the family. | همسایه‌های تنگ‌نظر دربارهٔ آن خانواده شایعه پخش می‌کردند.
+niederträchtig | adj | vile, despicable | فرومایه، رذیلانه | Diese niederträchtige Verleumdung hat seinen Ruf zerstört. | This vile slander destroyed his reputation. | این تهمت رذیلانه آبروی او را بر باد داد.
+heimtückisch | adj | treacherous, insidious | موذی، خیانت‌کارانه | Diese heimtückische Krankheit bleibt oft lange unentdeckt. | This insidious disease often goes undetected for a long time. | این بیماری موذی اغلب مدت‌ها ناشناخته می‌ماند.
+scheinheilig | adj | hypocritical, sanctimonious | ریاکار، ظاهرالصلاح | Scheinheilig fragte er, ob er irgendwie helfen könne. | He asked hypocritically whether he could help in any way. | ریاکارانه پرسید آیا کمکی از دستش برمی‌آید.
+unbestechlich | adj | incorruptible | فسادناپذیر، رشوه‌ناپذیر | Die Prüferin gilt als streng und unbestechlich. | The auditor is considered strict and incorruptible. | خانم بازرس به سخت‌گیری و فسادناپذیری معروف است.
+hartherzig | adj | hard-hearted | سنگدل | Nur ein hartherziger Mensch würde diese Bitte ablehnen. | Only a hard-hearted person would refuse this request. | فقط آدمی سنگدل چنین درخواستی را رد می‌کند.

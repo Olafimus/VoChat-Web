@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
-import { applyGlyphAnswer, glyphId, isWritable, type GlyphScript, type GlyphSkill, type Grade, type LangCode, type LocalText } from "@vochat/shared";
+import { applyGlyphAnswer, glyphId, type GlyphScript, type GlyphSkill, type Grade, type LangCode, type LocalText } from "@vochat/shared";
 import { useSession } from "../session";
 import type { Collections, GlyphRow } from "../local/collections";
 import { t, uiLocale } from "./i18n";
@@ -254,7 +254,7 @@ export const glyphSeen = (row: GlyphRow | undefined): boolean => !!row && (!!row
 /** „Schon bekannt“: gilt wie eine sichere Antwort, bei schreibbaren Zeichen in beiden Fertigkeiten. */
 export function markGlyphKnown(collections: Collections, lang: string, glyph: GlyphInfo): void {
   recordGlyphAnswer(collections, lang, glyph, "read", "easy");
-  if (isWritable(glyph.script)) recordGlyphAnswer(collections, lang, glyph, "write", "easy");
+  recordGlyphAnswer(collections, lang, glyph, "write", "easy");
 }
 
 /** Kun-Lesung lesbar: „ひと.つ“ → „ひと(つ)“, „-び“ bleibt. */

@@ -28,6 +28,8 @@ export interface LearningSettings {
   direction: DirectionPref;
   /** Antwort eintippen statt aufdecken und selbst bewerten. */
   typing: boolean;
+  /** Gesetzt, seit Tippen der Standard ist; danach gilt allein die Wahl des Nutzers. */
+  typingDefault: true;
   /** Umfang einer Runde: ein Lernblock oder alles, was heute dran ist. */
   scope: "block" | "all";
   /** Tippen: nach richtiger Antwort automatisch weiter nach so vielen ms; 0 = erst auf „Weiter“. */
@@ -49,7 +51,8 @@ export const DEFAULT_LEARNING: LearningSettings = {
   maxReviewsPerDay: DEFAULT_PLANNER.maxReviewsPerDay,
   blockSize: 20,
   direction: "auto",
-  typing: false,
+  typing: true,
+  typingDefault: true,
   scope: "block",
   autoAdvanceMs: 1100,
   forms: true,
@@ -63,7 +66,10 @@ const listeners = new Set<() => void>();
 export function readLearning(): LearningSettings {
   try {
     const raw = prefs.get(KEY);
-    return raw ? { ...DEFAULT_LEARNING, ...(JSON.parse(raw) as Partial<LearningSettings>) } : DEFAULT_LEARNING;
+    if (!raw) return DEFAULT_LEARNING;
+    const stored = JSON.parse(raw) as Partial<LearningSettings>;
+    // Früher war „Karteikarte“ Standard und wurde mit jeder anderen Einstellung mitgespeichert: einmal auf Tippen umstellen.
+    return { ...DEFAULT_LEARNING, ...stored, ...(stored.typingDefault ? {} : { typing: true, typingDefault: true }) };
   } catch {
     return DEFAULT_LEARNING;
   }

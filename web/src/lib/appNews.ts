@@ -14,11 +14,12 @@ export interface AppNews {
 }
 
 const ITEMS: AppNews[] = [
+  { id: "2026-12-fa-forms", text: t("Neu: verbundene persische Buchstaben auch selbst schreiben"), to: "/glyphs?script=farsi_forms", langs: ["fa"], lang: "fa" },
   { id: "2026-12-fa-alphabet", text: t("Neu: das persische Alphabet kennenlernen, lesen und selbst schreiben"), to: "/glyphs?script=farsi", langs: ["fa"], lang: "fa" },
   { id: "2026-12-themes", text: t("Neu: über 100 Themen-Sammlungen, z. B. Haushalt, Reisen und Hobbys"), to: "/collections" },
   { id: "2026-12-grammar", text: t("Neu: Grammatik-Lektionen mit Übungen"), to: "/grammar", langs: ["de", "fa", "ja"] },
   { id: "2026-12-articles", text: t("Neu: Artikel-Trainer für der, die und das"), to: "/grammar", langs: ["de"], lang: "de" },
-  { id: "2026-12-de-path", text: t("Neu: Lernpfad Deutsch von A1 bis C1"), to: "/paths", langs: ["de"], lang: "de" },
+  { id: "2026-12-de-path", text: t("Neu: Lernpfad Deutsch von A1 bis C2"), to: "/paths", langs: ["de"], lang: "de" },
   { id: "2026-12-ja-path", text: t("Neu: Lernpfad Japanisch von N5 bis N1"), to: "/paths", langs: ["ja"], lang: "ja" },
   { id: "2026-12-intro", text: t("Neu: neue Wörter erst kennenlernen, dann abfragen"), to: "/learn?mode=intro" },
   { id: "2026-12-ui-lang", text: t("Neu: VoChat auf Deutsch, Englisch und Persisch"), to: "/profile" },

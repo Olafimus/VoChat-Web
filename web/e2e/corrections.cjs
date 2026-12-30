@@ -11,6 +11,7 @@ let undo = async () => {};
   const browser = await chromium.launch({ channel: "chrome" });
   const page = await browser.newPage({ locale: "de-DE", viewport: { width: 390, height: 844 }, isMobile: true });
   // Angebot, die Sprache aufs Gerät zu laden, überspringen (geprüft in packs.cjs).
+  await page.addInitScript(() => localStorage.setItem("vochat.learning", JSON.stringify({ typing: false, typingDefault: true })));
   await page.addInitScript(() => ["es", "fa", "en", "de", "ja"].forEach((l) => localStorage.setItem("vochat.packLater." + l, "1")));
   const log = (...x) => console.log(...x);
   const email = `corr${Date.now()}@example.com`;

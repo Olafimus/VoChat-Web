@@ -1,0 +1,51 @@
+title: Feine Unterschiede: gehen und bewegen | Fine shades: walking and moving | تفاوت‌های ظریف: راه رفتن و حرکت کردن
+description: Du kannst anschaulich beschreiben, wie sich Menschen und Tiere fortbewegen. | You can describe vividly how people and animals move. | می‌توانید شیوهٔ حرکت آدم‌ها و جانوران را زنده و دقیق توصیف کنید.
+== sentences
+Am Sonntag schlenderten wir gemütlich durch die Altstadt. | On Sunday we strolled leisurely through the old town. | یکشنبه با خیال راحت در بافت قدیمی شهر قدم زدیم.
+Auf dem vereisten Gehweg ist sie ausgerutscht und hat sich den Arm gebrochen. | She slipped on the icy pavement and broke her arm. | او روی پیاده‌روی یخ‌زده سر خورد و دستش شکست.
+Trödle nicht so, wir müssen uns sputen! | Stop dawdling, we have to hurry up! | این‌قدر لفتش نده، باید بجنبیم!
+Die Katze schlich auf leisen Sohlen durch das Zimmer. | The cat crept softly through the room. | گربه پاورچین‌پاورچین از میان اتاق گذشت.
+Völlig erschöpft wankten die Wanderer ins Ziel. | Completely exhausted, the hikers staggered to the finish. | کوهنوردان از پا افتاده تلوتلوخوران به مقصد رسیدند.
+Der Kleine tapste unbeholfen hinter seiner großen Schwester her. | The little boy toddled clumsily after his big sister. | پسرک دست‌وپاچلفتی‌وار دنبال خواهر بزرگش تاتی‌تاتی می‌کرد.
+== words
+schlendern | verb | to stroll | قدم زدن, پرسه زدن | Abends schlendern viele Paare am Fluss entlang. | In the evenings many couples stroll along the river. | عصرها زوج‌های زیادی کنار رودخانه قدم می‌زنند.
+schlurfen | verb | to shuffle | پا کشیدن روی زمین | Verschlafen schlurfte er in Pantoffeln in die Küche. | Half asleep, he shuffled into the kitchen in his slippers. | خواب‌آلود با دمپایی لخ‌لخ‌کنان به آشپزخانه رفت.
+stapfen | verb | to trudge | با قدم‌های سنگین رفتن | Mit hohen Stiefeln stapften wir durch den Schnee. | We trudged through the snow in high boots. | با چکمه‌های بلند به‌زحمت از میان برف رد شدیم.
+trotten | verb | to plod | بی‌رمق راه رفتن | Lustlos trottete der Hund hinter seinem Besitzer her. | The dog plodded listlessly behind its owner. | سگ بی‌حال دنبال صاحبش راه می‌رفت.
+torkeln | verb | to reel, to stagger drunkenly | تلوتلو خوردن | Spät in der Nacht torkelte ein Betrunkener über die Straße. | Late at night a drunk reeled across the street. | آخر شب مردی مست تلوتلوخوران از خیابان رد شد.
+taumeln | verb | to stagger, to sway | گیج‌گیجی خوردن | Nach dem Schlag taumelte der Boxer in die Seile. | After the punch the boxer staggered into the ropes. | بوکسور بعد از ضربه گیج‌گیج‌خوران به طناب‌ها خورد.
+humpeln | verb | to hobble, to limp | لنگ‌لنگان رفتن | Mit verstauchtem Knöchel humpelte er vom Platz. | He hobbled off the pitch with a sprained ankle. | با مچ پای پیچ‌خورده لنگ‌لنگان از زمین بیرون رفت.
+hinken | verb | to limp | لنگیدن | Seit dem Unfall hinkt er auf dem linken Bein. | He has limped on his left leg since the accident. | از وقتی تصادف کرده، پای چپش می‌لنگد.
+huschen | verb | to flit, to scurry | تند و بی‌صدا رد شدن | Eine Maus huschte über den Küchenboden. | A mouse scurried across the kitchen floor. | موشی تند و بی‌صدا از کف آشپزخانه رد شد.
+flitzen | verb | to dash, to whizz | مثل برق رفتن | Die Kinder flitzen auf ihren Rollern über den Hof. | The children whizz across the yard on their scooters. | بچه‌ها با اسکوترهایشان مثل برق در حیاط می‌چرخند.
+hetzen durch | verb | to rush through | با عجله از میان چیزی گذشتن | Die Touristen hetzten durch das Museum. | The tourists rushed through the museum. | گردشگران با عجله از موزه گذشتند.
+hasten | verb | to hurry, to hasten | شتابان رفتن | Mit der Aktentasche unterm Arm hastete er zum Bahnhof. | With his briefcase under his arm he hurried to the station. | کیف زیر بغل شتابان به ایستگاه قطار رفت.
+stolzieren | verb | to strut | خرامیدن, با تبختر راه رفتن | Der Pfau stolziert über den Rasen. | The peacock struts across the lawn. | طاووس روی چمن می‌خرامد.
+tänzeln | verb | to prance, to skip about | رقص‌کنان راه رفتن | Vor dem Start tänzelte das Pferd nervös. | The horse pranced nervously before the start. | اسب پیش از شروع مسابقه با بی‌قراری روی پا بند نبود.
+waten | verb | to wade | در آب یا گل راه رفتن | Barfuß wateten wir durch den flachen Bach. | We waded barefoot through the shallow stream. | پابرهنه از میان جوی کم‌عمق رد شدیم.
+pirschen | verb | to stalk | آهسته کمین کردن, پاورچین پیش رفتن | Der Fotograf pirschte durch das Gebüsch näher an das Reh. | The photographer stalked through the bushes closer to the deer. | عکاس از میان بوته‌ها پاورچین به آهو نزدیک‌تر شد.
+schleichen | verb | to creep, to sneak | یواشکی رفتن | Nachts schlich er leise aus dem Haus. | At night he crept quietly out of the house. | شب یواشکی و بی‌صدا از خانه بیرون رفت.
+kriechen | verb | to crawl, to creep | خزیدن | Die Schnecke kriecht langsam über das Blatt. | The snail crawls slowly across the leaf. | حلزون آهسته روی برگ می‌خزد.
+robben | verb | to crawl on one's belly | سینه‌خیز رفتن | Die Soldaten mussten durch den Schlamm robben. | The soldiers had to crawl through the mud on their bellies. | سربازها مجبور بودند در گل‌ولای سینه‌خیز بروند.
+krabbeln | verb | to crawl on all fours | چهاردست‌وپا رفتن | Mit acht Monaten begann unsere Tochter zu krabbeln. | Our daughter started crawling at eight months. | دخترمان در هشت‌ماهگی شروع کرد چهاردست‌وپا رفتن.
+flanieren | verb | to saunter, to promenade | تفرج کردن, گشت‌وگذار کردن | Im Sommer flaniert man gern auf dem Boulevard. | In summer people like to saunter along the boulevard. | تابستان‌ها مردم دوست دارند در بلوار گشت‌وگذار کنند.
+umherirren | verb | to wander about lost | سرگردان بودن | Stundenlang irrten wir im fremden Viertel umher. | We wandered about lost in the unfamiliar neighbourhood for hours. | ساعت‌ها در محلهٔ ناآشنا سرگردان بودیم.
+streunen | verb | to roam, to stray | ولگردی کردن | Nachts streunen viele Katzen durch die Gärten. | At night many cats roam through the gardens. | شب‌ها گربه‌های زیادی در باغچه‌ها ولگردی می‌کنند.
+sich sputen | verb | to hurry up | جنبیدن, عجله کردن | Wenn wir den Bus erreichen wollen, müssen wir uns sputen. | If we want to catch the bus, we have to hurry up. | اگر بخواهیم به اتوبوس برسیم، باید بجنبیم.
+trödeln | verb | to dawdle | لفت دادن | Auf dem Schulweg trödelt er jeden Morgen. | He dawdles on the way to school every morning. | هر روز صبح در راه مدرسه لفتش می‌دهد.
+straucheln | verb | to stumble, to falter | سکندری خوردن | Der Läufer strauchelte kurz vor dem Ziel. | The runner stumbled just before the finish. | دونده کمی مانده به خط پایان سکندری خورد.
+stolpern über | verb | to trip over | پای کسی به چیزی گیر کردن | Pass auf, dass du nicht über das Kabel stolperst! | Be careful not to trip over the cable! | مواظب باش پایت به سیم گیر نکند!
+ausrutschen | verb | to slip | سر خوردن | Er rutschte auf den nassen Fliesen aus. | He slipped on the wet tiles. | او روی کاشی‌های خیس سر خورد.
+hechten | verb | to dive headlong | شیرجه زدن | Der Torwart hechtete nach dem Ball. | The goalkeeper dived for the ball. | دروازه‌بان به طرف توپ شیرجه زد.
+balancieren | verb | to balance | تعادل خود را نگه داشتن | Vorsichtig balancierte das Kind über den Baumstamm. | The child carefully balanced its way across the tree trunk. | بچه با احتیاط و حفظ تعادل از روی تنهٔ درخت گذشت.
+schlingern | verb | to lurch, to skid from side to side | به چپ و راست لغزیدن | Auf der glatten Fahrbahn begann der Lastwagen zu schlingern. | The lorry began to lurch from side to side on the slippery road. | کامیون روی جادهٔ لغزنده شروع کرد به چپ و راست رفتن.
+wanken | verb | to totter, to sway | تلوتلو خوردن, لرزیدن | Mit weichen Knien wankte sie zum nächsten Stuhl. | With weak knees she tottered to the nearest chair. | با زانوهای سست تلوتلوخوران خود را به نزدیک‌ترین صندلی رساند.
+schwanken | verb | to sway, to rock | تکان خوردن, نوسان داشتن | Bei starkem Wind schwanken die Baumkronen. | The treetops sway in strong wind. | در باد شدید نوک درخت‌ها تکان می‌خورد.
+baumeln | verb | to dangle | آویزان تاب خوردن | Die Kinder saßen auf der Mauer und ließen die Beine baumeln. | The children sat on the wall dangling their legs. | بچه‌ها روی دیوار نشسته بودند و پاهایشان را تاب می‌دادند.
+behände | adj | nimble, agile | چابک, فرز | Behände kletterte der alte Mann auf die Leiter. | The old man climbed nimbly up the ladder. | پیرمرد فرز از نردبان بالا رفت.
+leichtfüßig | adj | light-footed | سبک‌پا | Leichtfüßig lief die Tänzerin über die Bühne. | The dancer ran light-footed across the stage. | رقصنده سبک‌پا روی صحنه دوید.
+schwerfällig | adj | ponderous, cumbersome | سنگین و کند | Schwerfällig erhob sich der Bär von seinem Platz. | The bear rose ponderously from its spot. | خرس سنگین و کند از جایش بلند شد.
+unbeholfen | adj | clumsy, awkward | دست‌وپاچلفتی, ناشیانه | Auf Schlittschuhen bewege ich mich noch sehr unbeholfen. | On ice skates I still move very clumsily. | هنوز با کفش اسکیت خیلی ناشیانه حرکت می‌کنم.
+tapsig | adj | awkward and clumsy | دست‌وپاچلفتی, ناشی در راه رفتن | Der tapsige Welpe fiel über seine eigenen Pfoten. | The clumsy puppy tripped over its own paws. | توله‌سگ دست‌وپاچلفتی پایش به پنجه‌های خودش گیر کرد و افتاد.
+im Schlepptau | expr | in tow | به دنبال خود | Sie kam mit drei Kindern im Schlepptau an. | She arrived with three children in tow. | او سه بچه را دنبال خودش راه انداخته بود و رسید.
+auf leisen Sohlen | expr | softly, stealthily | پاورچین, بی‌سروصدا | Er verließ auf leisen Sohlen das Schlafzimmer. | He left the bedroom softly. | او پاورچین از اتاق خواب بیرون رفت.

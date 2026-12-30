@@ -21,6 +21,7 @@ SHOTS_DIR=screenshots node web/e2e/learn-answers.cjs
 SHOTS_DIR=screenshots node web/e2e/letters.cjs
 SHOTS_DIR=screenshots node web/e2e/intro.cjs
 SHOTS_DIR=screenshots node web/e2e/grammar.cjs
+SHOTS_DIR=screenshots node web/e2e/review-content.cjs   # Datenbank mit Kursinhalten nötig
 ```
 
 Die Skripte melden pro Viewport „ok“ oder die gefundenen Probleme (horizontaler Überlauf,

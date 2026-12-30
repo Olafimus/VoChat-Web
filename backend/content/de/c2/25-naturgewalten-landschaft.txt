@@ -1,0 +1,47 @@
+title: Naturbilder und Wetter in der Literatur | Images of nature and weather in literature | تصویرهای طبیعت و هوا در ادبیات
+description: Du kannst literarische Natur- und Wetterschilderungen verstehen und selbst bildhaft formulieren. | You can understand literary descriptions of nature and weather and write vividly yourself. | می‌توانید توصیف‌های ادبی طبیعت و هوا را بفهمید و خودتان تصویرپردازانه بنویسید.
+== sentences
+Im Morgengrauen lag das Tal still unter dichtem Nebel. | At daybreak the valley lay silent under thick fog. | سپیده‌دم دره خاموش زیر مه غلیظ خفته بود.
+Der Sturm trieb die Wellen mit Wucht gegen die Felsen. | The storm drove the waves violently against the rocks. | توفان موج‌ها را با شدت به صخره‌ها می‌کوبید.
+Über den Wiesen flimmerte die Luft in der Mittagshitze. | The air shimmered above the meadows in the midday heat. | در گرمای نیمروز هوا بر فراز چمنزارها موج می‌زد.
+Ein schmaler Pfad führte durch das Dickicht bis zum Wasserfall. | A narrow path led through the thicket to the waterfall. | راهی باریک از میان بیشه تا آبشار می‌رفت.
+Der Dichter beschreibt den Herbst als eine Zeit des Abschieds. | The poet describes autumn as a time of farewell. | شاعر پاییز را فصل وداع توصیف می‌کند.
+Nach dem Gewitter duftete der ganze Garten nach feuchter Erde. | After the thunderstorm the whole garden smelled of damp earth. | پس از رگبار و رعدوبرق، سراسر باغ بوی خاک نم‌خورده می‌داد.
+== words
+Morgengrauen | n | daybreak, dawn | سپیده‌دم، گرگ‌ومیش سحر | Die Fischer fuhren noch vor dem Morgengrauen hinaus. | The fishermen set out even before daybreak. | ماهیگیران حتی پیش از سپیده‌دم به دریا زدند.
+Abenddämmerung | f | dusk, evening twilight | غروب، گرگ‌ومیش شامگاه | In der Abenddämmerung verschwammen die Umrisse der Berge. | At dusk the outlines of the mountains blurred. | در گرگ‌ومیش شامگاه خطوط کوه‌ها محو شد.
+Zwielicht | n | half-light, twilight | نور کم‌رمق، تاریک‌روشن | Im Zwielicht sah der alte Baum wie eine Gestalt aus. | In the half-light the old tree looked like a figure. | در تاریک‌روشن، درخت کهنسال شبیه هیکل آدمی بود.
+Morgentau | m | morning dew | شبنم صبحگاهی | Der Morgentau glitzerte auf den Spinnweben. | The morning dew glistened on the cobwebs. | شبنم صبحگاهی روی تارهای عنکبوت برق می‌زد.
+Nebelschwade | f | wisp of fog, patch of fog | توده‌ای مه، رشتهٔ مه | Eine Nebelschwade zog langsam über den See. | A wisp of fog drifted slowly across the lake. | توده‌ای مه آرام‌آرام از روی دریاچه گذشت.
+Dunstschleier | m | veil of haze | پردهٔ مه رقیق | Ein feiner Dunstschleier lag über der Stadt. | A fine veil of haze lay over the city. | پرده‌ای نازک از غبار مه بر شهر کشیده شده بود.
+Raureif | m | hoarfrost | سرماریزه، برفک | Der Raureif überzog die Zweige mit einer weißen Schicht. | The hoarfrost coated the branches with a white layer. | سرماریزه شاخه‌ها را با لایه‌ای سفید پوشانده بود.
+Windbö | f | gust of wind | تندباد | Eine heftige Windbö riss ihm den Hut vom Kopf. | A violent gust of wind tore the hat off his head. | تندبادی شدید کلاه را از سرش ربود.
+Gewitterfront | f | thunderstorm front | جبههٔ توفان تندری | Am Horizont baute sich eine dunkle Gewitterfront auf. | A dark thunderstorm front was building up on the horizon. | در افق جبهه‌ای تیره از توفان تندری شکل می‌گرفت.
+Platzregen | m | downpour, cloudburst | رگبار | Ein plötzlicher Platzregen zwang uns unter das Vordach. | A sudden downpour forced us under the canopy. | رگباری ناگهانی ما را زیر سایبان کشاند.
+Nieselregen | m | drizzle | نم‌نم باران | Seit dem frühen Morgen fiel ein feiner Nieselregen. | A fine drizzle had been falling since early morning. | از صبح زود نم‌نم باران می‌بارید.
+Wetterleuchten | n | sheet lightning, distant lightning | آذرخش دوردست | Fern über den Hügeln sah man ein stummes Wetterleuchten. | Far above the hills you could see silent distant lightning. | دوردست، بر فراز تپه‌ها، برق خاموش آسمان دیده می‌شد.
+Flaute | f | calm, lull | آرامی باد، بی‌بادی | Wegen der Flaute konnte das Segelboot nicht weiterfahren. | Because of the calm the sailing boat could not go on. | قایق بادبانی به‌سبب بی‌بادی نتوانست به راهش ادامه دهد.
+Brandung | f | surf, breakers | موج‌های ساحلی، خیزاب | Nachts hörten wir das dumpfe Dröhnen der Brandung. | At night we heard the dull roar of the surf. | شب‌ها غرش گنگ موج‌های ساحل را می‌شنیدیم.
+Gischt | f | spray, foam | کف امواج | Die weiße Gischt spritzte bis auf die Promenade. | The white spray splashed right up onto the promenade. | کف سفید امواج تا گردشگاه ساحلی می‌پاشید.
+Strömung | f | current | جریان آب | Die starke Strömung riss das kleine Boot mit sich. | The strong current swept the little boat away. | جریان تند آب قایق کوچک را با خود برد.
+Klippe | f | cliff | پرتگاه ساحلی، صخره | Der Leuchtturm steht einsam auf einer steilen Klippe. | The lighthouse stands alone on a steep cliff. | فانوس دریایی تک‌وتنها روی صخره‌ای پرشیب ایستاده است.
+Abgrund | m | abyss, precipice | پرتگاه، ورطه | Vor uns tat sich plötzlich ein tiefer Abgrund auf. | Suddenly a deep abyss opened up before us. | ناگهان پرتگاهی ژرف پیش رویمان دهان باز کرد.
+Gestrüpp | n | undergrowth, scrub | خاربن، بوته‌زار انبوه | Die Ruine war fast ganz von Gestrüpp überwuchert. | The ruin was almost completely overgrown with scrub. | ویرانه تقریباً سراسر زیر خاربن‌ها پنهان شده بود.
+Unterholz | n | underbrush, undergrowth | زیراشکوب، بوته‌های زیر درختان | Im Unterholz knackte es, als ein Reh davonsprang. | There was a crack in the underbrush as a deer leapt away. | با جهیدن و گریختن آهویی، از میان بوته‌های جنگل صدای شکستن آمد.
+Böschung | f | embankment, slope | شیب کناره، خاک‌ریز | An der Böschung blühten im Frühling wilde Veilchen. | Wild violets bloomed on the embankment in spring. | بهار که می‌شد، بنفشه‌های وحشی روی شیب کناره گل می‌دادند.
+Geröll | n | scree, rubble | سنگ‌ریزه و قلوه‌سنگ | Unter seinen Schritten geriet das Geröll ins Rutschen. | The scree began to slide beneath his steps. | زیر گام‌هایش سنگ‌ریزه‌ها شروع به لغزیدن کردند.
+Gletscherspalte | f | crevasse | شکاف یخچال | Der Bergsteiger wäre beinahe in eine Gletscherspalte gestürzt. | The mountaineer almost fell into a crevasse. | کوهنورد نزدیک بود در شکاف یخچال سقوط کند.
+rauschen | verb | to rustle, to murmur | خش‌خش کردن، خروشیدن | Die alten Buchen rauschten leise im Abendwind. | The old beeches rustled softly in the evening wind. | راش‌های کهنسال در باد شامگاهی آرام خش‌خش می‌کردند.
+rieseln | verb | to trickle, to fall softly | ریزریز باریدن، جاری شدن | Feiner Schnee rieselte lautlos auf die Dächer. | Fine snow fell silently onto the roofs. | برف ریز بی‌صدا روی بام‌ها می‌نشست.
+plätschern | verb | to splash, to babble | شرشر کردن، شلپ‌شلپ کردن | Neben der Hütte plätscherte ein klarer Bach. | A clear brook babbled beside the hut. | کنار کلبه جویباری زلال شرشر می‌کرد.
+tosen | verb | to roar, to rage | غریدن، خروشیدن | Der Wasserfall toste so laut, dass man nichts verstand. | The waterfall roared so loudly that you couldn't understand a thing. | آبشار چنان می‌غرید که هیچ حرفی شنیده نمی‌شد.
+lodern | verb | to blaze | زبانه کشیدن | Im Kamin loderte ein helles Feuer. | A bright fire blazed in the fireplace. | در شومینه آتشی روشن زبانه می‌کشید.
+glimmen | verb | to glow faintly, to smoulder | کورسو زدن، آرام سوختن | Unter der Asche glimmte noch etwas Glut. | A few embers were still glowing under the ash. | زیر خاکستر هنوز کمی آتش نیمه‌جان می‌سوخت.
+schimmern | verb | to shimmer, to gleam | سوسو زدن، درخشیدن | Das Mondlicht ließ den See silbern schimmern. | The moonlight made the lake shimmer like silver. | نور ماه دریاچه را نقره‌فام می‌درخشاند.
+funkeln | verb | to sparkle, to twinkle | چشمک زدن، برق زدن | In der klaren Nacht funkelten unzählige Sterne. | Countless stars twinkled in the clear night. | در آن شب صاف ستارگان بی‌شماری چشمک می‌زدند.
+flimmern | verb | to flicker, to shimmer | لرزیدن (نور)، موج زدن | Über dem heißen Asphalt flimmerte die Luft. | The air shimmered above the hot asphalt. | هوا بر فراز آسفالت داغ موج می‌زد.
+verdorren | verb | to wither, to dry up | خشکیدن، پژمردن | Ohne Regen verdorrte das Gras auf den Hängen. | Without rain the grass on the slopes withered. | بی‌باران، علف‌های دامنه‌ها خشکید.
+aufblühen | verb | to blossom, to flourish | شکفتن، شکوفا شدن | Nach dem langen Winter blühte die Landschaft wieder auf. | After the long winter the landscape blossomed again. | پس از زمستانی دراز، دشت و دمن دوباره شکوفا شد.
+idyllisch | adj | idyllic | دنج و دل‌انگیز | Das Dorf liegt idyllisch zwischen zwei bewaldeten Hügeln. | The village lies idyllically between two wooded hills. | روستا میان دو تپهٔ جنگلی، دنج و دل‌انگیز آرمیده است.
+unwirtlich | adj | inhospitable | نامهربان، سخت و خشن | Die Hochebene wirkt im Winter kahl und unwirtlich. | In winter the plateau seems bare and inhospitable. | فلات در زمستان برهنه و خشن به نظر می‌رسد.
+üppig | adj | lush, luxuriant | انبوه، پرپشت | Am Flussufer wuchs eine üppige Vegetation. | Lush vegetation grew along the riverbank. | در ساحل رود گیاهان انبوهی روییده بود.

@@ -9,6 +9,7 @@ import {
   type Cefr,
   type LangCode,
   type Lesson,
+  type LocalText,
   type PracticeRow,
   type TrainerNoun,
 } from "@vochat/shared";
@@ -21,8 +22,11 @@ export interface LessonLevel {
   lessons: Lesson[];
 }
 
-/** Lektionen liegen für A1 bis C1 vor (auch Japanisch, Anzeige als N5–N1). */
-const LEVELS = CEFR_LEVELS.slice(0, 5);
+/** Deutsch reicht bis C2, die anderen Sprachen bis C1 (Japanisch angezeigt als N5–N1); welche es gibt, sagt index.json. */
+const LEVELS = CEFR_LEVELS;
+
+/** Erklärtext in einer bestimmten Sprache statt der Oberflächensprache; ohne Fassung Englisch. */
+export const explainIn = (text: LocalText, lang: LangCode): string => (text as Partial<Record<LangCode, string>>)[lang] ?? text.en ?? text.de;
 
 async function fetchJson<T>(url: string): Promise<T> {
   const res = await fetch(url);

@@ -5,7 +5,6 @@ import {
   GLYPH_LANGS,
   glyphCounts,
   glyphStatus,
-  isWritable,
   planGlyphSession,
   type GlyphProgress,
   type GlyphScript,
@@ -61,7 +60,6 @@ export function GlyphsPage() {
   const scripts = GLYPH_LANGS[lang]!;
   // Adresse, zuletzt gewählte Schrift (nur wenn sie zur Sprache gehört), sonst die erste.
   const script = [params.get("script"), prefs.get("vochat.glyphs.script")].find((s): s is GlyphScript => scripts.includes(s as GlyphScript)) ?? scripts[0]!;
-  const writable = isWritable(script);
   const categories = useMemo(() => categoriesFor(script), [script]);
   const catId = params.get("cat") ?? prefs.get(`vochat.glyphs.cat.${script}`) ?? categories[0]!.id;
   const category = categories.find((c) => c.id === catId) ?? categories[0]!;
@@ -70,8 +68,7 @@ export function GlyphsPage() {
   const progress = useGlyphProgress(lang);
   const [settings, setSettingsState] = useState(readSettings);
   const [showSettings, setShowSettings] = useState(false);
-  const [chosenView, setView] = useState<GlyphSkill>("write");
-  const view: GlyphSkill = writable ? chosenView : "read";
+  const [view, setView] = useState<GlyphSkill>("write");
   const [detail, setDetail] = useState<GlyphInfo | null>(null);
   const [session, setSession] = useState<{ mode: GlyphMode; items: SessionItem[]; key: number } | null>(null);
 
@@ -228,7 +225,7 @@ export function GlyphsPage() {
       {glyphs && (
         <>
           <div className="mode-cards">
-            {(writable ? (["intro", "recognize", "trace", "master"] as GlyphMode[]) : (["intro", "recognize"] as GlyphMode[])).map((mode) => {
+            {(["intro", "recognize", "trace", "master"] as GlyphMode[]).map((mode) => {
               const unseen = inCategory.filter((g) => !glyphSeen(progress.get(g.c))).length;
               const counts = mode === "recognize" ? readCounts : writeCounts;
               const fresh = Math.min(settings.newPerBlock, counts.total - counts.seen);
@@ -251,12 +248,12 @@ export function GlyphsPage() {
           <div className="row">
             <div className="glyph-progress grow small">
               <ProgressBar label={t("Lesen")} counts={readCounts} />
-              {writable && <ProgressBar label={t("Schreiben")} counts={writeCounts} />}
+              <ProgressBar label={t("Schreiben")} counts={writeCounts} />
             </div>
-            {writable && <div className="segmented" aria-label={t("Fortschritt anzeigen für")}>
+            <div className="segmented" aria-label={t("Fortschritt anzeigen für")}>
               <button className={view === "read" ? "on" : ""} onClick={() => setView("read")}>{t("Lesen")}</button>
               <button className={view === "write" ? "on" : ""} onClick={() => setView("write")}>{t("Schreiben")}</button>
-            </div>}
+            </div>
           </div>
 
           {category.hint && <p className="muted small">{category.label}: {category.hint}</p>}
@@ -331,7 +328,7 @@ function CategoryChip({
 }) {
   const items = useMemo(() => (glyphs ? cat.pick(glyphs) : []), [glyphs, cat]);
   const known = items.filter((g) => {
-    const s = glyphStatus(progress.get(g.c)?.[isWritable(g.script) ? "write" : "read"]);
+    const s = glyphStatus(progress.get(g.c)?.write);
     return s === "review" || s === "mastered";
   }).length;
   return (
@@ -373,8 +370,7 @@ function GlyphDetail({
   onPractice: (mode: GlyphMode) => void;
 }) {
   const { collections } = useSession();
-  const writable = isWritable(glyph.script);
-  const strokes = useGlyphStrokes(lang, writable ? glyph : null);
+  const strokes = useGlyphStrokes(lang, glyph);
   const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
   const words = useMemo(
     () => (glyph.script === "kanji" ? cards.filter((c) => !c.deleted && c.lang === lang && c.lemma.includes(glyph.c)).slice(0, 12) : []),
@@ -399,21 +395,21 @@ function GlyphDetail({
       footer={
         <>
           <button onClick={() => onPractice("recognize")}>{t("Erkennen")}</button>
-          {writable && <button onClick={() => onPractice("trace")}>{t("Nachzeichnen")}</button>}
-          {writable && <button className="primary" onClick={() => onPractice("master")}>{t("Aus dem Gedächtnis schreiben")}</button>}
+          <button onClick={() => onPractice("trace")}>{t("Nachzeichnen")}</button>
+          <button className="primary" onClick={() => onPractice("master")}>{t("Aus dem Gedächtnis schreiben")}</button>
         </>
       }
     >
       <div className="glyph-detail-grid">
         <div>
-        {!writable ? <div className="glyph-big" lang={glyphLang(glyph)}>{glyph.c}</div> : strokes ? <GlyphAnimation strokes={strokes} size="min(240px, 70vw)" label={t("Strichreihenfolge von {char}", { char: glyph.c })} /> : <div className="muted small">{t("Lade Strichdaten …")}</div>}
+        {strokes ? <GlyphAnimation strokes={strokes} size="min(240px, 70vw)" label={t("Strichreihenfolge von {char}", { char: glyph.c })} /> : <div className="muted small">{t("Lade Strichdaten …")}</div>}
         </div>
         <div className="stack glyph-detail-side">
         <GlyphFacts glyph={glyph} />
         <GlyphWordForms glyph={glyph} />
         <div className="stack glyph-tracks">
           {trackLine(t("Lesen"), row?.read ?? null)}
-          {writable && trackLine(t("Schreiben (Masterclass)"), row?.write ?? null)}
+          {trackLine(t("Schreiben (Masterclass)"), row?.write ?? null)}
           {!!row?.traces && <div className="muted small">{t("{n}× nachgezeichnet", { n: row.traces })}</div>}
         </div>
         {words.length > 0 && (

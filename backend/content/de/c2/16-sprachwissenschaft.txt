@@ -1,0 +1,44 @@
+title: Sprache unter der Lupe | Language under the microscope | زبان زیر ذره‌بین
+description: Du kannst Aufbau, Herkunft und Wandel von Sprache fachgerecht beschreiben. | You can describe the structure, origin and change of language accurately. | می‌توانید ساختار، ریشه و دگرگونی زبان را به‌شکل تخصصی توصیف کنید.
+== sentences
+Die Linguistik untersucht Syntax, Semantik und Pragmatik natürlicher Sprachen. | Linguistics studies the syntax, semantics and pragmatics of natural languages. | زبان‌شناسی نحو، معناشناسی و کاربردشناسی زبان‌های طبیعی را بررسی می‌کند.
+Was manche Sprachverfall nennen, ist meist nur gewöhnlicher Sprachwandel. | What some call language decline is usually just ordinary language change. | آنچه برخی انحطاط زبان می‌نامند، معمولاً فقط تحول عادی زبان است.
+Viele Fremdwörter werden im Laufe der Zeit allmählich eingedeutscht. | Many foreign words are gradually Germanized over time. | بسیاری از واژه‌های بیگانه به‌مرور زمان کم‌کم رنگ آلمانی به خود می‌گیرند.
+Ein fehlender Bindestrich kann einen Satz mehrdeutig machen. | A missing hyphen can make a sentence ambiguous. | نبودِ یک خط پیوند می‌تواند جمله‌ای را دوپهلو کند.
+Die Etymologie verrät, aus welcher Sprache ein Lehnwort stammt. | Etymology reveals which language a loanword comes from. | ریشه‌شناسی نشان می‌دهد که یک وام‌واژه از کدام زبان آمده است.
+Selbst Muttersprachler streiten gelegentlich über die richtige Zeichensetzung. | Even native speakers sometimes argue about correct punctuation. | حتی گویشوران بومی هم گاهی بر سر نشانه‌گذاری درست بحث می‌کنند.
+== words
+Linguistik | f | linguistics | زبان‌شناسی | Sie studiert Linguistik mit dem Schwerpunkt Spracherwerb. | She is studying linguistics with a focus on language acquisition. | او زبان‌شناسی با گرایش فراگیری زبان می‌خواند.
+Semantik | f | semantics | معناشناسی | Die Semantik beschäftigt sich mit der Bedeutung von Wörtern. | Semantics deals with the meaning of words. | معناشناسی به معنای واژه‌ها می‌پردازد.
+Syntax | f | syntax | نحو | Die deutsche Syntax stellt das Verb oft ans Ende. | German syntax often puts the verb at the end. | در نحو آلمانی فعل اغلب در پایان می‌آید.
+Morphologie | f | morphology | ساخت‌واژه، صرف | Die Morphologie untersucht, wie Wörter aufgebaut sind. | Morphology examines how words are structured. | ساخت‌واژه بررسی می‌کند که کلمه‌ها چگونه ساخته شده‌اند.
+Phonetik | f | phonetics | آواشناسی | Im Seminar für Phonetik üben wir schwierige Laute. | In the phonetics seminar we practise difficult sounds. | در کلاس آواشناسی صداهای دشوار را تمرین می‌کنیم.
+Etymologie | f | etymology | ریشه‌شناسی | Die Etymologie dieses Wortes ist bis heute umstritten. | The etymology of this word is still disputed today. | ریشه‌شناسی این واژه هنوز هم محل اختلاف است.
+Lexik | f | lexis, vocabulary | واژگان | Die Lexik dieses Dialekts ist erstaunlich reich. | The vocabulary of this dialect is astonishingly rich. | واژگان این گویش به‌طرز شگفت‌آوری غنی است.
+Pragmatik | f | pragmatics | کاربردشناسی | Die Pragmatik fragt, was ein Sprecher eigentlich meint. | Pragmatics asks what a speaker actually means. | کاربردشناسی می‌پرسد گوینده در اصل چه منظوری دارد.
+Wortstamm | m | word stem, root | ستاک، بن واژه | Beim Verb laufen ändert sich manchmal der Vokal im Wortstamm. | In the verb "laufen" the vowel in the stem sometimes changes. | در فعل «laufen» گاهی مصوت ستاک تغییر می‌کند.
+Vorsilbe | f | prefix | پیشوند | Die Vorsilbe un- verneint viele Adjektive. | The prefix un- negates many adjectives. | پیشوند un- بسیاری از صفت‌ها را منفی می‌کند.
+Nachsilbe | f | suffix | پسوند | Mit der Nachsilbe -chen bildet man Verkleinerungsformen. | The suffix -chen is used to form diminutives. | با پسوند -chen صورت‌های تصغیر ساخته می‌شود.
+Beugung | f | inflection | صرف | Die Beugung der Adjektive bereitet vielen Lernenden Mühe. | The inflection of adjectives gives many learners trouble. | صرف صفت‌ها برای بسیاری از زبان‌آموزان دشوار است.
+Lautverschiebung | f | sound shift | دگرگونی آوایی | Die zweite Lautverschiebung trennt Hochdeutsch von Niederdeutsch. | The second sound shift separates High German from Low German. | دگرگونی آوایی دوم آلمانی علیا را از آلمانی سفلی جدا می‌کند.
+Lehnwort | n | loanword | وام‌واژه | Das Wort Fenster ist ein Lehnwort aus dem Lateinischen. | The word "Fenster" is a loanword from Latin. | کلمهٔ «Fenster» وام‌واژه‌ای از لاتین است.
+Fremdwort | n | foreign word | واژهٔ بیگانه | Er gebraucht gern ein Fremdwort, ohne es zu verstehen. | He likes to use a foreign word without understanding it. | دوست دارد واژهٔ بیگانه‌ای را بدون فهمیدنش به کار ببرد.
+Sprachwandel | m | language change | تحول زبان | Der Sprachwandel lässt sich an alten Briefen gut beobachten. | Language change can be clearly observed in old letters. | تحول زبان را می‌توان در نامه‌های قدیمی خوب دید.
+Sprachverfall | m | decline of language | انحطاط زبان | Über den angeblichen Sprachverfall klagte man schon vor Jahrhunderten. | People complained about the alleged decline of language centuries ago. | قرن‌ها پیش هم از انحطاط ادعایی زبان گلایه می‌کردند.
+Sprachpflege | f | language cultivation | پاسداشت زبان | Der Verein widmet sich seit Jahren der Sprachpflege. | The association has devoted itself to language cultivation for years. | این انجمن سال‌هاست به پاسداشت زبان می‌پردازد.
+Muttersprachler | m | native speaker | گویشور بومی | Ein Muttersprachler hört den Fehler sofort. | A native speaker hears the mistake at once. | گویشور بومی فوراً متوجه این اشتباه می‌شود.
+Zweitspracherwerb | m | second language acquisition | فراگیری زبان دوم | Beim Zweitspracherwerb spielt die Motivation eine große Rolle. | Motivation plays a major role in second language acquisition. | انگیزه در فراگیری زبان دوم نقش بزرگی دارد.
+Spracherwerb | m | language acquisition | فراگیری زبان | Der Spracherwerb beginnt schon vor dem ersten Wort. | Language acquisition begins even before the first word. | فراگیری زبان حتی پیش از نخستین کلمه آغاز می‌شود.
+Rechtschreibreform | f | spelling reform | اصلاح رسم‌الخط | Die Rechtschreibreform löste heftige Debatten aus. | The spelling reform triggered fierce debates. | اصلاح رسم‌الخط بحث‌های تندی به راه انداخت.
+Zeichensetzung | f | punctuation | نشانه‌گذاری | In seinem Aufsatz ist die Zeichensetzung fehlerhaft. | The punctuation in his essay is faulty. | نشانه‌گذاری انشای او غلط دارد.
+Bindestrich | m | hyphen | خط پیوند | Diesen Doppelnamen schreibt man mit einem Bindestrich. | This double-barrelled name is written with a hyphen. | این نام دوبخشی را با خط پیوند می‌نویسند.
+Gedankenstrich | m | dash | خط تیره | Der Gedankenstrich kündigt hier eine Überraschung an. | The dash here announces a surprise. | خط تیره در اینجا از یک غافلگیری خبر می‌دهد.
+Anführungszeichen | n | quotation mark | گیومه | Setzen Sie das Zitat bitte in Anführungszeichen. | Please put the quotation in quotation marks. | لطفاً نقل‌قول را داخل گیومه بگذارید.
+Wortschatzlücke | f | vocabulary gap | خلأ واژگانی | Beim Übersetzen stieß sie auf eine Wortschatzlücke. | While translating she came across a gap in her vocabulary. | هنگام ترجمه به یک خلأ واژگانی برخورد.
+entlehnen | verb | to borrow | وام گرفتن | Das Deutsche hat viele Wörter aus dem Französischen entlehnt. | German has borrowed many words from French. | آلمانی واژه‌های بسیاری از فرانسوی وام گرفته است.
+eindeutschen | verb | to Germanize | آلمانی‌سازی کردن | Man hat die Schreibweise vieler Fremdwörter eingedeutscht. | The spelling of many foreign words has been Germanized. | املای بسیاری از واژه‌های بیگانه را آلمانی‌سازی کرده‌اند.
+beugen | verb | to inflect, to conjugate | صرف کردن | Unregelmäßige Verben muss man anders beugen. | Irregular verbs have to be conjugated differently. | فعل‌های بی‌قاعده را باید به شیوهٔ دیگری صرف کرد.
+sinnverwandt | adj | similar in meaning, synonymous | هم‌معنا، مترادف‌گونه | Gehen und schreiten sind sinnverwandte Verben. | "Gehen" and "schreiten" are verbs of similar meaning. | «gehen» و «schreiten» فعل‌هایی با معنای نزدیک‌اند.
+gleichbedeutend | adj | synonymous, tantamount | هم‌معنی، مترادف | Schweigen ist nicht immer gleichbedeutend mit Zustimmung. | Silence is not always synonymous with agreement. | سکوت همیشه به معنی موافقت نیست.
+mehrdeutig | adj | ambiguous | چندپهلو، مبهم | Seine Antwort war bewusst mehrdeutig formuliert. | His answer was deliberately phrased ambiguously. | پاسخ او عمداً چندپهلو بیان شده بود.
+mundartlich | adj | dialectal | گویشی | Dieser Ausdruck ist nur mundartlich gebräuchlich. | This expression is only used in dialect. | این عبارت فقط در گویش محلی رایج است.

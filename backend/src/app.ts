@@ -71,7 +71,7 @@ import { decideSchema, grantSchema, submitSchema, voteSchema, type ContributionS
 import { feed, follow, followState, friendState, listFollowers, listFollowing, listFriends, listRequests, removeFriend, requestFriend, respondFollowRequest, respondFriendRequest, searchUsers, publicUser, unfollow } from "./social.js";
 import { MAX_AVATAR_BYTES, sniffImage, type MediaStore } from "./media.js";
 import { auditHistory } from "./audit.js";
-import { expertAction, reviewLexemes, reviewQueue, reviewStats, reviewSummary, type ExpertAction, type QueueFilter } from "./expert.js";
+import { expertAction, contentReviews, reviewContent, reviewLexemes, reviewQueue, reviewStats, reviewSummary, type ExpertAction, type QueueFilter } from "./expert.js";
 import { addComment, COMMENT_TARGETS, deleteComment, editComment, listComments, voteComment, type CommentTarget } from "./comments.js";
 import { reputation } from "./reputation.js";
 import { challengeDetail, createChallenge, joinWeekly, leaveChallenge, listChallenges, respondChallenge, weeklyChallenge } from "./challenges.js";
@@ -811,6 +811,7 @@ export function createApp({
     q: z.string().max(100).optional(),
     status: z.enum(["all", "unreviewed", "approved", "needs_fix"]).default("all"),
     gloss: z.enum(["any", "missing", "present"]).default("any"),
+    origin: z.enum(["any", "ai"]).default("any"),
     level: z.enum(CEFR_LEVELS).optional(),
     sort: z.enum(["rank", "alpha"]).default("rank"),
     limit: z.coerce.number().int().min(1).max(100).default(50),
@@ -832,6 +833,34 @@ export function createApp({
     const glossLang = await reviewGlossLang(c, c.req.query("glossLang"));
     if (!glossLang) return c.json({ error: "invalid input" }, 400);
     return c.json(await reviewSummary(db, lang as LangCode, glossLang));
+  });
+
+  app.get("/review/content", auth, async (c) => {
+    const lang = c.req.query("lang") ?? "";
+    if (!(await requireReviewer(c, lang))) return c.json({ error: "forbidden" }, 403);
+    const glossLang = await reviewGlossLang(c, c.req.query("glossLang"));
+    if (!glossLang) return c.json({ error: "invalid input" }, 400);
+    return c.json(await contentReviews(db, lang as LangCode, glossLang));
+  });
+
+  const contentReviewSchema = z
+    .object({
+      kind: z.enum(["lesson", "glyph"]),
+      lang: z.string(),
+      itemId: z.string().min(1).max(100),
+      glossLang: z.string().refine(isLangCode),
+      status: z.enum(["approved", "needs_fix"]),
+      note: z.string().trim().min(1).max(1000).nullable().default(null),
+      hash: z.string().min(1).max(64),
+    })
+    .refine((r) => r.status === "approved" || r.note !== null);
+  app.post("/review/content", auth, jsonLimit(16 * 1024), async (c) => {
+    const parsed = contentReviewSchema.safeParse(await c.req.json().catch(() => null));
+    if (!parsed.success) return c.json({ error: "invalid input" }, 400);
+    const { lang, glossLang, ...rest } = parsed.data;
+    if (!(await requireReviewer(c, lang))) return c.json({ error: "forbidden" }, 403);
+    await reviewContent(db, currentUserId(c), { ...rest, lang: lang as LangCode, glossLang: glossLang as LangCode }, now());
+    return c.json({ ok: true });
   });
 
   app.post("/review/lexemes/:id", auth, jsonLimit(16 * 1024), async (c) => {

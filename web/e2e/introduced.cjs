@@ -1,6 +1,10 @@
+// Karteikarte statt Tippen (Standard), solange der Test nichts anderes eingestellt hat.
 // Alle Karten als „kennengelernt“ markieren: Diese Tests prüfen das Abfragen, nicht den Kennenlernschritt (intro.cjs).
 module.exports = async (page) => {
   await page.waitForTimeout(400); // gebündeltes Speichern abwarten
+  await page.evaluate(() => {
+    if (!localStorage.getItem("vochat.learning")) localStorage.setItem("vochat.learning", JSON.stringify({ typing: false, typingDefault: true }));
+  });
   await page.evaluate(
     () =>
       new Promise((resolve, reject) => {

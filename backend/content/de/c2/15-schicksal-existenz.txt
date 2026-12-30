@@ -1,0 +1,42 @@
+title: Dasein, Schicksal und Vergänglichkeit | Existence, fate and transience | هستی، سرنوشت و ناپایداری
+description: Du kannst über Existenz, Freiheit und Vergänglichkeit philosophisch nachdenken und diskutieren. | You can reflect on and discuss existence, freedom and transience philosophically. | می‌توانید دربارهٔ هستی، آزادی و ناپایداری به‌شیوهٔ فلسفی بیندیشید و گفت‌وگو کنید.
+== sentences
+Angesichts der Endlichkeit des Lebens stellt sich die Sinnfrage neu. | In view of the finiteness of life, the question of meaning arises anew. | با توجه به پایان‌پذیری زندگی، پرسش از معنا دوباره مطرح می‌شود.
+Manche glauben an Vorsehung, andere an die Willensfreiheit des Menschen. | Some believe in providence, others in human free will. | برخی به مشیت الهی باور دارند و برخی به ارادهٔ آزاد انسان.
+Ist unser Schicksal wirklich unabwendbar oder selbst gewählt? | Is our fate really unavoidable or chosen by ourselves? | آیا سرنوشت ما واقعاً محتوم است یا خودخواسته؟
+Alles Irdische ist vergänglich, doch große Kunst kann die Zeiten überdauern. | All earthly things are transient, yet great art can outlast the ages. | هر چیز زمینی ناپایدار است، اما هنر بزرگ می‌تواند از گذر زمان جان سالم به در ببرد.
+Die Aufklärung forderte Mündigkeit und Selbstbestimmung für jeden Menschen. | The Enlightenment demanded maturity and self-determination for every human being. | روشنگری خواهان بلوغ فکری و حق تعیین سرنوشت برای هر انسانی بود.
+Nach seiner Sinnkrise beschäftigte er sich jahrelang mit Metaphysik. | After his crisis of meaning he studied metaphysics for years. | پس از بحران معنا، سال‌ها به متافیزیک پرداخت.
+== words
+Dasein | n | existence | هستی، وجود | Er fristete ein einsames Dasein am Rande der Stadt. | He eked out a lonely existence on the edge of the town. | او در حاشیهٔ شهر زندگی تنها و محقری را می‌گذراند.
+Endlichkeit | f | finiteness, mortality | پایان‌پذیری، محدود بودن | Die schwere Krankheit machte ihr die eigene Endlichkeit bewusst. | The serious illness made her aware of her own mortality. | بیماری سخت او را به پایان‌پذیری خودش آگاه کرد.
+Ewigkeit | f | eternity | ابدیت | Viele Religionen versprechen ein Leben in alle Ewigkeit. | Many religions promise life for all eternity. | بسیاری از ادیان زندگی تا ابدیت را وعده می‌دهند.
+Schicksal | n | fate, destiny | سرنوشت، تقدیر | Das Schicksal hat die beiden wieder zusammengeführt. | Fate brought the two of them together again. | سرنوشت آن دو را دوباره به هم رساند.
+Vorsehung | f | providence | مشیت الهی، عنایت ازلی | Sie vertraute fest auf die göttliche Vorsehung. | She trusted firmly in divine providence. | او به مشیت الهی ایمان راسخ داشت.
+Bestimmung | f | destiny, vocation | رسالت، تقدیر | In der Pflege hat er seine wahre Bestimmung gefunden. | In nursing he found his true vocation. | او رسالت واقعی خود را در پرستاری یافت.
+Verhängnis | n | undoing, doom | بلای جان، سرنوشت شوم | Seine grenzenlose Neugier wurde ihm zum Verhängnis. | His boundless curiosity proved to be his undoing. | کنجکاوی بی‌حدش بلای جانش شد.
+Unheil | n | disaster, calamity | بلا، مصیبت | Niemand ahnte, welches Unheil sich da zusammenbraute. | Nobody suspected what disaster was brewing. | هیچ‌کس گمان نمی‌برد چه بلایی در راه است.
+Diesseits | n | this world, earthly life | این جهان، دنیا | Der Philosoph richtet den Blick ganz auf das Diesseits. | The philosopher focuses entirely on this world. | آن فیلسوف نگاهش را یکسره به این جهان دوخته است.
+Wesenszug | m | trait, characteristic | ویژگی ذاتی، خصلت | Großzügigkeit war ein bestimmender Wesenszug meiner Großmutter. | Generosity was a defining trait of my grandmother. | دست‌ودل‌بازی خصلت بارز مادربزرگم بود.
+Sinnkrise | f | crisis of meaning | بحران معنا | Mit vierzig geriet er in eine tiefe Sinnkrise. | At forty he fell into a deep crisis of meaning. | در چهل‌سالگی دچار بحران معنای عمیقی شد.
+Daseinsberechtigung | f | right to exist, raison d'être | دلیل وجودی، حق موجودیت | Kleine Buchläden haben auch heute ihre Daseinsberechtigung. | Small bookshops still have their right to exist today. | کتاب‌فروشی‌های کوچک امروز هم دلیل وجودی خود را دارند.
+Freigeist | m | free spirit, freethinker | آزاداندیش | Als Freigeist ließ sie sich keiner Richtung zuordnen. | As a free spirit she could not be assigned to any school. | او آزاداندیش بود و در هیچ مکتبی نمی‌گنجید.
+Willensfreiheit | f | free will | ارادهٔ آزاد، اختیار | Hirnforscher und Philosophen streiten über die Willensfreiheit. | Neuroscientists and philosophers argue about free will. | عصب‌پژوهان و فیلسوفان بر سر ارادهٔ آزاد بحث دارند.
+Determinismus | m | determinism | جبرگرایی، دترمینیسم | Der Determinismus lässt für freie Entscheidungen wenig Raum. | Determinism leaves little room for free decisions. | جبرگرایی جای چندانی برای تصمیم‌های آزاد باقی نمی‌گذارد.
+Metaphysik | f | metaphysics | متافیزیک، مابعدالطبیعه | Die Metaphysik fragt nach den letzten Gründen des Seins. | Metaphysics asks about the ultimate grounds of being. | متافیزیک از علت‌های نهایی هستی می‌پرسد.
+Ontologie | f | ontology | هستی‌شناسی | Die Ontologie untersucht, was überhaupt existiert. | Ontology examines what exists at all. | هستی‌شناسی بررسی می‌کند که اساساً چه چیزی وجود دارد.
+Dialektik | f | dialectics | دیالکتیک | Die Dialektik von These und Antithese prägt sein Werk. | The dialectic of thesis and antithesis shapes his work. | دیالکتیک نهاد و برابرنهاد بر آثار او سایه افکنده است.
+Selbstbestimmung | f | self-determination | خودمختاری، حق تعیین سرنوشت | Patienten haben ein Recht auf Selbstbestimmung. | Patients have a right to self-determination. | بیماران حق دارند دربارهٔ خود تصمیم بگیرند.
+Mündigkeit | f | maturity, autonomy | بلوغ فکری | Gute Bildung fördert die Mündigkeit der Bürger. | Good education fosters the maturity of citizens. | آموزش خوب بلوغ فکری شهروندان را تقویت می‌کند.
+verscheiden | verb | to pass away | دار فانی را وداع گفتن، درگذشتن | Friedlich verschied der alte Herr im Kreise seiner Familie. | The old gentleman passed away peacefully surrounded by his family. | پیرمرد در آرامش و در میان خانواده‌اش درگذشت.
+ableben | verb | to die, to decease | فوت کردن، درگذشتن | Sollte der Versicherte ableben, erhält die Witwe das Geld. | Should the insured person die, the widow receives the money. | اگر بیمه‌شده فوت کند، پول به بیوه‌اش می‌رسد.
+währen | verb | to last, to endure | دوام داشتن، پاییدن | Das Glück der beiden währte nur einen Sommer. | The couple's happiness lasted only one summer. | خوشبختی آن دو تنها یک تابستان دوام آورد.
+überdauern | verb | to outlast, to survive | دوام آوردن، ماندگار ماندن | Die alte Brücke hat zwei Kriege überdauert. | The old bridge has survived two wars. | آن پل قدیمی از دو جنگ جان سالم به در برده است.
+vergänglich | adj | transient, fleeting | ناپایدار، گذرا | Ruhm und Schönheit sind vergänglich. | Fame and beauty are fleeting. | شهرت و زیبایی گذرا هستند.
+endlich | adj | finite | محدود، پایان‌پذیر | Die Rohstoffe unseres Planeten sind endlich. | Our planet's raw materials are finite. | منابع خام سیارهٔ ما محدود است.
+unabwendbar | adj | inevitable, unavoidable | گریزناپذیر، محتوم | Der Zusammenbruch der Firma schien unabwendbar. | The collapse of the company seemed inevitable. | فروپاشی شرکت گریزناپذیر به نظر می‌رسید.
+unausweichlich | adj | inescapable, inevitable | اجتناب‌ناپذیر | Früher oder später wird diese Frage unausweichlich. | Sooner or later this question becomes inescapable. | دیر یا زود این پرسش اجتناب‌ناپذیر می‌شود.
+schicksalhaft | adj | fateful | سرنوشت‌ساز | Jene Begegnung erwies sich als schicksalhaft für ihn. | That encounter proved to be fateful for him. | آن دیدار برای او سرنوشت‌ساز از کار درآمد.
+immanent | adj | immanent, inherent | درون‌ماندگار، ذاتی | Jeder Technik ist ein gewisses Risiko immanent. | A certain risk is inherent in every technology. | هر فناوری‌ای ذاتاً با خطری همراه است.
+transzendent | adj | transcendent | متعالی، فراتر از تجربه | Für ihn ist Gott ein transzendentes Wesen. | For him God is a transcendent being. | از نظر او خدا وجودی متعالی است.
+dem Schicksal trotzen | expr | to defy fate | با سرنوشت درافتادن | Mit eisernem Willen wollte er dem Schicksal trotzen. | With an iron will he wanted to defy fate. | می‌خواست با اراده‌ای آهنین با سرنوشت درافتد.

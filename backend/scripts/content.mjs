@@ -13,7 +13,7 @@ import { fileURLToPath } from "node:url";
 
 const backend = fileURLToPath(new URL("..", import.meta.url));
 const content = join(backend, "content");
-export const LEVELS = { de: ["a1", "a2", "b1", "b2", "c1"], ja: ["n5", "n4", "n3", "n2", "n1"] };
+export const LEVELS = { de: ["a1", "a2", "b1", "b2", "c1", "c2"], ja: ["n5", "n4", "n3", "n2", "n1"] };
 const CEFR_OF = { n5: "A1", n4: "A2", n3: "B1", n2: "B2", n1: "C1" };
 const POS = {
   m: "noun", f: "noun", n: "noun", pl: "noun", noun: "noun", verb: "verb", adj: "adjective", adv: "adverb", pron: "pronoun", det: "determiner",

@@ -21,8 +21,6 @@ export const GLYPH_LANGS: Partial<Record<string, readonly GlyphScript[]>> = {
   ja: ["hiragana", "katakana", "kanji"],
   fa: ["farsi", "farsi_forms", "farsi_digits"],
 };
-/** Verbundene Formen (بـ, ـبـ, ـب) werden nur gelesen; geschrieben werden die Grundformen. */
-export const isWritable = (script: GlyphScript): boolean => script !== "farsi_forms";
 export const hasGlyphLearning = (lang: string): boolean => !!GLYPH_LANGS[lang];
 
 const timestamp = z.number().int().nonnegative();

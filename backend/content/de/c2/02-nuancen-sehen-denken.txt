@@ -1,0 +1,43 @@
+title: Feine Unterschiede: sehen und denken | Fine shades: seeing and thinking | تفاوت‌های ظریف: دیدن و اندیشیدن
+description: Du kannst verschiedene Arten des Schauens, Nachdenkens und Begreifens genau unterscheiden. | You can distinguish precisely between ways of looking, pondering and understanding. | می‌توانید شیوه‌های گوناگون نگاه کردن، اندیشیدن و فهمیدن را دقیق از هم تشخیص دهید.
+== sentences
+Vom Turm aus kann man das ganze Tal überblicken. | From the tower you can see across the whole valley. | از بالای برج می‌توان سراسر دره را زیر نظر داشت.
+Sie brütete stundenlang über der Aufgabe, bis ihr ein Licht aufging. | She pored over the problem for hours until it finally dawned on her. | ساعت‌ها با آن مسئله کلنجار رفت تا بالاخره دوزاری‌اش افتاد.
+Wer vorausschauend plant, erlebt weniger böse Überraschungen. | Those who plan ahead have fewer nasty surprises. | کسی که با آینده‌نگری برنامه‌ریزی می‌کند، کمتر غافلگیر می‌شود.
+Kaum jemand konnte ahnen, wie weitreichend die Folgen sein würden. | Hardly anyone could have guessed how far-reaching the consequences would be. | کمتر کسی می‌توانست حدس بزند که پیامدها چقدر گسترده خواهد بود.
+Ihr Scharfsinn und ihr Weitblick werden allgemein geschätzt. | Her acumen and her foresight are widely valued. | تیزهوشی و دوراندیشی او را همه ارج می‌نهند.
+Er wurde sofort hellhörig, als von Geld die Rede war. | He pricked up his ears as soon as money was mentioned. | همین که حرف پول شد، گوش‌هایش تیز شد.
+== words
+erspähen | verb | to catch sight of, to spot | از دور دیدن | Im dichten Laub erspähte das Kind ein Vogelnest. | The child spotted a bird's nest in the dense foliage. | بچه لای برگ‌های انبوه چشمش به لانهٔ پرنده‌ای افتاد.
+mustern | verb | to eye, to scrutinize | ورانداز کردن | Der Türsteher musterte uns von oben bis unten. | The bouncer eyed us from head to toe. | نگهبان دم در ما را از سر تا پا ورانداز کرد.
+beäugen | verb | to eye warily | با کنجکاوی زیر نظر گرفتن | Die Nachbarn beäugten den Neuen misstrauisch. | The neighbours eyed the newcomer suspiciously. | همسایه‌ها تازه‌وارد را با بدگمانی زیر نظر گرفتند.
+lugen | verb | to peep, to peek | دزدکی نگاه کردن, سرک کشیدن | Ein Mädchen lugte neugierig hinter dem Vorhang hervor. | A little girl peeped out curiously from behind the curtain. | دختربچه‌ای با کنجکاوی از پشت پرده سرک کشید.
+stieren | verb | to stare vacantly | مات و خیره نگاه کردن | Völlig erschöpft stierte er auf den Bildschirm. | Completely exhausted, he stared vacantly at the screen. | از شدت خستگی مات به صفحه‌نمایش خیره مانده بود.
+glotzen | verb | to gawp | زل زدن | Glotz nicht so blöd, sondern hilf mir lieber! | Don't just gawp like an idiot, help me instead! | این‌طور مثل احمق‌ها زل نزن، بیا کمکم کن!
+blinzeln | verb | to blink, to squint | پلک زدن | Die grelle Sonne ließ ihn blinzeln. | The glaring sun made him blink. | آفتاب تند باعث شد پلک بزند.
+überblicken | verb | to have an overview of | اشراف داشتن, به‌طور کامل دیدن | Die Folgen dieser Entscheidung lassen sich noch nicht überblicken. | The consequences of this decision cannot yet be assessed. | هنوز نمی‌توان به همهٔ پیامدهای این تصمیم اشراف پیدا کرد.
+grübeln | verb | to brood | فکر و خیال کردن | Nachts liege ich wach und grüble über die Zukunft. | At night I lie awake brooding about the future. | شب‌ها بیدار دراز می‌کشم و دربارهٔ آینده فکر و خیال می‌کنم.
+sinnieren | verb | to muse, to ponder | در فکر فرو رفتن | Der Großvater saß am Fenster und sinnierte über alte Zeiten. | The grandfather sat at the window musing about old times. | پدربزرگ کنار پنجره نشسته بود و به روزگار قدیم می‌اندیشید.
+brüten über | verb | to pore over | کلنجار رفتن با | Seit Tagen brütet das Team über dem neuen Konzept. | The team has been poring over the new concept for days. | چند روز است گروه با طرح تازه کلنجار می‌رود.
+durchschauen | verb | to see through | دست کسی را خواندن | Sie hat seine Absichten sofort durchschaut. | She saw through his intentions at once. | او فوراً نیت‌هایش را خواند.
+dämmern | verb | to dawn on | کم‌کم فهمیدن | Allmählich dämmerte ihm, dass man ihn getäuscht hatte. | It gradually dawned on him that he had been deceived. | کم‌کم دستگیرش شد که فریبش داده‌اند.
+wähnen | verb | to believe wrongly | به‌خطا گمان کردن | Er wähnte sich in Sicherheit und vergaß alle Vorsicht. | He wrongly believed himself safe and forgot all caution. | به خیال خودش در امان بود و همهٔ احتیاط‌ها را کنار گذاشت.
+mutmaßen | verb | to speculate, to conjecture | گمانه‌زنی کردن | Die Presse mutmaßt über die Gründe des Rücktritts. | The press is speculating about the reasons for the resignation. | مطبوعات دربارهٔ دلایل استعفا گمانه‌زنی می‌کنند.
+ahnen | verb | to suspect, to have a feeling | به دل افتادن, حدس زدن | Ich ahnte schon, dass etwas nicht stimmt. | I already had a feeling that something was wrong. | به دلم افتاده بود که یک جای کار می‌لنگد.
+erahnen | verb | to make out, to guess | به‌طور مبهم تشخیص دادن | Im Nebel ließen sich die Berge nur erahnen. | In the fog the mountains could only be guessed at. | در مه فقط می‌شد شبح کوه‌ها را حدس زد.
+aushecken | verb | to hatch, to cook up | نقشه کشیدن | Die Kinder haben wieder einen Streich ausgeheckt. | The children have hatched another prank. | بچه‌ها دوباره نقشهٔ یک شیطنت را کشیده‌اند.
+ausklügeln | verb | to devise ingeniously | با زیرکی طراحی کردن | Die Ingenieure haben ein raffiniertes System ausgeklügelt. | The engineers have devised an ingenious system. | مهندسان سامانه‌ای زیرکانه طراحی کرده‌اند.
+sich entsinnen | verb | to recall | به خاطر آوردن | Ich kann mich an dieses Gespräch nicht entsinnen. | I cannot recall that conversation. | آن گفت‌وگو را به خاطر نمی‌آورم.
+sich vergegenwärtigen | verb | to bring to mind, to realize | پیش چشم مجسم کردن | Man muss sich vergegenwärtigen, wie arm das Land damals war. | One has to bear in mind how poor the country was then. | باید پیش چشم مجسم کرد که کشور آن زمان چقدر فقیر بود.
+begriffsstutzig | adj | slow on the uptake | دیرفهم, کندذهن | Stell dich nicht so begriffsstutzig an! | Don't act so slow on the uptake! | خودت را این‌قدر به نفهمی نزن!
+hellhörig | adj | alert, suspicious | گوش‌به‌زنگ, حساس | Diese Bemerkung machte die Ermittlerin hellhörig. | This remark made the investigator prick up her ears. | این حرف توجه خانم بازپرس را جلب کرد.
+vorausschauend | adj | forward-looking | آینده‌نگر | Eine vorausschauende Fahrweise spart Benzin. | An anticipatory driving style saves petrol. | رانندگی آینده‌نگرانه در مصرف بنزین صرفه‌جویی می‌کند.
+weitblickend | adj | far-sighted | دوراندیش | Die weitblickende Bürgermeisterin ließ früh Radwege bauen. | The far-sighted mayor had cycle paths built early on. | خانم شهردار دوراندیش زود دستور ساخت مسیر دوچرخه داد.
+kurzsichtig | adj | short-sighted | کوته‌بین, نزدیک‌بین | Es wäre kurzsichtig, bei der Bildung zu sparen. | It would be short-sighted to cut spending on education. | صرفه‌جویی در آموزش کوته‌بینی است.
+borniert | adj | narrow-minded | تنگ‌نظر, کوته‌فکر | Seine bornierte Haltung machte jede Diskussion unmöglich. | His narrow-minded attitude made any discussion impossible. | موضع تنگ‌نظرانه‌اش هر بحثی را ناممکن می‌کرد.
+verbohrt | adj | pig-headed, obstinate | لجوج, یک‌دنده | Er ist so verbohrt, dass er kein Argument gelten lässt. | He is so pig-headed that he accepts no argument. | آن‌قدر یک‌دنده است که هیچ استدلالی را نمی‌پذیرد.
+Scharfsinn | m | acumen | تیزهوشی | Mit großem Scharfsinn löste die Kommissarin den Fall. | The inspector solved the case with great acumen. | خانم کارآگاه با تیزهوشی فراوان پرونده را حل کرد.
+Weitblick | m | foresight, vision | دوراندیشی | Den Gründern fehlte es nicht an Weitblick. | The founders did not lack foresight. | بنیان‌گذاران از دوراندیشی بی‌بهره نبودند.
+Geistesblitz | m | brainwave, flash of inspiration | جرقهٔ ذهنی | Unter der Dusche hatte er plötzlich einen Geistesblitz. | He suddenly had a brainwave in the shower. | زیر دوش ناگهان جرقه‌ای در ذهنش زد.
+Hirngespinst | n | figment of the imagination, pipe dream | خیال خام, وهم | Die angebliche Verschwörung ist ein reines Hirngespinst. | The alleged conspiracy is a pure figment of the imagination. | آن توطئهٔ ادعایی خیال خامی بیش نیست.
+ein Licht aufgehen | expr | to see the light, the penny drops | دوزاری کسی افتادن | Jetzt geht mir endlich ein Licht auf! | Now the penny has finally dropped! | حالا بالاخره دوزاری‌ام افتاد!

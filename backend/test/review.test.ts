@@ -93,6 +93,35 @@ describe("review: alle Vokabeln", () => {
     expect(await ids("nichts")).toEqual([]);
   });
 
+  it("filters machine-written entries and shows example sentences", async () => {
+    await db.run("UPDATE senses SET source = 'ai:course' WHERE lexeme_id = 3 AND gloss = 'Haus'");
+    await db.run("INSERT INTO examples (lexeme_id, text, translation, translation_lang, source) VALUES (2, 'کتاب خوب', 'good book', 'en', 'ai:course'), (2, 'کتاب خوب', 'gutes Buch', 'de', 'ai:course')");
+    const { body } = await get("/review/lexemes?lang=fa&origin=ai", expert);
+    expect(body.total).toBe(2);
+    expect(body.items.map((i: any) => i.id)).toEqual([2, 3]);
+    expect(body.items[0].examples.map((e: any) => e.translation)).toEqual(["gutes Buch"]);
+  });
+
+  it("stores verdicts on lessons and letters per language pair", async () => {
+    const post = (body: object, token = expert) =>
+      app.request("/review/content", { method: "POST", headers: { "content-type": "application/json", authorization: `Bearer ${token}` }, body: JSON.stringify(body) });
+    const lesson = { kind: "lesson", lang: "fa", itemId: "ezafe", glossLang: "de", status: "needs_fix", note: "Aufgabe 3", hash: "a1" };
+    expect((await post(lesson, outsider)).status).toBe(403);
+    expect((await post(lesson, otherLang)).status).toBe(403);
+    expect((await post({ ...lesson, note: null })).status).toBe(400); // Fehler ohne Beschreibung
+    expect((await post(lesson)).status).toBe(200);
+    expect((await post({ ...lesson, kind: "glyph", itemId: "ب", status: "approved", note: null })).status).toBe(200);
+    const list = (await get("/review/content?lang=fa", expert)).body;
+    expect(list).toMatchObject([
+      { kind: "glyph", itemId: "ب", status: "approved", note: null },
+      { kind: "lesson", itemId: "ezafe", status: "needs_fix", note: "Aufgabe 3", hash: "a1", reviewedBy: "rv-expert" },
+    ]);
+    await post({ ...lesson, status: "approved", note: null, hash: "b2" });
+    expect((await get("/review/content?lang=fa", expert)).body[1]).toMatchObject({ status: "approved", note: null, hash: "b2" });
+    expect((await get("/review/content?lang=fa&glossLang=en", expert)).body).toEqual([]);
+    expect((await get("/review/content?lang=fa", outsider)).status).toBe(403);
+  });
+
   it("reflects approve, flag and editSense in listing and summary", async () => {
     expect((await get("/review/summary?lang=fa", expert)).body).toEqual({ total: 4, approved: 0, needsFix: 0, unreviewed: 4, missingGloss: 2 });
     expect((await act(1, { action: "approve", glossLang: "de" })).status).toBe(200);

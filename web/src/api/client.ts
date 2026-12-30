@@ -13,6 +13,7 @@ import type {
   LexemeSummary,
   PullResponse,
   PushResponse,
+  ContentReview,
   ReviewLexemeList,
   ReviewSummary,
   SeedJob,
@@ -281,6 +282,10 @@ export const review = {
     for (const [k, v] of Object.entries(params)) if (v !== undefined && v !== "") qs.set(k, String(v));
     return request<ReviewLexemeList>(`/review/lexemes?${qs}`, { token });
   },
+  content: (token: string, lang: string, glossLang: string) =>
+    request<ContentReview[]>(`/review/content?lang=${lang}&glossLang=${glossLang}`, { token }),
+  setContent: (token: string, body: Pick<ContentReview, "kind" | "itemId" | "status" | "note" | "hash"> & { lang: string; glossLang: string }) =>
+    request<{ ok: boolean }>("/review/content", { method: "POST", body, token }),
   summary: (token: string, lang: string, glossLang: string) =>
     request<ReviewSummary>(`/review/summary?lang=${lang}&glossLang=${glossLang}`, { token }),
 };

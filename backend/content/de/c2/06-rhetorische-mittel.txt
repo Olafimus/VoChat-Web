@@ -1,0 +1,41 @@
+title: Rhetorik und Essay | Rhetoric and the essay | بلاغت و جستارنویسی
+description: Du kannst rhetorische Mittel erkennen und den Aufbau eines Essays oder einer Rede analysieren. | You can recognise rhetorical devices and analyse how an essay or speech is built. | می‌توانید آرایه‌های بلاغی را تشخیص دهید و ساختار جستار یا سخنرانی را تحلیل کنید.
+== sentences
+Ein guter Essay stellt Fragen, statt fertige Antworten zu liefern. | A good essay asks questions instead of delivering ready-made answers. | جستار خوب به‌جای پاسخ‌های آماده، پرسش پیش می‌کشد.
+Die Rednerin überzeugte durch klare Gliederung und anschauliche Beispiele. | The speaker convinced through a clear structure and vivid examples. | سخنران با ساختاری روشن و مثال‌های ملموس شنوندگان را قانع کرد.
+Wer die Gegenargumente kennt, kann sie frühzeitig entkräften. | If you know the counterarguments, you can refute them early on. | کسی که استدلال‌های مخالف را بشناسد، می‌تواند پیشاپیش آن‌ها را رد کند.
+Rhetorische Mittel wirken am stärksten, wenn man sie kaum bemerkt. | Rhetorical devices work best when you barely notice them. | آرایه‌های بلاغی وقتی بیشترین اثر را دارند که کمتر به چشم بیایند.
+Sachliche Kritik darf scharf sein, ohne persönlich zu werden. | Factual criticism may be sharp without getting personal. | نقد مستدل می‌تواند تند باشد، بی‌آنکه شخصی شود.
+Am Ende des Textes greift der Autor das Eingangsbild wieder auf. | At the end of the text the author takes up the opening image again. | در پایان متن، نویسنده دوباره به تصویر آغازین برمی‌گردد.
+== words
+Allegorie | f | allegory | تمثیل | Die Fabel ist eine Allegorie auf den Machtmissbrauch. | The fable is an allegory of the abuse of power. | این حکایت تمثیلی از سوءاستفاده از قدرت است.
+Anapher | f | anaphora | تکرار آغازین | Die Anapher am Satzanfang verleiht der Rede Nachdruck. | The anaphora at the start of each sentence gives the speech emphasis. | تکرار آغازین در ابتدای جمله‌ها به سخنرانی تأکید می‌بخشد.
+Antithese | f | antithesis | تقابل, برابرنهاد | Der Dichter arbeitet mit der Antithese von Licht und Dunkel. | The poet works with the antithesis of light and dark. | شاعر از تقابل نور و تاریکی بهره می‌گیرد.
+Hyperbel | f | hyperbole | اغراق, مبالغه | „Ein Meer von Tränen“ ist eine klassische Hyperbel. | "A sea of tears" is a classic hyperbole. | «دریایی از اشک» نمونه‌ای کلاسیک از اغراق است.
+Litotes | f | litotes | نفیِ ضدّ برای تأکید | „Nicht übel“ ist eine Litotes und bedeutet ein Lob. | "Not bad" is a litotes and amounts to praise. | «بد نیست» نفیِ ضدّ برای تأکید است و معنای تعریف دارد.
+Paradoxon | n | paradox | تناقض‌نما, پارادوکس | Es ist ein Paradoxon, dass mehr Auswahl oft unzufriedener macht. | It is a paradox that more choice often makes people less satisfied. | این تناقض‌نماست که حق انتخاب بیشتر اغلب آدم را ناراضی‌تر می‌کند.
+Oxymoron | n | oxymoron | متناقض‌نمای لفظی | „Beredtes Schweigen“ ist ein bekanntes Oxymoron. | "Eloquent silence" is a well-known oxymoron. | «سکوت گویا» متناقض‌نمای لفظی شناخته‌شده‌ای است.
+Analogie | f | analogy | قیاس | Der Vortrag zieht eine Analogie zwischen Gehirn und Computer. | The lecture draws an analogy between brain and computer. | سخنرانی میان مغز و رایانه قیاسی برقرار می‌کند.
+Zuspitzung | f | pointed formulation, sharpening | تندتر کردن مطلب | Die Zuspitzung im letzten Absatz war beabsichtigt. | The sharpening in the last paragraph was intentional. | تندتر کردن لحن در بند آخر عمدی بود.
+Überspitzung | f | overstatement, exaggeration | غلو, زیاده‌روی در بیان | Diese Überspitzung schadet seiner sonst klugen Argumentation. | This overstatement harms his otherwise clever argument. | این غلو به استدلال در کل هوشمندانهٔ او لطمه می‌زند.
+Polemik | f | polemic | جدل‌پردازی | Statt Argumenten bot er nur billige Polemik. | Instead of arguments he offered only cheap polemic. | به‌جای استدلال فقط جدل‌پردازی سطحی تحویل داد.
+Pamphlet | n | lampoon, polemical tract | هجونامه | Gegen die Reform erschien ein wütendes Pamphlet. | A furious lampoon appeared attacking the reform. | علیه آن اصلاحات هجونامه‌ای خشمگین منتشر شد.
+Traktat | n | treatise | رساله | Der Philosoph verfasste ein Traktat über die Toleranz. | The philosopher wrote a treatise on tolerance. | آن فیلسوف رساله‌ای دربارهٔ مدارا نوشت.
+Einleitungssatz | m | opening sentence | جملهٔ آغازین | Schon der Einleitungssatz weckt die Neugier. | The very opening sentence arouses curiosity. | همان جملهٔ آغازین کنجکاوی را برمی‌انگیزد.
+Leitgedanke | m | guiding idea, central theme | اندیشهٔ محوری | Freiheit ist der Leitgedanke des gesamten Essays. | Freedom is the guiding idea of the whole essay. | آزادی اندیشهٔ محوری کل جستار است.
+Kerngedanke | m | core idea | لبّ مطلب, ایدهٔ اصلی | Fassen Sie den Kerngedanken in einem Satz zusammen. | Summarise the core idea in one sentence. | ایدهٔ اصلی را در یک جمله خلاصه کنید.
+Zwischenfazit | n | interim conclusion | جمع‌بندی میانی | An dieser Stelle lohnt sich ein kurzes Zwischenfazit. | At this point a brief interim conclusion is worthwhile. | در اینجا یک جمع‌بندی میانی کوتاه مفید است.
+Schlusswort | n | closing words | سخن پایانی | In ihrem Schlusswort dankte sie allen Beteiligten. | In her closing words she thanked everyone involved. | در سخن پایانی از همهٔ دست‌اندرکاران تشکر کرد.
+Appell | m | appeal | فراخوان, درخواست | Die Rede endete mit einem Appell an die Vernunft. | The speech ended with an appeal to reason. | سخنرانی با دعوت به خردورزی پایان یافت.
+Suggestivfrage | f | leading question | پرسش القایی | Der Anwalt wurde wegen einer Suggestivfrage unterbrochen. | The lawyer was interrupted because of a leading question. | حرف وکیل به خاطر پرسشی القایی قطع شد.
+Scheinargument | n | spurious argument | استدلال ظاهری | Bei näherem Hinsehen entpuppt sich das als Scheinargument. | On closer inspection it turns out to be a spurious argument. | با نگاهی دقیق‌تر معلوم می‌شود استدلالی ظاهری بیش نیست.
+Totschlagargument | n | conversation stopper, knock-down argument | استدلالی برای بستن دهان طرف | „Das war schon immer so“ ist ein typisches Totschlagargument. | "It's always been that way" is a typical conversation stopper. | «همیشه همین بوده» نمونهٔ رایج حرفی است که فقط دهان طرف را می‌بندد.
+Haarspalterei | f | hair-splitting | مو از ماست کشیدن | Ob Fehler oder Versehen, das ist doch Haarspalterei. | Whether mistake or oversight, that's just hair-splitting. | اشتباه باشد یا سهو، این دیگر مو از ماست کشیدن است.
+polemisieren | verb | to polemicise | جدل کردن | Er polemisiert lieber, als sachlich zu diskutieren. | He would rather polemicise than discuss objectively. | ترجیح می‌دهد جدل کند تا اینکه منطقی بحث کند.
+überspitzen | verb | to overstate, to exaggerate | غلو کردن | Etwas überspitzt könnte man sagen, niemand liest mehr. | Overstating it somewhat, one could say nobody reads any more. | با کمی غلو می‌شود گفت دیگر کسی کتاب نمی‌خواند.
+ausholen | verb | to go back a long way, to elaborate at length | مقدمه‌چینی کردن | Um das zu erklären, muss ich etwas weiter ausholen. | To explain that, I have to go back a bit further. | برای توضیح این موضوع باید کمی مقدمه‌چینی کنم.
+vorwegnehmen | verb | to anticipate | پیشاپیش گفتن | Ich möchte das Ergebnis gleich vorwegnehmen. | I would like to anticipate the result right away. | می‌خواهم نتیجه را همین حالا پیشاپیش بگویم.
+auf etwas anspielen | expr | to allude to something | به چیزی اشاره‌ای تلویحی کردن | Mit diesem Titel spielt der Autor auf die Bibel an. | With this title the author alludes to the Bible. | نویسنده با این عنوان اشاره‌ای تلویحی به انجیل دارد.
+bildhaft | adj | vivid, figurative | تصویری | Ihre bildhafte Sprache zieht die Leser in den Bann. | Her vivid language captivates readers. | زبان تصویری او خوانندگان را مجذوب می‌کند.
+sinnbildlich | adj | symbolic, emblematic | نمادین | Die verschlossene Tür steht sinnbildlich für sein Schweigen. | The locked door is symbolic of his silence. | درِ قفل‌شده به‌شکلی نمادین بیانگر سکوت اوست.
+plakativ | adj | striking, simplistic | شعاری, چشمگیر و ساده‌شده | Die Überschrift ist sehr plakativ formuliert. | The headline is worded in a very simplistic, striking way. | تیتر بسیار شعاری نوشته شده است.

@@ -1,0 +1,40 @@
+title: Lyrik und Erzählkunst | Poetry and narrative art | شعر و هنر داستان‌گویی
+description: Du kannst Gedichtformen, Erzähltechniken und den Stil literarischer Werke genau beschreiben. | You can describe poetic forms, narrative techniques and the style of literary works precisely. | شما می‌توانید قالب‌های شعری، شگردهای روایت و سبک آثار ادبی را دقیق توصیف کنید.
+== sentences
+Die Ode wird selten so eindringlich rezitiert wie heute Abend. | The ode is rarely recited as movingly as tonight. | این قصیدهٔ غنایی کمتر به گیرایی امشب دکلمه می‌شود.
+Im Sonett reimen sich die Verse nach einem strengen Muster. | In the sonnet the lines rhyme according to a strict pattern. | در غزلوارهٔ سونت، مصراع‌ها بر پایهٔ الگویی سخت‌گیرانه هم‌قافیه می‌شوند.
+Eine lange Rückblende unterbricht die eigentliche Handlung des Romans. | A long flashback interrupts the actual plot of the novel. | یک بازگشت به گذشتهٔ طولانی، ماجرای اصلی رمان را قطع می‌کند.
+Der Regisseur will den berühmten Briefroman im nächsten Jahr verfilmen. | The director wants to film the famous epistolary novel next year. | کارگردان می‌خواهد سال آینده از آن رمان نامه‌نگارانهٔ مشهور فیلم بسازد.
+Seine bildreiche Sprache macht selbst alltägliche Szenen lyrisch. | His richly figurative language makes even everyday scenes lyrical. | زبان پرتصویر او حتی صحنه‌های روزمره را شاعرانه می‌کند.
+Die Erstausgabe dieses Werkes ist heute sehr wertvoll. | The first edition of this work is very valuable today. | چاپ نخست این اثر امروز بسیار ارزشمند است.
+== words
+Epik | f | narrative literature, epic poetry | ادبیات داستانی | Zur Epik gehören unter anderem Romane und Novellen. | Narrative literature includes novels and novellas, among other things. | ادبیات داستانی از جمله رمان‌ها و داستان‌های بلند را در بر می‌گیرد.
+Sonett | n | sonnet | سونت, غزلواره | Ein klassisches Sonett besteht aus vierzehn Versen. | A classic sonnet consists of fourteen lines. | سونت کلاسیک از چهارده مصراع تشکیل می‌شود.
+Ode | f | ode | چکامه, قصیدهٔ غنایی | Der Dichter widmete der Freiheit eine feierliche Ode. | The poet dedicated a solemn ode to freedom. | شاعر چکامه‌ای باشکوه در ستایش آزادی سرود.
+Elegie | f | elegy | مرثیه, سوگ‌سروده | In seiner Elegie beklagt er den Verlust der Heimat. | In his elegy he laments the loss of his homeland. | او در مرثیهٔ خود از دست رفتن وطن را سوگواری می‌کند.
+Versmaß | n | metre | وزن شعر | Das Versmaß des Gedichts ist auffallend unregelmäßig. | The metre of the poem is strikingly irregular. | وزن این شعر به‌طرز چشمگیری نامنظم است.
+Kehrreim | m | refrain | برگردان, ترجیع | Nach jeder Strophe wiederholt sich derselbe Kehrreim. | The same refrain is repeated after every stanza. | پس از هر بند همان برگردان تکرار می‌شود.
+Endreim | m | end rhyme | قافیهٔ پایانی | Moderne Lyrik verzichtet häufig auf den Endreim. | Modern poetry often does without end rhyme. | شعر نو اغلب از قافیهٔ پایانی چشم می‌پوشد.
+Stabreim | m | alliteration, alliterative verse | واج‌آرایی آغازین | Die Wendung „Haus und Hof“ ist ein Stabreim. | The phrase "Haus und Hof" is an example of alliteration. | عبارت «Haus und Hof» نمونه‌ای از واج‌آرایی آغازین است.
+Zeilensprung | m | enjambment | پیوستگی مصراع‌ها, دوانیدن معنا | Durch den Zeilensprung fließt der Satz in den nächsten Vers. | Through enjambment the sentence flows into the next line. | با دوانیدن معنا، جمله به مصراع بعد کشیده می‌شود.
+Bewusstseinsstrom | m | stream of consciousness | جریان سیال ذهن | Der Bewusstseinsstrom gibt ungeordnet die Gedanken der Figur wieder. | The stream of consciousness renders the character's thoughts in no order. | جریان سیال ذهن افکار شخصیت را بی‌نظم بازتاب می‌دهد.
+Erzählinstanz | f | narrative voice, narrator | راوی, مرجع روایت | Die Erzählinstanz weiß mehr als alle Figuren zusammen. | The narrative voice knows more than all the characters put together. | راوی بیش از همهٔ شخصیت‌ها روی هم می‌داند.
+Binnenhandlung | f | inner story, embedded narrative | داستان درونی, روایت درونه‌ای | Die Binnenhandlung spielt Jahrzehnte vor dem Rahmengeschehen. | The inner story takes place decades before the framing events. | داستان درونی ده‌ها سال پیش از رویدادهای قاب رخ می‌دهد.
+Rückblende | f | flashback | بازگشت به گذشته | In einer Rückblende erfahren wir von seiner Kindheit. | In a flashback we learn about his childhood. | در یک بازگشت به گذشته از کودکی او باخبر می‌شویم.
+Vorausdeutung | f | foreshadowing | پیش‌آگهی, زمینه‌چینی | Der Sturm am Anfang ist eine Vorausdeutung auf das Unglück. | The storm at the beginning foreshadows the disaster. | توفان آغاز داستان پیش‌آگهی فاجعه است.
+Entwicklungsroman | m | novel of development | رمان رشد و تکوین | Der Entwicklungsroman begleitet einen jungen Menschen beim Reifen. | The novel of development follows a young person as they mature. | رمان رشد و تکوین بالیدن انسانی جوان را دنبال می‌کند.
+Briefroman | m | epistolary novel | رمان نامه‌نگارانه | Der Briefroman besteht ausschließlich aus Briefen der Figuren. | The epistolary novel consists solely of the characters' letters. | این رمان نامه‌نگارانه تنها از نامه‌های شخصیت‌ها تشکیل شده است.
+Schlüsselroman | m | roman à clef | رمان کلیددار | Im Schlüsselroman verbergen sich reale Personen hinter erfundenen Namen. | In a roman à clef real people hide behind invented names. | در رمان کلیددار آدم‌های واقعی پشت نام‌های ساختگی پنهان‌اند.
+Gesamtausgabe | f | complete edition | مجموعهٔ کامل آثار | Die Gesamtausgabe seiner Werke umfasst zwölf Bände. | The complete edition of his works comprises twelve volumes. | مجموعهٔ کامل آثار او دوازده جلد است.
+Erstausgabe | f | first edition | چاپ اول | Der Sammler suchte jahrelang nach dieser Erstausgabe. | The collector searched for this first edition for years. | آن مجموعه‌دار سال‌ها در پی این چاپ اول بود.
+Weltliteratur | f | world literature | ادبیات جهان | Dieser Roman zählt zu den großen Werken der Weltliteratur. | This novel counts among the great works of world literature. | این رمان از آثار بزرگ ادبیات جهان به شمار می‌رود.
+Sprachgewalt | f | power of language, eloquence | قدرت بیان, توان کلامی | Die Sprachgewalt der Autorin beeindruckt selbst strenge Kritiker. | The author's power of language impresses even harsh critics. | قدرت بیان نویسنده حتی منتقدان سخت‌گیر را تحت تأثیر قرار می‌دهد.
+reimen auf | expr | to rhyme with | قافیه کردن با, هم‌قافیه بودن با | Auf das Wort „Herz“ lässt sich leicht „Schmerz“ reimen. | It is easy to rhyme "Schmerz" with the word "Herz". | به‌آسانی می‌توان «Schmerz» را با واژهٔ «Herz» قافیه کرد.
+vertonen | verb | to set to music | آهنگ ساختن برای | Viele Komponisten haben dieses Gedicht vertont. | Many composers have set this poem to music. | آهنگسازان بسیاری برای این شعر آهنگ ساخته‌اند.
+verfilmen | verb | to film, to adapt for the screen | از روی اثری فیلم ساختن | Die Novelle wurde bereits dreimal verfilmt. | The novella has already been filmed three times. | تاکنون سه بار از روی این داستان بلند فیلم ساخته‌اند.
+rezitieren | verb | to recite | دکلمه کردن, از بر خواندن | Der alte Lehrer konnte stundenlang Gedichte rezitieren. | The old teacher could recite poems for hours. | آن معلم پیر می‌توانست ساعت‌ها شعر از بر بخواند.
+lyrisch | adj | lyrical | غنایی, شاعرانه | Die Landschaftsbeschreibung klingt beinahe lyrisch. | The description of the landscape sounds almost lyrical. | توصیف منظره تقریباً شاعرانه به گوش می‌رسد.
+episch | adj | epic, narrative | حماسی, روایی | Der Film erzählt die Familiengeschichte in epischer Breite. | The film tells the family story on an epic scale. | فیلم سرگذشت خانواده را با گسترهٔ حماسی روایت می‌کند.
+sprachgewaltig | adj | eloquent, linguistically powerful | خوش‌بیان, توانا در سخن | Sein sprachgewaltiges Debüt wurde sofort gefeiert. | His linguistically powerful debut was acclaimed at once. | نخستین اثر او با نثر قدرتمندش بی‌درنگ ستوده شد.
+bildreich | adj | rich in imagery | پرتصویر, پر از استعاره | Die persische Lyrik ist außerordentlich bildreich. | Persian poetry is extraordinarily rich in imagery. | شعر غنایی فارسی فوق‌العاده پرتصویر است.
+tiefgründig | adj | profound | عمیق, پرمغز | Hinter der schlichten Geschichte steckt eine tiefgründige Frage. | Behind the simple story lies a profound question. | پشت این داستان ساده پرسشی عمیق نهفته است.

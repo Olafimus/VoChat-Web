@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { buildChoices, gradeAttempt, isWritable, type Grade, type Strictness } from "@vochat/shared";
+import { buildChoices, gradeAttempt, type Grade, type Strictness } from "@vochat/shared";
 import { localText, num, t, tn, uiLang, uiLocale } from "../../lib/i18n";
 import { useSession } from "../../session";
 import { formatKun, glyphAnswer, glyphLang, markGlyphKnown, recordGlyphAnswer, recordTrace, useGlyphStrokes, type GlyphInfo } from "../../lib/glyphs";
@@ -207,6 +207,8 @@ export function GlyphFacts({ glyph, compact = false }: { glyph: GlyphInfo; compa
 
 const FORM_LABEL = [t("Am Anfang"), t("In der Mitte"), t("Am Ende")];
 
+const FORM_PROMPT = { start: t("Schreibe den Buchstaben am Wortanfang"), middle: t("Schreibe den Buchstaben in der Wortmitte"), end: t("Schreibe den Buchstaben am Wortende") };
+
 /** Persisch: wie der Buchstabe im Wort aussieht, und Wörter damit. */
 export function GlyphWordForms({ glyph }: { glyph: GlyphInfo }) {
   if (!glyph.forms && !glyph.examples?.length) return null;
@@ -239,10 +241,9 @@ export function GlyphWordForms({ glyph }: { glyph: GlyphInfo }) {
 /** Ein neues Zeichen kennenlernen: ansehen, im Wort sehen, nachzeichnen, einmal aus dem Gedächtnis schreiben. Keine Lernpunkte. */
 function IntroStep({ lang, item, onDone, onKnown }: { lang: string; item: SessionItem; onDone: () => void; onKnown: () => void }) {
   const { glyph } = item;
-  const writable = isWritable(glyph.script);
-  const strokes = useGlyphStrokes(lang, writable ? glyph : null);
+  const strokes = useGlyphStrokes(lang, glyph);
   const inWords = !!glyph.forms || !!glyph.examples?.length;
-  const steps = ["look", ...(inWords ? ["words"] : []), ...(writable ? ["trace", "write"] : [])];
+  const steps = ["look", ...(inWords ? ["words"] : []), "trace", "write"];
   const [at, setAt] = useState(0);
   const [done, setDone] = useState(false);
   const step = steps[at];
@@ -252,7 +253,7 @@ function IntroStep({ lang, item, onDone, onKnown }: { lang: string; item: Sessio
     if (at + 1 < steps.length) setAt(at + 1);
     else onDone();
   };
-  if (writable && !strokes) return <div className="card center-card muted">{t("Lade Strichdaten …")}</div>;
+  if (!strokes) return <div className="card center-card muted">{t("Lade Strichdaten …")}</div>;
   const drawing = step === "trace" || step === "write";
   return (
     <div className="card glyph-card glyph-intro" data-glyph-step={step}>
@@ -305,7 +306,7 @@ function WritePrompt({ glyph }: { glyph: GlyphInfo }) {
   return (
     <div className="write-prompt">
       <span className="muted small">
-        {glyph.script === "farsi" ? t("Schreibe den Buchstaben") : glyph.script === "farsi_digits" ? t("Schreibe die Ziffer") : glyph.script === "kanji" ? t("Schreibe das Kanji für") : glyph.script === "hiragana" ? t("Schreibe das Hiragana") : t("Schreibe das Katakana")}
+        {glyph.script === "farsi_forms" ? FORM_PROMPT[glyph.row as keyof typeof FORM_PROMPT] : glyph.script === "farsi" ? t("Schreibe den Buchstaben") : glyph.script === "farsi_digits" ? t("Schreibe die Ziffer") : glyph.script === "kanji" ? t("Schreibe das Kanji für") : glyph.script === "hiragana" ? t("Schreibe das Hiragana") : t("Schreibe das Katakana")}
       </span>
       <GlyphFacts glyph={glyph} compact />
     </div>

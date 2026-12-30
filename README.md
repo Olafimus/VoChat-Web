@@ -54,7 +54,7 @@ docs/              DICTIONARY_SOURCES.md (Quellen & Status), ARCHITECTURE.md (De
 ## Funktionen
 
 - **Chat:** Wort oder Wendung eingeben, Treffer mit Bedeutungen, Beispielen und Niveau anzeigen, „+ Lernen“.
-- **Lernen in drei Formaten:** Karteikarte (Wort → Bedeutung), Umdrehen (Bedeutung → Wort) und Tippen.
+- **Lernen in drei Formaten:** Tippen (Standard), Karteikarte (Wort → Bedeutung) und Umdrehen (Bedeutung → Wort).
   Beim Tippen gilt: höchstens ein Fehler je 10 Buchstaben (kurze Wörter müssen exakt stimmen);
   Groß-/Kleinschreibung, Satzzeichen und persische Schreibvarianten werden ignoriert.
 - **Lernplaner mit Gedächtnismodell (FSRS):** Wiederholung genau dann, wenn ein Wort unter deine Zielquote zu rutschen droht;
@@ -84,7 +84,7 @@ docs/              DICTIONARY_SOURCES.md (Quellen & Status), ARCHITECTURE.md (De
   werden gefunden – auch gebeugte Formen („aß“ → essen) – und lassen sich mit einem Tipp lernen.
 - **Aussprache:** 🔊 überall – echte Aufnahmen (Lingua Libre/Wikimedia Commons), sonst Gerätestimme, sonst eSpeak NG.
 - **Challenges:** Arbeitsbücher an Freunde schicken (Duell/Gruppe), Wochen-Challenges, Rangliste.
-- **Expertenprüfung:** alles startet ungeprüft; Korrekturen ziehen ähnliche Einträge nach vorn; Verlauf, Kommentarbäume, Punkte.
+- **Expertenprüfung:** Wörter, Grammatik-Lektionen und persische Buchstaben; alles startet ungeprüft; Korrekturen ziehen ähnliche Einträge nach vorn; Verlauf, Kommentarbäume, Punkte.
 - **Vokabeln mit Extras:** neben der Hauptbedeutung weitere Übersetzungen, eigene Beispielsätze (mit Übersetzung) und eine
   persönliche Notiz je Wort – sichtbar in der Wortliste und nach dem Aufdecken beim Lernen.
 - **Wortformen & Beziehungen:** In den Details einer Vokabel stehen Konjugation (je Zeit/Modus mit Pronomen), Deklination,

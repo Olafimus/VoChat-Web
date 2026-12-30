@@ -75,6 +75,7 @@ mit dem seither eingetretenen Vergessen (φ = (1−R)/0,1, begrenzt auf [0, 1]).
 
 Grundlage ist immer die **vollständige Historie** (`replay`): Der Zeitplan wird nach jeder Antwort aus allen Antworten der
 Karte neu berechnet. So sind Offline-Antworten mehrerer Geräte nach dem Sync konsistent, und jeder Schritt ist erklärbar.
+Standard ist Tippen (`learning.ts`, `typingDefault` stellt ältere Einstellungen einmal um), Karteikarte ist wählbar.
 Bewertungen: Karteikarte/Umdrehen per Knopf (nochmal/schwer/gut/leicht, mit Vorschau des nächsten Abstands); Tippen:
 richtig = gut (über 20 s = schwer), Tippfehler = schwer, falsch = nochmal. Die Antwortzeit wird mitprotokolliert.
 
@@ -124,7 +125,7 @@ ohne Wertung später noch einmal.
 
 ### Schriften (`/glyphs`)
 
-Japanisch: Hiragana, Katakana, Kanji. Persisch: Buchstaben, verbundene Formen (nur lesen) und Ziffern. Modi: Kennenlernen (ohne
+Japanisch: Hiragana, Katakana, Kanji. Persisch: Buchstaben, verbundene Formen und Ziffern, alle auch zum Schreiben. Modi: Kennenlernen (ohne
 Lernpunkte), Erkennen, Nachzeichnen, Masterclass. Persische Punkte dürfen in beliebiger Folge gesetzt werden (`looseDots`). Im Lernpfad
 und bei der Einrichtung steht die Schrift für Einsteiger an erster Stelle.
 
@@ -332,6 +333,9 @@ Knopf an/aus, Stimme (automatisch / nur Gerät / nur erzeugt), Autoplay beim Ler
 ## Expertenprüfung, Verlauf und Punkte
 
 - Jedes Lexem gilt als **ungeprüft**, bis ein Experte der Sprache (oder Admin) es prüft – auch importierte Standarddaten.
+  Lektionen und persische Schriftzeichen liegen als Dateien in der App; ihr Prüfstand steht in `content_reviews` (Reiter
+  „Lektionen“, `/review/content`). `hash` ist die geprüfte Fassung: Ändert sich der Inhalt, gilt er wieder als offen.
+  `/review/lexemes?origin=ai` zeigt nur Einträge mit maschinell geschriebenen Bedeutungen oder Beispielen.
   Die Prüfung gilt je **Sprachpaar** (z. B. Persisch→Deutsch); Persisch→Englisch bleibt davon unberührt. Warteschlange,
   Liste und Zusammenfassung werden für die gewählte „Übersetzungen in“-Sprache ausgewertet.
 - Seite „Experten“ (Community): Filter offen / verdächtig / mit Fehler / geprüft; Aussprache setzen, Bedeutungen korrigieren,

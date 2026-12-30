@@ -1,0 +1,40 @@
+title: Musik, Bühne und Klang | Music, stage and sound | موسیقی، صحنه و آوا
+description: Du kannst über Konzerte, Opern und Klänge differenziert sprechen. | You can talk in detail about concerts, operas and sounds. | شما می‌توانید دربارهٔ کنسرت، اپرا و آواها با دقت صحبت کنید.
+== sentences
+Der Kapellmeister studiert die Partitur bis spät in die Nacht. | The conductor studies the score late into the night. | رهبر ارکستر تا دیروقت شب پارتیتور را مطالعه می‌کند.
+Nach dem kurzen Vorspiel setzt die Sängerin mit ihrer Arie ein. | After the short prelude the singer begins her aria. | پس از پیش‌درآمدی کوتاه، خواننده آریای خود را آغاز می‌کند.
+Das Streichquartett spielte so virtuos, dass das Publikum jubelte. | The string quartet played so brilliantly that the audience cheered. | کوارتت زهی چنان چیره‌دستانه نواخت که تماشاگران هلهله کردند.
+Hinter der Kulisse wartet die Souffleuse auf ihr Zeichen. | Behind the scenery the prompter waits for her cue. | پشت دکور، سوفلور منتظر علامت خود است.
+Als die Fanfaren ertönen, tritt der König ins Rampenlicht. | As the fanfares sound, the king steps into the limelight. | با به صدا درآمدن شیپورها، پادشاه زیر نور صحنه می‌آید.
+Die letzten Töne verklingen, und im Saal bleibt es still. | The last notes die away, and the hall remains silent. | آخرین نغمه‌ها محو می‌شوند و سالن در سکوت می‌ماند.
+== words
+Partitur | f | score | پارتیتور | Der Dirigent blättert in der Partitur eine Seite weiter. | The conductor turns a page in the score. | رهبر ارکستر یک صفحه از پارتیتور را ورق می‌زند.
+Tonleiter | f | scale | گام | Jeden Morgen übt sie zuerst die Tonleiter. | Every morning she first practises the scale. | هر روز صبح اول گام‌ها را تمرین می‌کند.
+Tonart | f | key | تونالیته, مایه | Die Sinfonie steht in einer düsteren Tonart. | The symphony is in a sombre key. | این سمفونی در مایه‌ای تیره و غمگین نوشته شده است.
+Dreiklang | m | triad | آکورد سه‌صدایی | Der Dreiklang bildet die Grundlage vieler einfacher Lieder. | The triad forms the basis of many simple songs. | آکورد سه‌صدایی پایهٔ بسیاری از ترانه‌های ساده است.
+Missklang | m | dissonance, discord | صدای ناهنجار, ناهماهنگی | Ein plötzlicher Missklang ließ alle im Saal zusammenzucken. | A sudden discord made everyone in the hall wince. | صدای ناهنجار ناگهانی همه را در سالن از جا پراند.
+Wohlklang | m | euphony, melodious sound | خوش‌آوایی, آوای دلنشین | Der Wohlklang ihrer Stimme füllte den ganzen Raum. | The melodious sound of her voice filled the whole room. | آوای دلنشین صدای او تمام فضا را پر کرد.
+Vorspiel | n | prelude | پیش‌درآمد | Das Vorspiel stimmt die Zuhörer auf die Oper ein. | The prelude gets the audience in the mood for the opera. | پیش‌درآمد شنوندگان را برای حال‌وهوای اپرا آماده می‌کند.
+Zwischenspiel | n | interlude | میان‌پرده, میان‌نوازی | Während des Zwischenspiels wird die Bühne umgebaut. | The set is changed during the interlude. | هنگام میان‌نوازی صحنه را عوض می‌کنند.
+Kapellmeister | m | conductor, bandmaster | رهبر ارکستر | Der junge Kapellmeister leitet erstmals eine große Oper. | The young conductor is leading a major opera for the first time. | رهبر ارکستر جوان برای نخستین بار اپرایی بزرگ را رهبری می‌کند.
+Streichquartett | n | string quartet | کوارتت زهی | Ein Streichquartett besteht aus zwei Geigen, Bratsche und Cello. | A string quartet consists of two violins, viola and cello. | کوارتت زهی از دو ویولن، ویولا و ویولنسل تشکیل می‌شود.
+Blechbläser | m | brass player | نوازندهٔ سازهای بادی برنجی | Die Blechbläser setzen mit voller Kraft ein. | The brass players come in at full force. | نوازندگان سازهای بادی برنجی با تمام قدرت وارد می‌شوند.
+Kammermusik | f | chamber music | موسیقی مجلسی | Für Kammermusik eignet sich dieser kleine Saal hervorragend. | This small hall is ideal for chamber music. | این سالن کوچک برای موسیقی مجلسی عالی است.
+Arie | f | aria | آریا | Nach der Arie gab es minutenlangen Applaus. | After the aria the applause lasted for minutes. | پس از آریا، کف‌زدن‌ها چند دقیقه ادامه داشت.
+Rezitativ | n | recitative | رسیتاتیف, آواز گفتاری | Im Rezitativ wird die Handlung rasch vorangetrieben. | In the recitative the plot is quickly moved forward. | در رسیتاتیف ماجرا به‌سرعت پیش می‌رود.
+Libretto | n | libretto | لیبرتو, متن اپرا | Das Libretto stammt von einem bekannten Dramatiker. | The libretto is by a well-known playwright. | لیبرتوی این اپرا را نمایشنامه‌نویس سرشناسی نوشته است.
+Rampenlicht | n | limelight, footlights | نور صحنه, کانون توجه | Sie steht nicht gern im Rampenlicht. | She does not like being in the limelight. | او دوست ندارد در کانون توجه باشد.
+Souffleuse | f | prompter | سوفلور | Die Souffleuse flüsterte dem Schauspieler den fehlenden Satz zu. | The prompter whispered the missing line to the actor. | سوفلور جملهٔ فراموش‌شده را آهسته به بازیگر رساند.
+Kulisse | f | scenery, backdrop | دکور صحنه | Die Kulisse stellt eine mittelalterliche Stadt dar. | The scenery depicts a medieval town. | دکور صحنه شهری قرون‌وسطایی را نشان می‌دهد.
+Statist | m | extra | سیاهی‌لشکر | Als Statist steht er stumm im Hintergrund. | As an extra he stands silently in the background. | او به‌عنوان سیاهی‌لشکر ساکت در پس‌زمینه می‌ایستد.
+dirigieren | verb | to conduct | رهبری ارکستر کردن | Sie dirigiert das ganze Konzert auswendig. | She conducts the whole concert from memory. | او کل کنسرت را از حفظ رهبری می‌کند.
+intonieren | verb | to intone, to strike up | سر دادن, آغاز کردن آواز | Der Chor intonierte die ersten Takte ganz leise. | The choir intoned the first bars very softly. | گروه کر میزان‌های نخست را بسیار آرام سر داد.
+verklingen | verb | to die away | محو شدن, خاموش شدن | Der Applaus war noch nicht ganz verklungen. | The applause had not yet quite died away. | صدای کف‌زدن هنوز کاملاً خاموش نشده بود.
+ertönen | verb | to sound, to ring out | طنین‌انداز شدن, به صدا درآمدن | Plötzlich ertönte aus dem Nebenraum eine leise Melodie. | Suddenly a soft melody rang out from the next room. | ناگهان از اتاق کناری آهنگی ملایم به گوش رسید.
+anstimmen | verb | to strike up, to start singing | دم گرفتن, آغاز به خواندن کردن | Am Ende stimmte das Publikum ein altes Volkslied an. | At the end the audience struck up an old folk song. | در پایان تماشاگران ترانه‌ای محلی و قدیمی را دم گرفتند.
+stimmgewaltig | adj | powerful-voiced | دارای صدای پرقدرت | Der stimmgewaltige Bariton übertönte mühelos das Orchester. | The powerful baritone easily drowned out the orchestra. | باریتون پرصدا به‌آسانی صدایش را بر ارکستر چیره کرد.
+klangvoll | adj | sonorous, melodious | خوش‌طنین | Er las das Gedicht mit klangvoller Stimme vor. | He read the poem aloud in a sonorous voice. | او شعر را با صدایی خوش‌طنین خواند.
+schrill | adj | shrill | گوش‌خراش, تیز | Ein schriller Pfiff unterbrach die Probe. | A shrill whistle interrupted the rehearsal. | سوتی گوش‌خراش تمرین را قطع کرد.
+virtuos | adj | virtuoso, masterful | چیره‌دست, ماهرانه | Der Pianist spielt die schwierige Passage virtuos. | The pianist plays the difficult passage with virtuosity. | پیانیست آن بخش دشوار را چیره‌دستانه می‌نوازد.
+bühnenreif | adj | ready for the stage, theatrical | آمادهٔ اجرای صحنه‌ای, نمایشی | Ihr beleidigter Abgang war wirklich bühnenreif. | Her offended exit was truly worthy of the stage. | خروج قهرآلود او واقعاً به درد صحنهٔ تئاتر می‌خورد.
+sang- und klanglos | expr | quietly, without any fuss | بی‌سروصدا | Das Festival wurde sang- und klanglos eingestellt. | The festival was quietly discontinued. | جشنواره بی‌سروصدا تعطیل شد.

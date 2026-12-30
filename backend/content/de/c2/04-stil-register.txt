@@ -1,0 +1,47 @@
+title: Stil, Register und Sprachgefühl | Style, register and feel for language | سبک، لحن و شمّ زبانی
+description: Du kannst über Stil und Sprachebenen urteilen und Texte treffend charakterisieren. | You can judge style and registers and characterize texts aptly. | می‌توانید دربارهٔ سبک و سطح‌های زبانی داوری کنید و متن‌ها را دقیق توصیف کنید.
+== sentences
+Ein gutes Sprachgefühl entwickelt man vor allem durch viel Lesen. | A good feel for language is developed mainly by reading a lot. | شمّ زبانی خوب بیش از هر چیز با زیاد خواندن پرورش می‌یابد.
+Der Duktus des Briefes wirkt altertümlich und ein wenig gestelzt. | The style of the letter seems old-fashioned and somewhat stilted. | لحن نامه کهنه و کمی تصنعی به نظر می‌رسد.
+In der Umgangssprache klingt vieles lockerer als in der Schriftsprache. | Many things sound more casual in colloquial speech than in the written language. | خیلی چیزها در زبان محاوره راحت‌تر از زبان نوشتار به گوش می‌رسد.
+Statt klar zu formulieren, versteckt er sich hinter Worthülsen. | Instead of putting things clearly, he hides behind empty phrases. | به‌جای آنکه روشن بیان کند، پشت عبارت‌های توخالی پنهان می‌شود.
+Ihre Ironie ist süffisant, aber niemals verletzend. | Her irony is smug but never hurtful. | طنز او پرکنایه است، اما هرگز آزاردهنده نیست.
+Die Übersetzerin traf das Sprachregister des Originals genau. | The translator matched the register of the original exactly. | مترجم لحن زبانی متن اصلی را دقیقاً درآورد.
+== words
+Sprachgefühl | n | feel for language | شمّ زبانی | Mein Sprachgefühl sagt mir, dass der Satz falsch ist. | My feel for language tells me the sentence is wrong. | شمّ زبانی‌ام می‌گوید این جمله غلط است.
+Duktus | m | characteristic style, flow | سبک و سیاق | Der Duktus der Rede erinnert an eine Predigt. | The style of the speech is reminiscent of a sermon. | سبک و سیاق سخنرانی آدم را یاد موعظه می‌اندازد.
+Wortwahl | f | choice of words | گزینش واژه‌ها | Seine Wortwahl war in dieser Lage sehr unglücklich. | His choice of words was very unfortunate in that situation. | واژه‌هایی که در آن موقعیت برگزید بسیار نابجا بود.
+Sprachregister | n | language register | سطح زبانی, لحن زبانی | Je nach Anlass wechselt sie mühelos das Sprachregister. | She switches register effortlessly depending on the occasion. | او بسته به موقعیت به‌راحتی سطح زبانی‌اش را عوض می‌کند.
+Fachjargon | m | technical jargon | زبان تخصصی | Der Arzt erklärte die Diagnose ohne Fachjargon. | The doctor explained the diagnosis without technical jargon. | پزشک تشخیص را بدون اصطلاحات تخصصی توضیح داد.
+Umgangssprache | f | colloquial language | زبان محاوره | Dieses Wort gehört eher in die Umgangssprache. | This word belongs more to colloquial language. | این واژه بیشتر به زبان محاوره تعلق دارد.
+Schriftsprache | f | written language | زبان نوشتار | In der Schriftsprache wird der Genitiv häufiger verwendet. | The genitive is used more often in the written language. | در زبان نوشتار حالت اضافی بیشتر به کار می‌رود.
+Kauderwelsch | n | gibberish | زبان اجق‌وجق, بلغور نامفهوم | Die Anleitung ist ein unverständliches Kauderwelsch. | The instructions are incomprehensible gibberish. | دفترچهٔ راهنما پر از جمله‌های اجق‌وجق و نامفهوم است.
+Worthülse | f | empty phrase | عبارت توخالی | „Nachhaltigkeit“ ist in diesem Prospekt nur eine Worthülse. | In this brochure "sustainability" is just an empty phrase. | «پایداری» در این بروشور فقط واژه‌ای توخالی است.
+Euphemismus | m | euphemism | حسن تعبیر | „Freisetzung“ ist ein Euphemismus für Entlassung. | "Release" is a euphemism for dismissal. | «رهاسازی نیرو» حسن تعبیری برای اخراج است.
+Neologismus | m | neologism | واژهٔ نوساخته | Jedes Jahr findet so mancher Neologismus den Weg ins Wörterbuch. | Every year many a neologism finds its way into the dictionary. | هر سال چند واژهٔ نوساخته راهی به فرهنگ لغت پیدا می‌کند.
+Anglizismus | m | anglicism | واژهٔ وام‌گرفته از انگلیسی | Manche stören sich an jedem neuen Anglizismus. | Some people are bothered by every new anglicism. | بعضی‌ها از هر واژهٔ انگلیسی تازه‌واردی ناراحت می‌شوند.
+Archaismus | m | archaism | واژهٔ کهنه | „Weiland“ ist ein Archaismus, den kaum jemand noch benutzt. | "Weiland" is an archaism that hardly anyone uses any more. | «Weiland» واژه‌ای کهنه است که دیگر کمتر کسی به کار می‌برد.
+Pleonasmus | m | pleonasm | حشو | „Ein alter Greis“ ist ein typischer Pleonasmus. | "An old greybeard" is a typical pleonasm. | «پیرمرد سالخورده» نمونه‌ای آشنا از حشو است.
+Füllwort | n | filler word | تکیه‌کلام زائد, واژهٔ پرکننده | Streich jedes überflüssige Füllwort aus deinem Text. | Cut every unnecessary filler word from your text. | هر واژهٔ پرکنندهٔ زائد را از متنت حذف کن.
+Schachtelsatz | m | convoluted nested sentence | جملهٔ تودرتو | Diesen Schachtelsatz muss man dreimal lesen. | You have to read this convoluted sentence three times. | این جملهٔ تودرتو را باید سه بار خواند.
+Stilblüte | f | unintentionally comic turn of phrase | گاف انشایی خنده‌دار | Der Lehrer sammelt jede gelungene Stilblüte aus den Aufsätzen. | The teacher collects every choice howler from the essays. | معلم هر گاف انشایی بامزه‌ای را از انشاها جمع می‌کند.
+geschraubt | adj | affected, convoluted | پرتکلف | Seine geschraubte Ausdrucksweise ermüdet die Zuhörer. | His affected way of speaking tires the audience. | شیوهٔ بیان پرتکلفش شنوندگان را خسته می‌کند.
+gestelzt | adj | stilted | تصنعی, عصاقورت‌داده | Die Dialoge in dem Film klingen gestelzt. | The dialogue in the film sounds stilted. | گفت‌وگوهای فیلم تصنعی به گوش می‌رسد.
+salopp | adj | casual, slangy | خودمانی, لوطی‌منشانه | Salopp gesagt, ist das Projekt in die Hose gegangen. | To put it casually, the project was a flop. | خودمانی بگویم، پروژه گند از آب درآمد.
+schnodderig | adj | brash, flippant | گستاخانه و بی‌قید | Seine schnodderige Antwort kam beim Chef nicht gut an. | His flippant answer did not go down well with the boss. | جواب گستاخانه‌اش به مذاق رئیس خوش نیامد.
+blumig | adj | flowery | پرآب‌ورنگ | Der Katalog beschreibt das Hotel in blumigen Worten. | The catalogue describes the hotel in flowery words. | کاتالوگ هتل را با عبارت‌های پرآب‌ورنگ توصیف می‌کند.
+hochtrabend | adj | pompous, high-flown | قلنبه‌سلنبه, پرطمطراق | Hinter den hochtrabenden Worten steckt wenig Inhalt. | There is little substance behind the pompous words. | پشت آن حرف‌های قلنبه‌سلنبه محتوای چندانی نیست.
+nüchtern | adj | sober, matter-of-fact | بی‌پیرایه, واقع‌بینانه | Der Bericht schildert die Ereignisse in nüchternem Ton. | The report describes the events in a matter-of-fact tone. | گزارش رویدادها را با لحنی بی‌پیرایه شرح می‌دهد.
+süffisant | adj | smug, mocking | پوزخندآمیز, پرکنایه | Mit süffisantem Lächeln wies er auf ihren Fehler hin. | With a smug smile he pointed out her mistake. | با لبخندی پرکنایه اشتباهش را به رخش کشید.
+altertümlich | adj | old-fashioned, antiquated | کهنه, قدیمی | Der Vertrag enthält viele altertümliche Wendungen. | The contract contains many antiquated expressions. | قرارداد پر از عبارت‌های قدیمی است.
+formulieren | verb | to phrase, to formulate | بیان کردن, جمله‌بندی کردن | Könnten Sie die Frage etwas präziser formulieren? | Could you phrase the question a little more precisely? | ممکن است سؤال را کمی دقیق‌تر بیان کنید؟
+ausschmücken | verb | to embellish | شاخ و برگ دادن | Beim Erzählen schmückt er jedes Erlebnis fantasievoll aus. | When telling stories he imaginatively embellishes every experience. | موقع تعریف کردن به هر ماجرایی با خیال‌پردازی شاخ و برگ می‌دهد.
+Zungenbrecher | m | tongue twister | جملهٔ زبان‌پیچ | Diesen Zungenbrecher schaffe ich nie fehlerfrei. | I can never get through this tongue twister without a mistake. | این جملهٔ زبان‌پیچ را هیچ‌وقت بی‌غلط نمی‌توانم بگویم.
+Phrasendrescherei | f | empty rhetoric | لفاظی | Die Wähler haben genug von dieser Phrasendrescherei. | Voters have had enough of this empty rhetoric. | رأی‌دهندگان از این لفاظی‌ها خسته شده‌اند.
+Amtsschimmel | m | red tape, officialdom | کاغذبازی اداری | Bei diesem Antrag wiehert wieder der Amtsschimmel. | This application is yet another case of red tape run wild. | در مورد این درخواست باز هم کاغذبازی اداری بیداد می‌کند.
+Sprachwitz | m | verbal wit | ظرافت و طنز کلامی | Der Roman besticht durch seinen feinen Sprachwitz. | The novel impresses with its subtle verbal wit. | رمان با طنز کلامی ظریفش دل می‌برد.
+wortreich | adj | wordy, verbose | پرآب‌وتاب, مفصل | Er entschuldigte sich wortreich für die Verspätung. | He apologized profusely for the delay. | او با آب‌وتاب بابت تأخیر عذرخواهی کرد.
+wortgewaltig | adj | powerfully eloquent | توانا در سخن, کوبنده | Die Autorin ist eine wortgewaltige Erzählerin. | The author is a powerfully eloquent storyteller. | نویسنده قصه‌گویی با قلمی توانا و کوبنده است.
+schwammig | adj | vague, woolly | مبهم, کشدار | Die Formulierung im Gesetz ist viel zu schwammig. | The wording in the law is far too vague. | عبارت قانون بیش از حد مبهم است.
+gekünstelt | adj | artificial, affected | ساختگی | Ihr Lachen am Telefon klang gekünstelt. | Her laugh on the phone sounded affected. | خنده‌اش پشت تلفن ساختگی به نظر می‌رسید.
+hölzern | adj | wooden, stiff | خشک و بی‌روح | Die Übersetzung liest sich hölzern. | The translation reads woodenly. | ترجمه خشک و بی‌روح خوانده می‌شود.

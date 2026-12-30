@@ -1,0 +1,42 @@
+title: Gehobene Verbindungen und Adverbien | Elevated connectors and adverbs | حروف ربط و قیدهای ادبی
+description: Du kannst gehobene und veraltende Konnektoren und Adverbien verstehen und stilsicher einsetzen. | You can understand formal and old-fashioned connectors and adverbs and use them with a sure sense of style. | می‌توانید حروف ربط و قیدهای رسمی و کهنه‌نما را بفهمید و با سبکی درست به کار ببرید.
+== sentences
+Wiewohl der Einwand berechtigt ist, ändert er am Ergebnis nichts. | Although the objection is justified, it changes nothing about the result. | هرچند اعتراض بجاست، چیزی را در نتیجه تغییر نمی‌دهد.
+Die Frist läuft binnen vierzehn Tagen nach Zustellung ab. | The deadline expires within fourteen days of service. | مهلت ظرف چهارده روز پس از ابلاغ به پایان می‌رسد.
+Freilich lässt sich darüber streiten, ob das gerecht ist. | Admittedly, one can argue about whether that is fair. | البته می‌شود بحث کرد که آیا این منصفانه است یا نه.
+Der Sturm brach jählings los und überraschte alle. | The storm broke out all of a sudden and surprised everyone. | طوفان ناگهان درگرفت و همه را غافلگیر کرد.
+Solche Bräuche findet man heute auch andernorts nur noch selten. | Such customs are nowadays rarely found elsewhere either. | امروزه چنین رسم‌هایی جاهای دیگر هم کمتر دیده می‌شود.
+Der Bericht ist weitgehend fertig, wenngleich noch Zahlen fehlen. | The report is largely finished, although figures are still missing. | گزارش تا حد زیادی آماده است، هرچند هنوز ارقامی کم دارد.
+== words
+wiewohl | conj | although, albeit | هرچند, اگرچه | Er schwieg, wiewohl er die Antwort kannte. | He remained silent, although he knew the answer. | سکوت کرد، هرچند جواب را می‌دانست.
+alldieweil | conj | because, since (old-fashioned) | از آنجا که | Er blieb daheim, alldieweil es in Strömen regnete. | He stayed at home, because it was pouring with rain. | خانه ماند، از آنجا که باران سیل‌آسا می‌بارید.
+insofern als | conj | insofar as, in that | از این جهت که | Der Vergleich hinkt insofern, als die Länder sehr verschieden sind. | The comparison is flawed in that the countries are very different. | این مقایسه از این جهت می‌لنگد که آن کشورها بسیار متفاوت‌اند.
+vorbehaltlich | prep | subject to | مشروط به | Der Vertrag gilt vorbehaltlich der Zustimmung des Vorstands. | The contract is valid subject to the board's approval. | قرارداد مشروط به موافقت هیئت‌مدیره معتبر است.
+unweit | prep | not far from | نه‌چندان دور از | Unweit des Bahnhofs liegt ein stiller Park. | Not far from the station there is a quiet park. | نه‌چندان دور از ایستگاه، پارک آرامی هست.
+binnen | prep | within | ظرفِ | Die Rechnung ist binnen einer Woche zu begleichen. | The bill is to be paid within a week. | صورت‌حساب باید ظرف یک هفته پرداخت شود.
+ausweislich | prep | as shown by, according to | به گواهیِ | Ausweislich der Akten war er damals nicht im Amt. | As the files show, he was not in office at the time. | به گواهی پرونده‌ها، او در آن زمان در سمت نبود.
+nebst | prep | together with, in addition to | به‌علاوهٔ, به‌همراهِ | Er erschien nebst Gattin zum Empfang. | He appeared at the reception together with his wife. | به‌همراه همسرش در مراسم پذیرایی حاضر شد.
+samt | prep | together with, including | همراه با | Der Sturm riss den Baum samt Wurzeln aus. | The storm tore out the tree, roots and all. | طوفان درخت را همراه با ریشه‌ها از جا کند.
+ohnedies | adv | anyway, in any case | به هر حال, در هر صورت | Die Lage ist ohnedies schon schwierig genug. | The situation is difficult enough as it is. | وضعیت به هر حال همین‌طوری هم به‌اندازهٔ کافی دشوار است.
+freilich | adv | admittedly, of course | البته | Die Idee ist gut, freilich auch sehr teuer. | The idea is good, though admittedly very expensive. | ایده خوب است، البته خیلی هم پرهزینه.
+wohlgemerkt | adv | mind you, note | توجه داشته باشید | Das geschah, wohlgemerkt, ohne unser Wissen. | That happened, mind you, without our knowledge. | توجه داشته باشید که این کار بدون اطلاع ما انجام شد.
+quasi | adv | more or less, as good as | تقریباً, انگار | Sie gehört quasi schon zur Familie. | She's as good as part of the family already. | او دیگر تقریباً عضو خانواده است.
+durchweg | adv | without exception, consistently | بی‌استثنا | Die Kritiken fielen durchweg positiv aus. | The reviews were positive without exception. | نقدها بی‌استثنا مثبت بود.
+weitgehend | adv | largely | تا حد زیادی | Die Arbeiten sind weitgehend abgeschlossen. | The work is largely completed. | کارها تا حد زیادی به پایان رسیده است.
+größtenteils | adv | for the most part | عمدتاً, بیشتر | Das Publikum bestand größtenteils aus Studierenden. | The audience consisted for the most part of students. | حاضران عمدتاً دانشجو بودند.
+beizeiten | adv | in good time | به‌موقع, سرِ وقت | Du solltest beizeiten für das Alter vorsorgen. | You should provide for old age in good time. | باید به‌موقع برای دوران پیری پس‌انداز کنی.
+alsbald | adv | forthwith, presently | به‌زودی, بی‌درنگ | Er versprach, alsbald von sich hören zu lassen. | He promised to be in touch presently. | قول داد به‌زودی از خودش خبر بدهد.
+zuweilen | adv | now and then, at times | گهگاه | Zuweilen überkommt ihn die Sehnsucht nach der Heimat. | At times he is overcome by longing for home. | گهگاه دلتنگی وطن سراغش می‌آید.
+verschiedentlich | adv | on various occasions, repeatedly | چندین بار, در موارد مختلف | Auf dieses Problem wurde schon verschiedentlich hingewiesen. | This problem has been pointed out on various occasions. | پیش‌تر چندین بار به این مشکل اشاره شده است.
+stracks | adv | straight away, directly | یکراست | Nach der Arbeit ging er stracks nach Hause. | After work he went straight home. | بعد از کار یکراست به خانه رفت.
+jählings | adv | abruptly, all of a sudden | ناگهان | Die Stimmung schlug jählings um. | The mood changed abruptly. | حال‌وهوا ناگهان برگشت.
+schier | adv | almost, well-nigh | تقریباً, کم مانده | Die Aufgabe schien schier unlösbar. | The task seemed well-nigh insoluble. | آن کار تقریباً حل‌نشدنی به نظر می‌رسید.
+überaus | adv | exceedingly, extremely | بی‌نهایت, بسیار | Wir wurden überaus herzlich empfangen. | We were received exceedingly warmly. | با ما بی‌نهایت گرم برخورد کردند.
+ungemein | adv | immensely, tremendously | فوق‌العاده | Deine Hilfe hat mich ungemein erleichtert. | Your help was an immense relief to me. | کمک تو خیالم را فوق‌العاده راحت کرد.
+haushoch | adv | by a mile, hands down | با اختلاف فاحش | Unsere Mannschaft war dem Gegner haushoch überlegen. | Our team was vastly superior to the opponents. | تیم ما با اختلاف فاحش از حریف برتر بود.
+bei Weitem | expr | by far | به‌مراتب, با فاصلهٔ زیاد | Das ist bei Weitem die beste Lösung. | That is by far the best solution. | این با فاصلهٔ زیاد بهترین راه‌حل است.
+unversehens | adv | unexpectedly, before one knows it | به‌ناگاه, بی‌آنکه انتظارش برود | Unversehens stand er vor seinem alten Lehrer. | Unexpectedly he found himself face to face with his old teacher. | به‌ناگاه خود را روبه‌روی معلم قدیمش دید.
+hinterrücks | adv | from behind, treacherously | از پشت سر, ناجوانمردانه | Er wurde hinterrücks überfallen. | He was attacked from behind. | از پشت سر به او حمله کردند.
+schlechterdings | adv | simply, absolutely | مطلقاً, به‌هیچ‌وجه | Das ist schlechterdings unmöglich. | That is simply impossible. | این مطلقاً غیرممکن است.
+andernorts | adv | elsewhere | جای دیگر | Was hier verboten ist, ist andernorts erlaubt. | What is forbidden here is permitted elsewhere. | آنچه اینجا ممنوع است، جای دیگر مجاز است.
+allerorts | adv | everywhere | همه‌جا | Allerorts wird über die neuen Preise geklagt. | People everywhere are complaining about the new prices. | همه‌جا از قیمت‌های جدید گله می‌شود.

@@ -1,0 +1,45 @@
+title: Körper, Krankheit und Befinden | Body, illness and well-being | بدن، بیماری و حال‌واحوال
+description: Du kannst Beschwerden, Verletzungen und Krankheitsverläufe präzise und stilsicher beschreiben. | You can describe complaints, injuries and the course of illnesses precisely and in the right register. | می‌توانید ناراحتی‌ها، آسیب‌ها و روند بیماری‌ها را دقیق و با لحن مناسب توصیف کنید.
+== sentences
+Der Arzt erkundigte sich ausführlich nach meinem allgemeinen Befinden. | The doctor asked in detail about my general state of health. | پزشک مفصل جویای حال عمومی من شد.
+Seit dem Sturz klagt sie über anhaltende Schmerzen im Knie. | Since the fall she has been complaining of persistent pain in her knee. | از وقتی زمین خورده، از درد مداوم زانو شکایت دارد.
+Je früher eine Krankheit erkannt wird, desto besser sind die Heilungschancen. | The earlier a disease is detected, the better the chances of recovery. | هرچه بیماری زودتر تشخیص داده شود، امید به درمان بیشتر است.
+Die Wunde muss gereinigt werden, damit sie sich nicht entzündet. | The wound must be cleaned so that it does not become inflamed. | زخم باید تمیز شود تا عفونت نکند.
+Er hat sich nach der schweren Operation nur langsam erholt. | He recovered only slowly after the major operation. | او پس از آن عمل سنگین تنها به‌کندی بهبود یافت.
+Bei starken Beschwerden sollte man unverzüglich einen Notarzt rufen. | In case of severe symptoms one should call an emergency doctor immediately. | در صورت ناراحتی شدید باید بی‌درنگ پزشک اورژانس خبر کرد.
+== words
+Siechtum | n | lingering illness, long decline | بیماری فرساینده و طولانی | Nach Jahren des Siechtums starb der alte Fürst. | After years of lingering illness the old prince died. | شاهزادهٔ پیر پس از سال‌ها بیماری فرساینده درگذشت.
+Befinden | n | condition, state of health | حال، وضع سلامتی | Das Befinden der Patientin hat sich deutlich gebessert. | The patient's condition has improved considerably. | حال بیمار به‌طور محسوسی بهتر شده است.
+Unwohlsein | n | indisposition, feeling unwell | ناخوشی، کسالت | Wegen plötzlichen Unwohlseins verließ er die Sitzung. | He left the meeting because he suddenly felt unwell. | به‌سبب کسالت ناگهانی جلسه را ترک کرد.
+Anfall | m | attack, fit | حمله، حملهٔ بیماری | Nachts bekam er einen schweren Anfall von Husten. | At night he had a severe coughing fit. | شب دچار حملهٔ سرفهٔ شدیدی شد.
+Ohnmacht | f | fainting, unconsciousness | غش، بیهوشی | Sie fiel in der Hitze kurz in Ohnmacht. | She fainted briefly in the heat. | در آن گرما لحظه‌ای غش کرد.
+Taubheitsgefühl | n | numbness | احساس بی‌حسی، کرختی | Ein Taubheitsgefühl im Arm sollte man ärztlich abklären lassen. | Numbness in the arm should be checked by a doctor. | کرختی دست را باید به پزشک نشان داد.
+Geschwür | n | ulcer | زخم (معده و مانند آن)، دمل | Die Ärztin entdeckte ein Geschwür im Magen. | The doctor discovered an ulcer in the stomach. | پزشک زخمی در معده تشخیص داد.
+Wucherung | f | growth, proliferation | رشد غیرعادی بافت، تومور | Die Wucherung an der Haut erwies sich als harmlos. | The growth on the skin turned out to be harmless. | معلوم شد آن بافت اضافی روی پوست بی‌خطر است.
+Entzündungsherd | m | focus of inflammation | کانون التهاب | Die Ärzte suchten lange nach dem Entzündungsherd. | The doctors searched a long time for the focus of inflammation. | پزشکان مدت‌ها دنبال کانون التهاب می‌گشتند.
+Blutgerinnsel | n | blood clot | لختهٔ خون | Ein Blutgerinnsel kann lebensgefährliche Folgen haben. | A blood clot can have life-threatening consequences. | لختهٔ خون می‌تواند پیامدهای مرگباری داشته باشد.
+Gehirnerschütterung | f | concussion | ضربهٔ مغزی خفیف | Beim Radunfall erlitt er eine leichte Gehirnerschütterung. | He suffered a slight concussion in the bicycle accident. | در تصادف دوچرخه دچار ضربهٔ مغزی خفیفی شد.
+Verrenkung | f | dislocation | دررفتگی | Die Verrenkung der Schulter war äußerst schmerzhaft. | The dislocated shoulder was extremely painful. | دررفتگی شانه بسیار دردناک بود.
+Schürfwunde | f | graze, abrasion | خراشیدگی | Das Kind hatte nur eine kleine Schürfwunde am Ellbogen. | The child only had a small graze on the elbow. | بچه فقط خراشیدگی کوچکی روی آرنج داشت.
+Narbe | f | scar | جای زخم | Von der Operation ist eine lange Narbe geblieben. | A long scar remains from the operation. | از آن عمل جای زخم درازی مانده است.
+Linderung | f | relief, alleviation | تسکین | Die kühle Salbe verschaffte ihr sofort Linderung. | The cooling ointment gave her immediate relief. | پماد خنک فوراً دردش را تسکین داد.
+Ansteckungsgefahr | f | risk of infection | خطر سرایت | Bei dieser Krankheit besteht kaum Ansteckungsgefahr. | With this disease there is hardly any risk of infection. | این بیماری تقریباً خطر سرایت ندارد.
+Früherkennung | f | early detection | تشخیص زودهنگام | Die Früherkennung von Krebs rettet viele Leben. | The early detection of cancer saves many lives. | تشخیص زودهنگام سرطان جان بسیاری را نجات می‌دهد.
+Palliativmedizin | f | palliative care | طب تسکینی | Die Palliativmedizin will vor allem das Leiden lindern. | Palliative care aims above all to relieve suffering. | هدف طب تسکینی پیش از هر چیز کاستن از رنج است.
+erkranken an | verb | to fall ill with, to contract | مبتلا شدن به | Mit fünfzig erkrankte sie an Diabetes. | At fifty she developed diabetes. | در پنجاه‌سالگی به دیابت مبتلا شد.
+erliegen | verb | to succumb to | از پا درآمدن | Er erlag noch am Unfallort seinen Verletzungen. | He succumbed to his injuries at the scene of the accident. | او در همان محل تصادف بر اثر جراحاتش جان باخت.
+röcheln | verb | to breathe with a rattle, to wheeze | خرخر کردن (هنگام نفس کشیدن) | Der Bewusstlose röchelte nur noch schwach. | The unconscious man was only rattling faintly. | مرد بیهوش دیگر فقط خرخر ضعیفی می‌کرد.
+keuchen | verb | to pant, to gasp | نفس‌نفس زدن | Nach dem steilen Anstieg keuchte er heftig. | After the steep climb he was panting heavily. | پس از آن سربالایی تند به‌شدت نفس‌نفس می‌زد.
+würgen | verb | to retch, to gag | عق زدن | Bei dem beißenden Geruch musste sie würgen. | The pungent smell made her retch. | از آن بوی تند عق زد.
+kränklich | adj | sickly | مریض‌احوال، بیمارگونه | Als Kind war er blass und kränklich. | As a child he was pale and sickly. | در کودکی رنگ‌پریده و مریض‌احوال بود.
+todkrank | adj | terminally ill | سخت بیمار، رو به مرگ | Trotz allem blieb der todkranke Mann erstaunlich gelassen. | Despite everything the terminally ill man remained remarkably calm. | مرد رو به مرگ با همهٔ این‌ها به‌طرز شگفتی آرام ماند.
+quicklebendig | adj | lively, full of beans | سرحال و پرجنب‌وجوش | Gestern lag sie im Bett, heute ist sie wieder quicklebendig. | Yesterday she was in bed, today she is full of life again. | دیروز در بستر بود و امروز دوباره سرحال و پرجنب‌وجوش است.
+Atemnot | f | shortness of breath | تنگی نفس | Schon beim Treppensteigen bekam er Atemnot. | Even climbing stairs made him short of breath. | حتی هنگام بالا رفتن از پله دچار تنگی نفس می‌شد.
+Herzrasen | n | racing heart, palpitations | تپش قلب تند | Vor lauter Aufregung bekam sie Herzrasen. | She was so agitated that her heart started racing. | از شدت هیجان دچار تپش قلب شد.
+Zerrung | f | pulled muscle, strain | کشیدگی عضله | Wegen einer Zerrung musste der Läufer aufgeben. | The runner had to give up because of a pulled muscle. | دونده به‌سبب کشیدگی عضله ناچار شد کنار بکشد.
+Quetschung | f | bruise, crush injury | کوفتگی، له‌شدگی | Die Quetschung am Daumen schwoll rasch an. | The crushed thumb swelled up quickly. | کوفتگی انگشت شست به‌سرعت ورم کرد.
+Heilungsprozess | m | healing process | روند بهبود | Viel Schlaf beschleunigt den Heilungsprozess. | Plenty of sleep speeds up the healing process. | خواب کافی روند بهبود را تندتر می‌کند.
+Krankheitsverlauf | m | course of the illness | سیر بیماری | Der Krankheitsverlauf war zum Glück mild. | Fortunately the course of the illness was mild. | خوشبختانه سیر بیماری خفیف بود.
+siechen | verb | to waste away, to languish | رنجور و زمین‌گیر شدن | Viele Gefangene siechten monatelang in den Kerkern dahin. | Many prisoners wasted away for months in the dungeons. | بسیاری از زندانیان ماه‌ها در سیاه‌چال‌ها ذره‌ذره تحلیل می‌رفتند.
+schwindelig | adj | dizzy | دچار سرگیجه، گیج | Beim schnellen Aufstehen wird mir oft schwindelig. | I often get dizzy when I stand up quickly. | وقتی تند بلند می‌شوم، اغلب سرم گیج می‌رود.
+benommen | adj | dazed, groggy | منگ، گیج | Nach dem Aufprall war er noch ganz benommen. | After the impact he was still completely dazed. | پس از آن ضربه هنوز کاملاً منگ بود.

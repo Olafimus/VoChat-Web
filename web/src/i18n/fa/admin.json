@@ -256,5 +256,19 @@
   "Kursinhalte": "محتوای دوره‌ها",
   "Wörter der Lernpfade und Themen ins Wörterbuch: Bedeutungen an erster Stelle, Beispielsätze, Genus und Niveau (maschinell erzeugt, Quelle „ai:course“). Von Menschen geprüfte Einträge bleiben unberührt.": "واژه‌های مسیرهای یادگیری و موضوع‌ها را به واژه‌نامه می‌افزاید: معنی‌ها در جایگاه نخست، جمله‌های نمونه، جنس دستوری و سطح (تولید ماشینی، منبع «ai:course»). مدخل‌هایی که انسان‌ها بررسی کرده‌اند دست‌نخورده می‌مانند.",
   "Lernpfade": "مسیرهای یادگیری",
-  "Themen": "موضوع‌ها"
+  "Themen": "موضوع‌ها",
+  "Der Prüfstand konnte nicht geladen werden.": "بارگیری وضعیت بررسی ممکن نشد.",
+  "Inhalt": "محتوا",
+  "{done} von {total} geprüft": "{done} از {total} بررسی شده",
+  "geändert seit Prüfung": "پس از بررسی تغییر کرده",
+  "Geprüft von {name} am {date}": "بررسی‌شده توسط {name} در {date}",
+  "Was ist falsch? (nur bei Fehlern)": "چه چیزی اشتباه است؟ (فقط در صورت خطا)",
+  "Stelle und richtige Fassung, z. B. „Aufgabe 3: …“": "جای خطا و شکل درست آن، مثلاً «تمرین ۳: …»",
+  "Aufgaben und Lösungen": "تمرین‌ها و پاسخ‌ها",
+  "Herkunft": "منشأ",
+  "Herkunft: alle": "منشأ: همه",
+  "Maschinell erstellt": "ساختهٔ ماشین",
+  "Lektionen": "درس‌ها",
+  "Mehr Filter": "فیلترهای بیشتر",
+  "Weniger Filter": "فیلترهای کمتر"
 }

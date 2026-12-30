@@ -1,0 +1,42 @@
+title: Seelenzustände | States of the soul | حالات روحی
+description: Du kannst tiefe und widersprüchliche Gemütslagen in literarischer Sprache beschreiben. | You can describe deep and conflicting states of mind in literary language. | می‌توانید حالت‌های عمیق و متناقض روحی را با زبانی ادبی توصیف کنید.
+== sentences
+An grauen Novembertagen überfällt ihn eine stille Melancholie. | On grey November days a quiet melancholy comes over him. | در روزهای خاکستری پاییز، اندوهی آرام به سراغش می‌آید.
+Nach der Hochstimmung der ersten Wochen folgte bald die Ernüchterung. | The elation of the first weeks was soon followed by disillusionment. | پس از سرخوشی هفته‌های نخست، به‌زودی سرخوردگی از راه رسید.
+Die Kinder tobten ausgelassen, während der Großvater in Erinnerungen schwelgte. | The children romped exuberantly while the grandfather indulged in memories. | بچه‌ها با شور و شادی بازی می‌کردند و پدربزرگ غرق خاطراتش بود.
+Zwischen Pflicht und Sehnsucht quälte sie eine innere Zerrissenheit. | Torn between duty and longing, she was tormented by inner conflict. | دوگانگی درونی میان وظیفه و دلتنگی عذابش می‌داد.
+Bei den ersten Tönen der Arie bekam ich Gänsehaut. | At the first notes of the aria I got goosebumps. | با نخستین نت‌های آریا مو به تنم سیخ شد.
+Statt mit dem Unglück zu hadern, bewahrte sie ihre Seelenruhe. | Instead of railing against her misfortune, she kept her peace of mind. | به‌جای گله از بدبختی، آرامش خاطرش را حفظ کرد.
+== words
+Melancholie | f | melancholy | مالیخولیا، اندوه | Über der herbstlichen Landschaft lag eine sanfte Melancholie. | A gentle melancholy lay over the autumn landscape. | اندوهی لطیف بر چشم‌انداز پاییزی سایه انداخته بود.
+Weltschmerz | m | world-weariness, weltschmerz | دلزدگی از دنیا، غم عالم | Als junger Dichter litt er an Weltschmerz. | As a young poet he suffered from world-weariness. | در جوانی که شاعر بود، از دلزدگی از دنیا رنج می‌برد.
+Beklemmung | f | oppressive feeling, anxiety | دلهره، احساس خفقان | Im engen Aufzug überkam sie ein Gefühl der Beklemmung. | In the cramped lift a feeling of oppression came over her. | در آسانسور تنگ احساس خفقان به او دست داد.
+Bangigkeit | f | apprehension, anxiousness | دلواپسی، بیم | Mit einer gewissen Bangigkeit öffnete er den Brief. | With a certain apprehension he opened the letter. | با قدری دلواپسی نامه را باز کرد.
+Verzückung | f | rapture, ecstasy | وجد، شیفتگی | Voller Verzückung lauschte das Publikum der jungen Geigerin. | The audience listened to the young violinist in rapture. | تماشاگران با وجد تمام به نوازندهٔ جوان ویولن گوش سپردند.
+Glückseligkeit | f | bliss, supreme happiness | سعادت، خوشی بی‌کران | Beim Anblick ihres Kindes empfand sie reine Glückseligkeit. | At the sight of her child she felt pure bliss. | با دیدن فرزندش خوشی بی‌کرانی احساس کرد.
+Ingrimm | m | suppressed fury, grim anger | خشم فروخورده | Mit verhaltenem Ingrimm hörte er sich die Vorwürfe an. | He listened to the accusations with suppressed fury. | با خشمی فروخورده به سرزنش‌ها گوش داد.
+Ernüchterung | f | disillusionment, sobering up | سرخوردگی | Das Wahlergebnis sorgte im ganzen Lager für Ernüchterung. | The election result caused disillusionment throughout the camp. | نتیجهٔ انتخابات همهٔ آن جناح را سرخورده کرد.
+Zerrissenheit | f | inner conflict, being torn | دوگانگی درونی، سرگشتگی | Der Roman schildert die Zerrissenheit eines jungen Auswanderers. | The novel portrays the inner conflict of a young emigrant. | رمان دوگانگی درونی مهاجری جوان را به تصویر می‌کشد.
+Weltfremdheit | f | unworldliness, naivety | بیگانگی با واقعیت | Man warf dem Gelehrten eine gewisse Weltfremdheit vor. | The scholar was accused of a certain unworldliness. | آن دانشمند را به نوعی بیگانگی با واقعیت متهم کردند.
+hadern mit | verb | to quarrel with, to rail against | گله‌مند بودن از، کلنجار رفتن با | Er hadert bis heute mit seinem Schicksal. | To this day he rails against his fate. | او هنوز هم از سرنوشتش گله‌مند است.
+schwelgen in | verb | to revel in, to indulge in | غرق شدن در | Den ganzen Abend schwelgten sie in alten Erinnerungen. | All evening they revelled in old memories. | تمام شب در خاطرات قدیمی غرق بودند.
+schmollen | verb | to sulk | قهر کردن، لب ورچیدن | Weil er kein Eis bekam, schmollt der Kleine. | The little boy is sulking because he got no ice cream. | پسر کوچولو چون بستنی نگرفته، قهر کرده است.
+sich ergötzen an | verb | to delight in, to feast on | لذت بردن از، حظ کردن از | Die Besucher ergötzten sich an der prächtigen Aussicht. | The visitors delighted in the magnificent view. | بازدیدکنندگان از آن چشم‌انداز باشکوه حظ می‌کردند.
+beseelen | verb | to animate, to inspire | جان بخشیدن، سرشار کردن | Der Wunsch zu helfen beseelte ihr ganzes Handeln. | The desire to help inspired all her actions. | آرزوی کمک کردن به همهٔ کارهایش جان می‌بخشید.
+schwermütig | adj | melancholy, heavy-hearted | غمگین، دل‌گرفته | Die schwermütige Melodie erinnerte ihn an seine Heimat. | The melancholy melody reminded him of his homeland. | آن نغمهٔ غمگین او را به یاد وطنش انداخت.
+verdrossen | adj | morose, disgruntled | دلخور، دمغ | Verdrossen räumte er den Tisch allein ab. | Disgruntled, he cleared the table on his own. | دمغ و دلخور میز را تنهایی جمع کرد.
+griesgrämig | adj | grumpy, peevish | بدعنق، عبوس | Der griesgrämige Alte beschwerte sich über jeden Lärm. | The grumpy old man complained about every noise. | پیرمرد بدعنق از هر سروصدایی شکایت می‌کرد.
+mürrisch | adj | surly, sullen | ترش‌رو، اخمو | Der Verkäufer antwortete mürrisch und ohne aufzublicken. | The shop assistant answered sullenly without looking up. | فروشنده با ترش‌رویی و بی‌آنکه سر بلند کند جواب داد.
+ausgelassen | adj | exuberant, boisterous | پرشور و شاد، سرخوش | Auf der Hochzeit wurde bis zum Morgen ausgelassen getanzt. | At the wedding people danced exuberantly until morning. | در عروسی تا صبح با شور و شادی رقصیدند.
+entrückt | adj | enraptured, faraway | از خود بی‌خود، در عالم دیگر | Mit entrücktem Lächeln saß sie am Klavier. | She sat at the piano with an enraptured smile. | با لبخندی که گویی از عالم دیگری بود پشت پیانو نشسته بود.
+verzagt | adj | despondent, disheartened | دلسرد، مأیوس | Nach der dritten Absage war er ganz verzagt. | After the third rejection he was utterly despondent. | بعد از سومین جواب رد کاملاً دلسرد شده بود.
+Gänsehaut bekommen | expr | to get goosebumps | مو به تن سیخ شدن | Bei dieser Geschichte habe ich sofort Gänsehaut bekommen. | I got goosebumps at once when I heard this story. | با شنیدن این داستان فوراً مو به تنم سیخ شد.
+Seelenruhe | f | peace of mind, calmness | آرامش خاطر، خونسردی | In aller Seelenruhe trank er erst seinen Kaffee aus. | With complete calm he first finished his coffee. | با خونسردی تمام اول قهوه‌اش را تا آخر نوشید.
+Unrast | f | restlessness | بی‌قراری | Eine innere Unrast trieb ihn von Stadt zu Stadt. | An inner restlessness drove him from city to city. | بی‌قراری درونی او را از شهری به شهر دیگر می‌کشاند.
+Lebensüberdruss | m | weariness of life | بیزاری از زندگی | Aus seinen letzten Briefen spricht ein tiefer Lebensüberdruss. | His last letters express a deep weariness of life. | از آخرین نامه‌هایش بیزاری عمیقی از زندگی پیداست.
+Hochstimmung | f | high spirits, elation | سرخوشی، شور و شعف | Nach dem Sieg herrschte in der Stadt Hochstimmung. | After the victory the city was in high spirits. | پس از پیروزی، شهر سرشار از شور و شعف بود.
+Seelenqual | f | mental anguish | عذاب روحی | Die Ungewissheit bereitete den Angehörigen große Seelenqual. | The uncertainty caused the relatives great mental anguish. | بلاتکلیفی خانواده را دچار عذاب روحی شدیدی کرد.
+untröstlich | adj | inconsolable | تسلی‌ناپذیر | Das Mädchen war über den Verlust ihrer Katze untröstlich. | The girl was inconsolable over the loss of her cat. | دخترک از گم شدن گربه‌اش تسلی‌ناپذیر بود.
+niedergeschmettert | adj | devastated, crushed | درهم‌شکسته | Niedergeschmettert verließ er nach dem Urteil den Saal. | Devastated, he left the courtroom after the verdict. | پس از صدور حکم، درهم‌شکسته از سالن بیرون رفت.
+selig | adj | blissful, overjoyed | غرق در خوشی، سعادتمند | Das Baby schlief selig in ihren Armen. | The baby slept blissfully in her arms. | نوزاد در آغوش او آسوده و خوش خوابیده بود.
+rührselig | adj | sentimental, mawkish | سوزناک، احساساتی | Nach dem zweiten Glas wird mein Onkel immer rührselig. | After the second glass my uncle always gets sentimental. | عمویم بعد از لیوان دوم همیشه احساساتی می‌شود.

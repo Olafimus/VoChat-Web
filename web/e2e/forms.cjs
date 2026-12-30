@@ -56,7 +56,10 @@ const local = (page, prefix, put) =>
     // Angebot, die Sprache aufs Gerät zu laden, wegklicken (wird je Sprache gemerkt).
     const offer = page.getByRole("dialog").getByRole("button", { name: "Später" });
     await offer.waitFor({ timeout: 8000 }).then(() => offer.click(), () => undefined);
-    await page.evaluate(() => localStorage.setItem("vochat.onboarded", "1"));
+    await page.evaluate(() => {
+      localStorage.setItem("vochat.onboarded", "1");
+      localStorage.setItem("vochat.learning", JSON.stringify({ typing: false, typingDefault: true }));
+    });
     const hits = await (await page.request.get(`${BASE}/api/dictionary/search?lang=fa&q=${encodeURIComponent("رفتن")}&native=de`)).json();
     const lexeme = hits.find((h) => h.lemma === "رفتن" && h.pos === "verb");
     assert(lexeme, `${vp.name}: Lexem رفتن gefunden`);
