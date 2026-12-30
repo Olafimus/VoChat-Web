@@ -76,6 +76,9 @@ mit dem seither eingetretenen Vergessen (φ = (1−R)/0,1, begrenzt auf [0, 1]).
 Grundlage ist immer die **vollständige Historie** (`replay`): Der Zeitplan wird nach jeder Antwort aus allen Antworten der
 Karte neu berechnet. So sind Offline-Antworten mehrerer Geräte nach dem Sync konsistent, und jeder Schritt ist erklärbar.
 Standard ist Tippen (`learning.ts`, `typingDefault` stellt ältere Einstellungen einmal um), Karteikarte ist wählbar.
+Schwerster Modus ist „Malen“ (`drawing`, nur Sprachen mit Schrift-Lernen): immer Bedeutung → Wort, Zeichen für Zeichen auf dem
+`StrokeBoard`. `drawing.ts` zerlegt das Wort (Persisch in die verbundene Form je nach Stellung), Zeichen ohne Strichdaten sind vorgegeben,
+Fehler und Hilfen ergeben die Bewertung (`gradeDrawnWord`), protokolliert wird wie beim Tippen. Ohne Strichdaten wird getippt, Wortformen immer.
 Bewertungen: Karteikarte/Umdrehen per Knopf (nochmal/schwer/gut/leicht, mit Vorschau des nächsten Abstands); Tippen:
 richtig = gut (über 20 s = schwer), Tippfehler = schwer, falsch = nochmal. Die Antwortzeit wird mitprotokolliert.
 
@@ -126,7 +129,8 @@ ohne Wertung später noch einmal.
 ### Schriften (`/glyphs`)
 
 Japanisch: Hiragana, Katakana, Kanji. Persisch: Buchstaben, verbundene Formen und Ziffern, alle auch zum Schreiben. Modi: Kennenlernen (ohne
-Lernpunkte), Erkennen, Nachzeichnen, Masterclass. Persische Punkte dürfen in beliebiger Folge gesetzt werden (`looseDots`). Im Lernpfad
+Lernpunkte), Erkennen, Nachzeichnen, Masterclass. Persische Punkte dürfen in beliebiger Folge gesetzt werden (`looseDots`). Kennenlernen (oder „Schon bekannt“) kommt immer
+zuerst: Die übrigen Modi erscheinen erst danach und enthalten nur kennengelernte Zeichen. Rundengröße 5/10/20/Alle ist wählbar. Im Lernpfad
 und bei der Einrichtung steht die Schrift für Einsteiger an erster Stelle.
 
 ### Grammatik (`/grammar`)

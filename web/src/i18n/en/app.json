@@ -346,5 +346,15 @@
   "nicht kommerziell": "non-commercial",
   "Lizenz: {license}": "Licence: {license}",
   "Eigene Inhalte": "Our own content",
-  "Einstiegsschritte, Lernpfade und Themen-Sammlungen sind von VoChat zusammengestellt und mit den Quellen oben abgeglichen. Fehler gefunden? Schlag eine Korrektur in der {community} vor.": "The first steps, learning paths and themed collections are put together by VoChat and checked against the sources above. Found a mistake? Suggest a correction in the {community}."
+  "Einstiegsschritte, Lernpfade und Themen-Sammlungen sind von VoChat zusammengestellt und mit den Quellen oben abgeglichen. Fehler gefunden? Schlag eine Korrektur in der {community} vor.": "The first steps, learning paths and themed collections are put together by VoChat and checked against the sources above. Found a mistake? Suggest a correction in the {community}.",
+  "Version vom {date}": "Version of {date}",
+  "Suche nach Updates …": "Checking for updates …",
+  "Du hast die neueste Version.": "You have the latest version.",
+  "Eine neue Version wird geladen, gleich kannst du sie hier einschalten.": "A new version is loading; you can switch to it here in a moment.",
+  "Server nicht erreichbar, Version nicht verglichen.": "Server not reachable, version not compared.",
+  "Nach Updates suchen": "Check for updates",
+  "noch {n} Tage, Frist {date}": {
+    "one": "{n} more day, deadline {date}",
+    "other": "{n} more days, deadline {date}"
+  }
 }

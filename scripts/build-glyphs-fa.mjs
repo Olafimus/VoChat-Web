@@ -86,7 +86,7 @@ function formStrokes(c, family, pos) {
 
 /** [Zeichen, Name (lateinisch), Laut, Familie, Striche, verbindet nach links?, Hinweis de/en, Beispiele [Wort, Umschrift, de, en]] */
 const LETTERS = [
-  ["آ", "alef madde", "ā", "alef", ["M55 32C55 50 55 68 55 90", "M73 20C68 12 61 13 55 17C49 21 42 20 37 12"], 0,
+  ["آ", "alef madde", "ā", "alef", ["M55 32C55 50 55 68 55 90", "M73 11C68 20 61 20 55 15C49 10 42 11 37 20"], 0,
     "Langes, dunkles a wie in „Bahn“. Steht am Wortanfang.", "Long, dark a as in “father”. Used at the start of a word.", [["آب", "āb", "Wasser", "water"], ["آدم", "ādam", "Mensch", "person"]]],
   ["ا", "alef", "ā, a, e, o", "alef", [ALEF], 0,
     "In der Wortmitte und am Ende langes ā; am Anfang trägt es ein kurzes a, e oder o.", "Long ā inside and at the end of a word; at the start it carries a short a, e or o.", [["بابا", "bābā", "Papa", "dad"], ["اسم", "esm", "Name", "name"]]],

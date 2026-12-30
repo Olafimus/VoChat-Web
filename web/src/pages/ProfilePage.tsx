@@ -8,7 +8,7 @@ import { AuthForm } from "./AuthPage";
 import { ACCENT_PRESETS, getAccent, getSecondary, getTheme, setAccent, setSecondary, setTheme, type Theme } from "../lib/theme";
 import { readDisplay, writeDisplay, type DisplayPrefs } from "../lib/display";
 import { WordView } from "../components/WordView";
-import { InstallApp } from "../components/PwaBanner";
+import { AppVersion, InstallApp } from "../components/PwaBanner";
 import { PackSettings } from "../components/LanguagePack";
 import { UiLangSwitch } from "../components/ui";
 import { langName, num, t, tn, translateMessage, tx } from "../lib/i18n";
@@ -175,18 +175,6 @@ export function ProfilePage() {
         </div>
       </form>
 
-      <PackSettings />
-
-      <section className="card stack">
-        <h2>{t("App")}</h2>
-        <p className="muted small">{t("VoChat lässt sich wie eine App installieren: eigenes Symbol, startet ohne Browserleiste, funktioniert offline.")}</p>
-        <InstallApp />
-      </section>
-
-      <DisplaySettings />
-
-      <ReputationCard />
-
       <section className="card stack">
         <h2>{t("Darstellung")}</h2>
         <div className="field">
@@ -203,6 +191,19 @@ export function ProfilePage() {
         </label>
         <AccentPicker />
       </section>
+
+      <PackSettings />
+
+      <section className="card stack">
+        <h2>{t("App")}</h2>
+        <p className="muted small">{t("VoChat lässt sich wie eine App installieren: eigenes Symbol, startet ohne Browserleiste, funktioniert offline.")}</p>
+        <InstallApp />
+        <AppVersion />
+      </section>
+
+      <DisplaySettings />
+
+      <ReputationCard />
 
       <section className="card stack">
         <h2>{t("Profilbild & Sichtbarkeit")}</h2>

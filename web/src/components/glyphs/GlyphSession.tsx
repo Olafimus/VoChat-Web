@@ -32,6 +32,8 @@ export function GlyphSession({
   items,
   pool,
   strictness,
+  moreNew,
+  onStart,
   onExit,
 }: {
   lang: string;
@@ -39,6 +41,9 @@ export function GlyphSession({
   items: SessionItem[];
   pool: GlyphInfo[];
   strictness: Strictness;
+  /** So viele neue Zeichen hätte die nächste Kennenlernrunde (0 = alle kennengelernt). */
+  moreNew: number;
+  onStart: (mode: GlyphMode) => void;
   onExit: () => void;
 }) {
   const { collections } = useSession();
@@ -94,14 +99,22 @@ export function GlyphSession({
           <h2>{score.right + score.wrong > 0 || total.current > 0 ? t("Geschafft!") : t("Gerade nichts dran")}</h2>
           <p className="muted">
             {mode === "intro"
-              ? total.current > 0 ? t("{n} Zeichen kennengelernt. Frag sie jetzt unter „Erkennen“ ab.", { n: total.current }) : t("Hier kennst du schon alle Zeichen.")
+              ? total.current > 0 ? t("{n} Zeichen kennengelernt.", { n: total.current }) : t("Hier kennst du schon alle Zeichen.")
               : mode === "trace"
               ? t("{n} Zeichen nachgezeichnet.", { n: total.current })
               : score.right + score.wrong > 0
                 ? t("{right} richtig · {wrong} falsch.", { right: score.right, wrong: score.wrong })
                 : t("Alles Fällige sitzt. Wähle eine andere Kategorie oder erhöhe die Zahl neuer Zeichen.")}
           </p>
-          <button className="primary" onClick={onExit}>{t("Zur Übersicht")}</button>
+          {mode === "intro" ? (
+            <div className="gs-next">
+              {moreNew > 0 && <button className="primary" onClick={() => onStart("intro")}>{tn(moreNew, "{n} weiteres kennenlernen", "{n} weitere kennenlernen")}</button>}
+              <button className={moreNew > 0 ? "" : "primary"} onClick={() => onStart("recognize")}>{t("Jetzt erkennen üben")}</button>
+              <button onClick={onExit}>{t("Zur Übersicht")}</button>
+            </div>
+          ) : (
+            <button className="primary" onClick={onExit}>{t("Zur Übersicht")}</button>
+          )}
         </div>
       ) : mode === "intro" ? (
         <IntroStep

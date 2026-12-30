@@ -49,6 +49,7 @@ const assert = (cond, msg) => {
       assert(/Das persische Alphabet/.test(await stations.first().innerText()), `${vp.name}: das Alphabet steht an erster Stelle`);
       const first = page.locator(".roadmap-step:has(.level-unit)").first();
       assert(/1 von \d+ Wörtern sicher · 1 in Arbeit/.test(await first.innerText()), `${vp.name}: Fortschritt der ersten Einheit`);
+      await page.locator(".level-next").first().waitFor(); // erscheint erst mit den Zeichendaten
       assert((await page.locator(".level-next").count()) === 1, `${vp.name}: genau eine Einheit empfohlen`);
       assert(await page.locator(".level-tab.on").innerText().then((t) => t.startsWith("A1")), `${vp.name}: A1 vorausgewählt`);
       await noOverflow("Lernpfad");

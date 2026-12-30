@@ -54,7 +54,8 @@ docs/              DICTIONARY_SOURCES.md (Quellen & Status), ARCHITECTURE.md (De
 ## Funktionen
 
 - **Chat:** Wort oder Wendung eingeben, Treffer mit Bedeutungen, Beispielen und Niveau anzeigen, „+ Lernen“.
-- **Lernen in drei Formaten:** Tippen (Standard), Karteikarte (Wort → Bedeutung) und Umdrehen (Bedeutung → Wort).
+- **Lernen in vier Formaten:** Tippen (Standard), Karteikarte (Wort → Bedeutung), Umdrehen (Bedeutung → Wort) und bei Persisch
+  und Japanisch **Malen**: das ganze Wort Zeichen für Zeichen aus dem Gedächtnis schreiben.
   Beim Tippen gilt: höchstens ein Fehler je 10 Buchstaben (kurze Wörter müssen exakt stimmen);
   Groß-/Kleinschreibung, Satzzeichen und persische Schreibvarianten werden ignoriert.
 - **Lernplaner mit Gedächtnismodell (FSRS):** Wiederholung genau dann, wenn ein Wort unter deine Zielquote zu rutschen droht;

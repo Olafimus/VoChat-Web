@@ -8,8 +8,9 @@ const assert = (cond, msg) => {
   if (!cond) throw new Error("FEHLER: " + msg);
   console.log("ok:", msg);
 };
-const store = (page, mode, arg) =>
-  page.evaluate(
+const store = async (page, mode, arg) => {
+  await page.waitForTimeout(300); // Gespeichert wird gebündelt nach 50 ms
+  return page.evaluate(
     ([mode, arg]) =>
       new Promise((resolve, reject) => {
         const open = indexedDB.open("vochat-device");
@@ -28,6 +29,7 @@ const store = (page, mode, arg) =>
       }),
     [mode, arg],
   );
+};
 
 async function run(browser, vp) {
   const ctx = await browser.newContext({ locale: "de-DE", viewport: { width: vp.width, height: vp.height }, reducedMotion: "reduce", colorScheme: vp.name === "tablet" ? "light" : "dark" });

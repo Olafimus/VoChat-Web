@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { useMemo } from "react";
 import { Link } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
-import { buildPlan, computeInsights, computeStats, type Cefr } from "@vochat/shared";
+import { buildPlan, computeInsights, computeStats, hasGlyphLearning, type Cefr } from "@vochat/shared";
 import { AreaChart, BarChart, Heatmap, Meter } from "../components/charts";
 import { AutoAdvanceSelect } from "../components/AutoAdvanceSelect";
 import { useSession } from "../session";
@@ -21,6 +21,9 @@ import {
   useLearningSettings,
   writeLearning,
   type LearningSettings,
+  answerMode,
+  answerPatch,
+  type AnswerMode,
 } from "../lib/learning";
 
 const pct = (x: number | null) => (x === null ? "–" : t("{n} %", { n: Math.round(x * 100) }));
@@ -251,9 +254,10 @@ export function StatsPage() {
           </label>
           <label className="inline">
             {t("Antwort")}
-            <select value={settings.typing ? "type" : "card"} onChange={(e) => update({ typing: e.target.value === "type" })}>
+            <select value={answerMode(settings, lang)} onChange={(e) => update(answerPatch(e.target.value as AnswerMode))}>
               <option value="card">{t("Karteikarte (aufdecken)")}</option>
               <option value="type">{t("Tippen")}</option>
+              {hasGlyphLearning(lang) && <option value="draw">{t("Malen (Schrift zeichnen)")}</option>}
             </select>
           </label>
           <label className="inline">

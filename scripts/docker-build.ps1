@@ -26,10 +26,14 @@ if ($Push) {
   if ($Platform -like "*,*") { Write-Host "Mehrere Plattformen gehen nur mit -Push"; exit 1 }
 }
 
+# Steht in der App unter Profil -> App
+$commit = "$(git rev-parse --short HEAD 2>$null)"
+
 foreach ($app in "backend", "web", "caddy") {
   $dir = if ($app -eq "caddy") { "deploy/raspi/caddy" } else { $app }
   $t = @("-t", "${Repo}:vochat-$app-$Tag")
   if ($Tag -ne "latest") { $t += @("-t", "${Repo}:vochat-$app-latest") }
   Write-Host "==> ${Repo}:vochat-$app-$Tag ($Platform)"
-  docker buildx build --builder $builder --platform $Platform $out -f "$dir/Dockerfile" @t .; Check
+  $a = if ($app -eq "web") { @("--build-arg", "APP_COMMIT=$commit") } else { @() }
+  docker buildx build --builder $builder --platform $Platform $out -f "$dir/Dockerfile" @a @t .; Check
 }

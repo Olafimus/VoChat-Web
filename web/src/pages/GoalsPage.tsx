@@ -144,7 +144,7 @@ export function GoalCard({ view, compact = false }: { view: GoalView; compact?: 
           <span className="icon-line"><IconCheck size={14} aria-hidden /> {goal.completedAt ? t("geschafft am {date}", { date: fmtDate(goal.completedAt) }) : t("geschafft")}</span>
         ) : p.daysLeft !== null ? (
           <span className="muted">
-            {p.pace === "overdue" ? t("Frist abgelaufen") : tn(p.daysLeft, "noch {n} Tag", "noch {n} Tage")}
+            {p.pace === "overdue" ? t("Frist abgelaufen") : goal.kind === "streak" ? tn(p.target - p.current, "noch {n} Tag, Frist {date}", "noch {n} Tage, Frist {date}", { date: fmtDate(goal.deadline!) }) : tn(p.daysLeft, "noch {n} Tag", "noch {n} Tage")}
             {p.perDay !== null && p.pace !== "overdue" && goal.kind !== "streak" && goal.kind !== "checklist" && ` · ${t("≈ {amount} {unit}/Tag", { amount: fmtNum(p.perDay), unit: p.unit === "%" ? "%" : t(p.unit) })}`}
           </span>
         ) : null}

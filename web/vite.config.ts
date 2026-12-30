@@ -1,7 +1,19 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
+import { execSync } from "node:child_process";
 import { readFileSync } from "node:fs";
+
+/** Kennung dieses Builds: Commit (im Docker-Build als APP_COMMIT übergeben, sonst aus git) und Zeitpunkt. */
+const commit = () => {
+  if (process.env.APP_COMMIT) return process.env.APP_COMMIT;
+  try {
+    return execSync("git rev-parse --short HEAD", { stdio: ["ignore", "pipe", "ignore"] }).toString().trim();
+  } catch {
+    return "";
+  }
+};
+const BUILD = { commit: commit(), builtAt: new Date().toISOString() };
 
 /** Dieselben Sicherheits-Header wie nginx (security-headers.conf) – damit `vite preview` die CSP mittestet. */
 const securityHeaders = Object.fromEntries(
@@ -10,8 +22,17 @@ const securityHeaders = Object.fromEntries(
 
 // Entwicklung: /api wird ans Backend (Port 41787) weitergeleitet.
 export default defineConfig({
+  define: { __APP_BUILD__: JSON.stringify(BUILD) },
   plugins: [
     react(),
+    // Damit die laufende App vergleichen kann, ob auf dem Server schon eine neuere Version liegt.
+    {
+      name: "version-json",
+      apply: "build",
+      generateBundle() {
+        this.emitFile({ type: "asset", fileName: "version.json", source: JSON.stringify(BUILD) });
+      },
+    },
     // Installierbare Web-App: Manifest + Service Worker (App-Shell offline, Updates auf Nachfrage).
     VitePWA({
       registerType: "prompt",
@@ -27,7 +48,8 @@ export default defineConfig({
         display: "standalone",
         orientation: "any",
         background_color: "#f8f6f2",
-        theme_color: "#5b3df5",
+        // Android färbt damit die Systemleiste unten; sie kennt das gewählte Farbthema nicht, deshalb neutral statt Violett.
+        theme_color: "#14121a",
         categories: ["education", "productivity"],
         icons: [
           { src: "/icons/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },

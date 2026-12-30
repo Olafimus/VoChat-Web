@@ -14,7 +14,9 @@ RUN --mount=type=secret,id=ca,required=false \
 COPY packages/shared packages/shared
 COPY web web
 ENV VITE_API_URL=/api
-RUN npm run build -w web
+# Erst hier, damit eine neue Version nicht die Abhängigkeiten neu installiert.
+ARG APP_COMMIT=""
+RUN APP_COMMIT="$APP_COMMIT" npm run build -w web
 
 FROM nginx:1.27-alpine
 COPY web/nginx.conf /etc/nginx/conf.d/default.conf

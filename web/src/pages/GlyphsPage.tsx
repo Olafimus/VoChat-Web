@@ -29,12 +29,15 @@ import { IconLanguages, IconSettings } from "../components/icons";
 interface GlyphSettings {
   strictness: Strictness;
   blockSize: number;
+  /** Neue Zeichen je Kennenlernrunde; ALL_NEW = alle offenen. */
   newPerBlock: number;
 }
+const ALL_NEW = 9999;
+const NEW_SIZES = [5, 10, 20, ALL_NEW];
 const SETTINGS_KEY = "vochat.glyphs.settings";
 const DEFAULTS: GlyphSettings = { strictness: "normal", blockSize: 15, newPerBlock: 5 };
 const STRICTNESS_LABEL: Record<Strictness, string> = { relaxed: t("Locker"), normal: t("Normal"), strict: t("Streng") };
-const STATUS_LABEL = { new: t("neu"), learning: t("lernend"), review: t("wiederholen"), mastered: t("sitzt") } as const;
+const STATUS_LABEL = { new: t("neu"), seen: t("kennengelernt"), learning: t("lernend"), review: t("wiederholen"), mastered: t("sitzt") } as const;
 /** Aufzählungszeichen der Oberflächensprache. */
 const list = (parts: string[]) => parts.join(uiLang() === "fa" ? "، " : ", ");
 
@@ -92,6 +95,10 @@ export function GlyphsPage() {
   };
 
   const inCategory = useMemo(() => (glyphs ? category.pick(glyphs) : []), [glyphs, category]);
+  const unseen = useMemo(() => inCategory.filter((g) => !glyphSeen(progress.get(g.c))), [inCategory, progress]);
+  // Abgefragt und geschrieben wird nur, was schon kennengelernt (oder als bekannt markiert) ist.
+  const introduced = useMemo(() => inCategory.filter((g) => glyphSeen(progress.get(g.c))), [inCategory, progress]);
+  const nextNew = Math.min(settings.newPerBlock || 5, unseen.length);
   const byChar = useMemo(() => new Map((glyphs ?? []).map((g) => [g.c, g])), [glyphs]);
   const progressMap = progress as unknown as Map<string, GlyphProgress>;
 
@@ -106,24 +113,30 @@ export function GlyphsPage() {
     if (only) {
       items = [{ glyph: only, kind: progress.get(only.c)?.[skillOf(mode)] ? "review" : "new" }];
     } else if (mode === "intro") {
-      items = inCategory.filter((g) => !glyphSeen(progress.get(g.c))).slice(0, settings.newPerBlock || 5).map((g) => ({ glyph: g, kind: "new" }));
+      items = unseen.slice(0, nextNew).map((g) => ({ glyph: g, kind: "new" }));
     } else if (mode === "trace") {
       // Nachzeichnen: Zeichen, die in der Masterclass noch nicht sitzen, in Reihenfolge
-      const open = inCategory.filter((g) => glyphStatus(progress.get(g.c)?.write) !== "mastered");
-      items = (open.length ? open : inCategory).slice(0, settings.blockSize).map((g) => ({ glyph: g, kind: progress.get(g.c)?.write ? "review" : "new" }));
+      const open = introduced.filter((g) => glyphStatus(progress.get(g.c)?.write) !== "mastered");
+      items = (open.length ? open : introduced).slice(0, settings.blockSize).map((g) => ({ glyph: g, kind: progress.get(g.c)?.write ? "review" : "new" }));
     } else {
       const plan = planGlyphSession({
-        candidates: inCategory.map((g) => g.c),
+        candidates: introduced.map((g) => g.c),
         progress: progressMap,
         skill: skillOf(mode),
         now: Date.now(),
-        newLimit: settings.newPerBlock,
+        newLimit: settings.blockSize,
         size: settings.blockSize,
       });
       items = plan.map((p) => ({ glyph: byChar.get(p.char)!, kind: p.kind })).filter((i) => i.glyph);
+      // Nichts fällig, aber der Nutzer will üben: Wiederholungen vorziehen, die nächsten zuerst.
+      if (items.length === 0) {
+        const dueAt = (g: GlyphInfo) => progress.get(g.c)?.[skillOf(mode)]?.dueAt ?? 0;
+        items = [...introduced].sort((a, b) => dueAt(a) - dueAt(b)).slice(0, settings.blockSize).map((g) => ({ glyph: g, kind: "review" }));
+      }
     }
     setDetail(null);
     setSession({ mode, items, key: Date.now() });
+    window.scrollTo(0, 0);
   };
 
   const header = (
@@ -150,7 +163,9 @@ export function GlyphsPage() {
           items={session.items}
           pool={glyphs}
           strictness={settings.strictness}
-          onExit={() => setSession(null)}
+          moreNew={nextNew}
+          onStart={start}
+          onExit={() => { setSession(null); window.scrollTo(0, 0); }}
         />
       </div>
     );
@@ -189,10 +204,6 @@ export function GlyphsPage() {
             <span className="grow">{t("Zeichen je Block")}</span>
             <input type="number" min={5} max={60} value={settings.blockSize} onChange={(e) => setSettings({ blockSize: Math.max(5, Math.min(60, Number(e.target.value) || 15)) })} />
           </label>
-          <label className="row">
-            <span className="grow">{t("Neue Zeichen je Block")}</span>
-            <input type="number" min={0} max={30} value={settings.newPerBlock} onChange={(e) => setSettings({ newPerBlock: Math.max(0, Math.min(30, Number(e.target.value) || 0)) })} />
-          </label>
         </div>
       )}
 
@@ -225,28 +236,46 @@ export function GlyphsPage() {
       {glyphs && (
         <>
           <div className="mode-cards">
-            {(["intro", "recognize", "trace", "master"] as GlyphMode[]).map((mode) => {
-              const unseen = inCategory.filter((g) => !glyphSeen(progress.get(g.c))).length;
+            {(introduced.length > 0 ? (["intro", "recognize", "trace", "master"] as GlyphMode[]) : (["intro"] as GlyphMode[])).map((mode) => {
               const counts = mode === "recognize" ? readCounts : writeCounts;
-              const fresh = Math.min(settings.newPerBlock, counts.total - counts.seen);
+              const fresh = introduced.length - counts.seen;
               return (
-                <button key={mode} className={`mode-card mode-${mode}`} onClick={() => start(mode)} disabled={mode === "intro" ? unseen === 0 : inCategory.length === 0}>
+                <button key={mode} className={`mode-card mode-${mode}`} onClick={() => start(mode)} disabled={mode === "intro" && unseen.length === 0}>
                   <span className="mc-title">{MODE_INFO[mode].label}</span>
                   <span className="mc-hint small">{MODE_INFO[mode].hint}</span>
                   <span className="mc-count small">
                     {mode === "intro"
-                      ? unseen ? t("{n} neue Zeichen", { n: unseen }) : t("alle kennengelernt")
+                      ? unseen.length ? t("{n} von {total} noch neu", { n: unseen.length, total: inCategory.length }) : t("alle kennengelernt")
                       : mode === "trace"
-                      ? t("{n} Zeichen", { n: Math.min(settings.blockSize, inCategory.length) })
-                      : t("{due} fällig · {fresh} neu", { due: counts.due, fresh })}
+                      ? t("{n} Zeichen", { n: Math.min(settings.blockSize, introduced.length) })
+                      : t("{due} fällig · {fresh} noch nie geübt", { due: counts.due, fresh })}
                   </span>
                 </button>
               );
             })}
           </div>
 
-          <div className="row">
+          {introduced.length === 0 && <p className="muted small">{t("Lerne zuerst ein paar Zeichen kennen oder markiere sie als bekannt. Danach kannst du sie erkennen, nachzeichnen und aus dem Gedächtnis schreiben.")}</p>}
+          {unseen.length > 5 && (
+            <div className="glyph-cat-group">
+              <span className="muted small" id="new-size">{t("Neue Zeichen pro Runde")}</span>
+              <div className="chips" role="radiogroup" aria-labelledby="new-size">
+                {NEW_SIZES.map((n) => (
+                  <button key={n} type="button" role="radio" aria-checked={settings.newPerBlock === n} className={`chip ${settings.newPerBlock === n ? "on" : ""}`} onClick={() => setSettings({ newPerBlock: n })}>
+                    {n === ALL_NEW ? t("Alle") : num(n)}
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <div className="row glyph-stand">
             <div className="glyph-progress grow small">
+              <div className="glyph-pbar">
+                <span className="gp-label">{t("Kennengelernt")}</span>
+                <span className="gp-track"><span className="st-seen" style={{ width: `${inCategory.length ? (introduced.length / inCategory.length) * 100 : 0}%` }} /></span>
+                <span className="gp-num">{num(introduced.length)}/{num(inCategory.length)}</span>
+              </div>
               <ProgressBar label={t("Lesen")} counts={readCounts} />
               <ProgressBar label={t("Schreiben")} counts={writeCounts} />
             </div>
@@ -260,7 +289,8 @@ export function GlyphsPage() {
           <div className={`glyph-grid ${script === "kanji" ? "is-kanji" : ""}`}>
             {inCategory.map((g) => {
               const track = progress.get(g.c)?.[view];
-              const status = glyphStatus(track);
+              const known = glyphStatus(track);
+              const status = known === "new" && glyphSeen(progress.get(g.c)) ? "seen" : known;
               return (
                 <button
                   key={g.c}
@@ -276,6 +306,7 @@ export function GlyphsPage() {
           </div>
           <div className="row small muted glyph-legend">
             <span><i className="dot st-new" /> {t("neu")}</span>
+            <span><i className="dot st-seen" /> {t("kennengelernt")}</span>
             <span><i className="dot st-learning" /> {t("lernend")}</span>
             <span><i className="dot st-review" /> {t("im Gedächtnis")}</span>
             <span><i className="dot st-mastered" /> {t("sitzt")}</span>
@@ -327,10 +358,7 @@ function CategoryChip({
   onClick: () => void;
 }) {
   const items = useMemo(() => (glyphs ? cat.pick(glyphs) : []), [glyphs, cat]);
-  const known = items.filter((g) => {
-    const s = glyphStatus(progress.get(g.c)?.write);
-    return s === "review" || s === "mastered";
-  }).length;
+  const known = items.filter((g) => glyphSeen(progress.get(g.c))).length;
   return (
     <button className={`chip ${on ? "on" : ""}`} onClick={onClick} aria-pressed={on} title={cat.hint}>
       {cat.label}
@@ -392,13 +420,15 @@ function GlyphDetail({
       label={t("Zeichen {char}", { char: glyph.c })}
       title={<span className="glyph-detail-char" lang={glyphLang(glyph)}>{glyph.c}</span>}
       onClose={onClose}
-      footer={
+      footer={!glyphSeen(row ?? undefined) ? (
+        <button className="primary" onClick={() => onPractice("intro")}>{t("Kennenlernen")}</button>
+      ) : (
         <>
           <button onClick={() => onPractice("recognize")}>{t("Erkennen")}</button>
           <button onClick={() => onPractice("trace")}>{t("Nachzeichnen")}</button>
           <button className="primary" onClick={() => onPractice("master")}>{t("Aus dem Gedächtnis schreiben")}</button>
         </>
-      }
+      )}
     >
       <div className="glyph-detail-grid">
         <div>

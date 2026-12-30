@@ -7,8 +7,9 @@ const assert = (cond, msg) => {
   if (!cond) throw new Error("FEHLER: " + msg);
   console.log("ok:", msg);
 };
-const rows = (page, prefix) =>
-  page.evaluate(
+const rows = async (page, prefix) => {
+  await page.waitForTimeout(300); // Gespeichert wird gebündelt nach 50 ms
+  return page.evaluate(
     (prefix) =>
       new Promise((resolve, reject) => {
         const open = indexedDB.open("vochat-device");
@@ -25,6 +26,7 @@ const rows = (page, prefix) =>
       }),
     prefix,
   );
+};
 
 async function run(browser, vp) {
   const ctx = await browser.newContext({ locale: "de-DE", viewport: { width: vp.width, height: vp.height }, reducedMotion: "reduce" });
@@ -105,6 +107,7 @@ async function run(browser, vp) {
   await page.getByRole("button", { name: "Speichern" }).click();
   await page.getByRole("button", { name: /Zweite Liste/ }).click();
   await page.getByRole("button", { name: /Zur Lernliste \(/ }).click();
+  await page.waitForTimeout(400); // Gespeichert wird gebündelt nach 50 ms
   await page.goto(BASE + "/", { waitUntil: "load" });
   await page.getByRole("button", { name: "Neue Wörter kennenlernen (1)" }).click();
   await page.waitForURL(/\/learn\?mode=intro$/);

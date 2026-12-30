@@ -13,6 +13,7 @@ import {
   type PlannerSettings,
   type StatsCard,
   type StatsReview,
+  hasGlyphLearning,
 } from "@vochat/shared";
 import type { CardRow, ReviewRow } from "../local/collections";
 import { t, tn, uiLocale } from "./i18n";
@@ -28,6 +29,8 @@ export interface LearningSettings {
   direction: DirectionPref;
   /** Antwort eintippen statt aufdecken und selbst bewerten. */
   typing: boolean;
+  /** Schwerster Modus: das Wort Zeichen für Zeichen malen (nur mit `typing` und in Sprachen mit Strichdaten, siehe `answerMode`). */
+  drawing: boolean;
   /** Gesetzt, seit Tippen der Standard ist; danach gilt allein die Wahl des Nutzers. */
   typingDefault: true;
   /** Umfang einer Runde: ein Lernblock oder alles, was heute dran ist. */
@@ -52,6 +55,7 @@ export const DEFAULT_LEARNING: LearningSettings = {
   blockSize: 20,
   direction: "auto",
   typing: true,
+  drawing: false,
   typingDefault: true,
   scope: "block",
   autoAdvanceMs: 1100,
@@ -59,6 +63,12 @@ export const DEFAULT_LEARNING: LearningSettings = {
   newFormsPerDay: 5,
   intro: true,
 };
+
+/** Antwortart als eine Auswahl: Karteikarte, Tippen oder Malen. */
+export type AnswerMode = "card" | "type" | "draw";
+export const answerMode = (s: Pick<LearningSettings, "typing" | "drawing">, lang: string): AnswerMode =>
+  !s.typing ? "card" : s.drawing && hasGlyphLearning(lang) ? "draw" : "type";
+export const answerPatch = (mode: AnswerMode): Pick<LearningSettings, "typing" | "drawing"> => ({ typing: mode !== "card", drawing: mode === "draw" });
 
 const KEY = "vochat.learning";
 const listeners = new Set<() => void>();

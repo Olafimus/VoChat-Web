@@ -27,10 +27,13 @@ else
   case "$PLATFORM" in *,*) echo "Mehrere Plattformen gehen nur mit --push"; exit 1 ;; esac
 fi
 
+COMMIT="$(git rev-parse --short HEAD 2>/dev/null || true)" # steht in der App unter Profil -> App
+
 for app in backend web caddy; do
   DIR="$app"; [ "$app" = caddy ] && DIR=deploy/raspi/caddy
   TAGS="-t ${IMAGE_REPO}:vochat-$app-$TAG"
   [ "$TAG" != latest ] && TAGS="$TAGS -t ${IMAGE_REPO}:vochat-$app-latest"
+  ARGS=""; [ "$app" = web ] && ARGS="--build-arg APP_COMMIT=$COMMIT"
   echo "==> ${IMAGE_REPO}:vochat-$app-$TAG ($PLATFORM)"
-  docker buildx build --builder "$BUILDER" --platform "$PLATFORM" $OUT -f "$DIR/Dockerfile" $TAGS .
+  docker buildx build --builder "$BUILDER" --platform "$PLATFORM" $OUT -f "$DIR/Dockerfile" $ARGS $TAGS .
 done

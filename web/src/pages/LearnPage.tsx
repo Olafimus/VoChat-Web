@@ -38,13 +38,14 @@ import { langName, localText, num, t, tn, tx, uiLocale } from "../lib/i18n";
 import { IntroTask } from "../components/IntroTask";
 import { addCardOf } from "../components/WordList";
 import { CardExtras } from "../components/CardExtras";
-import { formatDays, historyOf, plannerSettings, readLearning, scheduleFor, startOfToday, toPlannerCard, useLearningSettings, writeLearning, type LearningSettings } from "../lib/learning";
+import { answerMode, answerPatch, formatDays, historyOf, plannerSettings, readLearning, scheduleFor, startOfToday, toPlannerCard, useLearningSettings, writeLearning, type LearningSettings } from "../lib/learning";
 import { AutoAdvanceSelect } from "../components/AutoAdvanceSelect";
 import { WordDetails } from "../components/WordDetails";
 import { WordOptions } from "../components/WordOptions";
 import type { CardRow, ReviewRow } from "../local/collections";
 import { CefrBadge, Empty, GlossLangTag } from "../components/ui";
 import { WordView } from "../components/WordView";
+import { WordDraw, type WordDrawResult } from "../components/glyphs/WordDraw";
 import { useDisplay } from "../lib/display";
 import { playPronunciation } from "../lib/audio";
 import { kanaReading } from "../lib/kana";
@@ -104,7 +105,10 @@ export function LearnPage() {
   const reviews = (useLiveQuery((q) => collections.reviews).data ?? []) as ReviewRow[];
 
   // Hier umgestellt heißt gemerkt: dieselben Werte wie in den Lern-Einstellungen (Statistik).
-  const { direction: dirPref, typing, scope } = settings;
+  const { typing, scope } = settings;
+  const answer = answerMode(settings, lang);
+  // Malen heißt immer: Bedeutung sehen, Wort schreiben. Die gewählte Richtung bleibt für die anderen Antwortarten gemerkt.
+  const dirPref: DirectionPref = answer === "draw" ? "produce" : settings.direction;
   const change = (patch: Partial<LearningSettings>) => writeLearning({ ...readLearning(), ...patch });
   const [showSettings, setShowSettings] = useState(false);
   // Richtige Tipp-Antwort: Bestätigung kurz zeigen, danach weiter (Dauer einstellbar, 0 = erst auf „Weiter“).
@@ -122,6 +126,10 @@ export function LearnPage() {
   const shownAt = useRef(Date.now());
   const [revealed, setRevealed] = useState(false);
   const [typed, setTyped] = useState("");
+  /** Malen: Ergebnis des gemalten Worts; `null`, solange gemalt wird oder aufgegeben wurde. */
+  const [drawn, setDrawn] = useState<WordDrawResult | null>(null);
+  /** Karte ohne Strichdaten: hier wird getippt. */
+  const [undrawable, setUndrawable] = useState<string | null>(null);
   const [judgement, setJudgement] = useState<Judgement | null>(null);
   // Getippte Wörter, die zur gezeigten Bedeutung auch passen, hier aber nicht gesucht sind.
   const [synonyms, setSynonyms] = useState<string[]>([]);
@@ -343,8 +351,9 @@ export function LearnPage() {
   const direction = pick.direction;
   const format = modeFor(direction, typing);
   const recognize = direction === "recognize";
+  const drawing = answer === "draw" && !recognize && !!current && undrawable !== current.id;
   const dirStats = useMemo(() => directionStats(history), [history]);
-  useEffect(() => resetCard(), [dirPref, typing]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => resetCard(), [dirPref, answer]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const display = useDisplay();
   // Vorlesen, sobald das Wort in der Zielsprache sichtbar wird.
@@ -366,6 +375,7 @@ export function LearnPage() {
     attempt.current++;
     setRevealed(false);
     setTyped("");
+    setDrawn(null);
     setJudgement(null);
     setSynonyms([]);
     setChecking(false);
@@ -460,6 +470,27 @@ export function LearnPage() {
     navigate("/learn?mode=intro");
   };
 
+  /** Wort fertig gemalt (oder aufgegeben: `null`): dieselbe Rückmeldung wie beim Tippen, die Bewertung folgt aus Fehlern und Hilfen. */
+  const finishDrawing = (result: WordDrawResult | null) => {
+    if (!current || judgement) return;
+    const ms = Date.now() - shownAt.current;
+    answerMs.current = ms;
+    setDrawn(result);
+    setRevealed(true);
+    const verdict = result?.grade === "good" ? "correct" : result?.grade === "hard" ? "typo" : "wrong";
+    setJudgement({ verdict, expected: current.lemma, distance: 0 });
+    if (verdict === "correct") confirmCorrect(() => finish("good", null, ms));
+  };
+
+  /** Richtig: kurz bestätigen („Richtig!“ mit Animation), dann je nach Einstellung automatisch weiter – Enter geht sofort weiter. */
+  const confirmCorrect = (run: () => void) => {
+    pendingCorrect.current = run;
+    if (settings.autoAdvanceMs > 0) {
+      correctTimer.current = setTimeout(advanceCorrect, settings.autoAdvanceMs);
+      setAutoRunning(true);
+    }
+  };
+
   const submitTyped = async () => {
     if (!current || judgement || checking) return;
     // Bedeutung eintippen: jede gespeicherte Bedeutung zählt. Wort eintippen: Japanisch auch als
@@ -489,14 +520,9 @@ export function LearnPage() {
     setJudgement(result);
     setRevealed(true);
     if (result.verdict === "correct") {
-      // Erst kurz bestätigen („Richtig!“ mit Animation), dann je nach Einstellung automatisch weiter – Enter geht sofort weiter.
       const grade: Grade = ms > 20_000 ? "hard" : "good";
       const value = typed;
-      pendingCorrect.current = () => finish(grade, value, ms);
-      if (settings.autoAdvanceMs > 0) {
-        correctTimer.current = setTimeout(advanceCorrect, settings.autoAdvanceMs);
-        setAutoRunning(true);
-      }
+      confirmCorrect(() => finish(grade, value, ms));
     }
     // Tippfehler: Korrektur zeigen, Nutzer bestätigt mit "Weiter" (wird als richtig gewertet)
   };
@@ -569,14 +595,15 @@ export function LearnPage() {
     if (judgement.verdict === "correct") return advanceCorrect();
     if (excused) return askLater();
     // Tippfehler: richtig, aber unsicher → „schwer“ (kleinerer Zuwachs als „gut“).
-    finish(judgement.verdict === "typo" ? "hard" : "again", typed);
+    finish(judgement.verdict === "typo" ? "hard" : "again", drawing ? null : typed, drawing ? answerMs.current : undefined);
   };
 
   /** „Als richtig werten“: wie eine richtige Tipp-Antwort (gut, bei sehr langsamer Antwort schwer). Optional die Eingabe als Übersetzung merken. */
   const acceptTyped = (saveAsGloss: boolean) => {
     if (!current || !judgement || judgement.verdict === "correct") return;
     if (saveAsGloss) addGloss(collections, current, typed, user.nativeLang); // bei voller Liste: nur bewerten
-    finish(answerMs.current > 20_000 ? "hard" : "good", typed, answerMs.current);
+    // Malen dauert von sich aus lange: dort zählt die Zeit nicht.
+    finish(!drawing && answerMs.current > 20_000 ? "hard" : "good", drawing ? null : typed, answerMs.current);
   };
 
   const glyphLink = hasGlyphLearning(lang) && (
@@ -631,22 +658,26 @@ export function LearnPage() {
       {!introOnly && <button className="learn-summary" onClick={() => setShowSettings((v) => !v)} aria-expanded={showSettings}>
         <span>
           {dirPref === "auto" ? t("Auto-Richtung") : dirPref === "recognize" ? `${lang.toUpperCase()} → ${nativeCode}` : `${nativeCode} → ${lang.toUpperCase()}`}
-          {" · "}{typing ? t("Tippen") : t("Karteikarte")}{" · "}{focus ? (focus.block ? t("Block {n}", { n: focus.block }) : t("alle Wörter der Liste")) : scope === "block" ? t("Block {n}", { n: settings.blockSize }) : t("alles für heute")}
+          {" · "}{answer === "draw" ? t("Malen") : typing ? t("Tippen") : t("Karteikarte")}{" · "}{focus ? (focus.block ? t("Block {n}", { n: focus.block }) : t("alle Wörter der Liste")) : scope === "block" ? t("Block {n}", { n: settings.blockSize }) : t("alles für heute")}
         </span>
         <IconSettings size={16} aria-hidden />
       </button>}
       {!introOnly && showSettings && <div className="learn-controls">
-        <div className="segmented three" role="group" aria-label={t("Richtung")}>
+        {answer !== "draw" && <div className="segmented three" role="group" aria-label={t("Richtung")}>
           {(["auto", "recognize", "produce"] as const).map((d) => (
             <button key={d} className={dirPref === d ? "on" : ""} onClick={() => change({ direction: d })} title={DIR_HINT[d]}>
               {d === "auto" ? t("Auto") : d === "recognize" ? `${lang.toUpperCase()} → ${nativeCode}` : `${nativeCode} → ${lang.toUpperCase()}`}
             </button>
           ))}
+        </div>}
+        <div className={`segmented ${hasGlyphLearning(lang) ? "three" : ""}`} role="group" aria-label={t("Antwort")}>
+          <button className={answer === "card" ? "on" : ""} onClick={() => change(answerPatch("card"))} title={t("Antwort aufdecken und selbst bewerten")}>{t("Karteikarte")}</button>
+          <button className={answer === "type" ? "on" : ""} onClick={() => change(answerPatch("type"))} title={t("Antwort eintippen, die App prüft")}>{t("Tippen")}</button>
+          {hasGlyphLearning(lang) && (
+            <button className={answer === "draw" ? "on" : ""} onClick={() => change(answerPatch("draw"))} title={t("Das Wort Zeichen für Zeichen aus dem Gedächtnis schreiben")}>{t("Malen")}</button>
+          )}
         </div>
-        <div className="segmented" role="group" aria-label={t("Antwort")}>
-          <button className={!typing ? "on" : ""} onClick={() => change({ typing: false })} title={t("Antwort aufdecken und selbst bewerten")}>{t("Karteikarte")}</button>
-          <button className={typing ? "on" : ""} onClick={() => change({ typing: true })} title={t("Antwort eintippen, die App prüft")}>{t("Tippen")}</button>
-        </div>
+        {answer === "draw" && <p className="muted small">{t("Der schwerste Modus: Du siehst die Bedeutung und schreibst das Wort Zeichen für Zeichen selbst. Wortformen tippst du weiterhin ein.")}</p>}
         {!focus && <div className="segmented">
           <button className={scope === "block" ? "on" : ""} onClick={() => change({ scope: "block" })} title={t("Die wichtigsten Karten jetzt")}>
             {t("Lernblock ({n})", { n: settings.blockSize })}
@@ -858,7 +889,15 @@ export function LearnPage() {
                   </span>
                 </div>
               )}
-              <input
+              {drawing ? !judgement && (
+                <WordDraw
+                  word={current.lemma}
+                  lang={current.lang as LangCode}
+                  onDone={finishDrawing}
+                  onGiveUp={() => finishDrawing(null)}
+                  onUnavailable={() => setUndrawable(current.id)}
+                />
+              ) : <input
                 ref={inputRef}
                 value={typed}
                 onChange={(e) => setTyped(e.target.value)}
@@ -869,7 +908,7 @@ export function LearnPage() {
                 readOnly={checking}
                 dir={!recognize && current.lang === "fa" ? "rtl" : "ltr"}
                 lang={recognize ? glossCode : current.lang}
-              />
+              />}
               {judgement && (
                 <div className={`verdict verdict-${excused ? "synonym" : judgement.verdict}`} role="status">
                   {judgement.verdict === "correct" && (
@@ -880,7 +919,13 @@ export function LearnPage() {
                   {!recognize && judgement.verdict !== "wrong" && <WordView lexemeId={current.lexemeId} lemma={current.lemma} lang={current.lang as LangCode} pronunciation={current.pronunciation} />}
                   {recognize && judgement.verdict === "correct" && glossText && <span className="small">{glossTag}{glossText}</span>}
                   {judgement.verdict === "correct" && autoRunning && <span className="verdict-timer" aria-hidden style={{ animationDuration: `${settings.autoAdvanceMs}ms` }} />}
-                  {judgement.verdict === "typo"
+                  {drawing && judgement.verdict !== "correct"
+                    ? drawn
+                      ? judgement.verdict === "typo"
+                        ? t("Geschafft, aber noch unsicher: {mistakes} Fehler, {hints} Hilfen.", { mistakes: drawn.mistakes, hints: drawn.hints })
+                        : t("Das sitzt noch nicht: {mistakes} Fehler, {hints} Hilfen. Richtig ist „{word}“.", { mistakes: drawn.mistakes, hints: drawn.hints, word: current.lemma })
+                      : t("Richtig ist „{word}“.", { word: current.lemma })
+                    : judgement.verdict === "typo"
                     ? t("Fast – richtig ist „{word}“ (ein Tippfehler ist erlaubt).", { word: judgement.expected })
                     : judgement.verdict === "correct"
                       ? null
@@ -896,7 +941,7 @@ export function LearnPage() {
                   )}
                 </div>
               )}
-              {!judgement ? (
+              {!judgement ? !drawing && (
                 <>
                   <button className="primary wide" type="submit" disabled={!typed.trim() || checking}>{t("Prüfen")}</button>
                   {synonyms.length > 0 && <button className="small-btn wide" type="button" onClick={showSolution}>{t("Lösung zeigen")}</button>}
@@ -904,7 +949,7 @@ export function LearnPage() {
               ) : (
                 <>
                   <button className="primary wide" type="submit" autoFocus data-next>{t("Weiter")}</button>
-                  {judgement.verdict !== "correct" && !excused && (
+                  {judgement.verdict !== "correct" && !excused && !(drawing && !drawn) && (
                     <button className="small-btn wide" type="button" onClick={() => acceptTyped(false)}>{t("Als richtig werten")}</button>
                   )}
                   {judgement.verdict === "wrong" && recognize && (

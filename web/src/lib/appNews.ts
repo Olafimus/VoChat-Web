@@ -14,6 +14,7 @@ export interface AppNews {
 }
 
 const ITEMS: AppNews[] = [
+  { id: "2026-12-draw-words", text: t("Neu: ganze Wörter malen statt tippen (beim Lernen unter „Antwort“)"), to: "/learn", langs: ["fa", "ja"] },
   { id: "2026-12-fa-forms", text: t("Neu: verbundene persische Buchstaben auch selbst schreiben"), to: "/glyphs?script=farsi_forms", langs: ["fa"], lang: "fa" },
   { id: "2026-12-fa-alphabet", text: t("Neu: das persische Alphabet kennenlernen, lesen und selbst schreiben"), to: "/glyphs?script=farsi", langs: ["fa"], lang: "fa" },
   { id: "2026-12-themes", text: t("Neu: über 100 Themen-Sammlungen, z. B. Haushalt, Reisen und Hobbys"), to: "/collections" },

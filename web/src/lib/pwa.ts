@@ -13,6 +13,7 @@ interface BeforeInstallPromptEvent extends Event {
 
 let deferred: BeforeInstallPromptEvent | null = null;
 let updateSW: ((reload?: boolean) => Promise<void>) | null = null;
+let registration: ServiceWorkerRegistration | null = null;
 let needRefresh = false;
 const listeners = new Set<() => void>();
 const notify = () => listeners.forEach((fn) => fn());
@@ -34,9 +35,10 @@ export async function registerServiceWorker(): Promise<void> {
   const { registerSW } = await import("virtual:pwa-register");
   updateSW = registerSW({
     // Die installierte App bleibt oft tagelang offen: beim Zurückholen und stündlich nach einer neuen Version sehen.
-    onRegisteredSW(_url, registration) {
-      if (!registration) return;
-      const check = () => void registration.update().catch(() => undefined);
+    onRegisteredSW(_url, reg) {
+      if (!reg) return;
+      registration = reg;
+      const check = () => void reg.update().catch(() => undefined);
       document.addEventListener("visibilitychange", () => document.visibilityState === "visible" && check());
       setInterval(check, 60 * 60 * 1000);
     },
@@ -45,6 +47,24 @@ export async function registerServiceWorker(): Promise<void> {
       notify();
     },
   });
+}
+
+export const APP_BUILD = __APP_BUILD__;
+
+/**
+ * Fragt den Server nach seiner Version und stößt bei einer neueren das Laden im Hintergrund an.
+ * `null` = nicht erreichbar.
+ */
+export async function checkForUpdate(): Promise<"current" | "newer" | null> {
+  try {
+    const res = await fetch("/version.json", { cache: "no-store" });
+    const remote = (await res.json()) as typeof APP_BUILD;
+    if (remote.builtAt === APP_BUILD.builtAt) return "current";
+    void registration?.update().catch(() => undefined);
+    return "newer";
+  } catch {
+    return null;
+  }
 }
 
 export const isStandalone = () =>

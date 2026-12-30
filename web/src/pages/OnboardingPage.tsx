@@ -168,7 +168,7 @@ export function OnboardingPage() {
       setActiveLang(lang);
       // Hier schon angeboten: danach nicht noch einmal als Dialog fragen.
       postponeOffer(lang);
-      writeLearning({ ...readLearning(), typing, blockSize });
+      writeLearning({ ...readLearning(), typing, ...(typing ? {} : { drawing: false }), blockSize });
       const tpl = START_GOALS.find((g) => g.id === goalId);
       if (tpl) createGoal(collections, cards, draftFromTemplate(tpl, lang));
       markDone();

@@ -331,5 +331,15 @@
   "nicht kommerziell": "غیرتجاری",
   "Lizenz: {license}": "مجوز: {license}",
   "Eigene Inhalte": "محتوای خودمان",
-  "Einstiegsschritte, Lernpfade und Themen-Sammlungen sind von VoChat zusammengestellt und mit den Quellen oben abgeglichen. Fehler gefunden? Schlag eine Korrektur in der {community} vor.": "گام‌های آغازین، مسیرهای یادگیری و مجموعه‌های موضوعی را VoChat گردآوری کرده و با منابع بالا تطبیق داده است. اشتباهی دیدید؟ در {community} اصلاح پیشنهاد دهید."
+  "Einstiegsschritte, Lernpfade und Themen-Sammlungen sind von VoChat zusammengestellt und mit den Quellen oben abgeglichen. Fehler gefunden? Schlag eine Korrektur in der {community} vor.": "گام‌های آغازین، مسیرهای یادگیری و مجموعه‌های موضوعی را VoChat گردآوری کرده و با منابع بالا تطبیق داده است. اشتباهی دیدید؟ در {community} اصلاح پیشنهاد دهید.",
+  "Version vom {date}": "نسخهٔ {date}",
+  "Suche nach Updates …": "در حال جست‌وجوی به‌روزرسانی …",
+  "Du hast die neueste Version.": "آخرین نسخه را دارید.",
+  "Eine neue Version wird geladen, gleich kannst du sie hier einschalten.": "نسخهٔ تازه در حال بارگیری است؛ تا چند لحظهٔ دیگر می‌توانید همین‌جا آن را فعال کنید.",
+  "Server nicht erreichbar, Version nicht verglichen.": "سرور در دسترس نیست؛ نسخه مقایسه نشد.",
+  "Nach Updates suchen": "جست‌وجوی به‌روزرسانی",
+  "noch {n} Tage, Frist {date}": {
+    "one": "{n} روز مانده، مهلت {date}",
+    "other": "{n} روز مانده، مهلت {date}"
+  }
 }

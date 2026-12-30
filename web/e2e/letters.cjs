@@ -1,39 +1,12 @@
 const { chromium } = require("playwright");
-const { readFileSync } = require("node:fs");
-const { join } = require("node:path");
+const { draw } = require("./draw-strokes.cjs");
 // Persisches Alphabet (kennenlernen, malen, erkennen, schon bekannt) und Neuigkeiten. BASE_URL z. B. http://localhost:41730
 const BASE = process.env.BASE_URL || "http://localhost:41730";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
-const strokes = Object.assign({}, ...["letters", "forms"].map((f) => JSON.parse(readFileSync(join(__dirname, `../public/glyphs/fa/strokes/${f}.json`), "utf8"))));
 const assert = (cond, msg) => {
   if (!cond) throw new Error("FEHLER: " + msg);
   console.log("ok:", msg);
 };
-
-/** Malt ein Zeichen mit der Maus nach den hinterlegten Strichen. */
-async function draw(page, char) {
-  for (const d of strokes[char]) {
-    const pts = await page.evaluate((d) => {
-      const svg = document.querySelector(".sb-canvas");
-      const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
-      path.setAttribute("d", d);
-      svg.append(path);
-      const m = svg.getScreenCTM();
-      const len = path.getTotalLength();
-      const out = Array.from({ length: 25 }, (_, i) => {
-        const p = path.getPointAtLength((len * i) / 24).matrixTransform(m);
-        return [p.x, p.y];
-      });
-      path.remove();
-      return out;
-    }, d);
-    await page.mouse.move(...pts[0]);
-    await page.mouse.down();
-    for (const p of pts.slice(1)) await page.mouse.move(...p);
-    await page.mouse.up();
-    await page.waitForTimeout(60);
-  }
-}
 
 async function run(browser, vp) {
   const ctx = await browser.newContext({ locale: "de-DE", viewport: { width: vp.width, height: vp.height }, reducedMotion: "reduce", colorScheme: vp.name === "tablet" ? "light" : "dark" });
@@ -77,8 +50,15 @@ async function run(browser, vp) {
   await page.locator(".glyph-grid button").first().waitFor();
   assert((await page.locator(".gt-char").first().innerText()).trim() === "آ", `${vp.name}: ohne Angabe öffnet Persisch die Buchstaben`);
 
-  await page.getByRole("button", { name: /Kennenlernen/ }).click();
+  const cards = page.locator(".mode-card");
+  assert((await cards.count()) === 1 && /33 von 33 noch neu/.test(await cards.innerText()), `${vp.name}: am Anfang gibt es nur „Kennenlernen“`);
+  await cards.click();
   await page.locator('[data-glyph-step="look"]').waitFor();
+  assert(await page.evaluate(() => {
+    const box = document.querySelector(".glyph-anim svg").getBoundingClientRect();
+    const b = document.querySelector(".ga-replay")?.getBoundingClientRect();
+    return !b || b.top >= box.bottom - 1;
+  }), `${vp.name}: kein Knopf verdeckt die Striche`);
   const char = (await page.locator(".glyph-intro-look .glyph-big").innerText()).trim();
   await page.waitForTimeout(500);
   await shot("kennenlernen");
@@ -110,8 +90,39 @@ async function run(browser, vp) {
   const third = (await page.locator(".glyph-intro-look .glyph-big").innerText()).trim();
   assert(third !== char && third !== second, `${vp.name}: Kennengelerntes und Bekanntes kommen nicht wieder (${third})`);
 
+  // Zwei Runden zu fünf, dazwischen „weitere kennenlernen“: danach sind genau zehn dazugekommen.
+  const knowFive = async () => {
+    for (let i = 0; i < 5; i++) {
+      await page.locator('[data-glyph-step="look"]').waitFor();
+      const c = await page.locator(".glyph-intro-look .glyph-big").innerText();
+      await page.getByRole("button", { name: "Schon bekannt" }).click();
+      await page.waitForFunction((c) => document.querySelector(".glyph-intro-look .glyph-big")?.textContent !== c, c.trim());
+    }
+    await page.locator(".gs-next").waitFor();
+  };
+  await knowFive();
+  await shot("runde-fertig");
+  await page.getByRole("button", { name: "5 weitere kennenlernen" }).click();
+  await knowFive();
+  await page.getByRole("button", { name: "Zur Übersicht" }).click();
+  await cards.nth(3).waitFor();
+  assert(/21 von 33 noch neu/.test(await cards.first().innerText()), `${vp.name}: nach zwei Fünferrunden sind noch 21 von 33 neu`);
+  assert(/12\/33/.test(await page.locator(".glyph-pbar").first().innerText()), `${vp.name}: 12 von 33 kennengelernt`);
+  assert(/0 fällig · 1 noch nie geübt/.test(await cards.nth(1).innerText()), `${vp.name}: Erkennen zählt die Kennengelernten (${(await cards.nth(1).innerText()).split("\n").pop()})`);
+  await shot("uebersicht");
+  await noOverflow("Übersicht");
+  await page.getByRole("radio", { name: "10", exact: true }).click();
+  await cards.first().click();
+  await page.locator(".gs-top").getByText("0/10").waitFor();
+  assert(true, `${vp.name}: Rundengröße ist wählbar`);
+
   await page.goto(BASE + "/glyphs?script=farsi_forms", { waitUntil: "load" });
   await page.locator(".glyph-grid button").first().waitFor();
+  assert((await cards.count()) === 1, `${vp.name}: auch bei den Formen zuerst kennenlernen`);
+  await page.getByRole("radio", { name: "5", exact: true }).click();
+  await cards.click();
+  await knowFive();
+  await page.getByRole("button", { name: "Zur Übersicht" }).click();
   await page.getByRole("button", { name: /Nachzeichnen/ }).first().click();
   await page.locator(".sb-canvas").waitFor();
   await page.locator(".sb-canvas").scrollIntoViewIfNeeded();

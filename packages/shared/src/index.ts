@@ -18,6 +18,7 @@ export * from "./grammar.js";
 export * from "./goals.js";
 export * from "./strokes.js";
 export * from "./glyphs.js";
+export * from "./drawing.js";
 export * from "./forms.js";
 export * from "./packs.js";
 export * from "./morph/index.js";

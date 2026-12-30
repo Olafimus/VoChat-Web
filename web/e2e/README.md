@@ -16,11 +16,17 @@ SHOTS_DIR=screenshots node web/e2e/viewport-audit.cjs
 # Interaktive Abläufe: Chat, Tippen, Sammlungen, Community, Profil
 SHOTS_DIR=screenshots node web/e2e/flows.cjs
 
+# Umbrüche: mitten im Wort getrennte Wörter und abgeschnittene Texte, alle Seiten in de/en/fa (je Sprache etwa 40 s)
+SHOTS_DIR=screenshots UI=de node web/e2e/text-breaks.cjs
+GRAMMAR=Persisch WIDTHS=360 LESSONS=99 UI=de node web/e2e/text-breaks.cjs   # alle Lektionen einer Lernsprache
+
 # Einzelne Bereiche, z. B. Antworten werten, Buchstaben und Neuigkeiten, Kennenlernen, Grammatik
 SHOTS_DIR=screenshots node web/e2e/learn-answers.cjs
 SHOTS_DIR=screenshots node web/e2e/letters.cjs
+SHOTS_DIR=screenshots node web/e2e/draw-words.cjs       # Lernmodus „Malen“
 SHOTS_DIR=screenshots node web/e2e/intro.cjs
 SHOTS_DIR=screenshots node web/e2e/grammar.cjs
+SHOTS_DIR=screenshots node web/e2e/version.cjs          # Versionsanzeige; braucht Build und `vite preview`
 SHOTS_DIR=screenshots node web/e2e/review-content.cjs   # Datenbank mit Kursinhalten nötig
 ```
 
