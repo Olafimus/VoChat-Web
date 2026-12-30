@@ -1,0 +1,29 @@
+group: grundlagen
+title: Allererste Wörter | Very first words | اولین کلمه‌ها
+description: Grüßen, danken, ja und nein sagen: kurze Wörter, die du gleich in Romaji lesen und benutzen kannst. | Greeting, thanking, saying yes and no: short words you can read in romaji and use right away. | سلام، تشکر، بله و نه: کلمه‌های کوتاهی که می‌توانید فوراً با روماجی بخوانید و به کار ببرید.
+langs: ja
+== words
+ja | part | A1 | yes | A1 | بله | bale | A1 | はい | はい | N5
+nein | part | A1 | no | A1 | نه | na | A1 | いいえ | いいえ | N5
+hallo, guten Tag | intj | A1 | hello, good afternoon | A1 | سلام | salām | A1 | こんにちは | こんにちは | N5
+guten Morgen | intj | A1 | good morning | A1 | صبح بخیر | sobh bexeyr | A1 | おはよう | おはよう | N5
+guten Abend | intj | A1 | good evening | A1 | عصر بخیر | asr bexeyr | A1 | こんばんは | こんばんは | N5
+gute Nacht | intj | A1 | good night | A1 | شب بخیر | šab bexeyr | A1 | おやすみ | おやすみ | N5
+auf Wiedersehen | intj | A1 | goodbye | A1 | خداحافظ | xodāhāfez | A1 | さようなら | さようなら | N5
+danke | intj | A1 | thank you | A1 | ممنون | mamnun | A1 | ありがとう | ありがとう | N5
+Entschuldigung | intj | A1 | excuse me, sorry | A1 | ببخشید | bebaxšid | A1 | すみません | すみません | N5
+bitte (anbietend) | adv | A1 | please, go ahead | A1 | بفرمایید | befarmāyid | A1 | どうぞ | どうぞ | N5
+guten Appetit | intj | A1 | said before eating | A1 | نوش جان | nuš-e jān | A1 | いただきます | いただきます | N5
+hallo (am Telefon) | intj | A1 | hello (on the phone) | A1 | الو | alo | A1 | もしもし | もしもし | N5
+das hier | pron | A1 | this one | A1 | این | in | A1 | これ | これ | N5
+das da | pron | A1 | that one | A1 | آن | ān | A1 | それ | それ | N5
+hier | pron | A1 | here | A1 | اینجا | injā | A1 | ここ | ここ | N5
+wo | pron | A1 | where | A1 | کجا | kojā | A1 | どこ | どこ | N5
+wie viel (Preis) | adv | A1 | how much | A1 | چند | čand | A1 | いくら | いくら | N5
+gut | adj | A1 | good | A1 | خوب | xub | A1 | いい | いい | N5
+lecker | adj | A1 | tasty | A1 | خوشمزه | xošmaze | A1 | おいしい | おいしい | N5
+süß, niedlich | adj | A1 | cute | A1 | بامزه | bāmaze | A2 | かわいい | かわいい | N5
+toll, unglaublich | adj | A2 | amazing | A2 | فوق‌العاده | fowqol'āde | A2 | すごい | すごい | N4
+sehr | adv | A1 | very | A1 | خیلی | xeyli | A1 | とても | とても | N5
+noch einmal, noch | adv | A1 | more, again | A1 | باز هم | bāz ham | A1 | もっと | もっと | N5
+Sushi | n | A1 | sushi | A1 | سوشی | suši | A1 | すし | すし | N5

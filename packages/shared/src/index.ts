@@ -30,3 +30,7 @@ export * from "./lessons.js";
 export * from "./practice.js";
 export * from "./genderRules.js";
 export * from "./fillTasks.js";
+export * from "./examples.js";
+export * from "./romaji.js";
+export * from "./furigana.js";
+export * from "./words.js";

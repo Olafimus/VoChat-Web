@@ -16,6 +16,7 @@ import {
 import { useSession } from "../session";
 import type { CardRow, Collections, PracticeProgressRow } from "../local/collections";
 import { dict } from "./dict";
+import { useDisplay } from "./display";
 
 export interface LessonLevel {
   level: Cefr;
@@ -82,6 +83,52 @@ export function useLessons(lang: string): LessonLevel[] | null {
     };
   }, [lang]);
   return state?.lang === lang ? state.levels : null;
+}
+
+/** Lesehilfen der japanischen Lektionen (scripts/build-romaji.mjs): je Text [Romaji, mit Furigana?], dazu Stellen in Erklärungen. */
+interface Readings {
+  texts: Record<string, [string, string?]>;
+  runs: Record<string, string>;
+}
+let readings: Readings | null = null;
+let readingsLoad: Promise<void> | null = null;
+
+export interface LessonReading {
+  romaji: string | null;
+  /** Text mit Furigana, sonst unverändert. */
+  furigana: string;
+}
+
+/** Lesehilfen zu einem Lektionstext; ohne Angaben, solange sie laden, fehlen oder beide ausgeschaltet sind. */
+export function useLessonReading(lang: LangCode | undefined, text: string): LessonReading {
+  const { romaji, furigana } = useDisplay();
+  const wanted = lang === "ja" && (romaji || furigana);
+  const [, loaded] = useState(!!readings);
+  const [attempt, setAttempt] = useState(0);
+  useEffect(() => {
+    if (!wanted) return;
+    // Zwischen Anzeige und Effekt fertig geworden: neu zeichnen.
+    if (readings) return loaded(true);
+    let alive = true;
+    readingsLoad ??= fetchJson<Readings>("/grammar/ja/readings.json").then(
+      (data) => void (readings = data),
+      () => void (readingsLoad = null), // offline: beim nächsten Öffnen erneut versuchen
+    );
+    let retry: ReturnType<typeof setTimeout> | undefined;
+    void readingsLoad.then(() => {
+      if (!alive) return;
+      if (readings) loaded(true);
+      else if (attempt < 3) retry = setTimeout(() => setAttempt(attempt + 1), 1500 * (attempt + 1)); // kurzer Aussetzer
+    });
+    return () => {
+      alive = false;
+      clearTimeout(retry);
+    };
+  }, [wanted, attempt]);
+  if (!wanted || !readings) return { romaji: null, furigana: text };
+  const [latin, ruby] = readings.texts[text] ?? [];
+  const { runs } = readings;
+  return { romaji: latin ?? null, furigana: ruby ?? (latin ? text : text.replace(/[ぁ-ヿ㐀-鿿々]{2,}(?!\s*[（(][ぁ-ん])/g, (run) => runs[run] ?? run)) };
 }
 
 let nounCache: Promise<TrainerNoun[]> | null = null;

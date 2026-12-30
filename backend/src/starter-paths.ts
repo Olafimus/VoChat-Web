@@ -234,7 +234,7 @@ export function levelTitle(lang: LangCode, step: StarterStep): LocalText {
  * Thema; per ID, fehlt sie in der Datenbank, wird die Station übersprungen).
  */
 export type StationSpec =
-  | { glyphs: GlyphScript }
+  | { glyphs: GlyphScript; /** Nur diese Auswahl (Kategorie-ID der Zeichenseite, web/src/lib/glyphs.ts). */ cat?: string }
   | { words: number }
   | { collection: string; note: string; noteText?: LocalText };
 
@@ -281,9 +281,9 @@ const JA_EXTRAS: Extra[] = [
  * Alle Einheiten in ihrer Reihenfolge, die festen Extras dazwischen; dazu nach jeder vierten Einheit einer Stufe das
  * nächste noch nicht verwendete Thema, dessen Wörter überwiegend zu dieser Stufe gehören (Reihenfolge wie in themes.json).
  */
-function levelRoadmap(lang: ThemeLang, extras: Extra[]): StationSpec[] {
+function levelRoadmap(lang: ThemeLang, extras: Extra[], placed: Extra[] = []): StationSpec[] {
   const steps = STARTER_PATHS[lang] ?? [];
-  const used = new Set(extras.map((e) => e.collection));
+  const used = new Set([...extras, ...placed].map((e) => e.collection));
   const themes = loadThemes().filter((t) => t.langs.includes(lang));
   const station = (collection: string, note: LocalText): StationSpec => ({ collection, note: note.de, noteText: note });
   return steps.flatMap((step, i): StationSpec[] => {
@@ -300,16 +300,33 @@ function levelRoadmap(lang: ThemeLang, extras: Extra[]): StationSpec[] {
   });
 }
 
-/** Japanisch: erst Hiragana, nach der zweiten Einheit Katakana, nach der vierten die ersten Kanji. */
+const JA_FIRST_WORDS = extra("A1", 0, "theme-ja-erste-woerter-japanisch", "Zum Reinkommen: lesen und antworten in Romaji, noch ganz ohne japanische Schrift", "To get started: read and answer in romaji, no Japanese script needed yet", "برای شروع: خواندن و پاسخ دادن با روماجی، هنوز بدون خط ژاپنی");
+const JA_KATAKANA_WORDS = extra("A1", 0, "theme-ja-erste-katakana-woerter", "Die neuen Zeichen gleich an Wörtern üben, die du fast schon kennst", "Practise the new characters on words you almost know already", "نویسه‌های تازه را با کلمه‌هایی که تقریباً بلدید تمرین کنید");
+
+/**
+ * Japanisch: erste Wörter in Romaji, dann Hiragana, zwei Einheiten, Katakana mit Lehnwörtern, zwanzig einfache Kanji;
+ * danach Einheiten, Themen und Lieder im Wechsel, nach der sechsten Einheit alle Kanji der Stufe N5.
+ */
 function japaneseRoadmap(): StationSpec[] {
-  const out: StationSpec[] = [{ glyphs: "hiragana" }, ...levelRoadmap("ja", JA_EXTRAS)];
-  const after = (n: number, glyphs: "katakana" | "kanji") => {
+  const collection = (e: Extra): StationSpec => ({ collection: e.collection, note: e.note.de, noteText: e.note });
+  const out: StationSpec[] = [collection(JA_FIRST_WORDS), { glyphs: "hiragana" }, ...levelRoadmap("ja", JA_EXTRAS, [JA_FIRST_WORDS, JA_KATAKANA_WORDS])];
+  const after = (n: number, ...stations: StationSpec[]) => {
     const at = out.findIndex((s) => "words" in s && s.words === n);
-    out.splice(at < 0 ? out.length : at + 1, 0, { glyphs });
+    out.splice(at < 0 ? out.length : at + 1, 0, ...stations);
   };
-  after(2, "katakana");
-  after(4, "kanji");
+  after(2, { glyphs: "katakana" }, collection(JA_KATAKANA_WORDS), { glyphs: "kanji", cat: "first" });
+  after(6, { glyphs: "kanji", cat: "n5" });
   return out;
+}
+
+let romaji: Record<string, [string, string?]> | undefined;
+/** Umschrift und Furigana der Sätze in den japanischen Einheiten (scripts/build-romaji.mjs). */
+export function pathRomaji(): Record<string, [string, string?]> {
+  if (!romaji) {
+    const file = fileURLToPath(new URL("../reference/examples/ja-romaji.json", import.meta.url));
+    romaji = existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as Record<string, [string, string?]>) : {};
+  }
+  return romaji;
 }
 
 /** Persisch: erst das Alphabet, dann die verbundenen Formen; die Ziffern nach der zweiten Einheit. */

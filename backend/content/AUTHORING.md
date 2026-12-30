@@ -23,3 +23,19 @@ Deutschsprachigen; Englisch ist für alle die Brücke. Format: `README.md` in di
 - Nur die eigenen Dateien anlegen. Andere Autoren arbeiten gleichzeitig im selben Baum. Kein git-Befehl, der etwas verändert.
 - Zum Schluss die eigenen Texte noch einmal kritisch lesen (Genus, Übersetzung, Lesung, Umschrift) und korrigieren.
 - Bericht an den Auftraggeber: höchstens 10 Zeilen – Anzahl, Prüfergebnis, unsichere Stellen.
+
+## Persische Beispielsätze (`fa/examples/<stufe>-<nr>.txt`)
+Zu jedem Wort des persischen Lernpfads zwei Sätze, eine Zeile mit genau 7 Feldern:
+
+`Lemma | einfacher Satz | Deutsch | Englisch | längerer Satz | Deutsch | Englisch`
+
+- `node backend/scripts/content.mjs fa <stufe> <nr>` zeigt die Wörter eines Pakets (90 je Datei) mit Umschrift und Bedeutung. Lemma genau so
+  übernehmen, Reihenfolge beibehalten. Der Satz zeigt genau die angegebene Bedeutung.
+- **Einfacher Satz:** so leicht wie möglich, ein Hauptsatz, nur Grundwortschatz neben dem Wort, meist 3–5 Wörter (Obergrenze A1 6, A2 7, B1 8, B2 9).
+  Ein vollständiger Satz mit Verb, keine Wortgruppe (Grüße und Ausrufe ausgenommen).
+- **Längerer Satz:** andere Situation, gern Nebensatz, Vergangenheit oder Zeitangabe (Obergrenze A1 11, A2 12, B1 14, B2 16).
+- Persische Satzzeichen (`؟` `،`), am Ende immer `.`, `!` oder `؟`. Kein `|` im Text. Keine Dichtung, keine veralteten Wendungen.
+- Das Wort steht im Satz so geschrieben wie das Lemma (Endungen erlaubt); Verben gebeugt.
+- Schriftsprache mit می‌خواهم usw.; nur wenn das Lemma selbst umgangssprachlich ist, darf der Satz es auch sein.
+
+Bau: `content.mjs build` schreibt `reference/examples/fa.json`, der Seed-Schritt `course` hängt die Sätze an die Wörter.

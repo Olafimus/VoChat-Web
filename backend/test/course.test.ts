@@ -20,6 +20,8 @@ const files = () => {
     units: [{ words: [{ lemma: "Tisch", pos: "noun", gender: "m", gloss: { en: "table", fa: "میز" }, example: { text: "Der Tisch ist klein.", en: "The table is small.", fa: "میز کوچک است." } }] }],
   });
   write("paths/ja/n5.json", { level: "A1", units: [{ words: [{ lemma: "猫", reading: "ねこ", pos: "noun", gloss: { de: "Katze", en: "cat" } }] }] });
+  write("paths/fa/a1.json", { level: "A1", units: [{ words: ["شیر|šir|Milch"] }] });
+  write("examples/fa.json", { "شیر": [{ text: "شیر سرد است.", de: "Die Milch ist kalt.", en: "The milk is cold." }] });
   write("levels/ja.json", { levels: [{ id: "jlpt-n3", words: ["犬|いぬ|dog", "これ||this"] }] });
   write("themes.json", [
     { words: [{ pos: "verb", de: { lemma: "bügeln", cefr: "B1" }, en: { lemma: "to iron", cefr: "B1" }, fa: { lemma: "اتو کردن", reading: "otu kardan", cefr: "B1" } }] },
@@ -55,6 +57,15 @@ describe("course", () => {
     const examples = await db.all<{ translation_lang: string }>("SELECT translation_lang FROM examples WHERE lexeme_id = ? ORDER BY translation_lang", [tisch]);
     expect(examples.map((e) => e.translation_lang)).toEqual(["en", "fa"]);
     expect(await lexeme(db, "ja", "猫")).toMatchObject({ romanization: "ねこ", cefr: "A1" });
+  });
+
+  it("hängt persische Sätze an das Wort mit der passenden Lesung, nicht an ein gleich geschriebenes", async () => {
+    const db = await testDb();
+    const milk = await addLexeme(db, { lang: "fa", lemma: "شیر", pos: "noun", romanization: "šir" });
+    const other = await addLexeme(db, { lang: "fa", lemma: "شیر", pos: "verb", romanization: "šer" });
+    for (let i = 0; i < 2; i++) await importCourse(db, { files: files(), file: "t" });
+    const rows = await db.all<{ lexeme_id: number; translation: string }>("SELECT lexeme_id, translation FROM examples WHERE lexeme_id IN (?, ?) ORDER BY id", [milk, other]);
+    expect(rows.map((r) => [Number(r.lexeme_id), r.translation])).toEqual([[milk, "Die Milch ist kalt."], [milk, "The milk is cold."]]);
   });
 
   it("creates theme words per language and links their meanings", async () => {

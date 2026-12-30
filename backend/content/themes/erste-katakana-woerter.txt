@@ -1,0 +1,33 @@
+group: grundlagen
+title: Wörter in Katakana | Words in katakana | کلمه‌ها با کاتاکانا
+description: Lehnwörter, die du fast schon kennst: Kaffee, Bus, Hotel. Gut, um die neuen Zeichen gleich zu lesen. | Loanwords you almost know already: coffee, bus, hotel. Good for reading the new characters right away. | وام‌واژه‌هایی که تقریباً بلدید: قهوه، اتوبوس، هتل. مناسب برای خواندن نویسه‌های تازه.
+langs: ja
+== words
+Kaffee | m | A1 | coffee | A1 | قهوه | qahve | A1 | コーヒー | コーヒー | N5
+Brot | n | A1 | bread | A1 | نان | nān | A1 | パン | パン | N5
+Bus | m | A1 | bus | A1 | اتوبوس | otobus | A1 | バス | バス | N5
+Taxi | n | A1 | taxi | A1 | تاکسی | tāksi | A1 | タクシー | タクシー | N5
+Hotel | n | A1 | hotel | A1 | هتل | hotel | A1 | ホテル | ホテル | N5
+Toilette | f | A1 | toilet | A1 | توالت | tuālet | A1 | トイレ | トイレ | N5
+Restaurant | n | A1 | restaurant | A1 | رستوران | resturān | A1 | レストラン | レストラン | N5
+Fernseher | m | A1 | television | A1 | تلویزیون | televiziyon | A1 | テレビ | テレビ | N5
+Radio | n | A1 | radio | A1 | رادیو | rādiyo | A1 | ラジオ | ラジオ | N5
+Kamera | f | A1 | camera | A1 | دوربین | durbin | A1 | カメラ | カメラ | N5
+Bier | n | A1 | beer | A1 | آبجو | ābjow | A1 | ビール | ビール | N4
+Saft | m | A1 | juice | A1 | آبمیوه | ābmive | A1 | ジュース | ジュース | N4
+Kuchen | m | A1 | cake | A1 | کیک | keyk | A1 | ケーキ | ケーキ | N4
+Milch | f | A1 | milk | A1 | شیر | šir | A1 | ミルク | ミルク | N4
+Käse | m | A1 | cheese | A1 | پنیر | panir | A1 | チーズ | チーズ | N3
+Salat | m | A1 | salad | A1 | سالاد | sālād | A1 | サラダ | サラダ | N4
+Löffel | m | A1 | spoon | A1 | قاشق | qāšoq | A1 | スプーン | スプーン | N5
+Gabel | f | A1 | fork | A1 | چنگال | čangāl | A1 | フォーク | フォーク | N5
+Messer | n | A1 | knife | A1 | چاقو | čāqu | A1 | ナイフ | ナイフ | N5
+Tür | f | A1 | door | A1 | در | dar | A1 | ドア | ドア | N5
+Tisch | m | A1 | table | A1 | میز | miz | A1 | テーブル | テーブル | N5
+Bett | n | A1 | bed | A1 | تختخواب | taxtexāb | A1 | ベッド | ベッド | N5
+Hemd | n | A1 | shirt | A1 | پیراهن | pirāhan | A1 | シャツ | シャツ | N5
+Heft | n | A1 | notebook | A1 | دفتر | daftar | A1 | ノート | ノート | N5
+Stift | m | A1 | pen | A1 | خودکار | xodkār | A1 | ペン | ペン | N5
+Aufzug | m | A2 | lift | A2 | آسانسور | āsānsor | A2 | エレベーター | エレベーター | N5
+Supermarkt | m | A1 | supermarket | A1 | سوپرمارکت | supermārket | A1 | スーパー | スーパー | N4
+Nachrichten | pl | A2 | news | A2 | اخبار | axbār | A2 | ニュース | ニュース | N5

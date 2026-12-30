@@ -14,7 +14,8 @@ import { hasForms } from "../lib/forms";
 import { FormStatus } from "./forms/FormStatus";
 import { Modal, type ModalSection } from "./Modal";
 import { Recordings } from "./Recordings";
-import { CefrBadge, Lemma } from "./ui";
+import { TapHint } from "./TapWords";
+import { CefrBadge, Sentence } from "./ui";
 import { WordView } from "./WordView";
 import { IconBack, IconChats, IconInfo, IconLink, IconNotes, IconPlus, IconStats, IconVocab } from "./icons";
 
@@ -182,18 +183,19 @@ export function WordDetails(props: Props) {
   );
 }
 
-function ExampleBlock({ title, list, lang }: { title: string; list: { text: string; translation?: string | null }[]; lang: LangCode }) {
+function ExampleBlock({ title, list, lang }: { title: string; list: { text: string; romanization?: string | null; furigana?: string | null; translation?: string | null }[]; lang: LangCode }) {
   return (
     <section className="wm-block">
       <h3>{title}</h3>
       <ul className="wm-examples">
         {list.map((e, i) => (
           <li key={i}>
-            <Lemma lang={lang}>{e.text}</Lemma>
+            <Sentence lang={lang} text={e.text} furigana={e.furigana} romaji={e.romanization} />
             {e.translation && <div className="muted small">{e.translation}</div>}
           </li>
         ))}
       </ul>
+      <TapHint />
     </section>
   );
 }

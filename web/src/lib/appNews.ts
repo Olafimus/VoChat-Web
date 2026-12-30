@@ -14,6 +14,10 @@ export interface AppNews {
 }
 
 const ITEMS: AppNews[] = [
+  { id: "2026-12-tap-words", text: t("Neu: Wörter in Beispielsätzen antippen, übersetzen und gleich kennenlernen"), to: "/learn?mode=intro" },
+  { id: "2026-12-ja-romaji", text: t("Neu: Japanisch mit Furigana über den Kanji und in Romaji, auch zum Eintippen (abschaltbar beim Lernen und im Profil)"), to: "/learn", langs: ["ja"], lang: "ja" },
+  { id: "2026-12-ja-start", text: t("Neu: sanfter Einstieg in Japanisch – erste Wörter, Hiragana, Katakana, dann die ersten Kanji"), to: "/paths", langs: ["ja"], lang: "ja" },
+  { id: "2026-12-fa-examples", text: t("Neu: zu jedem Wort im persischen Lernpfad ein einfacher und ein längerer Beispielsatz"), to: "/learn?mode=intro", langs: ["fa"], lang: "fa" },
   { id: "2026-12-draw-words", text: t("Neu: ganze Wörter malen statt tippen (beim Lernen unter „Antwort“)"), to: "/learn", langs: ["fa", "ja"] },
   { id: "2026-12-fa-forms", text: t("Neu: verbundene persische Buchstaben auch selbst schreiben"), to: "/glyphs?script=farsi_forms", langs: ["fa"], lang: "fa" },
   { id: "2026-12-fa-alphabet", text: t("Neu: das persische Alphabet kennenlernen, lesen und selbst schreiben"), to: "/glyphs?script=farsi", langs: ["fa"], lang: "fa" },

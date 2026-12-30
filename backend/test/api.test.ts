@@ -415,7 +415,7 @@ describe("built-in paths", () => {
     for (const native of ["de", "en", "es"] as const) {
       const lang = native !== "es" && sentence[native] ? native : sentence.en ? "en" : "de";
       const res = await (await app.request(`/catalog/paths/builtin:ja:start1?native=${native}`)).json();
-      expect(res.sentences[0]).toEqual({ text: sentence.text, translation: sentence[lang], translationLang: lang });
+      expect(res.sentences[0]).toEqual({ text: sentence.text, romanization: expect.stringMatching(/^[A-Z].* desu\.$/), furigana: expect.stringContaining("学生[がくせい]"), translation: sentence[lang], translationLang: lang });
     }
     const item = step.items.find((i: { lemma: string }) => i.lemma === word.lemma);
     expect(item).toMatchObject({ lexemeId: 811, gloss: word.de || word.glosses.en, pronunciation: word.reading });

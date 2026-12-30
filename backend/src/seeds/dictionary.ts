@@ -24,6 +24,7 @@ import { importSupplement } from "../importers/supplement.js";
 import { curateDictionary, readCorrections } from "../importers/curate.js";
 import { importWiktionaryDe } from "../importers/wiktionary-de.js";
 import { courseLemmas, importCourse, readCourseFiles } from "../importers/course.js";
+import { importRomaji } from "../importers/romaji.js";
 
 export type Log = (line: string) => void;
 
@@ -199,7 +200,7 @@ export async function readSource(flags: Record<string, string>, log: Log, cache 
 }
 
 export async function runOne(db: Db, command: string, flags: Record<string, string>, log: Log, cache = cacheDir): Promise<void> {
-  const src = command === "legacy-fa-de" || command === "commons-audio" || command === "kaikki" || command === "supplement" || command === "curate" || command === "link-forms" || command === "wiktionary-de" || command === "course" ? null : await readSource(flags, log, cache);
+  const src = command === "legacy-fa-de" || command === "commons-audio" || command === "kaikki" || command === "supplement" || command === "curate" || command === "link-forms" || command === "wiktionary-de" || command === "course" || command === "romaji" ? null : await readSource(flags, log, cache);
   switch (command) {
     case "frequency": {
       const n = await importFrequency(db, flags.lang, src!.text, src!.path, Number(flags.limit ?? 50000));
@@ -262,6 +263,12 @@ export async function runOne(db: Db, command: string, flags: Record<string, stri
     case "course": {
       const reference = flags.reference ?? referenceDir;
       await importCourse(db, { files: readCourseFiles(reference, flags.themes ?? themesFile), file: reference, log });
+      return;
+    }
+    case "romaji": {
+      const path = flags.file ?? join(sourcesDir, "ja-romaji.jsonl.gz");
+      const n = await importRomaji(db, jsonlLines(path));
+      log(`  romaji: ${n} Beispielsätze mit Umschrift`);
       return;
     }
     case "link-forms": {

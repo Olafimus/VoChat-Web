@@ -39,6 +39,10 @@ export interface DisplayPrefs {
   pronunciation: boolean;
   /** Aussprache neben (true) oder unter dem Wort (false). */
   pronunciationInline: boolean;
+  /** Japanisch auch in lateinischer Umschrift (Romaji), für die erste Zeit. */
+  romaji: boolean;
+  /** Japanisch: Lesung in kleinen Hiragana über den Kanji (Furigana). */
+  furigana: boolean;
   gloss: boolean;
   cefr: boolean;
   pos: boolean;
@@ -55,6 +59,8 @@ export interface DisplayPrefs {
 export const DEFAULT_DISPLAY: DisplayPrefs = {
   pronunciation: true,
   pronunciationInline: true,
+  romaji: true,
+  furigana: true,
   gloss: true,
   cefr: true,
   pos: false,

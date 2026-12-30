@@ -22,6 +22,7 @@ import { GlyphsPage } from "./pages/GlyphsPage";
 import { GrammarPage } from "./pages/GrammarPage";
 import { ResetPasswordPage } from "./pages/ResetPasswordPage";
 import { OnboardingPage } from "./pages/OnboardingPage";
+import { WordPeekHost } from "./components/WordPeek";
 import { useSession } from "./session";
 import { ONBOARDED_KEY, prefs } from "./lib/prefs";
 
@@ -35,6 +36,7 @@ function Home() {
 export function App() {
   return (
     <BrowserRouter>
+      <WordPeekHost>
       <Routes>
         <Route path="welcome" element={<OnboardingPage />} />
         <Route element={<Layout />}>
@@ -65,6 +67,7 @@ export function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>
+      </WordPeekHost>
     </BrowserRouter>
   );
 }

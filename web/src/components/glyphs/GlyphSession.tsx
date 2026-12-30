@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { buildChoices, gradeAttempt, type Grade, type Strictness } from "@vochat/shared";
+import { buildChoices, gradeAttempt, kanaToRomaji, type Grade, type Strictness } from "@vochat/shared";
 import { localText, num, t, tn, uiLang, uiLocale } from "../../lib/i18n";
 import { useSession } from "../../session";
+import { Romaji } from "../ui";
 import { formatKun, glyphAnswer, glyphLang, markGlyphKnown, recordGlyphAnswer, recordTrace, useGlyphStrokes, type GlyphInfo } from "../../lib/glyphs";
 import { SpeakButton } from "../SpeakButton";
 import { StrokeBoard, type StrokeBoardHandle, type StrokeBoardSummary } from "./StrokeBoard";
@@ -199,12 +200,12 @@ export function GlyphFacts({ glyph, compact = false }: { glyph: GlyphInfo; compa
       <div className="gf-meaning">{glyph.meanings?.join(", ") || "—"}</div>
       {!!glyph.on?.length && (
         <div className="gf-reading">
-          <span className="muted small">On</span> <span lang="ja">{glyph.on.join("、")}</span>
+          <span className="muted small">On</span> <span lang="ja">{glyph.on.join("、")}</span> <Romaji text={glyph.on.map(kanaToRomaji).join(", ")} />
         </div>
       )}
       {!!glyph.kun?.length && (
         <div className="gf-reading">
-          <span className="muted small">Kun</span> <span lang="ja">{glyph.kun.map(formatKun).join("、")}</span>
+          <span className="muted small">Kun</span> <span lang="ja">{glyph.kun.map(formatKun).join("、")}</span> <Romaji text={glyph.kun.map((k) => kanaToRomaji(formatKun(k))).join(", ")} />
         </div>
       )}
       {!compact && (

@@ -45,6 +45,7 @@ const SECTIONS: { title: string; intro?: string; sources: Source[] }[] = [
     sources: [
       { name: "KanjiVG", url: "https://kanjivg.tagaini.net", use: t("Strichreihenfolge für Kana und Kanji"), license: "CC BY-SA 3.0, © Ulrich Apel", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/" },
       { name: t("KANJIDIC2 (über kanji-data)"), url: "https://www.edrdg.org/wiki/index.php/KANJIDIC_Project", use: t("Kanji: Lesungen, Bedeutungen, Strichzahl, JLPT-Stufe"), license: "CC BY-SA 4.0, © EDRDG", licenseUrl: BY_SA_4 },
+      { name: "kuromoji.js / IPADIC", url: "https://github.com/takuyaa/kuromoji.js", use: t("Umschrift (Romaji) der japanischen Sätze, einmalig erzeugt"), license: "Apache-2.0, IPADIC © NAIST", licenseUrl: "https://www.apache.org/licenses/LICENSE-2.0" },
       { name: "Lingua Libre / Wikimedia Commons", url: "https://lingualibre.org", use: t("Echte Aussprache-Aufnahmen"), license: t("je Aufnahme angegeben, meist CC BY-SA 4.0"), licenseUrl: BY_SA_4 },
       { name: "eSpeak NG (echogarden)", url: "https://github.com/espeak-ng/espeak-ng", use: t("Erzeugte Aussprache und Lautschrift"), license: "GPL-3.0", licenseUrl: "https://www.gnu.org/licenses/gpl-3.0.html" },
       { name: "Unicode CLDR", url: "https://cldr.unicode.org", use: t("Wochentage und Monate (Themen-Sammlungen)"), license: "Unicode License v3", licenseUrl: "https://www.unicode.org/license.txt" },

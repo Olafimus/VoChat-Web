@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useState } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
-import { applyGlyphAnswer, glyphId, type GlyphScript, type GlyphSkill, type Grade, type LangCode, type LocalText } from "@vochat/shared";
+import { applyGlyphAnswer, glyphId, type RoadmapStation, type GlyphScript, type GlyphSkill, type Grade, type LangCode, type LocalText } from "@vochat/shared";
 import { useSession } from "../session";
 import type { Collections, GlyphRow } from "../local/collections";
 import { t, uiLocale } from "./i18n";
 import { readLearning } from "./learning";
+import { prefs } from "./prefs";
 
 /** Ein Zeichen aus web/public/glyphs/<sprache>/index.json (erzeugt von scripts/build-glyph-data.mjs). */
 export interface GlyphInfo {
@@ -187,6 +188,36 @@ export const SCRIPT_STEP: Record<GlyphScript, { title: string; description: stri
   farsi_digits: { title: t("Persische Ziffern"), description: t("۰ bis ۹ lesen und schreiben, z. B. für Preise und Uhrzeiten."), total: 10 },
 };
 
+/** Die ersten Kanji im Lernpfad: Zahlen, Wochentage und ein paar Bilder. */
+export const FIRST_KANJI = [..."一二三四五六七八九十日月火水木金土山川人"];
+
+export type GlyphStation = Extract<RoadmapStation, { kind: "glyphs" }>;
+
+/** Angaben zu einer Zeichen-Station des Lernpfads, auch wenn sie nur einen Teil der Schrift meint. */
+export function glyphStation(s: GlyphStation): { key: string; label: string; title: string; description: string; total: number; to: string } {
+  const step = SCRIPT_STEP[s.script];
+  const base = { key: `${s.script}:${s.cat ?? ""}`, label: SCRIPT_LABEL[s.script], ...step, to: `/glyphs?script=${s.script}${s.cat ? `&cat=${s.cat}` : ""}` };
+  if (s.script !== "kanji") return base;
+  if (s.cat === "first") return { ...base, label: t("Erste Kanji"), title: t("Die ersten 20 Kanji"), description: t("Zahlen, Wochentage und einfache Bilder wie 山 (Berg) – mit Strichreihenfolge."), total: FIRST_KANJI.length };
+  return s.cat === "n5" ? { ...base, title: t("Kanji der Stufe N5") } : base;
+}
+
+/** Wie viele Zeichen der Station schon vorgestellt oder geübt sind. */
+export function stationSeen(s: GlyphStation, rows: Iterable<GlyphRow>): number {
+  let n = 0;
+  for (const r of rows) if (r.script === s.script && glyphSeen(r) && (s.cat !== "first" || FIRST_KANJI.includes(r.char))) n++;
+  return Math.min(n, glyphStation(s).total);
+}
+
+/** Schrift laut Einführung schon bekannt: Der Lernpfad schickt dann nicht mehr zu den Schrift-Stationen (Kanji bleiben). */
+const KNOWN_KEY = "vochat.scriptKnown";
+export const readScriptKnown = (lang: string): boolean => (prefs.get(KNOWN_KEY) ?? "").split(",").includes(lang);
+export function writeScriptKnown(lang: string, known: boolean): void {
+  const rest = (prefs.get(KNOWN_KEY) ?? "").split(",").filter((l) => l && l !== lang);
+  prefs.set(KNOWN_KEY, (known ? [...rest, lang] : rest).join(","));
+}
+export const isBasicScript = (s: GlyphStation): boolean => s.script !== "kanji";
+
 /** Zahl ohne Tausendertrennung („Top 1000“). */
 const plain = (n: number) => n.toLocaleString(uiLocale(), { useGrouping: false });
 
@@ -236,6 +267,7 @@ export function categoriesFor(script: GlyphScript): GlyphCategory[] {
     pick: (a: GlyphInfo[]) => of(a).filter((g) => g.freq != null).sort(byFreq).slice(0, n),
   }));
   return [
+    { id: "first", label: t("Erste 20"), group: t("Einstieg"), hint: t("Zahlen, Wochentage und einfache Bilder"), pick: (a) => FIRST_KANJI.flatMap((c) => of(a).filter((g) => g.c === c)) },
     ...jlpt,
     ...freq,
     ...grades,

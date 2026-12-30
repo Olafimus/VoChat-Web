@@ -69,8 +69,8 @@ export const foreignGlossLang = (card: Pick<CardRow, "glossLang">, native: strin
   card.glossLang && card.glossLang !== native ? card.glossLang : null;
 
 /** Karte aus einem Wörterbuch-Eintrag; die Bedeutung behält ihre Sprache (Rückfall: Muttersprache des Nutzers). */
-export function addCardFromLexeme(collections: Collections, lexeme: LexemeSummary, lang: LangCode, origin: string | null, native: LangCode): void {
-  addCard(collections, {
+export function addCardFromLexeme(collections: Collections, lexeme: LexemeSummary, lang: LangCode, origin: string | null, native: LangCode): string {
+  return addCard(collections, {
     rank: lexeme.frequencyRank,
     origin,
     lang,
@@ -150,6 +150,22 @@ export const hasCardWord = (cards: CardRow[], lang: string, lemma: string, lexem
   const k = lemmaKey(lemma);
   return cards.some((c) => !c.deleted && c.lang === lang && ((lexemeId && c.lexemeId === lexemeId) || lemmaKey(c.lemma) === k));
 };
+
+/** Die Karte zu diesem Wort, über die Lexem-ID oder die normalisierte Schreibung. */
+export const findCard = (cards: CardRow[], lang: string, lemma: string, lexemeId?: number | null): CardRow | undefined => {
+  const mine = cards.filter((c) => !c.deleted && c.lang === lang);
+  const k = lemmaKey(lemma);
+  return (lexemeId ? mine.find((c) => c.lexemeId === lexemeId) : undefined) ?? mine.find((c) => lemmaKey(c.lemma) === k);
+};
+
+/** Kennengelernt: zählt nicht als Lernantwort, ab jetzt wird das Wort abgefragt. */
+export function markIntroduced(collections: Collections, card: Pick<CardRow, "id">): void {
+  const now = Date.now();
+  collections.cards.update(card.id, (d) => {
+    d.introducedAt = now;
+    d.updatedAt = now;
+  });
+}
 
 export type EditableField = "lemma" | "gloss" | "pronunciation" | "cefr";
 

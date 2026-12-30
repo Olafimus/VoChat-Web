@@ -195,6 +195,19 @@ describe("Sammlungsgruppen", () => {
   });
 });
 
+describe("Japanisch für Einsteiger", () => {
+  it("Romaji-Wörter, Hiragana, Wörter, Katakana, Lehnwörter, einfache Kanji, dann freier", () => {
+    const first = ROADMAPS.ja!.slice(0, 8).map((s) => ("glyphs" in s ? `${s.glyphs}${s.cat ? `:${s.cat}` : ""}` : "words" in s ? s.words : s.collection));
+    expect(first).toEqual(["theme-ja-erste-woerter-japanisch", "hiragana", 1, 2, "katakana", "theme-ja-erste-katakana-woerter", "kanji:first", 3]);
+  });
+
+  it("die ersten Wörter sind ohne Kanji, die Lehnwörter nur in Katakana", () => {
+    const words = (id: string) => loadThemes().find((t) => t.id === id)!.words.map((w) => w.ja!.lemma);
+    for (const w of words("erste-woerter-japanisch")) expect(w).toMatch(/^[ぁ-んー]+$/);
+    for (const w of words("erste-katakana-woerter")) expect(w).toMatch(/^[ァ-ヶー]+$/);
+  });
+});
+
 describe("Persisch für Einsteiger", () => {
   it("beginnt mit dem Alphabet, vor den ersten Wörtern", () => {
     const fa = ROADMAPS.fa!;

@@ -277,6 +277,8 @@ export function ProfilePage() {
 
 /** Welche Angaben zu einem Wort erscheinen. Gilt überall in der App. */
 function DisplaySettings() {
+  const { user } = useSession();
+  const learnsJapanese = user.learnLangs.some((l) => l.lang === "ja");
   const [d, setD] = useState<DisplayPrefs>(() => readDisplay());
   const update = (patch: Partial<DisplayPrefs>) => {
     const next = { ...d, ...patch };
@@ -296,6 +298,8 @@ function DisplaySettings() {
       <div className="stack" style={{ gap: "0.4rem" }}>
         {box("pronunciation", t("Aussprache anzeigen (Persisch, Japanisch)"))}
         {box("pronunciationInline", t("Aussprache neben dem Wort (sonst darunter)"))}
+        {learnsJapanese && box("furigana", t("Furigana anzeigen (kleine Hiragana über den Kanji)"))}
+        {learnsJapanese && box("romaji", t("Romaji anzeigen (lateinische Umschrift)"))}
         {box("gloss", t("Bedeutung"))}
         {box("cefr", t("Niveau (A1–C2)"))}
         {box("gender", t("Genus"))}

@@ -5,6 +5,8 @@ import {
   judgeAnswer,
   LANGUAGES,
   slotLabel,
+  withFurigana,
+  wordRomaji,
   type DirectionPref,
   type FormItem,
   type GrammarSlot,
@@ -16,10 +18,11 @@ import { playPronunciation } from "../../lib/audio";
 import { allGlosses, learnGlosses } from "../../lib/cards";
 import { useDisplay } from "../../lib/display";
 import { t } from "../../lib/i18n";
-import { kanaReading } from "../../lib/kana";
+import { judgeWord, kanaReading } from "../../lib/kana";
 import { formatDays, readLearning } from "../../lib/learning";
 import type { CardRow, FormProgressRow } from "../../local/collections";
 import { IconCheck } from "../icons";
+import { Furigana, Romaji } from "../ui";
 import { SpeakButton } from "../SpeakButton";
 import "./forms.css";
 
@@ -88,7 +91,9 @@ export function FormTask({ card, item, slot, row, direction, typing, onIntroduce
     const accepted = recognize
       ? [item.lemma, ...(baseReading ? [baseReading] : []), ...allGlosses(card).flatMap(answerVariants)]
       : [item.form, ...(item.reading ? [item.reading] : [])];
-    const result = judgeAnswer(accepted, typed);
+    let result = judgeAnswer(accepted, typed);
+    // Japanisch auch in Romaji.
+    if (lang === "ja" && result.verdict === "wrong") result = judgeWord(recognize ? card : { lang, lemma: item.form, pronunciation: item.reading }, typed);
     setJudgement(result);
     setRevealed(true);
     const ms = Date.now() - shownAt.current;
@@ -107,15 +112,17 @@ export function FormTask({ card, item, slot, row, direction, typing, onIntroduce
 
   const formWord = (
     <div className="form-word">
-      <span className="form-text" lang={lang} dir={LANGUAGES[lang].dir}>{item.form}</span>
+      <span className="form-text" lang={lang} dir={LANGUAGES[lang].dir}><Furigana text={withFurigana(item.form, item.reading)} /></span>
       <SpeakButton lang={lang} text={item.form} />
-      {item.reading && item.reading !== item.form && <span className="muted form-reading">{item.reading}</span>}
+      {item.reading && item.reading !== item.form && !(display.furigana && withFurigana(item.form, item.reading) !== item.form) && <span className="muted form-reading">{item.reading}</span>}
+      {lang === "ja" && <Romaji text={wordRomaji(item.form, item.reading)} />}
     </div>
   );
   const baseWord = (
     <div className="form-base">
-      <span lang={lang} dir={LANGUAGES[lang].dir}>{card.lemma}</span>
-      {baseReading && <span className="muted"> ({baseReading})</span>}
+      <span lang={lang} dir={LANGUAGES[lang].dir}><Furigana text={withFurigana(card.lemma, baseReading)} /></span>
+      {baseReading && !(display.furigana && withFurigana(card.lemma, baseReading) !== card.lemma) && <span className="muted"> ({baseReading})</span>}
+      {lang === "ja" && <> <Romaji text={wordRomaji(card.lemma, baseReading)} /></>}
       {glosses && <span className="muted"> · {glosses}</span>}
     </div>
   );

@@ -51,6 +51,21 @@ npm run import:dictionary -- jmdict-examples --file data/cache/jmdict-examples-e
 Die importierte Version (`dictDate`) steht in `import_runs`. Eine gleiche oder ältere Datei wird übersprungen,
 `--force` importiert trotzdem; eine neuere ersetzt die alten JMdict-Einträge.
 
+### Umschrift (Romaji) und Furigana
+
+Wörter werden zur Laufzeit aus ihrer Kana-Lesung umgeschrieben (`packages/shared/src/romaji.ts`). Für Sätze braucht es eine
+Zerlegung in Wörter; die macht `scripts/build-romaji.mjs` einmalig mit [kuromoji.js](https://github.com/takuyaa/kuromoji.js) 0.1.2
+(Apache-2.0, Wörterbuch IPADIC © NAIST). kuromoji ist keine Abhängigkeit der App, sondern liegt beim Erzeugen in einem eigenen Ordner:
+
+```bash
+npm install --prefix <ordner> kuromoji@0.1.2
+node --import ./node_modules/tsx/dist/loader.mjs scripts/build-romaji.mjs <ordner>
+```
+
+Ergebnis: `backend/data/sources/ja-romaji.jsonl.gz` (Wörterbuch-Sätze, eingetragen vom Seed `course`),
+`backend/reference/examples/ja-romaji.json` (Lernpfad) und `web/public/grammar/ja/readings.json` (Lektionen), jeweils Romaji und der Satz mit Furigana (`食[た]べる`). Gegen die 436 Kana-Lesungen
+in den Lektionen stimmen 430 überein; einzelne Lesungen können also falsch sein. Nach neuen Sätzen oder Lektionen erneut ausführen.
+
 ## Zeichen (Kana und Kanji)
 
 | Quelle | Inhalt | Status | Lizenz |
@@ -74,6 +89,11 @@ einem Sprachmodell geschrieben und **nicht von Muttersprachlern geprüft**, Lize
 Bedeutungen der Pfadwörter stehen an erster Stelle; Einträge, an denen Menschen gearbeitet haben, bleiben unberührt.
 Niveau: für Deutsch gilt die Stufe des Lernpfads, für Japanisch und Persisch wird nur Fehlendes ergänzt (Japanisch auch
 aus der JLPT-Liste `reference/levels/ja.json`). Der Lauf ist idempotent und löscht keine Wörter.
+
+Persische Pfadwörter haben je einen einfachen und einen längeren Satz (`backend/content/fa/examples/` →
+`reference/examples/fa.json`, ebenfalls Quelle `ai:course`). Angezeigt werden Beispielsätze aller Sprachen vom einfachen zum
+schwierigen (`orderExamples` in `packages/shared/src/examples.ts`): erst der Satz aus dem Lernpfad, dann übersetzte Sätze nach
+Länge, dann Wendungen, Sätze ohne Übersetzung und zuletzt Dichtung, die beim Kennenlernen ganz wegfällt.
 
 ## Ergänzungen (maschinell erzeugt)
 

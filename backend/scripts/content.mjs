@@ -5,6 +5,7 @@
  *   node backend/scripts/content.mjs unit <lang> <stufe> <id>   Wörter einer Einheit aus dem Plan zeigen
  *   node backend/scripts/content.mjs units <lang> <stufe> <von> <bis>
  *   node backend/scripts/content.mjs check [pfad …]        alles oder einzelne Dateien/Ordner prüfen
+ *   node backend/scripts/content.mjs fa <stufe> <nr>       persische Pfadwörter eines Pakets für content/fa/examples zeigen
  *   node backend/scripts/content.mjs build                 reference/paths/<lang>/<stufe>.json und data/seeds/themes.json schreiben
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
@@ -208,8 +209,51 @@ function parseTheme(file) {
 const files = (dir) => (existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".txt")).sort().map((f) => join(dir, f)) : []);
 const levelDirs = () => Object.entries(LEVELS).flatMap(([lang, levels]) => levels.map((level) => ({ lang, level, dir: join(content, lang, level) })));
 
+// ---------- Persische Beispielsätze (content/fa/examples/<stufe>-<nr>.txt) ----------
+// Die persischen Pfade sind Listen "Lemma|Umschrift|Deutsch"; die Sätze stehen in Paketen zu je 90 Wörtern daneben.
+const FA_PACK = 90;
+const FA_LEVELS = { a1: [6, 11], a2: [7, 12], b1: [8, 14], b2: [9, 16] };
+const faWords = (level) => JSON.parse(read(join(backend, "reference/paths/fa", `${level}.json`))).units.flatMap((u) => u.words);
+const bare = (s) => s.replace(/[\u200c\s\u064b-\u0652]/g, "").replace(/[أإآ]/g, "ا").replace(/ئ/g, "ی").replace(/ۀ/g, "ه");
+
+function parseExamples(file) {
+  const problems = [];
+  const at = relative(content, file);
+  const [, level, nr] = /^([ab][12])-(\d+)\.txt$/.exec(basename(file)) ?? [];
+  if (!level) return { problems: [`${at} Name: <stufe>-<nr>.txt`], rows: [] };
+  const wanted = new Map(faWords(level).slice((nr - 1) * FA_PACK, nr * FA_PACK).map((w) => split(w)).map(([lemma, reading]) => [lemma, reading]));
+  const [maxSimple, maxLong] = FA_LEVELS[level];
+  const rows = [];
+  read(file).split("\n").forEach((line, i) => {
+    if (!line.trim() || line.startsWith("#")) return;
+    const err = (msg) => problems.push(`${at}:${i + 1} ${msg}`);
+    const f = split(line);
+    if (f.length !== 7 || f.some((x) => !x)) return err(`${f.length} statt 7 Felder: ${f[0]}`);
+    const [lemma, ...rest] = f;
+    if (!wanted.has(lemma)) return err(`gehört nicht in dieses Paket (oder doppelt): ${lemma}`);
+    const reading = wanted.get(lemma);
+    wanted.delete(lemma);
+    const sentences = [rest.slice(0, 3), rest.slice(3)].map(([text, de, en]) => ({ text, de, en }));
+    const words = sentences.map((s) => s.text.split(/\s+/).length);
+    sentences.forEach((s, k) => {
+      if (/[\u064a\u0643]/.test(s.text)) err(`arabisches ي/ك: ${lemma}`);
+      if (!/[.!؟]»?$/.test(s.text) || /[A-Za-z?,;]/.test(s.text)) err(`Satzzeichen oder lateinische Zeichen: ${s.text}`);
+      if (FA.test(s.de + s.en)) err(`Übersetzung enthält persische Schrift: ${lemma}`);
+      if (words[k] < 2 || words[k] > (k ? maxLong : maxSimple)) err(`${k ? "längerer" : "einfacher"} Satz hat ${words[k]} Wörter (2–${k ? maxLong : maxSimple}): ${lemma}`);
+      // Verben stehen gebeugt; alles andere muss wörtlich vorkommen.
+      const verb = /(an|dan|tan)$/.test(reading ?? "") && /ن$/.test(lemma);
+      if (!verb && !bare(s.text).includes(bare(lemma))) err(`Wort fehlt im Satz: ${lemma} – ${s.text}`);
+    });
+    if (words[1] <= words[0]) err(`zweiter Satz ist nicht länger: ${lemma}`);
+    rows.push({ lemma, examples: sentences });
+  });
+  if (wanted.size) problems.push(`${at} fehlt: ${[...wanted.keys()].join("; ")}`);
+  return { problems, rows };
+}
+
 function checkFile(file) {
   const [area, sub] = relative(content, file).split(/[\\/]/);
+  if (area === "fa") return parseExamples(file).problems;
   if (area === "themes") return parseTheme(file).problems;
   return sub === "plan" || !LEVELS[area] ? [] : parseUnit(file, area).problems;
 }
@@ -234,8 +278,11 @@ else if (cmd === "unit") {
   readPlan(args[0], args[1]).forEach((u, i) => {
     if (i + 1 >= Number(args[2]) && i + 1 <= Number(args[3])) console.log(`${String(i + 1).padStart(2, "0")}-${u.id}.txt · ${u.title}\n${u.words.join("; ")}\n`);
   });
+} else if (cmd === "fa") {
+  const nr = Number(args[1]);
+  console.log(`content/fa/examples/${args[0]}-${args[1].padStart(2, "0")}.txt\n${faWords(args[0]).slice((nr - 1) * FA_PACK, nr * FA_PACK).join("\n")}`);
 } else if (cmd === "check") {
-  const roots = args.length ? args.map((a) => resolve(a)) : [join(content, "themes"), ...levelDirs().map((d) => d.dir)];
+  const roots = args.length ? args.map((a) => resolve(a)) : [join(content, "themes"), join(content, "fa/examples"), ...levelDirs().map((d) => d.dir)];
   const all = roots.flatMap((r) => (existsSync(r) && statSync(r).isDirectory() ? files(r) : [r]).filter(existsSync));
   finish(all.flatMap(checkFile), `${all.length} Datei(en) in Ordnung.`);
 } else if (cmd === "build") {
@@ -253,6 +300,11 @@ else if (cmd === "unit") {
     });
     writeFileSync(target, `{"level":"${CEFR_OF[level] ?? level.toUpperCase()}","units":[\n${body.join(",\n")}\n]}\n`);
     console.log(`${relative(backend, target)}: ${units.length} Einheiten, ${units.reduce((n, u) => n + u.words.length, 0)} Wörter`);
+  }
+  const examples = files(join(content, "fa/examples")).map(parseExamples).flatMap((r) => (problems.push(...r.problems), r.rows));
+  if (examples.length) {
+    writeFileSync(join(backend, "reference/examples/fa.json"), `{\n${examples.map((r) => `${JSON.stringify(r.lemma)}:${JSON.stringify(r.examples)}`).join(",\n")}\n}\n`);
+    console.log(`reference/examples/fa.json: ${examples.length} Wörter`);
   }
   const themes = files(join(content, "themes")).map(parseTheme).map((r) => (problems.push(...r.problems), r.theme));
   if (themes.length) {

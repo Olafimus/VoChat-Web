@@ -69,6 +69,8 @@ export {
   NotebookPen as IconNotes,
   Link2 as IconLink,
   SpellCheck as IconGrammar,
+  Music as IconMusic,
+  Shapes as IconTheme,
 } from "lucide-react";
 
 /** Serie/Streak-Symbol im Lucide-Stil: Flamme mit Häkchen. */

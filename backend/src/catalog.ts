@@ -18,7 +18,7 @@ import {
 } from "@vochat/shared";
 import type { Db, Param } from "./db/index.js";
 import { browseLexemes, lexemesByIds, resolveWords } from "./dictionary.js";
-import { LEVEL_PATHS, levelTitle, parseStarterWord, ROADMAPS, STARTER_PATHS, type StarterEntry, type StarterSentence } from "./starter-paths.js";
+import { LEVEL_PATHS, levelTitle, parseStarterWord, pathRomaji, ROADMAPS, STARTER_PATHS, type StarterEntry, type StarterSentence } from "./starter-paths.js";
 
 /** Niveau-Listen (z. B. JLPT), eine Datei je Sprache: `<lang>.json`. */
 const LEVELS_DIR = process.env.LEVELS_DIR ?? fileURLToPath(new URL("../reference/levels/", import.meta.url));
@@ -278,7 +278,7 @@ export async function roadmap(db: Db, lang: LangCode): Promise<RoadmapStation[]>
   const byStep = new Map(paths.flatMap((p) => (p.step ? [[p.step, p] as const] : [])));
   const out: RoadmapStation[] = [];
   for (const s of spec) {
-    if ("glyphs" in s) out.push({ kind: "glyphs", script: s.glyphs });
+    if ("glyphs" in s) out.push({ kind: "glyphs", script: s.glyphs, ...(s.cat ? { cat: s.cat } : {}) });
     else if ("words" in s) {
       const path = byStep.get(s.words);
       const lemmas = LEVEL_PATHS.has(lang) ? STARTER_PATHS[lang]![s.words - 1]!.words.map((w) => parseStarterWord(w).lemma) : undefined;
@@ -513,7 +513,8 @@ function withPathLevels(lang: LangCode, files: LevelFile[]): LevelFile[] {
 /** Übersetzung in der Muttersprache, wenn vorhanden; sonst Englisch, sonst Deutsch. */
 function sentence(s: StarterSentence, nativeLang: LangCode) {
   const lang = ([nativeLang, "en", "de"] as ("de" | "en" | "fa")[]).find((l) => s[l]);
-  return { text: s.text, translation: lang ? s[lang]! : "", translationLang: lang ?? nativeLang };
+  const [romanization, furigana] = pathRomaji()[s.text] ?? [];
+  return { text: s.text, ...(romanization ? { romanization } : {}), ...(furigana ? { furigana } : {}), translation: lang ? s[lang]! : "", translationLang: lang ?? nativeLang };
 }
 
 /** Einstiegsschritt mit Wörterbuch-Verknüpfung (nur bei eindeutiger Zuordnung). */

@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { CEFR_LEVELS, GOAL_TEMPLATES, LANGUAGES, LANG_CODES, cefrIndex, levelLabel, levelOptions, type Cefr, type CatalogCollection, type LangCode, type RoadmapStation } from "@vochat/shared";
-import { SCRIPT_STEP } from "../lib/glyphs";
+import { CEFR_LEVELS, GOAL_TEMPLATES, hasGlyphLearning, LANGUAGES, LANG_CODES, cefrIndex, levelLabel, levelOptions, type Cefr, type CatalogCollection, type LangCode, type RoadmapStation } from "@vochat/shared";
+import { glyphStation, isBasicScript, writeScriptKnown } from "../lib/glyphs";
+import { readDisplay, writeDisplay } from "../lib/display";
 import { PackOnboarding } from "../components/LanguagePack";
 import { dict, postponeOffer } from "../lib/dict";
 import { Logo } from "../components/Logo";
@@ -15,6 +16,7 @@ import { AuthForm } from "./AuthPage";
 import { langName, localText, num, t, tn, tx, uiLang } from "../lib/i18n";
 
 const STEPS = [t("Willkommen"), t("Sprache"), t("Stand"), t("Lerneinstellungen"), t("Empfehlung")];
+const SCRIPT_LEVELS: [ScriptLevel, string][] = [["no", t("Noch nicht")], ["some", t("Ein wenig")], ["yes", t("Ja")]];
 const BLOCK_SIZES = [10, 20, 30, 50];
 /** Einsteigerziele ohne Parameter, die es beim Einrichten noch nicht gibt (keine Sammlung, keine Checkliste). */
 const START_GOALS = ["words-50-30", "streak-7", "reviews-200-14", "words-300-90"]
@@ -42,11 +44,20 @@ interface Rec {
 const pathLink = (c: CatalogCollection) => (c.kind === "media" ? `/collections?open=${encodeURIComponent(c.id)}` : `/paths?open=${encodeURIComponent(c.id)}`);
 const collectionRec = (c: CatalogCollection, description = localText(c.descriptionText ?? c.description)): Rec => ({ key: c.id, title: localText(c.titleText ?? c.title), description, level: c.level, count: c.itemCount, to: pathLink(c) });
 
-/** Empfehlungen aus Lernpfad-Stationen und Pfad-Liste: Einsteiger bekommen den Anfang des Lernpfads, Fortgeschrittene passende Niveaus. */
-export function recommend(lang: LangCode, level: Cefr | null, roadmap: RoadmapStation[], paths: CatalogCollection[]): Rec[] {
+/** Wie gut jemand die Schrift der Lernsprache schon liest (nur Sprachen mit eigener Schrift). */
+type ScriptLevel = "no" | "some" | "yes";
+/** Ohne eigene Angabe: Einsteiger können die Schrift noch nicht, ab der zweiten Stufe meistens schon. */
+const defaultScript = (level: Cefr | null): ScriptLevel => (cefrIndex(level) <= 0 ? "no" : "yes");
+
+/**
+ * Empfehlungen aus Lernpfad-Stationen und Pfad-Liste: Einsteiger bekommen den Anfang des Lernpfads, Fortgeschrittene passende
+ * Niveaus. Wer die Schrift schon liest, bekommt keine Schrift-Stationen; wer sie trotz Vorkenntnissen nicht liest, sie zuerst.
+ */
+export function recommend(lang: LangCode, level: Cefr | null, all: RoadmapStation[], paths: CatalogCollection[], script: ScriptLevel = defaultScript(level)): Rec[] {
+  const roadmap = script === "yes" ? all.filter((s) => s.kind !== "glyphs" || !isBasicScript(s)) : all;
   const fromStation = (s: RoadmapStation): Rec =>
     s.kind === "glyphs"
-      ? { key: `glyphs:${s.script}`, title: SCRIPT_STEP[s.script].title, description: SCRIPT_STEP[s.script].description, level: null, count: null, to: `/glyphs?script=${s.script}` }
+      ? { key: `glyphs:${glyphStation(s).key}`, title: glyphStation(s).title, description: glyphStation(s).description, level: null, count: null, to: glyphStation(s).to }
       : s.kind === "words"
         ? collectionRec(s.path)
         : collectionRec(s.collection, s.note ? localText(s.noteText ?? s.note) : undefined);
@@ -68,7 +79,8 @@ export function recommend(lang: LangCode, level: Cefr | null, roadmap: RoadmapSt
   const fitting = pool
     .filter((c) => (c.level ? cefrIndex(c.level) >= min : cefrIndex(level) <= 0) && (min === 0 || !startPaths(c)))
     .sort((a, b) => cefrIndex(a.level) - cefrIndex(b.level) || (a.step ?? 0) - (b.step ?? 0) || b.itemCount - a.itemCount);
-  return fitting.slice(0, 5).map((c) => collectionRec(c));
+  const firstScript = script === "yes" ? [] : roadmap.filter((s) => s.kind === "glyphs" && isBasicScript(s)).slice(0, 2).map(fromStation);
+  return [...firstScript, ...fitting.map((c) => collectionRec(c))].slice(0, 5);
 }
 
 /** Beim Zurückkommen die gewählte Stufe ins Bild holen. */
@@ -84,6 +96,9 @@ interface Draft {
   typing?: boolean;
   blockSize?: number;
   goalId?: string | null;
+  script?: ScriptLevel | null;
+  latin?: boolean | null;
+  autoplay?: boolean;
 }
 function readDraft(): Draft {
   try {
@@ -110,6 +125,10 @@ export function OnboardingPage() {
   const [typing, setTyping] = useState(() => draft.typing ?? readLearning().typing);
   const [blockSize, setBlockSize] = useState(() => draft.blockSize ?? readLearning().blockSize);
   const [goalId, setGoalId] = useState<string | null>(draft.goalId ?? null);
+  // null = noch nicht selbst gewählt, dann folgt die Vorgabe dem Stand bzw. der Schriftkenntnis.
+  const [scriptChoice, setScript] = useState<ScriptLevel | null>(draft.script ?? null);
+  const [latinChoice, setLatin] = useState<boolean | null>(draft.latin ?? null);
+  const [autoplay, setAutoplay] = useState(() => draft.autoplay ?? readDisplay().autoplay);
   const [recs, setRecs] = useState<Rec[] | null>(null);
   const [recError, setRecError] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -123,6 +142,10 @@ export function OnboardingPage() {
     return cefrIndex(next) > cefrIndex(maxLevel) ? maxLevel : next;
   };
   const effectiveTarget = target ?? defaultTarget(level);
+  const hasScript = !!lang && hasGlyphLearning(lang);
+  const script = scriptChoice ?? defaultScript(level);
+  // Persische Schrift lässt kurze Vokale weg: Dort hilft die Umschrift auch, wenn man schon liest.
+  const latin = latinChoice ?? (lang === "ja" ? script !== "yes" : true);
 
   const markDone = () => {
     prefs.set(ONBOARDED_KEY, "1");
@@ -130,7 +153,7 @@ export function OnboardingPage() {
     prefs.set("vochat.uiLang", uiLang());
   };
   const saveDraft = () => {
-    const next: Draft = { nativeLang: nativeChosen ? nativeLang : undefined, lang, level, target, typing, blockSize, goalId };
+    const next: Draft = { nativeLang: nativeChosen ? nativeLang : undefined, lang, level, target, typing, blockSize, goalId, script: scriptChoice, latin: latinChoice, autoplay };
     sessionStorage.setItem(DRAFT_KEY, JSON.stringify(next));
     return true;
   };
@@ -141,9 +164,10 @@ export function OnboardingPage() {
 
   // Empfehlungen erst laden, wenn Sprache und Stand feststehen.
   useEffect(() => {
+    // Alte Empfehlungen verwerfen, sonst blitzen sie nach geänderten Angaben kurz auf.
+    setRecs(null);
     if (step !== 4 || !lang) return;
     let alive = true;
-    setRecs(null);
     setRecError(false);
     Promise.all([dict.roadmap(lang, nativeLang).catch(() => null), dict.paths(lang, nativeLang).catch(() => null)]).then(([roadmap, paths]) => {
       if (!alive) return;
@@ -151,12 +175,12 @@ export function OnboardingPage() {
         setRecError(true);
         return;
       }
-      setRecs(recommend(lang, level, roadmap ?? [], paths ?? []));
+      setRecs(recommend(lang, level, roadmap ?? [], paths ?? [], script));
     });
     return () => {
       alive = false;
     };
-  }, [step, lang, level, nativeLang]);
+  }, [step, lang, level, nativeLang, script]);
 
   const finish = async (to: string) => {
     if (!lang) return;
@@ -169,6 +193,8 @@ export function OnboardingPage() {
       // Hier schon angeboten: danach nicht noch einmal als Dialog fragen.
       postponeOffer(lang);
       writeLearning({ ...readLearning(), typing, ...(typing ? {} : { drawing: false }), blockSize });
+      writeDisplay({ ...readDisplay(), autoplay, ...(lang === "ja" ? { romaji: latin } : hasScript ? { pronunciation: latin } : {}) });
+      if (hasScript) writeScriptKnown(lang, script === "yes");
       const tpl = START_GOALS.find((g) => g.id === goalId);
       if (tpl) createGoal(collections, cards, draftFromTemplate(tpl, lang));
       markDone();
@@ -235,14 +261,14 @@ export function OnboardingPage() {
             <h1 className="onb-title">{t("Was möchtest du lernen?")}</h1>
             <div className="onb-langs onb-scroll">
               {LANG_CODES.filter((l) => l !== nativeLang).map((l) => (
-                <button key={l} type="button" className={`onb-lang ${lang === l ? "on" : ""}`} aria-pressed={lang === l} onClick={() => { setLang(l); setLevel(null); setTarget(null); }}>
+                <button key={l} type="button" className={`onb-lang ${lang === l ? "on" : ""}`} aria-pressed={lang === l} onClick={() => { setLang(l); setLevel(null); setTarget(null); setScript(null); setLatin(null); }}>
                   <span className="onb-lang-native" lang={l} dir={LANGUAGES[l].dir}>{LANGUAGES[l].nativeName}</span>
                   <span className="onb-lang-name">{langName(l)}</span>
                 </button>
               ))}
             </div>
             <label className="small">
-              {t("Meine Muttersprache")}
+              {t("Meine Muttersprache (Übersetzungen und Erklärungen)")}
               <select
                 value={nativeLang}
                 onChange={(e) => {
@@ -292,6 +318,29 @@ export function OnboardingPage() {
           <div className="onb-step">
             <h1 className="onb-title">{t("Wie lernst du am liebsten?")}</h1>
             <div className="onb-scroll stack">
+            {hasScript && (
+              <div className="stack-tight" data-onb="script">
+                <b>{lang === "ja" ? t("Kannst du Hiragana und Katakana lesen?") : t("Kannst du die persische Schrift lesen?")}</b>
+                <div className="segmented three" role="radiogroup" aria-label={t("Schrift lesen")}>
+                  {SCRIPT_LEVELS.map(([id, label]) => (
+                    <button key={id} type="button" role="radio" aria-checked={script === id} className={script === id ? "on" : ""} onClick={() => { setScript(id); setLatin(null); }}>{label}</button>
+                  ))}
+                </div>
+                <span className="muted small">{script === "yes" ? t("Dann überspringen wir die Schrift im Lernpfad.") : t("Dann üben wir die Schrift Schritt für Schritt mit.")}</span>
+              </div>
+            )}
+            <div className="stack-tight">
+              {hasScript && (
+                <label className="inline onb-toggle">
+                  <input type="checkbox" checked={latin} onChange={(e) => setLatin(e.target.checked)} />
+                  <span>{lang === "ja" ? t("Romaji anzeigen (lateinische Umschrift)") : t("Aussprache in lateinischer Schrift anzeigen")}</span>
+                </label>
+              )}
+              <label className="inline onb-toggle">
+                <input type="checkbox" checked={autoplay} onChange={(e) => setAutoplay(e.target.checked)} />
+                <span>{t("Beim Lernen automatisch vorlesen")}</span>
+              </label>
+            </div>
             <div className="onb-levels" role="radiogroup" aria-label={t("Bevorzugte Lernart")}>
               <button type="button" role="radio" aria-checked={typing} className={`onb-level ${typing ? "on" : ""}`} onClick={() => setTyping(true)}>
                 <b>{t("Antwort tippen")}</b>

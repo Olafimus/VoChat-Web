@@ -1,5 +1,7 @@
-import type { ReactNode } from "react";
-import { LANGUAGES, levelLabel, UI_LANGS, type LangCode, type UiLang } from "@vochat/shared";
+import { Fragment, type ReactNode } from "react";
+import { furiganaParts, LANGUAGES, levelLabel, UI_LANGS, wordRomaji, type LangCode, type UiLang } from "@vochat/shared";
+import { useDisplay } from "../lib/display";
+import { TapWords } from "./TapWords";
 import { langName, switchUiLang, t, uiLang } from "../lib/i18n";
 
 export function LangBadge({ lang }: { lang: LangCode }) {
@@ -17,11 +19,49 @@ export function CefrBadge({ level, lang }: { level: string | null | undefined; l
   return <span className={`badge cefr cefr-${level[0]}`}>{levelLabel(lang, level)}</span>;
 }
 
-/** Text in der Sprache der Lemma: Persisch wird rechts-nach-links dargestellt. */
-export function Lemma({ lang, children }: { lang: LangCode; children: ReactNode }) {
+/** Umschrift eines japanischen Texts; leer, wenn es keine gibt oder sie ausgeschaltet ist. */
+export function Romaji({ text, block }: { text: string | null | undefined; /** Eigene Zeile (Sätze) statt neben dem Wort. */ block?: boolean }) {
+  const { romaji } = useDisplay();
+  if (!romaji || !text) return null;
+  return <span className={`romaji ${block ? "is-block" : ""}`} lang="ja-Latn" dir="ltr">{text}</span>;
+}
+
+/**
+ * Text mit Furigana (`食[た]べる`): die Lesung klein über den Kanji, wenn eingeschaltet. Sie entsteht per CSS, damit Kopieren
+ * und Suchen den reinen Text sehen.
+ */
+export function Furigana({ text }: { text: string }) {
+  const { furigana } = useDisplay();
   return (
+    <>
+      {furiganaParts(text).map((p, i) =>
+        p.ruby && furigana ? <ruby key={i}>{p.text}<rt data-ruby={p.ruby} /></ruby> : <Fragment key={i}>{p.text}</Fragment>,
+      )}
+    </>
+  );
+}
+
+/**
+ * Text in der Sprache der Lemma: Persisch wird rechts-nach-links dargestellt. Japanisch in Kana bekommt seine Umschrift dazu;
+ * `romaji` gibt sie für Sätze und Kanji vor, `false` lässt sie weg. `furigana` ist derselbe Text mit Lesungen über den Kanji.
+ */
+export function Lemma({ lang, children, romaji, furigana }: { lang: LangCode; children: ReactNode; romaji?: string | false | null; furigana?: string | null }) {
+  const word = (
     <span className="lemma" lang={lang} dir={LANGUAGES[lang].dir}>
-      {children}
+      {furigana ? <Furigana text={furigana} /> : children}
+    </span>
+  );
+  if (lang !== "ja" || romaji === false) return word;
+  const text = romaji ?? (typeof children === "string" ? wordRomaji(children) : null);
+  return text ? <span className="with-romaji">{word} <Romaji text={text} /></span> : word;
+}
+
+/** Beispielsatz mit antippbaren Wörtern, die Umschrift in eigener Zeile darunter. */
+export function Sentence({ lang, text, romaji, furigana }: { lang: LangCode; text: string; romaji?: string | null; furigana?: string | null }) {
+  return (
+    <span className="sentence">
+      <Lemma lang={lang} romaji={false}><TapWords lang={lang} text={furigana || text} /></Lemma>
+      {lang === "ja" && <Romaji text={romaji} block />}
     </span>
   );
 }

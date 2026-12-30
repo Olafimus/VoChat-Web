@@ -1,15 +1,16 @@
 import { useEffect, useRef, useState } from "react";
-import { groupForms, judgeAnswer, LANGUAGES, type Judgement, type LangCode, type LexemeDetail } from "@vochat/shared";
+import { formReading, groupForms, introExamples, LANGUAGES, withFurigana, wordRomaji, type Judgement, type LangCode, type LexemeDetail } from "@vochat/shared";
 import { playPronunciation } from "../lib/audio";
 import { cardGlossLang, foreignGlossLang, learnGlosses } from "../lib/cards";
 import { useDisplay } from "../lib/display";
 import { t, translateMessage, tx } from "../lib/i18n";
-import { kanaReading } from "../lib/kana";
+import { judgeWord, kanaReading } from "../lib/kana";
 import { useSession } from "../session";
 import type { CardRow } from "../local/collections";
 import { IconCheck } from "./icons";
 import { useLexemeDetail } from "./LexemeInfo";
-import { CefrBadge, GlossLangTag, Lemma } from "./ui";
+import { TapHint } from "./TapWords";
+import { CefrBadge, GlossLangTag, Lemma, Sentence } from "./ui";
 import { WordView } from "./WordView";
 import "./intro.css";
 
@@ -67,9 +68,12 @@ export function IntroTask({ card, onDone, onKnown }: Props) {
     (step === "write" && !judgement ? input.current : primary.current)?.focus({ preventScroll: true });
   }, [step, judgement, loading]);
 
-  const examples = [...(card.examples ?? []), ...(detail?.examples ?? [])]
-    .filter((e, i, all) => all.findIndex((x) => x.text === e.text) === i)
-    .slice(0, MAX_EXAMPLES);
+  // Eigene Sätze zuerst, dann die aus dem Wörterbuch (vom Server vom einfachen zum schwierigen geordnet).
+  const examples = introExamples<{ text: string; translation?: string | null; romanization?: string | null; furigana?: string | null }>(
+    [...(card.examples ?? []), ...(detail?.examples ?? [])].filter((e, i, all) => all.findIndex((x) => x.text === e.text) === i),
+    lang,
+    MAX_EXAMPLES,
+  );
   const forms = detail && (detail.forms?.length || detail.formLexemes?.length) ? detail : null;
   const steps: Step[] = ["word", ...(examples.length ? (["examples"] as const) : []), ...(forms ? (["forms"] as const) : []), "write"];
   const at = Math.max(0, steps.indexOf(step));
@@ -98,8 +102,7 @@ export function IntroTask({ card, onDone, onKnown }: Props) {
       return;
     }
     if (!typed.trim()) return;
-    // Wie bei der Abfrage: Japanisch auch als Kana-Lesung.
-    setJudgement(judgeAnswer(reading ? [card.lemma, reading] : [card.lemma], typed));
+    setJudgement(judgeWord(card, typed));
   };
   const back = () => {
     setTyped("");
@@ -107,6 +110,7 @@ export function IntroTask({ card, onDone, onKnown }: Props) {
     setStep(steps[at - 1] ?? "word");
   };
 
+  const headword = <Lemma lang={lang} romaji={wordRomaji(card.lemma, reading)} furigana={withFurigana(card.lemma, reading)}>{card.lemma}</Lemma>;
   const word = <WordView lexemeId={card.lexemeId} lemma={card.lemma} lang={lang} pronunciation={card.pronunciation} large />;
 
   return (
@@ -140,22 +144,23 @@ export function IntroTask({ card, onDone, onKnown }: Props) {
 
         {step === "examples" && (
           <>
-            <div className="intro-headword"><Lemma lang={lang}>{card.lemma}</Lemma></div>
+            <div className="intro-headword">{headword}</div>
             <ul className="intro-examples">
               {examples.map((e) => (
                 <li key={e.text}>
-                  <Lemma lang={lang}>{e.text}</Lemma>
+                  <Sentence lang={lang} text={e.text} furigana={e.furigana} romaji={e.romanization} />
                   {e.translation && <span className="muted" dir="auto">{e.translation}</span>}
                 </li>
               ))}
             </ul>
+            <TapHint />
           </>
         )}
 
         {step === "forms" && forms && (
           <>
-            <div className="intro-headword"><Lemma lang={lang}>{card.lemma}</Lemma></div>
-            <IntroForms detail={forms} lang={lang} />
+            <div className="intro-headword">{headword}</div>
+            <IntroForms detail={forms} lang={lang} reading={reading ?? forms.romanization} />
           </>
         )}
 
@@ -168,7 +173,7 @@ export function IntroTask({ card, onDone, onKnown }: Props) {
               className="intro-input"
               value={typed}
               onChange={(e) => setTyped(e.target.value)}
-              placeholder={t("Wort eintippen …")}
+              placeholder={lang === "ja" ? t("Wort eintippen, auch in Romaji …") : t("Wort eintippen …")}
               aria-label={t("Antwort")}
               readOnly={!!judgement}
               autoComplete="off"
@@ -216,7 +221,7 @@ export function IntroTask({ card, onDone, onKnown }: Props) {
 }
 
 /** Die wichtigsten Formen auf einen Blick: wenige Gruppen, je Zeile eine Form. */
-function IntroForms({ detail, lang }: { detail: LexemeDetail; lang: LangCode }) {
+function IntroForms({ detail, lang, reading }: { detail: LexemeDetail; lang: LangCode; reading: string | null }) {
   const groups = groupForms(detail.forms ?? [], lang).slice(0, MAX_GROUPS);
   // Ohne Beugungstabelle (z. B. Persisch): die Formen mit eigenem Wörterbuch-Eintrag.
   const listed = groups.length
@@ -234,7 +239,7 @@ function IntroForms({ detail, lang }: { detail: LexemeDetail; lang: LangCode }) 
             {s.rows.map((r) => (
               <div key={`${r.label}-${r.form}`}>
                 <dt className="muted">{r.label}</dt>
-                <dd><Lemma lang={lang}>{r.form}</Lemma></dd>
+                <dd><Lemma lang={lang} romaji={wordRomaji(r.form, formReading(r.form, detail.lemma, reading))} furigana={withFurigana(r.form, formReading(r.form, detail.lemma, reading))}>{r.form}</Lemma></dd>
               </div>
             ))}
           </dl>

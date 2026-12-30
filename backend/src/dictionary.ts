@@ -1,4 +1,4 @@
-import { lemmaKey, parseTags, type AudioRecording, type Cefr, type ExtractResult, type LangCode, type LexemeDetail, type LexemeSummary } from "@vochat/shared";
+import { lemmaKey, orderExamples, parseTags, type AudioRecording, type Cefr, type ExtractResult, type LangCode, type LexemeDetail, type LexemeSummary } from "@vochat/shared";
 import { analyzeText, analyzeWords } from "./analyze.js";
 import type { Db, Param } from "./db/index.js";
 import { formMatchesScript } from "./importers/common.js";
@@ -219,8 +219,8 @@ export async function lexemeDetail(db: Db, id: number, nativeLang: LangCode): Pr
       "SELECT position, gloss_lang, gloss, source FROM senses WHERE lexeme_id = ? AND hidden = 0 ORDER BY (gloss_lang = ?) DESC, gloss_lang, position LIMIT 80",
       [id, nativeLang],
     ),
-    db.all<{ text: string; translation: string | null; translation_lang: string | null; source: string }>(
-      "SELECT text, translation, translation_lang, source FROM examples WHERE lexeme_id = ? AND hidden = 0 ORDER BY id LIMIT 30",
+    db.all<{ text: string; romanization: string | null; furigana: string | null; translation: string | null; translation_lang: string | null; source: string }>(
+      "SELECT text, romanization, furigana, translation, translation_lang, source FROM examples WHERE lexeme_id = ? AND hidden = 0 ORDER BY id LIMIT 80",
       [id],
     ),
     db.all<{ name: string; kind: string }>(
@@ -251,7 +251,11 @@ export async function lexemeDetail(db: Db, id: number, nativeLang: LangCode): Pr
   return {
     ...toSummary(row, nativeLang),
     senses: senses.map((s) => ({ position: Number(s.position), glossLang: s.gloss_lang, gloss: s.gloss, source: s.source })),
-    examples: examples.map((e) => ({ text: e.text, translation: e.translation, translationLang: e.translation_lang, source: e.source })),
+    examples: orderExamples(
+      examples.map((e) => ({ text: e.text, ...(e.romanization ? { romanization: e.romanization } : {}), ...(e.furigana ? { furigana: e.furigana } : {}), translation: e.translation, translationLang: e.translation_lang, source: e.source })),
+      row.lang as LangCode,
+      nativeLang,
+    ).slice(0, 30),
     categories,
     ipa: ipaRow?.ipa ?? null,
     inflection: ipaRow?.inflection ?? null,

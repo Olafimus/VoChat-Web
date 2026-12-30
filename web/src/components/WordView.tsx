@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
-import type { LangCode } from "@vochat/shared";
+import { withFurigana, wordRomaji, type LangCode } from "@vochat/shared";
 import { generatedIpa } from "../lib/audio";
 import { useDisplay } from "../lib/display";
 import { kanaReading } from "../lib/kana";
 import { useSession } from "../session";
-import { CefrBadge, GlossLangTag, Lemma } from "./ui";
+import { CefrBadge, GlossLangTag, Lemma, Romaji } from "./ui";
 import { SpeakButton } from "./SpeakButton";
 import { t } from "../lib/i18n";
 import "./article.css";
@@ -46,9 +46,12 @@ export function WordView({
   const { user } = useSession();
   // Japanisch: die Kana-Lesung gehört zum Wort (Kanji allein sind nicht lesbar) – immer zeigen.
   const kana = kanaReading({ lang, lemma, pronunciation });
-  const pron = kana ?? (d.pronunciation ? pronunciation : null);
+  const ruby = kana ? withFurigana(lemma, kana) : null;
+  const romaji = lang === "ja" && d.romaji ? wordRomaji(lemma, kana ?? pronunciation) : null;
+  // Reine Kana-Wörter: Die Umschrift sagt schon alles. Steht die Lesung über den Kanji, nicht noch einmal daneben.
+  const pron = kana && ruby !== lemma && d.furigana ? null : kana ?? (d.pronunciation && !romaji ? pronunciation : null);
   // Aussprache fehlt bei Persisch und Japanisch: sichtbar als Hinweis, damit klar ist, dass etwas fehlt.
-  const missingPron = d.pronunciation && !pronunciation && (lang === "fa" || lang === "ja");
+  const missingPron = d.pronunciation && !pronunciation && !romaji && (lang === "fa" || lang === "ja");
   const [ipa, setIpa] = useState<string | null>(null);
   useEffect(() => {
     if (!missingPron) return;
@@ -62,10 +65,10 @@ export function WordView({
   const article = lang === "de" && gender && (!pos || pos === "noun") && !/^(der|die|das)\s/i.test(lemma) ? ARTICLE[gender] : undefined;
   const word = onOpen ? (
     <button type="button" className="lemma-link" onClick={onOpen} title={t("Details zum Wort")}>
-      <Lemma lang={lang}>{lemma}</Lemma>
+      <Lemma lang={lang} romaji={false} furigana={ruby}>{lemma}</Lemma>
     </button>
   ) : (
-    <Lemma lang={lang}>{lemma}</Lemma>
+    <Lemma lang={lang} romaji={false} furigana={ruby}>{lemma}</Lemma>
   );
   const cls = `word-view ${large || d.size === "large" ? "word-large" : ""} ${d.pronunciationInline ? "" : "word-stacked"}`;
   return (
@@ -90,6 +93,7 @@ export function WordView({
           )}
         </span>
       )}
+      <Romaji text={romaji} />
       {d.pos && pos && <span className="muted small">{pos}</span>}
       {d.gender && gender && !article && <span className="muted small">{gender}</span>}
       {d.cefr && <CefrBadge level={cefr} lang={lang} />}

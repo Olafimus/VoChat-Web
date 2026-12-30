@@ -82,8 +82,9 @@ export function Modal(props: Props) {
     };
   }, []);
 
-  /** Tab bleibt im Dialog. */
+  /** Tab bleibt im Dialog, und Tasten steuern nicht die Seite dahinter (z. B. Ziffern in einer Übung). */
   const trap = (e: ReactKeyboardEvent) => {
+    if (e.key !== "Escape") e.stopPropagation();
     if (e.key !== "Tab" || !panel.current) return;
     const all = [...panel.current.querySelectorAll<HTMLElement>(FOCUSABLE)].filter((x) => x.offsetParent !== null && x.tabIndex >= 0);
     const [first, last] = [all[0], all.at(-1)];

@@ -1,0 +1,16 @@
+/* Wort im Satz antippen: kleine Übersicht mit Bedeutung und Knöpfen, auf dem Handy als Blatt von unten */
+.peek-word { font-size: 1.35rem; overflow-wrap: anywhere; }
+/* Platz schon beim Laden, damit das Blatt nicht springt */
+.peek .modal-body { min-height: 13rem; }
+.peek-hit { display: grid; gap: 0.35rem; justify-items: start; min-width: 0; }
+.peek-hit + .peek-hit { border-top: 1px solid var(--border); padding-top: 0.9rem; }
+.peek-gloss { font-size: 1.1rem; min-width: 0; overflow-wrap: anywhere; }
+.peek-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.4rem; width: 100%; }
+.peek-actions button { min-height: 44px; flex: 1 1 auto; }
+.peek-state { min-height: 1.4em; }
+.peek .modal-head .speak { align-self: center; }
+/* Kennenlernen im Dialog: ohne eigene Karte, der Dialog ist schon eine */
+.learn.peek-intro { width: 100%; max-width: none; }
+.learn.peek-intro .flashcard.intro-card { width: 100%; min-height: 27rem; padding: 0; border: 0; box-shadow: none; background: none; }
+.learn.peek-intro .flashcard.intro-card::before { display: none; }
+.peek-intro .intro-actions { inset-block-end: 0; }

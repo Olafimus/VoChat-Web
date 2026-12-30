@@ -312,7 +312,7 @@ export interface JudgeOptions {
   checkDirection?: boolean;
   /** Reihenfolge erzwingen (Standard: ja). Ohne: jeder offene Strich darf als nächster kommen. */
   enforceOrder?: boolean;
-  /** Punkte untereinander in beliebiger Folge (Persisch: ت, پ, ش …); der Rest behält seine Reihenfolge. */
+  /** Persisch: Punkte untereinander in beliebiger Folge (ت, پ, ش …), Zusatzstriche nach dem Körper in beliebiger Richtung. */
   looseDots?: boolean;
   drift?: Point;
 }
@@ -352,7 +352,9 @@ export function judgeStroke(input: Point[], glyph: RefStroke[], remaining: numbe
     };
   }
   if (fits(own)) {
-    if (own.cmp.reversed && checkDirection) return { verdict: "reversed", expected, matched: expected, comparison: own.cmp, message: "Richtiger Strich, aber falsch herum gezogen" };
+    // Persische Zusatzstriche (Madde, Querstriche) zieht mancher von links, mancher von rechts.
+    const freeDirection = options.looseDots && expected > 0;
+    if (own.cmp.reversed && checkDirection && !freeDirection) return { verdict: "reversed", expected, matched: expected, comparison: own.cmp, message: "Richtiger Strich, aber falsch herum gezogen" };
     return { verdict: "ok", expected, matched: expected, comparison: own.cmp, message: own.cmp.score > 0.85 ? "Sehr genau!" : own.cmp.score > 0.7 ? "Gut!" : "Knapp, aber zählt" };
   }
   const c = own.cmp;

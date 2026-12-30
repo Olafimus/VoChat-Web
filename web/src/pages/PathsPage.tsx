@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
 import { Link, useSearchParams } from "react-router-dom";
 import { type CatalogCollection, type GlyphScript, type LangCode, type RoadmapStation } from "@vochat/shared";
-import { SCRIPT_STEP, glyphSeen as wasSeen, useGlyphProgress } from "../lib/glyphs";
+import { glyphStation, stationSeen, useGlyphProgress } from "../lib/glyphs";
 import { dict, usePacks } from "../lib/dict";
 import { useSession, useSyncStatus } from "../session";
 import { setActiveLang, useActiveLang } from "../lib/lang";
@@ -43,11 +43,6 @@ export function PathsPage() {
   }, [lang, openParam]);
 
   const glyphRows = useGlyphProgress(lang);
-  const glyphSeen = useMemo(() => {
-    const seen: Partial<Record<GlyphScript, number>> = {};
-    for (const r of glyphRows.values()) if (wasSeen(r)) seen[r.script as GlyphScript] = (seen[r.script as GlyphScript] ?? 0) + 1;
-    return seen;
-  }, [glyphRows]);
 
   const openPath = (p: CatalogCollection) => dict.pathDetail(lang, p.id, user.nativeLang).then(setOpen).catch(() => setError(t("Schritt nicht verfügbar.")));
 
@@ -67,13 +62,13 @@ export function PathsPage() {
       {stations && stations.length > 0 && !byLevel && (
         <ol className="roadmap">
           {stations.map((s, i) => (
-            <li key={s.kind === "glyphs" ? s.script : s.kind === "words" ? s.path.id : s.collection.id} className="card roadmap-step">
+            <li key={s.kind === "glyphs" ? glyphStation(s).key : s.kind === "words" ? s.path.id : s.collection.id} className="card roadmap-step">
               <span className="roadmap-no" aria-hidden>{num(i + 1)}</span>
               {s.kind === "glyphs" && (
                 <div className="stack-tight">
-                  <Link to={`/glyphs?script=${s.script}`} onClick={() => setActiveLang(lang)}><b>{SCRIPT_STEP[s.script].title}</b></Link>
-                  <div className="muted small">{SCRIPT_STEP[s.script].description}</div>
-                  <div className="small">{t("{seen} von {total} Zeichen geübt", { seen: glyphSeen[s.script] ?? 0, total: SCRIPT_STEP[s.script].total })}</div>
+                  <Link to={glyphStation(s).to} onClick={() => setActiveLang(lang)}><b>{glyphStation(s).title}</b></Link>
+                  <div className="muted small">{glyphStation(s).description}</div>
+                  <div className="small">{t("{seen} von {total} Zeichen geübt", { seen: stationSeen(s, glyphRows.values()), total: glyphStation(s).total })}</div>
                 </div>
               )}
               {s.kind === "words" && (

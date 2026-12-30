@@ -255,7 +255,11 @@ function builtinTasks(): SeedTask[] {
         { label: msg("Themen"), path: shown(themesFile) },
       ],
       available: () => ({ ok: true, missing: [] }),
-      run: (db, log) => runOne(db, "course", { themes: join(dirs.seedDir, "themes.json") }, log, dirs.cacheDir),
+      run: async (db, log) => {
+        await runOne(db, "course", { themes: join(dirs.seedDir, "themes.json") }, log, dirs.cacheDir);
+        // Danach, weil der Kurs seine Sätze neu anlegt.
+        await runOne(db, "romaji", {}, log, dirs.cacheDir);
+      },
     },
     {
       id: "frequency",

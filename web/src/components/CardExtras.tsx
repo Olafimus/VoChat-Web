@@ -5,7 +5,7 @@ import { useSession } from "../session";
 import { t } from "../lib/i18n";
 import type { CardRow, NoteRow } from "../local/collections";
 import { foreignGlossLang, learnGlosses } from "../lib/cards";
-import { GlossLangTag, Lemma } from "./ui";
+import { GlossLangTag, Sentence } from "./ui";
 import { IconNotes } from "./icons";
 
 /** Notizen, die auf diese Karte verweisen – über die ID oder Sprache + Wortschlüssel. */
@@ -42,7 +42,7 @@ export function CardExtras({ card, showNote = true, showExamples = true }: { car
         <ul className="examples">
           {examples.map((e, i) => (
             <li key={i}>
-              <Lemma lang={card.lang as LangCode}>{e.text}</Lemma>
+              <Sentence lang={card.lang as LangCode} text={e.text} />
               {e.translation && <div className="muted small">{e.translation}</div>}
             </li>
           ))}

@@ -11,7 +11,7 @@ import { localText, num, t, tn } from "../lib/i18n";
 import { useLearningSettings } from "../lib/learning";
 import { commonGlossLang, newMediaCollection } from "../lib/collections";
 import type { CardRow } from "../local/collections";
-import { GlossLangTag } from "./ui";
+import { GlossLangTag, Sentence } from "./ui";
 import { WordView } from "./WordView";
 import { IconBack, IconCheck, IconPlay, IconStar } from "./icons";
 
@@ -71,7 +71,7 @@ export function CatalogDetail({ id, lang, native, onBack, cards }: { id: string;
             <ul className="sentence-list">
               {detail.sentences.map((s) => (
                 <li key={s.text}>
-                  <span lang={lang} dir={lang === "fa" ? "rtl" : "ltr"}>{s.text}</span>
+                  <Sentence lang={lang} text={s.text} furigana={s.furigana} romaji={s.romanization} />
                   <span className="muted small">{s.translationLang !== native && <><GlossLangTag lang={s.translationLang} />{" "}</>}{s.translation}</span>
                 </li>
               ))}

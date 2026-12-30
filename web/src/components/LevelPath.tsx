@@ -7,7 +7,7 @@ import { localText, num, t, tn } from "../lib/i18n";
 import { Coverage, MEDIA_LABEL } from "./WordList";
 import { CefrBadge } from "./ui";
 import { IconChevron } from "./icons";
-import { SCRIPT_STEP, glyphSeen, useGlyphIndex, useGlyphProgress } from "../lib/glyphs";
+import { glyphSeen, glyphStation, isBasicScript, readScriptKnown, stationSeen, useGlyphIndex, useGlyphProgress, type GlyphStation } from "../lib/glyphs";
 import "./levelPath.css";
 
 /** Ab diesem Anteil (bekannt oder in Arbeit) gilt eine Einheit als begonnen genug, um die nächste zu empfehlen. */
@@ -63,12 +63,21 @@ export function LevelPath({ stations, lang, cards, level: chosen, onLevel, onOpe
   // Solange die Zeichen laden, noch nichts als „Als Nächstes“ markieren, sonst springt die Markierung.
   const glyphsPending = !glyphIndex && !glyphError && stations.some((s) => s.kind === "glyphs");
   const glyphRows = useGlyphProgress(lang);
-  const nextGlyphs = useMemo(() => {
-    const started = [...progress.totals.values()].some((c) => c.known + c.learning > 0);
-    if (!glyphIndex || (started && glyphRows.size === 0)) return undefined;
+  const scriptKnown = readScriptKnown(lang);
+  // Kana: Die Grundzeichen genügen, die Varianten (が, ぱ) lernt man nebenbei. Sonst zählt jedes Zeichen der Schrift.
+  const glyphsOpen = (s: GlyphStation) =>
+    !(scriptKnown && isBasicScript(s)) &&
+    (lang === "ja" ? stationSeen(s, glyphRows.values()) < glyphStation(s).total : !!glyphIndex?.some((g) => g.script === s.script && !glyphSeen(glyphRows.get(g.c))));
+  const nextFirst = useMemo(() => {
     const first = stations.slice(0, Math.max(0, stations.findIndex((s) => s.kind === "words")));
-    return first.find((s) => s.kind === "glyphs" && glyphIndex.some((g) => g.script === s.script && !glyphSeen(glyphRows.get(g.c))));
-  }, [stations, progress, glyphIndex, glyphRows]);
+    const words = [...progress.totals.values()].reduce((n, c) => n + c.known + c.learning, 0);
+    // Vor der Schrift ein paar erste Wörter (Japanisch, in Romaji): dran, solange es noch gar keine Karten gibt.
+    const intro = first[0]?.kind === "collection" ? first[0] : undefined;
+    if (intro && glyphRows.size === 0 && !cards.some((c) => !c.deleted && c.lang === lang)) return intro;
+    if (!glyphIndex || (glyphRows.size === 0 && words > (intro?.collection.itemCount ?? 0))) return undefined;
+    return first.find((s) => s.kind === "glyphs" && glyphsOpen(s));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [stations, progress, glyphIndex, glyphRows, cards, lang, scriptKnown]);
 
   const names = [...levels.keys()];
   const current = names.find((l) => progress.totals.get(l)!.ratio < UNIT_STARTED) ?? names[names.length - 1]!;
@@ -82,15 +91,16 @@ export function LevelPath({ stations, lang, cards, level: chosen, onLevel, onOpe
 
   const unit = (s: RoadmapStation, no: number, next: boolean) => {
     if (s.kind === "glyphs") {
+      const info = glyphStation(s);
       return (
-        <li key={s.script} className={`card roadmap-step level-extra ${next ? "level-next" : ""}`}>
+        <li key={info.key} className={`card roadmap-step level-extra ${next ? "level-next" : ""}`}>
           <span className="roadmap-no" aria-hidden>+</span>
           <div className="stack-tight">
           <div className="row level-head">
-            <Link to={`/glyphs?script=${s.script}`} onClick={() => setActiveLang(lang)}><b>{SCRIPT_STEP[s.script].title}</b></Link>
+            <Link to={info.to} onClick={() => setActiveLang(lang)}><b>{info.title}</b></Link>
             {next && <span className="badge">{glyphRows.size > 0 ? t("Hier weiter") : t("Als Nächstes")}</span>}
           </div>
-          <div className="muted small">{SCRIPT_STEP[s.script].description}</div>
+          <div className="muted small">{info.description}</div>
           </div>
         </li>
       );
@@ -98,12 +108,15 @@ export function LevelPath({ stations, lang, cards, level: chosen, onLevel, onOpe
     if (s.kind === "collection") {
       const media = s.collection.mediaType ? MEDIA_LABEL[s.collection.mediaType as keyof typeof MEDIA_LABEL] : null;
       return (
-        <li key={s.collection.id} className="card roadmap-step level-extra">
+        <li key={s.collection.id} className={`card roadmap-step level-extra ${next ? "level-next" : ""}`}>
           <span className="roadmap-no" aria-hidden>+</span>
           <div className="stack-tight">
-            <Link to={`/collections?open=${encodeURIComponent(s.collection.id)}`} onClick={() => setActiveLang(lang)}>
-              <b>{media ? `${media}: ` : ""}{localText(s.collection.titleText ?? s.collection.title)}</b>
-            </Link>
+            <div className="row level-head">
+              <Link to={`/collections?open=${encodeURIComponent(s.collection.id)}`} onClick={() => setActiveLang(lang)}>
+                <b>{media ? `${media}: ` : ""}{localText(s.collection.titleText ?? s.collection.title)}</b>
+              </Link>
+              {next && <span className="badge">{t("Als Nächstes")}</span>}
+            </div>
             <div className="muted small">{localText(s.noteText ?? s.note)} · {tn(s.collection.itemCount, "{n} Wort", "{n} Wörter")}</div>
             {s.collection.level && s.collection.level !== level && <CefrBadge level={s.collection.level} lang={lang} />}
           </div>
@@ -146,7 +159,9 @@ export function LevelPath({ stations, lang, cards, level: chosen, onLevel, onOpe
           const open = l === level;
           const total = progress.totals.get(l)!;
           const list = levels.get(l)!;
-          const next = nextGlyphs && list.includes(nextGlyphs) ? nextGlyphs : glyphsPending ? undefined : list.find((s) => {
+          const next = nextFirst && list.includes(nextFirst) ? nextFirst : glyphsPending ? undefined : list.find((s, i) => {
+            // Weitere Schrift-Stationen zwischen den Einheiten, wenn man die Schrift hier lernt.
+            if (s.kind === "glyphs") return i > 0 && glyphRows.size > 0 && list.slice(0, i).some((x) => x.kind === "words") && glyphsOpen(s);
             const c = s.kind === "words" ? progress.units.get(s.path.id) : undefined;
             return !!c && (c.known + c.learning) / Math.max(1, c.total) < UNIT_STARTED;
           });

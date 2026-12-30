@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from "react";
-import { judgeOrder, judgeTyped, promptTranslation, shuffled, type ExerciseItem, type LangCode, type Prompt } from "@vochat/shared";
+import { foldRomaji, judgeOrder, judgeTyped, matchesRomaji, promptTranslation, shuffled, type ExerciseItem, type LangCode, type Prompt } from "@vochat/shared";
 import { useSession } from "../../session";
 import { localText, num, t, uiLang } from "../../lib/i18n";
-import { recordPractice } from "../../lib/grammar";
-import { explain, Gap, Rich, SessionTop, Target } from "./parts";
+import { recordPractice, useLessonReading } from "../../lib/grammar";
+import { Romaji } from "../ui";
+import { explain, Gap, LessonRomaji, Rich, SessionTop, Target } from "./parts";
 
 /**
  * Eine Runde Übungen: Reihenfolge gemischt, sofortige Rückmeldung, falsche kommen am Ende noch einmal.
@@ -129,9 +130,15 @@ function ExerciseCard({ lang, item, retry, onAnswer, onNext }: { lang: LangCode;
   const check = (e: FormEvent) => {
     e.preventDefault();
     if (result) return;
-    if (exercise.type === "type" && typed.trim()) finish(judgeTyped(exercise.answers, typed, lesson.topic));
+    if (exercise.type === "type" && typed.trim()) finish(judgeTyped(exercise.answers, typed, lesson.topic) || (lang === "ja" && exercise.answers.some((a) => matchesRomaji(typed, a))));
     if (exercise.type === "order" && laid.length === exercise.parts.length) finish(judgeOrder(exercise, laid));
   };
+  // Fragt die Aufgabe nach der Lesung, verrieten Umschrift und Furigana die Lösung: dann erst nach der Antwort.
+  const asked = useLessonReading(lang, question);
+  const answer = useLessonReading(lang, solution);
+  const [questionRomaji, answerRomaji] = [asked.romaji, answer.romaji];
+  const spoils = !!questionRomaji && !!answerRomaji && !question.includes("___") && !question.includes(solution) && foldRomaji(questionRomaji).includes(foldRomaji(answerRomaji));
+  const help = !spoils || !!result;
   const state = result ? (result.right ? "right" : "wrong") : undefined;
 
   return (
@@ -143,8 +150,9 @@ function ExerciseCard({ lang, item, retry, onAnswer, onNext }: { lang: LangCode;
         {exercise.type !== "order" && (
           <p className="gr-question">
             <Shown lang={lang} value={exercise.q}>
-              <Gap text={question} filled={result && exercise.type === "choice" ? solution : null} state={state} />
+              <Gap text={help ? asked.furigana : question} filled={result && exercise.type === "choice" ? answer.furigana : null} state={state} />
             </Shown>
+            {help && <Romaji text={questionRomaji} block />}
           </p>
         )}
         {/* Platz bleibt auch ohne Übersetzung, damit beim Auflösen nichts springt. */}
@@ -162,7 +170,10 @@ function ExerciseCard({ lang, item, retry, onAnswer, onNext }: { lang: LangCode;
             return (
               <button type="button" key={index} className={`choice ${right ? "is-right" : ""} ${wrong ? "is-wrong" : ""}`} disabled={!!result} onClick={() => choose(index)}>
                 <span className="choice-key muted small" aria-hidden>{num(i + 1)}</span>
-                <Shown lang={lang} value={option}>{localText(option)}</Shown>
+                <span>
+                  <Shown lang={lang} value={option}><Rich text={localText(option)} lang={help ? lang : undefined} /></Shown>
+                  {typeof option === "string" && help && <LessonRomaji lang={lang} text={option} />}
+                </span>
               </button>
             );
           })}
@@ -188,7 +199,7 @@ function ExerciseCard({ lang, item, retry, onAnswer, onNext }: { lang: LangCode;
           <div className="gr-line" dir={lang === "fa" ? "rtl" : "ltr"} lang={lang} aria-label={t("Dein Satz")}>
             {laid.map((index) => (
               <button type="button" key={index} className="chip" disabled={!!result} onClick={() => setLaid((l) => l.filter((x) => x !== index))}>
-                {exercise.parts[index]}
+                <span><Rich text={exercise.parts[index]!} lang={lang} /><LessonRomaji lang={lang} text={exercise.parts[index]!} /></span>
               </button>
             ))}
           </div>
@@ -196,7 +207,7 @@ function ExerciseCard({ lang, item, retry, onAnswer, onNext }: { lang: LangCode;
             {order.map((index) => (
               // gelegte Bausteine bleiben als Platzhalter stehen, damit nichts nachrückt
               <button type="button" key={index} className={`chip ${laid.includes(index) ? "gr-used" : ""}`} disabled={!!result || laid.includes(index)} onClick={() => setLaid((l) => [...l, index])}>
-                {exercise.parts[index]}
+                <span><Rich text={exercise.parts[index]!} lang={lang} /><LessonRomaji lang={lang} text={exercise.parts[index]!} /></span>
               </button>
             ))}
           </div>
@@ -209,12 +220,12 @@ function ExerciseCard({ lang, item, retry, onAnswer, onNext }: { lang: LangCode;
             <b>{result.right ? t("Richtig!") : t("Leider falsch.")}</b>
             {!result.right && (
               <span>
-                {t("Richtig ist:")} <Shown lang={lang} value={solutionValue}>{solution}</Shown>
+                {t("Richtig ist:")} <Shown lang={lang} value={solutionValue}><Rich text={solution} lang={lang} tap /></Shown> <Romaji text={answerRomaji} />
               </span>
             )}
             {exercise.why && (
               <span className="gr-why">
-                <Rich text={explain(exercise.why)} />
+                <Rich text={explain(exercise.why)} lang={lang} />
               </span>
             )}
           </div>

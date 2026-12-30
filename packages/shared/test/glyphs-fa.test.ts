@@ -51,6 +51,27 @@ describe("Persisches Alphabet", () => {
   });
 });
 
+describe("Alef madde", () => {
+  const [alef, madde] = prepareGlyph(paths["آ"]!).map((s) => s.points);
+
+  it("trägt oben ein „~“: links ein Bogen nach oben, rechts eine Mulde, die Spitze rechts zeigt hinauf", () => {
+    const line = [...madde!].sort((p, q) => p.x - q.x);
+    const half = line.length / 2;
+    const top = line.reduce((a, b) => (b.y < a.y && line.indexOf(b) < half ? b : a), line[Math.floor(half)]!);
+    const low = line.slice(half).reduce((a, b) => (b.y > a.y ? b : a));
+    expect(top.y).toBeLessThan(line[0]!.y - 3);
+    expect(low.y).toBeGreaterThan(top.y + 3);
+    expect(line.at(-1)!.y).toBeLessThan(low.y - 3);
+    expect(Math.max(...line.map((p) => p.y))).toBeLessThan(Math.min(...alef!.map((p) => p.y)));
+  });
+
+  it("darf von rechts oder von links gezogen werden, der Strich darunter nur von oben", () => {
+    expect(draw("آ", [alef!, madde!], "normal")).toEqual(["ok", "ok"]);
+    expect(draw("آ", [alef!, [...madde!].reverse()], "normal")).toEqual(["ok", "ok"]);
+    expect(draw("آ", [[...alef!].reverse()], "normal")).toEqual(["reversed"]);
+  });
+});
+
 describe("Übungsstand und Zeitabstand", () => {
   it("richtig kurz danach bringt kein Fach, nach der Wartezeit schon", () => {
     const now = 100 * 86_400_000;

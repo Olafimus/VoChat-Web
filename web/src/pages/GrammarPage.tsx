@@ -22,7 +22,7 @@ import { ArticleTrainer } from "../components/grammar/ArticleTrainer";
 import { FillTrainer } from "../components/grammar/FillTrainer";
 import { ExerciseRunner } from "../components/grammar/ExerciseRunner";
 import { LessonBlocks } from "../components/grammar/LessonBlocks";
-import { explain } from "../components/grammar/parts";
+import { explain, Rich } from "../components/grammar/parts";
 import "../components/grammar/grammar.css";
 
 const MIXED_COUNT = 15;
@@ -94,7 +94,7 @@ function Overview({ lang, learning, onLang }: { lang: LangCode; learning: LangCo
       {resume && (
         <Link className="card gr-resume" to={lessonUrl(lang, resume.id)}>
           <span className="muted small">{t("Weiter mit …")}</span>
-          <strong>{explain(resume.title)}</strong>
+          <strong><Rich text={explain(resume.title)} lang={lang} /></strong>
         </Link>
       )}
       <div className="gr-trainers">
@@ -135,7 +135,7 @@ function Overview({ lang, learning, onLang }: { lang: LangCode; learning: LangCo
                 <li key={lesson.id}>
                   <Link className="card-line gr-lesson" to={lessonUrl(lang, lesson.id)}>
                     <span className="stack-tight">
-                      <strong>{explain(lesson.title)}</strong>
+                      <strong><Rich text={explain(lesson.title)} lang={lang} /></strong>
                       <span className="muted small gr-summary">{explain(lesson.summary)}</span>
                     </span>
                     <Status row={rowOf(practice, lang, lesson)} />
@@ -201,7 +201,7 @@ function LessonView({ lang, id }: { lang: LangCode; id: string }) {
     <article className="stack gr-article-page">
       <BackLink />
       <header className="stack-tight">
-        <h1>{explain(lesson.title)}</h1>
+        <h1><Rich text={explain(lesson.title)} lang={lang} /></h1>
         <p className="muted">{explain(lesson.summary)}</p>
         <Status row={rowOf(practice, lang, lesson)} />
       </header>

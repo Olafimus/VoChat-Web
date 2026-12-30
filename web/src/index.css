@@ -404,6 +404,22 @@ button.link.small { font-size: 0.82rem; }
 .word-view.word-large .lemma { font-size: 1.35rem; }
 .word-view.word-large .pron { font-size: 1.05rem; }
 .lemma { overflow-wrap: anywhere; }
+/* Furigana: Lesung über den Kanji; als CSS-Inhalt, damit sie nicht mitkopiert wird */
+ruby { ruby-align: center; ruby-position: over; }
+rt { font-size: max(0.5em, 0.6rem); font-weight: 500; line-height: 1.1; color: var(--muted); font-family: var(--font-body); user-select: none; }
+rt::after { content: attr(data-ruby); }
+/* Romaji: Umschrift neben dem Wort bzw. in eigener Zeile unter dem Satz */
+.romaji { color: var(--muted); font-size: max(0.85em, 0.85rem); font-weight: 500; overflow-wrap: break-word; }
+.romaji.is-block { display: block; font-size: 0.9rem; line-height: 1.35; }
+.word-view.word-large .romaji { font-size: 1.05rem; }
+.intro-headword .romaji { font-size: 1rem; }
+.sentence { display: block; min-width: 0; }
+/* Antippbare Wörter in Sätzen (TapWords): unauffällig, bis man sie berührt; am Handy mehr Zeilenabstand zum Treffen */
+.tap-word { cursor: pointer; border-radius: 5px; -webkit-tap-highlight-color: transparent; touch-action: manipulation; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.tap-word:hover, .tap-word:active { background: var(--accent-soft); box-shadow: 0 0 0 2px var(--accent-soft); }
+.tap-word:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+@media (pointer: coarse) { .sentence .lemma, .gr-example { line-height: 1.9; } }
+.tap-hint { margin: 0; }
 
 /* Wortschatz: Verknüpfung und Bearbeiten */
 .badge.linked { color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, transparent); }
@@ -1189,6 +1205,11 @@ button.choice.is-wrong { background: color-mix(in srgb, var(--danger) 18%, var(-
   background: var(--surface-2); color: var(--text); text-decoration: none; transition: background 0.15s;
 }
 .next-step:hover { background: var(--surface-3); }
+/* Fünf Kacheln: der Lernpfad breit obenan, die übrigen vier paarweise. */
+@media (min-width: 640px) {
+  .next-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .next-steps > :nth-child(-n + 2) { grid-column: 1 / -1; }
+}
 .next-step > svg { color: var(--accent); flex: none; }
 .next-step span { display: grid; }
 .swatch.auto { width: auto; padding: 0 0.7rem; border-radius: 999px; font-size: 0.8rem; background: var(--surface-2); color: var(--text); }
@@ -1235,6 +1256,8 @@ button.lemma-link:active:not(:disabled) { transform: none; }
 .onb-lang-native { font-size: 1.35rem; font-weight: 700; }
 .onb-lang-name { color: var(--muted); font-size: 0.85rem; }
 .onb-levels { display: grid; gap: 0.5rem; }
+.onb-toggle { display: flex; align-items: center; gap: 0.6rem; min-height: 44px; }
+.onb-toggle > input { flex: none; }
 .onb-rec { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface-2); }
 .onb-rec > .stack-tight { min-width: 0; flex: 1; }
 .onb-nav { display: flex; align-items: center; gap: 0.5rem; }

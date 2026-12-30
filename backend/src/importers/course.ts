@@ -40,6 +40,8 @@ export interface CourseFiles {
   paths: Record<"de" | "ja", { level: string; word: PathWord }[]>;
   /** Persische Lernpfade und JLPT-Liste: nur für das Niveau. */
   faLevels: { lemma: string; reading: string | null; level: string }[];
+  /** Persische Pfadwörter: je ein einfacher und ein längerer Satz (`reference/examples/fa.json`). */
+  faExamples: Record<string, ({ text: string } & Partial<Record<Lang, string>>)[]>;
   jaLevels: { lemma: string; reading: string; level: string }[];
   themes: ThemeWord[];
 }
@@ -58,12 +60,14 @@ export function readCourseFiles(referenceDir: string, themesFile: string): Cours
       });
   };
   const jlpt = join(referenceDir, "levels", "ja.json");
+  const faExamples = join(referenceDir, "examples", "fa.json");
   return {
     paths: { de: levels<PathWord>("de"), ja: levels<PathWord>("ja") },
     faLevels: levels<string>("fa").map(({ level, word }) => {
       const [lemma, reading] = word.split("|");
       return { lemma: lemma.trim(), reading: reading?.trim() || null, level };
     }),
+    faExamples: existsSync(faExamples) ? json<CourseFiles["faExamples"]>(faExamples) : {},
     jaLevels: existsSync(jlpt)
       ? json<{ levels: { id: string; words: string[] }[] }>(jlpt).levels.flatMap((l) =>
           l.words.map((w) => {
@@ -204,6 +208,16 @@ export async function importCourse(
       list.push({ id: null, lang, gloss, position: own.reduce((max, s) => Math.max(max, s.position + 1), 0), source: COURSE_SOURCE, hidden: false });
     };
 
+    const addExample = (id: number, lang: Lang, ex: { text: string } & Partial<Record<Lang, string>>) => {
+      const translations = LANGS.filter((gl) => gl !== lang && ex[gl]).map((gl) => [ex[gl]!, gl] as const);
+      for (const [translation, gl] of translations.length ? translations : [[null, null] as const]) {
+        const key = `${id}\u0000${ex.text}\u0000${gl}`;
+        if (exampleKeys.has(key)) continue;
+        exampleKeys.add(key);
+        examples.push([id, ex.text, translation, gl, COURSE_SOURCE]);
+      }
+    };
+
     for (const lang of ["de", "ja"] as const) {
       for (const { level, word } of files.paths[lang]) {
         const id = await lexeme(lang, word.lemma, word.pos, word.reading);
@@ -213,23 +227,23 @@ export async function importCourse(
         setOnce(genders, id, word.gender);
         setOnce(romanizations, id, word.reading);
         for (const gl of LANGS) if (gl !== lang && word.gloss[gl]) putFirst(id, gl, word.gloss[gl]);
-        const ex = word.example;
-        if (!ex?.text) continue;
-        const translations = LANGS.filter((gl) => gl !== lang && ex[gl]).map((gl) => [ex[gl]!, gl] as const);
-        for (const [translation, gl] of translations.length ? translations : [[null, null] as const]) {
-          const key = `${id}\u0000${ex.text}\u0000${gl}`;
-          if (exampleKeys.has(key)) continue;
-          exampleKeys.add(key);
-          examples.push([id, ex.text, translation, gl, COURSE_SOURCE]);
-        }
+        if (word.example?.text) addExample(id, lang, word.example);
       }
     }
 
     // Niveaus der vorhandenen persischen und japanischen Listen (legen keine Wörter an).
+    const faByKey = new Map<string, Lexeme[]>();
+    for (const [key, list] of lexemes) if (key.startsWith("fa\u0000")) for (const l of list) faByKey.set(lemmaKey(l.lemma), [...(faByKey.get(lemmaKey(l.lemma)) ?? []), l]);
     for (const w of files.faLevels) {
-      const cands = lexemes.get(`fa\u0000${w.lemma}`) ?? [];
+      // Andere Schreibung desselben Worts (معمولاً / معمولا, پنجشنبه / پنج‌شنبه) nur bei gleicher Lesung.
+      const cands = lexemes.get(`fa\u0000${w.lemma}`) ?? (faByKey.get(lemmaKey(w.lemma)) ?? []).filter((c) => !!w.reading && c.romanization === w.reading);
       const same = cands.filter((c) => c.romanization === w.reading);
       for (const c of same.length ? same : cands.length === 1 ? cands : []) setOnce(fallback, c.id, w.level);
+      // Sätze an alle Einträge mit dieser Lesung (Wortarten sind oft doppelt angelegt), nie an ein gleich geschriebenes anderes Wort.
+      const unread = cands.filter((c) => !c.romanization);
+      for (const c of same.length ? [...same, ...unread] : unread.length ? unread : cands.length === 1 ? cands : []) {
+        if (!human.has(c.id)) for (const ex of files.faExamples[w.lemma] ?? []) addExample(c.id, "fa", ex);
+      }
     }
     for (const w of files.jaLevels) {
       const cands = (lexemes.get(`ja\u0000${w.lemma}`) ?? []).filter((c) => (c.romanization ?? c.lemma) === w.reading);

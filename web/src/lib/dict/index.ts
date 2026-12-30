@@ -1,5 +1,8 @@
 import { useSyncExternalStore } from "react";
 import {
+  baseGuesses,
+  commonVerb,
+  formLabel,
   lemmaKey,
   parseTags,
   type CatalogCollection,
@@ -8,7 +11,7 @@ import {
   type LexemeSummary,
   type PackCatalog,
 } from "@vochat/shared";
-import { api, ApiError, lexemesBatch } from "../../api/client";
+import { api, ApiError, extract, lexemesBatch, resolveWords } from "../../api/client";
 import { callWorker } from "./client";
 import { getPacks, openPacks, subscribePacks, type PackMeta } from "./packs";
 import { catalogKey, packKey, readValue } from "./store";
@@ -16,6 +19,12 @@ import type { BrowseQuery, Dataset, LookupHit, WordMeaning } from "./types";
 
 export * from "./packs";
 export type { LookupHit } from "./types";
+
+/** Treffer zu einem Wort aus einem Text; `label` beschreibt die Form („Plural“), wenn bekannt. */
+export interface WordHit {
+  lexeme: LexemeSummary;
+  label: string | null;
+}
 
 /**
  * Zugriff auf Wörterbuch und Katalog: liegt die Sprache auf dem Gerät, lokal – sonst wie bisher über die API.
@@ -79,6 +88,38 @@ export const dict = {
   async lookup(lang: LangCode, words: string[], native: LangCode): Promise<Record<string, LookupHit> | null> {
     const m = await meta(lang, native);
     return m ? callWorker(dataset(m), "lookup", { keys: words.map(lemmaKey).filter(Boolean) }) : null;
+  },
+
+  /**
+   * Ein Wort, wie es im Text steht, samt Beugung nachschlagen; meist ein Treffer, bei Zusammensetzungen ihre Teile. Online
+   * mit der vollen Formenanalyse, sonst aus dem Sprachpaket. Wirft, wenn beides nicht geht. `reading`: Lesung im Satz (Kana);
+   * sie entscheidet zwischen gleich geschriebenen Wörtern (私: わたし, nicht し).
+   */
+  async words(lang: LangCode, word: string, native: LangCode, reading?: string | null): Promise<WordHit[]> {
+    const wanted = commonVerb(lang, word) ?? word;
+    const tries = [wanted, ...baseGuesses(lang, wanted)];
+    if (reading) {
+      const key = lemmaKey(word);
+      const same = await dict.search(lang, word, native).catch(() => []);
+      const exact = same.find((l) => lemmaKey(l.lemma) === key && l.romanization === reading);
+      if (exact) return [{ lexeme: exact, label: null }];
+    }
+    try {
+      // Japanisch nicht noch einmal zerlegen: Die Wortgrenze steht schon fest.
+      if (lang === "ja") {
+        const found = await resolveWords(lang, tries, native);
+        const lexeme = tries.map((w) => found[lemmaKey(w)]).find(Boolean);
+        if (lexeme) return [{ lexeme, label: null }];
+      }
+      const { matches, forms } = await extract(lang, wanted, native);
+      return matches.map((lexeme) => ({ lexeme, label: forms?.[lexeme.id]?.[0]?.label ?? null }));
+    } catch (err) {
+      const found = unreachable(err) ? await dict.lookup(lang, tries, native) : null;
+      if (!found) throw err;
+      const hit = tries.map((w) => found[lemmaKey(w)]).find(Boolean);
+      const form = hit?.forms[0];
+      return hit ? [{ lexeme: hit.lexeme, label: form ? (form[2] ?? formLabel(lang, parseTags(form[1]))) : null }] : [];
+    }
   },
 
   /** Alle Wörter in genau dieser Schreibung mit ihren Bedeutungen (auch Homographen und andere Schreibungen). */

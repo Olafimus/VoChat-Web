@@ -26,6 +26,9 @@ SHOTS_DIR=screenshots node web/e2e/letters.cjs
 SHOTS_DIR=screenshots node web/e2e/draw-words.cjs       # Lernmodus „Malen“
 SHOTS_DIR=screenshots node web/e2e/intro.cjs
 SHOTS_DIR=screenshots node web/e2e/grammar.cjs
+SHOTS_DIR=screenshots node web/e2e/glyph-update.cjs     # nach einem Update keine alten Zeichendaten; braucht Build und `vite preview`
+SHOTS_DIR=screenshots node web/e2e/japanese-start.cjs   # Japanisch von null: Schriftfrage, Romaji, Lernpfad, fünf Kacheln (VIEWPORT=mobile für eine Breite)
+SHOTS_DIR=screenshots node web/e2e/tap-words.cjs        # Wörter in Sätzen antippen: übersetzen, merken, gleich kennenlernen (VIEWPORT=mobile für eine Breite)
 SHOTS_DIR=screenshots node web/e2e/version.cjs          # Versionsanzeige; braucht Build und `vite preview`
 SHOTS_DIR=screenshots node web/e2e/review-content.cjs   # Datenbank mit Kursinhalten nötig
 ```

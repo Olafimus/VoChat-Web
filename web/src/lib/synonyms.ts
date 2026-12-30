@@ -1,4 +1,4 @@
-import { lemmaKey, normalizeAnswer, sharedMeaning, type LangCode } from "@vochat/shared";
+import { lemmaKey, matchesRomaji, normalizeAnswer, sharedMeaning, type LangCode } from "@vochat/shared";
 import type { CardRow } from "../local/collections";
 import { allGlosses, learnGlosses } from "./cards";
 import { dict } from "./dict";
@@ -20,7 +20,7 @@ export async function otherRightWord(card: CardRow, typed: string, cards: CardRo
   const own = cards.find(
     (c) =>
       c.id !== card.id && !c.deleted && c.lang === card.lang &&
-      (normalizeAnswer(c.lemma) === input || normalizeAnswer(kanaReading(c) ?? "") === input) &&
+      (normalizeAnswer(c.lemma) === input || normalizeAnswer(kanaReading(c) ?? "") === input || (c.lang === "ja" && matchesRomaji(typed, c.lemma, kanaReading(c)))) &&
       sharedMeaning(shown, allGlosses(c)) !== null,
   );
   if (own) return own.lemma;

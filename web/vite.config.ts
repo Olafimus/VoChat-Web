@@ -63,7 +63,8 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ["**/*.{js,css,html,svg,png,woff2}"],
+        // Persische Zeichendaten sind klein und kommen mit der App: immer derselbe Stand wie der Code, auch offline.
+        globPatterns: ["**/*.{js,css,html,svg,png,woff2}", "glyphs/fa/**/*.json"],
         // Texterkennung (groß) nicht vorab laden, sondern beim ersten Scan zwischenspeichern
         globIgnores: ["tesseract/**"],
         navigateFallback: "/index.html",
@@ -76,16 +77,17 @@ export default defineConfig({
             options: { cacheName: "ocr", expiration: { maxEntries: 30 } },
           },
           {
-            // Zeichendaten (Kana/Kanji, Strichpfade) – blockweise beim ersten Öffnen laden, danach offline
+            // Zeichendaten (Kana/Kanji, Strichpfade) – blockweise beim ersten Öffnen laden, danach offline.
+            // Erst fragen, dann Zwischenspeicher: sonst zeigt die App nach einem Update noch einmal die alten Daten.
             urlPattern: ({ url }) => url.pathname.startsWith("/glyphs/"),
-            handler: "StaleWhileRevalidate",
-            options: { cacheName: "glyphs", expiration: { maxEntries: 60 } },
+            handler: "NetworkFirst",
+            options: { cacheName: "glyphs", networkTimeoutSeconds: 4, expiration: { maxEntries: 60 } },
           },
           {
             // Grammatik-Lektionen und Nomenliste – beim Öffnen der Grammatik geladen, danach offline
             urlPattern: ({ url }) => url.pathname.startsWith("/grammar/") && url.pathname.endsWith(".json"),
-            handler: "StaleWhileRevalidate",
-            options: { cacheName: "grammar", expiration: { maxEntries: 40 } },
+            handler: "NetworkFirst",
+            options: { cacheName: "grammar", networkTimeoutSeconds: 4, expiration: { maxEntries: 40 } },
           },
           {
             // Öffentliche Aussprache-Aufnahmen (Wikimedia) – einmal geladen, offline abspielbar

@@ -1,7 +1,7 @@
 import { Recordings } from "./Recordings";
 import { useEffect, useState } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
-import { groupForms, RELATION_KINDS, RELATION_LABEL, type LangCode, type LexemeDetail, type RelationKind } from "@vochat/shared";
+import { formReading, groupForms, RELATION_KINDS, RELATION_LABEL, withFurigana, wordRomaji, type LangCode, type LexemeDetail, type RelationKind } from "@vochat/shared";
 import { api } from "../api/client";
 import { dict } from "../lib/dict";
 import { useSession } from "../session";
@@ -9,7 +9,8 @@ import { langName, t, translateMessage, tx } from "../lib/i18n";
 import { grammarText } from "../lib/display";
 import type { CardRow } from "../local/collections";
 import { addCardFromLexeme, hasCardWord } from "../lib/cards";
-import { CefrBadge, GlossLangTag, Lemma } from "./ui";
+import { TapWord } from "./TapWords";
+import { CefrBadge, GlossLangTag, Lemma, Romaji, Sentence } from "./ui";
 import { IconPlus } from "./icons";
 
 export type LoadedLexeme = LexemeDetail & { offline?: boolean };
@@ -47,9 +48,10 @@ export function FormOf({ detail, lang, onOpen }: { detail: LexemeDetail; lang: L
     <div>
       <button type="button" className="link" onClick={() => onOpen(formOf.lexemeId)}>
         {formOwn
-          ? tx("Auch: {form} von {word}", { form: formOf.label ? grammarText(formOf.label) : t("Form"), word: <Lemma lang={lang}>{formOf.lemma}</Lemma> })
-          : tx("Form von {word}", { word: <Lemma lang={lang}>{formOf.lemma}</Lemma> })}
-        {formOf.romanization ? ` [${formOf.romanization}]` : ""}
+          ? tx("Auch: {form} von {word}", { form: formOf.label ? grammarText(formOf.label) : t("Form"), word: <Lemma lang={lang} romaji={false} furigana={withFurigana(formOf.lemma, formOf.romanization)}>{formOf.lemma}</Lemma> })
+          : tx("Form von {word}", { word: <Lemma lang={lang} romaji={false} furigana={withFurigana(formOf.lemma, formOf.romanization)}>{formOf.lemma}</Lemma> })}
+        {formOf.romanization ? ` [${formOf.romanization}]` : ""}{" "}
+        {lang === "ja" && <Romaji text={wordRomaji(formOf.lemma, formOf.romanization)} />}
         {formOf.gloss ? ` – ${formOf.gloss}` : ""}
       </button>
       {!formOwn && formOf.label && <div className="muted small">{grammarText(formOf.label)}</div>}
@@ -86,7 +88,8 @@ export function LexemeInfo({ lexemeId, lang }: { lexemeId: number; lang: LangCod
       <FormOf detail={detail} lang={lang} onOpen={open} />
       {(detail.romanization || detail.ipa) && (
         <div className="muted small">
-          {t("Aussprache: {value}", { value: [detail.romanization, detail.ipa ? `IPA ${detail.ipa}` : null].filter(Boolean).join(" · ") })}
+          {t("Aussprache: {value}", { value: [detail.romanization, detail.ipa ? `IPA ${detail.ipa}` : null].filter(Boolean).join(" · ") })}{" "}
+          {lang === "ja" && <Romaji text={wordRomaji(detail.lemma, detail.romanization)} />}
         </div>
       )}
       <Recordings lexemeId={detail.id} lemma={detail.lemma} />
@@ -108,7 +111,7 @@ export function LexemeInfo({ lexemeId, lang }: { lexemeId: number; lang: LangCod
         <ul className="examples">
           {detail.examples.slice(0, 6).map((e, i) => (
             <li key={i}>
-              <Lemma lang={lang}>{e.text}</Lemma>
+              <Sentence lang={lang} text={e.text} furigana={e.furigana} romaji={e.romanization} />
               {e.translation && <div className="muted small">{e.translation}</div>}
             </li>
           ))}
@@ -131,7 +134,7 @@ export function LexemeInfo({ lexemeId, lang }: { lexemeId: number; lang: LangCod
 
 export function DictForms({ detail, collapsed, lang, onOpen }: { detail: LexemeDetail; collapsed: boolean; lang: LangCode; onOpen: (id: number) => void }) {
   if (!hasDictForms(detail)) return null;
-  return <Forms key={detail.id} forms={detail.forms ?? []} formLexemes={detail.formLexemes ?? []} rootLemma={detail.formOf?.lemma ?? null} currentId={detail.id} collapsed={collapsed} lang={lang} onOpen={onOpen} />;
+  return <Forms key={detail.id} forms={detail.forms ?? []} formLexemes={detail.formLexemes ?? []} base={detail.formOf ? { lemma: detail.formOf.lemma, reading: detail.formOf.romanization } : { lemma: detail.lemma, reading: detail.romanization }} rootLemma={detail.formOf?.lemma ?? null} currentId={detail.id} collapsed={collapsed} lang={lang} onOpen={onOpen} />;
 }
 
 /**
@@ -141,6 +144,7 @@ export function DictForms({ detail, collapsed, lang, onOpen }: { detail: LexemeD
 function Forms({
   forms,
   formLexemes,
+  base,
   rootLemma,
   currentId,
   collapsed,
@@ -149,6 +153,8 @@ function Forms({
 }: {
   forms: NonNullable<LexemeDetail["forms"]>;
   formLexemes: NonNullable<LexemeDetail["formLexemes"]>;
+  /** Grundwort der Formen, für deren Lesung. */
+  base: { lemma: string; reading: string | null };
   /** Gesetzt, wenn der aktuelle Eintrag selbst eine Form ist: dann zeigt der Abschnitt die Formen des Roots. */
   rootLemma: string | null;
   currentId: number;
@@ -171,12 +177,12 @@ function Forms({
             <li key={f.lexemeId}>
               {f.lexemeId === currentId ? (
                 <strong aria-current="true">
-                  <Lemma lang={lang}>{f.form}</Lemma>
+                  <Lemma lang={lang} romaji={wordRomaji(f.form, f.romanization)} furigana={withFurigana(f.form, f.romanization)}>{f.form}</Lemma>
                   {f.romanization ? ` [${f.romanization}]` : ""}
                 </strong>
               ) : (
                 <button type="button" className="link" onClick={() => onOpen(f.lexemeId)}>
-                  <Lemma lang={lang}>{f.form}</Lemma>
+                  <Lemma lang={lang} romaji={wordRomaji(f.form, f.romanization)} furigana={withFurigana(f.form, f.romanization)}>{f.form}</Lemma>
                   {f.romanization ? ` [${f.romanization}]` : ""}
                 </button>
               )}
@@ -195,7 +201,7 @@ function Forms({
                   <tr key={r.label || r.forms.join()}>
                     {r.label && <th scope="row">{grammarText(r.label)}</th>}
                     <td colSpan={r.label ? 1 : 2}>
-                      <FormList forms={r.forms} lang={lang} />
+                      <FormList forms={r.forms} lang={lang} base={base} />
                     </td>
                   </tr>
                 ))}
@@ -209,12 +215,12 @@ function Forms({
 }
 
 /** Höchstens drei Formen je Zeile; der Rest (z. B. Imperativ mit angehängten Pronomen) zum Aufklappen. */
-function FormList({ forms, lang }: { forms: string[]; lang: LangCode }) {
+function FormList({ forms, lang, base }: { forms: string[]; lang: LangCode; base: { lemma: string; reading: string | null } }) {
   const [all, setAll] = useState(false);
   const shown = all ? forms : forms.slice(0, 3);
   return (
     <>
-      <Lemma lang={lang}>{shown.join(", ")}</Lemma>
+      <Lemma lang={lang} romaji={lang === "ja" && shown.map((f) => wordRomaji(f, formReading(f, base.lemma, base.reading))).filter(Boolean).join(", ")} furigana={shown.map((f) => withFurigana(f, formReading(f, base.lemma, base.reading))).join(", ")}>{shown.join(", ")}</Lemma>
       {forms.length > 3 && (
         <button type="button" className="link small more-forms" aria-expanded={all} onClick={() => setAll(!all)}>
           {" "}
@@ -248,7 +254,7 @@ export function Relations({ relations, lang }: { relations: NonNullable<LexemeDe
             const have = hasCardWord(cards, lang, r.lemma, r.lexemeId);
             return (
               <span key={r.lemma} className={`chip relation ${have ? "have" : ""}`}>
-                <Lemma lang={lang}>{r.lemma}</Lemma>
+                <TapWord lang={lang} word={r.lemma} parts={[{ text: r.lemma }]}><Lemma lang={lang}>{r.lemma}</Lemma></TapWord>
                 {r.lexemeId && !have && (
                   <button type="button" className="chip-x" aria-label={t("{word} lernen", { word: r.lemma })} title={t("Lernen")} disabled={busy === r.lexemeId} onClick={() => learn(r.lexemeId!)}>
                     <IconPlus size={13} />

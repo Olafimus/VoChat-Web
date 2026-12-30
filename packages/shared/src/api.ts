@@ -79,6 +79,10 @@ export interface Sense {
 
 export interface Example {
   text: string;
+  /** Umschrift (Japanisch: Romaji), falls vorhanden. */
+  romanization?: string | null;
+  /** Text mit Furigana (`食[た]べる`) und unsichtbaren Wortgrenzen, siehe furigana.ts. */
+  furigana?: string | null;
   translation: string | null;
   translationLang: string | null;
   source: string;
@@ -162,7 +166,7 @@ export interface CatalogCollection {
   rating: { average: number | null; count: number };
   items?: CatalogItem[];
   /** Einstiegspfade: Beispielsätze, die sich mit den Wörtern dieses Schritts bilden lassen. */
-  sentences?: { text: string; translation: string; translationLang: string }[];
+  sentences?: { text: string; translation: string; translationLang: string; romanization?: string; furigana?: string }[];
   /** Position in einer Reihe aufeinander aufbauender Schritte (1 = Anfang). */
   step?: number;
   /** Geübte Formen dieses Schritts (Slot-IDs des Grammatik-Katalogs). */
@@ -171,7 +175,7 @@ export interface CatalogCollection {
 
 /** Station im empfohlenen Lernpfad: Schrift lernen, ein Wort-Schritt oder eine Sammlung (Lied, Thema). */
 export type RoadmapStation =
-  | { kind: "glyphs"; script: GlyphScript }
+  | { kind: "glyphs"; script: GlyphScript; /** Nur eine Auswahl der Schrift (Kategorie-ID der Zeichenseite). */ cat?: string }
   | { kind: "words"; path: CatalogCollection; /** Wörter der Einheit, nur bei Niveau-Pfaden (für den Fortschritt). */ lemmas?: string[] }
   | { kind: "collection"; collection: CatalogCollection; note: string; noteText?: LocalText };
 

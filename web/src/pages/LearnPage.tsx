@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
 import {
@@ -15,7 +15,6 @@ import {
   shuffleSession,
   unlockable,
   type FormItem,
-  type GlyphScript,
   type GrammarSlot,
   pickDirection,
   splitAnswers,
@@ -29,34 +28,38 @@ import {
   type PlanItem,
   type PlannerSettings,
   type RoadmapStation,
+  wordRomaji,
 } from "@vochat/shared";
 import { useSession } from "../session";
 import { useActiveLang } from "../lib/lang";
-import { addGloss, allGlosses, cardGlossLang, learnGlosses, foreignGlossLang, markKnown, recordAnswer, setIgnored } from "../lib/cards";
+import { addGloss, allGlosses, cardGlossLang, learnGlosses, foreignGlossLang, markIntroduced, markKnown, recordAnswer, setIgnored } from "../lib/cards";
 import { createFocus, readFocus, saveFocus } from "../lib/focus";
 import { langName, localText, num, t, tn, tx, uiLocale } from "../lib/i18n";
 import { IntroTask } from "../components/IntroTask";
-import { addCardOf } from "../components/WordList";
+import { addCardOf, MEDIA_LABEL } from "../components/WordList";
 import { CardExtras } from "../components/CardExtras";
 import { answerMode, answerPatch, formatDays, historyOf, plannerSettings, readLearning, scheduleFor, startOfToday, toPlannerCard, useLearningSettings, writeLearning, type LearningSettings } from "../lib/learning";
 import { AutoAdvanceSelect } from "../components/AutoAdvanceSelect";
 import { WordDetails } from "../components/WordDetails";
 import { WordOptions } from "../components/WordOptions";
 import type { CardRow, ReviewRow } from "../local/collections";
-import { CefrBadge, Empty, GlossLangTag } from "../components/ui";
+import { CefrBadge, Empty, GlossLangTag, Romaji } from "../components/ui";
 import { WordView } from "../components/WordView";
 import { WordDraw, type WordDrawResult } from "../components/glyphs/WordDraw";
-import { useDisplay } from "../lib/display";
+import { useDisplay, writeDisplay } from "../lib/display";
 import { playPronunciation } from "../lib/audio";
-import { kanaReading } from "../lib/kana";
+import { judgeWord, kanaReading } from "../lib/kana";
 import { otherRightWord } from "../lib/synonyms";
-import { IconChats, IconCheck, IconMore, IconFlame, IconLanguages, IconPaths, IconSettings, IconStats } from "../components/icons";
-import { api } from "../api/client";
-import { SCRIPT_LABEL, SCRIPT_STEP, glyphSeen, useGlyphProgress } from "../lib/glyphs";
+import { IconChats, IconCheck, IconMore, IconFlame, IconGrammar, IconLanguages, IconMusic, IconPaths, IconScan, IconSettings, IconStats, IconTheme } from "../components/icons";
+import { dict } from "../lib/dict";
+import { glyphStation, isBasicScript, readScriptKnown, stationSeen, useGlyphProgress } from "../lib/glyphs";
 import { PageHeader } from "../components/PageHeader";
 import { IconCards } from "../components/icons";
 import { FormTask } from "../components/forms/FormTask";
 import { introduceForm, prefetchCandidates, recordFormAnswer, slotsFor, toFormCard, useFormRows } from "../lib/forms";
+
+/** Sprachen mit Grammatik-Lektionen. */
+const GRAMMAR_LESSONS: LangCode[] = ["de", "ja", "fa"];
 
 const DIR_HINT: Record<DirectionPref, string> = {
   auto: t("Neue Wörter erst erkennen, bei Wiederholungen auch andersherum – je nachdem, welche Richtung schwächer ist"),
@@ -435,11 +438,7 @@ export function LearnPage() {
   const finishIntro = () => {
     if (!current) return;
     const id = current.id;
-    const now = Date.now();
-    collections.cards.update(id, (d) => {
-      d.introducedAt = now;
-      d.updatedAt = now;
-    });
+    markIntroduced(collections, current);
     setIntroduced((list) => [...list.filter((x) => x !== id), id]);
     if (introOnly) markPractised(id);
     const gap = introOnly ? null : randomBetween(4, 7);
@@ -493,14 +492,11 @@ export function LearnPage() {
 
   const submitTyped = async () => {
     if (!current || judgement || checking) return;
-    // Bedeutung eintippen: jede gespeicherte Bedeutung zählt. Wort eintippen: Japanisch auch als
-    // Kana-Lesung (Kanji per Tastatur sind mühsam).
-    const reading = kanaReading(current);
-    const accepted = recognize ? allGlosses(current).flatMap(answerVariants) : reading ? [current.lemma, reading] : [current.lemma];
     // Richtig, aber sehr langsam (> 20 s) zählt als „schwer“.
     const ms = Date.now() - shownAt.current;
     answerMs.current = ms;
-    let result = judgeAnswer(accepted, typed);
+    // Bedeutung eintippen: jede gespeicherte Bedeutung zählt.
+    let result = recognize ? judgeAnswer(allGlosses(current).flatMap(answerVariants), typed) : judgeWord(current, typed);
     if (!recognize && result.verdict === "wrong") {
       // Vielleicht ein anderes Wort mit derselben Bedeutung („danke“: mersi, mamnun …)? Dann ist es kein Fehler.
       const mine = attempt.current;
@@ -690,6 +686,18 @@ export function LearnPage() {
           <input type="checkbox" checked={settings.intro} onChange={(e) => change({ intro: e.target.checked })} />
           {t("Neue Wörter erst kennenlernen")}
         </label>
+        {lang === "ja" && (
+          <label className="inline small">
+            <input type="checkbox" checked={display.furigana} onChange={(e) => writeDisplay({ ...display, furigana: e.target.checked })} />
+            {t("Furigana anzeigen (kleine Hiragana über den Kanji)")}
+          </label>
+        )}
+        {lang === "ja" && (
+          <label className="inline small">
+            <input type="checkbox" checked={display.romaji} onChange={(e) => writeDisplay({ ...display, romaji: e.target.checked })} />
+            {t("Romaji anzeigen (lateinische Umschrift)")}
+          </label>
+        )}
         {typing && (
           <label className="inline small">
             {t("Bei richtiger Antwort")}
@@ -901,7 +909,7 @@ export function LearnPage() {
                 ref={inputRef}
                 value={typed}
                 onChange={(e) => setTyped(e.target.value)}
-                placeholder={recognize ? t("Bedeutung auf {lang} eintippen …", { lang: glossName }) : t("Wort eintippen …")}
+                placeholder={recognize ? t("Bedeutung auf {lang} eintippen …", { lang: glossName }) : lang === "ja" ? t("Wort eintippen, auch in Romaji …") : t("Wort eintippen …")}
                 aria-label={t("Antwort")}
                 autoFocus
                 disabled={judgement !== null}
@@ -936,6 +944,7 @@ export function LearnPage() {
                         : kanaReading(current)
                           ? t("Leider falsch. Richtig wäre „{word}“ ({reading}).", { word: current.lemma, reading: kanaReading(current)! })
                           : t("Leider falsch. Richtig wäre „{word}“.", { word: current.lemma })}
+                  {!recognize && judgement.verdict === "wrong" && current.lang === "ja" && <> <Romaji text={wordRomaji(current.lemma, kanaReading(current))} /></>}
                   {recognize && judgement.verdict === "wrong" && otherGlosses.length > 0 && (
                     <span className="small muted"> {t("Weitere Bedeutungen: {list}", { list: otherGlosses.join(" · ") })}</span>
                   )}
@@ -982,30 +991,30 @@ const STEP_PREFIX = /^(?:Schritt|Step|گام|مرحلهٔ|مرحله) [\d۰-۹]+
 
 /**
  * Empfehlungen nach einer Runde: der nächste offene Lernpfad-Schritt (Schrift oder Wörter),
- * Wörter im Chat anwenden, Statistik. Ein Wort-Schritt gilt grob als erledigt, wenn man
+ * dazu Abwechslung aus dem Lernpfad (Thema, Lied), Wörter im Chat anwenden, Statistik. Ein Wort-Schritt gilt grob als erledigt, wenn man
  * mindestens so viele Wörter hat wie die Schritte bis dahin zusammen.
  */
 function NextSteps({ lang, cardCount, freshLeft }: { lang: LangCode; cardCount: number; freshLeft: number }) {
+  const { user } = useSession();
   const [stations, setStations] = useState<RoadmapStation[] | null>(null);
   useEffect(() => {
     let alive = true;
-    api.roadmap(lang).then((s) => alive && setStations(s)).catch(() => undefined);
+    dict.roadmap(lang, user.nativeLang).then((s) => alive && setStations(s)).catch(() => undefined);
     return () => { alive = false; };
-  }, [lang]);
+  }, [lang, user.nativeLang]);
   const glyphRows = useGlyphProgress(lang);
 
   const next = useMemo(() => {
     if (!stations) return null;
-    const seen: Partial<Record<GlyphScript, number>> = {};
-    for (const r of glyphRows.values()) if (glyphSeen(r)) seen[r.script as GlyphScript] = (seen[r.script as GlyphScript] ?? 0) + 1;
     let words = 0;
-    for (const s of stations) {
+    for (const [at, s] of stations.entries()) {
       if (s.kind === "glyphs") {
-        const { total } = SCRIPT_STEP[s.script];
-        const done = seen[s.script] ?? 0;
+        if (isBasicScript(s) && readScriptKnown(lang)) continue;
+        const { total, to, label } = glyphStation(s);
+        const done = stationSeen(s, glyphRows.values());
         // Wer schon viele Wörter kann, liest die Schrift längst.
         if (done < total && (done > 0 || cardCount < 100))
-          return { to: `/glyphs?script=${s.script}`, label: t("{script} üben", { script: SCRIPT_LABEL[s.script] }), hint: t("{seen} von {total} Zeichen geübt", { seen: done, total }) };
+          return { at, to, label: t("{script} üben", { script: label }), hint: t("{seen} von {total} Zeichen geübt", { seen: done, total }) };
         continue;
       }
       const c = s.kind === "words" ? s.path : s.collection;
@@ -1013,28 +1022,63 @@ function NextSteps({ lang, cardCount, freshLeft }: { lang: LangCode; cardCount: 
       if (cardCount < words) {
         const title = localText(c.titleText ?? c.title);
         return s.kind === "words"
-          ? { to: "/paths", label: STEP_PREFIX.test(title) ? t("Nächste Wörter: {title}", { title: title.replace(STEP_PREFIX, "") }) : title, hint: t("{n} Wörter im Lernpfad", { n: c.itemCount }) }
-          : { to: `/collections?open=${encodeURIComponent(c.id)}`, label: title, hint: localText(s.noteText ?? s.note) };
+          ? { at, to: "/paths", label: STEP_PREFIX.test(title) ? t("Nächste Wörter: {title}", { title: title.replace(STEP_PREFIX, "") }) : title, hint: t("{n} Wörter im Lernpfad", { n: c.itemCount }) }
+          : { at, to: `/collections?open=${encodeURIComponent(c.id)}`, label: title, hint: localText(s.noteText ?? s.note) };
       }
     }
     return null;
-  }, [stations, glyphRows, cardCount]);
+  }, [stations, glyphRows, cardCount, lang]);
+
+  // Abwechslung: das nächste Thema und das nächste Lied (Buch, Film) des Lernpfads; ohne solche die Übersicht.
+  const [theme, media] = useMemo(() => {
+    const at = next?.at ?? -1;
+    // Übungswörter zu einer Schrift (gleich hinter deren Station) erst anbieten, wenn man die Schrift gelernt hat.
+    const tooEarly = (i: number) => {
+      const before = stations?.[i - 1];
+      return before?.kind === "glyphs" && !(isBasicScript(before) && readScriptKnown(lang)) && stationSeen(before, glyphRows.values()) < glyphStation(before).total;
+    };
+    const list = (stations ?? []).flatMap((s, i) => (s.kind === "collection" && i !== at && !tooEarly(i) ? [{ i, s }] : []));
+    const isMedia = (type: string | null) => !!type && type !== "topic";
+    const pick = (wanted: boolean) => {
+      const fitting = list.filter(({ s }) => isMedia(s.collection.mediaType) === wanted);
+      return (fitting.find(({ i }) => i > at) ?? fitting.at(-1))?.s;
+    };
+    return [pick(false), pick(true)];
+  }, [stations, next, glyphRows, lang]);
+  const collectionTile = (s: NonNullable<typeof theme>, icon: ReactNode) => (
+    <Link to={`/collections?open=${encodeURIComponent(s.collection.id)}`} className="next-step">
+      {icon}
+      <span>
+        <b>{s.collection.mediaType && s.collection.mediaType !== "topic" ? `${MEDIA_LABEL[s.collection.mediaType as keyof typeof MEDIA_LABEL] ?? ""}: ` : ""}{localText(s.collection.titleText ?? s.collection.title)}</b>
+        <small className="muted">{localText(s.noteText ?? s.note)}</small>
+      </span>
+    </Link>
+  );
 
   return (
     <div className="next-steps">
       <div className="muted small">{t("Wie geht es weiter?")}</div>
-      {next ? (
-        <Link to={next.to} className="next-step">
-          <IconPaths size={18} aria-hidden />
-          <span><b>{next.label}</b><small className="muted">{next.hint}</small></span>
+      <Link to={next?.to ?? "/paths"} className="next-step">
+        <IconPaths size={18} aria-hidden />
+        <span>
+          <b>{next?.label ?? (freshLeft === 0 ? t("Neue Wörter holen") : t("Lernpfad"))}</b>
+          <small className="muted">{next?.hint ?? t("Lernpfad und Sammlungen")}</small>
+        </span>
+      </Link>
+      {theme ? collectionTile(theme, <IconTheme size={18} aria-hidden />) : (
+        <Link to="/collections" className="next-step">
+          <IconTheme size={18} aria-hidden />
+          <span><b>{t("Ein Thema aussuchen")}</b><small className="muted">{t("Sammlungen wie Haushalt, Reisen oder Hobbys")}</small></span>
         </Link>
-      ) : (
-        freshLeft === 0 && (
-          <Link to="/paths" className="next-step">
-            <IconPaths size={18} aria-hidden />
-            <span><b>{t("Neue Wörter holen")}</b><small className="muted">{t("Lernpfad und Sammlungen")}</small></span>
-          </Link>
-        )
+      )}
+      {media ? collectionTile(media, <IconMusic size={18} aria-hidden />) : (
+        <Link to={GRAMMAR_LESSONS.includes(lang) ? "/grammar" : "/scan"} className="next-step">
+          {GRAMMAR_LESSONS.includes(lang) ? (
+            <><IconGrammar size={18} aria-hidden /><span><b>{t("Grammatik üben")}</b><small className="muted">{t("Kurze Lektionen mit Übungen")}</small></span></>
+          ) : (
+            <><IconScan size={18} aria-hidden /><span><b>{t("Eigenen Text scannen")}</b><small className="muted">{t("Neue Wörter aus Foto oder Text holen")}</small></span></>
+          )}
+        </Link>
       )}
       <Link to="/chat" className="next-step">
         <IconChats size={18} aria-hidden />
