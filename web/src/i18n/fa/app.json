@@ -356,5 +356,12 @@
   "Dein Stand": "پیشرفت شما",
   "Alles zu dieser Sprache": "همه‌چیز دربارهٔ این زبان",
   "Neu: eine eigene Seite für jede Sprache mit nächsten Schritten, Stand und Zielen": "جدید: صفحه‌ای جداگانه برای هر زبان با قدم‌های بعدی، پیشرفت و هدف‌ها",
-  "Neu: Die Statistik zeigt jetzt alle Wörter, auch neue und solche im Aufbau": "جدید: آمار اکنون همهٔ واژه‌ها را نشان می‌دهد، حتی واژه‌های جدید و در حال تثبیت"
+  "Neu: Die Statistik zeigt jetzt alle Wörter, auch neue und solche im Aufbau": "جدید: آمار اکنون همهٔ واژه‌ها را نشان می‌دهد، حتی واژه‌های جدید و در حال تثبیت",
+  "Vollbild": "تمام‌صفحه",
+  "Vollbild einschalten": "فعال کردن حالت تمام‌صفحه",
+  "Vollbild beenden": "خروج از حالت تمام‌صفحه",
+  "Blendet die Leisten von Browser und Gerät aus. Bleibt gemerkt und startet nach dem Öffnen mit dem ersten Tippen.": "نوارهای مرورگر و دستگاه را پنهان می‌کند. انتخاب شما ذخیره می‌شود و پس از باز کردن، با اولین لمس فعال می‌شود.",
+  "Die installierte App läuft hier schon ohne Browserleiste. Mehr Vollbild erlaubt dieses Gerät nicht.": "برنامهٔ نصب‌شده همین حالا بدون نوار مرورگر اجرا می‌شود. این دستگاه بیش از این اجازه نمی‌دهد.",
+  "Dieser Browser kann kein Vollbild. Installiere VoChat als App, dann verschwindet die Browserleiste.": "این مرورگر از حالت تمام‌صفحه پشتیبانی نمی‌کند. VoChat را به‌صورت برنامه نصب کنید تا نوار مرورگر حذف شود.",
+  "Neu: Vollbild, einschaltbar im Profil unter „Darstellung“ und auf dem Handy im Menü „Mehr“": "جدید: حالت تمام‌صفحه، در پروفایل بخش «ظاهر» و در گوشی از منوی «بیشتر»"
 }

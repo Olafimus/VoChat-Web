@@ -14,6 +14,7 @@ export interface AppNews {
 }
 
 const ITEMS: AppNews[] = [
+  { id: "2026-12-fullscreen", text: t("Neu: Vollbild, einschaltbar im Profil unter „Darstellung“ und auf dem Handy im Menü „Mehr“"), to: "/profile" },
   { id: "2026-12-lang-page", text: t("Neu: eine eigene Seite für jede Sprache mit nächsten Schritten, Stand und Zielen"), to: "/lang" },
   { id: "2026-12-word-groups", text: t("Neu: Die Statistik zeigt jetzt alle Wörter, auch neue und solche im Aufbau"), to: "/stats" },
   { id: "2026-12-tap-words", text: t("Neu: Wörter in Beispielsätzen antippen, übersetzen und gleich kennenlernen"), to: "/learn?mode=intro" },

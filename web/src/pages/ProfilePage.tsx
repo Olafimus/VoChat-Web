@@ -11,6 +11,9 @@ import { WordView } from "../components/WordView";
 import { AppVersion, InstallApp } from "../components/PwaBanner";
 import { PackSettings } from "../components/LanguagePack";
 import { UiLangSwitch } from "../components/ui";
+import { IconFullscreen, IconFullscreenExit } from "../components/icons";
+import { fullscreenSupported, toggleFullscreen, useFullscreen } from "../lib/fullscreen";
+import { isStandalone } from "../lib/pwa";
 import { langName, num, t, tn, translateMessage, tx } from "../lib/i18n";
 
 export function ProfilePage() {
@@ -190,6 +193,7 @@ export function ProfilePage() {
           </select>
         </label>
         <AccentPicker />
+        <FullscreenSetting />
       </section>
 
       <PackSettings />
@@ -413,6 +417,25 @@ function AccentPicker() {
           <input type="color" value={secondary ?? "#ff6b4a"} onChange={(e) => pickSecondary(e.target.value)} aria-label={t("Eigene Zweitfarbe")} />
         </label>
       </div>
+    </div>
+  );
+}
+
+function FullscreenSetting() {
+  const on = useFullscreen();
+  return (
+    <div className="field">
+      <span className="muted small">{t("Vollbild")}</span>
+      {fullscreenSupported ? (
+        <>
+          <button type="button" className="fullscreen-btn" onClick={() => void toggleFullscreen()}>
+            {on ? <IconFullscreenExit size={17} aria-hidden /> : <IconFullscreen size={17} aria-hidden />} {on ? t("Vollbild beenden") : t("Vollbild einschalten")}
+          </button>
+          <span className="muted small">{t("Blendet die Leisten von Browser und Gerät aus. Bleibt gemerkt und startet nach dem Öffnen mit dem ersten Tippen.")}</span>
+        </>
+      ) : (
+        <span className="small">{isStandalone() ? t("Die installierte App läuft hier schon ohne Browserleiste. Mehr Vollbild erlaubt dieses Gerät nicht.") : t("Dieser Browser kann kein Vollbild. Installiere VoChat als App, dann verschwindet die Browserleiste.")}</span>
+      )}
     </div>
   );
 }

@@ -1421,3 +1421,10 @@ button.mode-card { grid-template-columns: minmax(0, 1fr); }
 .install-steps li > span { flex: 1; min-width: 0; }
 .install-steps li > svg { flex: none; color: var(--accent); }
 .install-guide p { margin: 0; }
+
+/* Vollbild */
+.fullscreen-btn { justify-self: start; align-self: flex-start; min-height: 44px; }
+.drawer-links button { display: flex; align-items: center; justify-content: flex-start; gap: 0.75rem; width: 100%; padding: 0.7rem 0.75rem; border-radius: 12px; background: transparent; color: var(--text); font-weight: 600; }
+.drawer-links button:hover:not(:disabled) { background: var(--surface-2); color: var(--text); }
+/* Im Vollbild reicht die Seite bis unter die Kamera-Aussparung. */
+:fullscreen .topbar { border-top: env(safe-area-inset-top) solid transparent; }

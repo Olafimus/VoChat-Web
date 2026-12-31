@@ -72,6 +72,8 @@ export {
   Music as IconMusic,
   Shapes as IconTheme,
   Share as IconShareIos,
+  Maximize as IconFullscreen,
+  Minimize as IconFullscreenExit,
   SquarePlus as IconAddToHome,
 } from "lucide-react";
 

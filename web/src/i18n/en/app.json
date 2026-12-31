@@ -371,5 +371,12 @@
   "Dein Stand": "Your progress",
   "Alles zu dieser Sprache": "Everything for this language",
   "Neu: eine eigene Seite für jede Sprache mit nächsten Schritten, Stand und Zielen": "New: a page for each language with next steps, progress and goals",
-  "Neu: Die Statistik zeigt jetzt alle Wörter, auch neue und solche im Aufbau": "New: statistics now cover all words, including new ones and those building up"
+  "Neu: Die Statistik zeigt jetzt alle Wörter, auch neue und solche im Aufbau": "New: statistics now cover all words, including new ones and those building up",
+  "Vollbild": "Full screen",
+  "Vollbild einschalten": "Turn on full screen",
+  "Vollbild beenden": "Exit full screen",
+  "Blendet die Leisten von Browser und Gerät aus. Bleibt gemerkt und startet nach dem Öffnen mit dem ersten Tippen.": "Hides the browser and device bars. Your choice is remembered and takes effect with your first tap after opening.",
+  "Die installierte App läuft hier schon ohne Browserleiste. Mehr Vollbild erlaubt dieses Gerät nicht.": "The installed app already runs without the browser bar. This device does not allow more than that.",
+  "Dieser Browser kann kein Vollbild. Installiere VoChat als App, dann verschwindet die Browserleiste.": "This browser does not support full screen. Install VoChat as an app to get rid of the browser bar.",
+  "Neu: Vollbild, einschaltbar im Profil unter „Darstellung“ und auf dem Handy im Menü „Mehr“": "New: full screen, in your profile under “Appearance” and on phones in the “More” menu"
 }

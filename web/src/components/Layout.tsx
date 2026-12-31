@@ -11,6 +11,7 @@ import { Logo } from "./Logo";
 import { Avatar } from "./Avatar";
 import { LangFocus } from "./LangFocus";
 import { num, t, translateMessage } from "../lib/i18n";
+import { fullscreenSupported, toggleFullscreen, useFullscreen } from "../lib/fullscreen";
 import {
   IconCards,
   IconChats,
@@ -18,6 +19,8 @@ import {
   IconClose,
   IconCollections,
   IconCommunity,
+  IconFullscreen,
+  IconFullscreenExit,
   IconGrammar,
   IconHome,
   IconInfo,
@@ -90,6 +93,7 @@ export function Layout() {
   const canReview = !!token && !!user.roles?.some((r) => r.role === "admin" || r.role === "expert");
   const location = useLocation();
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const fullscreen = useFullscreen();
   // Seitenmenü schließt beim Seitenwechsel und mit Escape.
   useEffect(() => setDrawerOpen(false), [location.pathname, location.search]);
   useEffect(() => {
@@ -195,6 +199,14 @@ export function Layout() {
                 <NavLink to="/admin" className={({ isActive }) => (isActive ? "active" : undefined)}>
                   <IconShield size={20} strokeWidth={2} aria-hidden /> {t("Verwaltung")}
                 </NavLink>
+              )}
+              {fullscreenSupported && (
+                <>
+                  <hr />
+                  <button type="button" onClick={() => { void toggleFullscreen(); setDrawerOpen(false); }}>
+                    {fullscreen ? <IconFullscreenExit size={20} aria-hidden /> : <IconFullscreen size={20} aria-hidden />} {fullscreen ? t("Vollbild beenden") : t("Vollbild")}
+                  </button>
+                </>
               )}
             </nav>
           </aside>

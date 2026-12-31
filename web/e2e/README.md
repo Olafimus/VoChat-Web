@@ -25,6 +25,7 @@ SHOTS_DIR=screenshots node web/e2e/learn-answers.cjs
 SHOTS_DIR=screenshots node web/e2e/letters.cjs
 SHOTS_DIR=screenshots node web/e2e/draw-words.cjs       # Lernmodus „Malen“
 SHOTS_DIR=screenshots node web/e2e/intro.cjs
+SHOTS_DIR=screenshots node web/e2e/fullscreen.cjs       # Vollbild im Profil und im Menü
 SHOTS_DIR=screenshots node web/e2e/home-continue.cjs    # Startseite → Seite der Sprache → Lernen (VIEWPORT=mobile für eine Breite)
 SHOTS_DIR=screenshots UI=de node web/e2e/install-ios.cjs # Installationsanleitung auf dem iPhone, Sprachwechsel auf der Sprachseite
 SHOTS_DIR=screenshots node web/e2e/grammar.cjs
