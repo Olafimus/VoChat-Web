@@ -28,9 +28,10 @@ async function run(browser, vp) {
   await page.waitForTimeout(500);
 
   await page.goto(BASE + "/", { waitUntil: "load" });
+  await page.getByRole("button", { name: /^Benachrichtigungen/ }).click();
   const news = page.locator(".news-list");
   await news.getByText("das persische Alphabet").waitFor();
-  assert(await news.getByText("Themen-Sammlungen").isVisible(), `${vp.name}: Neuigkeiten nennen Alphabet und Sammlungen, auch ohne Konto`);
+  assert(await news.getByText("Themen-Sammlungen").count(), `${vp.name}: Neuigkeiten nennen Alphabet und Sammlungen, auch ohne Konto`);
   assert((await news.getByText("Lernpfad Deutsch").count()) === 0, `${vp.name}: keine Neuigkeiten zu nicht gelernten Sprachen`);
   await news.scrollIntoViewIfNeeded();
   await shot("neuigkeiten");

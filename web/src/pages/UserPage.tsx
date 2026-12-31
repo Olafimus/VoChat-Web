@@ -6,7 +6,8 @@ import { useSession } from "../session";
 import { t, tn } from "../lib/i18n";
 import { Avatar } from "../components/Avatar";
 import { Empty } from "../components/ui";
-import { IconStar } from "../components/icons";
+import { useOpenChat } from "../lib/people";
+import { IconChats, IconStar } from "../components/icons";
 
 /** Öffentliches Profil: Bio, Statistik, Lernfortschritt (für Freunde), öffentliche Sammlungen, Follow/Freundschaft. */
 export function UserPage() {
@@ -16,6 +17,7 @@ export function UserPage() {
   const [collections, setCollections] = useState<CatalogCollection[]>([]);
   const [error, setError] = useState<string | null>(null);
   const isSelf = user.id === id;
+  const chat = useOpenChat();
 
   const load = () =>
     people
@@ -62,12 +64,13 @@ export function UserPage() {
         )}
         {token && !isSelf && (
           <div className="row">
+            {view.canMessage && <button className="primary" onClick={() => void chat.open(id)}><IconChats size={17} aria-hidden /> {t("Nachricht")}</button>}
             {view.relation.following === "accepted" ? (
               <button onClick={() => act(() => social.unfollow(token, id))}>{t("Entfolgen")}</button>
             ) : view.relation.following === "requested" ? (
               <button disabled>{t("Follow angefragt")}</button>
             ) : (
-              <button className="primary" onClick={() => act(() => social.follow(token, id))}>{t("Folgen")}</button>
+              <button onClick={() => act(() => social.follow(token, id))}>{t("Folgen")}</button>
             )}
             {view.relation.friend === "accepted" && <button onClick={() => act(() => social.unfriend(token, id))}>{t("Freundschaft beenden")}</button>}
             {view.relation.friend === "none" && <button onClick={() => act(() => social.befriend(token, id))}>{t("Freundschaftsanfrage")}</button>}
@@ -75,6 +78,8 @@ export function UserPage() {
             {view.relation.friend === "incoming" && <button className="primary" onClick={() => act(() => social.friendRespond(token, id, "accept"))}>{t("Anfrage annehmen")}</button>}
           </div>
         )}
+        {token && !isSelf && !view.canMessage && <div className="muted small">{t("Diese Person nimmt nur Nachrichten von Freunden an.")}</div>}
+        {chat.error && <div className="warn-box small" role="alert">{chat.error}</div>}
       </div>
       {!isSelf && view.isPrivate && view.relation.following !== "accepted" && <Empty>{t("Dieses Profil ist privat. Folge dieser Person, um mehr zu sehen.")}</Empty>}
       {collections.length > 0 && (

@@ -232,6 +232,7 @@ export const profileUpdateSchema = z.object({
   bio: z.string().max(500).optional(),
   profilePublic: z.boolean().optional(),
   showProgress: z.boolean().optional(),
+  allowMessages: z.boolean().optional(),
   nativeLang: langSchema.optional(),
   learnLangs: z
     .array(z.object({ lang: langSchema, targetCefr: cefrSchema.nullable(), level: cefrSchema.nullable().optional() }))

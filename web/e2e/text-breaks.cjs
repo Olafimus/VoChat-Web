@@ -66,7 +66,7 @@ async function run(browser, ui) {
   await page.getByRole("button", { name: /Fokussprache/ }).first().click();
   await page.getByRole("menuitemradio", { name: ONLY ?? "Persisch" }).click();
   if (!ONLY) {
-  await page.getByLabel("Nachricht").fill("آب");
+  await page.getByLabel("Nachricht", { exact: true }).fill("آب");
   await page.getByRole("button", { name: "Senden" }).click();
   await page.getByRole("button", { name: "+ Lernen" }).first().click({ timeout: 15000 });
   await page.waitForTimeout(800);

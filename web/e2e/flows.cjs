@@ -40,7 +40,7 @@ const overflow = (page) => page.evaluate(() => {
       await page.getByText("Gespeichert.").waitFor({ timeout: 10000 });
       await page.goto(base + "/chat/assistant", { waitUntil: "load" });
       // Einzige Lernsprache Persisch ist automatisch die Fokussprache
-      await page.getByLabel("Nachricht").fill("آب");
+      await page.getByLabel("Nachricht", { exact: true }).fill("آب");
       await page.getByRole("button", { name: "Senden" }).click();
       await page.getByRole("button", { name: "+ Lernen" }).first().waitFor({ timeout: 15000 });
       await shot("chat-lookup");
@@ -85,12 +85,13 @@ const overflow = (page) => page.evaluate(() => {
       await konto.locator("button.primary").click();
       await page.getByText(/Angemeldet als/).waitFor({ timeout: 15000 });
       await page.goto(base + "/community", { waitUntil: "load" });
-      await page.getByRole("button", { name: "Mitmachen", exact: true }).first().click();
+      await page.getByRole("tab", { name: "Mitmachen" }).click();
       await page.getByRole("button", { name: "Vorschlag", exact: true }).click();
       await shot("community-suggest");
       report.push("suggest:" + (await overflow(page)).join(","));
-      await page.getByRole("button", { name: "Freunde" }).first().click();
-      await page.getByRole("button", { name: /Suchen/ }).click();
+      await page.keyboard.press("Escape");
+      await page.getByRole("tab", { name: "Leute" }).click();
+      await page.getByRole("searchbox", { name: "Personen suchen" }).fill("La");
       await shot("social-search");
       report.push("social:" + (await overflow(page)).join(","));
       await page.goto(base + "/profile", { waitUntil: "load" });

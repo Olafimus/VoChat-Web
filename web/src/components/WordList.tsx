@@ -12,8 +12,8 @@ import { useLearningSettings } from "../lib/learning";
 import { commonGlossLang, newMediaCollection } from "../lib/collections";
 import type { CardRow } from "../local/collections";
 import { GlossLangTag, Sentence } from "./ui";
-import { WordView } from "./WordView";
-import { IconBack, IconCheck, IconPlay, IconStar } from "./icons";
+import { CardState, WordRow } from "./WordRow";
+import { IconBack, IconCheck, IconPlay, IconPlus, IconStar } from "./icons";
 
 /** Bausteine für Wortlisten aus Lernpfaden und Sammlungen: Abdeckung, Liste, „Jetzt lernen“. */
 
@@ -201,22 +201,25 @@ export function ItemList({ items, lang, cards, defaultGlossLang = null }: { item
         const known = hasCardWord(cards, i.lang, i.lemma, i.lexemeId);
         const card = cards.find((c) => !c.deleted && c.lang === i.lang && c.lemma.toLocaleLowerCase("de") === i.lemma.toLocaleLowerCase("de"));
         return (
-          <li key={`${i.lemma}-${idx}`} className="row card-line">
-            <WordView lexemeId={i.lexemeId} lemma={i.lemma} lang={lang} pronunciation={i.pronunciation} gloss={i.gloss} glossLang={i.glossLang} cefr={i.cefr} />
-            {raw.parts && raw.parts.length > 0 && (
-              <span className="word-parts" title={raw.parts.join(", ")}>
-                {raw.parts.slice(0, 3).map((p) => <span key={p} className="badge subtle">{p}</span>)}
-                {raw.parts.length > 3 && <span className="muted small">+{raw.parts.length - 3}</span>}
-              </span>
-            )}
-            <span className="spacer" />
-            {card?.status === "review" || card?.status === "mastered" ? (
-              <span className="badge">{t("bekannt")}</span>
-            ) : known ? (
-              <span className="badge subtle">{t("in Arbeit")}</span>
-            ) : (
-              <button className="small-btn" onClick={() => addCardOf(collections, i, user.nativeLang)} title={t("Zur Lernliste hinzufügen")}>{t("+ Lernliste")}</button>
-            )}
+          <li key={`${i.lemma}-${idx}`}>
+            <WordRow
+              lexemeId={i.lexemeId} lemma={i.lemma} lang={lang} pronunciation={i.pronunciation} gloss={i.gloss} glossLang={i.glossLang} cefr={i.cefr}
+              tags={raw.parts && raw.parts.length > 0 && (
+                <span className="word-parts" title={raw.parts.join(", ")}>
+                  {raw.parts.slice(0, 3).map((p) => <span key={p} className="badge subtle">{p}</span>)}
+                  {raw.parts.length > 3 && <span className="muted small">+{raw.parts.length - 3}</span>}
+                </span>
+              )}
+              action={
+                card?.status === "review" || card?.status === "mastered" ? (
+                  <CardState>{t("bekannt")}</CardState>
+                ) : known ? (
+                  <CardState>{t("in Arbeit")}</CardState>
+                ) : (
+                  <button type="button" onClick={() => addCardOf(collections, i, user.nativeLang)} title={t("Zur Lernliste hinzufügen")}><IconPlus size={15} aria-hidden /> {t("Lernliste")}</button>
+                )
+              }
+            />
           </li>
         );
       })}

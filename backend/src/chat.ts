@@ -2,12 +2,12 @@ import { randomBytes, randomUUID } from "node:crypto";
 import type { Db } from "./db/index.js";
 import { sniffImage, type MediaStore } from "./media.js";
 import { sniffAudio } from "./recordings.js";
-import { friendState } from "./social.js";
+import { friendIds, friendState } from "./social.js";
 import { avatarUrl, signMedia } from "./users.js";
 
 /**
- * Chats zwischen Nutzern. Direktchats nur zwischen Freunden, Gruppen nur mit Freunden der
- * Gründerin. Nachrichten: Text (≤ 4000 Zeichen), Bild (≤ 5 MB, JPEG/PNG/WebP/GIF) oder
+ * Chats zwischen Nutzern. Direktchats mit Freunden und mit allen, die Nachrichten von anderen erlauben
+ * (`users.allow_messages`), Gruppen nur mit Freunden der Gründerin. Nachrichten: Text (≤ 4000 Zeichen), Bild (≤ 5 MB, JPEG/PNG/WebP/GIF) oder
  * Sprachnachricht (≤ 2 MB, ≤ 3 Min.). Medien liegen im Medien-Speicher unter zufälligem Namen
  * und werden nur über signierte Links ausgeliefert, die Mitglieder von der API erhalten.
  */
@@ -16,6 +16,11 @@ export const MAX_IMAGE_BYTES = 5 * 1024 * 1024;
 export const MAX_VOICE_BYTES = 2 * 1024 * 1024;
 export const MAX_VOICE_MS = 180_000;
 const MESSAGES_PER_MINUTE = 60;
+/** So viele neue Direktchats darf jemand in 24 Stunden mit Leuten beginnen, die nicht befreundet sind. */
+export const NEW_DMS_PER_DAY = 20;
+const DAY_MS = 24 * 60 * 60 * 1000;
+/** Wer jemandem geschrieben hat, bekommt so lange Antworten, auch wenn Nachrichten von anderen abgeschaltet sind. */
+const REPLY_WINDOW_MS = 14 * DAY_MS;
 const EDIT_WINDOW_MS = 24 * 60 * 60 * 1000;
 const EMOJI = /^(?:\p{Extended_Pictographic}|\p{Emoji_Component}|‍|️){1,16}$/u;
 
@@ -36,6 +41,8 @@ export interface ConversationView {
   lastMessage: { id: number; authorId: string | null; preview: string; at: number } | null;
   unread: number;
   lastMessageAt: number;
+  /** false: Die andere Person nimmt gerade keine Nachrichten von mir an. */
+  canWrite: boolean;
 }
 
 export interface MessageView {
@@ -67,12 +74,33 @@ export async function memberIds(db: Db, conversationId: string): Promise<string[
   );
 }
 
+const allowsMessages = async (db: Db, userId: string) =>
+  Number((await db.get<{ allow_messages: number }>("SELECT allow_messages FROM users WHERE id = ?", [userId]))?.allow_messages ?? 0) === 1;
+
+/** Darf `me` in diesem Chat schreiben? Gruppen: immer. Direktchat: befreundet, von allen erlaubt oder Antwort auf eine frische Nachricht. */
+async function mayWrite(db: Db, conversationId: string, me: string, now: number): Promise<boolean> {
+  const conv = await db.get<{ kind: string }>("SELECT kind FROM conversations WHERE id = ?", [conversationId]);
+  if (conv?.kind !== "dm") return true;
+  const other = (await memberIds(db, conversationId)).find((id) => id !== me);
+  if (!other) return true;
+  if ((await friendState(db, me, other)) === "accepted" || (await allowsMessages(db, other))) return true;
+  return !!(await db.get("SELECT 1 AS ok FROM chat_messages WHERE conversation_id = ? AND author_id = ? AND created_at > ? LIMIT 1", [conversationId, other, now - REPLY_WINDOW_MS]));
+}
+
 export async function openDm(db: Db, me: string, other: string, now: number): Promise<{ ok: true; id: string } | Fail> {
   if (me === other) return fail(400, "cannot chat with yourself");
-  if ((await friendState(db, me, other)) !== "accepted") return fail(403, "only friends can chat");
   const key = [me, other].sort().join(":");
   const existing = await db.get<{ id: string }>("SELECT id FROM conversations WHERE dm_key = ?", [key]);
-  if (existing) return { ok: true, id: existing.id };
+  if (existing) {
+    // Hat die andere Person den Chat geöffnet, ohne zu schreiben, wird er jetzt auch hier sichtbar.
+    await db.run("UPDATE conversation_members SET last_read_id = 0 WHERE conversation_id = ? AND user_id = ? AND last_read_id < 0", [existing.id, me]);
+    return { ok: true, id: existing.id };
+  }
+  if ((await friendState(db, me, other)) !== "accepted") {
+    if (!(await allowsMessages(db, other))) return fail(403, "no messages from strangers");
+    const recent = await db.get<{ n: number }>("SELECT COUNT(*) AS n FROM conversations WHERE kind = 'dm' AND created_by = ? AND created_at > ?", [me, now - DAY_MS]);
+    if (Number(recent?.n ?? 0) >= NEW_DMS_PER_DAY) return fail(429, "too many new chats");
+  }
   const id = randomUUID();
   await db.tx(async (t) => {
     await t.run("INSERT INTO conversations (id, kind, title, dm_key, created_by, created_at, last_message_at) VALUES (?, 'dm', NULL, ?, ?, ?, ?)", [
@@ -83,7 +111,8 @@ export async function openDm(db: Db, me: string, other: string, now: number): Pr
       now,
     ]);
     for (const u of [me, other]) {
-      await t.run("INSERT INTO conversation_members (conversation_id, user_id, joined_at, last_read_id) VALUES (?, ?, ?, 0)", [id, u, now]);
+      // -1: noch nicht geöffnet – ein leerer Chat erscheint erst mit der ersten Nachricht.
+      await t.run("INSERT INTO conversation_members (conversation_id, user_id, joined_at, last_read_id) VALUES (?, ?, ?, ?)", [id, u, now, u === me ? 0 : -1]);
     }
   });
   return { ok: true, id };
@@ -113,7 +142,7 @@ export async function createGroup(db: Db, me: string, title: string, members: st
 const preview = (kind: string, body: string, deleted: number | boolean) =>
   Number(deleted) ? "Nachricht gelöscht" : kind === "image" ? `📷 ${body || "Bild"}` : kind === "voice" ? "🎤 Sprachnachricht" : body.slice(0, 120);
 
-export async function listConversations(db: Db, me: string): Promise<ConversationView[]> {
+export async function listConversations(db: Db, me: string, now = Date.now()): Promise<ConversationView[]> {
   const convs = await db.all<{ id: string; kind: "dm" | "group"; title: string | null; last_message_at: number; last_read_id: number }>(
     `SELECT c.id, c.kind, c.title, c.last_message_at, m.last_read_id
      FROM conversations c JOIN conversation_members m ON m.conversation_id = c.id AND m.user_id = ?
@@ -123,9 +152,9 @@ export async function listConversations(db: Db, me: string): Promise<Conversatio
   if (convs.length === 0) return [];
   const ids = convs.map((c) => c.id);
   const marks = ids.map(() => "?").join(",");
-  const [members, lasts, unread] = await Promise.all([
-    db.all<{ conversation_id: string; id: string; name: string; avatar_ext: string | null; avatar_version: number; last_read_id: number }>(
-      `SELECT m.conversation_id, u.id, u.name, u.avatar_ext, u.avatar_version, m.last_read_id
+  const [members, lasts, unread, wroteLately, friends] = await Promise.all([
+    db.all<{ conversation_id: string; id: string; name: string; avatar_ext: string | null; avatar_version: number; allow_messages: number; last_read_id: number }>(
+      `SELECT m.conversation_id, u.id, u.name, u.avatar_ext, u.avatar_version, u.allow_messages, m.last_read_id
        FROM conversation_members m JOIN users u ON u.id = m.user_id WHERE m.conversation_id IN (${marks})`,
       ids,
     ),
@@ -142,11 +171,17 @@ export async function listConversations(db: Db, me: string): Promise<Conversatio
        GROUP BY x.conversation_id`,
       [me, ...ids, me],
     ),
+    db.all<{ conversation_id: string }>(
+      `SELECT DISTINCT conversation_id FROM chat_messages WHERE conversation_id IN (${marks}) AND author_id <> ? AND created_at > ?`,
+      [...ids, me, now - REPLY_WINDOW_MS],
+    ),
+    friendIds(db, me),
   ]);
-  return convs.map((c) => {
+  const answered = new Set(wroteLately.map((r) => r.conversation_id));
+  const views = convs.map((c) => {
     const ms = members
       .filter((m) => m.conversation_id === c.id)
-      .map((m) => ({ id: m.id, name: m.name, avatarUrl: avatarUrl(m), lastReadId: Number(m.last_read_id) }));
+      .map((m) => ({ id: m.id, name: m.name, avatarUrl: avatarUrl(m), lastReadId: Math.max(0, Number(m.last_read_id)) }));
     const last = lasts.find((l) => l.conversation_id === c.id);
     const others = ms.filter((m) => m.id !== me);
     return {
@@ -159,8 +194,12 @@ export async function listConversations(db: Db, me: string): Promise<Conversatio
         : null,
       unread: Number(unread.find((u) => u.conversation_id === c.id)?.n ?? 0),
       lastMessageAt: Number(c.last_message_at),
+      canWrite:
+        c.kind === "group" || !others[0] || friends.includes(others[0].id) || answered.has(c.id) ||
+        members.some((m) => m.conversation_id === c.id && m.id === others[0]!.id && Number(m.allow_messages) === 1),
     };
   });
+  return views.filter((v, i) => v.lastMessage || Number(convs[i]!.last_read_id) >= 0);
 }
 
 type MessageRow = {
@@ -311,6 +350,7 @@ export async function sendText(
   const body = typeof input.body === "string" ? input.body.replace(/\r\n/g, "\n").trim() : "";
   if (!body) return fail(400, "empty message");
   if (body.length > MAX_TEXT) return fail(413, "message too long");
+  if (!(await mayWrite(db, conversationId, me, now))) return fail(403, "no messages from strangers");
   if (await rateLimited(db, me, now)) return fail(429, "slow down");
   const replyTo = Number.isInteger(input.replyTo) ? (input.replyTo as number) : null;
   return { ok: true, message: await insertMessage(db, me, conversationId, { kind: "text", body, replyTo, clientId: cleanClientId(input.clientId) }, now) };
@@ -325,6 +365,7 @@ export async function sendMedia(
   now: number,
 ): Promise<{ ok: true; message: MessageView } | Fail> {
   if (!(await isMember(db, conversationId, me))) return fail(404, "not found");
+  if (!(await mayWrite(db, conversationId, me, now))) return fail(403, "no messages from strangers");
   if (await rateLimited(db, me, now)) return fail(429, "slow down");
   const limit = input.kind === "image" ? MAX_IMAGE_BYTES : MAX_VOICE_BYTES;
   if (input.bytes.length > limit) return fail(413, "file too large");

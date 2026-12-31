@@ -11,55 +11,22 @@ import { Logo } from "./Logo";
 import { Avatar } from "./Avatar";
 import { LangFocus } from "./LangFocus";
 import { num, t, translateMessage } from "../lib/i18n";
+import { useNav } from "../lib/nav";
 import { fullscreenSupported, toggleFullscreen, useFullscreen } from "../lib/fullscreen";
 import {
-  IconCards,
-  IconChats,
   IconChecklist,
   IconClose,
-  IconCollections,
-  IconCommunity,
   IconFullscreen,
   IconFullscreenExit,
-  IconGrammar,
-  IconHome,
-  IconInfo,
-  IconLanguages,
   IconMenu,
   IconNotes,
-  IconPaths,
-  IconProfile,
   IconScan,
+  IconSearch,
   IconShield,
-  IconStats,
-  IconTarget,
-  IconVocab,
 } from "./icons";
-
-const TABS = [
-  { to: "/", label: t("Start"), short: t("Start"), Icon: IconHome },
-  { to: "/chat", label: t("Chats"), short: t("Chats"), Icon: IconChats },
-  { to: "/vocab", label: t("Wortschatz"), short: t("Wörter"), Icon: IconVocab },
-  { to: "/learn", label: t("Lernen"), short: t("Lernen"), Icon: IconCards },
-  { to: "/grammar", label: t("Grammatik"), short: t("Grammatik"), Icon: IconGrammar },
-  { to: "/paths", label: t("Lernpfad"), short: t("Pfad"), Icon: IconPaths },
-  { to: "/collections", label: t("Sammlungen"), short: t("Sammlungen"), Icon: IconCollections },
-  { to: "/community", label: t("Community"), short: t("Leute"), Icon: IconCommunity },
-  { to: "/profile", label: t("Profil"), short: t("Profil"), Icon: IconProfile },
-];
-
-/** Mobil: unten nur die Kernfunktionen (Reihenfolge nach Wichtigkeit), der Rest im Seitenmenü. */
-const MOBILE_CORE = ["/", "/learn", "/chat", "/collections"];
-
-/** Weitere Seiten, die mobil nur über das Seitenmenü erreichbar sind. */
-const MORE = [
-  { to: "/scan", label: t("Foto scannen"), Icon: IconScan },
-  { to: "/glyphs", label: t("Zeichen lernen"), Icon: IconLanguages },
-  { to: "/stats", label: t("Statistik & Einstellungen"), Icon: IconStats },
-  { to: "/goals", label: t("Ziele"), Icon: IconTarget },
-  { to: "/notes", label: t("Notizen"), Icon: IconNotes },
-  { to: "/about", label: t("Quellen & Lizenzen"), Icon: IconInfo },
-];
+import { MORE, navItem, TABS } from "./navItems";
+import { CountBadge, NotificationBell } from "./NotificationBell";
+import { QuickSearch } from "./QuickSearch";
 
 export function SyncIndicator() {
   const status = useSyncStatus();
@@ -91,6 +58,11 @@ export function Layout() {
   const unread = list?.reduce((n, c) => n + c.unread, 0) ?? 0;
   // Review-Seite: nur für Admins und Experten.
   const canReview = !!token && !!user.roles?.some((r) => r.role === "admin" || r.role === "expert");
+  const nav = useNav();
+  const bar = nav.bar.map(navItem).filter((i) => !!i);
+  const [searching, setSearching] = useState(false);
+  // Ungelesenes muss mobil irgendwo zu sehen sein: in der Leiste, an der Glocke oder sonst an „Mehr“.
+  const moreBadge = nav.bar.includes("/chat") || (nav.bell && nav.bellChats) ? 0 : unread;
   const location = useLocation();
   const [drawerOpen, setDrawerOpen] = useState(false);
   const fullscreen = useFullscreen();
@@ -127,6 +99,12 @@ export function Layout() {
         <div className="topbar-right">
           <PackProgress />
           <LangFocus />
+          {nav.search && (
+            <button type="button" className="scan-link" aria-haspopup="dialog" aria-label={t("Wort suchen")} title={t("Wort suchen")} onClick={() => setSearching(true)}>
+              <IconSearch size={20} strokeWidth={2} />
+            </button>
+          )}
+          {nav.bell && <NotificationBell conversations={list} />}
           <NavLink to="/notes" className="scan-link hide-sm" aria-label={t("Notizen")} title={t("Notizen")}>
             <IconNotes size={20} strokeWidth={2} />
           </NavLink>
@@ -140,22 +118,25 @@ export function Layout() {
               <IconShield size={20} strokeWidth={2} />
             </NavLink>
           )}
-          <NavLink to="/scan" className="scan-link" aria-label={t("Foto scannen")} title={t("Foto → Vokabeln")}>
-            <IconScan size={20} strokeWidth={2} />
-          </NavLink>
+          {nav.scan && (
+            <NavLink to="/scan" className="scan-link" aria-label={t("Foto scannen")} title={t("Foto → Vokabeln")}>
+              <IconScan size={20} strokeWidth={2} />
+            </NavLink>
+          )}
           <SyncIndicator />
           <NavLink to="/profile" className="me-link hide-sm" title={token ? user.name : t("Gast")}>
             <Avatar name={token ? user.name : t("Gast")} url={token ? (user.avatarUrl ?? null) : null} size={30} />
           </NavLink>
         </div>
       </header>
+      {searching && <QuickSearch onClose={() => setSearching(false)} />}
       <PwaUpdateBanner />
       <LanguagePackHost />
       <main className={`content ${inConversation ? "content-chat" : ""}`}>
         <Outlet />
       </main>
       <nav className="tabs-mobile" aria-label={t("Hauptnavigation")}>
-        {MOBILE_CORE.map((to) => TABS.find((tab) => tab.to === to)!).map((tab) => (
+        {bar.map((tab) => (
           <NavLink key={tab.to} to={tab.to} end={tab.to === "/"} className={({ isActive }) => (isActive ? "active" : undefined)}>
             <span aria-hidden className="nav-icon">
               <tab.Icon size={21} strokeWidth={2} />
@@ -165,7 +146,7 @@ export function Layout() {
           </NavLink>
         ))}
         <button type="button" className={drawerOpen ? "active" : undefined} onClick={() => setDrawerOpen(true)} aria-expanded={drawerOpen} aria-controls="side-drawer">
-          <span aria-hidden className="nav-icon"><IconMenu size={21} strokeWidth={2} /></span>
+          <span aria-hidden className="nav-icon"><IconMenu size={21} strokeWidth={2} /><CountBadge n={moreBadge} /></span>
           <span>{t("Mehr")}</span>
         </button>
       </nav>
@@ -179,13 +160,14 @@ export function Layout() {
               <button type="button" className="icon-btn" onClick={() => setDrawerOpen(false)} aria-label={t("Menü schließen")}><IconClose size={20} /></button>
             </div>
             <nav className="drawer-links">
-              {TABS.filter((tab) => !MOBILE_CORE.includes(tab.to)).map((tab) => (
+              {TABS.filter((tab) => !nav.bar.includes(tab.to)).map((tab) => (
                 <NavLink key={tab.to} to={tab.to} className={({ isActive }) => (isActive ? "active" : undefined)}>
                   <tab.Icon size={20} strokeWidth={2} aria-hidden /> {tab.label}
+                  {tab.to === "/chat" && <CountBadge n={unread} />}
                 </NavLink>
               ))}
               <hr />
-              {MORE.map((entry) => (
+              {MORE.filter((entry) => !nav.bar.includes(entry.to)).map((entry) => (
                 <NavLink key={entry.to} to={entry.to} className={({ isActive }) => (isActive ? "active" : undefined)}>
                   <entry.Icon size={20} strokeWidth={2} aria-hidden /> {entry.label}
                 </NavLink>

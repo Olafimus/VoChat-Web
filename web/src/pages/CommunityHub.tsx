@@ -1,51 +1,36 @@
-import { useEffect, useState } from "react";
-import { useSearchParams } from "react-router-dom";
-import { community } from "../api/client";
-import { useSession } from "../session";
+import { Navigate, useSearchParams } from "react-router-dom";
 import { t } from "../lib/i18n";
 import { CommunityPage } from "./CommunityPage";
 import { SocialPage } from "./SocialPage";
 import { ChallengesPage } from "./ChallengesPage";
-import { ReviewPage } from "./ReviewPage";
 import { PageHeader } from "../components/PageHeader";
 import { IconCommunity } from "../components/icons";
 
-type Tab = "mitmachen" | "freunde" | "challenges" | "experten";
+/** Bereiche der Community. Darunter gibt es keine weiteren Reiter. */
+const TABS = [
+  { key: "freunde", label: t("Leute") },
+  { key: "challenges", label: t("Challenges") },
+  { key: "mitmachen", label: t("Mitmachen") },
+];
 
-/** Hub für Mitmachen (Wörterbuch), Freunde, Challenges und – für Experten – die Prüfung. */
+/** Community: Leute, Challenges und Mitmachen am Wörterbuch. */
 export function CommunityHub() {
-  const { token } = useSession();
-  const [params] = useSearchParams();
-  const deepChallenge = params.get("challenge");
-  const deepTab = params.get("tab") as Tab | null;
-  const [tab, setTab] = useState<Tab>(deepTab && ["mitmachen", "freunde", "challenges", "experten"].includes(deepTab) ? deepTab : "challenges");
-  const [isReviewer, setReviewer] = useState(false);
-  useEffect(() => {
-    if (!token) return setReviewer(false);
-    community
-      .me(token)
-      .then((me) => setReviewer(me.roles.some((r) => r.role === "admin" || r.role === "expert")))
-      .catch(() => setReviewer(false));
-  }, [token]);
-
-  const tabs: { key: Tab; label: string }[] = [
-    { key: "challenges", label: t("Challenges") },
-    { key: "freunde", label: t("Freunde") },
-    { key: "mitmachen", label: t("Mitmachen") },
-    ...(isReviewer ? [{ key: "experten" as Tab, label: t("Experten") }] : []),
-  ];
+  const [params, setParams] = useSearchParams();
+  const challenge = params.get("challenge");
+  const wanted = params.get("tab");
+  if (wanted === "experten") return <Navigate to="/review" replace />; // früherer Reiter
+  const tab = challenge ? "challenges" : (TABS.find((x) => x.key === wanted)?.key ?? "freunde");
   return (
     <div className="stack">
       <PageHeader icon={<IconCommunity size={22} />} tone="qt-coral" title={t("Community")} subtitle={t("Challenges, Freunde und das gemeinsame Wörterbuch")} />
-      <div className={`segmented ${tabs.length === 4 ? "four" : "three"}`} role="tablist">
-        {tabs.map((entry) => (
-          <button key={entry.key} className={tab === entry.key ? "on" : ""} onClick={() => setTab(entry.key)}>{entry.label}</button>
+      <div className="segmented three" role="tablist" aria-label={t("Ansicht")}>
+        {TABS.map((x) => (
+          <button key={x.key} role="tab" aria-selected={tab === x.key} className={tab === x.key ? "on" : ""} onClick={() => setParams({ tab: x.key }, { replace: true })}>{x.label}</button>
         ))}
       </div>
-      {tab === "mitmachen" && <CommunityPage />}
       {tab === "freunde" && <SocialPage />}
-      {tab === "challenges" && <ChallengesPage key={deepChallenge ?? ""} initialOpen={deepChallenge} />}
-      {tab === "experten" && <ReviewPage />}
+      {tab === "challenges" && <ChallengesPage key={challenge ?? ""} initialOpen={challenge} />}
+      {tab === "mitmachen" && <CommunityPage />}
     </div>
   );
 }

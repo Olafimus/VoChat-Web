@@ -1,13 +1,14 @@
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent, type ReactNode } from "react";
+import { Link } from "react-router-dom";
 import { LANG_CODES, type LangCode, type LexemeSummary } from "@vochat/shared";
 import { api, ApiError, community, type CommunityRow } from "../api/client";
 import { useSession } from "../session";
 import { langName, num, t, translateMessage, tx } from "../lib/i18n";
 import { useActiveLang } from "../lib/lang";
 import { CefrBadge, Empty, Lemma } from "../components/ui";
-import { IconCheck } from "../components/icons";
-
-type Tab = "pruefen" | "vorschlagen" | "meine" | "rollen";
+import { FilterMenu } from "../components/FilterMenu";
+import { Modal } from "../components/Modal";
+import { IconCheck, IconChecklist, IconPlus } from "../components/icons";
 
 const KIND_LABEL: Record<CommunityRow["kind"], string> = {
   pronunciation: t("Aussprache"),
@@ -28,7 +29,7 @@ const STATUS_LABEL: Record<CommunityRow["status"], string> = {
 /** Mitmachen: Beiträge vorschlagen, andere verifizieren oder falsifizieren, Rollen einsehen. */
 export function CommunityPage() {
   const { token, user } = useSession();
-  const [tab, setTab] = useState<Tab>("pruefen");
+  const [suggesting, setSuggesting] = useState(false);
   if (!token) {
     return (
       <div className="card stack">
@@ -41,25 +42,41 @@ export function CommunityPage() {
   }
   return (
     <div className="stack">
-      <div className="segmented four" role="tablist">
-        <button className={tab === "pruefen" ? "on" : ""} onClick={() => setTab("pruefen")}>{t("Prüfen")}</button>
-        <button className={tab === "vorschlagen" ? "on" : ""} onClick={() => setTab("vorschlagen")}>{t("Vorschlag")}</button>
-        <button className={tab === "meine" ? "on" : ""} onClick={() => setTab("meine")}>{t("Meine")}</button>
-        <button className={tab === "rollen" ? "on" : ""} onClick={() => setTab("rollen")}>{t("Rollen")}</button>
-      </div>
-      {tab === "pruefen" && <ReviewQueue token={token} />}
-      {tab === "vorschlagen" && <Suggest token={token} nativeLang={user.nativeLang} />}
-      {tab === "meine" && <MyContributions token={token} />}
-      {tab === "rollen" && <Roles token={token} />}
+      <ReviewQueue
+        token={token}
+        actions={
+          <>
+            <button className="primary" onClick={() => setSuggesting(true)}><IconPlus size={16} aria-hidden /> {t("Vorschlag")}</button>
+            {user.roles?.some((r) => r.role === "admin" || r.role === "expert") && (
+              <Link to="/review" className="button"><IconChecklist size={16} aria-hidden /> {t("Expertenprüfung")}</Link>
+            )}
+          </>
+        }
+      />
+      <Fold title={t("Meine Beiträge")}><MyContributions token={token} /></Fold>
+      <Fold title={t("Rollen")}><Roles token={token} /></Fold>
+      {suggesting && <Modal label={t("Vorschlagen")} onClose={() => setSuggesting(false)}><Suggest token={token} nativeLang={user.nativeLang} /></Modal>}
     </div>
   );
 }
 
-function ReviewQueue({ token }: { token: string }) {
+/** Zugeklappter Abschnitt; der Inhalt wird erst beim Öffnen geladen. */
+function Fold({ title, children }: { title: string; children: ReactNode }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <details className="card fold" onToggle={(e) => setOpen(e.currentTarget.open)}>
+      <summary>{title}</summary>
+      {open && <div className="stack">{children}</div>}
+    </details>
+  );
+}
+
+function ReviewQueue({ token, actions }: { token: string; actions: ReactNode }) {
   const [rows, setRows] = useState<CommunityRow[] | null>(null);
   const [focusLang, , learning] = useActiveLang();
   // Filter startet mit der Fokussprache (leer = alle), bleibt aber änderbar.
-  const [lang, setLang] = useState<string>(learning.length ? focusLang : "");
+  const preset = learning.length ? focusLang : "";
+  const [lang, setLang] = useState<string>(preset);
   const [error, setError] = useState<string | null>(null);
 
   const load = () =>
@@ -89,16 +106,23 @@ function ReviewQueue({ token }: { token: string }) {
   return (
     <div className="stack">
       <div className="row">
-        <label className="inline">
-          {t("Sprache")}
-          <select value={lang} onChange={(e) => setLang(e.target.value)}>
-            <option value="">{t("alle")}</option>
-            {LANG_CODES.map((l) => (
-              <option key={l} value={l}>{langName(l)}</option>
-            ))}
-          </select>
-        </label>
-        <span className="muted small">{t("Experten entscheiden sofort. Sonst entscheiden übereinstimmende Stimmen.")}</span>
+        {actions}
+        <span className="spacer" />
+        <FilterMenu active={lang === preset ? 0 : 1} onReset={() => setLang(preset)}>
+          <label>
+            {t("Sprache")}
+            <select value={lang} onChange={(e) => setLang(e.target.value)}>
+              <option value="">{t("alle")}</option>
+              {LANG_CODES.map((l) => (
+                <option key={l} value={l}>{langName(l)}</option>
+              ))}
+            </select>
+          </label>
+        </FilterMenu>
+      </div>
+      <div className="stack-tight">
+        <h2>{t("Vorschläge prüfen")}</h2>
+        <span className="muted small">{lang ? langName(lang) : t("Alle Sprachen")} · {t("Experten entscheiden sofort. Sonst entscheiden übereinstimmende Stimmen.")}</span>
       </div>
       {error && <div className="error">{error}</div>}
       {rows?.length === 0 && <Empty>{t("Keine offenen Beiträge. Schau später wieder vorbei.")}</Empty>}
@@ -187,8 +211,7 @@ function Suggest({ token, nativeLang }: { token: string; nativeLang: LangCode })
   const needsTarget = kind !== "lexeme";
 
   return (
-    <form className="card stack" onSubmit={submit}>
-      <h2>{t("Vorschlagen")}</h2>
+    <form className="stack" onSubmit={submit}>
       <label>
         {t("Was möchtest du ergänzen?")}
         <select value={kind} onChange={(e) => setKind(e.target.value as SuggestKind)}>

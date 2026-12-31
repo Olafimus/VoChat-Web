@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import type { LangCode } from "@vochat/shared";
 import { t } from "./i18n";
 import { prefs } from "./prefs";
@@ -14,6 +14,9 @@ export interface AppNews {
 }
 
 const ITEMS: AppNews[] = [
+  { id: "2026-12-navigation", text: t("Neu: Lernpfad in der Leiste unten, Suche und Glocke im Kopf – im Profil unter „Navigation“ frei einstellbar"), to: "/profile#navigation" },
+  { id: "2026-12-word-search", text: t("Neu: Die Lupe findet jedes Wort sofort, zuerst in deinem Wortschatz, dann im Wörterbuch"), to: "/vocab" },
+  { id: "2026-12-messages", text: t("Neu: Schreib auch Leuten, mit denen du nicht befreundet bist (im Profil abschaltbar)"), to: "/community" },
   { id: "2026-12-fullscreen", text: t("Neu: Vollbild, einschaltbar im Profil unter „Darstellung“ und auf dem Handy im Menü „Mehr“"), to: "/profile" },
   { id: "2026-12-lang-page", text: t("Neu: eine eigene Seite für jede Sprache mit nächsten Schritten, Stand und Zielen"), to: "/lang" },
   { id: "2026-12-word-groups", text: t("Neu: Die Statistik zeigt jetzt alle Wörter, auch neue und solche im Aufbau"), to: "/stats" },
@@ -34,7 +37,34 @@ const ITEMS: AppNews[] = [
 ];
 
 const KEY = "vochat.appNews";
+const READ_KEY = "vochat.appNewsRead";
 const KEEP_MS = 30 * 86_400_000;
+
+/** Gelesene Meldungen. Beim ersten Start gilt alles bisherige als gelesen: Für neue Nutzer ist nichts davon „neu“. */
+let read: ReadonlySet<string> = (() => {
+  try {
+    const stored = prefs.get(READ_KEY);
+    if (stored) return new Set(JSON.parse(stored) as string[]);
+  } catch {
+    // beschädigt: neu anlegen
+  }
+  const known = prefs.get(KEY) ? Object.keys(firstSeen()) : ITEMS.map((n) => n.id);
+  prefs.set(READ_KEY, JSON.stringify(known));
+  return new Set(known);
+})();
+const listeners = new Set<() => void>();
+const subscribe = (fn: () => void) => {
+  listeners.add(fn);
+  return () => void listeners.delete(fn);
+};
+
+/** Alle Meldungen gelten als gelesen. */
+export function markAppNewsRead(): void {
+  if (ITEMS.every((n) => read.has(n.id))) return;
+  read = new Set(ITEMS.map((n) => n.id));
+  prefs.set(READ_KEY, JSON.stringify([...read]));
+  listeners.forEach((fn) => fn());
+}
 
 function firstSeen(): Record<string, number> {
   try {
@@ -46,10 +76,11 @@ function firstSeen(): Record<string, number> {
 
 /**
  * Meldungen für die Lernsprachen des Nutzers. „Neu“ zählt ab dem Moment, in dem dieses Gerät die Meldung zum ersten Mal zeigt
- * (also nach dem Update), und bleibt bis zum nächsten Besuch markiert; nach 30 Tagen verschwindet sie.
+ * (also nach dem Update), und bleibt markiert, bis die Liste angesehen wurde; nach 30 Tagen verschwindet sie.
  */
 export function useAppNews(langs: LangCode[]): (AppNews & { at: number; unread: boolean })[] {
   const [before] = useState(firstSeen);
+  const done = useSyncExternalStore(subscribe, () => read);
   const [now] = useState(Date.now);
   const mine = ITEMS.filter((n) => !n.langs || n.langs.some((l) => langs.includes(l)));
   if (mine.some((n) => !(n.id in before))) {
@@ -57,5 +88,5 @@ export function useAppNews(langs: LangCode[]): (AppNews & { at: number; unread: 
     const next = { ...Object.fromEntries(mine.map((n) => [n.id, now])), ...known };
     if (Object.keys(next).length !== Object.keys(known).length) prefs.set(KEY, JSON.stringify(next));
   }
-  return mine.map((n) => ({ ...n, at: before[n.id] ?? now, unread: !(n.id in before) })).filter((n) => now - n.at < KEEP_MS);
+  return mine.map((n) => ({ ...n, at: before[n.id] ?? now, unread: !done.has(n.id) })).filter((n) => now - n.at < KEEP_MS);
 }

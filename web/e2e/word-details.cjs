@@ -50,7 +50,6 @@ async function steps(page, vp, shot) {
     },
     () => undefined,
   );
-  await page.getByRole("tab", { name: "Wörterbuch" }).click();
   await page.locator(".dict .row-card").first().waitFor();
   await page.getByRole("searchbox").fill("داشتن");
   await page.locator(".dict .row-card", { hasText: "dāštan" }).first().locator("button.lemma-link").click();

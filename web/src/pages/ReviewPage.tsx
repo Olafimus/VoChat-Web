@@ -4,7 +4,7 @@ import { apiUrl, community, review, type HistoryEntry, type ReviewEntry } from "
 import { useSession } from "../session";
 import { useActiveLang } from "../lib/lang";
 import { langName, num, t, tn, translateMessage, tx, uiLocale } from "../lib/i18n";
-import { ContentReview } from "../components/review/ContentReview";
+import { ContentReview, GLYPH_REVIEW } from "../components/review/ContentReview";
 import { CommentThread } from "../components/CommentThread";
 import { Empty, Lemma } from "../components/ui";
 import { SpeakButton } from "../components/SpeakButton";
@@ -50,7 +50,7 @@ export function ReviewPage() {
   const [langs, setLangs] = useState<LangCode[] | null>(null);
   const [lang, setLang] = useState<LangCode | null>(null);
   const [glossPick, setGlossPick] = useState<LangCode>(user.nativeLang);
-  const [view, setView] = useState<"all" | "queue" | "content">("all");
+  const [view, setView] = useState<"all" | "queue" | "lesson" | "glyph">("all");
 
   useEffect(() => {
     if (!token) return;
@@ -66,15 +66,17 @@ export function ReviewPage() {
   if (langs === null) return <div className="muted">{t("Lade …")}</div>;
   if (langs.length === 0 || !lang) return <Empty>{t("Diese Seite ist für Experten einer Sprache. Experten werden von Admins ernannt.")}</Empty>;
 
+  const letters = GLYPH_REVIEW.includes(lang);
   // Die Prüfsprache darf nicht die geprüfte Sprache selbst sein.
   const glossLang: LangCode = glossPick !== lang ? glossPick : user.nativeLang !== lang ? user.nativeLang : "en";
 
   return (
     <div className="stack">
-      <div className="segmented three" role="tablist" aria-label={t("Ansicht")}>
+      <div className={`segmented ${letters ? "four" : "three"}`} role="tablist" aria-label={t("Ansicht")}>
         <button role="tab" aria-selected={view === "all"} className={view === "all" ? "on" : ""} onClick={() => setView("all")}>{t("Alle Vokabeln")}</button>
         <button role="tab" aria-selected={view === "queue"} className={view === "queue" ? "on" : ""} onClick={() => setView("queue")}>{t("Warteschlange")}</button>
-        <button role="tab" aria-selected={view === "content"} className={view === "content" ? "on" : ""} onClick={() => setView("content")}>{t("Lektionen")}</button>
+        <button role="tab" aria-selected={view === "lesson"} className={view === "lesson" ? "on" : ""} onClick={() => setView("lesson")}>{t("Lektionen")}</button>
+        {letters && <button role="tab" aria-selected={view === "glyph"} className={view === "glyph" ? "on" : ""} onClick={() => setView("glyph")}>{t("Buchstaben")}</button>}
       </div>
       <div className="review-toolbar">
         {langs.length > 1 && (
@@ -93,10 +95,10 @@ export function ReviewPage() {
           </select>
         </label>
       </div>
-      {view === "all" ? (
+      {view === "all" || (view === "glyph" && !letters) ? (
         <AllView key={`${lang}-${glossLang}`} token={token} lang={lang} glossLang={glossLang} />
-      ) : view === "content" ? (
-        <ContentReview key={`${lang}-${glossLang}`} token={token} lang={lang} glossLang={glossLang} />
+      ) : view !== "queue" ? (
+        <ContentReview key={`${lang}-${glossLang}-${view}`} kind={view === "glyph" ? "glyph" : "lesson"} token={token} lang={lang} glossLang={glossLang} />
       ) : (
         <QueueView key={`${lang}-${glossLang}`} token={token} lang={lang} glossLang={glossLang} />
       )}

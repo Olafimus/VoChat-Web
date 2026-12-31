@@ -234,6 +234,7 @@ export function createApp({
       if (d.bio !== undefined) await t.run("UPDATE users SET bio = ? WHERE id = ?", [d.bio.trim(), userId]);
       if (d.profilePublic !== undefined) await t.run("UPDATE users SET profile_public = ? WHERE id = ?", [d.profilePublic ? 1 : 0, userId]);
       if (d.showProgress !== undefined) await t.run("UPDATE users SET show_progress = ? WHERE id = ?", [d.showProgress ? 1 : 0, userId]);
+      if (d.allowMessages !== undefined) await t.run("UPDATE users SET allow_messages = ? WHERE id = ?", [d.allowMessages ? 1 : 0, userId]);
       if (d.nativeLang) await t.run("UPDATE users SET native_lang = ? WHERE id = ?", [d.nativeLang, userId]);
       if (d.learnLangs) {
         await t.run("DELETE FROM user_learn_langs WHERE user_id = ?", [userId]);
@@ -343,11 +344,11 @@ export function createApp({
   };
   app.get("/social/followers/:id", maybeAuth, async (c) => {
     if (!(await canSeeConnections(maybeUserId(c), c.req.param("id")))) return c.json({ error: "not found" }, 404);
-    return c.json(await listFollowers(db, c.req.param("id")));
+    return c.json(await listFollowers(db, c.req.param("id"), maybeUserId(c)));
   });
   app.get("/social/following/:id", maybeAuth, async (c) => {
     if (!(await canSeeConnections(maybeUserId(c), c.req.param("id")))) return c.json({ error: "not found" }, 404);
-    return c.json(await listFollowing(db, c.req.param("id")));
+    return c.json(await listFollowing(db, c.req.param("id"), maybeUserId(c)));
   });
   app.get("/social/feed", auth, async (c) => c.json(await feed(db, currentUserId(c), 40)));
 
@@ -424,7 +425,7 @@ export function createApp({
   const notify = async (conversationId: string, event: Parameters<ChatHub["publish"]>[1]) =>
     chatHub.publish(await memberIds(db, conversationId), event);
 
-  app.get("/conversations", auth, async (c) => c.json(await listConversations(db, currentUserId(c))));
+  app.get("/conversations", auth, async (c) => c.json(await listConversations(db, currentUserId(c), now())));
 
   app.post("/conversations", auth, jsonLimit(8 * 1024), async (c) => {
     const body = (await c.req.json().catch(() => null)) as { userId?: unknown; title?: unknown; members?: unknown } | null;

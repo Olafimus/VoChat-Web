@@ -77,13 +77,13 @@ const overflow = (page) =>
       await page.getByRole("button", { name: /Zur Lernliste \(/ }).click();
 
       // Challenges + Expertenseite
-      await page.goto(BASE + "/community", { waitUntil: "load" });
+      await page.goto(BASE + "/community?tab=challenges", { waitUntil: "load" });
       await page.getByText(/Wörter · bis/).first().waitFor({ timeout: 10000 });
       await page.getByRole("button", { name: "Mitmachen" }).last().click();
       await page.getByText("Rangliste").waitFor({ timeout: 10000 });
       await shot("challenges");
       report.push("challenges:" + (await overflow(page)).join(","));
-      await page.getByRole("button", { name: "Experten" }).click();
+      await page.goto(BASE + "/review", { waitUntil: "load" });
       await page.getByRole("tab", { name: "Warteschlange" }).click();
       await page.locator(".review-card").first().waitFor({ timeout: 15000 });
       await page.getByRole("button", { name: "Verlauf" }).first().click();

@@ -545,6 +545,10 @@ a.button.primary { background: var(--accent); color: var(--accent-text); font-we
   display: inline-block; min-width: 1.15rem; padding: 0 0.3rem; margin-inline-start: 0.25rem; border-radius: 999px;
   background: var(--danger); color: #fff; font-size: 0.65rem; font-weight: 700; line-height: 1.15rem; text-align: center;
 }
+.scan-link { position: relative; border: 0; min-height: 0; flex: none; }
+button.scan-link { padding: 0; cursor: pointer; }
+.scan-link .nav-badge { position: absolute; top: -0.2rem; inset-inline-end: -0.25rem; margin: 0; }
+.drawer-links .nav-badge { margin-inline-start: auto; }
 .tabs-mobile .nav-badge { position: absolute; top: -0.35rem; inset-inline-end: -0.9rem; margin: 0; }
 .conv-list { list-style: none; margin: 0; padding: 0.25rem 0; }
 .conv-item { display: flex; gap: 0.7rem; align-items: center; padding: 0.6rem 0.9rem; text-decoration: none; color: inherit; }
@@ -1271,12 +1275,9 @@ button.lemma-link:active:not(:disabled) { transform: none; }
 .dict { scroll-margin-top: var(--topbar-h); grid-template-columns: minmax(0, 1fr); gap: 0.6rem; }
 .dict-toolbar { display: flex; align-items: center; gap: 0.4rem; position: sticky; top: var(--topbar-h); z-index: 4; background: var(--bg); padding: 0.4rem 0; }
 .dict-toolbar input[type="search"] { flex: 1; min-width: 0; }
-.dict-toolbar > select { width: auto; max-width: 9.5rem; flex: none; }
-.dict-view { position: relative; flex: none; }
-.dict-view-btn { min-height: 44px; min-width: 44px; padding-inline: 0.7rem; }
-.dict-view-btn.on, .dict-view-btn.on:hover:not(:disabled) { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
-.dict-view-menu { position: absolute; inset-inline-end: 0; top: calc(100% + 0.35rem); width: min(280px, calc(100vw - 2rem)); gap: 0.7rem; padding: 0.85rem; box-shadow: var(--shadow-lift); }
-@media (max-width: 519px) { .dict-view-btn span { display: none; } }
+.vocab .dict { scroll-margin-top: calc(var(--topbar-h) + 64px); }
+.vocab { gap: 0.7rem; grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 719px) { .wide-only { display: none; } }
 /* Feste Zeilenhöhe: Anzahl und Stand der Sprachdaten wechseln, ohne etwas zu verschieben. */
 .dict-status { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0 0.75rem; min-height: 1.6rem; }
 .dict-pager { position: sticky; bottom: calc(66px + env(safe-area-inset-bottom)); z-index: 3; flex-wrap: nowrap; background: var(--bg); padding: 0.4rem 0; }
@@ -1297,8 +1298,8 @@ button.lemma-link:active:not(:disabled) { transform: none; }
 .pack-chip i { position: absolute; inset-inline-start: 0; bottom: 0; height: 3px; background: var(--accent); transition: width 0.3s; }
 .pack-menu { position: fixed; top: var(--topbar-h); inset-inline-end: 0.5rem; z-index: 12; width: min(260px, calc(100vw - 1rem)); padding: 0.85rem; gap: 0.5rem; box-shadow: var(--shadow-lift); }
 @media (prefers-reduced-motion: reduce) { .pack-chip i { transition: none; } }
-/* Während des Ladens ist in der schmalen Kopfzeile kein Platz für alles. */
-@media (max-width: 419px) { .topbar:has(.pack-progress) .brand span { display: none; } }
+/* In der schmalen Kopfzeile stehen Sprache, Suche, Glocke und Scannen; das Logo reicht als Weg zur Startseite. */
+@media (max-width: 519px) { .topbar .brand span { display: none; } .topbar-right { gap: 0.4rem; } }
 
 .pack-box { padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface-2); }
 .pack-box-actions { min-height: 2.2rem; }
@@ -1308,17 +1309,17 @@ button.lemma-link:active:not(:disabled) { transform: none; }
 .pack-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; padding: 0.6rem 0.75rem; border: 1px solid var(--border); border-radius: var(--radius-sm); }
 .pack-row > .stack-tight { flex: 1 1 14rem; }
 
-/* Kopfzeile: Beschriftungen brechen nie um. Ab 1600 px volle Namen, darunter Kurzformen, unter 1360 px nur beim aktiven Reiter. */
+/* Kopfzeile: Beschriftungen brechen nie um. Ab 1700 px volle Namen, darunter Kurzformen, unter 1480 px nur beim aktiven Reiter. */
 .brand, .tabs-desktop a { white-space: nowrap; }
 .tab-short { display: none; }
-@media (min-width: 1360px) and (max-width: 1599px) {
+@media (min-width: 1480px) and (max-width: 1699px) {
   .topbar { gap: 0.6rem; }
   .tabs-desktop a { padding-inline: 0.6rem; }
   .tabs-desktop .tab-full.has-short { display: none; }
   .tabs-desktop .tab-short { display: inline; }
   .topbar:has(.pack-progress) .sync-label { display: none; }
 }
-@media (min-width: 1100px) and (max-width: 1359px) {
+@media (min-width: 1100px) and (max-width: 1479px) {
   .topbar { gap: 0.6rem; }
   .tabs-desktop a { padding-inline: 0.6rem; }
   .tabs-desktop a .tab-label { display: none; }
@@ -1428,3 +1429,23 @@ button.mode-card { grid-template-columns: minmax(0, 1fr); }
 .drawer-links button:hover:not(:disabled) { background: var(--surface-2); color: var(--text); }
 /* Im Vollbild reicht die Seite bis unter die Kamera-Aussparung. */
 :fullscreen .topbar { border-top: env(safe-area-inset-top) solid transparent; }
+
+/* Kleine Tablets und sehr schmale Handys: Scannen steht auf der Startseite und unter „Mehr“, hier fehlt der Platz. */
+@media (min-width: 720px) and (max-width: 859px) { .topbar .scan-link[href="/scan"] { display: none; } .tabs-desktop a { padding-inline: 0.32rem; } }
+@media (max-width: 349px) { .topbar .scan-link[href="/scan"] { display: none; } }
+.word-section .link { display: inline-flex; align-items: center; gap: 0.3rem; min-height: 36px; }
+
+/* Knöpfe neben einem Seitentitel: auf dem Handy nur das Symbol, damit der Titel Platz hat */
+@media (max-width: 519px) { .ph-actions .compact, .ph-actions a.button.compact { border-radius: 999px; width: 44px; min-height: 44px; padding: 0; justify-content: center; } .ph-actions .compact span { display: none; } }
+
+/* Leute: Name links, Knöpfe rechts immer an derselben Stelle */
+.person-card { display: flex; align-items: center; flex-wrap: wrap; gap: 0.6rem; min-height: 4.2rem; padding: 0.6rem 0.9rem; }
+.person-text { flex: 1 1 7rem; min-width: 0; display: grid; }
+.person-text .person-name { overflow: hidden; text-overflow: ellipsis; }
+.person-actions { display: flex; gap: 0.4rem; margin-inline-start: auto; }
+.person-actions .icon-btn { width: 44px; height: 44px; }
+.fold > summary { cursor: pointer; font-weight: 700; min-height: 1.6rem; }
+.fold[open] > summary { margin-bottom: 0.8rem; }
+.nav-slots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: 0.6rem; }
+#navigation { scroll-margin-top: calc(var(--topbar-h) + 0.5rem); }
+.modal-foot > a.button { flex: 1 1 auto; min-height: 44px; justify-content: center; text-align: center; }

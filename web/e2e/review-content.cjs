@@ -36,8 +36,8 @@ async function run(browser, vp) {
     execFileSync("npm", ["run", "-s", "admin:grant", "-w", "backend", "--", "--email", email, "--role", "expert", "--lang", lang], { cwd: path.resolve(__dirname, "../.."), shell: true, stdio: "ignore" });
   }
 
-  await page.goto(BASE + "/community", { waitUntil: "load" });
-  await page.getByRole("button", { name: "Experten" }).click();
+  await page.goto(BASE + "/community?tab=experten", { waitUntil: "load" });
+  await page.waitForURL(/\/review/);
   await page.getByLabel("Sprache", { exact: true }).selectOption("de");
   await page.getByLabel("Übersetzungen in", { exact: true }).selectOption("fa");
   await page.getByLabel("Herkunft").selectOption("ai");
@@ -70,7 +70,7 @@ async function run(browser, vp) {
   await row.getByRole("button", { name: "Passt" }).click();
   await row.waitFor({ state: "detached" });
   await page.reload({ waitUntil: "load" });
-  await page.getByRole("button", { name: "Experten" }).click();
+  await page.waitForURL(/\/review/);
   await page.getByLabel("Sprache", { exact: true }).selectOption("de");
   await page.getByLabel("Übersetzungen in", { exact: true }).selectOption("fa");
   await page.getByRole("tab", { name: "Lektionen" }).click();

@@ -21,6 +21,8 @@ export interface UserProfile {
   profilePublic: boolean;
   /** Lernfortschritt für Freunde sichtbar. */
   showProgress: boolean;
+  /** Nachrichten auch von Leuten, die nicht befreundet sind. */
+  allowMessages: boolean;
   /** Rollen des Kontos (admin, expert je Sprache). Fehlt beim lokalen Profil ohne Konto. */
   roles?: { role: string; lang: string }[];
 }
@@ -38,6 +40,8 @@ export interface PublicUser {
   stats: { followers: number; following: number; publicCollections: number; verifiedContributions: number } | null;
   progress: { known: number; learning: number } | null;
   relation: { following: FollowState; followedBy: boolean; friend: FriendState };
+  /** Darf der Betrachter einen Chat beginnen? */
+  canMessage: boolean;
 }
 
 export interface FeedItem {

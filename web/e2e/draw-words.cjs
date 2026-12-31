@@ -23,7 +23,7 @@ async function run(browser, vp) {
   await page.getByRole("button", { name: "Speichern" }).first().click();
   await page.waitForTimeout(500);
   await page.goto(BASE + "/chat/assistant", { waitUntil: "load" });
-  await page.getByLabel("Nachricht").fill(WORD);
+  await page.getByLabel("Nachricht", { exact: true }).fill(WORD);
   await page.getByRole("button", { name: "Senden" }).click();
   await page.getByRole("button", { name: "+ Lernen" }).first().click({ timeout: 15000 });
   await page.waitForTimeout(800);

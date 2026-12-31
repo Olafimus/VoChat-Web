@@ -3,16 +3,14 @@ import { Link, useNavigate } from "react-router-dom";
 import { useEffect } from "react";
 import { chat, social, type PersonRef } from "../api/client";
 import { useSession } from "../session";
-import { msg, num, t, tx, uiLocale } from "../lib/i18n";
+import { num, t, tx, uiLocale } from "../lib/i18n";
+import { useOpenChat, usePeopleSearch } from "../lib/people";
 import { useConversations } from "../lib/useChats";
+import { chatPreview as preview } from "../lib/chatPreview";
 import { Avatar } from "../components/Avatar";
 import { PageHeader } from "../components/PageHeader";
 import { IconChats, IconGroup, IconPlus } from "../components/icons";
 import { IconClose, IconDictionary } from "../components/icons";
-
-/** Vorschautexte, die der Server selbst erzeugt; alles andere ist Text der Schreibenden. */
-const SERVER_PREVIEWS = new Set<string>([msg("Nachricht gelöscht"), msg("📷 Bild"), msg("🎤 Sprachnachricht")]);
-const preview = (text: string) => (SERVER_PREVIEWS.has(text) ? t(text) : text);
 
 const when = (at: number) => {
   const d = new Date(at);
@@ -33,7 +31,7 @@ export function ChatsPage() {
       <PageHeader
         icon={<IconChats size={22} />}
         title={t("Chats")}
-        subtitle={t("Mit Freunden schreiben, korrigieren, Wörter sammeln")}
+        subtitle={t("Mit anderen schreiben, korrigieren, Wörter sammeln")}
         actions={
           token && (
             <>
@@ -91,7 +89,7 @@ export function ChatsPage() {
         </div>
       )}
       {error && <div className="muted small">{t("Offline – die Chat-Liste wird geladen, sobald du verbunden bist.")}</div>}
-      {list?.length === 0 && token && <div className="muted small">{t("Noch keine Chats. Starte einen mit einem Freund.")}</div>}
+      {list?.length === 0 && token && <div className="muted small">{t("Noch keine Chats. Starte einen über „+ Chat“.")}</div>}
     </div>
   );
 }
@@ -106,15 +104,14 @@ function NewChat({ kind, onClose }: { kind: "dm" | "group"; onClose: () => void 
   useEffect(() => {
     if (token) social.friends(token).then(setFriends).catch(() => setFriends([]));
   }, [token]);
+  const [q, setQ] = useState("");
+  const found = usePeopleSearch(kind === "dm" ? q : "");
+  const { open, error: openError } = useOpenChat();
   if (!token) return null;
-  const open = async (userId: string) => {
-    try {
-      const { id } = await chat.openDm(token, userId);
-      navigate(`/chat/${id}`);
-    } catch {
-      setError(t("Chat konnte nicht geöffnet werden."));
-    }
-  };
+  const term = q.trim().toLocaleLowerCase();
+  const matching = (friends ?? []).filter((f) => kind === "group" || !term || f.name.toLocaleLowerCase().includes(term));
+  // Nach den Freunden alle anderen, die Nachrichten erlauben.
+  const people = [...matching, ...(found ?? []).filter((p) => p.canMessage && !matching.some((f) => f.id === p.id))];
   const createGroup = async () => {
     try {
       const { id } = await chat.createGroup(token, title.trim(), [...picked]);
@@ -131,13 +128,15 @@ function NewChat({ kind, onClose }: { kind: "dm" | "group"; onClose: () => void 
         <button className="link small" onClick={onClose} aria-label={t("Schließen")}><IconClose size={16} /></button>
       </div>
       {kind === "group" && <input value={title} onChange={(e) => setTitle(e.target.value)} placeholder={t("Name der Gruppe")} maxLength={80} aria-label={t("Name der Gruppe")} />}
-      {friends?.length === 0 && (
+      {kind === "dm" && <input type="search" autoFocus value={q} onChange={(e) => setQ(e.target.value)} placeholder={t("Leute suchen …")} aria-label={t("Personen suchen")} />}
+      {found && people.length === 0 && <div className="muted small">{t("Niemand gefunden, der Nachrichten annimmt.")}</div>}
+      {friends?.length === 0 && !term && (
         <div className="muted small">
           {t("Du hast noch keine Freunde.")} <Link to="/community?tab=freunde">{t("Freunde finden")}</Link>
         </div>
       )}
       <ul className="list compact">
-        {friends?.map((f) =>
+        {people.map((f) =>
           kind === "dm" ? (
             <li key={f.id}>
               <button className="person-row" onClick={() => void open(f.id)}>
@@ -163,7 +162,7 @@ function NewChat({ kind, onClose }: { kind: "dm" | "group"; onClose: () => void 
           {t("Gruppe erstellen ({n})", { n: picked.size })}
         </button>
       )}
-      {error && <div className="error small">{error}</div>}
+      {(error ?? openError) && <div className="error small">{error ?? openError}</div>}
     </div>
   );
 }

@@ -87,8 +87,8 @@ const openDictionary = async (page) => {
     history.pushState({}, "", "/vocab");
     dispatchEvent(new PopStateEvent("popstate"));
   });
-  await page.getByRole("tab", { name: "Wörterbuch" }).click();
-  await page.locator(".dict").waitFor(); // Beide Reiter haben ein Suchfeld
+  await page.waitForURL(/tab=dict/); // erst wenn die Navigation fertig ist, sonst leert sie das Suchfeld wieder
+  await page.locator(".dict").waitFor(); // ohne eigene Wörter gleich das Wörterbuch
 };
 
 async function persian(browser, vp, real) {
@@ -130,7 +130,7 @@ async function persian(browser, vp, real) {
 
   // Mit Netz, auch nach einem Neuladen: Liste und Suche fragen den Server nicht.
   await page.reload({ waitUntil: "load" });
-  await page.getByRole("tab", { name: "Wörterbuch" }).click();
+  await page.locator(".dict").waitFor(); // ohne eigene Wörter gleich das Wörterbuch
   await page.locator(".dict .row-card").first().waitFor();
   asked.length = 0;
   await page.getByRole("searchbox").fill("آب");
@@ -171,14 +171,14 @@ async function persian(browser, vp, real) {
   await shot(page, `${n}-5-details`);
   await page.locator(".sheet").getByRole("button", { name: "Schließen" }).click();
   assert((await page.locator(".sheet").count()) === 0, `${n}: Dialog ist sofort weg`);
-  await page.getByRole("button", { name: /^Ansicht/ }).click();
-  await page.getByLabel("Sortierung").selectOption("alpha");
-  assert(!(await overflow(page)), `${n}: Ansicht-Menü ohne Überlauf`);
+  await page.getByRole("button", { name: /^Filter & Ansicht/ }).click();
+  await page.locator(".filter-menu label").filter({ hasText: /^Sortierung/ }).locator("select").selectOption("alpha");
+  assert(!(await overflow(page)), `${n}: Filtermenü ohne Überlauf`);
   const covered = await page.evaluate(() => {
-    const b = document.querySelector(".dict-view-menu button").getBoundingClientRect();
-    return !document.querySelector(".dict-view-menu").contains(document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2));
+    const b = document.querySelector(".filter-menu .modal-foot button").getBoundingClientRect();
+    return !document.querySelector(".filter-menu").contains(document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2));
   });
-  assert(!covered, `${n}: Ansicht-Menü wird nicht überdeckt`);
+  assert(!covered, `${n}: Filtermenü wird nicht überdeckt`);
   await shot(page, `${n}-6-ansicht`);
   await page.getByRole("button", { name: "Zurücksetzen" }).click();
   await page.keyboard.press("Escape");
@@ -305,7 +305,7 @@ async function resume(browser, real) {
   await page.locator(".pack-menu").getByRole("button", { name: "Abbrechen" }).click();
   await page.waitForTimeout(2500);
   assert((await stored()) === null && (await page.locator(".pack-chip, .sheet").count()) === 0, "Abbrechen: Daten entfernt, kein neues Angebot");
-  await page.getByRole("tab", { name: "Wörterbuch" }).click();
+  await page.locator(".dict").waitFor(); // ohne eigene Wörter gleich das Wörterbuch
   await page.locator(".dict-status").getByRole("button", { name: /auf das Gerät laden/ }).click();
 
   // Netz weg mitten im Laden, wieder da: es geht von selbst weiter.
@@ -349,7 +349,7 @@ async function dialog(browser, vp, real) {
   await sheet.getByRole("button", { name: "Später" }).click();
   assert((await page.locator(".sheet").count()) === 0, `${vp.name}: Dialog geschlossen`);
   await page.reload({ waitUntil: "load" });
-  await page.getByRole("tab", { name: "Wörterbuch" }).click();
+  await page.locator(".dict").waitFor(); // ohne eigene Wörter gleich das Wörterbuch
   const line = page.locator(".dict-status").getByRole("button", { name: /auf das Gerät laden/ });
   await line.waitFor();
   assert((await page.locator(".sheet").count()) === 0, `${vp.name}: „Später“ ist gemerkt`);
@@ -378,7 +378,7 @@ async function japanese(browser) {
   console.log("Angebot:", (await sheet.innerText()).split("\n").slice(1, 3).join(" | "));
   let t = Date.now();
   await sheet.getByRole("button", { name: "Jetzt laden" }).click();
-  await page.getByRole("tab", { name: "Wörterbuch" }).click();
+  await page.locator(".dict").waitFor(); // ohne eigene Wörter gleich das Wörterbuch
   await page.locator(".dict .row-card").first().waitFor({ timeout: 60000 });
   await page.locator(".dict-status").getByText("auf diesem Gerät").waitFor({ timeout: 300000 });
   console.log(`Japanisch laden: ${((Date.now() - t) / 1000).toFixed(1)} s, längste Blockade ${Math.round(await page.evaluate(() => window.__long))} ms`);
@@ -386,7 +386,7 @@ async function japanese(browser) {
   // Neustart: erste Liste aus dem Gerät.
   await page.reload({ waitUntil: "load" });
   t = Date.now();
-  await page.getByRole("tab", { name: "Wörterbuch" }).click();
+  await page.locator(".dict").waitFor(); // ohne eigene Wörter gleich das Wörterbuch
   await page.locator(".dict .row-card").first().waitFor({ timeout: 60000 });
   console.log(`Japanisch erste Liste nach Neustart: ${Date.now() - t} ms`);
   await page.waitForTimeout(4000);
@@ -395,25 +395,25 @@ async function japanese(browser) {
   /** Zeit von der Eingabe bis zur neuen Liste, gemessen in der Seite. */
   const timed = (action) =>
     page.evaluate(async (action) => {
-      const list = document.querySelector(".dict");
+      const list = { querySelector: (s) => document.querySelector(".dict " + s) }; // wird beim Suchen neu aufgebaut
       const signature = () => list.querySelector(".dict-status")?.textContent + list.querySelector(".list")?.textContent;
       const old = signature();
       const start = performance.now();
       window.__long = 0;
       if (action.type === "search") {
-        const input = list.querySelector('input[type="search"]');
+        const input = document.querySelector('.dict-toolbar input[type="search"]');
         Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set.call(input, action.value);
         input.dispatchEvent(new Event("input", { bubbles: true }));
       } else list.querySelector('button[aria-label="Weiter"]').click();
-      while (signature() === old && performance.now() - start < 20000) await new Promise((r) => setTimeout(r, 4));
+      while ((signature() === old || !list.querySelector(".row-card, .empty")) && performance.now() - start < 20000) await new Promise((r) => setTimeout(r, 4));
       return { ms: Math.round(performance.now() - start), long: Math.round(window.__long), status: list.querySelector(".dict-status").textContent, first: list.querySelector(".row-card")?.textContent.slice(0, 80) };
     }, action);
   const next = await timed({ type: "next" });
   console.log(`Japanisch blättern: ${next.ms} ms`);
   const essen = await timed({ type: "search", value: "essen" });
   console.log(`Japanisch Suche „essen“: ${essen.ms} ms (davon 300 ms Eingabeverzögerung), Blockade ${essen.long} ms, ${essen.status} – zuerst: ${essen.first}`);
-  const kana = await timed({ type: "search", value: "たべました" });
-  console.log(`Japanisch Suche „たべました“: ${kana.ms} ms, ${kana.status} – zuerst: ${kana.first}`);
+  const kana = await timed({ type: "search", value: "たべる" });
+  console.log(`Japanisch Suche „たべる“: ${kana.ms} ms, ${kana.status} – zuerst: ${kana.first}`);
   await shot(page, "1280-ja-suche");
   await ctx.close();
 }

@@ -96,7 +96,7 @@ const TEXT = "امروز هوا خوب است. مادرم کتاب را سرجا
       await save.getByLabel("Titel", { exact: true }).fill("Namen");
       await save.getByRole("button", { name: "Speichern" }).click();
       await save.getByRole("link", { name: "Ansehen" }).click();
-      const line = page.locator(".card-line").filter({ has: page.getByText("زقنبوطکک", { exact: true }) });
+      const line = page.locator(".word-row").filter({ has: page.getByText("زقنبوطکک", { exact: true }) });
       assert((await line.innerText()).includes("Sagnbutak (Name)"), `${vp.name}: Sammlung zeigt die eigene Übersetzung`);
       await page.goto(BASE + "/scan", { waitUntil: "load" });
       await area.fill("زقنبوطکک آمد.");

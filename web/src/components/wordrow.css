@@ -1,0 +1,29 @@
+/* Wortzeile: rechte Spalte mit fester Breite, damit Marken und Knöpfe in jeder Zeile an derselben Stelle stehen. */
+.word-row { display: grid; grid-template-columns: minmax(0, 1fr) 7.4rem; gap: 0.3rem 0.75rem; align-items: center; min-height: 5.6rem; padding: 0.6rem 0.75rem 0.6rem 1rem; }
+[dir="rtl"] .word-row { padding: 0.6rem 1rem 0.6rem 0.75rem; }
+.wr-main { min-width: 0; display: grid; gap: 0.25rem; }
+.wr-main .word-view { gap: 0.1rem 0.45rem; }
+.wr-main .word-view .gloss { flex-basis: 100%; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: break-word; line-height: 1.3; font-size: 0.95rem; }
+.wr-main .lemma { overflow-wrap: break-word; }
+.wr-side { display: grid; gap: 0.3rem; }
+.wr-meta { display: flex; align-items: center; justify-content: space-between; gap: 0.3rem; min-height: 1.45rem; }
+.wr-note { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.78rem; font-variant-numeric: tabular-nums; }
+.wr-level { flex: none; }
+.wr-action { display: grid; }
+.wr-action > button, .wr-state { width: 100%; min-height: 44px; padding: 0.2rem 0.4rem; font-size: 0.88rem; line-height: 1.15; gap: 0.3rem; }
+.wr-state { display: flex; align-items: center; justify-content: center; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 650; text-align: center; }
+.wr-more { grid-column: 1 / -1; border-top: 1px solid var(--border); padding-top: 0.75rem; margin-top: 0.3rem; min-width: 0; }
+@media (min-width: 720px) { .word-row { grid-template-columns: minmax(0, 1fr) 9rem; } }
+
+/* Filterknopf rechts neben der Suche */
+.filter-btn { position: relative; width: 46px; min-height: 44px; padding: 0; flex: none; display: grid; place-items: center; }
+.filter-btn.on, .filter-btn.on:hover:not(:disabled) { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+.filter-count { position: absolute; top: -0.35rem; inset-inline-end: -0.2rem; min-width: 1.2rem; padding: 0 0.3rem; border-radius: 999px; background: var(--accent); color: var(--accent-text); font-size: 0.7rem; font-weight: 700; line-height: 1.2rem; }
+.filter-menu select { min-height: 44px; }
+
+.word-section { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 1.6rem; }
+.word-section h2 { margin: 0; font-size: 1.1rem; }
+
+/* Schnellsuche aus der Kopfzeile: Das Eingabefeld bleibt stehen, die Treffer scrollen. */
+.quick-search .modal-body { padding-top: 0 !important; }
+.quick-search-bar { position: sticky; top: 0; z-index: 2; background: var(--surface); padding-block: 0.8rem 0.6rem; }

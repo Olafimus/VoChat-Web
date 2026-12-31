@@ -12,6 +12,7 @@ interface UserRow {
   avatar_version: number;
   profile_public: number;
   show_progress: number;
+  allow_messages: number;
 }
 
 /**
@@ -44,7 +45,7 @@ export const avatarUrl = (row: { id: string; avatar_ext: string | null; avatar_v
 
 export async function loadProfile(db: Db, userId: string): Promise<UserProfile | null> {
   const user = await db.get<UserRow>(
-    `SELECT id, email, name, native_lang, bio, avatar_ext, avatar_version, profile_public, show_progress
+    `SELECT id, email, name, native_lang, bio, avatar_ext, avatar_version, profile_public, show_progress, allow_messages
      FROM users WHERE id = ?`,
     [userId],
   );
@@ -64,6 +65,7 @@ export async function loadProfile(db: Db, userId: string): Promise<UserProfile |
     learnLangs: langs.map((l) => ({ lang: l.lang, targetCefr: l.target_cefr, level: l.level ?? null })),
     profilePublic: Number(user.profile_public) === 1,
     showProgress: Number(user.show_progress) === 1,
+    allowMessages: Number(user.allow_messages) === 1,
     roles,
   };
 }

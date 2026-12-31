@@ -45,6 +45,7 @@ describe("chat", () => {
     const a = await user("c-a@example.com", "Anna");
     const b = await user("c-b@example.com", "Ben");
     const stranger = await user("c-x@example.com", "Xaver");
+    await req("/me", stranger.token, "PATCH", { allowMessages: false });
     expect((await req("/conversations", a.token, "POST", { userId: stranger.user.id })).status).toBe(403);
     await befriend(a, b);
     const { id } = await (await req("/conversations", a.token, "POST", { userId: b.user.id })).json();
@@ -131,6 +132,44 @@ describe("chat", () => {
     const after = await (await req(`/conversations/${id}/messages?ids=${img.id}`, b.token)).json();
     expect(after[0]).toMatchObject({ deleted: true, media: null, body: "" });
   });
+
+  it("lets strangers write unless the recipient switched that off", async () => {
+    const a = await user("s-a@example.com", "Anna");
+    const b = await user("s-b@example.com", "Ben");
+    expect((await (await req(`/users/${b.user.id}`, a.token)).json()).canMessage).toBe(true);
+    const { id } = await (await req("/conversations", a.token, "POST", { userId: b.user.id })).json();
+    // leerer Chat: nur bei der Person sichtbar, die ihn geöffnet hat
+    expect(await (await req("/conversations", b.token)).json()).toHaveLength(0);
+    expect(await (await req("/conversations", a.token)).json()).toHaveLength(1);
+    const send = (token: string, body: string) => req(`/conversations/${id}/messages`, token, "POST", { body });
+    expect((await send(a.token, "Hallo")).status).toBe(201);
+    expect((await (await req("/conversations", b.token)).json())[0]).toMatchObject({ unread: 1, canWrite: true });
+
+    expect((await (await req("/me", b.token, "PATCH", { allowMessages: false })).json()).allowMessages).toBe(false);
+    expect((await (await req(`/users/${b.user.id}`, a.token)).json()).canMessage).toBe(false);
+    expect((await (await req("/social/users?q=ben", a.token)).json())[0].canMessage).toBe(false);
+    expect((await send(a.token, "Noch da?")).status).toBe(403);
+    expect((await (await req("/conversations", a.token)).json())[0].canWrite).toBe(false);
+    // Wer selbst schreibt, bekommt auch eine Antwort – aber nicht für immer.
+    expect((await send(b.token, "Ja")).status).toBe(201);
+    expect((await send(a.token, "Schön")).status).toBe(201);
+    t += 15 * 24 * 60 * 60 * 1000;
+    expect((await send(a.token, "Und jetzt?")).status).toBe(403);
+    await befriend(a, b);
+    expect((await send(a.token, "Als Freund")).status).toBe(201);
+  });
+
+  it("limits new chats with strangers per day", async () => {
+    const a = await user("l-a@example.com");
+    for (let i = 0; i < 20; i++) {
+      const other = await user(`l-${i}@example.com`);
+      expect((await req("/conversations", a.token, "POST", { userId: other.user.id })).status).toBe(201);
+    }
+    const last = await user("l-last@example.com");
+    expect((await req("/conversations", a.token, "POST", { userId: last.user.id })).status).toBe(429);
+    await befriend(a, last);
+    expect((await req("/conversations", a.token, "POST", { userId: last.user.id })).status).toBe(201);
+  }, 60_000);
 
   it("creates groups of friends only", async () => {
     const a = await user("g-a@example.com");

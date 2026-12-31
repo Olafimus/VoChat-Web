@@ -10,6 +10,7 @@ interface UserRow {
   avatar_version: number;
   profile_public: number;
   show_progress: number;
+  allow_messages: number;
 }
 
 type ActionResult<T> = { ok: true; state: T } | { ok: false; status: number; error: string };
@@ -107,22 +108,23 @@ export async function followingIds(db: Db, me: string): Promise<string[]> {
   return (await db.all<{ id: string }>("SELECT followee_id AS id FROM follows WHERE follower_id = ? AND status = 'accepted'", [me])).map((r) => r.id);
 }
 
-/** Kurzprofile für mehrere Nutzer in einer Abfrage, Reihenfolge wie übergeben. */
-async function summaries(db: Db, ids: string[]) {
+/** Kurzprofile für mehrere Nutzer in einer Abfrage, Reihenfolge wie übergeben. `me`: für wen `canMessage` gilt. */
+async function summaries(db: Db, ids: string[], me: string) {
   if (ids.length === 0) return [];
-  const rows = await db.all<{ id: string; name: string; avatar_ext: string | null; avatar_version: number; profile_public: number }>(
-    `SELECT id, name, avatar_ext, avatar_version, profile_public FROM users WHERE id IN (${marks(ids.length)})`,
+  const friends = new Set(await friendIds(db, me));
+  const rows = await db.all<{ id: string; name: string; avatar_ext: string | null; avatar_version: number; profile_public: number; allow_messages: number }>(
+    `SELECT id, name, avatar_ext, avatar_version, profile_public, allow_messages FROM users WHERE id IN (${marks(ids.length)})`,
     ids,
   );
   const byId = new Map(rows.map((u) => [u.id, u]));
   return ids
     .map((id) => byId.get(id))
     .filter((u): u is NonNullable<typeof u> => !!u)
-    .map((u) => ({ id: u.id, name: u.name, avatarUrl: avatarUrl(u), isPrivate: Number(u.profile_public) === 0 }));
+    .map((u) => ({ id: u.id, name: u.name, avatarUrl: avatarUrl(u), isPrivate: Number(u.profile_public) === 0, canMessage: u.id !== me && (friends.has(u.id) || Number(u.allow_messages) === 1) }));
 }
 
 export async function listFriends(db: Db, me: string) {
-  return summaries(db, await friendIds(db, me));
+  return summaries(db, await friendIds(db, me), me);
 }
 
 export async function listRequests(db: Db, me: string) {
@@ -133,18 +135,18 @@ export async function listRequests(db: Db, me: string) {
   );
   const incomingFollows = await db.all<{ id: string }>("SELECT follower_id AS id FROM follows WHERE followee_id = ? AND status = 'requested'", [me]);
   return {
-    friends: await summaries(db, incomingFriends.map((r) => r.id)),
-    follows: await summaries(db, incomingFollows.map((r) => r.id)),
+    friends: await summaries(db, incomingFriends.map((r) => r.id), me),
+    follows: await summaries(db, incomingFollows.map((r) => r.id), me),
   };
 }
 
-export async function listFollowers(db: Db, userId: string) {
+export async function listFollowers(db: Db, userId: string, viewer = "") {
   const rows = await db.all<{ id: string }>("SELECT follower_id AS id FROM follows WHERE followee_id = ? AND status = 'accepted'", [userId]);
-  return summaries(db, rows.map((r) => r.id));
+  return summaries(db, rows.map((r) => r.id), viewer);
 }
 
-export async function listFollowing(db: Db, userId: string) {
-  return summaries(db, await followingIds(db, userId));
+export async function listFollowing(db: Db, userId: string, viewer = "") {
+  return summaries(db, await followingIds(db, userId), viewer);
 }
 
 export async function searchUsers(db: Db, me: string, q: string) {
@@ -154,13 +156,13 @@ export async function searchUsers(db: Db, me: string, q: string) {
     "SELECT id FROM users WHERE profile_public = 1 AND id <> ? AND lower(name) LIKE ? ORDER BY name LIMIT 20",
     [me, `%${term}%`],
   );
-  return summaries(db, rows.map((r) => r.id));
+  return summaries(db, rows.map((r) => r.id), me);
 }
 
 /** Öffentliches Profil. Details nur für öffentliche Profile oder Follower; Fortschritt nur für Freunde. */
 export async function publicUser(db: Db, viewer: string | null, targetId: string): Promise<PublicUser | null> {
   const u = await db.get<UserRow>(
-    "SELECT id, name, bio, avatar_ext, avatar_version, profile_public, show_progress FROM users WHERE id = ?",
+    "SELECT id, name, bio, avatar_ext, avatar_version, profile_public, show_progress, allow_messages FROM users WHERE id = ?",
     [targetId],
   );
   if (!u) return null;
@@ -204,6 +206,7 @@ export async function publicUser(db: Db, viewer: string | null, targetId: string
     stats,
     progress,
     relation,
+    canMessage: viewer !== null && !isSelf && (isFriend || Number(u.allow_messages) === 1),
   };
 }
 

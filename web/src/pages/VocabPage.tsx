@@ -1,40 +1,51 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, useLocation, useSearchParams } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
 import { useWindowVirtualizer } from "@tanstack/react-virtual";
-import { cefrIndex, lemmaKey, levelLabel, levelOptions, type LangCode } from "@vochat/shared";
+import { cefrIndex, levelLabel, levelOptions, type LangCode } from "@vochat/shared";
 import { useSession, useSyncStatus } from "../session";
 import { langName, num, t, tn } from "../lib/i18n";
 import type { CardRow, MediaCollectionRow } from "../local/collections";
-import { addOwnWord, cardSearchKey, resolveCardLink } from "../lib/cards";
+import { addOwnWord, resolveCardLink, searchCards } from "../lib/cards";
+import { prefs } from "../lib/prefs";
 import { LexemeInfo } from "../components/LexemeInfo";
 import { useActiveLang } from "../lib/lang";
 import { linkWithDictionary } from "../lib/linker";
 import { Empty } from "../components/ui";
-import { WordView } from "../components/WordView";
 import { CardEditor } from "../components/CardEditor";
 import { CardLearning } from "../components/CardLearning";
 import { CardUpdates } from "../components/CardUpdates";
 import { PageHeader } from "../components/PageHeader";
-import { CardExtras } from "../components/CardExtras";
-import { IconDictionary, IconNotes, IconPlus, IconVocab } from "../components/icons";
+import { FilterMenu } from "../components/FilterMenu";
+import { Modal } from "../components/Modal";
+import { IconBack, IconChevron, IconDictionary, IconEdit, IconNotes, IconPlus, IconTrash, IconVocab } from "../components/icons";
 import { DictionaryBrowser, firstLetter } from "../components/DictionaryBrowser";
 import { WordDetails } from "../components/WordDetails";
-
-const STATUS_LABEL: Record<CardRow["status"], string> = {
-  new: t("neu"),
-  learning: t("lernend"),
-  review: t("wiederholen"),
-  mastered: t("gemeistert"),
-};
-
+import { OwnRow, STATUS_LABEL } from "../components/WordRow";
 
 const STATUS_ORDER: CardRow["status"][] = ["new", "learning", "review", "mastered"];
 
-type Sort = "alpha" | "alpha_desc" | "level" | "status" | "due" | "added" | "rank";
+type Sort = "auto" | "alpha" | "alpha_desc" | "level" | "status" | "due" | "added" | "rank";
 type Group = "none" | "level" | "status" | "letter";
 
+/** Ansicht der Listen; bleibt auf dem Gerät gemerkt. Filter (Niveau, Status …) gelten nur für den Besuch. */
+interface View {
+  sort: Sort;
+  group: Group;
+  withoutGloss: boolean;
+}
+const VIEW_KEY = "vochat.vocabView";
+const DEFAULT_VIEW: View = { sort: "auto", group: "none", withoutGloss: false };
+const readView = (): View => {
+  try {
+    return { ...DEFAULT_VIEW, ...(JSON.parse(prefs.get(VIEW_KEY) ?? "{}") as Partial<View>) };
+  } catch {
+    return DEFAULT_VIEW;
+  }
+};
+
 const SORT_LABEL: Record<Sort, string> = {
+  auto: t("Automatisch"),
   alpha: t("Alphabetisch A–Z"),
   alpha_desc: t("Alphabetisch Z–A"),
   level: t("Nach Niveau"),
@@ -50,6 +61,7 @@ const levelRank = (c: CardRow) => (cefrIndex(c.cefr) < 0 ? 99 : cefrIndex(c.cefr
 function comparator(sort: Sort, lang: string): (a: CardRow, b: CardRow) => number {
   const alpha = (a: CardRow, b: CardRow) => a.lemma.localeCompare(b.lemma, lang);
   switch (sort) {
+    case "auto":
     case "alpha":
       return alpha;
     case "alpha_desc":
@@ -86,80 +98,237 @@ function groupOf(group: Group, c: CardRow, lang: string): { order: number | stri
 
 type ListRow = { kind: "head"; label: string; count: number } | { kind: "card"; card: CardRow };
 
-/** Wortliste: eigener Wortschatz (lokal, virtualisiert) oder das ganze Wörterbuch (seitenweise). */
+/** Beim Suchen stehen zuerst so viele eigene Treffer, damit das Wörterbuch darunter in Reichweite bleibt. */
+const OWN_FIRST = 5;
+
+/**
+ * Wortschatz: ein Suchfeld für alles. Ohne Suche die eigenen Wörter oder (`?tab=dict`) das ganze Wörterbuch, mit Suche zuerst die
+ * eigenen Treffer und darunter alle weiteren aus dem Wörterbuch. Alle Filter stehen hinter dem Knopf rechts.
+ */
 export function VocabPage() {
-  const { collections } = useSession();
-  const cards = (useLiveQuery((q) => collections.cards).data ?? []) as CardRow[];
-  const [lang] = useActiveLang(); // Fokussprache
-  const [params, setParams] = useSearchParams();
-  const tab = params.get("tab") === "dict" ? "dict" : "mine";
-  const langCount = cards.filter((c) => !c.deleted && c.lang === lang).length;
-
-  return (
-    <div className="stack">
-      <PageHeader icon={<IconVocab size={22} />} title={t("Wortschatz")} subtitle={tn(langCount, "{n} Wörter in {lang}", "{n} Wörter in {lang}", { lang: langName(lang) })}
-        actions={<Link to="/notes" className="button small-btn"><IconNotes size={16} aria-hidden /> {t("Notizen")}</Link>}
-      />
-      <div className="segmented" role="tablist" aria-label={t("Ansicht")}>
-        <button role="tab" aria-selected={tab === "mine"} className={tab === "mine" ? "on" : ""} onClick={() => setParams({})}>{t("Mein Wortschatz")}</button>
-        <button role="tab" aria-selected={tab === "dict"} className={tab === "dict" ? "on" : ""} onClick={() => setParams({ tab: "dict" })}>
-          <IconDictionary size={16} aria-hidden /> {t("Wörterbuch")}
-        </button>
-      </div>
-      {tab === "dict" ? <DictionaryBrowser lang={lang} /> : <MyWords cards={cards} />}
-    </div>
-  );
-}
-
-/** Eigene Karten: Suche, Filter (Status, Niveau, Wörterbuch), Sortierung, Gruppierung; die Liste ist virtualisiert. */
-function MyWords({ cards }: { cards: CardRow[] }) {
   const { collections, user } = useSession();
-  const status = useSyncStatus();
-  const own = (useLiveQuery((q) => collections.collections).data ?? []) as MediaCollectionRow[];
-  const [query, setQuery] = useState("");
-  const [lang] = useActiveLang();
-  const [status_, setStatus] = useState<CardRow["status"] | "all">("all");
+  const online = useSyncStatus().online;
+  const live = useLiveQuery((q) => collections.cards);
+  const all = (live.data ?? []) as CardRow[];
+  const lists = (useLiveQuery((q) => collections.collections).data ?? []) as MediaCollectionRow[];
+  const [lang] = useActiveLang(); // Fokussprache
+  const cards = useMemo(() => all.filter((c) => !c.deleted && c.lang === lang), [all, lang]);
+  const [params, setParams] = useSearchParams();
+
+  // Gesucht wird nach der Eingabe (kurz verzögert); die Adresse zieht nur nach. Von außen kommt eine Suche, wenn jemand einen
+  // Link hierher öffnet, z. B. die Lupe im Kopf – eigene Änderungen an der Adresse sind mit `own` markiert.
+  const location = useLocation();
+  const [input, setInput] = useState(() => params.get("q") ?? "");
+  const [q, setQ] = useState(input.trim());
+  const own = !!(location.state as { own?: boolean } | null)?.own;
+  useEffect(() => {
+    if (own) return;
+    const next = new URLSearchParams(location.search).get("q") ?? "";
+    setInput(next);
+    setQ(next.trim());
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [location.key]);
+  useEffect(() => {
+    if (input.trim() === q) return;
+    const timer = setTimeout(() => {
+      setQ(input.trim());
+      setParams((p) => {
+        const next = new URLSearchParams(p);
+        if (input.trim()) next.set("q", input.trim());
+        else next.delete("q");
+        next.delete("card");
+        next.delete("key");
+        return next;
+      }, { replace: true, state: { own: true } });
+    }, 250);
+    return () => clearTimeout(timer);
+  }, [input, q, setParams]);
+
+  // Deep-Link aus Notizen: /vocab?card=<id> zeigt genau diese Karte (geöffnet) – über die ID oder, falls die Karte neu angelegt
+  // wurde, über Sprache + Wortschlüssel.
+  const cardParam = params.get("card");
+  const only = cardParam ? (resolveCardLink(all, { id: cardParam, key: params.get("key") ?? undefined })?.id ?? cardParam) : null;
+  const wantsDict = params.get("tab") === "dict";
+  const showDict = !only && !q && (wantsDict || cards.length === 0);
+  // Noch keine eigenen Wörter: im Wörterbuch bleiben, auch wenn hier das erste Wort dazukommt.
+  const stay = live.isReady && showDict && !wantsDict;
+  useEffect(() => {
+    if (stay) setParams((p) => new URLSearchParams([...p, ["tab", "dict"]]), { replace: true, state: { own: true } });
+  }, [stay, setParams]);
+
+  const [status, setStatus] = useState<CardRow["status"] | "all">("all");
   const [level, setLevel] = useState("");
   const [link, setLink] = useState<"all" | "linked" | "unlinked">("all");
-  const [sort, setSort] = useState<Sort>("alpha");
-  const [group, setGroup] = useState<Group>("none");
-  const [editing, setEditing] = useState<string | null>(null);
-  const [detailsId, setDetailsId] = useState<string | null>(null);
+  const [view, setViewState] = useState(readView);
+  const setView = (patch: Partial<View>) => {
+    const next = { ...view, ...patch };
+    prefs.set(VIEW_KEY, JSON.stringify(next));
+    setViewState(next);
+  };
+  const { sort, group, withoutGloss } = view;
+  // Stand und Herkunft kennt nur der eigene Wortschatz.
+  const ownOnly = status !== "all" || link !== "all";
+  const active = [status !== "all", level !== "", link !== "all", sort !== "auto", group !== "none", withoutGloss].filter(Boolean).length;
+  const reset = () => {
+    setStatus("all");
+    setLevel("");
+    setLink("all");
+    setView(DEFAULT_VIEW);
+  };
+
+  const [showAll, setShowAll] = useState(false);
+  useEffect(() => setShowAll(false), [q, lang]);
+  const [adding, setAdding] = useState<string | null>(null);
   const [syncMsg, setSyncMsg] = useState<string | null>(null);
-  const [adding, setAdding] = useState(false);
-  // Deep-Link aus Notizen: /vocab?card=<id> zeigt genau diese Karte (geöffnet).
-  const [params, setParams] = useSearchParams();
-  // Verweis über die ID oder – falls die Karte neu angelegt wurde – über Sprache + Wortschlüssel.
-  const linked = params.get("card") ? resolveCardLink(cards, { id: params.get("card")!, key: params.get("key") ?? undefined }) : undefined;
-  const only = params.get("card") ? (linked?.id ?? params.get("card")) : null;
-  useEffect(() => {
-    if (only) setEditing(only);
-  }, [only]);
 
   const visible = useMemo(() => {
-    const q = lemmaKey(query);
+    if (only) return all.filter((c) => !c.deleted && c.id === only);
+    const found = (q ? searchCards(cards, lang, q) : [...cards])
+      .filter((c) => status === "all" || c.status === status)
+      .filter((c) => !level || (level === "none" ? !c.cefr : c.cefr === level))
+      .filter((c) => link === "all" || (link === "linked" ? !!c.lexemeId : !c.lexemeId));
+    if (q && sort === "auto" && group === "none") return found; // nach Güte des Treffers
     const cmp = comparator(sort, lang);
     const byGroup = (a: CardRow, b: CardRow) => {
       const ga = groupOf(group, a, lang).order;
       const gb = groupOf(group, b, lang).order;
       return typeof ga === "number" && typeof gb === "number" ? ga - gb : String(ga).localeCompare(String(gb), lang);
     };
-    return cards
-      .filter((c) => !c.deleted)
-      .filter((c) => !only || c.id === only)
-      .filter((c) => !!only || c.lang === lang)
-      .filter((c) => status_ === "all" || c.status === status_)
-      .filter((c) => !level || (level === "none" ? !c.cefr : c.cefr === level))
-      .filter((c) => link === "all" || (link === "linked" ? !!c.lexemeId : !c.lexemeId))
-      .filter((c) => !q || cardSearchKey(c).includes(q))
-      .sort((a, b) => byGroup(a, b) || cmp(a, b));
-  }, [cards, query, lang, status_, level, link, sort, group, only]);
+    return found.sort((a, b) => byGroup(a, b) || cmp(a, b));
+  }, [all, cards, q, lang, status, level, link, sort, group, only]);
+
+  const withDict = !!q && !ownOnly && level !== "none";
+  const shown = withDict && !showAll ? visible.slice(0, OWN_FIRST) : visible;
+  const hide = useMemo(() => new Set(visible.flatMap((c) => (c.lexemeId ? [c.lexemeId] : []))), [visible]);
+
+  const linkNow = async () => {
+    setSyncMsg(t("Gleiche mit dem Wörterbuch ab …"));
+    try {
+      const r = await linkWithDictionary(collections, all, lists, user.nativeLang, { force: true });
+      setSyncMsg(`${t("{n} neu verknüpft", { n: r.linked })} · ${t("{n} aktualisiert", { n: r.refreshed })}${r.items ? ` · ${t("{n} Sammlungswörter verknüpft", { n: r.items })}` : ""}`);
+    } catch {
+      setSyncMsg(t("Abgleich nicht möglich (offline?)."));
+    }
+  };
+  const browser = (
+    <DictionaryBrowser
+      lang={lang}
+      q={q}
+      level={level === "none" ? "" : level}
+      sort={sort === "alpha" || sort === "alpha_desc" || sort === "level" ? sort : "rank"}
+      group={group === "level" || group === "letter" ? group : "none"}
+      withoutGloss={withoutGloss}
+      cards={cards}
+      hide={q ? hide : undefined}
+    />
+  );
+
+  return (
+    <div className="stack vocab">
+      <PageHeader icon={<IconVocab size={22} />} title={t("Wortschatz")} subtitle={tn(cards.length, "{n} Wörter in {lang}", "{n} Wörter in {lang}", { lang: langName(lang) })}
+        actions={
+          <>
+            <button className="small-btn compact" onClick={() => setAdding("")} aria-label={t("Eigenes Wort")} title={t("Eigenes Wort")}><IconPlus size={17} aria-hidden /> <span>{t("Eigenes Wort")}</span></button>
+            <Link to="/notes" className="button small-btn compact" aria-label={t("Notizen")} title={t("Notizen")}><IconNotes size={17} aria-hidden /> <span>{t("Notizen")}</span></Link>
+          </>
+        }
+      />
+      <CardUpdates cards={all} />
+      <div className="dict-toolbar">
+        <input type="search" value={input} onChange={(e) => setInput(e.target.value)} placeholder={t("Wort oder Bedeutung …")} aria-label={t("Wort suchen")} enterKeyHint="search" autoCapitalize="none" autoComplete="off" />
+        <FilterMenu active={active} onReset={reset}>
+          <label>
+            {t("Niveau")}
+            <select value={level} onChange={(e) => setLevel(e.target.value)}>
+              <option value="">{t("Alle Niveaus")}</option>
+              {levelOptions(lang).map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
+              {!showDict && <option value="none">{t("ohne Niveau")}</option>}
+            </select>
+          </label>
+          {!showDict && (
+            <>
+              <label>
+                {t("Status")}
+                <select value={status} onChange={(e) => setStatus(e.target.value as CardRow["status"] | "all")}>
+                  <option value="all">{t("Alle Status")}</option>
+                  {STATUS_ORDER.map((k) => <option key={k} value={k}>{STATUS_LABEL[k]}</option>)}
+                </select>
+              </label>
+              <label>
+                {t("Herkunft")}
+                <select value={link} onChange={(e) => setLink(e.target.value as typeof link)}>
+                  <option value="all">{t("Alle")}</option>
+                  <option value="linked">{t("Im Wörterbuch")}</option>
+                  <option value="unlinked">{t("Nur eigene")}</option>
+                </select>
+              </label>
+            </>
+          )}
+          <label>
+            {t("Sortierung")}
+            <select value={sort} onChange={(e) => setView({ sort: e.target.value as Sort })}>
+              {(Object.keys(SORT_LABEL) as Sort[]).filter((k) => !showDict || k === sort || !["status", "due", "added"].includes(k)).map((k) => <option key={k} value={k}>{SORT_LABEL[k]}</option>)}
+            </select>
+          </label>
+          <label>
+            {t("Gruppieren")}
+            <select value={group} onChange={(e) => setView({ group: e.target.value as Group })}>
+              <option value="none">{t("Nicht gruppieren")}</option>
+              <option value="level">{t("Nach Niveau gruppieren")}</option>
+              {(!showDict || group === "status") && <option value="status">{t("Nach Status gruppieren")}</option>}
+              <option value="letter">{t("Nach Anfangsbuchstabe")}</option>
+            </select>
+          </label>
+          <label className="inline small">
+            <input type="checkbox" checked={withoutGloss} onChange={(e) => setView({ withoutGloss: e.target.checked })} />
+            {t("Auch Einträge ohne Bedeutung")}
+          </label>
+          <button type="button" onClick={() => void linkNow()} disabled={!online}>{t("Mit Wörterbuch abgleichen")}</button>
+          {syncMsg && <div className="muted small" role="status">{syncMsg}</div>}
+        </FilterMenu>
+      </div>
+
+      {only ? (
+        <div className="row"><button className="small-btn" onClick={() => setParams({})}><IconBack size={15} className="flip-rtl" aria-hidden /> {t("Alle Wörter anzeigen")}</button></div>
+      ) : (
+        <div className="word-section">
+          <h2>{showDict ? t("Wörterbuch") : q ? t("In deinem Wortschatz") : t("Meine Wörter")}{!showDict && <span className="muted small"> {num(visible.length)}</span>}</h2>
+          {!q && cards.length > 0 && (
+            <button className="link small" onClick={() => setParams(wantsDict ? {} : { tab: "dict" })}>
+              {showDict ? <><IconVocab size={16} aria-hidden /> {t("Meine Wörter")}</> : <><IconDictionary size={16} aria-hidden /> {t("Ganzes Wörterbuch")}</>} <IconChevron size={15} className="flip-rtl" aria-hidden />
+            </button>
+          )}
+        </div>
+      )}
+      {showDict ? browser : (
+        <>
+          <OwnWords key={only ?? ""} cards={shown} group={group} lang={lang} open={only} />
+          {visible.length > shown.length && <button className="small-btn" onClick={() => setShowAll(true)}>{t("Alle {n} eigenen Treffer zeigen", { n: visible.length })}</button>}
+          {visible.length === 0 && <div className="card small muted">{q ? t("Kein eigenes Wort passt zur Suche.") : t("Kein Wort passt zu den Filtern.")}</div>}
+          {withDict && (
+            <>
+              <div className="word-section"><h2>{t("Aus dem Wörterbuch")}</h2></div>
+              {browser}
+              <button onClick={() => setAdding(input.trim())}><IconPlus size={16} aria-hidden /> {t("„{word}“ als eigenes Wort anlegen", { word: q })}</button>
+            </>
+          )}
+        </>
+      )}
+      {adding !== null && <OwnWordForm lemma={adding} onDone={() => setAdding(null)} />}
+    </div>
+  );
+}
+
+/** Eigene Wörter, im Seiten-Scroll virtualisiert: nur sichtbare Zeilen rendern; Höhen werden gemessen (Bearbeiten klappt auf). */
+function OwnWords({ cards, group, lang, open }: { cards: CardRow[]; group: Group; lang: LangCode; open: string | null }) {
+  const [editing, setEditing] = useState<string | null>(open);
+  const [detailsId, setDetailsId] = useState<string | null>(null);
 
   // Mit Gruppierung: Überschrift (mit Anzahl) vor jeder Gruppe.
   const rows = useMemo(() => {
     const out: ListRow[] = [];
     let head: Extract<ListRow, { kind: "head" }> | null = null;
-    for (const card of visible) {
+    for (const card of cards) {
       if (group !== "none") {
         const label = groupOf(group, card, lang).label;
         if (!head || head.label !== label) out.push((head = { kind: "head", label, count: 0 }));
@@ -168,25 +337,12 @@ function MyWords({ cards }: { cards: CardRow[] }) {
       out.push({ kind: "card", card });
     }
     return out;
-  }, [visible, group, lang]);
+  }, [cards, group, lang]);
 
-  const unlinkedCount = cards.filter((c) => !c.deleted && c.lang === lang && !c.lexemeId).length;
-
-  const linkNow = async () => {
-    setSyncMsg(t("Gleiche mit dem Wörterbuch ab …"));
-    try {
-      const r = await linkWithDictionary(collections, cards, own, user.nativeLang, { force: true });
-      setSyncMsg(`${t("{n} neu verknüpft", { n: r.linked })} · ${t("{n} aktualisiert", { n: r.refreshed })}${r.items ? ` · ${t("{n} Sammlungswörter verknüpft", { n: r.items })}` : ""}`);
-    } catch {
-      setSyncMsg(t("Abgleich nicht möglich (offline?)."));
-    }
-  };
-
-  // Im Seiten-Scroll virtualisieren: nur sichtbare Zeilen rendern; Höhen werden gemessen (Bearbeiten klappt auf).
   const listRef = useRef<HTMLDivElement>(null);
   const virtualizer = useWindowVirtualizer({
     count: rows.length,
-    estimateSize: (i) => (rows[i]?.kind === "head" ? 40 : 76),
+    estimateSize: (i) => (rows[i]?.kind === "head" ? 40 : 100),
     getItemKey: (i) => {
       const r = rows[i];
       return !r ? i : r.kind === "head" ? `h-${r.label}` : r.card.id;
@@ -198,51 +354,6 @@ function MyWords({ cards }: { cards: CardRow[] }) {
 
   return (
     <>
-      {only && <div className="row"><button className="small-btn" onClick={() => setParams({})}>{t("Alle Wörter anzeigen")}</button></div>}
-      <CardUpdates cards={cards} />
-      <div className="review-toolbar">
-        <input type="search" className="review-search" placeholder={t("Wort, Übersetzung, Beispiel, Notiz …")} value={query} onChange={(e) => setQuery(e.target.value)} aria-label={t("Wortliste durchsuchen")} />
-        <select value={status_} onChange={(e) => setStatus(e.target.value as CardRow["status"] | "all")} aria-label={t("Status")}>
-          <option value="all">{t("Alle Status")}</option>
-          {STATUS_ORDER.map((k) => (
-            <option key={k} value={k}>{STATUS_LABEL[k]}</option>
-          ))}
-        </select>
-        <select value={level} onChange={(e) => setLevel(e.target.value)} aria-label={t("Niveau")}>
-          <option value="">{t("Alle Niveaus")}</option>
-          {levelOptions(lang).map((o) => (
-            <option key={o.value} value={o.value}>{o.label}</option>
-          ))}
-          <option value="none">{t("ohne Niveau")}</option>
-        </select>
-        <select value={sort} onChange={(e) => setSort(e.target.value as Sort)} aria-label={t("Sortierung")}>
-          {(Object.keys(SORT_LABEL) as Sort[]).map((k) => (
-            <option key={k} value={k}>{SORT_LABEL[k]}</option>
-          ))}
-        </select>
-        <select value={group} onChange={(e) => setGroup(e.target.value as Group)} aria-label={t("Gruppieren")}>
-          <option value="none">{t("Nicht gruppieren")}</option>
-          <option value="level">{t("Nach Niveau gruppieren")}</option>
-          <option value="status">{t("Nach Status gruppieren")}</option>
-          <option value="letter">{t("Nach Anfangsbuchstabe")}</option>
-        </select>
-      </div>
-      <div className="row">
-        <div className="chips">
-          <button className={`chip ${link === "all" ? "on" : ""}`} onClick={() => setLink("all")}>{t("Alle")}</button>
-          <button className={`chip ${link === "linked" ? "on" : ""}`} onClick={() => setLink("linked")}>{t("Im Wörterbuch")}</button>
-          <button className={`chip ${link === "unlinked" ? "on" : ""}`} onClick={() => setLink("unlinked")}>
-            {t("Nur eigene")}{unlinkedCount ? ` (${num(unlinkedCount)})` : ""}
-          </button>
-        </div>
-        <span className="spacer" />
-        <button className="small-btn" onClick={() => setAdding((v) => !v)} aria-expanded={adding}>{t("+ Eigenes Wort")}</button>
-        <button className="small-btn" onClick={linkNow} disabled={!status.online}>{t("Mit Wörterbuch abgleichen")}</button>
-      </div>
-      {adding && <OwnWordForm onDone={() => setAdding(false)} />}
-      {syncMsg && <div className="muted small" role="status">{syncMsg}</div>}
-      <div className="muted small">{tn(visible.length, "{n} Vokabeln", "{n} Vokabeln")}</div>
-      {visible.length === 0 && <Empty>{t("Noch nichts hier. Schreib im Chat ein Wort und tippe „+ Lernen“ – oder stöbere im Wörterbuch.")}</Empty>}
       <div ref={listRef} className="virtual-list" style={{ height: virtualizer.getTotalSize() }}>
         {virtualizer.getVirtualItems().map((v) => {
           const r = rows[v.index];
@@ -273,55 +384,48 @@ function MyWords({ cards }: { cards: CardRow[] }) {
   );
 }
 
+/** Eigenes Wort: Tippen auf das Wort zeigt alles dazu (auch Notizen und Beispiele); „Bearbeiten“ klappt die Zeile auf. */
 function CardItem({ card: c, editing, onToggleEdit, onOpen }: { card: CardRow; editing: boolean; onToggleEdit: () => void; onOpen: () => void }) {
   const { collections } = useSession();
+  const remove = () =>
+    collections.cards.update(c.id, (d) => {
+      d.deleted = true;
+      d.updatedAt = Date.now();
+    });
   return (
-    <div className="card row-card">
-      <div className="row">
-        <WordView lexemeId={c.lexemeId} lemma={c.lemma} lang={c.lang as LangCode} pronunciation={c.pronunciation} gloss={c.gloss} glossLang={c.glossLang} cefr={c.cefr} onOpen={onOpen} />
-        <span className="badge subtle">{STATUS_LABEL[c.status]}</span>
-        <span className={`badge ${c.lexemeId ? "linked" : "subtle"}`} title={c.lexemeId ? t("Mit dem Wörterbuch verknüpft") : t("Nur in deinem Wortschatz")}>
-          {c.lexemeId ? t("🔗 Wörterbuch") : t("eigenes Wort")}
-        </span>
-        <span className="spacer" />
-        <button className="small-btn" onClick={onToggleEdit} aria-expanded={editing}>
-          {editing ? t("Schließen") : t("Bearbeiten")}
+    <OwnRow
+      card={c}
+      onOpen={onOpen}
+      action={
+        <button type="button" onClick={onToggleEdit} aria-expanded={editing}>
+          {editing ? t("Schließen") : <><IconEdit size={14} aria-hidden /> {t("Bearbeiten")}</>}
         </button>
-        <button
-          className="small-btn danger"
-          onClick={() =>
-            collections.cards.update(c.id, (d) => {
-              d.deleted = true;
-              d.updatedAt = Date.now();
-            })
-          }
-          aria-label={t("{word} entfernen", { word: c.lemma })}
-        >
-          {t("Entfernen")}
-        </button>
-      </div>
-      {!editing && <CardExtras card={c} />}
+      }
+    >
       {editing && (
         <>
           <CardEditor card={c} onDone={onToggleEdit} />
-          {c.lexemeId && (
+          {c.lexemeId ? (
             <section className="stack">
               <b>{t("Aus dem Wörterbuch")}</b>
               <LexemeInfo lexemeId={c.lexemeId} lang={c.lang as LangCode} />
             </section>
-          )}
+          ) : <div className="muted small">{t("Eigenes Wort – steht nicht im Wörterbuch.")}</div>}
           <CardLearning card={c} />
+          <div className="row">
+            <button type="button" className="danger" onClick={remove} aria-label={t("{word} entfernen", { word: c.lemma })}><IconTrash size={15} aria-hidden /> {t("Aus dem Wortschatz entfernen")}</button>
+          </div>
         </>
       )}
-    </div>
+    </OwnRow>
   );
 }
 
 /** Eigenes Wort anlegen – auch wenn es (noch) nicht im Wörterbuch steht. */
-function OwnWordForm({ onDone }: { onDone: () => void }) {
+function OwnWordForm({ lemma, onDone }: { lemma: string; onDone: () => void }) {
   const { collections, user } = useSession();
   const [lang] = useActiveLang();
-  const [form, setForm] = useState({ lemma: "", gloss: "", pronunciation: "" });
+  const [form, setForm] = useState({ lemma, gloss: "", pronunciation: "" });
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!form.lemma.trim()) return;
@@ -329,7 +433,8 @@ function OwnWordForm({ onDone }: { onDone: () => void }) {
     onDone();
   };
   return (
-    <form className="card stack" onSubmit={submit}>
+    <Modal size="sm" label={t("Eigenes Wort")} onClose={onDone}>
+    <form className="stack" onSubmit={submit}>
       <div className="row">
         <label style={{ flex: 2 }}>
           {t("Wort ({lang})", { lang: langName(lang) })}
@@ -352,5 +457,6 @@ function OwnWordForm({ onDone }: { onDone: () => void }) {
         <button type="button" className="small-btn" onClick={onDone}>{t("Abbrechen")}</button>
       </div>
     </form>
+    </Modal>
   );
 }

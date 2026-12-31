@@ -1,54 +1,112 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { social, type FeedItem, type PersonRef } from "../api/client";
 import { useSession } from "../session";
-import { num, t, translateMessage } from "../lib/i18n";
+import { t, translateMessage } from "../lib/i18n";
+import { useOpenChat, usePeopleSearch } from "../lib/people";
 import { Avatar } from "../components/Avatar";
 import { Empty } from "../components/ui";
+import { IconAddFriend, IconChats } from "../components/icons";
 
-type Tab = "feed" | "freunde" | "suchen" | "anfragen"; // i18n-ok
-
-/** Freunde und Follower: Aktivitäts-Feed, Freundesliste, Suche, offene Anfragen. */
+/** Leute: Suche, offene Anfragen, Freunde und Neues von ihnen – alles untereinander auf einer Seite. */
 export function SocialPage() {
   const { token } = useSession();
-  const [tab, setTab] = useState<Tab>("feed");
-  const [pending, setPending] = useState(0);
-
-  useEffect(() => {
+  const [q, setQ] = useState("");
+  const [friends, setFriends] = useState<PersonRef[] | null>(null);
+  const [requests, setRequests] = useState<{ friends: PersonRef[]; follows: PersonRef[] } | null>(null);
+  const chat = useOpenChat();
+  const load = useCallback(() => {
     if (!token) return;
-    social.requests(token).then((r) => setPending(r.friends.length + r.follows.length)).catch(() => setPending(0));
-  }, [token, tab]);
+    social.friends(token).then(setFriends).catch(() => setFriends([]));
+    social.requests(token).then(setRequests).catch(() => setRequests(null));
+  }, [token]);
+  useEffect(load, [load]);
 
   if (!token) return <Empty>{t("Für Freunde und Follower brauchst du ein Konto (Profil → Konto).")}</Empty>;
+  const answer = (done: Promise<unknown>) => void done.catch(() => undefined).then(load);
+  const message = (p: PersonRef) => p.canMessage && (
+    <button type="button" className="icon-btn" onClick={() => void chat.open(p.id)} aria-label={t("{name} schreiben", { name: p.name })} title={t("Nachricht")}>
+      <IconChats size={19} aria-hidden />
+    </button>
+  );
+
   return (
     <div className="stack">
-      <div className="segmented four" role="tablist">
-        <button className={tab === "feed" ? "on" : ""} onClick={() => setTab("feed")}>{t("Feed")}</button>
-        <button className={tab === "freunde" ? "on" : ""} onClick={() => setTab("freunde")}>{t("Freunde")}</button>
-        {/* i18n-ok */}
-        <button className={tab === "suchen" ? "on" : ""} onClick={() => setTab("suchen")}>{t("Suchen")}</button>
-        <button className={tab === "anfragen" ? "on" : ""} onClick={() => setTab("anfragen")}>
-          {t("Anfragen")}{pending > 0 ? ` (${num(pending)})` : ""}
-        </button>
-      </div>
-      {tab === "feed" && <Feed token={token} />}
-      {tab === "freunde" && <Friends token={token} />}
-      {/* i18n-ok */}
-      {tab === "suchen" && <Search token={token} />}
-      {tab === "anfragen" && <Requests token={token} onChange={() => setPending((n) => n)} />}
+      <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t("Leute suchen …")} aria-label={t("Personen suchen")} />
+      {chat.error && <div className="warn-box small" role="alert">{chat.error}</div>}
+      {q.trim().length >= 2 ? <Results q={q} token={token} friends={friends ?? []} message={message} /> : (
+        <>
+          {requests && requests.friends.length + requests.follows.length > 0 && (
+            <section className="stack">
+              <h2>{t("Anfragen")}</h2>
+              <ul className="list">
+                {requests.friends.map((p) => (
+                  <PersonRow key={`f-${p.id}`} p={p} note={t("möchte mit dir befreundet sein")}>
+                    <button className="small-btn primary" onClick={() => answer(social.friendRespond(token, p.id, "accept"))}>{t("Annehmen")}</button>
+                    <button className="small-btn" onClick={() => answer(social.friendRespond(token, p.id, "decline"))}>{t("Ablehnen")}</button>
+                  </PersonRow>
+                ))}
+                {requests.follows.map((p) => (
+                  <PersonRow key={`o-${p.id}`} p={p} note={t("möchte dir folgen")}>
+                    <button className="small-btn primary" onClick={() => answer(social.followRespond(token, p.id, "accept"))}>{t("Zulassen")}</button>
+                    <button className="small-btn" onClick={() => answer(social.followRespond(token, p.id, "decline"))}>{t("Ablehnen")}</button>
+                  </PersonRow>
+                ))}
+              </ul>
+            </section>
+          )}
+          <section className="stack">
+            <h2>{t("Freunde")}</h2>
+            {friends === null && <div className="muted">{t("Lade …")}</div>}
+            {friends?.length === 0 && <div className="card small muted">{t("Noch keine Freunde. Suche oben nach Leuten und sende eine Anfrage.")}</div>}
+            {friends && friends.length > 0 && <ul className="list">{friends.map((p) => <PersonRow key={p.id} p={p}>{message(p)}</PersonRow>)}</ul>}
+          </section>
+          <Feed token={token} />
+        </>
+      )}
     </div>
   );
 }
 
-function PersonRow({ p, children }: { p: PersonRef; children?: React.ReactNode }) {
+/** Name führt zum Profil (dort: folgen, Freundschaft beenden); rechts stehen die Knöpfe immer an derselben Stelle. */
+function PersonRow({ p, note, children }: { p: PersonRef; note?: string; children?: ReactNode }) {
   return (
-    <li className="card row-card person-row">
+    <li className="card row-card person-card">
       <Avatar name={p.name} url={p.avatarUrl} />
-      <Link to={`/users/${p.id}`} className="person-name">{p.name}</Link>
-      {p.isPrivate && <span className="badge subtle">{t("privat")}</span>}
-      <span className="spacer" />
-      {children}
+      <div className="person-text">
+        <Link to={`/users/${p.id}`} className="person-name">{p.name}</Link>
+        {(note || p.isPrivate) && <span className="muted small">{note ?? t("privates Profil")}</span>}
+      </div>
+      <div className="person-actions">{children}</div>
     </li>
+  );
+}
+
+function Results({ q, token, friends, message }: { q: string; token: string; friends: PersonRef[]; message: (p: PersonRef) => ReactNode }) {
+  const results = usePeopleSearch(q);
+  const [asked, setAsked] = useState<Record<string, string>>({});
+  if (results === null) return <div className="muted">{t("Lade …")}</div>;
+  if (results.length === 0) return <Empty>{t("Niemand gefunden. Nur öffentliche Profile sind sichtbar.")}</Empty>;
+  const befriend = async (p: PersonRef) => {
+    const r = await social.befriend(token, p.id).catch(() => null);
+    if (r) setAsked((s) => ({ ...s, [p.id]: r.state }));
+  };
+  return (
+    <ul className="list">
+      {results.map((p) => {
+        const state = asked[p.id] ?? (friends.some((f) => f.id === p.id) ? "accepted" : null);
+        return (
+          <PersonRow key={p.id} p={p} note={state === "accepted" ? t("Freund") : state ? t("Anfrage gesendet") : undefined}>
+            {!state && (
+              <button type="button" className="icon-btn" onClick={() => void befriend(p)} aria-label={t("{name} als Freund hinzufügen", { name: p.name })} title={t("Freundschaftsanfrage")}>
+                <IconAddFriend size={19} aria-hidden />
+              </button>
+            )}
+            {message(p)}
+          </PersonRow>
+        );
+      })}
+    </ul>
   );
 }
 
@@ -57,121 +115,22 @@ function Feed({ token }: { token: string }) {
   useEffect(() => {
     social.feed(token).then(setItems).catch(() => setItems([]));
   }, [token]);
-  if (items === null) return <div className="muted">{t("Lade …")}</div>;
-  if (items.length === 0) return <Empty>{t("Noch nichts Neues. Folge Leuten oder füge Freunde hinzu.")}</Empty>;
+  if (items === null) return null;
   return (
-    <ul className="list">
-      {items.map((i, idx) => (
-        <li key={`${i.type}-${idx}-${i.at}`} className="card row-card">
-          <div className="row">
-            <Link to={`/users/${i.userId}`} className="person-name">{i.userName}</Link>
-            <span className="muted small">{i.type === "collection" ? t("hat geteilt") : t("hat etwas beigetragen")}</span>
-          </div>
-          <div><b>{i.title}</b> <span className="muted small">{i.type === "collection" ? translateMessage(i.detail) : i.detail}</span></div>
-        </li>
-      ))}
-    </ul>
-  );
-}
-
-function Friends({ token }: { token: string }) {
-  const [list, setList] = useState<PersonRef[] | null>(null);
-  const load = () => social.friends(token).then(setList).catch(() => setList([]));
-  useEffect(() => {
-    void load();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [token]);
-  if (list === null) return <div className="muted">{t("Lade …")}</div>;
-  if (list.length === 0) return <Empty>{t("Noch keine Freunde. Suche nach Leuten und sende eine Anfrage.")}</Empty>;
-  return (
-    <ul className="list">
-      {list.map((p) => (
-        <PersonRow key={p.id} p={p}>
-          <button className="small-btn danger" onClick={() => social.unfriend(token, p.id).then(load)}>{t("Entfernen")}</button>
-        </PersonRow>
-      ))}
-    </ul>
-  );
-}
-
-function Search({ token }: { token: string }) {
-  const [q, setQ] = useState("");
-  const [results, setResults] = useState<PersonRef[]>([]);
-  const [states, setStates] = useState<Record<string, { following: string; friend: string }>>({});
-
-  useEffect(() => {
-    if (q.trim().length < 2) {
-      setResults([]);
-      return;
-    }
-    const timer = setTimeout(() => {
-      social.search(token, q).then(setResults).catch(() => setResults([]));
-    }, 250);
-    return () => clearTimeout(timer);
-  }, [q, token]);
-
-  const follow = async (p: PersonRef) => {
-    const r = await social.follow(token, p.id);
-    setStates((s) => ({ ...s, [p.id]: { ...s[p.id], following: r.state, friend: s[p.id]?.friend ?? "none" } }));
-  };
-  const befriend = async (p: PersonRef) => {
-    const r = await social.befriend(token, p.id);
-    setStates((s) => ({ ...s, [p.id]: { ...s[p.id], following: s[p.id]?.following ?? "none", friend: r.state } }));
-  };
-
-  return (
-    <div className="stack">
-      <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t("Name suchen (mind. 2 Zeichen)")} aria-label={t("Personen suchen")} />
-      {q.trim().length >= 2 && results.length === 0 && <Empty>{t("Niemand gefunden. Nur öffentliche Profile sind sichtbar.")}</Empty>}
+    <section className="stack">
+      <h2>{t("Neues von deinen Leuten")}</h2>
+      {items.length === 0 && <div className="card small muted">{t("Noch nichts Neues. Folge Leuten oder füge Freunde hinzu.")}</div>}
       <ul className="list">
-        {results.map((p) => {
-          const st = states[p.id];
-          return (
-            <PersonRow key={p.id} p={p}>
-              <button className="small-btn" onClick={() => follow(p)} disabled={st?.following === "accepted" || st?.following === "requested"}>
-                {st?.following === "accepted" ? t("Folge ich") : st?.following === "requested" ? t("angefragt") : t("Folgen")}
-              </button>
-              <button className="small-btn" onClick={() => befriend(p)} disabled={st?.friend === "accepted" || st?.friend === "outgoing"}>
-                {st?.friend === "accepted" ? t("Freund") : st?.friend === "outgoing" ? t("Anfrage gesendet") : t("Freundschaft")}
-              </button>
-            </PersonRow>
-          );
-        })}
-      </ul>
-    </div>
-  );
-}
-
-function Requests({ token, onChange }: { token: string; onChange: () => void }) {
-  const [data, setData] = useState<{ friends: PersonRef[]; follows: PersonRef[] } | null>(null);
-  const load = () => social.requests(token).then(setData).catch(() => setData({ friends: [], follows: [] }));
-  useEffect(() => {
-    void load();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [token]);
-  if (data === null) return <div className="muted">{t("Lade …")}</div>;
-  const none = data.friends.length === 0 && data.follows.length === 0;
-  return (
-    <div className="stack">
-      {none && <Empty>{t("Keine offenen Anfragen.")}</Empty>}
-      {data.friends.length > 0 && <h2>{t("Freundschaftsanfragen")}</h2>}
-      <ul className="list">
-        {data.friends.map((p) => (
-          <PersonRow key={`f-${p.id}`} p={p}>
-            <button className="small-btn primary" onClick={() => social.friendRespond(token, p.id, "accept").then(() => { void load(); onChange(); })}>{t("Annehmen")}</button>
-            <button className="small-btn" onClick={() => social.friendRespond(token, p.id, "decline").then(() => { void load(); onChange(); })}>{t("Ablehnen")}</button>
-          </PersonRow>
+        {items.map((i, idx) => (
+          <li key={`${i.type}-${idx}-${i.at}`} className="card row-card">
+            <div className="row">
+              <Link to={`/users/${i.userId}`} className="person-name">{i.userName}</Link>
+              <span className="muted small">{i.type === "collection" ? t("hat geteilt") : t("hat etwas beigetragen")}</span>
+            </div>
+            <div><b>{i.title}</b> <span className="muted small">{i.type === "collection" ? translateMessage(i.detail) : i.detail}</span></div>
+          </li>
         ))}
       </ul>
-      {data.follows.length > 0 && <h2>{t("Follow-Anfragen")}</h2>}
-      <ul className="list">
-        {data.follows.map((p) => (
-          <PersonRow key={`o-${p.id}`} p={p}>
-            <button className="small-btn primary" onClick={() => social.followRespond(token, p.id, "accept").then(() => { void load(); onChange(); })}>{t("Zulassen")}</button>
-            <button className="small-btn" onClick={() => social.followRespond(token, p.id, "decline").then(() => { void load(); onChange(); })}>{t("Ablehnen")}</button>
-          </PersonRow>
-        ))}
-      </ul>
-    </div>
+    </section>
   );
 }

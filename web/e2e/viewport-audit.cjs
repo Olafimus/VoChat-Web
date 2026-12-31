@@ -69,7 +69,7 @@ async function audit(page, label) {
     // Fokussprache Persisch wählen (Menü in der Kopfzeile, da zwei Lernsprachen)
     await page.getByRole("button", { name: /Fokussprache/ }).first().click();
     await page.getByRole("menuitemradio", { name: "Persisch" }).click();
-    await page.getByLabel("Nachricht").fill("آب");
+    await page.getByLabel("Nachricht", { exact: true }).fill("آب");
     await page.getByRole("button", { name: "Senden" }).click();
     await page.getByRole("button", { name: "+ Lernen" }).first().waitFor({ timeout: 15000 });
     await page.getByRole("button", { name: "+ Lernen" }).first().click();

@@ -110,7 +110,10 @@ export function ConversationPage() {
         return;
       }
       if (!("conversationId" in e) || e.conversationId !== id) return;
-      if (e.type === "message") void loadNewer(token, id);
+      if (e.type === "message") {
+        void loadNewer(token, id);
+        void loadConv(); // eine Antwort kann das Schreiben wieder erlauben
+      }
       else if (e.type === "update") void refreshMessages(token, id, [e.messageId]);
       else if (e.type === "read")
         setConv((c) => (c ? { ...c, members: c.members.map((m) => (m.id === e.userId ? { ...m, lastReadId: Math.max(m.lastReadId, e.messageId) } : m)) } : c));
@@ -331,7 +334,9 @@ export function ConversationPage() {
         </button>
       )}
 
-      <Composer
+      {conv?.canWrite === false ? (
+        <div className="composer-bar muted small" role="note">{t("{name} nimmt nur Nachrichten von Freunden an.", { name: conv.title })}</div>
+      ) : <Composer
         convId={id}
         me={me}
         replyTo={replyTo}
@@ -341,7 +346,7 @@ export function ConversationPage() {
           setReplyTo(null);
           setEditing(null);
         }}
-      />
+      />}
 
       {correcting && <CorrectDialog m={correcting} onClose={() => setCorrecting(null)} />}
       {learning && <LearnDialog text={learning.body} onClose={() => setLearning(null)} />}

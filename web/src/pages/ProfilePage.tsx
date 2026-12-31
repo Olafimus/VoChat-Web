@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { useEffect, useState, type FormEvent } from "react";
 import { LANG_CODES, LANGUAGES, levelOptions, type Cefr, type LangCode, type UserProfile } from "@vochat/shared";
 import { api, ApiError, community, media } from "../api/client";
@@ -13,6 +13,8 @@ import { PackSettings } from "../components/LanguagePack";
 import { UiLangSwitch } from "../components/ui";
 import { IconFullscreen, IconFullscreenExit } from "../components/icons";
 import { fullscreenSupported, toggleFullscreen, useFullscreen } from "../lib/fullscreen";
+import { DEFAULT_NAV, placeInBar, resetNav, useNav, writeNav } from "../lib/nav";
+import { MORE, TABS } from "../components/navItems";
 import { isStandalone } from "../lib/pwa";
 import { langName, num, t, tn, translateMessage, tx } from "../lib/i18n";
 
@@ -20,10 +22,15 @@ export function ProfilePage() {
   const { user, token, updateProfile, replaceProfile, connect, disconnect, collections } = useSession();
   const [theme, setThemeState] = useState(getTheme);
   const [bio, setBio] = useState(user.bio);
-  const [profilePublic, setProfilePublic] = useState(user.profilePublic);
-  const [showProgress, setShowProgress] = useState(user.showProgress);
+  const [visibilityMsg, setVisibilityMsg] = useState<string | null>(null);
   const [avatarOn, setAvatarOn] = useState<boolean | null>(null);
   const [avatarMsg, setAvatarMsg] = useState<string | null>(null);
+
+  // Sprung aus Glocke und Neuigkeiten direkt zum Abschnitt.
+  const { hash } = useLocation();
+  useEffect(() => {
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView({ block: "start" });
+  }, [hash]);
 
   useEffect(() => {
     media.features().then((f) => setAvatarOn(f.avatars)).catch(() => setAvatarOn(false));
@@ -63,8 +70,6 @@ export function ProfilePage() {
     setNativeLang(user.nativeLang);
     setLearn(user.learnLangs);
     setBio(user.bio);
-    setProfilePublic(user.profilePublic);
-    setShowProgress(user.showProgress);
     setSaved(null);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [user.id]);
@@ -75,9 +80,23 @@ export function ProfilePage() {
     );
   };
 
-  const store = () => updateProfile({ name, nativeLang, learnLangs: learn, bio, profilePublic, showProgress });
+  const store = () => updateProfile({ name, nativeLang, learnLangs: learn, bio });
   const saveError = (err: unknown) =>
     err instanceof ApiError && err.status === 0 ? t("Offline – nicht gespeichert. Bitte erneut versuchen, sobald du online bist.") : t("Speichern fehlgeschlagen.");
+
+  /** Schalter zur Sichtbarkeit wirken sofort, ohne „Speichern“ weiter oben. */
+  const setVisibility = async (patch: { profilePublic?: boolean; showProgress?: boolean; allowMessages?: boolean }) => {
+    setVisibilityMsg(null);
+    const before = user;
+    replaceProfile({ ...user, ...patch }); // Haken sofort setzen, nicht erst nach der Antwort
+    try {
+      await updateProfile(patch);
+      setVisibilityMsg(t("Gespeichert."));
+    } catch (err) {
+      replaceProfile(before);
+      setVisibilityMsg(saveError(err));
+    }
+  };
 
   const save = async (e: FormEvent) => {
     e.preventDefault();
@@ -93,7 +112,7 @@ export function ProfilePage() {
   /** Der Sprachwechsel lädt neu: Ungespeichertes vorher speichern, sonst nicht wechseln. */
   const saveBeforeSwitch = async () => {
     const dirty =
-      name !== user.name || nativeLang !== user.nativeLang || bio !== user.bio || profilePublic !== user.profilePublic || showProgress !== user.showProgress ||
+      name !== user.name || nativeLang !== user.nativeLang || bio !== user.bio ||
       JSON.stringify(learn) !== JSON.stringify(user.learnLangs);
     if (!dirty) return true;
     try {
@@ -196,6 +215,8 @@ export function ProfilePage() {
         <FullscreenSetting />
       </section>
 
+      <NavSettings />
+
       <PackSettings />
 
       <section className="card stack">
@@ -231,13 +252,18 @@ export function ProfilePage() {
           <textarea value={bio} onChange={(e) => setBio(e.target.value)} maxLength={500} rows={2} />
         </label>
         <label className="inline">
-          <input type="checkbox" checked={profilePublic} onChange={(e) => setProfilePublic(e.target.checked)} />
+          <input type="checkbox" checked={user.profilePublic} onChange={(e) => void setVisibility({ profilePublic: e.target.checked })} />
           {t("Öffentliches Profil (auffindbar, ohne Zustimmung folgbar)")}
         </label>
         <label className="inline">
-          <input type="checkbox" checked={showProgress} onChange={(e) => setShowProgress(e.target.checked)} />
+          <input type="checkbox" checked={user.showProgress} onChange={(e) => void setVisibility({ showProgress: e.target.checked })} />
           {t("Lernfortschritt für Freunde sichtbar machen")}
         </label>
+        <label className="inline">
+          <input type="checkbox" checked={user.allowMessages ?? true} onChange={(e) => void setVisibility({ allowMessages: e.target.checked })} />
+          {t("Nachrichten auch von Leuten erlauben, mit denen ich nicht befreundet bin")}
+        </label>
+        {visibilityMsg && <div className="muted small" role="status">{visibilityMsg}</div>}
       </section>
 
       <section className="card stack">
@@ -278,6 +304,52 @@ export function ProfilePage() {
   );
 }
 
+
+/** Leiste unten, Symbole in der Kopfzeile und Inhalt der Glocke. Wirkt sofort, gilt für dieses Gerät. */
+function NavSettings() {
+  const nav = useNav();
+  const box = (key: "search" | "bell" | "scan" | "bellChats" | "bellCommunity" | "bellApp", label: string, disabled = false) => (
+    <label className="inline">
+      <input type="checkbox" checked={nav[key]} disabled={disabled} onChange={(e) => writeNav({ [key]: e.target.checked })} />
+      {label}
+    </label>
+  );
+  return (
+    <section className="card stack" id="navigation">
+      <h2>{t("Navigation")}</h2>
+      <fieldset>
+        <legend>{t("Leiste unten auf dem Handy")}</legend>
+        <div className="nav-slots">
+          {nav.bar.map((to, i) => (
+            <label key={i}>
+              {t("Platz {n}", { n: i + 1 })}
+              <select value={to} onChange={(e) => writeNav({ bar: placeInBar(nav.bar, i, e.target.value) })}>
+                {[...TABS, ...MORE].map((x) => <option key={x.to} value={x.to}>{x.label}</option>)}
+              </select>
+            </label>
+          ))}
+        </div>
+        <div className="muted small">{t("Alles andere findest du unter „Mehr“.")}</div>
+      </fieldset>
+      <fieldset>
+        <legend>{t("Symbole im Kopf")}</legend>
+        {box("search", t("Lupe: Wort suchen"))}
+        {box("bell", t("Glocke: Benachrichtigungen"))}
+        {box("scan", t("Foto scannen"))}
+      </fieldset>
+      <fieldset>
+        <legend>{t("Die Glocke meldet")}</legend>
+        {box("bellChats", t("Neue Nachrichten"), !nav.bell)}
+        {box("bellCommunity", t("Freunde, Challenges und Kommentare"), !nav.bell)}
+        {box("bellApp", t("Neues in der App"), !nav.bell)}
+        <div className="muted small">{t("Was die Glocke nicht meldet, steht auf der Startseite.")}</div>
+      </fieldset>
+      <div className="row">
+        <button type="button" className="small-btn" disabled={nav === DEFAULT_NAV} onClick={resetNav}>{t("Zurücksetzen")}</button>
+      </div>
+    </section>
+  );
+}
 
 /** Welche Angaben zu einem Wort erscheinen. Gilt überall in der App. */
 function DisplaySettings() {

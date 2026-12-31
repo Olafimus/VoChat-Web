@@ -30,7 +30,7 @@ let undo = async () => {};
 
   // Ein Wort aus dem Top-500-Pfad, einmal lernen
   await page.goto(BASE + "/paths?open=builtin:es:top500", { waitUntil: "load" });
-  await page.getByRole("button", { name: "+ Lernliste" }).first().click();
+  await page.getByRole("button", { name: "Lernliste", exact: true }).first().click();
   await page.waitForTimeout(600);
   await page.goto(BASE + "/learn", { waitUntil: "load" });
   // Erst kennenlernen: ansehen und einmal schreiben
@@ -77,8 +77,10 @@ let undo = async () => {};
     log(res?.ok ? "Korrektur zurückgenommen" : `ACHTUNG: „${corrected}“ steht noch im Wörterbuch`);
   };
   // Lernende: Abgleich → Vorschlag mit Diff
+  await page.getByRole("button", { name: /^Filter & Ansicht/ }).click();
   await page.getByRole("button", { name: "Mit Wörterbuch abgleichen" }).click();
   await page.locator(".updates").waitFor({ timeout: 15000 });
+  await page.getByRole("button", { name: "Fertig" }).click();
   const ins = await page.locator(".updates ins").allInnerTexts();
   const reset = await page.locator(".updates input[type=checkbox]").isChecked();
   log("Diff neu:", JSON.stringify(ins), "· Lernstand zurücksetzen vorausgewählt:", reset);

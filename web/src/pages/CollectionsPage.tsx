@@ -14,6 +14,7 @@ import { CefrBadge, Empty, Lemma } from "../components/ui";
 import { CatalogDetail, Coverage, Difficulty, ItemList, LearnList, MEDIA_LABEL } from "../components/WordList";
 import { IconBack, IconStar } from "../components/icons";
 import { NO_PARENT, ParentPicker, type ParentChoice } from "../components/ParentPicker";
+import { FilterMenu } from "../components/FilterMenu";
 import { PageHeader } from "../components/PageHeader";
 import { IconCollections } from "../components/icons";
 import { langName, localText, num, t, tn } from "../lib/i18n";
@@ -144,18 +145,49 @@ function Discover({ initialOpen = null }: { initialOpen?: string | null }) {
 
   return (
     <div className="stack">
-      <div className="toolbar">
+      <div className="dict-toolbar">
         <input type="search" placeholder={t("Thema, Lied, Buch suchen …")} value={q} onChange={(e) => setQ(e.target.value)} aria-label={t("Sammlungen suchen")} />
-        <select value={level} onChange={(e) => setLevel(e.target.value)} aria-label={t("Stufe")} disabled={type === BASICS}>
-          <option value="">{t("Alle Stufen")}</option>
-          {levelOptions(lang).map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
-        </select>
-        <select value={sort} onChange={(e) => setSort(e.target.value as "new" | "rating")} aria-label={t("Sortierung")} disabled={type === BASICS}>
-          <option value="rating">{t("Beste Bewertung")}</option>
-          <option value="new">{t("Neueste")}</option>
-        </select>
+        <FilterMenu
+          active={[type !== "", activeGroup !== "", level !== "", sort !== "rating", allLangs].filter(Boolean).length}
+          onReset={() => { setType(""); setGroup(""); setLevel(""); setSort("rating"); setAllLangs(false); }}
+        >
+          <label>
+            {t("Art")}
+            <select value={type} onChange={(e) => setType(e.target.value)}>
+              <option value="">{t("Alle")}</option>
+              {MEDIA_TYPES.map((m) => <option key={m} value={m}>{m === "topic" ? t("Themen") : MEDIA_LABEL[m]}</option>)}
+              <option value={BASICS}>{t("Grundwortschatz")}</option>
+            </select>
+          </label>
+          <label>
+            {t("Gruppe")}
+            <select value={activeGroup} onChange={(e) => setGroup(e.target.value)} disabled={type === BASICS || groups.length < 2}>
+              <option value="">{t("Alle Gruppen")}</option>
+              {groups.map((g) => <option key={g} value={g}>{t(COLLECTION_GROUPS[g])}</option>)}
+            </select>
+          </label>
+          <label>
+            {t("Stufe")}
+            <select value={level} onChange={(e) => setLevel(e.target.value)} disabled={type === BASICS}>
+              <option value="">{t("Alle Stufen")}</option>
+              {levelOptions(lang).map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
+            </select>
+          </label>
+          <label>
+            {t("Sortierung")}
+            <select value={sort} onChange={(e) => setSort(e.target.value as "new" | "rating")} disabled={type === BASICS}>
+              <option value="rating">{t("Beste Bewertung")}</option>
+              <option value="new">{t("Neueste")}</option>
+            </select>
+          </label>
+          <label className="inline small">
+            <input type="checkbox" checked={allLangs} onChange={(e) => setAllLangs(e.target.checked)} />
+            {t("Alle Sprachen zeigen (sonst nur {lang})", { lang: langName(lang) })}
+          </label>
+        </FilterMenu>
       </div>
-      <div className="chip-scroll" role="group" aria-label={t("Art")}>
+      {/* Auf breiten Bildschirmen zusätzlich als Schnellwahl, mobil nur im Filtermenü. */}
+      <div className="chip-scroll wide-only" role="group" aria-label={t("Art")}>
         <button className={`chip ${type === "" ? "on" : ""}`} aria-pressed={type === ""} onClick={() => setType("")}>{t("Alle")}</button>
         {MEDIA_TYPES.map((m) => (
           <button key={m} className={`chip ${type === m ? "on" : ""}`} aria-pressed={type === m} onClick={() => setType(m)}>{m === "topic" ? t("Themen") : MEDIA_LABEL[m]}</button>
@@ -163,7 +195,7 @@ function Discover({ initialOpen = null }: { initialOpen?: string | null }) {
         <button className={`chip ${type === BASICS ? "on" : ""}`} aria-pressed={type === BASICS} onClick={() => setType(BASICS)}>{t("Grundwortschatz")}</button>
       </div>
       {type !== BASICS && groups.length > 1 && (
-        <div className="chip-scroll" role="group" aria-label={t("Gruppe")} ref={showSelected}>
+        <div className="chip-scroll wide-only" role="group" aria-label={t("Gruppe")} ref={showSelected}>
           <button className={`chip ${activeGroup === "" ? "on" : ""}`} aria-pressed={activeGroup === ""} onClick={() => setGroup("")}>{t("Alle Gruppen")}</button>
           {groups.map((g) => (
             <button key={g} className={`chip ${activeGroup === g ? "on" : ""}`} aria-pressed={activeGroup === g} onClick={() => setGroup(g)}>{t(COLLECTION_GROUPS[g])}</button>
@@ -215,10 +247,6 @@ function Discover({ initialOpen = null }: { initialOpen?: string | null }) {
           </ul>
         </>
       )}
-      <label className="inline small">
-        <input type="checkbox" checked={allLangs} onChange={(e) => setAllLangs(e.target.checked)} />
-        {t("Alle Sprachen zeigen (sonst nur {lang})", { lang: langName(lang) })}
-      </label>
       {user.learnLangs.length === 0 && <div className="muted small">{t("Tipp: Lernsprache im Profil wählen.")}</div>}
     </div>
   );

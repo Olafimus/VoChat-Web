@@ -29,6 +29,7 @@ SHOTS_DIR=screenshots node web/e2e/fullscreen.cjs       # Vollbild im Profil und
 SHOTS_DIR=screenshots node web/e2e/home-continue.cjs    # Startseite → Seite der Sprache → Lernen (VIEWPORT=mobile für eine Breite)
 SHOTS_DIR=screenshots UI=de node web/e2e/install-ios.cjs # Installationsanleitung auf dem iPhone, Sprachwechsel auf der Sprachseite
 SHOTS_DIR=screenshots node web/e2e/grammar.cjs
+SHOTS_DIR=screenshots node web/e2e/navigation-search.cjs # Leiste, Glocke, Wortsuche, Wortzeilen, Nachrichten an andere (VIEWPORT=mobile für eine Breite)
 SHOTS_DIR=screenshots node web/e2e/glyph-update.cjs     # nach einem Update keine alten Zeichendaten; braucht Build und `vite preview`
 SHOTS_DIR=screenshots node web/e2e/japanese-start.cjs   # Japanisch von null: Schriftfrage, Romaji, Lernpfad, fünf Kacheln (VIEWPORT=mobile für eine Breite)
 SHOTS_DIR=screenshots node web/e2e/tap-words.cjs        # Wörter in Sätzen antippen: übersetzen, merken, gleich kennenlernen (VIEWPORT=mobile für eine Breite)

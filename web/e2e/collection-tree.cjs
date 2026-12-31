@@ -54,7 +54,7 @@ const assert = (cond, msg) => {
       await page.getByRole("button", { name: "Mein Testbuch" }).first().click();
       await page.getByRole("heading", { name: "Mein Testbuch", exact: true }).waitFor();
       assert(await page.getByRole("heading", { name: "Teile (2)" }).isVisible(), `${vp.name}: Buch zeigt beide Seiten`);
-      const line = page.locator(".card-line").filter({ has: page.getByText("کتاب", { exact: true }) });
+      const line = page.locator(".word-row").filter({ has: page.getByText("کتاب", { exact: true }) });
       assert((await line.count()) === 1, `${vp.name}: gemeinsames Wort steht nur einmal`);
       assert((await line.locator(".word-parts .badge").allInnerTexts()).join() === "Seite 1,Seite 2", `${vp.name}: Wort trägt beide Seiten`);
       await noOverflow("Buch");

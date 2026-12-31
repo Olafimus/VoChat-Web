@@ -1,36 +1,30 @@
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
-import { type ChallengeDetail, type ChallengeSummary, type LangCode } from "@vochat/shared";
-import { challenges, notifications, social, type NotificationView } from "../api/client";
+import type { ChallengeDetail, ChallengeSummary, LangCode } from "@vochat/shared";
+import { challenges } from "../api/client";
 import { useSession } from "../session";
 import { useActiveLang } from "../lib/lang";
-import { langName, num, t, tn, translateMessage, tx, uiLocale } from "../lib/i18n";
-import { prefs } from "../lib/prefs";
-import { useAppNews } from "../lib/appNews";
-import { applyUpdate, usePacks } from "../lib/dict";
+import { langName, num, t, tn, tx, uiLocale } from "../lib/i18n";
+import { useNav } from "../lib/nav";
 import type { CardRow } from "../local/collections";
 import { LangCard, useLangPlans } from "../components/LangCard";
 import { Empty } from "../components/ui";
+import { NewsList, useNews, type NewsKinds } from "../components/NotificationBell";
+import { UnreadChats } from "../components/UnreadChats";
 import { useConversations } from "../lib/useChats";
 import { InstallApp } from "../components/PwaBanner";
 import { useGoals } from "../lib/goals";
 import { GoalCard } from "./GoalsPage";
 import { IconBell, IconCards, IconChats, IconCheck, IconEdit, IconScan, IconStats, IconStreak, IconTarget, IconTrophy } from "../components/icons";
 
-const SEEN_KEY = "vochat.notificationsSeen";
 const daysLeft = (end: number) => Math.max(0, Math.ceil((end - Date.now()) / 86_400_000));
-const ago = (at: number) => {
-  const m = Math.round((Date.now() - at) / 60_000);
-  if (m < 60) return t("vor {n} Min.", { n: Math.max(1, m) });
-  if (m < 24 * 60) return t("vor {n} Std.", { n: Math.round(m / 60) });
-  return tn(Math.round(m / 1440), "vor {n} Tagen", "vor {n} Tagen");
-};
 
 /** Startseite: heutige Lernblöcke, offene Challenges und Neuigkeiten auf einen Blick. */
 export function HomePage() {
   const { collections, user, token } = useSession();
   const [, , learning] = useActiveLang();
+  const nav = useNav();
   const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
 
   const perLang = useLangPlans(learning);
@@ -102,9 +96,8 @@ export function HomePage() {
         ) : null;
       })()}
 
-      {token && <ChatSection token={token} />}
-
-      {!token && <NewsSection news={[]} seen={0} />}
+      {token && !(nav.bell && nav.bellChats) && <ChatSection token={token} />}
+      <NewsSection kinds={{ community: !(nav.bell && nav.bellCommunity), app: !(nav.bell && nav.bellApp) }} />
       {token ? <SocialSection token={token} /> : (
         <section className="card small">
           {tx("Mit einem {account} kannst du Challenges mit Freunden spielen, Fortschritt synchronisieren und Neuigkeiten sehen.", { account: <Link to="/profile">{t("Konto")}</Link> })}
@@ -115,7 +108,6 @@ export function HomePage() {
 }
 
 function ChatSection({ token }: { token: string }) {
-  const { user } = useSession();
   const { list } = useConversations(token);
   const unread = (list ?? []).filter((c) => c.unread > 0);
   if (!list) return null;
@@ -129,25 +121,7 @@ function ChatSection({ token }: { token: string }) {
       {unread.length === 0 ? (
         <div className="card small muted">{t("Keine ungelesenen Nachrichten.")}</div>
       ) : (
-        <ul className="conv-list card">
-          {unread.slice(0, 4).map((c) => (
-            <li key={c.id}>
-              <Link to={`/chat/${c.id}`} className="conv-item unread">
-                <span className="conv-main">
-                  <span className="row conv-top">
-                    <b className="conv-name">{c.title}</b>
-                    <span className="spacer" />
-                    <span className="unread-badge">{num(c.unread)}</span>
-                  </span>
-                  <span className="conv-preview muted small">
-                    {c.lastMessage?.authorId === user.id ? `${t("Du:")} ` : ""}
-                    {c.lastMessage?.preview}
-                  </span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <UnreadChats list={unread.slice(0, 4)} />
       )}
     </section>
   );
@@ -157,8 +131,6 @@ function SocialSection({ token }: { token: string }) {
   const navigate = useNavigate();
   const [list, setList] = useState<ChallengeSummary[] | null>(null);
   const [details, setDetails] = useState<Record<string, ChallengeDetail>>({});
-  const [news, setNews] = useState<NotificationView[] | null>(null);
-  const [seen] = useState(() => Number(prefs.get(SEEN_KEY) ?? 0));
   const [error, setError] = useState(false);
 
   const load = () => {
@@ -173,28 +145,12 @@ function SocialSection({ token }: { token: string }) {
         setDetails(Object.fromEntries(ds.filter((d): d is ChallengeDetail => !!d).map((d) => [d.id, d])));
       })
       .catch(() => setError(true));
-    notifications.list(token).then(setNews).catch(() => setError(true));
   };
   useEffect(load, [token]);
-  // Beim Verlassen gelten Neuigkeiten als gesehen.
-  useEffect(() => () => prefs.set(SEEN_KEY, String(Date.now())), []);
-
-  const openTarget = (n: NotificationView) => {
-    if (!n.target) return;
-    const [type, id] = n.target.split(/:(.*)/s);
-    if (type === "challenge") navigate(`/community?challenge=${encodeURIComponent(id)}`);
-    else if (type === "user") navigate(`/users/${id}`);
-    else navigate("/community?tab=mitmachen");
-  };
   const respond = async (id: string, action: "accept" | "decline") => {
     await challenges.act(token, id, action).catch(() => undefined);
     load();
   };
-  const friend = async (userId: string, accept: boolean) => {
-    await social.friendRespond(token, userId, accept ? "accept" : "decline").catch(() => undefined);
-    load();
-  };
-
   const invites = list?.filter((c) => c.myStatus === "invited") ?? [];
   const active = list?.filter((c) => c.myStatus === "accepted") ?? [];
 
@@ -204,12 +160,12 @@ function SocialSection({ token }: { token: string }) {
         <div className="row">
           <h2 className="section-title"><IconTrophy size={20} aria-hidden /> {t("Challenges")}</h2>
           <span className="spacer" />
-          <Link to="/community" className="small">{t("alle")}</Link>
+          <Link to="/community?tab=challenges" className="small">{t("alle")}</Link>
         </div>
         {error && <div className="muted small">{t("Offline – Challenges und Neuigkeiten erscheinen, sobald du verbunden bist.")}</div>}
         {list && invites.length + active.length === 0 && (
           <div className="card small">
-            {tx("Gerade keine laufende Challenge. {join} oder einem Freund ein Arbeitsbuch schicken.", { join: <Link to="/community">{t("Wochen-Challenge mitmachen")}</Link> })}
+            {tx("Gerade keine laufende Challenge. {join} oder einem Freund ein Arbeitsbuch schicken.", { join: <Link to="/community?tab=challenges">{t("Wochen-Challenge mitmachen")}</Link> })}
           </div>
         )}
         <div className="home-grid">
@@ -243,64 +199,24 @@ function SocialSection({ token }: { token: string }) {
           })}
         </div>
       </section>
-
-      <NewsSection
-        news={news ?? []}
-        seen={seen}
-        onOpen={openTarget}
-        actions={(n) => n.kind === "friend_request" && n.actor && (
-          <span className="row">
-            <button className="small-btn primary" onClick={() => friend(n.actor!.id, true)}>{t("Annehmen")}</button>
-            <button className="small-btn" onClick={() => friend(n.actor!.id, false)}>{t("Ablehnen")}</button>
-          </span>
-        )}
-      />
     </>
   );
 }
 
-/** Neuigkeiten: Neues in der App und in den geladenen Sprachen, dazu Meldungen aus der Community. */
-function NewsSection({ news, seen, onOpen, actions }: { news: NotificationView[]; seen: number; onOpen?: (n: NotificationView) => void; actions?: (n: NotificationView) => ReactNode }) {
-  const { user } = useSession();
-  const [, setLang, learning] = useActiveLang();
-  const app = useAppNews(learning as LangCode[]);
-  const packs = usePacks();
-  const updates = Object.values(packs.metas).filter((m) => m.native === user.nativeLang && m.update && !packs.busy[`${m.lang}:${m.native}`]);
-  const unread = news.filter((n) => n.at > seen).length + app.filter((n) => n.unread).length + updates.length;
-  const empty = news.length + app.length + updates.length === 0;
-  const community = (list: NotificationView[]) =>
-    list.map((n, i) => (
-      <li key={`${n.kind}-${n.at}-${i}`} className={n.at > seen ? "unread" : ""}>
-        <button className="link news-item" onClick={() => onOpen?.(n)}>
-          {n.actor && <b>{n.actor.name} </b>}
-          {translateMessage(n.text)}
-          <span className="muted small"> · {ago(n.at)}</span>
-        </button>
-        {actions?.(n)}
-      </li>
-    ));
+/** Neuigkeiten auf der Startseite: nur, was nicht schon die Glocke meldet (Profil → Navigation). */
+function NewsSection({ kinds }: { kinds: NewsKinds }) {
+  const news = useNews(kinds);
+  const seen = useRef(news.markSeen);
+  seen.current = news.markSeen;
+  // Beim Verlassen gelten Neuigkeiten als gesehen.
+  useEffect(() => () => seen.current(), []);
+  if (!kinds.community && !kinds.app) return null;
   return (
     <section className="stack">
       <h2 className="section-title">
-        <IconBell size={20} aria-hidden /> {t("Neuigkeiten")} {unread > 0 && <span className="badge">{t("{n} neu", { n: unread })}</span>}
+        <IconBell size={20} aria-hidden /> {t("Neuigkeiten")} {news.unread > 0 && <span className="badge">{t("{n} neu", { n: news.unread })}</span>}
       </h2>
-      {empty ? <div className="card small muted">{t("Noch nichts Neues.")}</div> : (
-        <ul className="card news-list">
-          {updates.map((m) => (
-            <li key={`pack-${m.lang}`} className="unread">
-              <span className="news-item">{t("Neue Wörter und Inhalte für {lang} zum Herunterladen", { lang: langName(m.lang) })}</span>
-              <button className="small-btn primary" onClick={() => void applyUpdate(m.lang, m.native)}>{t("Aktualisieren")}</button>
-            </li>
-          ))}
-          {community(news.filter((n) => n.at > seen).slice(0, 8))}
-          {app.map((n) => (
-            <li key={n.id} className={n.unread ? "unread" : ""}>
-              <Link className="news-item" to={n.to} onClick={() => n.lang && setLang(n.lang)}>{n.text}</Link>
-            </li>
-          ))}
-          {community(news.filter((n) => n.at <= seen).slice(0, 8))}
-        </ul>
-      )}
+      {news.list.length + news.app.length + news.updates.length === 0 ? <div className="card small muted">{t("Noch nichts Neues.")}</div> : <NewsList news={news} />}
     </section>
   );
 }

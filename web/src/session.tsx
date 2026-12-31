@@ -15,6 +15,7 @@ export type ProfilePatch = {
   bio?: string;
   profilePublic?: boolean;
   showProgress?: boolean;
+  allowMessages?: boolean;
   nativeLang?: LangCode;
   learnLangs?: UserProfile["learnLangs"];
 };
@@ -79,6 +80,7 @@ function readLocalProfile(): UserProfile {
     learnLangs: [],
     profilePublic: true,
     showProgress: false,
+    allowMessages: true,
   };
   prefs.set(LOCAL_PROFILE_KEY, JSON.stringify(fresh));
   return fresh;

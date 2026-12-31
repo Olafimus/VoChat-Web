@@ -161,6 +161,7 @@ export interface PersonRef {
   name: string;
   avatarUrl: string | null;
   isPrivate: boolean;
+  canMessage: boolean;
 }
 
 export const media = {
@@ -214,6 +215,7 @@ export interface PublicUserView {
   score?: number | null;
   progress: { known: number; learning: number } | null;
   relation: { following: "none" | "requested" | "accepted"; followedBy: boolean; friend: "none" | "outgoing" | "incoming" | "accepted" };
+  canMessage: boolean;
 }
 
 /** Wortextraktion ist lesend und funktioniert ohne Konto. `suggest`: für unbekannte Wörter mögliche Lesefehler vorschlagen. */
@@ -359,6 +361,8 @@ export interface ConversationView {
   lastMessage: { id: number; authorId: string | null; preview: string; at: number } | null;
   unread: number;
   lastMessageAt: number;
+  /** Fehlt in älteren zwischengespeicherten Listen; nur `false` sperrt das Schreiben. */
+  canWrite?: boolean;
 }
 
 export interface ChatMessage {

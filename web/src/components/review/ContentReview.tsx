@@ -30,7 +30,7 @@ const FILTERS: { key: Status | "all"; label: string }[] = [
   { key: "all", label: t("Alle") },
 ];
 /** Selbst erstellte Schriftdaten gibt es nur für Persisch; Kana und Kanji kommen aus KanjiVG. */
-const GLYPH_REVIEW: LangCode[] = ["fa"];
+export const GLYPH_REVIEW: LangCode[] = ["fa"];
 
 /** Kurze Prüfsumme einer Fassung (FNV-1a, zweifach): erkennt, dass sich ein geprüfter Inhalt geändert hat. */
 function fingerprint(value: unknown): string {
@@ -48,8 +48,7 @@ function fingerprint(value: unknown): string {
  * Prüfansicht für Inhalte außerhalb des Wörterbuchs: Lektionen mit allen Aufgaben und Lösungen, bei Persisch auch
  * Buchstaben, verbundene Formen und Ziffern mit Strichfolge. Erklärungen stehen in der gewählten Prüfsprache.
  */
-export function ContentReview({ token, lang, glossLang }: { token: string; lang: LangCode; glossLang: LangCode }) {
-  const [kind, setKind] = useState<Kind>("lesson");
+export function ContentReview({ kind, token, lang, glossLang }: { kind: Kind; token: string; lang: LangCode; glossLang: LangCode }) {
   const [filter, setFilter] = useState<Status | "all">("open");
   const [verdicts, setVerdicts] = useState<Map<string, Verdict> | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -86,15 +85,6 @@ export function ContentReview({ token, lang, glossLang }: { token: string; lang:
 
   return (
     <div className="stack">
-      {GLYPH_REVIEW.includes(lang) && (
-        <div className="segmented" role="tablist" aria-label={t("Inhalt")}>
-          {(["lesson", "glyph"] as Kind[]).map((k) => (
-            <button key={k} role="tab" aria-selected={kind === k} className={kind === k ? "on" : ""} onClick={() => { setKind(k); setOpen(null); }}>
-              {k === "lesson" ? t("Grammatik") : t("Buchstaben")}
-            </button>
-          ))}
-        </div>
-      )}
       <div className="chips">
         {FILTERS.map((f) => (
           <button key={f.key} className={`chip ${filter === f.key ? "on" : ""}`} aria-pressed={filter === f.key} onClick={() => setFilter(f.key)}>{f.label}</button>

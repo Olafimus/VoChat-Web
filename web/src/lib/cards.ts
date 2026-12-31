@@ -136,6 +136,24 @@ export function uniqueByKey(values: readonly string[]): string[] {
 export const cardSearchKey = (c: CardRow): string =>
   lemmaKey([c.lemma, c.gloss ?? "", ...(c.glosses ?? []), ...(c.examples ?? []).flatMap((e) => [e.text, e.translation ?? ""]), c.note].join(" "));
 
+/** Eigene Wörter zu einer Suche: genau dieses Wort zuerst, dann Wortanfang, dann alles andere (Bedeutung, Beispiel, Notiz). */
+export function searchCards(cards: CardRow[], lang: string, query: string): CardRow[] {
+  const q = lemmaKey(query);
+  if (!q) return [];
+  const quality = (c: CardRow) => {
+    const word = lemmaKey(c.lemma);
+    const meanings = [c.gloss ?? "", ...(c.glosses ?? [])].map(lemmaKey);
+    if (word === q || meanings.includes(q)) return 0;
+    if (word.startsWith(q)) return 1;
+    return word.includes(q) || meanings.some((m) => m.startsWith(q)) ? 2 : 3;
+  };
+  return cards
+    .filter((c) => !c.deleted && c.lang === lang && cardSearchKey(c).includes(q))
+    .map((c) => ({ c, order: quality(c) }))
+    .sort((a, b) => a.order - b.order || a.c.lemma.localeCompare(b.c.lemma, lang))
+    .map((x) => x.c);
+}
+
 /** Karte zu einem Notiz-Verweis: zuerst über die ID, sonst über Sprache + Wortschlüssel. */
 export function resolveCardLink(cards: CardRow[], link: { id: string; key?: string }): CardRow | undefined {
   const live = cards.filter((c) => !c.deleted);

@@ -56,6 +56,7 @@ export {
   Languages as IconLanguages,
   BookA as IconDictionary,
   Search as IconSearch,
+  SlidersHorizontal as IconFilter,
   Settings2 as IconSettings,
   Info as IconInfo,
   Lightbulb as IconWhy,
