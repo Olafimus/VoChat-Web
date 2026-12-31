@@ -43,7 +43,6 @@
   "Neu laden": "Reload",
   "Als App installiert.": "Installed as an app.",
   "App installieren": "Install app",
-  "Als App installieren: in Safari auf „Teilen“ tippen und „Zum Home-Bildschirm“ wählen.": "Install as an app: in Safari, tap “Share” and choose “Add to Home Screen”.",
   "Installieren über das Browser-Menü („App installieren“ bzw. „Zum Startbildschirm hinzufügen“).": "Install via the browser menu (“Install app” or “Add to Home screen”).",
   "Lernsprache": "Learning language",
   "Fokussprache: {name}. Zum Wechseln öffnen": "Focus language: {name}. Open to switch",
@@ -356,5 +355,21 @@
   "noch {n} Tage, Frist {date}": {
     "one": "{n} more day, deadline {date}",
     "other": "{n} more days, deadline {date}"
-  }
+  },
+  "Auf iPhone oder iPad installieren": "Install on iPhone or iPad",
+  "Verstanden": "Got it",
+  "Apple erlaubt Webseiten keinen direkten Installationsknopf. Mit diesen Schritten klappt es:": "Apple does not let websites offer a direct install button. These steps will do it:",
+  "Öffne diese Seite zuerst in Safari. Im Browser innerhalb einer anderen App geht es nicht.": "Open this page in Safari first. It does not work in a browser inside another app.",
+  "Tippe auf „Teilen“ in der Adresszeile oder im Menü „…“.": "Tap “Share” in the address bar or in the “…” menu.",
+  "Tippe auf „Teilen“. Bei neueren iOS-Versionen steht es im Menü „…“ neben der Adresszeile.": "Tap “Share”. On newer iOS versions it is in the “…” menu next to the address bar.",
+  "Scrolle nach unten und wähle „Zum Home-Bildschirm“.": "Scroll down and choose “Add to Home Screen”.",
+  "Lass „Als Web-App öffnen“ eingeschaltet, falls es angezeigt wird, und tippe auf „Hinzufügen“.": "Leave “Open as Web App” switched on if you see it, then tap “Add”.",
+  "„Zum Home-Bildschirm“ fehlt? Dann öffne die Seite in Safari und nicht im privaten Modus.": "“Add to Home Screen” is missing? Open the page in Safari, and not in private mode.",
+  "„Zum Home-Bildschirm“ fehlt? Dann prüfe, ob du im privaten Modus bist.": "“Add to Home Screen” is missing? Check whether you are in private mode.",
+  "Die App hat auf dem iPhone einen eigenen Speicher. Melde dich dort mit deinem Konto an, damit dein Lernstand erscheint.": "On iPhone the app has its own storage. Sign in to your account there so your progress appears.",
+  "Nächste Schritte": "Next steps",
+  "Dein Stand": "Your progress",
+  "Alles zu dieser Sprache": "Everything for this language",
+  "Neu: eine eigene Seite für jede Sprache mit nächsten Schritten, Stand und Zielen": "New: a page for each language with next steps, progress and goals",
+  "Neu: Die Statistik zeigt jetzt alle Wörter, auch neue und solche im Aufbau": "New: statistics now cover all words, including new ones and those building up"
 }

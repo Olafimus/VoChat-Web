@@ -811,5 +811,14 @@
   "Merken": "ذخیره",
   "Details": "جزئیات",
   "Dieses Wort steht nicht im Wörterbuch (vielleicht ein Name). Kennst du die Bedeutung, kannst du es selbst eintragen.": "این کلمه در واژه‌نامه نیست (شاید یک نام باشد). اگر معنی‌اش را می‌دانی، خودت آن را وارد کن.",
-  "Neu: Wörter in Beispielsätzen antippen, übersetzen und gleich kennenlernen": "تازه: روی کلمه‌های جمله‌های نمونه بزن، ترجمه‌شان را ببین و همان‌جا با آن‌ها آشنا شو"
+  "Neu: Wörter in Beispielsätzen antippen, übersetzen und gleich kennenlernen": "تازه: روی کلمه‌های جمله‌های نمونه بزن، ترجمه‌شان را ببین و همان‌جا با آن‌ها آشنا شو",
+  "So steht es um deine Wörter": "وضعیت واژه‌های شما",
+  "Noch neu": "هنوز جدید",
+  "noch nie abgefragt": "هنوز پرسیده نشده",
+  "Im Aufbau": "در حال تثبیت",
+  "schon gelernt, wird noch gefestigt": "آموخته‌اید، هنوز در حال تثبیت",
+  "Dazu {n} ignorierte Wörter.": {
+    "one": "به‌علاوهٔ {n} واژهٔ نادیده‌گرفته.",
+    "other": "به‌علاوهٔ {n} واژهٔ نادیده‌گرفته."
+  }
 }

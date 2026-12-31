@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 /**
  * Installation als App und Updates des Service Workers.
  * - Chrome/Edge/Android: „beforeinstallprompt“ → eigener Installieren-Knopf.
- * - iOS/Safari: kein Prompt – Hinweis „Teilen → Zum Home-Bildschirm“.
+ * - iPhone/iPad: Kein Browser dort (auch nicht Chrome) kann die Installation anbieten; der Knopf öffnet eine Anleitung.
  * - Neue Version: Hinweis mit „Neu laden“, statt mitten in der Nutzung umzuschalten.
  */
 interface BeforeInstallPromptEvent extends Event {
@@ -70,6 +70,10 @@ export async function checkForUpdate(): Promise<"current" | "newer" | null> {
 export const isStandalone = () =>
   window.matchMedia?.("(display-mode: standalone)").matches || (navigator as Navigator & { standalone?: boolean }).standalone === true;
 export const isIos = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+/** Browser auf iPhone/iPad: „Teilen“ liegt je nach Browser woanders; Browser innerhalb anderer Apps können nicht installieren. */
+export const iosBrowser = (ua = navigator.userAgent): "safari" | "other" | "in-app" =>
+  /CriOS|FxiOS|EdgiOS|OPT\/|OPiOS|DuckDuckGo|Brave/i.test(ua) ? "other" : /Safari\//.test(ua) && !/Instagram|FBAN|FBAV|Line\//i.test(ua) ? "safari" : "in-app";
 
 export function usePwa() {
   const [, setTick] = useState(0);

@@ -8,7 +8,7 @@ const VIEWPORTS = [
   { name: "tablet", width: 768, height: 1024, isMobile: false },
   { name: "desktop", width: 1280, height: 800, isMobile: false },
 ];
-const ROUTES = ["/", "/chat", "/chat/assistant", "/vocab", "/learn", "/stats", "/scan", "/paths", "/community", "/profile"];
+const ROUTES = ["/", "/lang/fa", "/chat", "/chat/assistant", "/vocab", "/learn", "/stats", "/scan", "/paths", "/community", "/profile"];
 
 async function audit(page, label) {
   return page.evaluate((label) => {

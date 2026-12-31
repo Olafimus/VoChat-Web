@@ -1,5 +1,6 @@
 const { chromium } = require("playwright");
 const introduced = require("./introduced.cjs");
+// VIEWPORT=mobile|tablet|desktop für nur eine Breite.
 // Startseite, Lernplaner („warum?“, Intervall-Vorschau), Statistik, Lernverlauf einer Karte und
 // eigene Aufnahme (simuliertes Mikrofon). Voraussetzung: Backend mit MEDIA_DRIVER=local und Web laufen.
 const BASE = process.env.BASE_URL || "http://localhost:41730";
@@ -17,7 +18,7 @@ const overflow = (page) =>
 
 (async () => {
   const browser = await chromium.launch({ channel: "chrome", args: ["--use-fake-ui-for-media-stream", "--use-fake-device-for-media-stream"] });
-  for (const vp of VIEWPORTS) {
+  for (const vp of VIEWPORTS.filter((v) => !process.env.VIEWPORT || v.name === process.env.VIEWPORT)) {
     const ctx = await browser.newContext({ locale: "de-DE", viewport: { width: vp.width, height: vp.height }, isMobile: !!vp.isMobile, hasTouch: !!vp.hasTouch, permissions: ["microphone"] });
     const page = await ctx.newPage();
     // Angebot, die Sprache aufs Gerät zu laden, überspringen (geprüft in packs.cjs).

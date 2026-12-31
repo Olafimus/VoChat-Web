@@ -811,5 +811,14 @@
   "Merken": "Save",
   "Details": "Details",
   "Dieses Wort steht nicht im Wörterbuch (vielleicht ein Name). Kennst du die Bedeutung, kannst du es selbst eintragen.": "This word isn’t in the dictionary (it may be a name). If you know the meaning, you can add it yourself.",
-  "Neu: Wörter in Beispielsätzen antippen, übersetzen und gleich kennenlernen": "New: tap words in example sentences to translate them and get to know them right away"
+  "Neu: Wörter in Beispielsätzen antippen, übersetzen und gleich kennenlernen": "New: tap words in example sentences to translate them and get to know them right away",
+  "So steht es um deine Wörter": "How your words are doing",
+  "Noch neu": "Still new",
+  "noch nie abgefragt": "never asked yet",
+  "Im Aufbau": "Building up",
+  "schon gelernt, wird noch gefestigt": "learned, still settling in",
+  "Dazu {n} ignorierte Wörter.": {
+    "one": "Plus {n} ignored word.",
+    "other": "Plus {n} ignored words."
+  }
 }

@@ -3,6 +3,9 @@ import { isLangCode, type LangCode } from "@vochat/shared";
 import { useSession } from "../session";
 import { prefs } from "./prefs";
 
+/** Sprachen mit Grammatik-Lektionen. */
+export const GRAMMAR_LESSONS: LangCode[] = ["de", "ja", "fa"];
+
 const KEY = "vochat.activeLang";
 const listeners = new Set<() => void>();
 const subscribe = (fn: () => void) => {

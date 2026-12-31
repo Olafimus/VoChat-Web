@@ -1,6 +1,6 @@
 const { chromium } = require("playwright");
-// Startseite: Ist für heute alles erledigt, führt die ganze Karte trotzdem zum Lernen – erst mit Auswahl, dann weiter.
-// BASE_URL z. B. http://localhost:41730
+// Startseite: Die ganze Karte führt zur Seite der Sprache; von dort geht es zum Lernen, auch wenn für heute alles erledigt ist (dann mit Auswahl).
+// BASE_URL z. B. http://localhost:41730, VIEWPORT=mobile für eine Breite
 const BASE = process.env.BASE_URL || "http://localhost:41730";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
 const assert = (cond, msg) => {
@@ -10,7 +10,7 @@ const assert = (cond, msg) => {
 (async () => {
   const browser = await chromium.launch({ channel: "chrome" });
   try {
-    for (const vp of [{ name: "mobile", width: 375, height: 812 }, { name: "tablet", width: 768, height: 1024 }, { name: "desktop", width: 1280, height: 800 }]) {
+    for (const vp of [{ name: "mobile", width: 375, height: 812 }, { name: "tablet", width: 768, height: 1024 }, { name: "desktop", width: 1280, height: 800 }].filter((v) => !process.env.VIEWPORT || v.name === process.env.VIEWPORT)) {
       const ctx = await browser.newContext({ locale: "de-DE", viewport: { width: vp.width, height: vp.height }, colorScheme: "dark" });
       const page = await ctx.newPage();
       const errors = [];
@@ -35,6 +35,13 @@ const assert = (cond, msg) => {
           tx.onerror = () => reject(tx.error);
         };
       }), due);
+      /** Die vier Gruppen zählen zusammen jedes Wort genau einmal. */
+      const groups = async (where) => {
+        const read = (name) => page.locator(".tile").filter({ has: page.locator(".tile-label").getByText(name, { exact: true }) }).locator(".tile-value").innerText();
+        const values = [];
+        for (const name of ["Noch neu", "Im Aufbau", "Sitzt sicher", "Gefährdet"]) values.push(Number(await read(name)));
+        assert(values.reduce((a, b) => a + b, 0) === 3, `${vp.name}: ${where} zeigt alle 3 Wörter (${values.join(" + ")})`);
+      };
       /** Echter Mausklick in die linke obere Ecke der Karte, weit weg vom Knopf. */
       const clickCorner = async () => {
         const later = page.getByRole("dialog").getByRole("button", { name: "Später" });
@@ -53,10 +60,18 @@ const assert = (cond, msg) => {
       await page.getByText("Alles erledigt").waitFor();
       await page.screenshot({ path: `${SHOTS}/${vp.name}-home.png` });
       await clickCorner();
+      await page.waitForURL(/\/lang\/fa$/, { timeout: 5000 });
+      await page.getByRole("heading", { name: "Nächste Schritte" }).waitFor();
+      assert((await page.locator(".next-step").count()) >= 9, `${vp.name}: Sprachseite zeigt nächste Schritte und alle Bereiche`);
+      await page.waitForTimeout(500);
+      assert(!(await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth)), `${vp.name}: Sprachseite ohne horizontalen Überlauf`);
+      await page.screenshot({ path: `${SHOTS}/${vp.name}-lang.png`, fullPage: true });
+      await groups("Sprachseite");
+      await page.getByRole("button", { name: "Weiter lernen" }).click();
       await page.waitForURL(/\/learn$/, { timeout: 5000 });
       const ahead = page.getByRole("button", { name: "Wiederholungen vorziehen" });
       await ahead.waitFor();
-      assert(true, `${vp.name}: Karte öffnet das Lernen mit Auswahl`);
+      assert(true, `${vp.name}: „Weiter lernen“ öffnet die Auswahl`);
       assert(!(await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth)), `${vp.name}: kein horizontaler Überlauf`);
       await page.waitForTimeout(400);
       await page.screenshot({ path: `${SHOTS}/${vp.name}-choice.png` });
@@ -69,6 +84,8 @@ const assert = (cond, msg) => {
       await page.goto(BASE + "/", { waitUntil: "load" });
       await page.getByRole("button", { name: /Lernblock starten/ }).waitFor();
       await clickCorner();
+      await page.waitForURL(/\/lang\/fa$/, { timeout: 5000 });
+      await page.getByRole("button", { name: /Lernblock starten/ }).click();
       await page.waitForURL(/\/learn$/, { timeout: 5000 });
       await page.locator(".flashcard").waitFor();
       assert((await ahead.count()) === 0, `${vp.name}: ist etwas fällig, geht es ohne Auswahl los`);
@@ -81,6 +98,8 @@ const assert = (cond, msg) => {
       assert(/FA → DE · Tippen · alles für heute/.test(summary), `${vp.name}: Einstellungen gemerkt (${summary.trim()})`);
       await page.goto(BASE + "/stats", { waitUntil: "load" });
       await page.locator("select").first().waitFor();
+      await groups("Statistik");
+      await page.screenshot({ path: `${SHOTS}/${vp.name}-stats.png` });
       const values = await page.locator("select").evaluateAll((list) => list.map((s) => s.value));
       assert(["recognize", "type", "all"].every((v) => values.includes(v)), `${vp.name}: gleiche Werte unter Statistik`);
       assert(errors.length === 0, `${vp.name}: keine Seitenfehler ${errors.join("; ")}`);

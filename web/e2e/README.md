@@ -25,6 +25,8 @@ SHOTS_DIR=screenshots node web/e2e/learn-answers.cjs
 SHOTS_DIR=screenshots node web/e2e/letters.cjs
 SHOTS_DIR=screenshots node web/e2e/draw-words.cjs       # Lernmodus „Malen“
 SHOTS_DIR=screenshots node web/e2e/intro.cjs
+SHOTS_DIR=screenshots node web/e2e/home-continue.cjs    # Startseite → Seite der Sprache → Lernen (VIEWPORT=mobile für eine Breite)
+SHOTS_DIR=screenshots UI=de node web/e2e/install-ios.cjs # Installationsanleitung auf dem iPhone, Sprachwechsel auf der Sprachseite
 SHOTS_DIR=screenshots node web/e2e/grammar.cjs
 SHOTS_DIR=screenshots node web/e2e/glyph-update.cjs     # nach einem Update keine alten Zeichendaten; braucht Build und `vite preview`
 SHOTS_DIR=screenshots node web/e2e/japanese-start.cjs   # Japanisch von null: Schriftfrage, Romaji, Lernpfad, fünf Kacheln (VIEWPORT=mobile für eine Breite)

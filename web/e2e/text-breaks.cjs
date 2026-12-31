@@ -91,7 +91,7 @@ async function run(browser, ui) {
     await check(route);
   };
   if (!ONLY) {
-  for (const r of ["/", "/chat", "/chat/assistant", "/vocab", "/paths", "/collections", "/community", "/stats", "/goals", "/notes", "/review", "/scan", "/profile", "/about", "/welcome"]) await visit(r);
+  for (const r of ["/", "/lang/fa", "/chat", "/chat/assistant", "/vocab", "/paths", "/collections", "/community", "/stats", "/goals", "/notes", "/review", "/scan", "/profile", "/about", "/welcome"]) await visit(r);
   for (const s of ["farsi", "farsi_forms", "farsi_digits", "hiragana", "katakana", "kanji"]) await visit(`/glyphs?script=${s}`, ".glyph-grid button");
   await visit("/learn", ".flashcard");
   await page.locator(".learn-summary").click();

@@ -43,7 +43,6 @@
   "Neu laden": "بارگذاری دوباره",
   "Als App installiert.": "به‌صورت برنامه نصب شده است.",
   "App installieren": "نصب برنامه",
-  "Als App installieren: in Safari auf „Teilen“ tippen und „Zum Home-Bildschirm“ wählen.": "نصب به‌صورت برنامه: در Safari روی «Share» بزنید و «Add to Home Screen» را انتخاب کنید.",
   "Installieren über das Browser-Menü („App installieren“ bzw. „Zum Startbildschirm hinzufügen“).": "از منوی مرورگر نصب کنید («نصب برنامه» یا «افزودن به صفحهٔ اصلی»).",
   "Lernsprache": "زبان یادگیری",
   "Fokussprache: {name}. Zum Wechseln öffnen": "زبان در تمرکز: {name}. برای تغییر باز کنید",
@@ -341,5 +340,21 @@
   "noch {n} Tage, Frist {date}": {
     "one": "{n} روز مانده، مهلت {date}",
     "other": "{n} روز مانده، مهلت {date}"
-  }
+  },
+  "Auf iPhone oder iPad installieren": "نصب روی آیفون یا آیپد",
+  "Verstanden": "متوجه شدم",
+  "Apple erlaubt Webseiten keinen direkten Installationsknopf. Mit diesen Schritten klappt es:": "اپل به وب‌سایت‌ها اجازهٔ دکمهٔ نصب مستقیم نمی‌دهد. با این مراحل نصب کنید:",
+  "Öffne diese Seite zuerst in Safari. Im Browser innerhalb einer anderen App geht es nicht.": "ابتدا این صفحه را در Safari باز کنید. در مرورگرِ داخل برنامه‌های دیگر ممکن نیست.",
+  "Tippe auf „Teilen“ in der Adresszeile oder im Menü „…“.": "در نوار نشانی یا در منوی «…» روی «Share» بزنید.",
+  "Tippe auf „Teilen“. Bei neueren iOS-Versionen steht es im Menü „…“ neben der Adresszeile.": "روی «Share» بزنید. در نسخه‌های جدیدتر iOS این گزینه در منوی «…» کنار نوار نشانی است.",
+  "Scrolle nach unten und wähle „Zum Home-Bildschirm“.": "به پایین بروید و «Add to Home Screen» را انتخاب کنید.",
+  "Lass „Als Web-App öffnen“ eingeschaltet, falls es angezeigt wird, und tippe auf „Hinzufügen“.": "اگر گزینهٔ «Open as Web App» را می‌بینید، روشن بگذارید و روی «Add» بزنید.",
+  "„Zum Home-Bildschirm“ fehlt? Dann öffne die Seite in Safari und nicht im privaten Modus.": "«Add to Home Screen» را نمی‌بینید؟ صفحه را در Safari و خارج از حالت خصوصی باز کنید.",
+  "„Zum Home-Bildschirm“ fehlt? Dann prüfe, ob du im privaten Modus bist.": "«Add to Home Screen» را نمی‌بینید؟ بررسی کنید که در حالت خصوصی نباشید.",
+  "Die App hat auf dem iPhone einen eigenen Speicher. Melde dich dort mit deinem Konto an, damit dein Lernstand erscheint.": "برنامه در آیفون حافظهٔ جداگانه‌ای دارد. در آن وارد حساب کاربری خود شوید تا پیشرفت شما نمایش داده شود.",
+  "Nächste Schritte": "قدم‌های بعدی",
+  "Dein Stand": "پیشرفت شما",
+  "Alles zu dieser Sprache": "همه‌چیز دربارهٔ این زبان",
+  "Neu: eine eigene Seite für jede Sprache mit nächsten Schritten, Stand und Zielen": "جدید: صفحه‌ای جداگانه برای هر زبان با قدم‌های بعدی، پیشرفت و هدف‌ها",
+  "Neu: Die Statistik zeigt jetzt alle Wörter, auch neue und solche im Aufbau": "جدید: آمار اکنون همهٔ واژه‌ها را نشان می‌دهد، حتی واژه‌های جدید و در حال تثبیت"
 }

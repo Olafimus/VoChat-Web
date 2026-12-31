@@ -71,6 +71,8 @@ export {
   SpellCheck as IconGrammar,
   Music as IconMusic,
   Shapes as IconTheme,
+  Share as IconShareIos,
+  SquarePlus as IconAddToHome,
 } from "lucide-react";
 
 /** Serie/Streak-Symbol im Lucide-Stil: Flamme mit Häkchen. */

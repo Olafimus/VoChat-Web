@@ -12,6 +12,7 @@ import { ProfilePage } from "./pages/ProfilePage";
 import { ScanPage } from "./pages/ScanPage";
 import { StatsPage } from "./pages/StatsPage";
 import { HomePage } from "./pages/HomePage";
+import { LangPage } from "./pages/LangPage";
 import { ChatsPage } from "./pages/ChatsPage";
 import { ConversationPage } from "./pages/ConversationPage";
 import { AdminPage } from "./pages/AdminPage";
@@ -41,6 +42,7 @@ export function App() {
         <Route path="welcome" element={<OnboardingPage />} />
         <Route element={<Layout />}>
           <Route index element={<Home />} />
+          <Route path="lang/:lang?" element={<LangPage />} />
           <Route path="chat" element={<ChatsPage />} />
           <Route path="chat/assistant" element={<ChatPage />} />
           <Route path="chat/:id" element={<ConversationPage />} />

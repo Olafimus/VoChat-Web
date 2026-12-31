@@ -14,6 +14,8 @@ export interface AppNews {
 }
 
 const ITEMS: AppNews[] = [
+  { id: "2026-12-lang-page", text: t("Neu: eine eigene Seite für jede Sprache mit nächsten Schritten, Stand und Zielen"), to: "/lang" },
+  { id: "2026-12-word-groups", text: t("Neu: Die Statistik zeigt jetzt alle Wörter, auch neue und solche im Aufbau"), to: "/stats" },
   { id: "2026-12-tap-words", text: t("Neu: Wörter in Beispielsätzen antippen, übersetzen und gleich kennenlernen"), to: "/learn?mode=intro" },
   { id: "2026-12-ja-romaji", text: t("Neu: Japanisch mit Furigana über den Kanji und in Romaji, auch zum Eintippen (abschaltbar beim Lernen und im Profil)"), to: "/learn", langs: ["ja"], lang: "ja" },
   { id: "2026-12-ja-start", text: t("Neu: sanfter Einstieg in Japanisch – erste Wörter, Hiragana, Katakana, dann die ersten Kanji"), to: "/paths", langs: ["ja"], lang: "ja" },

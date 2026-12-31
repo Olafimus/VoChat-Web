@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
-import { APP_BUILD, checkForUpdate, usePwa } from "../lib/pwa";
+import { APP_BUILD, checkForUpdate, iosBrowser, usePwa } from "../lib/pwa";
 import { t, uiLocale } from "../lib/i18n";
-import { IconDone, IconInstall } from "./icons";
+import { IconAddToHome, IconDone, IconInstall, IconShareIos } from "./icons";
+import { Modal } from "./Modal";
 
 /** Hinweis bei neuer Version (Service Worker) – erst auf Klick wird neu geladen. */
 export function PwaUpdateBanner() {
@@ -49,19 +50,42 @@ export function AppVersion() {
   );
 }
 
-/** „Als App installieren“ – Knopf (Chrome/Edge/Android) oder Anleitung (iOS). */
+/** „Als App installieren“ – Knopf: installiert direkt (Chrome/Edge/Android) oder öffnet die Anleitung (iPhone/iPad). */
 export function InstallApp({ compact = false }: { compact?: boolean }) {
   const pwa = usePwa();
+  const [guide, setGuide] = useState(false);
   if (pwa.installed) return compact ? null : <div className="muted small icon-line"><IconDone size={15} aria-hidden /> {t("Als App installiert.")}</div>;
-  if (pwa.canInstall)
+  if (pwa.canInstall || pwa.iosHint)
     return (
-      <button className={compact ? "button" : "primary"} onClick={() => void pwa.install()}>
-        <IconInstall size={16} aria-hidden /> {t("App installieren")}
-      </button>
+      <>
+        <button className={compact ? "button" : "primary"} onClick={() => (pwa.canInstall ? void pwa.install() : setGuide(true))}>
+          <IconInstall size={16} aria-hidden /> {t("App installieren")}
+        </button>
+        {guide && <IosInstallGuide onClose={() => setGuide(false)} />}
+      </>
     );
-  if (pwa.iosHint)
-    return <div className="muted small icon-line"><IconInstall size={15} aria-hidden /> {t("Als App installieren: in Safari auf „Teilen“ tippen und „Zum Home-Bildschirm“ wählen.")}</div>;
   return compact ? null : (
     <div className="muted small">{t("Installieren über das Browser-Menü („App installieren“ bzw. „Zum Startbildschirm hinzufügen“).")}</div>
+  );
+}
+
+/** Installation auf iPhone und iPad: nur von Hand über das Teilen-Menü möglich, deshalb Schritt für Schritt. */
+function IosInstallGuide({ onClose }: { onClose: () => void }) {
+  const browser = iosBrowser();
+  return (
+    <Modal label={t("Auf iPhone oder iPad installieren")} size="sm" className="install-guide" onClose={onClose} footer={<button className="primary" onClick={onClose}>{t("Verstanden")}</button>}>
+      <p className="muted">{t("Apple erlaubt Webseiten keinen direkten Installationsknopf. Mit diesen Schritten klappt es:")}</p>
+      <ol className="install-steps">
+        {browser === "in-app" && <li><span>{t("Öffne diese Seite zuerst in Safari. Im Browser innerhalb einer anderen App geht es nicht.")}</span></li>}
+        <li>
+          <span>{browser === "other" ? t("Tippe auf „Teilen“ in der Adresszeile oder im Menü „…“.") : t("Tippe auf „Teilen“. Bei neueren iOS-Versionen steht es im Menü „…“ neben der Adresszeile.")}</span>
+          <IconShareIos size={22} aria-hidden />
+        </li>
+        <li><span>{t("Scrolle nach unten und wähle „Zum Home-Bildschirm“.")}</span><IconAddToHome size={22} aria-hidden /></li>
+        <li><span>{t("Lass „Als Web-App öffnen“ eingeschaltet, falls es angezeigt wird, und tippe auf „Hinzufügen“.")}</span></li>
+      </ol>
+      <p className="muted small">{browser === "other" ? t("„Zum Home-Bildschirm“ fehlt? Dann öffne die Seite in Safari und nicht im privaten Modus.") : t("„Zum Home-Bildschirm“ fehlt? Dann prüfe, ob du im privaten Modus bist.")}</p>
+      <p className="muted small">{t("Die App hat auf dem iPhone einen eigenen Speicher. Melde dich dort mit deinem Konto an, damit dein Lernstand erscheint.")}</p>
+    </Modal>
   );
 }

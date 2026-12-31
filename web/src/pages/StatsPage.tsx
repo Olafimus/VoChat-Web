@@ -1,9 +1,9 @@
-import { IconAlert, IconCards, IconCheck, IconShield, IconStreak, IconTarget } from "../components/icons";
+import { IconAlert, IconCards, IconCheck, IconShield, IconSparkles, IconStreak, IconTarget, IconTrend, IconVocab } from "../components/icons";
 import type { ReactNode } from "react";
 import { useMemo } from "react";
 import { Link } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
-import { buildPlan, computeInsights, computeStats, hasGlyphLearning, type Cefr } from "@vochat/shared";
+import { buildPlan, computeInsights, computeStats, hasGlyphLearning, type Cefr, type LearningStats } from "@vochat/shared";
 import { AreaChart, BarChart, Heatmap, Meter } from "../components/charts";
 import { AutoAdvanceSelect } from "../components/AutoAdvanceSelect";
 import { useSession } from "../session";
@@ -72,12 +72,15 @@ export function StatsPage() {
       <div className="tiles">
         <Tile accent icon={<IconCards size={17} />} label={t("Heute dran")} value={num(plan.relearn + plan.due + plan.newAllowed)} hint={`${tn(plan.due + plan.relearn, "{n} Wiederholung", "{n} Wiederholungen")} · ${t("{n} neu", { n: plan.newAllowed })} · ≈ ${t("{n} Min.", { n: plan.minutes })}`} />
         <Tile tone="qt-lime" icon={<IconStreak size={17} />} label={t("Serie")} value={num(stats.streakDays)} hint={t("Tage in Folge gelernt")} />
-        <Tile icon={<IconShield size={17} />} label={t("Sitzt sicher")} value={num(stats.safeNow)} hint={t("mehrfach gewusst, hält ≥ 3 Wochen")} />
-        <Tile tone="qt-coral" icon={<IconAlert size={17} />} label={t("Gefährdet")} value={num(stats.atRisk)} hint={t("Erinnerung unter 70 %")} />
         <Tile icon={<IconTarget size={17} />} label={t("Behaltensquote")} value={pct(stats.retention.rate)} hint={`${t("nach ≥ 1 Tag Pause")} · ${t("Ziel {value}", { value: pct(settings.retention) })} · ${t("{n} Antworten", { n: stats.retention.n })}`} />
         <Tile tone="qt-lime" icon={<IconCheck size={17} />} label={t("Heute")} value={num(stats.today.reviews)} hint={`${t("Antworten")} · ${t("{n} richtig", { n: stats.today.correct })} · ${t("{n} Min.", { n: stats.today.minutes })}`} />
       </div>
       {plan.notes.length > 0 && <div className="muted small">{plan.notes.join(" ")}</div>}
+      <h2 className="section-title"><IconVocab size={20} aria-hidden /> {t("So steht es um deine Wörter")}</h2>
+      <div className="tiles">
+        <WordGroupTiles stats={stats} />
+      </div>
+      <IgnoredNote stats={stats} />
       <div className="row">
         <Link to="/learn" className="button primary">{t("Lernblock starten")}</Link>
       </div>
@@ -318,7 +321,25 @@ export function StatsPage() {
   );
 }
 
-function Tile({ label, value, hint, icon, accent, tone = "qt-violet" }: { label: string; value: string; hint: string; icon?: ReactNode; accent?: boolean; tone?: string }) {
+/** Alle Wörter einer Sprache in vier Gruppen, die zusammen jedes nicht ignorierte Wort genau einmal zählen. */
+export function WordGroupTiles({ stats }: { stats: LearningStats }) {
+  return (
+    <>
+      <Tile icon={<IconSparkles size={17} />} label={t("Noch neu")} value={num(stats.untouched)} hint={t("noch nie abgefragt")} />
+      <Tile tone="qt-lime" icon={<IconTrend size={17} />} label={t("Im Aufbau")} value={num(stats.building)} hint={t("schon gelernt, wird noch gefestigt")} />
+      <Tile icon={<IconShield size={17} />} label={t("Sitzt sicher")} value={num(stats.safeNow)} hint={t("mehrfach gewusst, hält ≥ 3 Wochen")} />
+      <Tile tone="qt-coral" icon={<IconAlert size={17} />} label={t("Gefährdet")} value={num(stats.atRisk)} hint={t("Erinnerung unter 70 %")} />
+    </>
+  );
+}
+
+/** Ignorierte Wörter stehen in keiner der vier Gruppen. */
+export function IgnoredNote({ stats }: { stats: LearningStats }) {
+  if (stats.cards.ignored === 0) return null;
+  return <div className="muted small">{tn(stats.cards.ignored, "Dazu {n} ignoriertes Wort.", "Dazu {n} ignorierte Wörter.")}</div>;
+}
+
+export function Tile({ label, value, hint, icon, accent, tone = "qt-violet" }: { label: string; value: string; hint: string; icon?: ReactNode; accent?: boolean; tone?: string }) {
   return (
     <div className={`tile ${accent ? "accent" : ""}`}>
       {icon && <span className={`tile-icon ${accent ? "" : tone}`}>{icon}</span>}

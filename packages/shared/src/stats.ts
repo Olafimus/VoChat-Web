@@ -38,6 +38,10 @@ export interface LearningStats {
   /** Karten, die sicher sitzen (`isSafe`: mehrfach gewusst, stabil, Erinnerung jetzt ≥ 90 %) bzw. unter 70 % gefährdet sind. */
   safeNow: number;
   atRisk: number;
+  /** Gelernt, aber weder sicher noch gefährdet. Mit `safeNow`, `atRisk` und `untouched` steht jede nicht ignorierte Karte in genau einer Gruppe. */
+  building: number;
+  /** Noch nie abgefragt. */
+  untouched: number;
   /** Echte Behaltensquote: Antworten nach mindestens einem Tag Pause. */
   retention: { rate: number | null; n: number };
   /** Antworten am selben Tag (z. B. nach einem Fehler) – zählen wenig für das Langzeitgedächtnis. */
@@ -70,6 +74,8 @@ export function computeStats(cards: StatsCard[], reviews: StatsReview[], now: nu
   const counts = { total: 0, ignored: 0, new: 0, learning: 0, review: 0, mastered: 0 };
   let safeNow = 0;
   let atRisk = 0;
+  let building = 0;
+  let untouched = 0;
   const stabilities: number[] = [];
   let retRight = 0;
   let retN = 0;
@@ -88,8 +94,9 @@ export function computeStats(cards: StatsCard[], reviews: StatsReview[], now: nu
       const r = retrievability((now - c.lastReviewAt) / DAY_MS, c.stability);
       if (isSafe(c, r)) safeNow++;
       else if (r < 0.7) atRisk++;
+      else building++;
       stabilities.push(c.stability);
-    }
+    } else untouched++;
     const history = (byCard.get(c.id) ?? []).filter((r) => !c.resetAt || r.at >= c.resetAt);
     const real = history.filter((r) => !r.manual);
     // Vorhersage vor jeder echten Antwort mit dem Zustand aus allen vorherigen Antworten
@@ -145,6 +152,8 @@ export function computeStats(cards: StatsCard[], reviews: StatsReview[], now: nu
     cards: counts,
     safeNow,
     atRisk,
+    building,
+    untouched,
     retention: { rate: retN ? retRight / retN : null, n: retN },
     sameDay: { rate: sameN ? sameRight / sameN : null, n: sameN },
     calibration: BINS.map(([, , label], i) => ({

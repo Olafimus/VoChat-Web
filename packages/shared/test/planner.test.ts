@@ -157,6 +157,23 @@ describe("stats", () => {
   });
 });
 
+describe("word groups", () => {
+  it("puts every card that is not ignored into exactly one group", () => {
+    const card = (id: string, status: "new" | "learning" | "review", stability: number, daysAgo: number | null, ignored = false) =>
+      ({ id, status, stability, lastReviewAt: daysAgo === null ? null : now - daysAgo * DAY_MS, ignored });
+    const s = computeStats([
+      card("safe", "review", 60, 1),
+      card("lost", "review", 1, 60),
+      card("fresh", "learning", 2, 0),
+      card("middle", "review", 10, 5),
+      card("unseen", "new", 0, null),
+      card("ignored", "review", 60, 1, true),
+    ], [], now, today);
+    expect([s.untouched, s.building, s.safeNow, s.atRisk, s.cards.ignored]).toEqual([1, 2, 1, 1, 1]);
+    expect(s.untouched + s.building + s.safeNow + s.atRisk + s.cards.ignored).toBe(s.cards.total);
+  });
+});
+
 import { computeInsights } from "../src/stats.js";
 describe("insights", () => {
   it("builds heatmap, growth, stability buckets, hours and hardest words", () => {

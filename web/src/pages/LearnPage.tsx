@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
 import {
@@ -27,16 +27,15 @@ import {
   type Cefr,
   type PlanItem,
   type PlannerSettings,
-  type RoadmapStation,
   wordRomaji,
 } from "@vochat/shared";
 import { useSession } from "../session";
 import { useActiveLang } from "../lib/lang";
 import { addGloss, allGlosses, cardGlossLang, learnGlosses, foreignGlossLang, markIntroduced, markKnown, recordAnswer, setIgnored } from "../lib/cards";
 import { createFocus, readFocus, saveFocus } from "../lib/focus";
-import { langName, localText, num, t, tn, tx, uiLocale } from "../lib/i18n";
+import { langName, num, t, tn, tx, uiLocale } from "../lib/i18n";
 import { IntroTask } from "../components/IntroTask";
-import { addCardOf, MEDIA_LABEL } from "../components/WordList";
+import { addCardOf } from "../components/WordList";
 import { CardExtras } from "../components/CardExtras";
 import { answerMode, answerPatch, formatDays, historyOf, plannerSettings, readLearning, scheduleFor, startOfToday, toPlannerCard, useLearningSettings, writeLearning, type LearningSettings } from "../lib/learning";
 import { AutoAdvanceSelect } from "../components/AutoAdvanceSelect";
@@ -50,16 +49,12 @@ import { useDisplay, writeDisplay } from "../lib/display";
 import { playPronunciation } from "../lib/audio";
 import { judgeWord, kanaReading } from "../lib/kana";
 import { otherRightWord } from "../lib/synonyms";
-import { IconChats, IconCheck, IconMore, IconFlame, IconGrammar, IconLanguages, IconMusic, IconPaths, IconScan, IconSettings, IconStats, IconTheme } from "../components/icons";
-import { dict } from "../lib/dict";
-import { glyphStation, isBasicScript, readScriptKnown, stationSeen, useGlyphProgress } from "../lib/glyphs";
+import { IconCheck, IconMore, IconFlame, IconLanguages, IconSettings, IconStats } from "../components/icons";
+import { NextSteps } from "../components/NextSteps";
 import { PageHeader } from "../components/PageHeader";
 import { IconCards } from "../components/icons";
 import { FormTask } from "../components/forms/FormTask";
 import { introduceForm, prefetchCandidates, recordFormAnswer, slotsFor, toFormCard, useFormRows } from "../lib/forms";
-
-/** Sprachen mit Grammatik-Lektionen. */
-const GRAMMAR_LESSONS: LangCode[] = ["de", "ja", "fa"];
 
 const DIR_HINT: Record<DirectionPref, string> = {
   auto: t("Neue Wörter erst erkennen, bei Wiederholungen auch andersherum – je nachdem, welche Richtung schwächer ist"),
@@ -985,112 +980,6 @@ export function LearnPage() {
 
 /** Ganze Zahl von `min` bis `max` (beide eingeschlossen). */
 const randomBetween = (min: number, max: number) => min + Math.floor(Math.random() * (max - min + 1));
-
-/** Nummerierter Titel eines Lernpfad-Schritts in den Oberflächensprachen („Schritt 3: …“). */
-const STEP_PREFIX = /^(?:Schritt|Step|گام|مرحلهٔ|مرحله) [\d۰-۹]+: /; // i18n-ok
-
-/**
- * Empfehlungen nach einer Runde: der nächste offene Lernpfad-Schritt (Schrift oder Wörter),
- * dazu Abwechslung aus dem Lernpfad (Thema, Lied), Wörter im Chat anwenden, Statistik. Ein Wort-Schritt gilt grob als erledigt, wenn man
- * mindestens so viele Wörter hat wie die Schritte bis dahin zusammen.
- */
-function NextSteps({ lang, cardCount, freshLeft }: { lang: LangCode; cardCount: number; freshLeft: number }) {
-  const { user } = useSession();
-  const [stations, setStations] = useState<RoadmapStation[] | null>(null);
-  useEffect(() => {
-    let alive = true;
-    dict.roadmap(lang, user.nativeLang).then((s) => alive && setStations(s)).catch(() => undefined);
-    return () => { alive = false; };
-  }, [lang, user.nativeLang]);
-  const glyphRows = useGlyphProgress(lang);
-
-  const next = useMemo(() => {
-    if (!stations) return null;
-    let words = 0;
-    for (const [at, s] of stations.entries()) {
-      if (s.kind === "glyphs") {
-        if (isBasicScript(s) && readScriptKnown(lang)) continue;
-        const { total, to, label } = glyphStation(s);
-        const done = stationSeen(s, glyphRows.values());
-        // Wer schon viele Wörter kann, liest die Schrift längst.
-        if (done < total && (done > 0 || cardCount < 100))
-          return { at, to, label: t("{script} üben", { script: label }), hint: t("{seen} von {total} Zeichen geübt", { seen: done, total }) };
-        continue;
-      }
-      const c = s.kind === "words" ? s.path : s.collection;
-      words += c.itemCount;
-      if (cardCount < words) {
-        const title = localText(c.titleText ?? c.title);
-        return s.kind === "words"
-          ? { at, to: "/paths", label: STEP_PREFIX.test(title) ? t("Nächste Wörter: {title}", { title: title.replace(STEP_PREFIX, "") }) : title, hint: t("{n} Wörter im Lernpfad", { n: c.itemCount }) }
-          : { at, to: `/collections?open=${encodeURIComponent(c.id)}`, label: title, hint: localText(s.noteText ?? s.note) };
-      }
-    }
-    return null;
-  }, [stations, glyphRows, cardCount, lang]);
-
-  // Abwechslung: das nächste Thema und das nächste Lied (Buch, Film) des Lernpfads; ohne solche die Übersicht.
-  const [theme, media] = useMemo(() => {
-    const at = next?.at ?? -1;
-    // Übungswörter zu einer Schrift (gleich hinter deren Station) erst anbieten, wenn man die Schrift gelernt hat.
-    const tooEarly = (i: number) => {
-      const before = stations?.[i - 1];
-      return before?.kind === "glyphs" && !(isBasicScript(before) && readScriptKnown(lang)) && stationSeen(before, glyphRows.values()) < glyphStation(before).total;
-    };
-    const list = (stations ?? []).flatMap((s, i) => (s.kind === "collection" && i !== at && !tooEarly(i) ? [{ i, s }] : []));
-    const isMedia = (type: string | null) => !!type && type !== "topic";
-    const pick = (wanted: boolean) => {
-      const fitting = list.filter(({ s }) => isMedia(s.collection.mediaType) === wanted);
-      return (fitting.find(({ i }) => i > at) ?? fitting.at(-1))?.s;
-    };
-    return [pick(false), pick(true)];
-  }, [stations, next, glyphRows, lang]);
-  const collectionTile = (s: NonNullable<typeof theme>, icon: ReactNode) => (
-    <Link to={`/collections?open=${encodeURIComponent(s.collection.id)}`} className="next-step">
-      {icon}
-      <span>
-        <b>{s.collection.mediaType && s.collection.mediaType !== "topic" ? `${MEDIA_LABEL[s.collection.mediaType as keyof typeof MEDIA_LABEL] ?? ""}: ` : ""}{localText(s.collection.titleText ?? s.collection.title)}</b>
-        <small className="muted">{localText(s.noteText ?? s.note)}</small>
-      </span>
-    </Link>
-  );
-
-  return (
-    <div className="next-steps">
-      <div className="muted small">{t("Wie geht es weiter?")}</div>
-      <Link to={next?.to ?? "/paths"} className="next-step">
-        <IconPaths size={18} aria-hidden />
-        <span>
-          <b>{next?.label ?? (freshLeft === 0 ? t("Neue Wörter holen") : t("Lernpfad"))}</b>
-          <small className="muted">{next?.hint ?? t("Lernpfad und Sammlungen")}</small>
-        </span>
-      </Link>
-      {theme ? collectionTile(theme, <IconTheme size={18} aria-hidden />) : (
-        <Link to="/collections" className="next-step">
-          <IconTheme size={18} aria-hidden />
-          <span><b>{t("Ein Thema aussuchen")}</b><small className="muted">{t("Sammlungen wie Haushalt, Reisen oder Hobbys")}</small></span>
-        </Link>
-      )}
-      {media ? collectionTile(media, <IconMusic size={18} aria-hidden />) : (
-        <Link to={GRAMMAR_LESSONS.includes(lang) ? "/grammar" : "/scan"} className="next-step">
-          {GRAMMAR_LESSONS.includes(lang) ? (
-            <><IconGrammar size={18} aria-hidden /><span><b>{t("Grammatik üben")}</b><small className="muted">{t("Kurze Lektionen mit Übungen")}</small></span></>
-          ) : (
-            <><IconScan size={18} aria-hidden /><span><b>{t("Eigenen Text scannen")}</b><small className="muted">{t("Neue Wörter aus Foto oder Text holen")}</small></span></>
-          )}
-        </Link>
-      )}
-      <Link to="/chat" className="next-step">
-        <IconChats size={18} aria-hidden />
-        <span><b>{t("Im Chat anwenden")}</b><small className="muted">{t("Die gelernten Wörter in einem Gespräch benutzen")}</small></span>
-      </Link>
-      <Link to="/stats" className="next-step">
-        <IconStats size={18} aria-hidden />
-        <span><b>{t("Statistik")}</b><small className="muted">{t("Fortschritt, Prognose und Einstellungen")}</small></span>
-      </Link>
-    </div>
-  );
-}
 
 /** Kleine Konfetti-Explosion am Ende einer Runde. Entfällt bei reduzierter Bewegung (CSS). */
 function Confetti() {
