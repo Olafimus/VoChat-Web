@@ -70,7 +70,7 @@ export const CardState = ({ children }: { children: ReactNode }) => (
 );
 
 /** Zeile für einen Wörterbuch-Eintrag; gibt es dazu schon eine Karte, steht dort ihr Lernstand. */
-export function DictRow({ item, card, onOpen }: { item: LexemeSummary; card?: CardRow; onOpen: () => void }) {
+export function DictRow({ item, card, meta, onOpen }: { item: LexemeSummary; card?: CardRow; /** Zusatz statt des Häufigkeitsrangs. */ meta?: ReactNode; onOpen: () => void }) {
   const { collections, user } = useSession();
   return (
     <WordRow
@@ -85,7 +85,7 @@ export function DictRow({ item, card, onOpen }: { item: LexemeSummary; card?: Ca
       gender={item.gender}
       onOpen={onOpen}
       star={<StarButton card={card} word={item.lemma} onAdd={() => addCardFromLexeme(collections, item, item.lang, "dictionary", user.nativeLang, true)} />}
-      meta={item.frequencyRank ? <span title={t("Häufigkeitsrang")}>#{num(item.frequencyRank)}</span> : null}
+      meta={meta ?? (item.frequencyRank ? <span title={t("Häufigkeitsrang")}>#{num(item.frequencyRank)}</span> : null)}
       action={
         card ? <CardState>{STATUS_LABEL[card.status]}</CardState> : (
           <button type="button" onClick={() => addCardFromLexeme(collections, item, item.lang, "dictionary", user.nativeLang)} aria-label={t("{word} lernen", { word: item.lemma })}>

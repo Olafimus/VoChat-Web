@@ -9,6 +9,7 @@ import { useConversations } from "../lib/useChats";
 import { chatPreview as preview } from "../lib/chatPreview";
 import { Avatar } from "../components/Avatar";
 import { PageHeader } from "../components/PageHeader";
+import { PushHint } from "../components/PushSettings";
 import { IconChats, IconGroup, IconPlus } from "../components/icons";
 import { IconClose, IconDictionary } from "../components/icons";
 
@@ -41,6 +42,7 @@ export function ChatsPage() {
           )
         }
       />
+      <PushHint />
       {creating && <NewChat kind={creating} onClose={() => setCreating(null)} />}
 
       <ul className="conv-list card">

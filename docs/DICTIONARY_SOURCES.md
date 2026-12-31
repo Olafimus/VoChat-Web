@@ -91,7 +91,8 @@ Niveau: für Deutsch gilt die Stufe des Lernpfads, für Japanisch und Persisch w
 aus der JLPT-Liste `reference/levels/ja.json`). Der Lauf ist idempotent und löscht keine Wörter.
 
 Persische Pfadwörter haben je einen einfachen und einen längeren Satz (`backend/content/fa/examples/` →
-`reference/examples/fa.json`, ebenfalls Quelle `ai:course`). Angezeigt werden Beispielsätze aller Sprachen vom einfachen zum
+`reference/examples/fa.json`, ebenfalls Quelle `ai:course`). Englisch übersetzte persische Beispielsätze haben zusätzlich eine maschinell
+erstellte deutsche Übersetzung (`reference/examples/fa-de.json`, Quelle `ai:translation`); gezeigt wird die Muttersprache, sonst Englisch mit Kennzeichnung. Angezeigt werden Beispielsätze aller Sprachen vom einfachen zum
 schwierigen (`orderExamples` in `packages/shared/src/examples.ts`): erst der Satz aus dem Lernpfad, dann übersetzte Sätze nach
 Länge, dann Wendungen, Sätze ohne Übersetzung und zuletzt Dichtung, die beim Kennenlernen ganz wegfällt.
 

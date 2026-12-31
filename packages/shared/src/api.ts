@@ -198,7 +198,7 @@ export interface LevelCheck {
 }
 
 export interface SyncChange {
-  entity: "cards" | "messages" | "reviews" | "collections" | "notes" | "goals" | "glyphs" | "forms" | "practice";
+  entity: "cards" | "messages" | "reviews" | "collections" | "notes" | "goals" | "glyphs" | "forms" | "practice" | "todos";
   row: Record<string, unknown>;
 }
 
@@ -212,6 +212,21 @@ export interface PushResponse {
   accepted: number;
   rejected: { id: string; reason: string }[];
   cursor: number;
+}
+
+/** Eigene Wörter in Chats: was wie oft benutzt wurde (GET /usage). */
+export interface UsageStats {
+  lang: LangCode;
+  messages: number;
+  words: number;
+  /** Lexem-ID → Anzahl, alle benutzten Wörter. */
+  used: Record<number, number>;
+  /** Die häufigsten mit Bedeutung. */
+  top: { lexeme: LexemeSummary; n: number }[];
+  /** Grammatik-Slot (siehe GRAMMAR) → Anzahl. */
+  slots: Record<string, number>;
+  /** Nicht im Wörterbuch gefunden. */
+  unknown: { word: string; n: number }[];
 }
 
 export interface ExtractResult {

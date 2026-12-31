@@ -34,3 +34,8 @@ export * from "./examples.js";
 export * from "./romaji.js";
 export * from "./furigana.js";
 export * from "./words.js";
+export * from "./detectLang.js";
+export * from "./push.js";
+export * from "./news.js";
+export * from "./todos.js";
+export * from "./merge.js";

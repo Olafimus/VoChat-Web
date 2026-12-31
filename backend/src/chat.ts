@@ -1,8 +1,10 @@
 import { randomBytes, randomUUID } from "node:crypto";
+import { detectLang, isLangCode, type LangCode } from "@vochat/shared";
 import type { Db } from "./db/index.js";
 import { sniffImage, type MediaStore } from "./media.js";
 import { sniffAudio } from "./recordings.js";
 import { friendIds, friendState } from "./social.js";
+import { userLangs } from "./usage.js";
 import { avatarUrl, signMedia } from "./users.js";
 
 /**
@@ -54,6 +56,12 @@ export interface MessageView {
   replyTo: { id: number; authorId: string | null; preview: string } | null;
   media: { url: string; type: string; width?: number; height?: number; durationMs?: number } | null;
   correction: { body: string; byId: string | null } | null;
+  /** Sprache dieser Nachricht (erkannt oder von der Verfasserin gesetzt); null = nicht sicher erkannt. */
+  lang: LangCode | null;
+  /** Von Hand gesetzt. */
+  langManual: boolean;
+  /** Letzte Änderung nach dem Senden, 0 = nie. */
+  changedAt: number;
   reactions: { emoji: string; count: number; mine: boolean }[];
   createdAt: number;
   editedAt: number | null;
@@ -214,6 +222,9 @@ type MessageRow = {
   media_meta: string | null;
   correction: string | null;
   corrected_by: string | null;
+  lang: LangCode | null;
+  lang_manual: number;
+  changed_at: number;
   created_at: number;
   edited_at: number | null;
   deleted: number;
@@ -239,9 +250,12 @@ async function hydrate(db: Db, me: string, rows: MessageRow[]): Promise<MessageV
         )
       : Promise.resolve([]),
   ]);
+  const reactionsOf = new Map<number, typeof reactions>();
+  for (const x of reactions) reactionsOf.set(Number(x.message_id), [...(reactionsOf.get(Number(x.message_id)) ?? []), x]);
+  const replyOf = new Map(replies.map((x) => [Number(x.id), x]));
   return rows.map((r) => {
     const deleted = Number(r.deleted) === 1;
-    const reply = r.reply_to !== null ? replies.find((x) => Number(x.id) === Number(r.reply_to)) : undefined;
+    const reply = r.reply_to !== null ? replyOf.get(Number(r.reply_to)) : undefined;
     const meta = r.media_meta ? (JSON.parse(r.media_meta) as { width?: number; height?: number; durationMs?: number }) : {};
     return {
       id: Number(r.id),
@@ -252,11 +266,13 @@ async function hydrate(db: Db, me: string, rows: MessageRow[]): Promise<MessageV
       replyTo: reply ? { id: Number(reply.id), authorId: reply.author_id, preview: preview(reply.kind, reply.body, reply.deleted) } : null,
       media: !deleted && r.media_key ? { url: mediaUrl(r.media_key), type: r.media_type ?? "", ...meta } : null,
       correction: !deleted && r.correction ? { body: r.correction, byId: r.corrected_by } : null,
+      // Nachrichten aus der Zeit vor der Erkennung haben noch keine gespeicherte Sprache.
+      lang: deleted ? null : (r.lang ?? (Number(r.lang_manual) ? null : detectLang(r.body))),
+      langManual: Number(r.lang_manual) === 1,
+      changedAt: Number(r.changed_at),
       reactions: deleted
         ? []
-        : reactions
-            .filter((x) => Number(x.message_id) === Number(r.id))
-            .map((x) => ({ emoji: x.emoji, count: Number(x.n), mine: Number(x.mine) > 0 })),
+        : (reactionsOf.get(Number(r.id)) ?? []).map((x) => ({ emoji: x.emoji, count: Number(x.n), mine: Number(x.mine) > 0 })),
       createdAt: Number(r.created_at),
       editedAt: r.edited_at === null ? null : Number(r.edited_at),
       deleted,
@@ -265,20 +281,25 @@ async function hydrate(db: Db, me: string, rows: MessageRow[]): Promise<MessageV
   });
 }
 
-const SELECT = `SELECT id, conversation_id, author_id, kind, body, reply_to, media_key, media_type, media_meta, correction, corrected_by,
+const SELECT = `SELECT id, conversation_id, author_id, kind, body, reply_to, media_key, media_type, media_meta, correction, corrected_by, lang, lang_manual, changed_at,
   created_at, edited_at, deleted, client_id FROM chat_messages`;
 
-/** Seitenweise: `before` lädt ältere (neueste zuerst), `after` neuere (älteste zuerst). */
+/** Größte Seite; so holen Geräte den ganzen Verlauf in wenigen Anfragen. */
+const MAX_PAGE = 500;
+
+/** Seitenweise: `before` lädt ältere (neueste zuerst), `after` neuere (älteste zuerst), `changed` nachträglich geänderte ab diesem Zeitpunkt. */
 export async function listMessages(
   db: Db,
   me: string,
   conversationId: string,
-  opts: { before?: number; after?: number; limit: number },
+  opts: { before?: number; after?: number; changed?: number; limit: number },
 ): Promise<MessageView[] | null> {
   if (!(await isMember(db, conversationId, me))) return null;
-  const limit = Math.min(100, Math.max(1, opts.limit));
+  const limit = Math.min(MAX_PAGE, Math.max(1, opts.limit));
   const rows =
-    opts.after !== undefined
+    opts.changed !== undefined
+      ? await db.all<MessageRow>(`${SELECT} WHERE conversation_id = ? AND changed_at > 0 AND changed_at >= ? ORDER BY changed_at, id LIMIT ?`, [conversationId, opts.changed, limit])
+      : opts.after !== undefined
       ? await db.all<MessageRow>(`${SELECT} WHERE conversation_id = ? AND id > ? ORDER BY id LIMIT ?`, [conversationId, opts.after, limit])
       : opts.before !== undefined
         ? await db.all<MessageRow>(`${SELECT} WHERE conversation_id = ? AND id < ? ORDER BY id DESC LIMIT ?`, [conversationId, opts.before, limit])
@@ -317,11 +338,12 @@ async function insertMessage(
     const ok = await db.get("SELECT 1 AS ok FROM chat_messages WHERE id = ? AND conversation_id = ?", [replyTo, conversationId]);
     if (!ok) replyTo = null;
   }
+  const lang = m.body ? detectLang(m.body, (await userLangs(db, me)).all) : null;
   const row = await db.tx(async (t) => {
     await t.run(
-      `INSERT INTO chat_messages (conversation_id, author_id, kind, body, reply_to, media_key, media_type, media_meta, created_at, client_id)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-      [conversationId, me, m.kind, m.body, replyTo, m.mediaKey ?? null, m.mediaType ?? null, m.mediaMeta ? JSON.stringify(m.mediaMeta) : null, now, m.clientId],
+      `INSERT INTO chat_messages (conversation_id, author_id, kind, body, reply_to, media_key, media_type, media_meta, created_at, client_id, lang)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+      [conversationId, me, m.kind, m.body, replyTo, m.mediaKey ?? null, m.mediaType ?? null, m.mediaMeta ? JSON.stringify(m.mediaMeta) : null, now, m.clientId, lang],
     );
     const inserted = await t.get<MessageRow>(`${SELECT} WHERE conversation_id = ? AND author_id = ? ORDER BY id DESC LIMIT 1`, [conversationId, me]);
     await t.run("UPDATE conversations SET last_message_at = ? WHERE id = ?", [now, conversationId]);
@@ -408,16 +430,34 @@ export async function editMessage(db: Db, me: string, id: number, body: unknown,
   if (now - Number(row.created_at) > EDIT_WINDOW_MS) return fail(409, "too late to edit");
   const text = typeof body === "string" ? body.trim() : "";
   if (!text || text.length > MAX_TEXT) return fail(400, "invalid message");
-  await db.run("UPDATE chat_messages SET body = ?, edited_at = ? WHERE id = ?", [text, now, id]);
+  // Unverändert gespeichert: nichts tun, vor allem die Korrektur nicht verwerfen.
+  if (text !== row.body) {
+    const lang = Number(row.lang_manual) ? row.lang : detectLang(text, (await userLangs(db, me)).all);
+    // Eine Korrektur bezieht sich auf den alten Text und passt nach dem Bearbeiten nicht mehr.
+    await db.run("UPDATE chat_messages SET body = ?, edited_at = ?, lang = ?, correction = NULL, corrected_by = NULL, words_counted = 0, changed_at = ? WHERE id = ?", [text, now, lang, now, id]);
+    await db.run("DELETE FROM chat_words WHERE message_id = ?", [id]);
+  }
   return { ok: true, message: (await messagesByIds(db, me, row.conversation_id, [id]))![0] };
 }
 
-export async function deleteMessage(db: Db, media: MediaStore | null, me: string, id: number): Promise<{ ok: true; conversationId: string } | Fail> {
+/** Sprache der eigenen Nachricht von Hand setzen; `null`: wieder automatisch erkennen. */
+export async function setMessageLang(db: Db, me: string, id: number, lang: unknown, now: number): Promise<{ ok: true; message: MessageView } | Fail> {
+  if (lang !== null && !(typeof lang === "string" && isLangCode(lang))) return fail(400, "invalid language");
+  const row = await ownMessage(db, me, id);
+  if (!row || Number(row.deleted)) return fail(404, "not found");
+  const next = lang ?? detectLang(row.body, (await userLangs(db, me)).all);
+  await db.run("UPDATE chat_messages SET lang = ?, lang_manual = ?, words_counted = 0, changed_at = ? WHERE id = ?", [next, lang ? 1 : 0, now, id]);
+  await db.run("DELETE FROM chat_words WHERE message_id = ?", [id]);
+  return { ok: true, message: (await messagesByIds(db, me, row.conversation_id, [id]))![0] };
+}
+
+export async function deleteMessage(db: Db, media: MediaStore | null, me: string, id: number, now: number): Promise<{ ok: true; conversationId: string } | Fail> {
   const row = await ownMessage(db, me, id);
   if (!row) return fail(404, "not found");
   if (row.media_key && media) await media.delete(row.media_key).catch(() => undefined);
-  await db.run("UPDATE chat_messages SET deleted = 1, body = '', media_key = NULL, correction = NULL WHERE id = ?", [id]);
+  await db.run("UPDATE chat_messages SET deleted = 1, body = '', media_key = NULL, correction = NULL, changed_at = ? WHERE id = ?", [now, id]);
   await db.run("DELETE FROM chat_reactions WHERE message_id = ?", [id]);
+  await db.run("DELETE FROM chat_words WHERE message_id = ?", [id]);
   return { ok: true, conversationId: row.conversation_id };
 }
 
@@ -438,11 +478,12 @@ export async function toggleReaction(db: Db, me: string, id: number, emoji: unkn
     if (Number(count?.n ?? 0) >= 6) return fail(429, "too many reactions");
     await db.run("INSERT INTO chat_reactions (message_id, user_id, emoji, created_at) VALUES (?, ?, ?, ?)", [id, me, emoji, now]);
   }
+  await db.run("UPDATE chat_messages SET changed_at = ? WHERE id = ?", [now, id]);
   return { ok: true, conversationId: row.conversation_id };
 }
 
 /** Korrekturvorschlag des Gegenübers (Sprachaustausch). Leerer Text entfernt die Korrektur. */
-export async function correctMessage(db: Db, me: string, id: number, body: unknown): Promise<{ ok: true; conversationId: string } | Fail> {
+export async function correctMessage(db: Db, me: string, id: number, body: unknown, now: number): Promise<{ ok: true; conversationId: string; authorId: string | null; corrected: boolean } | Fail> {
   const row = await memberMessage(db, me, id);
   if (!row) return fail(404, "not found");
   if (row.author_id === me) return fail(400, "cannot correct your own message");
@@ -450,8 +491,8 @@ export async function correctMessage(db: Db, me: string, id: number, body: unkno
   const text = typeof body === "string" ? body.trim() : "";
   if (text.length > MAX_TEXT) return fail(413, "too long");
   if (text && text === row.body) return fail(400, "no change");
-  await db.run("UPDATE chat_messages SET correction = ?, corrected_by = ? WHERE id = ?", [text || null, text ? me : null, id]);
-  return { ok: true, conversationId: row.conversation_id };
+  await db.run("UPDATE chat_messages SET correction = ?, corrected_by = ?, changed_at = ? WHERE id = ?", [text || null, text ? me : null, now, id]);
+  return { ok: true, conversationId: row.conversation_id, authorId: row.author_id, corrected: !!text };
 }
 
 export async function markRead(db: Db, me: string, conversationId: string, messageId: number): Promise<boolean> {
@@ -475,7 +516,9 @@ export type ChatEvent =
   | { type: "message"; conversationId: string; messageId: number }
   | { type: "update"; conversationId: string; messageId: number }
   | { type: "read"; conversationId: string; userId: string; messageId: number }
-  | { type: "conversation"; conversationId: string };
+  | { type: "conversation"; conversationId: string }
+  /** Ein Gerät des Nutzers hat Lernstände oder Wörter gesendet; die anderen holen sie ab. */
+  | { type: "sync" };
 
 type Listener = (e: ChatEvent) => void;
 

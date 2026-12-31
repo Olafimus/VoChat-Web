@@ -10,7 +10,7 @@ import { grammarText } from "../lib/display";
 import type { CardRow } from "../local/collections";
 import { addCardFromLexeme, hasCardWord } from "../lib/cards";
 import { TapWord } from "./TapWords";
-import { CefrBadge, GlossLangTag, Lemma, Romaji, Sentence } from "./ui";
+import { CefrBadge, GlossLangTag, Lemma, Romaji, Sentence, Translation } from "./ui";
 import { IconPlus } from "./icons";
 
 export type LoadedLexeme = LexemeDetail & { offline?: boolean };
@@ -112,7 +112,7 @@ export function LexemeInfo({ lexemeId, lang }: { lexemeId: number; lang: LangCod
           {detail.examples.slice(0, 6).map((e, i) => (
             <li key={i}>
               <Sentence lang={lang} text={e.text} furigana={e.furigana} romaji={e.romanization} />
-              {e.translation && <div className="muted small">{e.translation}</div>}
+              {e.translation && <div className="muted small"><Translation text={e.translation} lang={e.translationLang} /></div>}
             </li>
           ))}
         </ul>

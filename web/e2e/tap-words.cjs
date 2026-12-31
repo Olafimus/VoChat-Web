@@ -82,7 +82,7 @@ async function run(browser, vp) {
   await page.screenshot({ path: `${SHOTS}/tap-${vp.name}-2-blatt.png` });
   await noOverflow(page, "Blatt");
   for (const b of await dialog(page).locator(".peek-actions button").all()) assert((await b.boundingBox()).height >= 43.5, say(`Knopf „${await b.innerText()}“ groß genug`));
-  await dialog(page).getByRole("button", { name: "Merken" }).first().click();
+  await dialog(page).getByRole("button", { name: "Lernliste", exact: true }).first().click();
   await dialog(page).getByText("in deiner Lernliste").first().waitFor();
   assert(true, say("gemerkt"));
   await dialog(page).getByRole("button", { name: "Jetzt kennenlernen" }).first().click();

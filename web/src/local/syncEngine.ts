@@ -1,5 +1,6 @@
 import { api, ApiError } from "../api/client";
-import type { LocalStore } from "./localStore";
+import { onChatEvent } from "../lib/events";
+import type { LocalStore, Touched } from "./localStore";
 
 export type SyncStatus = {
   enabled: boolean;
@@ -31,6 +32,8 @@ export class SyncEngine {
     private readonly store: LocalStore,
     private readonly token: string | null,
     private readonly accountId: string | null,
+    /** Nach dem Holen: Lernstände aus den Antworten aller Geräte vereinheitlichen. */
+    private readonly onPulled: (touched: Touched) => void = () => {},
   ) {
     this.status = {
       enabled: token !== null && accountId !== null,
@@ -52,7 +55,18 @@ export class SyncEngine {
     const onOffline = () => this.update({ online: false });
     window.addEventListener("online", onOnline);
     window.addEventListener("offline", onOffline);
+    // Beim Zurückkehren in die App sofort holen, was auf anderen Geräten gelernt wurde; beim Verlassen das Eigene noch senden.
+    const onVisible = () => {
+      if (document.visibilityState === "visible" || this.store.pendingCount > 0) void this.sync();
+    };
+    document.addEventListener("visibilitychange", onVisible);
+    // Ein anderes Gerät hat etwas geändert, oder die Verbindung ist wieder da.
+    const offEvents = onChatEvent((e) => {
+      if (e.type === "sync" || e.type === "reconnected") this.scheduleKick();
+    });
     this.detachListeners = () => {
+      document.removeEventListener("visibilitychange", onVisible);
+      offEvents();
       window.removeEventListener("online", onOnline);
       window.removeEventListener("offline", onOffline);
     };
@@ -83,8 +97,9 @@ export class SyncEngine {
     this.running = true;
     this.update({ syncing: true, error: null });
     try {
-      await this.pushAll(this.token);
+      // Erst holen: Auf beiden Seiten Geändertes wird hier zusammengeführt, statt beim Senden den anderen Stand zu überschreiben.
       await this.pullAll(this.token, this.accountId);
+      if (await this.pushAll(this.token)) await this.pullAll(this.token, this.accountId);
       this.update({ online: true, syncing: false, lastSync: Date.now(), error: null });
     } catch (error) {
       const offline = error instanceof ApiError && error.status === 0;
@@ -104,10 +119,12 @@ export class SyncEngine {
     }
   }
 
-  private async pushAll(token: string): Promise<void> {
-    for (;;) {
+  /** Liefert, ob etwas gesendet wurde. */
+  private async pushAll(token: string): Promise<boolean> {
+    for (let sent = false; ; sent = true) {
       const batch = this.store.pendingBatch(PUSH_BATCH);
-      if (batch.length === 0) return;
+      if (batch.length === 0) return sent;
+      await this.store.markSent(batch);
       const res = await api.push(token, batch.map((op) => ({ entity: op.entity, row: op.row })));
       this.store.acknowledge(batch);
       if (res.rejected.length) console.warn("Server hat Zeilen abgelehnt:", res.rejected);
@@ -115,14 +132,16 @@ export class SyncEngine {
   }
 
   private async pullAll(token: string, accountId: string): Promise<void> {
+    const touched: Touched = { cards: new Set(), reviews: new Set(), merged: new Set() };
     for (;;) {
       const page = await api.pull(token, this.store.cursorFor(accountId), PULL_PAGE);
       for (const change of page.changes) {
-        this.store.applyRemote(change.entity, change.row as never);
+        this.store.applyRemote(change.entity, change.row as never, touched);
       }
       this.store.setCursor(accountId, page.cursor);
-      if (!page.hasMore) return;
+      if (!page.hasMore) break;
     }
+    this.onPulled(touched);
   }
 
   private scheduleKick() {

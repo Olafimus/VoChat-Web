@@ -1,10 +1,10 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
 import { type LangCode, type LexemeSummary } from "@vochat/shared";
 import { useSession } from "../session";
 import { langName, t, uiLocale } from "../lib/i18n";
-import { chatMessages, type LocalMessage } from "../lib/chatStore";
+import { scanMessages } from "../lib/chatStore";
 import { addCardFromLexeme, allGlosses } from "../lib/cards";
 import type { CardRow, MessageRow } from "../local/collections";
 import { CardExtras } from "./CardExtras";
@@ -16,7 +16,7 @@ import { Modal, type ModalSection } from "./Modal";
 import { Recordings } from "./Recordings";
 import { StarButton } from "./StarButton";
 import { TapHint } from "./TapWords";
-import { CefrBadge, Sentence } from "./ui";
+import { CefrBadge, Sentence, Translation } from "./ui";
 import { WordView } from "./WordView";
 import { IconBack, IconChats, IconInfo, IconLink, IconNotes, IconPlus, IconStats, IconVocab } from "./icons";
 
@@ -189,7 +189,7 @@ export function WordDetails(props: Props) {
   );
 }
 
-function ExampleBlock({ title, list, lang }: { title: string; list: { text: string; romanization?: string | null; furigana?: string | null; translation?: string | null }[]; lang: LangCode }) {
+function ExampleBlock({ title, list, lang }: { title: string; list: { text: string; romanization?: string | null; furigana?: string | null; translation?: string | null; translationLang?: string | null }[]; lang: LangCode }) {
   return (
     <section className="wm-block">
       <h3>{title}</h3>
@@ -197,7 +197,7 @@ function ExampleBlock({ title, list, lang }: { title: string; list: { text: stri
         {list.map((e, i) => (
           <li key={i}>
             <Sentence lang={lang} text={e.text} furigana={e.furigana} romaji={e.romanization} />
-            {e.translation && <div className="muted small">{e.translation}</div>}
+            {e.translation && <div className="muted small"><Translation text={e.translation} lang={e.translationLang} /></div>}
           </li>
         ))}
       </ul>
@@ -226,17 +226,27 @@ interface Hit { key: string; to: string; label: string; text: string; at: number
 /** Fundstellen des Wortes in den lokal gespeicherten Chats (Unterhaltungen und Assistent). */
 function useChatHits(lemma: string): Hit[] {
   const { collections } = useSession();
-  const peer = (useLiveQuery(() => chatMessages).data ?? []) as LocalMessage[];
+  const [peer, setPeer] = useState<Hit[]>([]);
   const assistant = (useLiveQuery(() => collections.messages).data ?? []) as MessageRow[];
+
+  // Der ganze gespeicherte Verlauf, nicht nur, was gerade geladen ist.
+  useEffect(() => {
+    const find = wordMatcher(lemma);
+    const out: Hit[] = [];
+    let stop = false;
+    void scanMessages((m) => {
+      if (m.deleted || m.kind !== "text") return;
+      const i = find(m.body);
+      if (i >= 0) out.push({ key: `p${m.key}`, to: `/chat/${m.conversationId}`, label: t("Chat"), text: snippet(m.body, i), at: m.createdAt });
+    }, () => stop)
+      .catch(() => undefined)
+      .then(() => !stop && setPeer(out.sort((a, b) => b.at - a.at).slice(0, MAX_CHAT_HITS)));
+    return () => { stop = true; };
+  }, [lemma]);
 
   return useMemo(() => {
     const find = wordMatcher(lemma);
-    const out: Hit[] = [];
-    for (const m of peer) {
-      if (m.deleted || m.kind !== "text") continue;
-      const i = find(m.body);
-      if (i >= 0) out.push({ key: `p${m.key}`, to: `/chat/${m.conversationId}`, label: t("Chat"), text: snippet(m.body, i), at: m.createdAt });
-    }
+    const out: Hit[] = [...peer];
     for (const m of assistant) {
       if (m.deleted || m.kind !== "text") continue;
       const i = find(m.body);

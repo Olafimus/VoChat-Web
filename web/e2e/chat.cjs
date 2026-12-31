@@ -167,7 +167,7 @@ const overflow = (page) =>
   const wrong = b.locator(".msg.theirs").filter({ hasText: "Ayer yo comer paella" }).last();
   await menu(b, wrong, { name: "Korrigieren" });
   await b.getByLabel("Korrigierter Text").fill("Ayer comí paella");
-  await b.getByRole("button", { name: "Senden" }).last().click();
+  await b.getByRole("button", { name: "Korrektur senden" }).click();
   await a.locator(".msg-correction").last().waitFor({ timeout: 10000 });
   const diff = await a.locator(".msg-correction").last().evaluate((el) => ({
     del: [...el.querySelectorAll("del")].map((x) => x.textContent),

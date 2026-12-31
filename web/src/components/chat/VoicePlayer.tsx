@@ -17,10 +17,25 @@ export function VoicePlayer({ src, durationMs }: { src: string; durationMs?: num
 
   useEffect(() => () => audio.current?.pause(), []);
 
+  /** Ganze Datei laden statt streamen: So liegt sie danach auf dem Gerät und spielt auch offline. */
+  const blobUrl = useRef<string | null>(null);
+  useEffect(() => () => void (blobUrl.current && URL.revokeObjectURL(blobUrl.current)), []);
+  const fetchOnce = async (a: HTMLAudioElement) => {
+    if (blobUrl.current || src.startsWith("blob:")) return;
+    try {
+      const res = await fetch(src);
+      if (!res.ok) return;
+      blobUrl.current = URL.createObjectURL(await res.blob());
+      a.src = blobUrl.current;
+    } catch {
+      // nicht erreichbar: Der Player versucht es selbst
+    }
+  };
   const ensure = () => {
     if (!audio.current) {
-      const a = new Audio(src);
-      a.preload = "metadata";
+      const a = new Audio();
+      a.preload = "none";
+      a.src = src;
       a.ontimeupdate = () => setPos(a.currentTime * 1000);
       a.onloadedmetadata = () => Number.isFinite(a.duration) && setDur(a.duration * 1000);
       a.onended = () => {
@@ -36,8 +51,11 @@ export function VoicePlayer({ src, durationMs }: { src: string; durationMs?: num
   const toggle = () => {
     const a = ensure();
     a.playbackRate = rate;
-    if (a.paused) void a.play().catch(() => setPlaying(false));
-    else a.pause();
+    if (!a.paused) return a.pause();
+    void fetchOnce(a).then(() => {
+      a.playbackRate = rate;
+      return a.play();
+    }).catch(() => setPlaying(false));
   };
   const pct = dur ? Math.min(100, (pos / dur) * 100) : 0;
   return (

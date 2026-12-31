@@ -8,6 +8,7 @@ import {
   glyphSchema,
   formProgressSchema,
   practiceSchema,
+  wordTodoSchema,
   reviewSchema,
   type Collection,
   type PullResponse,
@@ -16,7 +17,7 @@ import {
 } from "@vochat/shared";
 import type { Db } from "./db/index.js";
 
-const schemas = { cards: cardSchema, messages: messageSchema, reviews: reviewSchema, collections: collectionSchema, notes: noteSchema, goals: goalSchema, glyphs: glyphSchema, forms: formProgressSchema, practice: practiceSchema } as const;
+const schemas = { cards: cardSchema, messages: messageSchema, reviews: reviewSchema, collections: collectionSchema, notes: noteSchema, goals: goalSchema, glyphs: glyphSchema, forms: formProgressSchema, practice: practiceSchema, todos: wordTodoSchema } as const;
 
 /**
  * Spalten für serverseitige Auswertungen ohne JSON-Funktionen:

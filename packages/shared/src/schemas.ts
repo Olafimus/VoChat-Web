@@ -4,6 +4,7 @@ import { lemmaKey } from "./keys.js";
 import { goalSchema } from "./goals.js";
 import { glyphSchema } from "./glyphs.js";
 import { formProgressSchema } from "./forms.js";
+import { wordTodoSchema } from "./todos.js";
 
 export const langSchema = z.enum(LANG_CODES as [string, ...string[]]);
 export const cefrSchema = z.enum(CEFR_LEVELS);
@@ -194,8 +195,8 @@ export type Note = z.infer<typeof noteSchema>;
 /** Schlüssel eines Wortes für Verweise und Abgleich: gleiche Sprache und gleiche normalisierte Schreibung. */
 export const wordRefKey = (lang: string, lemma: string): string => `${lang}:${lemmaKey(lemma)}`;
 
-export const SYNC_ENTITIES = ["cards", "messages", "reviews", "collections", "notes", "goals", "glyphs", "forms", "practice"] as const;
-export { goalSchema, glyphSchema };
+export const SYNC_ENTITIES = ["cards", "messages", "reviews", "collections", "notes", "goals", "glyphs", "forms", "practice", "todos"] as const;
+export { goalSchema, glyphSchema, wordTodoSchema };
 export type SyncEntity = (typeof SYNC_ENTITIES)[number];
 
 export const syncOpSchema = z.object({

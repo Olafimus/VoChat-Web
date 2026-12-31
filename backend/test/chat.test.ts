@@ -183,4 +183,26 @@ describe("chat", () => {
     expect(list[0]).toMatchObject({ id, kind: "group", title: "Lerngruppe" });
     expect(list[0].members).toHaveLength(3);
   });
+
+  it("lets a device catch up on later changes, page by page", async () => {
+    const a = await user("s-a@example.com", "Anna");
+    const b = await user("s-b@example.com", "Ben");
+    await befriend(a, b);
+    const { id } = await (await req("/conversations", a.token, "POST", { userId: b.user.id })).json();
+    const ids: number[] = [];
+    for (let i = 0; i < 5; i++) ids.push((await (await req(`/conversations/${id}/messages`, a.token, "POST", { body: `hola ${i}`, clientId: `client-s${i}00` })).json()).id);
+    const changed = async (from: number, limit = 50) => (await (await req(`/conversations/${id}/messages?changed=${from}&limit=${limit}`, b.token)).json()) as { id: number; changedAt: number; deleted: boolean; correction: { body: string } | null }[];
+    expect(await changed(0)).toEqual([]);
+
+    await req(`/messages/${ids[3]}/correction`, b.token, "POST", { body: "¡hola!" });
+    await req(`/messages/${ids[1]}/reactions`, b.token, "POST", { emoji: "👍" });
+    await req(`/messages/${ids[0]}`, a.token, "DELETE");
+    const all = await changed(0);
+    expect(all.map((m) => m.id)).toEqual([ids[3], ids[1], ids[0]]); // Reihenfolge der Änderung, nicht der Nachricht
+    expect(all[0]!.correction?.body).toBe("¡hola!");
+    expect(all[2]!.deleted).toBe(true);
+    const first = await changed(0, 1);
+    expect(first.map((m) => m.id)).toEqual([ids[3]]);
+    expect((await changed(first[0]!.changedAt + 1)).map((m) => m.id)).toEqual([ids[1], ids[0]]);
+  });
 });

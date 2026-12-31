@@ -42,6 +42,7 @@ import {
   openDm,
   sendMedia,
   sendText,
+  setMessageLang,
   toggleReaction,
 } from "./chat.js";
 import { signMedia, verifyMediaSignature } from "./users.js";
@@ -78,6 +79,9 @@ import { challengeDetail, createChallenge, joinWeekly, leaveChallenge, listChall
 import { adminUserUpdateSchema, challengeCreateSchema, mailTestSchema, roleChangeSchema } from "@vochat/shared";
 import { activeAdminCount, adminStats, adminUser, deleteUser, listUsers, setDisabled, type UserFilter } from "./admin.js";
 import { MailService } from "./mail/index.js";
+import { pushSubscribeSchema } from "@vochat/shared";
+import type { PushService } from "./push.js";
+import { wordUsage } from "./usage.js";
 
 export interface AppOptions {
   db: Db;
@@ -98,6 +102,8 @@ export interface AppOptions {
   chatHub?: ChatHub;
   /** E-Mail-Versand (Standard: ausgeschaltet). */
   mail?: MailService;
+  /** Mitteilungen aufs Handy; `null` (Standard): ausgeschaltet. */
+  push?: PushService | null;
   /** Ordner für gebaute Offline-Pakete; `null` (Standard): nur im Speicher. */
   packCacheDir?: string | null;
 }
@@ -119,6 +125,7 @@ export function createApp({
   chatHub = new ChatHub(),
   mail = new MailService(null),
   packCacheDir = null,
+  push = null,
 }: AppOptions): Hono {
   const app = new Hono();
   if (appSecret) setAvatarSecret(appSecret);
@@ -356,7 +363,9 @@ export function createApp({
   app.post("/sync/push", auth, jsonLimit(4 * 1024 * 1024), async (c) => {
     const parsed = pushRequestSchema.safeParse(await c.req.json().catch(() => null));
     if (!parsed.success) return c.json({ error: "invalid input" }, 400);
-    return c.json(await pushOps(db, currentUserId(c), parsed.data.ops));
+    const result = await pushOps(db, currentUserId(c), parsed.data.ops);
+    if (result.accepted > 0) chatHub.publish([currentUserId(c)], { type: "sync" }); // andere Geräte holen es gleich ab
+    return c.json(result);
   });
 
   app.get("/sync/changes", auth, async (c) => {
@@ -424,6 +433,8 @@ export function createApp({
   // ---- Chats zwischen Nutzern ---------------------------------------------
   const notify = async (conversationId: string, event: Parameters<ChatHub["publish"]>[1]) =>
     chatHub.publish(await memberIds(db, conversationId), event);
+  /** Mitteilungen laufen nebenher: Das Senden wartet nicht auf Push-Dienste und scheitert nicht an ihnen. */
+  const pushLater = (work: Promise<void> | undefined) => void work?.catch((err) => console.error("Push:", err));
 
   app.get("/conversations", auth, async (c) => c.json(await listConversations(db, currentUserId(c), now())));
 
@@ -449,6 +460,7 @@ export function createApp({
       : await listMessages(db, currentUserId(c), c.req.param("id"), {
           before: num(c.req.query("before")),
           after: num(c.req.query("after")),
+          changed: /^\d{1,14}$/.test(c.req.query("changed") ?? "") ? Number(c.req.query("changed")) : undefined,
           limit: num(c.req.query("limit")) ?? 50,
         });
     return list ? c.json(list) : c.json({ error: "not found" }, 404);
@@ -459,6 +471,7 @@ export function createApp({
     const body = (await c.req.json().catch(() => null)) as Record<string, unknown> | null;
     const result = await sendText(db, currentUserId(c), id, body ?? {}, now());
     if (!result.ok) return c.json({ error: result.error }, result.status);
+    pushLater(push?.message(result.message));
     await notify(id, { type: "message", conversationId: id, messageId: result.message.id });
     return c.json(result.message, 201);
   });
@@ -493,6 +506,7 @@ export function createApp({
         now(),
       );
       if (!result.ok) return c.json({ error: result.error }, result.status);
+      pushLater(push?.message(result.message));
       await notify(id, { type: "message", conversationId: id, messageId: result.message.id });
       return c.json(result.message, 201);
     },
@@ -510,9 +524,42 @@ export function createApp({
     return c.json(result.message);
   });
 
+  app.post("/messages/:id/lang", auth, jsonLimit(1024), async (c) => {
+    const body = (await c.req.json().catch(() => null)) as { lang?: unknown } | null;
+    const result = await setMessageLang(db, currentUserId(c), Number(c.req.param("id")), body?.lang, now());
+    if (!result.ok) return c.json({ error: result.error }, result.status);
+    await notify(result.message.conversationId, { type: "update", conversationId: result.message.conversationId, messageId: result.message.id });
+    return c.json(result.message);
+  });
+
+  /** Welche Wörter und Formen man selbst in Chats benutzt. */
+  app.get("/usage", auth, async (c) => {
+    const lang = c.req.query("lang") ?? "";
+    const native = c.req.query("native") ?? "de";
+    if (!isLangCode(lang) || !isLangCode(native)) return c.json({ error: "invalid language" }, 400);
+    const days = Number(c.req.query("days") ?? 0);
+    return c.json(await wordUsage(db, currentUserId(c), lang, native, days > 0 && days <= 3650 ? now() - days * 86_400_000 : 0));
+  });
+
+  // ---- Mitteilungen aufs Handy (Web Push) ---------------------------------
+  const pushTestLimit = rateLimit({ windowMs: 60_000, max: 10, trustProxy, name: "push-test" });
+  app.get("/push/key", auth, (c) => (push ? c.json({ key: push.publicKey }) : c.json({ error: "push not configured" }, 503)));
+  app.post("/push/subscriptions", auth, jsonLimit(8 * 1024), async (c) => {
+    if (!push) return c.json({ error: "push not configured" }, 503);
+    const parsed = pushSubscribeSchema.safeParse(await c.req.json().catch(() => null));
+    if (!parsed.success || !(await push.subscribe(currentUserId(c), parsed.data))) return c.json({ error: "invalid input" }, 400);
+    return c.json({ ok: true });
+  });
+  const endpointOf = async (c: Context) => String(((await c.req.json().catch(() => null)) as { endpoint?: unknown } | null)?.endpoint ?? "");
+  app.post("/push/unsubscribe", auth, jsonLimit(8 * 1024), async (c) => {
+    await push?.unsubscribe(currentUserId(c), await endpointOf(c));
+    return c.json({ ok: true });
+  });
+  app.post("/push/test", auth, pushTestLimit, jsonLimit(8 * 1024), async (c) => c.json({ ok: !!push && (await push.test(currentUserId(c), await endpointOf(c))) }));
+
   app.delete("/messages/:id", auth, async (c) => {
     const id = Number(c.req.param("id"));
-    const result = await deleteMessage(db, media, currentUserId(c), id);
+    const result = await deleteMessage(db, media, currentUserId(c), id, now());
     if (!result.ok) return c.json({ error: result.error }, result.status);
     await notify(result.conversationId, { type: "update", conversationId: result.conversationId, messageId: id });
     return c.json({ ok: true });
@@ -530,8 +577,9 @@ export function createApp({
   app.post("/messages/:id/correction", auth, jsonLimit(32 * 1024), async (c) => {
     const id = Number(c.req.param("id"));
     const body = (await c.req.json().catch(() => null)) as { body?: unknown } | null;
-    const result = await correctMessage(db, currentUserId(c), id, body?.body);
+    const result = await correctMessage(db, currentUserId(c), id, body?.body, now());
     if (!result.ok) return c.json({ error: result.error }, result.status);
+    if (result.corrected) pushLater(push?.corrected(result.conversationId, result.authorId, currentUserId(c)));
     await notify(result.conversationId, { type: "update", conversationId: result.conversationId, messageId: id });
     return c.json({ ok: true });
   });

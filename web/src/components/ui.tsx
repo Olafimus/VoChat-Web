@@ -2,6 +2,7 @@ import { Fragment, type ReactNode } from "react";
 import { furiganaParts, LANGUAGES, levelLabel, UI_LANGS, wordRomaji, type LangCode, type UiLang } from "@vochat/shared";
 import { useDisplay } from "../lib/display";
 import { TapWords } from "./TapWords";
+import { useSession } from "../session";
 import { langName, switchUiLang, t, uiLang } from "../lib/i18n";
 
 export function LangBadge({ lang }: { lang: LangCode }) {
@@ -14,6 +15,12 @@ export function GlossLangTag({ lang }: { lang: string }) {
 }
 
 /** Niveau-Badge; mit `lang` in der Skala der Sprache (Japanisch: JLPT N5–N1). */
+/** Übersetzung eines Beispielsatzes; ist sie nicht in der Muttersprache, steht ein Sprachkürzel davor. */
+export function Translation({ text, lang }: { text: string; lang?: string | null }) {
+  const { user } = useSession();
+  return <>{lang && lang !== user.nativeLang && <><GlossLangTag lang={lang} />{" "}</>}{text}</>;
+}
+
 export function CefrBadge({ level, lang }: { level: string | null | undefined; lang?: string | null }) {
   if (!level) return null;
   return <span className={`badge cefr cefr-${level[0]}`}>{levelLabel(lang, level)}</span>;

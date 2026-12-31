@@ -83,6 +83,7 @@ export function StatsPage() {
       <IgnoredNote stats={stats} />
       <div className="row">
         <Link to="/learn" className="button primary">{t("Lernblock starten")}</Link>
+        <Link to="/usage" className="button"><IconTrend size={16} aria-hidden /> {t("Wörter im Gebrauch")}</Link>
       </div>
 
       <section className="card stack">

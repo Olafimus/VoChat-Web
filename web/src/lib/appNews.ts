@@ -1,9 +1,9 @@
 import { useState, useSyncExternalStore } from "react";
-import type { LangCode } from "@vochat/shared";
-import { t } from "./i18n";
+import { RELEASE_NEWS, type LangCode } from "@vochat/shared";
+import { localText, t } from "./i18n";
 import { prefs } from "./prefs";
 
-/** Neue Funktionen und Inhalte der App. Neue Einträge oben anfügen; die Kennung bleibt für immer gleich. */
+/** Neue Funktionen und Inhalte der App. Neue Einträge kommen in `RELEASE_NEWS` (@vochat/shared), damit sie auch als Push-Mitteilung gehen. */
 export interface AppNews {
   id: string;
   text: string;
@@ -14,6 +14,7 @@ export interface AppNews {
 }
 
 const ITEMS: AppNews[] = [
+  ...RELEASE_NEWS.map((n) => ({ ...n, text: localText(n.text) })),
   { id: "2026-12-favorites", text: t("Neu: Wichtige oder schwierige Wörter mit dem Stern als Favorit merken, sie kommen dann öfter dran"), to: "/vocab?fav=1" },
   { id: "2026-12-navigation", text: t("Neu: Lernpfad in der Leiste unten, Suche und Glocke im Kopf – im Profil unter „Navigation“ frei einstellbar"), to: "/profile#navigation" },
   { id: "2026-12-word-search", text: t("Neu: Die Lupe findet jedes Wort sofort, zuerst in deinem Wortschatz, dann im Wörterbuch"), to: "/vocab" },

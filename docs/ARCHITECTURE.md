@@ -22,9 +22,15 @@
 
 - Die UI liest und schreibt **nur** den lokalen Speicher (IndexedDB) über TanStack-DB-Collections.
 - Jede lokale Änderung landet sofort in der Collection und in einer **Outbox**. Die Sync-Engine schickt die Outbox
-  an `/sync/push`, sobald eine Verbindung besteht (Trigger: Änderung, Online-Ereignis, alle 20 s).
+  an `/sync/push`, sobald eine Verbindung besteht (Trigger: Änderung, Online-Ereignis, Öffnen und Verlassen der App, Meldung „anderes Gerät hat
+  gesendet“ über `/events`, sonst alle 20 s). Ist die App geschlossen, wird erst beim nächsten Öffnen gesendet.
+- Zuerst wird geholt, dann gesendet. Zeilen, die hier und anderswo geändert wurden, führt `mergeRows` (`packages/shared/src/merge.ts`)
+  feldweise mit dem letzten gemeinsamen Stand zusammen: Ein Stern vom Laptop und eine Antwort vom Handy bleiben beide. Danach berechnet
+  `web/src/lib/reconcile.ts` den Lernstand aus den Antworten aller Geräte neu und legt doppelt angelegte Karten desselben Worts zusammen.
+- Chatverlauf: eigener Gerätespeicher (`web/src/lib/chatDb.ts`), vollständig je Gerät. `chatStore.ts` holt Neues (`after`), nachträgliche
+  Änderungen (`changed`) und Älteres (`before`) im Hintergrund; im Arbeitsspeicher liegen höchstens 400 Nachrichten.
 - Serverstände kommen über `/sync/changes?since=<cursor>` und werden paginiert eingespielt.
-- Konflikte: **Last-Write-Wins pro Zeile** anhand `updatedAt`. Lokal ausstehende, neuere Änderungen gewinnen beim Einmischen.
+- Konflikte: Der Server speichert je Zeile die neueste Fassung (`updatedAt`); auf beiden Seiten Geändertes führt das Gerät vorher feldweise zusammen (siehe oben).
 - Die Sitzung funktioniert offline: Token und Profil werden gecacht. Beim Abmelden mit ausstehenden Änderungen
   wird vorher gewarnt; danach werden die lokalen Daten dieses Nutzers gelöscht.
 - Wörterbuch-Abfragen sind bewusst **online** (der Gesamtbestand ist zu groß für jedes Gerät). Lernkarten, die

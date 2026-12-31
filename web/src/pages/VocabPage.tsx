@@ -8,6 +8,7 @@ import { langName, num, t, tn } from "../lib/i18n";
 import type { CardRow, MediaCollectionRow } from "../local/collections";
 import { addOwnWord, resolveCardLink, searchCards } from "../lib/cards";
 import { prefs } from "../lib/prefs";
+import { useTodos } from "../lib/todos";
 import { LexemeInfo } from "../components/LexemeInfo";
 import { useActiveLang } from "../lib/lang";
 import { linkWithDictionary } from "../lib/linker";
@@ -18,8 +19,9 @@ import { CardUpdates } from "../components/CardUpdates";
 import { PageHeader } from "../components/PageHeader";
 import { FilterMenu } from "../components/FilterMenu";
 import { Modal } from "../components/Modal";
-import { IconBack, IconChevron, IconDictionary, IconEdit, IconNotes, IconPlus, IconTrash, IconVocab } from "../components/icons";
+import { IconBack, IconChevron, IconDictionary, IconEdit, IconNotes, IconPlus, IconTodo, IconTrash, IconVocab } from "../components/icons";
 import { DictionaryBrowser, firstLetter } from "../components/DictionaryBrowser";
+import { TodoList } from "../components/TodoList";
 import { WordDetails } from "../components/WordDetails";
 import { LearnNow } from "../components/WordList";
 import { OwnRow, STATUS_LABEL } from "../components/WordRow";
@@ -103,7 +105,7 @@ type ListRow = { kind: "head"; label: string; count: number } | { kind: "card"; 
 const OWN_FIRST = 5;
 
 /**
- * Wortschatz: ein Suchfeld für alles. Ohne Suche die eigenen Wörter oder (`?tab=dict`) das ganze Wörterbuch, mit Suche zuerst die
+ * Wortschatz: ein Suchfeld für alles. Ohne Suche die eigenen Wörter, das ganze Wörterbuch (`?tab=dict`) oder die Merkliste (`?tab=todo`), mit Suche zuerst die
  * eigenen Treffer und darunter alle weiteren aus dem Wörterbuch. Alle Filter stehen hinter dem Knopf rechts.
  */
 export function VocabPage() {
@@ -150,8 +152,10 @@ export function VocabPage() {
   const cardParam = params.get("card");
   const only = cardParam ? (resolveCardLink(all, { id: cardParam, key: params.get("key") ?? undefined })?.id ?? cardParam) : null;
   const wantsDict = params.get("tab") === "dict";
+  const todos = useTodos(lang);
+  const showTodo = !only && !q && params.get("tab") === "todo";
   const [starred, setStarredOnly] = useState(params.get("fav") === "1");
-  const showDict = !only && !q && (wantsDict || (cards.length === 0 && !starred));
+  const showDict = !only && !q && !showTodo && (wantsDict || (cards.length === 0 && !starred));
   // Noch keine eigenen Wörter: im Wörterbuch bleiben, auch wenn hier das erste Wort dazukommt.
   const stay = live.isReady && showDict && !wantsDict;
   useEffect(() => {
@@ -233,6 +237,7 @@ export function VocabPage() {
         actions={
           <>
             <button className="small-btn compact" onClick={() => setAdding("")} aria-label={t("Eigenes Wort")} title={t("Eigenes Wort")}><IconPlus size={17} aria-hidden /> <span>{t("Eigenes Wort")}</span></button>
+            <Link to="/vocab?tab=todo" className="button small-btn compact" aria-label={t("Merkliste")} title={t("Merkliste")}><IconTodo size={17} aria-hidden /> <span>{t("Merkliste")}</span>{todos.length > 0 && <b className="todo-count">{num(todos.length)}</b>}</Link>
             <Link to="/notes" className="button small-btn compact" aria-label={t("Notizen")} title={t("Notizen")}><IconNotes size={17} aria-hidden /> <span>{t("Notizen")}</span></Link>
           </>
         }
@@ -302,15 +307,15 @@ export function VocabPage() {
         <div className="row"><button className="small-btn" onClick={() => setParams({})}><IconBack size={15} className="flip-rtl" aria-hidden /> {t("Alle Wörter anzeigen")}</button></div>
       ) : (
         <div className="word-section">
-          <h2>{showDict ? t("Wörterbuch") : q ? t("In deinem Wortschatz") : t("Meine Wörter")}{!showDict && <span className="muted small"> {num(visible.length)}</span>}</h2>
-          {!q && cards.length > 0 && (
-            <button className="link small" onClick={() => setParams(wantsDict ? {} : { tab: "dict" })}>
-              {showDict ? <><IconVocab size={16} aria-hidden /> {t("Meine Wörter")}</> : <><IconDictionary size={16} aria-hidden /> {t("Ganzes Wörterbuch")}</>} <IconChevron size={15} className="flip-rtl" aria-hidden />
+          <h2>{showTodo ? t("Merkliste") : showDict ? t("Wörterbuch") : q ? t("In deinem Wortschatz") : t("Meine Wörter")}{!showDict && <span className="muted small"> {num(showTodo ? todos.length : visible.length)}</span>}</h2>
+          {!q && (cards.length > 0 || showTodo) && (
+            <button className="link small" onClick={() => setParams(wantsDict || (showTodo && cards.length > 0) ? {} : { tab: "dict" })}>
+              {showDict || (showTodo && cards.length > 0) ? <><IconVocab size={16} aria-hidden /> {t("Meine Wörter")}</> : <><IconDictionary size={16} aria-hidden /> {t("Ganzes Wörterbuch")}</>} <IconChevron size={15} className="flip-rtl" aria-hidden />
             </button>
           )}
         </div>
       )}
-      {showDict ? browser : (
+      {showTodo ? <TodoList key={lang} lang={lang} /> : showDict ? browser : (
         <>
           {starred && !only && !q && visible.length > 0 && <div className="row"><LearnNow items={visible} lang={lang} title={t("Favoriten")} back="/vocab?fav=1" /></div>}
           <OwnWords key={only ?? ""} cards={shown} group={group} lang={lang} open={only} />

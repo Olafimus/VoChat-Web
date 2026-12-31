@@ -29,8 +29,8 @@ export function useConversations(token: string | null): { list: ConversationView
   useEffect(() => {
     if (!token) return;
     let t: ReturnType<typeof setTimeout> | null = null;
-    const off = onChatEvent(() => {
-      if (t) return;
+    const off = onChatEvent((e) => {
+      if (t || e.type === "sync") return;
       t = setTimeout(() => {
         t = null;
         setTick((x) => x + 1);

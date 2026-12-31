@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { NavLink, Outlet, useLocation } from "react-router-dom";
+import { NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { connectEvents } from "../lib/events";
 import { PwaUpdateBanner } from "./PwaBanner";
 import { LanguagePackHost, PackProgress } from "./LanguagePack";
@@ -12,6 +12,8 @@ import { Avatar } from "./Avatar";
 import { LangFocus } from "./LangFocus";
 import { num, t, translateMessage } from "../lib/i18n";
 import { useNav } from "../lib/nav";
+import { syncChats } from "../lib/chatStore";
+import { resyncPush } from "../lib/push";
 import { fullscreenSupported, toggleFullscreen, useFullscreen } from "../lib/fullscreen";
 import {
   IconChecklist,
@@ -54,6 +56,19 @@ export function Layout() {
   useDictionaryLinker();
   useScheduleMigration();
   useEffect(() => connectEvents(token), [token]);
+  useEffect(() => (token ? syncChats(token) : undefined), [token]);
+  useEffect(() => void (token && resyncPush(token)), [token]);
+  // Angetippte Mitteilung: Der Service Worker nennt die Seite, die aufgehen soll.
+  const navigate = useNavigate();
+  useEffect(() => {
+    if (!("serviceWorker" in navigator)) return;
+    const onMessage = (e: MessageEvent) => {
+      const m = e.data as { type?: string; url?: string } | null;
+      if (m?.type === "open" && m.url?.startsWith("/")) navigate(m.url);
+    };
+    navigator.serviceWorker.addEventListener("message", onMessage);
+    return () => navigator.serviceWorker.removeEventListener("message", onMessage);
+  }, [navigate]);
   const { list } = useConversations(token);
   const unread = list?.reduce((n, c) => n + c.unread, 0) ?? 0;
   // Review-Seite: nur für Admins und Experten.

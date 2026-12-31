@@ -9,6 +9,7 @@ import { ACCENT_PRESETS, getAccent, getSecondary, getTheme, setAccent, setSecond
 import { readDisplay, writeDisplay, type DisplayPrefs } from "../lib/display";
 import { WordView } from "../components/WordView";
 import { AppVersion, InstallApp } from "../components/PwaBanner";
+import { PushSettings } from "../components/PushSettings";
 import { PackSettings } from "../components/LanguagePack";
 import { UiLangSwitch } from "../components/ui";
 import { IconFullscreen, IconFullscreenExit } from "../components/icons";
@@ -214,6 +215,8 @@ export function ProfilePage() {
         <AccentPicker />
         <FullscreenSetting />
       </section>
+
+      <PushSettings />
 
       <NavSettings />
 

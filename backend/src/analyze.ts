@@ -280,6 +280,29 @@ function joinable(lang: LangCode, text: string, tokens: string[]): Map<number, s
   return out;
 }
 
+/** Jedes Wort jedes Texts mit Grundwort und Form, mit Wiederholungen (für die Auswertung, was jemand benutzt). */
+export async function countWords(db: Db, lang: LangCode, texts: string[]): Promise<{ key: string; lexemeId: number | null; slot: string | null }[][]> {
+  const parsed = texts.map((raw) => {
+    const text = raw.normalize("NFC");
+    const tokens = textTokens(lang, text);
+    return { tokens, joins: joinable(lang, text, tokens) };
+  });
+  const resolved = await analyzeWords(db, lang, [...new Set(parsed.flatMap((p) => [...p.tokens, ...p.joins.values()]))]);
+  return parsed.map(({ tokens, joins }) => {
+    const out: { key: string; lexemeId: number | null; slot: string | null }[] = [];
+    for (let i = 0; i < tokens.length; i++) {
+      const joined = joins.get(i);
+      const both = joined && resolved.has(lemmaKey(joined)) ? joined : null;
+      const key = lemmaKey(both ?? tokens[i]!);
+      if (both) i++;
+      if (lang === "fa" && key.length === 1 && key !== "و") continue;
+      const hit = resolved.get(key);
+      out.push({ key: key.slice(0, 200), lexemeId: hit?.lexemeId ?? null, slot: hit?.match.slot ?? null });
+    }
+    return out;
+  });
+}
+
 /** Höchstens so viele unbekannte Wörter bekommen Vorschläge (ein schlecht gelesenes Bild hat sonst Hunderte). */
 const MAX_SUGGEST = 80;
 const MAX_PER_WORD = 3;

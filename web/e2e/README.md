@@ -36,6 +36,11 @@ SHOTS_DIR=screenshots node web/e2e/tap-words.cjs        # Wörter in Sätzen ant
 SHOTS_DIR=screenshots node web/e2e/version.cjs          # Versionsanzeige; braucht Build und `vite preview`
 SHOTS_DIR=screenshots node web/e2e/review-content.cjs   # Datenbank mit Kursinhalten nötig
 SHOTS_DIR=screenshots node web/e2e/favorites.cjs        # Favoriten: Stern, Filter, Lernkarte
+# Die folgenden brauchen Build und `vite preview --port 41740`; chat und chat-long füllen dieselbe Datenbank wie das Backend (DATABASE_URL)
+SHOTS_DIR=screenshots COUNT=30000 node web/e2e/chat-long.cjs # sehr langer Chat: Bildrate, Ruckler, offline, Nachholen, Sprung zu alten Zitaten
+SHOTS_DIR=screenshots node web/e2e/chat-words.cjs       # Sprache je Nachricht, Wortsuche beim Schreiben, Merkliste, Auswertung, Kontrast (VIEWPORT=mobile für eine Breite)
+node web/e2e/sync-offline.cjs                           # offline lernen auf zwei Geräten, danach gleicher Stand überall
+CHANNEL=chrome node web/e2e/push.cjs                    # echte Mitteilungen; braucht Internet
 ```
 
 Die Skripte melden pro Viewport „ok“ oder die gefundenen Probleme (horizontaler Überlauf,

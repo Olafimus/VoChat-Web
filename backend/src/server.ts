@@ -13,6 +13,8 @@ import { createMailAdapter, MailService } from "./mail/index.js";
 import { bootstrapAdmin, loadInitialAdmin } from "./bootstrap.js";
 import { autoImportSnapshot } from "./seeds/jobs.js";
 import { DEFAULT_PACK_CACHE_DIR, publishPending } from "./packs.js";
+import { loadVapidKeys, PushService } from "./push.js";
+import { createPushSender } from "./webpush.js";
 
 /** Dauerhaftes Geheimnis der Installation: aus APP_SECRET oder einmalig erzeugt und in der DB gespeichert. */
 async function loadAppSecret(db: Db, fromEnv: string | undefined): Promise<string> {
@@ -42,7 +44,13 @@ if (mail.enabled && mail.driver !== "console") {
   // Nur prüfen und melden: ein nicht erreichbarer Mailserver soll den Start nicht verhindern.
   void mail.verify().then((r) => console.log(r.ok ? `Mailversand bereit (${mail.driver}).` : `Mailversand (${mail.driver}) nicht erreichbar: ${r.error}`));
 }
+const vapid = await loadVapidKeys(db);
+// Kontaktangabe für die Push-Dienste; Apple verlangt eine https- oder mailto-Adresse.
+const pushContact = config.publicUrl?.startsWith("https://") ? config.publicUrl : "mailto:push@vochat.invalid";
+const push = new PushService(db, vapid.publicKey, createPushSender(vapid, pushContact), process.env.APP_COMMIT ?? "");
+const pushTimer = setInterval(() => void push.tick().catch((err) => console.error("Push:", err)), 60_000);
 const app = createApp({
+  push,
   db,
   corsOrigins: config.corsOrigins,
   appSecret: await loadAppSecret(db, config.appSecret),
@@ -67,6 +75,7 @@ const server = serve({ fetch: app.fetch, port: config.port }, (info) => {
 });
 
 const shutdown = async () => {
+  clearInterval(pushTimer);
   server.close();
   await mail.close();
   await db.close();

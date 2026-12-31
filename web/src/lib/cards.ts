@@ -3,6 +3,7 @@ import type { ReviewRow } from "../local/collections";
 import { readLearning, scheduleFor } from "./learning";
 import type { Collections, CardRow } from "../local/collections";
 import { newId } from "./ids";
+import { dropTodo } from "./todos";
 
 export interface NewCard {
   lang: LangCode;
@@ -61,6 +62,7 @@ export function addCard(collections: Collections, input: NewCard): string {
     deleted: false,
   };
   void collections.cards.insert(row);
+  dropTodo(collections, row.lang, row.lemma, row.lexemeId);
   return row.id;
 }
 

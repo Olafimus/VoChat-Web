@@ -10,6 +10,8 @@ export type ChatEvent =
   | { type: "update"; conversationId: string; messageId: number }
   | { type: "read"; conversationId: string; userId: string; messageId: number }
   | { type: "conversation"; conversationId: string }
+  /** Ein Gerät desselben Kontos hat Lernstände oder Wörter gesendet. */
+  | { type: "sync" }
   | { type: "reconnected" };
 
 type Listener = (e: ChatEvent) => void;
@@ -37,22 +39,50 @@ export function connectEvents(token: string | null): void {
   void run(token, ctrl.signal);
 }
 
+/** Der Server meldet sich mindestens alle 25 s; bleibt es länger still, ist die Verbindung tot (z. B. nach dem Ruhezustand). */
+const SILENT_MS = 60_000;
+
+/** Pause vor dem nächsten Versuch; ist das Netz oder die App wieder da, geht es sofort weiter. */
+const pause = (ms: number, signal: AbortSignal) =>
+  new Promise<void>((yes) => {
+    const visible = () => document.visibilityState === "visible" && end();
+    const end = () => {
+      clearTimeout(timer);
+      window.removeEventListener("online", end);
+      document.removeEventListener("visibilitychange", visible);
+      signal.removeEventListener("abort", end);
+      yes();
+    };
+    const timer = setTimeout(end, ms);
+    window.addEventListener("online", end);
+    document.addEventListener("visibilitychange", visible);
+    signal.addEventListener("abort", end);
+  });
+
 async function run(token: string, signal: AbortSignal) {
   let delay = 1000;
-  let first = true;
+  /** Es gab eine Zeit ohne Verbindung, auch wenn die App schon ohne Netz gestartet ist: Dann fehlt womöglich etwas. */
+  let missed = false;
   while (!signal.aborted) {
+    const attempt = new AbortController();
+    const stop = () => attempt.abort();
+    let heard = Date.now();
+    const checkSilence = () => Date.now() - heard > SILENT_MS && stop();
+    const timer = setInterval(checkSilence, 10_000);
+    signal.addEventListener("abort", stop);
+    document.addEventListener("visibilitychange", checkSilence);
     try {
-      const res = await fetch(apiUrl("/events"), { headers: { authorization: `Bearer ${token}`, accept: "text/event-stream" }, signal });
+      const res = await fetch(apiUrl("/events"), { headers: { authorization: `Bearer ${token}`, accept: "text/event-stream" }, signal: attempt.signal });
       if (res.status === 401) return;
       if (!res.ok || !res.body) throw new Error(String(res.status));
-      if (!first) emit({ type: "reconnected" });
-      first = false;
+      if (missed) emit({ type: "reconnected" });
       delay = 1000;
       const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
       let buffer = "";
       for (;;) {
         const { value, done } = await reader.read();
         if (done) break;
+        heard = Date.now();
         buffer += value;
         let idx: number;
         while ((idx = buffer.indexOf("\n\n")) >= 0) {
@@ -71,8 +101,13 @@ async function run(token: string, signal: AbortSignal) {
       }
     } catch {
       if (signal.aborted) return;
+    } finally {
+      clearInterval(timer);
+      signal.removeEventListener("abort", stop);
+      document.removeEventListener("visibilitychange", checkSilence);
     }
-    await new Promise((r) => setTimeout(r, delay));
+    missed = true;
+    await pause(delay, signal);
     delay = Math.min(30_000, delay * 2);
   }
 }

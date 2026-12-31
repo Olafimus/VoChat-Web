@@ -22,6 +22,9 @@ COPY --chown=node:node backend ./backend
 # Das Workspace-Manifest verweist auf web; fuer den Start wird es nicht benoetigt.
 # cache wird vom Compose-Volume gemountet: den Ordner anlegen, damit Docker das Volume für "node" anlegt (sonst root → EACCES beim Download)
 RUN mkdir -p /app/backend/data/media /app/backend/data/cache && chown -R node:node /app/backend/data
+# Kennung der Version (für „Neue Version“-Mitteilungen); spät gesetzt, damit sie nichts neu baut.
+ARG APP_COMMIT=""
+ENV APP_COMMIT=$APP_COMMIT
 USER node
 WORKDIR /app/backend
 # Persistente Daten (Medien, Download-Cache) per Compose-Volume auf die Unterordner von /app/backend/data mounten.

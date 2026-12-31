@@ -1,5 +1,5 @@
 import { createCollection } from "@tanstack/db";
-import type { FormProgress, Goal, GlyphProgress, PracticeRow, SyncEntity } from "@vochat/shared";
+import type { FormProgress, Goal, GlyphProgress, PracticeRow, SyncEntity, WordTodo } from "@vochat/shared";
 import type { LocalStore, Row } from "./localStore";
 
 /**
@@ -54,6 +54,7 @@ export function createDeviceCollections(store: LocalStore) {
     glyphs: makeCollection<GlyphRow>(store, "glyphs"),
     forms: makeCollection<FormProgressRow>(store, "forms"),
     practice: makeCollection<PracticeProgressRow>(store, "practice"),
+    todos: makeCollection<WordTodoRow>(store, "todos"),
   };
 }
 
@@ -160,5 +161,8 @@ export type FormProgressRow = Row & Omit<FormProgress, "id" | "updatedAt" | "del
 
 /** Übungsstand Grammatik (Lektion, Aufgabe, Artikel, Formenmuster). */
 export type PracticeProgressRow = Row & Omit<PracticeRow, "id" | "updatedAt" | "deleted">;
+
+/** Wort auf der Merkliste (für später, noch keine Lernkarte). */
+export type WordTodoRow = Row & Omit<WordTodo, "id" | "updatedAt" | "deleted">;
 
 export type Collections = ReturnType<typeof createDeviceCollections>;

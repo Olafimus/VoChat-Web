@@ -64,7 +64,12 @@ docs/              DICTIONARY_SOURCES.md (Quellen & Status), ARCHITECTURE.md (De
   (ignorieren, kenne ich, vorziehen, öfter/seltener, zurücksetzen).
 - **Startseite:** heutige Lernblöcke, ungelesene Nachrichten, Korrekturen, Challenges mit Platzierung, Neuigkeiten.
 - **Chats mit Freunden und Gruppen:** Text, Emojis, Bilder, Sprachnachrichten, Antworten, Reaktionen, Bearbeiten/Löschen,
-  Korrekturvorschläge mit Diff, „Wörter lernen“ aus Nachrichten, Gelesen-Häkchen, Echtzeit. Virtualisiert (10 000 Nachrichten flüssig).
+  Korrekturvorschläge mit Diff, „Wörter lernen“ aus Nachrichten, Gelesen-Häkchen, Echtzeit. Die Sprache hängt an der Nachricht, gemischte Chats sind kein Problem.
+  Beim Schreiben ein Wort suchen und einfügen, Wörter antippen oder aus dem Chat sammeln, auf die Merkliste setzen oder gleich
+  kennenlernen. Der ganze Verlauf liegt auf jedem Gerät und auf dem Server; geladen ist nur ein mitwandernder Ausschnitt (geprüft mit 30 000 Nachrichten).
+- **Wörter im Gebrauch (`/usage`):** welche Wörter, Formen und Zeiten du in Chats wie oft benutzt und welche gelernten noch nie.
+- **Mitteilungen (Web Push):** je Gerät einschaltbar und einzeln einstellbar (Chats, Wiederholungen, Freunde, Neuigkeiten, Updates). Braucht
+  HTTPS und ein Backend, das ins Internet darf; auf iPhone und iPad ab iOS 16.4 und nur in der installierten App. Den Schlüssel dafür legt der Server selbst an.
 - **Korrekturen im Wörterbuch:** Wer ein Wort in der Sammlung hat, sieht Änderungen als Diff und entscheidet selbst
   (übernehmen/ignorieren, Lernstand behalten/zurücksetzen).
 - **Als App installierbar (PWA)**, startet offline.
@@ -189,7 +194,8 @@ Datenbank löschen und `starter` erneut ausführen.
 
 - `npm test` (Backend auf SQLite), `npm run test:pg -w backend` (Postgres), `npx vitest run` in `packages/shared`.
 - Browser (Backend + `npm run dev -w web` bzw. `vite preview` laufen lassen): `node web/e2e/<name>.cjs` –
-  `viewport-audit`, `flows`, `learning-core`, `scan-audio-review`, `corrections`, `chat` (mit Leistungsmessung), `pwa-csp`.
+  `viewport-audit`, `flows`, `learning-core`, `scan-audio-review`, `corrections`, `chat`, `chat-long` (30 000 Nachrichten, zwei Geräte, offline),
+  `chat-words`, `sync-offline` (offline lernen auf zwei Geräten), `push` (echte Zustellung), `pwa-csp`. Alle in [web/e2e/README.md](web/e2e/README.md).
 
 ## Status
 

@@ -4,7 +4,9 @@
  */
 export type DiffPart = { type: "same" | "add" | "del"; text: string };
 
-const tokenize = (s: string) => s.match(/\s+|[\p{L}\p{M}\p{N}'’-]+|[^\s\p{L}\p{M}\p{N}]/gu) ?? [];
+/** Japanisch kennt keine Leerzeichen: dort zeichenweise, sonst wäre bei jeder Korrektur der ganze Satz „neu“. */
+const tokenize = (s: string) =>
+  s.match(/\s+|[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]|(?:(?![\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー])[\p{L}\p{M}\p{N}'’\u200c-])+|[^\s\p{L}\p{M}\p{N}]/gu) ?? [];
 
 export function diffWords(before: string, after: string): DiffPart[] {
   const a = tokenize(before);

@@ -34,6 +34,6 @@ foreach ($app in "backend", "web", "caddy") {
   $t = @("-t", "${Repo}:vochat-$app-$Tag")
   if ($Tag -ne "latest") { $t += @("-t", "${Repo}:vochat-$app-latest") }
   Write-Host "==> ${Repo}:vochat-$app-$Tag ($Platform)"
-  $a = if ($app -eq "web") { @("--build-arg", "APP_COMMIT=$commit") } else { @() }
+  $a = if ($app -ne "caddy") { @("--build-arg", "APP_COMMIT=$commit") } else { @() }
   docker buildx build --builder $builder --platform $Platform $out -f "$dir/Dockerfile" @a @t .; Check
 }

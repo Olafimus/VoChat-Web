@@ -20,6 +20,8 @@ import { clearSourceUnlessHuman, insertMany, recordRun } from "./common.js";
 import { humanEditedLexemes } from "./human-edits.js";
 
 export const COURSE_SOURCE = "ai:course";
+/** Deutsche Übersetzung zu Sätzen, die in der Quelle nur englisch übersetzt sind. */
+export const TRANSLATION_SOURCE = "ai:translation";
 
 const LANGS = ["de", "en", "fa", "ja"] as const;
 type Lang = (typeof LANGS)[number];
@@ -42,6 +44,8 @@ export interface CourseFiles {
   faLevels: { lemma: string; reading: string | null; level: string }[];
   /** Persische Pfadwörter: je ein einfacher und ein längerer Satz (`reference/examples/fa.json`). */
   faExamples: Record<string, ({ text: string } & Partial<Record<Lang, string>>)[]>;
+  /** Persischer Satz → Deutsch, für Sätze aus dem Wiktionary (`reference/examples/fa-de.json`). */
+  faTranslations: Record<string, string>;
   jaLevels: { lemma: string; reading: string; level: string }[];
   themes: ThemeWord[];
 }
@@ -61,6 +65,7 @@ export function readCourseFiles(referenceDir: string, themesFile: string): Cours
   };
   const jlpt = join(referenceDir, "levels", "ja.json");
   const faExamples = join(referenceDir, "examples", "fa.json");
+  const faTranslations = join(referenceDir, "examples", "fa-de.json");
   return {
     paths: { de: levels<PathWord>("de"), ja: levels<PathWord>("ja") },
     faLevels: levels<string>("fa").map(({ level, word }) => {
@@ -68,6 +73,7 @@ export function readCourseFiles(referenceDir: string, themesFile: string): Cours
       return { lemma: lemma.trim(), reading: reading?.trim() || null, level };
     }),
     faExamples: existsSync(faExamples) ? json<CourseFiles["faExamples"]>(faExamples) : {},
+    faTranslations: existsSync(faTranslations) ? json<Record<string, string>>(faTranslations) : {},
     jaLevels: existsSync(jlpt)
       ? json<{ levels: { id: string; words: string[] }[] }>(jlpt).levels.flatMap((l) =>
           l.words.map((w) => {
@@ -108,6 +114,26 @@ const chunks = <T>(list: T[], size: number): T[][] => Array.from({ length: Math.
 const marks = (n: number) => Array(n).fill("?").join(", ");
 /** Englische Verben stehen in den Themen als „to vacuum“, im Wörterbuch ohne „to“. */
 export const headword = (lang: Lang, lemma: string, pos: string) => (lang === "en" && pos === "verb" ? lemma.replace(/^to (?=\S)/, "") : lemma);
+
+/** Übersetzte Sätze als zusätzliche Zeile neben der englischen; die Anzeige nimmt je Satz die Übersetzung der Muttersprache. */
+export async function importTranslations(t: Db, translations: Record<string, string>, human: ReadonlySet<number>): Promise<number> {
+  await clearSourceUnlessHuman(t, "examples", TRANSLATION_SOURCE, human);
+  if (!Object.keys(translations).length) return 0;
+  const rows = await t.all<{ lexeme_id: number; text: string; translation_lang: string | null; romanization: string | null; furigana: string | null }>(
+    "SELECT e.lexeme_id, e.text, e.translation_lang, e.romanization, e.furigana FROM examples e JOIN lexemes l ON l.id = e.lexeme_id WHERE l.lang = 'fa' AND e.hidden = 0 ORDER BY e.id",
+  );
+  const done = new Set(rows.filter((r) => r.translation_lang === "de").map((r) => `${r.lexeme_id}|${r.text}`));
+  const out: Param[][] = [];
+  for (const r of rows) {
+    const id = Number(r.lexeme_id);
+    const german = Object.hasOwn(translations, r.text) ? translations[r.text]! : null;
+    if (!german || human.has(id) || done.has(`${r.lexeme_id}|${r.text}`)) continue;
+    done.add(`${r.lexeme_id}|${r.text}`);
+    out.push([id, r.text, german, "de", TRANSLATION_SOURCE, r.romanization, r.furigana]);
+  }
+  await insertMany(t, "examples (lexeme_id, text, translation, translation_lang, source, romanization, furigana)", out);
+  return out.length;
+}
 
 export async function importCourse(
   db: Db,
@@ -273,6 +299,7 @@ export async function importCourse(
     await insertMany(t, "senses (lexeme_id, position, gloss_lang, gloss, source)", rows);
     await insertMany(t, "examples (lexeme_id, text, translation, translation_lang, source)", examples);
     result.senses = rows.length;
+    await importTranslations(t, files.faTranslations, human);
 
     const update = async (column: "cefr" | "gender" | "romanization", values: Map<number, string>, onlyEmpty: boolean) => {
       const byValue = new Map<string, number[]>();

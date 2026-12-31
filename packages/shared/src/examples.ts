@@ -27,8 +27,9 @@ export function isLiteraryExample(e: RankableExample, lang: LangCode): boolean {
 }
 
 /**
- * Beispielsätze vom einfachen zum schwierigen: jeder Satz einmal (mit der Übersetzung in der Muttersprache, sonst Englisch),
- * zuerst ganze Sätze mit Übersetzung nach Länge, dann Wendungen, dann Sätze ohne Übersetzung, zuletzt Dichtung.
+ * Beispielsätze vom einfachen zum schwierigen: jeder Satz einmal (mit der Übersetzung in der Muttersprache, sonst Englisch).
+ * Zuerst alles mit Übersetzung in der Muttersprache (ganze Sätze nach Länge, dann Wendungen), danach dasselbe mit fremder
+ * Übersetzung, dann Sätze ohne Übersetzung, zuletzt Dichtung.
  */
 export function orderExamples<T extends RankableExample>(list: T[], lang: LangCode, nativeLang?: string | null): T[] {
   const quality = (e: T) => (!e.translation ? 0 : e.translationLang === nativeLang ? 3 : e.translationLang === "en" ? 2 : 1);
@@ -39,14 +40,15 @@ export function orderExamples<T extends RankableExample>(list: T[], lang: LangCo
     if (!known || quality(e) > quality(known)) best.set(key, e);
   }
   const group = (e: T) => {
-    if (isLiteraryExample(e, lang)) return 3;
-    if (!e.translation) return 2;
-    return SENTENCE_END.test(e.text.trim()) ? 0 : 1;
+    if (isLiteraryExample(e, lang)) return 5;
+    if (!e.translation) return 4;
+    // Ohne Angabe der Muttersprache zählt jede Übersetzung gleich.
+    return (!nativeLang || e.translationLang === nativeLang ? 0 : 2) + (SENTENCE_END.test(e.text.trim()) ? 0 : 1);
   };
   const items = [...best.values()].map((e, i) => ({ e, i, group: group(e), length: exampleLength(e.text, lang) }));
   items.sort((a, b) => a.group - b.group || a.length - b.length || a.i - b.i);
   // Vorn steht der einfachste Satz aus dem Lernpfad, wenn es einen gibt.
-  const first = items.findIndex((x) => x.e.source === COURSE && x.group === 0);
+  const first = items.findIndex((x) => x.e.source === COURSE && x.group === items[0]!.group);
   if (first > 0) items.unshift(...items.splice(first, 1));
   return items.map((x) => x.e);
 }

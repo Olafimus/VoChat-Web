@@ -67,16 +67,16 @@ export const api = {
     request<AuthResponse>("/auth/register", { method: "POST", body: input }),
   login: (input: { email: string; password: string }) => request<AuthResponse>("/auth/login", { method: "POST", body: input }),
   logout: (token: string) => request<{ ok: boolean }>("/auth/logout", { method: "POST", token }),
-  me: (token: string) => request<UserProfile>("/me", { token }),
+  me: (token: string) => request<UserProfile>("/me", { token, signal: AbortSignal.timeout(20_000) }),
   updateProfile: (token: string, body: unknown) => request<UserProfile>("/me", { method: "PATCH", body, token }),
   forgotPassword: (email: string) => request<{ ok: boolean }>("/auth/password/forgot", { method: "POST", body: { email } }),
   resetPassword: (token: string, password: string) =>
     request<{ ok: boolean }>("/auth/password/reset", { method: "POST", body: { token, password } }),
 
   push: (token: string, ops: { entity: string; row: unknown }[]) =>
-    request<PushResponse>("/sync/push", { method: "POST", body: { ops }, token }),
+    request<PushResponse>("/sync/push", { method: "POST", body: { ops }, token, signal: AbortSignal.timeout(60_000) }),
   pull: (token: string, since: number, limit = 500) =>
-    request<PullResponse>(`/sync/changes?since=${since}&limit=${limit}`, { token }),
+    request<PullResponse>(`/sync/changes?since=${since}&limit=${limit}`, { token, signal: AbortSignal.timeout(60_000) }),
 
   search: (lang: LangCode, q: string, native: LangCode) =>
     request<LexemeSummary[]>(`/dictionary/search?lang=${lang}&q=${encodeURIComponent(q)}&limit=8&native=${native}`),
@@ -375,6 +375,12 @@ export interface ChatMessage {
   media: { url: string; type: string; width?: number; height?: number; durationMs?: number } | null;
   correction: { body: string; byId: string | null } | null;
   reactions: { emoji: string; count: number; mine: boolean }[];
+  /** Sprache dieser Nachricht; null = nicht erkannt. Fehlt in älteren zwischengespeicherten Nachrichten. */
+  lang?: LangCode | null;
+  /** Von Hand gesetzt statt erkannt. */
+  langManual?: boolean;
+  /** Letzte Änderung nach dem Senden laut Server, 0 = nie. */
+  changedAt?: number;
   createdAt: number;
   editedAt: number | null;
   deleted: boolean;
@@ -386,10 +392,11 @@ export const chat = {
   openDm: (token: string, userId: string) => request<{ id: string }>("/conversations", { method: "POST", body: { userId }, token }),
   createGroup: (token: string, title: string, members: string[]) =>
     request<{ id: string }>("/conversations", { method: "POST", body: { title, members }, token }),
-  messages: (token: string, id: string, q: { before?: number; after?: number; ids?: number[]; limit?: number }) => {
+  messages: (token: string, id: string, q: { before?: number; after?: number; changed?: number; ids?: number[]; limit?: number }) => {
     const p = new URLSearchParams();
     if (q.before !== undefined) p.set("before", String(q.before));
     if (q.after !== undefined) p.set("after", String(q.after));
+    if (q.changed !== undefined) p.set("changed", String(q.changed));
     if (q.ids) p.set("ids", q.ids.join(","));
     p.set("limit", String(q.limit ?? 50));
     return request<ChatMessage[]>(`/conversations/${encodeURIComponent(id)}/messages?${p}`, { token });
@@ -397,6 +404,9 @@ export const chat = {
   send: (token: string, id: string, body: { body: string; replyTo?: number | null; clientId: string }) =>
     request<ChatMessage>(`/conversations/${encodeURIComponent(id)}/messages`, { method: "POST", body, token }),
   edit: (token: string, messageId: number, body: string) => request<ChatMessage>(`/messages/${messageId}`, { method: "PATCH", body: { body }, token }),
+  /** `null`: wieder automatisch erkennen. */
+  setLang: (token: string, messageId: number, lang: LangCode | null) =>
+    request<ChatMessage>(`/messages/${messageId}/lang`, { method: "POST", body: { lang }, token }),
   remove: (token: string, messageId: number) => request<{ ok: boolean }>(`/messages/${messageId}`, { method: "DELETE", token }),
   react: (token: string, messageId: number, emoji: string) =>
     request<{ ok: boolean }>(`/messages/${messageId}/reactions`, { method: "POST", body: { emoji }, token }),
@@ -429,6 +439,17 @@ export const chat = {
     if (!res.ok) throw new ApiError(res.status, ((await res.json().catch(() => ({}))) as { error?: string }).error ?? res.statusText);
     return (await res.json()) as ChatMessage;
   },
+};
+
+/** Welche Wörter und Formen man selbst in Chats benutzt. `days` 0 = seit Beginn. */
+export const usage = (token: string, lang: LangCode, native: LangCode, days: number) =>
+  request<import("@vochat/shared").UsageStats>(`/usage?lang=${lang}&native=${native}&days=${days}`, { token });
+
+export const pushApi = {
+  key: (token: string) => request<{ key: string }>("/push/key", { token }),
+  subscribe: (token: string, body: import("@vochat/shared").PushSubscribeInput) => request<{ ok: boolean }>("/push/subscriptions", { method: "POST", body, token }),
+  unsubscribe: (token: string, endpoint: string) => request<{ ok: boolean }>("/push/unsubscribe", { method: "POST", body: { endpoint }, token }),
+  test: (token: string, endpoint: string) => request<{ ok: boolean }>("/push/test", { method: "POST", body: { endpoint }, token }),
 };
 
 // ---- Admin -------------------------------------------------------------------

@@ -3,9 +3,11 @@ import type { LangCode, UserProfile } from "@vochat/shared";
 import { t, uiLang } from "./lib/i18n";
 import { api, ApiError } from "./api/client";
 import { clearChats } from "./lib/chatStore";
+import { disablePush } from "./lib/push";
 import { openLocalKv } from "./local/kv";
 import { LocalStore } from "./local/localStore";
 import { SyncEngine, type SyncStatus } from "./local/syncEngine";
+import { reconcile } from "./lib/reconcile";
 import { createDeviceCollections, type Collections } from "./local/collections";
 import { ONBOARDED_KEY, prefs } from "./lib/prefs";
 import { newId } from "./lib/ids";
@@ -130,7 +132,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   const startEngine = useCallback(
     (s: LocalStore, t: string | null, accountId: string | null) => {
       engineRef.current?.stop();
-      const e = new SyncEngine(s, t, accountId);
+      const e = new SyncEngine(s, t, accountId, (touched) => void loadDeviceRuntime().then((rt) => reconcile(rt.collections, touched)));
       engineRef.current = e;
       setEngine(e);
       e.start();
@@ -148,6 +150,16 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       return;
     }
     const cached = prefs.get("vochat.accountProfile");
+    let started = false;
+    if (cached) {
+      // Mit dem gespeicherten Profil sofort loslegen: Schlechtes Netz oder ein Server-Neustart halten weder App noch Abgleich auf.
+      const me = JSON.parse(cached) as UserProfile;
+      if (store.owner === "local") store.setOwner(me.id);
+      setProfile(me);
+      setToken(saved);
+      startEngine(store, saved, me.id);
+      started = true;
+    }
     api
       .me(saved)
       .then((me) => {
@@ -155,17 +167,12 @@ export function SessionProvider({ children }: { children: ReactNode }) {
         setProfile(me);
         prefs.set("vochat.accountProfile", JSON.stringify(me));
         setToken(saved);
-        startEngine(store, saved, me.id);
+        if (!started) startEngine(store, saved, me.id);
       })
       .catch((error) => {
-        if (error instanceof ApiError && error.status === 0 && cached) {
-          const me = JSON.parse(cached) as UserProfile;
-          setProfile(me);
-          setToken(saved);
-          startEngine(store, saved, me.id);
-          return;
-        }
-        if (error instanceof ApiError && error.status === 401) {
+        const unauthorized = error instanceof ApiError && error.status === 401;
+        if (started && !unauthorized) return;
+        if (unauthorized) {
           prefs.set(TOKEN_KEY, null);
           setToken(null);
         }
@@ -209,7 +216,8 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       const old = token;
       prefs.set(TOKEN_KEY, null);
       prefs.set("vochat.accountProfile", null);
-      if (old) void api.logout(old).catch(() => undefined);
+      // Erst die Mitteilungen dieses Geräts abmelden (braucht noch die Sitzung), damit niemand fremde Nachrichten sieht.
+      if (old) void disablePush(old).finally(() => api.logout(old).catch(() => undefined));
       // Chats gehören zum Konto (Quelle ist der Server): beim Abmelden lokal immer löschen
       await clearChats();
       if (opts.clearLocal) {

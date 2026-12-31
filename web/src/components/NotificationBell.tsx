@@ -148,7 +148,7 @@ export function NotificationBell({ conversations }: { conversations: Conversatio
         <CountBadge n={total} />
       </button>
       {open && (
-        <Modal label={t("Benachrichtigungen")} onClose={close} footer={<Link className="button" to="/profile#navigation" onClick={close}>{t("Einstellen, was hier erscheint")}</Link>}>
+        <Modal label={t("Benachrichtigungen")} onClose={close} footer={<><Link className="button" to="/profile#navigation" onClick={close}>{t("Einstellen, was hier erscheint")}</Link><Link className="button" to="/profile#push" onClick={close}>{t("Mitteilungen aufs Gerät")}</Link></>}>
           {chats.length > 0 && <UnreadChats list={chats} onNavigate={close} />}
           <NewsList news={news} onNavigate={close} />
           {chats.length === 0 && news.list.length + news.app.length + news.updates.length === 0 && <Empty>{t("Noch nichts Neues.")}</Empty>}

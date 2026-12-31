@@ -220,7 +220,7 @@ export async function lexemeDetail(db: Db, id: number, nativeLang: LangCode): Pr
       [id, nativeLang],
     ),
     db.all<{ text: string; romanization: string | null; furigana: string | null; translation: string | null; translation_lang: string | null; source: string }>(
-      "SELECT text, romanization, furigana, translation, translation_lang, source FROM examples WHERE lexeme_id = ? AND hidden = 0 ORDER BY id LIMIT 80",
+      "SELECT text, romanization, furigana, translation, translation_lang, source FROM examples WHERE lexeme_id = ? AND hidden = 0 ORDER BY id LIMIT 200",
       [id],
     ),
     db.all<{ name: string; kind: string }>(

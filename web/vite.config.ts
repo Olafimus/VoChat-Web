@@ -66,7 +66,9 @@ export default defineConfig({
         // Persische Zeichendaten sind klein und kommen mit der App: immer derselbe Stand wie der Code, auch offline.
         globPatterns: ["**/*.{js,css,html,svg,png,woff2}", "glyphs/fa/**/*.json"],
         // Texterkennung (groß) nicht vorab laden, sondern beim ersten Scan zwischenspeichern
-        globIgnores: ["tesseract/**"],
+        globIgnores: ["tesseract/**", "push-sw.js"],
+        // Mitteilungen (Web Push): eigener Teil, den der erzeugte Service Worker mitlädt
+        importScripts: ["/push-sw.js"],
         navigateFallback: "/index.html",
         navigateFallbackDenylist: [/^\/api\//],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
@@ -88,6 +90,12 @@ export default defineConfig({
             urlPattern: ({ url }) => url.pathname.startsWith("/grammar/") && url.pathname.endsWith(".json"),
             handler: "NetworkFirst",
             options: { cacheName: "grammar", networkTimeoutSeconds: 4, expiration: { maxEntries: 40 } },
+          },
+          {
+            // Bilder und Sprachnachrichten aus Chats: einmal gesehen oder gehört, danach vom Gerät. Der signierte Link bleibt gleich.
+            urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith("/api/media/chat/"),
+            handler: "CacheFirst",
+            options: { cacheName: "chat-media", expiration: { maxEntries: 1000, purgeOnQuotaError: true }, cacheableResponse: { statuses: [200] } },
           },
           {
             // Öffentliche Aussprache-Aufnahmen (Wikimedia) – einmal geladen, offline abspielbar

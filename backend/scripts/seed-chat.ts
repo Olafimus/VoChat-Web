@@ -27,11 +27,14 @@ const dm = await openDm(db, a, b, Date.now());
 if (!dm.ok) throw new Error(dm.error);
 const count = Number(args.count ?? 2000);
 const words = "hola qué tal muy bien gracias y tú hoy comí paella con mis amigos mañana vamos al cine la película es buena".split(" ");
+/** Wie in echten Sprachchats: dazwischen Sätze in anderen Sprachen und mit anderer Schrift, Antworten, Reaktionen, Korrekturen. */
+const others = ["Ich komme heute etwas später, der Zug hat Verspätung.", "See you tomorrow at the station, take care!", "سلام، حال شما چطور است؟ من امروز خوبم.", "Danke!", "کتاب من کجاست؟"];
 const start = Date.now() - count * 60_000;
 await db.tx(async (t) => {
   for (let i = 0; i < count; i++) {
     const len = 2 + ((i * 7) % 30);
-    const body = Array.from({ length: len }, (_, j) => words[(i + j * 3) % words.length]).join(" ") + (i % 9 === 0 ? " 😀" : "") + ` #${i}`;
+    const text = i % 6 === 5 ? others[i % others.length] : Array.from({ length: len }, (_, j) => words[(i + j * 3) % words.length]).join(" ");
+    const body = text + (i % 9 === 0 ? " 😀" : "") + ` #${i}`;
     await t.run("INSERT INTO chat_messages (conversation_id, author_id, kind, body, created_at) VALUES (?, ?, 'text', ?, ?)", [
       dm.id,
       i % 2 ? a : b,
@@ -39,6 +42,11 @@ await db.tx(async (t) => {
       start + i * 60_000,
     ]);
   }
+  const { first } = (await t.get<{ first: number }>("SELECT MIN(id) AS first FROM chat_messages WHERE conversation_id = ?", [dm.id]))!;
+  const now = Date.now();
+  await t.run("UPDATE chat_messages SET reply_to = id - 7 WHERE conversation_id = ? AND id % 23 = 0 AND id > ?", [dm.id, Number(first) + 7]);
+  await t.run("UPDATE chat_messages SET correction = 'muy ' || body, corrected_by = ?, changed_at = ? WHERE conversation_id = ? AND author_id = ? AND id % 31 = 0", [a, now, dm.id, b]);
+  await t.run("INSERT INTO chat_reactions (message_id, user_id, emoji, created_at) SELECT id, ?, '👍', ? FROM chat_messages WHERE conversation_id = ? AND id % 17 = 0", [a, now, dm.id]);
   await t.run("UPDATE conversations SET last_message_at = ? WHERE id = ?", [Date.now(), dm.id]);
 });
 console.log(JSON.stringify({ conversationId: dm.id, count }));

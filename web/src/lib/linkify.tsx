@@ -18,7 +18,8 @@ export function safeHref(raw: string): string | null {
   }
 }
 
-export function linkify(text: string): ReactNode[] {
+/** `plain` stellt den Text zwischen den Links dar (z. B. mit antippbaren Wörtern). */
+export function linkify(text: string, plain: (text: string) => ReactNode = (s) => s): ReactNode[] {
   const out: ReactNode[] = [];
   let last = 0;
   for (const m of text.matchAll(URL_RE)) {
@@ -28,7 +29,7 @@ export function linkify(text: string): ReactNode[] {
     const start = m.index!;
     const href = safeHref(url);
     if (!href) continue;
-    if (start > last) out.push(<Fragment key={`t${last}`}>{text.slice(last, start)}</Fragment>);
+    if (start > last) out.push(<Fragment key={`t${last}`}>{plain(text.slice(last, start))}</Fragment>);
     out.push(
       <a key={`a${start}`} href={href} target="_blank" rel="noopener noreferrer nofollow ugc">
         {url.length > 60 ? `${url.slice(0, 57)}…` : url}
@@ -36,7 +37,7 @@ export function linkify(text: string): ReactNode[] {
     );
     last = start + url.length;
   }
-  if (last < text.length) out.push(<Fragment key={`t${last}`}>{text.slice(last)}</Fragment>);
+  if (last < text.length) out.push(<Fragment key={`t${last}`}>{plain(text.slice(last))}</Fragment>);
   return out;
 }
 

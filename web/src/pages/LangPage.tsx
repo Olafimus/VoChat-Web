@@ -7,7 +7,7 @@ import { langName, num, t, tn } from "../lib/i18n";
 import { LangCard, useLangPlans } from "../components/LangCard";
 import { NextSteps } from "../components/NextSteps";
 import { PageHeader } from "../components/PageHeader";
-import { IconBack, IconCards, IconCollections, IconGrammar, IconLanguages, IconPaths, IconStats, IconStreak, IconTarget, IconVocab } from "../components/icons";
+import { IconBack, IconCards, IconCollections, IconGrammar, IconLanguages, IconPaths, IconStats, IconStreak, IconTarget, IconTodo, IconVocab } from "../components/icons";
 import { GoalsSection } from "./HomePage";
 import { IgnoredNote, Tile, WordGroupTiles } from "./StatsPage";
 
@@ -71,6 +71,7 @@ function LangDetail({ lang }: { lang: LangCode }) {
             <h2 className="section-title"><IconCollections size={20} aria-hidden /> {t("Alles zu dieser Sprache")}</h2>
             <div className="lang-areas">
               <Area to="/vocab" icon={<IconVocab size={18} aria-hidden />}>{t("Wortschatz")}</Area>
+              <Area to="/vocab?tab=todo" icon={<IconTodo size={18} aria-hidden />}>{t("Merkliste")}</Area>
               <Area to="/paths" icon={<IconPaths size={18} aria-hidden />}>{t("Lernpfad")}</Area>
               <Area to="/collections" icon={<IconCollections size={18} aria-hidden />}>{t("Sammlungen")}</Area>
               {GRAMMAR_LESSONS.includes(lang) && <Area to="/grammar" icon={<IconGrammar size={18} aria-hidden />}>{t("Grammatik")}</Area>}

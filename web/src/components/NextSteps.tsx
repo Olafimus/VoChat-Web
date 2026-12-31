@@ -2,12 +2,13 @@ import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import type { LangCode, RoadmapStation } from "@vochat/shared";
 import { useSession } from "../session";
-import { localText, t } from "../lib/i18n";
+import { localText, t, tn } from "../lib/i18n";
 import { dict } from "../lib/dict";
 import { glyphStation, isBasicScript, readScriptKnown, stationSeen, useGlyphProgress } from "../lib/glyphs";
 import { GRAMMAR_LESSONS } from "../lib/lang";
 import { MEDIA_LABEL } from "./WordList";
-import { IconChats, IconGrammar, IconMusic, IconPaths, IconScan, IconStats, IconTheme } from "./icons";
+import { useTodos } from "../lib/todos";
+import { IconChats, IconGrammar, IconMusic, IconPaths, IconScan, IconStats, IconTheme, IconTodo } from "./icons";
 
 /** Nummerierter Titel eines Lernpfad-Schritts in den Oberflächensprachen („Schritt 3: …“). */
 const STEP_PREFIX = /^(?:Schritt|Step|گام|مرحلهٔ|مرحله) [\d۰-۹]+: /; // i18n-ok
@@ -26,6 +27,7 @@ export function NextSteps({ lang, cardCount, freshLeft, title }: { lang: LangCod
     return () => { alive = false; };
   }, [lang, user.nativeLang]);
   const glyphRows = useGlyphProgress(lang);
+  const todos = useTodos(lang).length;
 
   const next = useMemo(() => {
     if (!stations) return null;
@@ -101,6 +103,12 @@ export function NextSteps({ lang, cardCount, freshLeft, title }: { lang: LangCod
           ) : (
             <><IconScan size={18} aria-hidden /><span><b>{t("Eigenen Text scannen")}</b><small className="muted">{t("Neue Wörter aus Foto oder Text holen")}</small></span></>
           )}
+        </Link>
+      )}
+      {todos > 0 && (
+        <Link to="/vocab?tab=todo" className="next-step">
+          <IconTodo size={18} aria-hidden />
+          <span><b>{t("Merkliste")}</b><small className="muted">{tn(todos, "{n} Wort wartet aufs Kennenlernen", "{n} Wörter warten aufs Kennenlernen")}</small></span>
         </Link>
       )}
       <Link to="/chat" className="next-step">

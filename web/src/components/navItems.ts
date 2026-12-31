@@ -3,7 +3,7 @@ import type { LucideProps } from "lucide-react";
 import { t } from "../lib/i18n";
 import {
   IconCards, IconChats, IconCollections, IconCommunity, IconGrammar, IconHome, IconInfo, IconLanguages, IconNotes, IconPaths, IconProfile, IconScan,
-  IconStats, IconTarget, IconVocab,
+  IconStats, IconTarget, IconTodo, IconTrend, IconVocab,
 } from "./icons";
 
 export interface NavItem {
@@ -32,6 +32,8 @@ export const MORE: NavItem[] = [
   { to: "/scan", label: t("Foto scannen"), short: t("Scannen"), Icon: IconScan },
   { to: "/glyphs", label: t("Zeichen lernen"), short: t("Zeichen"), Icon: IconLanguages },
   { to: "/stats", label: t("Statistik & Einstellungen"), short: t("Statistik"), Icon: IconStats },
+  { to: "/usage", label: t("Wörter im Gebrauch"), short: t("Gebrauch"), Icon: IconTrend },
+  { to: "/vocab?tab=todo", label: t("Merkliste"), short: t("Merkliste"), Icon: IconTodo },
   { to: "/goals", label: t("Ziele"), short: t("Ziele"), Icon: IconTarget },
   { to: "/notes", label: t("Notizen"), short: t("Notizen"), Icon: IconNotes },
   { to: "/about", label: t("Quellen & Lizenzen"), short: t("Quellen"), Icon: IconInfo },

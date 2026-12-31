@@ -10,7 +10,7 @@ import type { GrammarCatalog, GrammarSlot } from "./types.js";
 export * from "./types.js";
 export { formLabel } from "./label.js";
 export { slotLabel } from "./util.js";
-export { textTokens } from "./tokens.js";
+export { textSpans, textTokens, type TextSpan } from "./tokens.js";
 export { NOUN_FIRST as PERSIAN_NOUN_FIRST } from "./fa.js";
 export { persianReadings, type OcrReading } from "./faOcr.js";
 

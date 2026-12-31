@@ -10,7 +10,7 @@ import type { CardRow } from "../local/collections";
 import { IconCheck } from "./icons";
 import { useLexemeDetail } from "./LexemeInfo";
 import { TapHint } from "./TapWords";
-import { CefrBadge, GlossLangTag, Lemma, Sentence } from "./ui";
+import { CefrBadge, GlossLangTag, Lemma, Sentence, Translation } from "./ui";
 import { WordView } from "./WordView";
 import "./intro.css";
 
@@ -69,7 +69,7 @@ export function IntroTask({ card, onDone, onKnown }: Props) {
   }, [step, judgement, loading]);
 
   // Eigene Sätze zuerst, dann die aus dem Wörterbuch (vom Server vom einfachen zum schwierigen geordnet).
-  const examples = introExamples<{ text: string; translation?: string | null; romanization?: string | null; furigana?: string | null }>(
+  const examples = introExamples<{ text: string; translation?: string | null; translationLang?: string | null; romanization?: string | null; furigana?: string | null }>(
     [...(card.examples ?? []), ...(detail?.examples ?? [])].filter((e, i, all) => all.findIndex((x) => x.text === e.text) === i),
     lang,
     MAX_EXAMPLES,
@@ -149,7 +149,7 @@ export function IntroTask({ card, onDone, onKnown }: Props) {
               {examples.map((e) => (
                 <li key={e.text}>
                   <Sentence lang={lang} text={e.text} furigana={e.furigana} romaji={e.romanization} />
-                  {e.translation && <span className="muted" dir="auto">{e.translation}</span>}
+                  {e.translation && <span className="muted" dir="auto"><Translation text={e.translation} lang={e.translationLang} /></span>}
                 </li>
               ))}
             </ul>

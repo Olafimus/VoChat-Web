@@ -1,7 +1,7 @@
-import { useCallback, useEffect, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
 import { useLocation } from "react-router-dom";
-import { formLabel, lemmaKey, LANGUAGES, needsIntro, type LangCode, type LexemeSummary } from "@vochat/shared";
+import { findTodo, formLabel, lemmaKey, LANGUAGES, needsIntro, type LangCode, type LexemeSummary } from "@vochat/shared";
 import { addCardFromLexeme, addOwnWord, allGlosses, cardGlossLang, findCard, markIntroduced, markKnown, uniqueByKey } from "../lib/cards";
 import { dict, type WordHit } from "../lib/dict";
 import { grammarText } from "../lib/display";
@@ -9,12 +9,13 @@ import { t } from "../lib/i18n";
 import { prefs } from "../lib/prefs";
 import { useSession } from "../session";
 import type { CardRow } from "../local/collections";
-import { IconCheck, IconPlus } from "./icons";
+import { IconCheck, IconInsert, IconPlus, IconTodo } from "./icons";
 import { IntroTask } from "./IntroTask";
 import { groupSenses, useLexemeDetail } from "./LexemeInfo";
 import { Modal } from "./Modal";
 import { SpeakButton } from "./SpeakButton";
 import { StarButton } from "./StarButton";
+import { addTodo, removeTodo, useTodos } from "../lib/todos";
 import { PeekContext, RunParts, TAPPED_KEY, type PeekWord } from "./TapWords";
 import { GlossLangTag } from "./ui";
 import { WordDetails } from "./WordDetails";
@@ -45,16 +46,17 @@ export function WordPeekHost({ children }: { children: ReactNode }) {
   );
 }
 
-function WordPeek({ lang, word, parts, onClose }: PeekWord & { onClose: () => void }) {
+function WordPeek({ lang, word, parts, lexeme: known, meet: meetNow, context, onInsert, onClose }: PeekWord & { onClose: () => void }) {
   const { collections, user } = useSession();
   const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
-  const [hits, setHits] = useState<WordHit[] | "offline" | null>(null);
+  const [hits, setHits] = useState<WordHit[] | "offline" | null>(known ? [{ lexeme: known, label: null }] : null);
   const [intro, setIntro] = useState<string | null>(null);
   const [details, setDetails] = useState<LexemeSummary | null>(null);
 
   /** Lesung im Satz, z. B. わたし über 私. */
   const reading = parts.some((p) => p.ruby) ? parts.map((p) => p.ruby ?? p.text).join("") : null;
   useEffect(() => {
+    if (known) return;
     let alive = true;
     dict.words(lang, word, user.nativeLang, reading).then(
       (found) => alive && setHits(found.slice(0, MAX_HITS)),
@@ -63,10 +65,18 @@ function WordPeek({ lang, word, parts, onClose }: PeekWord & { onClose: () => vo
     return () => {
       alive = false;
     };
-  }, [lang, word, reading, user.nativeLang]);
+  }, [lang, word, reading, known, user.nativeLang]);
 
   /** Kennenlernen gleich hier: neue Karte anlegen, falls es noch keine gibt. */
   const meet = (lexeme: LexemeSummary) => setIntro(findCard(cards, lang, lexeme.lemma, lexeme.id)?.id ?? addCardFromLexeme(collections, lexeme, lang, "sentence", user.nativeLang));
+  const started = useRef(false);
+  useEffect(() => {
+    if (!meetNow || !known || started.current) return;
+    started.current = true;
+    meet(known);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  const insert = onInsert && ((text: string) => { onInsert(text); onClose(); });
   const introCard = intro && cards.find((c) => c.id === intro);
   const own = Array.isArray(hits) && hits.length === 0 ? findCard(cards, lang, word) : undefined;
 
@@ -95,7 +105,7 @@ function WordPeek({ lang, word, parts, onClose }: PeekWord & { onClose: () => vo
           <p className="muted peek-wait" role="status">{t("Ohne Verbindung gerade nicht nachschlagbar. Mit dem Sprachpaket geht es auch offline.")}</p>
         ) : hits.length ? (
           hits.map((h) => (
-            <Hit key={h.lexeme.id} hit={h} word={word} lang={lang} card={findCard(cards, lang, h.lexeme.lemma, h.lexeme.id)} onMeet={() => meet(h.lexeme)} onDetails={() => setDetails(h.lexeme)} />
+            <Hit key={h.lexeme.id} hit={h} word={word} lang={lang} card={findCard(cards, lang, h.lexeme.lemma, h.lexeme.id)} context={context} onInsert={insert} onMeet={() => meet(h.lexeme)} onDetails={() => setDetails(h.lexeme)} />
           ))
         ) : own ? (
           <div className="row"><InList /> <bdi>{own.gloss}</bdi> <span className="spacer" /><StarButton card={own} word={own.lemma} /></div>
@@ -111,7 +121,7 @@ function WordPeek({ lang, word, parts, onClose }: PeekWord & { onClose: () => vo
 const InList = () => <span className="muted small icon-line"><IconCheck size={14} aria-hidden /> {t("in deiner Lernliste")}</span>;
 
 /** Ein Treffer: Grundwort, Form im Satz, Bedeutungen und was man damit tun kann. */
-function Hit({ hit, word, lang, card, onMeet, onDetails }: { hit: WordHit; word: string; lang: LangCode; card?: CardRow; onMeet: () => void; onDetails: () => void }) {
+function Hit({ hit, word, lang, card, context, onInsert, onMeet, onDetails }: { hit: WordHit; word: string; lang: LangCode; card?: CardRow; context?: string | null; onInsert?: (text: string) => void; onMeet: () => void; onDetails: () => void }) {
   const { collections, user } = useSession();
   const { lexeme } = hit;
   const { detail } = useLexemeDetail(lexeme.id, lang);
@@ -126,6 +136,7 @@ function Hit({ hit, word, lang, card, onMeet, onDetails }: { hit: WordHit; word:
   // Einträge fassen oft mehrere Übersetzungen zusammen („jeden Tag; täglich“): einzeln, damit nichts doppelt steht.
   const glosses = uniqueByKey(listed.flatMap((g) => g.split(/[;؛]\s*(?![^(]*\))/)).map((g) => g.trim()).filter(Boolean)).slice(0, MAX_SENSES);
   const isNew = !card || needsIntro(card);
+  const todo = findTodo(useTodos(lang), lang, { lemma: lexeme.lemma, lexemeId: lexeme.id });
   return (
     <section className="peek-hit">
       <div className="peek-head">
@@ -141,15 +152,21 @@ function Hit({ hit, word, lang, card, onMeet, onDetails }: { hit: WordHit; word:
         )}
       </div>
       <div className="peek-actions">
-        {isNew && <button type="button" className="primary" onClick={onMeet}>{t("Jetzt kennenlernen")}</button>}
+        {onInsert && <button type="button" className="primary" onClick={() => onInsert(lexeme.lemma)}><IconInsert size={16} aria-hidden /> {t("In die Nachricht einfügen")}</button>}
+        {isNew && <button type="button" className={onInsert ? "" : "primary"} onClick={onMeet}>{t("Jetzt kennenlernen")}</button>}
         {!card && (
-          <button type="button" onClick={() => addCardFromLexeme(collections, lexeme, lang, "sentence", user.nativeLang)}>
-            <IconPlus size={16} aria-hidden /> {t("Merken")}
-          </button>
+          <>
+            <button type="button" onClick={() => addCardFromLexeme(collections, lexeme, lang, "sentence", user.nativeLang)}>
+              <IconPlus size={16} aria-hidden /> {t("Lernliste")}
+            </button>
+            <button type="button" aria-pressed={!!todo} className={todo ? "on" : ""} title={t("Für später notieren, ohne es schon zu lernen")} onClick={() => (todo ? removeTodo(collections, todo) : addTodo(collections, lang, lexeme, user.nativeLang, context))}>
+              <IconTodo size={16} fill={todo ? "currentColor" : "none"} aria-hidden /> {t("Merkliste")}
+            </button>
+          </>
         )}
         <button type="button" onClick={onDetails}>{t("Details")}</button>
       </div>
-      <div className="peek-state" role="status">{card && <InList />}</div>
+      <div className="peek-state" role="status">{card ? <InList /> : todo && <span className="muted small icon-line"><IconCheck size={14} aria-hidden /> {t("auf deiner Merkliste")}</span>}</div>
     </section>
   );
 }
@@ -168,7 +185,7 @@ function OwnMeaning({ word, lang }: { word: string; lang: LangCode }) {
     >
       <p className="muted">{t("Dieses Wort steht nicht im Wörterbuch (vielleicht ein Name). Kennst du die Bedeutung, kannst du es selbst eintragen.")}</p>
       <input value={gloss} onChange={(e) => setGloss(e.target.value)} placeholder={t("Bedeutung")} aria-label={t("Bedeutung")} dir="auto" />
-      <button type="submit" className="primary" disabled={!gloss.trim()}>{t("Merken")}</button>
+      <button type="submit" className="primary" disabled={!gloss.trim()}>{t("Auf die Lernliste")}</button>
     </form>
   );
 }

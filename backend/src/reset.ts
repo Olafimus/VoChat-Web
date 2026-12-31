@@ -44,8 +44,8 @@ export async function resetDatabase(db: Db, opts: ResetOptions): Promise<void> {
   if (db.dialect === "sqlite") await db.exec("PRAGMA foreign_keys = OFF");
   try {
     await db.tx(async (t) => {
-      // Das Geheimnis der Installation bleibt: Der laufende Server hat es im Speicher.
-      const secret = await t.get<{ value: string }>("SELECT value FROM app_settings WHERE key = 'app_secret'");
+      // Geheimnis und Push-Schlüssel der Installation bleiben: Der laufende Server hat sie im Speicher.
+      const secrets = await t.all<{ key: string; value: string }>("SELECT key, value FROM app_settings WHERE key IN ('app_secret', 'vapid_keys')");
       // Paket-Versionen zählen weiter, damit Geräte mit altem Stand das neue Wörterbuch als neuer erkennen.
       const versions = await t.all<{ key: string; value: string }>(
         `SELECT key, value FROM app_settings WHERE key LIKE '${PACK_FLOOR}%' AND key NOT IN (SELECT '${PACK_FLOOR}' || lang FROM dict_versions)
@@ -61,8 +61,7 @@ export async function resetDatabase(db: Db, opts: ResetOptions): Promise<void> {
       await dropEverything(t);
       await migrate(t);
 
-      if (secret) await t.run("INSERT INTO app_settings (key, value) VALUES ('app_secret', ?)", [secret.value]);
-      for (const v of versions) await t.run("INSERT INTO app_settings (key, value) VALUES (?, ?)", [v.key, v.value]);
+      for (const v of [...secrets, ...versions]) await t.run("INSERT INTO app_settings (key, value) VALUES (?, ?)", [v.key, v.value]);
 
       // Bewusst eine neue ID: Geräte erkennen daran das neue Konto und verwerfen ihren alten Abgleich-Stand.
       if (keep) {

@@ -1,17 +1,20 @@
 import { useSyncExternalStore } from "react";
 import { createCollection } from "@tanstack/db";
-import { clear, createStore, delMany, entries, get as idbGet, set as idbSet, setMany } from "idb-keyval";
+import { clear, createStore, get as idbGet, set as idbSet } from "idb-keyval";
 import { ApiError, chat, type ChatMessage, type ConversationView } from "../api/client";
+import { clearAll, readAfter, readBefore, readSync, scan, write, type SyncRecord } from "./chatDb";
+import { onChatEvent } from "./events";
 import { newId } from "./ids";
 
 /**
- * Chat-Nachrichten in einer TanStack-DB-Collection, gespeichert in IndexedDB:
- * - Chats öffnen sofort aus dem lokalen Speicher (auch offline), der Server liefert nur Neues nach.
- * - Optimistisches Senden: die Nachricht steht sofort in der Collection (ausstehend) und wird mit
- *   Client-ID gesendet (idempotent). Fehlgeschlagene bleiben gespeichert und lassen sich erneut senden –
- *   auch nach einem Neustart der App.
- * - Die Oberfläche liest per `useLiveQuery` (gefiltert nach Chat, sortiert) – inkrementell, auch bei
- *   zehntausenden Nachrichten.
+ * Chatverlauf, zuerst vom Gerät:
+ * - Jedes Gerät speichert den ganzen Verlauf aller Chats (chatDb.ts). Quelle bleibt der Server; `syncChats` holt im
+ *   Hintergrund Neues, nachträgliche Änderungen und ältere Nachrichten, bis der Anfang erreicht ist.
+ * - Im Arbeitsspeicher (TanStack-DB-Collection) liegt je offenem Chat nur ein Ausschnitt, der beim Scrollen mitwandert: Auf der
+ *   einen Seite kommt eine Seite aus dem Gerätespeicher dazu (vom Server nur, was dort noch fehlt), am anderen Ende fällt eine
+ *   weg. So bleibt auch ein Chat mit zehntausenden Nachrichten so flüssig wie ein kurzer.
+ * - Optimistisches Senden: die Nachricht steht sofort da (ausstehend) und wird mit Client-ID gesendet (idempotent).
+ *   Fehlgeschlagene bleiben gespeichert und lassen sich erneut senden, auch nach einem Neustart.
  */
 export type LocalMessage = ChatMessage & {
   /** Stabiler Schlüssel: Client-ID (eigene) oder Server-ID. */
@@ -40,7 +43,6 @@ const toRow = (m: ChatMessage, extra: Partial<LocalMessage> = {}): LocalMessage 
   ...extra,
 });
 
-const db = createStore("vochat-chat", "messages");
 const meta = createStore("vochat-chat-meta", "meta");
 
 type SyncApi = {
@@ -49,101 +51,76 @@ type SyncApi = {
   commit: () => void;
 };
 let api: SyncApi | null = null;
+/** Alles, was gerade in der Collection steht. */
 const known = new Map<string, LocalMessage>();
-let ready: Promise<void>;
-let markLoaded: () => void;
-ready = new Promise((r) => (markLoaded = r));
 
 export const chatMessages = createCollection<LocalMessage, string>({
   id: "chat-messages",
   getKey: (m) => m.key,
   sync: {
-    sync: ({ begin, write, commit, markReady }) => {
-      api = { begin, write, commit };
-      void entries<string, LocalMessage>(db)
-        .then((rows) => {
-          begin();
-          for (const [, row] of rows) {
-            // Nach einem Neustart ist nichts mehr „unterwegs“: ausstehende gelten als fehlgeschlagen.
-            const value = row.pending === "sending" ? { ...row, pending: "failed" as const } : row;
-            known.set(value.key, value);
-            write({ type: "insert", value });
-          }
-          commit();
-        })
-        .catch(() => undefined)
-        .finally(() => {
-          markReady();
-          markLoaded();
-        });
+    sync: ({ begin, write: put, commit, markReady }) => {
+      api = { begin, write: put, commit };
+      markReady();
     },
   },
 });
 // Sync sofort starten (nicht erst bei der ersten Abfrage), damit Schreibzugriffe nie verloren gehen.
 void chatMessages.preload?.();
 
-// Speichern in IndexedDB gebündelt (alle Änderungen eines Frames in einem Schreibvorgang)
-let pendingWrites = new Map<string, LocalMessage | null>();
-let flushTimer: ReturnType<typeof setTimeout> | null = null;
-function persist(key: string, value: LocalMessage | null) {
-  pendingWrites.set(key, value);
-  if (flushTimer) return;
-  flushTimer = setTimeout(() => {
-    const batch = pendingWrites;
-    pendingWrites = new Map();
-    flushTimer = null;
-    const puts: [string, LocalMessage][] = [];
-    const dels: string[] = [];
-    for (const [k, v] of batch) {
-      if (v) {
-        // Blobs von bereits gesendeten Medien nicht speichern
-        const { localUrl: _u, ...rest } = v;
-        puts.push([k, rest as LocalMessage]);
-      } else dels.push(k);
-    }
-    if (puts.length) void setMany(puts, db).catch(() => undefined);
-    if (dels.length) void delMany(dels, db).catch(() => undefined);
-  }, 50);
-}
-
-async function upsert(rows: LocalMessage[], remove: string[] = []): Promise<void> {
-  await ready;
-  if (!api || (rows.length === 0 && remove.length === 0)) return;
+/** Nur Arbeitsspeicher: Zeilen zeigen oder herausnehmen. */
+function show(rows: LocalMessage[], remove: string[] = []): void {
+  const gone = remove.flatMap((k) => known.get(k) ?? []);
+  if (!api || (rows.length === 0 && gone.length === 0)) return;
   api.begin();
   for (const value of rows) {
     api.write({ type: known.has(value.key) ? "update" : "insert", value });
     known.set(value.key, value);
-    persist(value.key, value);
   }
-  for (const key of remove) {
-    const value = known.get(key);
-    if (!value) continue;
+  for (const value of gone) {
     api.write({ type: "delete", value });
-    known.delete(key);
-    persist(key, null);
+    known.delete(value.key);
   }
   api.commit();
 }
 
-/** Vom Server geladene Nachrichten übernehmen (ersetzt ausstehende mit gleicher Client-ID). */
-function mergeServer(list: ChatMessage[]) {
-  return upsert(list.map((m) => toRow(m)));
-}
-
-// ---- Zustand je Chat (Paging) ---------------------------------------------------
+// ---- Ausschnitt je Chat ---------------------------------------------------------
 
 interface ConvState {
+  /** Vor dem Ausschnitt gibt es ältere Nachrichten. */
   hasMore: boolean;
-  loadingOlder: boolean;
+  /** Nach dem Ausschnitt gibt es neuere: Man ist weiter oben im Verlauf. */
+  hasNewer: boolean;
+  loading: boolean;
   loaded: boolean;
+  /** Zählt hoch, wenn der Ausschnitt ans Ende gesprungen ist; die Ansicht scrollt dann mit. */
+  latest: number;
 }
-const PAGE = 50;
+/** Geladener Ausschnitt eines Chats; `to` ist unendlich, solange er bis zur neuesten Nachricht reicht. */
+interface Span {
+  from: number;
+  to: number;
+}
+/** Nachrichten je Seite beim Hochscrollen. */
+const PAGE = 80;
+/** So viele sind je Chat höchstens geladen. */
+const MAX_LOADED = 400;
+/** So viele bleiben nach dem Verlassen eines Chats im Arbeitsspeicher. */
+const KEEP = 80;
+/** Größte Seite, die der Server liefert. */
+const SYNC_PAGE = 500;
+/** Änderungen etwas überlappend abfragen: Zwei gleichzeitige Änderungen können in anderer Reihenfolge ankommen. */
+const OVERLAP_MS = 10_000;
+
 const states = new Map<string, ConvState>();
+/** Was außerhalb liegt, ist nur gespeichert, nicht geladen. */
+const windows = new Map<string, Span>();
+/** Der Gerätespeicher nimmt nichts an (voll, gesperrt): Dann bleibt alles Geladene im Arbeitsspeicher. */
+let volatile = false;
 const listeners = new Map<string, Set<() => void>>();
 // Stabile Referenz je Chat (useSyncExternalStore verlangt identische Snapshots ohne Änderung)
 const getState = (id: string): ConvState => {
   let s = states.get(id);
-  if (!s) states.set(id, (s = { hasMore: true, loadingOlder: false, loaded: false }));
+  if (!s) states.set(id, (s = { hasMore: true, hasNewer: false, loading: false, loaded: false, latest: 0 }));
   return s;
 };
 function setState(id: string, patch: Partial<ConvState>) {
@@ -161,59 +138,274 @@ export function useConversationState(id: string): ConvState {
     () => getState(id),
   );
 }
+const inWindow = (m: LocalMessage) => {
+  const w = windows.get(m.conversationId);
+  return !!w && m.sort >= w.from && m.sort <= w.to;
+};
+/** Geladene Nachrichten eines Chats, älteste zuerst. */
+const loadedRows = (id: string) => [...known.values()].filter((m) => m.conversationId === id).sort((a, b) => a.sort - b.sort);
 
-const inConv = (id: string) => [...known.values()].filter((m) => m.conversationId === id);
-const newestServerId = (id: string) => Math.max(0, ...inConv(id).filter((m) => m.id > 0).map((m) => m.id));
-const oldestServerId = (id: string) => Math.min(Number.MAX_SAFE_INTEGER, ...inConv(id).filter((m) => m.id > 0).map((m) => m.id));
+/** Neueste bekannte Fassung je Nachricht dieser Sitzung: Eine später eintreffende ältere Antwort überschreibt sie nicht. */
+const versions = new Map<string, number>();
 
-/** Beim Öffnen: lokal Vorhandenes zeigt sofort; vom Server nur Neueres holen (oder die letzte Seite). */
-export async function openConversation(token: string, id: string): Promise<void> {
-  await ready;
-  const newest = newestServerId(id);
-  if (newest > 0) {
-    // Lücken auffüllen: bis zu 500 neuere Nachrichten seitenweise
-    for (let i = 0, after = newest; i < 5; i++) {
-      const page = await chat.messages(token, id, { after, limit: 100 });
-      await mergeServer(page);
-      if (page.length < 100) break;
-      after = page[page.length - 1].id;
+/** Zeilen speichern und zeigen, soweit sie im geladenen Ausschnitt liegen. */
+async function save(rows: LocalMessage[], opts: { remove?: string[]; sync?: SyncRecord } = {}): Promise<void> {
+  show(rows.filter((m) => inWindow(m) || known.has(m.key)), opts.remove);
+  await write(rows, opts).catch(() => void (volatile = true)); // Speicher voll oder gesperrt: Die Anzeige läuft weiter
+}
+
+/** Vom Server geladene Nachrichten übernehmen (ersetzt ausstehende mit gleicher Client-ID). */
+function mergeServer(list: ChatMessage[], sync?: SyncRecord): Promise<void> {
+  const fresh = list.filter((m) => (m.changedAt ?? 0) >= (versions.get(keyOf(m)) ?? 0));
+  for (const m of fresh) if (m.changedAt) versions.set(keyOf(m), m.changedAt);
+  return save(fresh.map((m) => toRow(m)), { sync });
+}
+
+// ---- Abgleich mit dem Server ------------------------------------------------------
+
+const records = new Map<string, SyncRecord>();
+const record = async (id: string): Promise<SyncRecord> => {
+  const cached = records.get(id);
+  if (cached) return cached;
+  const stored = await readSync(id).catch(() => undefined);
+  const r = records.get(id) ?? stored ?? { conversationId: id, oldest: 0, newest: 0, complete: false, changed: 0 };
+  records.set(id, r);
+  return r;
+};
+async function store(id: string, list: ChatMessage[], patch: Partial<SyncRecord>): Promise<void> {
+  const next = { ...(await record(id)), ...patch };
+  records.set(id, next);
+  await mergeServer(list, next);
+}
+
+/** Je Chat und Aufgabe höchstens eine Anfrage zugleich; wer dazukommt, wartet auf dieselbe. */
+const running = new Map<string, Promise<unknown>>();
+function once<T>(key: string, task: () => Promise<T>): Promise<T> {
+  const active = running.get(key) as Promise<T> | undefined;
+  if (active) return active;
+  const p = task().finally(() => running.delete(key));
+  running.set(key, p);
+  return p;
+}
+
+/** Neue Nachrichten und nachträgliche Änderungen (Korrektur, Reaktion, Löschen …) holen. */
+const pullNew = (token: string, id: string): Promise<void> =>
+  once(`new:${id}`, async () => {
+    let r = await record(id);
+    if (!r.newest) {
+      const page = await chat.messages(token, id, { limit: PAGE });
+      if (!page.length) return store(id, [], { complete: true });
+      const ids = page.map((m) => m.id);
+      return store(id, page, { newest: Math.max(...ids), oldest: Math.min(...ids), complete: page.length < PAGE, changed: Math.max(...page.map((m) => m.createdAt)) - OVERLAP_MS });
     }
-    // Ob es ältere gibt, zeigt erst das Nachladen beim Hochscrollen.
-    setState(id, { loaded: true, hasMore: getState(id).loaded ? getState(id).hasMore : true });
-  } else {
-    const page = await chat.messages(token, id, { limit: PAGE });
-    await mergeServer(page);
-    setState(id, { loaded: true, hasMore: page.length === PAGE });
-  }
-}
+    for (;;) {
+      const page = await chat.messages(token, id, { after: r.newest, limit: SYNC_PAGE });
+      // Eigene gesendete Nachrichten verschieben `newest` nie: Dazwischen könnte eine fremde liegen, die noch fehlt.
+      if (page.length) await store(id, page, { newest: page[page.length - 1]!.id });
+      r = await record(id);
+      if (page.length < SYNC_PAGE) break;
+    }
+    for (let from = Math.max(0, r.changed - OVERLAP_MS); ; ) {
+      const page = await chat.messages(token, id, { changed: from, limit: SYNC_PAGE });
+      const last = page[page.length - 1]?.changedAt ?? 0;
+      if (page.length) await store(id, page, { changed: Math.max(r.changed, last) });
+      if (page.length < SYNC_PAGE) return;
+      from = last > from ? last : last + 1;
+    }
+  });
 
-export async function loadOlder(token: string, id: string): Promise<number> {
-  const s = getState(id);
-  if (s.loadingOlder || !s.hasMore) return 0;
-  const oldest = oldestServerId(id);
-  if (oldest === Number.MAX_SAFE_INTEGER) return 0;
-  setState(id, { loadingOlder: true });
+/** Die nächstältere Seite vom Server auf das Gerät holen. */
+const pullOlder = (token: string, id: string): Promise<void> =>
+  once(`old:${id}`, async () => {
+    const r = await record(id);
+    if (r.complete || !r.oldest) return;
+    const page = await chat.messages(token, id, { before: r.oldest, limit: SYNC_PAGE });
+    await store(id, page, { oldest: Math.min(r.oldest, ...page.map((m) => m.id)), complete: page.length < SYNC_PAGE });
+  });
+
+let syncToken: string | null = null;
+let queue: string[] = [];
+let working = false;
+
+/** Alle Chats auf dieses Gerät holen, einer nach dem anderen und mit Pausen; der offene zuerst. */
+async function work(): Promise<void> {
+  if (working) return;
+  working = true;
   try {
-    const page = await chat.messages(token, id, { before: oldest, limit: PAGE });
-    await mergeServer(page);
-    setState(id, { hasMore: page.length === PAGE, loadingOlder: false });
-    return page.length;
-  } catch {
-    setState(id, { loadingOlder: false });
-    return 0;
+    while (syncToken && queue.length) {
+      const id = queue[0]!;
+      try {
+        await pullNew(syncToken, id);
+        while (syncToken && queue[0] === id && !(await record(id)).complete && (await record(id)).oldest) {
+          await pullOlder(syncToken, id);
+          await new Promise((r) => setTimeout(r, 120));
+        }
+      } catch (e) {
+        // Offline: beim nächsten „wieder verbunden“ geht es dort weiter, wo es aufgehört hat.
+        if (e instanceof ApiError && e.status === 0) return;
+      }
+      if (queue[0] === id) queue.shift();
+      else if (!syncToken || (await record(id)).complete) queue = queue.filter((x) => x !== id);
+    }
+  } finally {
+    working = false;
   }
 }
 
-export async function loadNewer(token: string, id: string): Promise<void> {
-  const newest = newestServerId(id);
-  const page = await chat.messages(token, id, newest ? { after: newest, limit: 100 } : { limit: PAGE });
-  await mergeServer(page);
+/** Hintergrundabgleich starten; hält auch Chats aktuell, die gerade nicht offen sind. */
+export function syncChats(token: string): () => void {
+  syncToken = token;
+  void navigator.storage?.persist?.().catch(() => false); // Verlauf nicht bei knappem Speicher verwerfen
+  const all = () =>
+    chat
+      .conversations(token)
+      .then((list) => {
+        queue = [...new Set([...queue, ...list.map((c) => c.id)])];
+        return work();
+      })
+      .catch(() => undefined);
+  const start = setTimeout(all, 1500); // erst die Seite, dann der Verlauf
+  const off = onChatEvent((e) => {
+    if (e.type === "reconnected") return void all();
+    if (e.type === "message") void pullNew(token, e.conversationId).catch(() => undefined);
+    else if (e.type === "update") void refreshMessages(token, e.conversationId, [e.messageId]).catch(() => undefined);
+  });
+  return () => {
+    clearTimeout(start);
+    off();
+    if (syncToken === token) {
+      syncToken = null;
+      queue = [];
+    }
+  };
+}
+
+/** Beim Öffnen: Gespeichertes sofort zeigen, dann vom Server holen, was fehlt. */
+export async function openConversation(token: string, id: string): Promise<void> {
+  if (!windows.has(id)) {
+    const rows = await readBefore(id, Infinity, PAGE).catch(() => []);
+    // Nach einem Neustart ist nichts mehr „unterwegs“: ausstehende gelten als fehlgeschlagen.
+    const local = rows.map((m) => (m.pending === "sending" && !known.has(m.key) ? { ...m, pending: "failed" as const } : m)).filter((m) => !known.has(m.key));
+    const r = await record(id);
+    windows.set(id, { from: rows.length < PAGE && r.complete ? 0 : (rows[0]?.sort ?? 0), to: Infinity });
+    show(local);
+    if (rows.length) setState(id, { loaded: true, hasMore: rows.length === PAGE || !r.complete });
+  }
+  queue = [id, ...queue.filter((x) => x !== id)];
+  await pullNew(token, id);
+  const r = await record(id);
+  // Neu auf diesem Gerät: Nur die erste Seite anzeigen, den Rest holt `work` in den Gerätespeicher.
+  const w = windows.get(id);
+  if (w && !w.from && !r.complete) w.from = r.oldest;
+  if (w) setState(id, { loaded: true, hasMore: w.from > 0 || !r.complete });
+  void work();
+}
+
+/** Beim Verlassen nur das Ende im Arbeitsspeicher lassen; gespeichert bleibt alles. */
+export function closeConversation(id: string): void {
+  const rows = loadedRows(id);
+  if (windows.get(id)?.to !== Infinity) {
+    // Mitten im Verlauf verlassen: beim nächsten Öffnen wieder am Ende anfangen. Was gerade gesendet wird, bleibt.
+    windows.delete(id);
+    states.delete(id);
+    return show([], rows.filter((m) => !m.pending).map((m) => m.key));
+  }
+  if (rows.length <= KEEP || volatile) return;
+  windows.set(id, { from: rows[rows.length - KEEP]!.sort, to: Infinity });
+  setState(id, { hasMore: true });
+  show([], rows.slice(0, -KEEP).map((m) => m.key));
+}
+
+/** Eine Seite laden, höchstens eine zugleich. Hat sich der Ausschnitt inzwischen verschoben, verfällt sie (`current`). */
+async function page(id: string, load: (w: Span, current: () => boolean) => Promise<void>): Promise<void> {
+  const w = windows.get(id);
+  if (!w || getState(id).loading) return;
+  setState(id, { loading: true });
+  try {
+    await load(w, () => windows.get(id) === w);
+  } catch {
+    // offline: beim nächsten Scrollen erneut
+  } finally {
+    if (states.has(id)) setState(id, { loading: false });
+  }
+}
+
+/** Die nächste ältere Seite in den Ausschnitt holen; am unteren Ende fällt weg, was weit entfernt ist. */
+export const loadOlder = (token: string, id: string): Promise<void> =>
+  page(id, async (w, current) => {
+    if (volatile) {
+      const list = await chat.messages(token, id, { before: w.from, limit: PAGE });
+      if (!current()) return;
+      w.from = list.length < PAGE ? 0 : Math.min(...list.map((m) => m.id));
+      show(list.map((m) => toRow(m)));
+      return setState(id, { hasMore: w.from > 0 });
+    }
+    let rows = await readBefore(id, w.from, PAGE);
+    const r = await record(id);
+    // Zu wenig auf dem Gerät: erst nachholen, dann noch einmal lesen.
+    if ((rows.length < PAGE || rows[0]!.sort < r.oldest) && !r.complete) {
+      await pullOlder(token, id);
+      rows = await readBefore(id, w.from, PAGE);
+    }
+    const more = rows.length === PAGE || !(await record(id)).complete;
+    if (!current()) return;
+    const all = [...rows, ...loadedRows(id)];
+    const drop = all.slice(MAX_LOADED);
+    w.from = more ? (rows[0]?.sort ?? w.from) : 0;
+    if (drop.length) w.to = all[MAX_LOADED - 1]!.sort;
+    setState(id, { hasMore: more, hasNewer: w.to !== Infinity });
+    show(rows, drop.map((m) => m.key));
+  });
+
+/** Die nächste neuere Seite holen, wenn man von weiter oben wieder herunterscrollt. */
+export const loadNewer = (id: string): Promise<void> =>
+  page(id, async (w, current) => {
+    if (w.to === Infinity) return;
+    const rows = await readAfter(id, w.to, PAGE);
+    if (!current()) return;
+    const all = [...loadedRows(id), ...rows];
+    const drop = all.slice(0, Math.max(0, all.length - MAX_LOADED));
+    if (drop.length) w.from = all[drop.length]!.sort;
+    w.to = rows.length < PAGE ? Infinity : rows[rows.length - 1]!.sort;
+    show(rows, drop.map((m) => m.key));
+    setState(id, { hasNewer: w.to !== Infinity, ...(drop.length ? { hasMore: true } : {}) });
+  });
+
+/** Ausschnitt durch einen anderen ersetzen. */
+function replace(id: string, rows: LocalMessage[], span: Span, patch: Partial<ConvState>): void {
+  const keep = new Set(rows.map((m) => m.key));
+  windows.set(id, span);
+  show(rows.map((m) => known.get(m.key) ?? m), loadedRows(id).flatMap((m) => (keep.has(m.key) ? [] : [m.key])));
+  setState(id, { hasMore: span.from > 0, hasNewer: span.to !== Infinity, ...patch });
+}
+
+/** Zurück zu den neuesten Nachrichten. */
+export async function showLatest(id: string): Promise<void> {
+  if (windows.get(id)?.to !== Infinity) {
+    const rows = await readBefore(id, Infinity, PAGE);
+    replace(id, rows, { from: rows.length < PAGE ? 0 : rows[0]!.sort, to: Infinity }, { latest: getState(id).latest + 1 });
+  } else setState(id, { latest: getState(id).latest + 1 });
+}
+
+/** Ausschnitt um eine bestimmte Nachricht herum zeigen (Sprung zur zitierten). */
+export async function loadUntil(token: string, id: string, messageId: number): Promise<boolean> {
+  while (!(await record(id)).complete && (await record(id)).oldest > messageId) await pullOlder(token, id);
+  const before = await readBefore(id, messageId, PAGE / 2);
+  const after = await readAfter(id, messageId - 1, PAGE);
+  if (after[0]?.id !== messageId) return false;
+  replace(id, [...before, ...after], { from: before.length < PAGE / 2 ? 0 : before[0]!.sort, to: after.length < PAGE ? Infinity : after[after.length - 1]!.sort }, {});
+  return true;
 }
 
 export async function refreshMessages(token: string, id: string, ids: number[]): Promise<void> {
-  const page = await chat.messages(token, id, { ids });
-  await mergeServer(page);
+  await mergeServer(await chat.messages(token, id, { ids }));
 }
+
+/** Gespeicherte Nachrichten durchsuchen, auch nicht geladene. */
+export const scanMessages = scan;
+
+/** Die letzten Nachrichten eines Chats, auch wenn sie nicht geladen sind. */
+export const recentMessages = (id: string, limit: number) => readBefore(id, Infinity, limit);
 
 // ---- Senden ------------------------------------------------------------------------
 
@@ -229,6 +421,8 @@ function optimistic(id: string, me: string, partial: Partial<LocalMessage>): Loc
     replyTo: null,
     media: null,
     correction: null,
+    lang: null,
+    langManual: false,
     reactions: [],
     createdAt: now,
     editedAt: null,
@@ -239,11 +433,15 @@ function optimistic(id: string, me: string, partial: Partial<LocalMessage>): Loc
     pending: "sending",
     ...partial,
   };
-  void upsert([row]);
+  // Eine gerade geschriebene Nachricht steht immer am Ende und damit im Ausschnitt.
+  if (!windows.has(id)) windows.set(id, { from: row.sort, to: Infinity });
+  void save([row]).then(() => {
+    if (windows.get(id)?.to !== Infinity) void showLatest(id);
+  });
   return row;
 }
 
-const setPending = (row: LocalMessage, pending: LocalMessage["pending"]) => upsert([{ ...(known.get(row.key) ?? row), pending }]);
+const setPending = (row: LocalMessage, pending: LocalMessage["pending"]) => save([{ ...(known.get(row.key) ?? row), pending }]);
 
 async function deliver(token: string, row: LocalMessage): Promise<void> {
   await setPending(row, "sending");
@@ -252,7 +450,7 @@ async function deliver(token: string, row: LocalMessage): Promise<void> {
       row.kind === "text"
         ? await chat.send(token, row.conversationId, { body: row.body, replyTo: row.replyTo?.id ?? null, clientId: row.clientId! })
         : await chat.sendMedia(token, row.conversationId, row.blob!, { ...row.mediaQuery!, clientId: row.clientId! });
-    await upsert([toRow(saved)]);
+    await mergeServer([saved]);
     if (row.localUrl) setTimeout(() => URL.revokeObjectURL(row.localUrl!), 30_000);
   } catch (e) {
     await setPending(row, "failed");
@@ -291,13 +489,13 @@ export function retry(token: string, row: LocalMessage): void {
 }
 
 export function discardFailed(row: LocalMessage): void {
-  void upsert([], [row.key]);
+  void save([], { remove: [row.key] });
 }
 
 /** Lokale Änderung (z. B. Reaktion) sofort anzeigen; der Server bestätigt per Ereignis. */
 export function patchMessage(row: LocalMessage, fn: (m: LocalMessage) => LocalMessage): void {
   const current = known.get(row.key) ?? row;
-  void upsert([fn(current)]);
+  void save([fn(current)]);
 }
 
 // ---- Chat-Liste (für die Offline-Anzeige zwischengespeichert) ----------------------
@@ -307,8 +505,12 @@ export const cacheConversations = (list: ConversationView[]) => void idbSet("con
 
 /** Beim Abmelden oder Kontowechsel: alles Lokale zum Chat löschen. */
 export async function clearChats(): Promise<void> {
-  await ready;
-  await upsert([], [...known.keys()]);
+  syncToken = null;
+  queue = [];
+  show([], [...known.keys()]);
   states.clear();
-  await Promise.all([clear(db), clear(meta)]).catch(() => undefined);
+  windows.clear();
+  records.clear();
+  versions.clear();
+  await Promise.all([clearAll(), clear(meta), globalThis.caches?.delete("chat-media")]).catch(() => undefined);
 }
