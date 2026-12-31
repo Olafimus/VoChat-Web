@@ -388,5 +388,12 @@
   "Kein Wort passt zu den Filtern.": "هیچ واژه‌ای با پالایه‌ها جور نیست.",
   "„{word}“ als eigenes Wort anlegen": "افزودن «{word}» به‌عنوان واژهٔ خودم",
   "Eigenes Wort – steht nicht im Wörterbuch.": "واژهٔ خودتان – در واژه‌نامه نیست.",
-  "Aus dem Wortschatz entfernen": "حذف از واژگان"
+  "Aus dem Wortschatz entfernen": "حذف از واژگان",
+  "Favorit: kommt öfter dran und gilt erst nach drei richtigen Antworten mit Abstand als gekonnt, zwei davon selbst abgerufen.": "برگزیده: بیشتر پرسیده می‌شود و تنها پس از سه پاسخ درستِ با فاصله، که دو تای آن را خودتان به یاد آورده باشید، آموخته به شمار می‌آید.",
+  "Favorit entfernen": "حذف از برگزیده‌ها",
+  "Als Favorit merken": "افزودن به برگزیده‌ها",
+  "{word} als Favorit": "{word} در برگزیده‌ها",
+  "Nur Favoriten": "فقط برگزیده‌ها",
+  "Favoriten": "برگزیده‌ها",
+  "Noch keine Favoriten. Tippe bei einem Wort auf den Stern, wenn es dir wichtig oder schwierig ist.": "هنوز برگزیده‌ای نیست. کنار واژه‌ای که برایتان مهم یا دشوار است روی ستاره بزنید."
 }

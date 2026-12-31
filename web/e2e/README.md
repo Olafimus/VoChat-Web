@@ -35,6 +35,7 @@ SHOTS_DIR=screenshots node web/e2e/japanese-start.cjs   # Japanisch von null: Sc
 SHOTS_DIR=screenshots node web/e2e/tap-words.cjs        # Wörter in Sätzen antippen: übersetzen, merken, gleich kennenlernen (VIEWPORT=mobile für eine Breite)
 SHOTS_DIR=screenshots node web/e2e/version.cjs          # Versionsanzeige; braucht Build und `vite preview`
 SHOTS_DIR=screenshots node web/e2e/review-content.cjs   # Datenbank mit Kursinhalten nötig
+SHOTS_DIR=screenshots node web/e2e/favorites.cjs        # Favoriten: Stern, Filter, Lernkarte
 ```
 
 Die Skripte melden pro Viewport „ok“ oder die gefundenen Probleme (horizontaler Überlauf,

@@ -5,7 +5,7 @@ import { coverage, focusEntries, MEDIA_TYPES, needsIntro, type CatalogCollection
 import { dict } from "../lib/dict";
 import { useSession } from "../session";
 import { setActiveLang } from "../lib/lang";
-import { addCard, hasCardWord } from "../lib/cards";
+import { addCard, findCard } from "../lib/cards";
 import { createFocus, type FocusList } from "../lib/focus";
 import { localText, num, t, tn } from "../lib/i18n";
 import { useLearningSettings } from "../lib/learning";
@@ -14,6 +14,7 @@ import type { CardRow } from "../local/collections";
 import { GlossLangTag, Sentence } from "./ui";
 import { CardState, WordRow } from "./WordRow";
 import { IconBack, IconCheck, IconPlay, IconPlus, IconStar } from "./icons";
+import { StarButton } from "./StarButton";
 
 /** Bausteine für Wortlisten aus Lernpfaden und Sammlungen: Abdeckung, Liste, „Jetzt lernen“. */
 
@@ -91,8 +92,8 @@ export function CatalogDetail({ id, lang, native, onBack, cards }: { id: string;
 
 
 /** Karte aus einem Listenwort; die Bedeutung behält ihre Sprache (`glossLang` des Wortes, sonst `fallbackLang`). */
-export function addCardOf(collections: Parameters<typeof addCard>[0], i: { lang: string; lemma: string; lexemeId?: number | null; gloss: string | null; glossLang?: string | null; pronunciation?: string | null; cefr: string | null; rank?: number | null }, fallbackLang: LangCode, origin = "collection:"): string {
-  return addCard(collections, { lang: i.lang as LangCode, lemma: i.lemma, lexemeId: i.lexemeId ?? null, gloss: i.gloss, glossLang: i.glossLang ?? fallbackLang, pronunciation: i.pronunciation ?? null, cefr: (i.cefr as Cefr | null) ?? null, origin, rank: i.rank ?? null });
+export function addCardOf(collections: Parameters<typeof addCard>[0], i: { lang: string; lemma: string; lexemeId?: number | null; gloss: string | null; glossLang?: string | null; pronunciation?: string | null; cefr: string | null; rank?: number | null }, fallbackLang: LangCode, origin = "collection:", starred = false): string {
+  return addCard(collections, { starred, lang: i.lang as LangCode, lemma: i.lemma, lexemeId: i.lexemeId ?? null, gloss: i.gloss, glossLang: i.glossLang ?? fallbackLang, pronunciation: i.pronunciation ?? null, cefr: (i.cefr as Cefr | null) ?? null, origin, rank: i.rank ?? null });
 }
 
 /* ---------- Gemeinsame Bausteine ---------- */
@@ -198,8 +199,7 @@ export function ItemList({ items, lang, cards, defaultGlossLang = null }: { item
     <ul className="list">
       {items.map((raw, idx) => {
         const i = { ...raw, glossLang: raw.glossLang ?? defaultGlossLang };
-        const known = hasCardWord(cards, i.lang, i.lemma, i.lexemeId);
-        const card = cards.find((c) => !c.deleted && c.lang === i.lang && c.lemma.toLocaleLowerCase("de") === i.lemma.toLocaleLowerCase("de"));
+        const card = findCard(cards, i.lang, i.lemma, i.lexemeId);
         return (
           <li key={`${i.lemma}-${idx}`}>
             <WordRow
@@ -210,10 +210,11 @@ export function ItemList({ items, lang, cards, defaultGlossLang = null }: { item
                   {raw.parts.length > 3 && <span className="muted small">+{raw.parts.length - 3}</span>}
                 </span>
               )}
+              star={<StarButton card={card} word={i.lemma} onAdd={() => addCardOf(collections, i, user.nativeLang, "collection:", true)} />}
               action={
                 card?.status === "review" || card?.status === "mastered" ? (
                   <CardState>{t("bekannt")}</CardState>
-                ) : known ? (
+                ) : card ? (
                   <CardState>{t("in Arbeit")}</CardState>
                 ) : (
                   <button type="button" onClick={() => addCardOf(collections, i, user.nativeLang)} title={t("Zur Lernliste hinzufügen")}><IconPlus size={15} aria-hidden /> {t("Lernliste")}</button>

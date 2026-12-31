@@ -21,6 +21,7 @@ import { Modal } from "../components/Modal";
 import { IconBack, IconChevron, IconDictionary, IconEdit, IconNotes, IconPlus, IconTrash, IconVocab } from "../components/icons";
 import { DictionaryBrowser, firstLetter } from "../components/DictionaryBrowser";
 import { WordDetails } from "../components/WordDetails";
+import { LearnNow } from "../components/WordList";
 import { OwnRow, STATUS_LABEL } from "../components/WordRow";
 
 const STATUS_ORDER: CardRow["status"][] = ["new", "learning", "review", "mastered"];
@@ -149,7 +150,8 @@ export function VocabPage() {
   const cardParam = params.get("card");
   const only = cardParam ? (resolveCardLink(all, { id: cardParam, key: params.get("key") ?? undefined })?.id ?? cardParam) : null;
   const wantsDict = params.get("tab") === "dict";
-  const showDict = !only && !q && (wantsDict || cards.length === 0);
+  const [starred, setStarredOnly] = useState(params.get("fav") === "1");
+  const showDict = !only && !q && (wantsDict || (cards.length === 0 && !starred));
   // Noch keine eigenen Wörter: im Wörterbuch bleiben, auch wenn hier das erste Wort dazukommt.
   const stay = live.isReady && showDict && !wantsDict;
   useEffect(() => {
@@ -167,9 +169,10 @@ export function VocabPage() {
   };
   const { sort, group, withoutGloss } = view;
   // Stand und Herkunft kennt nur der eigene Wortschatz.
-  const ownOnly = status !== "all" || link !== "all";
-  const active = [status !== "all", level !== "", link !== "all", sort !== "auto", group !== "none", withoutGloss].filter(Boolean).length;
+  const ownOnly = starred || status !== "all" || link !== "all";
+  const active = [starred, status !== "all", level !== "", link !== "all", sort !== "auto", group !== "none", withoutGloss].filter(Boolean).length;
   const reset = () => {
+    setStarredOnly(false);
     setStatus("all");
     setLevel("");
     setLink("all");
@@ -184,6 +187,7 @@ export function VocabPage() {
   const visible = useMemo(() => {
     if (only) return all.filter((c) => !c.deleted && c.id === only);
     const found = (q ? searchCards(cards, lang, q) : [...cards])
+      .filter((c) => !starred || c.starred)
       .filter((c) => status === "all" || c.status === status)
       .filter((c) => !level || (level === "none" ? !c.cefr : c.cefr === level))
       .filter((c) => link === "all" || (link === "linked" ? !!c.lexemeId : !c.lexemeId));
@@ -195,7 +199,7 @@ export function VocabPage() {
       return typeof ga === "number" && typeof gb === "number" ? ga - gb : String(ga).localeCompare(String(gb), lang);
     };
     return found.sort((a, b) => byGroup(a, b) || cmp(a, b));
-  }, [all, cards, q, lang, status, level, link, sort, group, only]);
+  }, [all, cards, q, lang, starred, status, level, link, sort, group, only]);
 
   const withDict = !!q && !ownOnly && level !== "none";
   const shown = withDict && !showAll ? visible.slice(0, OWN_FIRST) : visible;
@@ -237,6 +241,12 @@ export function VocabPage() {
       <div className="dict-toolbar">
         <input type="search" value={input} onChange={(e) => setInput(e.target.value)} placeholder={t("Wort oder Bedeutung …")} aria-label={t("Wort suchen")} enterKeyHint="search" autoCapitalize="none" autoComplete="off" />
         <FilterMenu active={active} onReset={reset}>
+          {!showDict && (
+            <label className="inline">
+              <input type="checkbox" checked={starred} onChange={(e) => setStarredOnly(e.target.checked)} />
+              {t("Nur Favoriten")}
+            </label>
+          )}
           <label>
             {t("Niveau")}
             <select value={level} onChange={(e) => setLevel(e.target.value)}>
@@ -302,9 +312,10 @@ export function VocabPage() {
       )}
       {showDict ? browser : (
         <>
+          {starred && !only && !q && visible.length > 0 && <div className="row"><LearnNow items={visible} lang={lang} title={t("Favoriten")} back="/vocab?fav=1" /></div>}
           <OwnWords key={only ?? ""} cards={shown} group={group} lang={lang} open={only} />
           {visible.length > shown.length && <button className="small-btn" onClick={() => setShowAll(true)}>{t("Alle {n} eigenen Treffer zeigen", { n: visible.length })}</button>}
-          {visible.length === 0 && <div className="card small muted">{q ? t("Kein eigenes Wort passt zur Suche.") : t("Kein Wort passt zu den Filtern.")}</div>}
+          {visible.length === 0 && <div className="card small muted">{q ? t("Kein eigenes Wort passt zur Suche.") : starred && !cards.some((c) => c.starred) ? t("Noch keine Favoriten. Tippe bei einem Wort auf den Stern, wenn es dir wichtig oder schwierig ist.") : t("Kein Wort passt zu den Filtern.")}</div>}
           {withDict && (
             <>
               <div className="word-section"><h2>{t("Aus dem Wörterbuch")}</h2></div>

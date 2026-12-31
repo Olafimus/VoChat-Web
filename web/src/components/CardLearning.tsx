@@ -1,11 +1,11 @@
 import { useLiveQuery } from "@tanstack/react-db";
-import { DAY_MS, importance, replay, retrievability, type Grade } from "@vochat/shared";
+import { DAY_MS, importance, replay, retrievability, targetRetention, type Grade } from "@vochat/shared";
 import { useSession } from "../session";
 import { num, t, tn, translateMessage, uiLocale } from "../lib/i18n";
 import type { CardRow, ReviewRow } from "../local/collections";
-import { markKnown, resetProgress, setIgnored, setPinned, setRetention } from "../lib/cards";
+import { markKnown, resetProgress, setIgnored, setPinned, setRetention, setStarred } from "../lib/cards";
 import { formatDays, historyOf, plannerSettings, toPlannerCard, useLearningSettings } from "../lib/learning";
-import { IconPin } from "./icons";
+import { IconPin, IconStar } from "./icons";
 
 const GRADE_LABEL: Record<Grade, string> = { again: t("falsch"), hard: t("schwer"), good: t("gut"), easy: t("leicht") };
 const QUALITY_LABEL = {
@@ -32,7 +32,8 @@ export function CardLearning({ card }: { card: CardRow }) {
   const history = historyOf(card, reviews);
   const r = replay(history);
   const now = Date.now();
-  const target = card.retention ?? settings.retention;
+  const target = targetRetention(card, settings.retention);
+  const usual = targetRetention({ starred: card.starred }, settings.retention);
   const recall = r.state && r.lastReviewAt !== null ? retrievability((now - r.lastReviewAt) / DAY_MS, r.state.stability) : null;
   const imp = importance(toPlannerCard(card), plannerSettings(settings));
   const manualAt = new Set(mine.filter((x) => x.mode === "manual").map((x) => x.at));
@@ -100,7 +101,11 @@ export function CardLearning({ card }: { card: CardRow }) {
         </details>
       )}
 
+      {card.starred && <p className="muted small star-note">{t("Favorit: kommt öfter dran und gilt erst nach drei richtigen Antworten mit Abstand als gekonnt, zwei davon selbst abgerufen.")}</p>}
       <div className="row wrap">
+        <button className="small-btn" aria-pressed={!!card.starred} onClick={() => setStarred(collections, card, !card.starred)}>
+          <IconStar size={14} fill={card.starred ? "currentColor" : "none"} aria-hidden /> {card.starred ? t("Favorit entfernen") : t("Als Favorit merken")}
+        </button>
         {!card.ignored ? (
           <button className="small-btn" onClick={() => setIgnored(collections, card, true)}>{t("Ignorieren")}</button>
         ) : (
@@ -116,7 +121,7 @@ export function CardLearning({ card }: { card: CardRow }) {
             value={card.retention == null ? "" : String(card.retention)}
             onChange={(e) => setRetention(collections, card, e.target.value ? Number(e.target.value) : null)}
           >
-            <option value="">{t("normal ({value})", { value: pct(settings.retention) })}</option>
+            <option value="">{t("normal ({value})", { value: pct(usual) })}</option>
             <option value="0.95">{t("öfter ({n} %)", { n: 95 })}</option>
             <option value="0.8">{t("seltener ({n} %)", { n: 80 })}</option>
           </select>

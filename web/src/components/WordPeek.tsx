@@ -14,6 +14,7 @@ import { IntroTask } from "./IntroTask";
 import { groupSenses, useLexemeDetail } from "./LexemeInfo";
 import { Modal } from "./Modal";
 import { SpeakButton } from "./SpeakButton";
+import { StarButton } from "./StarButton";
 import { PeekContext, RunParts, TAPPED_KEY, type PeekWord } from "./TapWords";
 import { GlossLangTag } from "./ui";
 import { WordDetails } from "./WordDetails";
@@ -97,7 +98,7 @@ function WordPeek({ lang, word, parts, onClose }: PeekWord & { onClose: () => vo
             <Hit key={h.lexeme.id} hit={h} word={word} lang={lang} card={findCard(cards, lang, h.lexeme.lemma, h.lexeme.id)} onMeet={() => meet(h.lexeme)} onDetails={() => setDetails(h.lexeme)} />
           ))
         ) : own ? (
-          <p><InList /> <bdi>{own.gloss}</bdi></p>
+          <div className="row"><InList /> <bdi>{own.gloss}</bdi> <span className="spacer" /><StarButton card={own} word={own.lemma} /></div>
         ) : (
           <OwnMeaning word={word} lang={lang} />
         )}
@@ -127,7 +128,10 @@ function Hit({ hit, word, lang, card, onMeet, onDetails }: { hit: WordHit; word:
   const isNew = !card || needsIntro(card);
   return (
     <section className="peek-hit">
-      <WordView lexemeId={lexeme.id} lemma={lexeme.lemma} lang={lang} pronunciation={lexeme.romanization} gender={lexeme.gender} pos={lexeme.pos} cefr={lexeme.cefr} />
+      <div className="peek-head">
+        <WordView lexemeId={lexeme.id} lemma={lexeme.lemma} lang={lang} pronunciation={lexeme.romanization} gender={lexeme.gender} pos={lexeme.pos} cefr={lexeme.cefr} />
+        <StarButton card={card} word={lexeme.lemma} onAdd={() => addCardFromLexeme(collections, lexeme, lang, "sentence", user.nativeLang, true)} />
+      </div>
       {label && <div className="muted small">{grammarText(label)}</div>}
       <div className="peek-gloss" lang={glossLang} dir="auto">
         {glosses.length ? (

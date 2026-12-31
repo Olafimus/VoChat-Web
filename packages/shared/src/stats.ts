@@ -12,6 +12,8 @@ export interface StatsCard {
   stability: number;
   lastReviewAt: number | null;
   ignored?: boolean;
+  /** Favorit: gilt erst später als sicher, siehe `isSafe`. */
+  starred?: boolean;
   resetAt?: number | null;
 }
 

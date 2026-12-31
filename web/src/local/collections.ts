@@ -86,6 +86,8 @@ export type CardRow = Row & {
   ignored?: boolean;
   retention?: number | null;
   pinned?: boolean;
+  /** Favorit: kommt öfter dran und wird strenger gewertet. Ältere Zeilen: undefined. */
+  starred?: boolean;
   resetAt?: number | null;
   /** Im Kennenlern-Modus geschrieben (noch keine Lernantwort). Ältere Zeilen: undefined. */
   introducedAt?: number | null;

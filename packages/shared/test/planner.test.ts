@@ -55,6 +55,21 @@ describe("planner", () => {
     expect(plan.newAvailable).toBe(4);
   });
 
+  it("puts favourites first within the daily limit, but behind words pulled forward", () => {
+    const plan = buildPlan(
+      [fresh("common", { rank: 5 }), fresh("star", { rank: 40000, starred: true }), fresh("star2", { rank: 41000, starred: true })],
+      [],
+      { ...DEFAULT_PLANNER, newPerDay: 2 },
+      now,
+      today,
+    );
+    expect(plan.items.map((i) => i.cardId)).toEqual(["star", "star2"]);
+    expect(plan.items[0].reasons).toContain("dein Favorit");
+    const due = buildPlan([card("worse", { lastReviewAt: now - 40 * DAY_MS }), card("star", { starred: true }), card("pinned", { pinned: true })], [], DEFAULT_PLANNER, now, today);
+    expect(due.items.map((i) => i.cardId)).toEqual(["pinned", "star", "worse"]);
+    expect(due.items[1].reasons[0]).toMatch(/Ziel 95 %/);
+  });
+
   it("counts new words already introduced today", () => {
     const plan = buildPlan(
       [fresh("a"), fresh("b"), card("c")],

@@ -53,6 +53,20 @@ export interface Evidence {
   manual: boolean;
 }
 
+/** Favoriten (wichtige oder schwierige Wörter) kommen öfter dran: Die Lücke zu 100 % halbiert sich, z. B. 90 % → 95 %. */
+export const favoriteRetention = (retention: number): number => Math.min(0.98, 1 - (1 - retention) / 2);
+
+/** Zielquote einer Karte: die eigens gewählte, bei Favoriten die erhöhte, sonst die allgemeine. */
+export const targetRetention = (card: { retention?: number | null; starred?: boolean }, retention: number): number =>
+  card.retention ?? (card.starred ? favoriteRetention(retention) : retention);
+
+/** Favoriten gelten erst als gekonnt nach so vielen richtigen Antworten mit Abstand, davon so viele selbst abgerufen … */
+const STARRED_REPS = 3;
+const STARRED_PRODUCED = 2;
+/** … und als „sitzt“ erst mit so vielen Abrufen und so vielen Tagen Stabilität. */
+const STARRED_MASTERED_PRODUCED = 4;
+const STARRED_MASTERED_STABILITY = 90;
+
 /** Was in der Historie belegt, dass ein Wort sitzt. Nach einem Fehler zählt höchstens ein früherer Nachweis weiter. */
 export function evidenceOf(reviews: ReviewInput[]): Evidence {
   let spaced = 0;
@@ -81,11 +95,16 @@ export function evidenceOf(reviews: ReviewInput[]): Evidence {
  * Status einer Wortkarte. Eine einzelne richtige Antwort reicht nicht, und Erkennen allein auch nicht:
  *  - „review“ (gekonnt): zweimal mit Abstand richtig, davon mindestens einmal selbst abgerufen,
  *  - „mastered“ (sitzt): zusätzlich 60 Tage Stabilität und mindestens zweimal mit Abstand abgerufen.
+ * Favoriten (`starred`) brauchen mehr davon; nur Erkennen oder „kenne ich schon“ genügt bei ihnen nicht.
  */
-export function cardStatus(state: MemoryState | null, lastGrade: Grade | null, evidence: Evidence): CardStatus {
+export function cardStatus(state: MemoryState | null, lastGrade: Grade | null, evidence: Evidence, starred = false): CardStatus {
   const base = statusFor(state, lastGrade);
   if (!state || base === "new" || base === "learning") return base;
   const { spaced, produced, manual } = evidence;
+  if (starred) {
+    if (spaced < STARRED_REPS || produced < STARRED_PRODUCED) return "learning";
+    return produced >= STARRED_MASTERED_PRODUCED && state.stability >= STARRED_MASTERED_STABILITY ? "mastered" : "review";
+  }
   const recognized = spaced >= RECOGNIZE_ONLY_REPS && state.stability >= RECOGNIZE_ONLY_STABILITY;
   if (!manual && !(spaced >= 2 && produced >= 1) && !recognized) return "learning";
   return base === "mastered" && produced < 2 ? "review" : base;
@@ -93,19 +112,21 @@ export function cardStatus(state: MemoryState | null, lastGrade: Grade | null, e
 
 /** Ab dieser Stabilität (Tage) zählt ein gekonntes Wort als „sitzt sicher“. */
 export const SAFE_STABILITY = 21;
+/** Favoriten müssen doppelt so lange halten. */
+export const STARRED_SAFE_STABILITY = 42;
 
 /** „Sitzt sicher“: gekonnt, über Wochen stabil und im Moment noch gut in Erinnerung (`recall`). */
-export const isSafe = (card: Pick<Schedule, "status" | "stability">, recall: number): boolean =>
-  (card.status === "review" || card.status === "mastered") && card.stability >= SAFE_STABILITY && recall >= 0.9;
+export const isSafe = (card: Pick<Schedule, "status" | "stability"> & { starred?: boolean }, recall: number): boolean =>
+  (card.status === "review" || card.status === "mastered") && card.stability >= (card.starred ? STARRED_SAFE_STABILITY : SAFE_STABILITY) && recall >= 0.9;
 
-/** Zeitplan aus der vollständigen Historie einer Karte. */
-export function scheduleFromHistory(reviews: ReviewInput[], opts: { retention?: number; seed?: string; createdAt: number }): Schedule {
+/** Zeitplan aus der vollständigen Historie einer Karte; `starred`: strengere Maßstäbe für Favoriten. */
+export function scheduleFromHistory(reviews: ReviewInput[], opts: { retention?: number; seed?: string; createdAt: number; starred?: boolean }): Schedule {
   const r = replay(reviews);
   if (!r.state || r.lastReviewAt === null) return newSchedule(opts.createdAt);
   const lastGrade = r.steps[r.steps.length - 1].grade;
   const dueAt = dueAfter(r.state, r.lastReviewAt, lastGrade, opts.retention ?? DEFAULT_RETENTION, opts.seed);
   return {
-    status: cardStatus(r.state, lastGrade, evidenceOf(reviews)),
+    status: cardStatus(r.state, lastGrade, evidenceOf(reviews), opts.starred),
     stability: r.state.stability,
     difficulty: r.state.difficulty,
     intervalDays: (dueAt - r.lastReviewAt) / (24 * 60 * 60 * 1000),

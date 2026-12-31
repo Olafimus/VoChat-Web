@@ -39,6 +39,7 @@ import { addCardOf } from "../components/WordList";
 import { CardExtras } from "../components/CardExtras";
 import { answerMode, answerPatch, formatDays, historyOf, plannerSettings, readLearning, scheduleFor, startOfToday, toPlannerCard, useLearningSettings, writeLearning, type LearningSettings } from "../lib/learning";
 import { AutoAdvanceSelect } from "../components/AutoAdvanceSelect";
+import { StarButton } from "../components/StarButton";
 import { WordDetails } from "../components/WordDetails";
 import { WordOptions } from "../components/WordOptions";
 import type { CardRow, ReviewRow } from "../local/collections";
@@ -567,6 +568,13 @@ export function LearnPage() {
       <IconMore size={20} aria-hidden />
     </button>
   );
+  /** Stern und Optionen in den oberen Ecken jeder Lernkarte. */
+  const cardCorners = entry && (
+    <>
+      <StarButton card={entry.card} className="learn-star" />
+      {optionsButton}
+    </>
+  );
   const optionsCard = options && cards.find((c) => c.id === options.cardId && !c.deleted);
 
   const detailsButton = (
@@ -782,7 +790,7 @@ export function LearnPage() {
         </div>
       ) : entry.form ? (
         <div className={`flip-scene ${feedback ? `fb-${feedback}` : ""}`} key={`${entry.id}-${turn}-${dirPref}-${typing}`} onAnimationEnd={() => setFeedback(null)}>
-          {optionsButton}
+          {cardCorners}
           <FormTask
             card={entry.card}
             item={entry.form}
@@ -805,12 +813,12 @@ export function LearnPage() {
         </div>
       ) : current && introducing ? (
         <div className="flip-scene" key={`${current.id}-${turn}`}>
-          {optionsButton}
+          {cardCorners}
           <IntroTask card={current} onDone={finishIntro} onKnown={() => { markKnown(collections, current); dropCurrent(); }} />
         </div>
       ) : current && (
         <div className={`flip-scene ${feedback ? `fb-${feedback}` : ""}`} key={`${current.id}-${turn}`} onAnimationEnd={() => setFeedback(null)}>
-        {optionsButton}
+        {cardCorners}
         <div className="card flashcard">
           <div className="row center-row">
             {planInfo[current.id] && (

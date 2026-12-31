@@ -4,6 +4,7 @@ import {
   directionOf,
   gradeOf,
   scheduleFromHistory,
+  targetRetention,
   type Direction,
   type DirectionPref,
   type Grade,
@@ -122,7 +123,7 @@ export function historyOf(
 export function scheduleFor(card: CardRow, reviews: ReviewRow[], settings: LearningSettings, extra?: { at: number; grade: Grade; mode?: Mode }) {
   const history: ReviewInput[] = historyOf(card, reviews);
   if (extra) history.push({ at: extra.at, grade: extra.grade, direction: directionOf(extra.mode) });
-  return scheduleFromHistory(history, { retention: card.retention ?? settings.retention, seed: card.id, createdAt: card.createdAt });
+  return scheduleFromHistory(history, { retention: targetRetention(card, settings.retention), seed: card.id, createdAt: card.createdAt, starred: card.starred });
 }
 
 export const toPlannerCard = (c: CardRow): PlannerCard => ({
@@ -135,6 +136,7 @@ export const toPlannerCard = (c: CardRow): PlannerCard => ({
   lapses: c.lapses,
   ignored: c.ignored,
   pinned: c.pinned,
+  starred: c.starred,
   retention: c.retention,
   rank: c.rank,
   cefr: c.cefr,
@@ -148,6 +150,7 @@ export const toStatsCard = (c: CardRow): StatsCard => ({
   stability: c.stability ?? 0,
   lastReviewAt: c.lastReviewAt ?? null,
   ignored: c.ignored,
+  starred: c.starred,
   resetAt: c.resetAt,
 });
 

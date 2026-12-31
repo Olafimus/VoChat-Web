@@ -18,6 +18,8 @@ export interface NewCard {
   rank?: number | null;
   /** Herkunft: "chat", "scan", "manual", "challenge:<id>", "collection:<id>". */
   origin?: string | null;
+  /** Gleich als Favorit anlegen. */
+  starred?: boolean;
 }
 
 /** Legt eine Lernkarte an (lokal, sofort sichtbar) und liefert ihre ID. */
@@ -49,6 +51,7 @@ export function addCard(collections: Collections, input: NewCard): string {
     ignored: false,
     retention: null,
     pinned: false,
+    starred: input.starred ?? false,
     resetAt: null,
     introducedAt: null,
     rank: input.rank ?? null,
@@ -69,8 +72,9 @@ export const foreignGlossLang = (card: Pick<CardRow, "glossLang">, native: strin
   card.glossLang && card.glossLang !== native ? card.glossLang : null;
 
 /** Karte aus einem Wörterbuch-Eintrag; die Bedeutung behält ihre Sprache (Rückfall: Muttersprache des Nutzers). */
-export function addCardFromLexeme(collections: Collections, lexeme: LexemeSummary, lang: LangCode, origin: string | null, native: LangCode): string {
+export function addCardFromLexeme(collections: Collections, lexeme: LexemeSummary, lang: LangCode, origin: string | null, native: LangCode, starred = false): string {
   return addCard(collections, {
+    starred,
     rank: lexeme.frequencyRank,
     origin,
     lang,
@@ -236,6 +240,9 @@ export function resetField(collections: Collections, card: CardRow, field: Edita
   });
 }
 
+/** Aktueller Stand der Karte; der übergebene kann älter sein (z. B. Favorit gesetzt, während die Antwort noch angezeigt wird). */
+const fresh = (collections: Collections, card: CardRow): CardRow => (collections.cards.get(card.id) as CardRow | undefined) ?? card;
+
 const allReviews = (collections: Collections) => collections.reviews.toArray as ReviewRow[];
 
 /** Zeitplan einer Karte aus ihrer Historie neu berechnen und speichern. */
@@ -272,7 +279,7 @@ export function recordAnswer(
     deleted: false,
   };
   void collections.reviews.insert(review);
-  const next = scheduleFor(card, [...allReviews(collections).filter((r) => r.id !== review.id), review], readLearning());
+  const next = scheduleFor(fresh(collections, card), [...allReviews(collections).filter((r) => r.id !== review.id), review], readLearning());
   collections.cards.update(card.id, (d) => {
     Object.assign(d, next, { pinned: false, updatedAt: now });
   });
@@ -293,6 +300,17 @@ export const setPinned = (collections: Collections, card: CardRow, pinned: boole
     d.pinned = pinned;
     d.updatedAt = Date.now();
   });
+
+/**
+ * Favorit setzen oder entfernen. Favoriten haben eine höhere Zielquote und strengere Maßstäbe, deshalb ändern sich Stand und
+ * Termin sofort. Fehlt noch ein Teil der Historie (Sync läuft), bleibt der Stand bis zur nächsten Antwort stehen.
+ */
+export function setStarred(collections: Collections, card: CardRow, starred: boolean): void {
+  const next = card.reps > 0 ? scheduleFor({ ...card, starred }, allReviews(collections), readLearning()) : null;
+  collections.cards.update(card.id, (d) => {
+    Object.assign(d, { starred }, next && next.reps >= card.reps ? next : {}, { updatedAt: Date.now() });
+  });
+}
 
 /** Eigene Zielquote: 0,95 = öfter üben, 0,8 = seltener, null = Standard. Plant sofort neu. */
 export const setRetention = (collections: Collections, card: CardRow, retention: number | null) =>
@@ -316,7 +334,7 @@ export function markKnown(collections: Collections, card: CardRow): void {
     deleted: false,
   };
   void collections.reviews.insert(review);
-  const next = scheduleFor(card, [...allReviews(collections).filter((r) => r.id !== review.id), review], readLearning());
+  const next = scheduleFor(fresh(collections, card), [...allReviews(collections).filter((r) => r.id !== review.id), review], readLearning());
   collections.cards.update(card.id, (d) => {
     Object.assign(d, next, { pinned: false, updatedAt: now });
   });

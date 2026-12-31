@@ -388,5 +388,12 @@
   "Kein Wort passt zu den Filtern.": "No word matches the filters.",
   "„{word}“ als eigenes Wort anlegen": "Add “{word}” as your own word",
   "Eigenes Wort – steht nicht im Wörterbuch.": "Your own word – not in the dictionary.",
-  "Aus dem Wortschatz entfernen": "Remove from vocabulary"
+  "Aus dem Wortschatz entfernen": "Remove from vocabulary",
+  "Favorit: kommt öfter dran und gilt erst nach drei richtigen Antworten mit Abstand als gekonnt, zwei davon selbst abgerufen.": "Favourite: comes up more often and only counts as known after three correct answers spaced apart, two of them recalled by yourself.",
+  "Favorit entfernen": "Remove favourite",
+  "Als Favorit merken": "Mark as favourite",
+  "{word} als Favorit": "{word} as favourite",
+  "Nur Favoriten": "Favourites only",
+  "Favoriten": "Favourites",
+  "Noch keine Favoriten. Tippe bei einem Wort auf den Stern, wenn es dir wichtig oder schwierig ist.": "No favourites yet. Tap the star next to a word that is important or difficult for you."
 }

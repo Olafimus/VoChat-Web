@@ -1,0 +1,10 @@
+/* Favoriten-Stern: leer = Umriss, gesetzt = gefüllt. Tippfläche überall 44 px. */
+.star-btn { flex: none; display: grid; place-items: center; width: 44px; height: 44px; min-height: 0; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--muted); box-shadow: none; }
+.star-btn:hover:not(:disabled), .star-btn:focus-visible { background: color-mix(in srgb, var(--text) 8%, transparent); color: var(--text); }
+.star-btn.on, .star-btn.on:hover:not(:disabled) { color: var(--star); }
+.star-btn.on svg { fill: currentColor; }
+:root { --star: #b87400; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --star: #ffc53d; } }
+:root[data-theme="dark"] { --star: #ffc53d; }
+/* Lernkarte: Ecke gegenüber den Optionen */
+.learn-star { position: absolute; z-index: 2; top: 8px; inset-inline-start: 8px; }

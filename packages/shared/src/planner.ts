@@ -3,7 +3,7 @@
  *
  * 1. Wiederlernen: zuletzt falsch beantwortete Karten (nach kurzer Pause in derselben Sitzung).
  * 2. Wiederholen: fällige Karten, sortiert nach aktueller Erinnerungswahrscheinlichkeit – was am
- *    ehesten vergessen ist, kommt zuerst. Fälligkeit = Erinnerung fällt unter die Zielquote.
+ *    ehesten vergessen ist, kommt zuerst, Favoriten davor. Fälligkeit = Erinnerung fällt unter die Zielquote.
  * 3. Neu: nach Wichtigkeit (Häufigkeit, passendes Niveau, Herkunft wie laufende Challenge oder
  *    eigener Scan, vom Nutzer vorgezogen) – begrenzt durch „neue Wörter pro Tag“ und gebremst,
  *    wenn sich Wiederholungen stauen.
@@ -15,7 +15,7 @@
 import { CEFR_LEVELS, type Cefr } from "./languages.js";
 import { t, tn, uiLocale } from "./i18n.js";
 import { DAY_MS, retrievability } from "./memory.js";
-import { DEFAULT_RETENTION } from "./srs.js";
+import { DEFAULT_RETENTION, targetRetention } from "./srs.js";
 
 export interface PlannerCard {
   id: string;
@@ -27,6 +27,8 @@ export interface PlannerCard {
   lapses: number;
   ignored?: boolean;
   pinned?: boolean;
+  /** Favorit: kommt öfter und innerhalb des Plans früher dran. */
+  starred?: boolean;
   retention?: number | null;
   rank?: number | null;
   cefr?: string | null;
@@ -138,6 +140,10 @@ export function importance(card: PlannerCard, settings: PlannerSettings): { scor
     score += 2;
     reasons.push(t("von dir vorgezogen"));
   }
+  if (card.starred) {
+    score += 1;
+    reasons.push(t("dein Favorit"));
+  }
   if (card.rank) {
     const f = Math.max(0, 1 - Math.log10(card.rank) / LOG_MAX_RANK);
     score += f;
@@ -215,7 +221,7 @@ export function buildPlan(
     const bucket = Math.max(0, Math.floor((c.dueAt - startOfToday) / DAY_MS));
     if (bucket < 14) forecast[bucket]++;
     if (c.dueAt > now) continue;
-    const target = c.retention ?? settings.retention;
+    const target = targetRetention(c, settings.retention);
     const recall = retrievability((now - c.lastReviewAt) / DAY_MS, c.stability);
     if (c.status === "learning" && c.stability < 1 && now - c.lastReviewAt < DAY_MS) {
       relearn.push({
@@ -232,8 +238,9 @@ export function buildPlan(
     if (overdueDays >= 1) reasons.push(tn(Math.floor(overdueDays), "fällig seit {n} Tag", "fällig seit {n} Tagen"));
     if (c.lapses >= 3) reasons.push(t("{n}× vergessen – braucht Aufmerksamkeit", { n: c.lapses }));
     if (c.pinned) reasons.push(t("von dir vorgezogen"));
+    if (c.starred) reasons.push(t("dein Favorit"));
     if (c.retention && c.retention > settings.retention) reasons.push(t("du willst dieses Wort öfter üben"));
-    due.push({ cardId: c.id, kind: "review", recallNow: recall, score: (c.pinned ? 2 : 0) + (target - recall), reasons });
+    due.push({ cardId: c.id, kind: "review", recallNow: recall, score: (c.pinned ? 2 : 0) + (c.starred ? 1 : 0) + (target - recall), reasons });
   }
 
   relearn.sort((a, b) => b.score - a.score);

@@ -14,6 +14,7 @@ export interface AppNews {
 }
 
 const ITEMS: AppNews[] = [
+  { id: "2026-12-favorites", text: t("Neu: Wichtige oder schwierige Wörter mit dem Stern als Favorit merken, sie kommen dann öfter dran"), to: "/vocab?fav=1" },
   { id: "2026-12-navigation", text: t("Neu: Lernpfad in der Leiste unten, Suche und Glocke im Kopf – im Profil unter „Navigation“ frei einstellbar"), to: "/profile#navigation" },
   { id: "2026-12-word-search", text: t("Neu: Die Lupe findet jedes Wort sofort, zuerst in deinem Wortschatz, dann im Wörterbuch"), to: "/vocab" },
   { id: "2026-12-messages", text: t("Neu: Schreib auch Leuten, mit denen du nicht befreundet bist (im Profil abschaltbar)"), to: "/community" },

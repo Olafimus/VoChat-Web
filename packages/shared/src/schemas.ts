@@ -49,6 +49,8 @@ export const cardSchema = z.object({
   retention: z.number().min(0.7).max(0.98).nullable().default(null),
   /** Vom Nutzer vorgezogen: kommt im nächsten Lernblock zuerst. */
   pinned: z.boolean().default(false),
+  /** Favorit: dem Nutzer besonders wichtig oder schwierig; kommt öfter dran und wird strenger gewertet. */
+  starred: z.boolean().default(false),
   /** Fortschritt zurückgesetzt: Antworten davor zählen für das Gedächtnismodell nicht mehr. */
   resetAt: timestamp.nullable().default(null),
   /** Wann das Wort im Kennenlern-Modus einmal selbst geschrieben wurde; zählt nicht als Lernantwort. */

@@ -32,6 +32,7 @@ import { Avatar } from "../components/Avatar";
 import { EmojiPicker } from "../components/chat/EmojiPicker";
 import { MessageBubble, type BubbleActions } from "../components/chat/MessageBubble";
 import { Modal } from "../components/Modal";
+import { LexemeStar } from "../components/StarButton";
 import { WordView } from "../components/WordView";
 import { DiffText as DiffPreview } from "../components/DiffText";
 import { IconAttach, IconBack, IconCheck, IconClose, IconDown, IconEmoji, IconMic, IconNotes, IconSend } from "../components/icons";
@@ -590,6 +591,7 @@ function LearnDialog({ text, onClose }: { text: string; onClose: () => void }) {
               <li key={m.id} className="row">
                 <WordView lexemeId={m.id} lemma={m.lemma} lang={lang} pronunciation={m.romanization} gloss={m.gloss} glossLang={m.glossLang} cefr={m.cefr} />
                 <span className="spacer" />
+                <LexemeStar lexeme={m} lang={lang} origin="chat" />
                 {has ? <span className="muted small icon-line"><IconCheck size={14} /> {t("in deiner Sammlung")}</span> : <button className="small-btn" onClick={() => addCardFromLexeme(collections, m, lang, "chat", user.nativeLang)}>{t("+ Lernen")}</button>}
               </li>
             );

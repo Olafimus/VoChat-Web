@@ -11,6 +11,7 @@ import { dict, usePacks } from "../lib/dict";
 import { addCardFromLexeme, addOwnWord, hasCardFor, hasCardWord } from "../lib/cards";
 import { newId } from "../lib/ids";
 import { LexemeInfo } from "../components/LexemeInfo";
+import { LexemeStar } from "../components/StarButton";
 import { WordView } from "../components/WordView";
 import type { MessageRow, CardRow } from "../local/collections";
 import { IconBack, IconCheck, IconDictionary } from "../components/icons";
@@ -278,6 +279,7 @@ function LookupMessage({
               <WordView lexemeId={r.id} lemma={r.lemma} lang={lang} pronunciation={r.romanization} gloss={r.gloss} glossLang={r.glossLang} cefr={r.cefr} pos={r.pos} gender={r.gender} />
             </button>
             <span className="spacer" />
+            <LexemeStar lexeme={r} lang={lang} origin="chat" />
             {isAdded(r.id) ? (
               <span className="muted small icon-line"><IconCheck size={14} /> {t("in Liste")}</span>
             ) : (
@@ -313,6 +315,7 @@ function ExtractMessage({
         <div key={m.id} className="row">
           <WordView lexemeId={m.id} lemma={m.lemma} lang={lang} pronunciation={m.romanization} gloss={m.gloss} glossLang={m.glossLang} cefr={m.cefr} />
           <span className="spacer" />
+          <LexemeStar lexeme={m} lang={lang} origin="chat" />
           {fresh.some((f) => f.id === m.id) ? (
             <button className="small-btn" onClick={() => onAdd(m)}>{t("+ Lernen")}</button>
           ) : (

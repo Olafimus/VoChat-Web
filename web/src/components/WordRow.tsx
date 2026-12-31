@@ -6,6 +6,7 @@ import { num, t } from "../lib/i18n";
 import type { CardRow } from "../local/collections";
 import { useSession } from "../session";
 import { IconCheck, IconPlus } from "./icons";
+import { StarButton } from "./StarButton";
 import { CefrBadge } from "./ui";
 import { WordView } from "./WordView";
 import "./wordrow.css";
@@ -19,9 +20,9 @@ export const STATUS_LABEL: Record<CardRow["status"], string> = {
 
 /**
  * Eine Zeile in jeder Wortliste: links das Wort, darunter die Bedeutung; rechts eine Spalte mit fester Breite – oben Zusatz
- * (Rang, Status) und Niveau, darunter der Knopf. So stehen Marken und Knöpfe bei jedem Wort an derselben Stelle.
+ * (Rang, Status), Niveau und Stern, darunter der Knopf. So stehen Marken und Knöpfe bei jedem Wort an derselben Stelle.
  */
-export function WordRow({ meta, action, tags, onOpen, children, ...word }: {
+export function WordRow({ meta, action, star, tags, onOpen, children, ...word }: {
   lemma: string;
   lang: LangCode;
   lexemeId?: number | null;
@@ -35,6 +36,8 @@ export function WordRow({ meta, action, tags, onOpen, children, ...word }: {
   meta?: ReactNode;
   /** Knopf oder Stand unten rechts. */
   action: ReactNode;
+  /** Favoriten-Stern oben rechts. */
+  star: ReactNode;
   /** Marken unter der Bedeutung, z. B. Teile einer Sammlung. */
   tags?: ReactNode;
   onOpen?: () => void;
@@ -52,6 +55,7 @@ export function WordRow({ meta, action, tags, onOpen, children, ...word }: {
         <span className="wr-meta">
           <span className="wr-note muted small">{meta}</span>
           <span className="wr-level">{cefr && <CefrBadge level={word.cefr} lang={word.lang} />}</span>
+          {star}
         </span>
         <span className="wr-action">{action}</span>
       </div>
@@ -80,6 +84,7 @@ export function DictRow({ item, card, onOpen }: { item: LexemeSummary; card?: Ca
       pos={item.pos}
       gender={item.gender}
       onOpen={onOpen}
+      star={<StarButton card={card} word={item.lemma} onAdd={() => addCardFromLexeme(collections, item, item.lang, "dictionary", user.nativeLang, true)} />}
       meta={item.frequencyRank ? <span title={t("Häufigkeitsrang")}>#{num(item.frequencyRank)}</span> : null}
       action={
         card ? <CardState>{STATUS_LABEL[card.status]}</CardState> : (
@@ -104,6 +109,7 @@ export function OwnRow({ card: c, onOpen, action, children }: { card: CardRow; o
       glossLang={c.glossLang}
       cefr={c.cefr}
       onOpen={onOpen}
+      star={<StarButton card={c} word={c.lemma} />}
       meta={action ? STATUS_LABEL[c.status] : null}
       action={action ?? <CardState>{STATUS_LABEL[c.status]}</CardState>}
     >

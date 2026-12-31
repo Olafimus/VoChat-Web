@@ -14,6 +14,7 @@ import { hasForms } from "../lib/forms";
 import { FormStatus } from "./forms/FormStatus";
 import { Modal, type ModalSection } from "./Modal";
 import { Recordings } from "./Recordings";
+import { StarButton } from "./StarButton";
 import { TapHint } from "./TapWords";
 import { CefrBadge, Sentence } from "./ui";
 import { WordView } from "./WordView";
@@ -42,6 +43,8 @@ export function WordDetails(props: Props) {
   const { detail, error } = useLexemeDetail(id, lang);
   const lexeme: LexemeSummary | null = trail.length === 0 && "lexeme" in props ? props.lexeme : detail;
   const card = trail.length === 0 && "card" in props ? props.card : (cards.find((c) => !c.deleted && c.lexemeId === id) ?? null);
+  // Übergebene Karten können ein älterer Stand sein; der Stern zeigt immer den aktuellen.
+  const liveCard = card && (cards.find((c) => c.id === card.id) ?? card);
   const lemma = card?.lemma ?? lexeme?.lemma ?? "";
   const pronunciation = card?.pronunciation ?? lexeme?.romanization ?? null;
   const glosses = card ? allGlosses(card) : lexeme?.gloss ? [lexeme.gloss] : [];
@@ -152,7 +155,7 @@ export function WordDetails(props: Props) {
       },
     );
   }
-  if (card) sections.push({ id: "learning", label: t("Lernstand"), icon: <IconStats size={18} aria-hidden />, content: <CardLearning card={card} /> });
+  if (card) sections.push({ id: "learning", label: t("Lernstand"), icon: <IconStats size={18} aria-hidden />, content: <CardLearning card={liveCard ?? card} /> });
   if (hits.length > 0) sections.push({ id: "chats", label: t("Chats"), icon: <IconChats size={18} aria-hidden />, count: hits.length, content: <ChatHits hits={hits} lang={lang} /> });
 
   return (
@@ -169,11 +172,14 @@ export function WordDetails(props: Props) {
       }
       subtitle={glosses.join(" · ")}
       actions={
-        card ? null : lexeme && (
-          <button type="button" className="primary" onClick={() => addCardFromLexeme(collections, lexeme, lang, "dictionary", user.nativeLang)}>
-            <IconPlus size={16} aria-hidden /> {t("Lernen")}
-          </button>
-        )
+        <>
+          {!card && lexeme && (
+            <button type="button" className="primary" onClick={() => addCardFromLexeme(collections, lexeme, lang, "dictionary", user.nativeLang)}>
+              <IconPlus size={16} aria-hidden /> {t("Lernen")}
+            </button>
+          )}
+          {(card || lexeme) && <StarButton card={liveCard} word={lemma} onAdd={() => lexeme && addCardFromLexeme(collections, lexeme, lang, "dictionary", user.nativeLang, true)} />}
+        </>
       }
       sections={sections}
       section={section}

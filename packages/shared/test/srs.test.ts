@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { DAY_MS, initialState, intervalDays, nextState, replay, retrievability, RELEARN_MS, type Grade } from "../src/memory.js";
-import { isDue, isSafe, newSchedule, scheduleFromHistory } from "../src/srs.js";
+import { favoriteRetention, isDue, isSafe, newSchedule, scheduleFromHistory, targetRetention } from "../src/srs.js";
 
 const S = 1000; // Sekunde
 const at = (days: number) => days * DAY_MS;
@@ -142,5 +142,37 @@ describe("schedule", () => {
     const solid = scheduleFromHistory(h([0, "recognize"], [2, "produce"], [10, "produce"], [35, "produce"]), { createdAt: 0 });
     expect(isSafe(solid, 1)).toBe(true);
     expect(isSafe(solid, 0.8)).toBe(false);
+  });
+});
+
+describe("favourites", () => {
+  const good = (day: number, direction: "recognize" | "produce" = "produce") => ({ at: at(day), grade: "good" as Grade, direction });
+  const run = (h: Parameters<typeof scheduleFromHistory>[0], starred: boolean) => scheduleFromHistory(h, { createdAt: 0, starred, retention: targetRetention({ starred }, 0.9) });
+
+  it("come back about twice as often, unless the card has its own target", () => {
+    expect(favoriteRetention(0.9)).toBeCloseTo(0.95, 5);
+    expect(favoriteRetention(0.97)).toBeLessThanOrEqual(0.98);
+    expect(targetRetention({ starred: true, retention: 0.8 }, 0.9)).toBe(0.8);
+    const h = [good(0), good(3), good(12)];
+    const ratio = run(h, true).intervalDays / run(h, false).intervalDays;
+    expect(ratio).toBeGreaterThan(0.4);
+    expect(ratio).toBeLessThan(0.6);
+  });
+
+  it("need three spaced answers, two of them recalled", () => {
+    const two = [good(0), good(3)];
+    expect([run(two, false).status, run(two, true).status]).toEqual(["review", "learning"]);
+    expect(run([...two, good(12)], true).status).toBe("review");
+    expect(run([good(0, "recognize"), good(3, "recognize"), good(12)], true).status).toBe("learning");
+    expect(run([{ at: 0, grade: "easy", manual: true }], false).status).toBe("review");
+    expect(run([{ at: 0, grade: "easy", manual: true }], true).status).toBe("learning");
+  });
+
+  it("are safe and mastered later", () => {
+    const card = { status: "review" as const, stability: 30 };
+    expect([isSafe(card, 0.95), isSafe({ ...card, starred: true }, 0.95), isSafe({ ...card, stability: 45, starred: true }, 0.95)]).toEqual([true, false, true]);
+    const three = [good(0), good(4), good(40)];
+    expect(run(three, false).stability).toBeGreaterThan(60);
+    expect([run(three, false).status, run(three, true).status]).toEqual(["mastered", "review"]);
   });
 });

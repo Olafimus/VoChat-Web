@@ -3,6 +3,7 @@
 /* Platz schon beim Laden, damit das Blatt nicht springt */
 .peek .modal-body { min-height: 13rem; }
 .peek-hit { display: grid; gap: 0.35rem; justify-items: start; min-width: 0; }
+.peek-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem; width: 100%; min-width: 0; }
 .peek-hit + .peek-hit { border-top: 1px solid var(--border); padding-top: 0.9rem; }
 .peek-gloss { font-size: 1.1rem; min-width: 0; overflow-wrap: anywhere; }
 .peek-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.4rem; width: 100%; }
