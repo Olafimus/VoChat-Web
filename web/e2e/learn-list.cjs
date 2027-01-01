@@ -41,10 +41,10 @@ async function run(browser, vp) {
   await page.getByRole("button", { name: /Testbuch mit/ }).click();
 
   await page.getByRole("button", { name: `Jetzt lernen (${WORDS})` }).click();
-  await page.getByText(`${WORDS} Wörter.`).waitFor();
+  await page.getByRole("dialog").getByRole("button", { name: /^Alles/ }).waitFor();
   await noOverflow("Rückfrage");
   await shot("frage");
-  await page.getByRole("button", { name: "Ja, je 20 Wörter" }).click();
+  await page.getByRole("dialog").getByRole("button", { name: /^Alles/ }).click();
   await page.getByText("Nur aus: Testbuch mit").waitFor();
   await introduced(page);
   await page.getByText("Nur aus: Testbuch mit").waitFor();
@@ -57,12 +57,13 @@ async function run(browser, vp) {
   await page.waitForTimeout(400);
   await page.reload({ waitUntil: "load" });
   await page.getByText("Nur aus: Testbuch mit").waitFor();
-  await introduced(page); // die beim Neuladen nachgerückten Wörter
-  await page.getByText("Nur aus: Testbuch mit").waitFor();
-  assert((await left()) === "noch 18 von 18", `${vp.name}: nach dem Neuladen bleiben die ungeübten Wörter der Liste`);
-  await answer(17);
-  assert((await left()) === "noch 1 von 18", `${vp.name}: Zähler stimmt`);
+  assert((await left()) === "noch 15 von 20", `${vp.name}: nach dem Neuladen geht dieselbe Runde weiter`);
+  await answer(14);
+  assert((await left()) === "noch 1 von 20", `${vp.name}: Zähler stimmt`);
   await answer(1);
+  await page.getByRole("button", { name: "Nächster Block (3)" }).click();
+  await introduced(page);
+  await answer(3);
   await page.getByRole("heading", { name: "Alle Wörter geübt!" }).waitFor();
   await noOverflow("Ende");
   await shot("ende");
@@ -72,7 +73,7 @@ async function run(browser, vp) {
   assert(await page.getByText("0 neu", { exact: true }).first().isVisible(), `${vp.name}: kein Wort der Liste ist mehr neu`);
   // Schon Gelerntes lässt sich jederzeit wieder lernen.
   await page.getByRole("button", { name: `Jetzt lernen (${WORDS})` }).click();
-  await page.getByRole("button", { name: "Ja, je 20 Wörter" }).click();
+  await page.getByRole("dialog").getByRole("button", { name: /^Alles/ }).click();
   await page.getByText("Nur aus: Testbuch mit").waitFor();
   assert((await left()) === "noch 20 von 20", `${vp.name}: gelernte Liste lässt sich erneut lernen`);
   await answer(20);
@@ -91,7 +92,8 @@ async function run(browser, vp) {
   await page.waitForFunction(() => document.querySelector(".pack-numbers span")?.textContent.includes("noch 1 von 1"));
   await page.getByRole("link", { name: "Zurück" }).click();
   await page.getByRole("button", { name: `Jetzt lernen (${WORDS})` }).click();
-  await page.getByRole("button", { name: "Nein, alle auf einmal" }).click();
+  await page.getByRole("button", { name: "Alle auf einmal" }).click();
+  await page.getByRole("dialog").getByRole("button", { name: /^Alles/ }).click();
   await page.getByText("Nur aus: Testbuch mit").waitFor();
   assert((await left()) === `noch ${WORDS} von ${WORDS}`, `${vp.name}: alle auf einmal`);
   // Der Menüpunkt „Lernen“ führt weiter zum automatischen Plan.

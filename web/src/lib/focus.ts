@@ -1,5 +1,5 @@
 import type { MissingItem } from "../components/WordList";
-import type { LangCode } from "@vochat/shared";
+import type { FocusStage, LangCode } from "@vochat/shared";
 import { newId } from "./ids";
 
 /**
@@ -22,8 +22,8 @@ export interface FocusList {
   back: string;
   /** "intro": nur kennenlernen statt abfragen. */
   mode?: "intro";
-  /** Nur komplett neue bzw. nur kennengelernte, noch nie abgefragte Wörter. */
-  stage?: "new" | "met";
+  /** Nur diese Auswahl der Liste, z. B. nie abgefragte oder unsichere Wörter. */
+  stage?: FocusStage;
   /** Übersprungene Wörter (`focusKey`): im nächsten Block zuletzt. */
   skipped?: string[];
 }

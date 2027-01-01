@@ -1,5 +1,5 @@
 import { createCollection } from "@tanstack/db";
-import type { FormProgress, Goal, GlyphProgress, PracticeRow, SyncEntity, WordTodo } from "@vochat/shared";
+import type { Activity, FormProgress, LearnSource, Goal, GlyphProgress, PracticeRow, SyncEntity, WordTodo } from "@vochat/shared";
 import type { LocalStore, Row } from "./localStore";
 
 /**
@@ -55,6 +55,7 @@ export function createDeviceCollections(store: LocalStore) {
     forms: makeCollection<FormProgressRow>(store, "forms"),
     practice: makeCollection<PracticeProgressRow>(store, "practice"),
     todos: makeCollection<WordTodoRow>(store, "todos"),
+    activity: makeCollection<ActivityRow>(store, "activity"),
   };
 }
 
@@ -121,8 +122,12 @@ export type ReviewRow = Row & {
   responseMs?: number | null;
   mode: "flip" | "reverse" | "type" | "type_meaning" | "manual";
   typed: string | null;
+  /** Gewählte Liste, aus der gelernt wurde; fehlt beim normalen Lernplan und bei älteren Antworten. */
+  list?: LearnSource | null;
   at: number;
 };
+
+export type ActivityRow = Row & Activity;
 
 export type MediaCollectionRow = Row & {
   kind: "path" | "media";
@@ -137,6 +142,8 @@ export type MediaCollectionRow = Row & {
   glossLang?: string | null;
   /** Übergeordnete Sammlung (z. B. das Buch zu einer Seite); fehlt oder null = ganz oben. */
   parentId?: string | null;
+  /** Kennung der geteilten Sammlung, von der diese übernommen wurde; fehlt bei älteren Übernahmen. */
+  sourceId?: string | null;
   items: { lemma: string; lang: string; lexemeId: number | null; gloss: string | null; glossLang?: string | null; pronunciation?: string | null; cefr: string | null }[];
   createdAt: number;
 };

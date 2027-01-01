@@ -1,10 +1,11 @@
 import { useSyncExternalStore } from "react";
 import { createCollection } from "@tanstack/db";
-import { clear, createStore, get as idbGet, set as idbSet } from "idb-keyval";
+import { clear, get as idbGet, set as idbSet } from "idb-keyval";
 import { ApiError, chat, type ChatMessage, type ConversationView } from "../api/client";
 import { clearAll, readAfter, readBefore, readSync, scan, write, type SyncRecord } from "./chatDb";
 import { onChatEvent } from "./events";
 import { newId } from "./ids";
+import { durableStore } from "./idb";
 
 /**
  * Chatverlauf, zuerst vom Gerät:
@@ -43,7 +44,7 @@ const toRow = (m: ChatMessage, extra: Partial<LocalMessage> = {}): LocalMessage 
   ...extra,
 });
 
-const meta = createStore("vochat-chat-meta", "meta");
+const meta = durableStore("vochat-chat-meta", "meta");
 
 type SyncApi = {
   begin: () => void;
@@ -150,14 +151,16 @@ const loadedRows = (id: string) => [...known.values()].filter((m) => m.conversat
 /** Neueste bekannte Fassung je Nachricht dieser Sitzung: Eine später eintreffende ältere Antwort überschreibt sie nicht. */
 const versions = new Map<string, number>();
 
-/** Zeilen speichern und zeigen, soweit sie im geladenen Ausschnitt liegen. */
-async function save(rows: LocalMessage[], opts: { remove?: string[]; sync?: SyncRecord } = {}): Promise<void> {
+/** Zeilen speichern und zeigen, soweit sie im geladenen Ausschnitt liegen. `false`: Der Gerätespeicher hat sie nicht angenommen. */
+async function save(rows: LocalMessage[], opts: { remove?: string[]; sync?: SyncRecord } = {}): Promise<boolean> {
   show(rows.filter((m) => inWindow(m) || known.has(m.key)), opts.remove);
-  await write(rows, opts).catch(() => void (volatile = true)); // Speicher voll oder gesperrt: Die Anzeige läuft weiter
+  const ok = await write(rows, opts).then(() => true, () => false);
+  volatile = !ok; // Speicher voll oder gesperrt: Die Anzeige läuft weiter
+  return ok;
 }
 
 /** Vom Server geladene Nachrichten übernehmen (ersetzt ausstehende mit gleicher Client-ID). */
-function mergeServer(list: ChatMessage[], sync?: SyncRecord): Promise<void> {
+function mergeServer(list: ChatMessage[], sync?: SyncRecord): Promise<boolean> {
   const fresh = list.filter((m) => (m.changedAt ?? 0) >= (versions.get(keyOf(m)) ?? 0));
   for (const m of fresh) if (m.changedAt) versions.set(keyOf(m), m.changedAt);
   return save(fresh.map((m) => toRow(m)), { sync });
@@ -165,19 +168,28 @@ function mergeServer(list: ChatMessage[], sync?: SyncRecord): Promise<void> {
 
 // ---- Abgleich mit dem Server ------------------------------------------------------
 
+/** Der Gerätespeicher ist nicht erreichbar; der Server schon. */
+class StorageError extends Error {}
+
 const records = new Map<string, SyncRecord>();
 const record = async (id: string): Promise<SyncRecord> => {
   const cached = records.get(id);
   if (cached) return cached;
-  const stored = await readSync(id).catch(() => undefined);
+  const stored = await readSync(id).catch(() => null);
+  // Nicht lesbar heißt nicht „leer“: nichts merken, beim nächsten Mal erneut lesen.
+  if (stored === null) return { conversationId: id, oldest: 0, newest: 0, complete: false, changed: 0 };
   const r = records.get(id) ?? stored ?? { conversationId: id, oldest: 0, newest: 0, complete: false, changed: 0 };
   records.set(id, r);
   return r;
 };
 async function store(id: string, list: ChatMessage[], patch: Partial<SyncRecord>): Promise<void> {
-  const next = { ...(await record(id)), ...patch };
+  const before = await record(id);
+  const next = { ...before, ...patch };
   records.set(id, next);
-  await mergeServer(list, next);
+  if (await mergeServer(list, next)) return;
+  // Nicht gespeichert: Der Stand darf nicht weiterrücken, sonst fehlten diese Nachrichten auf dem Gerät für immer.
+  records.set(id, before);
+  throw new StorageError();
 }
 
 /** Je Chat und Aufgabe höchstens eine Anfrage zugleich; wer dazukommt, wartet auf dieselbe. */
@@ -267,6 +279,13 @@ export function syncChats(token: string): () => void {
       })
       .catch(() => undefined);
   const start = setTimeout(all, 1500); // erst die Seite, dann der Verlauf
+  // Zurück aus dem Hintergrund: gleich nachholen, auch wenn die Echtzeit-Verbindung noch nichts gemerkt hat.
+  let hidden = 0;
+  const onVisible = () => {
+    if (document.visibilityState === "hidden") hidden = Date.now();
+    else if (hidden && Date.now() - hidden > 5000) void all();
+  };
+  document.addEventListener("visibilitychange", onVisible);
   const off = onChatEvent((e) => {
     if (e.type === "reconnected") return void all();
     if (e.type === "message") void pullNew(token, e.conversationId).catch(() => undefined);
@@ -274,6 +293,7 @@ export function syncChats(token: string): () => void {
   });
   return () => {
     clearTimeout(start);
+    document.removeEventListener("visibilitychange", onVisible);
     off();
     if (syncToken === token) {
       syncToken = null;
@@ -292,7 +312,7 @@ const restored = (rows: LocalMessage[]) => rows.filter((m) => !known.has(m.key))
 async function showTail(id: string, synced: boolean): Promise<void> {
   const w = windows.get(id);
   if (!w || w.to !== Infinity) return;
-  const tail = await readBefore(id, Infinity, PAGE).catch(() => []);
+  const tail = await readBefore(id, Infinity, PAGE);
   const r = await record(id);
   if (windows.get(id) !== w) return;
   const first = tail[0]?.sort;
@@ -303,10 +323,30 @@ async function showTail(id: string, synced: boolean): Promise<void> {
   if (synced || tail.length) setState(id, { loaded: true, hasMore: w.from > 0 || (!r.complete && r.oldest > 0) });
 }
 
+/** Ohne Gerätespeicher: das Ende vom Server, Älteres holt `loadOlder` beim Scrollen ebenfalls dort. */
+async function openFromServer(token: string, id: string): Promise<void> {
+  const list = await chat.messages(token, id, { limit: PAGE });
+  volatile = true;
+  const from = list.length < PAGE ? 0 : Math.min(...list.map((m) => m.id));
+  windows.set(id, { from, to: Infinity });
+  show(list.map((m) => toRow(m)));
+  setState(id, { loaded: true, hasMore: from > 0, hasNewer: false });
+}
+
 /** Beim Öffnen: Gespeichertes sofort zeigen, dann vom Server holen, was fehlt. */
 export async function openConversation(token: string, id: string): Promise<void> {
+  try {
+    await openStored(token, id);
+  } catch (e) {
+    // Keine Antwort vom Server meldet die Ansicht; alles andere kommt vom Gerätespeicher.
+    if (e instanceof ApiError) throw e;
+    await openFromServer(token, id);
+  }
+}
+
+async function openStored(token: string, id: string): Promise<void> {
   if (!windows.has(id)) {
-    const rows = await readBefore(id, Infinity, PAGE).catch(() => []);
+    const rows = await readBefore(id, Infinity, PAGE);
     const local = restored(rows);
     const r = await record(id);
     windows.set(id, { from: rows.length < PAGE && r.complete ? 0 : (rows[0]?.sort ?? 0), to: Infinity });

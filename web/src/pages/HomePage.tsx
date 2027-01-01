@@ -16,7 +16,10 @@ import { useConversations } from "../lib/useChats";
 import { InstallApp } from "../components/PwaBanner";
 import { useGoals } from "../lib/goals";
 import { GoalCard } from "./GoalsPage";
-import { IconBell, IconCards, IconChats, IconCheck, IconEdit, IconScan, IconStats, IconStreak, IconTarget, IconTrophy } from "../components/icons";
+import { useLearnSessions } from "../lib/history";
+import { ResumeBar } from "../components/ResumeBar";
+import { SessionLine } from "../components/SessionRow";
+import { IconBell, IconCards, IconChats, IconCheck, IconClock, IconEdit, IconScan, IconStats, IconStreak, IconTarget, IconTrophy } from "../components/icons";
 
 const daysLeft = (end: number) => Math.max(0, Math.ceil((end - Date.now()) / 86_400_000));
 
@@ -69,6 +72,7 @@ export function HomePage() {
 
       <section className="stack">
         <h2 className="section-title"><IconCards size={20} aria-hidden /> {t("Heute lernen")}</h2>
+        <ResumeBar />
         {perLang.length === 0 && (
           <Empty>
             <div className="stack">
@@ -82,6 +86,7 @@ export function HomePage() {
         </div>
       </section>
 
+      <HistorySection />
       <GoalsSection />
 
       {(() => {
@@ -104,6 +109,24 @@ export function HomePage() {
         </section>
       )}
     </div>
+  );
+}
+
+/** Die letzten Lernrunden, mit Weg zum ganzen Verlauf. */
+function HistorySection() {
+  const sessions = useLearnSessions();
+  if (sessions.length === 0) return null;
+  return (
+    <section className="stack">
+      <div className="row">
+        <h2 className="section-title"><IconClock size={20} aria-hidden /> {t("Zuletzt gelernt")}</h2>
+        <span className="spacer" />
+        <Link to="/history" className="small">{t("Verlauf")}</Link>
+      </div>
+      <ul className="hist-list">
+        {sessions.slice(0, 3).map((s) => <li key={s.id}><Link to="/history" state={{ open: s.id }} className="hist-row"><SessionLine session={s} withDay /></Link></li>)}
+      </ul>
+    </section>
   );
 }
 

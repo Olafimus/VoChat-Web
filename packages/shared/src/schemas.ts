@@ -5,6 +5,7 @@ import { goalSchema } from "./goals.js";
 import { glyphSchema } from "./glyphs.js";
 import { formProgressSchema } from "./forms.js";
 import { wordTodoSchema } from "./todos.js";
+import { activitySchema } from "./history.js";
 
 export const langSchema = z.enum(LANG_CODES as [string, ...string[]]);
 export const cefrSchema = z.enum(CEFR_LEVELS);
@@ -109,6 +110,8 @@ export const reviewSchema = z.object({
   /** "manual": vom Nutzer als bekannt markiert (keine echte Abfrage). */
   mode: z.enum(["flip", "reverse", "type", "type_meaning", "manual"]),
   typed: z.string().max(200).nullable(),
+  /** Ausdrücklich gewählte Liste (Sammlung, Lernpfad-Schritt …), aus der gelernt wurde; fehlt beim normalen Lernplan. */
+  list: z.object({ title: z.string().max(300), to: z.string().max(400).regex(/^\/(?!\/)/) }).nullish(),
   at: timestamp,
   updatedAt: timestamp,
   deleted: z.boolean(),
@@ -138,6 +141,8 @@ export const collectionSchema = z.object({
   glossLang: langSchema.nullable().default(null),
   /** Übergeordnete Sammlung, z. B. das Buch zu einer Seite; null = ganz oben. */
   parentId: z.string().min(8).max(64).nullable().default(null),
+  /** Kennung der geteilten Sammlung, von der diese übernommen wurde. */
+  sourceId: z.string().max(120).nullish(),
   items: z
     .array(
       z.object({
@@ -198,8 +203,8 @@ export type Note = z.infer<typeof noteSchema>;
 /** Schlüssel eines Wortes für Verweise und Abgleich: gleiche Sprache und gleiche normalisierte Schreibung. */
 export const wordRefKey = (lang: string, lemma: string): string => `${lang}:${lemmaKey(lemma)}`;
 
-export const SYNC_ENTITIES = ["cards", "messages", "reviews", "collections", "notes", "goals", "glyphs", "forms", "practice", "todos"] as const;
-export { goalSchema, glyphSchema, wordTodoSchema };
+export const SYNC_ENTITIES = ["cards", "messages", "reviews", "collections", "notes", "goals", "glyphs", "forms", "practice", "todos", "activity"] as const;
+export { goalSchema, glyphSchema, wordTodoSchema, activitySchema };
 export type SyncEntity = (typeof SYNC_ENTITIES)[number];
 
 export const syncOpSchema = z.object({

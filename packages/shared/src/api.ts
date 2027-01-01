@@ -167,6 +167,8 @@ export interface CatalogCollection {
   /** Sprache der kuratierten Bedeutungen der Sammlung; null/fehlt = unbekannt. */
   glossLang?: string | null;
   itemCount: number;
+  /** In Listen ohne `items`: die Wörter als Lexem-ID, ohne Verknüpfung als Schreibung (für den eigenen Fortschritt). */
+  words?: (number | string)[];
   rating: { average: number | null; count: number };
   items?: CatalogItem[];
   /** Einstiegspfade: Beispielsätze, die sich mit den Wörtern dieses Schritts bilden lassen. */
@@ -198,7 +200,7 @@ export interface LevelCheck {
 }
 
 export interface SyncChange {
-  entity: "cards" | "messages" | "reviews" | "collections" | "notes" | "goals" | "glyphs" | "forms" | "practice" | "todos";
+  entity: "cards" | "messages" | "reviews" | "collections" | "notes" | "goals" | "glyphs" | "forms" | "practice" | "todos" | "activity";
   row: Record<string, unknown>;
 }
 

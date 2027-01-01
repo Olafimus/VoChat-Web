@@ -7,9 +7,9 @@ import { Avatar } from "./Avatar";
 import { IconClose } from "./icons";
 import "./toaster.css";
 
-const DURATION = 5000;
+const DURATION = 6000;
 
-/** Einblendungen oben mittig, auch über Dialogen. Der Behälter steht immer, damit Screenreader Neues melden. */
+/** Einblendungen unten mittig, auch über Dialogen. Der Behälter steht immer, damit Screenreader Neues melden. */
 export function Toaster() {
   const items = useToasts();
   return createPortal(
@@ -45,7 +45,7 @@ function Toast({ item }: { item: ToastItem }) {
     };
   }, [paused, item.id, item.key]);
 
-  // Auf dem Handy nach oben oder zur Seite wegwischen.
+  // Auf dem Handy nach unten oder zur Seite wegwischen.
   const down = (e: PointerEvent) => {
     swiped.current = false;
     if (e.pointerType === "touch") start.current = { x: e.clientX, y: e.clientY };
@@ -53,7 +53,7 @@ function Toast({ item }: { item: ToastItem }) {
   const move = (e: PointerEvent<HTMLDivElement>) => {
     if (!start.current) return;
     const x = e.clientX - start.current.x;
-    const y = Math.min(0, e.clientY - start.current.y);
+    const y = Math.max(0, e.clientY - start.current.y);
     if (!swiped.current && Math.hypot(x, y) < 10) return;
     if (!swiped.current) e.currentTarget.setPointerCapture(e.pointerId);
     swiped.current = true;
@@ -61,7 +61,7 @@ function Toast({ item }: { item: ToastItem }) {
   };
   const up = () => {
     start.current = null;
-    if (drag && (Math.abs(drag.x) > 80 || drag.y < -30)) dismissToast(item.key);
+    if (drag && (Math.abs(drag.x) > 80 || drag.y > 30)) dismissToast(item.key);
     setDrag(null);
   };
   /** Nach dem Wischen löst das Loslassen keinen Klick aus. */

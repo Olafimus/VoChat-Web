@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
+import { recordActivity } from "./activity";
 import { applyGlyphAnswer, glyphId, type RoadmapStation, type GlyphScript, type GlyphSkill, type Grade, type LangCode, type LocalText } from "@vochat/shared";
 import { useSession } from "../session";
 import type { Collections, GlyphRow } from "../local/collections";
@@ -138,6 +139,7 @@ export function recordGlyphAnswer(collections: Collections, lang: string, glyph:
   upsertGlyph(collections, lang, glyph, (row) => {
     row[skill] = applyGlyphAnswer(row[skill] ?? null, grade, Date.now(), retention, row.id + skill, mistakes);
   });
+  recordActivity(collections, "glyphs", lang, grade !== "again");
 }
 
 export function recordTrace(collections: Collections, lang: string, glyph: GlyphInfo): void {

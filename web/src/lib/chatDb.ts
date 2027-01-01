@@ -1,4 +1,5 @@
 import type { LocalMessage } from "./chatStore";
+import { inTime, reconnecting } from "./idb";
 
 /**
  * Chatverlauf im Gerätespeicher (IndexedDB), nach Chat und Reihenfolge sortiert: So lassen sich aus beliebig langen Chats
@@ -48,6 +49,8 @@ function db(): Promise<IDBDatabase> {
         r.result.close();
         opened = null;
       };
+      // Vom System gekappt (App lag im Hintergrund).
+      r.result.onclose = () => (opened = null);
       yes(r.result);
     };
     r.onerror = () => no(r.error);
@@ -58,6 +61,13 @@ function db(): Promise<IDBDatabase> {
   opened.catch(() => (opened = null));
   return opened;
 }
+
+/** Zugriff mit Neuverbinden; `run` muss wiederholbar sein. */
+const withDb = <T>(run: (d: IDBDatabase) => Promise<T>): Promise<T> =>
+  reconnecting(
+    async () => inTime(db().then(run)),
+    () => (opened = null),
+  );
 
 /** Nachrichten aus dem alten Speicher übernehmen (vor allem noch nicht gesendete) und ihn danach löschen. */
 async function adoptOld(target: IDBDatabase): Promise<void> {
@@ -79,10 +89,10 @@ async function adoptOld(target: IDBDatabase): Promise<void> {
 const range = (conversationId: string, from: number, to: number, toOpen = false) => IDBKeyRange.bound([conversationId, from], [conversationId, to], false, toOpen);
 
 /** Die letzten `limit` Nachrichten vor `before` (Reihenfolge), älteste zuerst. */
-export async function readBefore(conversationId: string, before: number, limit: number): Promise<LocalMessage[]> {
-  const index = (await db()).transaction("messages").objectStore("messages").index("order");
-  const out: LocalMessage[] = [];
-  return new Promise((yes, no) => {
+export function readBefore(conversationId: string, before: number, limit: number): Promise<LocalMessage[]> {
+  return withDb((d) => new Promise((yes, no) => {
+    const index = d.transaction("messages").objectStore("messages").index("order");
+    const out: LocalMessage[] = [];
     const r = index.openCursor(range(conversationId, 0, before, true), "prev");
     r.onerror = () => no(r.error);
     r.onsuccess = () => {
@@ -90,35 +100,36 @@ export async function readBefore(conversationId: string, before: number, limit: 
       if (!r.result || out.length >= limit) return yes(out.reverse());
       r.result.continue();
     };
-  });
+  }));
 }
 
 /** Die nächsten `limit` Nachrichten nach `after`, älteste zuerst. */
 export async function readAfter(conversationId: string, after: number, limit: number): Promise<LocalMessage[]> {
   const later = IDBKeyRange.bound([conversationId, after], [conversationId, Infinity], true);
-  return wait((await db()).transaction("messages").objectStore("messages").index("order").getAll(later, limit) as IDBRequest<LocalMessage[]>);
+  return withDb(async (d) => wait(d.transaction("messages").objectStore("messages").index("order").getAll(later, limit) as IDBRequest<LocalMessage[]>));
 }
 
 export async function readSync(conversationId: string): Promise<SyncRecord | undefined> {
-  return wait((await db()).transaction("sync").objectStore("sync").get(conversationId) as IDBRequest<SyncRecord | undefined>);
+  return withDb(async (d) => wait(d.transaction("sync").objectStore("sync").get(conversationId) as IDBRequest<SyncRecord | undefined>));
 }
 
 /** Nachrichten und Stand in einem Zug: Bricht etwas ab, passt beides weiter zusammen. */
 export async function write(rows: LocalMessage[], opts: { remove?: string[]; sync?: SyncRecord } = {}): Promise<void> {
-  const tx = (await db()).transaction(["messages", "sync"], "readwrite");
-  const messages = tx.objectStore("messages");
-  for (const { localUrl: _url, ...row } of rows) messages.put(row);
-  for (const key of opts.remove ?? []) messages.delete(key);
-  if (opts.sync) tx.objectStore("sync").put(opts.sync);
-  return finished(tx);
+  return withDb(async (d) => {
+    const tx = d.transaction(["messages", "sync"], "readwrite");
+    const messages = tx.objectStore("messages");
+    for (const { localUrl: _url, ...row } of rows) messages.put(row);
+    for (const key of opts.remove ?? []) messages.delete(key);
+    if (opts.sync) tx.objectStore("sync").put(opts.sync);
+    return finished(tx);
+  });
 }
 
 /** Den ganzen gespeicherten Verlauf durchgehen, in Portionen, damit die Oberfläche flüssig bleibt. */
 export async function scan(visit: (m: LocalMessage) => void, stopped: () => boolean): Promise<void> {
-  const d = await db();
   let last: IDBValidKey | undefined;
   while (!stopped()) {
-    const rows = await wait(d.transaction("messages").objectStore("messages").getAll(last === undefined ? null : IDBKeyRange.lowerBound(last, true), 1000) as IDBRequest<LocalMessage[]>);
+    const rows = await withDb(async (d) => wait(d.transaction("messages").objectStore("messages").getAll(last === undefined ? null : IDBKeyRange.lowerBound(last, true), 1000) as IDBRequest<LocalMessage[]>));
     rows.forEach(visit);
     if (rows.length < 1000) return;
     last = rows[rows.length - 1]!.key;
@@ -139,8 +150,7 @@ export interface StoredWord {
 const MAX_WORDS = 20_000;
 
 export async function readWords(lang: string): Promise<StoredWord[]> {
-  const store = (await db()).transaction("words").objectStore("words");
-  return wait(store.getAll(IDBKeyRange.bound(`${lang}:`, `${lang};`, false, true)) as IDBRequest<StoredWord[]>);
+  return withDb(async (d) => wait(d.transaction("words").objectStore("words").getAll(IDBKeyRange.bound(`${lang}:`, `${lang};`, false, true)) as IDBRequest<StoredWord[]>));
 }
 
 export async function writeWords(rows: StoredWord[]): Promise<void> {

@@ -69,7 +69,8 @@ async function run(browser, vp) {
   await page.getByLabel(/Wortliste/).fill("食べる\nねこ = Katze");
   await page.getByRole("button", { name: "Speichern" }).click();
   await page.getByRole("button", { name: /Romaji-Test/ }).click();
-  await page.getByRole("button", { name: "Neue kennenlernen (2)" }).click();
+  await page.getByRole("button", { name: "Jetzt lernen (2)" }).click();
+  await page.getByRole("dialog").getByRole("button", { name: /^Nur kennenlernen/ }).click();
   const intro = page.locator("[data-intro-step]");
   const ROMAJI = { 食べる: "taberu", ねこ: "neko" };
   for (let i = 0; i < 2; i++) {

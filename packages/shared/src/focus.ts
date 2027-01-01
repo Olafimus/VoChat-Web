@@ -1,7 +1,7 @@
 import type { CoverageItem } from "./coverage.js";
 import { lemmaKey } from "./keys.js";
 import type { CardStatus } from "./memory.js";
-import { STAGE_ORDER, wordStage } from "./wordStage.js";
+import { isShaky, STAGE_ORDER, wordStage } from "./wordStage.js";
 
 /**
  * Eine bestimmte Wortliste lernen (Sammlung, Lernpfad-Schritt, Niveau) – ausdrücklich gewählt und deshalb
@@ -19,7 +19,11 @@ export interface FocusCard {
   deleted: boolean;
   status?: CardStatus;
   introducedAt?: number | null;
+  stability?: number | null;
 }
+
+/** Auswahl aus einer Liste: nie vorgestellt, nur kennengelernt, beides zusammen (nie abgefragt) oder unsicher. */
+export type FocusStage = "new" | "met" | "unlearned" | "shaky";
 
 export interface FocusEntry<T, C> {
   key: string;
@@ -35,9 +39,9 @@ export const focusKey = (item: CoverageItem): string => (item.lexemeId ? `id:${i
 /**
  * Wörter der Liste in Lernreihenfolge: erst fällige, dann neue (in Listenreihenfolge), zuletzt bereits gelernte,
  * die noch nicht fällig sind. Ignorierte Wörter bleiben draußen, ebenso die in dieser Sitzung schon geübten (`done`).
- * `stage`: nur komplett neue bzw. nur kennengelernte, noch nie abgefragte Wörter.
+ * `stage`: nur diese Auswahl (siehe `FocusStage`).
  */
-export function focusEntries<T extends CoverageItem, C extends FocusCard>(items: T[], cards: C[], now: number, done: ReadonlySet<string> = new Set(), stage?: "new" | "met"): FocusEntry<T, C>[] {
+export function focusEntries<T extends CoverageItem, C extends FocusCard>(items: T[], cards: C[], now: number, done: ReadonlySet<string> = new Set(), stage?: FocusStage): FocusEntry<T, C>[] {
   const byId = new Map<number, C[]>();
   const byKey = new Map<string, C[]>();
   const put = <K>(map: Map<K, C[]>, key: K, card: C) => {
@@ -50,6 +54,12 @@ export function focusEntries<T extends CoverageItem, C extends FocusCard>(items:
     if (c.lexemeId) put(byId, c.lexemeId, c);
     put(byKey, `${c.lang}:${lemmaKey(c.lemma)}`, c);
   }
+  const wanted = (c: C | null) => {
+    if (!stage) return true;
+    if (stage === "shaky") return isShaky(c && { ...c, status: c.status ?? "new" }, now);
+    const s = stageOf(c);
+    return stage === "unlearned" ? s === "new" || s === "met" : s === stage;
+  };
   const stageOf = (c: C | null) => wordStage(c && { ...c, status: c.status ?? "new" });
   // Dieselbe Regel wie `cardLookup` im Web: Bei doppelten Karten zählt die am weitesten gelernte.
   const best = (list: C[]) => list.reduce<C | null>((a, c) => (!a || STAGE_ORDER[stageOf(c)] > STAGE_ORDER[stageOf(a)] ? c : a), null);
@@ -67,7 +77,7 @@ export function focusEntries<T extends CoverageItem, C extends FocusCard>(items:
     const once = card ? `card:${card.id}` : key;
     if (seen.has(once) || card?.ignored) continue;
     seen.add(once);
-    if (done.has(key) || (stage && stageOf(card) !== stage)) continue;
+    if (done.has(key) || !wanted(card)) continue;
     const kind = !card?.lastReviewAt ? "new" : card.dueAt <= now ? "due" : "ahead";
     groups[kind].push({ key, item, card, kind });
   }

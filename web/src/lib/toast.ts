@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from "react";
 
-/* Kurze Einblendungen oben (components/Toaster.tsx zeigt sie an). */
+/* Kurze Einblendungen unten (components/Toaster.tsx zeigt sie an). */
 
 export interface ToastInput {
   /** Gleicher Schlüssel ersetzt die vorhandene Einblendung. */

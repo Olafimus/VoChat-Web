@@ -312,15 +312,7 @@
   "Sonstiges": "سایر",
   "Damit kannst du sagen:": "با این‌ها می‌توانید بگویید:",
   "Übernommen": "اضافه شد",
-  "Als eigene Liste übernehmen": "افزودن به فهرست‌های خودم",
   "Wie viele Wörter auf einmal?": "چند واژه با هم؟",
-  "{n} Wörter.": {
-    "one": "{n} واژه.",
-    "other": "{n} واژه."
-  },
-  "In Blöcken lernen?": "بخش‌بخش یاد بگیرید؟",
-  "Ja, je {n} Wörter": "بله، هر بار {n} واژه",
-  "Nein, alle auf einmal": "نه، همه با هم",
   "Jetzt lernen ({n})": "اکنون یاد بگیرید ({n})",
   "Fehlende Wörter vormerken; der Lernplan verteilt sie auf die nächsten Tage": "واژه‌های جاافتاده را در صف بگذارید؛ برنامه آن‌ها را در روزهای بعد پخش می‌کند",
   "{n} Wörter zu deiner Lernliste hinzugefügt.": {

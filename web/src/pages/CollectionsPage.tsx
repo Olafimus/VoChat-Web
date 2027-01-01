@@ -7,13 +7,18 @@ import { extract } from "../api/client";
 import { dict, usePacks } from "../lib/dict";
 import { useSession, useSyncStatus } from "../session";
 import { useActiveLang } from "../lib/lang";
-import { commonGlossLang, newMediaCollection, parseItemLines, resolveParent, useCollectionTree } from "../lib/collections";
+import { commonGlossLang, newMediaCollection, parseItemLines, resolveParent, takenCopy, useCollectionTree } from "../lib/collections";
 import { useGlyphIndex, useGlyphProgress } from "../lib/glyphs";
 import type { CardRow, MediaCollectionRow } from "../local/collections";
 import { CefrBadge, Empty, Lemma } from "../components/ui";
 import { CatalogDetail, Coverage, Difficulty, FilteredItemList, LearnList, MEDIA_LABEL } from "../components/WordList";
-import { IconStar } from "../components/icons";
+import { IconCheck, IconStar } from "../components/icons";
 import { useDetailView } from "../lib/detail";
+import { ListStats } from "../components/ListStats";
+import { ListProgressBadge } from "../components/ListProgressBadge";
+import { cardLookup, type CardLookup } from "../lib/cards";
+import { listProgress } from "../lib/listProgress";
+import { TakeCollection } from "../components/TakeCollection";
 import { NO_PARENT, ParentPicker, type ParentChoice } from "../components/ParentPicker";
 import { FilterMenu } from "../components/FilterMenu";
 import { PageHeader } from "../components/PageHeader";
@@ -166,6 +171,10 @@ function Discover({ initialOpen = null, onDetail }: { initialOpen?: string | nul
     );
   }, [list, type, activeGroup, level, q, sort]);
 
+  const own = (useLiveQuery(() => collections.collections).data ?? []) as MediaCollectionRow[];
+  // Mit „Alle Sprachen“ braucht jede Liste die Karten ihrer Sprache.
+  const lookups = useMemo(() => new Map([...new Set((list ?? []).map((c) => c.lang))].map((l) => [l, cardLookup(cards, l)])), [cards, list]);
+
   useReportDetail(!!open || !!openBasic, onDetail);
   const closeParam = useCloseParam();
 
@@ -268,6 +277,7 @@ function Discover({ initialOpen = null, onDetail }: { initialOpen?: string | nul
                 </div>
                 <div className="row collection-meta">
                   <span className="muted small">{tn(m.itemCount, "{n} Wort", "{n} Wörter")} · {t("von {name}", { name: m.ownerName })}</span>
+                  <Progress c={m} own={own} lookup={lookups.get(m.lang)!} />
                   <span className="spacer" />
                   <LevelTags c={m} />
                 </div>
@@ -281,8 +291,20 @@ function Discover({ initialOpen = null, onDetail }: { initialOpen?: string | nul
   );
 }
 
+/** In der Liste: schon übernommen, und wie viel davon man schon gelernt hat. */
+function Progress({ c, own, lookup }: { c: CatalogCollection; own: MediaCollectionRow[]; lookup: CardLookup }) {
+  const taken = useMemo(() => !!takenCopy(own, c), [own, c]);
+  const progress = useMemo(() => listProgress(c.words, lookup), [c, lookup]);
+  return (
+    <>
+      <ListProgressBadge progress={progress} />
+      {taken && <span className="badge collection-taken"><IconCheck size={12} aria-hidden /> {t("übernommen")}</span>}
+    </>
+  );
+}
+
 function MediaDetail({ id, lang, cards, onBack }: { id: string; lang: LangCode; cards: CardRow[]; onBack: () => void }) {
-  const { collections, user, token } = useSession();
+  const { user, token } = useSession();
   const [detail, setDetail] = useState<(CatalogCollection & { myRating: number | null }) | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
@@ -316,22 +338,6 @@ function MediaDetail({ id, lang, cards, onBack }: { id: string; lang: LangCode; 
   const cov = coverage(shown, cards);
   const missing = cov.missing;
 
-  const copyToOwn = () => {
-    const row = newMediaCollection({
-      kind: "media",
-      mediaType: detail.mediaType as MediaCollectionRow["mediaType"],
-      title,
-      description,
-      lang: detail.lang,
-      level: detail.level,
-      visibility: "private",
-      ownerName: user.name,
-      glossLang: commonGlossLang(detailItems, detail.glossLang ?? null),
-      items: detailItems.map((i) => ({ lemma: i.lemma, lang: i.lang, lexemeId: i.lexemeId, gloss: i.gloss, glossLang: i.glossLang ?? detail.glossLang ?? null, pronunciation: i.pronunciation ?? null, cefr: i.cefr })),
-    });
-    void collections.collections.insert(row);
-  };
-
   const rate = async (difficulty: number) => {
     if (!token) return;
     setSaving(true);
@@ -361,9 +367,10 @@ function MediaDetail({ id, lang, cards, onBack }: { id: string; lang: LangCode; 
           </div>
         )}
         <Coverage {...cov} />
+        <ListStats items={shown} lang={detail.lang} cards={cards} />
         <div className="row">
           <LearnList key={level} items={shown} missing={missing} lang={detail.lang} title={level ? `${title} · ${levelLabel(detail.lang, level)}` : title} back={`/collections?open=${encodeURIComponent(id)}`} />
-          <button onClick={copyToOwn}>{t("Als eigene Sammlung übernehmen")}</button>
+          <TakeCollection detail={detail} />
         </div>
         <div className="stack">
           <div className="row">
@@ -641,6 +648,7 @@ function OwnDetail({ c, tree, cards, onOpen, onAdd, engine, token }: { c: MediaC
         )}
         {c.description && <p className="muted">{c.description}</p>}
         <Coverage {...cov} />
+        <ListStats items={items} lang={c.lang as LangCode} cards={cards} />
         <div className="row">
           <LearnList items={learnItems} missing={missing} lang={c.lang as LangCode} title={tree.label(c.id)} back={`/collections?open=${encodeURIComponent(c.id)}`} />
           <button onClick={toggleShare} disabled={!token || engine.getStatus().enabled === false || (c.items.length === 0 && c.visibility !== "public")}>

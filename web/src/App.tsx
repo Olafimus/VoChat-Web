@@ -27,6 +27,7 @@ import { ResetPasswordPage } from "./pages/ResetPasswordPage";
 import { OnboardingPage } from "./pages/OnboardingPage";
 import { WordPeekHost } from "./components/WordPeek";
 import { useSession } from "./session";
+import { HistoryPage } from "./pages/HistoryPage";
 import { ONBOARDED_KEY, prefs } from "./lib/prefs";
 
 /** Startseite; brandneue Nutzer (ohne Konto, ohne Lernsprache) werden einmalig zur Einführung geleitet. */
@@ -61,6 +62,7 @@ export function App() {
           <Route path="users/:id" element={<UserPage />} />
           <Route path="profile" element={<ProfilePage />} />
           <Route path="scan" element={<ScanPage />} />
+          <Route path="history" element={<HistoryPage />} />
           <Route path="stats" element={<StatsPage />} />
           <Route path="usage" element={<UsagePage />} />
           <Route path="usage/unknown" element={<UnknownWordsPage />} />

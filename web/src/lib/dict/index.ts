@@ -54,11 +54,17 @@ async function local<T>(m: PackMeta | null, run: (ds: Dataset) => Promise<T>, re
   }
 }
 
+/** Ältere Sprachpakete kennen `words` in den Listen noch nicht: aus den mitgelieferten Wortlisten ergänzen. */
+function withWords(c: PackCatalog): PackCatalog {
+  const add = (x: CatalogCollection): CatalogCollection => (x.words || !c.details[x.id]?.items ? x : { ...x, words: c.details[x.id]!.items!.map((i) => i.lexemeId ?? i.lemma) });
+  return { ...c, collections: c.collections.map(add), roadmap: c.roadmap.map((s) => (s.kind === "collection" ? { ...s, collection: add(s.collection) } : s)) };
+}
+
 async function catalog(lang: LangCode, native: LangCode): Promise<PackCatalog | null> {
   const m = await meta(lang, native);
   if (!m?.catalog) return null;
   const key = `${m.gen}:${m.rev}:${packKey(lang, native)}`;
-  if (cache?.key !== key) cache = { key, value: readValue<PackCatalog>(catalogKey(lang, native, m.gen)).then((c) => c ?? null) };
+  if (cache?.key !== key) cache = { key, value: readValue<PackCatalog>(catalogKey(lang, native, m.gen)).then((c) => (c ? withWords(c) : null)) };
   return cache.value;
 }
 let cache: { key: string; value: Promise<PackCatalog | null> } | null = null;

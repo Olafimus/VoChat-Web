@@ -13,6 +13,9 @@ import { CatalogDetail, MEDIA_LABEL } from "../components/WordList";
 import { PageHeader } from "../components/PageHeader";
 import { IconPaths } from "../components/icons";
 import { LevelPath } from "../components/LevelPath";
+import { ListProgressBadge } from "../components/ListProgressBadge";
+import { cardLookup } from "../lib/cards";
+import { listProgress } from "../lib/listProgress";
 
 /**
  * Lernpfade: eine Empfehlung, in welcher Reihenfolge man vorgeht – Schrift, kleine Wort-Schritte,
@@ -43,6 +46,7 @@ export function PathsPage() {
   }, [lang, openParam]);
 
   const glyphRows = useGlyphProgress(lang);
+  const lookup = useMemo(() => cardLookup(cards, lang), [cards, lang]);
 
   const openPath = (p: CatalogCollection) => dict.pathDetail(lang, p.id, user.nativeLang).then(setOpen).catch(() => setError(t("Schritt nicht verfügbar.")));
 
@@ -83,6 +87,7 @@ export function PathsPage() {
                   <Link to={`/collections?open=${encodeURIComponent(s.collection.id)}`} onClick={() => setActiveLang(lang)}>
                     <b>{s.collection.mediaType ? `${MEDIA_LABEL[s.collection.mediaType as keyof typeof MEDIA_LABEL] ?? ""}: ` : ""}{localText(s.collection.titleText ?? s.collection.title)}</b>
                   </Link>
+                  <div><ListProgressBadge progress={listProgress(s.collection.words, lookup)} /></div>
                   <div className="muted small">{localText(s.noteText ?? s.note)} · {tn(s.collection.itemCount, "{n} Wort", "{n} Wörter")}</div>
                   {s.collection.level && <CefrBadge level={s.collection.level} lang={lang} />}
                 </div>

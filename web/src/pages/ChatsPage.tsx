@@ -11,6 +11,7 @@ import type { MessageRow } from "../local/collections";
 import { Avatar } from "../components/Avatar";
 import { Modal } from "../components/Modal";
 import { PageHeader } from "../components/PageHeader";
+import { ResumeBar } from "../components/ResumeBar";
 import { PushHint } from "../components/PushSettings";
 import { IconBack, IconChats, IconDictionary, IconGroup, IconPlus, IconVocab } from "../components/icons";
 import "../components/chat/chat.css";
@@ -114,6 +115,7 @@ export function ChatsPage() {
       {searchable && <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t("Chats durchsuchen …")} aria-label={t("Chats durchsuchen")} enterKeyHint="search" autoComplete="off" />}
       {error && <div className="muted small">{t("Offline – die Chat-Liste wird geladen, sobald du verbunden bist.")}</div>}
 
+      <ResumeBar />
       <ul className="chat-items">{entries.map((e) => e.row)}</ul>
       {term && entries.length === 0 && <div className="muted small center">{t("Kein Chat mit diesem Namen.")}</div>}
 

@@ -4,6 +4,9 @@ import { coverage, GRAMMAR, levelLabel, type CatalogCollection, type LangCode, t
 import type { CardRow } from "../local/collections";
 import { setActiveLang } from "../lib/lang";
 import { localText, num, t, tn } from "../lib/i18n";
+import { cardLookup } from "../lib/cards";
+import { listProgress } from "../lib/listProgress";
+import { ListProgressBadge } from "./ListProgressBadge";
 import { Coverage, MEDIA_LABEL } from "./WordList";
 import { CefrBadge } from "./ui";
 import { IconChevron } from "./icons";
@@ -79,6 +82,7 @@ export function LevelPath({ stations, lang, cards, level: chosen, onLevel, onOpe
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stations, progress, glyphIndex, glyphRows, cards, lang, scriptKnown]);
 
+  const lookup = useMemo(() => cardLookup(cards, lang), [cards, lang]);
   const names = [...levels.keys()];
   const current = names.find((l) => progress.totals.get(l)!.ratio < UNIT_STARTED) ?? names[names.length - 1]!;
   const level = chosen === null || (chosen !== "" && !levels.has(chosen)) ? current : chosen;
@@ -116,6 +120,7 @@ export function LevelPath({ stations, lang, cards, level: chosen, onLevel, onOpe
                 <b>{media ? `${media}: ` : ""}{localText(s.collection.titleText ?? s.collection.title)}</b>
               </Link>
               {next && <span className="badge">{t("Als Nächstes")}</span>}
+              <ListProgressBadge progress={listProgress(s.collection.words, lookup)} />
             </div>
             <div className="muted small">{localText(s.noteText ?? s.note)} · {tn(s.collection.itemCount, "{n} Wort", "{n} Wörter")}</div>
             {s.collection.level && s.collection.level !== level && <CefrBadge level={s.collection.level} lang={lang} />}

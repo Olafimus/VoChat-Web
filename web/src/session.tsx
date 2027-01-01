@@ -8,6 +8,7 @@ import { openLocalKv } from "./local/kv";
 import { LocalStore } from "./local/localStore";
 import { SyncEngine, type SyncStatus } from "./local/syncEngine";
 import { reconcile } from "./lib/reconcile";
+import { clearRounds } from "./lib/round";
 import { createDeviceCollections, type Collections } from "./local/collections";
 import { ONBOARDED_KEY, prefs } from "./lib/prefs";
 import { newId } from "./lib/ids";
@@ -188,6 +189,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       if (store.owner !== "local" && store.owner !== user.id) {
         // Lokale Daten gehören einem anderen Konto: nicht hochladen, sondern verwerfen und neu laden.
         await store.clearAll();
+        clearRounds();
         await clearChats();
         store.setOwner(user.id);
         await store.flush();
@@ -222,6 +224,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       await clearChats();
       if (opts.clearLocal) {
         await store.clearAll();
+        clearRounds();
         await store.flush();
         window.location.reload();
         return;

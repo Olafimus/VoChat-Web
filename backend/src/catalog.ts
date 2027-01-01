@@ -89,7 +89,7 @@ function toCatalog(row: PublicRow, withItems: boolean): CatalogCollection {
     glossLang: collectionGlossLang(row),
     itemCount: Number(row.item_count),
     rating: { average: avg, count: Number(row.rating_count ?? 0) },
-    ...(withItems && row.items ? { items } : {}),
+    ...(withItems ? (row.items ? { items } : {}) : { words: items.map((i) => i.lexemeId ?? i.lemma) }),
   };
 }
 

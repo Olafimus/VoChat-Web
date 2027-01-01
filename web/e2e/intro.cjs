@@ -62,7 +62,8 @@ async function run(browser, vp) {
   await page.getByLabel(/Wortliste/).fill("ببب = eins\nپپپ = zwei\nتتت = drei");
   await page.getByRole("button", { name: "Speichern" }).click();
   await page.getByRole("button", { name: /Kennenlern-Test/ }).click();
-  await page.getByRole("button", { name: "Neue kennenlernen (3)" }).click();
+  await page.getByRole("button", { name: "Jetzt lernen (3)" }).click();
+  await page.getByRole("dialog").getByRole("button", { name: /^Nur kennenlernen/ }).click();
 
   // Erstes Wort: falsch, dann richtig schreiben
   const first = await toWrite();

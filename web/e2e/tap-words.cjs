@@ -40,7 +40,8 @@ async function intro(page, words) {
   await page.getByLabel(/Wortliste/).fill(words);
   await page.getByRole("button", { name: "Speichern" }).click();
   await page.getByRole("button", { name: /Tipp-Test/ }).click();
-  await page.getByRole("button", { name: /^(Neue kennenlernen|Kennenlernen)/ }).click();
+  await page.getByRole("button", { name: /^Jetzt lernen/ }).click();
+  await page.getByRole("dialog").getByRole("button", { name: /^Nur kennenlernen/ }).click();
   const card = page.locator("[data-intro-step]");
   await card.waitFor();
   // Eigene Wortlisten werden kurz danach mit dem Wörterbuch verknüpft; erst dann gibt es Beispiele.

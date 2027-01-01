@@ -41,3 +41,4 @@ export * from "./todos.js";
 export * from "./merge.js";
 export * from "./formGloss.js";
 export * from "./wordStage.js";
+export * from "./history.js";

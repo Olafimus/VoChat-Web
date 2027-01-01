@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
+import { recordActivity } from "./activity";
 import {
   applyLessonResult,
   applyPractice,
@@ -218,6 +219,7 @@ function save(collections: Collections, id: string, change: (row: PracticeRow | 
 
 export function recordPractice(collections: Collections, lang: LangCode, kind: PracticeRow["kind"], key: string, right: boolean): void {
   save(collections, practiceId(lang, kind, key), (row) => applyPractice(row, lang, kind, key, right, Date.now()));
+  recordActivity(collections, "grammar", lang, right);
 }
 
 export function recordLessonResult(collections: Collections, lang: LangCode, lessonId: string, right: number, total: number): void {

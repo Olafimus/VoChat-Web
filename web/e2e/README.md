@@ -40,6 +40,8 @@ SHOTS_DIR=screenshots node web/e2e/favorites.cjs        # Favoriten: Stern, Filt
 SHOTS_DIR=screenshots COUNT=30000 node web/e2e/chat-long.cjs # sehr langer Chat: Bildrate, Ruckler, offline, Nachholen, Sprung zu alten Zitaten
 SHOTS_DIR=screenshots node web/e2e/chat-words.cjs       # Sprache je Nachricht, Wortsuche beim Schreiben, Merkliste, Auswertung, Kontrast (VIEWPORT=mobile für eine Breite)
 node web/e2e/sync-offline.cjs                           # offline lernen auf zwei Geräten, danach gleicher Stand überall
+SHOTS_DIR=screenshots node web/e2e/chat-push.cjs       # Chat über eine Mitteilung öffnen, gekappter Gerätespeicher, zurück in die Lernrunde
+SHOTS_DIR=screenshots node web/e2e/history.cjs         # Verlauf, Rückfrage vor dem Lernen, Übernehmen, Fortsetzen, Vorschläge
 SHOTS_DIR=screenshots node web/e2e/chat-device.cjs     # Chat am Handy: Verlauf auf dem Gerät, offline, Einblendung, Details, Notiz, kleine Höhe
 CHANNEL=chrome node web/e2e/push.cjs                    # echte Mitteilungen; braucht Internet
 ```

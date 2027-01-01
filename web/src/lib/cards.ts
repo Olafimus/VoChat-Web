@@ -1,4 +1,4 @@
-import { answerVariants, lemmaKey, newSchedule, normalizeAnswer, STAGE_ORDER, wordRefKey, wordStage, type Grade, type LangCode, type LexemeSummary, type Mode, type Cefr } from "@vochat/shared";
+import { answerVariants, lemmaKey, newSchedule, normalizeAnswer, STAGE_ORDER, wordRefKey, wordStage, type Grade, type LangCode, type LearnSource, type LexemeSummary, type Mode, type Cefr } from "@vochat/shared";
 import type { ReviewRow } from "../local/collections";
 import { readLearning, scheduleFor } from "./learning";
 import type { Collections, CardRow } from "../local/collections";
@@ -289,7 +289,7 @@ function reschedule(collections: Collections, card: CardRow, patch: Partial<Card
 export function recordAnswer(
   collections: Collections,
   card: CardRow,
-  args: { mode: Mode; grade: Grade; typed: string | null; responseMs?: number | null },
+  args: { mode: Mode; grade: Grade; typed: string | null; responseMs?: number | null; list?: LearnSource | null },
 ): void {
   const now = Date.now();
   const review: ReviewRow = {
@@ -302,6 +302,7 @@ export function recordAnswer(
     responseMs: args.responseMs == null ? null : Math.min(3_600_000, Math.max(0, Math.round(args.responseMs))),
     mode: args.mode,
     typed: args.typed,
+    ...(args.list ? { list: args.list } : {}),
     at: now,
     updatedAt: now,
     deleted: false,

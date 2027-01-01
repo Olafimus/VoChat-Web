@@ -22,6 +22,7 @@ const RULES: Partial<Record<SyncEntity, Rule>> = {
   cards: { groups: [{ fields: ["status", "ease", "intervalDays", "dueAt", "reps", "lapses", "stability", "difficulty", "lastReviewAt"], by: "lastReviewAt" }] },
   glyphs: { sums: ["traces"], empty: { read: null, write: null, traces: 0 } },
   forms: { empty: { track: null } },
+  activity: { sums: ["right", "wrong"], max: ["endedAt"] },
   practice: { groups: [{ fields: ["box", "lastAt"], by: "lastAt" }], sums: ["right", "wrong"], max: ["best"], empty: { best: null, right: 0, wrong: 0, box: 0, lastAt: null } },
 };
 

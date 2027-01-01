@@ -1,16 +1,18 @@
-/* Einblendungen: oben mittig unter der Kopfzeile, über Dialogen. Der Behälter selbst fängt keine Klicks ab. */
+/* Einblendungen: unten mittig über Leiste und Eingabefeld, auch über Dialogen und bei offener Tastatur (lib/viewport.ts). Der Behälter
+   selbst fängt keine Klicks ab; die neueste steht ganz unten. */
 .toaster {
-  position: fixed; z-index: 60; top: calc(var(--app-top) + var(--topbar-h) + 0.5rem); inset-inline: 0; margin-inline: auto;
-  width: min(420px, 100% - 1rem); display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.5rem; pointer-events: none;
+  position: fixed; z-index: 60; top: var(--app-top); height: var(--app-h); inset-inline: 0; margin-inline: auto; width: min(440px, 100% - 1rem);
+  display: flex; flex-direction: column-reverse; gap: 0.5rem; padding-bottom: calc(var(--safe-bottom) + 4.25rem); pointer-events: none;
 }
 .toast {
   display: flex; align-items: center; min-width: 0; pointer-events: auto; touch-action: none; user-select: none;
-  background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius-sm);
+  --tone: var(--accent); background: color-mix(in srgb, var(--tone) 10%, var(--surface)); color: var(--text);
+  border: 1.5px solid var(--tone); border-inline-start-width: 7px; border-radius: var(--radius-sm);
   box-shadow: var(--shadow-lift); animation: toast-in 0.2s ease-out;
 }
-.toast-ok { border-inline-start: 4px solid var(--ok); }
-.toast-error { border-inline-start: 4px solid var(--danger); }
-@keyframes toast-in { from { transform: translateY(-12px); opacity: 0; } }
+.toast-ok { --tone: var(--ok); }
+.toast-error { --tone: var(--danger); }
+@keyframes toast-in { from { transform: translateY(16px); opacity: 0; } }
 a.toast-main, button.toast-main, button.toast-main:hover:not(:disabled) {
   flex: 1; min-width: 0; min-height: 56px; display: flex; align-items: center; justify-content: flex-start; gap: 0.7rem;
   padding: 0.55rem 0.7rem; background: none; border: 0; border-radius: var(--radius-sm); color: inherit; font-weight: 400; text-align: start; text-decoration: none;

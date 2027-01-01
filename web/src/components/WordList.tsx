@@ -1,16 +1,15 @@
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
 import { useLocation, useNavigate } from "react-router-dom";
-import { coverage, focusEntries, lemmaKey, MEDIA_TYPES, WORD_STAGES, wordStage, type CatalogCollection, type Cefr, type LangCode, type WordStage } from "@vochat/shared";
+import { coverage, lemmaKey, MEDIA_TYPES, WORD_STAGES, wordStage, type CatalogCollection, type Cefr, type LangCode, type WordStage } from "@vochat/shared";
 import { dict } from "../lib/dict";
 import { useSession } from "../session";
 import { setActiveLang } from "../lib/lang";
 import { addCard, cardLookup, findCard, setStarred } from "../lib/cards";
 import { useDetailView } from "../lib/detail";
-import { createFocus, type FocusList } from "../lib/focus";
+import { createFocus } from "../lib/focus";
 import { localText, num, t, tn } from "../lib/i18n";
 import { useLearningSettings } from "../lib/learning";
-import { commonGlossLang, newMediaCollection } from "../lib/collections";
 import type { CardRow } from "../local/collections";
 import { Empty, GlossLangTag, Sentence } from "./ui";
 import { AddButton, STAGE_LABEL, StageMark, WordRow } from "./WordRow";
@@ -18,6 +17,10 @@ import { IconCheck, IconCollections, IconPlay, IconStar } from "./icons";
 import { StarButton } from "./StarButton";
 import { FilterMenu } from "./FilterMenu";
 import { PageHeader } from "./PageHeader";
+import { countChoices, LearnChoice, type LearnPick } from "./LearnChoice";
+import { ListStats } from "./ListStats";
+import { TakeCollection } from "./TakeCollection";
+import "./history.css";
 
 /** Bausteine für Wortlisten aus Lernpfaden und Sammlungen: Abdeckung, Liste, „Jetzt lernen“. */
 
@@ -31,9 +34,7 @@ export const MEDIA_LABEL: Record<(typeof MEDIA_TYPES)[number], string> = {
 };
 
 export function CatalogDetail({ id, lang, native, onBack, cards }: { id: string; lang: LangCode; native: LangCode; onBack: () => void; cards: CardRow[] }) {
-  const { collections, user } = useSession();
   const [detail, setDetail] = useState<CatalogCollection | null>(null);
-  const [copied, setCopied] = useState(false);
   useDetailView();
 
   useEffect(() => {
@@ -51,23 +52,6 @@ export function CatalogDetail({ id, lang, native, onBack, cards }: { id: string;
   const description = localText(detail.descriptionText ?? detail.description);
   const cov = coverage(detailItems, cards);
   const missing = cov.missing;
-
-  const copyToOwn = () => {
-    const row = newMediaCollection({
-      kind: "path",
-      mediaType: null,
-      title,
-      description,
-      lang,
-      level: detail.level,
-      visibility: "private",
-      ownerName: user.name,
-      glossLang: commonGlossLang(detailItems, detail.glossLang ?? null),
-      items: detailItems.map((i) => ({ lemma: i.lemma, lang: i.lang, lexemeId: i.lexemeId, gloss: i.gloss, glossLang: i.glossLang ?? detail.glossLang ?? null, pronunciation: i.pronunciation ?? null, cefr: i.cefr })),
-    });
-    void collections.collections.insert(row);
-    setCopied(true);
-  };
 
   return (
     <div className="stack">
@@ -88,9 +72,10 @@ export function CatalogDetail({ id, lang, native, onBack, cards }: { id: string;
           </div>
         )}
         <Coverage {...cov} />
+        <ListStats items={detailItems} lang={lang} cards={cards} />
         <div className="row">
-          <button className="primary" onClick={copyToOwn} disabled={copied}>{copied ? t("Übernommen") : t("Als eigene Liste übernehmen")}</button>
           <LearnList items={detailItems} missing={missing} lang={lang} title={title} />
+          <TakeCollection detail={detail} />
         </div>
       </div>
       <FilteredItemList items={detailItems} lang={lang} cards={cards} />
@@ -117,8 +102,8 @@ export function addCardOf(collections: Parameters<typeof addCard>[0], i: { lang:
 export type MissingItem = Parameters<typeof addCardOf>[1];
 
 /**
- * Genau diese Wörter lernen, unabhängig vom automatischen Lernplan und seinem Tageslimit. Sind es mehr als ein
- * Lernblock, wird vorher gefragt, ob in Blöcken gelernt werden soll.
+ * Genau diese Wörter lernen, unabhängig vom automatischen Lernplan und seinem Tageslimit. Vorher wird gefragt, was davon
+ * (alles, nur neue, nur unsichere) und wie viele auf einmal.
  */
 export function LearnNow({ items, lang, title, back, origin = "collection:", className = "primary", children }: { items: MissingItem[]; lang: LangCode; title: string; back?: string; origin?: string; className?: string; /** Weitere Knöpfe in derselben Reihe. */ children?: ReactNode }) {
   const { collections } = useSession();
@@ -126,53 +111,24 @@ export function LearnNow({ items, lang, title, back, origin = "collection:", cla
   const location = useLocation();
   const { blockSize } = useLearningSettings();
   const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
-  /** Rückfrage „in Blöcken?“ – für alle Wörter oder nur die kennengelernten. */
-  const [asking, setAsking] = useState<"all" | "met" | null>(null);
-  const { count, unmet, met } = useMemo(() => {
-    const entries = focusEntries(items, cards, Date.now());
-    const stages = entries.map((e) => wordStage(e.card));
-    return { count: entries.length, unmet: stages.filter((s) => s === "new").length, met: stages.filter((s) => s === "met").length };
-  }, [items, cards]);
-  const secondary = className.replace(/\bprimary\b/, "").trim();
+  const [asking, setAsking] = useState(false);
+  const counts = useMemo(() => countChoices(items, cards, Date.now()), [items, cards]);
 
-  const start = (block: number | null, mode?: FocusList["mode"], stage?: FocusList["stage"]) => {
+  const start = ({ block, mode, stage }: LearnPick) => {
     const focus = createFocus({ title, lang, items, block, origin, mode, stage, back: back ?? location.pathname + location.search });
     setActiveLang(lang);
     navigate(`/learn?list=${focus.id}`);
   };
 
-  const ask = (what: "all" | "met", n: number) => (n > blockSize ? setAsking(what) : start(null, undefined, what === "met" ? "met" : undefined));
-  const stage = asking === "met" ? "met" : undefined;
-
-  if (asking)
-    return (
-      <div className="learn-ask" role="group" aria-label={t("Wie viele Wörter auf einmal?")}>
-        <div><b>{tn(asking === "met" ? met : count, "{n} Wort.", "{n} Wörter.")}</b> {t("In Blöcken lernen?")}</div>
-        <div className="row">
-          <button className="primary" autoFocus onClick={() => start(blockSize, undefined, stage)}>{t("Ja, je {n} Wörter", { n: blockSize })}</button>
-          <button onClick={() => start(null, undefined, stage)}>{t("Nein, alle auf einmal")}</button>
-          <button className="link" onClick={() => setAsking(null)}>{t("Abbrechen")}</button>
-        </div>
-      </div>
-    );
   return (
     <div className="learn-actions">
-      {count > 0 && (
-        <button className={className} onClick={() => ask("all", count)}>
-          <IconPlay size={16} fill="currentColor" aria-hidden /> {t("Jetzt lernen ({n})", { n: count })}
-        </button>
-      )}
-      {unmet > 0 && (
-        <button className={secondary} onClick={() => start(blockSize, "intro", "new")}>
-          {t("Neue kennenlernen ({n})", { n: unmet })}
-        </button>
-      )}
-      {met > 0 && (
-        <button className={secondary} onClick={() => ask("met", met)}>
-          {t("Kennengelernte lernen ({n})", { n: met })}
+      {counts.all > 0 && (
+        <button className={className} onClick={() => setAsking(true)} aria-haspopup="dialog">
+          <IconPlay size={16} fill="currentColor" aria-hidden /> {t("Jetzt lernen ({n})", { n: counts.all })}
         </button>
       )}
       {children}
+      {asking && <LearnChoice title={title} counts={counts} blockSize={blockSize} onPick={start} onClose={() => setAsking(false)} />}
     </div>
   );
 }

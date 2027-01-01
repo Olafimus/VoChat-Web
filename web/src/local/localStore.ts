@@ -1,4 +1,5 @@
 import { mergeRows, SYNC_ENTITIES, type SyncEntity } from "@vochat/shared";
+import { inTime } from "../lib/idb";
 import { clearLocalKv, loadEntries, removeKeys, saveEntries, type Kv } from "./kv";
 
 export type Row = { id: string; updatedAt: number; deleted: boolean } & Record<string, unknown>;
@@ -15,6 +16,10 @@ const BASE = "base/";
 const SENT = "sent/";
 const CURSOR = "meta/cursor/";
 const OWNER = "meta/owner";
+/** Nach einem gescheiterten Schreiben erneut versuchen. */
+const RETRY_MS = 5000;
+/** Sofortsicherung beim Verlassen der Seite (localStorage schreibt sofort, IndexedDB käme womöglich nicht mehr zum Zug). */
+const UNSAVED = "vochat.unsaved";
 
 /**
  * Local-first-Speicher des Geräts. Die App liest und schreibt ausschließlich hier.
@@ -31,11 +36,19 @@ export class LocalStore {
   private ownerId = "local";
   private flushTimer: ReturnType<typeof setTimeout> | null = null;
   private onOutboxChange: (() => void) | null = null;
+  /** Je Schlüssel der letzte Schreibvorgang: Ein gescheiterter wird nur wiederholt, wenn kein neuerer unterwegs ist. */
+  private writes = new Map<string, number>();
+  private writeNo = 0;
+  /** Gerade unterwegs zum Gerätespeicher. */
+  private inFlight = new Set<Map<string, unknown | undefined>>();
 
   constructor(private readonly kv: Kv | null) {
     // Beim Verlassen oder Ausblenden der Seite sofort schreiben, damit nichts verloren geht.
     if (typeof window !== "undefined") {
-      const flushNow = () => void this.flush();
+      const flushNow = () => {
+        this.keepUnsaved();
+        void this.flush();
+      };
       window.addEventListener("pagehide", flushNow);
       document.addEventListener("visibilitychange", () => {
         if (document.visibilityState === "hidden") flushNow();
@@ -46,6 +59,7 @@ export class LocalStore {
   async load(): Promise<void> {
     if (!this.kv) return;
     const entries = await loadEntries(this.kv);
+    this.adoptUnsaved(entries);
     const bases = new Map<string, Row>();
     const sents = new Map<string, Row>();
     for (const [key, value] of entries) {
@@ -86,7 +100,14 @@ export class LocalStore {
     this.outbox.clear();
     this.cursors.clear();
     this.dirty.clear();
+    this.inFlight.clear();
+    this.writes.clear();
     this.ownerId = "local";
+    try {
+      localStorage.removeItem(UNSAVED);
+    } catch {
+      // gesperrt: dann steht dort auch nichts
+    }
     if (this.kv) await clearLocalKv(this.kv);
   }
 
@@ -211,6 +232,7 @@ export class LocalStore {
     this.flushTimer = setTimeout(() => void this.flush(), 50);
   }
 
+  /** Startet sofort, auch neben einem laufenden Schreibvorgang: Beim Verlassen der Seite bleibt keine Zeit zu warten. */
   async flush(): Promise<void> {
     if (this.flushTimer) clearTimeout(this.flushTimer);
     this.flushTimer = null;
@@ -221,12 +243,50 @@ export class LocalStore {
       if (value === undefined) deletes.push(key);
       else writes.push([key, value]);
     }
-    this.dirty.clear();
+    const pending = this.dirty;
+    this.dirty = new Map();
+    this.inFlight.add(pending);
+    const no = ++this.writeNo;
+    for (const key of pending.keys()) this.writes.set(key, no);
     try {
-      await saveEntries(this.kv, writes);
-      await removeKeys(this.kv, deletes);
+      await inTime(saveEntries(this.kv, writes), 15_000);
+      await inTime(removeKeys(this.kv, deletes), 15_000);
+      this.inFlight.delete(pending);
+      if (this.inFlight.size === 0 && this.dirty.size === 0) localStorage.removeItem(UNSAVED);
     } catch {
-      // Speicher voll oder gesperrt: Daten bleiben im Arbeitsspeicher
+      // Speicher voll, gesperrt oder gerade nicht erreichbar: nichts vergessen, später noch einmal schreiben.
+      for (const [key, value] of pending) if (this.writes.get(key) === no && !this.dirty.has(key)) this.dirty.set(key, value);
+      this.flushTimer ??= setTimeout(() => void this.flush(), RETRY_MS);
+    } finally {
+      this.inFlight.delete(pending);
+      for (const key of pending.keys()) if (this.writes.get(key) === no) this.writes.delete(key);
+    }
+  }
+
+  private keepUnsaved(): void {
+    const open = new Map([...this.inFlight, this.dirty].flatMap((m) => [...m]));
+    if (!this.kv || open.size === 0) return;
+    try {
+      localStorage.setItem(UNSAVED, JSON.stringify([...open].map(([key, value]) => (value === undefined ? [key] : [key, value]))));
+    } catch {
+      // zu groß oder gesperrt: dann bleibt es beim normalen Schreiben
+    }
+  }
+
+  /** Beim Start übernehmen, was beim letzten Verlassen noch nicht im Gerätespeicher stand. */
+  private adoptUnsaved(entries: Map<string, unknown>): void {
+    try {
+      const list = JSON.parse(localStorage.getItem(UNSAVED) ?? "[]") as [string, unknown?][];
+      const at = (v: unknown) => (v as { updatedAt?: number } | undefined)?.updatedAt ?? 0;
+      for (const [key, value] of list) {
+        // Ein anderer Tab kann inzwischen Neueres gespeichert haben.
+        if (at(entries.get(key)) > at(value) && value !== undefined) continue;
+        if (value === undefined) entries.delete(key);
+        else entries.set(key, value);
+        this.persist(key, value);
+      }
+    } catch {
+      // unlesbar: ohne Sicherung weiter
     }
   }
 

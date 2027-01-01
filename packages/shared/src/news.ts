@@ -14,6 +14,24 @@ export interface ReleaseNews {
 /** Neue Funktionen: für die Glocke in der App und als Push-Mitteilung. Neue Einträge oben anfügen. */
 export const RELEASE_NEWS: ReleaseNews[] = [
   {
+    id: "2027-01-history",
+    to: "/history",
+    text: {
+      de: "Neu: Der Verlauf zeigt, was du zuletzt gelernt hast, und angefangene Runden gehen dort weiter, wo du aufgehört hast",
+      en: "New: your history shows what you learned recently, and unfinished rounds continue where you left off",
+      fa: "تازه: تاریخچه نشان می‌دهد اخیراً چه یاد گرفته‌ای و دورهای ناتمام از همان‌جا ادامه می‌یابند",
+    },
+  },
+  {
+    id: "2027-01-learn-choice",
+    to: "/collections",
+    text: {
+      de: "Sammlungen lernen: alles, nur neue oder nur unsichere Wörter, und du siehst, was du schon gelernt und übernommen hast",
+      en: "Learn collections: everything, only new or only shaky words, and see what you have already learned and added",
+      fa: "یادگیری مجموعه‌ها: همه، فقط جدیدها یا فقط نامطمئن‌ها؛ و می‌بینی چه را یاد گرفته و افزوده‌ای",
+    },
+  },
+  {
     id: "2027-01-chat",
     to: "/chat",
     text: {

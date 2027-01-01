@@ -1,0 +1,10 @@
+/* Angefangene Lernrunde: eine Zeile mit Sprung zurück. */
+.resume-bar { display: flex; align-items: center; min-width: 0; background: var(--accent-soft); border: 1.5px solid var(--accent); border-radius: 16px; }
+.resume-bar > a { flex: 1; min-width: 0; min-height: 52px; display: flex; align-items: center; gap: 0.7rem; padding: 0.35rem 0.3rem 0.35rem 0.8rem; color: var(--text); text-decoration: none; }
+.resume-icon { flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--accent); color: var(--accent-text); }
+.resume-text { display: grid; min-width: 0; line-height: 1.25; }
+.resume-text > * { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.resume-bar > .icon-btn { flex: none; width: 44px; height: 44px; background: none; box-shadow: none; }
+.resume-bar.in-chat-bar { border-width: 0 0 1.5px; border-radius: 0; }
+.resume-bar.in-chat-bar > a { min-height: 44px; }
+.resume-bar.in-chat-bar .resume-text { display: flex; align-items: baseline; gap: 0.5rem; }

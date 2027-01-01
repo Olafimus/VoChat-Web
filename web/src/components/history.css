@@ -1,0 +1,36 @@
+/* Verlauf: Zeilen mit festen Spalten (Symbol, was, wie gut/wann). */
+.hist-list { list-style: none; margin: 0; padding: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); overflow: hidden; }
+.hist-list > li + li { border-top: 1px solid var(--border); }
+button.hist-row, button.hist-row:hover:not(:disabled), a.hist-row {
+  display: grid; grid-template-columns: 2.25rem minmax(0, 1fr) auto; align-items: center; gap: 0.7rem; width: 100%; min-height: 64px; padding: 0.5rem 0.8rem;
+  background: none; border: 0; border-radius: 0; box-shadow: none; color: inherit; font-weight: 400; text-align: start; text-decoration: none;
+}
+button.hist-row:hover:not(:disabled), a.hist-row:hover { background: var(--surface-2); }
+.hist-icon { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 12px; background: var(--accent-soft); color: var(--accent); }
+.hist-text, .hist-side { display: grid; min-width: 0; }
+.hist-text > * { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: start; }
+.hist-side { justify-items: end; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hist-day { position: sticky; top: var(--topbar-h); z-index: 2; display: flex; align-items: baseline; justify-content: space-between; gap: 0.7rem; margin: 0; padding: 0.5rem 0; background: var(--bg); font-size: 1rem; }
+.hist-more { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.7rem; padding: 0.2rem 0.8rem 0.8rem; }
+.hist-words { list-style: none; margin: 0; padding: 0; }
+.hist-words button, .hist-words button:hover:not(:disabled) { display: flex; align-items: baseline; gap: 0.6rem; width: 100%; min-height: 44px; padding: 0.3rem 0.2rem; background: none; border: 0; border-radius: 0; box-shadow: none; color: inherit; font-weight: 400; text-align: start; }
+.hist-words li + li { border-top: 1px solid var(--border); }
+.hist-words .hist-gloss { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hist-words .hist-result { flex: none; font-variant-numeric: tabular-nums; }
+
+/* Rückfrage vor dem Lernen: große Auswahlzeilen mit Anzahl rechts. */
+.picks { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+button.pick, button.pick:hover:not(:disabled) {
+  display: grid; grid-template-columns: 2.25rem minmax(0, 1fr) auto; align-items: center; gap: 0.7rem; width: 100%; min-height: 64px; padding: 0.55rem 0.9rem;
+  background: var(--surface); border: 1.5px solid var(--border); border-radius: 16px; box-shadow: none; color: var(--text); font-weight: 400; text-align: start;
+}
+button.pick:hover:not(:disabled), button.pick:focus-visible { border-color: var(--accent); background: var(--accent-soft); }
+.pick-icon { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 12px; background: var(--accent-soft); color: var(--accent); }
+.pick-text { display: grid; min-width: 0; line-height: 1.3; }
+.pick-count { font-size: 1.15rem; font-weight: 750; font-variant-numeric: tabular-nums; }
+
+/* Was mit einer Liste schon gemacht wurde. */
+.list-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: 0.5rem; margin: 0; }
+.list-stats > div { display: grid; gap: 0.1rem; padding: 0.5rem 0.7rem; border-radius: 12px; background: var(--surface-2); min-width: 0; }
+.list-stats dt { font-size: 0.78rem; color: var(--muted); }
+.list-stats dd { margin: 0; font-weight: 650; }

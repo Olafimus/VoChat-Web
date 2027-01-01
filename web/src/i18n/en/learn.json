@@ -312,15 +312,7 @@
   "Sonstiges": "Other",
   "Damit kannst du sagen:": "With this you can say:",
   "Übernommen": "Added",
-  "Als eigene Liste übernehmen": "Save as your own list",
   "Wie viele Wörter auf einmal?": "How many words at once?",
-  "{n} Wörter.": {
-    "one": "{n} word.",
-    "other": "{n} words."
-  },
-  "In Blöcken lernen?": "Learn in sessions?",
-  "Ja, je {n} Wörter": "Yes, {n} words each",
-  "Nein, alle auf einmal": "No, all at once",
   "Jetzt lernen ({n})": "Learn now ({n})",
   "Fehlende Wörter vormerken; der Lernplan verteilt sie auf die nächsten Tage": "Queue missing words; the study plan spreads them over the next days",
   "{n} Wörter zu deiner Lernliste hinzugefügt.": {

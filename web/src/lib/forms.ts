@@ -1,5 +1,6 @@
 import { useMemo } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
+import { recordActivity } from "./activity";
 import {
   applyGlyphAnswer,
   dueForms,
@@ -166,12 +167,14 @@ export function introduceForm(collections: Collections, item: FormItem): void {
 
 /** Antwort ins Gedächtnismodell der Form übernehmen; die Statistik des Grundworts bleibt unberührt. */
 export function recordFormAnswer(collections: Collections, id: string, grade: Grade): void {
-  if (!findRow(collections, id)) return;
+  const row = findRow(collections, id);
+  if (!row) return;
   const now = Date.now();
   const { retention } = readLearning();
   collections.forms.update(id, (d) => {
-    const row = d as FormProgressRow;
-    row.track = applyGlyphAnswer(row.track ?? null, grade, now, retention, id);
-    row.updatedAt = now;
+    const draft = d as FormProgressRow;
+    draft.track = applyGlyphAnswer(draft.track ?? null, grade, now, retention, id);
+    draft.updatedAt = now;
   });
+  recordActivity(collections, "forms", row.lang, grade !== "again");
 }

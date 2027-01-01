@@ -46,6 +46,7 @@ import { MessageWords } from "../components/chat/MessageWords";
 import { Modal } from "../components/Modal";
 import { PeekContext } from "../components/TapWords";
 import { WordSearch } from "../components/WordSearch";
+import { ResumeBar } from "../components/ResumeBar";
 import { DiffText as DiffPreview } from "../components/DiffText";
 import { IconAttach, IconBack, IconCheck, IconClose, IconDown, IconEmoji, IconMic, IconMore, IconSearch, IconSend } from "../components/icons";
 import "../components/chat/chat.css";
@@ -89,8 +90,13 @@ type Row =
   /** `follow`: gleiche Person wie direkt darüber, dann enger. */
   | { type: "msg"; key: string; m: LocalMessage; showAuthor: boolean; follow: boolean };
 
+/** Je Chat eine eigene Ansicht: Springt man aus einem offenen Chat in den anderen (Mitteilung, Einblendung), bleibt nichts vom alten. */
 export function ConversationPage() {
   const { id = "" } = useParams();
+  return <Conversation key={id} id={id} />;
+}
+
+function Conversation({ id }: { id: string }) {
   const { token, user } = useSession();
   const state = useConversationState(id);
   // Nachrichten live aus der lokalen Collection (IndexedDB) – sofort da, auch offline
@@ -456,6 +462,7 @@ export function ConversationPage() {
           </button>
         )}
       </header>
+      <ResumeBar inChat />
 
       <div className="conv-body">
         <div className="chat-scroll" ref={scrollRef} onScroll={onScroll} onTouchStart={takeOver} onWheel={takeOver} onPointerDown={takeOver} onKeyDown={takeOver} role="log" aria-live="polite" aria-label={t("Nachrichten")}>

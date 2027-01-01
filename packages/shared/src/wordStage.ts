@@ -1,4 +1,4 @@
-import type { CardStatus } from "./memory.js";
+import { DAY_MS, retrievability, type CardStatus } from "./memory.js";
 
 /**
  * Lernstufe eines Worts, überall dieselbe:
@@ -27,4 +27,15 @@ export function wordStage(card: StageCard | null | undefined): WordStage {
   if (card.ignored) return "ignored";
   if (!card.lastReviewAt) return card.introducedAt ? "met" : "new";
   return card.status === "review" || card.status === "mastered" ? "known" : "learning";
+}
+
+/** Unter dieser Erinnerungswahrscheinlichkeit gilt ein schon gelerntes Wort als unsicher. */
+export const SHAKY_RECALL = 0.85;
+
+/** Unsicher: schon abgefragt, aber es sitzt noch nicht oder ist wahrscheinlich gerade dabei, vergessen zu werden. */
+export function isShaky(card: (StageCard & { stability?: number | null }) | null | undefined, now: number): boolean {
+  const stage = wordStage(card);
+  if (stage === "learning") return true;
+  if (stage !== "known") return false;
+  return retrievability((now - card!.lastReviewAt!) / DAY_MS, card!.stability ?? 0) < SHAKY_RECALL;
 }

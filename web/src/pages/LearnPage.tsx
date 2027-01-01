@@ -33,7 +33,10 @@ import {
 import { useSession } from "../session";
 import { GRAMMAR_LESSONS, setActiveLang, useActiveLang } from "../lib/lang";
 import { addGloss, allGlosses, cardGlossLang, learnGlosses, foreignGlossLang, markIntroduced, markKnown, recordAnswer, setIgnored } from "../lib/cards";
+import { sourceOf } from "../lib/activity";
 import { createFocus, readFocus, saveFocus } from "../lib/focus";
+import { dropRound, readRound, saveRound } from "../lib/round";
+import { ResumeBar } from "../components/ResumeBar";
 import { langName, num, t, tn, tx, uiLocale } from "../lib/i18n";
 import { IntroTask } from "../components/IntroTask";
 import { addCardOf } from "../components/WordList";
@@ -51,7 +54,7 @@ import { useDisplay, writeDisplay } from "../lib/display";
 import { playPronunciation } from "../lib/audio";
 import { judgeWord, kanaReading } from "../lib/kana";
 import { otherRightWord } from "../lib/synonyms";
-import { IconBack, IconCheck, IconMore, IconFlame, IconLanguages, IconSettings, IconStats } from "../components/icons";
+import { IconBack, IconCheck, IconMore, IconFlame, IconLanguages, IconReset, IconSettings, IconStats } from "../components/icons";
 import { NextSteps } from "../components/NextSteps";
 import { PageHeader } from "../components/PageHeader";
 import { IconCards } from "../components/icons";
@@ -142,7 +145,12 @@ export function LearnPage() {
   const pendingCorrect = useRef<(() => void) | null>(null);
   // Antwortzeit der getippten Antwort (für „Als richtig werten“ nach der Prüfung).
   const answerMs = useRef(0);
-  useEffect(() => () => { if (correctTimer.current) clearTimeout(correctTimer.current); }, []);
+  // Wer während der Bestätigung weggeht, hat trotzdem richtig geantwortet.
+  useEffect(() => () => {
+    if (correctTimer.current) clearTimeout(correctTimer.current);
+    pendingCorrect.current?.();
+    pendingCorrect.current = null;
+  }, []);
   const [queue, setQueue] = useState<string[]>([]);
   const [planInfo, setPlanInfo] = useState<Record<string, PlanItem>>({});
   const [planNotes, setPlanNotes] = useState<string[]>([]);
@@ -176,6 +184,8 @@ export function LearnPage() {
   // Welche Runde aufgebaut ist: bis dahin kein Abschlussbildschirm der vorigen (oder leeren) Runde.
   const roundId = `${lang}|${focus?.id}|${introOnly}|${formsMode}|${sessionKey}`;
   const [built, setBuilt] = useState("");
+  /** Unter diesem Schlüssel ist die angefangene Runde gemerkt (lib/round.ts). */
+  const roundKey = `${lang}|${focus?.id ?? ""}|${introOnly}|${formsMode}`;
   // Wunsch für die nächste Runde: weitere neue Wörter über das Tageslimit hinaus oder (wenn nichts fällig ist) Wiederholungen vorziehen.
   const nextRound = useRef<"more" | "ahead" | null>(null);
   // Von der Startseite, obwohl nichts fällig ist: erst die Auswahl zeigen, auch wenn noch Formen anstehen.
@@ -206,6 +216,8 @@ export function LearnPage() {
   useEffect(() => {
     const now = Date.now();
     if (missing) return;
+    // Zurück in eine angefangene Runde: genau dort weiter. Ein ausdrücklicher Neubeginn zählt `sessionKey` hoch.
+    if (sessionKey === 0 && resumeRound()) return;
     if (focus) return startFocusRound(now);
     if (formsMode) return startFormsRound(now);
     const ids = new Set(langCards.map((c) => c.id));
@@ -298,6 +310,29 @@ export function LearnPage() {
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [lang, focus ? null : scope, focus?.id, introOnly, formsMode, missing, sessionKey]);
+
+  /** Angefangene Runde wiederherstellen; was inzwischen (auch auf einem anderen Gerät) beantwortet wurde, entfällt. */
+  function resumeRound(): boolean {
+    const saved = readRound(roundKey);
+    if (!saved || (!focus && saved.scope !== scope)) return false;
+    const byId = new Map((collections.cards.toArray as CardRow[]).filter((c) => !c.deleted && !c.ignored).map((c) => [c.id, c]));
+    const open = saved.queue.filter((id) => byId.has(saved.formItems[id]?.cardId ?? id));
+    const queue = open.filter((id) => saved.formItems[id] || (byId.get(id)!.lastReviewAt ?? 0) <= saved.at);
+    if (queue.length === 0) return false;
+    focusKeys.current = new Map(saved.focusKeys);
+    setChoosing(false);
+    setFormItems(saved.formItems);
+    setFormsPending(false);
+    setQueue(queue);
+    setTurn((n) => n + 1);
+    beginRound(Object.values(saved.planInfo), saved.planNotes, saved.total);
+    setScore({ ...saved.score, right: saved.score.right + open.length - queue.length });
+    setSkipped(saved.skipped);
+    setStreak(saved.streak);
+    setBestStreak(saved.bestStreak);
+    setIntroduced(saved.introduced);
+    return true;
+  }
 
   function beginRound(items: PlanItem[], notes: string[], size: number) {
     setPlanInfo(Object.fromEntries(items.map((i) => [i.cardId, i])));
@@ -393,6 +428,23 @@ export function LearnPage() {
     setTotal((n) => Math.max(n, queue.length + score.right + score.wrong + skipped));
   }, [queue.length, score.right, score.wrong, skipped]);
 
+  // Nach jeder Karte merken, damit man jederzeit weggehen und weitermachen kann.
+  useEffect(() => {
+    if (built !== roundId) return;
+    if (queue.length === 0) return dropRound(roundKey);
+    saveRound({
+      key: roundKey,
+      lang,
+      url: focus ? `/learn?list=${focus.id}` : formsMode ? "/learn?mode=forms" : introOnly ? "/learn?mode=intro" : "/learn",
+      title: focus ? focus.title : formsMode ? t("Formen lernen") : introOnly ? t("Neue Wörter kennenlernen") : null,
+      at: Date.now(),
+      touched: score.right + score.wrong + skipped + introduced.length > 0,
+      scope, queue, total, score, skipped, streak, bestStreak, introduced, planInfo, planNotes, formItems,
+      focusKeys: [...focusKeys.current],
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [built, queue, score, skipped, introduced, formItems, total]);
+
   const entryFor = (id: string): Entry | null => {
     const form = formItems[id];
     const card = langCards.find((c) => c.id === (form ? form.cardId : id));
@@ -475,7 +527,7 @@ export function LearnPage() {
 
   const finish = (grade: Grade, typedValue: string | null, responseMs = Date.now() - shownAt.current) => {
     if (!current) return;
-    recordAnswer(collections, current, { mode: format, grade, typed: typedValue, responseMs });
+    recordAnswer(collections, current, { mode: format, grade, typed: typedValue, responseMs, list: sourceOf(focus) });
     settle(current.id, grade);
   };
 
@@ -764,6 +816,7 @@ export function LearnPage() {
       {focus && head(focus.back, tx("Nur aus: {title}", { title: <b>{focus.title}</b> }), focus.title)}
       {!focus && introOnly && head("/", <b>{t("Neue Wörter kennenlernen")}</b>)}
       {formsMode && head((location.state as { back?: string } | null)?.back ?? "/", <b>{t("Formen lernen")}</b>)}
+      <ResumeBar except={roundKey} />
       {/* Kompakt: eine Zeile mit der aktuellen Einstellung, Details erst auf Tipp. */}
       <div className="learn-toolbar">
         {!introOnly && <button className="learn-summary" onClick={() => setShowSettings((v) => !v)} aria-expanded={showSettings}>
@@ -821,6 +874,7 @@ export function LearnPage() {
             <AutoAdvanceSelect value={settings.autoAdvanceMs} onChange={(autoAdvanceMs) => change({ autoAdvanceMs })} />
           </label>
         )}
+        <button type="button" className="small-btn" onClick={() => { dropRound(roundKey); setShowSettings(false); setSessionKey((k) => k + 1); }}><IconReset size={15} aria-hidden /> {t("Runde neu beginnen")}</button>
         <Link to="/stats" className="small icon-line"><IconStats size={15} aria-hidden /> {t("Statistik & weitere Einstellungen")}</Link>
         {glyphLink}
       </div>}

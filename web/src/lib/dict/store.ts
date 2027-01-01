@@ -1,4 +1,5 @@
-import { createStore, delMany, entries, get, getMany, keys, set, setMany, type UseStore } from "idb-keyval";
+import { delMany, entries, get, getMany, keys, set, setMany, type UseStore } from "idb-keyval";
+import { durableStore } from "../idb";
 import type { LangCode } from "@vochat/shared";
 
 /**
@@ -44,7 +45,7 @@ export interface PackMeta extends PackTarget {
 }
 
 let db: UseStore | null = null;
-const store = () => (db ??= createStore("vochat-dict", "packs"));
+const store = () => (db ??= durableStore("vochat-dict", "packs"));
 
 /** Kennung einer angebotenen Aktualisierung. */
 export const updateId = (u: NonNullable<PackMeta["update"]>) => `${u.version}:${u.catalog ?? ""}`;

@@ -1,6 +1,11 @@
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { Link, useLocation } from "react-router-dom";
 import type { LangCode, RoadmapStation } from "@vochat/shared";
+import { useLiveQuery } from "@tanstack/react-db";
+import type { CardRow } from "../local/collections";
+import { cardLookup } from "../lib/cards";
+import { listProgress } from "../lib/listProgress";
+import { progressText } from "./ListProgressBadge";
 import { useSession } from "../session";
 import { localText, t, tn } from "../lib/i18n";
 import { dict } from "../lib/dict";
@@ -9,7 +14,10 @@ import { GRAMMAR_LESSONS, setActiveLang } from "../lib/lang";
 import { useDueForms } from "../lib/forms";
 import { MEDIA_LABEL } from "./WordList";
 import { useTodos } from "../lib/todos";
-import { IconChats, IconGrammar, IconMusic, IconPaths, IconScan, IconStats, IconTheme, IconTodo } from "./icons";
+import { IconChats, IconGrammar, IconMusic, IconPaths, IconReset, IconScan, IconStats, IconTheme, IconTodo } from "./icons";
+
+/** Wie im Lernpfad: Ab diesem Anteil folgt die nächste Einheit. */
+const UNIT_STARTED = 0.8;
 
 /** Nummerierter Titel eines Lernpfad-Schritts in den Oberflächensprachen („Schritt 3: …“). */
 const STEP_PREFIX = /^(?:Schritt|Step|گام|مرحلهٔ|مرحله) [\d۰-۹]+: /; // i18n-ok
@@ -17,12 +25,14 @@ const STEP_PREFIX = /^(?:Schritt|Step|گام|مرحلهٔ|مرحله) [\d۰-۹]+
 /**
  * Empfehlungen nach einer Runde und auf der Seite einer Sprache: der nächste offene Lernpfad-Schritt (Schrift oder Wörter),
  * dazu Abwechslung aus dem Lernpfad (Thema, Lied), Wörter im Chat anwenden, Statistik. Ein Wort-Schritt gilt grob als erledigt, wenn man
- * mindestens so viele Wörter hat wie die Schritte bis dahin zusammen.
+ * mindestens so viele Wörter hat wie die Schritte bis dahin zusammen. Schon gelernte Themen und Lieder werden nicht als neu
+ * vorgeschlagen, sondern zum Wiederholen.
  */
 export function NextSteps({ lang, cardCount, freshLeft, title, forms = true }: { lang: LangCode; cardCount: number; freshLeft: number; title?: ReactNode; forms?: boolean }) {
   const dueForms = useDueForms(lang);
   const here = useLocation().pathname;
-  const { user } = useSession();
+  const { user, collections } = useSession();
+  const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
   const [stations, setStations] = useState<RoadmapStation[] | null>(null);
   useEffect(() => {
     let alive = true;
@@ -32,9 +42,18 @@ export function NextSteps({ lang, cardCount, freshLeft, title, forms = true }: {
   const glyphRows = useGlyphProgress(lang);
   const todos = useTodos(lang).length;
 
+  /** Eigener Stand je Sammlung des Lernpfads. */
+  const progress = useMemo(() => {
+    const lookup = cardLookup(cards, lang);
+    return new Map((stations ?? []).flatMap((s) => (s.kind === "collection" ? [[s.collection.id, listProgress(s.collection.words, lookup)] as const] : [])));
+  }, [stations, cards, lang]);
+
   const next = useMemo(() => {
     if (!stations) return null;
     let words = 0;
+    const lookup = cardLookup(cards, lang);
+    /** Pfade nach Niveau kennen ihre Wörter: Dann zählt der echte Stand statt der bloßen Anzahl. */
+    const byLevel = stations.some((s) => s.kind === "words" && s.lemmas);
     for (const [at, s] of stations.entries()) {
       if (s.kind === "glyphs") {
         if (isBasicScript(s) && readScriptKnown(lang)) continue;
@@ -47,7 +66,9 @@ export function NextSteps({ lang, cardCount, freshLeft, title, forms = true }: {
       }
       const c = s.kind === "words" ? s.path : s.collection;
       words += c.itemCount;
-      if (cardCount < words) {
+      if (s.kind === "collection" && progress.get(c.id)?.learned) continue;
+      const unit = s.kind === "words" && s.lemmas ? listProgress(s.lemmas, lookup) : null;
+      if (unit ? (unit.known + unit.learning) / Math.max(1, unit.total) < UNIT_STARTED : byLevel || cardCount < words) {
         const title = localText(c.titleText ?? c.title);
         return s.kind === "words"
           ? { at, to: "/paths", label: STEP_PREFIX.test(title) ? t("Nächste Wörter: {title}", { title: title.replace(STEP_PREFIX, "") }) : title, hint: t("{n} Wörter im Lernpfad", { n: c.itemCount }) }
@@ -55,7 +76,7 @@ export function NextSteps({ lang, cardCount, freshLeft, title, forms = true }: {
       }
     }
     return null;
-  }, [stations, glyphRows, cardCount, lang]);
+  }, [stations, glyphRows, cardCount, cards, lang, progress]);
 
   // Abwechslung: das nächste Thema und das nächste Lied (Buch, Film) des Lernpfads; ohne solche die Übersicht.
   const [theme, media] = useMemo(() => {
@@ -65,20 +86,29 @@ export function NextSteps({ lang, cardCount, freshLeft, title, forms = true }: {
       const before = stations?.[i - 1];
       return before?.kind === "glyphs" && !(isBasicScript(before) && readScriptKnown(lang)) && stationSeen(before, glyphRows.values()) < glyphStation(before).total;
     };
-    const list = (stations ?? []).flatMap((s, i) => (s.kind === "collection" && i !== at && !tooEarly(i) ? [{ i, s }] : []));
+    const list = (stations ?? []).flatMap((s, i) => (s.kind === "collection" && i !== at && !tooEarly(i) && !progress.get(s.collection.id)?.learned ? [{ i, s }] : []));
     const isMedia = (type: string | null) => !!type && type !== "topic";
     const pick = (wanted: boolean) => {
       const fitting = list.filter(({ s }) => isMedia(s.collection.mediaType) === wanted);
-      return (fitting.find(({ i }) => i > at) ?? fitting.at(-1))?.s;
+      return (fitting.find(({ i }) => i > at) ?? fitting[0])?.s;
     };
     return [pick(false), pick(true)];
-  }, [stations, next, glyphRows, lang]);
+  }, [stations, next, glyphRows, lang, progress]);
+  // Gelerntes zum Wiederholen: die Sammlung mit den meisten unsicheren Wörtern.
+  const repeat = useMemo(
+    () =>
+      (stations ?? [])
+        .flatMap((s) => (s.kind === "collection" && progress.get(s.collection.id)?.learned ? [{ c: s.collection, shaky: progress.get(s.collection.id)!.shaky }] : []))
+        .filter((x) => x.shaky > 0)
+        .sort((a, b) => b.shaky - a.shaky)[0],
+    [stations, progress],
+  );
   const collectionTile = (s: NonNullable<typeof theme>, icon: ReactNode) => (
     <Link to={`/collections?open=${encodeURIComponent(s.collection.id)}`} className="next-step">
       {icon}
       <span>
         <b>{s.collection.mediaType && s.collection.mediaType !== "topic" ? `${MEDIA_LABEL[s.collection.mediaType as keyof typeof MEDIA_LABEL] ?? ""}: ` : ""}{localText(s.collection.titleText ?? s.collection.title)}</b>
-        <small className="muted">{localText(s.noteText ?? s.note)}</small>
+        <small className="muted">{progressText(progress.get(s.collection.id)!) ?? localText(s.noteText ?? s.note)}</small>
       </span>
     </Link>
   );
@@ -93,6 +123,12 @@ export function NextSteps({ lang, cardCount, freshLeft, title, forms = true }: {
           <small className="muted">{next?.hint ?? t("Lernpfad und Sammlungen")}</small>
         </span>
       </Link>
+      {repeat && (
+        <Link to={`/collections?open=${encodeURIComponent(repeat.c.id)}`} className="next-step next-repeat">
+          <IconReset size={18} aria-hidden />
+          <span><b>{t("Wiederholen: {title}", { title: localText(repeat.c.titleText ?? repeat.c.title) })}</b><small className="muted">{tn(repeat.shaky, "Schon gelernt, {n} Wort ist unsicher", "Schon gelernt, {n} Wörter sind unsicher")}</small></span>
+        </Link>
+      )}
       {theme ? collectionTile(theme, <IconTheme size={18} aria-hidden />) : (
         <Link to="/collections" className="next-step">
           <IconTheme size={18} aria-hidden />

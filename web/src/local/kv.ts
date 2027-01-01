@@ -1,4 +1,5 @@
-import { clear, createStore, delMany, getMany, keys, setMany, type UseStore } from "idb-keyval";
+import { clear, delMany, getMany, keys, setMany, type UseStore } from "idb-keyval";
+import { durableStore } from "../lib/idb";
 
 export type Kv = UseStore;
 
@@ -8,7 +9,7 @@ export type Kv = UseStore;
  */
 export function openLocalKv(): Kv | null {
   try {
-    return createStore("vochat-device", "rows");
+    return durableStore("vochat-device", "rows");
   } catch {
     return null;
   }
