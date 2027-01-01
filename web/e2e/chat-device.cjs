@@ -104,16 +104,16 @@ const call = async (p, token, body, method = "POST") => {
   await p.goto(BASE + "/vocab", { waitUntil: "load" });
   await p.locator(".word-row").first().waitFor();
   await p.waitForTimeout(1500);
-  await say("Kommst du heute?");
+  await say("¿Vienes hoy a la playa?");
   await toast.first().waitFor();
   const text = await toast.first().innerText();
-  check(text.includes("Ben") && text.includes("Kommst du heute?"), `Einblendung bei neuer Nachricht: ${text.replace(/\n+/g, " | ")}`);
+  check(text.includes("Ben") && text.includes("¿Vienes hoy a la playa?"), `Einblendung bei neuer Nachricht: ${text.replace(/\n+/g, " | ")}`);
   await p.screenshot({ path: `${SHOTS}/toast.png` });
-  await toast.first().getByText("Kommst du heute?").click();
+  await toast.first().getByText("¿Vienes hoy a la playa?").click();
   await p.waitForURL(new RegExp(`/chat/${conv}`));
 
   // Gedrückt halten: Details statt Wort; dort als Notiz mit Bemerkung speichern
-  const bubble = p.locator(".msg .bubble", { hasText: "Kommst du heute?" }).last();
+  const bubble = p.locator(".msg .bubble", { hasText: "¿Vienes hoy a la playa?" }).last();
   await bubble.waitFor();
   await p.waitForTimeout(600);
   const at = await bubble.boundingBox();
@@ -131,7 +131,9 @@ const call = async (p, token, body, method = "POST") => {
   await remark.fill("Frage mit du");
   await p.screenshot({ path: `${SHOTS}/notiz.png` });
   await sheet.locator("form button[type=submit]").click();
+  await p.waitForTimeout(600); // gespeichert wird gebündelt
   await p.goto(BASE + "/notes", { waitUntil: "load" });
+  await p.getByRole("checkbox", { name: "Alle Sprachen" }).check(); // die Sprache der Nachricht kann eine andere sein als die gewählte
   await p.getByText("Frage mit du").first().waitFor();
   check(true, "Notiz mit Bemerkung gespeichert");
 
@@ -154,7 +156,7 @@ const call = async (p, token, body, method = "POST") => {
   const inside = (sel) => p.locator(sel).last().evaluate((e) => { const r = e.getBoundingClientRect(); return r.top >= -1 && r.bottom <= innerHeight + 1; });
   check((await inside(".conv-who")) && (await inside(".composer-wrap")), "kleine Höhe: Kopf und Eingabe sichtbar");
   await p.getByRole("button", { name: "Wort suchen", exact: true }).last().click();
-  await p.getByRole("dialog").getByRole("searchbox").fill("Wasser");
+  await p.getByRole("dialog").getByRole("searchbox").fill("agua");
   await p.locator(".ws-row").first().waitFor();
   await p.waitForTimeout(400);
   await p.screenshot({ path: `${SHOTS}/tastatur-suche.png` });
