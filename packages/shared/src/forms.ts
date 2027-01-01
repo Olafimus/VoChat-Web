@@ -6,7 +6,8 @@
 import { z } from "zod";
 import { LANG_CODES } from "./languages.js";
 import { glyphTrackSchema } from "./glyphs.js";
-import { normalizeAnswer } from "./typing.js";
+import { answerVariants, judgeAnswer, normalizeAnswer, type Judgement } from "./typing.js";
+import type { FormGloss } from "./formGloss.js";
 import type { CardStatus } from "./memory.js";
 import type { GrammarSlot } from "./morph/types.js";
 
@@ -154,20 +155,21 @@ const item = (card: FormCard, c: FormCandidate): FormItem => ({
 
 /**
  * Neue Formen: höchstens eine je Wort (nicht mehrere Formen desselben Worts in einem Block), häufige Wörter
- * zuerst, begrenzt durch das Tageslimit (heute angelegte Zeilen zählen mit).
+ * zuerst, begrenzt durch das Tageslimit (heute angelegte Zeilen zählen mit). `ready`: welche Wörter neue Formen
+ * bekommen dürfen; beim ausdrücklich gewählten Formentraining genügt `formsActive`.
  */
 export function unlockable(
   cards: FormCard[],
   rows: Row[],
   slots: GrammarSlot[],
   candidates: Map<string, FormCandidate[]>,
-  { newPerDay, today }: { newPerDay: number; today: number },
+  { newPerDay, today, ready = formBaseReady }: { newPerDay: number; today: number; ready?: (card: FormCard) => boolean },
 ): FormItem[] {
   const budget = newPerDay - rows.filter((r) => !r.deleted && r.createdAt >= today).length;
   const out: FormItem[] = [];
   for (const card of [...cards].sort(byRank)) {
     if (out.length >= budget) break;
-    if (!formBaseReady(card)) continue;
+    if (!ready(card)) continue;
     const next = nextForms(card, rows, slots, candidates.get(card.id) ?? [])[0];
     if (next) out.push(item(card, next));
   }
@@ -200,4 +202,89 @@ export function mixForms<T>(base: T[], forms: T[], size: number, isNewWord: (ite
     if (i % 3 === 2 && rest.length) out.push(rest.shift()!);
   });
   return [...out, ...rest];
+}
+
+// ---- Getippte Antwort zu einer Form ----------------------------------------
+
+/** Subjektpronomen je Sprache: 1./2./3. Person Einzahl, dann Mehrzahl. */
+const PRONOUNS: Record<string, string[][]> = {
+  de: [["ich"], ["du"], ["er", "sie", "es", "er/sie", "er/sie/es"], ["wir"], ["ihr"], ["sie"]],
+  en: [["i"], ["you"], ["he", "she", "it", "he/she", "he/she/it"], ["we"], ["you"], ["they"]],
+  es: [["yo"], ["tú"], ["él", "ella", "usted", "él/ella"], ["nosotros", "nosotras"], ["vosotros", "vosotras"], ["ellos", "ellas", "ustedes"]],
+  fa: [["من"], ["تو"], ["او", "اون", "وی"], ["ما"], ["شما"], ["آنها", "آن‌ها", "ایشان", "اونا", "آن ها"]],
+};
+const PERSON_TAGS = ["first-person", "second-person", "third-person"];
+
+/** Pronomen, die vor der Form dieses Slots stehen dürfen; ohne Person (oder im Imperativ) keine. */
+function pronounsFor(lang: string, tags: readonly string[]): string[] {
+  const person = PERSON_TAGS.findIndex((p) => tags.includes(p));
+  if (person < 0 || tags.includes("imperative")) return [];
+  return PRONOUNS[lang]?.[person + (tags.includes("plural") ? 3 : 0)] ?? [];
+}
+
+/** Text ohne führendes Pronomen („ich komme“ → „komme“); sonst null. */
+function withoutPronoun(text: string, pronouns: string[]): string | null {
+  const value = normalizeAnswer(text);
+  for (const p of pronouns) {
+    const lead = `${normalizeAnswer(p)} `;
+    if (value.startsWith(lead)) return value.slice(lead.length);
+  }
+  return null;
+}
+
+export interface FormAnswer {
+  direction: "recognize" | "produce";
+  typed: string;
+  /** Lernsprache. */
+  lang: string;
+  slot: Pick<GrammarSlot, "tags">;
+  form: string;
+  reading?: string | null;
+  lemma: string;
+  lemmaReading?: string | null;
+  /** Bedeutungen des Grundworts. */
+  meanings: readonly string[];
+  /** Übersetzung der Form in der Sprache der Bedeutung (`glossLang`). */
+  gloss: FormGloss;
+  glossLang: string;
+}
+
+/** `base`: Das Grundwort stimmt, gesucht ist aber die Form – kein Fehler, neuer Versuch. */
+export type FormJudgement = Judgement | { verdict: "base" };
+
+/**
+ * Getippte Antwort zu einer Form. Reihenfolge: exakt richtig, dann „nur das Grundwort“, erst danach die
+ * Tippfehlertoleranz (sonst gälte „kommen“ als Tippfehler von „komme“). Ein Pronomen davor ist erlaubt.
+ */
+export function judgeForm(a: FormAnswer): FormJudgement {
+  const typed = normalizeAnswer(a.typed);
+  const recognize = a.direction === "recognize";
+  const pronouns = pronounsFor(recognize ? a.glossLang : a.lang, a.slot.tags);
+  const meanings = a.meanings.flatMap(answerVariants);
+  const base = [a.lemma, a.lemmaReading ?? ""];
+  const full = !recognize
+    ? [a.form, a.reading ?? ""]
+    : a.gloss.main
+      ? [a.gloss.main, ...a.gloss.all]
+      : [a.lemma, a.lemmaReading ?? "", ...meanings];
+  const accepted = full.filter(Boolean);
+  const inputs = [a.typed, ...(recognize ? [] : [withoutPronoun(a.typed, pronouns) ?? ""])].filter(Boolean);
+  const exact = (list: string[]) => list.find((x) => inputs.some((i) => normalizeAnswer(i) === normalizeAnswer(x)));
+  const hit = exact(accepted);
+  if (hit !== undefined && typed) return { verdict: "correct", expected: hit, distance: 0 };
+  // Nur mit eigener Übersetzung der Form lässt sich beim Erkennen die Grundbedeutung davon unterscheiden.
+  if (typed && (!recognize || a.gloss.main) && exact([...base, ...(recognize ? meanings : [])].filter(Boolean)) !== undefined) return { verdict: "base" };
+  // Ohne Pronomen zählt die Übersetzung auch („komme“); angezeigt wird weiter die volle Lösung.
+  const shown = new Map<string, string>(accepted.map((x) => [x, x]));
+  if (recognize && a.gloss.main)
+    for (const x of accepted) {
+      const bare = withoutPronoun(x, pronouns);
+      if (bare && !shown.has(bare)) shown.set(bare, x);
+    }
+  let best: Judgement = { verdict: "wrong", expected: accepted[0] ?? "", distance: Number.POSITIVE_INFINITY };
+  for (const input of inputs) {
+    const result = judgeAnswer([...shown.keys()], input);
+    if (result.verdict !== "wrong" && result.distance < best.distance) best = { ...result, expected: shown.get(result.expected) ?? result.expected };
+  }
+  return best;
 }

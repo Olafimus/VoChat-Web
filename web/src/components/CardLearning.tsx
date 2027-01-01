@@ -1,11 +1,12 @@
 import { useLiveQuery } from "@tanstack/react-db";
-import { DAY_MS, importance, replay, retrievability, targetRetention, type Grade } from "@vochat/shared";
+import { DAY_MS, importance, replay, retrievability, targetRetention, wordStage, type Grade } from "@vochat/shared";
 import { useSession } from "../session";
 import { num, t, tn, translateMessage, uiLocale } from "../lib/i18n";
 import type { CardRow, ReviewRow } from "../local/collections";
 import { markKnown, resetProgress, setIgnored, setPinned, setRetention, setStarred } from "../lib/cards";
 import { formatDays, historyOf, plannerSettings, toPlannerCard, useLearningSettings } from "../lib/learning";
 import { IconPin, IconStar } from "./icons";
+import { StageMark } from "./WordRow";
 
 const GRADE_LABEL: Record<Grade, string> = { again: t("falsch"), hard: t("schwer"), good: t("gut"), easy: t("leicht") };
 const QUALITY_LABEL = {
@@ -38,14 +39,18 @@ export function CardLearning({ card }: { card: CardRow }) {
   const imp = importance(toPlannerCard(card), plannerSettings(settings));
   const manualAt = new Set(mine.filter((x) => x.mode === "manual").map((x) => x.at));
   const ignoredBefore = mine.length - history.length;
+  const reasons = imp.reasons.length ? imp.reasons.map(translateMessage).join(" · ") : t("Standard");
 
   return (
     <section className="card-learning stack">
       <b>{t("Lernstand")}</b>
+      <StageMark stage={wordStage(card)} listed inline />
       {card.ignored && <div className="warn-box small">{t("Ignoriert – wird nicht abgefragt.")}</div>}
       {!r.state ? (
         <div className="small">
-          {t("Noch nicht gelernt. Priorität für neue Wörter: {reasons}.", { reasons: imp.reasons.length ? imp.reasons.map(translateMessage).join(" · ") : t("Standard") })}
+          {wordStage(card) === "met"
+            ? t("Kennengelernt, aber noch nicht gelernt. Priorität für neue Wörter: {reasons}.", { reasons })
+            : t("Noch nicht gelernt. Priorität für neue Wörter: {reasons}.", { reasons })}
         </div>
       ) : (
         <div className="learn-facts small">

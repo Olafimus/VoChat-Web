@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
 import type { LexemeSummary } from "@vochat/shared";
-import { searchCards } from "../lib/cards";
+import { cardLookup, searchCards } from "../lib/cards";
 import { dict } from "../lib/dict";
 import { langName, t } from "../lib/i18n";
 import { useActiveLang } from "../lib/lang";
@@ -43,6 +43,7 @@ export function QuickSearch({ onClose }: { onClose: () => void }) {
 
   const own = q ? searchCards(cards, lang, q).slice(0, OWN) : [];
   const shown = new Set(own.map((c) => c.lexemeId));
+  const lookup = cardLookup(cards, lang, true);
   const rest = (q ? (found?.items ?? []) : []).filter((i) => !shown.has(i.id));
 
   return (
@@ -64,7 +65,7 @@ export function QuickSearch({ onClose }: { onClose: () => void }) {
           <section className="stack">
             <div className="word-section"><h2>{t("Aus dem Wörterbuch")}</h2></div>
             <ul className="list">
-              {rest.map((i) => <li key={i.id}><DictRow item={i} card={cards.find((c) => !c.deleted && c.lexemeId === i.id)} onOpen={() => setOpen({ lexeme: i })} /></li>)}
+              {rest.map((i) => <li key={i.id}><DictRow item={i} card={lookup(i.lemma, i.id)} onOpen={() => setOpen({ lexeme: i })} /></li>)}
             </ul>
           </section>
         )}

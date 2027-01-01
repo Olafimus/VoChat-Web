@@ -6,6 +6,7 @@ import { useSession, useSyncStatus } from "../session";
 import { t, tn } from "../lib/i18n";
 import type { CardRow } from "../local/collections";
 import { Empty } from "./ui";
+import { cardLookup } from "../lib/cards";
 import { DictRow } from "./WordRow";
 import { WordDetails } from "./WordDetails";
 
@@ -71,7 +72,7 @@ export function DictionaryBrowser({ lang, q, level, sort, group, withoutGloss, c
     setPage(p);
     top.current?.scrollIntoView({ block: "start", behavior: "smooth" });
   };
-  const byLexeme = useMemo(() => new Map(cards.map((c) => [c.lexemeId, c])), [cards]);
+  const lookup = useMemo(() => cardLookup(cards, lang, true), [cards, lang]);
 
   // Gruppenüberschriften zwischen den Einträgen der aktuellen Seite.
   const rows = useMemo(() => {
@@ -102,7 +103,7 @@ export function DictionaryBrowser({ lang, q, level, sort, group, withoutGloss, c
           r.kind === "head" ? (
             <li key={`h-${r.label}`} className="list-group-head">{r.label}</li>
           ) : (
-            <li key={r.item.id}><DictRow item={r.item} card={byLexeme.get(r.item.id)} onOpen={() => setOpen(r.item)} /></li>
+            <li key={r.item.id}><DictRow item={r.item} card={lookup(r.item.lemma, r.item.id)} onOpen={() => setOpen(r.item)} /></li>
           ),
         )}
       </ul>

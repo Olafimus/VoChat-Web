@@ -35,7 +35,7 @@ export function LexemeStar({ lexeme, lang, origin }: { lexeme: LexemeSummary; la
   const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
   return (
     <StarButton
-      card={findCard(cards, lang, lexeme.lemma, lexeme.id)}
+      card={findCard(cards, lang, lexeme.lemma, lexeme.id, true)}
       word={lexeme.lemma}
       onAdd={() => addCardFromLexeme(collections, lexeme, lang, origin, user.nativeLang, true)}
     />

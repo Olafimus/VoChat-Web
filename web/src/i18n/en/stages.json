@@ -1,0 +1,16 @@
+{
+  "Neue kennenlernen ({n})": "Meet new words ({n})",
+  "Kennengelernte lernen ({n})": "Learn introduced words ({n})",
+  "{n} bekannt": "{n} known",
+  "{n} kennengelernt": "{n} introduced",
+  "{n} ignoriert": "{n} ignored",
+  "nicht auf der Lernliste": "not on the learning list",
+  "ignoriert": "ignored",
+  "auf der Lernliste": "on the learning list",
+  "kennengelernt, noch nicht gelernt": "introduced, not learned yet",
+  "Kennengelernt, aber noch nicht gelernt. Priorität für neue Wörter: {reasons}.": "Introduced but not learned yet. Priority for new words: {reasons}.",
+  "Steht schon in deinem Wortschatz: {meaning}": "Already in your vocabulary: {meaning}",
+  "Übersetzung ergänzen": "Add translation",
+  "Karten: {new} neu · {met} kennengelernt · {learning} in Arbeit · {known} bekannt (davon {mastered} mit Stabilität ≥ 60 Tage) · {ignored} ignoriert": "Cards: {new} new · {met} introduced · {learning} in progress · {known} known ({mastered} of them with stability ≥ 60 days) · {ignored} ignored",
+  "noch nie gesehen": "never seen"
+}

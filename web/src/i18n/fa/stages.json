@@ -1,0 +1,16 @@
+{
+  "Neue kennenlernen ({n})": "آشنایی با واژه‌های جدید ({n})",
+  "Kennengelernte lernen ({n})": "یادگیری واژه‌های آشنا ({n})",
+  "{n} bekannt": "{n} دانسته",
+  "{n} kennengelernt": "{n} آشنا شده",
+  "{n} ignoriert": "{n} نادیده گرفته",
+  "nicht auf der Lernliste": "در فهرست یادگیری نیست",
+  "ignoriert": "نادیده گرفته",
+  "auf der Lernliste": "در فهرست یادگیری",
+  "kennengelernt, noch nicht gelernt": "آشنا شده، هنوز یاد نگرفته",
+  "Kennengelernt, aber noch nicht gelernt. Priorität für neue Wörter: {reasons}.": "آشنا شده‌اید، اما هنوز یاد نگرفته‌اید. اولویت برای واژه‌های جدید: {reasons}.",
+  "Steht schon in deinem Wortschatz: {meaning}": "از قبل در واژگان شماست: {meaning}",
+  "Übersetzung ergänzen": "افزودن ترجمه",
+  "Karten: {new} neu · {met} kennengelernt · {learning} in Arbeit · {known} bekannt (davon {mastered} mit Stabilität ≥ 60 Tage) · {ignored} ignoriert": "کارت‌ها: {new} جدید · {met} آشنا شده · {learning} در حال یادگیری · {known} دانسته (از آن‌ها {mastered} با پایداری ≥ ۶۰ روز) · {ignored} نادیده گرفته",
+  "noch nie gesehen": "هنوز ندیده‌اید"
+}

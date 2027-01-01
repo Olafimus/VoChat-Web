@@ -29,6 +29,9 @@ import {
 import { MORE, navItem, TABS } from "./navItems";
 import { CountBadge, NotificationBell } from "./NotificationBell";
 import { QuickSearch } from "./QuickSearch";
+import { Toaster } from "./Toaster";
+import { useChatToasts } from "../lib/chatToasts";
+import { isDetail, useHasDetailView } from "../lib/detail";
 
 export function SyncIndicator() {
   const status = useSyncStatus();
@@ -90,11 +93,16 @@ export function Layout() {
     return () => window.removeEventListener("keydown", onKey);
   }, [drawerOpen]);
   const inConversation = /^\/chat\/(?!assistant)[^/]+$/.test(location.pathname);
+  // Detailseiten haben auf dem Handy keine untere Leiste; Chats füllen dort den ganzen Bildschirm.
+  const detailView = useHasDetailView();
+  const detail = isDetail(location.pathname, location.search) || detailView;
+  const inChat = /^\/chat\/[^/]+$/.test(location.pathname);
+  useChatToasts(list, user.id, location.pathname, nav.chatToasts);
   useEffect(() => {
     document.title = unread > 0 ? `(${unread}) VoChat` : "VoChat";
   }, [unread]);
   return (
-    <div className="app">
+    <div className={`app ${detail ? "no-tabs" : ""} ${inChat ? "in-chat" : ""}`}>
       <header className="topbar">
         <NavLink to="/" className="brand" end aria-label={t("VoChat – Start")}>
           <Logo />
@@ -150,21 +158,24 @@ export function Layout() {
       <main className={`content ${inConversation ? "content-chat" : ""}`}>
         <Outlet />
       </main>
-      <nav className="tabs-mobile" aria-label={t("Hauptnavigation")}>
-        {bar.map((tab) => (
-          <NavLink key={tab.to} to={tab.to} end={tab.to === "/"} className={({ isActive }) => (isActive ? "active" : undefined)}>
-            <span aria-hidden className="nav-icon">
-              <tab.Icon size={21} strokeWidth={2} />
-              {tab.to === "/chat" && unread > 0 && <span className="nav-badge">{unread > 99 ? "99+" : num(unread)}</span>}
-            </span>
-            <span>{tab.short}</span>
-          </NavLink>
-        ))}
-        <button type="button" className={drawerOpen ? "active" : undefined} onClick={() => setDrawerOpen(true)} aria-expanded={drawerOpen} aria-controls="side-drawer">
-          <span aria-hidden className="nav-icon"><IconMenu size={21} strokeWidth={2} /><CountBadge n={moreBadge} /></span>
-          <span>{t("Mehr")}</span>
-        </button>
-      </nav>
+      {!detail && (
+        <nav className="tabs-mobile" aria-label={t("Hauptnavigation")}>
+          {bar.map((tab) => (
+            <NavLink key={tab.to} to={tab.to} end={tab.to === "/"} className={({ isActive }) => (isActive ? "active" : undefined)}>
+              <span aria-hidden className="nav-icon">
+                <tab.Icon size={21} strokeWidth={2} />
+                {tab.to === "/chat" && unread > 0 && <span className="nav-badge">{unread > 99 ? "99+" : num(unread)}</span>}
+              </span>
+              <span>{tab.short}</span>
+            </NavLink>
+          ))}
+          <button type="button" className={drawerOpen ? "active" : undefined} onClick={() => setDrawerOpen(true)} aria-expanded={drawerOpen} aria-controls="side-drawer">
+            <span aria-hidden className="nav-icon"><IconMenu size={21} strokeWidth={2} /><CountBadge n={moreBadge} /></span>
+            <span>{t("Mehr")}</span>
+          </button>
+        </nav>
+      )}
+      <Toaster />
       {drawerOpen && (
         <div className="drawer-backdrop" onClick={() => setDrawerOpen(false)}>
           <aside id="side-drawer" className="side-drawer" role="dialog" aria-modal="true" aria-label={t("Menü")} onClick={(e) => e.stopPropagation()}>

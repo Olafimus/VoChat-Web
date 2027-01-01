@@ -17,7 +17,7 @@ import { langName, num, t } from "../lib/i18n";
 import { recordLessonResult, useLessons, usePractice, type LessonLevel } from "../lib/grammar";
 import { PageHeader } from "../components/PageHeader";
 import { Empty } from "../components/ui";
-import { IconBack, IconDictionary, IconDone } from "../components/icons";
+import { IconDictionary, IconDone } from "../components/icons";
 import { ArticleTrainer } from "../components/grammar/ArticleTrainer";
 import { FillTrainer } from "../components/grammar/FillTrainer";
 import { ExerciseRunner } from "../components/grammar/ExerciseRunner";
@@ -38,7 +38,7 @@ export function GrammarPage() {
   const overview = () => navigate("/grammar");
 
   return (
-    <div className="stack gr-page">
+    <div className={`stack gr-page ${id ? "action-page" : ""}`}>
       {trainer === "artikel" && lang === "de" ? (
         <ArticleTrainer onExit={overview} />
       ) : trainer === "formen" && lang === "de" ? (
@@ -150,16 +150,6 @@ function Overview({ lang, learning, onLang }: { lang: LangCode; learning: LangCo
   );
 }
 
-function BackLink() {
-  return (
-    <div>
-      <Link className="gr-back" to="/grammar">
-        <IconBack size={15} className="gr-flip" aria-hidden /> {t("Grammatik")}
-      </Link>
-    </div>
-  );
-}
-
 function LessonView({ lang, id }: { lang: LangCode; id: string }) {
   const { collections } = useSession();
   const levels = useLessons(lang);
@@ -178,7 +168,7 @@ function LessonView({ lang, id }: { lang: LangCode; id: string }) {
   if (!lesson) {
     return (
       <>
-        <BackLink />
+        <PageHeader back="/grammar" icon={<IconDictionary size={22} />} title={t("Grammatik")} />
         <Empty>{t("Diese Lektion ist nicht verfügbar.")}</Empty>
       </>
     );
@@ -198,15 +188,16 @@ function LessonView({ lang, id }: { lang: LangCode; id: string }) {
     );
   }
   return (
-    <article className="stack gr-article-page">
-      <BackLink />
+    <article className="stack gr-article-page action-page">
+      <PageHeader back="/grammar" icon={<IconDictionary size={22} />} title={<Rich text={explain(lesson.title)} lang={lang} />} />
       <header className="stack-tight">
-        <h1><Rich text={explain(lesson.title)} lang={lang} /></h1>
         <p className="muted">{explain(lesson.summary)}</p>
         <Status row={rowOf(practice, lang, lesson)} />
       </header>
       <LessonBlocks lang={lang} blocks={lesson.blocks} />
-      <button type="button" className="primary wide" onClick={() => setRound(1)}>{t("Üben")}</button>
+      <div className="action-bar">
+        <button type="button" className="primary wide" onClick={() => setRound(1)}>{t("Üben")}</button>
+      </div>
     </article>
   );
 }

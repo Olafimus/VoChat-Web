@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type FormEvent } from "react";
+import { useEffect, useLayoutEffect, useMemo, useState, type FormEvent } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
 import { Link, useSearchParams } from "react-router-dom";
 import { CEFR_LEVELS, COLLECTION_GROUPS, coverage, glyphStatus, levelLabel, levelOptions, MEDIA_TYPES, nextPartTitle, translateMessage, type CatalogCollection, type CollectionGroup, type LangCode, type LevelCheck } from "@vochat/shared";
@@ -11,8 +11,9 @@ import { commonGlossLang, newMediaCollection, parseItemLines, resolveParent, use
 import { useGlyphIndex, useGlyphProgress } from "../lib/glyphs";
 import type { CardRow, MediaCollectionRow } from "../local/collections";
 import { CefrBadge, Empty, Lemma } from "../components/ui";
-import { CatalogDetail, Coverage, Difficulty, ItemList, LearnList, MEDIA_LABEL } from "../components/WordList";
-import { IconBack, IconStar } from "../components/icons";
+import { CatalogDetail, Coverage, Difficulty, FilteredItemList, LearnList, MEDIA_LABEL } from "../components/WordList";
+import { IconStar } from "../components/icons";
+import { useDetailView } from "../lib/detail";
 import { NO_PARENT, ParentPicker, type ParentChoice } from "../components/ParentPicker";
 import { FilterMenu } from "../components/FilterMenu";
 import { PageHeader } from "../components/PageHeader";
@@ -21,6 +22,26 @@ import { langName, localText, num, t, tn } from "../lib/i18n";
 import "./collections.css";
 
 type Tab = "entdecken" | "lernstand" | "meine";
+/** Bereiche melden, ob sie gerade eine Detailansicht zeigen: Dann treten Seitenkopf und Reiter zurück. */
+type OnDetail = (open: boolean) => void;
+
+function useReportDetail(open: boolean, report: OnDetail): void {
+  useLayoutEffect(() => {
+    report(open);
+    return () => report(false);
+  }, [open, report]);
+}
+
+/** Beim Verlassen einer Detailansicht auch `?open=` aus der Adresse nehmen, sonst gälte die Liste weiter als Detailseite. */
+function useCloseParam(): () => void {
+  const [params, setParams] = useSearchParams();
+  return () => {
+    if (!params.has("open")) return;
+    const next = new URLSearchParams(params);
+    next.delete("open");
+    setParams(next, { replace: true });
+  };
+}
 
 /**
  * Sammlungen: Themen (Farben, Tiere …), Medien (Lieder, Bücher, Filme), Grundwortschatz-Listen und
@@ -37,17 +58,22 @@ export function CollectionsPage() {
   useEffect(() => {
     if (ownOpen) setTab("meine");
   }, [ownOpen]);
+  const [detail, setDetail] = useState(false);
   return (
     <div className="stack">
-      <PageHeader icon={<IconCollections size={22} />} tone="qt-coral" title={t("Sammlungen")} subtitle={t("Themen, Lieder, Grundwortschatz – sieh, was dir noch fehlt")} />
-      <div className="segmented three" role="tablist">
-        <button className={tab === "entdecken" ? "on" : ""} onClick={() => setTab("entdecken")}>{t("Entdecken")}</button>
-        <button className={tab === "lernstand" ? "on" : ""} onClick={() => setTab("lernstand")}>{t("Lernstand")}</button>
-        <button className={tab === "meine" ? "on" : ""} onClick={() => setTab("meine")}>{t("Meine")}</button>
-      </div>
-      {tab === "entdecken" && <Discover initialOpen={ownOpen ? null : openParam} />}
-      {tab === "lernstand" && <LevelCheckView />}
-      {tab === "meine" && <MyCollections initialOpen={ownOpen ? openParam : null} />}
+      {!detail && (
+        <>
+          <PageHeader icon={<IconCollections size={22} />} tone="qt-coral" title={t("Sammlungen")} subtitle={t("Themen, Lieder, Grundwortschatz – sieh, was dir noch fehlt")} />
+          <div className="segmented three" role="tablist">
+            <button className={tab === "entdecken" ? "on" : ""} onClick={() => setTab("entdecken")}>{t("Entdecken")}</button>
+            <button className={tab === "lernstand" ? "on" : ""} onClick={() => setTab("lernstand")}>{t("Lernstand")}</button>
+            <button className={tab === "meine" ? "on" : ""} onClick={() => setTab("meine")}>{t("Meine")}</button>
+          </div>
+        </>
+      )}
+      {tab === "entdecken" && <Discover initialOpen={ownOpen ? null : openParam} onDetail={setDetail} />}
+      {tab === "lernstand" && <LevelCheckView onDetail={setDetail} />}
+      {tab === "meine" && <MyCollections initialOpen={ownOpen ? openParam : null} onDetail={setDetail} />}
     </div>
   );
 }
@@ -76,7 +102,7 @@ function LevelTags({ c }: { c: CatalogCollection }) {
   );
 }
 
-function Discover({ initialOpen = null }: { initialOpen?: string | null }) {
+function Discover({ initialOpen = null, onDetail }: { initialOpen?: string | null; onDetail: OnDetail }) {
   const { user, collections, token } = useSession();
   const [lang] = useActiveLang();
   const status = useSyncStatus();
@@ -140,7 +166,10 @@ function Discover({ initialOpen = null }: { initialOpen?: string | null }) {
     );
   }, [list, type, activeGroup, level, q, sort]);
 
-  if (open) return <MediaDetail key={open} id={open} lang={lang} cards={cards} onBack={() => setOpen(null)} />;
+  useReportDetail(!!open || !!openBasic, onDetail);
+  const closeParam = useCloseParam();
+
+  if (open) return <MediaDetail key={open} id={open} lang={lang} cards={cards} onBack={() => { setOpen(null); closeParam(); }} />;
   if (openBasic) return <CatalogDetail id={openBasic} lang={lang} native={user.nativeLang} onBack={() => setOpenBasic(null)} cards={cards} />;
 
   return (
@@ -259,6 +288,7 @@ function MediaDetail({ id, lang, cards, onBack }: { id: string; lang: LangCode; 
   const [saving, setSaving] = useState(false);
   /** Nur Wörter dieser Stufe zeigen und lernen; "" = alle. */
   const [level, setLevel] = useState("");
+  useDetailView();
 
   const load = () =>
     dict
@@ -271,8 +301,13 @@ function MediaDetail({ id, lang, cards, onBack }: { id: string; lang: LangCode; 
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id, token, user.nativeLang]);
 
-  if (error) return <div className="error">{error}</div>;
-  if (!detail?.items) return <div className="muted">{t("Lade …")}</div>;
+  if (error || !detail?.items)
+    return (
+      <div className="stack">
+        <PageHeader icon={<IconCollections size={22} />} tone="qt-coral" title={t("Sammlungen")} back={onBack} />
+        {error ? <div className="error">{error}</div> : <div className="muted">{t("Lade …")}</div>}
+      </div>
+    );
   const detailItems = detail.items;
   const title = titleOf(detail);
   const description = localText(detail.descriptionText ?? detail.description);
@@ -310,12 +345,9 @@ function MediaDetail({ id, lang, cards, onBack }: { id: string; lang: LangCode; 
 
   return (
     <div className="stack">
-      <button onClick={onBack}><IconBack size={16} className="flip-rtl" aria-hidden /> {t("Zurück")}</button>
+      <PageHeader icon={<IconCollections size={22} />} tone="qt-coral" title={title} back={onBack} />
       <div className="card stack">
-        <div className="row">
-          <h2>{title}</h2>
-          {detail.mediaType && <span className="badge subtle">{MEDIA_LABEL[detail.mediaType as keyof typeof MEDIA_LABEL]}</span>}
-        </div>
+        {detail.mediaType && <div><span className="badge subtle">{MEDIA_LABEL[detail.mediaType as keyof typeof MEDIA_LABEL]}</span></div>}
         <p className="muted">{description}</p>
         <div className="muted small">{t("von {name}", { name: detail.ownerName })} · {tn(detail.itemCount, "{n} Wort", "{n} Wörter")}</div>
         {levels.length > 1 && (
@@ -328,7 +360,7 @@ function MediaDetail({ id, lang, cards, onBack }: { id: string; lang: LangCode; 
             ))}
           </div>
         )}
-        <Coverage ratio={cov.ratio} known={cov.known} learning={cov.learning} total={cov.total} />
+        <Coverage {...cov} />
         <div className="row">
           <LearnList key={level} items={shown} missing={missing} lang={detail.lang} title={level ? `${title} · ${levelLabel(detail.lang, level)}` : title} back={`/collections?open=${encodeURIComponent(id)}`} />
           <button onClick={copyToOwn}>{t("Als eigene Sammlung übernehmen")}</button>
@@ -352,7 +384,7 @@ function MediaDetail({ id, lang, cards, onBack }: { id: string; lang: LangCode; 
           )}
         </div>
       </div>
-      <ItemList items={shown} lang={detail.lang} cards={cards} />
+      <FilteredItemList items={shown} lang={detail.lang} cards={cards} />
     </div>
   );
 }
@@ -360,7 +392,7 @@ function MediaDetail({ id, lang, cards, onBack }: { id: string; lang: LangCode; 
 
 /* ---------- Meine Sammlungen ---------- */
 
-function MyCollections({ initialOpen = null }: { initialOpen?: string | null }) {
+function MyCollections({ initialOpen = null, onDetail }: { initialOpen?: string | null; onDetail: OnDetail }) {
   const { collections, token, engine } = useSession();
   const [lang] = useActiveLang();
   const cards = (useLiveQuery((q) => collections.cards).data ?? []) as CardRow[];
@@ -370,9 +402,15 @@ function MyCollections({ initialOpen = null }: { initialOpen?: string | null }) 
   const [openId, setOpenId] = useState<string | null>(initialOpen);
   const visible = [...tree.roots].sort((a, b) => b.createdAt - a.createdAt);
   const open = openId ? tree.get(openId) : null;
+  useReportDetail(!!open && !creating, onDetail);
+  const closeParam = useCloseParam();
+  const show = (id: string | null) => {
+    setOpenId(id);
+    if (!id) closeParam();
+  };
 
   if (creating) return <CreateCollection onDone={() => setCreating(null)} defaultLang={creating.parentId ? (tree.get(creating.parentId)!.lang as LangCode) : lang} parentId={creating.parentId} />;
-  if (open) return <OwnDetail key={open.id} c={open} tree={tree} cards={cards} onOpen={setOpenId} onAdd={() => setCreating({ parentId: open.id })} engine={engine} token={token} />;
+  if (open) return <OwnDetail key={open.id} c={open} tree={tree} cards={cards} onOpen={show} onAdd={() => setCreating({ parentId: open.id })} engine={engine} token={token} />;
 
   return (
     <div className="stack">
@@ -562,6 +600,7 @@ function CreateCollection({ onDone, defaultLang, parentId = null }: { onDone: ()
 
 function OwnDetail({ c, tree, cards, onOpen, onAdd, engine, token }: { c: MediaCollectionRow; tree: ReturnType<typeof useCollectionTree>; cards: CardRow[]; onOpen: (id: string | null) => void; onAdd: () => void; engine: { getStatus: () => { enabled: boolean } }; token: string | null }) {
   const { collections } = useSession();
+  useDetailView();
   const items = useMemo(() => tree.words(c.id), [tree, c.id]);
   const parts = tree.children(c.id);
   const above = tree.path(c.id).slice(0, -1);
@@ -593,16 +632,15 @@ function OwnDetail({ c, tree, cards, onOpen, onAdd, engine, token }: { c: MediaC
   };
   return (
     <div className="stack">
-      <button onClick={onBack}><IconBack size={16} className="flip-rtl" aria-hidden /> {parent ? parent.title : t("Zurück")}</button>
+      <PageHeader icon={<IconCollections size={22} />} tone="qt-coral" title={c.title} back={onBack} />
       <div className="card stack">
         {above.length > 0 && (
           <nav className="crumbs muted small" aria-label={t("Pfad")}>
             {above.map((a) => <span key={a.id}><button className="link small" onClick={() => onOpen(a.id)}>{a.title}</button> › </span>)}
           </nav>
         )}
-        <h2>{c.title}</h2>
         {c.description && <p className="muted">{c.description}</p>}
-        <Coverage ratio={cov.ratio} known={cov.known} learning={cov.learning} total={cov.total} />
+        <Coverage {...cov} />
         <div className="row">
           <LearnList items={learnItems} missing={missing} lang={c.lang as LangCode} title={tree.label(c.id)} back={`/collections?open=${encodeURIComponent(c.id)}`} />
           <button onClick={toggleShare} disabled={!token || engine.getStatus().enabled === false || (c.items.length === 0 && c.visibility !== "public")}>
@@ -628,7 +666,7 @@ function OwnDetail({ c, tree, cards, onOpen, onAdd, engine, token }: { c: MediaC
         {parts.length > 0 && <ul className="list">{parts.map((p) => <OwnRow key={p.id} c={p} tree={tree} cards={cards} onOpen={onOpen} />)}</ul>}
       </section>
       <h3 className="section-title">{parts.length > 0 ? t("Alle Wörter ({n})", { n: items.length }) : t("Wörter ({n})", { n: items.length })}</h3>
-      <ItemList items={items} lang={c.lang as LangCode} cards={cards} defaultGlossLang={c.glossLang ?? null} />
+      <FilteredItemList items={items} lang={c.lang as LangCode} cards={cards} defaultGlossLang={c.glossLang ?? null} />
     </div>
   );
 }
@@ -636,13 +674,14 @@ function OwnDetail({ c, tree, cards, onOpen, onAdd, engine, token }: { c: MediaC
 
 /* ---------- Lernstand: dein Wortschatz gegen ganze Niveaus ---------- */
 
-function LevelCheckView() {
+function LevelCheckView({ onDetail }: { onDetail: OnDetail }) {
   const { user, collections } = useSession();
   const [lang, , learning] = useActiveLang();
   const [checks, setChecks] = useState<LevelCheck[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [open, setOpen] = useState<LevelCheck | null>(null);
-  const [onlyMissing, setOnlyMissing] = useState(true);
+  useDetailView(!!open);
+  useReportDetail(!!open, onDetail);
   const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
   const { glyphs } = useGlyphIndex(lang);
   const glyphProgress = useGlyphProgress(lang);
@@ -678,23 +717,17 @@ function LevelCheckView() {
 
   if (open) {
     const cov = coverage(open.items, cards);
-    const shown = onlyMissing ? cov.missing : open.items;
     return (
       <div className="stack">
-        <button onClick={() => setOpen(null)}><IconBack size={16} className="flip-rtl" aria-hidden /> {t("Zurück")}</button>
+        <PageHeader icon={<IconCollections size={22} />} tone="qt-coral" title={translateMessage(open.label)} back={() => setOpen(null)} />
         <div className="card stack">
-          <h2>{translateMessage(open.label)}</h2>
           <p className="muted small">{translateMessage(open.description)}</p>
-          <Coverage ratio={cov.ratio} known={cov.known} learning={cov.learning} total={cov.total} />
+          <Coverage {...cov} />
           <div className="row wrap">
             <LearnList items={open.items} missing={cov.missing} lang={lang} title={translateMessage(open.label)} back="/collections?tab=lernstand" />
           </div>
-          <label className="inline small">
-            <input type="checkbox" checked={onlyMissing} onChange={(e) => setOnlyMissing(e.target.checked)} /> {t("nur fehlende Wörter zeigen ({n})", { n: cov.missing.length })}
-          </label>
         </div>
-        <ItemList items={shown.slice(0, 500)} lang={lang} cards={cards} />
-        {shown.length > 500 && <div className="muted small">{t("… und {n} weitere. Übernimm erst einen Teil, dann wird die Liste kürzer.", { n: shown.length - 500 })}</div>}
+        <FilteredItemList key={open.id} items={open.items} lang={lang} cards={cards} unlisted limit={500} />
       </div>
     );
   }
@@ -717,7 +750,7 @@ function LevelCheckView() {
               <span className="spacer" />
               <span className="small"><b>{t("{n} %", { n: Math.round(cov.ratio * 100) })}</b> {t("sicher")}</span>
             </div>
-            <Coverage ratio={cov.ratio} known={cov.known} learning={cov.learning} total={cov.total} />
+            <Coverage {...cov} />
           </li>
         ))}
       </ul>

@@ -81,7 +81,7 @@ import { activeAdminCount, adminStats, adminUser, deleteUser, listUsers, setDisa
 import { MailService } from "./mail/index.js";
 import { pushSubscribeSchema } from "@vochat/shared";
 import type { PushService } from "./push.js";
-import { wordUsage } from "./usage.js";
+import { unknownWords, wordUsage } from "./usage.js";
 
 export interface AppOptions {
   db: Db;
@@ -539,6 +539,18 @@ export function createApp({
     if (!isLangCode(lang) || !isLangCode(native)) return c.json({ error: "invalid language" }, 400);
     const days = Number(c.req.query("days") ?? 0);
     return c.json(await wordUsage(db, currentUserId(c), lang, native, days > 0 && days <= 3650 ? now() - days * 86_400_000 : 0));
+  });
+
+  /** Unbekannte Wörter aus allen Chats, an denen man teilnimmt. */
+  app.get("/usage/unknown", auth, async (c) => {
+    const lang = c.req.query("lang") ?? "";
+    const native = c.req.query("native") ?? "de";
+    const stage = c.req.query("stage") ?? "all";
+    if (!isLangCode(lang) || !isLangCode(native)) return c.json({ error: "invalid language" }, 400);
+    if (stage !== "new" && stage !== "met" && stage !== "all") return c.json({ error: "invalid input" }, 400);
+    const offset = Math.max(0, Math.floor(Number(c.req.query("offset") ?? 0)) || 0);
+    const limit = Math.min(2000, Math.max(0, Math.floor(Number(c.req.query("limit") ?? 30)) || 0));
+    return c.json(await unknownWords(db, currentUserId(c), { lang, native, stage, offset, limit }));
   });
 
   // ---- Mitteilungen aufs Handy (Web Push) ---------------------------------

@@ -81,7 +81,7 @@ const record = (page) =>
       if (deltas.length) {
         const d = deltas[deltas.length >> 1];
         log.moved += d;
-        if (d < -2) log.back.push(Math.round(d)); // hochscrollen: Inhalt darf nie nach oben springen
+        if (d < -4) log.back.push(Math.round(d)); // hochscrollen: Inhalt darf nie nach oben springen (3 px: Abstand ändert sich, wenn die Vorgängerin dazukommt)
       }
       before = tops;
       if (log.run) requestAnimationFrame(tick);
@@ -134,6 +134,63 @@ const heap = async (page) => {
     });
     check(ms < 6000 && s.rows < 60 && Math.abs(s.end) < 4, `${name}: ${label} in ${ms} ms, ${s.rows} Zeilen im DOM, ${Math.round(s.end)} px vom Ende`);
   };
+
+  // Handy mit Finger: keine Tastatur beim Öffnen, Ende direkt über der Eingabe, nur durch Wischen bis zum ersten Eintrag
+  {
+    const mailC = `lang-c${stamp}@example.com`;
+    const cara = await register(mailC, "Cara");
+    const dan = await register(`lang-d${stamp}@example.com`, "Dan");
+    const { conversationId: small } = JSON.parse(execFileSync("npm", ["run", "-s", "seed:chat", "-w", "backend", "--", "--a", mailC, "--b", `lang-d${stamp}@example.com`, "--count", "400"], { cwd: root, shell: true }).toString().trim().split("\n").pop());
+    const long = Array.from({ length: 12 }, (_, i) => `Ayer yo comer paella con mis amigos en la playa ${i}.`).join(" ");
+    const sent = await call(`/conversations/${small}/messages`, cara.token, { body: long, clientId: `lang-${stamp}` });
+    await call(`/messages/${sent.id}/correction`, dan.token, { body: long.replaceAll("yo comer", "comí") });
+    const ctx = await browser.newContext({ locale: "de-DE", viewport: { width: 375, height: 740 }, hasTouch: true, isMobile: true });
+    const p = await ctx.newPage();
+    p.on("pageerror", (e) => errors.push(`Finger: ${e.message.slice(0, 200)}`));
+    const cdp = await ctx.newCDPSession(p);
+    await login(p, mailC);
+    await p.goto(`${BASE}/chat/${small}`);
+    await p.locator(".msg-correction").waitFor({ timeout: 20000 });
+    await p.waitForTimeout(800);
+    check(await p.evaluate(() => document.activeElement?.tagName !== "TEXTAREA"), "Finger: beim Öffnen hat die Eingabe keinen Fokus (keine Tastatur)");
+    const gap = () =>
+      p.evaluate(() => Math.round(document.querySelector(".composer-wrap").getBoundingClientRect().top - [...document.querySelectorAll(".msg")].at(-1).getBoundingClientRect().bottom));
+    const toStart = async (label) => {
+      const box = await p.locator(".chat-scroll").boundingBox();
+      const end = Date.now() + 60000;
+      let reached = false;
+      while (!reached && Date.now() < end) {
+        // Oben auf dem Hinweis ansetzen: Auch dort muss der Verlauf mitgehen. (synthesizeScrollGesture bewegt hier nichts.)
+        const x = Math.round(box.x + box.width / 3);
+        const touch = (type, y) => cdp.send("Input.dispatchTouchEvent", { type, touchPoints: y === undefined ? [] : [{ x, y: Math.round(box.y + y) }] });
+        await touch("touchStart", 20);
+        for (let y = 60; y < box.height - 20; y += 60) await touch("touchMove", y);
+        await touch("touchEnd");
+        reached = await p.evaluate(() => !!document.querySelector(".chat-start") && document.querySelector(".chat-scroll").scrollTop < 4);
+      }
+      check(reached, `Finger: ${label} nur durch Wischen bis „Anfang des Chats“`);
+      await p.locator(".jump-latest").click();
+      await p.waitForTimeout(800);
+    };
+    const near = async (label) => {
+      const d = await gap();
+      check(d >= -2 && d < 30, `Finger: ${label}: ${d} px zwischen letzter Nachricht und Eingabe`);
+    };
+    await near("geöffnet, lange korrigierte Nachricht");
+    await toStart("nach dem Öffnen");
+    await p.setViewportSize({ width: 375, height: 430 }); // wie mit offener Tastatur
+    await p.waitForTimeout(600);
+    await near("kleines Fenster");
+    await toStart("im kleinen Fenster");
+    await p.setViewportSize({ width: 375, height: 740 });
+    await p.getByLabel("Nachricht schreiben").fill("Hasta luego");
+    await p.getByRole("button", { name: "Senden", exact: true }).click();
+    await p.getByText("Hasta luego").waitFor();
+    await p.waitForTimeout(600);
+    await near("direkt nach dem Senden");
+    await toStart("nach dem Senden");
+    await ctx.close();
+  }
   for (const d of [laptop, handy]) await open(d, "geöffnet");
 
   // Mausrad nach oben, während im Hintergrund der Verlauf geladen wird

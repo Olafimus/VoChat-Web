@@ -2,11 +2,11 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useSearchParams } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
 import { useWindowVirtualizer } from "@tanstack/react-virtual";
-import { cefrIndex, levelLabel, levelOptions, type LangCode } from "@vochat/shared";
+import { cefrIndex, levelLabel, levelOptions, WORD_STAGES, wordStage, type LangCode, type WordStage } from "@vochat/shared";
 import { useSession, useSyncStatus } from "../session";
 import { langName, num, t, tn } from "../lib/i18n";
 import type { CardRow, MediaCollectionRow } from "../local/collections";
-import { addOwnWord, resolveCardLink, searchCards } from "../lib/cards";
+import { addGloss, addOwnWord, allGlosses, findCard, resolveCardLink, searchCards } from "../lib/cards";
 import { prefs } from "../lib/prefs";
 import { useTodos } from "../lib/todos";
 import { LexemeInfo } from "../components/LexemeInfo";
@@ -24,9 +24,9 @@ import { DictionaryBrowser, firstLetter } from "../components/DictionaryBrowser"
 import { TodoList } from "../components/TodoList";
 import { WordDetails } from "../components/WordDetails";
 import { LearnNow } from "../components/WordList";
-import { OwnRow, STATUS_LABEL } from "../components/WordRow";
+import { OwnRow, STAGE_LABEL } from "../components/WordRow";
 
-const STATUS_ORDER: CardRow["status"][] = ["new", "learning", "review", "mastered"];
+const stageRank = (c: CardRow) => WORD_STAGES.indexOf(wordStage(c));
 
 type Sort = "auto" | "alpha" | "alpha_desc" | "level" | "status" | "due" | "added" | "rank";
 type Group = "none" | "level" | "status" | "letter";
@@ -72,7 +72,7 @@ function comparator(sort: Sort, lang: string): (a: CardRow, b: CardRow) => numbe
     case "level":
       return (a, b) => levelRank(a) - levelRank(b) || alpha(a, b);
     case "status":
-      return (a, b) => STATUS_ORDER.indexOf(a.status) - STATUS_ORDER.indexOf(b.status) || alpha(a, b);
+      return (a, b) => stageRank(a) - stageRank(b) || alpha(a, b);
     case "due":
       // Neue Karten haben noch keinen Termin – ans Ende.
       return (a, b) => Number(a.status === "new") - Number(b.status === "new") || a.dueAt - b.dueAt || alpha(a, b);
@@ -89,7 +89,7 @@ function groupOf(group: Group, c: CardRow, lang: string): { order: number | stri
     case "level":
       return { order: levelRank(c), label: c.cefr ? levelLabel(lang, c.cefr) : t("ohne Niveau") };
     case "status":
-      return { order: STATUS_ORDER.indexOf(c.status), label: STATUS_LABEL[c.status] };
+      return { order: stageRank(c), label: STAGE_LABEL[wordStage(c)] };
     case "letter": {
       const l = firstLetter(c.lemma, lang);
       return { order: l, label: l };
@@ -162,7 +162,7 @@ export function VocabPage() {
     if (stay) setParams((p) => new URLSearchParams([...p, ["tab", "dict"]]), { replace: true, state: { own: true } });
   }, [stay, setParams]);
 
-  const [status, setStatus] = useState<CardRow["status"] | "all">("all");
+  const [status, setStatus] = useState<WordStage | "all">("all");
   const [level, setLevel] = useState("");
   const [link, setLink] = useState<"all" | "linked" | "unlinked">("all");
   const [view, setViewState] = useState(readView);
@@ -192,7 +192,7 @@ export function VocabPage() {
     if (only) return all.filter((c) => !c.deleted && c.id === only);
     const found = (q ? searchCards(cards, lang, q) : [...cards])
       .filter((c) => !starred || c.starred)
-      .filter((c) => status === "all" || c.status === status)
+      .filter((c) => status === "all" || wordStage(c) === status)
       .filter((c) => !level || (level === "none" ? !c.cefr : c.cefr === level))
       .filter((c) => link === "all" || (link === "linked" ? !!c.lexemeId : !c.lexemeId));
     if (q && sort === "auto" && group === "none") return found; // nach Güte des Treffers
@@ -264,9 +264,9 @@ export function VocabPage() {
             <>
               <label>
                 {t("Status")}
-                <select value={status} onChange={(e) => setStatus(e.target.value as CardRow["status"] | "all")}>
+                <select value={status} onChange={(e) => setStatus(e.target.value as WordStage | "all")}>
                   <option value="all">{t("Alle Status")}</option>
-                  {STATUS_ORDER.map((k) => <option key={k} value={k}>{STATUS_LABEL[k]}</option>)}
+                  {WORD_STAGES.map((k) => <option key={k} value={k}>{STAGE_LABEL[k]}</option>)}
                 </select>
               </label>
               <label>
@@ -358,7 +358,7 @@ function OwnWords({ cards, group, lang, open }: { cards: CardRow[]; group: Group
   const listRef = useRef<HTMLDivElement>(null);
   const virtualizer = useWindowVirtualizer({
     count: rows.length,
-    estimateSize: (i) => (rows[i]?.kind === "head" ? 40 : 100),
+    estimateSize: (i) => (rows[i]?.kind === "head" ? 40 : 120),
     getItemKey: (i) => {
       const r = rows[i];
       return !r ? i : r.kind === "head" ? `h-${r.label}` : r.card.id;
@@ -442,10 +442,14 @@ function OwnWordForm({ lemma, onDone }: { lemma: string; onDone: () => void }) {
   const { collections, user } = useSession();
   const [lang] = useActiveLang();
   const [form, setForm] = useState({ lemma, gloss: "", pronunciation: "" });
+  const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
+  /** Das Wort gibt es schon: keine zweite Karte, höchstens eine weitere Übersetzung. */
+  const existing = form.lemma.trim() ? findCard(cards, lang, form.lemma) : undefined;
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!form.lemma.trim()) return;
-    addOwnWord(collections, { lang, ...form, native: user.nativeLang });
+    if (existing) addGloss(collections, existing, form.gloss, user.nativeLang);
+    else addOwnWord(collections, { lang, ...form, native: user.nativeLang });
     onDone();
   };
   return (
@@ -467,9 +471,13 @@ function OwnWordForm({ lemma, onDone }: { lemma: string; onDone: () => void }) {
           <input value={form.pronunciation} onChange={(e) => setForm({ ...form, pronunciation: e.target.value })} />
         </label>
       </div>
-      <div className="muted small">{t("Steht das Wort im Wörterbuch, wird es automatisch verknüpft. Deine Angaben bleiben dabei erhalten.")}</div>
+      <div className="muted small" role="status">
+        {existing
+          ? t("Steht schon in deinem Wortschatz: {meaning}", { meaning: allGlosses(existing).join(" · ") || existing.lemma })
+          : t("Steht das Wort im Wörterbuch, wird es automatisch verknüpft. Deine Angaben bleiben dabei erhalten.")}
+      </div>
       <div className="row">
-        <button className="primary small-btn">{t("Hinzufügen")}</button>
+        <button className="primary small-btn" disabled={!!existing && !form.gloss.trim()}>{existing ? t("Übersetzung ergänzen") : t("Hinzufügen")}</button>
         <button type="button" className="small-btn" onClick={onDone}>{t("Abbrechen")}</button>
       </div>
     </form>

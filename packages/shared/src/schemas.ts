@@ -181,6 +181,9 @@ export const noteSchema = z.object({
          * (Wort gelöscht und neu angelegt, auf zwei Geräten doppelt angelegt).
          */
         key: z.string().max(260).optional(),
+        /** Nur Chats: die Nachricht, zu der die Notiz gehört, und ihr Text. */
+        messageId: z.number().int().positive().optional(),
+        quote: z.string().max(4000).optional(),
       }),
     )
     .max(50)

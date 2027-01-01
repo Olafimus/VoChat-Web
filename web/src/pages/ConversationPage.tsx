@@ -1,7 +1,7 @@
 import { useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
 import { useVirtualizer } from "@tanstack/react-virtual";
-import { detectLang, findTodo, type LangCode, type LexemeSummary } from "@vochat/shared";
+import { detectLang, findTodo, wordStage, type LangCode, type LexemeSummary } from "@vochat/shared";
 import { ApiError, chat, type ChatMessage, type ConversationView } from "../api/client";
 import { useSession } from "../session";
 import { num, t, tn, translateMessage, uiLocale } from "../lib/i18n";
@@ -31,18 +31,24 @@ import { prepareImage } from "../lib/images";
 import { canRecord, startRecording, type ActiveRecorder } from "../lib/recorder";
 import { addCardFromLexeme, findCard } from "../lib/cards";
 import { foreignLangs } from "../lib/chatLang";
+import { useWordClass } from "../lib/chatWords";
+import { prefs } from "../lib/prefs";
 import { addTodo, addWanted, useTodos } from "../lib/todos";
 import { useLiveQuery } from "@tanstack/react-db";
 import type { CardRow } from "../local/collections";
 import { Avatar } from "../components/Avatar";
 import { EmojiPicker } from "../components/chat/EmojiPicker";
 import { MessageBubble, type BubbleActions } from "../components/chat/MessageBubble";
+import { MessageDetails } from "../components/chat/MessageDetails";
+import { ChatMenu } from "../components/chat/ChatMenu";
+import { GroupInfo } from "../components/chat/GroupInfo";
 import { MessageWords } from "../components/chat/MessageWords";
 import { Modal } from "../components/Modal";
 import { PeekContext } from "../components/TapWords";
 import { WordSearch } from "../components/WordSearch";
 import { DiffText as DiffPreview } from "../components/DiffText";
-import { IconAttach, IconBack, IconChatWords, IconCheck, IconClose, IconDown, IconEmoji, IconInsert, IconMic, IconNotes, IconSearch, IconSend } from "../components/icons";
+import { IconAttach, IconBack, IconCheck, IconClose, IconDown, IconEmoji, IconMic, IconMore, IconSearch, IconSend } from "../components/icons";
+import "../components/chat/chat.css";
 
 const MAX_VOICE_MS = 120_000;
 /** So viele der letzten Nachrichten wertet „Neue Wörter in diesem Chat“ aus. */
@@ -51,6 +57,8 @@ const WORDS_FROM = 100;
 const TOP_SPACE = 48;
 /** So weit vor dem oberen Rand wird die nächste Seite geholt, damit man sie beim Scrollen nicht bemerkt. */
 const LOAD_AHEAD = 2500;
+/** Der Hinweis „gedrückt halten“ wurde geschlossen oder ist nicht mehr nötig. */
+const HINT_KEY = "vochat.chatHint";
 const dayLabel = (at: number) => {
   const d = new Date(at);
   const today = new Date();
@@ -65,16 +73,21 @@ function estimate(row: Row | undefined, width: number): number {
   if (row?.type !== "msg") return 40;
   const { m } = row;
   if (m.deleted) return 46;
-  const perLine = Math.max(16, Math.floor((Math.min(width * 0.78, 560) - 24) / 7.6));
-  const lines = m.body ? m.body.split("\n").reduce((n, l) => n + Math.max(1, Math.ceil(l.length / perLine)), 0) : 0;
-  const media = m.kind === "image" ? Math.min(360, Math.min(280, width * 0.6) * (m.media?.width && m.media.height ? m.media.height / m.media.width : 0.75)) + 10 : m.kind === "voice" ? 40 : 0;
-  return 36 + lines * 24 + media + (m.replyTo ? 34 : 0) + (m.correction ? 34 + lines * 24 : 0) + (m.reactions.length ? 24 : 0) + (row.showAuthor ? 20 : 0);
+  // Werte an echten Blasen gemessen. Im Zweifel eine Zeile weniger: Zu hoch geschätzt ruckt beim Hochscrollen gegen die Richtung.
+  const perLine = Math.max(14, (Math.min(width * 0.82, 560) - 26) / 7 - 1);
+  const lines = (text: string) => (text ? text.split("\n").reduce((n, l) => n + Math.max(1, Math.ceil(l.length / perLine)), 0) : 0);
+  // Die Uhrzeit steht nur neben einer einzelnen kurzen Zeile, sonst darunter.
+  const meta = m.body && !m.correction && lines(m.body) === 1 && m.body.length <= perLine - 7 ? 0 : 13;
+  const media = m.kind === "image" ? Math.min(360, Math.min(280, width * 0.6) * (m.media?.width && m.media.height ? m.media.height / m.media.width : 0.75)) + 6 : m.kind === "voice" ? 40 : 0;
+  const correction = m.correction ? 36 + lines(m.correction.body) * 24.4 : 0;
+  return 18.4 + lines(m.body) * 24.4 + meta + media + correction + (m.replyTo ? 30 : 0) + (m.reactions.length ? 17 : 0) + (row.showAuthor ? 20 : 0) + (row.follow ? -3 : 0);
 }
 
 type Row =
   | { type: "day"; key: string; label: string }
   | { type: "unread"; key: string }
-  | { type: "msg"; key: string; m: LocalMessage; showAuthor: boolean };
+  /** `follow`: gleiche Person wie direkt darüber, dann enger. */
+  | { type: "msg"; key: string; m: LocalMessage; showAuthor: boolean; follow: boolean };
 
 export function ConversationPage() {
   const { id = "" } = useParams();
@@ -100,6 +113,26 @@ export function ConversationPage() {
   const langKey = [...user.learnLangs.map((l) => l.lang), native].join();
   const prefer = useMemo(() => langKey.split(","), [langKey]);
   const [lightbox, setLightbox] = useState<string | null>(null);
+  /** Nachricht, deren Detailfenster offen ist. */
+  const [details, setDetails] = useState<LocalMessage | null>(null);
+  const [menu, setMenu] = useState(false);
+  const [info, setInfo] = useState(false);
+  const [hint, setHint] = useState(() => !prefs.get(HINT_KEY));
+  const dismissHint = useCallback(() => {
+    prefs.set(HINT_KEY, "1");
+    setHint(false);
+  }, []);
+  /** Der erste Abgleich dieses Chats ist durch (auch wenn er offline scheiterte). */
+  const [synced, setSynced] = useState(false);
+  /** Angesprungene Nachricht, kurz hervorgehoben. */
+  const [flash, setFlash] = useState<number | null>(null);
+  useEffect(() => {
+    if (flash === null) return;
+    const timer = setTimeout(() => setFlash(null), 2500);
+    return () => clearTimeout(timer);
+  }, [flash]);
+  const { collections } = useSession();
+  const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
   const firstUnread = useRef<number | null>(null);
   const me = user.id;
   /** Man ist weiter oben im Verlauf; Stand der zuletzt gezeigten Ansicht. */
@@ -130,7 +163,10 @@ export function ConversationPage() {
   useEffect(() => {
     if (!token) return;
     void loadConv();
-    void openConversation(token, id).catch(() => setNotice(t("Offline – du siehst die gespeicherten Nachrichten.")));
+    setSynced(false);
+    void openConversation(token, id)
+      .catch(() => setNotice(t("Offline – du siehst die gespeicherten Nachrichten.")))
+      .finally(() => setSynced(true));
     return () => closeConversation(id);
   }, [token, id, loadConv]);
 
@@ -140,6 +176,7 @@ export function ConversationPage() {
     return onChatEvent((e) => {
       if (e.type === "reconnected") {
         void loadConv();
+        void openConversation(token, id).catch(() => undefined);
         return;
       }
       if (!("conversationId" in e) || e.conversationId !== id) return;
@@ -176,7 +213,8 @@ export function ConversationPage() {
         out.push({ type: "unread", key: "unread" });
         unreadPlaced = true;
       }
-      out.push({ type: "msg", key: m.key, m, showAuthor: conv?.kind === "group" && m.authorId !== lastAuthor });
+      const follow = out.at(-1)?.type === "msg" && m.authorId === lastAuthor;
+      out.push({ type: "msg", key: m.key, m, showAuthor: conv?.kind === "group" && m.authorId !== lastAuthor, follow });
       lastAuthor = m.authorId;
     }
     return out;
@@ -213,13 +251,14 @@ export function ConversationPage() {
 
   /** Zitierte Nachricht, die erst noch geladen wurde. */
   const [jump, setJump] = useState<number | null>(null);
+  const showMessageRef = useRef<(index: number, messageId: number) => void>(() => undefined);
   useEffect(() => {
     if (jump === null) return;
     const idx = rows.findIndex((r) => r.type === "msg" && r.m.id === jump);
     if (idx < 0) return;
     setJump(null);
-    virtualizer.scrollToIndex(idx, { align: "center" });
-  }, [jump, rows, virtualizer]);
+    showMessageRef.current(idx, jump);
+  }, [jump, rows]);
 
   // Neue Nachricht unten: zur eigenen immer hin, bei fremden nur Bescheid geben, wenn man weiter oben liest
   const prevLast = useRef<string | undefined>(undefined);
@@ -246,6 +285,24 @@ export function ConversationPage() {
   }, [token, id, state]);
   // Auch ohne weiteres Scrollen: wenn man schneller war als das Laden oder die Seite noch nicht füllt
   useEffect(loadAhead, [loadAhead, rows]);
+  const latestLoadAhead = useRef(loadAhead);
+  latestLoadAhead.current = loadAhead;
+  // Tastatur auf oder zu, Eingabe wächst: War man unten, bleibt das Ende sichtbar, sonst die gelesene Stelle.
+  useEffect(() => {
+    const el = scrollRef.current;
+    if (!el) return;
+    let height = el.clientHeight;
+    const observer = new ResizeObserver(() => {
+      if (el.clientHeight === height) return;
+      height = el.clientHeight;
+      if (atBottom.current) virtualizer.scrollToEnd();
+      latestLoadAhead.current();
+    });
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [virtualizer, token]);
+  /** Jede Eingabe hat Vorrang vor einem laufenden Nachführen. */
+  const takeOver = () => virtualizer.cancelScroll();
 
   const onScroll = () => {
     const el = scrollRef.current;
@@ -273,8 +330,24 @@ export function ConversationPage() {
   }, [messages, token, id, showJump]);
 
   // ---- Aktionen ------------------------------------------------------------
+  const showMessage = useCallback(
+    (index: number, messageId: number) => {
+      atBottom.current = false;
+      setFlash(messageId);
+      virtualizer.scrollToIndex(index, { align: "center" });
+    },
+    [virtualizer],
+  );
+  showMessageRef.current = showMessage;
   const actions: BubbleActions = useMemo(
     () => ({
+      details: (m) => {
+        // Auf Touch-Geräten nicht mit offener Tastatur hinein: Der Dialog gäbe den Fokus sonst zurück und holte sie wieder.
+        const active = document.activeElement as HTMLElement | null;
+        if (active?.matches("input, textarea") && window.matchMedia("(pointer: coarse)").matches) active.blur();
+        dismissHint();
+        setDetails(m);
+      },
       reply: (m) => {
         setEditing(null);
         setReplyTo(m);
@@ -325,83 +398,127 @@ export function ConversationPage() {
       retry: (m) => token && retry(token, m),
       jumpTo: (messageId) => {
         const idx = rows.findIndex((r) => r.type === "msg" && r.m.id === messageId);
-        if (idx >= 0) virtualizer.scrollToIndex(idx, { align: "center" });
-        else if (token) void loadUntil(token, id, messageId).then((ok) => ok && setJump(messageId)).catch(() => setNotice(t("Diese Nachricht ist gerade nicht erreichbar.")));
+        const unreachable = () => setNotice(t("Diese Nachricht ist gerade nicht erreichbar."));
+        if (idx >= 0) showMessage(idx, messageId);
+        else if (token) void loadUntil(token, id, messageId).then((ok) => (ok ? setJump(messageId) : unreachable())).catch(unreachable);
       },
     }),
-    [token, id, rows, virtualizer, prefer],
+    [token, id, rows, showMessage, prefer, dismissHint],
   );
+
+  // Aus Notiz oder Wortliste: /chat/<id>?m=<Nachricht> springt dorthin, sobald der Verlauf da ist.
+  const [params, setParams] = useSearchParams();
+  const target = Number(params.get("m")) || null;
+  useEffect(() => {
+    if (target === null || !synced || rows.length === 0) return;
+    setParams((p) => (p.delete("m"), p), { replace: true });
+    actions.jumpTo(target);
+  }, [target, synced, rows.length, actions, setParams]);
+
+  // Hervorgehoben wird nur, was gerade gerendert ist; so bleibt auch ein sehr langer Chat flüssig.
+  const items = virtualizer.getVirtualItems();
+  const range = `${items[0]?.index}:${items.at(-1)?.index}`;
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const visible = useMemo(() => items.flatMap((v) => (rows[v.index]?.type === "msg" ? [(rows[v.index] as Row & { type: "msg" }).m] : [])), [rows, range]);
+  const classFor = useWordClass(visible, cards, prefer, native);
 
   if (!token) return <div className="card">{t("Chats brauchen ein Konto.")} <Link to="/profile">{t("Jetzt anlegen")}</Link></div>;
 
   const others = conv?.members.filter((m) => m.id !== me) ?? [];
+  const opened = details && (messages.find((m) => m.key === details.key) ?? details);
+  const failed = messages.filter((m) => m.pending === "failed");
+  const correctorName = (m: LocalMessage) => (m.correction?.byId ? (names.get(m.correction.byId) ?? null) : null);
   return (
     <div className="conv-page">
       <header className="conv-head">
         <Link to="/chat" className="conv-back" aria-label={t("Zurück zu den Chats")}>
           <IconBack size={20} className="flip-rtl" />
         </Link>
-        {others[0] && <Avatar name={conv?.kind === "group" ? conv.title : others[0].name} url={conv?.kind === "group" ? null : others[0].avatarUrl} size={32} />}
-        <div className="conv-title">
-          <b>{conv?.title ?? "…"}</b>
-          {conv?.kind === "group" && <span className="muted small">{tn(conv.members.length, "{n} Mitglieder", "{n} Mitglieder")}</span>}
-        </div>
-        <span className="spacer" />
+        {conv?.kind === "group" ? (
+          <button type="button" className="conv-who" aria-haspopup="dialog" aria-label={t("Gruppeninfo zu {name}", { name: conv.title })} onClick={() => setInfo(true)}>
+            <Avatar name={conv.title} url={null} size={36} />
+            <span className="conv-title">
+              <b>{conv.title}</b>
+              <span className="muted small">{tn(conv.members.length, "{n} Mitglieder", "{n} Mitglieder")}</span>
+            </span>
+          </button>
+        ) : others[0] ? (
+          <Link to={`/users/${others[0].id}`} className="conv-who" aria-label={t("Profil von {name}", { name: others[0].name })}>
+            <Avatar name={others[0].name} url={others[0].avatarUrl} size={36} />
+            <span className="conv-title"><b>{conv?.title}</b></span>
+          </Link>
+        ) : (
+          <div className="conv-who"><span className="conv-title"><b>{conv?.title ?? "…"}</b></span></div>
+        )}
         {conv && (
-          <button type="button" className="conv-back" aria-haspopup="dialog" aria-label={t("Neue Wörter in diesem Chat")} title={t("Neue Wörter in diesem Chat")} onClick={() => void recentMessages(id, WORDS_FROM).catch(() => messages.slice(-WORDS_FROM)).then((list) => setLearning({ messages: list.filter((m) => m.body && !m.deleted).map((m) => ({ body: m.correction?.body ?? m.body, lang: m.lang })), whole: true }))}>
-            <IconChatWords size={19} />
+          <button type="button" className="conv-back conv-menu" aria-haspopup="dialog" aria-label={t("Chat-Menü")} title={t("Chat-Menü")} onClick={() => setMenu(true)}>
+            <IconMore size={20} />
           </button>
         )}
-        {conv && (
-          <Link to={`/notes/new?chat=${encodeURIComponent(conv.id)}&label=${encodeURIComponent(conv.title)}`} className="conv-back" aria-label={t("Notiz zu diesem Chat")} title={t("Notiz zu diesem Chat")}>
-            <IconNotes size={19} />
-          </Link>
-        )}
       </header>
-      {error && <div className="error small">{error}</div>}
-      {notice && <div className="offline-note small">{notice}</div>}
 
-      <div className="chat-scroll" ref={scrollRef} onScroll={onScroll} role="log" aria-live="polite" aria-label={t("Nachrichten")}>
-        <div style={{ height: virtualizer.getTotalSize(), position: "relative", width: "100%" }}>
-          {state.loaded && (state.hasMore ? state.loading && <div className="muted small chat-top">{t("Lade ältere Nachrichten …")}</div> : <div className="muted small chat-top chat-start">{t("Anfang des Chats")}</div>)}
-          {virtualizer.getVirtualItems().map((v) => {
-            const row = rows[v.index];
-            return (
-              <div
-                key={v.key}
-                data-index={v.index}
-                ref={virtualizer.measureElement}
-                className="chat-row"
-                style={{ position: "absolute", top: 0, insetInlineStart: 0, width: "100%", transform: `translateY(${v.start}px)` }}
-              >
-                {row.type === "day" ? (
-                  <div className="day-sep"><span>{row.label}</span></div>
-                ) : row.type === "unread" ? (
-                  <div className="unread-sep"><span>{t("Neue Nachrichten")}</span></div>
-                ) : (
-                  <MessageBubble
-                    m={row.m}
-                    mine={row.m.authorId === me}
-                    authorName={names.get(row.m.authorId ?? "") ?? "?"}
-                    showAuthor={row.showAuthor}
-                    read={row.m.id > 0 && row.m.id <= othersRead}
-                    correctorName={row.m.correction?.byId ? (names.get(row.m.correction.byId) ?? null) : null}
-                    prefer={prefer}
-                    native={native}
-                    actions={actions}
-                  />
-                )}
-              </div>
-            );
-          })}
+      <div className="conv-body">
+        <div className="chat-scroll" ref={scrollRef} onScroll={onScroll} onTouchStart={takeOver} onWheel={takeOver} onPointerDown={takeOver} onKeyDown={takeOver} role="log" aria-live="polite" aria-label={t("Nachrichten")}>
+          <div className="chat-list" style={{ height: virtualizer.getTotalSize() }}>
+            {state.loaded && (state.hasMore ? state.loading && <div className="muted small chat-top">{t("Lade ältere Nachrichten …")}</div> : <div className="muted small chat-top chat-start">{t("Anfang des Chats")}</div>)}
+            {items.map((v) => {
+              const row = rows[v.index];
+              return (
+                <div
+                  key={v.key}
+                  data-index={v.index}
+                  ref={virtualizer.measureElement}
+                  className={`chat-row ${row.type === "msg" && row.follow ? "follow" : ""}`}
+                  style={{ position: "absolute", top: 0, insetInlineStart: 0, width: "100%", transform: `translateY(${v.start}px)` }}
+                >
+                  {row.type === "day" ? (
+                    <div className="day-sep"><span>{row.label}</span></div>
+                  ) : row.type === "unread" ? (
+                    <div className="unread-sep"><span>{t("Neue Nachrichten")}</span></div>
+                  ) : (
+                    <MessageBubble
+                      m={row.m}
+                      mine={row.m.authorId === me}
+                      authorName={names.get(row.m.authorId ?? "") ?? "?"}
+                      showAuthor={row.showAuthor}
+                      read={row.m.id > 0 && row.m.id <= othersRead}
+                      flash={row.m.id === flash}
+                      correctorName={correctorName(row.m)}
+                      prefer={prefer}
+                      native={native}
+                      classFor={classFor}
+                      actions={actions}
+                    />
+                  )}
+                </div>
+              );
+            })}
+          </div>
+          {state.loaded && messages.length === 0 && <div className="muted center chat-empty">{t("Noch keine Nachrichten. Sag hallo!")}</div>}
         </div>
-        {state.loaded && messages.length === 0 && <div className="muted center chat-empty">{t("Noch keine Nachrichten. Sag hallo!")}</div>}
+        {/* Hinweise liegen über dem Verlauf: Sie verschieben weder ihn noch die Eingabe. */}
+        <div className="conv-notes">
+          {error && <div className="error small">{error}</div>}
+          {notice && <div className="offline-note small">{notice}</div>}
+          {failed.length > 0 && (
+            <div className="conv-note small">
+              <span>{t("Einige Nachrichten wurden nicht gesendet.")}</span>
+              <button type="button" className="link small" onClick={() => failed.forEach((m) => discardFailed(m))}>{t("Verwerfen")}</button>
+            </div>
+          )}
+          {hint && state.loaded && messages.length > 0 && (
+            <div className="conv-note small" role="note">
+              <span>{t("Nachricht gedrückt halten für Details, Wort antippen für die Übersetzung.")}</span>
+              <button type="button" className="icon-btn" onClick={dismissHint} aria-label={t("Hinweis schließen")}><IconClose size={16} aria-hidden /></button>
+            </div>
+          )}
+        </div>
+        {(showJump || far) && (
+          <button type="button" className={`jump-latest ${showJump ? "" : "far"}`} onClick={() => (void showLatest(id), setShowJump(false))} aria-label={showJump ? t("Zu neuen Nachrichten") : t("Zum Ende des Chats")}>
+            <IconDown size={15} aria-hidden /> {showJump && t("Neue Nachrichten")}
+          </button>
+        )}
       </div>
-      {(showJump || far) && (
-        <button type="button" className={`jump-latest ${showJump ? "" : "far"}`} onClick={() => (void showLatest(id), setShowJump(false))} aria-label={showJump ? t("Zu neuen Nachrichten") : t("Zum Ende des Chats")}>
-          <IconDown size={15} aria-hidden /> {showJump && t("Neue Nachrichten")}
-        </button>
-      )}
 
       {conv?.canWrite === false ? (
         <div className="composer-bar muted small" role="note">{t("{name} nimmt nur Nachrichten von Freunden an.", { name: conv.title })}</div>
@@ -419,19 +536,36 @@ export function ConversationPage() {
         }}
       />}
 
+      {opened && !opened.deleted && (
+        <MessageDetails
+          m={opened}
+          mine={opened.authorId === me}
+          authorName={names.get(opened.authorId ?? "") ?? "?"}
+          correctorName={correctorName(opened)}
+          read={opened.id > 0 && opened.id <= othersRead}
+          prefer={prefer}
+          native={native}
+          classFor={classFor}
+          actions={actions}
+          convId={id}
+          convTitle={conv?.title ?? t("Chat")}
+          onClose={() => setDetails(null)}
+        />
+      )}
+      {info && conv && <GroupInfo title={conv.title} members={conv.members} me={me} onClose={() => setInfo(false)} />}
+      {menu && conv && (
+        <ChatMenu
+          convId={conv.id}
+          title={conv.title}
+          onWords={() => void recentMessages(id, WORDS_FROM).catch(() => messages.slice(-WORDS_FROM)).then((list) => setLearning({ messages: list.filter((m) => m.body && !m.deleted).map((m) => ({ body: m.correction?.body ?? m.body, lang: m.lang })), whole: true }))}
+          onClose={() => setMenu(false)}
+        />
+      )}
       {correcting && <CorrectDialog m={correcting} onClose={() => setCorrecting(null)} />}
       {learning && <MessageWords {...learning} onClose={() => setLearning(null)} />}
       {lightbox && (
         <div className="lightbox" role="dialog" aria-label={t("Bild")} onClick={() => setLightbox(null)} onKeyDown={(e) => e.key === "Escape" && setLightbox(null)} tabIndex={-1}>
           <img src={lightbox} alt="" />
-        </div>
-      )}
-      {messages.some((m) => m.pending === "failed") && (
-        <div className="muted small center">
-          {t("Einige Nachrichten wurden nicht gesendet.")}{" "}
-          <button className="link small" onClick={() => messages.filter((m) => m.pending === "failed").forEach((m) => discardFailed(m))}>
-            {t("Verwerfen")}
-          </button>
         </div>
       )}
     </div>
@@ -483,10 +617,15 @@ function Composer({
   const area = useRef<HTMLTextAreaElement>(null);
   const cancelRec = useRef(false);
 
+  // Nur wenn wirklich bearbeitet oder geantwortet wird: Beim Betreten klappt sonst auf dem Handy die Tastatur auf.
   useEffect(() => {
     if (editing) setText(editing.body);
-    area.current?.focus();
+    if (editing || replyTo) area.current?.focus();
   }, [editing, replyTo]);
+  // Mit Maus und Tastatur darf man gleich lostippen.
+  useEffect(() => {
+    if (window.matchMedia("(pointer: fine)").matches) area.current?.focus({ preventScroll: true });
+  }, [convId]);
 
   // Höhe automatisch anpassen (max. 6 Zeilen)
   useLayoutEffect(() => {
@@ -497,6 +636,9 @@ function Composer({
   }, [text]);
 
   if (!token) return null;
+
+  const pickedCard = picked ? findCard(cards, picked.lang, picked.lexeme.lemma, picked.lexeme.id) : undefined;
+  const pickedTodo = !!picked && !!findTodo(todos, picked.lang, { lemma: picked.lexeme.lemma, lexemeId: picked.lexeme.id });
 
   /**
    * Gesucht wird in der Sprache, in der gerade geschrieben wird; bei leerem Feld in der des Gesprächs. Markierter Text ist der
@@ -613,14 +755,14 @@ function Composer({
         </div>
       )}
       {msg && <div className="error small">{msg}</div>}
-      {picked && !findCard(cards, picked.lang, picked.lexeme.lemma, picked.lexeme.id) && (
+      {picked && wordStage(pickedCard) === "new" && (
         <div className="composer-picked" role="group" aria-label={t("Was möchtest du mit „{word}“ machen?", { word: picked.lexeme.lemma })}>
           <div className="composer-picked-word small"><bdi lang={picked.lang}><b>{picked.lexeme.lemma}</b></bdi> <span className="muted" dir="auto">{picked.lexeme.gloss}</span></div>
           <button type="button" className="icon-btn" aria-label={t("Schließen")} onClick={() => setPicked(null)}><IconClose size={16} aria-hidden /></button>
           <div className="composer-picked-actions">
-            <button type="button" onClick={() => peek?.({ lang: picked.lang, word: picked.lexeme.lemma, parts: [{ text: picked.lexeme.lemma }], lexeme: picked.lexeme, meet: true })}>{t("Kennenlernen")}</button>
-            <button type="button" onClick={() => addCardFromLexeme(collections, picked.lexeme, picked.lang, "chat", native)}>{t("Lernliste")}</button>
-            <button type="button" disabled={!!findTodo(todos, picked.lang, { lemma: picked.lexeme.lemma, lexemeId: picked.lexeme.id })} onClick={() => { addTodo(collections, picked.lang, picked.lexeme, native, text); setPicked(null); }}>{t("Merkliste")}</button>
+            <button type="button" onClick={() => { peek?.({ lang: picked.lang, word: picked.lexeme.lemma, parts: [{ text: picked.lexeme.lemma }], lexeme: picked.lexeme, meet: true }); setPicked(null); }}>{t("Kennenlernen")}</button>
+            <button type="button" disabled={!!pickedCard} onClick={() => { addCardFromLexeme(collections, picked.lexeme, picked.lang, "chat", native); setPicked(null); }}>{t("Lernliste")}</button>
+            <button type="button" disabled={!!pickedCard || pickedTodo} onClick={() => { addTodo(collections, picked.lang, picked.lexeme, native, text); setPicked(null); }}>{t("Merkliste")}</button>
           </div>
         </div>
       )}
@@ -659,7 +801,7 @@ function Composer({
         <button type="button" className="composer-search" aria-haspopup="dialog" aria-label={t("Wort suchen")} title={t("Wort suchen")} onClick={openSearch}><IconSearch size={19} aria-hidden /></button>
         </div>
         {text.trim() || editing ? (
-          <button type="button" className="icon-btn send" onClick={submit} aria-label={editing ? t("Speichern") : t("Senden")}>{editing ? <IconCheck size={20} /> : <IconSend size={19} className="flip-rtl" />}</button>
+          <button type="button" className="icon-btn send" onPointerDown={(e) => e.preventDefault()} onClick={submit} aria-label={editing ? t("Speichern") : t("Senden")}>{editing ? <IconCheck size={20} /> : <IconSend size={19} className="flip-rtl" />}</button>
         ) : canRecord() ? (
           <button type="button" className="icon-btn" onClick={() => void record()} aria-label={t("Sprachnachricht aufnehmen")}><IconMic size={19} /></button>
         ) : null}
@@ -671,7 +813,6 @@ function Composer({
           lang={search.lang}
           initial={search.initial}
           context={text}
-          action={<><IconInsert size={15} aria-hidden /> {t("Einfügen")}</>}
           onPick={insertWord}
           onInsert={insertWord}
           onNote={(wanted, lang) => {

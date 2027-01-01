@@ -1,7 +1,7 @@
 import { useContext, useEffect, useMemo, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
-import { findTodo, LANG_CODES, type ExtractResult, type LangCode, type LexemeSummary } from "@vochat/shared";
+import { findTodo, LANG_CODES, wordStage, type ExtractResult, type LangCode, type LexemeSummary, type WordStage } from "@vochat/shared";
 import { extract, type ChatMessage } from "../../api/client";
 import { addCardFromLexeme, addOwnWord, findCard } from "../../lib/cards";
 import { foreignLangs, messageSegments } from "../../lib/chatLang";
@@ -11,19 +11,18 @@ import { setActiveLang } from "../../lib/lang";
 import { addTodo, useTodos } from "../../lib/todos";
 import type { CardRow } from "../../local/collections";
 import { useSession } from "../../session";
-import { IconPlus } from "../icons";
 import { LearnLangHint } from "../LearnLangHint";
 import { Modal } from "../Modal";
 import { StarButton } from "../StarButton";
 import { PeekContext } from "../TapWords";
 import { TodoButton } from "../TodoButton";
 import { Empty } from "../ui";
-import { STATUS_LABEL, CardState, WordRow } from "../WordRow";
+import { AddButton, StageMark, WordRow } from "../WordRow";
 
 const MAX_UNKNOWN = 20;
 
 /**
- * Wörter aus einer Nachricht oder einem ganzen Chat: zuerst die, die noch nicht im Wortschatz stehen. Ausgewertet wird je
+ * Wörter aus einer Nachricht oder einem ganzen Chat: zuerst die komplett neuen, dann die nur kennengelernten. Ausgewertet wird je
  * Sprache nur, was wirklich in ihr geschrieben ist, damit gemischte Chats nichts durcheinanderbringen.
  */
 export function MessageWords({ messages, whole = false, onClose }: { messages: Pick<ChatMessage, "body" | "lang">[]; whole?: boolean; onClose: () => void }) {
@@ -50,8 +49,8 @@ export function MessageWords({ messages, whole = false, onClose }: { messages: P
   const [result, setResult] = useState<ExtractResult | null>(null);
   const [error, setError] = useState(false);
   const [round, setRound] = useState(0);
-  // Einordnung „neu“ oder „bekannt“ gilt für den Moment des Öffnens: Beim Hinzufügen bleibt jede Zeile an ihrem Platz.
-  const [known, setKnown] = useState<ReadonlySet<number>>(new Set());
+  // Die Einordnung (neu, kennengelernt, bekannt) gilt für den Moment des Öffnens: Beim Hinzufügen bleibt jede Zeile an ihrem Platz.
+  const [stages, setStages] = useState<ReadonlyMap<number, WordStage>>(new Map());
   useEffect(() => {
     let live = true;
     setResult(null);
@@ -61,7 +60,7 @@ export function MessageWords({ messages, whole = false, onClose }: { messages: P
       .then((r) => {
         if (!live) return;
         const now = collections.cards.toArray as CardRow[];
-        setKnown(new Set(r.matches.filter((m) => findCard(now, lang, m.lemma, m.id)).map((m) => m.id)));
+        setStages(new Map(r.matches.map((m) => [m.id, wordStage(findCard(now, lang, m.lemma, m.id))])));
         setResult(whole ? { ...r, matches: [...r.matches].sort((a, b) => (a.frequencyRank || 1e9) - (b.frequencyRank || 1e9)) } : r);
       })
       .catch(() => live && setError(true));
@@ -70,11 +69,13 @@ export function MessageWords({ messages, whole = false, onClose }: { messages: P
     };
   }, [lang, text, native, whole, round, collections]);
 
-  const fresh = result?.matches.filter((m) => !known.has(m.id)) ?? [];
-  const familiar = result?.matches.filter((m) => known.has(m.id)) ?? [];
+  const fresh = result?.matches.filter((m) => stages.get(m.id) === "new") ?? [];
+  const met = result?.matches.filter((m) => stages.get(m.id) === "met") ?? [];
+  const familiar = result?.matches.filter((m) => stages.get(m.id) !== "new" && stages.get(m.id) !== "met") ?? [];
   const unknown = (result?.unknown ?? []).slice(0, MAX_UNKNOWN);
-  const open = fresh.filter((m) => !findCard(cards, lang, m.lemma, m.id));
-  const notNoted = open.filter((m) => !findTodo(todos, lang, { lemma: m.lemma, lexemeId: m.id }));
+  // Kennenlernen nur für komplett Neues – auch wenn es schon auf der Lernliste steht.
+  const open = fresh.filter((m) => wordStage(findCard(cards, lang, m.lemma, m.id)) === "new");
+  const notNoted = open.filter((m) => !findCard(cards, lang, m.lemma, m.id) && !findTodo(todos, lang, { lemma: m.lemma, lexemeId: m.id }));
   const contextOf = (m: LexemeSummary) => {
     const form = result?.forms?.[m.id]?.[0]?.form ?? m.lemma;
     return messages.find((x) => x.body.includes(form))?.body;
@@ -108,8 +109,8 @@ export function MessageWords({ messages, whole = false, onClose }: { messages: P
             </>
           }
           action={
-            card ? <CardState>{STATUS_LABEL[card.status]}</CardState> : (
-              <button type="button" aria-label={t("{word} lernen", { word: m.lemma })} onClick={() => addCardFromLexeme(collections, m, lang, "chat", native)}><IconPlus size={15} aria-hidden /> {t("Lernliste")}</button>
+            card ? <StageMark stage={wordStage(card)} listed /> : (
+              <AddButton onClick={() => addCardFromLexeme(collections, m, lang, "chat", native)} label={t("Lernliste")} name={t("{word} lernen", { word: m.lemma })} />
             )
           }
         />
@@ -151,10 +152,16 @@ export function MessageWords({ messages, whole = false, onClose }: { messages: P
               <ul className="list">{fresh.map(row)}</ul>
             </section>
           )}
-          {fresh.length === 0 && <Empty>{familiar.length > 0 ? t("Alle Wörter stehen schon in deinem Wortschatz.") : t("Keine Wörter auf {lang} gefunden.", { lang: langName(lang) })}</Empty>}
+          {fresh.length === 0 && <Empty>{familiar.length + met.length > 0 ? t("Keine komplett neuen Wörter.") : t("Keine Wörter auf {lang} gefunden.", { lang: langName(lang) })}</Empty>}
+          {met.length > 0 && (
+            <section className="stack">
+              <div className="word-section"><h2>{t("Kennengelernt, noch nicht gelernt")} <span className="muted small">{num(met.length)}</span></h2></div>
+              <ul className="list">{met.map(row)}</ul>
+            </section>
+          )}
           {familiar.length > 0 && (
-            <details open={fresh.length === 0}>
-              <summary>{t("Schon in deinem Wortschatz ({n})", { n: familiar.length })}</summary>
+            <details open={fresh.length + met.length === 0}>
+              <summary>{t("Schon bekannt oder in Arbeit ({n})", { n: familiar.length })}</summary>
               <ul className="list">{familiar.map(row)}</ul>
             </details>
           )}
@@ -169,7 +176,7 @@ export function MessageWords({ messages, whole = false, onClose }: { messages: P
                       <WordRow
                         lemma={w} lang={lang} star={<StarButton card={card} word={w} onAdd={() => addOwnWord(collections, { lang, lemma: w, origin: "chat", native })} />}
                         onOpen={() => peek?.({ lang, word: w, parts: [{ text: w }] })}
-                        action={card ? <CardState>{STATUS_LABEL[card.status]}</CardState> : <button type="button" onClick={() => peek?.({ lang, word: w, parts: [{ text: w }] })}>{t("Eintragen")}</button>}
+                        action={card ? <StageMark stage={wordStage(card)} listed /> : <button type="button" onClick={() => peek?.({ lang, word: w, parts: [{ text: w }] })}>{t("Eintragen")}</button>}
                       />
                     </li>
                   );

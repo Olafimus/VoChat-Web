@@ -7,7 +7,7 @@ import { langName, num, t, tn } from "../lib/i18n";
 import { LangCard, useLangPlans } from "../components/LangCard";
 import { NextSteps } from "../components/NextSteps";
 import { PageHeader } from "../components/PageHeader";
-import { IconBack, IconCards, IconCollections, IconGrammar, IconLanguages, IconPaths, IconStats, IconStreak, IconTarget, IconTodo, IconVocab } from "../components/icons";
+import { IconCards, IconCollections, IconGrammar, IconLanguages, IconPaths, IconStats, IconStreak, IconTarget, IconTodo, IconVocab } from "../components/icons";
 import { GoalsSection } from "./HomePage";
 import { IgnoredNote, Tile, WordGroupTiles } from "./StatsPage";
 
@@ -42,8 +42,8 @@ function LangDetail({ lang }: { lang: LangCode }) {
   const pct = (x: number) => t("{n} %", { n: Math.round(x * 100) });
   return (
     <div className="stack lang-page">
-      <Link to="/" className="small icon-line lang-back"><IconBack size={15} className="flip-rtl" aria-hidden /> {t("Alle Sprachen")}</Link>
       <PageHeader
+        back="/"
         icon={<IconLanguages size={22} />}
         title={langName(lang)}
         subtitle={[tn(total, "{n} Wörter", "{n} Wörter"), targetCefr && t("Ziel {value}", { value: targetCefr })].filter(Boolean).join(" · ")}

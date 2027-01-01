@@ -58,8 +58,26 @@ async function run(browser, vp, scheme) {
   await page.waitForTimeout(500);
   await shot("1-chat");
   await fits("Chat");
-  const metas = (await page.locator(".msg .msg-meta").allInnerTexts()).map((x) => x.split("·")[0].trim());
-  check(/Persisch/.test(metas[0]) && !/Deutsch/.test(metas[1]) && /Englisch/.test(metas[2]) && /Spanisch/.test(metas[3]), `${n}: Sprache je Nachricht: ${metas.join(" | ")}`);
+  // Die Sprache steht nicht mehr in der Blase, sondern im Detail-Fenster (Rechtsklick bzw. langes Drücken)
+  const details = async (msg) => {
+    await msg.scrollIntoViewIfNeeded();
+    await msg.locator(".bubble").click({ button: "right", position: { x: 6, y: 6 } });
+    await page.locator(".msg-details").waitFor();
+  };
+  const closeDetails = async () => {
+    await page.keyboard.press("Escape");
+    await page.locator(".msg-details").waitFor({ state: "detached" });
+  };
+  const langOf = async (msg) => {
+    await details(msg);
+    const text = await page.locator(".msg-details .msg-facts").innerText();
+    await closeDetails();
+    return (text.match(/Sprache\s+(\S+)/) ?? [])[1] ?? "";
+  };
+  const metas = [];
+  for (let i = 0; i < 4; i++) metas.push(await langOf(page.locator(".msg").nth(i)));
+  check(/Persisch/.test(metas[0]) && /Deutsch/.test(metas[1]) && /Englisch/.test(metas[2]) && /Spanisch/.test(metas[3]), `${n}: Sprache je Nachricht: ${metas.join(" | ")}`);
+  check(!(await page.evaluate(() => document.activeElement?.tagName === "TEXTAREA")) || !vp.hasTouch, `${n}: auf Touch-Geräten keine Tastatur beim Öffnen`);
 
   // Kontrast aller Texte in den Blasen gegen die eigene Fläche
   const contrast = await page.evaluate(() => {
@@ -98,7 +116,8 @@ async function run(browser, vp, scheme) {
   await page.keyboard.press("Escape");
 
   // Wörter des ganzen Chats, Sprache wählbar
-  await page.getByRole("button", { name: "Neue Wörter in diesem Chat" }).click();
+  await page.getByRole("button", { name: "Chat-Menü" }).click();
+  await dialog().getByRole("button", { name: "Neue Wörter in diesem Chat" }).click();
   await dialog().getByText("Neu für dich").waitFor();
   const langs = await dialog().locator(".lang-chips button").allInnerTexts();
   await shot("3-woerter");
@@ -118,11 +137,11 @@ async function run(browser, vp, scheme) {
   await page.getByRole("button", { name: "Wort suchen", exact: true }).last().click();
   const input = dialog().getByRole("searchbox");
   await input.fill("Wasser");
-  await dialog().getByRole("button", { name: /^آب:/ }).first().waitFor().catch(async (e) => { await shot("fehler"); console.log(await dialog().innerText()); throw e; });
+  await dialog().getByRole("button", { name: "„آب“ einfügen" }).first().waitFor().catch(async (e) => { await shot("fehler"); console.log(await dialog().innerText()); throw e; });
   await page.waitForTimeout(500);
   await shot("4-suche");
   await fits("Wortsuche");
-  await dialog().getByRole("button", { name: /^آب:/ }).first().click();
+  await dialog().getByRole("button", { name: "„آب“ einfügen" }).first().click();
   check(/^من می‌خواهم آب/.test(await box.inputValue()), `${n}: eingefügt: „${await box.inputValue()}“`);
   await page.locator(".composer-picked").waitFor();
   await shot("5-eingefuegt");
@@ -135,7 +154,7 @@ async function run(browser, vp, scheme) {
   await page.locator(".composer-picked").waitFor({ state: "detached" }); // beim Kennenlernen kommt das Wort auf die Lernliste
   await page.getByRole("button", { name: "Wort suchen", exact: true }).last().click();
   await dialog().getByRole("searchbox").fill("Brot");
-  await dialog().getByRole("button", { name: /^نان:/ }).first().click();
+  await dialog().getByRole("button", { name: "„نان“ einfügen" }).first().click();
   await page.locator(".composer-picked").getByRole("button", { name: "Lernliste" }).click();
   check(/^من می‌خواهم آب نان/.test(await box.inputValue()) && (await page.locator(".composer-picked").count()) === 0, `${n}: Entwurf bleibt, Wort ist auf der Lernliste`);
   await page.getByRole("button", { name: "Senden", exact: true }).click();
@@ -152,23 +171,24 @@ async function run(browser, vp, scheme) {
   // Korrektur übernehmen, Sprache von Hand
   const mine = page.locator(".msg.mine", { hasText: "Ayer yo comer" });
   const more = async (msg, name) => {
-    await msg.scrollIntoViewIfNeeded();
-    await msg.locator(".msg-more").click({ force: true });
-    await page.getByRole("menuitem", { name }).click();
+    await details(msg);
+    await page.locator(".msg-details").getByRole("button", { name }).click();
   };
   await more(mine, "Korrektur übernehmen");
   await page.locator(".msg.mine", { hasText: "Ayer comí paella" }).waitFor();
   check((await page.locator(".msg-correction").count()) === 0, `${n}: Korrektur übernommen`);
   const german = page.locator(".msg.mine", { hasText: "Ich habe es heute" });
-  await more(german, /^Sprache:/);
+  await more(german, "Ändern");
   await page.locator(".msg-langs").waitFor();
   await shot("7-sprache");
   await fits("Sprache wählen");
   await page.locator(".msg-langs button", { hasText: "Englisch" }).click();
   await page.waitForTimeout(500);
-  check(/Englisch/.test(await german.locator(".msg-meta").innerText()), `${n}: Sprache von Hand geändert`);
-  await more(german, /^Sprache:/);
+  await closeDetails();
+  check(/Englisch/.test(await langOf(german)), `${n}: Sprache von Hand geändert`);
+  await more(german, "Ändern");
   await page.locator(".msg-langs button", { hasText: "Automatisch" }).click();
+  await closeDetails();
 
   // Ben korrigiert: kommt live an
   const last = (await call(`/conversations/${conv}/messages?limit=1`, ben.token, undefined, "GET"))[0];

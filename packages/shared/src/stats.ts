@@ -12,6 +12,8 @@ export interface StatsCard {
   stability: number;
   lastReviewAt: number | null;
   ignored?: boolean;
+  /** Vorgestellt (Kennenlernen), auch ohne je abgefragt worden zu sein. */
+  introducedAt?: number | null;
   /** Favorit: gilt erst später als sicher, siehe `isSafe`. */
   starred?: boolean;
   resetAt?: number | null;
@@ -40,10 +42,14 @@ export interface LearningStats {
   /** Karten, die sicher sitzen (`isSafe`: mehrfach gewusst, stabil, Erinnerung jetzt ≥ 90 %) bzw. unter 70 % gefährdet sind. */
   safeNow: number;
   atRisk: number;
-  /** Gelernt, aber weder sicher noch gefährdet. Mit `safeNow`, `atRisk` und `untouched` steht jede nicht ignorierte Karte in genau einer Gruppe. */
+  /** Gelernt, aber weder sicher noch gefährdet. Mit `safeNow`, `atRisk`, `met` und `fresh` steht jede nicht ignorierte Karte in genau einer Gruppe. */
   building: number;
-  /** Noch nie abgefragt. */
+  /** Noch nie abgefragt (`met` + `fresh`). */
   untouched: number;
+  /** Nur kennengelernt, noch nie abgefragt. */
+  met: number;
+  /** Komplett neu: weder vorgestellt noch abgefragt. */
+  fresh: number;
   /** Echte Behaltensquote: Antworten nach mindestens einem Tag Pause. */
   retention: { rate: number | null; n: number };
   /** Antworten am selben Tag (z. B. nach einem Fehler) – zählen wenig für das Langzeitgedächtnis. */
@@ -78,6 +84,7 @@ export function computeStats(cards: StatsCard[], reviews: StatsReview[], now: nu
   let atRisk = 0;
   let building = 0;
   let untouched = 0;
+  let met = 0;
   const stabilities: number[] = [];
   let retRight = 0;
   let retN = 0;
@@ -98,7 +105,10 @@ export function computeStats(cards: StatsCard[], reviews: StatsReview[], now: nu
       else if (r < 0.7) atRisk++;
       else building++;
       stabilities.push(c.stability);
-    } else untouched++;
+    } else {
+      untouched++;
+      if (c.introducedAt) met++;
+    }
     const history = (byCard.get(c.id) ?? []).filter((r) => !c.resetAt || r.at >= c.resetAt);
     const real = history.filter((r) => !r.manual);
     // Vorhersage vor jeder echten Antwort mit dem Zustand aus allen vorherigen Antworten
@@ -156,6 +166,8 @@ export function computeStats(cards: StatsCard[], reviews: StatsReview[], now: nu
     atRisk,
     building,
     untouched,
+    met,
+    fresh: untouched - met,
     retention: { rate: retN ? retRight / retN : null, n: retN },
     sameDay: { rate: sameN ? sameRight / sameN : null, n: sameN },
     calibration: BINS.map(([, , label], i) => ({

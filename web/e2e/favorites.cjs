@@ -51,7 +51,7 @@ async function run(browser, vp) {
   const height = (await rows.nth(1).boundingBox()).height;
   await rows.nth(1).locator(".star-btn").click();
   await rows.nth(1).locator(".star-btn[aria-pressed=true]").waitFor();
-  await rows.nth(1).locator(".wr-state").waitFor();
+  await rows.nth(1).locator(".stage").waitFor();
   assert(Math.abs((await rows.nth(1).boundingBox()).height - height) < 1, `${n}: Zeile springt beim Merken nicht`);
   await rows.nth(3).locator(".wr-action button").click();
   await rows.nth(4).locator(".wr-action button").click();

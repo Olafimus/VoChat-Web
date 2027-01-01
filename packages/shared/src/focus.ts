@@ -1,5 +1,7 @@
 import type { CoverageItem } from "./coverage.js";
 import { lemmaKey } from "./keys.js";
+import type { CardStatus } from "./memory.js";
+import { STAGE_ORDER, wordStage } from "./wordStage.js";
 
 /**
  * Eine bestimmte Wortliste lernen (Sammlung, Lernpfad-Schritt, Niveau) – ausdrücklich gewählt und deshalb
@@ -15,6 +17,8 @@ export interface FocusCard {
   lastReviewAt?: number | null;
   ignored?: boolean;
   deleted: boolean;
+  status?: CardStatus;
+  introducedAt?: number | null;
 }
 
 export interface FocusEntry<T, C> {
@@ -31,29 +35,39 @@ export const focusKey = (item: CoverageItem): string => (item.lexemeId ? `id:${i
 /**
  * Wörter der Liste in Lernreihenfolge: erst fällige, dann neue (in Listenreihenfolge), zuletzt bereits gelernte,
  * die noch nicht fällig sind. Ignorierte Wörter bleiben draußen, ebenso die in dieser Sitzung schon geübten (`done`).
+ * `stage`: nur komplett neue bzw. nur kennengelernte, noch nie abgefragte Wörter.
  */
-export function focusEntries<T extends CoverageItem, C extends FocusCard>(items: T[], cards: C[], now: number, done: ReadonlySet<string> = new Set()): FocusEntry<T, C>[] {
-  const byId = new Map<number, C>();
-  const byKey = new Map<string, C>();
-  const put = <K>(map: Map<K, C>, key: K, card: C) => {
-    const old = map.get(key);
-    // Bei doppelten Karten zählt die, mit der schon gelernt wurde.
-    if (!old || (!old.lastReviewAt && card.lastReviewAt)) map.set(key, card);
+export function focusEntries<T extends CoverageItem, C extends FocusCard>(items: T[], cards: C[], now: number, done: ReadonlySet<string> = new Set(), stage?: "new" | "met"): FocusEntry<T, C>[] {
+  const byId = new Map<number, C[]>();
+  const byKey = new Map<string, C[]>();
+  const put = <K>(map: Map<K, C[]>, key: K, card: C) => {
+    const list = map.get(key);
+    if (list) list.push(card);
+    else map.set(key, [card]);
   };
   for (const c of cards) {
     if (c.deleted) continue;
     if (c.lexemeId) put(byId, c.lexemeId, c);
     put(byKey, `${c.lang}:${lemmaKey(c.lemma)}`, c);
   }
+  const stageOf = (c: C | null) => wordStage(c && { ...c, status: c.status ?? "new" });
+  // Dieselbe Regel wie `cardLookup` im Web: Bei doppelten Karten zählt die am weitesten gelernte.
+  const best = (list: C[]) => list.reduce<C | null>((a, c) => (!a || STAGE_ORDER[stageOf(c)] > STAGE_ORDER[stageOf(a)] ? c : a), null);
+  const find = (item: T): C | null => {
+    const spelled = byKey.get(`${item.lang}:${lemmaKey(item.lemma)}`) ?? [];
+    // Gleich geschriebene andere Wörter (eigene Lexem-ID) zählen nur, wenn es zu diesem Eintrag keine Karte gibt.
+    const same = item.lexemeId ? [...(byId.get(item.lexemeId) ?? []), ...spelled.filter((c) => !c.lexemeId)] : [];
+    return best(same) ?? best(spelled);
+  };
   const groups: Record<FocusEntry<T, C>["kind"], FocusEntry<T, C>[]> = { due: [], new: [], ahead: [] };
   const seen = new Set<string>();
   for (const item of items) {
-    const card = (item.lexemeId ? byId.get(item.lexemeId) : undefined) ?? byKey.get(`${item.lang}:${lemmaKey(item.lemma)}`) ?? null;
+    const card = find(item);
     const key = focusKey(item);
     const once = card ? `card:${card.id}` : key;
     if (seen.has(once) || card?.ignored) continue;
     seen.add(once);
-    if (done.has(key)) continue;
+    if (done.has(key) || (stage && stageOf(card) !== stage)) continue;
     const kind = !card?.lastReviewAt ? "new" : card.dueAt <= now ? "due" : "ahead";
     groups[kind].push({ key, item, card, kind });
   }

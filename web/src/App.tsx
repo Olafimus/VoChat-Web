@@ -12,6 +12,7 @@ import { ProfilePage } from "./pages/ProfilePage";
 import { ScanPage } from "./pages/ScanPage";
 import { StatsPage } from "./pages/StatsPage";
 import { UsagePage } from "./pages/UsagePage";
+import { UnknownWordsPage } from "./pages/UnknownWordsPage";
 import { HomePage } from "./pages/HomePage";
 import { LangPage } from "./pages/LangPage";
 import { ChatsPage } from "./pages/ChatsPage";
@@ -62,6 +63,7 @@ export function App() {
           <Route path="scan" element={<ScanPage />} />
           <Route path="stats" element={<StatsPage />} />
           <Route path="usage" element={<UsagePage />} />
+          <Route path="usage/unknown" element={<UnknownWordsPage />} />
           <Route path="goals" element={<GoalsPage />} />
           <Route path="notes" element={<NotesPage />} />
           <Route path="notes/:id" element={<NotesPage />} />

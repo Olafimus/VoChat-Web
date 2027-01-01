@@ -13,7 +13,6 @@
   "Zurück zu den Chats": "Back to chats",
   "Assistent": "Assistant",
   "Muttersprache: {code}": "Native language: {code}",
-  "Hallo {name}! Schreib ein Wort oder eine Wendung auf {language} – ich zeige dir Bedeutungen, Beispiele und das Niveau. Ganze Sätze kannst du mit „Wörter extrahieren“ durchsuchen.": "Hello {name}! Type a word or phrase in {language} – I will show you meanings, examples and the level. You can search whole sentences with “Extract words”.",
   "Nachricht korrigieren": "Correct message",
   "Speichern": "Save",
   "Abbrechen": "Cancel",
@@ -38,17 +37,13 @@
   "Chats": "Chats",
   "Chat": "Chat",
   "Gruppe": "Group",
-  "Wörterbuch-Assistent": "Dictionary assistant",
-  "Nachschlagen, Texte auswerten, eigene Sätze korrigieren": "Look up words, analyse texts, correct your own sentences",
   "Du: {text}": "You: {text}",
   "Noch keine Nachrichten": "No messages yet",
   "{n} ungelesen": "{n} unread",
-  "Chats mit Freunden brauchen ein {account}. Der Wörterbuch-Assistent funktioniert auch ohne.": "Chats with friends need an {account}. The dictionary assistant works without one.",
   "Konto": "account",
   "Offline – die Chat-Liste wird geladen, sobald du verbunden bist.": "Offline – the chat list loads once you are connected.",
   "Chat konnte nicht geöffnet werden.": "Could not open the chat.",
   "Gruppe konnte nicht erstellt werden.": "Could not create the group.",
-  "Chat mit …": "Chat with …",
   "Neue Gruppe": "New group",
   "Schließen": "Close",
   "Name der Gruppe": "Group name",
@@ -223,15 +218,6 @@
   "Zulassen": "Allow",
   "Profil nicht gefunden.": "Profile not found.",
   "privates Profil": "private profile",
-  "{n} Follower": {
-    "one": "{n} follower",
-    "other": "{n} followers"
-  },
-  "{n} folgt": "{n} following",
-  "{n} geteilte Sammlungen": {
-    "one": "{n} shared collection",
-    "other": "{n} shared collections"
-  },
   "{n} verifizierte Beiträge": {
     "one": "{n} verified contribution",
     "other": "{n} verified contributions"
@@ -240,7 +226,6 @@
     "one": "{n} point",
     "other": "{n} points"
   },
-  "Lernfortschritt: {known} bekannt · {learning} in Arbeit": "Progress: {known} known · {learning} in progress",
   "Entfolgen": "Unfollow",
   "Follow angefragt": "Follow requested",
   "Freundschaft beenden": "End friendship",
@@ -274,7 +259,6 @@
   "Challenge nicht verfügbar.": "Challenge not available.",
   "Zurück": "Back",
   "Punkte: bekanntes Challenge-Wort 10, richtige Antwort zu einem Challenge-Wort 1. Teilnehmende sehen den Fortschritt bei diesen Wörtern.": "Points: a known challenge word 10, a correct answer on a challenge word 1. Participants see the progress on these words.",
-  "Du kennst {known} von {total} · {learning} in Arbeit": "You know {known} of {total} · {learning} in progress",
   "Verlassen": "Leave",
   "Rangliste": "Leaderboard",
   "Name": "Name",
@@ -363,8 +347,6 @@
   "Dein Vorschlag wurde abgelehnt": "Your suggestion was rejected",
   "Diese Person nimmt nur Nachrichten von Freunden an.": "This person only accepts messages from friends.",
   "Du hast heute schon viele neue Chats begonnen. Morgen geht es weiter.": "You have started many new chats today. Try again tomorrow.",
-  "Mit anderen schreiben, korrigieren, Wörter sammeln": "Write with others, correct each other, collect words",
-  "Noch keine Chats. Starte einen über „+ Chat“.": "No chats yet. Start one with “+ Chat”.",
   "Leute suchen …": "Find people …",
   "Niemand gefunden, der Nachrichten annimmt.": "Found nobody who accepts messages.",
   "Expertenprüfung": "Expert review",

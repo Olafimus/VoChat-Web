@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
 import {
@@ -28,9 +28,10 @@ import {
   type PlanItem,
   type PlannerSettings,
   wordRomaji,
+  wordStage,
 } from "@vochat/shared";
 import { useSession } from "../session";
-import { useActiveLang } from "../lib/lang";
+import { GRAMMAR_LESSONS, setActiveLang, useActiveLang } from "../lib/lang";
 import { addGloss, allGlosses, cardGlossLang, learnGlosses, foreignGlossLang, markIntroduced, markKnown, recordAnswer, setIgnored } from "../lib/cards";
 import { createFocus, readFocus, saveFocus } from "../lib/focus";
 import { langName, num, t, tn, tx, uiLocale } from "../lib/i18n";
@@ -50,12 +51,12 @@ import { useDisplay, writeDisplay } from "../lib/display";
 import { playPronunciation } from "../lib/audio";
 import { judgeWord, kanaReading } from "../lib/kana";
 import { otherRightWord } from "../lib/synonyms";
-import { IconCheck, IconMore, IconFlame, IconLanguages, IconSettings, IconStats } from "../components/icons";
+import { IconBack, IconCheck, IconMore, IconFlame, IconLanguages, IconSettings, IconStats } from "../components/icons";
 import { NextSteps } from "../components/NextSteps";
 import { PageHeader } from "../components/PageHeader";
 import { IconCards } from "../components/icons";
 import { FormTask } from "../components/forms/FormTask";
-import { introduceForm, prefetchCandidates, recordFormAnswer, slotsFor, toFormCard, useFormRows } from "../lib/forms";
+import { introduceForm, prefetchCandidates, recordFormAnswer, slotsFor, toFormCard, useDueForms, useFormRows } from "../lib/forms";
 
 const DIR_HINT: Record<DirectionPref, string> = {
   auto: t("Neue Wörter erst erkennen, bei Wiederholungen auch andersherum – je nachdem, welche Richtung schwächer ist"),
@@ -82,20 +83,44 @@ type Entry = { id: string; card: CardRow; form?: FormItem; slot?: GrammarSlot };
 /**
  * Lernseite: drei Formate. Was drankommt, entscheidet der Planer (Gedächtnismodell + Wichtigkeit);
  * jede Karte zeigt auf Wunsch, warum sie jetzt dran ist.
- * Mit `?list=<id>` läuft stattdessen genau die gewählte Liste (lib/focus.ts), ohne Tageslimit.
+ * Mit `?list=<id>` läuft stattdessen genau die gewählte Liste (lib/focus.ts), ohne Tageslimit; ist sie nicht mehr da,
+ * wird das gesagt – nie still etwas anderes gezeigt. `?mode=intro` stellt nur vor, `?mode=forms` fragt nur Formen ab.
  */
 export function LearnPage() {
   const { collections, user } = useSession();
   const settings = useLearningSettings();
-  const [lang] = useActiveLang();
+  const [activeLang, , learning] = useActiveLang();
   const [params] = useSearchParams();
   const listId = params.get("list");
   const navigate = useNavigate();
-  const stored = readFocus(listId);
-  // Andere Sprache gewählt: zurück zum normalen Lernplan.
-  const focus = stored?.lang === lang ? stored : null;
+  const location = useLocation();
+  const focus = readFocus(listId);
+  const missing = !!listId && !focus;
+  // Die Sprache der Liste gilt; so ist auch im ersten Bild nie etwas aus der anderen Sprache zu sehen.
+  const lang = focus?.lang ?? activeLang;
+  // Beim Öffnen die Kopfzeile auf die Sprache der Liste stellen. Wählt man dort danach eine andere, die Liste verlassen.
+  const seenLang = useRef<{ list: string; active: LangCode } | null>(null);
+  useEffect(() => {
+    if (!focus) {
+      seenLang.current = null;
+      return;
+    }
+    if (seenLang.current?.list !== focus.id) {
+      seenLang.current = { list: focus.id, active: activeLang };
+      if (activeLang !== focus.lang && learning.includes(focus.lang)) setActiveLang(focus.lang);
+    } else if (seenLang.current.active !== activeLang) {
+      seenLang.current.active = activeLang;
+      if (activeLang !== focus.lang) navigate("/learn", { replace: true });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [focus?.id, activeLang]);
+  const formsMode = !listId && params.get("mode") === "forms";
   // Reine Kennenlern-Runde: nur vorstellen, nichts abfragen.
-  const introOnly = focus ? focus.mode === "intro" : params.get("mode") === "intro";
+  const introOnly = focus ? focus.mode === "intro" : !listId && params.get("mode") === "intro";
+  /** In dieser Sitzung übersprungene Karten bzw. Formen: beim nächsten Block zuletzt. */
+  const skippedIds = useRef(new Set<string>());
+  const deferSkipped = <T,>(list: T[], id: (x: T) => string): T[] =>
+    [...list].sort((a, b) => Number(skippedIds.current.has(id(a))) - Number(skippedIds.current.has(id(b))));
   /** In dieser Runde kennengelernte Karten. */
   const [introduced, setIntroduced] = useState<string[]>([]);
   /** Kennung des Listenworts je Karte dieser Runde. */
@@ -139,18 +164,22 @@ export function LearnPage() {
   const attempt = useRef(0);
   const inputRef = useRef<HTMLInputElement>(null);
   const [score, setScore] = useState({ right: 0, wrong: 0 });
+  /** Übersprungen: weder gewertet noch gespeichert. */
+  const [skipped, setSkipped] = useState(0);
+  /** Bei welcher Karte die Lösung schon zu sehen ist (dann gibt es nichts mehr zu überspringen). */
+  const [solvedAt, setSolvedAt] = useState(-1);
   const [streak, setStreak] = useState(0);
   const [bestStreak, setBestStreak] = useState(0);
   const [total, setTotal] = useState(0);
   const [feedback, setFeedback] = useState<"right" | "wrong" | null>(null);
   const [sessionKey, setSessionKey] = useState(0);
   // Welche Runde aufgebaut ist: bis dahin kein Abschlussbildschirm der vorigen (oder leeren) Runde.
-  const roundId = `${lang}|${focus?.id}|${introOnly}|${sessionKey}`;
+  const roundId = `${lang}|${focus?.id}|${introOnly}|${formsMode}|${sessionKey}`;
   const [built, setBuilt] = useState("");
   // Wunsch für die nächste Runde: weitere neue Wörter über das Tageslimit hinaus oder (wenn nichts fällig ist) Wiederholungen vorziehen.
   const nextRound = useRef<"more" | "ahead" | null>(null);
   // Von der Startseite, obwohl nichts fällig ist: erst die Auswahl zeigen, auch wenn noch Formen anstehen.
-  const [choosing, setChoosing] = useState(!!(useLocation().state as { choose?: boolean } | null)?.choose);
+  const [choosing, setChoosing] = useState(!!(location.state as { choose?: boolean } | null)?.choose);
   const startRound = (round: "more" | "ahead") => {
     nextRound.current = round;
     setChoosing(false);
@@ -161,19 +190,24 @@ export function LearnPage() {
   // Formen in der Warteschlange, nach Zeilen-ID; alle anderen Einträge sind Karten-IDs.
   const [formItems, setFormItems] = useState<Record<string, FormItem>>({});
   const [formsPending, setFormsPending] = useState(false);
+  /** Formentraining: Neue Formen ließen sich nicht abrufen. */
+  const [formsFailed, setFormsFailed] = useState(false);
   const formRows = useFormRows(lang);
+  const formStats = useDueForms(lang);
 
   const langCards = useMemo(() => cards.filter((c) => !c.deleted && c.lang === lang), [cards, lang]);
   const freshLeft = useMemo(() => langCards.filter((c) => !c.ignored && (c.status === "new" || !c.lastReviewAt)).length, [langCards]);
 
   // Aktueller Stand für das Nachladen der Formen (läuft, während schon gelernt wird).
   const latest = useRef({ cards: langCards, rows: formRows, queue, done: 0 });
-  latest.current = { cards: langCards, rows: formRows, queue, done: score.right + score.wrong };
+  latest.current = { cards: langCards, rows: formRows, queue, done: score.right + score.wrong + skipped };
 
   // Warteschlange nur bei Wechsel von Sprache oder Umfang neu aufbauen (nicht bei jeder Änderung).
   useEffect(() => {
     const now = Date.now();
+    if (missing) return;
     if (focus) return startFocusRound(now);
+    if (formsMode) return startFormsRound(now);
     const ids = new Set(langCards.map((c) => c.id));
     const targetCefr = (user.learnLangs.find((l) => l.lang === lang)?.targetCefr ?? null) as Cefr | null;
     const activeOrigins = [...new Set(langCards.map((c) => c.origin).filter((o): o is string => !!o?.startsWith("challenge:")))];
@@ -188,24 +222,25 @@ export function LearnPage() {
     const base = plan();
     const request = nextRound.current;
     nextRound.current = null;
-    let items = scope === "block" ? base.items.slice(0, settings.blockSize) : base.items;
+    let items = scope === "block" ? deferSkipped(base.items, (i) => i.cardId).slice(0, settings.blockSize) : base.items;
     let notes = base.notes;
     if (introOnly) {
       // Ausdrücklich gewählt: die wichtigsten noch nie gesehenen Wörter, ohne Tageslimit und Rückstandsbremse.
       const unmet = new Set(langCards.filter(needsIntro).map((c) => c.id));
       const all = plan({ newPerDay: Number.MAX_SAFE_INTEGER, maxReviewsPerDay: Number.MAX_SAFE_INTEGER });
-      items = all.items.filter((i) => i.kind === "new" && unmet.has(i.cardId)).slice(0, settings.blockSize);
+      items = deferSkipped(all.items.filter((i) => i.kind === "new" && unmet.has(i.cardId)), (i) => i.cardId).slice(0, settings.blockSize);
       notes = [];
     } else if (request === "more") {
       // Ausdrücklich gewünscht: ein weiterer Block neuer Wörter, ohne Tageslimit und Rückstandsbremse.
       const more = plan({ newPerDay: base.newIntroducedToday + settings.blockSize, maxReviewsPerDay: Number.MAX_SAFE_INTEGER });
-      items = more.items.filter((i) => i.kind === "new").slice(0, settings.blockSize);
+      items = deferSkipped(more.items.filter((i) => i.kind === "new"), (i) => i.cardId).slice(0, settings.blockSize);
       notes = [t("{n} zusätzliche neue Wörter – über dein Tageslimit hinaus.", { n: items.length })];
     } else if (request === "ahead" && items.length === 0) {
       // Nichts fällig: die Wörter vorziehen, die als Nächstes fällig würden.
-      items = langCards
-        .filter((c) => !c.ignored && c.status !== "new" && c.lastReviewAt)
-        .sort((a, b) => a.dueAt - b.dueAt)
+      items = deferSkipped(
+        langCards.filter((c) => !c.ignored && c.status !== "new" && c.lastReviewAt).sort((a, b) => a.dueAt - b.dueAt),
+        (c) => c.id,
+      )
         .slice(0, settings.blockSize)
         .map((c) => ({
           cardId: c.id,
@@ -218,11 +253,12 @@ export function LearnPage() {
     }
     // Erst die ausgewählte Portion mischen, damit man nicht die Reihenfolge lernt.
     items = shuffleSession(items);
-    // Formen sitzender Wörter einstreuen; nicht beim ausdrücklichen Wunsch nach neuen Wörtern.
+    // Formen sitzender Wörter einstreuen; nicht beim ausdrücklichen Wunsch nach neuen Wörtern oder beim Kennenlernen.
+    // (Listen-Runden zweigen oben ab: dort kommt nur, was in der Liste steht.)
     const withForms = settings.forms && !introOnly && request !== "more" && slotsFor(lang).length > 0;
     const size = scope === "block" ? settings.blockSize : Number.POSITIVE_INFINITY;
     const newWords = new Set(items.filter((i) => i.kind === "new").map((i) => i.cardId));
-    const due = withForms ? dueForms(langCards.map(toFormCard), formRows, now) : [];
+    const due = withForms ? deferSkipped(dueForms(langCards.map(toFormCard), formRows, now), (f) => f.id) : [];
     const first = mixForms(items.map((i) => i.cardId), due.map((f) => f.id), size, (id) => newWords.has(id));
     setQueue(first);
     setFormItems(Object.fromEntries(due.map((f) => [f.id, f])));
@@ -240,7 +276,7 @@ export function LearnPage() {
         const fresh = unlockable(nowCards.map(toFormCard), rows, slotsFor(lang), found, {
           newPerDay: settings.newFormsPerDay,
           today: startOfToday(),
-        }).filter((f) => !open.includes(f.id));
+        }).filter((f) => !open.includes(f.id) && !skippedIds.current.has(f.id));
         if (fresh.length === 0) return;
         const known = new Set([...due, ...fresh].map((f) => f.id));
         const mixed = mixForms(
@@ -261,13 +297,14 @@ export function LearnPage() {
       alive = false;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [lang, focus ? null : scope, focus?.id, introOnly, sessionKey]);
+  }, [lang, focus ? null : scope, focus?.id, introOnly, formsMode, missing, sessionKey]);
 
   function beginRound(items: PlanItem[], notes: string[], size: number) {
     setPlanInfo(Object.fromEntries(items.map((i) => [i.cardId, i])));
     setPlanNotes(notes);
     setTotal(size);
     setScore({ right: 0, wrong: 0 });
+    setSkipped(0);
     setStreak(0);
     setBestStreak(0);
     setFeedback(null);
@@ -281,8 +318,11 @@ export function LearnPage() {
     if (!focus) return;
     // Direkt aus dem Speicher statt aus der Anzeige: Beim doppelten Effekt-Lauf (StrictMode) sind neue Karten schon da.
     const current = (collections.cards.toArray as CardRow[]).filter((c) => c.lang === lang);
-    const entries = focusEntries(focus.items, current, now, new Set(focus.done))
+    const passed = focus.skipped ?? [];
+    const entries = focusEntries(focus.items, current, now, new Set(focus.done), focus.stage)
       .filter((e) => !introOnly || !e.card || needsIntro(e.card))
+      // Übersprungene zuletzt, damit der nächste Block nicht dieselben sofort wieder bringt.
+      .sort((a, b) => passed.indexOf(a.key) - passed.indexOf(b.key))
       .slice(0, focus.block ?? undefined);
     focusKeys.current = new Map();
     // Die Portion ist in Listenreihenfolge geschnitten, abgefragt wird gemischt.
@@ -300,24 +340,58 @@ export function LearnPage() {
     beginRound(items, [], items.length);
   }
 
+  /** Ausdrücklich gewähltes Formentraining: erst fällige, dann neue, ohne Tageslimit – auch wenn „Formen mitlernen“ aus ist. */
+  function startFormsRound(now: number) {
+    const size = settings.blockSize;
+    const due = deferSkipped(dueForms(langCards.map(toFormCard), formRows, now), (f) => f.id).slice(0, size);
+    const search = due.length < size && slotsFor(lang).length > 0;
+    setFormItems(Object.fromEntries(due.map((f) => [f.id, f])));
+    setQueue(due.map((f) => f.id));
+    setTurn((n) => n + 1);
+    setFormsPending(search);
+    setFormsFailed(false);
+    beginRound([], [], due.length);
+    if (!search) return;
+    let alive = true;
+    void prefetchCandidates(langCards, formRows, user.nativeLang as LangCode, {
+      ready: formsActive,
+      maxFetch: size,
+      onError: () => alive && setFormsFailed(true),
+    }).then((found) => {
+      if (!alive) return;
+      setFormsPending(false);
+      const { cards: nowCards, rows } = latest.current;
+      const unlocked = unlockable(nowCards.map(toFormCard), rows, slotsFor(lang), found, { newPerDay: Number.MAX_SAFE_INTEGER, today: startOfToday(), ready: formsActive });
+      const fresh = deferSkipped(unlocked.filter((f) => !due.some((d) => d.id === f.id)), (f) => f.id).slice(0, size - due.length);
+      setFormItems((all) => ({ ...all, ...Object.fromEntries(fresh.map((f) => [f.id, f])) }));
+      setQueue((q) => [...q, ...fresh.map((f) => f.id)]);
+      setTotal((n) => n + fresh.length);
+    });
+    return () => {
+      alive = false;
+    };
+  }
+
   /** Wort der gewählten Liste als geübt merken, damit der nächste Block andere bringt. */
   const markPractised = (id: string) => {
     const key = focusKeys.current.get(id);
     if (focus && key && !focus.done.includes(key)) saveFocus({ ...focus, done: [...focus.done, key] });
   };
   const nextFocusRound = (restart: boolean) => {
-    if (focus && restart) saveFocus({ ...focus, done: [] });
+    if (focus && restart) saveFocus({ ...focus, done: [], skipped: [] });
     setSessionKey((k) => k + 1);
   };
   const focusLeft = focus
-    ? focusEntries(focus.items, langCards, Date.now(), new Set(focus.done)).filter((e) => !introOnly || !e.card || needsIntro(e.card)).length
+    ? focusEntries(focus.items, langCards, Date.now(), new Set(focus.done), focus.stage).filter((e) => !introOnly || !e.card || needsIntro(e.card)).length
     : 0;
   /** Noch nie gesehene Wörter der Sprache. */
   const unmetCount = langCards.filter(needsIntro).length;
+  /** Nur kennengelernt, noch nie abgefragt. */
+  const met = langCards.filter((c) => wordStage(c) === "met");
 
   useEffect(() => {
-    setTotal((n) => Math.max(n, queue.length + score.right + score.wrong));
-  }, [queue.length, score.right, score.wrong]);
+    setTotal((n) => Math.max(n, queue.length + score.right + score.wrong + skipped));
+  }, [queue.length, score.right, score.wrong, skipped]);
 
   const entryFor = (id: string): Entry | null => {
     const form = formItems[id];
@@ -325,7 +399,9 @@ export function LearnPage() {
     if (!card) return null;
     if (!form) return { id, card };
     const slot = slotsFor(lang).find((s) => s.id === form.slot);
-    return slot && settings.forms && formsActive(toFormCard(card)) ? { id, card, form, slot } : null;
+    // Nie in Listen- oder Kennenlern-Runden; im Formentraining auch bei ausgeschaltetem „Formen mitlernen“.
+    const wanted = !focus && !introOnly && (formsMode || settings.forms);
+    return slot && wanted && formsActive(toFormCard(card)) ? { id, card, form, slot } : null;
   };
   const entry = queue.reduce<Entry | null>((found, id) => found ?? entryFor(id), null);
   const current = entry && !entry.form ? entry.card : undefined;
@@ -378,6 +454,7 @@ export function LearnPage() {
     setJudgement(null);
     setSynonyms([]);
     setChecking(false);
+    setSolvedAt(-1);
   };
 
   const dropCurrent = () => {
@@ -443,21 +520,19 @@ export function LearnPage() {
     resetCard();
   };
 
-  /** Genau die eben kennengelernten Wörter abfragen (als eigene Liste). */
-  const quizIntroduced = () => {
-    const items = introduced.flatMap((id) => {
-      const c = langCards.find((x) => x.id === id);
-      return c ? [{ lang: c.lang, lemma: c.lemma, lexemeId: c.lexemeId, gloss: c.gloss, glossLang: c.glossLang, pronunciation: c.pronunciation, cefr: c.cefr, rank: c.rank }] : [];
-    });
-    const next = createFocus({
-      title: focus?.title ?? t("Gerade kennengelernt"),
-      lang,
-      items,
-      block: null,
-      origin: focus?.origin ?? "manual",
-      back: focus?.back ?? "/",
-    });
+  /** Genau diese Karten abfragen (als eigene Liste). */
+  const quiz = (chosen: CardRow[], title: string, block: number | null) => {
+    const items = chosen.map((c) => ({ lang: c.lang as LangCode, lemma: c.lemma, lexemeId: c.lexemeId, gloss: c.gloss, glossLang: c.glossLang, pronunciation: c.pronunciation, cefr: c.cefr, rank: c.rank }));
+    const next = createFocus({ title, lang, items, block, origin: focus?.origin ?? "manual", back: focus?.back ?? "/" });
     navigate(`/learn?list=${next.id}`);
+  };
+  const quizIntroduced = () =>
+    quiz(introduced.flatMap((id) => langCards.find((x) => x.id === id) ?? []), focus?.title ?? t("Gerade kennengelernt"), null);
+  const quizMet = () => quiz(met, t("Kennengelernte Wörter"), met.length > settings.blockSize ? settings.blockSize : null);
+
+  const startForms = () => {
+    setChoosing(false);
+    navigate("/learn?mode=forms", { state: { back: "/learn" } });
   };
 
   const startIntro = () => {
@@ -542,10 +617,25 @@ export function LearnPage() {
     requestAnimationFrame(() => document.querySelector<HTMLElement>(".flashcard [data-next]")?.focus());
   };
   /** Weder richtig noch falsch: nichts protokollieren, in dieser Runde später noch einmal fragen. */
-  const askLater = () => {
-    if (!current) return;
-    const id = current.id;
+  const askLater = (id = current?.id) => {
+    if (!id) return;
     setQueue((q) => later(q, id, randomBetween(4, 7)));
+    setTurn((n) => n + 1);
+    resetCard();
+  };
+
+  /** Nicht werten, nichts speichern, in dieser Runde nicht mehr: Der Termin bleibt. */
+  const skip = () => {
+    if (!entry) return;
+    pauseAuto();
+    pendingCorrect.current = null;
+    const id = entry.id;
+    skippedIds.current.add(id);
+    const key = focusKeys.current.get(id);
+    if (focus && key) saveFocus({ ...focus, skipped: [...(focus.skipped ?? []).filter((k) => k !== key), key] });
+    setSkipped((n) => n + 1);
+    setFeedback(null);
+    setQueue((q) => q.filter((x) => x !== id));
     setTurn((n) => n + 1);
     resetCard();
   };
@@ -609,7 +699,32 @@ export function LearnPage() {
     <Link to="/glyphs" className="small icon-line"><IconLanguages size={15} aria-hidden /> {lang === "ja" ? t("Zeichen lernen (Kana & Kanji)") : t("Buchstaben lernen")}</Link>
   );
 
-  if (langCards.length === 0 && !focus) {
+  /** Kopf der Detailansichten: Zurück-Pfeil und was hier gelernt wird. */
+  const head = (back: string, title: ReactNode, tooltip?: string) => (
+    <div className="learn-head">
+      <Link to={back} className="learn-back" aria-label={t("Zurück")} title={t("Zurück")}><IconBack size={20} className="flip-rtl" aria-hidden /></Link>
+      <span className="learn-focus-title" title={tooltip}>{title}</span>
+    </div>
+  );
+
+  if (missing) {
+    return (
+      <div className="learn">
+        {head("/", <b>{t("Lernen")}</b>)}
+        <div className="card center-card">
+          <h2>{t("Diese Liste ist nicht mehr da")}</h2>
+          <p className="muted">{t("Öffne sie noch einmal dort, wo du sie gestartet hast.")}</p>
+          <div className="row center-row">
+            <Link to="/collections" className="button primary">{t("Zu den Sammlungen")}</Link>
+            <Link to="/paths" className="button">{t("Lernpfad")}</Link>
+            <Link to="/learn" className="button">{t("Normal weiterlernen")}</Link>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (langCards.length === 0 && !focus && !formsMode) {
     return (
       <div className="learn">
         <PageHeader icon={<IconCards size={22} />} title={t("Lernen")} subtitle={t("Der Planer wählt, was jetzt am meisten bringt")} />
@@ -639,28 +754,27 @@ export function LearnPage() {
   const otherGlosses = [...new Set(shownGlosses.slice(1))].filter((g) => g !== mainGloss);
   const nativeCode = user.nativeLang.toUpperCase();
 
+  const answered = score.right + score.wrong;
+  const choose = choosing && !formsMode;
+  const canSkip = built === roundId && !!entry && (!choose || !!focus || introOnly) && solvedAt !== turn && !revealed && !judgement;
+  const skippedLine = skipped > 0 && <p className="muted">{t("{n} übersprungen", { n: skipped })}</p>;
+
   return (
     <div className="learn">
-      {focus && (
-        <div className="learn-focus">
-          <span className="learn-focus-title" title={focus.title}>{tx("Du lernst: {title}", { title: <b>{focus.title}</b> })}</span>
-          <Link to={focus.back} className="small">{t("Beenden")}</Link>
-        </div>
-      )}
-      {!focus && introOnly && (
-        <div className="learn-focus">
-          <span className="learn-focus-title"><b>{t("Neue Wörter kennenlernen")}</b></span>
-          <Link to="/" className="small">{t("Beenden")}</Link>
-        </div>
-      )}
+      {focus && head(focus.back, tx("Nur aus: {title}", { title: <b>{focus.title}</b> }), focus.title)}
+      {!focus && introOnly && head("/", <b>{t("Neue Wörter kennenlernen")}</b>)}
+      {formsMode && head((location.state as { back?: string } | null)?.back ?? "/", <b>{t("Formen lernen")}</b>)}
       {/* Kompakt: eine Zeile mit der aktuellen Einstellung, Details erst auf Tipp. */}
-      {!introOnly && <button className="learn-summary" onClick={() => setShowSettings((v) => !v)} aria-expanded={showSettings}>
-        <span>
-          {dirPref === "auto" ? t("Auto-Richtung") : dirPref === "recognize" ? `${lang.toUpperCase()} → ${nativeCode}` : `${nativeCode} → ${lang.toUpperCase()}`}
-          {" · "}{answer === "draw" ? t("Malen") : typing ? t("Tippen") : t("Karteikarte")}{" · "}{focus ? (focus.block ? t("Block {n}", { n: focus.block }) : t("alle Wörter der Liste")) : scope === "block" ? t("Block {n}", { n: settings.blockSize }) : t("alles für heute")}
-        </span>
-        <IconSettings size={16} aria-hidden />
-      </button>}
+      <div className="learn-toolbar">
+        {!introOnly && <button className="learn-summary" onClick={() => setShowSettings((v) => !v)} aria-expanded={showSettings}>
+          <span>
+            {dirPref === "auto" ? t("Auto-Richtung") : dirPref === "recognize" ? `${lang.toUpperCase()} → ${nativeCode}` : `${nativeCode} → ${lang.toUpperCase()}`}
+            {" · "}{answer === "draw" ? t("Malen") : typing ? t("Tippen") : t("Karteikarte")}{" · "}{focus ? (focus.block ? t("Block {n}", { n: focus.block }) : t("alle Wörter der Liste")) : formsMode || scope === "block" ? t("Block {n}", { n: settings.blockSize }) : t("alles für heute")}
+          </span>
+          <IconSettings size={16} aria-hidden />
+        </button>}
+        <button type="button" className="learn-skip" onClick={skip} style={canSkip ? undefined : { visibility: "hidden" }}>{t("Überspringen")}</button>
+      </div>
       {!introOnly && showSettings && <div className="learn-controls">
         {answer !== "draw" && <div className="segmented three" role="group" aria-label={t("Richtung")}>
           {(["auto", "recognize", "produce"] as const).map((d) => (
@@ -677,7 +791,7 @@ export function LearnPage() {
           )}
         </div>
         {answer === "draw" && <p className="muted small">{t("Der schwerste Modus: Du siehst die Bedeutung und schreibst das Wort Zeichen für Zeichen selbst. Wortformen tippst du weiterhin ein.")}</p>}
-        {!focus && <div className="segmented">
+        {!focus && !formsMode && <div className="segmented">
           <button className={scope === "block" ? "on" : ""} onClick={() => change({ scope: "block" })} title={t("Die wichtigsten Karten jetzt")}>
             {t("Lernblock ({n})", { n: settings.blockSize })}
           </button>
@@ -734,20 +848,22 @@ export function LearnPage() {
       ) : introOnly && !entry && queue.length === 0 ? (
         <div className="card center-card celebrate">
           {introduced.length > 0 && <Confetti />}
-          <h2>{introduced.length > 0 ? tn(introduced.length, "{n} Wort kennengelernt", "{n} Wörter kennengelernt") : total > 0 ? t("Geschafft!") : t("Keine neuen Wörter zum Kennenlernen")}</h2>
+          <h2>{introduced.length > 0 ? tn(introduced.length, "{n} Wort kennengelernt", "{n} Wörter kennengelernt") : skipped > 0 ? t("Alles übersprungen") : total > 0 ? t("Geschafft!") : t("Keine neuen Wörter zum Kennenlernen")}</h2>
+          {skippedLine}
           <div className="row center-row">
             {introduced.length > 0 && <button className="primary" autoFocus onClick={quizIntroduced}>{t("Jetzt abfragen")}</button>}
             {(focus ? focusLeft : unmetCount) > 0 && <button onClick={() => setSessionKey((k) => k + 1)}>{t("Weitere kennenlernen")}</button>}
             <Link to={focus?.back ?? "/"} className="button">{focus ? t("Zurück zur Liste") : t("Zur Startseite")}</Link>
           </div>
         </div>
-      ) : focus && !entry && score.right + score.wrong === 0 && queue.length > 0 ? (
+      ) : focus && !entry && answered === 0 && queue.length > 0 ? (
         <div className="card flashcard" role="status"><span className="muted">{t("Wörter werden vorbereitet …")}</span></div>
       ) : focus && !entry ? (
         <div className="card center-card celebrate">
           {score.right + score.wrong > 0 && <Confetti />}
-          <h2>{focusLeft > 0 ? t("Block geschafft!") : t("Alle Wörter geübt!")}</h2>
-          {score.right + score.wrong > 0 && <p className="muted">{t("{right} richtig · {wrong} falsch · beste Serie {best}", { right: score.right, wrong: score.wrong, best: bestStreak })}</p>}
+          <h2>{answered === 0 && skipped > 0 ? t("Alles übersprungen") : focusLeft > 0 ? t("Block geschafft!") : t("Alle Wörter geübt!")}</h2>
+          {answered > 0 && <p className="muted">{t("{right} richtig · {wrong} falsch · beste Serie {best}", { right: score.right, wrong: score.wrong, best: bestStreak })}</p>}
+          {skippedLine}
           <p className="muted">{focusLeft > 0 ? t("Noch {n} Wörter aus „{title}“.", { n: focusLeft, title: focus.title }) : t("Du hast alle Wörter aus „{title}“ geübt.", { title: focus.title })}</p>
           <div className="row center-row">
             {focusLeft > 0 ? (
@@ -758,15 +874,47 @@ export function LearnPage() {
             <Link to={focus.back} className="button">{t("Zurück zur Liste")}</Link>
           </div>
         </div>
-      ) : !choosing && !entry && formsPending && score.right + score.wrong === 0 ? (
+      ) : formsMode && !entry ? (
+        formsPending ? (
+          <div className="card flashcard" role="status"><span className="muted">{t("Formen werden gesucht …")}</span></div>
+        ) : (
+          <div className="card center-card celebrate">
+            {answered > 0 && <Confetti />}
+            <h2>{answered > 0 ? t("Geschafft!") : skipped > 0 ? t("Alles übersprungen") : t("Keine Form zu üben")}</h2>
+            {answered > 0 && <p className="muted">{t("{right} richtig · {wrong} falsch · beste Serie {best}", { right: score.right, wrong: score.wrong, best: bestStreak })}</p>}
+            {skippedLine}
+            {answered + skipped === 0 && (
+              <p className="muted">
+                {slotsFor(lang).length === 0
+                  ? t("Für {lang} gibt es noch kein Formentraining.", { lang: target })
+                  : !langCards.some((c) => formsActive(toFormCard(c)))
+                    ? t("Formen gibt es zu Wörtern, die schon sitzen. Lerne erst ein paar Wörter – dann geht es hier weiter.")
+                    : t("Gerade ist keine Form dran. Neue folgen, sobald die bisherigen sitzen oder weitere Wörter dazukommen.")}
+              </p>
+            )}
+            {formsFailed && <p className="muted" role="status">{t("Neue Formen konnten nicht geladen werden. Bist du offline?")}</p>}
+            <div className="row center-row">
+              {answered + skipped > 0 && <button className="primary" autoFocus onClick={() => setSessionKey((k) => k + 1)}>{t("Weitere Formen")}</button>}
+              <Link to="/learn" className={answered + skipped > 0 ? "button" : "button primary"}>{t("Normal weiterlernen")}</Link>
+              {unmetCount > 0 && <button onClick={startIntro}>{t("Neue Wörter kennenlernen ({n})", { n: unmetCount })}</button>}
+              <Link to="/paths" className="button">{t("Lernpfad")}</Link>
+              <Link to="/collections" className="button">{t("Zu den Sammlungen")}</Link>
+              {GRAMMAR_LESSONS.includes(lang) && <Link to="/grammar" className="button">{t("Grammatik üben")}</Link>}
+            </div>
+          </div>
+        )
+      ) : !choose && !entry && formsPending && answered + skipped === 0 ? (
         <div className="card flashcard" role="status"><span className="muted">{t("Lernblock wird vorbereitet …")}</span></div>
-      ) : choosing || !entry ? (
+      ) : choose || !entry ? (
         <div className="card center-card celebrate">
-          {score.right + score.wrong > 0 && <Confetti />}
-          <h2>{score.right + score.wrong > 0 ? t("Geschafft!") : t("Gerade nichts dran")}</h2>
+          {answered > 0 && <Confetti />}
+          <h2>{answered > 0 ? t("Geschafft!") : skipped > 0 ? t("Alles übersprungen") : t("Gerade nichts dran")}</h2>
+          {skippedLine}
           <p className="muted">
-            {score.right + score.wrong > 0
-              ? t("{right} richtig · {wrong} falsch · beste Serie {best} · {pct} % richtig.", { right: score.right, wrong: score.wrong, best: bestStreak, pct: Math.round((score.right / (score.right + score.wrong)) * 100) })
+            {answered > 0
+              ? t("{right} richtig · {wrong} falsch · beste Serie {best} · {pct} % richtig.", { right: score.right, wrong: score.wrong, best: bestStreak, pct: Math.round((score.right / answered) * 100) })
+              : skipped > 0
+              ? t("Die übersprungenen Wörter kommen in einer späteren Runde wieder.")
               : freshLeft > 0
                 ? t("Alle fälligen Wörter sitzen, und das Tageslimit für neue Wörter ist erreicht – du kannst trotzdem weitermachen.")
                 : t("Alle fälligen Wörter sitzen. Hol dir neue Wörter aus dem Lernpfad oder übe Wiederholungen vorgezogen.")}
@@ -774,7 +922,7 @@ export function LearnPage() {
           <div className="row center-row">
             {langCards.length > freshLeft && (
               <button className="primary" autoFocus onClick={() => startRound("ahead")}>
-                {score.right + score.wrong > 0 ? t("Nochmal starten") : t("Wiederholungen vorziehen")}
+                {answered + skipped > 0 ? t("Nochmal starten") : t("Wiederholungen vorziehen")}
               </button>
             )}
             {freshLeft > 0 && (
@@ -785,8 +933,12 @@ export function LearnPage() {
             {unmetCount > 0 && (
               <button onClick={startIntro}>{t("Neue Wörter kennenlernen ({n})", { n: unmetCount })}</button>
             )}
+            {met.length > 0 && <button onClick={quizMet}>{t("Kennengelernte abfragen ({n})", { n: met.length })}</button>}
+            {formStats.available && (
+              <button onClick={startForms}>{formStats.due > 0 ? t("Formen lernen ({n} fällig)", { n: formStats.due }) : t("Formen lernen")}</button>
+            )}
           </div>
-          <NextSteps lang={lang} cardCount={langCards.length} freshLeft={freshLeft} />
+          <NextSteps lang={lang} cardCount={langCards.length} freshLeft={freshLeft} forms={false} />
         </div>
       ) : entry.form ? (
         <div className={`flip-scene ${feedback ? `fb-${feedback}` : ""}`} key={`${entry.id}-${turn}-${dirPref}-${typing}`} onAnimationEnd={() => setFeedback(null)}>
@@ -808,13 +960,15 @@ export function LearnPage() {
               recordFormAnswer(collections, entry.id, grade);
               settle(entry.id, grade);
             }}
+            onLater={() => askLater(entry.id)}
+            onResolved={() => setSolvedAt(turn)}
             onDetails={openDetails}
           />
         </div>
       ) : current && introducing ? (
         <div className="flip-scene" key={`${current.id}-${turn}`}>
           {cardCorners}
-          <IntroTask card={current} onDone={finishIntro} onKnown={() => { markKnown(collections, current); dropCurrent(); }} />
+          <IntroTask card={current} onDone={finishIntro} onResolved={() => setSolvedAt(turn)} onKnown={() => { markKnown(collections, current); dropCurrent(); }} />
         </div>
       ) : current && (
         <div className={`flip-scene ${feedback ? `fb-${feedback}` : ""}`} key={`${current.id}-${turn}`} onAnimationEnd={() => setFeedback(null)}>

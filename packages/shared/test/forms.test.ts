@@ -2,12 +2,15 @@ import { describe, expect, it } from "vitest";
 import {
   dueForms,
   formId,
+  formsActive,
+  judgeForm,
   formProgressSchema,
   mixForms,
   nextForms,
   persianHalfSpace,
   pickForm,
   unlockable,
+  type FormAnswer,
   type FormCandidate,
   type FormCard,
   type FormProgress,
@@ -137,5 +140,58 @@ describe("Mischung im Lernblock", () => {
     expect(mixForms([], words("F", 3), 8, isNew)).toEqual(words("F", 3));
     expect(mixForms([], words("F", 12), 8, isNew)).toHaveLength(8);
     expect(mixForms(words("r", 3), words("F", 2), Number.POSITIVE_INFINITY, isNew)).toEqual(["r0", "r1", "r2", "F0", "F1"]);
+  });
+});
+
+describe("ausdrücklich gewähltes Formentraining", () => {
+  it("genügt, dass das Grundwort in Wiederholung ist", () => {
+    const young = card({ stability: 1 });
+    const options = { newPerDay: 5, today: 0 };
+    expect(unlockable([young], [], SLOTS, map(young.id), options)).toEqual([]);
+    expect(slotsOf(unlockable([young], [], SLOTS, map(young.id), { ...options, ready: formsActive }))).toEqual(["past.1s"]);
+    const learning = card({ status: "learning" });
+    expect(unlockable([learning], [], SLOTS, map(learning.id), { ...options, ready: formsActive })).toEqual([]);
+  });
+});
+
+describe("getippte Antwort zu einer Form", () => {
+  const first = { tags: ["present", "first-person", "singular"] } as Pick<GrammarSlot, "tags">;
+  const recognize = (typed: string, patch: Partial<FormAnswer> = {}) =>
+    judgeForm({
+      direction: "recognize", typed, lang: "fa", slot: first, form: "می‌آیم", lemma: "آمدن", meanings: ["kommen"],
+      gloss: { main: "ich komme", all: ["ich komme"] }, glossLang: "de", ...patch,
+    });
+  const produce = (typed: string, patch: Partial<FormAnswer> = {}) =>
+    judgeForm({ direction: "produce", typed, lang: "fa", slot: first, form: "می‌روم", lemma: "رفتن", meanings: ["gehen"], gloss: { main: "ich gehe", all: ["ich gehe"] }, glossLang: "de", ...patch });
+
+  it("erkennt die Übersetzung der Form, mit und ohne Pronomen", () => {
+    expect(recognize("ich komme").verdict).toBe("correct");
+    expect(recognize("komme").verdict).toBe("correct");
+    expect(recognize("kome")).toMatchObject({ verdict: "typo", expected: "ich komme" });
+    expect(recognize("gehen").verdict).toBe("wrong");
+  });
+
+  it("meldet das Grundwort als solches, bevor die Tippfehlertoleranz greift", () => {
+    expect(recognize("kommen").verdict).toBe("base");
+    expect(recognize("آمدن").verdict).toBe("base");
+    // Die exakt richtige Form geht vor.
+    expect(recognize("kommen", { gloss: { main: "kommen", all: ["kommen"] } }).verdict).toBe("correct");
+    // Ohne Übersetzung der Form ist die Grundbedeutung wie bisher richtig.
+    expect(recognize("kommen", { gloss: { main: null, all: [] } }).verdict).toBe("correct");
+  });
+
+  it("verlangt beim Bilden die Form und erlaubt das Pronomen davor", () => {
+    expect(produce("می‌روم").verdict).toBe("correct");
+    expect(produce("من می‌روم").verdict).toBe("correct");
+    expect(produce("رفتن").verdict).toBe("base");
+    expect(produce("می‌ره").verdict).toBe("wrong");
+    expect(produce("ich komme", { lang: "de", form: "komme", lemma: "kommen" }).verdict).toBe("correct");
+    expect(produce("kommen", { lang: "de", form: "komme", lemma: "kommen" }).verdict).toBe("base");
+  });
+
+  it("zählt eine Form, die wie das Grundwort geschrieben wird", () => {
+    const we = { tags: ["present", "first-person", "plural"] } as Pick<GrammarSlot, "tags">;
+    expect(produce("kommen", { lang: "de", slot: we, form: "kommen", lemma: "kommen" }).verdict).toBe("correct");
+    expect(produce("wir kommen", { lang: "de", slot: we, form: "kommen", lemma: "kommen" }).verdict).toBe("correct");
   });
 });

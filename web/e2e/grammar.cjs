@@ -70,7 +70,7 @@ async function run(browser, vp, ui) {
   await page.locator(".gr-table").waitFor();
   await noOverflow("Lektion");
   await shot("2-lektion");
-  await page.locator(".gr-article-page > button.primary").click();
+  await page.locator(".gr-article-page .action-bar button.primary").click();
   const card = page.locator("[data-exercise]");
   const heights = [];
   // Alles richtig beantworten (falsche kämen am Ende noch einmal).

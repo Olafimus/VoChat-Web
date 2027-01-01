@@ -70,6 +70,14 @@ async function run(browser, vp) {
   await page.goto(BASE + "/learn", { waitUntil: "load" });
   const answer = page.getByLabel("Antwort");
   await answer.waitFor();
+  // Überspringen: nichts gespeichert, Termin bleibt
+  const before = await store(page, "get", "data/cards/e2e-ans-1");
+  await page.getByRole("button", { name: "Überspringen" }).click();
+  await page.getByRole("heading", { name: "Alles übersprungen" }).waitFor();
+  assert((await store(page, "get", "data/reviews/")).length === 2, `${vp.name}: Überspringen wertet nicht`);
+  assert((await store(page, "get", "data/cards/e2e-ans-1"))[0].dueAt === before[0].dueAt, `${vp.name}: Termin bleibt`);
+  await page.reload({ waitUntil: "load" });
+  await answer.waitFor();
   // Anderes passendes Wort
   await answer.fill("مرسی");
   await answer.press("Enter");

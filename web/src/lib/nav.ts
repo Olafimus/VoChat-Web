@@ -13,6 +13,8 @@ export interface NavPrefs {
   bellChats: boolean;
   bellCommunity: boolean;
   bellApp: boolean;
+  /** Neue Nachrichten in der App kurz einblenden. */
+  chatToasts: boolean;
 }
 
 export const DEFAULT_NAV: NavPrefs = {
@@ -23,6 +25,7 @@ export const DEFAULT_NAV: NavPrefs = {
   bellChats: true,
   bellCommunity: true,
   bellApp: true,
+  chatToasts: true,
 };
 
 const KEY = "vochat.nav";

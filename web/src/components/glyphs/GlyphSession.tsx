@@ -7,7 +7,9 @@ import { formatKun, glyphAnswer, glyphLang, markGlyphKnown, recordGlyphAnswer, r
 import { SpeakButton } from "../SpeakButton";
 import { StrokeBoard, type StrokeBoardHandle, type StrokeBoardSummary } from "./StrokeBoard";
 import { GlyphAnimation } from "./GlyphAnimation";
-import { IconBack, IconFlame, IconWhy } from "../icons";
+import { IconFlame, IconWhy } from "../icons";
+import { BackButton } from "../PageHeader";
+import { useDetailView } from "../../lib/detail";
 
 export type GlyphMode = "intro" | "recognize" | "trace" | "master";
 
@@ -47,6 +49,7 @@ export function GlyphSession({
   onStart: (mode: GlyphMode) => void;
   onExit: () => void;
 }) {
+  useDetailView();
   const { collections } = useSession();
   const [queue, setQueue] = useState(items);
   const [step, setStep] = useState(0);
@@ -78,21 +81,21 @@ export function GlyphSession({
   const doneCount = total.current - queue.length;
   return (
     <div className="glyph-session">
-      <div className="row gs-top">
-        <button className="small-btn" onClick={onExit}>
-          <IconBack size={15} className="flip-rtl" aria-hidden /> {t("Übersicht")}
-        </button>
-        <span className="badge">{MODE_INFO[mode].label}</span>
-        <span className="muted small grow">
-          {num(doneCount)}/{num(total.current)}
-          {score.right + score.wrong > 0 && <> · {t("{n} % richtig", { n: Math.round((score.right / (score.right + score.wrong)) * 100) })}</>}
-        </span>
-        <span className={`streak ${streak >= 3 ? "hot" : ""}`}>
-          <IconFlame size={16} aria-hidden /> {num(streak)}
-        </span>
-      </div>
-      <div className="pack-bar" aria-hidden>
-        <span style={{ width: `${total.current ? Math.round((doneCount / total.current) * 100) : 0}%` }} />
+      <div className="session-head">
+        <div className="row gs-top">
+          <BackButton onClick={onExit} />
+          <span className="badge">{MODE_INFO[mode].label}</span>
+          <span className="muted small grow">
+            {num(doneCount)}/{num(total.current)}
+            {score.right + score.wrong > 0 && <> · {t("{n} % richtig", { n: Math.round((score.right / (score.right + score.wrong)) * 100) })}</>}
+          </span>
+          <span className={`streak ${streak >= 3 ? "hot" : ""}`}>
+            <IconFlame size={16} aria-hidden /> {num(streak)}
+          </span>
+        </div>
+        <div className="pack-bar" aria-hidden>
+          <span style={{ width: `${total.current ? Math.round((doneCount / total.current) * 100) : 0}%` }} />
+        </div>
       </div>
 
       {!current ? (

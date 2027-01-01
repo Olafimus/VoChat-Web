@@ -149,6 +149,7 @@ export const toStatsCard = (c: CardRow): StatsCard => ({
   status: c.status,
   stability: c.stability ?? 0,
   lastReviewAt: c.lastReviewAt ?? null,
+  introducedAt: c.introducedAt,
   ignored: c.ignored,
   starred: c.starred,
   resetAt: c.resetAt,

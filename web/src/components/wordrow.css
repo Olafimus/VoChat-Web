@@ -12,9 +12,25 @@
 /* Der Stern ragt in den Rand der Zeile: volle Tippfläche, ohne dass die Zeile höher wird. */
 .wr-meta .star-btn { margin: -0.6rem -0.55rem -0.3rem -0.3rem; }
 [dir="rtl"] .wr-meta .star-btn { margin-inline: -0.3rem -0.55rem; }
-.wr-action { display: grid; }
+.wr-action { display: grid; gap: 0.3rem; }
 .wr-action > button, .wr-state { width: 100%; min-height: 44px; padding: 0.2rem 0.4rem; font-size: 0.88rem; line-height: 1.15; gap: 0.3rem; }
 .wr-state { display: flex; align-items: center; justify-content: center; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 650; text-align: center; }
+/* Lernstufe: nicht nur die Farbe unterscheidet, auch Symbol und Umrandung. */
+.stage { box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 0.3rem; width: 100%; min-height: 44px; padding: 0.15rem 0.35rem; border: 1.5px solid transparent; border-radius: 999px; font-size: 0.85rem; font-weight: 650; line-height: 1.15; text-align: center; }
+.stage svg { flex: none; }
+.stage-text { display: grid; min-width: 0; }
+.stage-text small { font-size: 0.68rem; font-weight: 600; }
+.stage-new { border: 1.5px dashed var(--muted); color: var(--muted); }
+.stage-met { border: 2px dotted var(--warn); color: var(--warn); background: var(--coral-soft); }
+.stage-learning { border-color: var(--accent); color: var(--accent); }
+.stage-known { background: color-mix(in srgb, var(--ok) 16%, transparent); color: var(--ok); }
+.stage-ignored { background: var(--surface-2); color: var(--muted); }
+.stage.inline { display: inline-flex; justify-self: start; width: auto; min-height: 1.7rem; padding-inline: 0.7rem; }
+/* Über einem Knopf bleibt die Marke flach, in jeder Lernstufe gleich hoch (Platz für den Zusatz „auf der Lernliste“). */
+.wr-action > .stage:not(:only-child) { min-height: 2.3rem; }
+.wr-action > button.wr-new { flex-direction: column; justify-content: center; gap: 0.1rem; display: flex; align-items: center; border: 1.5px dashed var(--border); }
+.wr-new-stage, .wr-new-add { display: inline-flex; align-items: center; gap: 0.25rem; }
+.wr-new-stage { font-size: 0.7rem; color: var(--muted); }
 .wr-more { grid-column: 1 / -1; border-top: 1px solid var(--border); padding-top: 0.75rem; margin-top: 0.3rem; min-width: 0; }
 @media (min-width: 720px) { .word-row { grid-template-columns: minmax(0, 1fr) 9.6rem; } }
 
@@ -23,6 +39,23 @@
 .filter-btn.on, .filter-btn.on:hover:not(:disabled) { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
 .filter-count { position: absolute; top: -0.35rem; inset-inline-end: -0.2rem; min-width: 1.2rem; padding: 0 0.3rem; border-radius: 999px; background: var(--accent); color: var(--accent-text); font-size: 0.7rem; font-weight: 700; line-height: 1.2rem; }
 .filter-menu select { min-height: 44px; }
+
+/* Lernknöpfe einer Liste: nebeneinander, auf dem Handy sauber untereinander. */
+.learn-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; min-width: 0; }
+.learn-actions > button { display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; }
+@media (max-width: 559px) { .learn-actions { display: grid; grid-template-columns: minmax(0, 1fr); width: 100%; } }
+
+/* Abdeckung: ein Balken aus den Lernstufen, darunter die Zahlen mit denselben Zeichen. */
+.coverage .bar.stages { display: flex; }
+.coverage .bar.stages span { border-radius: 0; }
+.coverage .seg-learning { background: color-mix(in srgb, var(--accent) 45%, transparent); }
+.coverage .seg-met { background: repeating-linear-gradient(135deg, var(--warn) 0 3px, transparent 3px 6px); }
+.coverage-legend { display: flex; flex-wrap: wrap; gap: 0.15rem 0.8rem; }
+.coverage-key { display: inline-flex; align-items: center; gap: 0.3rem; white-space: nowrap; }
+.coverage-key i { width: 0.7rem; height: 0.7rem; border-radius: 3px; flex: none; }
+.coverage-key i.seg-known { background: var(--accent); }
+.coverage-key i.seg-ignored { background: var(--surface-3); }
+.coverage-key i.seg-new { border: 1.5px dashed var(--muted); box-sizing: border-box; }
 
 .word-section { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 1.6rem; }
 .word-section h2 { margin: 0; font-size: 1.1rem; }

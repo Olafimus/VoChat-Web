@@ -441,6 +441,10 @@ export const chat = {
   },
 };
 
+/** Unbekannte Wörter aus allen Chats, an denen man teilnimmt. */
+export const unknownWords = (token: string, lang: LangCode, native: LangCode, stage: import("@vochat/shared").UnknownStage, offset: number, limit: number) =>
+  request<import("@vochat/shared").UnknownWords>(`/usage/unknown?lang=${lang}&native=${native}&stage=${stage}&offset=${offset}&limit=${limit}`, { token });
+
 /** Welche Wörter und Formen man selbst in Chats benutzt. `days` 0 = seit Beginn. */
 export const usage = (token: string, lang: LangCode, native: LangCode, days: number) =>
   request<import("@vochat/shared").UsageStats>(`/usage?lang=${lang}&native=${native}&days=${days}`, { token });

@@ -62,7 +62,7 @@ async function run(browser, vp) {
   await page.getByLabel(/Wortliste/).fill("ببب = eins\nپپپ = zwei\nتتت = drei");
   await page.getByRole("button", { name: "Speichern" }).click();
   await page.getByRole("button", { name: /Kennenlern-Test/ }).click();
-  await page.getByRole("button", { name: "Kennenlernen (3)" }).click();
+  await page.getByRole("button", { name: "Neue kennenlernen (3)" }).click();
 
   // Erstes Wort: falsch, dann richtig schreiben
   const first = await toWrite();
@@ -92,7 +92,7 @@ async function run(browser, vp) {
   await noOverflow("Ende");
   const reviews = await rows(page, "data/reviews/");
   assert(reviews.length === 1 && reviews[0].mode === "manual", `${vp.name}: Kennenlernen gibt keine Lernantwort`);
-  assert((await rows(page, "data/cards/")).filter((c) => c.introducedAt).length === 2, `${vp.name}: introducedAt gespeichert`);
+  assert((await rows(page, "data/cards/")).filter((c) => c.introducedAt).length === 3, `${vp.name}: introducedAt gespeichert, auch bei „Schon bekannt“`);
 
   await page.getByRole("button", { name: "Jetzt abfragen" }).click();
   await page.getByText("noch 2 von 2").waitFor();
@@ -108,6 +108,17 @@ async function run(browser, vp) {
   await page.getByRole("button", { name: /Zweite Liste/ }).click();
   await page.getByRole("button", { name: /Zur Lernliste \(/ }).click();
   await page.waitForTimeout(400); // Gespeichert wird gebündelt nach 50 ms
+  // Nur Kennengelernte (nie abgefragt) gezielt abfragen
+  await page.goto(BASE + "/learn", { waitUntil: "load" });
+  const skip = page.getByRole("button", { name: "Überspringen" });
+  for (const n of [3, 2, 1]) {
+    await page.getByText(`noch ${n} von 3`).waitFor(); // zwei kennengelernte und das neue
+    await skip.click();
+  }
+  await page.getByRole("heading", { name: "Alles übersprungen" }).waitFor();
+  assert((await rows(page, "data/reviews/")).length === 1, `${vp.name}: Überspringen wertet nicht`);
+  await page.getByRole("button", { name: "Kennengelernte abfragen (2)" }).click();
+  await page.getByText("Nur aus: Kennengelernte Wörter").waitFor();
   await page.goto(BASE + "/", { waitUntil: "load" });
   await page.getByRole("button", { name: "Neue Wörter kennenlernen (1)" }).click();
   await page.waitForURL(/\/learn\?mode=intro$/);

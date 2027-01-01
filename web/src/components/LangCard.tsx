@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
 import { GLYPH_LANGS, buildPlan, computeStats, hasGlyphLearning, needsIntro, type Cefr, type LangCode } from "@vochat/shared";
 import { useSession } from "../session";
@@ -7,6 +7,7 @@ import { GRAMMAR_LESSONS, useActiveLang } from "../lib/lang";
 import { langName, num, t, tn, tx } from "../lib/i18n";
 import { plannerSettings, startOfToday, toPlannerCard, toStatsCard, toStatsReview, useLearningSettings } from "../lib/learning";
 import type { CardRow, ReviewRow } from "../local/collections";
+import { useDueForms } from "../lib/forms";
 import { IconChevron, IconDone, IconPlay, IconTimer } from "./icons";
 
 /** Heutiger Plan und Stand je Lernsprache. */
@@ -47,6 +48,8 @@ export function LangCard({ data, detail = false }: { data: LangPlan; detail?: bo
   const [focus, setLang, learning] = useActiveLang();
   const settings = useLearningSettings();
   const navigate = useNavigate();
+  const forms = useDueForms(lang);
+  const here = useLocation().pathname;
   const multi = learning.length > 1;
   const isFocus = lang === focus;
   const page = `/lang/${lang}`;
@@ -107,6 +110,11 @@ export function LangCard({ data, detail = false }: { data: LangPlan; detail?: bo
           {unmet > 0 && (
             <button className="small-btn" onClick={() => { setLang(lang); navigate("/learn?mode=intro"); }}>
               {t("Neue Wörter kennenlernen ({n})", { n: unmet })}
+            </button>
+          )}
+          {total > 0 && forms.available && (
+            <button className="small-btn" onClick={() => { setLang(lang); navigate("/learn?mode=forms", { state: { back: here } }); }}>
+              {forms.due > 0 ? t("Formen lernen ({n} fällig)", { n: forms.due }) : t("Formen lernen")}
             </button>
           )}
           {!detail && multi && !isFocus && <button className="small-btn" onClick={() => setLang(lang)}>{t("Fokus setzen")}</button>}

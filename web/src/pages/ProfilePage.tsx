@@ -311,7 +311,7 @@ export function ProfilePage() {
 /** Leiste unten, Symbole in der Kopfzeile und Inhalt der Glocke. Wirkt sofort, gilt für dieses Gerät. */
 function NavSettings() {
   const nav = useNav();
-  const box = (key: "search" | "bell" | "scan" | "bellChats" | "bellCommunity" | "bellApp", label: string, disabled = false) => (
+  const box = (key: "search" | "bell" | "scan" | "bellChats" | "bellCommunity" | "bellApp" | "chatToasts", label: string, disabled = false) => (
     <label className="inline">
       <input type="checkbox" checked={nav[key]} disabled={disabled} onChange={(e) => writeNav({ [key]: e.target.checked })} />
       {label}
@@ -347,6 +347,7 @@ function NavSettings() {
         {box("bellApp", t("Neues in der App"), !nav.bell)}
         <div className="muted small">{t("Was die Glocke nicht meldet, steht auf der Startseite.")}</div>
       </fieldset>
+      {box("chatToasts", t("Neue Nachrichten in der App einblenden"))}
       <div className="row">
         <button type="button" className="small-btn" disabled={nav === DEFAULT_NAV} onClick={resetNav}>{t("Zurücksetzen")}</button>
       </div>

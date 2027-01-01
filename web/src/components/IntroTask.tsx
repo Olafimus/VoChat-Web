@@ -36,13 +36,15 @@ interface Props {
   onDone: () => void;
   /** „Schon bekannt“. */
   onKnown: () => void;
+  /** Richtig geschrieben. */
+  onResolved?: () => void;
 }
 
 /**
  * Ein neues Wort kennenlernen: Grundform, Beispiele, Formen und zuletzt aus der Bedeutung selbst schreiben.
  * Schritte ohne Inhalt entfallen. Gibt keine Lernpunkte.
  */
-export function IntroTask({ card, onDone, onKnown }: Props) {
+export function IntroTask({ card, onDone, onKnown, onResolved }: Props) {
   const { user } = useSession();
   const lang = card.lang as LangCode;
   const { detail, error } = useLexemeDetail(card.lexemeId, lang);
@@ -88,6 +90,11 @@ export function IntroTask({ card, onDone, onKnown }: Props) {
   const reading = kanaReading(card);
   const article = lang === "de" && detail?.pos === "noun" && !/^(der|die|das)\s/i.test(card.lemma) ? ARTICLE[detail.gender ?? ""] : undefined;
   const passed = !!judgement && judgement.verdict !== "wrong";
+
+  useEffect(() => {
+    if (passed) onResolved?.();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [passed]);
 
   const submit = () => {
     if (step !== "write") {

@@ -1,20 +1,21 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
 import { useLocation } from "react-router-dom";
-import { findTodo, formLabel, lemmaKey, LANGUAGES, needsIntro, type LangCode, type LexemeSummary } from "@vochat/shared";
-import { addCardFromLexeme, addOwnWord, allGlosses, cardGlossLang, findCard, markIntroduced, markKnown, uniqueByKey } from "../lib/cards";
+import { findTodo, formLabel, lemmaKey, LANGUAGES, wordStage, type LangCode, type LexemeSummary } from "@vochat/shared";
+import { addCardFromLexeme, addOwnWord, allGlosses, cardGlossLang, cardLookup, findCard, markIntroduced, markKnown, uniqueByKey } from "../lib/cards";
 import { dict, type WordHit } from "../lib/dict";
 import { grammarText } from "../lib/display";
 import { t } from "../lib/i18n";
 import { prefs } from "../lib/prefs";
 import { useSession } from "../session";
 import type { CardRow } from "../local/collections";
-import { IconCheck, IconInsert, IconPlus, IconTodo } from "./icons";
+import { IconCheck, IconInsert, IconPlus, IconTodo, IconVocab } from "./icons";
 import { IntroTask } from "./IntroTask";
 import { groupSenses, useLexemeDetail } from "./LexemeInfo";
 import { Modal } from "./Modal";
 import { SpeakButton } from "./SpeakButton";
 import { StarButton } from "./StarButton";
+import { StageMark } from "./WordRow";
 import { addTodo, removeTodo, useTodos } from "../lib/todos";
 import { PeekContext, RunParts, TAPPED_KEY, type PeekWord } from "./TapWords";
 import { GlossLangTag } from "./ui";
@@ -67,8 +68,21 @@ function WordPeek({ lang, word, parts, lexeme: known, meet: meetNow, context, on
     };
   }, [lang, word, reading, known, user.nativeLang]);
 
-  /** Kennenlernen gleich hier: neue Karte anlegen, falls es noch keine gibt. */
-  const meet = (lexeme: LexemeSummary) => setIntro(findCard(cards, lang, lexeme.lemma, lexeme.id)?.id ?? addCardFromLexeme(collections, lexeme, lang, "sentence", user.nativeLang));
+  /** Die Karte zum Eintrag, sonst zum angetippten Wort. Aus dem Speicher gelesen: `cards` kann anfangs noch leer sein. */
+  const current = (lexeme: LexemeSummary) => {
+    const now = cardLookup(collections.cards.toArray as CardRow[], lang);
+    return now(lexeme.lemma, lexeme.id) ?? now(word);
+  };
+  /** Die vorhandene Karte, sonst eine neue. */
+  const cardFor = (lexeme: LexemeSummary) => current(lexeme)?.id ?? addCardFromLexeme(collections, lexeme, lang, "sentence", user.nativeLang);
+  /** Kennenlernen gleich hier, nur bei neuen Wörtern. */
+  const meet = (lexeme: LexemeSummary) => {
+    if (wordStage(current(lexeme)) === "new") setIntro(cardFor(lexeme));
+  };
+  const rememberKnown = (card: string) => {
+    const row = collections.cards.get(card) as CardRow | undefined;
+    if (row) markKnown(collections, row);
+  };
   const started = useRef(false);
   useEffect(() => {
     if (!meetNow || !known || started.current) return;
@@ -78,7 +92,13 @@ function WordPeek({ lang, word, parts, lexeme: known, meet: meetNow, context, on
   }, []);
   const insert = onInsert && ((text: string) => { onInsert(text); onClose(); });
   const introCard = intro && cards.find((c) => c.id === intro);
-  const own = Array.isArray(hits) && hits.length === 0 ? findCard(cards, lang, word) : undefined;
+  const lookup = cardLookup(cards, lang);
+  /** Karte unter genau der angetippten Schreibung. */
+  const own = lookup(word);
+  const ownStage = wordStage(own);
+  const list = Array.isArray(hits) ? hits : [];
+  /** Bei mehreren Treffern (Wortteile) gehört die Karte des angetippten Worts zu keinem einzelnen davon. */
+  const shared = list.length > 1 && !!own && !list.some((h) => lemmaKey(h.lexeme.lemma) === lemmaKey(word));
 
   return (
     <>
@@ -104,11 +124,36 @@ function WordPeek({ lang, word, parts, lexeme: known, meet: meetNow, context, on
         ) : hits === "offline" ? (
           <p className="muted peek-wait" role="status">{t("Ohne Verbindung gerade nicht nachschlagbar. Mit dem Sprachpaket geht es auch offline.")}</p>
         ) : hits.length ? (
-          hits.map((h) => (
-            <Hit key={h.lexeme.id} hit={h} word={word} lang={lang} card={findCard(cards, lang, h.lexeme.lemma, h.lexeme.id)} context={context} onInsert={insert} onMeet={() => meet(h.lexeme)} onDetails={() => setDetails(h.lexeme)} />
-          ))
+          <>
+            {shared && <div className="icon-line"><bdi lang={lang}>{own.lemma}</bdi> <State stage={ownStage} /></div>}
+            {hits.map((h, n) => (
+              <Hit
+                key={h.lexeme.id}
+                hit={h}
+                word={word}
+                lang={lang}
+                card={lookup(h.lexeme.lemma, h.lexeme.id) ?? (hits.length === 1 ? own : undefined)}
+                knownWord={!!own && ownStage !== "new"}
+                repeated={hits.findIndex((x) => lemmaKey(x.lexeme.lemma) === lemmaKey(h.lexeme.lemma)) < n}
+                context={context}
+                onInsert={insert}
+                onMeet={() => meet(h.lexeme)}
+                onKnown={() => rememberKnown(cardFor(h.lexeme))}
+                onDetails={() => setDetails(h.lexeme)}
+              />
+            ))}
+          </>
         ) : own ? (
-          <div className="row"><InList /> <bdi>{own.gloss}</bdi> <span className="spacer" /><StarButton card={own} word={own.lemma} /></div>
+          <div className="stack">
+            <div className="row"><bdi>{own.gloss}</bdi> <span className="spacer" /><StarButton card={own} word={own.lemma} /></div>
+            <State stage={ownStage} />
+            {ownStage === "new" && (
+              <div className="peek-actions">
+                <button type="button" className="primary" onClick={() => setIntro(own.id)}>{t("Jetzt kennenlernen")}</button>
+                <button type="button" onClick={() => rememberKnown(own.id)}><IconCheck size={16} aria-hidden /> {t("Schon bekannt")}</button>
+              </div>
+            )}
+          </div>
         ) : (
           <OwnMeaning word={word} lang={lang} />
         )}
@@ -118,13 +163,39 @@ function WordPeek({ lang, word, parts, lexeme: known, meet: meetNow, context, on
   );
 }
 
-const InList = () => <span className="muted small icon-line"><IconCheck size={14} aria-hidden /> {t("in deiner Lernliste")}</span>;
+/** Wo das Wort auf dem Lernweg steht (nur mit Karte). */
+const State = ({ stage }: { stage: ReturnType<typeof wordStage> }) =>
+  stage === "met" ? (
+    <span className="stage stage-met inline"><IconVocab size={14} aria-hidden /> {t("kennengelernt, noch nicht gelernt")}</span>
+  ) : (
+    <StageMark stage={stage} listed inline />
+  );
 
 /** Ein Treffer: Grundwort, Form im Satz, Bedeutungen und was man damit tun kann. */
-function Hit({ hit, word, lang, card, context, onInsert, onMeet, onDetails }: { hit: WordHit; word: string; lang: LangCode; card?: CardRow; context?: string | null; onInsert?: (text: string) => void; onMeet: () => void; onDetails: () => void }) {
+function Hit({ hit, word, lang, card: found, knownWord, repeated, context, onInsert, onMeet, onKnown, onDetails }: {
+  hit: WordHit;
+  word: string;
+  lang: LangCode;
+  card?: CardRow;
+  /** Das angetippte Wort selbst ist schon begonnen. */
+  knownWord: boolean;
+  /** Gleiches Grundwort wie ein Treffer darüber: Lernstand und Lernknöpfe stehen nur dort. */
+  repeated: boolean;
+  context?: string | null;
+  onInsert?: (text: string) => void;
+  onMeet: () => void;
+  onKnown: () => void;
+  onDetails: () => void;
+}) {
   const { collections, user } = useSession();
   const { lexeme } = hit;
-  const { detail } = useLexemeDetail(lexeme.id, lang);
+  const { detail, error } = useLexemeDetail(lexeme.id, lang);
+  // Nur eine Wortform eines anderen Eintrags: Dann zählt auch die Karte des Grundworts.
+  const base = detail && !detail.formOwn ? detail.formOf : null;
+  const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
+  const card = found ?? (base ? findCard(cards, lang, base.lemma, base.lexemeId) : undefined);
+  /** Solange das Grundwort noch lädt, nichts Neues anbieten. */
+  const pending = !card && !detail && !error;
   const key = lemmaKey(word);
   const tags = key === lemmaKey(lexeme.lemma) ? undefined : detail?.forms?.find((f) => lemmaKey(f.form) === key)?.tags;
   const label = hit.label ?? (tags ? formLabel(lang, tags) : null);
@@ -135,13 +206,14 @@ function Hit({ hit, word, lang, card, context, onInsert, onMeet, onDetails }: { 
   const listed = [...own, ...(glossLang === senseLang ? [...(lexeme.gloss ? [lexeme.gloss] : []), ...senses.map((s) => s.gloss)] : [])];
   // Einträge fassen oft mehrere Übersetzungen zusammen („jeden Tag; täglich“): einzeln, damit nichts doppelt steht.
   const glosses = uniqueByKey(listed.flatMap((g) => g.split(/[;؛]\s*(?![^(]*\))/)).map((g) => g.trim()).filter(Boolean)).slice(0, MAX_SENSES);
-  const isNew = !card || needsIntro(card);
+  const stage = wordStage(card);
+  const isNew = stage === "new" && !knownWord && !repeated;
   const todo = findTodo(useTodos(lang), lang, { lemma: lexeme.lemma, lexemeId: lexeme.id });
   return (
     <section className="peek-hit">
       <div className="peek-head">
         <WordView lexemeId={lexeme.id} lemma={lexeme.lemma} lang={lang} pronunciation={lexeme.romanization} gender={lexeme.gender} pos={lexeme.pos} cefr={lexeme.cefr} />
-        <StarButton card={card} word={lexeme.lemma} onAdd={() => addCardFromLexeme(collections, lexeme, lang, "sentence", user.nativeLang, true)} />
+        {!repeated && <StarButton card={card} word={lexeme.lemma} onAdd={() => addCardFromLexeme(collections, lexeme, lang, "sentence", user.nativeLang, true)} />}
       </div>
       {label && <div className="muted small">{grammarText(label)}</div>}
       <div className="peek-gloss" lang={glossLang} dir="auto">
@@ -153,8 +225,13 @@ function Hit({ hit, word, lang, card, context, onInsert, onMeet, onDetails }: { 
       </div>
       <div className="peek-actions">
         {onInsert && <button type="button" className="primary" onClick={() => onInsert(lexeme.lemma)}><IconInsert size={16} aria-hidden /> {t("In die Nachricht einfügen")}</button>}
-        {isNew && <button type="button" className={onInsert ? "" : "primary"} onClick={onMeet}>{t("Jetzt kennenlernen")}</button>}
-        {!card && (
+        {isNew && (
+          <>
+            <button type="button" className={onInsert ? "" : "primary"} onClick={onMeet} disabled={pending}>{t("Jetzt kennenlernen")}</button>
+            <button type="button" onClick={onKnown} disabled={pending}><IconCheck size={16} aria-hidden /> {t("Schon bekannt")}</button>
+          </>
+        )}
+        {!card && !repeated && (
           <>
             <button type="button" onClick={() => addCardFromLexeme(collections, lexeme, lang, "sentence", user.nativeLang)}>
               <IconPlus size={16} aria-hidden /> {t("Lernliste")}
@@ -166,7 +243,14 @@ function Hit({ hit, word, lang, card, context, onInsert, onMeet, onDetails }: { 
         )}
         <button type="button" onClick={onDetails}>{t("Details")}</button>
       </div>
-      <div className="peek-state" role="status">{card ? <InList /> : todo && <span className="muted small icon-line"><IconCheck size={14} aria-hidden /> {t("auf deiner Merkliste")}</span>}</div>
+      <div className="peek-state" role="status">
+        {!repeated && (card ? (
+          <>
+            {lemmaKey(card.lemma) !== lemmaKey(lexeme.lemma) && <><bdi lang={lang}>{card.lemma}</bdi>{" "}</>}
+            <State stage={stage} />
+          </>
+        ) : todo && <span className="muted small icon-line"><IconCheck size={14} aria-hidden /> {t("auf deiner Merkliste")}</span>)}
+      </div>
     </section>
   );
 }

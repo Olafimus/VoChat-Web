@@ -34,4 +34,19 @@ describe("focusEntries", () => {
     const cards = [card("neu", "Apfel"), card("alt", "Apfel", { lastReviewAt: 1, dueAt: 10 })];
     expect(focusEntries([item("Apfel")], cards, NOW)[0]).toMatchObject({ kind: "due", card: { id: "alt" } });
   });
+
+  it("finds the learned duplicate even if only the spelling matches", () => {
+    const cards = [card("neu", "Apfel", { lexemeId: 7 }), card("alt", "Apfel", { lastReviewAt: 1, dueAt: 10 }), card("anders", "Apfel", { lexemeId: 9, lastReviewAt: 1 })];
+    expect(focusEntries([item("Apfel", 7)], cards, NOW)[0]).toMatchObject({ card: { id: "alt" } });
+    const met = [card("neu", "Apfel", { lexemeId: 7 }), card("gesehen", "Apfel", { introducedAt: 5 })];
+    expect(focusEntries([item("Apfel", 7)], met, NOW)[0]).toMatchObject({ card: { id: "gesehen" } });
+  });
+
+  it("can be limited to brand new or to only introduced words", () => {
+    const cards = [card("a", "Apfel", { introducedAt: 5 }), card("b", "Birne"), card("c", "Citrus", { lastReviewAt: 1 })];
+    const items = ["Apfel", "Birne", "Citrus", "Dattel"].map((l) => item(l));
+    const words = (stage: "new" | "met") => focusEntries(items, cards, NOW, new Set(), stage).map((e) => e.item.lemma);
+    expect(words("new")).toEqual(["Birne", "Dattel"]);
+    expect(words("met")).toEqual(["Apfel"]);
+  });
 });

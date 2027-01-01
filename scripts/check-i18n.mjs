@@ -14,7 +14,9 @@ const root = fileURLToPath(new URL("..", import.meta.url));
 const walk = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(dir, e.name)) : /\.tsx?$/.test(e.name) ? [join(dir, e.name)] : []));
 const only = process.argv.slice(2).map((f) => resolve(f));
 const SHOWN_BACKEND = ["notifications.ts", "mail/service.ts"].map((f) => join(root, "backend/src", f));
-const sources = only.length ? only : [...walk(join(root, "web/src")), ...walk(join(root, "packages/shared/src")), ...SHOWN_BACKEND];
+/** Deutsche Wortformen als Sprachdaten, keine Oberflächentexte. */
+const LANGUAGE_DATA = /[\\/]formGloss([\\/]|\.ts$)/;
+const sources = only.length ? only : [...walk(join(root, "web/src")), ...walk(join(root, "packages/shared/src")).filter((f) => !LANGUAGE_DATA.test(f)), ...SHOWN_BACKEND];
 
 const GERMAN = /[äöüßÄÖÜ„]|\b(der|die|das|und|oder|nicht|kein|keine|ist|sind|wird|werden|mit|für|von|zu|zum|zur|auf|aus|noch|neu|neue|neuer|Wort|Wörter|Lernen|Zurück|Weiter|Abbrechen|Speichern|Fehler|Suche|suchen|laden|richtig|falsch|heute|alle|alles|mehr|weniger|ohne|bitte|Sprache|Bedeutung|Bild|Datei|Seite|Name|Konto|Schließen|Entfernen|Bearbeiten|Senden|Antwort|Hinzufügen)\b/;
 const used = new Map();

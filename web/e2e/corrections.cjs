@@ -30,7 +30,7 @@ let undo = async () => {};
 
   // Ein Wort aus dem Top-500-Pfad, einmal lernen
   await page.goto(BASE + "/paths?open=builtin:es:top500", { waitUntil: "load" });
-  await page.getByRole("button", { name: "Lernliste", exact: true }).first().click();
+  await page.locator(".wr-action .wr-new").first().click();
   await page.waitForTimeout(600);
   await page.goto(BASE + "/learn", { waitUntil: "load" });
   // Erst kennenlernen: ansehen und einmal schreiben

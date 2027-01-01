@@ -14,6 +14,33 @@ export interface ReleaseNews {
 /** Neue Funktionen: für die Glocke in der App und als Push-Mitteilung. Neue Einträge oben anfügen. */
 export const RELEASE_NEWS: ReleaseNews[] = [
   {
+    id: "2027-01-chat",
+    to: "/chat",
+    text: {
+      de: "Chat überarbeitet: Nachricht gedrückt halten für Details und Notiz, unbekannte Wörter sind leicht hervorgehoben (abschaltbar)",
+      en: "Chat reworked: press and hold a message for details and notes, unknown words are lightly highlighted (can be turned off)",
+      fa: "گفتگو بازطراحی شد: برای جزئیات و یادداشت پیام را نگه دار؛ واژه‌های ناآشنا کمی برجسته‌اند (قابل خاموش کردن)",
+    },
+  },
+  {
+    id: "2027-01-unknown-words",
+    to: "/usage/unknown",
+    text: {
+      de: "Neu: alle unbekannten Wörter aus deinen Chats auf einer Seite, häufige zuerst",
+      en: "New: all unknown words from your chats on one page, most frequent first",
+      fa: "تازه: همهٔ واژه‌های ناآشنای گفتگوهایت در یک صفحه، پرتکرارها اول",
+    },
+  },
+  {
+    id: "2027-01-forms",
+    to: "/learn?mode=forms",
+    text: {
+      de: "Neu: Formen gezielt lernen, mit passender Übersetzung („ich komme“ statt „kommen“)",
+      en: "New: practise word forms on their own, with the matching translation (“I come” instead of “to come”)",
+      fa: "تازه: تمرین جداگانهٔ شکل‌های واژه با ترجمهٔ دقیق همان شکل («من می‌آیم» به‌جای «آمدن»)",
+    },
+  },
+  {
     id: "2026-12-sync",
     to: "/learn",
     text: {

@@ -5,7 +5,7 @@ import { type LangCode, type LexemeSummary } from "@vochat/shared";
 import { useSession } from "../session";
 import { langName, t, uiLocale } from "../lib/i18n";
 import { scanMessages } from "../lib/chatStore";
-import { addCardFromLexeme, allGlosses } from "../lib/cards";
+import { addCardFromLexeme, allGlosses, findCard } from "../lib/cards";
 import type { CardRow, MessageRow } from "../local/collections";
 import { CardExtras } from "./CardExtras";
 import { CardLearning } from "./CardLearning";
@@ -42,13 +42,17 @@ export function WordDetails(props: Props) {
   const id = trail.at(-1) ?? start.id;
   const { detail, error } = useLexemeDetail(id, lang);
   const lexeme: LexemeSummary | null = trail.length === 0 && "lexeme" in props ? props.lexeme : detail;
-  const card = trail.length === 0 && "card" in props ? props.card : (cards.find((c) => !c.deleted && c.lexemeId === id) ?? null);
+  const card = trail.length === 0 && "card" in props ? props.card : ((lexeme && findCard(cards, lang, lexeme.lemma, lexeme.id, true)) ?? null);
   // Übergebene Karten können ein älterer Stand sein; der Stern zeigt immer den aktuellen.
   const liveCard = card && (cards.find((c) => c.id === card.id) ?? card);
   const lemma = card?.lemma ?? lexeme?.lemma ?? "";
   const pronunciation = card?.pronunciation ?? lexeme?.romanization ?? null;
   const glosses = card ? allGlosses(card) : lexeme?.gloss ? [lexeme.gloss] : [];
 
+  /** Nur anlegen, wenn es die Karte noch nicht gibt. */
+  const add = (entry: LexemeSummary, starred = false) => {
+    if (!findCard(collections.cards.toArray as CardRow[], lang, entry.lemma, entry.id, true)) addCardFromLexeme(collections, entry, lang, "dictionary", user.nativeLang, starred);
+  };
   const open = (next: number) => {
     setTrail((prev) => [...prev, next]);
     setSection("meaning");
@@ -174,11 +178,11 @@ export function WordDetails(props: Props) {
       actions={
         <>
           {!card && lexeme && (
-            <button type="button" className="primary" onClick={() => addCardFromLexeme(collections, lexeme, lang, "dictionary", user.nativeLang)}>
+            <button type="button" className="primary" onClick={() => add(lexeme)}>
               <IconPlus size={16} aria-hidden /> {t("Lernen")}
             </button>
           )}
-          {(card || lexeme) && <StarButton card={liveCard} word={lemma} onAdd={() => lexeme && addCardFromLexeme(collections, lexeme, lang, "dictionary", user.nativeLang, true)} />}
+          {(card || lexeme) && <StarButton card={liveCard} word={lemma} onAdd={() => lexeme && add(lexeme, true)} />}
         </>
       }
       sections={sections}

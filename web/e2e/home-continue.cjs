@@ -35,11 +35,11 @@ const assert = (cond, msg) => {
           tx.onerror = () => reject(tx.error);
         };
       }), due);
-      /** Die vier Gruppen zählen zusammen jedes Wort genau einmal. */
+      /** Die fünf Gruppen zählen zusammen jedes Wort genau einmal. */
       const groups = async (where) => {
         const read = (name) => page.locator(".tile").filter({ has: page.locator(".tile-label").getByText(name, { exact: true }) }).locator(".tile-value").innerText();
         const values = [];
-        for (const name of ["Noch neu", "Im Aufbau", "Sitzt sicher", "Gefährdet"]) values.push(Number(await read(name)));
+        for (const name of ["Neu", "Kennengelernt", "Im Aufbau", "Sitzt sicher", "Gefährdet"]) values.push(Number(await read(name)));
         assert(values.reduce((a, b) => a + b, 0) === 3, `${vp.name}: ${where} zeigt alle 3 Wörter (${values.join(" + ")})`);
       };
       /** Echter Mausklick in die linke obere Ecke der Karte, weit weg vom Knopf. */

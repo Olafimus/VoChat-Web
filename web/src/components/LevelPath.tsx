@@ -176,7 +176,7 @@ export function LevelPath({ stations, lang, cards, level: chosen, onLevel, onOpe
               </button>
               {open && (
                 <>
-                  <Coverage ratio={total.ratio} known={total.known} learning={total.learning} total={total.total} />
+                  <Coverage {...total} />
                   <ol className="roadmap">{list.map((s) => unit(s, s.kind === "words" ? ++no : no, s === next && l === current))}</ol>
                 </>
               )}

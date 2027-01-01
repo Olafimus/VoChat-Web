@@ -42,7 +42,7 @@ async function run(browser, vp) {
       const box = (row, sel) => row.querySelector(sel)?.getBoundingClientRect();
       const levels = rows.map((r) => box(r, ".wr-level .badge")).filter(Boolean);
       const acts = rows.map((r) => box(r, ".wr-action > *"));
-      return { n: rows.length, left: spread(acts.map((b) => b.left)), width: spread(acts.map((b) => b.width)), height: spread(acts.map((b) => b.height)), level: spread(levels.map((b) => b.right)), min: Math.min(...acts.map((b) => b.height)) };
+      return { n: rows.length, left: spread(acts.map((b) => b.left)), width: spread(acts.map((b) => b.width)), height: Math.max(...[true, false].map((alone) => spread(rows.filter((r) => (r.querySelector(".wr-action").children.length === 1) === alone).map((r) => box(r, ".wr-action > *").height)))), level: spread(levels.map((b) => b.right)), min: Math.min(44, ...rows.flatMap((r) => [...r.querySelectorAll(".wr-action button")]).map((b) => b.getBoundingClientRect().height)) };
     });
     assert(r.n > 1 && r.left < 1 && r.width < 1 && r.height < 1 && r.level < 1 && r.min >= 44, `${vp.name}: ${n}: Marken und Knöpfe an gleicher Stelle ${JSON.stringify(r)}`);
   };

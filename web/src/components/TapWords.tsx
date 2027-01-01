@@ -50,12 +50,12 @@ function plainRuns(lang: LangCode, raw: string): WordRun[] {
  * Text, dessen Wörter sich einzeln antippen lassen. `text` darf Furigana (`食[た]べる`) und `**fett**` enthalten. Per Tab ist nur ein
  * Wort je Text erreichbar, mit den Pfeiltasten die anderen – sonst wäre jeder Satz eine lange Reihe von Stopps.
  */
-export function TapWords({ lang, text, plain = false, context }: { lang: LangCode; text: string; plain?: boolean; context?: string }) {
+export function TapWords({ lang, text, plain = false, context, classFor }: { lang: LangCode; text: string; plain?: boolean; context?: string; /** Zusätzliche Klasse je Wort, z. B. „unbekannt“. */ classFor?: (word: string) => string | undefined }) {
   const runs = useMemo(() => (plain ? plainRuns(lang, text) : wordRuns(lang, text)), [lang, text, plain]);
   const first = runs.findIndex((r) => r.word);
   return runs.map((r, i) =>
     r.word ? (
-      <TapWord key={i} lang={lang} word={r.word} parts={r.parts} context={context} tabIndex={i === first ? 0 : -1}>
+      <TapWord key={i} lang={lang} word={r.word} parts={r.parts} context={context} tabIndex={i === first ? 0 : -1} className={classFor?.(r.word)}>
         <RunParts parts={r.parts} />
       </TapWord>
     ) : (
@@ -65,7 +65,7 @@ export function TapWords({ lang, text, plain = false, context }: { lang: LangCod
 }
 
 /** Ein einzelnes antippbares Wort. */
-export function TapWord({ lang, word, parts, context, tabIndex = 0, children }: PeekWord & { tabIndex?: number; children: ReactNode }) {
+export function TapWord({ lang, word, parts, context, tabIndex = 0, className, children }: PeekWord & { tabIndex?: number; className?: string; children: ReactNode }) {
   const open = useContext(PeekContext);
   /** Was vor dem Antippen den Fokus hatte (z. B. „Weiter“), bekommt ihn nach dem Schließen zurück. */
   const before = useRef<HTMLElement | null>(null);
@@ -73,7 +73,10 @@ export function TapWord({ lang, word, parts, context, tabIndex = 0, children }: 
   const click = (e: MouseEvent) => {
     e.stopPropagation();
     if (!window.getSelection()?.isCollapsed) return; // Text markiert statt getippt
-    if (before.current?.isConnected && before.current !== document.body) before.current.focus({ preventScroll: true });
+    const last = before.current;
+    // Auf Touch-Geräten nicht zurück in ein Textfeld: Sonst klappt nach dem Schließen die Tastatur auf.
+    if (last?.matches("input, textarea") && window.matchMedia("(pointer: coarse)").matches) last.blur();
+    else if (last?.isConnected && last !== document.body) last.focus({ preventScroll: true });
     open({ lang, word, parts, context });
   };
   const key = (e: KeyboardEvent<HTMLElement>) => {
@@ -91,7 +94,7 @@ export function TapWord({ lang, word, parts, context, tabIndex = 0, children }: 
   };
   return (
     <span
-      className="tap-word"
+      className={className ? `tap-word ${className}` : "tap-word"}
       role="button"
       tabIndex={tabIndex}
       aria-haspopup="dialog"

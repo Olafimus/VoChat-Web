@@ -30,9 +30,9 @@
 
 .intro-input { width: 100%; max-width: 420px; text-align: center; font-size: 1.2rem; }
 
-/* Knöpfe bleiben an ihrer Stelle und auch bei viel Inhalt sichtbar (über der mobilen Navigation). */
+/* Knöpfe bleiben an ihrer Stelle und auch bei viel Inhalt sichtbar (über der unteren Leiste, --bottom-inset). */
 .intro-actions {
-  position: sticky; inset-block-end: 4.6rem; z-index: 1; width: 100%; background: var(--surface);
+  position: sticky; inset-block-end: var(--bottom-inset); z-index: 1; width: 100%; background: var(--surface);
   display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 0.5rem; padding-block: 0.4rem;
 }
 .intro-actions button { min-height: 44px; }

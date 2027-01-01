@@ -1,6 +1,7 @@
 const { chromium } = require("playwright");
 const introduced = require("./introduced.cjs");
 // Eine Sammlung gezielt lernen: Rückfrage zu Blöcken, kein Tageslimit, nächster Block, Neuladen, zurück zur Liste.
+// Überspringen ohne Wertung, keine Formen in Listen-Runden, verlorene Liste wird gesagt.
 // BASE_URL z. B. http://localhost:41730
 const BASE = process.env.BASE_URL || "http://localhost:41730";
 const SHOTS = process.env.SHOTS_DIR || "e2e-shots";
@@ -44,19 +45,20 @@ async function run(browser, vp) {
   await noOverflow("Rückfrage");
   await shot("frage");
   await page.getByRole("button", { name: "Ja, je 20 Wörter" }).click();
-  await page.getByText("Du lernst: Testbuch mit").waitFor();
+  await page.getByText("Nur aus: Testbuch mit").waitFor();
   await introduced(page);
-  await page.getByText("Du lernst: Testbuch mit").waitFor();
+  await page.getByText("Nur aus: Testbuch mit").waitFor();
   assert((await left()) === "noch 20 von 20", `${vp.name}: Block mit 20 neuen Wörtern trotz Tageslimit 10`);
   await noOverflow("Lernkarte");
   await shot("karte");
+  assert((await page.locator("[data-form-task]").count()) === 0, `${vp.name}: nur Wörter der Liste, keine Formen`);
 
   await answer(5);
   await page.waitForTimeout(400);
   await page.reload({ waitUntil: "load" });
-  await page.getByText("Du lernst: Testbuch mit").waitFor();
+  await page.getByText("Nur aus: Testbuch mit").waitFor();
   await introduced(page); // die beim Neuladen nachgerückten Wörter
-  await page.getByText("Du lernst: Testbuch mit").waitFor();
+  await page.getByText("Nur aus: Testbuch mit").waitFor();
   assert((await left()) === "noch 18 von 18", `${vp.name}: nach dem Neuladen bleiben die ungeübten Wörter der Liste`);
   await answer(17);
   assert((await left()) === "noch 1 von 18", `${vp.name}: Zähler stimmt`);
@@ -67,11 +69,11 @@ async function run(browser, vp) {
 
   await page.getByRole("link", { name: "Zurück zur Liste" }).click();
   await page.getByRole("heading", { name: /Testbuch mit/ }).waitFor();
-  assert(await page.getByText(/ 0 fehlen/).isVisible(), `${vp.name}: alle Wörter sind in der Lernliste`);
+  assert(await page.getByText("0 neu", { exact: true }).first().isVisible(), `${vp.name}: kein Wort der Liste ist mehr neu`);
   // Schon Gelerntes lässt sich jederzeit wieder lernen.
   await page.getByRole("button", { name: `Jetzt lernen (${WORDS})` }).click();
   await page.getByRole("button", { name: "Ja, je 20 Wörter" }).click();
-  await page.getByText("Du lernst: Testbuch mit").waitFor();
+  await page.getByText("Nur aus: Testbuch mit").waitFor();
   assert((await left()) === "noch 20 von 20", `${vp.name}: gelernte Liste lässt sich erneut lernen`);
   await answer(20);
   await page.getByRole("heading", { name: "Block geschafft!" }).waitFor();
@@ -79,15 +81,28 @@ async function run(browser, vp) {
   await shot("block");
   await page.getByRole("button", { name: "Nächster Block (3)" }).click();
   await page.waitForFunction(() => document.querySelector(".pack-numbers span")?.textContent.includes("noch 3 von 3"));
-  await page.getByRole("link", { name: "Beenden" }).click();
+  // Überspringen: nicht gewertet, in dieser Runde weg, im nächsten Block wieder da.
+  await page.getByRole("button", { name: "Überspringen" }).click();
+  await page.waitForFunction(() => document.querySelector(".pack-numbers span")?.textContent.includes("noch 2 von 3"));
+  await answer(2);
+  await page.getByText("1 übersprungen").waitFor();
+  await noOverflow("Übersprungen");
+  await page.getByRole("button", { name: "Nächster Block (1)" }).click();
+  await page.waitForFunction(() => document.querySelector(".pack-numbers span")?.textContent.includes("noch 1 von 1"));
+  await page.getByRole("link", { name: "Zurück" }).click();
   await page.getByRole("button", { name: `Jetzt lernen (${WORDS})` }).click();
   await page.getByRole("button", { name: "Nein, alle auf einmal" }).click();
-  await page.getByText("Du lernst: Testbuch mit").waitFor();
+  await page.getByText("Nur aus: Testbuch mit").waitFor();
   assert((await left()) === `noch ${WORDS} von ${WORDS}`, `${vp.name}: alle auf einmal`);
   // Der Menüpunkt „Lernen“ führt weiter zum automatischen Plan.
   await page.goto(BASE + "/learn", { waitUntil: "load" });
   await page.getByText("Gerade nichts dran").waitFor();
-  assert((await page.getByText("Du lernst:").count()) === 0, `${vp.name}: „Lernen“ zeigt den normalen Lernplan`);
+  assert((await page.getByText("Nur aus:").count()) === 0, `${vp.name}: „Lernen“ zeigt den normalen Lernplan`);
+  // Eine Liste, die es nicht mehr gibt: sagen, statt still den Plan zu zeigen.
+  await page.goto(BASE + "/learn?list=gibt-es-nicht", { waitUntil: "load" });
+  await page.getByRole("heading", { name: "Diese Liste ist nicht mehr da" }).waitFor();
+  assert((await page.locator(".flashcard").count()) === 0, `${vp.name}: verlorene Liste zeigt keine Lernkarte`);
+  await noOverflow("Liste weg");
   assert(errors.length === 0, `${vp.name}: keine Seitenfehler ${errors.join("; ")}`);
   await ctx.close();
 }

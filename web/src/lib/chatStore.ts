@@ -94,6 +94,8 @@ interface ConvState {
   loaded: boolean;
   /** Zählt hoch, wenn der Ausschnitt ans Ende gesprungen ist; die Ansicht scrollt dann mit. */
   latest: number;
+  /** Zählt hoch, wenn nach einer Pause erneut nachgeladen werden darf. */
+  retry: number;
 }
 /** Geladener Ausschnitt eines Chats; `to` ist unendlich, solange er bis zur neuesten Nachricht reicht. */
 interface Span {
@@ -120,7 +122,7 @@ const listeners = new Map<string, Set<() => void>>();
 // Stabile Referenz je Chat (useSyncExternalStore verlangt identische Snapshots ohne Änderung)
 const getState = (id: string): ConvState => {
   let s = states.get(id);
-  if (!s) states.set(id, (s = { hasMore: true, hasNewer: false, loading: false, loaded: false, latest: 0 }));
+  if (!s) states.set(id, (s = { hasMore: true, hasNewer: false, loading: false, loaded: false, latest: 0, retry: 0 }));
   return s;
 };
 function setState(id: string, patch: Partial<ConvState>) {
@@ -280,24 +282,46 @@ export function syncChats(token: string): () => void {
   };
 }
 
+/** Nach einem Neustart ist nichts mehr „unterwegs“: ausstehende gelten als fehlgeschlagen. */
+const restored = (rows: LocalMessage[]) => rows.filter((m) => !known.has(m.key)).map((m) => (m.pending === "sending" ? { ...m, pending: "failed" as const } : m));
+
+/**
+ * Das Ende des Verlaufs vollständig zeigen. Der Hintergrundabgleich kann Nachrichten gespeichert haben, ehe der Ausschnitt
+ * feststand: Ohne diesen Schritt stünde nur das zuletzt Angekommene da, und alles davor fehlte.
+ */
+async function showTail(id: string, synced: boolean): Promise<void> {
+  const w = windows.get(id);
+  if (!w || w.to !== Infinity) return;
+  const tail = await readBefore(id, Infinity, PAGE).catch(() => []);
+  const r = await record(id);
+  if (windows.get(id) !== w) return;
+  const first = tail[0]?.sort;
+  if (tail.length < PAGE && r.complete) w.from = 0;
+  else if (first !== undefined && (!w.from || first < w.from)) w.from = first;
+  else if (!w.from && !r.complete) w.from = r.oldest;
+  show(restored(tail).filter((m) => m.sort >= w.from));
+  if (synced || tail.length) setState(id, { loaded: true, hasMore: w.from > 0 || (!r.complete && r.oldest > 0) });
+}
+
 /** Beim Öffnen: Gespeichertes sofort zeigen, dann vom Server holen, was fehlt. */
 export async function openConversation(token: string, id: string): Promise<void> {
   if (!windows.has(id)) {
     const rows = await readBefore(id, Infinity, PAGE).catch(() => []);
-    // Nach einem Neustart ist nichts mehr „unterwegs“: ausstehende gelten als fehlgeschlagen.
-    const local = rows.map((m) => (m.pending === "sending" && !known.has(m.key) ? { ...m, pending: "failed" as const } : m)).filter((m) => !known.has(m.key));
+    const local = restored(rows);
     const r = await record(id);
     windows.set(id, { from: rows.length < PAGE && r.complete ? 0 : (rows[0]?.sort ?? 0), to: Infinity });
     show(local);
     if (rows.length) setState(id, { loaded: true, hasMore: rows.length === PAGE || !r.complete });
   }
   queue = [id, ...queue.filter((x) => x !== id)];
-  await pullNew(token, id);
-  const r = await record(id);
-  // Neu auf diesem Gerät: Nur die erste Seite anzeigen, den Rest holt `work` in den Gerätespeicher.
-  const w = windows.get(id);
-  if (w && !w.from && !r.complete) w.from = r.oldest;
-  if (w) setState(id, { loaded: true, hasMore: w.from > 0 || !r.complete });
+  let synced = false;
+  try {
+    await pullNew(token, id);
+    synced = true;
+  } finally {
+    // Auch offline: zeigen, was auf dem Gerät liegt. Neu auf diesem Gerät: nur die erste Seite, den Rest holt `work`.
+    await showTail(id, synced);
+  }
   void work();
 }
 
@@ -316,15 +340,25 @@ export function closeConversation(id: string): void {
   show([], rows.slice(0, -KEEP).map((m) => m.key));
 }
 
+/** Nach einem gescheiterten oder ergebnislosen Nachladen so lange warten: Sonst liefe offline eine Anfrage nach der anderen. */
+const RETRY_MS = 4000;
+const blocked = new Set<string>();
+function unblock(id: string) {
+  if (blocked.delete(id) && states.has(id)) setState(id, { retry: getState(id).retry + 1 });
+}
+globalThis.addEventListener?.("online", () => [...blocked].forEach(unblock));
+
 /** Eine Seite laden, höchstens eine zugleich. Hat sich der Ausschnitt inzwischen verschoben, verfällt sie (`current`). */
 async function page(id: string, load: (w: Span, current: () => boolean) => Promise<void>): Promise<void> {
   const w = windows.get(id);
-  if (!w || getState(id).loading) return;
+  if (!w || getState(id).loading || blocked.has(id)) return;
   setState(id, { loading: true });
   try {
     await load(w, () => windows.get(id) === w);
   } catch {
-    // offline: beim nächsten Scrollen erneut
+    // offline: nach einer Pause erneut, auch ohne weiteres Scrollen
+    blocked.add(id);
+    setTimeout(() => unblock(id), RETRY_MS);
   } finally {
     if (states.has(id)) setState(id, { loading: false });
   }
@@ -333,22 +367,33 @@ async function page(id: string, load: (w: Span, current: () => boolean) => Promi
 /** Die nächste ältere Seite in den Ausschnitt holen; am unteren Ende fällt weg, was weit entfernt ist. */
 export const loadOlder = (token: string, id: string): Promise<void> =>
   page(id, async (w, current) => {
+    const before = w.from || (loadedRows(id)[0]?.sort ?? Infinity);
     if (volatile) {
-      const list = await chat.messages(token, id, { before: w.from, limit: PAGE });
+      const list = await chat.messages(token, id, { before, limit: PAGE });
       if (!current()) return;
       w.from = list.length < PAGE ? 0 : Math.min(...list.map((m) => m.id));
       show(list.map((m) => toRow(m)));
       return setState(id, { hasMore: w.from > 0 });
     }
-    let rows = await readBefore(id, w.from, PAGE);
-    const r = await record(id);
+    let rows = await readBefore(id, before, PAGE);
+    let r = await record(id);
     // Zu wenig auf dem Gerät: erst nachholen, dann noch einmal lesen.
     if ((rows.length < PAGE || rows[0]!.sort < r.oldest) && !r.complete) {
-      await pullOlder(token, id);
-      rows = await readBefore(id, w.from, PAGE);
+      try {
+        if (!r.oldest) await pullNew(token, id);
+        await pullOlder(token, id);
+        rows = await readBefore(id, before, PAGE);
+      } catch (e) {
+        // Offline: Was lückenlos auf dem Gerät liegt, wird trotzdem gezeigt.
+        rows = rows.filter((m) => m.sort >= r.oldest);
+        if (!rows.length) throw e;
+      }
     }
-    const more = rows.length === PAGE || !(await record(id)).complete;
+    r = await record(id);
+    const more = rows.length === PAGE || !r.complete;
     if (!current()) return;
+    // Nichts dazugekommen, obwohl noch etwas fehlen soll: mit Pause erneut statt in einer Schleife.
+    if (!rows.length && more) throw new Error("no older messages yet");
     const all = [...rows, ...loadedRows(id)];
     const drop = all.slice(MAX_LOADED);
     w.from = more ? (rows[0]?.sort ?? w.from) : 0;

@@ -229,6 +229,30 @@ export interface UsageStats {
   unknown: { word: string; n: number }[];
 }
 
+/** Welche unbekannten Wörter gemeint sind: komplett neue, nur kennengelernte oder beide. */
+export type UnknownStage = "new" | "met" | "all";
+
+/** Ein Wort aus den eigenen Chats, das man noch nicht lernt. */
+export interface UnknownWord {
+  lexeme: LexemeSummary;
+  /** Wie oft es vorkommt. */
+  n: number;
+  stage: "new" | "met";
+  /** Letzte Fundstelle. */
+  example: { conversationId: string; messageId: number; text: string; at: number } | null;
+}
+
+/** Unbekannte Wörter aus allen Chats, die häufigsten zuerst (GET /usage/unknown). */
+export interface UnknownWords {
+  lang: LangCode;
+  items: UnknownWord[];
+  /** Anzahl in der gewählten Auswahl, auch über die Seite hinaus. */
+  total: number;
+  counts: { new: number; met: number };
+  /** So viele Nachrichten sind noch nicht ausgewertet; erneut anfragen. */
+  pending: number;
+}
+
 export interface ExtractResult {
   /** Wörter aus dem Text, die im Wörterbuch vorkommen (je Wort eine Lexem-Zeile). */
   matches: LexemeSummary[];

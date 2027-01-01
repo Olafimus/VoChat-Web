@@ -50,9 +50,26 @@ export async function linkWithDictionary(
     }
   }
   const match = (lang: string, lemma: string) => resolved.get(`${lang}\u0001${lemmaKey(lemma)}`);
+  // Gibt es zur Schreibung genau ein verknüpftes Wort im eigenen Wortschatz, gehört die unverknüpfte Karte dazu (wie in reconcile.ts).
+  const ownLinks = new Map<string, Set<number>>();
+  for (const c of live) {
+    if (!c.lexemeId) continue;
+    const key = `${c.lang}\u0001${lemmaKey(c.lemma)}`;
+    ownLinks.set(key, (ownLinks.get(key) ?? new Set()).add(c.lexemeId));
+  }
 
   for (const card of unlinkedCards) {
+    const ids = ownLinks.get(`${card.lang}\u0001${lemmaKey(card.lemma)}`);
+    const mine = ids?.size === 1 ? [...ids][0]! : null;
     const hit = match(card.lang, card.lemma);
+    if (mine !== null && hit?.id !== mine) {
+      collections.cards.update(card.id, (d) => {
+        d.lexemeId = mine;
+        d.updatedAt = Date.now();
+      });
+      linked++;
+      continue;
+    }
     if (!hit) continue;
     const custom = new Set(card.custom ?? []);
     collections.cards.update(card.id, (d) => {

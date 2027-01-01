@@ -40,7 +40,7 @@ async function intro(page, words) {
   await page.getByLabel(/Wortliste/).fill(words);
   await page.getByRole("button", { name: "Speichern" }).click();
   await page.getByRole("button", { name: /Tipp-Test/ }).click();
-  await page.getByRole("button", { name: /^Kennenlernen/ }).click();
+  await page.getByRole("button", { name: /^(Neue kennenlernen|Kennenlernen)/ }).click();
   const card = page.locator("[data-intro-step]");
   await card.waitFor();
   // Eigene Wortlisten werden kurz danach mit dem Wörterbuch verknüpft; erst dann gibt es Beispiele.
@@ -69,7 +69,7 @@ async function run(browser, vp) {
   await verb.click();
   await dialog(page).locator(".peek-hit").waitFor();
   assert(/食べる/.test(await dialog(page).locator(".peek-hit .lemma").first().innerText()) && /essen/i.test(await dialog(page).locator(".peek-gloss").innerText()), say("gebeugte Form → Grundwort mit Übersetzung"));
-  assert(/in deiner Lernliste/.test(await dialog(page).innerText()), say("Wort der Runde ist schon in der Liste"));
+  assert((await dialog(page).locator(".peek-state .stage").count()) > 0, say("Wort der Runde zeigt seinen Lernstand"));
   await page.keyboard.press("Escape");
   assert((await page.getByRole("dialog").count()) === 0 && (await card.getAttribute("data-intro-step")) === "examples", say("Schließen: Runde unverändert"));
   assert(await page.evaluate(() => document.activeElement?.hasAttribute("data-next")), say("Enter führt danach wieder weiter"));
@@ -83,7 +83,7 @@ async function run(browser, vp) {
   await noOverflow(page, "Blatt");
   for (const b of await dialog(page).locator(".peek-actions button").all()) assert((await b.boundingBox()).height >= 43.5, say(`Knopf „${await b.innerText()}“ groß genug`));
   await dialog(page).getByRole("button", { name: "Lernliste", exact: true }).first().click();
-  await dialog(page).getByText("in deiner Lernliste").first().waitFor();
+  await dialog(page).getByText("auf der Lernliste").first().waitFor();
   assert(true, say("gemerkt"));
   await dialog(page).getByRole("button", { name: "Jetzt kennenlernen" }).first().click();
   const inner = dialog(page).locator("[data-intro-step]");

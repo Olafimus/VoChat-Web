@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useState, type ReactNode } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import type { LangCode, RoadmapStation } from "@vochat/shared";
 import { useSession } from "../session";
 import { localText, t, tn } from "../lib/i18n";
 import { dict } from "../lib/dict";
 import { glyphStation, isBasicScript, readScriptKnown, stationSeen, useGlyphProgress } from "../lib/glyphs";
-import { GRAMMAR_LESSONS } from "../lib/lang";
+import { GRAMMAR_LESSONS, setActiveLang } from "../lib/lang";
+import { useDueForms } from "../lib/forms";
 import { MEDIA_LABEL } from "./WordList";
 import { useTodos } from "../lib/todos";
 import { IconChats, IconGrammar, IconMusic, IconPaths, IconScan, IconStats, IconTheme, IconTodo } from "./icons";
@@ -18,7 +19,9 @@ const STEP_PREFIX = /^(?:Schritt|Step|گام|مرحلهٔ|مرحله) [\d۰-۹]+
  * dazu Abwechslung aus dem Lernpfad (Thema, Lied), Wörter im Chat anwenden, Statistik. Ein Wort-Schritt gilt grob als erledigt, wenn man
  * mindestens so viele Wörter hat wie die Schritte bis dahin zusammen.
  */
-export function NextSteps({ lang, cardCount, freshLeft, title }: { lang: LangCode; cardCount: number; freshLeft: number; title?: ReactNode }) {
+export function NextSteps({ lang, cardCount, freshLeft, title, forms = true }: { lang: LangCode; cardCount: number; freshLeft: number; title?: ReactNode; forms?: boolean }) {
+  const dueForms = useDueForms(lang);
+  const here = useLocation().pathname;
   const { user } = useSession();
   const [stations, setStations] = useState<RoadmapStation[] | null>(null);
   useEffect(() => {
@@ -103,6 +106,12 @@ export function NextSteps({ lang, cardCount, freshLeft, title }: { lang: LangCod
           ) : (
             <><IconScan size={18} aria-hidden /><span><b>{t("Eigenen Text scannen")}</b><small className="muted">{t("Neue Wörter aus Foto oder Text holen")}</small></span></>
           )}
+        </Link>
+      )}
+      {forms && dueForms.available && cardCount > 0 && (
+        <Link to="/learn?mode=forms" state={{ back: here }} className="next-step" onClick={() => setActiveLang(lang)}>
+          <IconGrammar size={18} aria-hidden />
+          <span><b>{t("Formen lernen")}</b><small className="muted">{dueForms.due > 0 ? tn(dueForms.due, "{n} Form fällig", "{n} Formen fällig") : t("Neue Formen deiner sitzenden Wörter")}</small></span>
         </Link>
       )}
       {todos > 0 && (

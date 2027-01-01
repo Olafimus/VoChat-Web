@@ -7,6 +7,8 @@ import { prefs } from "../../lib/prefs";
 import { ChoiceRound, type ChoiceItem } from "./ChoiceRound";
 import { readSettings, scopedNouns, TrainerSetup, type Scope } from "./TrainerSetup";
 import { areaName, genderName, isolate, kaseName } from "./labels";
+import { IconGrammar } from "../icons";
+import { PageHeader } from "../PageHeader";
 import { Gap } from "./parts";
 
 const KEY = "vochat.grammar.fill";
@@ -104,10 +106,7 @@ export function FillTrainer({ onExit }: { onExit: () => void }) {
 
   return (
     <>
-      <div className="row">
-        <button type="button" className="small-btn" onClick={onExit}>{t("Zur Übersicht")}</button>
-      </div>
-      <h2>{t("Formen einsetzen")}</h2>
+      <PageHeader back={onExit} icon={<IconGrammar size={22} />} title={t("Formen einsetzen")} />
       <TrainerSetup
         nouns={nouns}
         mine={mine}

@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
-import { lemmaKey, wordRefKey, type LangCode, type NoteLinkType } from "@vochat/shared";
+import { lemmaKey, wordRefKey, type LangCode, type Note, type NoteLinkType } from "@vochat/shared";
+import { MessageText } from "../components/chat/MessageBubble";
+import "../components/chat/chat.css";
 import { useCollectionTree } from "../lib/collections";
 import { useSession } from "../session";
 import { useActiveLang } from "../lib/lang";
@@ -14,7 +16,7 @@ import { PageHeader } from "../components/PageHeader";
 import { Empty } from "../components/ui";
 import { IconClose, IconLink, IconNotes, IconPin, IconPlus, IconSearch, IconTrash } from "../components/icons";
 
-type NoteLink = NoteRow["links"][number];
+type NoteLink = Note["links"][number];
 
 const TYPE_LABEL: Record<NoteLinkType, string> = { card: t("Wort"), collection: t("Sammlung"), chat: t("Chat"), note: t("Notiz") };
 
@@ -22,7 +24,7 @@ const TYPE_LABEL: Record<NoteLinkType, string> = { card: t("Wort"), collection: 
 export const linkTarget = (l: NoteLink): string =>
   l.type === "card" ? `/vocab?card=${encodeURIComponent(l.id)}${l.key ? `&key=${encodeURIComponent(l.key)}` : ""}`
   : l.type === "collection" ? `/collections?open=${encodeURIComponent(l.id)}`
-  : l.type === "chat" ? `/chat/${encodeURIComponent(l.id)}`
+  : l.type === "chat" ? `/chat/${encodeURIComponent(l.id)}${l.messageId ? `?m=${l.messageId}` : ""}`
   : `/notes/${encodeURIComponent(l.id)}`;
 
 const preview = (body: string) => body.replace(/\s+/g, " ").trim().slice(0, 140);
@@ -97,7 +99,9 @@ function NoteList() {
 }
 
 function NoteEditor({ id }: { id: string }) {
-  const { collections, token } = useSession();
+  const { collections, token, user } = useSession();
+  /** Zum Erkennen der Sprachen im Zitat. */
+  const prefer = useMemo(() => [...user.learnLangs.map((l) => l.lang), user.nativeLang], [user.learnLangs, user.nativeLang]);
   const navigate = useNavigate();
   const [params] = useSearchParams();
   const notes = useNotes();
@@ -139,9 +143,8 @@ function NoteEditor({ id }: { id: string }) {
   if (!isNew && !existing) {
     return (
       <div className="stack">
-        <PageHeader icon={<IconNotes size={22} />} tone="qt-coral" title={t("Notiz")} />
+        <PageHeader icon={<IconNotes size={22} />} tone="qt-coral" title={t("Notiz")} back="/notes" />
         <Empty>{t("Diese Notiz gibt es nicht (mehr).")}</Empty>
-        <Link to="/notes">{t("Zu allen Notizen")}</Link>
       </div>
     );
   }
@@ -180,13 +183,16 @@ function NoteEditor({ id }: { id: string }) {
   };
 
   return (
-    <form className="stack" onSubmit={save}>
-      <PageHeader
-        icon={<IconNotes size={22} />}
-        tone="qt-coral"
-        title={isNew ? t("Neue Notiz") : t("Notiz")}
-        actions={<Link to="/notes" className="button small-btn">{t("Alle Notizen")}</Link>}
-      />
+    <form className="stack action-page" onSubmit={save}>
+      <PageHeader icon={<IconNotes size={22} />} tone="qt-coral" title={isNew ? t("Neue Notiz") : t("Notiz")} back="/notes" />
+      {links.filter((l) => l.quote).map((l) => (
+        <div key={`${l.type}:${l.id}:${l.messageId}`} className="card stack">
+          <blockquote className="note-quote" dir="auto">
+            <MessageText text={l.quote!} lang={(existing?.lang as LangCode | null) ?? null} prefer={prefer} native={user.nativeLang} />
+          </blockquote>
+          <Link to={linkTarget(l)} className="note-quote-link">{t("Im Chat ansehen")}</Link>
+        </div>
+      ))}
       <div className="card stack">
         <label>
           {t("Titel")}
@@ -244,7 +250,7 @@ function NoteEditor({ id }: { id: string }) {
       </div>
 
       {msg && <div className="muted small" role="status">{msg}</div>}
-      <div className="row">
+      <div className="action-bar">
         <button className="primary">{t("Speichern")}</button>
         {existing && <button type="button" className="danger" onClick={remove}><IconTrash size={16} aria-hidden /> {t("Löschen")}</button>}
       </div>

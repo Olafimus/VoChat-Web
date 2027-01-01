@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState, type FormEvent } from "react";
+import { useSearchParams } from "react-router-dom";
 import { useLiveQuery } from "@tanstack/react-db";
 import { coverage, type ChallengeDetail, type ChallengeSummary, type LangCode } from "@vochat/shared";
 import { ApiError, challenges, social, type PersonRef } from "../api/client";
@@ -6,13 +7,15 @@ import { useCollectionTree } from "../lib/collections";
 import { useSession } from "../session";
 import { useActiveLang } from "../lib/lang";
 import { langName, num, t, tn, translateMessage, uiLocale } from "../lib/i18n";
-import { LearnNow } from "../components/WordList";
+import { Coverage, LearnNow } from "../components/WordList";
+import { useDetailView } from "../lib/detail";
+import { PageHeader } from "../components/PageHeader";
 import type { CardRow } from "../local/collections";
 import { Avatar } from "../components/Avatar";
 import { CommentThread } from "../components/CommentThread";
 import { Empty } from "../components/ui";
 import { WordView } from "../components/WordView";
-import { IconBack } from "../components/icons";
+import { IconTrophy } from "../components/icons";
 
 const fmtDate = (ms: number) => new Date(ms).toLocaleDateString(uiLocale(), { day: "2-digit", month: "2-digit" });
 const daysLeft = (end: number) => Math.max(0, Math.ceil((end - Date.now()) / 86_400_000));
@@ -26,8 +29,18 @@ export function ChallengesPage({ initialOpen = null }: { initialOpen?: string | 
   const { token } = useSession();
   const [open, setOpen] = useState<string | null>(initialOpen);
   const [creating, setCreating] = useState(false);
+  const [params, setParams] = useSearchParams();
+  const back = () => {
+    setOpen(null);
+    // Aus der Adresse nehmen, sonst gälte die Übersicht weiter als Detailseite.
+    if (!params.has("challenge")) return;
+    const next = new URLSearchParams(params);
+    next.delete("challenge");
+    next.set("tab", "challenges");
+    setParams(next, { replace: true });
+  };
   if (!token) return <Empty>{t("Für Challenges brauchst du ein Konto (Profil → Konto).")}</Empty>;
-  if (open) return <ChallengeView id={open} onBack={() => setOpen(null)} />;
+  if (open) return <ChallengeView id={open} onBack={back} />;
   if (creating) return <CreateChallenge onDone={(id) => { setCreating(false); if (id) setOpen(id); }} />;
   return <ChallengeOverview onOpen={setOpen} onCreate={() => setCreating(true)} />;
 }
@@ -119,6 +132,7 @@ function ChallengeView({ id, onBack }: { id: string; onBack: () => void }) {
   const cards = (useLiveQuery((q) => collections.cards).data ?? []) as CardRow[];
   const [detail, setDetail] = useState<ChallengeDetail | null>(null);
   const [error, setError] = useState<string | null>(null);
+  useDetailView();
   const load = () =>
     challenges
       .get(token!, id)
@@ -129,26 +143,27 @@ function ChallengeView({ id, onBack }: { id: string; onBack: () => void }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id]);
 
-  if (error) return <div className="error">{error}</div>;
-  if (!detail) return <div className="muted">{t("Lade …")}</div>;
+  if (error || !detail)
+    return (
+      <div className="stack">
+        <PageHeader icon={<IconTrophy size={22} />} tone="qt-coral" title={t("Challenges")} back={onBack} />
+        {error ? <div className="error">{error}</div> : <div className="muted">{t("Lade …")}</div>}
+      </div>
+    );
   const cov = coverage(detail.items, cards);
   const lang = detail.lang as LangCode;
 
   return (
     <div className="stack">
-      <button onClick={onBack}><IconBack size={16} className="flip-rtl" aria-hidden /> {t("Zurück")}</button>
+      <PageHeader icon={<IconTrophy size={22} />} tone="qt-coral" title={titleOf(detail)} back={onBack} />
       <div className="card stack">
-        <div className="row">
-          <h2>{titleOf(detail)}</h2>
-          <span className="badge subtle">{KIND[detail.kind]}</span>
-        </div>
+        <div><span className="badge subtle">{KIND[detail.kind]}</span></div>
         <div className="muted small">
           {langName(lang)} · {fmtDate(detail.startsAt)}–{fmtDate(detail.endsAt)} · {timeLeft(detail.endsAt)}
         </div>
         <div className="muted small">{t("Punkte: bekanntes Challenge-Wort 10, richtige Antwort zu einem Challenge-Wort 1. Teilnehmende sehen den Fortschritt bei diesen Wörtern.")}</div>
+        <Coverage {...cov} />
         <div className="row">
-          <span>{t("Du kennst {known} von {total} · {learning} in Arbeit", { known: cov.known, total: cov.total, learning: cov.learning })}</span>
-          <span className="spacer" />
           <LearnNow items={detail.items} lang={lang} title={detail.title} origin={`challenge:${detail.id}`} className="small-btn primary" />
           <button className="small-btn" onClick={() => challenges.act(token!, id, "leave").then(onBack)}>{t("Verlassen")}</button>
         </div>

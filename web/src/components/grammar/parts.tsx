@@ -2,7 +2,7 @@ import { Fragment, type ReactNode } from "react";
 import { LANGUAGES, type LangCode, type LocalText } from "@vochat/shared";
 import { localText, num, t, uiLang } from "../../lib/i18n";
 import { useLessonReading } from "../../lib/grammar";
-import { IconBack } from "../icons";
+import { BackButton } from "../PageHeader";
 import { TapWords } from "../TapWords";
 import { Furigana, Romaji } from "../ui";
 
@@ -61,11 +61,9 @@ export const explain = (text: LocalText): string => localText(text);
 /** Kopf einer Übungsrunde: zurück, Name, Stand und Balken. */
 export function SessionTop({ label, done, total, right, onExit }: { label: string; done: number; total: number; right: number; onExit: () => void }) {
   return (
-    <>
+    <div className="session-head">
       <div className="row gr-top">
-        <button type="button" className="small-btn" onClick={onExit}>
-          <IconBack size={15} className="gr-flip" aria-hidden /> {t("Übersicht")}
-        </button>
+        <BackButton onClick={onExit} />
         <span className="badge">{label}</span>
         <span className="muted small grow">
           {num(Math.min(done, total))}/{num(total)}
@@ -75,6 +73,6 @@ export function SessionTop({ label, done, total, right, onExit }: { label: strin
       <div className="pack-bar" aria-hidden>
         <span style={{ width: `${total ? Math.round((done / total) * 100) : 0}%` }} />
       </div>
-    </>
+    </div>
   );
 }

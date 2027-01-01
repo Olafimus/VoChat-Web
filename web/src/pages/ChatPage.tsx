@@ -15,6 +15,8 @@ import { LexemeStar } from "../components/StarButton";
 import { WordView } from "../components/WordView";
 import type { MessageRow, CardRow } from "../local/collections";
 import { IconBack, IconCheck, IconDictionary } from "../components/icons";
+import { LangFocus } from "../components/LangFocus";
+import "../components/chat/chat.css";
 
 interface LookupPayload {
   query: string;
@@ -40,6 +42,17 @@ export function ChatPage() {
   const [busy, setBusy] = useState(false);
   const [editing, setEditing] = useState<{ id: string; text: string } | null>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
+  const atBottom = useRef(true);
+  // Tastatur auf oder zu: War man unten, bleibt das Ende sichtbar.
+  useEffect(() => {
+    const el = scrollRef.current;
+    if (!el) return;
+    const observer = new ResizeObserver(() => {
+      if (atBottom.current) el.scrollTop = el.scrollHeight;
+    });
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [learning.length]);
 
   const sorted = messages.filter((m) => !m.deleted).sort((a, b) => a.createdAt - b.createdAt);
 
@@ -141,29 +154,47 @@ export function ChatPage() {
     }
   };
 
+  const head = (
+    <header className="conv-head">
+      <Link to="/chat" className="conv-back" aria-label={t("Zurück zu den Chats")}><IconBack size={20} className="flip-rtl" /></Link>
+      <div className="conv-title"><b className="icon-line"><IconDictionary size={18} aria-hidden /> {t("Wörterbuch")}</b></div>
+      <span className="spacer" />
+      {learning.length > 0 && <span className={`badge ${learning.length > 1 ? "wide-only" : ""}`}>{langName(lang)}</span>}
+      {/* Am Handy fehlt im Chat die Kopfzeile der App: Die Fokussprache wird hier gewechselt. */}
+      {learning.length > 1 && <LangFocus />}
+      {learning.length > 0 && <span className="muted small wide-only">{t("Muttersprache: {code}", { code: user.nativeLang.toUpperCase() })}</span>}
+    </header>
+  );
+
   if (learning.length === 0) {
     return (
-      <div className="card">
-        <h2>{t("Noch keine Lernsprache")}</h2>
-        <p className="muted">{tx("Wähle unter {profile} mindestens eine Sprache, die du lernen möchtest.", { profile: <b>{t("Profil")}</b> })}</p>
+      <div className="chat">
+        {head}
+        <div className="card">
+          <h2>{t("Noch keine Lernsprache")}</h2>
+          <p className="muted">{tx("Wähle unter {profile} mindestens eine Sprache, die du lernen möchtest.", { profile: <b>{t("Profil")}</b> })}</p>
+        </div>
       </div>
     );
   }
 
   return (
     <div className="chat">
-      <div className="chat-head">
-        <Link to="/chat" className="conv-back" aria-label={t("Zurück zu den Chats")}><IconBack size={20} className="flip-rtl" /></Link>
-        <b className="icon-line"><IconDictionary size={18} aria-hidden /> {t("Assistent")}</b>
-        <span className="spacer" />
-        <span className="badge">{langName(lang)}</span>
-        <span className="muted small">{t("Muttersprache: {code}", { code: user.nativeLang.toUpperCase() })}</span>
-      </div>
+      {head}
 
-      <div className="messages" aria-live="polite" ref={scrollRef}>
+      <div
+        className="messages"
+        aria-live="polite"
+        ref={scrollRef}
+        onScroll={(e) => {
+          const el = e.currentTarget;
+          atBottom.current = el.scrollHeight - el.scrollTop - el.clientHeight < 60;
+        }}
+      >
         {sorted.length === 0 && (
           <div className="bubble assistant">
-            {t("Hallo {name}! Schreib ein Wort oder eine Wendung auf {language} – ich zeige dir Bedeutungen, Beispiele und das Niveau. Ganze Sätze kannst du mit „Wörter extrahieren“ durchsuchen.", { name: user.name, language: langName(lang) })}
+            <p>{t("Schick ein Wort oder eine Wendung auf {language}: Du bekommst die Übersetzung und kannst es auf die Lernliste nehmen. Aus einem längeren Text holt „Wörter extrahieren“ die neuen Wörter.", { language: langName(lang) })}</p>
+            <p className="muted small">{t("Alles bleibt auf deinem Konto, niemand liest mit.")}</p>
           </div>
         )}
         <div style={{ height: virtualizer.getTotalSize(), position: "relative", width: "100%" }}>

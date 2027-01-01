@@ -125,6 +125,17 @@ const WORDS = [["کتاب", "Buch"], ["آب", "Wasser"], ["نان", "Brot"], ["�
   };
   check(await until(async () => (await merged(phone)) && (await merged(laptop)) && (await equal())), "doppelt hinzugefügtes Wort zusammengelegt, auf beiden Geräten gleich");
 
+  // Gelernt ohne Wörterbuch-Verknüpfung, später noch einmal aus dem Wörterbuch angelegt: gilt als dasselbe, gelernte Wort
+  const items = await call("/dictionary/search?lang=fa&q=" + encodeURIComponent("دوست"), token, undefined, "GET");
+  const lexeme = items.find((x) => x.lemma === "دوست");
+  await call("/sync/push", token, { ops: [card("einzeln-a", "دوست", "Kumpel", { createdAt: now - 1000 }), review("einzeln-ra", "einzeln-a", "دوست", now - 900)] });
+  await call("/sync/push", token, { ops: [card("einzeln-b", "دوست", "Freund", { lexemeId: lexeme.id, custom: [], status: "new", reps: 0, stability: 0, lastReviewAt: null, introducedAt: null, createdAt: now - 500 })] });
+  const linked = async (d) => {
+    const all = (await rows(d.p, "data/cards/")).filter((c) => c.lemma === "دوست" && !c.deleted);
+    return all.length === 1 && all[0].id === "einzeln-a" && all[0].lexemeId === lexeme.id && all[0].gloss === "Kumpel" && all[0].reps === 1 && all[0].introducedAt > 0;
+  };
+  check(await until(async () => (await linked(phone)) && (await linked(laptop)) && (await equal())), "unverknüpfte und verknüpfte Karte zusammengelegt, Lernstand und eigene Übersetzung bleiben");
+
   // Online: Änderung erscheint gleich auf dem anderen Gerät
   const live = Date.now();
   await laptop.p.locator("li, .word-row", { hasText: "سیب" }).first().locator(".star-btn").first().click();

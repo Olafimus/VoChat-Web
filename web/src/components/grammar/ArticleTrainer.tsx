@@ -7,6 +7,8 @@ import { prefs } from "../../lib/prefs";
 import { ChoiceRound, type ChoiceItem, type ChoiceOption } from "./ChoiceRound";
 import { readSettings, scopedNouns, TrainerSetup, type Scope } from "./TrainerSetup";
 import { genderName, kaseName, ruleText } from "./labels";
+import { IconGrammar } from "../icons";
+import { PageHeader } from "../PageHeader";
 import { Gap } from "./parts";
 
 const KEY = "vochat.grammar.article";
@@ -96,10 +98,7 @@ export function ArticleTrainer({ onExit }: { onExit: () => void }) {
 
   return (
     <>
-      <div className="row">
-        <button type="button" className="small-btn" onClick={onExit}>{t("Zur Übersicht")}</button>
-      </div>
-      <h2>{t("Artikel lernen")}</h2>
+      <PageHeader back={onExit} icon={<IconGrammar size={22} />} title={t("Artikel lernen")} />
       <TrainerSetup
         nouns={nouns}
         mine={mine}

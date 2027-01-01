@@ -1,0 +1,28 @@
+{
+  "Kennengelernte Wörter": "Introduced words",
+  "Diese Liste ist nicht mehr da": "This list is no longer available",
+  "Öffne sie noch einmal dort, wo du sie gestartet hast.": "Open it again where you started it.",
+  "Normal weiterlernen": "Continue normal learning",
+  "{n} übersprungen": "{n} skipped",
+  "Nur aus: {title}": "Only from: {title}",
+  "Formen lernen": "Practise forms",
+  "Alles übersprungen": "Everything skipped",
+  "Formen werden gesucht …": "Looking for forms …",
+  "Keine Form zu üben": "No form to practise",
+  "Für {lang} gibt es noch kein Formentraining.": "There is no form practice for {lang} yet.",
+  "Formen gibt es zu Wörtern, die schon sitzen. Lerne erst ein paar Wörter – dann geht es hier weiter.": "Forms come with words you already know well. Learn a few words first – then you can continue here.",
+  "Gerade ist keine Form dran. Neue folgen, sobald die bisherigen sitzen oder weitere Wörter dazukommen.": "No form is due right now. New ones follow once the current ones stick or more words are added.",
+  "Neue Formen konnten nicht geladen werden. Bist du offline?": "New forms could not be loaded. Are you offline?",
+  "Die übersprungenen Wörter kommen in einer späteren Runde wieder.": "The skipped words will come back in a later round.",
+  "Kennengelernte abfragen ({n})": "Quiz introduced words ({n})",
+  "Formen lernen ({n} fällig)": "Practise forms ({n} due)",
+  "Was heißt diese Form?": "What does this form mean?",
+  "Nur das Grundwort war genannt. Das zählt nicht als Fehler, die Form kommt gleich noch einmal.": "You only gave the base word. That is not a mistake; the form will come again shortly.",
+  "Das Grundwort stimmt. Gesucht ist die passende Form: {slot}.": "The base word is right. The form wanted is: {slot}.",
+  "Bedeutung der Form eintippen …": "Type the meaning of the form …",
+  "{n} Formen fällig": {
+    "one": "{n} form due",
+    "other": "{n} forms due"
+  },
+  "Neue Formen deiner sitzenden Wörter": "New forms of words you know well"
+}

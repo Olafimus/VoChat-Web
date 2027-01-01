@@ -1,4 +1,4 @@
-import { answerVariants, lemmaKey, newSchedule, normalizeAnswer, wordRefKey, type Grade, type LangCode, type LexemeSummary, type Mode, type Cefr } from "@vochat/shared";
+import { answerVariants, lemmaKey, newSchedule, normalizeAnswer, STAGE_ORDER, wordRefKey, wordStage, type Grade, type LangCode, type LexemeSummary, type Mode, type Cefr } from "@vochat/shared";
 import type { ReviewRow } from "../local/collections";
 import { readLearning, scheduleFor } from "./learning";
 import type { Collections, CardRow } from "../local/collections";
@@ -175,18 +175,44 @@ export const hasCardWord = (cards: CardRow[], lang: string, lemma: string, lexem
   return cards.some((c) => !c.deleted && c.lang === lang && ((lexemeId && c.lexemeId === lexemeId) || lemmaKey(c.lemma) === k));
 };
 
-/** Die Karte zu diesem Wort, über die Lexem-ID oder die normalisierte Schreibung. */
-export const findCard = (cards: CardRow[], lang: string, lemma: string, lexemeId?: number | null): CardRow | undefined => {
-  const mine = cards.filter((c) => !c.deleted && c.lang === lang);
-  const k = lemmaKey(lemma);
-  return (lexemeId ? mine.find((c) => c.lexemeId === lexemeId) : undefined) ?? mine.find((c) => lemmaKey(c.lemma) === k);
-};
+export type CardLookup = (lemma: string, lexemeId?: number | null) => CardRow | undefined;
+
+/**
+ * Karten einer Sprache zum schnellen Nachschlagen, über die Lexem-ID oder die normalisierte Schreibung. Gibt es ein Wort doppelt
+ * (z. B. einmal ohne Wörterbuch-Verknüpfung), zählt die Karte, mit der schon gelernt wurde: Sonst gälte ein bekanntes Wort als neu.
+ * `exact` für Wörterbuchlisten: Gleich geschriebene Einträge mit anderer Bedeutung sind eigene Wörter und einzeln lernbar.
+ */
+export function cardLookup(cards: readonly CardRow[], lang: string, exact = false): CardLookup {
+  const byId = new Map<number, CardRow[]>();
+  const byKey = new Map<string, CardRow[]>();
+  const put = <K>(map: Map<K, CardRow[]>, key: K, card: CardRow) => {
+    const list = map.get(key);
+    if (list) list.push(card);
+    else map.set(key, [card]);
+  };
+  for (const c of cards) {
+    if (c.deleted || c.lang !== lang) continue;
+    if (c.lexemeId) put(byId, c.lexemeId, c);
+    put(byKey, lemmaKey(c.lemma), c);
+  }
+  /** Die am weitesten gelernte; bei Gleichstand die erste. */
+  const best = (list: CardRow[]) => list.reduce<CardRow | undefined>((a, c) => (!a || STAGE_ORDER[wordStage(c)] > STAGE_ORDER[wordStage(a)] ? c : a), undefined);
+  return (lemma, lexemeId) => {
+    const spelled = byKey.get(lemmaKey(lemma)) ?? [];
+    // Gleich geschriebene andere Wörter (eigene Lexem-ID) zählen nur, wenn es zu diesem Eintrag keine Karte gibt.
+    const same = lexemeId ? [...(byId.get(lexemeId) ?? []), ...spelled.filter((c) => !c.lexemeId)] : [];
+    return best(same) ?? (exact && lexemeId ? undefined : best(spelled));
+  };
+}
+
+/** Die Karte zu einem einzelnen Wort; für viele Wörter `cardLookup` nehmen. */
+export const findCard = (cards: readonly CardRow[], lang: string, lemma: string, lexemeId?: number | null, exact = false): CardRow | undefined => cardLookup(cards, lang, exact)(lemma, lexemeId);
 
 /** Kennengelernt: zählt nicht als Lernantwort, ab jetzt wird das Wort abgefragt. */
 export function markIntroduced(collections: Collections, card: Pick<CardRow, "id">): void {
   const now = Date.now();
   collections.cards.update(card.id, (d) => {
-    d.introducedAt = now;
+    d.introducedAt ??= now; // der erste Zeitpunkt bleibt
     d.updatedAt = now;
   });
 }
@@ -339,6 +365,8 @@ export function markKnown(collections: Collections, card: CardRow): void {
   const next = scheduleFor(fresh(collections, card), [...allReviews(collections).filter((r) => r.id !== review.id), review], readLearning());
   collections.cards.update(card.id, (d) => {
     Object.assign(d, next, { pinned: false, updatedAt: now });
+    // Wer es kennt, hat es auch kennengelernt – sonst gälte es nach dem Zurücksetzen wieder als komplett neu.
+    d.introducedAt ??= now;
   });
 }
 

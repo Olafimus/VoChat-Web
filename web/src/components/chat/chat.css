@@ -1,0 +1,145 @@
+/* Chats wie eine Messenger-App. Grundregeln stehen in index.css; hier Aufbau, Blasen, Detailfenster und Hervorhebungen. */
+
+/* ---- Aufbau --------------------------------------------------------------- */
+.content.content-chat { flex: none; display: flex; flex-direction: column; padding: 0.4rem 0.5rem 0; height: calc(var(--app-h, 100dvh) - var(--topbar-h)); }
+.content-chat .chat { flex: 1; height: auto; min-height: 0; }
+.conv-page { display: flex; flex-direction: column; flex: 1; min-height: 0; min-width: 0; position: relative; }
+.conv-body { position: relative; display: flex; flex-direction: column; flex: 1 1 0; min-height: 4rem; }
+/* Nur der Verlauf scrollt; Wischen gehört immer ihm. */
+.conv-body .chat-scroll { display: flex; flex-direction: column; touch-action: pan-y pinch-zoom; }
+/* Wenige Nachrichten stehen unten an der Eingabe. */
+.chat-list { position: relative; flex: none; width: 100%; margin-block-start: auto; }
+.chat-row { padding: 0.3rem 0.35rem 0; }
+.chat-row.follow { padding-top: 0.1rem; }
+.chat-list > .chat-row:last-of-type { padding-bottom: 0.1rem; }
+/* Hinweise schweben über dem Verlauf und verschieben nichts. */
+.conv-notes { position: absolute; top: 0.3rem; inset-inline: 0.5rem; z-index: 5; display: grid; justify-items: center; gap: 0.3rem; pointer-events: none; }
+/* Wischen auf einem Hinweis scrollt den Verlauf darunter; nur Knöpfe und Links fangen Berührungen ab. */
+.conv-notes > * { max-width: 100%; }
+.conv-notes :is(button, a) { pointer-events: auto; }
+.conv-notes .offline-note { margin: 0; }
+.conv-notes .error, .conv-note { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); padding: 0.35rem 0.8rem; }
+.conv-note { display: flex; align-items: center; gap: 0.6rem; }
+.conv-note .icon-btn { width: 44px; height: 44px; margin-inline-end: -0.6rem; }
+.conv-note button.link { min-height: 44px; flex: none; }
+.conv-body .jump-latest { bottom: 0.6rem; }
+.composer-wrap { flex: 0 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.composer-wrap > * { flex: none; }
+.emoji-grid { max-height: min(190px, calc(var(--app-h, 100dvh) * 0.25)); }
+.conv-head .conv-title { flex: 1 1 0; }
+.conv-menu > svg { transform: rotate(90deg); }
+/* Bild und Name im Kopf sind zusammen ein Knopf zum Profil bzw. zur Gruppeninfo. */
+.conv-who { flex: 1 1 0; min-width: 0; min-height: 44px; display: flex; align-items: center; gap: 0.6rem; padding: 0; background: none; border: 0; border-radius: 12px; box-shadow: none; color: inherit; text-align: start; text-decoration: none; }
+a.conv-who, button.conv-who { cursor: pointer; }
+a.conv-who:hover, button.conv-who:hover:not(:disabled) { background: var(--surface-2); color: var(--text); }
+.conv-who .conv-title { justify-items: start; }
+.conv-who .conv-title b { max-width: 100%; }
+/* Absender in Gruppen: antippbar, mit größerer Trefferfläche als die Schrift. */
+.msg-author a { position: relative; z-index: 1; color: inherit; text-decoration: none; }
+.msg-author a::after { content: ""; position: absolute; inset: -12px -10px -4px; }
+.group-members { list-style: none; margin: 0; padding: 0; }
+.group-members a { display: flex; align-items: center; gap: 0.75rem; min-height: 56px; border-bottom: 1px solid var(--border); color: inherit; text-decoration: none; }
+.group-members a > span:last-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (min-width: 720px) { .chat .conv-head .lang-focus { display: none; } }
+
+/* Handy: Der Chat füllt den sichtbaren Bildschirm, Kopfzeile und Leiste der App sind weg. */
+@media (max-width: 719px) {
+  html:has(.app.in-chat) { overflow: hidden; }
+  .app.in-chat > .topbar { display: none; }
+  .app.in-chat > .content {
+    position: fixed; inset-inline: 0; top: var(--app-top, 0px); height: var(--app-h, 100dvh); z-index: 6;
+    display: flex; flex-direction: column; flex: none; width: 100%; max-width: none; min-width: 0; margin: 0; padding: 0; background: var(--bg);
+  }
+  .app.in-chat .conv-head {
+    padding: calc(0.3rem + env(safe-area-inset-top)) max(0.35rem, env(safe-area-inset-right)) 0.3rem max(0.35rem, env(safe-area-inset-left));
+    gap: 0.5rem; background: var(--surface);
+  }
+  .app.in-chat .composer-wrap { padding: 0.35rem max(0.4rem, env(safe-area-inset-right)) env(safe-area-inset-bottom) max(0.4rem, env(safe-area-inset-left)); }
+  .app.in-chat .composer-bar.muted, .app.in-chat .recording-bar { padding: 0.6rem 0.6rem calc(0.6rem + env(safe-area-inset-bottom)); }
+  html.kb-open .app.in-chat .composer-wrap, html.kb-open .app.in-chat .recording-bar { padding-bottom: 0; }
+  .app.in-chat .chat { flex: 1; height: auto; min-height: 0; gap: 0; }
+  .app.in-chat .chat > .card { margin: 0.8rem; }
+  .app.in-chat .chat .messages { flex: 1 1 0; padding: 0.3rem 0.6rem; touch-action: pan-y pinch-zoom; overscroll-behavior: contain; }
+  .app.in-chat .chat .composer { position: static; padding: 0.4rem max(0.5rem, env(safe-area-inset-right)) calc(0.4rem + env(safe-area-inset-bottom)) max(0.5rem, env(safe-area-inset-left)); border-top: 1px solid var(--border); }
+  .app.in-chat .chat .composer input { min-width: 0; }
+  html.kb-open .app.in-chat .chat .composer { padding-bottom: 0.4rem; }
+}
+
+/* ---- Blasen --------------------------------------------------------------- */
+.msg .bubble { -webkit-tap-highlight-color: transparent; transition: filter 0.2s; }
+.msg .bubble:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* Erst nach kurzer Zeit sichtbar, damit beim Scrollen nichts flackert. */
+.msg .bubble.pressing { filter: brightness(0.9); transition: filter 0.2s 0.12s; }
+.msg .bubble.flash { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (pointer: coarse) {
+  .msg .bubble { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+  .msg .bubble img { -webkit-touch-callout: none; }
+}
+/* Uhrzeit klein rechts unten: neben der letzten Zeile, wenn Platz ist, sonst darunter. */
+.msg-body { display: flex; flex-wrap: wrap; align-items: flex-end; column-gap: 0.6rem; }
+.msg-body > .msg-text { min-width: 0; max-width: 100%; margin-inline-end: auto; }
+.msg-body > .msg-meta { display: inline-flex; flex: none; margin-inline-start: auto; margin-top: 0; font-size: 0.7rem; line-height: 1.2; }
+.msg .bubble.kind-image .msg-body { padding: 0.15rem 0.4rem 0; }
+.msg .bubble.kind-image .msg-body > .msg-text, .msg .bubble.kind-image .msg-body > .msg-meta { padding: 0; }
+.msg .reactions { position: relative; margin-top: -0.45rem; padding: 0 0.7rem; max-width: min(78%, 560px); }
+.msg .reaction { min-height: 24px; line-height: 1.4; }
+
+/* ---- Unbekannte Wörter ----------------------------------------------------- */
+.msg-text .tap-word.w-new {
+  text-decoration: underline dotted; text-decoration-color: color-mix(in srgb, var(--b-link) 75%, transparent); text-decoration-thickness: 1.5px; text-underline-offset: 3px;
+}
+.msg-text .tap-word.w-met { text-decoration: underline dashed; text-decoration-color: color-mix(in srgb, var(--b-dim) 70%, transparent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+/* ---- Detailfenster und Menü ------------------------------------------------ */
+.msg-details .quick-reactions { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.2rem; margin: 0; padding: 0; border: 0; }
+.msg-details .quick-reactions button { min-height: 44px; padding: 0; background: none; font-size: 1.5rem; border-radius: 12px; }
+.msg-details .quick-reactions button.on { background: var(--accent-soft); }
+.details-msg { background: var(--b-in); color: var(--b-text); border: 1px solid var(--b-in-line); border-radius: 16px; padding: 0.6rem 0.85rem; overflow-wrap: anywhere; font-size: 1.1rem; }
+.details-msg.mine { background: var(--b-out); border-color: var(--b-out-line); }
+.details-msg .msg-text { white-space: pre-wrap; }
+.details-msg img { display: block; max-width: 100%; max-height: 40vh; margin: 0 auto; border-radius: 10px; }
+.details-msg.msg-correction { margin: 0; font-size: 1rem; }
+.details-msg .diff del { color: var(--b-del); background: var(--b-del-bg); }
+.details-msg .diff ins { color: var(--b-ins); background: var(--b-ins-bg); }
+.msg-facts { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.15rem 0.9rem; margin: 0; font-size: 0.9rem; }
+.msg-facts dt { color: var(--muted); }
+.msg-facts dd { margin: 0; display: flex; flex-wrap: wrap; align-items: center; column-gap: 0.7rem; }
+.msg-facts button.link { min-height: 32px; }
+.msg-details .msg-langs .chip { min-height: 44px; }
+.action-list { list-style: none; margin: 0; padding: 0; display: grid; }
+.action-list button, .action-list a {
+  display: flex; align-items: center; justify-content: flex-start; gap: 0.8rem; width: 100%; min-height: 46px; padding: 0.4rem 0.6rem;
+  background: none; border: 0; border-radius: 12px; box-shadow: none; color: inherit; text-align: start; text-decoration: none; font-weight: 600;
+}
+.action-list button:hover:not(:disabled), .action-list a:hover { background: var(--surface-2); color: var(--text); }
+.action-list button.danger, .action-list button.danger:hover:not(:disabled) { color: var(--danger); }
+.note-form-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
+.note-form-actions button { min-height: 44px; }
+.menu-switches { display: grid; border-top: 1px solid var(--border); padding-top: 0.4rem; }
+.menu-switches label { display: flex; flex-direction: row; align-items: center; gap: 0.8rem; min-height: 46px; padding: 0.3rem 0.6rem; color: var(--text); cursor: pointer; }
+.menu-switches input { flex: none; width: 1.25rem; height: 1.25rem; min-height: 0; }
+
+/* ---- Wort beim Schreiben suchen -------------------------------------------- */
+/* Titel, Suchfeld und Sprachwahl stehen, nur die Treffer scrollen. */
+.word-search .modal-head { align-items: center; padding-block: 0.4rem; }
+.word-search.modal-lg .modal-head { padding-top: calc(0.4rem + env(safe-area-inset-top)); }
+.word-search .modal-body { display: flex; flex-direction: column; overflow: hidden; padding-block: 0; }
+.word-search .modal-body > .stack { display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 0; }
+.word-search .quick-search-bar { position: static; flex: none; padding-block: 0.5rem 0.4rem; }
+.word-search .lang-chips { margin-top: 0.4rem; }
+.ws-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; display: flex; flex-direction: column; gap: 0.5rem; padding-bottom: max(0.5rem, env(safe-area-inset-bottom)); }
+.ws-scroll > * { flex: none; }
+.ws-hits { list-style: none; margin: 0; padding: 0; }
+.ws-row { display: flex; align-items: center; gap: 0.5rem; border-bottom: 1px solid var(--border); }
+.ws-word { flex: 1; min-width: 0; display: grid; justify-content: start; justify-items: start; gap: 0; min-height: 54px; padding: 0.25rem 0.2rem; background: none; border: 0; border-radius: 10px; box-shadow: none; color: inherit; text-align: start; }
+.ws-word:hover:not(:disabled) { background: var(--surface-2); color: var(--text); }
+.ws-word > span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.35; }
+.ws-word b { font-size: 1.05rem; }
+button.ws-insert { flex: none; width: 44px; height: 44px; min-height: 0; padding: 0; border-radius: 50%; }
+
+/* ---- Wortlisten und Notizen ------------------------------------------------ */
+.unknown-example { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; color: var(--muted); font-size: 0.85rem; line-height: 1.35; text-decoration: none; overflow-wrap: anywhere; }
+.unknown-example:hover { text-decoration: underline; }
+.note-quote { margin: 0; padding: 0.5rem 0.8rem; border-inline-start: 3px solid var(--accent); background: var(--surface-2); border-radius: 10px; overflow-wrap: anywhere; white-space: pre-wrap; font-size: 1.05rem; }
+.note-quote-link { display: inline-flex; align-items: center; min-height: 44px; }
+.msg-details .msg-langs { max-width: none; padding: 0; }

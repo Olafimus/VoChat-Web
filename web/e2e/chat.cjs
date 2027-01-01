@@ -26,12 +26,12 @@ async function login(page, email) {
   await konto.locator("button.primary").click();
   await page.getByText(/Angemeldet als/).waitFor({ timeout: 15000 });
 }
-/** Aktionsmenü einer Nachricht öffnen und Eintrag wählen (mit Wiederholung, falls die Liste gerade neu misst). */
+/** Detail-Fenster einer Nachricht öffnen (Rechtsklick; am Handy ist es langes Drücken) und Eintrag wählen, mit Wiederholung, falls die Liste gerade neu misst. */
 async function menu(page, message, item) {
   for (let i = 0; i < 4; i++) {
     await message.scrollIntoViewIfNeeded().catch(() => {});
-    await message.locator(".msg-more").click({ force: true });
-    const entry = page.getByRole(item.role ?? "menuitem", { name: item.name });
+    await message.locator(".bubble").click({ button: "right", position: { x: 6, y: 6 } });
+    const entry = page.locator(".msg-details").getByRole("button", { name: item.name });
     if (await entry.first().isVisible({ timeout: 1500 }).catch(() => false)) return entry.first().click();
     await page.waitForTimeout(300);
   }
@@ -45,7 +45,7 @@ const overflow = (page) =>
   const anna = { email: `anna${stamp}@example.com`, name: "Anna" };
   const ben = { email: `ben${stamp}@example.com`, name: "Ben" };
   await register(anna.email, anna.name);
-  await register(ben.email, ben.name);
+  const benAccount = await register(ben.email, ben.name);
   const seeded = JSON.parse(
     execFileSync("npm", ["run", "-s", "seed:chat", "-w", "backend", "--", "--a", anna.email, "--b", ben.email, "--count", String(COUNT)], { cwd: root, shell: true }).toString().trim().split("\n").pop(),
   );
@@ -158,7 +158,7 @@ const overflow = (page) =>
   await a.locator(".reply-quote").last().waitFor({ timeout: 10000 });
   report.push("Antwort mit Zitat: ok");
 
-  await menu(b, lastFromAnna, { role: "button", name: "Mit 👍 reagieren" });
+  await menu(b, lastFromAnna, { name: "Mit 👍 reagieren" });
   await a.locator(".reaction").filter({ hasText: "👍" }).last().waitFor({ timeout: 10000 });
   report.push("Reaktion live bei Anna: ok");
 
@@ -227,8 +227,38 @@ const overflow = (page) =>
   await tb.screenshot({ path: `${SHOTS}/chat-tablet-dark.png` });
   report.push("tablet " + ((await overflow(tb)) || "ohne Überlauf"));
   await b.goto(`${BASE}/chat`);
-  await b.locator(".conv-item").nth(1).waitFor();
+  await b.locator(".chat-item").nth(1).waitFor();
   await b.screenshot({ path: `${SHOTS}/chat-list-mobile.png` });
+
+  // Liste: ein Eintrag je Gesprächspartner, das Wörterbuch dazwischen wie jeder andere, alle gleich hoch
+  const rowsOfList = () =>
+    b.locator(".chat-item").evaluateAll((x) => x.map((e) => ({ name: e.querySelector(".chat-item-name").textContent, h: Math.round(e.getBoundingClientRect().height), time: Math.round(e.querySelector(".chat-item-time").getBoundingClientRect().right) })));
+  const items = await rowsOfList();
+  const same = new Set(items.map((i) => i.h)).size === 1 && new Set(items.map((i) => i.time)).size === 1;
+  if (items[0].name !== "Anna" || items.at(-1).name !== "Wörterbuch" || !same) throw new Error(`Chatliste falsch: ${JSON.stringify(items)}`);
+  report.push(`Chatliste: ${items.map((i) => i.name).join(", ")} · alle ${items[0].h} px hoch · ${(await overflow(b)) || "ohne Überlauf"}`);
+
+  // Name antippen → Profil → Zurück landet wieder im Chat
+  await b.locator(".chat-item", { hasText: "Anna" }).click();
+  await b.getByRole("link", { name: "Profil von Anna" }).click();
+  await b.getByRole("heading", { name: "Anna" }).waitFor();
+  await b.screenshot({ path: `${SHOTS}/chat-profile-mobile.png` });
+  await b.getByRole("button", { name: "Zurück", exact: true }).click();
+  await b.locator(".msg .bubble").last().waitFor({ timeout: 15000 });
+  if (!new URL(b.url()).pathname.endsWith(`/chat/${conv}`)) throw new Error(`Zurück vom Profil führt nach ${b.url()}`);
+  report.push("Name antippen → Profil → Zurück in den Chat: ok");
+
+  // Nach der Benutzung steht das Wörterbuch oben
+  await fetch(`${API}/me`, { method: "PATCH", headers: { "content-type": "application/json", authorization: `Bearer ${benAccount.token}` }, body: JSON.stringify({ learnLangs: [{ lang: "es", targetCefr: null }] }) });
+  await b.goto(`${BASE}/chat/assistant`);
+  await b.getByLabel("Nachricht", { exact: true }).fill("casa");
+  await b.getByRole("button", { name: "Senden" }).click();
+  await b.waitForTimeout(1000);
+  await b.goto(`${BASE}/chat`);
+  await b.locator(".chat-item").nth(1).waitFor();
+  const after = await rowsOfList();
+  if (after[0].name !== "Wörterbuch" || new Set(after.map((i) => i.h)).size !== 1) throw new Error(`Wörterbuch nicht nach letzter Nutzung einsortiert: ${JSON.stringify(after)}`);
+  report.push("Wörterbuch nach Benutzung oben: ok");
 
   if (errors.length) console.log("JS-Fehler:", errors.slice(0, 3));
   await browser.close();

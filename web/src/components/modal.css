@@ -1,10 +1,13 @@
 /* Dialoge: Kopf, Navigation und Fuß stehen fest, nur .modal-body scrollt (sonst schneidet der Balken die runden Ecken ab). */
+/* Der Dialog liegt im sichtbaren Bereich (lib/viewport.ts), damit Titel und Suchfeld auch bei offener Tastatur zu sehen sind. */
 .sheet {
-  position: fixed; inset: 0; z-index: 40; display: grid; place-items: end center;
-  background: rgb(8 6 16 / 0.55); backdrop-filter: blur(3px); animation: fade-in 0.15s ease-out;
+  position: fixed; inset-inline: 0; top: var(--app-top); height: var(--app-h); z-index: 40; display: grid; place-items: end center;
+  grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); backdrop-filter: blur(3px); animation: fade-in 0.15s ease-out;
 }
+/* Die Abdunklung reicht über den sichtbaren Bereich hinaus, sonst bliebe beim Auf- und Zuklappen eine Lücke. */
+.sheet::before { content: ""; position: absolute; inset: -100vh 0; z-index: -1; background: rgb(8 6 16 / 0.55); }
 .modal {
-  display: flex; flex-direction: column; min-height: 0; width: 100%; max-height: 90dvh; overflow: hidden; text-align: start;
+  display: flex; flex-direction: column; min-height: 0; width: 100%; max-height: calc(var(--app-h) * 0.9); overflow: hidden; text-align: start;
   background: var(--surface); border: 1px solid var(--border); border-radius: 24px 24px 0 0; border-bottom: 0;
   box-shadow: var(--shadow-lift); outline: none; animation: modal-in 0.2s ease-out;
 }
@@ -24,7 +27,7 @@
 .modal:not(:has(.modal-foot)) .modal-body { padding-bottom: calc(1rem + env(safe-area-inset-bottom)); }
 
 /* Handy: große Dialoge füllen den Bildschirm, alle Abschnitte passen als gleich breite Reiter nebeneinander. */
-.modal-lg { height: 100dvh; max-height: none; border: 0; border-radius: 0; }
+.modal-lg { height: var(--app-h); max-height: none; border: 0; border-radius: 0; }
 .modal-lg .modal-head { padding-top: calc(1rem + env(safe-area-inset-top)); }
 .modal-nav { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 2px; padding: 0.35rem 0.4rem; border-bottom: 1px solid var(--border); flex: none; }
 .modal-nav button {
@@ -37,10 +40,10 @@
 
 @media (min-width: 720px) {
   .sheet { place-items: center; padding: 1.5rem; }
-  .modal { width: min(600px, 100%); max-height: min(820px, 100%); border: 1px solid var(--border); border-radius: 24px; }
+  .modal { width: min(600px, 100%); max-height: min(820px, calc(var(--app-h) - 3rem)); border: 1px solid var(--border); border-radius: 24px; }
   .modal-sm { width: min(460px, 100%); }
   .modal-lg { width: min(860px, 100%); height: auto; }
-  .modal.has-nav { width: min(1040px, 100%); height: min(720px, 100%); }
+  .modal.has-nav { width: min(1040px, 100%); height: min(720px, calc(var(--app-h) - 3rem)); }
   .modal-head, .modal-lg .modal-head { padding-block: 1.25rem 1rem; padding-inline: 1.6rem 1.25rem; }
   .modal-body, .modal:not(:has(.modal-foot)) .modal-body { padding: 1.4rem 1.6rem; }
   .modal-foot { padding: 0.9rem 1.6rem; justify-content: flex-end; }

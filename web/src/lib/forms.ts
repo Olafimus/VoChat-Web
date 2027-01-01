@@ -2,6 +2,7 @@ import { useMemo } from "react";
 import { useLiveQuery } from "@tanstack/react-db";
 import {
   applyGlyphAnswer,
+  dueForms,
   formBaseReady,
   GRAMMAR,
   persianHalfSpace,
@@ -114,17 +115,23 @@ export function loadCandidates(card: CardRow, native: LangCode): Promise<FormCan
 
 /**
  * Vorab die Formen der bereiten Wörter holen – Wörter mit den wenigsten eingeführten Formen und die häufigsten
- * zuerst. Fehler werden still übergangen.
+ * zuerst. Fehler werden still übergangen (`onError` meldet, dass etwas fehlt). `ready` und `maxFetch`: für das
+ * ausdrücklich gewählte Formentraining.
  */
-export async function prefetchCandidates(cards: CardRow[], rows: FormProgressRow[], native: LangCode): Promise<Map<string, FormCandidate[]>> {
+export async function prefetchCandidates(
+  cards: CardRow[],
+  rows: FormProgressRow[],
+  native: LangCode,
+  { ready: isReady = formBaseReady, maxFetch = MAX_FETCH, onError }: { ready?: (card: FormCard) => boolean; maxFetch?: number; onError?: () => void } = {},
+): Promise<Map<string, FormCandidate[]>> {
   const count = new Map<string, number>();
   for (const r of rows) if (!r.deleted) count.set(r.cardId, (count.get(r.cardId) ?? 0) + 1);
   const ready = cards
-    .filter((c) => hasForms(c) && formBaseReady(toFormCard(c)))
+    .filter((c) => hasForms(c) && isReady(toFormCard(c)))
     .sort((a, b) => (count.get(a.id) ?? 0) - (count.get(b.id) ?? 0) || (a.rank ?? Number.MAX_SAFE_INTEGER) - (b.rank ?? Number.MAX_SAFE_INTEGER));
   let fetches = 0;
-  const wanted = ready.filter((c) => cache.has(cacheKey(c)) || fetches++ < MAX_FETCH);
-  const found = await Promise.all(wanted.map(async (c) => [c.id, await loadCandidates(c, native).catch(() => [])] as const));
+  const wanted = ready.filter((c) => cache.has(cacheKey(c)) || fetches++ < maxFetch);
+  const found = await Promise.all(wanted.map(async (c) => [c.id, await loadCandidates(c, native).catch(() => (onError?.(), []))] as const));
   return new Map(found);
 }
 
@@ -133,6 +140,15 @@ export function useFormRows(lang: string): FormProgressRow[] {
   const { collections } = useSession();
   const rows = (useLiveQuery(() => collections.forms).data ?? []) as FormProgressRow[];
   return useMemo(() => rows.filter((r) => !r.deleted && r.lang === lang), [rows, lang]);
+}
+
+/** Gibt es in dieser Sprache Formen zu üben, und wie viele sind fällig? */
+export function useDueForms(lang: string): { available: boolean; due: number } {
+  const { collections } = useSession();
+  const cards = (useLiveQuery(() => collections.cards).data ?? []) as CardRow[];
+  const rows = useFormRows(lang);
+  const due = useMemo(() => dueForms(cards.filter((c) => c.lang === lang).map(toFormCard), rows, Date.now()).length, [cards, rows, lang]);
+  return { available: slotsFor(lang).length > 0, due };
 }
 
 const findRow = (collections: Collections, id: string) => (collections.forms.toArray as FormProgressRow[]).find((r) => r.id === id);

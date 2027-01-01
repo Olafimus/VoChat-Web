@@ -115,6 +115,15 @@ const local = (page, prefix, put) =>
     const produce = page.locator('[data-form-task="produce"]');
     await produce.waitFor({ timeout: 15000 });
     await shot("4-produce");
+    const meaning = (await produce.locator(".form-meaning").first().innerText()).trim();
+    assert(meaning.length > 0 && !/^(DE )?gehen$/i.test(meaning), `${vp.name}: Übersetzung passt zur Form (${row.slot}: ${meaning})`);
+    // Nur das Grundwort: kein Fehler, nichts gespeichert, neuer Versuch
+    await produce.getByLabel("Antwort").fill("رفتن");
+    await produce.getByRole("button", { name: "Prüfen" }).click();
+    await produce.getByText(/Das Grundwort stimmt/).waitFor();
+    assert((await produce.getByLabel("Antwort").inputValue()) === "", `${vp.name}: Grundwort statt Form: neuer Versuch`);
+    assert((await local(page, "data/forms/"))[0].track.reps === 1, `${vp.name}: Grundwort statt Form wird nicht gewertet`);
+    await noOverflow("Hinweis");
     await produce.getByLabel("Antwort").fill(row.form);
     await produce.getByRole("button", { name: "Prüfen" }).click();
     await produce.getByText("Richtig!").waitFor();
@@ -149,6 +158,17 @@ const local = (page, prefix, put) =>
     await page.goto(BASE + "/learn", { waitUntil: "load" });
     await page.getByRole("heading", { name: "Gerade nichts dran" }).waitFor({ timeout: 15000 });
     assert((await page.locator("[data-form-task]").count()) === 0, `${vp.name}: ohne „Formen mitlernen“ keine Formen`);
+
+    // Ausdrücklich Formen lernen: auch dann; Überspringen speichert nichts
+    await page.getByRole("button", { name: /^Formen lernen/ }).click();
+    await page.waitForURL(/\/learn\?mode=forms$/);
+    await page.locator("[data-form-task]").waitFor({ timeout: 15000 });
+    await noOverflow("Formen lernen");
+    await shot("8-forms-only");
+    const reps = (await local(page, "data/forms/"))[0].track.reps;
+    await page.getByRole("button", { name: "Überspringen" }).click();
+    await page.waitForTimeout(400);
+    assert((await local(page, "data/forms/"))[0].track.reps === reps, `${vp.name}: Überspringen wertet keine Form`);
 
     assert(errors.length === 0, `${vp.name}: keine Seitenfehler ${errors.join("; ")}`);
     await ctx.close();

@@ -1,5 +1,7 @@
 /* Alle Lernkarten gleich hoch und oben ausgerichtet, damit beim Wechsel zwischen Wort und Form nichts springt. */
 .learn .flashcard { min-height: 28rem; align-content: start; }
+/* Übersetzung der Form, Grundwort und Hinweis stehen untereinander: in Einführung und Abfrage gleich hoch. */
+.learn .flashcard.form-card { min-height: 31rem; }
 .flashcard.form-card::before { background: var(--coral); }
 .form-badge { background: color-mix(in srgb, var(--coral) 18%, var(--surface)); color: var(--text); font-weight: 700; }
 .form-word { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem; max-width: 100%; }
@@ -11,6 +13,23 @@
 .form-base-prompt .form-base { font-size: 1.5rem; }
 .form-hint { margin: 0; max-width: 34rem; font-size: 0.9rem; color: var(--muted); }
 .form-solution { display: grid; gap: 0.5rem; justify-items: center; max-width: 100%; }
+.form-meaning-block { display: grid; gap: 0.15rem; max-width: 100%; overflow-wrap: break-word; }
+.form-meaning { font-size: 1.6rem; font-weight: 700; }
+.form-base-small { display: grid; gap: 0.15rem; max-width: 100%; color: var(--muted); }
+
+/* Lernseite: Kopf der Detailansichten (nur diese Liste, Formen, Kennenlernen) mit Zurück-Pfeil. */
+.learn-head { display: flex; align-items: center; gap: 0.5rem; min-width: 0; }
+.learn-back { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 50%; color: var(--text); }
+.learn-back:hover, .learn-back:focus-visible { background: color-mix(in srgb, var(--text) 8%, transparent); }
+/* Einstellungszeile und „Überspringen“: immer an derselben Stelle über der Karte. */
+.learn-toolbar { display: flex; align-items: center; gap: 0.5rem; min-height: 44px; }
+.learn-toolbar .learn-summary { flex: 1; width: auto; min-width: 0; min-height: 44px; }
+.learn-toolbar .learn-skip { flex: none; margin-inline-start: auto; min-height: 44px; padding-inline: 0.7rem; background: transparent; color: var(--muted); box-shadow: none; }
+.learn-toolbar .learn-skip:hover, .learn-toolbar .learn-skip:focus-visible { background: color-mix(in srgb, var(--text) 8%, transparent); color: var(--text); }
+/* Niedrige Handys (375 × 667): die Hauptaktion ohne Scrollen erreichbar. */
+@media (max-width: 719px) and (max-height: 700px) {
+  .learn .flashcard:not(.intro-card), .learn .flashcard.form-card { min-height: 24rem; padding-block: 1.5rem 1rem; gap: 0.7rem; }
+}
 
 .form-status ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(14rem, 100%), 1fr)); gap: 0.25rem 1rem; }
 .form-status li { display: flex; gap: 0.5rem; justify-content: space-between; align-items: baseline; min-width: 0; overflow-wrap: anywhere; }

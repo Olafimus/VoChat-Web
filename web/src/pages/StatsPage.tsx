@@ -177,7 +177,7 @@ export function StatsPage() {
           height={90}
         />
         <div className="muted small">
-          {t("Karten: {new} neu · {learning} lernend · {review} in Wiederholung · {mastered} sitzen (Stabilität ≥ 60 Tage) · {ignored} ignoriert", { new: stats.cards.new, learning: stats.cards.learning, review: stats.cards.review, mastered: stats.cards.mastered, ignored: stats.cards.ignored })}
+          {t("Karten: {new} neu · {met} kennengelernt · {learning} in Arbeit · {known} bekannt (davon {mastered} mit Stabilität ≥ 60 Tage) · {ignored} ignoriert", { new: stats.fresh, met: stats.met, learning: stats.cards.learning, known: stats.cards.review + stats.cards.mastered, mastered: stats.cards.mastered, ignored: stats.cards.ignored })}
           {stats.medianStability !== null && ` · ${t("typische Stabilität {time}", { time: formatDays(stats.medianStability) })}`}
         </div>
       </section>
@@ -322,11 +322,12 @@ export function StatsPage() {
   );
 }
 
-/** Alle Wörter einer Sprache in vier Gruppen, die zusammen jedes nicht ignorierte Wort genau einmal zählen. */
+/** Alle Wörter einer Sprache in fünf Gruppen, die zusammen jedes nicht ignorierte Wort genau einmal zählen. */
 export function WordGroupTiles({ stats }: { stats: LearningStats }) {
   return (
     <>
-      <Tile icon={<IconSparkles size={17} />} label={t("Noch neu")} value={num(stats.untouched)} hint={t("noch nie abgefragt")} />
+      <Tile icon={<IconSparkles size={17} />} label={t("Neu")} value={num(stats.fresh)} hint={t("noch nie gesehen")} />
+      <Tile tone="qt-coral" icon={<IconVocab size={17} />} label={t("Kennengelernt")} value={num(stats.met)} hint={t("noch nie abgefragt")} />
       <Tile tone="qt-lime" icon={<IconTrend size={17} />} label={t("Im Aufbau")} value={num(stats.building)} hint={t("schon gelernt, wird noch gefestigt")} />
       <Tile icon={<IconShield size={17} />} label={t("Sitzt sicher")} value={num(stats.safeNow)} hint={t("mehrfach gewusst, hält ≥ 3 Wochen")} />
       <Tile tone="qt-coral" icon={<IconAlert size={17} />} label={t("Gefährdet")} value={num(stats.atRisk)} hint={t("Erinnerung unter 70 %")} />
@@ -334,7 +335,7 @@ export function WordGroupTiles({ stats }: { stats: LearningStats }) {
   );
 }
 
-/** Ignorierte Wörter stehen in keiner der vier Gruppen. */
+/** Ignorierte Wörter stehen in keiner der fünf Gruppen. */
 export function IgnoredNote({ stats }: { stats: LearningStats }) {
   if (stats.cards.ignored === 0) return null;
   return <div className="muted small">{tn(stats.cards.ignored, "Dazu {n} ignoriertes Wort.", "Dazu {n} ignorierte Wörter.")}</div>;

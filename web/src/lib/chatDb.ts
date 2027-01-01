@@ -33,10 +33,14 @@ const finished = (tx: IDBTransaction) =>
 let opened: Promise<IDBDatabase> | null = null;
 function db(): Promise<IDBDatabase> {
   opened ??= new Promise<IDBDatabase>((yes, no) => {
-    const r = indexedDB.open(NAME, 1);
-    r.onupgradeneeded = () => {
-      r.result.createObjectStore("messages", { keyPath: "key" }).createIndex("order", ["conversationId", "sort"]);
-      r.result.createObjectStore("sync", { keyPath: "conversationId" });
+    const r = indexedDB.open(NAME, 2);
+    r.onupgradeneeded = (e) => {
+      if (e.oldVersion < 1) {
+        r.result.createObjectStore("messages", { keyPath: "key" }).createIndex("order", ["conversationId", "sort"]);
+        r.result.createObjectStore("sync", { keyPath: "conversationId" });
+      }
+      // Nachgeschlagene Wortformen fürs Hervorheben (chatWords.ts)
+      r.result.createObjectStore("words", { keyPath: "key" }).createIndex("at", "at");
     };
     r.onsuccess = () => {
       // Ein anderer Tab will die Datenbank löschen oder erneuern: nicht blockieren.
@@ -122,9 +126,45 @@ export async function scan(visit: (m: LocalMessage) => void, stopped: () => bool
   }
 }
 
+/** Wortform im Chat → Wörterbuch-Eintrag; `id` null = steht nicht im Wörterbuch. */
+export interface StoredWord {
+  /** "<sprache>:<wortschlüssel>" */
+  key: string;
+  id: number | null;
+  lemma: string;
+  /** Wann nachgeschlagen. */
+  at: number;
+}
+/** So viele Formen bleiben höchstens auf dem Gerät, die ältesten fallen weg. */
+const MAX_WORDS = 20_000;
+
+export async function readWords(lang: string): Promise<StoredWord[]> {
+  const store = (await db()).transaction("words").objectStore("words");
+  return wait(store.getAll(IDBKeyRange.bound(`${lang}:`, `${lang};`, false, true)) as IDBRequest<StoredWord[]>);
+}
+
+export async function writeWords(rows: StoredWord[]): Promise<void> {
+  const tx = (await db()).transaction("words", "readwrite");
+  const store = tx.objectStore("words");
+  for (const row of rows) store.put(row);
+  const count = store.count();
+  count.onsuccess = () => {
+    let over = count.result - MAX_WORDS;
+    if (over <= 0) return;
+    const oldest = store.index("at").openCursor();
+    oldest.onsuccess = () => {
+      if (!oldest.result || over-- <= 0) return;
+      oldest.result.delete();
+      oldest.result.continue();
+    };
+  };
+  return finished(tx);
+}
+
 export async function clearAll(): Promise<void> {
-  const tx = (await db()).transaction(["messages", "sync"], "readwrite");
+  const tx = (await db()).transaction(["messages", "sync", "words"], "readwrite");
   tx.objectStore("messages").clear();
+  tx.objectStore("words").clear();
   tx.objectStore("sync").clear();
   return finished(tx);
 }

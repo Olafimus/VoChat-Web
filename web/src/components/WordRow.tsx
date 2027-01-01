@@ -1,11 +1,11 @@
 import type { ReactNode } from "react";
-import type { LangCode, LexemeSummary } from "@vochat/shared";
+import { wordStage, type LangCode, type LexemeSummary, type WordStage } from "@vochat/shared";
 import { addCardFromLexeme } from "../lib/cards";
 import { useDisplay } from "../lib/display";
 import { num, t } from "../lib/i18n";
 import type { CardRow } from "../local/collections";
 import { useSession } from "../session";
-import { IconCheck, IconPlus } from "./icons";
+import { IconCheck, IconIgnore, IconPlus, IconReset, IconSparkles, IconVocab } from "./icons";
 import { StarButton } from "./StarButton";
 import { CefrBadge } from "./ui";
 import { WordView } from "./WordView";
@@ -17,6 +17,44 @@ export const STATUS_LABEL: Record<CardRow["status"], string> = {
   review: t("wiederholen"),
   mastered: t("gemeistert"),
 };
+
+/** Lernstufe eines Worts, überall gleich beschriftet. */
+export const STAGE_LABEL: Record<WordStage, string> = {
+  new: t("neu"),
+  met: t("kennengelernt"),
+  learning: t("in Arbeit"),
+  known: t("bekannt"),
+  ignored: t("ignoriert"),
+};
+
+const STAGE_ICON = { new: IconSparkles, met: IconVocab, learning: IconReset, known: IconCheck, ignored: IconIgnore };
+
+/**
+ * Lernstufe als Marke: je Stufe eigenes Symbol, eigene Umrandung und Farbe. `listed`: Bei neuen Wörtern dazusagen, dass sie
+ * schon auf der Lernliste stehen. `inline`: schmal im Fließtext statt über die ganze Spalte.
+ */
+export function StageMark({ stage, listed = false, inline = false }: { stage: WordStage; listed?: boolean; inline?: boolean }) {
+  const Icon = STAGE_ICON[stage];
+  return (
+    <span className={`stage stage-${stage} ${inline ? "inline" : ""}`}>
+      <Icon size={14} aria-hidden />
+      <span className="stage-text">
+        {STAGE_LABEL[stage]}
+        {listed && stage === "new" && <small>{t("auf der Lernliste")}</small>}
+      </span>
+    </span>
+  );
+}
+
+/** Knopf für ein Wort ohne Karte: sagt, dass es neu ist, und nimmt es auf die Lernliste. */
+export function AddButton({ onClick, label, name, title }: { onClick: () => void; label: string; name?: string; title?: string }) {
+  return (
+    <button type="button" className="wr-new" onClick={onClick} aria-label={name} title={title}>
+      <span className="wr-new-stage"><IconSparkles size={12} aria-hidden /> {STAGE_LABEL.new}</span>
+      <span className="wr-new-add"><IconPlus size={14} aria-hidden /> {label}</span>
+    </button>
+  );
+}
 
 /**
  * Eine Zeile in jeder Wortliste: links das Wort, darunter die Bedeutung; rechts eine Spalte mit fester Breite – oben Zusatz
@@ -69,7 +107,7 @@ export const CardState = ({ children }: { children: ReactNode }) => (
   <span className="wr-state"><IconCheck size={14} aria-hidden /> {children}</span>
 );
 
-/** Zeile für einen Wörterbuch-Eintrag; gibt es dazu schon eine Karte, steht dort ihr Lernstand. */
+/** Zeile für einen Wörterbuch-Eintrag; gibt es dazu schon eine Karte, steht dort ihre Lernstufe. */
 export function DictRow({ item, card, meta, onOpen }: { item: LexemeSummary; card?: CardRow; /** Zusatz statt des Häufigkeitsrangs. */ meta?: ReactNode; onOpen: () => void }) {
   const { collections, user } = useSession();
   return (
@@ -87,10 +125,8 @@ export function DictRow({ item, card, meta, onOpen }: { item: LexemeSummary; car
       star={<StarButton card={card} word={item.lemma} onAdd={() => addCardFromLexeme(collections, item, item.lang, "dictionary", user.nativeLang, true)} />}
       meta={meta ?? (item.frequencyRank ? <span title={t("Häufigkeitsrang")}>#{num(item.frequencyRank)}</span> : null)}
       action={
-        card ? <CardState>{STATUS_LABEL[card.status]}</CardState> : (
-          <button type="button" onClick={() => addCardFromLexeme(collections, item, item.lang, "dictionary", user.nativeLang)} aria-label={t("{word} lernen", { word: item.lemma })}>
-            <IconPlus size={15} aria-hidden /> {t("Lernen")}
-          </button>
+        card ? <StageMark stage={wordStage(card)} listed /> : (
+          <AddButton onClick={() => addCardFromLexeme(collections, item, item.lang, "dictionary", user.nativeLang)} label={t("Lernen")} name={t("{word} lernen", { word: item.lemma })} />
         )
       }
     />
@@ -110,8 +146,7 @@ export function OwnRow({ card: c, onOpen, action, children }: { card: CardRow; o
       cefr={c.cefr}
       onOpen={onOpen}
       star={<StarButton card={c} word={c.lemma} />}
-      meta={action ? STATUS_LABEL[c.status] : null}
-      action={action ?? <CardState>{STATUS_LABEL[c.status]}</CardState>}
+      action={<><StageMark stage={wordStage(c)} listed />{action}</>}
     >
       {children}
     </WordRow>

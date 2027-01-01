@@ -1,0 +1,28 @@
+{
+  "Kennengelernte Wörter": "واژه‌های آشناشده",
+  "Diese Liste ist nicht mehr da": "این فهرست دیگر در دسترس نیست",
+  "Öffne sie noch einmal dort, wo du sie gestartet hast.": "آن را دوباره از همان جایی که شروع کردید باز کنید.",
+  "Normal weiterlernen": "ادامهٔ یادگیری عادی",
+  "{n} übersprungen": "{n} مورد رد شد",
+  "Nur aus: {title}": "فقط از: {title}",
+  "Formen lernen": "تمرین صرف",
+  "Alles übersprungen": "همه رد شد",
+  "Formen werden gesucht …": "در حال یافتن صورت‌ها …",
+  "Keine Form zu üben": "صورتی برای تمرین نیست",
+  "Für {lang} gibt es noch kein Formentraining.": "هنوز تمرین صرف برای {lang} وجود ندارد.",
+  "Formen gibt es zu Wörtern, die schon sitzen. Lerne erst ein paar Wörter – dann geht es hier weiter.": "صرف برای واژه‌هایی است که خوب بلدید. اول چند واژه یاد بگیرید، بعد اینجا ادامه دهید.",
+  "Gerade ist keine Form dran. Neue folgen, sobald die bisherigen sitzen oder weitere Wörter dazukommen.": "فعلاً نوبت هیچ صورتی نیست. صورت‌های تازه وقتی می‌آیند که قبلی‌ها جا بیفتند یا واژه‌های بیشتری اضافه شوند.",
+  "Neue Formen konnten nicht geladen werden. Bist du offline?": "صورت‌های تازه بارگیری نشد. آیا آفلاین هستید؟",
+  "Die übersprungenen Wörter kommen in einer späteren Runde wieder.": "واژه‌های ردشده در دور بعدی برمی‌گردند.",
+  "Kennengelernte abfragen ({n})": "پرسش واژه‌های آشناشده ({n})",
+  "Formen lernen ({n} fällig)": "تمرین صرف ({n} نوبت‌دار)",
+  "Was heißt diese Form?": "این صورت یعنی چه؟",
+  "Nur das Grundwort war genannt. Das zählt nicht als Fehler, die Form kommt gleich noch einmal.": "فقط واژهٔ پایه را گفتید. این اشتباه حساب نمی‌شود و این صورت کمی بعد دوباره می‌آید.",
+  "Das Grundwort stimmt. Gesucht ist die passende Form: {slot}.": "واژهٔ پایه درست است. صورت خواسته‌شده: {slot}.",
+  "Bedeutung der Form eintippen …": "معنی این صورت را بنویسید …",
+  "{n} Formen fällig": {
+    "one": "{n} صورت نوبت‌دار",
+    "other": "{n} صورت نوبت‌دار"
+  },
+  "Neue Formen deiner sitzenden Wörter": "صورت‌های تازهٔ واژه‌هایی که بلدید"
+}

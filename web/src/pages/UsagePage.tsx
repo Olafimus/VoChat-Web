@@ -9,7 +9,7 @@ import { GRAMMAR_LESSONS, useActiveLang } from "../lib/lang";
 import { prefs } from "../lib/prefs";
 import type { CardRow } from "../local/collections";
 import { useSession } from "../session";
-import { IconChats, IconCheck, IconTrend, IconVocab } from "../components/icons";
+import { IconChats, IconCheck, IconChevron, IconTrend, IconVocab } from "../components/icons";
 import { PageHeader } from "../components/PageHeader";
 import { PeekContext } from "../components/TapWords";
 import { Empty } from "../components/ui";
@@ -59,6 +59,10 @@ export function UsagePage() {
         <div className="card">{t("Ausgewertet werden deine Nachrichten in Chats. Dafür brauchst du ein Konto.")} <Link to="/profile">{t("Jetzt anlegen")}</Link></div>
       ) : (
         <>
+          <Link to="/usage/unknown" className="card lang-hint usage-to-unknown">
+            <span><b>{t("Unbekannte Wörter aus deinen Chats")}</b><br /><span className="muted small">{t("Häufige zuerst, mit Fundstelle – gleich kennenlernen")}</span></span>
+            <IconChevron size={20} className="flip-rtl" aria-hidden />
+          </Link>
           <div className="segmented three" role="radiogroup" aria-label={t("Zeitraum")}>
             {PERIODS.map((d) => <button key={d} type="button" role="radio" aria-checked={d === days} className={d === days ? "on" : ""} onClick={() => pickPeriod(d)}>{d ? t("{n} Tage", { n: d }) : t("Gesamt")}</button>)}
           </div>
